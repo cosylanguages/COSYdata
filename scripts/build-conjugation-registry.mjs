@@ -80,7 +80,10 @@ function slugify(infinitive, fallback) {
 const FORMS = [
   ['present', 'conjugation', 'present simple'],
   ['past', 'past', 'past simple'],
-  ['imperative', 'imperative', 'imperative']
+  ['imperative', 'imperative', 'imperative'],
+  ['congiuntivo_presente', 'congiuntivo_presente', 'congiuntivo presente'],
+  ['congiuntivo_imperfetto', 'congiuntivo_imperfetto', 'congiuntivo imperfetto'],
+  ['condizionale', 'condizionale', 'condizionale presente']
 ];
 
 const check = process.argv.includes('--check');
