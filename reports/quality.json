@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 32841,
-  "findings": 5574,
-  "entries_with_findings": 5574,
-  "findings_share": 17,
+  "entries": 32937,
+  "findings": 5577,
+  "entries_with_findings": 5577,
+  "findings_share": 16.9,
   "baseline": {
-    "total": 5574,
+    "total": 5577,
     "generated": "2026-11-28"
   },
   "new": 0,
@@ -100,7 +100,7 @@
     {
       "code": "pseudo-transcription",
       "description": "The transcription is only the slug in slashes, not IPA.",
-      "findings": 0,
+      "findings": 3,
       "new": 0
     },
     {
@@ -155,7 +155,18 @@
         "ba:ike:number"
       ],
       "new": 0,
-      "share": 100
+      "share": 99.9
+    },
+    {
+      "code": "pseudo-transcription",
+      "findings": 3,
+      "examples": [
+        "el:as:particle",
+        "el:min:particle",
+        "el:na:particle"
+      ],
+      "new": 0,
+      "share": 0.1
     }
   ],
   "by_language": [
@@ -185,9 +196,9 @@
     },
     {
       "code": "el",
-      "findings": 323,
-      "entries": 1718,
-      "share": 18.8
+      "findings": 326,
+      "entries": 1814,
+      "share": 18
     },
     {
       "code": "en",
@@ -253,9 +264,9 @@
     },
     {
       "level": "A1",
-      "findings": 1926,
-      "entries": 9135,
-      "share": 21.1
+      "findings": 1929,
+      "entries": 9231,
+      "share": 20.9
     },
     {
       "level": "A2",
