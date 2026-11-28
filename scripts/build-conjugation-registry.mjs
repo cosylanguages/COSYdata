@@ -91,7 +91,10 @@ function main() {
   const byId = new Map();
 
   for (const verb of verbs) {
-    for (const [lang, info] of Object.entries(verb.languages || {})) {
+    for (const [lang, raw] of Object.entries(verb.languages || {})) {
+      // A language may list extra single-verb tables under `variants`, because one shared
+      // concept often merges two verbs of that language (parlare / dire, kοιτάζω / βλέπω).
+      for (const info of [raw, ...((raw && raw.variants) || [])]) {
       if (!info) continue;
       const slug = slugify(info.infinitive, verb.id);
       const concept = String(verb.id).replace(/[^a-z0-9]+/gi, '-').toLowerCase().replace(/^-|-$/g, '');
@@ -114,6 +117,7 @@ function main() {
           notes: (source.notes || info.notes || ''),
           table
         });
+      }
       }
     }
   }
