@@ -77,6 +77,12 @@ function slugify(infinitive, fallback) {
   return slug;
 }
 
+const FORMS = [
+  ['present', 'conjugation', 'present simple'],
+  ['past', 'past', 'past simple'],
+  ['imperative', 'imperative', 'imperative']
+];
+
 const check = process.argv.includes('--check');
 
 function main() {
@@ -86,26 +92,29 @@ function main() {
 
   for (const verb of verbs) {
     for (const [lang, info] of Object.entries(verb.languages || {})) {
-      const conj = info && info.conjugation;
-      if (!conj || !Object.keys(conj).length) continue;
-      const form = 'present';
+      if (!info) continue;
       const slug = slugify(info.infinitive, verb.id);
       const concept = String(verb.id).replace(/[^a-z0-9]+/gi, '-').toLowerCase().replace(/^-|-$/g, '');
-      let id = `conj:${lang}:${slug}:${form}`;
-      if (byId.has(id)) id = `conj:${lang}:${slug}-${concept}:${form}`;
-      byId.set(id, true);
-      entries.push({
-        id,
-        lang,
-        verb_slug: slug,
-        infinitive: info.infinitive,
-        form,
-        form_label: 'present simple',
-        concept: verb.id,
-        english_title: verb.english_title,
-        notes: info.notes || '',
-        table: conj
-      });
+      for (const [form, field, formLabel] of FORMS) {
+        const source = field === 'conjugation' ? info.conjugation : info[field];
+        const table = source && (source.table || source);
+        if (!table || !Object.keys(table).length) continue;
+        let id = `conj:${lang}:${slug}:${form}`;
+        if (byId.has(id)) id = `conj:${lang}:${slug}-${concept}:${form}`;
+        byId.set(id, true);
+        entries.push({
+          id,
+          lang,
+          verb_slug: slug,
+          infinitive: info.infinitive,
+          form,
+          form_label: formLabel,
+          concept: verb.id,
+          english_title: verb.english_title,
+          notes: (source.notes || info.notes || ''),
+          table
+        });
+      }
     }
   }
 
