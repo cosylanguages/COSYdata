@@ -1,0 +1,81 @@
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const ROOT = path.join(__dirname, '..');
+const VOCAB_DIR = path.join(ROOT, 'vocabulary');
+const OUT_DIR = path.join(ROOT, 'shared', 'data', 'definition-index');
+const SKIP_FILES = new Set(['index.json', 'flat-index.json', 'search-index.json', 'themes-index.json', 'definition-index.json']);
+
+function getJsonFiles(dir) {
+  const results = [];
+  if (!fs.existsSync(dir)) return results;
+  for (const item of fs.readdirSync(dir)) {
+    const fullPath = path.join(dir, item);
+    const stat = fs.statSync(fullPath);
+    if (stat.isDirectory()) {
+      results.push(...getJsonFiles(fullPath));
+    } else if (item.endsWith('.json') && !item.endsWith('-tracks.json') && !SKIP_FILES.has(item)) {
+      results.push(fullPath);
+    }
+  }
+  return results;
+}
+
+function entriesForLanguage(langDir) {
+  const entries = [];
+  const seen = new Set();
+  for (const filePath of getJsonFiles(langDir)) {
+    let content;
+    try {
+      content = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+    } catch (err) {
+      console.error(`Error reading ${filePath}: ${err.message}`);
+      process.exit(1);
+    }
+    const list = Array.isArray(content)
+      ? content
+      : content && typeof content === 'object' && content.id
+      ? [content]
+      : content && typeof content === 'object'
+      ? Object.values(content)
+      : [];
+    for (const entry of list) {
+      if (!entry || !entry.id || seen.has(entry.id)) continue;
+      seen.add(entry.id);
+      const definitions = Array.isArray(entry.definitions)
+        ? entry.definitions.filter((value) => typeof value === 'string' && value.trim()).map((value) => value.trim())
+        : [];
+      if (definitions.length) entries.push({ id: entry.id, definitions });
+    }
+  }
+  return entries.sort((a, b) => a.id.localeCompare(b.id));
+}
+
+function main() {
+  const check = process.argv.includes('--check');
+  if (!fs.existsSync(VOCAB_DIR)) return;
+  fs.mkdirSync(OUT_DIR, { recursive: true });
+  let stale = 0;
+  for (const lang of fs.readdirSync(VOCAB_DIR).sort()) {
+    const langDir = path.join(VOCAB_DIR, lang);
+    if (!fs.statSync(langDir).isDirectory() || lang.startsWith('_')) continue;
+    const output = `${JSON.stringify(entriesForLanguage(langDir))}\n`;
+    const outputPath = path.join(OUT_DIR, `${lang}.json`);
+    if (check) {
+      const current = fs.existsSync(outputPath) ? fs.readFileSync(outputPath, 'utf8') : '';
+      if (current !== output) {
+        console.error(`shared/data/definition-index/${lang}.json is out of date. Run npm run build:definition-index.`);
+        stale += 1;
+      }
+    } else {
+      fs.writeFileSync(outputPath, output, 'utf8');
+      console.log(`Updated shared/data/definition-index/${lang}.json with ${JSON.parse(output).length} definition record(s).`);
+    }
+  }
+  if (stale) process.exit(1);
+}
+
+main();

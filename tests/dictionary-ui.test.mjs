@@ -400,3 +400,50 @@ test('mobile home collapses the long category list', async () => {
     await close();
   }
 });
+
+test('definition search is lazy and finds definition-only matches', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const definitionRequests = [];
+    page.on('request', (request) => {
+      if (request.url().includes('/shared/data/definition-index/')) definitionRequests.push(request.url());
+    });
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('#cosy-search-definitions', { timeout: 20000 });
+    assert.equal(definitionRequests.length, 0, 'the definition index is not fetched on page load');
+
+    await page.fill('.cosy-dict-search-input', 'land along the side of a river');
+    await page.waitForTimeout(350);
+    assert.equal(
+      await page.locator('.cosy-dict-card[data-entry-id="en:bank-river:noun"]').count(),
+      0,
+      'a definition-only phrase does not match a headword search'
+    );
+
+    await page.check('#cosy-search-definitions');
+    const card = page.locator('.cosy-dict-card[data-entry-id="en:bank-river:noun"]').first();
+    await card.waitFor({ timeout: 20000 });
+    assert.equal(definitionRequests.length, 1, 'the definition index is fetched once when enabled');
+    assert.match(page.url(), /[?&]defs=1/);
+    assert.match(await page.locator('.cosy-dict-results-title').innerText(), /definitions included/);
+
+    await page.uncheck('#cosy-search-definitions');
+    await page.waitForTimeout(150);
+    assert.equal(
+      await page.locator('.cosy-dict-card[data-entry-id="en:bank-river:noun"]').count(),
+      0,
+      'turning definition search off returns to headword-only matching'
+    );
+    assert.doesNotMatch(page.url(), /[?&]defs=1/);
+
+    await page.goto(base + 'vocabulary/en/?q=land%20along%20the%20side%20of%20a%20river&defs=1', { waitUntil: 'networkidle' });
+    await page.locator('.cosy-dict-card[data-entry-id="en:bank-river:noun"]').first().waitFor({ timeout: 20000 });
+    assert.equal(await page.locator('#cosy-search-definitions').isChecked(), true);
+  } finally {
+    await browser.close();
+    await close();
+  }
+});

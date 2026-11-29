@@ -175,6 +175,23 @@ body { background-color: var(--cosy-dict-bg); }
   width: 100%;
 }
 
+.cosy-dict-definition-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--cosy-dict-text-muted);
+  cursor: pointer;
+}
+
+.cosy-dict-definition-search input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--cosy-dict-accent);
+  cursor: pointer;
+}
+
 /* Autocomplete Suggestions Dropdown */
 .cosy-dict-autocomplete {
   /* Keep suggestions in flow: an overlay covered the results header and the

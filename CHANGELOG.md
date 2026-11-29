@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 ### Added
+- Dictionary definition search: a "Search definitions" checkbox loads a lazy `shared/data/definition-index/<lang>.json` (3.5 MB across all 14 languages, 1.58 MB for English) only when enabled. Headword search is unchanged and does not fetch the definition index. The `defs=1` URL parameter preserves the mode; `npm run build:definition-index` and `check:definition-index` (part of `validate`) keep the artifact fresh.
 - Dictionary navigation: browser Back/Forward now restores search, theme, level, letter and entry views. On screens up to 700 px the home page shows the first 12 theme categories with a "Show all N categories" control instead of a ~50-card scroll.
 - Dictionary deep links: search, letter, theme, level and individual entry views now write `?q=`, `?letter=`, `?theme=`, `?level=` and `?entry=` URLs, so reload and shared links restore the view. The URL is cleared when returning to the dictionary home.
 - Dictionary UI: English verbs display with the infinitive marker `to` (`to gainsay`), including cards, autocomplete and Word of the Day. Search accepts both `gainsay` and `to gainsay`. This is display-only: no vocabulary entries, ids, examples or derivative links change, and existing phrasal verbs such as `to stand out` are not doubled.

@@ -1216,7 +1216,8 @@ export async function initDictionaryUI(container, options = {}) {
     filterLevel: 'ALL',
     filterForm: 'ALL',
     filterSubTheme: 'ALL',
-    showAllCategories: false
+    showAllCategories: false,
+    searchDefinitions: false
   };
 
   function navKeyFor(state) {
@@ -1227,12 +1228,13 @@ export async function initDictionaryUI(container, options = {}) {
     if (typeof window === 'undefined' || !window.location) return {};
     const params = new URLSearchParams(window.location.search);
     const entryId = params.get('entry');
+    const searchDefinitions = params.get('defs') === '1';
     if (entryId && entryMap.has(entryId)) {
       const entry = entryMap.get(entryId);
-      return { mode: 'search', searchQuery: displayWord(entry), expandedEntryId: entryId };
+      return { mode: 'search', searchQuery: displayWord(entry), expandedEntryId: entryId, searchDefinitions };
     }
     const query = (params.get('q') || '').trim();
-    if (query) return { mode: 'search', searchQuery: query, expandedEntryId: null };
+    if (query) return { mode: 'search', searchQuery: query, expandedEntryId: null, searchDefinitions };
     const level = (params.get('level') || '').toUpperCase();
     const theme = params.get('theme');
     if (level && ALL_CEFR_LEVELS.includes(level)) {
@@ -1256,6 +1258,7 @@ export async function initDictionaryUI(container, options = {}) {
     if (activeState.mode === 'search' && activeState.searchQuery) {
       params.set('q', activeState.searchQuery);
       if (activeState.expandedEntryId) params.set('entry', activeState.expandedEntryId);
+      if (activeState.searchDefinitions) params.set('defs', '1');
     } else if (activeState.mode === 'letter' && activeState.value) {
       params.set('letter', activeState.value);
     } else if (activeState.mode === 'category' && activeState.value) {
@@ -1285,6 +1288,37 @@ export async function initDictionaryUI(container, options = {}) {
   Object.assign(activeState, readUrlState());
   let lastNavKey = navKeyFor(activeState);
   let initialUrlSync = true;
+
+  let definitionIndex = null;
+  let definitionIndexPromise = null;
+  let definitionIndexError = false;
+
+  async function ensureDefinitionIndex() {
+    if (definitionIndex) return definitionIndex;
+    if (!definitionIndexPromise) {
+      const base = (baseUrl || DEFAULT_BASE_URL).replace(/\/?$/, '/');
+      definitionIndexPromise = fetch(`${base}shared/data/definition-index/${lang}.json`)
+        .then((response) => {
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          return response.json();
+        })
+        .then((data) => {
+          definitionIndex = new Map(
+            (Array.isArray(data) ? data : [])
+              .filter((item) => item && item.id && Array.isArray(item.definitions))
+              .map((item) => [item.id, item.definitions])
+          );
+          return definitionIndex;
+        })
+        .catch((err) => {
+          console.warn('[COSYdata UI] Failed to load definition index:', err);
+          definitionIndexError = true;
+          definitionIndex = new Map();
+          return definitionIndex;
+        });
+    }
+    return definitionIndexPromise;
+  }
 
   // Cache resolved full entries so we don't refetch
   const resolvedFullEntries = new Map();
@@ -1345,15 +1379,21 @@ export async function initDictionaryUI(container, options = {}) {
       <button type="button" class="cosy-dict-search-clear-btn" aria-label="Clear search" style="display: none;">×</button>
       <div class="cosy-dict-autocomplete" id="cosy-autocomplete-list" style="display: none;" role="listbox" aria-label="Search suggestions"></div>
     </div>
+    <label class="cosy-dict-definition-search">
+      <input type="checkbox" id="cosy-search-definitions" ${activeState.searchDefinitions ? 'checked' : ''} />
+      <span>Search definitions</span>
+    </label>
   `;
 
   const searchInput = searchHeroSection.querySelector('#cosy-hero-search-input');
   const clearSearchBtn = searchHeroSection.querySelector('.cosy-dict-search-clear-btn');
   const autocompleteList = searchHeroSection.querySelector('#cosy-autocomplete-list');
+  const searchDefinitionsCheckbox = searchHeroSection.querySelector('#cosy-search-definitions');
   if (activeState.mode === 'search' && activeState.searchQuery) {
     searchInput.value = activeState.searchQuery;
     clearSearchBtn.style.display = 'block';
   }
+  if (activeState.searchDefinitions) await ensureDefinitionIndex();
 
   let selectedAutocompleteIndex = -1;
 
@@ -1459,6 +1499,18 @@ export async function initDictionaryUI(container, options = {}) {
     if (!searchHeroSection.contains(e.target)) hideAutocomplete();
   });
 
+  searchDefinitionsCheckbox.addEventListener('change', async (e) => {
+    activeState.searchDefinitions = e.target.checked;
+    if (e.target.checked) {
+      e.target.disabled = true;
+      await ensureDefinitionIndex();
+      e.target.disabled = false;
+      if (definitionIndexError) e.target.title = 'Definition index could not be loaded.';
+    }
+    activeState.visibleCount = PAGE_SIZE;
+    if (activeState.mode === 'search') renderApp();
+  });
+
   // Debounce search input
   let searchDebounceTimer = null;
   searchInput.addEventListener('input', (e) => {
@@ -1553,7 +1605,8 @@ export async function initDictionaryUI(container, options = {}) {
       expandedEntryId: null,
       filterLevel: 'ALL',
       filterForm: 'ALL',
-      filterSubTheme: 'ALL'
+      filterSubTheme: 'ALL',
+      searchDefinitions: false
     }, nextState);
     if (activeState.mode === 'search' && activeState.searchQuery) {
       searchInput.value = activeState.searchQuery;
@@ -1562,9 +1615,13 @@ export async function initDictionaryUI(container, options = {}) {
       searchInput.value = '';
       clearSearchBtn.style.display = 'none';
     }
+    searchDefinitionsCheckbox.checked = !!activeState.searchDefinitions;
     lastNavKey = navKeyFor(activeState);
     initialUrlSync = false;
     renderApp();
+    if (activeState.searchDefinitions && !definitionIndex) {
+      ensureDefinitionIndex().then(() => renderApp());
+    }
   });
 
   /**
@@ -1842,7 +1899,7 @@ export async function initDictionaryUI(container, options = {}) {
 
     if (activeState.mode === 'search') {
       const normQuery = normalizeText(activeState.searchQuery);
-      titleText = `Search Results for "${escapeHtml(activeState.searchQuery)}"`;
+      titleText = `Search Results for "${escapeHtml(activeState.searchQuery)}"${activeState.searchDefinitions ? ' (definitions included)' : ''}`;
       filtered = entries.filter((e) => {
         if (!normQuery) return false;
         if (normalizeText(e.word).includes(normQuery) || normalizeText(displayWord(e)).includes(normQuery)) return true;
@@ -1851,6 +1908,10 @@ export async function initDictionaryUI(container, options = {}) {
           if (e.tags.some((t) => normalizeText(t).includes(normQuery))) return true;
         }
         if (e.theme && normalizeText(e.theme).includes(normQuery)) return true;
+        if (activeState.searchDefinitions && definitionIndex) {
+          const definitions = definitionIndex.get(e.id);
+          if (definitions && definitions.some((definition) => normalizeText(definition).includes(normQuery))) return true;
+        }
         return false;
       });
     } else if (activeState.mode === 'letter') {
