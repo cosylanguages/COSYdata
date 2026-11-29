@@ -201,3 +201,99 @@ test('English verbs display with to, and search accepts both forms', async () =>
     await close();
   }
 });
+
+test('the dictionary initializes once and fetches one search index', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const requests = [];
+    page.on('request', (request) => {
+      if (request.url().endsWith('/search-index.json')) requests.push(request.url());
+    });
+
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-wotd-word', { timeout: 20000 });
+    assert.equal(requests.length, 1, 'the search index is fetched once');
+    assert.equal(await page.locator('.cosy-dict-header').count(), 1, 'the page is rendered once');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('level browsing and filtering include secondary CEFR levels', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-search-input', { timeout: 20000 });
+
+    await page.fill('.cosy-dict-search-input', 'infer');
+    await page.keyboard.press('Enter');
+    const card = page.locator('.cosy-dict-card[data-entry-id="en:infer:verb"]').first();
+    await card.waitFor({ timeout: 10000 });
+
+    await page.selectOption('#cosy-filter-level-select', 'B2');
+    await page.waitForTimeout(150);
+    assert.equal(
+      await page.locator('.cosy-dict-card[data-entry-id="en:infer:verb"]').count(),
+      1,
+      'an entry listed at B2 and C2 remains visible under the B2 filter'
+    );
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('autocomplete exposes ARIA state and does not cover the back button', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-search-input', { timeout: 20000 });
+
+    await page.fill('.cosy-dict-search-input', 'gainsay');
+    await page.waitForSelector('.cosy-dict-autocomplete-word', { timeout: 10000 });
+    await page.keyboard.press('ArrowDown');
+    assert.equal(await page.locator('.cosy-dict-search-input').getAttribute('aria-expanded'), 'true');
+    assert.equal(await page.locator('.cosy-dict-autocomplete-item.is-selected').getAttribute('aria-selected'), 'true');
+    assert.ok(await page.locator('.cosy-dict-search-input').getAttribute('aria-activedescendant'));
+    await page.keyboard.press('Escape');
+    assert.equal(await page.locator('.cosy-dict-search-input').getAttribute('aria-expanded'), 'false');
+
+    await page.fill('.cosy-dict-search-input', 'develop');
+    await page.waitForTimeout(400);
+    await page.locator('#cosy-back-to-home').click({ timeout: 3000 });
+    await page.waitForSelector('.cosy-dict-wotd-word', { timeout: 10000 });
+
+    await page.fill('.cosy-dict-search-input', 'develop');
+    await page.keyboard.press('Enter');
+    const card = page.locator('.cosy-dict-card[data-entry-id="en:develop:verb"]').first();
+    await card.waitFor({ timeout: 10000 });
+    const expand = card.locator('.cosy-dict-expand-btn');
+    assert.equal(await expand.getAttribute('aria-expanded'), 'false');
+    await expand.click();
+    await page.waitForSelector('.cosy-dict-card[data-entry-id="en:develop:verb"] .cosy-dict-expanded-details', { timeout: 10000 });
+    assert.equal(
+      await page.locator('.cosy-dict-card[data-entry-id="en:develop:verb"] .cosy-dict-expand-btn').getAttribute('aria-expanded'),
+      'true'
+    );
+    const star = page.locator('.cosy-dict-card[data-entry-id="en:develop:verb"] .cosy-dict-star-btn').first();
+    assert.equal(await star.getAttribute('aria-pressed'), 'false');
+    await star.click();
+    assert.equal(
+      await page.locator('.cosy-dict-card[data-entry-id="en:develop:verb"] .cosy-dict-star-btn').first().getAttribute('aria-pressed'),
+      'true'
+    );
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
