@@ -135,11 +135,11 @@ data-specific checks.
 | Language | Entries | Terms | Linked terms |
 | --- | ---: | ---: | ---: |
 | English | 3,149 | 5,701 | 1,914 |
-| French | 375 | 749 | 109 |
+| French | 375 | 749 | 118 |
 | Italian | 519 | 1,123 | 198 |
 | Russian | 300 | 598 | 66 |
 | Greek | 238 | 469 | 66 |
-| **Total** | **4,581** | **8,640** | **2,353** |
+| **Total** | **4,581** | **8,640** | **2,362** |
 
 By level: B1 1,954 entries / 4,115 terms, B2 1,043 / 1,973, C1 692 /
 1,113, C2 890 / 1,434. Two A2 entries inherited from the upstream first pass

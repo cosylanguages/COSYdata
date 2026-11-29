@@ -10,12 +10,12 @@ stays canonical. This pass adds:
   that part of speech;
 - families for entries that upstream left without a `derivatives` field.
 
-Final data: 4,581 entries, 8,640 terms, 2,353 entry links.
+Final data: 4,581 entries, 8,640 terms, 2,362 entry links.
 
 | Language | Entries | Terms | Linked |
 | --- | ---: | ---: | ---: |
 | en | 3,149 | 5,701 | 1,914 |
-| fr | 375 | 749 | 109 |
+| fr | 375 | 749 | 118 |
 | it | 519 | 1,123 | 198 |
 | ru | 300 | 598 | 66 |
 | el | 238 | 469 | 66 |
