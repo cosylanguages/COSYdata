@@ -31,7 +31,7 @@ Highest-impact problems:
 | `npm run quality` | Passes against the baseline: 31,498 entries, 5,580 recorded findings, 0 new. |
 | `npm run build` | Passes; generated indexes, daily calendars and comparative artifacts are in sync with the vocabulary data. |
 | `npm run audit` | Passes; writes `reports/audit-a0-a1.md`, but does not fail on the defects below. |
-| `npm run parity` | Passes after P2; now includes nested `a0_a1/home/**` entries but still covers only its five target languages. |
+| `npm run parity` | Passes after P2; now includes nested `a0_a1/housing/**` entries but still covers only its five target languages. |
 | `npm run test:verb-inventory` | Passes: 53 concepts, 55 senses, 772 translations, 14 languages. |
 | `npm run test:conjugation` | Passes: 4 tests, including the browser render test. |
 
@@ -89,7 +89,7 @@ Highest-impact problems:
 - P66 added Armenian transcriptions for 373 entries from English Wiktionary, findings 5,782.
 - P67 added Greek transcriptions for 202 entries from English Wiktionary, findings 5,580.
 - `en`, `fr`, `it`, `ru` and `el` have three overlapping beginner schemes: `a0/`, `a0_a1/`, `a1/`.
-- Nested `home/furniture/**` directories exist across all 14 languages, in addition to flat theme files. They are valid data but outside the documented flat layout and outside the parity scan.
+- Nested `housing/furniture/**` directories exist across all 14 languages, in addition to flat theme files. They are valid data but outside the documented flat layout and outside the parity scan.
 - Entries by level (including nested):
 
 | Lang | A0 | A1 | A2 | B1 | B2 | C1 | C2 | Total |
