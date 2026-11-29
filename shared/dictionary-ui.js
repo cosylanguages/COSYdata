@@ -1215,8 +1215,13 @@ export async function initDictionaryUI(container, options = {}) {
     expandedEntryId: null,
     filterLevel: 'ALL',
     filterForm: 'ALL',
-    filterSubTheme: 'ALL'
+    filterSubTheme: 'ALL',
+    showAllCategories: false
   };
+
+  function navKeyFor(state) {
+    return [state.mode, state.value || '', state.subValue || '', state.filterLevel || '', state.filterForm || '', state.filterSubTheme || ''].join('|');
+  }
 
   function readUrlState() {
     if (typeof window === 'undefined' || !window.location) return {};
@@ -1264,16 +1269,22 @@ export async function initDictionaryUI(container, options = {}) {
     }
     const search = params.toString();
     const next = `${window.location.pathname}${search ? `?${search}` : ''}`;
+    const navKey = navKeyFor(activeState);
+    const shouldPush = !initialUrlSync && navKey !== lastNavKey;
     if (next !== `${window.location.pathname}${window.location.search}`) {
       try {
-        window.history.replaceState(null, '', next);
+        window.history[shouldPush ? 'pushState' : 'replaceState'](null, '', next);
       } catch (err) {
         // Ignore history errors in restricted contexts.
       }
     }
+    lastNavKey = navKey;
+    initialUrlSync = false;
   }
 
   Object.assign(activeState, readUrlState());
+  let lastNavKey = navKeyFor(activeState);
+  let initialUrlSync = true;
 
   // Cache resolved full entries so we don't refetch
   const resolvedFullEntries = new Map();
@@ -1531,6 +1542,31 @@ export async function initDictionaryUI(container, options = {}) {
     syncUrl();
   }
 
+  window.addEventListener('popstate', () => {
+    const nextState = readUrlState();
+    Object.assign(activeState, {
+      mode: 'home',
+      value: null,
+      subValue: null,
+      searchQuery: '',
+      visibleCount: PAGE_SIZE,
+      expandedEntryId: null,
+      filterLevel: 'ALL',
+      filterForm: 'ALL',
+      filterSubTheme: 'ALL'
+    }, nextState);
+    if (activeState.mode === 'search' && activeState.searchQuery) {
+      searchInput.value = activeState.searchQuery;
+      clearSearchBtn.style.display = 'block';
+    } else {
+      searchInput.value = '';
+      clearSearchBtn.style.display = 'none';
+    }
+    lastNavKey = navKeyFor(activeState);
+    initialUrlSync = false;
+    renderApp();
+  });
+
   /**
    * Home View: Entry points ONLY (Letter, Category, Level, Domain, Favorites, Recent, WOTD)
    */
@@ -1630,13 +1666,15 @@ export async function initDictionaryUI(container, options = {}) {
 
     // 3. Secondary Category Level (Level 2 & Level 3): Lexical Themes & Sub-Themes
     if (categories.length > 0) {
+      const isNarrow = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(max-width: 700px)').matches;
+      const visibleCategories = isNarrow && !activeState.showAllCategories ? categories.slice(0, 12) : categories;
       const catSection = document.createElement('section');
       catSection.className = 'cosy-dict-browse-section';
       catSection.innerHTML = `
         <h2 class="cosy-dict-section-title">${i18n.secondaryCategoryTitle || "📚 Secondary Category: Lexical Themes & Sub-Themes"}</h2>
         <p class="cosy-dict-section-subtitle" style="margin-bottom: 12px; color: var(--cosy-dict-text-muted); font-size: 14px;">${i18n.secondaryCategorySubtitle || "Explore vocabulary:"}</p>
         <div class="cosy-dict-tile-grid">
-          ${categories
+          ${visibleCategories
             .map((cat) => {
               const count = entries.filter((e) => e.theme === cat).length;
               const subSet = subCategoryMap.get(cat);
@@ -1650,7 +1688,16 @@ export async function initDictionaryUI(container, options = {}) {
             })
             .join('')}
         </div>
+        ${isNarrow && categories.length > 12 ? `<button type="button" class="cosy-dict-show-all-btn" id="cosy-show-all-categories">${activeState.showAllCategories ? 'Show fewer categories' : `Show all ${categories.length} categories`}</button>` : ''}
       `;
+
+      const showAllBtn = catSection.querySelector('#cosy-show-all-categories');
+      if (showAllBtn) {
+        showAllBtn.addEventListener('click', () => {
+          activeState.showAllCategories = !activeState.showAllCategories;
+          renderApp();
+        });
+      }
 
       catSection.querySelectorAll('.cosy-dict-tile-card').forEach((cardBtn) => {
         cardBtn.addEventListener('click', () => {

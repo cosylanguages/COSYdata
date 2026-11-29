@@ -346,3 +346,57 @@ test('theme, level and letter deep links restore their views', async () => {
     await close();
   }
 });
+
+test('browser Back restores the previous dictionary view', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-tile-card', { timeout: 20000 });
+
+    await page.locator('.cosy-dict-tile-card').first().click();
+    await page.waitForSelector('.cosy-dict-subnav-chips [data-subnav]', { timeout: 10000 });
+    const themeUrl = page.url();
+    assert.match(themeUrl, /[?&]theme=/);
+
+    await page.locator('.cosy-dict-subnav-chips [data-subnav]').nth(1).click();
+    await page.waitForTimeout(150);
+    assert.match(page.url(), /[?&]subtheme=/);
+
+    await page.goBack();
+    await page.waitForSelector('.cosy-dict-results-title', { timeout: 10000 });
+    assert.doesNotMatch(page.url(), /[?&]subtheme=/);
+    assert.match(await page.locator('.cosy-dict-results-title').innerText(), /^Category:/);
+
+    await page.goBack();
+    await page.waitForSelector('.cosy-dict-wotd-word', { timeout: 10000 });
+    assert.doesNotMatch(page.url(), /[?&]theme=/);
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('mobile home collapses the long category list', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 } })).newPage();
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-show-all-btn', { timeout: 20000 });
+    const collapsed = await page.locator('.cosy-dict-tile-card').count();
+    assert.equal(collapsed, 12, 'the mobile home shows twelve categories at first');
+
+    await page.locator('.cosy-dict-show-all-btn').click();
+    await page.waitForTimeout(150);
+    const expanded = await page.locator('.cosy-dict-tile-card').count();
+    assert.ok(expanded > 12, 'the show-all control reveals the remaining categories');
+    assert.match(await page.locator('.cosy-dict-show-all-btn').innerText(), /Show fewer/);
+  } finally {
+    await browser.close();
+    await close();
+  }
+});

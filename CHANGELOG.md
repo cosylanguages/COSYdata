@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 ### Added
+- Dictionary navigation: browser Back/Forward now restores search, theme, level, letter and entry views. On screens up to 700 px the home page shows the first 12 theme categories with a "Show all N categories" control instead of a ~50-card scroll.
 - Dictionary deep links: search, letter, theme, level and individual entry views now write `?q=`, `?letter=`, `?theme=`, `?level=` and `?entry=` URLs, so reload and shared links restore the view. The URL is cleared when returning to the dictionary home.
 - Dictionary UI: English verbs display with the infinitive marker `to` (`to gainsay`), including cards, autocomplete and Word of the Day. Search accepts both `gainsay` and `to gainsay`. This is display-only: no vocabulary entries, ids, examples or derivative links change, and existing phrasal verbs such as `to stand out` are not doubled.
 - P83 follow-up: derivative entry links, search and exports. 4,581 entries now carry 8,640 derivative terms across English (3,149 entries / 5,701 terms), French (375 / 749), Italian (519 / 1,123), Russian (300 / 598) and Greek (238 / 469); 2,362 terms link to an existing entry. `derivatives[].entry` is optional and validated for existence, part of speech, term and language. Search indexes derivative terms, linked Word family pills open the target entry, and the CSV export gains a `derivatives` column. `test:derivatives` adds schema and link-failure fixtures.

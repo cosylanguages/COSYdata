@@ -253,6 +253,22 @@ body { background-color: var(--cosy-dict-bg); }
   cursor: pointer;
 }
 
+.cosy-dict-show-all-btn {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px 14px;
+  border: 1px solid var(--cosy-dict-border);
+  border-radius: 8px;
+  background: var(--cosy-dict-card-bg);
+  color: var(--cosy-dict-accent);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.cosy-dict-show-all-btn:hover { border-color: var(--cosy-dict-accent); }
+
 .cosy-dict-export-btn {
   background-color: var(--cosy-dict-accent);
   color: var(--cosy-dict-on-accent);
