@@ -139,7 +139,7 @@ test('clicking a linked family member opens its entry', async () => {
     await page.keyboard.press('Enter');
     const card = page
       .locator('.cosy-dict-card')
-      .filter({ has: page.locator('.cosy-dict-headword', { hasText: /^develop$/i }) })
+      .filter({ has: page.locator('.cosy-dict-headword', { hasText: /^to develop$/i }) })
       .first();
     await card.locator('.cosy-dict-expand-btn').click();
 
@@ -161,6 +161,41 @@ test('clicking a linked family member opens its entry', async () => {
       (await target.locator('.cosy-dict-chip-derivative').count()) > 0,
       'the linked target entry is expanded and shows its own family'
     );
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+
+test('English verbs display with to, and search accepts both forms', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-search-input', { timeout: 20000 });
+
+    await page.fill('.cosy-dict-search-input', 'gainsay');
+    await page.waitForSelector('.cosy-dict-autocomplete-word', { timeout: 10000 });
+    const suggestions = await page.locator('.cosy-dict-autocomplete-word').allInnerTexts();
+    assert.ok(suggestions.includes('to gainsay'), `autocomplete shows the infinitive, got: ${suggestions.join(' | ')}`);
+
+    await page.keyboard.press('Enter');
+    const gainsay = page.locator('.cosy-dict-card[data-entry-id="en:gainsay:verb"]').first();
+    await gainsay.waitFor({ timeout: 10000 });
+    assert.equal(await gainsay.locator('.cosy-dict-headword').innerText(), 'to gainsay');
+
+    await page.fill('.cosy-dict-search-input', 'to gainsay');
+    await page.keyboard.press('Enter');
+    await page.waitForSelector('.cosy-dict-card[data-entry-id="en:gainsay:verb"]', { timeout: 10000 });
+
+    await page.fill('.cosy-dict-search-input', 'to stand out');
+    await page.keyboard.press('Enter');
+    const standOut = page.locator('.cosy-dict-card[data-entry-id="en:to-stand-out:verb"]').first();
+    await standOut.waitFor({ timeout: 10000 });
+    assert.equal(await standOut.locator('.cosy-dict-headword').innerText(), 'to stand out');
   } finally {
     await browser.close();
     await close();
