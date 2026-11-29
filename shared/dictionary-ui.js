@@ -972,17 +972,20 @@ function getRecentlyViewed(lang) {
   return [];
 }
 
-function addRecentlyViewed(lang, entryId) {
+function saveRecentlyViewed(lang, list) {
   try {
     if (typeof window !== 'undefined' && window.localStorage) {
-      let list = getRecentlyViewed(lang).filter((id) => id !== entryId);
-      list.unshift(entryId);
-      if (list.length > 30) list = list.slice(0, 30);
-      window.localStorage.setItem(`cosydata:recently-viewed:${lang}`, JSON.stringify(list));
+      window.localStorage.setItem(`cosydata:recently-viewed:${lang}`, JSON.stringify(list.slice(0, 30)));
     }
   } catch (err) {
     // Ignore storage error
   }
+}
+
+function addRecentlyViewed(lang, entryId) {
+  let list = getRecentlyViewed(lang).filter((id) => id !== entryId);
+  list.unshift(entryId);
+  saveRecentlyViewed(lang, list);
 }
 
 // Helper: Deterministic Word of the Day
@@ -1005,6 +1008,13 @@ function normalizeText(text) {
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase();
+}
+
+// An entry can belong to several CEFR levels; `level` is the lowest one.
+function entryLevels(entry) {
+  if (!entry) return [];
+  if (Array.isArray(entry.levels) && entry.levels.length) return entry.levels;
+  return entry.level ? [entry.level] : [];
 }
 
 // Helper: Format category / domain slug
@@ -1077,14 +1087,14 @@ async function loadSearchIndex(lang, baseUrl) {
         }
       }
 
-      // CEFR Level
-      if (entry.level) {
-        levelSet.add(entry.level);
+      // CEFR Level (all levels the entry belongs to, not only its lowest)
+      for (const lvl of entryLevels(entry)) {
+        levelSet.add(lvl);
         if (entry.theme) {
-          if (!levelThemeMap.has(entry.level)) {
-            levelThemeMap.set(entry.level, new Set());
+          if (!levelThemeMap.has(lvl)) {
+            levelThemeMap.set(lvl, new Set());
           }
-          levelThemeMap.get(entry.level).add(entry.theme);
+          levelThemeMap.get(lvl).add(entry.theme);
         }
       }
 
@@ -1121,6 +1131,8 @@ export async function initDictionaryUI(container, options = {}) {
     console.error('[COSYdata UI] Target container not found.');
     return;
   }
+  if (targetEl.getAttribute('data-dictionary-initialized') === 'true') return;
+  targetEl.setAttribute('data-dictionary-initialized', 'true');
 
   const lang = options.lang || targetEl.getAttribute('data-dictionary-lang') || targetEl.getAttribute('data-lang') || 'en';
 
@@ -1159,6 +1171,27 @@ export async function initDictionaryUI(container, options = {}) {
   // Fetch lightweight search index only
   const { entries, entryMap, letters, categories, levels, domains, subCategoryMap, levelThemeMap } = await loadSearchIndex(lang, baseUrl);
   const favorites = getFavorites(lang);
+  if (entries.length) {
+    let pruned = false;
+    for (const id of Array.from(favorites)) {
+      if (!entryMap.has(id)) {
+        favorites.delete(id);
+        pruned = true;
+      }
+    }
+    if (pruned) saveFavorites(lang, favorites);
+  }
+  if (!entries.length) {
+    targetEl.innerHTML = `<div class="cosy-dict-empty" role="alert">Unable to load the ${escapeHtml(lang.toUpperCase())} dictionary index. Please try again later.</div>`;
+    return;
+  }
+
+  const recentIds = getRecentlyViewed(lang);
+  if (recentIds.length) {
+    const validRecentIds = recentIds.filter((id) => entryMap.has(id));
+    if (validRecentIds.length !== recentIds.length) saveRecentlyViewed(lang, validRecentIds);
+  }
+
   const wotdLightweight = getWordOfTheDay(entries);
 
   targetEl.innerHTML = '';
@@ -1182,8 +1215,76 @@ export async function initDictionaryUI(container, options = {}) {
     expandedEntryId: null,
     filterLevel: 'ALL',
     filterForm: 'ALL',
-    filterSubTheme: 'ALL'
+    filterSubTheme: 'ALL',
+    showAllCategories: false
   };
+
+  function navKeyFor(state) {
+    return [state.mode, state.value || '', state.subValue || '', state.filterLevel || '', state.filterForm || '', state.filterSubTheme || ''].join('|');
+  }
+
+  function readUrlState() {
+    if (typeof window === 'undefined' || !window.location) return {};
+    const params = new URLSearchParams(window.location.search);
+    const entryId = params.get('entry');
+    if (entryId && entryMap.has(entryId)) {
+      const entry = entryMap.get(entryId);
+      return { mode: 'search', searchQuery: displayWord(entry), expandedEntryId: entryId };
+    }
+    const query = (params.get('q') || '').trim();
+    if (query) return { mode: 'search', searchQuery: query, expandedEntryId: null };
+    const level = (params.get('level') || '').toUpperCase();
+    const theme = params.get('theme');
+    if (level && ALL_CEFR_LEVELS.includes(level)) {
+      return { mode: 'level', value: level, subValue: categories.includes(theme) ? theme : null };
+    }
+    if (theme && categories.includes(theme)) {
+      const subTheme = params.get('subtheme');
+      const validSubThemes = subCategoryMap.get(theme);
+      return { mode: 'category', value: theme, subValue: subTheme && validSubThemes && validSubThemes.has(subTheme) ? subTheme : null };
+    }
+    const letter = (params.get('letter') || '').toUpperCase();
+    if (letter && letters.includes(letter)) return { mode: 'letter', value: letter };
+    const domain = params.get('domain');
+    if (domain && domains.includes(domain)) return { mode: 'domain', value: domain };
+    return {};
+  }
+
+  function syncUrl() {
+    if (typeof window === 'undefined' || !window.location || !window.history) return;
+    const params = new URLSearchParams();
+    if (activeState.mode === 'search' && activeState.searchQuery) {
+      params.set('q', activeState.searchQuery);
+      if (activeState.expandedEntryId) params.set('entry', activeState.expandedEntryId);
+    } else if (activeState.mode === 'letter' && activeState.value) {
+      params.set('letter', activeState.value);
+    } else if (activeState.mode === 'category' && activeState.value) {
+      params.set('theme', activeState.value);
+      if (activeState.subValue) params.set('subtheme', activeState.subValue);
+    } else if (activeState.mode === 'level' && activeState.value) {
+      params.set('level', activeState.value);
+      if (activeState.subValue) params.set('theme', activeState.subValue);
+    } else if (activeState.mode === 'domain' && activeState.value) {
+      params.set('domain', activeState.value);
+    }
+    const search = params.toString();
+    const next = `${window.location.pathname}${search ? `?${search}` : ''}`;
+    const navKey = navKeyFor(activeState);
+    const shouldPush = !initialUrlSync && navKey !== lastNavKey;
+    if (next !== `${window.location.pathname}${window.location.search}`) {
+      try {
+        window.history[shouldPush ? 'pushState' : 'replaceState'](null, '', next);
+      } catch (err) {
+        // Ignore history errors in restricted contexts.
+      }
+    }
+    lastNavKey = navKey;
+    initialUrlSync = false;
+  }
+
+  Object.assign(activeState, readUrlState());
+  let lastNavKey = navKeyFor(activeState);
+  let initialUrlSync = true;
 
   // Cache resolved full entries so we don't refetch
   const resolvedFullEntries = new Map();
@@ -1240,23 +1341,44 @@ export async function initDictionaryUI(container, options = {}) {
   searchHeroSection.innerHTML = `
     <div class="cosy-dict-search-box">
       <span class="cosy-dict-search-icon" aria-hidden="true">🔍</span>
-      <input type="text" class="cosy-dict-search-input" id="cosy-hero-search-input" placeholder="${i18n.searchPlaceholder || "Search words..."}" aria-label="Search words" autofocus autocomplete="off" />
+      <input type="text" class="cosy-dict-search-input" id="cosy-hero-search-input" placeholder="${i18n.searchPlaceholder || "Search words..."}" aria-label="Search words" role="combobox" aria-autocomplete="list" aria-controls="cosy-autocomplete-list" aria-expanded="false" autofocus autocomplete="off" />
       <button type="button" class="cosy-dict-search-clear-btn" aria-label="Clear search" style="display: none;">×</button>
-      <div class="cosy-dict-autocomplete" id="cosy-autocomplete-list" style="display: none;" role="listbox"></div>
+      <div class="cosy-dict-autocomplete" id="cosy-autocomplete-list" style="display: none;" role="listbox" aria-label="Search suggestions"></div>
     </div>
   `;
 
   const searchInput = searchHeroSection.querySelector('#cosy-hero-search-input');
   const clearSearchBtn = searchHeroSection.querySelector('.cosy-dict-search-clear-btn');
   const autocompleteList = searchHeroSection.querySelector('#cosy-autocomplete-list');
+  if (activeState.mode === 'search' && activeState.searchQuery) {
+    searchInput.value = activeState.searchQuery;
+    clearSearchBtn.style.display = 'block';
+  }
 
   let selectedAutocompleteIndex = -1;
 
+  function hideAutocomplete() {
+    autocompleteList.style.display = 'none';
+    autocompleteList.innerHTML = '';
+    selectedAutocompleteIndex = -1;
+    searchInput.setAttribute('aria-expanded', 'false');
+    searchInput.removeAttribute('aria-activedescendant');
+  }
+
+  function markAutocompleteSelection(items) {
+    items.forEach((item, idx) => {
+      const active = idx === selectedAutocompleteIndex;
+      item.classList.toggle('is-selected', active);
+      item.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+    const activeItem = items[selectedAutocompleteIndex];
+    if (activeItem) searchInput.setAttribute('aria-activedescendant', activeItem.id);
+    else searchInput.removeAttribute('aria-activedescendant');
+  }
+
   function renderAutocompleteSuggestions(query) {
     if (!query || query.length < 2) {
-      autocompleteList.style.display = 'none';
-      autocompleteList.innerHTML = '';
-      selectedAutocompleteIndex = -1;
+      hideAutocomplete();
       return;
     }
 
@@ -1266,16 +1388,14 @@ export async function initDictionaryUI(container, options = {}) {
       .slice(0, 6);
 
     if (matches.length === 0) {
-      autocompleteList.style.display = 'none';
-      autocompleteList.innerHTML = '';
-      selectedAutocompleteIndex = -1;
+      hideAutocomplete();
       return;
     }
 
     autocompleteList.innerHTML = matches
       .map(
         (m, idx) => `
-        <div class="cosy-dict-autocomplete-item" data-autocomplete-idx="${idx}" data-entry-id="${escapeHtml(m.id)}" role="option">
+        <div class="cosy-dict-autocomplete-item" id="cosy-autocomplete-option-${idx}" data-autocomplete-idx="${idx}" data-entry-id="${escapeHtml(m.id)}" role="option" aria-selected="false">
           <div class="cosy-dict-autocomplete-left">
             ${m.emoji ? `<span style="font-size: 16px;">${escapeHtml(m.emoji)}</span>` : ''}
             <span class="cosy-dict-autocomplete-word">${escapeHtml(displayWord(m))}</span>
@@ -1291,6 +1411,8 @@ export async function initDictionaryUI(container, options = {}) {
 
     autocompleteList.style.display = 'block';
     selectedAutocompleteIndex = -1;
+    searchInput.setAttribute('aria-expanded', 'true');
+    searchInput.removeAttribute('aria-activedescendant');
 
     autocompleteList.querySelectorAll('.cosy-dict-autocomplete-item').forEach((item) => {
       item.addEventListener('click', () => {
@@ -1302,7 +1424,7 @@ export async function initDictionaryUI(container, options = {}) {
           activeState.mode = 'search';
           activeState.searchQuery = displayWord(selectedEntry);
           activeState.expandedEntryId = selectedEntry.id;
-          autocompleteList.style.display = 'none';
+          hideAutocomplete();
           renderApp();
         }
       });
@@ -1316,24 +1438,25 @@ export async function initDictionaryUI(container, options = {}) {
       if (e.key === 'ArrowDown') {
         e.preventDefault();
         selectedAutocompleteIndex = (selectedAutocompleteIndex + 1) % items.length;
-        items.forEach((it, idx) => it.classList.toggle('is-selected', idx === selectedAutocompleteIndex));
+        markAutocompleteSelection(items);
       } else if (e.key === 'ArrowUp') {
         e.preventDefault();
         selectedAutocompleteIndex = (selectedAutocompleteIndex - 1 + items.length) % items.length;
-        items.forEach((it, idx) => it.classList.toggle('is-selected', idx === selectedAutocompleteIndex));
+        markAutocompleteSelection(items);
       } else if (e.key === 'Enter' && selectedAutocompleteIndex >= 0) {
         e.preventDefault();
         items[selectedAutocompleteIndex].click();
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        hideAutocomplete();
       } else if (e.key === 'Escape') {
-        autocompleteList.style.display = 'none';
+        hideAutocomplete();
       }
     }
   });
 
   document.addEventListener('click', (e) => {
-    if (!searchHeroSection.contains(e.target)) {
-      autocompleteList.style.display = 'none';
-    }
+    if (!searchHeroSection.contains(e.target)) hideAutocomplete();
   });
 
   // Debounce search input
@@ -1365,6 +1488,7 @@ export async function initDictionaryUI(container, options = {}) {
   clearSearchBtn.addEventListener('click', () => {
     searchInput.value = '';
     clearSearchBtn.style.display = 'none';
+    hideAutocomplete();
     if (activeState.mode === 'search') {
       activeState.mode = 'home';
       activeState.searchQuery = '';
@@ -1415,7 +1539,33 @@ export async function initDictionaryUI(container, options = {}) {
     } else {
       renderResultsView();
     }
+    syncUrl();
   }
+
+  window.addEventListener('popstate', () => {
+    const nextState = readUrlState();
+    Object.assign(activeState, {
+      mode: 'home',
+      value: null,
+      subValue: null,
+      searchQuery: '',
+      visibleCount: PAGE_SIZE,
+      expandedEntryId: null,
+      filterLevel: 'ALL',
+      filterForm: 'ALL',
+      filterSubTheme: 'ALL'
+    }, nextState);
+    if (activeState.mode === 'search' && activeState.searchQuery) {
+      searchInput.value = activeState.searchQuery;
+      clearSearchBtn.style.display = 'block';
+    } else {
+      searchInput.value = '';
+      clearSearchBtn.style.display = 'none';
+    }
+    lastNavKey = navKeyFor(activeState);
+    initialUrlSync = false;
+    renderApp();
+  });
 
   /**
    * Home View: Entry points ONLY (Letter, Category, Level, Domain, Favorites, Recent, WOTD)
@@ -1485,7 +1635,7 @@ export async function initDictionaryUI(container, options = {}) {
         <div class="cosy-dict-level-grid">
           ${levels
             .map((lvl) => {
-              const count = entries.filter((e) => e.level === lvl).length;
+              const count = entries.filter((e) => entryLevels(e).includes(lvl)).length;
               return `
                 <button type="button" class="cosy-dict-level-card cosy-dict-level-${lvl.toLowerCase()}" data-level="${lvl}">
                   <strong>Level ${lvl}</strong>
@@ -1516,13 +1666,15 @@ export async function initDictionaryUI(container, options = {}) {
 
     // 3. Secondary Category Level (Level 2 & Level 3): Lexical Themes & Sub-Themes
     if (categories.length > 0) {
+      const isNarrow = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(max-width: 700px)').matches;
+      const visibleCategories = isNarrow && !activeState.showAllCategories ? categories.slice(0, 12) : categories;
       const catSection = document.createElement('section');
       catSection.className = 'cosy-dict-browse-section';
       catSection.innerHTML = `
         <h2 class="cosy-dict-section-title">${i18n.secondaryCategoryTitle || "📚 Secondary Category: Lexical Themes & Sub-Themes"}</h2>
         <p class="cosy-dict-section-subtitle" style="margin-bottom: 12px; color: var(--cosy-dict-text-muted); font-size: 14px;">${i18n.secondaryCategorySubtitle || "Explore vocabulary:"}</p>
         <div class="cosy-dict-tile-grid">
-          ${categories
+          ${visibleCategories
             .map((cat) => {
               const count = entries.filter((e) => e.theme === cat).length;
               const subSet = subCategoryMap.get(cat);
@@ -1536,7 +1688,16 @@ export async function initDictionaryUI(container, options = {}) {
             })
             .join('')}
         </div>
+        ${isNarrow && categories.length > 12 ? `<button type="button" class="cosy-dict-show-all-btn" id="cosy-show-all-categories">${activeState.showAllCategories ? 'Show fewer categories' : `Show all ${categories.length} categories`}</button>` : ''}
       `;
+
+      const showAllBtn = catSection.querySelector('#cosy-show-all-categories');
+      if (showAllBtn) {
+        showAllBtn.addEventListener('click', () => {
+          activeState.showAllCategories = !activeState.showAllCategories;
+          renderApp();
+        });
+      }
 
       catSection.querySelectorAll('.cosy-dict-tile-card').forEach((cardBtn) => {
         cardBtn.addEventListener('click', () => {
@@ -1714,7 +1875,7 @@ export async function initDictionaryUI(container, options = {}) {
     } else if (activeState.mode === 'level') {
       titleText = `CEFR Level: ${activeState.value}${activeState.subValue ? ` → Category: ${formatSlugLabel(activeState.subValue)}` : ''}`;
       filtered = entries.filter((e) => {
-        if (e.level !== activeState.value) return false;
+        if (!entryLevels(e).includes(activeState.value)) return false;
         if (activeState.subValue && e.theme !== activeState.subValue) return false;
         return true;
       });
@@ -1732,7 +1893,7 @@ export async function initDictionaryUI(container, options = {}) {
 
     // Multi-Facet Filter Application
     if (activeState.filterLevel !== 'ALL') {
-      filtered = filtered.filter((e) => e && e.level === activeState.filterLevel);
+      filtered = filtered.filter((e) => e && entryLevels(e).includes(activeState.filterLevel));
     }
     if (activeState.filterForm !== 'ALL') {
       filtered = filtered.filter((e) => e && e.form === activeState.filterForm);
@@ -1747,7 +1908,7 @@ export async function initDictionaryUI(container, options = {}) {
     headerBar.innerHTML = `
       <button type="button" class="cosy-dict-back-btn" id="cosy-back-to-home">← Back to Dictionary Home</button>
       <h2 class="cosy-dict-results-title">${titleText}</h2>
-      <div class="cosy-dict-results-status">Showing ${Math.min(activeState.visibleCount, filtered.length).toLocaleString()} of ${filtered.length.toLocaleString()} words</div>
+      <div class="cosy-dict-results-status" role="status" aria-live="polite">Showing ${Math.min(activeState.visibleCount, filtered.length).toLocaleString()} of ${filtered.length.toLocaleString()} words</div>
     `;
 
     headerBar.querySelector('#cosy-back-to-home').addEventListener('click', () => {
@@ -2060,6 +2221,7 @@ export async function initDictionaryUI(container, options = {}) {
     favBtn.type = 'button';
     favBtn.className = `cosy-dict-star-btn ${isFav ? 'is-favorite' : ''}`;
     favBtn.setAttribute('aria-label', isFav ? 'Remove from favorites' : 'Add to favorites');
+    favBtn.setAttribute('aria-pressed', isFav ? 'true' : 'false');
     favBtn.textContent = isFav ? '★' : '☆';
     favBtn.addEventListener('click', (e) => {
       e.stopPropagation();
@@ -2069,6 +2231,8 @@ export async function initDictionaryUI(container, options = {}) {
     const expandBtn = document.createElement('button');
     expandBtn.type = 'button';
     expandBtn.className = 'cosy-dict-expand-btn';
+    expandBtn.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
+    expandBtn.setAttribute('aria-controls', `cosy-entry-details-${String(lightweightEntry.id).replace(/[^a-zA-Z0-9_-]/g, '-')}`);
     expandBtn.textContent = isExpanded ? 'Hide Details ▲' : 'View Details ▼';
     expandBtn.addEventListener('click', () => {
       onExpand(lightweightEntry.id);
@@ -2105,6 +2269,7 @@ export async function initDictionaryUI(container, options = {}) {
     if (isExpanded) {
       const detailsBox = document.createElement('div');
       detailsBox.className = 'cosy-dict-expanded-details';
+      detailsBox.id = `cosy-entry-details-${String(lightweightEntry.id).replace(/[^a-zA-Z0-9_-]/g, '-')}`;
 
       if (!fullEntry) {
         detailsBox.innerHTML = `
@@ -2301,10 +2466,7 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
   const autoInit = () => {
     const els = document.querySelectorAll('[data-dictionary-lang]');
     els.forEach((el) => {
-      if (!el.hasAttribute('data-dictionary-initialized')) {
-        el.setAttribute('data-dictionary-initialized', 'true');
-        initDictionaryUI(el);
-      }
+      if (!el.hasAttribute('data-dictionary-initialized')) initDictionaryUI(el);
     });
   };
 

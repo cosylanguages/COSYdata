@@ -177,10 +177,10 @@ body { background-color: var(--cosy-dict-bg); }
 
 /* Autocomplete Suggestions Dropdown */
 .cosy-dict-autocomplete {
-  position: absolute;
-  top: calc(100% + 6px);
-  left: 0;
-  right: 0;
+  /* Keep suggestions in flow: an overlay covered the results header and the
+     back button on narrow screens. */
+  position: static;
+  margin-top: 6px;
   background-color: var(--cosy-dict-card-bg);
   border: 1px solid var(--cosy-dict-border);
   border-radius: var(--cosy-dict-radius);
@@ -252,6 +252,22 @@ body { background-color: var(--cosy-dict-bg); }
   color: var(--cosy-dict-text);
   cursor: pointer;
 }
+
+.cosy-dict-show-all-btn {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px 14px;
+  border: 1px solid var(--cosy-dict-border);
+  border-radius: 8px;
+  background: var(--cosy-dict-card-bg);
+  color: var(--cosy-dict-accent);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.cosy-dict-show-all-btn:hover { border-color: var(--cosy-dict-accent); }
 
 .cosy-dict-export-btn {
   background-color: var(--cosy-dict-accent);
