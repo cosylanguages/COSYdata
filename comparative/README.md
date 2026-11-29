@@ -11,7 +11,7 @@ dictionaries stay independent (see `AGENTS.md`), and `concept` is not added to n
 
 ## Alignment
 `seasons.months.days.json` already lists the same 23 items in the same order for each language. The build script
-reads that order, looks each entry up in `vocabulary/<lang>/a0_a1/calendar.json`, and fails if the two sources disagree.
+reads that order, looks each entry up in the canonical `vocabulary/<lang>/a0_a1/<theme>.json` files, and fails if the two sources disagree.
 
 ## Concept ids
 `weekday.monday` ... `weekday.sunday`, `month.january` ... `month.december`, `season.spring` ... `season.winter`.

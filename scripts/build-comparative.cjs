@@ -4,8 +4,8 @@
  * with the matching dictionary entry from each of the 14 languages.
  *
  * Alignment source: seasons.months.days.json (same 23 items, same order, per language).
- * Entry data (word, IPA, gender, article) is read from vocabulary/<lang>/a0_a1/calendar.json,
- * so this file never duplicates editorial content: vocabulary stays the single source.
+ * Entry data (word, IPA, gender, article) is read recursively from the canonical
+ * vocabulary/<lang>/a0_a1/<theme>.json files, so vocabulary stays the single source.
  *
  * Usage:  node scripts/build-comparative.cjs          write comparative/concepts/calendar.json
  *         node scripts/build-comparative.cjs --check  fail if the file is stale or any check fails
@@ -25,6 +25,24 @@ const EMOJI = { weekday: '📅', month: '🗓️', season: '🍂' };
 const SEASON_EMOJI = { spring: '🌱', summer: '☀️', autumn: '🍂', winter: '❄️' };
 
 const readJson = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
+const SKIP_FILES = new Set(['index.json', 'flat-index.json', 'search-index.json', 'themes-index.json']);
+
+function loadLevelEntries(lang, level) {
+  const dir = path.join(ROOT, 'vocabulary', lang, level);
+  const entries = [];
+  function walk(current) {
+    if (!fs.existsSync(current)) return;
+    for (const item of fs.readdirSync(current, { withFileTypes: true })) {
+      const full = path.join(current, item.name);
+      if (item.isDirectory()) { walk(full); continue; }
+      if (!item.name.endsWith('.json') || SKIP_FILES.has(item.name)) continue;
+      const data = JSON.parse(fs.readFileSync(full, 'utf8'));
+      if (Array.isArray(data)) entries.push(...data);
+    }
+  }
+  walk(dir);
+  return entries;
+}
 const errors = [];
 const fail = (m) => errors.push(m);
 
@@ -38,7 +56,7 @@ function buildConcepts() {
   ];
   const entries = {};
   for (const l of LANGS) {
-    const list = readJson(`vocabulary/${l}/a0_a1/calendar.json`);
+    const list = loadLevelEntries(l, 'a0_a1');
     entries[l] = Object.fromEntries(list.map((e) => [e.id, e]));
     if (!align[l]) fail(`${l}: missing from seasons.months.days.json`);
   }
@@ -66,7 +84,7 @@ function buildConcepts() {
       forms,
     });
   }
-  return { schemaVersion: 1, set: 'calendar', generated_from: ['seasons.months.days.json', 'vocabulary/<lang>/a0_a1/calendar.json'], languages: LANGS, concepts };
+  return { schemaVersion: 1, set: 'calendar', generated_from: ['seasons.months.days.json', 'vocabulary/<lang>/a0_a1/<theme>.json'], languages: LANGS, concepts };
 }
 
 function checkLinguistics(concepts) {
