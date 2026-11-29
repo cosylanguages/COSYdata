@@ -78,17 +78,11 @@ const SLOTS = {
     // where it is populated so the existing A2/B1 selections stay stable.
     collect(lang) {
       const out = [];
-      const dirLevel = { a2: 'A2', b1: 'B1', b2: 'B2', c1: 'C1', c2: 'C2' };
-      const files = vocabFiles(lang);
-      const populated = new Set();
-      for (const f of files) {
-        if (f.name === 'idioms.json' && dirLevel[f.dir] && entriesOf(f.file).length) populated.add(f.dir);
-      }
-      for (const f of files) {
-        if (!dirLevel[f.dir]) continue;
-        if (f.name === 'idiom.json' && populated.has(f.dir)) continue;
-        if (f.name !== 'idioms.json' && f.name !== 'idiom.json') continue;
-        for (const e of entriesOf(f.file)) out.push({ entry: e, level: dirLevel[f.dir], meta: {} });
+      for (const f of vocabFiles(lang)) {
+        for (const e of entriesOf(f.file)) {
+          const level = String(e.level || '').toUpperCase();
+          if (e.form === 'idiom' && this.levels.includes(level)) out.push({ entry: e, level, meta: {} });
+        }
       }
       return out;
     },
@@ -120,7 +114,6 @@ const SLOTS = {
     collect(lang) {
       const out = [];
       for (const f of vocabFiles(lang)) {
-        if (f.name === 'idioms.json' || f.name === 'phrasal_verbs.json') continue;
         for (const e of entriesOf(f.file)) {
           const level = String(e.level || '').toUpperCase();
           if (WORD_POS.includes(e.form) && LEVELS_ALL.includes(level)) out.push({ entry: e, level, meta: {} });
@@ -165,7 +158,7 @@ const SLOTS = {
 const PARTICLES = new Set(['up', 'down', 'out', 'off', 'on', 'in', 'into', 'over', 'away', 'back', 'through', 'across', 'along',
   'around', 'apart', 'together', 'after', 'by', 'for', 'with', 'from', 'about', 'at', 'to', 'of', 'ahead', 'forward', 'behind',
   'without', 'upon', 'against', 'onto', 'round', 'aside', 'beyond', 'under', 'towards', 'toward', 'past']);
-// phrasal_verbs.json also holds modals, polite formulas and bare particles; a leading modal/pronoun/"be" is never a phrasal verb
+// Phrasal-verb entries also hold modals, polite formulas and bare particles; a leading modal/pronoun/"be" is never a phrasal verb
 const NOT_A_VERB_START = new Set(['can', 'could', 'may', 'might', 'must', 'shall', 'should', "shouldn't", "mustn't", "don't", 'would',
   'will', 'i', "i'd", 'you', 'we', 'he', 'she', 'it', "it's", 'be']);
 const stripTo = (w) => String(w || '').trim().replace(/^to\s+/i, '');
@@ -175,10 +168,9 @@ SLOTS['phrasal-verb'] = {
   collect(lang) {
     const out = [];
     for (const f of vocabFiles(lang)) {
-      if (f.name !== 'phrasal_verbs.json') continue;
       for (const e of entriesOf(f.file)) {
         const level = String(e.level || '').toUpperCase();
-        if (LEVELS_ALL.includes(level)) out.push({ entry: e, level, meta: {} });
+        if (['verb', 'phrasal_verb'].includes(e.form) && LEVELS_ALL.includes(level)) out.push({ entry: e, level, meta: {} });
       }
     }
     markTemplates(out);
@@ -240,7 +232,6 @@ function verbSlot(kind) {
     collect(lang) {
       const out = [];
       for (const f of vocabFiles(lang)) {
-        if (f.name === 'idioms.json' || f.name === 'phrasal_verbs.json') continue;
         for (const e of entriesOf(f.file)) {
           const level = String(e.level || '').toUpperCase();
           if (e.form === 'verb' && LEVELS_ALL.includes(level)) out.push({ entry: e, level, meta: { lang } });

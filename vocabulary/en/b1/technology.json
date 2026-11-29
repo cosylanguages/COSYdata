@@ -1815,38 +1815,6 @@
     "sub_theme": "communication_tech"
   },
   {
-    "id": "en:terms-of-service:noun",
-    "word": "terms of service",
-    "language": "en",
-    "form": "noun",
-    "level": "B1",
-    "definitions": [
-      "legal rules and guidelines that users must agree to when accessing an online service"
-    ],
-    "examples": [
-      "Violating platform terms of service may result in temporary account suspension."
-    ],
-    "domain": "general, relocation, travel",
-    "theme": "internet",
-    "updated": "2025-05-20",
-    "levels": [
-      "B1"
-    ],
-    "transcription": "/tɜːmz ɒv ˈsɜː.vɪs/",
-    "transcription_variants": {
-      "us": "/tɝːmz ʌv ˈsɝː.vɪs/"
-    },
-    "emoji": "📱",
-    "countability": "pluralia_tantum",
-    "singular_workaround": "a service term",
-    "synonyms": [
-      "service rules",
-      "user agreement"
-    ],
-    "no_antonym": true,
-    "sub_theme": "general"
-  },
-  {
     "id": "en:affiliate-link:noun",
     "word": "affiliate link",
     "language": "en",
@@ -2190,39 +2158,6 @@
     "plural_form": "nodes"
   },
   {
-    "id": "en:page-website:noun",
-    "word": "page",
-    "language": "en",
-    "form": "noun",
-    "level": "B1",
-    "levels": [
-      "B1"
-    ],
-    "sense": "web-page",
-    "sense_label": "web page",
-    "definitions": [
-      "A page is one part of a website."
-    ],
-    "examples": [
-      "Visit the contact page for details.",
-      "The page would not load."
-    ],
-    "domain": "general, spoken",
-    "theme": "internet",
-    "sub_theme": "web_social_media",
-    "transcription": "/peɪdʒ/",
-    "emoji": "🌐",
-    "synonyms": [
-      "web page",
-      "site page"
-    ],
-    "no_antonym": true,
-    "countability": "countable",
-    "updated": "2026-11-28",
-    "article": "a",
-    "plural_form": "pages"
-  },
-  {
     "id": "en:program-software:noun",
     "word": "program",
     "language": "en",
@@ -2256,40 +2191,255 @@
     "plural_form": "programs"
   },
   {
-    "id": "en:cloud-computing:noun",
-    "word": "cloud",
+    "word": "front end",
+    "form": "noun",
+    "level": "B1",
+    "theme": "technology",
+    "domain": "professional",
+    "sub_theme": "it-specialists",
+    "countability": "countable",
+    "plural_form": "front ends",
+    "transcription": "/ˌfrʌnt ˈend/",
+    "transcription_variants": {
+      "us": "/ˌfrʌnt ˈend/"
+    },
+    "no_emoji": true,
+    "definitions": [
+      "the client-side user interface of a computer application or website with which users directly interact"
+    ],
+    "examples": [
+      "The software development team redesigned the front end to improve accessibility and user navigation."
+    ],
+    "synonyms": [
+      "client side",
+      "user interface"
+    ],
+    "no_antonym": true,
+    "id": "en:front-end:noun",
+    "language": "en",
+    "updated": "2026-11-29"
+  },
+  {
+    "word": "back end",
+    "form": "noun",
+    "level": "B1",
+    "theme": "technology",
+    "domain": "professional",
+    "sub_theme": "it-specialists",
+    "countability": "countable",
+    "plural_form": "back ends",
+    "transcription": "/ˌbæk ˈend/",
+    "transcription_variants": {
+      "us": "/ˌbæk ˈend/"
+    },
+    "no_emoji": true,
+    "definitions": [
+      "the server-side part of a software application responsible for data processing, business logic, and database operations"
+    ],
+    "examples": [
+      "Engineers optimized the database queries on the back end to reduce server response times."
+    ],
+    "synonyms": [
+      "server side",
+      "data layer"
+    ],
+    "no_antonym": true,
+    "id": "en:back-end:noun",
+    "language": "en",
+    "updated": "2026-11-29"
+  },
+  {
+    "word": "source code",
+    "form": "noun",
+    "level": "B1",
+    "theme": "technology",
+    "domain": "professional",
+    "sub_theme": "it-specialists",
+    "countability": "uncountable",
+    "transcription": "/ˈsɔːs kəʊd/",
+    "transcription_variants": {
+      "us": "/ˈsɔːrs koʊd/"
+    },
+    "no_emoji": true,
+    "definitions": [
+      "the human-readable instruction statements written by programmers in a high-level programming language"
+    ],
+    "examples": [
+      "Developers submitted their source code to the central repository for automated security scanning."
+    ],
+    "synonyms": [
+      "codebase",
+      "program text"
+    ],
+    "no_antonym": true,
+    "id": "en:source-code:noun",
+    "language": "en",
+    "updated": "2026-11-29"
+  },
+  {
+    "id": "en:host:verb",
+    "word": "host",
+    "language": "en",
+    "form": "verb",
+    "level": "B1",
+    "definitions": [
+      "To store and provide infrastructure resources for website or service."
+    ],
+    "examples": [
+      "Our cloud provider will host the web application on dedicated servers."
+    ],
+    "domain": "general, professional",
+    "sub_theme": "it-specialists",
+    "theme": "technology",
+    "updated": "2026-11-29",
+    "transcription": "/həʊst/",
+    "emoji": "🖥️",
+    "synonyms": [
+      "house",
+      "store",
+      "run"
+    ],
+    "no_antonym": true,
+    "transcription_variants": {
+      "us": "/hoʊst/"
+    },
+    "derivatives": [
+      {
+        "term": "host",
+        "form": "noun",
+        "entry": "en:host:noun"
+      },
+      {
+        "term": "hosting",
+        "form": "noun"
+      }
+    ]
+  },
+  {
+    "id": "en:release:verb",
+    "word": "release",
+    "language": "en",
+    "form": "verb",
+    "level": "B1",
+    "definitions": [
+      "To deploy or make a software update or version available."
+    ],
+    "examples": [
+      "Engineers plan to release the software patch early next morning.",
+      "The police released the man without charge.",
+      "The company released a new app today."
+    ],
+    "domain": "general, professional",
+    "sub_theme": "it-specialists",
+    "theme": "technology",
+    "updated": "2026-11-29",
+    "transcription": "/rɪˈliːs/",
+    "emoji": "🚀",
+    "synonyms": [
+      "deploy",
+      "launch",
+      "publish"
+    ],
+    "no_antonym": true,
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "derivatives": [
+      {
+        "term": "release",
+        "form": "noun",
+        "entry": "en:release:noun"
+      }
+    ]
+  },
+  {
+    "id": "en:process:verb",
+    "word": "process",
+    "language": "en",
+    "form": "verb",
+    "level": "B1",
+    "definitions": [
+      "To perform operations on data using a computer system."
+    ],
+    "examples": [
+      "High speed servers process millions of user data transactions daily."
+    ],
+    "domain": "general, professional",
+    "sub_theme": "it-specialists",
+    "theme": "technology",
+    "updated": "2026-11-29",
+    "transcription": "/ˈprəʊ.ses/",
+    "emoji": "⚙️",
+    "synonyms": [
+      "compute",
+      "handle",
+      "execute"
+    ],
+    "no_antonym": true,
+    "transcription_variants": {
+      "us": "/ˈprɑː.ses/"
+    },
+    "derivatives": [
+      {
+        "term": "process",
+        "form": "noun",
+        "entry": "en:process:noun"
+      },
+      {
+        "term": "processing",
+        "form": "noun"
+      },
+      {
+        "term": "processor",
+        "form": "noun"
+      }
+    ]
+  },
+  {
+    "id": "en:inconvenience:noun",
+    "word": "inconvenience",
     "language": "en",
     "form": "noun",
     "level": "B1",
+    "definitions": [
+      "a cause of minor trouble, hassle, or difficulty"
+    ],
+    "examples": [
+      "We apologize for the temporary inconvenience caused by flight rescheduling."
+    ],
+    "domain": "general, relocation",
+    "theme": "technology",
+    "updated": "2026-11-29",
     "levels": [
       "B1"
     ],
-    "sense": "computing",
-    "sense_label": "internet storage",
-    "definitions": [
-      "The cloud is storage and services on the internet."
-    ],
-    "examples": [
-      "The photos are stored in the cloud.",
-      "The company moved its data to the cloud."
-    ],
-    "domain": "general, spoken",
-    "theme": "internet",
-    "sub_theme": "general",
-    "transcription": "/klaʊd/",
-    "emoji": "☁️",
+    "transcription": "/ˌɪn.kənˈviː.ni.əns/",
+    "emoji": "😣",
+    "countability": "countable",
+    "plural_form": "inconveniences",
     "synonyms": [
-      "cloud storage",
-      "cloud computing"
+      "hassle",
+      "disruption",
+      "bother"
     ],
-    "no_antonym": true,
-    "countability": "uncountable",
-    "updated": "2026-11-28",
+    "antonyms": [
+      "convenience"
+    ],
+    "sub_theme": "general",
     "derivatives": [
       {
-        "term": "cloudy",
+        "term": "inconvenient",
         "form": "adjective",
-        "entry": "en:cloudy:adjective"
+        "entry": "en:inconvenient:adjective"
+      },
+      {
+        "term": "inconveniently",
+        "form": "adverb"
+      },
+      {
+        "term": "inconvenience",
+        "form": "verb"
       }
     ]
   }
