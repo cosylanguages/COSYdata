@@ -297,3 +297,52 @@ test('autocomplete exposes ARIA state and does not cover the back button', async
     await close();
   }
 });
+
+test('search and entry deep links restore the view after reload', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    await page.goto(base + 'vocabulary/en/?q=develop', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-card[data-entry-id="en:develop:verb"]', { timeout: 20000 });
+    assert.equal(await page.locator('.cosy-dict-search-input').inputValue(), 'develop');
+    assert.match(page.url(), /[?&]q=develop/);
+
+    await page.goto(base + 'vocabulary/en/?entry=en:develop:verb', { waitUntil: 'networkidle' });
+    const card = page.locator('.cosy-dict-card[data-entry-id="en:develop:verb"]').first();
+    await card.waitFor({ timeout: 20000 });
+    await card.locator('.cosy-dict-expanded-details').waitFor({ state: 'visible', timeout: 10000 });
+    assert.match(page.url(), /[?&]entry=en%3Adevelop%3Averb/);
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('theme, level and letter deep links restore their views', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+
+    await page.goto(base + 'vocabulary/en/?theme=actions', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-card', { timeout: 20000 });
+    assert.match(await page.locator('.cosy-dict-results-title').innerText(), /^Category: Actions/);
+    assert.match(page.url(), /[?&]theme=actions/);
+
+    await page.goto(base + 'vocabulary/en/?level=B1', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-card', { timeout: 20000 });
+    assert.match(await page.locator('.cosy-dict-results-title').innerText(), /^CEFR Level: B1/);
+    assert.match(page.url(), /[?&]level=B1/);
+
+    await page.goto(base + 'vocabulary/en/?letter=A', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-card', { timeout: 20000 });
+    assert.match(await page.locator('.cosy-dict-results-title').innerText(), /Words starting with "A"/);
+    assert.match(page.url(), /[?&]letter=A/);
+  } finally {
+    await browser.close();
+    await close();
+  }
+});

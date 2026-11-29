@@ -972,17 +972,20 @@ function getRecentlyViewed(lang) {
   return [];
 }
 
-function addRecentlyViewed(lang, entryId) {
+function saveRecentlyViewed(lang, list) {
   try {
     if (typeof window !== 'undefined' && window.localStorage) {
-      let list = getRecentlyViewed(lang).filter((id) => id !== entryId);
-      list.unshift(entryId);
-      if (list.length > 30) list = list.slice(0, 30);
-      window.localStorage.setItem(`cosydata:recently-viewed:${lang}`, JSON.stringify(list));
+      window.localStorage.setItem(`cosydata:recently-viewed:${lang}`, JSON.stringify(list.slice(0, 30)));
     }
   } catch (err) {
     // Ignore storage error
   }
+}
+
+function addRecentlyViewed(lang, entryId) {
+  let list = getRecentlyViewed(lang).filter((id) => id !== entryId);
+  list.unshift(entryId);
+  saveRecentlyViewed(lang, list);
 }
 
 // Helper: Deterministic Word of the Day
@@ -1178,6 +1181,17 @@ export async function initDictionaryUI(container, options = {}) {
     }
     if (pruned) saveFavorites(lang, favorites);
   }
+  if (!entries.length) {
+    targetEl.innerHTML = `<div class="cosy-dict-empty" role="alert">Unable to load the ${escapeHtml(lang.toUpperCase())} dictionary index. Please try again later.</div>`;
+    return;
+  }
+
+  const recentIds = getRecentlyViewed(lang);
+  if (recentIds.length) {
+    const validRecentIds = recentIds.filter((id) => entryMap.has(id));
+    if (validRecentIds.length !== recentIds.length) saveRecentlyViewed(lang, validRecentIds);
+  }
+
   const wotdLightweight = getWordOfTheDay(entries);
 
   targetEl.innerHTML = '';
@@ -1203,6 +1217,63 @@ export async function initDictionaryUI(container, options = {}) {
     filterForm: 'ALL',
     filterSubTheme: 'ALL'
   };
+
+  function readUrlState() {
+    if (typeof window === 'undefined' || !window.location) return {};
+    const params = new URLSearchParams(window.location.search);
+    const entryId = params.get('entry');
+    if (entryId && entryMap.has(entryId)) {
+      const entry = entryMap.get(entryId);
+      return { mode: 'search', searchQuery: displayWord(entry), expandedEntryId: entryId };
+    }
+    const query = (params.get('q') || '').trim();
+    if (query) return { mode: 'search', searchQuery: query, expandedEntryId: null };
+    const level = (params.get('level') || '').toUpperCase();
+    const theme = params.get('theme');
+    if (level && ALL_CEFR_LEVELS.includes(level)) {
+      return { mode: 'level', value: level, subValue: categories.includes(theme) ? theme : null };
+    }
+    if (theme && categories.includes(theme)) {
+      const subTheme = params.get('subtheme');
+      const validSubThemes = subCategoryMap.get(theme);
+      return { mode: 'category', value: theme, subValue: subTheme && validSubThemes && validSubThemes.has(subTheme) ? subTheme : null };
+    }
+    const letter = (params.get('letter') || '').toUpperCase();
+    if (letter && letters.includes(letter)) return { mode: 'letter', value: letter };
+    const domain = params.get('domain');
+    if (domain && domains.includes(domain)) return { mode: 'domain', value: domain };
+    return {};
+  }
+
+  function syncUrl() {
+    if (typeof window === 'undefined' || !window.location || !window.history) return;
+    const params = new URLSearchParams();
+    if (activeState.mode === 'search' && activeState.searchQuery) {
+      params.set('q', activeState.searchQuery);
+      if (activeState.expandedEntryId) params.set('entry', activeState.expandedEntryId);
+    } else if (activeState.mode === 'letter' && activeState.value) {
+      params.set('letter', activeState.value);
+    } else if (activeState.mode === 'category' && activeState.value) {
+      params.set('theme', activeState.value);
+      if (activeState.subValue) params.set('subtheme', activeState.subValue);
+    } else if (activeState.mode === 'level' && activeState.value) {
+      params.set('level', activeState.value);
+      if (activeState.subValue) params.set('theme', activeState.subValue);
+    } else if (activeState.mode === 'domain' && activeState.value) {
+      params.set('domain', activeState.value);
+    }
+    const search = params.toString();
+    const next = `${window.location.pathname}${search ? `?${search}` : ''}`;
+    if (next !== `${window.location.pathname}${window.location.search}`) {
+      try {
+        window.history.replaceState(null, '', next);
+      } catch (err) {
+        // Ignore history errors in restricted contexts.
+      }
+    }
+  }
+
+  Object.assign(activeState, readUrlState());
 
   // Cache resolved full entries so we don't refetch
   const resolvedFullEntries = new Map();
@@ -1268,6 +1339,10 @@ export async function initDictionaryUI(container, options = {}) {
   const searchInput = searchHeroSection.querySelector('#cosy-hero-search-input');
   const clearSearchBtn = searchHeroSection.querySelector('.cosy-dict-search-clear-btn');
   const autocompleteList = searchHeroSection.querySelector('#cosy-autocomplete-list');
+  if (activeState.mode === 'search' && activeState.searchQuery) {
+    searchInput.value = activeState.searchQuery;
+    clearSearchBtn.style.display = 'block';
+  }
 
   let selectedAutocompleteIndex = -1;
 
@@ -1453,6 +1528,7 @@ export async function initDictionaryUI(container, options = {}) {
     } else {
       renderResultsView();
     }
+    syncUrl();
   }
 
   /**
