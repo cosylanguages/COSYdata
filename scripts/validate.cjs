@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const Ajv2020 = require('ajv/dist/2020');
 const addFormats = require('ajv-formats');
+const { checkDerivativeLinks } = require('./lib/derivative-links.cjs');
 
 function main() {
   let hasError = false;
@@ -550,6 +551,13 @@ function main() {
         }
       }
     }
+  }
+
+  console.log(`Checking derivative entry links...`);
+  for (const error of checkDerivativeLinks(vocabEntriesList, vocabIdMap)) {
+    hasError = true;
+    console.error(`\n[DERIVATIVE ERROR] File: ${error.relPath} (ID: ${error.id})`);
+    console.error(`  - Field 'derivatives': ${error.message}`);
   }
 
   console.log(`Checking ${indexFiles.length} index.json file(s)...`);

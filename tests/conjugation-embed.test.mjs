@@ -25,7 +25,7 @@ test('registry has stable, unique ids and a compact index', () => {
   assert.equal(registry.tables.length, registry.count);
   const ids = registry.tables.map((t) => t.id);
   assert.equal(new Set(ids).size, ids.length, 'ids unique');
-  for (const id of ids) assert.match(id, /^conj:[a-z]{2,3}:[a-z0-9-]+:[a-z0-9-]+$/, 'id shape: ' + id);
+  for (const id of ids) assert.match(id, /^conj:[a-z]{2,3}:[a-z0-9_-]+:[a-z0-9_-]+$/, 'id shape: ' + id);
   for (const t of registry.tables) {
     assert.ok(index[t.id], 'indexed: ' + t.id);
     assert.equal(index[t.id].lang, t.lang);

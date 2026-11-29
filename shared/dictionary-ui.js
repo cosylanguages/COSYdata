@@ -1675,6 +1675,7 @@ export async function initDictionaryUI(container, options = {}) {
       filtered = entries.filter((e) => {
         if (!normQuery) return false;
         if (normalizeText(e.word).includes(normQuery)) return true;
+        if (Array.isArray(e.derivatives) && e.derivatives.some((d) => d && normalizeText(d.term).includes(normQuery))) return true;
         if (e.tags && Array.isArray(e.tags)) {
           if (e.tags.some((t) => normalizeText(t).includes(normQuery))) return true;
         }
@@ -2179,16 +2180,64 @@ export async function initDictionaryUI(container, options = {}) {
           ? fullEntry.derivatives.filter((item) => item && typeof item.term === 'string' && item.term.trim().length > 0)
           : [];
         if (derivatives.length > 0) {
+          const formOrder = { noun: 0, verb: 1, adjective: 2, adverb: 3 };
+          const orderedDerivatives = derivatives.slice().sort((a, b) => {
+            const aGerund = /ing$/i.test(a.term) ? 1 : 0;
+            const bGerund = /ing$/i.test(b.term) ? 1 : 0;
+            if (aGerund !== bGerund) return aGerund - bGerund;
+            const aLinked = a.entry ? 1 : 0;
+            const bLinked = b.entry ? 1 : 0;
+            if (aLinked !== bLinked) return bLinked - aLinked;
+            const aForm = formOrder[a.form] ?? 9;
+            const bForm = formOrder[b.form] ?? 9;
+            if (aForm !== bForm) return aForm - bForm;
+            return a.term.localeCompare(b.term);
+          });
           html += `<div class="cosy-dict-chips-row"><div class="cosy-dict-chip-group"><span class="cosy-dict-chip-label">Word family:</span>`;
-          for (const item of derivatives) {
+          for (const item of orderedDerivatives) {
             const suffix = item.form ? ` (${escapeHtml(item.form)})` : '';
-            const shift = item.meaning_shift ? ` title="${escapeHtml(item.meaning_shift)}"` : '';
-            html += `<span class="cosy-dict-chip cosy-dict-chip-derivative"${shift}>${escapeHtml(item.term)}${suffix}</span>`;
+            const label = `${escapeHtml(item.term)}${suffix}`;
+            const note = item.meaning_shift ? escapeHtml(item.meaning_shift) : '';
+            if (item.entry) {
+              const title = note ? `${note} — open ${escapeHtml(item.term)}` : `Open ${escapeHtml(item.term)}`;
+              html += `<button type="button" class="cosy-dict-chip cosy-dict-chip-derivative cosy-dict-chip-link" data-derivative-entry="${escapeHtml(item.entry)}" data-derivative-term="${escapeHtml(item.term)}" title="${title}">${label}</button>`;
+            } else {
+              const title = note ? ` title="${note}"` : '';
+              html += `<span class="cosy-dict-chip cosy-dict-chip-derivative"${title}>${label}</span>`;
+            }
           }
           html += `</div></div>`;
         }
 
         detailsBox.innerHTML = html;
+
+        detailsBox.querySelectorAll('[data-derivative-entry]').forEach((chip) => {
+          chip.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const targetId = chip.getAttribute('data-derivative-entry');
+            const targetTerm = chip.getAttribute('data-derivative-term');
+            if (!targetId || !targetTerm) return;
+            const targetEntry = entryMap.get(targetId);
+            const query = targetEntry && targetEntry.word ? targetEntry.word : targetTerm;
+            searchInput.value = query;
+            activeState.mode = 'search';
+            activeState.searchQuery = query;
+            activeState.expandedEntryId = targetId;
+            activeState.visibleCount = Math.max(activeState.visibleCount || 60, 120);
+            renderApp();
+            if (!resolvedFullEntries.has(targetId)) {
+              resolveVocab(targetId, { baseUrl }).then((full) => {
+                if (!full) return;
+                resolvedFullEntries.set(targetId, full);
+                if (activeState.expandedEntryId === targetId) renderApp();
+              });
+            }
+            requestAnimationFrame(() => {
+              const target = document.querySelector(`[data-entry-id="${targetId}"]`);
+              if (target) target.scrollIntoView({ block: 'center' });
+            });
+          });
+        });
 
         // Speech locale mapping table for 14 ISO languages
         const speechLocales = {

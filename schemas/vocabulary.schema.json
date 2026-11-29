@@ -822,6 +822,11 @@
           "meaning_shift": {
             "type": "string",
             "description": "Brief note on the semantic difference from the headword"
+          },
+          "entry": {
+            "type": "string",
+            "pattern": "^[a-z]{2}:[^:]+:[^:]+$",
+            "description": "ID of the vocabulary entry for this term, when one exists"
           }
         },
         "additionalProperties": false

@@ -28,6 +28,7 @@ export interface VocabularyDerivative {
   term: string;
   form: GrammaticalForm;
   meaning_shift?: string;
+  entry?: string;
 }
 
 /**
