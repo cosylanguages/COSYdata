@@ -1305,8 +1305,12 @@ export async function initDictionaryUI(container, options = {}) {
         .then((data) => {
           definitionIndex = new Map(
             (Array.isArray(data) ? data : [])
-              .filter((item) => item && item.id && Array.isArray(item.definitions))
-              .map((item) => [item.id, item.definitions])
+              .filter((item) => item && item.id)
+              .map((item) => [item.id, {
+                definitions: Array.isArray(item.definitions) ? item.definitions : [],
+                synonyms: Array.isArray(item.synonyms) ? item.synonyms : [],
+                antonyms: Array.isArray(item.antonyms) ? item.antonyms : []
+              }])
           );
           return definitionIndex;
         })
@@ -1381,7 +1385,7 @@ export async function initDictionaryUI(container, options = {}) {
     </div>
     <label class="cosy-dict-definition-search">
       <input type="checkbox" id="cosy-search-definitions" ${activeState.searchDefinitions ? 'checked' : ''} />
-      <span>Search definitions</span>
+      <span>Search definitions & related words</span>
     </label>
   `;
 
@@ -1899,7 +1903,7 @@ export async function initDictionaryUI(container, options = {}) {
 
     if (activeState.mode === 'search') {
       const normQuery = normalizeText(activeState.searchQuery);
-      titleText = `Search Results for "${escapeHtml(activeState.searchQuery)}"${activeState.searchDefinitions ? ' (definitions included)' : ''}`;
+      titleText = `Search Results for "${escapeHtml(activeState.searchQuery)}"${activeState.searchDefinitions ? ' (definitions & related words included)' : ''}`;
       filtered = entries.filter((e) => {
         if (!normQuery) return false;
         if (normalizeText(e.word).includes(normQuery) || normalizeText(displayWord(e)).includes(normQuery)) return true;
@@ -1909,8 +1913,11 @@ export async function initDictionaryUI(container, options = {}) {
         }
         if (e.theme && normalizeText(e.theme).includes(normQuery)) return true;
         if (activeState.searchDefinitions && definitionIndex) {
-          const definitions = definitionIndex.get(e.id);
-          if (definitions && definitions.some((definition) => normalizeText(definition).includes(normQuery))) return true;
+          const details = definitionIndex.get(e.id);
+          if (details) {
+            const related = [...details.definitions, ...details.synonyms, ...details.antonyms];
+            if (related.some((value) => normalizeText(value).includes(normQuery))) return true;
+          }
         }
         return false;
       });

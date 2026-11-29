@@ -8,6 +8,7 @@ const ROOT = path.join(__dirname, '..');
 const VOCAB_DIR = path.join(ROOT, 'vocabulary');
 const OUT_DIR = path.join(ROOT, 'shared', 'data', 'definition-index');
 const SKIP_FILES = new Set(['index.json', 'flat-index.json', 'search-index.json', 'themes-index.json', 'definition-index.json']);
+const RELATION_PLACEHOLDERS = new Set(['no_antonym', 'no_synonym', 'no_antonyms', 'no_synonyms']);
 
 function getJsonFiles(dir) {
   const results = [];
@@ -24,7 +25,7 @@ function getJsonFiles(dir) {
   return results;
 }
 
-function entriesForLanguage(langDir) {
+function readEntries(langDir) {
   const entries = [];
   const seen = new Set();
   for (const filePath of getJsonFiles(langDir)) {
@@ -45,10 +46,37 @@ function entriesForLanguage(langDir) {
     for (const entry of list) {
       if (!entry || !entry.id || seen.has(entry.id)) continue;
       seen.add(entry.id);
-      const definitions = Array.isArray(entry.definitions)
-        ? entry.definitions.filter((value) => typeof value === 'string' && value.trim()).map((value) => value.trim())
-        : [];
-      if (definitions.length) entries.push({ id: entry.id, definitions });
+      entries.push(entry);
+    }
+  }
+  return entries;
+}
+
+function relationValues(list, byId) {
+  if (!Array.isArray(list)) return [];
+  const values = [];
+  for (const item of list) {
+    if (typeof item !== 'string') continue;
+    const value = item.trim();
+    if (!value || RELATION_PLACEHOLDERS.has(value.toLowerCase())) continue;
+    const resolved = byId.get(value);
+    values.push(resolved && resolved.word ? resolved.word : value);
+  }
+  return Array.from(new Set(values));
+}
+
+function entriesForLanguage(langDir) {
+  const source = readEntries(langDir);
+  const byId = new Map(source.map((entry) => [entry.id, entry]));
+  const entries = [];
+  for (const entry of source) {
+    const definitions = Array.isArray(entry.definitions)
+      ? entry.definitions.filter((value) => typeof value === 'string' && value.trim()).map((value) => value.trim())
+      : [];
+    const synonyms = relationValues(entry.synonyms, byId);
+    const antonyms = relationValues(entry.antonyms, byId);
+    if (definitions.length || synonyms.length || antonyms.length) {
+      entries.push({ id: entry.id, definitions, synonyms, antonyms });
     }
   }
   return entries.sort((a, b) => a.id.localeCompare(b.id));

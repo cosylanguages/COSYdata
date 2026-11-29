@@ -401,7 +401,7 @@ test('mobile home collapses the long category list', async () => {
   }
 });
 
-test('definition search is lazy and finds definition-only matches', async () => {
+test('definition and related-word search is lazy and finds matches', async () => {
   const { base, close } = await startStaticServer(ROOT);
   const browser = await chromium.launch({ headless: true });
 
@@ -428,14 +428,21 @@ test('definition search is lazy and finds definition-only matches', async () => 
     await card.waitFor({ timeout: 20000 });
     assert.equal(definitionRequests.length, 1, 'the definition index is fetched once when enabled');
     assert.match(page.url(), /[?&]defs=1/);
-    assert.match(await page.locator('.cosy-dict-results-title').innerText(), /definitions included/);
+    assert.match(await page.locator('.cosy-dict-results-title').innerText(), /definitions & related words included/);
+
+    await page.fill('.cosy-dict-search-input', 'evolve');
+    const relatedCard = page.locator('.cosy-dict-card[data-entry-id="en:develop:verb"]').first();
+    await relatedCard.waitFor({ timeout: 10000 });
+
+    await page.fill('.cosy-dict-search-input', 'regress');
+    await page.locator('.cosy-dict-card[data-entry-id="en:develop:verb"]').first().waitFor({ timeout: 10000 });
 
     await page.uncheck('#cosy-search-definitions');
     await page.waitForTimeout(150);
     assert.equal(
-      await page.locator('.cosy-dict-card[data-entry-id="en:bank-river:noun"]').count(),
+      await page.locator('.cosy-dict-card[data-entry-id="en:develop:verb"]').count(),
       0,
-      'turning definition search off returns to headword-only matching'
+      'turning related-word search off returns to headword-only matching'
     );
     assert.doesNotMatch(page.url(), /[?&]defs=1/);
 
