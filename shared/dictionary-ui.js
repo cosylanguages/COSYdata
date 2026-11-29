@@ -1124,6 +1124,16 @@ export async function initDictionaryUI(container, options = {}) {
 
   const lang = options.lang || targetEl.getAttribute('data-dictionary-lang') || targetEl.getAttribute('data-lang') || 'en';
 
+  // English verbs are displayed with the infinitive marker; the stored word
+  // stays bare so ids, examples, derivatives and exports keep working.
+  function displayWord(entry) {
+    if (!entry || !entry.word) return '';
+    const word = String(entry.word);
+    const language = entry.language || lang;
+    if (language !== 'en' || entry.form !== 'verb') return word;
+    return /^to\s/i.test(word) ? word : `to ${word}`;
+  }
+
   if (typeof document !== 'undefined' && document.documentElement) {
     document.documentElement.lang = lang;
   }
@@ -1252,7 +1262,7 @@ export async function initDictionaryUI(container, options = {}) {
 
     const norm = normalizeText(query);
     const matches = entries
-      .filter((e) => e && e.word && normalizeText(e.word).includes(norm))
+      .filter((e) => e && e.word && (normalizeText(e.word).includes(norm) || normalizeText(displayWord(e)).includes(norm)))
       .slice(0, 6);
 
     if (matches.length === 0) {
@@ -1268,7 +1278,7 @@ export async function initDictionaryUI(container, options = {}) {
         <div class="cosy-dict-autocomplete-item" data-autocomplete-idx="${idx}" data-entry-id="${escapeHtml(m.id)}" role="option">
           <div class="cosy-dict-autocomplete-left">
             ${m.emoji ? `<span style="font-size: 16px;">${escapeHtml(m.emoji)}</span>` : ''}
-            <span class="cosy-dict-autocomplete-word">${escapeHtml(m.word)}</span>
+            <span class="cosy-dict-autocomplete-word">${escapeHtml(displayWord(m))}</span>
           </div>
           <div class="cosy-dict-autocomplete-badges">
             ${m.form ? `<span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(m.form)}</span>` : ''}
@@ -1288,9 +1298,9 @@ export async function initDictionaryUI(container, options = {}) {
         const selectedEntry = entryMap.get(entryId);
         if (selectedEntry) {
           clearTimeout(searchDebounceTimer);
-          searchInput.value = selectedEntry.word;
+          searchInput.value = displayWord(selectedEntry);
           activeState.mode = 'search';
-          activeState.searchQuery = selectedEntry.word;
+          activeState.searchQuery = displayWord(selectedEntry);
           activeState.expandedEntryId = selectedEntry.id;
           autocompleteList.style.display = 'none';
           renderApp();
@@ -1422,7 +1432,7 @@ export async function initDictionaryUI(container, options = {}) {
         <div class="cosy-dict-wotd-card" id="cosy-wotd-card-body">
           <div class="cosy-dict-wotd-header">
             ${wotdLightweight.emoji ? `<span class="cosy-dict-wotd-emoji">${escapeHtml(wotdLightweight.emoji)}</span>` : ''}
-            <strong class="cosy-dict-wotd-word">${escapeHtml(wotdLightweight.word)}</strong>
+            <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(wotdLightweight))}</strong>
             <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(wotdLightweight.form || '')}</span>
             <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((wotdLightweight.level || 'a1').toLowerCase())}">${escapeHtml(wotdLightweight.level || '')}</span>
           </div>
@@ -1443,7 +1453,7 @@ export async function initDictionaryUI(container, options = {}) {
             wotdCardBody.innerHTML = `
               <div class="cosy-dict-wotd-header">
                 ${fullWotd.emoji ? `<span class="cosy-dict-wotd-emoji">${escapeHtml(fullWotd.emoji)}</span>` : ''}
-                <strong class="cosy-dict-wotd-word">${escapeHtml(fullWotd.word)}</strong>
+                <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(fullWotd))}</strong>
                 ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.transcription)}</span>` : ''}
                 <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(fullWotd.form || '')}</span>
                 <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((fullWotd.level || 'a1').toLowerCase())}">${escapeHtml(fullWotd.level || '')}</span>
@@ -1674,7 +1684,7 @@ export async function initDictionaryUI(container, options = {}) {
       titleText = `Search Results for "${escapeHtml(activeState.searchQuery)}"`;
       filtered = entries.filter((e) => {
         if (!normQuery) return false;
-        if (normalizeText(e.word).includes(normQuery)) return true;
+        if (normalizeText(e.word).includes(normQuery) || normalizeText(displayWord(e)).includes(normQuery)) return true;
         if (Array.isArray(e.derivatives) && e.derivatives.some((d) => d && normalizeText(d.term).includes(normQuery))) return true;
         if (e.tags && Array.isArray(e.tags)) {
           if (e.tags.some((t) => normalizeText(t).includes(normQuery))) return true;
@@ -2016,7 +2026,7 @@ export async function initDictionaryUI(container, options = {}) {
 
     const wordSpan = document.createElement('h3');
     wordSpan.className = 'cosy-dict-headword';
-    wordSpan.textContent = lightweightEntry.word || lightweightEntry.id;
+    wordSpan.textContent = displayWord(lightweightEntry) || lightweightEntry.id;
     titleGroup.appendChild(wordSpan);
 
     if (lightweightEntry.sense_label) {
@@ -2116,7 +2126,7 @@ export async function initDictionaryUI(container, options = {}) {
           if (fullEntry.audio) {
             html += `<button type="button" class="cosy-dict-audio-btn" data-audio-url="${escapeHtml(fullEntry.audio)}">🔊 Play Audio</button>`;
           } else if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-            html += `<button type="button" class="cosy-dict-audio-btn" data-speech-text="${escapeHtml(fullEntry.word)}">🔊 Listen</button>`;
+            html += `<button type="button" class="cosy-dict-audio-btn" data-speech-text="${escapeHtml(displayWord(fullEntry))}">🔊 Listen</button>`;
           }
           html += `</div>`;
         }
