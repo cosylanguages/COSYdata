@@ -125,3 +125,44 @@ test('a polysemous headword shows sense labels and its word family', async () =>
   }
 });
 
+
+test('clicking a linked family member opens its entry', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-search-input', { timeout: 20000 });
+
+    await page.fill('.cosy-dict-search-input', 'develop');
+    await page.keyboard.press('Enter');
+    const card = page
+      .locator('.cosy-dict-card')
+      .filter({ has: page.locator('.cosy-dict-headword', { hasText: /^develop$/i }) })
+      .first();
+    await card.locator('.cosy-dict-expand-btn').click();
+
+    const chip = card.locator('.cosy-dict-chip-link').filter({ hasText: 'development' }).first();
+    await chip.waitFor({ timeout: 10000 });
+    await chip.click();
+
+    await page.waitForFunction(
+      () => document.querySelector('.cosy-dict-search-input')?.value === 'development',
+      null,
+      { timeout: 10000 }
+    );
+
+    const target = page.locator('.cosy-dict-card[data-entry-id="en:development:noun"]').first();
+    await target.waitFor({ timeout: 10000 });
+    await target.locator('.cosy-dict-expanded-details').waitFor({ state: 'visible', timeout: 10000 });
+    await target.locator('.cosy-dict-chip-derivative').first().waitFor({ timeout: 10000 });
+    assert.ok(
+      (await target.locator('.cosy-dict-chip-derivative').count()) > 0,
+      'the linked target entry is expanded and shows its own family'
+    );
+  } finally {
+    await browser.close();
+    await close();
+  }
+});

@@ -113,9 +113,39 @@ Polysemous entries carry one `derivatives` list per sense, because each sense ha
 its own family (`issue` as a topic has no `issuer`; `issue` as a release does).
 See `docs/polysemy.md`.
 
+## Entry links and discovery
+
+An item may carry `entry`, the id of the vocabulary entry for the same word.
+Links are written only when the target exists in the same language, has the
+same `form`, and exactly one entry matches the surface `term`. `npm run
+validate` checks that the target exists, that its `word` and `form` agree with
+`term` and `form`, and that it belongs to the entry's language. The dictionary
+renders linked terms as buttons that open the target entry, search matches
+derivative terms, and the CSV export ends with a `derivatives` column.
+
 ## Checking
 
 `npm run validate` enforces the shape and the obvious invariants: non-empty
 term, a valid part of speech, no self-reference, no duplicate term and native
 script where the language requires it. `npm run test:derivatives` adds the
 data-specific checks.
+
+## Final merged coverage (2026-11-28)
+
+| Language | Entries | Terms | Linked terms |
+| --- | ---: | ---: | ---: |
+| English | 3,149 | 5,701 | 1,914 |
+| French | 375 | 749 | 118 |
+| Italian | 519 | 1,123 | 198 |
+| Russian | 300 | 598 | 66 |
+| Greek | 238 | 469 | 66 |
+| **Total** | **4,581** | **8,640** | **2,362** |
+
+By level: B1 1,954 entries / 4,115 terms, B2 1,043 / 1,973, C1 692 /
+1,113, C2 890 / 1,434. Two A2 entries inherited from the upstream first pass
+carry five terms. Single-word coverage is 78/67/64/76% for English B1-B2-C1-C2
+and 68-97% for the four other languages. The merge keeps the upstream data as
+canonical and adds only verified entry links, forms of a part of speech
+upstream does not already cover, and families for entries upstream left empty;
+unlinked forms that duplicate an upstream part of speech and multiword
+headwords were dropped.

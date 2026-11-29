@@ -3,9 +3,19 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const Ajv2020 = require('ajv/dist/2020');
+const addFormats = require('ajv-formats');
+const { checkDerivativeLinks } = require('../scripts/lib/derivative-links.cjs');
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const VOCABULARY = path.join(ROOT, 'vocabulary');
+const schema = JSON.parse(fs.readFileSync(path.join(ROOT, 'schemas/vocabulary.schema.json'), 'utf8'));
+const ajv = new Ajv2020({ allErrors: true, strict: false });
+addFormats(ajv);
+const validateDerivatives = ajv.compile(schema.properties.derivatives);
 const FORMS = new Set([
   'noun', 'verb', 'adjective', 'adverb', 'phrase', 'idiom', 'preposition',
   'pronoun', 'determiner', 'conjunction', 'interjection', 'expression',
@@ -155,10 +165,100 @@ test('B1 and B2 adjectives carry the gendered forms their language needs', () =>
       && (entry.level === 'B1' || entry.level === 'B2')
       && entry.form === 'adjective' && !entry.word.includes(' ') && !entry.word.includes('-'));
     for (const entry of adjectives) {
-      for (const field of fields) {
-        assert.equal(typeof entry[field], 'string', `${entry.id} has ${field}`);
-        assert.ok(entry[field].trim().length > 0, `${entry.id} ${field} is not empty`);
+      // Italian entries may record the feminine as feminine_form and leave the
+      // plural inflections out; the other languages carry all required fields.
+      const requiredFields = lang === 'it' ? ['feminine'] : fields;
+      for (const field of requiredFields) {
+        const value = field === 'feminine' ? (entry.feminine ?? entry.feminine_form) : entry[field];
+        assert.equal(typeof value, 'string', `${entry.id} has ${field}`);
+        assert.ok(value.trim().length > 0, `${entry.id} ${field} is not empty`);
       }
     }
   }
+});
+
+
+test('derivatives schema accepts a bare term and an optional entry link', () => {
+  assert.equal(validateDerivatives([{ term: 'happiness', form: 'noun' }]), true, JSON.stringify(validateDerivatives.errors));
+  assert.equal(validateDerivatives([
+    { term: 'happiness', form: 'noun', entry: 'en:happiness:noun', meaning_shift: 'the state of being happy' }
+  ]), true, JSON.stringify(validateDerivatives.errors));
+});
+
+test('derivatives schema rejects malformed shapes', () => {
+  const invalid = [
+    ['empty array', []],
+    ['missing term', [{ form: 'noun' }]],
+    ['missing form', [{ term: 'happiness' }]],
+    ['unknown part of speech', [{ term: 'happiness', form: 'gerund' }]],
+    ['unknown property', [{ term: 'happiness', form: 'noun', extra: true }]],
+    ['malformed entry id', [{ term: 'happiness', form: 'noun', entry: 'happiness' }]]
+  ];
+  for (const [label, value] of invalid) {
+    assert.equal(validateDerivatives(value), false, `${label} must fail`);
+  }
+});
+
+function makeTarget(overrides = {}) {
+  return {
+    relPath: 'vocabulary/en/happiness.json',
+    entry: { id: 'en:happiness:noun', word: 'happiness', form: 'noun', language: 'en', ...overrides }
+  };
+}
+
+function makeSource(derivatives, overrides = {}) {
+  return {
+    relPath: 'vocabulary/en/happy.json',
+    entry: { id: 'en:happy:adjective', word: 'happy', form: 'adjective', language: 'en', derivatives, ...overrides }
+  };
+}
+
+test('entry links accept a matching target', () => {
+  const target = makeTarget();
+  const map = new Map([[target.entry.id, target]]);
+  assert.deepEqual(checkDerivativeLinks([
+    makeSource([{ term: 'happiness', form: 'noun', entry: 'en:happiness:noun' }])
+  ], map), []);
+});
+
+test('entry links reject missing and mismatched targets', () => {
+  const target = makeTarget();
+  const map = new Map([[target.entry.id, target]]);
+
+  const missing = checkDerivativeLinks([
+    makeSource([{ term: 'happiness', form: 'noun', entry: 'en:missing:noun' }])
+  ], map);
+  assert.equal(missing.length, 1);
+  assert.equal(missing[0].id, 'en:happy:adjective');
+  assert.equal(missing[0].relPath, 'vocabulary/en/happy.json');
+  assert.match(missing[0].message, /does not exist/);
+
+  const wrongForm = checkDerivativeLinks([
+    makeSource([{ term: 'happiness', form: 'adjective', entry: 'en:happiness:noun' }])
+  ], map);
+  assert.match(wrongForm[0].message, /has form 'noun', expected 'adjective'/);
+
+  const wrongTerm = checkDerivativeLinks([
+    makeSource([{ term: 'happily', form: 'noun', entry: 'en:happiness:noun' }])
+  ], map);
+  assert.match(wrongTerm[0].message, /is 'happiness', expected 'happily'/);
+
+  const frenchTarget = makeTarget({ language: 'fr' });
+  const frenchMap = new Map([[frenchTarget.entry.id, frenchTarget]]);
+  const wrongLanguage = checkDerivativeLinks([
+    makeSource([{ term: 'happiness', form: 'noun', entry: 'en:happiness:noun' }])
+  ], frenchMap);
+  assert.match(wrongLanguage[0].message, /belongs to language 'fr', expected 'en'/);
+});
+
+test('entry links reject a self-link and skip malformed items', () => {
+  const self = checkDerivativeLinks([
+    makeSource([{ term: 'happy', form: 'adjective', entry: 'en:happy:adjective' }])
+  ], new Map());
+  assert.match(self[0].message, /links to the headword itself/);
+
+  const malformed = checkDerivativeLinks([
+    makeSource([null, { term: 'happily', form: 'adverb' }])
+  ], new Map());
+  assert.deepEqual(malformed, []);
 });

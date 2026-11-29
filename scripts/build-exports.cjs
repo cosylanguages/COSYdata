@@ -43,12 +43,17 @@ const CSV_COLUMNS = [
   ['antonyms', 'Antonym ids, joined with " | ".'],
   ['synonyms', 'Synonym ids, joined with " | ".'],
   ['emoji', 'Emoji, or empty when the entry uses no_emoji.'],
-  ['updated', 'Date of the last edit, YYYY-MM-DD.']
+  ['updated', 'Date of the last edit, YYYY-MM-DD.'],
+  ['derivatives', 'Derivative terms as "term (form)", joined with " | ".']
 ];
 
 function csvValue(value) {
   if (value == null) return '';
-  const text = Array.isArray(value) ? value.join(' | ') : String(value);
+  const text = Array.isArray(value)
+    ? value.map((item) => item && typeof item === 'object'
+      ? (item.term ? `${item.term}${item.form ? ` (${item.form})` : ''}` : '')
+      : item).filter(Boolean).join(' | ')
+    : String(value);
   return /[",\n\r]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
 }
 
