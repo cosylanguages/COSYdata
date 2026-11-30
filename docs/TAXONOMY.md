@@ -18,6 +18,15 @@ This directory contains the canonical, single-source-of-truth unified CEFR taxon
   - **M**: Mediation & learning strategies
 - `taxonomy/languages.json`: Language profiles and feature matrices for all 14 repository languages (`en`, `fr`, `it`, `ru`, `el`, `de`, `pt`, `es`, `tt`, `ba`, `cv`, `br`, `hy`, `ka`).
 - `taxonomy/crosswalk-themes.json`: Mapping table linking legacy 46 schema keys (`schemas/themes.json`) to taxonomy IDs with confidence ratings (`exact`, `partial`, `none`), alongside a report of active vocabulary themes unmapped to schema keys.
+  `npm run check:crosswalk` verifies the table two ways: every target id must exist in `taxonomy/themes.json` in any
+  domain, and the *name* of at least one vocabulary target must read like the slug it is meant to describe. The second
+  check exists because the first is not enough: the table was written against an earlier numbering, and `housing`
+  named `V03` (numbers) while its own note said "Home, rooms, furniture" - every id existed, so schema validation and
+  referential integrity both passed on a table that pointed 22 of its 46 slugs at the wrong theme. Re-check the table
+  after any theme is inserted into or removed from the vocabulary domain, because ids are positional.
+  Three vocabulary themes are reached by no slug: `V22` target-language community, `V23` functional and discourse
+  vocabulary, `V24` emergencies and administration. The 46 slugs have no bucket for them, so a word like *please* or
+  *appointment* is filed under `general` or `communication` and loses its theme in the crosswalk.
 - `taxonomy/CHANGES.md`: Changelog documenting specific `level_min` adjustments made to align the unified taxonomy with COSYdata A0–A1 vocabulary content.
 
 ## Consumption via Raw GitHub URLs
