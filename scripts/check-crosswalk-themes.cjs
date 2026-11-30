@@ -40,7 +40,8 @@ const EXPECT = {
   business: /business|market|trade|management|negotiat/i,
   clothing: /clothes|accessor/i,
   colors: /colour|color|size|price/i,
-  communication: /messaging|message|media|social interaction|online|email/i,
+  // The slug holds greetings, social expressions and argumentation vocabulary, not device words (see its note).
+  communication: /greeting|social|opinion|argument|cohesion|nuance|idiom|expression|discourse/i,
   crime: /justice|rights|theft|law|discriminat/i,
   descriptors: null,
   education: /education|classroom|school|subject|exam|study|enrol/i,
