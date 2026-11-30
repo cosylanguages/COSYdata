@@ -2,22 +2,20 @@
   "legacy_schema_mappings": {
     "actions": {
       "targets": [
-        "V01",
         "LT01.02",
-        "G05",
-        "G06"
+        "G05"
       ],
       "confidence": "exact",
-      "note": "Physical actions, daily verbs, verb forms"
+      "note": "Physical actions, daily verbs, verb forms - word class and grammar, no topic"
     },
     "activities": {
       "targets": [
-        "V08",
-        "V10",
-        "SIT02"
+        "V15.01",
+        "V08.02",
+        "SIT12.01"
       ],
       "confidence": "exact",
-      "note": "Leisure, sports, hobbies, free time activities"
+      "note": "Free time, hobbies, invitations"
     },
     "animals": {
       "targets": [
@@ -30,7 +28,8 @@
       "targets": [
         "V17.01",
         "V17.02",
-        "V17.03"
+        "V17.03",
+        "SIT16.02"
       ],
       "confidence": "exact",
       "note": "Arts, literature, music, performance"
@@ -44,12 +43,12 @@
     },
     "business": {
       "targets": [
-        "V05.04",
-        "V05.05",
-        "SIT04.03"
+        "V19.04",
+        "V13.05",
+        "SIT08.04"
       ],
       "confidence": "exact",
-      "note": "Workplace, business operations, trade"
+      "note": "Markets and trade, management, presentations"
     },
     "clothing": {
       "targets": [
@@ -57,34 +56,33 @@
         "SIT03.02"
       ],
       "confidence": "exact",
-      "note": "Clothes, footwear, accessories"
+      "note": "Clothes, accessories, returns"
     },
     "colors": {
       "targets": [
-        "V07.03",
-        "V01.03",
-        "LT01.03"
+        "V07.03"
       ],
       "confidence": "exact",
-      "note": "Colors, appearance descriptors"
+      "note": "Sizes, colours and prices"
     },
     "communication": {
       "targets": [
-        "V15.01",
+        "V16.01",
+        "V16.03",
         "S01",
-        "S02",
-        "W02"
+        "SIT13.02"
       ],
       "confidence": "exact",
-      "note": "Communication, social interaction, messages"
+      "note": "Messaging, social media, social interaction, email etiquette"
     },
     "crime": {
       "targets": [
-        "V18.04",
-        "SIT10"
+        "V18.05",
+        "V18.02",
+        "SIT11.02"
       ],
       "confidence": "exact",
-      "note": "Crime, law enforcement, justice"
+      "note": "Justice, rights, reporting a theft"
     },
     "descriptors": {
       "targets": [
@@ -93,32 +91,34 @@
         "G04"
       ],
       "confidence": "exact",
-      "note": "Adjectives, adverbs, modifiers"
+      "note": "Adjectives, adverbs, modifiers - word class, no topic"
     },
     "education": {
       "targets": [
-        "V04",
-        "SIT05"
+        "V12.01",
+        "V12.02",
+        "V12.03",
+        "SIT09.01",
+        "SIT09.02"
       ],
       "confidence": "exact",
-      "note": "School, university, learning, studies"
+      "note": "Classroom, subjects, exams, enrolment"
     },
     "emotions": {
       "targets": [
-        "V01.06",
-        "S03.03"
+        "V01.06"
       ],
       "confidence": "exact",
-      "note": "Feelings, emotions, psychological states"
+      "note": "Feelings and emotions"
     },
     "environment": {
       "targets": [
-        "V11.05",
-        "V11.06",
-        "V12.04"
+        "V21.01",
+        "V21.02",
+        "V11.05"
       ],
       "confidence": "exact",
-      "note": "Environment, ecology, sustainability"
+      "note": "Eco-habits, climate and energy, biodiversity"
     },
     "family": {
       "targets": [
@@ -135,23 +135,23 @@
         "SIT02.01"
       ],
       "confidence": "exact",
-      "note": "Food, drink, meals, cooking"
+      "note": "Food, drink, meals, ordering"
     },
     "general": {
       "targets": [
-        "LT01",
-        "V24"
+        "LT01"
       ],
       "confidence": "partial",
-      "note": "General core vocabulary and basic functional words"
+      "note": "Core words of every word class; they belong to no topic"
     },
     "geography": {
       "targets": [
         "V11.03",
-        "V12.01"
+        "V09.01",
+        "V09.04"
       ],
       "confidence": "exact",
-      "note": "Landscapes, geography, regions, countries"
+      "note": "Landscapes, places in town, neighbourhood"
     },
     "grammar": {
       "targets": [
@@ -178,71 +178,75 @@
         "V14.02",
         "V14.03",
         "V14.04",
-        "SIT08"
+        "SIT06.01",
+        "SIT06.02"
       ],
       "confidence": "exact",
-      "note": "Health, illness, medical care, pharmacy"
+      "note": "Symptoms, doctor, pharmacy, first aid"
     },
     "housing": {
       "targets": [
-        "V03.01",
-        "V03.02",
-        "SIT06.01"
+        "V05.01",
+        "V05.02",
+        "V05.03",
+        "SIT10.01",
+        "SIT10.02"
       ],
       "confidence": "exact",
-      "note": "Home, rooms, furniture, chores"
+      "note": "Rooms, furniture, chores, neighbours, repairs"
     },
     "internet": {
       "targets": [
-        "V15.02",
-        "V15.03"
+        "V16.02",
+        "V16.03",
+        "SIT13.02"
       ],
       "confidence": "exact",
-      "note": "Digital media, internet, social networks"
+      "note": "Devices, online life, chat etiquette"
     },
     "law": {
       "targets": [
-        "V18.04",
-        "V18.05"
+        "V18.02",
+        "V18.05",
+        "SIT07.04"
       ],
       "confidence": "exact",
-      "note": "Legal systems, laws, rights, justice"
+      "note": "Rules, rights, legal and contractual matters"
     },
     "leisure": {
       "targets": [
-        "V08.01",
-        "V08.02",
-        "SIT02.02"
+        "V15.01",
+        "V15.04",
+        "SIT12.01"
       ],
       "confidence": "exact",
-      "note": "Hobbies, games, entertainment, free time"
+      "note": "Hobbies, outings, invitations"
     },
     "measurement": {
       "targets": [
-        "G11.04",
-        "V07.03",
-        "LT01.08"
+        "V03.03",
+        "G11.03"
       ],
       "confidence": "exact",
-      "note": "Quantities, measurements, weights, sizes"
+      "note": "Quantities, weights, measures, approximation"
     },
     "media": {
       "targets": [
-        "V15.04",
-        "V17.04",
-        "R01.04"
+        "V16.04",
+        "SIT15.01"
       ],
       "confidence": "exact",
-      "note": "News, journalism, broadcasting, media"
+      "note": "News media, press, following the news"
     },
     "money": {
       "targets": [
-        "V07.03",
-        "V09.01",
-        "SIT03.04"
+        "V19.01",
+        "V03.02",
+        "SIT07.01",
+        "SIT07.02"
       ],
       "confidence": "exact",
-      "note": "Currency, prices, banking, financial transactions"
+      "note": "Currency, prices, banking, transactions"
     },
     "nature": {
       "targets": [
@@ -251,18 +255,20 @@
         "V11.03"
       ],
       "confidence": "exact",
-      "note": "Nature, plants, animals, natural features"
+      "note": "Weather, animals and plants, landscapes"
     },
     "navigation": {
       "targets": [
-        "V10.02",
-        "SIT07.02"
+        "V09.02",
+        "V09.03",
+        "SIT04.01"
       ],
       "confidence": "exact",
-      "note": "Directions, maps, spatial orientation"
+      "note": "Directions, location, asking the way"
     },
     "numbers": {
       "targets": [
+        "V03.01",
         "G11.01",
         "G11.02",
         "LT01.08"
@@ -272,139 +278,141 @@
     },
     "objects": {
       "targets": [
-        "V03.02",
+        "V05.02",
         "V07.01",
         "LT01.01"
       ],
-      "confidence": "exact",
-      "note": "Everyday objects, items, tools"
+      "confidence": "partial",
+      "note": "Household objects, products, concrete nouns"
     },
     "personality": {
       "targets": [
         "V01.05"
       ],
       "confidence": "exact",
-      "note": "Personality traits, character, disposition"
+      "note": "Personality and character"
     },
     "philosophy": {
       "targets": [
         "V25.01",
         "V25.03",
-        "V25.05",
-        "V20.04"
+        "V25.05"
       ],
       "confidence": "exact",
-      "note": "ethics_morality and existentialism are V25 (values and ethics); logic, ontology and epistemology are V20.04 (research methods and argumentation)"
+      "note": "Right and wrong, moral dilemmas, moral philosophy"
     },
     "politics": {
       "targets": [
-        "V18.01",
-        "V18.02"
+        "V18.03",
+        "V18.06",
+        "SIT15.02"
       ],
       "confidence": "exact",
-      "note": "Government, politics, elections, state affairs"
+      "note": "Elections, institutions, international relations, debate"
     },
     "religion": {
       "targets": [
-        "V25.02"
+        "V25.02",
+        "V01.07"
       ],
       "confidence": "exact",
-      "note": "Religion, faith, spirituality, secular life"
+      "note": "Religion, belief, worldview"
     },
     "science": {
       "targets": [
-        "V19.01",
-        "V19.02",
-        "V19.03"
+        "V20.03",
+        "V20.05"
       ],
       "confidence": "exact",
-      "note": "Science, research, technology, innovation"
+      "note": "Findings, experiments, academic terminology"
     },
     "shapes": {
       "targets": [
-        "V01.03",
-        "G11.04"
+        "LT01.03"
       ],
       "confidence": "partial",
-      "note": "Geometric shapes, visual forms"
+      "note": "Adjective set (round, square) and materials; no topic of its own"
     },
     "shopping": {
       "targets": [
         "V07.01",
-        "V07.03",
-        "SIT03"
+        "V07.04",
+        "SIT03.01",
+        "SIT03.03"
       ],
       "confidence": "exact",
-      "note": "Shops, purchases, prices, retail"
+      "note": "Shops, products, returns, markets"
     },
     "society": {
       "targets": [
         "V18.01",
-        "V18.03",
-        "C02"
+        "V18.04"
       ],
       "confidence": "exact",
-      "note": "Society, community, social issues, citizenship"
+      "note": "Public services, civic engagement"
     },
     "sports": {
       "targets": [
-        "V08.03",
-        "V08.04"
+        "V15.02",
+        "V15.06"
       ],
       "confidence": "exact",
-      "note": "Sports, fitness, exercise, athletics"
+      "note": "Sports, games, competition"
     },
     "technology": {
       "targets": [
-        "V15.02",
-        "V19.02"
+        "V16.02",
+        "V20.01",
+        "V20.02"
       ],
       "confidence": "exact",
-      "note": "Devices, IT, computers, digital technology"
+      "note": "Devices, gadgets, innovation"
     },
     "time": {
       "targets": [
-        "G11.03",
-        "V10.01",
-        "V11.01"
+        "V04.01",
+        "V04.02",
+        "V04.03",
+        "G11.02"
       ],
       "confidence": "exact",
-      "note": "Time, dates, calendar, duration, frequency"
+      "note": "Days, dates, telling time, frequency"
     },
     "transport": {
       "targets": [
-        "V10.03",
-        "V10.04",
-        "SIT07.01"
+        "V10.01",
+        "V10.02",
+        "SIT04.02"
       ],
       "confidence": "exact",
-      "note": "Vehicles, public transport, travel infrastructure"
+      "note": "Modes, tickets, timetables, reservations"
     },
     "travel": {
       "targets": [
-        "V10.01",
-        "V10.05",
-        "SIT07"
+        "V10.03",
+        "V10.04",
+        "SIT04.01",
+        "SIT05.01"
       ],
       "confidence": "exact",
-      "note": "Travel, tourism, accommodation, transit"
+      "note": "Hotels, itineraries, tickets, check-in"
     },
     "weather": {
       "targets": [
         "V11.01"
       ],
       "confidence": "exact",
-      "note": "Weather, climate, temperature, seasons"
+      "note": "Weather and seasons"
     },
     "work": {
       "targets": [
-        "V05.01",
-        "V05.02",
-        "V05.03",
-        "SIT04"
+        "V13.01",
+        "V13.02",
+        "V13.03",
+        "SIT08.02"
       ],
       "confidence": "exact",
-      "note": "Occupations, career, workplace, employment"
+      "note": "Jobs, tasks, colleagues, CV, interviews"
     }
   },
   "unmapped_vocab_file_themes": [
