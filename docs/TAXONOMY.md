@@ -24,9 +24,12 @@ This directory contains the canonical, single-source-of-truth unified CEFR taxon
   named `V03` (numbers) while its own note said "Home, rooms, furniture" - every id existed, so schema validation and
   referential integrity both passed on a table that pointed 22 of its 46 slugs at the wrong theme. Re-check the table
   after any theme is inserted into or removed from the vocabulary domain, because ids are positional.
-  Three vocabulary themes are reached by no slug: `V22` target-language community, `V23` functional and discourse
-  vocabulary, `V24` emergencies and administration. The 46 slugs have no bucket for them, so a word like *please* or
-  *appointment* is filed under `general` or `communication` and loses its theme in the crosswalk.
+  Two vocabulary themes are reached by no slug: `V22` target-language community and `V24` emergencies and
+  administration. `V23` functional and discourse vocabulary is where `communication` points, because that is what
+  the slug holds: 5 634 entries across en/fr/it/ru, 96 % of them sub-theme `general`, and the sample reads
+  *propaganda, narrative, connotation, irony, subtext, rhetoric, euphemism, framing* rather than *phone, message*.
+  It used to point at `V16.01` phone and messaging, which sent every argumentation unit to the media theme. A word
+  like *appointment* still has no home: it belongs to `V24` and the slug taxonomy offers no bucket for it.
 - `taxonomy/CHANGES.md`: Changelog documenting specific `level_min` adjustments made to align the unified taxonomy with COSYdata A0–A1 vocabulary content.
 
 ## Consumption via Raw GitHub URLs
