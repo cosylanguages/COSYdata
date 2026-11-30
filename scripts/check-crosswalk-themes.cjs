@@ -33,6 +33,7 @@ for (const [domain, spec] of Object.entries(taxonomy.domains || {})) {
 // function rather than a topic, so it must not name a vocabulary theme at all.
 const EXPECT = {
   actions: null,
+  administration: /administration|emergenc|appointment|document|contract|form/i,
   activities: /free time|hobb|habit|invitation/i,
   animals: /animal|plant/i,
   arts: /arts|culture|cinema|theatre|music|literature/i,
@@ -43,6 +44,7 @@ const EXPECT = {
   // The slug holds greetings, social expressions and argumentation vocabulary, not device words (see its note).
   communication: /greeting|social|opinion|argument|cohesion|nuance|idiom|expression|discourse/i,
   crime: /justice|rights|theft|law|discriminat/i,
+  customs: /greeting|politeness|variet|language|holiday|community|culture/i,
   descriptors: null,
   education: /education|classroom|school|subject|exam|study|enrol/i,
   emotions: /feeling|emotion/i,
