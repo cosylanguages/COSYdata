@@ -192,12 +192,12 @@ Highest-impact problems:
 The validator's "placeholder definitions and examples" check only checks values that exist. This is why `npm run validate` succeeds while 1,256 entries have no definition.
 
 ### T2 - Competing taxonomy and concept schemes (High)
-- `schemas/themes.json`: **46 themes / 236 sub-themes**.
-- `shared/themes.json`: **55 themes / 369 sub-themes**; 9 themes are unused (`city`, `drinks`, `games`, `history`, `home`, `military`, `music`, `plants`, `space`) and **136 of 369 sub-themes are unused**.
+- `schemas/themes.json`: **48 themes / 246 sub-themes**; 13 of the 246 pairs have no entry.
+- `shared/themes.json`: **57 themes / 379 sub-themes**; 11 themes are unused (`administration`, `city`, `customs`, `drinks`, `games`, `history`, `home`, `military`, `music`, `plants`, `space`) and **146 of 379 sub-themes are unused**.
 - `taxonomy/themes.json`: a separate 10-domain / 4-course-format model with `level_rules`, `repo_map`, `events_map`.
 - `docs/unified-taxonomy-draft/cefr_taxonomy.json`: another 10-domain / 4-format model, 87 KB, with `tracks`, `language_modules`, `tools_coverage`.
 - `taxonomy/` also contains `languages.json`, `levels.json`, `tracks.json` and `crosswalk-themes.json`.
-- Six narrative taxonomy documents (`TAXONOMY.md`, `docs/TAXONOMY.md`, `docs/theme-taxonomy.md`, `docs/domain-and-tagging-conventions.md`, `docs/unified-taxonomy-draft/*.md`) describe overlapping models. `shared/themes.json` says 55; README calls `schemas/themes.json` "canonical (46 themes)".
+- Six narrative taxonomy documents (`TAXONOMY.md`, `docs/TAXONOMY.md`, `docs/theme-taxonomy.md`, `docs/domain-and-tagging-conventions.md`, `docs/unified-taxonomy-draft/*.md`) describe overlapping models. `shared/themes.json` says 57; README calls `schemas/themes.json` "canonical (48 themes)".
 - **`concept` is split:** 2,664 values are valid `en:` entry IDs; 199 are dotted semantic keys such as `actions.daily_life.be`, including all 80 English values. README describes the dotted form as canonical and claims "all 48 existing concept values in vocabulary/en are self-references"; the actual data has 80 English values, all dotted and none self-referential. `concept` is documented as optional, but 2,783 non-English entries have it.
 - **`_canonical/en/A0-A1_master.json`** is a third English source with 1,262 words and a fourth ID convention; it is not consumed by build or validation.
 
@@ -247,7 +247,7 @@ The validator's "placeholder definitions and examples" check only checks values 
 - `README.md` says `transcription` is "required for non-contractions" and `emoji` is "required unless `no_emoji: true`"; data has 5,779 missing transcriptions and 3,287 entries with neither emoji nor `no_emoji`.
 - P19 corrected README's `concept` description: the data has 80 dotted English keys and 2,664 non-English `en:` IDs, with no self-references.
 - README previously documented a flat `a0_a1/` layout and omitted `a0/`, `a1/` and nested `home/furniture/`; P7 now documents them.
-- README/`schemas/themes.json` describe 46 themes as canonical; `shared/themes.json` has 55 and 369 pairs (9 extra themes and 133 extra sub-themes). README now states both counts; the two files remain separate sources.
+- README/`schemas/themes.json` describe 48 themes as canonical; `shared/themes.json` has 57 and 379 pairs (9 extra themes and 133 extra sub-themes). README now states both counts; the two files remain separate sources.
 - Previous `AUDIT.md` said CI currently fails with 78 retired IDs and that `KNOWN_FORMS` lacks `idiom`/`phrasal_verb`; both are false on this revision.
 - `top10-verbs.html` is titled "Top 10 Verbs … Part 1, Part 2 & Part 3", but `shared/top10-verbs.json` has **40 verbs**, with part counts 12/11/17. P7 retitled the page and link to "Core Verbs" and removed the stale "Top 10" claim; the filename keeps its historical name.
 - `reports/multi-theme-audit.md` describes 13,615 English entries; the current English total is 12,811.

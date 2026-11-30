@@ -51,7 +51,7 @@ Evaluating the consistency between `taxonomy/themes.json`, `schemas/themes.json`
 
 ### A. Theme Naming & Slug Standardization
 * **Schema vs. Shared Differences:** `shared/themes.json` includes convenience themes such as `city`, `drinks`, `games`, `history`, `home`, `military`, `music`, `plants`, `space` which map to specific sub-themes in `schemas/themes.json` (e.g., `home` and `housing` both exist in `shared/themes.json`, whereas `schemas/themes.json` standardizes on `housing`).
-* **Crosswalk Mapping (`crosswalk-themes.json`):** Successfully maps 46 legacy theme keys (e.g. `clothing`, `money`, `nature`, `shopping`) to taxonomy target codes (`V07`, `V11`, `SIT03`).
+* **Crosswalk Mapping (`crosswalk-themes.json`):** Successfully maps 48 legacy theme keys (e.g. `clothing`, `money`, `nature`, `shopping`) to taxonomy target codes (`V07`, `V11`, `SIT03`).
 * **Unmapped Legacy Keys:** 114 legacy dataset file theme keys (e.g. `B1_idioms_candidates`, `abstract_concepts`, `food_drink`, `body_health`, `art-culture`) are cataloged in `taxonomy/crosswalk-themes.json` for ongoing migration.
 
 ### B. Track & Course Availability Rules

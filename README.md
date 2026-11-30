@@ -31,7 +31,7 @@ COSYdata/
 ├── curriculum/               # Competency maps and curriculum guidelines
 ├── schemas/                  # JSON Schemas (draft 2020-12)
 │   ├── vocabulary.schema.json
-│   ├── themes.json           # Canonical data taxonomy (46 primary themes, 236 sub-theme pairs); shared/themes.json is the 55-theme display view
+│   ├── themes.json           # Canonical data taxonomy (48 primary themes, 246 sub-theme pairs); shared/themes.json is the 57-theme display view
 │   ├── functional-phrase.schema.json
 │   ├── lesson.schema.json
 │   ├── curriculum-competency.schema.json
