@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 37309,
-  "findings": 5276,
-  "entries_with_findings": 5276,
-  "findings_share": 14.1,
+  "entries": 37424,
+  "findings": 5161,
+  "entries_with_findings": 5161,
+  "findings_share": 13.8,
   "baseline": {
     "total": 5490,
     "generated": "2026-12-02"
   },
   "new": 0,
-  "resolved": 214,
+  "resolved": 329,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 5276,
+      "findings": 5161,
       "new": 0
     },
     {
@@ -143,7 +143,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 5276,
+      "findings": 5161,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -203,9 +203,9 @@
     },
     {
       "code": "fr",
-      "findings": 345,
-      "entries": 4162,
-      "share": 8.3
+      "findings": 230,
+      "entries": 4277,
+      "share": 5.4
     },
     {
       "code": "hy",
@@ -247,45 +247,45 @@
   "by_level": [
     {
       "level": "A0",
-      "findings": 152,
+      "findings": 145,
       "entries": 2537,
-      "share": 6
+      "share": 5.7
     },
     {
       "level": "A1",
       "findings": 1806,
-      "entries": 9681,
+      "entries": 9682,
       "share": 18.7
     },
     {
       "level": "A2",
-      "findings": 436,
-      "entries": 9020,
-      "share": 4.8
+      "findings": 386,
+      "entries": 9054,
+      "share": 4.3
     },
     {
       "level": "B1",
-      "findings": 373,
-      "entries": 5614,
-      "share": 6.6
+      "findings": 365,
+      "entries": 5661,
+      "share": 6.4
     },
     {
       "level": "B2",
-      "findings": 1108,
-      "entries": 4707,
-      "share": 23.5
+      "findings": 1082,
+      "entries": 4732,
+      "share": 22.9
     },
     {
       "level": "C1",
-      "findings": 350,
-      "entries": 2913,
-      "share": 12
+      "findings": 341,
+      "entries": 2921,
+      "share": 11.7
     },
     {
       "level": "C2",
-      "findings": 1051,
+      "findings": 1036,
       "entries": 2837,
-      "share": 37
+      "share": 36.5
     }
   ],
   "sample": [
