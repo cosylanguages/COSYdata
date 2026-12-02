@@ -66,6 +66,48 @@
     gap: 0.65rem 0.75rem;
 }
 
+.daily-strip-all-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+    margin-left: 0.15rem;
+    font-size: 0.74rem;
+    font-weight: 800;
+    color: var(--cosy-ink-sage, #416B49);
+    text-decoration: none;
+    white-space: nowrap;
+}
+.daily-strip-all-link:hover { text-decoration: underline; }
+
+.daily-strip-progress {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.22rem 0.5rem 0.22rem 0.3rem;
+    border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.2));
+    border-radius: var(--cosy-radius-full, 100px);
+    background: var(--cosy-color-sage-mist, #F0F5F1);
+}
+.daily-strip-progress svg { width: 1.55rem; height: 1.55rem; }
+.daily-strip-progress-track {
+    fill: none;
+    stroke: color-mix(in srgb, var(--cosy-color-sage, #416B49) 18%, transparent);
+    stroke-width: 3;
+}
+.daily-strip-progress-fill {
+    fill: none;
+    stroke: var(--cosy-color-sage, #416B49);
+    stroke-width: 3;
+    stroke-linecap: round;
+    transition: stroke-dasharray 0.35s ease;
+}
+.daily-strip-progress-text {
+    font-size: 0.72rem;
+    font-weight: 900;
+    color: var(--cosy-color-sage-deep, #233827);
+    letter-spacing: 0.02em;
+}
+
 /* COSYpractice Daily Challenge Banner / Pill */
 .daily-strip-challenge-pill {
     display: inline-flex;
@@ -498,6 +540,42 @@
 .daily-strip-toggle-translation-btn:hover {
     background: var(--cosy-color-sage-light, #E8F0E9);
     border-color: var(--cosy-color-sage, #416B49);
+}
+
+.daily-strip-listen-btn,
+.daily-strip-card-done,
+.daily-strip-next-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: var(--cosy-color-warm-white, #FFFEFB);
+    border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.2));
+    border-radius: var(--cosy-radius-full, 100px);
+    padding: 0.33rem 0.7rem;
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--cosy-color-sage-dark, #375742);
+    cursor: pointer;
+    transition: all var(--cosy-transition-fast, 0.15s ease);
+}
+.daily-strip-listen-btn:hover,
+.daily-strip-card-done:hover,
+.daily-strip-next-btn:hover {
+    background: var(--cosy-color-sage-light, #E8F0E9);
+    border-color: var(--cosy-color-sage, #416B49);
+}
+.daily-strip-card-done.completed {
+    background: var(--cosy-color-sage, #416B49);
+    border-color: var(--cosy-color-sage-dark, #375742);
+    color: var(--cosy-on-brand);
+}
+.daily-strip-listen-btn:focus-visible,
+.daily-strip-card-done:focus-visible,
+.daily-strip-next-btn:focus-visible,
+.daily-strip-all-link:focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring, 0 0 0 3px rgba(65, 107, 73, 0.4));
 }
 
 /* Deep link to COSYpractice Hub */
