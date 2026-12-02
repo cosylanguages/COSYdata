@@ -65,3 +65,14 @@ The first pass removed duplicates by id. A scan by word and definition found a s
 - Merge artefacts fixed: `countability` that came along with a noun twin was removed from verbs, self-links in `derivatives` were dropped, and 2 derivative links to deleted entries were removed. The derivatives test caught that the same cleanup had stripped `plural_form` from 10 Russian and Greek adjectives, where the field is the required gendered/number form; those were restored from the previous revision.
 
 All 11 test suites pass and `npm run validate` reports 0 new findings. Entries: 37,215. Missing transcriptions: 4,906.
+
+## Third pass: the same expression typed two ways
+
+The second pass matched entries whose definitions were identical. Expressions that had been typed with slightly different wording were still doubled, and some pairs had landed at different levels. Matching by normalized word within a language found the rest.
+
+- **48 pairs where a `phrase` entry shadowed a real part of speech**: 18 were `idiom`+`phrase` (the idiom wins), 30 were `phrase`+`verb`/`noun`/`adverb`/`conjunction`/`preposition` (the grammatical form wins: `next to` keeps `preposition`, `deal with` `verb`, `salle à manger` `noun`, `secondo me` `adverb`). Two keepers had the wrong form themselves and were retyped: `get used to` and `take responsibility` were nouns, now verbs.
+- **32 pairs of the same expression at two levels** (`parce que` conjunction A0 beside phrase A2, `sac à dos` noun A1 beside phrase A0, `for example` in three forms at A1/A2/B1). Merged into one entry with the form that matches the expression, keeping the lower level unless the higher one is the defensible one (`by contrast` moved C1 → B2, `give rise to`, `take into account` and `sostenere che` moved down to B1, `beaucoup` A2 → A1). `exceed expectations`, `fall short of` were adjectives and are now verbs; `far` gained the `adverb` entry it lacked instead of keeping a third `phrase` copy.
+- **6 spelling-variant duplicates** merged: `nonrenewable`/`non-renewable`, `socioeconomic`/`socio-economic`, `wellbeing`/`well-being`, `hyper-vigilance`/`hypervigilance`, `wifi`/`wi-fi`, and the Russian idiom entered twice as `…-2`.
+- **15 sense labels** added where the same word is genuinely two things, so the dictionary shows why both entries exist: Italian `piacere` (greeting / to please), `certo` (of course / certain), Greek `συγγνώμη` (sorry / apology), French `salut` (hi / a greeting), Russian `пока` (bye / while), English `checkout` (shop / hotel), Italian `un'` (feminine elision).
+
+Verification after this pass: duplicate word+definition groups **0**, duplicate word+form+sense groups **0**, and 5 same-word `phrase`+POS groups remain — exactly the intentional homographs above, each carrying a `sense`. Entries 37,215 → 37,129. All 11 test suites and `npm run validate` pass with 0 new findings.

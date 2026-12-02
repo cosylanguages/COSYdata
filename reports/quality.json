@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 37215,
-  "findings": 4906,
-  "entries_with_findings": 4906,
+  "entries": 37129,
+  "findings": 4900,
+  "entries_with_findings": 4900,
   "findings_share": 13.2,
   "baseline": {
     "total": 4998,
     "generated": "2026-12-02"
   },
   "new": 0,
-  "resolved": 92,
+  "resolved": 98,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 4906,
+      "findings": 4900,
       "new": 0
     },
     {
@@ -143,7 +143,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 4906,
+      "findings": 4900,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -186,13 +186,13 @@
     {
       "code": "el",
       "findings": 281,
-      "entries": 2562,
+      "entries": 2559,
       "share": 11
     },
     {
       "code": "en",
-      "findings": 581,
-      "entries": 13591,
+      "findings": 578,
+      "entries": 13544,
       "share": 4.3
     },
     {
@@ -204,7 +204,7 @@
     {
       "code": "fr",
       "findings": 130,
-      "entries": 4175,
+      "entries": 4163,
       "share": 3.1
     },
     {
@@ -215,8 +215,8 @@
     },
     {
       "code": "it",
-      "findings": 492,
-      "entries": 3990,
+      "findings": 490,
+      "entries": 3973,
       "share": 12.3
     },
     {
@@ -233,8 +233,8 @@
     },
     {
       "code": "ru",
-      "findings": 208,
-      "entries": 3457,
+      "findings": 207,
+      "entries": 3450,
       "share": 6
     },
     {
@@ -248,43 +248,43 @@
     {
       "level": "A0",
       "findings": 114,
-      "entries": 2535,
+      "entries": 2527,
       "share": 4.5
     },
     {
       "level": "A1",
       "findings": 1770,
-      "entries": 9701,
-      "share": 18.2
+      "entries": 9697,
+      "share": 18.3
     },
     {
       "level": "A2",
-      "findings": 270,
-      "entries": 8720,
+      "findings": 268,
+      "entries": 8695,
       "share": 3.1
     },
     {
       "level": "B1",
-      "findings": 339,
-      "entries": 5693,
+      "findings": 338,
+      "entries": 5668,
       "share": 6
     },
     {
       "level": "B2",
-      "findings": 1057,
-      "entries": 4786,
+      "findings": 1054,
+      "entries": 4772,
       "share": 22.1
     },
     {
       "level": "C1",
       "findings": 338,
-      "entries": 2943,
+      "entries": 2935,
       "share": 11.5
     },
     {
       "level": "C2",
       "findings": 1018,
-      "entries": 2837,
+      "entries": 2835,
       "share": 35.9
     }
   ],

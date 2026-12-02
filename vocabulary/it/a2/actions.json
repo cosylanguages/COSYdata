@@ -781,9 +781,14 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-11-26",
+    "updated": "2026-12-02",
     "examples": [
       "Bisogna prendersi cura di chi è malato."
+    ],
+    "status": "needs_review",
+    "synonyms": [
+      "accudire",
+      "assistere"
     ]
   },
   {
@@ -1102,54 +1107,6 @@
     ],
     "related_forms": [
       "COSYtools:it-coniugatore:scegliere"
-    ],
-    "sub_theme": "daily_routines"
-  },
-  {
-    "id": "it:essere-d-accordo:phrase",
-    "word": "essere d'accordo",
-    "language": "it",
-    "form": "phrase",
-    "level": "A2",
-    "definitions": [
-      "Condividere la medesima opinione o decisione con qualcuno."
-    ],
-    "examples": [
-      "Sono perfettamente d'accordo con la tua proposta."
-    ],
-    "domain": "general, spoken",
-    "theme": "actions",
-    "updated": "2026-11-29",
-    "transcription": "/ˈɛs.se.re dakˈkor.do/",
-    "emoji": "🤝",
-    "antonyms": [
-      "non essere d'accordo"
-    ],
-    "levels": [
-      "A1",
-      "A2"
-    ],
-    "sub_theme": "daily_routines"
-  },
-  {
-    "id": "it:non-essere-d-accordo:phrase",
-    "word": "non essere d'accordo",
-    "language": "it",
-    "form": "phrase",
-    "level": "A2",
-    "definitions": [
-      "Avere un'opinione diversa o contraria a qualcuno."
-    ],
-    "examples": [
-      "Non sono d'accordo con questa scelta di lavoro."
-    ],
-    "domain": "general, spoken",
-    "theme": "actions",
-    "updated": "2026-11-29",
-    "transcription": "/non ˈɛs.se.re dakˈkor.do/",
-    "emoji": "🙅",
-    "antonyms": [
-      "essere d'accordo"
     ],
     "sub_theme": "daily_routines"
   },
@@ -2226,32 +2183,6 @@
     "sub_theme": "daily_routines"
   },
   {
-    "id": "it:prendere-in-prestito:phrase",
-    "word": "prendere in prestito",
-    "language": "it",
-    "form": "phrase",
-    "level": "A2",
-    "definitions": [
-      "Ricevere temporaneamente una cosa con l'obbligo di resa."
-    ],
-    "examples": [
-      "Prendo in prestito un romanzo dalla biblioteca della città."
-    ],
-    "domain": "general, spoken",
-    "theme": "actions",
-    "updated": "2026-11-29",
-    "transcription": "/ˈprɛn.de.re in ˈprɛs.ti.to/",
-    "emoji": "📚",
-    "antonyms": [
-      "prestare"
-    ],
-    "levels": [
-      "A1",
-      "A2"
-    ],
-    "sub_theme": "daily_routines"
-  },
-  {
     "id": "it:prestare:verb",
     "word": "prestare",
     "language": "it",
@@ -2534,7 +2465,9 @@
     ],
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-11-29"
+    "updated": "2026-12-02",
+    "domain": "general, relocation, spoken",
+    "no_antonym": true
   },
   {
     "id": "it:non-essere-daccordo:verb",
@@ -2553,7 +2486,11 @@
     ],
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-11-29"
+    "updated": "2026-12-02",
+    "domain": "general, spoken",
+    "antonyms": [
+      "essere d'accordo"
+    ]
   },
   {
     "id": "it:essere-daccordo:verb",
@@ -2572,7 +2509,15 @@
     ],
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-11-29"
+    "updated": "2026-12-02",
+    "domain": "general, spoken",
+    "antonyms": [
+      "non essere d'accordo"
+    ],
+    "levels": [
+      "A1",
+      "A2"
+    ]
   },
   {
     "id": "it:decisione:noun",
