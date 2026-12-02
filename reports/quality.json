@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 37706,
-  "findings": 5109,
-  "entries_with_findings": 5109,
-  "findings_share": 13.5,
+  "entries": 37679,
+  "findings": 4998,
+  "entries_with_findings": 4998,
+  "findings_share": 13.3,
   "baseline": {
-    "total": 5490,
+    "total": 4998,
     "generated": "2026-12-02"
   },
   "new": 0,
-  "resolved": 381,
+  "resolved": 0,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 5109,
+      "findings": 4998,
       "new": 0
     },
     {
@@ -143,7 +143,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 5109,
+      "findings": 4998,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -161,9 +161,9 @@
   "by_language": [
     {
       "code": "ba",
-      "findings": 245,
+      "findings": 243,
       "entries": 674,
-      "share": 36.4
+      "share": 36.1
     },
     {
       "code": "br",
@@ -173,9 +173,9 @@
     },
     {
       "code": "cv",
-      "findings": 446,
+      "findings": 443,
       "entries": 600,
-      "share": 74.3
+      "share": 73.8
     },
     {
       "code": "de",
@@ -185,95 +185,95 @@
     },
     {
       "code": "el",
-      "findings": 283,
+      "findings": 281,
       "entries": 2562,
       "share": 11
     },
     {
       "code": "en",
-      "findings": 597,
-      "entries": 13610,
-      "share": 4.4
-    },
-    {
-      "code": "es",
-      "findings": 308,
-      "entries": 1606,
-      "share": 19.2
-    },
-    {
-      "code": "fr",
-      "findings": 186,
-      "entries": 4329,
+      "findings": 582,
+      "entries": 13603,
       "share": 4.3
     },
     {
+      "code": "es",
+      "findings": 291,
+      "entries": 1589,
+      "share": 18.3
+    },
+    {
+      "code": "fr",
+      "findings": 160,
+      "entries": 4327,
+      "share": 3.7
+    },
+    {
       "code": "hy",
-      "findings": 286,
+      "findings": 285,
       "entries": 895,
-      "share": 32
+      "share": 31.8
     },
     {
       "code": "it",
-      "findings": 556,
+      "findings": 552,
       "entries": 4140,
-      "share": 13.4
+      "share": 13.3
     },
     {
       "code": "ka",
-      "findings": 542,
+      "findings": 537,
       "entries": 907,
-      "share": 59.8
+      "share": 59.2
     },
     {
       "code": "pt",
-      "findings": 171,
-      "entries": 1548,
+      "findings": 170,
+      "entries": 1547,
       "share": 11
     },
     {
       "code": "ru",
-      "findings": 242,
+      "findings": 209,
       "entries": 3607,
-      "share": 6.7
+      "share": 5.8
     },
     {
       "code": "tt",
-      "findings": 555,
+      "findings": 553,
       "entries": 666,
-      "share": 83.3
+      "share": 83
     }
   ],
   "by_level": [
     {
       "level": "A0",
-      "findings": 145,
-      "entries": 2537,
-      "share": 5.7
+      "findings": 114,
+      "entries": 2535,
+      "share": 4.5
     },
     {
       "level": "A1",
-      "findings": 1806,
+      "findings": 1770,
       "entries": 9701,
-      "share": 18.6
+      "share": 18.2
     },
     {
       "level": "A2",
-      "findings": 378,
-      "entries": 9200,
-      "share": 4.1
+      "findings": 361,
+      "entries": 9178,
+      "share": 3.9
     },
     {
       "level": "B1",
-      "findings": 344,
-      "entries": 5700,
+      "findings": 340,
+      "entries": 5698,
       "share": 6
     },
     {
       "level": "B2",
-      "findings": 1080,
-      "entries": 4788,
-      "share": 22.6
+      "findings": 1057,
+      "entries": 4787,
+      "share": 22.1
     },
     {
       "level": "C1",
@@ -326,7 +326,7 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "fr:je-ne-comprends-pas:phrase",
+      "subject": "fr:en-avoir-marre-de:idiom",
       "detail": "transcription is absent or empty"
     },
     {
@@ -336,7 +336,7 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "it:scaffale-per-libri:noun",
+      "subject": "it:piantare-in-asso:idiom",
       "detail": "transcription is absent or empty"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "ru:deshevyi:adjective",
+      "subject": "ru:ukhodit-na-pensiyu:verb",
       "detail": "transcription is absent or empty"
     },
     {
