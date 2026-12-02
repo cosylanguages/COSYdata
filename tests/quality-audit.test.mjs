@@ -56,3 +56,15 @@ test('reports an invalid ID and an ID/form mismatch', () => {
   assert.deepEqual(findings['invalid-id'], ['en:cat:other']);
   assert.deepEqual(findings['id-form-mismatch'], ['en:cat:other']);
 });
+
+test('reports a transcription that repeats a non-Latin headword', () => {
+  const greek = { ...validEntry, id: 'el:dyo:number', word: 'δύο', language: 'el', form: 'number', transcription: '/δύο/' };
+  const fixed = { ...greek, id: 'el:tria:number', word: 'τρία', transcription: '/ˈtria/' };
+  const findings = findingsFor([greek, fixed]);
+  assert.deepEqual(findings['spelling-transcription'], ['el:dyo:number']);
+});
+
+test('does not treat a Latin-script word as a spelling transcription', () => {
+  const french = { ...validEntry, id: 'fr:zero:number', word: 'zéro', language: 'fr', form: 'number', transcription: '/zéro/' };
+  assert.deepEqual(findingsFor([french]), {});
+});

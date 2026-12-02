@@ -6,6 +6,8 @@
   "types": "shared/types.d.ts",
   "scripts": {
     "audit": "node scripts/audit-a0-a1.cjs",
+    "audit:coverage": "node scripts/audit-dictionary-coverage.cjs",
+    "audit:core": "node scripts/audit-core-vocabulary.cjs",
     "build": "npm run build:pages && npm run build:index && npm run build:flat-index && npm run build:search-index && npm run build:definition-index && npm run build:daily && npm run build:comparative && npm run build:stats && npm run build:relations && npm run build:quality-report && npm run build:exports",
     "build:daily": "node scripts/build-daily-calendar.cjs",
     "build:index": "node scripts/build-index.cjs",
@@ -25,6 +27,7 @@
     "check:crosswalk": "node scripts/check-crosswalk-themes.cjs",
     "test:verb-inventory": "node scripts/validate-verb-inventory.cjs",
     "test:quality": "node --test tests/quality-audit.test.mjs",
+    "test:core": "node --test tests/core-vocabulary.test.mjs",
     "test:integrity": "node --test tests/data-integrity.test.mjs",
     "test:parity": "node --test tests/parity-recursion.test.mjs",
     "build:comparative": "node scripts/build-comparative.cjs",

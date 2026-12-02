@@ -14,6 +14,8 @@
     npm run build
     npm run validate
     node scripts/audit-a0-a1.cjs        # once it exists; must not report NEW problems compared with main
+    npm run audit:coverage              # writes reports/dictionary-coverage.md: per-language/level counts, floors, missing themes, objective defects
+    npm run audit:core                  # writes reports/core-vocabulary.md: beginner necessity slots in shared/audit/core-slots.json; add -- --check to fail on a hole
 
 Generated artifacts and the gate that keeps each one honest (all of these are part of `npm run validate`):
 

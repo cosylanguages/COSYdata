@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 33672,
-  "findings": 5577,
-  "entries_with_findings": 5577,
-  "findings_share": 16.6,
+  "entries": 37309,
+  "findings": 5276,
+  "entries_with_findings": 5276,
+  "findings_share": 14.1,
   "baseline": {
-    "total": 5577,
-    "generated": "2026-11-28"
+    "total": 5490,
+    "generated": "2026-12-02"
   },
   "new": 0,
-  "resolved": 0,
+  "resolved": 214,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,13 +94,13 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 5574,
+      "findings": 5276,
       "new": 0
     },
     {
       "code": "pseudo-transcription",
       "description": "The transcription is only the slug in slashes, not IPA.",
-      "findings": 3,
+      "findings": 0,
       "new": 0
     },
     {
@@ -143,7 +143,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 5574,
+      "findings": 5276,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -155,18 +155,7 @@
         "ba:ike:number"
       ],
       "new": 0,
-      "share": 99.9
-    },
-    {
-      "code": "pseudo-transcription",
-      "findings": 3,
-      "examples": [
-        "el:as:particle",
-        "el:min:particle",
-        "el:na:particle"
-      ],
-      "new": 0,
-      "share": 0.1
+      "share": 100
     }
   ],
   "by_language": [
@@ -178,9 +167,9 @@
     },
     {
       "code": "br",
-      "findings": 178,
+      "findings": 255,
       "entries": 709,
-      "share": 25.1
+      "share": 36
     },
     {
       "code": "cv",
@@ -190,33 +179,33 @@
     },
     {
       "code": "de",
-      "findings": 519,
-      "entries": 782,
-      "share": 66.4
+      "findings": 437,
+      "entries": 1823,
+      "share": 24
     },
     {
       "code": "el",
-      "findings": 326,
-      "entries": 1838,
-      "share": 17.7
+      "findings": 283,
+      "entries": 2441,
+      "share": 11.6
     },
     {
       "code": "en",
-      "findings": 391,
+      "findings": 597,
       "entries": 13605,
-      "share": 2.9
+      "share": 4.4
     },
     {
       "code": "es",
-      "findings": 388,
-      "entries": 821,
-      "share": 47.3
+      "findings": 316,
+      "entries": 1583,
+      "share": 20
     },
     {
       "code": "fr",
-      "findings": 432,
-      "entries": 4034,
-      "share": 10.7
+      "findings": 345,
+      "entries": 4162,
+      "share": 8.3
     },
     {
       "code": "hy",
@@ -226,27 +215,27 @@
     },
     {
       "code": "it",
-      "findings": 931,
-      "entries": 3926,
-      "share": 23.7
+      "findings": 556,
+      "entries": 4135,
+      "share": 13.4
     },
     {
       "code": "ka",
-      "findings": 430,
+      "findings": 542,
       "entries": 902,
-      "share": 47.7
+      "share": 60.1
     },
     {
       "code": "pt",
-      "findings": 208,
-      "entries": 757,
-      "share": 27.5
+      "findings": 171,
+      "entries": 1520,
+      "share": 11.3
     },
     {
       "code": "ru",
       "findings": 242,
-      "entries": 3471,
-      "share": 7
+      "entries": 3602,
+      "share": 6.7
     },
     {
       "code": "tt",
@@ -258,45 +247,45 @@
   "by_level": [
     {
       "level": "A0",
-      "findings": 277,
-      "entries": 2466,
-      "share": 11.2
+      "findings": 152,
+      "entries": 2537,
+      "share": 6
     },
     {
       "level": "A1",
-      "findings": 1931,
-      "entries": 9433,
-      "share": 20.5
+      "findings": 1806,
+      "entries": 9681,
+      "share": 18.7
     },
     {
       "level": "A2",
-      "findings": 442,
-      "entries": 6998,
-      "share": 6.3
+      "findings": 436,
+      "entries": 9020,
+      "share": 4.8
     },
     {
       "level": "B1",
-      "findings": 394,
-      "entries": 5108,
-      "share": 7.7
+      "findings": 373,
+      "entries": 5614,
+      "share": 6.6
     },
     {
       "level": "B2",
-      "findings": 1117,
-      "entries": 4147,
-      "share": 26.9
+      "findings": 1108,
+      "entries": 4707,
+      "share": 23.5
     },
     {
       "level": "C1",
-      "findings": 396,
-      "entries": 2683,
-      "share": 14.8
+      "findings": 350,
+      "entries": 2913,
+      "share": 12
     },
     {
       "level": "C2",
-      "findings": 1020,
+      "findings": 1051,
       "entries": 2837,
-      "share": 36
+      "share": 37
     }
   ],
   "sample": [
@@ -307,7 +296,7 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "br:e-barzh:preposition",
+      "subject": "br:ezhomm-kaout-1:phrase",
       "detail": "transcription is absent or empty"
     },
     {
@@ -322,12 +311,12 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "el:diamerisma:noun",
+      "subject": "el:sikono:verb",
       "detail": "transcription is absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "en:send:verb",
+      "subject": "en:lend-a-hand:idiom",
       "detail": "transcription is absent or empty"
     },
     {
@@ -347,7 +336,7 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "it:si:phrase",
+      "subject": "it:scaffale-per-libri:noun",
       "detail": "transcription is absent or empty"
     },
     {

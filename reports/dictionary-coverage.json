@@ -1,0 +1,2196 @@
+{
+  "schema_version": 1,
+  "source": "scripts/audit-dictionary-coverage.cjs",
+  "counting_rule": "One entry is one object with an id under vocabulary/<lang>/**/*.json, excluding index.json, flat-index.json, search-index.json, themes-index.json, *-tracks.json and vocabulary/_canonical.",
+  "methodology": {
+    "floors": {
+      "A0": 400,
+      "A1": 900,
+      "A2": 1200,
+      "B1": 1500,
+      "B2": 1500,
+      "C1": 1000,
+      "C2": 800
+    },
+    "scope": {
+      "en": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "fr": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "ru": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "it": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "el": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "ba": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "br": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "cv": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "de": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "es": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "hy": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "ka": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "pt": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "tt": [
+        "A0",
+        "A1",
+        "A2"
+      ]
+    },
+    "note": "Floors are minimum editorial targets, not official CEFR word counts. Levels outside a language scope are extra and are not counted as deficits."
+  },
+  "totals": {
+    "languages": 14,
+    "entries": 37309,
+    "inScopeEntries": 32729,
+    "inScopeDeficit": 27277
+  },
+  "defects": {
+    "duplicateIds": 0,
+    "duplicateWordFormSense": 0,
+    "missingTranscription": 5276,
+    "foreignScript": 0,
+    "levelFolderMismatch": 0,
+    "invalidJson": 0
+  },
+  "languages": [
+    {
+      "language": "ba",
+      "scope": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "counts": {
+        "A0": 32,
+        "A1": 498,
+        "A2": 17,
+        "B1": 0,
+        "B2": 127,
+        "C1": 0,
+        "C2": 0
+      },
+      "total": 674,
+      "totalInScope": 547,
+      "totalDeficit": 1953,
+      "missingThemeCount": 74,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 32,
+          "floor": 400,
+          "deficit": 368,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "clothing",
+            "colors",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "measurement",
+            "media",
+            "nature",
+            "navigation",
+            "objects",
+            "shapes",
+            "shopping",
+            "sports",
+            "technology",
+            "travel",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 498,
+          "floor": 900,
+          "deficit": 402,
+          "missingThemes": [
+            "activities",
+            "general",
+            "leisure",
+            "measurement",
+            "nature",
+            "navigation",
+            "objects",
+            "personality",
+            "shapes",
+            "society",
+            "sports",
+            "technology",
+            "transport"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 17,
+          "floor": 1200,
+          "deficit": 1183,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "arts",
+            "colors",
+            "communication",
+            "crime",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "money",
+            "nature",
+            "navigation",
+            "numbers",
+            "objects",
+            "personality",
+            "philosophy",
+            "science",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "time",
+            "transport",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": false,
+          "count": 0,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "B2",
+          "inScope": false,
+          "count": 127,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C1",
+          "inScope": false,
+          "count": 0,
+          "floor": 1000,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 0,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "br",
+      "scope": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "counts": {
+        "A0": 29,
+        "A1": 523,
+        "A2": 17,
+        "B1": 0,
+        "B2": 140,
+        "C1": 0,
+        "C2": 0
+      },
+      "total": 709,
+      "totalInScope": 569,
+      "totalDeficit": 1931,
+      "missingThemeCount": 77,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 29,
+          "floor": 400,
+          "deficit": 371,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "clothing",
+            "colors",
+            "communication",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "nature",
+            "navigation",
+            "objects",
+            "shapes",
+            "shopping",
+            "sports",
+            "technology",
+            "travel",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 523,
+          "floor": 900,
+          "deficit": 377,
+          "missingThemes": [
+            "activities",
+            "leisure",
+            "measurement",
+            "nature",
+            "navigation",
+            "objects",
+            "personality",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "transport"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 17,
+          "floor": 1200,
+          "deficit": 1183,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "arts",
+            "colors",
+            "communication",
+            "crime",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "money",
+            "nature",
+            "navigation",
+            "numbers",
+            "objects",
+            "personality",
+            "philosophy",
+            "science",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "time",
+            "transport",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": false,
+          "count": 0,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "B2",
+          "inScope": false,
+          "count": 140,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C1",
+          "inScope": false,
+          "count": 0,
+          "floor": 1000,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 0,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "cv",
+      "scope": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "counts": {
+        "A0": 28,
+        "A1": 572,
+        "A2": 0,
+        "B1": 0,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0
+      },
+      "total": 600,
+      "totalInScope": 600,
+      "totalDeficit": 1900,
+      "missingThemeCount": 81,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 28,
+          "floor": 400,
+          "deficit": 372,
+          "missingThemes": [
+            "actions",
+            "activities",
+            "animals",
+            "clothing",
+            "colors",
+            "communication",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "nature",
+            "navigation",
+            "objects",
+            "shapes",
+            "shopping",
+            "sports",
+            "technology",
+            "travel",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 572,
+          "floor": 900,
+          "deficit": 328,
+          "missingThemes": [
+            "activities",
+            "colors",
+            "leisure",
+            "measurement",
+            "nature",
+            "navigation",
+            "objects",
+            "personality",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "transport"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 0,
+          "floor": 1200,
+          "deficit": 1200,
+          "missingThemes": [
+            "actions",
+            "activities",
+            "animals",
+            "arts",
+            "colors",
+            "communication",
+            "crime",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "money",
+            "nature",
+            "navigation",
+            "numbers",
+            "objects",
+            "personality",
+            "philosophy",
+            "science",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "time",
+            "transport",
+            "travel",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": false,
+          "count": 0,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "B2",
+          "inScope": false,
+          "count": 0,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C1",
+          "inScope": false,
+          "count": 0,
+          "floor": 1000,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 0,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "de",
+      "scope": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "counts": {
+        "A0": 105,
+        "A1": 729,
+        "A2": 608,
+        "B1": 124,
+        "B2": 62,
+        "C1": 62,
+        "C2": 133
+      },
+      "total": 1823,
+      "totalInScope": 1442,
+      "totalDeficit": 1058,
+      "missingThemeCount": 43,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 105,
+          "floor": 400,
+          "deficit": 295,
+          "missingThemes": [
+            "actions",
+            "activities",
+            "animals",
+            "clothing",
+            "descriptors",
+            "education",
+            "emotions",
+            "general",
+            "geography",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "nature",
+            "navigation",
+            "objects",
+            "shapes",
+            "shopping",
+            "sports",
+            "technology",
+            "travel",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 729,
+          "floor": 900,
+          "deficit": 171,
+          "missingThemes": [
+            "measurement",
+            "nature",
+            "navigation",
+            "personality",
+            "shapes",
+            "society",
+            "sports",
+            "transport"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 608,
+          "floor": 1200,
+          "deficit": 592,
+          "missingThemes": [
+            "activities",
+            "colors",
+            "crime",
+            "grammar",
+            "numbers",
+            "objects",
+            "personality",
+            "philosophy",
+            "science",
+            "shapes",
+            "time"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": false,
+          "count": 124,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "B2",
+          "inScope": false,
+          "count": 62,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C1",
+          "inScope": false,
+          "count": 62,
+          "floor": 1000,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 133,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "el",
+      "scope": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "counts": {
+        "A0": 157,
+        "A1": 969,
+        "A2": 628,
+        "B1": 264,
+        "B2": 212,
+        "C1": 71,
+        "C2": 140
+      },
+      "total": 2441,
+      "totalInScope": 2230,
+      "totalDeficit": 3339,
+      "missingThemeCount": 66,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 157,
+          "floor": 400,
+          "deficit": 243,
+          "missingThemes": [
+            "activities",
+            "clothing",
+            "descriptors",
+            "general",
+            "leisure",
+            "measurement",
+            "media",
+            "nature",
+            "navigation",
+            "objects",
+            "shapes",
+            "shopping",
+            "sports",
+            "technology",
+            "weather"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 969,
+          "floor": 900,
+          "deficit": 0,
+          "missingThemes": [
+            "activities",
+            "navigation",
+            "personality",
+            "sports",
+            "transport"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 628,
+          "floor": 1200,
+          "deficit": 572,
+          "missingThemes": [
+            "activities",
+            "arts",
+            "colors",
+            "crime",
+            "geography",
+            "money",
+            "navigation",
+            "numbers",
+            "objects",
+            "personality",
+            "science",
+            "shapes",
+            "sports",
+            "transport"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": true,
+          "count": 264,
+          "floor": 1500,
+          "deficit": 1236,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "business",
+            "communication",
+            "crime",
+            "descriptors",
+            "internet",
+            "leisure",
+            "measurement",
+            "navigation",
+            "objects",
+            "personality",
+            "philosophy",
+            "religion",
+            "shapes",
+            "shopping",
+            "time",
+            "transport",
+            "weather"
+          ]
+        },
+        {
+          "level": "B2",
+          "inScope": true,
+          "count": 212,
+          "floor": 1500,
+          "deficit": 1288,
+          "missingThemes": [
+            "activities",
+            "crime",
+            "family",
+            "food",
+            "internet",
+            "measurement",
+            "objects",
+            "personality",
+            "religion",
+            "time",
+            "transport",
+            "travel",
+            "weather"
+          ]
+        },
+        {
+          "level": "C1",
+          "inScope": false,
+          "count": 71,
+          "floor": 1000,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 140,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "scope": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "counts": {
+        "A0": 476,
+        "A1": 1280,
+        "A2": 3161,
+        "B1": 3098,
+        "B2": 2516,
+        "C1": 1914,
+        "C2": 1160
+      },
+      "total": 13605,
+      "totalInScope": 12445,
+      "totalDeficit": 0,
+      "missingThemeCount": 0,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 476,
+          "floor": 400,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 1280,
+          "floor": 900,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 3161,
+          "floor": 1200,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "B1",
+          "inScope": true,
+          "count": 3098,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "B2",
+          "inScope": true,
+          "count": 2516,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C1",
+          "inScope": true,
+          "count": 1914,
+          "floor": 1000,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 1160,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "es",
+      "scope": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "counts": {
+        "A0": 35,
+        "A1": 630,
+        "A2": 557,
+        "B1": 96,
+        "B2": 71,
+        "C1": 62,
+        "C2": 132
+      },
+      "total": 1583,
+      "totalInScope": 1222,
+      "totalDeficit": 1278,
+      "missingThemeCount": 53,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 35,
+          "floor": 400,
+          "deficit": 365,
+          "missingThemes": [
+            "actions",
+            "activities",
+            "animals",
+            "clothing",
+            "colors",
+            "descriptors",
+            "education",
+            "emotions",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "nature",
+            "navigation",
+            "objects",
+            "shapes",
+            "shopping",
+            "sports",
+            "technology",
+            "travel",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 630,
+          "floor": 900,
+          "deficit": 270,
+          "missingThemes": [
+            "activities",
+            "colors",
+            "general",
+            "leisure",
+            "measurement",
+            "nature",
+            "navigation",
+            "objects",
+            "personality",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "transport"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 557,
+          "floor": 1200,
+          "deficit": 643,
+          "missingThemes": [
+            "activities",
+            "arts",
+            "colors",
+            "crime",
+            "geography",
+            "measurement",
+            "numbers",
+            "personality",
+            "philosophy",
+            "science",
+            "shapes",
+            "sports"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": false,
+          "count": 96,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "B2",
+          "inScope": false,
+          "count": 71,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C1",
+          "inScope": false,
+          "count": 62,
+          "floor": 1000,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 132,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "fr",
+      "scope": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "counts": {
+        "A0": 1061,
+        "A1": 653,
+        "A2": 951,
+        "B1": 602,
+        "B2": 403,
+        "C1": 191,
+        "C2": 301
+      },
+      "total": 4162,
+      "totalInScope": 3861,
+      "totalDeficit": 3300,
+      "missingThemeCount": 73,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 1061,
+          "floor": 400,
+          "deficit": 0,
+          "missingThemes": [
+            "activities",
+            "media",
+            "nature",
+            "sports"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 653,
+          "floor": 900,
+          "deficit": 247,
+          "missingThemes": [
+            "colors",
+            "measurement",
+            "personality",
+            "sports",
+            "transport"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 951,
+          "floor": 1200,
+          "deficit": 249,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "arts",
+            "colors",
+            "education",
+            "geography",
+            "measurement",
+            "media",
+            "money",
+            "objects",
+            "personality",
+            "philosophy",
+            "shapes",
+            "society",
+            "sports",
+            "technology",
+            "time",
+            "transport"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": true,
+          "count": 602,
+          "floor": 1500,
+          "deficit": 898,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "crime",
+            "food",
+            "internet",
+            "law",
+            "leisure",
+            "measurement",
+            "nature",
+            "navigation",
+            "objects",
+            "politics",
+            "religion",
+            "shapes",
+            "shopping",
+            "transport",
+            "travel",
+            "weather"
+          ]
+        },
+        {
+          "level": "B2",
+          "inScope": true,
+          "count": 403,
+          "floor": 1500,
+          "deficit": 1097,
+          "missingThemes": [
+            "activities",
+            "business",
+            "crime",
+            "food",
+            "grammar",
+            "internet",
+            "measurement",
+            "objects",
+            "personality",
+            "religion",
+            "transport",
+            "weather"
+          ]
+        },
+        {
+          "level": "C1",
+          "inScope": true,
+          "count": 191,
+          "floor": 1000,
+          "deficit": 809,
+          "missingThemes": [
+            "actions",
+            "arts",
+            "body",
+            "business",
+            "crime",
+            "descriptors",
+            "education",
+            "environment",
+            "family",
+            "grammar",
+            "health",
+            "law",
+            "media",
+            "money",
+            "personality",
+            "politics"
+          ]
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 301,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "hy",
+      "scope": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "counts": {
+        "A0": 29,
+        "A1": 500,
+        "A2": 17,
+        "B1": 0,
+        "B2": 125,
+        "C1": 88,
+        "C2": 128
+      },
+      "total": 887,
+      "totalInScope": 546,
+      "totalDeficit": 1954,
+      "missingThemeCount": 79,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 29,
+          "floor": 400,
+          "deficit": 371,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "clothing",
+            "colors",
+            "communication",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "nature",
+            "navigation",
+            "objects",
+            "shapes",
+            "shopping",
+            "sports",
+            "technology",
+            "travel",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 500,
+          "floor": 900,
+          "deficit": 400,
+          "missingThemes": [
+            "activities",
+            "colors",
+            "general",
+            "leisure",
+            "measurement",
+            "nature",
+            "navigation",
+            "objects",
+            "personality",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "transport"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 17,
+          "floor": 1200,
+          "deficit": 1183,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "arts",
+            "colors",
+            "communication",
+            "crime",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "money",
+            "nature",
+            "navigation",
+            "numbers",
+            "objects",
+            "personality",
+            "philosophy",
+            "science",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "time",
+            "transport",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": false,
+          "count": 0,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "B2",
+          "inScope": false,
+          "count": 125,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C1",
+          "inScope": false,
+          "count": 88,
+          "floor": 1000,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 128,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "it",
+      "scope": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "counts": {
+        "A0": 275,
+        "A1": 1006,
+        "A2": 1066,
+        "B1": 954,
+        "B2": 353,
+        "C1": 185,
+        "C2": 296
+      },
+      "total": 4135,
+      "totalInScope": 3654,
+      "totalDeficit": 1952,
+      "missingThemeCount": 63,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 275,
+          "floor": 400,
+          "deficit": 125,
+          "missingThemes": [
+            "activities",
+            "clothing",
+            "descriptors",
+            "emotions",
+            "health",
+            "leisure",
+            "measurement",
+            "media",
+            "nature",
+            "shapes",
+            "shopping",
+            "sports",
+            "technology",
+            "weather"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 1006,
+          "floor": 900,
+          "deficit": 0,
+          "missingThemes": [
+            "nature",
+            "society",
+            "sports",
+            "transport"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 1066,
+          "floor": 1200,
+          "deficit": 134,
+          "missingThemes": [
+            "animals",
+            "colors",
+            "crime",
+            "money",
+            "navigation",
+            "objects",
+            "philosophy",
+            "science",
+            "shapes",
+            "society",
+            "transport"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": true,
+          "count": 954,
+          "floor": 1500,
+          "deficit": 546,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "arts",
+            "crime",
+            "food",
+            "internet",
+            "law",
+            "leisure",
+            "measurement",
+            "money",
+            "navigation",
+            "objects",
+            "philosophy",
+            "religion",
+            "shapes",
+            "shopping",
+            "transport",
+            "travel",
+            "weather"
+          ]
+        },
+        {
+          "level": "B2",
+          "inScope": true,
+          "count": 353,
+          "floor": 1500,
+          "deficit": 1147,
+          "missingThemes": [
+            "activities",
+            "business",
+            "crime",
+            "family",
+            "food",
+            "internet",
+            "measurement",
+            "nature",
+            "objects",
+            "personality",
+            "politics",
+            "religion",
+            "transport",
+            "travel",
+            "weather"
+          ]
+        },
+        {
+          "level": "C1",
+          "inScope": false,
+          "count": 185,
+          "floor": 1000,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 296,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "ka",
+      "scope": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "counts": {
+        "A0": 28,
+        "A1": 513,
+        "A2": 17,
+        "B1": 0,
+        "B2": 130,
+        "C1": 88,
+        "C2": 126
+      },
+      "total": 902,
+      "totalInScope": 558,
+      "totalDeficit": 1942,
+      "missingThemeCount": 80,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 28,
+          "floor": 400,
+          "deficit": 372,
+          "missingThemes": [
+            "actions",
+            "activities",
+            "animals",
+            "clothing",
+            "colors",
+            "communication",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "nature",
+            "navigation",
+            "objects",
+            "shapes",
+            "shopping",
+            "sports",
+            "technology",
+            "travel",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 513,
+          "floor": 900,
+          "deficit": 387,
+          "missingThemes": [
+            "activities",
+            "colors",
+            "general",
+            "leisure",
+            "measurement",
+            "nature",
+            "navigation",
+            "objects",
+            "personality",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "transport"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 17,
+          "floor": 1200,
+          "deficit": 1183,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "arts",
+            "colors",
+            "communication",
+            "crime",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "money",
+            "nature",
+            "navigation",
+            "numbers",
+            "objects",
+            "personality",
+            "philosophy",
+            "science",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "time",
+            "transport",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": false,
+          "count": 0,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "B2",
+          "inScope": false,
+          "count": 130,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C1",
+          "inScope": false,
+          "count": 88,
+          "floor": 1000,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 126,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "pt",
+      "scope": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "counts": {
+        "A0": 36,
+        "A1": 625,
+        "A2": 539,
+        "B1": 65,
+        "B2": 62,
+        "C1": 62,
+        "C2": 131
+      },
+      "total": 1520,
+      "totalInScope": 1200,
+      "totalDeficit": 1300,
+      "missingThemeCount": 54,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 36,
+          "floor": 400,
+          "deficit": 364,
+          "missingThemes": [
+            "actions",
+            "activities",
+            "animals",
+            "clothing",
+            "colors",
+            "descriptors",
+            "education",
+            "emotions",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "nature",
+            "navigation",
+            "objects",
+            "shapes",
+            "shopping",
+            "sports",
+            "technology",
+            "travel",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 625,
+          "floor": 900,
+          "deficit": 275,
+          "missingThemes": [
+            "activities",
+            "colors",
+            "leisure",
+            "measurement",
+            "nature",
+            "navigation",
+            "objects",
+            "personality",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "transport"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 539,
+          "floor": 1200,
+          "deficit": 661,
+          "missingThemes": [
+            "activities",
+            "arts",
+            "colors",
+            "crime",
+            "general",
+            "geography",
+            "measurement",
+            "media",
+            "numbers",
+            "personality",
+            "philosophy",
+            "science",
+            "shapes",
+            "sports"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": false,
+          "count": 65,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "B2",
+          "inScope": false,
+          "count": 62,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C1",
+          "inScope": false,
+          "count": 62,
+          "floor": 1000,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 131,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "ru",
+      "scope": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "counts": {
+        "A0": 215,
+        "A1": 688,
+        "A2": 1425,
+        "B1": 411,
+        "B2": 383,
+        "C1": 190,
+        "C2": 290
+      },
+      "total": 3602,
+      "totalInScope": 3312,
+      "totalDeficit": 3413,
+      "missingThemeCount": 91,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 215,
+          "floor": 400,
+          "deficit": 185,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "clothing",
+            "emotions",
+            "general",
+            "geography",
+            "leisure",
+            "measurement",
+            "media",
+            "nature",
+            "navigation",
+            "objects",
+            "shapes",
+            "shopping",
+            "sports",
+            "technology",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 688,
+          "floor": 900,
+          "deficit": 212,
+          "missingThemes": [
+            "colors",
+            "measurement",
+            "objects",
+            "personality",
+            "shapes",
+            "sports",
+            "transport"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 1425,
+          "floor": 1200,
+          "deficit": 0,
+          "missingThemes": [
+            "animals",
+            "arts",
+            "colors",
+            "crime",
+            "education",
+            "media",
+            "money",
+            "numbers",
+            "personality",
+            "science",
+            "shapes",
+            "sports",
+            "time",
+            "transport"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": true,
+          "count": 411,
+          "floor": 1500,
+          "deficit": 1089,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "body",
+            "crime",
+            "descriptors",
+            "geography",
+            "internet",
+            "law",
+            "leisure",
+            "measurement",
+            "navigation",
+            "objects",
+            "personality",
+            "politics",
+            "religion",
+            "shapes",
+            "shopping",
+            "transport",
+            "travel",
+            "weather"
+          ]
+        },
+        {
+          "level": "B2",
+          "inScope": true,
+          "count": 383,
+          "floor": 1500,
+          "deficit": 1117,
+          "missingThemes": [
+            "activities",
+            "business",
+            "crime",
+            "family",
+            "food",
+            "internet",
+            "measurement",
+            "objects",
+            "personality",
+            "religion",
+            "transport",
+            "travel",
+            "weather"
+          ]
+        },
+        {
+          "level": "C1",
+          "inScope": true,
+          "count": 190,
+          "floor": 1000,
+          "deficit": 810,
+          "missingThemes": [
+            "actions",
+            "arts",
+            "body",
+            "business",
+            "crime",
+            "descriptors",
+            "education",
+            "environment",
+            "family",
+            "grammar",
+            "health",
+            "law",
+            "media",
+            "money",
+            "personality",
+            "politics",
+            "science",
+            "society",
+            "time"
+          ]
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 290,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    },
+    {
+      "language": "tt",
+      "scope": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "counts": {
+        "A0": 31,
+        "A1": 495,
+        "A2": 17,
+        "B1": 0,
+        "B2": 123,
+        "C1": 0,
+        "C2": 0
+      },
+      "total": 666,
+      "totalInScope": 543,
+      "totalDeficit": 1957,
+      "missingThemeCount": 76,
+      "levels": [
+        {
+          "level": "A0",
+          "inScope": true,
+          "count": 31,
+          "floor": 400,
+          "deficit": 369,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "clothing",
+            "colors",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "measurement",
+            "media",
+            "nature",
+            "navigation",
+            "objects",
+            "shapes",
+            "shopping",
+            "sports",
+            "technology",
+            "travel",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "A1",
+          "inScope": true,
+          "count": 495,
+          "floor": 900,
+          "deficit": 405,
+          "missingThemes": [
+            "activities",
+            "general",
+            "leisure",
+            "measurement",
+            "nature",
+            "navigation",
+            "objects",
+            "personality",
+            "shapes",
+            "society",
+            "sports",
+            "technology",
+            "transport",
+            "travel"
+          ]
+        },
+        {
+          "level": "A2",
+          "inScope": true,
+          "count": 17,
+          "floor": 1200,
+          "deficit": 1183,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "arts",
+            "colors",
+            "communication",
+            "crime",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "money",
+            "nature",
+            "navigation",
+            "numbers",
+            "objects",
+            "personality",
+            "philosophy",
+            "science",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "time",
+            "transport",
+            "travel",
+            "weather",
+            "work"
+          ]
+        },
+        {
+          "level": "B1",
+          "inScope": false,
+          "count": 0,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "B2",
+          "inScope": false,
+          "count": 123,
+          "floor": 1500,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C1",
+          "inScope": false,
+          "count": 0,
+          "floor": 1000,
+          "deficit": 0,
+          "missingThemes": []
+        },
+        {
+          "level": "C2",
+          "inScope": false,
+          "count": 0,
+          "floor": 800,
+          "deficit": 0,
+          "missingThemes": []
+        }
+      ]
+    }
+  ]
+}
