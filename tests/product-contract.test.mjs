@@ -34,7 +34,10 @@ function references(source) {
   for (const match of source.matchAll(/href="([^"]+)"/g)) {
     (ASSET_EXTENSIONS.test(match[1]) ? assets : navigation).add(match[1]);
   }
-  const clean = (set) => [...set].filter((ref) => !EXTERNAL.test(ref) && !ref.startsWith('data:'));
+  const clean = (set) =>
+    [...set]
+      .filter((ref) => !EXTERNAL.test(ref) && !ref.startsWith('data:'))
+      .map((ref) => ref.split(/[?#]/)[0]);
   return { assets: clean(assets), navigation: clean(navigation) };
 }
 
