@@ -22,6 +22,7 @@
     "el:anarrono:verb",
     "el:anatheto:verb",
     "el:anavallo:verb",
+    "el:anevaino:verb",
     "el:anevazo:verb",
     "el:aniko:verb",
     "el:anoigo:verb",
@@ -105,6 +106,7 @@
     "el:erchomai-spiti:phrase",
     "el:erchomai:verb",
     "el:ergaleiopoio:verb",
+    "el:exasfalizo:verb",
     "el:exetazo:verb",
     "el:exidanikeyo:verb",
     "el:exigo:verb",
@@ -124,6 +126,7 @@
     "el:giortazo:verb",
     "el:grafo:verb",
     "el:gymnazomai:verb",
+    "el:gyrizo:verb",
     "el:idryo:verb",
     "el:igemoneyo:verb",
     "el:ischyrizontai-oti:verb",
@@ -137,9 +140,11 @@
     "el:kano-ntoys:verb",
     "el:kano-taxidi:phrase",
     "el:kano:verb",
+    "el:kataferno:verb",
     "el:katalavaino:verb",
     "el:katargo:verb",
     "el:katecho:verb",
+    "el:katevaino:verb",
     "el:katevazo:verb",
     "el:katharizo-spiti:phrase",
     "el:katharizo:verb",
@@ -156,6 +161,8 @@
     "el:kovo:verb",
     "el:kratao:verb",
     "el:krato:verb",
+    "el:kryvo:verb",
+    "el:ksekinao:verb",
     "el:lamvano:verb",
     "el:leo:verb",
     "el:lyno:verb",
@@ -170,6 +177,7 @@
     "el:metafrazo:verb",
     "el:metakinoymai:verb",
     "el:metakomizo:verb",
+    "el:metrao:verb",
     "el:metro:verb",
     "el:milao:verb",
     "el:miso:verb",
@@ -284,6 +292,7 @@
     "el:syzito:verb",
     "el:taizo:verb",
     "el:taxideyo:verb",
+    "el:taxinomo:verb",
     "el:teleiono:verb",
     "el:tha-ithela:phrase",
     "el:thelo:verb",
@@ -610,6 +619,7 @@
     "el:epikaloymai:verb",
     "el:epireazo:verb",
     "el:ergaleiopoio:verb",
+    "el:exasfalizo:verb",
     "el:exidanikeyo:verb",
     "el:fetichopoio:verb",
     "el:genno:verb",
@@ -619,6 +629,9 @@
     "el:kano-kipoyriki:verb",
     "el:katargo:verb",
     "el:katigoro:verb",
+    "el:kryvo:verb",
+    "el:ksekinao:verb",
+    "el:metrao:verb",
     "el:oriotheto:verb",
     "el:orizo:verb",
     "el:parakampto:verb",
@@ -630,12 +643,14 @@
     "el:sygkalypto:verb",
     "el:symvallo:verb",
     "el:syskotizo:verb",
+    "el:taxinomo:verb",
     "el:ypago:verb",
     "el:ypervaino:verb"
   ],
   "actions/mental_cognition": [
     "el:dialego:verb",
     "el:diorthono:verb",
+    "el:kataferno:verb",
     "el:metafrazo:verb",
     "el:metro:verb",
     "el:nomizo:verb",
@@ -654,12 +669,51 @@
     "el:typono:verb",
     "el:zografizo:verb"
   ],
+  "actions/physical_movement": [
+    "el:anevaino:verb",
+    "el:gyrizo:verb",
+    "el:katevaino:verb"
+  ],
   "actions/social_interaction": [
     "el:dexome:verb",
     "el:efchomai:verb",
     "el:syzitao:verb",
     "el:xarizo:verb",
     "el:zitao:verb"
+  ],
+  "activities": [
+    "el:anagnosi:noun",
+    "el:diavasma:noun",
+    "el:ekdromi:noun",
+    "el:grapsimo:noun",
+    "el:katharisma:noun",
+    "el:ksekourasi:noun",
+    "el:mageirema:noun",
+    "el:perpatima:noun",
+    "el:proetoimasia:noun",
+    "el:psonia:noun",
+    "el:volta:noun"
+  ],
+  "activities/daily_life": [
+    "el:grapsimo:noun",
+    "el:perpatima:noun",
+    "el:volta:noun"
+  ],
+  "activities/daily_routines": [
+    "el:ksekourasi:noun"
+  ],
+  "activities/events": [
+    "el:ekdromi:noun"
+  ],
+  "activities/general": [
+    "el:katharisma:noun",
+    "el:mageirema:noun",
+    "el:proetoimasia:noun",
+    "el:psonia:noun"
+  ],
+  "activities/hobbies": [
+    "el:anagnosi:noun",
+    "el:diavasma:noun"
   ],
   "animals": [
     "el:aetos:noun",
@@ -668,11 +722,13 @@
     "el:alogo:noun",
     "el:arachni:noun",
     "el:arkoyda:noun",
+    "el:choiros:noun",
     "el:elafi:noun",
     "el:elefantas:noun",
     "el:fidi:noun",
     "el:gata:noun",
     "el:goyroyni:noun",
+    "el:katsika:noun",
     "el:kota:noun",
     "el:kotopoylo-animal:noun",
     "el:koukouvagia:noun",
@@ -680,6 +736,7 @@
     "el:liontari:noun",
     "el:lykos:noun",
     "el:maimoy:noun",
+    "el:melissa:noun",
     "el:papia:noun",
     "el:petaloyda:noun",
     "el:pontiki:noun",
@@ -693,6 +750,8 @@
     "el:xelona:noun"
   ],
   "animals/farm_animals": [
+    "el:choiros:noun",
+    "el:katsika:noun",
     "el:kota:noun"
   ],
   "animals/general": [
@@ -725,7 +784,8 @@
     "el:xelona:noun"
   ],
   "animals/insects": [
-    "el:arachni:noun"
+    "el:arachni:noun",
+    "el:melissa:noun"
   ],
   "arts": [
     "el:afiyisi:noun",
@@ -736,15 +796,20 @@
     "el:glyptiki:noun",
     "el:glypto:noun",
     "el:ithopios:noun",
+    "el:kamvas:noun",
     "el:logotechnia:noun",
     "el:mythistorima:noun",
     "el:parastasi:noun",
     "el:pinakas:noun",
+    "el:pinelo:noun",
     "el:poiima:noun",
     "el:politistiki-klironomia:noun",
     "el:protoporia:noun",
+    "el:skini:noun",
     "el:skinothesia:noun",
-    "el:skinothetis:noun"
+    "el:skinothetis:noun",
+    "el:stichos:noun",
+    "el:tragoudistis:noun"
   ],
   "arts/general": [
     "el:afiyisi:noun",
@@ -755,15 +820,20 @@
     "el:glyptiki:noun",
     "el:glypto:noun",
     "el:ithopios:noun",
+    "el:kamvas:noun",
     "el:logotechnia:noun",
     "el:mythistorima:noun",
     "el:parastasi:noun",
     "el:pinakas:noun",
+    "el:pinelo:noun",
     "el:poiima:noun",
     "el:politistiki-klironomia:noun",
     "el:protoporia:noun",
+    "el:skini:noun",
     "el:skinothesia:noun",
-    "el:skinothetis:noun"
+    "el:skinothetis:noun",
+    "el:stichos:noun",
+    "el:tragoudistis:noun"
   ],
   "body": [
     "el:agkonas:noun",
@@ -826,15 +896,18 @@
     "el:kaskol:noun",
     "el:kordoni:noun",
     "el:mployzaki:noun",
+    "el:mpota:noun",
     "el:mpoufan:noun",
     "el:palto:noun",
     "el:panteloni:noun",
+    "el:papoutsi:noun",
     "el:papoytsia:noun",
     "el:poykamiso:noun",
     "el:poylover:noun",
     "el:roycha:noun",
     "el:sakaki:noun",
     "el:skoufos:noun",
+    "el:zaketa:noun",
     "el:zoni:noun"
   ],
   "clothing/everyday_wear": [
@@ -844,7 +917,8 @@
     "el:kaltsa:noun",
     "el:kordoni:noun",
     "el:mpoufan:noun",
-    "el:skoufos:noun"
+    "el:skoufos:noun",
+    "el:zaketa:noun"
   ],
   "clothing/general": [
     "el:forema:noun",
@@ -854,8 +928,10 @@
     "el:kapelo:noun",
     "el:kaskol:noun",
     "el:mployzaki:noun",
+    "el:mpota:noun",
     "el:palto:noun",
     "el:panteloni:noun",
+    "el:papoutsi:noun",
     "el:papoytsia:noun",
     "el:poykamiso:noun",
     "el:poylover:noun",
@@ -864,8 +940,11 @@
     "el:zoni:noun"
   ],
   "colors": [
+    "el:asimi:adjective",
     "el:aspro:adjective",
+    "el:bez:adjective",
     "el:chryso:adjective",
+    "el:galazios:adjective",
     "el:gktri:adjective",
     "el:kafe:adjective",
     "el:kitrino:adjective",
@@ -875,11 +954,15 @@
     "el:mple:adjective",
     "el:portokali:adjective",
     "el:prasino:adjective",
-    "el:roz:adjective"
+    "el:roz:adjective",
+    "el:vysini:adjective"
   ],
   "colors/general": [
+    "el:asimi:adjective",
     "el:aspro:adjective",
+    "el:bez:adjective",
     "el:chryso:adjective",
+    "el:galazios:adjective",
     "el:gktri:adjective",
     "el:kafe:adjective",
     "el:kitrino:adjective",
@@ -889,7 +972,8 @@
     "el:mple:adjective",
     "el:portokali:adjective",
     "el:prasino:adjective",
-    "el:roz:adjective"
+    "el:roz:adjective",
+    "el:vysini:adjective"
   ],
   "communication": [
     "el:anakoinono:verb",
@@ -919,6 +1003,7 @@
     "el:kano-erotisi:phrase",
     "el:kano-kratisi:phrase",
     "el:kouventiazo:verb",
+    "el:kritikaro:verb",
     "el:legomai:verb",
     "el:me-synchoreite:phrase",
     "el:milo-ellinika:phrase",
@@ -970,6 +1055,7 @@
     "el:kalos-orises:phrase",
     "el:kalynychta:phrase",
     "el:kano-kratisi:phrase",
+    "el:kritikaro:verb",
     "el:me-synchoreite:phrase",
     "el:minima:noun",
     "el:nai:phrase",
@@ -1006,6 +1092,20 @@
     "el:diiagoumai:verb",
     "el:kouventiazo:verb",
     "el:prosklisi:noun"
+  ],
+  "crime": [
+    "el:enochos:adjective",
+    "el:kleftis:noun",
+    "el:klopi:noun",
+    "el:thima:noun"
+  ],
+  "crime/general": [
+    "el:enochos:adjective"
+  ],
+  "crime/offenses": [
+    "el:kleftis:noun",
+    "el:klopi:noun",
+    "el:thima:noun"
   ],
   "descriptors": [
     "el:achristos:adjective",
@@ -1044,11 +1144,13 @@
     "el:aristera:adverb",
     "el:aschimos:adjective",
     "el:asfalis:adjective",
+    "el:asimantos:adjective",
     "el:asteios:adjective",
     "el:asylliptos:adjective",
     "el:asymvivastos:adjective",
     "el:athlitikos:adjective",
     "el:atypos:adjective",
+    "el:avevaios:adjective",
     "el:axiopistos:adjective",
     "el:axizei:adjective",
     "el:chamilos:adjective",
@@ -1111,6 +1213,7 @@
     "el:fardys:adjective",
     "el:filikos:adjective",
     "el:filodoxos:adjective",
+    "el:foteinos:adjective",
     "el:fthinos:adjective",
     "el:ftinos:adjective",
     "el:ftochos:adjective",
@@ -1133,6 +1236,7 @@
     "el:katharos:adjective",
     "el:kathimerinos:adjective",
     "el:katigorimatikos:adjective",
+    "el:klassikos:adjective",
     "el:kleistos:adjective",
     "el:koinonikos:adjective",
     "el:koinos:adjective",
@@ -1141,6 +1245,7 @@
     "el:kosmopolitikos:adjective",
     "el:kryfos:adjective",
     "el:kryos:adjective",
+    "el:ksenos:adjective",
     "el:lanthasmenos:adjective",
     "el:leptomeris:adjective",
     "el:leptos:adjective",
@@ -1193,11 +1298,13 @@
     "el:proliptikos:adjective",
     "el:prosfatos:adjective",
     "el:prositos:adjective",
+    "el:prosopikos:adjective",
     "el:psylos:adjective",
     "el:se-forma:adjective",
     "el:simantikos:adjective",
     "el:siopiros:adjective",
     "el:skliros:adjective",
+    "el:skoteinos:adjective",
     "el:sostos:adjective",
     "el:sovaros:adjective",
     "el:spanios:adjective",
@@ -1319,12 +1426,14 @@
     "el:katapliktikos:adjective",
     "el:katharos:adjective",
     "el:katigorimatikos:adjective",
+    "el:klassikos:adjective",
     "el:kleistos:adjective",
     "el:konta:adverb",
     "el:kontos:adjective",
     "el:kosmopolitikos:adjective",
     "el:kryfos:adjective",
     "el:kryos:adjective",
+    "el:ksenos:adjective",
     "el:lanthasmenos:adjective",
     "el:leptomeris:adjective",
     "el:leyko:adjective",
@@ -1362,6 +1471,7 @@
     "el:polysimos:adjective",
     "el:prodiagrafikos:adjective",
     "el:proliptikos:adjective",
+    "el:prosopikos:adjective",
     "el:psylos:adjective",
     "el:simantikos:adjective",
     "el:siopiros:adjective",
@@ -1455,14 +1565,18 @@
     "el:almyros:adjective",
     "el:apalos:adjective",
     "el:archaios:adjective",
+    "el:asimantos:adjective",
+    "el:avevaios:adjective",
     "el:cheiroteros:adjective",
     "el:chorismenos:adjective",
     "el:dasimos:adjective",
     "el:dorean:adjective",
     "el:etoimos:adjective",
+    "el:foteinos:adjective",
     "el:isios:adjective",
     "el:kalyteros:adjective",
     "el:pantremenos:adjective",
+    "el:skoteinos:adjective",
     "el:stroggylos:adjective",
     "el:sygchronos:adjective",
     "el:tetragonos:adjective"
@@ -1547,6 +1661,7 @@
     "el:taxi-class:noun",
     "el:tetradio:noun",
     "el:thita:noun",
+    "el:thranio:noun",
     "el:tsanta:noun",
     "el:vathmos:noun",
     "el:vita:noun",
@@ -1571,7 +1686,8 @@
   "education/classroom_objects": [
     "el:aithousa:noun",
     "el:apantisi:noun",
-    "el:goma:noun"
+    "el:goma:noun",
+    "el:thranio:noun"
   ],
   "education/general": [
     "el:alfa:noun",
@@ -2553,12 +2669,15 @@
     "el:italia:noun",
     "el:kairo:noun",
     "el:kina:noun",
+    "el:koilada:noun",
     "el:kosmos:noun",
     "el:kypros:noun",
     "el:londino:noun",
     "el:loyloydi:noun",
     "el:moscha:noun",
     "el:nea-yorki:noun",
+    "el:ochthi:noun",
+    "el:orizontas:noun",
     "el:oyranos:noun",
     "el:parisi:noun",
     "el:pekino:noun",
@@ -2605,6 +2724,11 @@
     "el:tokio:noun",
     "el:voyno:noun",
     "el:vrazilia:noun"
+  ],
+  "geography/landscape_features": [
+    "el:koilada:noun",
+    "el:ochthi:noun",
+    "el:orizontas:noun"
   ],
   "geography/nationalities_languages": [
     "el:agglia:noun",
@@ -3747,14 +3871,22 @@
     "el:exodo:noun",
     "el:katanalosi:noun",
     "el:kerdos:noun",
+    "el:kerma:noun",
     "el:kostos:noun",
+    "el:nomisma:noun",
     "el:oikonomia:noun",
     "el:pliromi:noun",
     "el:plithorismos:noun",
     "el:prosfora:noun",
     "el:syndikato:noun",
+    "el:trapezogrammatio:noun",
     "el:zimia:noun",
     "el:zitisi:noun"
+  ],
+  "money/banking": [
+    "el:kerma:noun",
+    "el:nomisma:noun",
+    "el:trapezogrammatio:noun"
   ],
   "money/finance": [
     "el:anadianomi:noun",
@@ -3783,6 +3915,7 @@
   ],
   "nature": [
     "el:ammos:noun",
+    "el:chortari:noun",
     "el:entomo:noun",
     "el:erimos:noun",
     "el:exochi:noun",
@@ -3797,7 +3930,9 @@
     "el:rypansi:noun",
     "el:skoupidi:noun",
     "el:spilia:noun",
+    "el:sporos:noun",
     "el:viosimi-anaptyxi:noun",
+    "el:vrachos:noun",
     "el:xorafi:noun",
     "el:zesti:noun"
   ],
@@ -3816,12 +3951,39 @@
     "el:skoupidi:noun",
     "el:spilia:noun",
     "el:viosimi-anaptyxi:noun",
+    "el:vrachos:noun",
     "el:xorafi:noun",
     "el:zesti:noun"
   ],
   "nature/plants_trees": [
+    "el:chortari:noun",
     "el:fyllo:noun",
-    "el:rypansi:noun"
+    "el:rypansi:noun",
+    "el:sporos:noun"
+  ],
+  "navigation": [
+    "el:anatolika:adverb",
+    "el:dytika:adverb",
+    "el:eftheia:adverb",
+    "el:katefthynsi:noun",
+    "el:notia:adverb",
+    "el:pyksida:noun",
+    "el:strofi:noun",
+    "el:voreia:adverb"
+  ],
+  "navigation/asking_giving_directions": [
+    "el:eftheia:adverb",
+    "el:katefthynsi:noun",
+    "el:strofi:noun"
+  ],
+  "navigation/cardinal_directions": [
+    "el:anatolika:adverb",
+    "el:dytika:adverb",
+    "el:notia:adverb",
+    "el:voreia:adverb"
+  ],
+  "navigation/general": [
+    "el:pyksida:noun"
   ],
   "numbers": [
     "el:chilia:number",
@@ -4066,7 +4228,9 @@
     "el:mpoukali-nerou:noun",
     "el:omprela-vrochis:noun",
     "el:paketo:noun",
+    "el:psalidi:noun",
     "el:roloi-cheriou:noun",
+    "el:sfoungari:noun",
     "el:valitsa:noun",
     "el:vazo:noun",
     "el:vourtsa:noun"
@@ -4079,6 +4243,8 @@
     "el:kathreftis-mpaniou:noun",
     "el:mpoukali-nerou:noun",
     "el:paketo:noun",
+    "el:psalidi:noun",
+    "el:sfoungari:noun",
     "el:valitsa:noun",
     "el:vazo:noun"
   ],
@@ -4090,6 +4256,20 @@
     "el:omprela-vrochis:noun",
     "el:roloi-cheriou:noun",
     "el:vourtsa:noun"
+  ],
+  "personality": [
+    "el:aisiodoksos:adjective",
+    "el:apaisiodoksos:adjective",
+    "el:drastirios:adjective",
+    "el:egoistis:noun",
+    "el:iremos:adjective"
+  ],
+  "personality/personality_traits": [
+    "el:aisiodoksos:adjective",
+    "el:apaisiodoksos:adjective",
+    "el:drastirios:adjective",
+    "el:egoistis:noun",
+    "el:iremos:adjective"
   ],
   "philosophy": [
     "el:aitiokratia:noun",
@@ -4195,6 +4375,7 @@
     "el:axiopistia:noun",
     "el:deigma:noun",
     "el:dimosiefsi:noun",
+    "el:dynami:noun",
     "el:efeuresi:noun",
     "el:egkyrotita:noun",
     "el:ekseliksi:noun",
@@ -4216,6 +4397,7 @@
     "el:tekmiriosi:noun",
     "el:theoria:noun",
     "el:varitita:noun",
+    "el:yli:noun",
     "el:ypothesi:noun"
   ],
   "science/general": [
@@ -4224,6 +4406,7 @@
     "el:axiopistia:noun",
     "el:deigma:noun",
     "el:dimosiefsi:noun",
+    "el:dynami:noun",
     "el:efeuresi:noun",
     "el:egkyrotita:noun",
     "el:ekseliksi:noun",
@@ -4245,17 +4428,23 @@
     "el:tekmiriosi:noun",
     "el:theoria:noun",
     "el:varitita:noun",
+    "el:yli:noun",
     "el:ypothesi:noun"
   ],
   "shapes": [
+    "el:gonia:noun",
     "el:grammi:noun",
     "el:gyali:noun",
+    "el:kyklos:noun",
+    "el:kyvos:noun",
     "el:metallo:noun",
     "el:orthogonio:noun",
     "el:plastiko:noun",
     "el:schima:noun",
+    "el:sfaira:noun",
     "el:simeio:noun",
     "el:tetragono:noun",
+    "el:trigono:noun",
     "el:xylo:noun",
     "el:yfasma:noun"
   ],
@@ -4267,11 +4456,16 @@
     "el:yfasma:noun"
   ],
   "shapes/geometric_shapes": [
+    "el:gonia:noun",
     "el:grammi:noun",
+    "el:kyklos:noun",
+    "el:kyvos:noun",
     "el:orthogonio:noun",
     "el:schima:noun",
+    "el:sfaira:noun",
     "el:simeio:noun",
-    "el:tetragono:noun"
+    "el:tetragono:noun",
+    "el:trigono:noun"
   ],
   "shopping": [
     "el:agorazo-pragmata:phrase",
@@ -4364,6 +4558,7 @@
     "el:dilosi:noun",
     "el:dimokratia:noun",
     "el:dimosios-logos:noun",
+    "el:dimosios:adjective",
     "el:egklima:noun",
     "el:eklogi:noun",
     "el:eksygchronismos:noun",
@@ -4371,8 +4566,10 @@
     "el:entaksi:noun",
     "el:ethelontismos:noun",
     "el:ethimo:noun",
+    "el:ethnikos:adjective",
     "el:evalotos:adjective",
     "el:geitonas:noun",
+    "el:idiotikos:adjective",
     "el:ilikia:noun",
     "el:istoria:noun",
     "el:kideia:noun",
@@ -4432,13 +4629,16 @@
     "el:dikaioma:noun",
     "el:dimokratia:noun",
     "el:dimosios-logos:noun",
+    "el:dimosios:adjective",
     "el:egklima:noun",
     "el:eklogi:noun",
     "el:eksygchronismos:noun",
     "el:ensomatosi:noun",
     "el:entaksi:noun",
     "el:ethelontismos:noun",
+    "el:ethnikos:adjective",
     "el:evalotos:adjective",
+    "el:idiotikos:adjective",
     "el:koinonia:noun",
     "el:koinonikopoiisi:noun",
     "el:kyriarchia:noun",
@@ -4458,6 +4658,40 @@
   ],
   "society/social_structures": [
     "el:presveia:noun"
+  ],
+  "sports": [
+    "el:athlitis:noun",
+    "el:bala:noun",
+    "el:dietitis:noun",
+    "el:gymnastiki:noun",
+    "el:itta:noun",
+    "el:kolymvisi:noun",
+    "el:metallio:noun",
+    "el:niki:noun",
+    "el:podosfairo:noun",
+    "el:pontos:noun",
+    "el:proponitis:noun",
+    "el:skor:noun",
+    "el:stadio:noun",
+    "el:tenis:noun"
+  ],
+  "sports/general": [
+    "el:athlitis:noun",
+    "el:bala:noun",
+    "el:dietitis:noun",
+    "el:itta:noun",
+    "el:metallio:noun",
+    "el:niki:noun",
+    "el:pontos:noun",
+    "el:proponitis:noun",
+    "el:skor:noun",
+    "el:stadio:noun"
+  ],
+  "sports/sports": [
+    "el:gymnastiki:noun",
+    "el:kolymvisi:noun",
+    "el:podosfairo:noun",
+    "el:tenis:noun"
   ],
   "technology": [
     "el:akoustika:noun",
@@ -4597,11 +4831,13 @@
     "el:cheimonas:noun",
     "el:chronos:noun",
     "el:chthes:adverb",
+    "el:defterolepto:noun",
     "el:dekembrios:noun",
     "el:deytera:noun",
     "el:diarkeia:noun",
     "el:eleftheros-chronos:phrase",
     "el:epochi:noun",
+    "el:etos:noun",
     "el:evdomada:noun",
     "el:fevrouarios:noun",
     "el:fthinoporo:noun",
@@ -4671,6 +4907,7 @@
     "el:triti:noun"
   ],
   "time/frequency_duration": [
+    "el:defterolepto:noun",
     "el:diarkeia:noun",
     "el:eleftheros-chronos:phrase",
     "el:programma:noun",
@@ -4705,11 +4942,34 @@
   ],
   "time/time_periods": [
     "el:epochi:noun",
+    "el:etos:noun",
     "el:imerologio:noun",
     "el:imerominia:noun",
     "el:mesanychta:noun",
     "el:mesimeri:noun",
     "el:savvatokyriako:noun"
+  ],
+  "transport": [
+    "el:aposkevi:noun",
+    "el:dromologio:noun",
+    "el:epivatis:noun",
+    "el:fortigo:noun",
+    "el:karavi:noun",
+    "el:kykloforia:noun",
+    "el:sima:noun",
+    "el:tachytita:noun",
+    "el:tram:noun"
+  ],
+  "transport/general": [
+    "el:aposkevi:noun",
+    "el:dromologio:noun",
+    "el:epivatis:noun",
+    "el:fortigo:noun",
+    "el:karavi:noun",
+    "el:kykloforia:noun",
+    "el:sima:noun",
+    "el:tachytita:noun",
+    "el:tram:noun"
   ],
   "travel": [
     "el:aerodromio:noun",
@@ -4919,6 +5179,7 @@
     "el:pagos:noun",
     "el:synnefo:noun",
     "el:thermokrasia:noun",
+    "el:thyella:noun",
     "el:vrocheros:adjective",
     "el:vrochi:noun",
     "el:ygrasia:noun"
@@ -4944,7 +5205,8 @@
     "el:chalazi:noun",
     "el:kataigida:noun",
     "el:omichli:noun",
-    "el:pagos:noun"
+    "el:pagos:noun",
+    "el:thyella:noun"
   ],
   "weather/temperature_climate": [
     "el:thermokrasia:noun"
