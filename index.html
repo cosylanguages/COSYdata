@@ -34,11 +34,15 @@
   <div data-ecosystem-strip data-self="data"></div>
 
   <div class="dh-topbar">
-    <a class="dh-brand" href="./index.html" aria-label="COSYdata home">
+    <a class="dh-brand" href="./index.html" aria-label="COSYdata home" data-ecosystem-trigger>
       <span class="dh-brand-mark" aria-hidden="true">📚</span>
       <span>COSYdata</span>
     </a>
-    <button type="button" class="dh-theme-btn" data-cosy-theme-toggle aria-label="Switch theme">🌙</button>
+    <div style="display:flex;align-items:center;gap:8px;margin-left:auto;min-width:0;">
+      <nav class="cosy-global-links" data-ecosystem-links aria-label="COSYlanguages ecosystem"></nav>
+      <div class="cosy-global-tools" data-ecosystem-tools></div>
+      <button type="button" class="dh-theme-btn" data-cosy-theme-toggle aria-label="Switch theme">🌙</button>
+    </div>
   </div>
 
   <header class="dh-hero" id="top">
@@ -87,7 +91,7 @@
     </div>
 
     <!-- Daily directory: link out to every repo's daily surface, keeping each element in its owner. -->
-    <div data-daily-directory data-self="data" data-lang="en"></div>
+    <div data-daily-directory data-compact="true" data-self="data" data-lang="en"></div>
   </main>
 
   <footer class="hub-footer">
