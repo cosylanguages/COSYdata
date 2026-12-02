@@ -65,7 +65,12 @@ test('no entry has a placeholder, slug-only or native-script transcription', () 
     const value = typeof entry.transcription === 'string' ? entry.transcription.trim() : '';
     if (!value) continue;
     const slug = entry.id.split(':')[1];
-    if (value === '-' || value === `/${slug}/`) bad.push(entry.id);
+    // For a monosyllabic clitic the real IPA can be identical to the Latin
+    // transliteration in the id (Greek να /na/), so the heuristic cannot tell
+    // a copied slug from a correct transcription. Such entries must be
+    // explicitly flagged for review instead of silently passing.
+    const slugCopyNeedsReview = value === `/${slug}/` && entry.status !== 'needs_review';
+    if (value === '-' || slugCopyNeedsReview) bad.push(entry.id);
     else if (nativeScript[entry.language]?.test(value)) bad.push(entry.id);
   }
   assert.deepEqual(bad, []);

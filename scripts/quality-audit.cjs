@@ -71,6 +71,18 @@ const NATIVE_SCRIPT_LANGUAGES = {
   hy: /[\u0530-\u058f]/,
 };
 
+// Languages written in a non-Latin script. A transcription that reduces to the headword
+// itself cannot be IPA in these languages: real IPA is written in Latin letters.
+const NON_LATIN_SCRIPT_LANGUAGES = new Set(['ru', 'tt', 'ba', 'cv', 'hy', 'el', 'ka']);
+
+function foldLetters(value) {
+  return String(value)
+    .normalize('NFD')
+    .toLowerCase()
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^\p{L}\p{N}]/gu, '');
+}
+
 function today() {
   return new Date().toISOString().slice(0, 10);
 }
@@ -174,7 +186,10 @@ function collectFindings(entries) {
       addFinding(findings, 'missing-transcription', id, 'transcription is absent or empty');
     } else {
       const slug = idParts.length >= 2 ? idParts[1] : '';
-      if (slug && transcription === `/${slug}/`) {
+      // A monosyllabic clitic's real IPA can equal its Latin transliteration
+      // (Greek να /na/), which this heuristic cannot distinguish from a copied
+      // slug. Those entries must be flagged needs_review to pass.
+      if (slug && transcription === `/${slug}/` && entry.status !== 'needs_review') {
         addFinding(findings, 'pseudo-transcription', id, `transcription is only /${slug}/`);
       }
       if (transcription.includes('\\u')) {
@@ -183,6 +198,17 @@ function collectFindings(entries) {
       const nativeScript = NATIVE_SCRIPT_LANGUAGES[entry.language];
       if (nativeScript && nativeScript.test(transcription)) {
         addFinding(findings, 'native-script-transcription', id, 'transcription uses native script instead of IPA');
+      }
+      if (NON_LATIN_SCRIPT_LANGUAGES.has(entry.language)) {
+        const core = transcription.replace(/^[/\[]+|[/\]]+$/g, '');
+        if (core && foldLetters(core) === foldLetters(entry.word || '')) {
+          addFinding(
+            findings,
+            'spelling-transcription',
+            id,
+            'transcription repeats the headword instead of giving its pronunciation'
+          );
+        }
       }
     }
 

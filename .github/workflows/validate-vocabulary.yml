@@ -53,6 +53,9 @@ jobs:
       - name: Validate vocabulary, themes and quality baseline
         run: npm run validate
 
+      - name: Core vocabulary necessity check
+        run: npm run audit:core -- --check
+
       - name: Validate Taxonomy
         run: node scripts/validate-taxonomy.cjs
 
