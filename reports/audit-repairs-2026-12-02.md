@@ -76,3 +76,16 @@ The second pass matched entries whose definitions were identical. Expressions th
 - **15 sense labels** added where the same word is genuinely two things, so the dictionary shows why both entries exist: Italian `piacere` (greeting / to please), `certo` (of course / certain), Greek `συγγνώμη` (sorry / apology), French `salut` (hi / a greeting), Russian `пока` (bye / while), English `checkout` (shop / hotel), Italian `un'` (feminine elision).
 
 Verification after this pass: duplicate word+definition groups **0**, duplicate word+form+sense groups **0**, and 5 same-word `phrase`+POS groups remain — exactly the intentional homographs above, each carrying a `sense`. Entries 37,215 → 37,129. All 11 test suites and `npm run validate` pass with 0 new findings.
+
+## Fourth pass: examples that belong to another word
+
+An example sentence reused by two entries means at least one of them does not contain its own headword. 58 shared examples covered 116 entries.
+
+- **12 merges of idiom variants**: the same idiom entered with and without an optional complement, or with a typo: `avere carte in regola` → `avere le carte in regola`, `battere i pugno` → `battere i pugni` (typo), `lasciare sul campo` → `lasciare sul campo la vita`, `stendere un velo pietoso su` → `stendere un velo pietoso`, `chiudere le porte in faccia a qualcuno` → `chiudere le porte in faccia`, `sputare rospi contro tutti` → `sputare rospi`, `gettare l'amo per saggiare` → `gettare l'amo`, `volgere lo sguardo al futuro` → `volgere lo sguardo`, `avere la spada di Damocle sulla testa` → `avere la spada di Damocle`. English `judgement` → `judgment` (spelling), `a grey area` → `grey area`, and the A2 `phrase` copy of `make yourself at home` → its B1 idiom.
+- **3 non-words deleted**: `across` and `out` had `verb` entries that duplicated the existing A1 prepositions (the definitions were really `get across` and `step out`), and `going` had a `verb` entry whose definition was `keep going`. All three alias to the real entry.
+- **1 retype**: `risorgere` was an `idiom` although it is a single verb; it is now `it:risorgere:verb`.
+- **16 examples rewritten** so each contains its own headword, among them `carota` (was the rabbit sentence), `cour de récréation`, `équipe`, `работать волонтёром`, `вставать с колен` (was the perfective form), `expat`, `deal` (was the `deal with` sentence), `rely`, `cut`, `set`, `veto` (noun entry had the verb sentence).
+- **2 sense labels** separate the two senses of `agency`: `organization` at A2 and `capacity` at C1.
+- A derivative term that pointed at the merged `judgment` entry still spelled `judgement`, and the same entry listed that derivative twice; both fixed.
+
+Remaining shared examples: 19 in Chuvash, 1 in Tatar, 1 in Armenian, where rewriting needs a native speaker (logged for review). After the pass: entries 37,129 → 37,114, all 11 suites and `npm run validate` pass.
