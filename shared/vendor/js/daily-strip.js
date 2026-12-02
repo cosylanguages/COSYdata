@@ -301,6 +301,27 @@
         seniors: 'senior', senior: 'senior'
     };
 
+    // The switcher's public values match the site-wide preference in js/core/audience.js.
+    // "all" is the neutral default and maps to an empty card audience, which the ranking
+    // treats as suitable for everyone.
+    const AUDIENCE_OPTIONS = [
+        { value: 'all', labelKey: 'strip_audience_all', label: 'Everyone' },
+        { value: 'children', labelKey: 'strip_audience_children', label: 'Children' },
+        { value: 'teens', labelKey: 'strip_audience_teens', label: 'Teens' },
+        { value: 'adults', labelKey: 'strip_audience_adults', label: 'Adults' },
+        { value: 'seniors', labelKey: 'strip_audience_seniors', label: 'Seniors' }
+    ];
+
+    function audiencePreference(audience) {
+        const map = {
+            children: 'children', child: 'children', young: 'children',
+            teens: 'teens', teen: 'teens',
+            adults: 'adults', adult: 'adults',
+            seniors: 'seniors', senior: 'seniors'
+        };
+        return map[audience] || 'all';
+    }
+
     function resolveAudience(container) {
         const own = (container.getAttribute('data-audience') || '').toLowerCase();
         if (AUDIENCE_ALIASES[own]) return AUDIENCE_ALIASES[own];
@@ -339,6 +360,47 @@
     };
 
     const BAND_ORDER = ['a0-a1', 'a2', 'b1-b2', 'c1-c2'];
+    const LEVEL_LABELS = { 'a0-a1': 'A0-A1', 'a2': 'A2', 'b1-b2': 'B1-B2', 'c1-c2': 'C1-C2' };
+    // Fallback copy of window.COSY_LANGUAGE_LEVELS in js/data/languages.js. Sibling repos
+    // embed this file without the registry, so the ceiling must travel with the component.
+    const LEVELS_BY_LANG = {
+        en: ['a0-a1', 'a2', 'b1-b2', 'c1-c2'],
+        fr: ['a0-a1', 'a2', 'b1-b2', 'c1-c2'],
+        ru: ['a0-a1', 'a2', 'b1-b2', 'c1-c2'],
+        it: ['a0-a1', 'a2', 'b1-b2'],
+        el: ['a0-a1', 'a2', 'b1-b2'],
+        de: ['a0-a1', 'a2'],
+        es: ['a0-a1', 'a2'],
+        pt: ['a0-a1', 'a2'],
+        hy: ['a0-a1', 'a2'],
+        ka: ['a0-a1', 'a2'],
+        tt: ['a0-a1', 'a2'],
+        ba: ['a0-a1', 'a2'],
+        cv: ['a0-a1', 'a2'],
+        br: ['a0-a1', 'a2']
+    };
+
+    function levelsForLanguage(lang, override) {
+        if (override) {
+            const requested = String(override).split(',').map((x) => x.trim().toLowerCase()).filter((x) => BAND_ORDER.includes(x));
+            if (requested.length) return BAND_ORDER.filter((band) => requested.includes(band));
+        }
+        const map = (typeof window !== 'undefined' && window.COSY_LANGUAGE_LEVELS) || LEVELS_BY_LANG;
+        const list = map[String(lang || '').toLowerCase()];
+        return Array.isArray(list) && list.length ? BAND_ORDER.filter((band) => list.includes(band)) : BAND_ORDER.slice();
+    }
+
+    // A level chosen in one language may be above another language's ceiling. Keep the
+    // learner at the nearest available band instead of showing an empty prompt.
+    function clampLevel(level, allowed) {
+        const bands = Array.isArray(allowed) && allowed.length ? allowed : BAND_ORDER;
+        if (bands.includes(level)) return level;
+        const target = BAND_ORDER.indexOf(level);
+        if (target === -1) return bands[0];
+        return bands.reduce((best, band) => (
+            Math.abs(BAND_ORDER.indexOf(band) - target) < Math.abs(BAND_ORDER.indexOf(best) - target) ? band : best
+        ), bands[0]);
+    }
 
     // Does a card's level fall inside the requested band?
     function levelInBand(itemLevel, band) {
@@ -476,8 +538,11 @@
     }
 
     function parseDailyItem(item) {
-        if (!item) return { text: t('strip_no_content', 'No content available today.'), translation: '', meta: '', raw: null };
-        if (typeof item === 'string') return { text: item, translation: '', meta: '', raw: null };
+        if (!item) return {
+            text: t('strip_no_content', 'No content available today.'),
+            translation: '', meta: '', raw: null, audience: [], followUps: []
+        };
+        if (typeof item === 'string') return { text: item, translation: '', meta: '', raw: null, audience: [], followUps: [] };
         const text = item.prompt || item.fact || item.idiom || item.text || item.question || item.phrase || '';
         const translation = item.translation || item.real_meaning || item.meaning || item.explanation || item.ru || item.en || '';
         return {
@@ -526,7 +591,12 @@
             // data-recall="true": vocabulary cards start with the answer hidden, so the learner recalls before revealing.
             this.recall = this.container.getAttribute('data-recall') === 'true';
             this.activeTab = this.tabs[0].id;
-            this.selectedLevel = localStorage.getItem('cosy.dailyLevel') || 'a0-a1';
+            // data-levels="a0-a1,a2" lets a host narrow or widen the ceiling for one mount.
+            this.levelOverride = this.container.getAttribute('data-levels');
+            this.selectedLevel = localStorage.getItem(`cosy.dailyLevel.${this.lang}`)
+                || localStorage.getItem('cosy.dailyLevel')
+                || 'a0-a1';
+            this.selectedLevel = clampLevel(this.selectedLevel, this.allowedLevels());
             this.audience = resolveAudience(this.container);
             // data-track="general" hides exam tasks; "exam" keeps only them. Unset means both.
             const trk = (this.container.getAttribute('data-track') || '').toLowerCase();
@@ -634,6 +704,20 @@
                 if (e.key === 'cosy-streak' || e.key === 'practice_streak' || e.key === 'cosy-last-practice' || e.key === 'dc_last_completed') {
                     this.updateStreakUI();
                 }
+                if (e.key === 'cosy_audience_preference') {
+                    this.audience = resolveAudience(this.container);
+                    this.loadAllCategories().then(() => this.renderContent());
+                }
+            });
+
+            // The site-wide audience engine announces a change. Ignore the event this
+            // component fired itself; its own click handler reloads the prompts.
+            document.addEventListener('cosyAudienceChanged', () => {
+                if (this._settingAudience) return;
+                const next = resolveAudience(this.container);
+                if (next === this.audience) return;
+                this.audience = next;
+                this.loadAllCategories().then(() => this.renderContent());
             });
 
             // The i18n engine announces a switch as cosyLanguageChanged; cosy:langchange is
@@ -751,6 +835,35 @@
             return t(prefix + key, map[key] || key);
         }
 
+        allowedLevels() {
+            return levelsForLanguage(this.lang, this.levelOverride);
+        }
+
+        clampLevelToLanguage() {
+            this.selectedLevel = clampLevel(this.selectedLevel, this.allowedLevels());
+            return this.selectedLevel;
+        }
+
+        audienceValue() {
+            return audiencePreference(this.audience);
+        }
+
+        // The switcher writes the same key as the site-wide audience engine, so a choice
+        // made here also updates the audience attributes and any other page that reads it.
+        setAudience(value) {
+            const next = ['all', 'children', 'teens', 'adults', 'seniors'].includes(value) ? value : 'all';
+            // The site-wide engine calls the neutral choice "default"; the switcher calls it "all".
+            const stored = next === 'all' ? 'default' : next;
+            this._settingAudience = true;
+            try {
+                const api = typeof window !== 'undefined' && window.COSY && window.COSY.Audience;
+                if (api && typeof api.setAudience === 'function') api.setAudience(stored);
+                else localStorage.setItem('cosy_audience_preference', stored);
+            } catch (e) { /* storage blocked */ }
+            this.audience = next === 'all' ? '' : (AUDIENCE_ALIASES[next] || '');
+            this._settingAudience = false;
+        }
+
         // Panel chrome (Level:, Prep, Speak, words, Follow-up questions, ...) follows the
         // interface language. The band guide's chrome is written in the language being
         // practised, so it is only a fallback for hosts that embed the strip with no UI
@@ -804,7 +917,10 @@
                 const panel = this.container.querySelector(`#${this.uniqueId}_panel_${tab.id}`);
                 if (!panel) return;
 
-                const item = this.categoryData[tab.id] || { text: t('strip_content_unavailable', 'Content unavailable.'), translation: '', meta: '' };
+                const item = this.categoryData[tab.id] || {
+                    text: t('strip_content_unavailable', 'Content unavailable.'),
+                    translation: '', meta: '', raw: null, audience: [], followUps: []
+                };
                 const chrome = this.chrome();
                 const hasTranslation = Boolean(item.translation);
                 // Published word levels can be narrower than the selected band; say so instead of silently
@@ -817,13 +933,41 @@
                 const toolsUrl = tab.toolsLabel ? `${COSY_TOOLS_DAILY_URL}?lang=${encodeURIComponent(this.lang)}` : '';
 
                 const showLevelBar = (tab.id === 'speaking' || tab.id === 'writing' || item.fromCalendar);
+                const allowedLevels = this.allowedLevels();
+                const levelButtons = allowedLevels.map((band) => `
+                    <button type="button" class="daily-strip-level-btn ${this.selectedLevel === band ? 'active' : ''}" data-level="${band}">${LEVEL_LABELS[band]}</button>
+                `).join('');
+                const levelsLimited = allowedLevels.length < BAND_ORDER.length
+                    ? `<span class="daily-strip-levels-note">${this.escapeHTML(
+                        t('strip_levels_limited', 'This language currently offers {levels}.')
+                            .replace('{levels}', allowedLevels.map((band) => LEVEL_LABELS[band]).join(' · '))
+                    )}</span>`
+                    : '';
                 const levelBarHTML = showLevelBar ? `
                     <div class="daily-strip-level-bar" role="group" aria-label="${this.escapeHTML(t('strip_level_filter', 'CEFR Level Filter'))}">
                         <span class="daily-strip-level-label">${this.escapeHTML(chrome.level)}</span>
-                        <button type="button" class="daily-strip-level-btn ${this.selectedLevel === 'a0-a1' ? 'active' : ''}" data-level="a0-a1">A0-A1</button>
-                        <button type="button" class="daily-strip-level-btn ${this.selectedLevel === 'a2' ? 'active' : ''}" data-level="a2">A2</button>
-                        <button type="button" class="daily-strip-level-btn ${this.selectedLevel === 'b1-b2' ? 'active' : ''}" data-level="b1-b2">B1-B2</button>
-                        <button type="button" class="daily-strip-level-btn ${this.selectedLevel === 'c1-c2' ? 'active' : ''}" data-level="c1-c2">C1-C2</button>
+                        ${levelButtons}
+                        ${levelsLimited}
+                    </div>
+                ` : '';
+
+                // Only the prompt tabs have age-tagged content. A host that pins data-audience
+                // has already chosen the audience, so the switcher is not shown there.
+                const pinnedAudience = (this.container.getAttribute('data-audience') || '').toLowerCase();
+                const showAudienceBar = (tab.id === 'speaking' || tab.id === 'writing')
+                    && !AUDIENCE_ALIASES[pinnedAudience];
+                const activeAudience = this.audienceValue();
+                const audienceSelectId = `${this.uniqueId}_audience_${tab.id}`;
+                const audienceBarHTML = showAudienceBar ? `
+                    <div class="daily-strip-audience-bar" role="group" aria-label="${this.escapeHTML(t('strip_audience_filter', 'Audience filter'))}">
+                        <label class="daily-strip-audience-label" for="${audienceSelectId}">${this.escapeHTML(t('strip_audience', 'For:'))}</label>
+                        <span class="daily-strip-audience-control">
+                            <select id="${audienceSelectId}" class="daily-strip-audience-select" data-audience-select aria-label="${this.escapeHTML(t('strip_audience_filter', 'Audience filter'))}">
+                                ${AUDIENCE_OPTIONS.map((option) => `
+                                    <option value="${option.value}"${activeAudience === option.value ? ' selected' : ''}>${this.escapeHTML(t(option.labelKey, option.label))}</option>
+                                `).join('')}
+                            </select>
+                        </span>
                     </div>
                 ` : '';
 
@@ -858,6 +1002,10 @@
                 ` : '';
 
                 const isVocab = Boolean(tab.calendar);
+                const audienceFallback = showAudienceBar && this.audience
+                    && item.audience.length && !item.audience.includes(this.audience)
+                    ? t('strip_audience_fallback', 'No card for this age at this level yet, so this is the closest match.')
+                    : '';
                 const answerId = `${this.uniqueId}_answer_${tab.id}`;
                 const translationButtonHTML = hasTranslation ? `
                     <button type="button" class="daily-strip-toggle-translation-btn" data-target="${this.uniqueId}_trans_${tab.id}">
@@ -878,10 +1026,11 @@
                     : '';
 
                 panel.innerHTML = `
-                    ${levelBarHTML}
+                    ${audienceBarHTML || levelBarHTML ? `<div class="daily-strip-filters">${audienceBarHTML}${levelBarHTML}</div>` : ''}
                     ${chipsHTML}
                     <div class="daily-strip-content-main">
                         <p class="daily-strip-prompt">${item.emoji ? `<span class="daily-strip-emoji" aria-hidden="true">${this.escapeHTML(item.emoji)}</span> ` : ''}${this.escapeHTML(item.text)}</p>
+                        ${audienceFallback ? `<p class="daily-strip-audience-note">${this.escapeHTML(audienceFallback)}</p>` : ''}
                         ${revealHTML}
                         ${answerBlockHTML}
                         ${followUpsHTML}
@@ -892,7 +1041,7 @@
                         </div>
                         ${toolsUrl ? `
                         <div class="daily-strip-actions-right">
-                            <a href="${toolsUrl}" class="daily-strip-practice-link" title="Open today's verb in the COSYtools Daily page">
+                            <a href="${toolsUrl}" class="daily-strip-practice-link" title="${this.escapeHTML(t('strip_tools_title', 'Open today\'s verb in the COSYtools Daily page'))}">
                                 ${this.escapeHTML(t(tab.toolsKey, tab.toolsLabel))} <span class="daily-strip-ext-icon">↗</span>
                             </a>
                         </div>
@@ -905,16 +1054,32 @@
                     panel.querySelectorAll('.daily-strip-level-btn').forEach(btn => {
                         btn.addEventListener('click', async (e) => {
                             const newLevel = e.target.getAttribute('data-level');
-                            if (newLevel && newLevel !== this.selectedLevel) {
+                            if (newLevel && this.allowedLevels().includes(newLevel) && newLevel !== this.selectedLevel) {
                                 this.selectedLevel = newLevel;
                                 try {
                                     localStorage.setItem('cosy.dailyLevel', newLevel);
+                                    localStorage.setItem(`cosy.dailyLevel.${this.lang}`, newLevel);
                                 } catch (err) {}
                                 await this.loadAllCategories();
                                 this.renderContent();
                             }
                         });
                     });
+                }
+
+                // Bind the audience select: the same key as the site-wide audience engine, so the
+                // choice follows the visitor to the rest of the site.
+                if (showAudienceBar) {
+                    const audienceSelect = panel.querySelector('.daily-strip-audience-select');
+                    if (audienceSelect) {
+                        audienceSelect.addEventListener('change', async (e) => {
+                            const newAudience = e.target.value;
+                            if (!newAudience || newAudience === this.audienceValue()) return;
+                            this.setAudience(newAudience);
+                            await this.loadAllCategories();
+                            this.renderContent();
+                        });
+                    }
                 }
 
                 // Bind translation toggle button
@@ -1028,6 +1193,9 @@
         }
 
         async reloadForLang() {
+            const stored = localStorage.getItem(`cosy.dailyLevel.${this.lang}`);
+            if (stored) this.selectedLevel = stored;
+            this.clampLevelToLanguage();
             const langBadge = this.container.querySelector('.daily-strip-lang-badge');
             if (langBadge) langBadge.textContent = this.lang.toUpperCase();
             this.mountDirectory();
@@ -1080,6 +1248,15 @@
         pickItemForLevel,
         getLocalFallback,
         formatDuration,
-        DAILY_SCHEDULE
+        DAILY_SCHEDULE,
+        AUDIENCE_OPTIONS,
+        AUDIENCE_ALIASES,
+        audiencePreference,
+        resolveAudience,
+        BAND_ORDER,
+        LEVEL_LABELS,
+        LEVELS_BY_LANG,
+        levelsForLanguage,
+        clampLevel
     };
 })();
