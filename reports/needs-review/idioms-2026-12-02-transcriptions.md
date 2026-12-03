@@ -21,3 +21,16 @@ transcription built from the orthography and should be checked by a speaker.
 Greek entries use the standard modern spelling; `μου τρώει το συκώτι` is the
 first-person form of a phrase normally used about someone else — confirm
 whether the dictionary should lemmatise it as `τρώω το συκώτι κάποιου`.
+
+## Second batch
+
+- Georgian `ასჯერ გაზომე და ერთხელ გაჭერი` —
+  `/ˈasd͡ʒer ɡaˈzome da erˈtxel ɡaˈtʃʼeri/` (ejective and stress placement).
+- Georgian `ამღვრეულ წყალში თევზს ადვილად იჭერენ` —
+  `/amˈɣvreul ˈt͡sʼqʼalʃi ˈtʰevzs adˈvilad iˈtʃʼeren/` (the cluster in
+  `ამღვრეულ` and the ejectives).
+- Breton `Gwelloc'h eo plegañ evit terriñ` —
+  `/ˈɡwɛlːɔx e o ˈpleːɡã ˈevit ˈtɛrːĩ/` (nasal vowels and the `c'h` reflex).
+- Bashkir `Бер ҡул менән төйөн бәйләнмәй` —
+  `/ˈber qul mɪˈnæn tʏˈjøn bæjlænˈmæj/` (vowel quality in `төйөн` and the
+  stress pattern).

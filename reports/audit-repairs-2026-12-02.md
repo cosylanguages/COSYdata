@@ -128,3 +128,17 @@ The idiom stock was extremely uneven: Italian 911, English 902, French 800, Russ
 Forms were checked before they were written down: the Tatar and Bashkir "chase two hares" units appear in Tatar lesson material and in the Bashkir phraseological dictionary (as synonyms of the same unit); the Armenian proverb appears in Armenian school material; the Breton proverb in a Breton proverb collection (kervarker.org); the Georgian sentence in current Georgian press. Chuvash is the only language left without an entry because no Chuvash form could be verified, and that is recorded in `reports/needs-review/idioms-2026-12-02-cv.md`. The five low-resource transcriptions are broad IPA from the orthography, listed for a speaker in `reports/needs-review/idioms-2026-12-02-transcriptions.md`.
 
 Entries 37,109 → 37,150.
+
+## Eighth pass: a second idiom batch
+
+Another 27 entries, chosen for what a B1–B2 learner actually meets rather than for rarity. Seven of the eight were checked against the existing store first; `echar una mano`, `hacer la vista gorda`, `ser pan comido`, `tomar el pelo`, `die Nase voll haben`, `aus dem Häuschen sein`, `τα κάνω θάλασσα` and `τρώω πόρτα` were already there and were left alone.
+
+- Spanish 4: `hecho polvo` (B2), `no hay mal que por bien no venga` (B2), `en el quinto pino` (B2), `dar la lata` (B2).
+- German 6: `auf dem Holzweg sein`, `etwas auf die lange Bank schieben`, `jemandem einen Bären aufbinden`, `die Kirche im Dorf lassen`, `in den sauren Apfel beißen` (B2), `ins Gras beißen` (B2, marked informal).
+- Portuguese 7: `dar uma mãozinha` (B1), `fazer vista grossa` (B2), `dar com a língua nos dentes` (B2), `fazer das tripas coração` (C1), `estar com a corda no pescoço` (C1), `chorar sobre o leite derramado` (B2), `custar um rim` (B2, informal Brazilian).
+- Greek 6: `βάζω πλάτη` (C1), `χάνω τα αυγά και τα καλάθια` (C1), `κοιμάμαι τον ύπνο του δικαίου` (B2), `δεν παίζεται` (B2), `τον ήπια` (B2, colloquial), `σιγά τον πολυέλαιο` (B2).
+- Georgian 2 (`ასჯერ გაზომე და ერთხელ გაჭერი`, `ამღვრეულ წყალში თევზს ადვილად იჭერენ`, both from a published list of 30 common Georgian proverbs), Breton 1 (`Gwelloc'h eo plegañ evit terriñ`, from a Breton proverb collection), Bashkir 1 (`Бер ҡул менән төйөн бәйләнмәй`, from the Bashkir proverbs wikibook).
+
+The Georgian `en el quinto pino` row first landed in a `city` theme, which exists in `shared/themes.json` but not in `schemas/themes.json`; validation caught it and it now sits under `travel/places_destinations`. The same trap applies to `money`: it has no `general` sub-theme, only `banking`, `finance`, `payments` and `legal-english`.
+
+Entries 37,150 → 37,177. The four new low-resource transcriptions were added to `reports/needs-review/idioms-2026-12-02-transcriptions.md`.
