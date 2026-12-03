@@ -68,6 +68,40 @@ function wordDefinition(e) {
   return d === raw ? raw : d.charAt(0).toUpperCase() + d.slice(1);
 }
 const LEVELS_ALL = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const RELATED_LEVELS = new Set(['B1', 'B2', 'C1', 'C2']);
+const RELATION_PLACEHOLDERS = new Set(['no_antonym', 'no_synonym', 'no_antonyms', 'no_synonyms']);
+
+// Dictionary relations shown under the card. Antonyms are useful at every level; derivatives and
+// synonyms only once the learner is at B1 or above, where the curriculum starts word families.
+function relatedCardFields(e, level, maxRelations = 4) {
+  const out = {};
+  const label = (x) => {
+    if (typeof x === 'string') return x.trim();
+    return x && typeof x === 'object' && typeof x.term === 'string' ? x.term.trim() : '';
+  };
+  const clean = (values) => (Array.isArray(values) ? values : [])
+    .map(label)
+    .filter((x) => x && !RELATION_PLACEHOLDERS.has(x.toLowerCase()))
+    .filter((x, i, all) => all.findIndex((y) => y.toLowerCase() === x.toLowerCase()) === i)
+    .slice(0, maxRelations);
+  const antonyms = clean(e.antonyms);
+  if (antonyms.length) out.antonyms = antonyms;
+  if (RELATED_LEVELS.has(String(level || e.level || '').toUpperCase())) {
+    const synonyms = clean(e.synonyms);
+    if (synonyms.length) out.synonyms = synonyms;
+    const derivatives = (Array.isArray(e.derivatives) ? e.derivatives : [])
+      .map((d) => {
+        if (typeof d === 'string') return d.trim();
+        if (!d || typeof d !== 'object' || !d.term) return '';
+        const term = String(d.term).trim();
+        return d.form ? `${term} (${String(d.form).trim()})` : term;
+      })
+      .filter(Boolean)
+      .slice(0, maxRelations);
+    if (derivatives.length) out.derivatives = derivatives;
+  }
+  return out;
+}
 
 // Nouns, adjectives and adverbs share one card shape and one set of quality rules. `word` keeps the
 // mixed pool; `noun` and `adjective` are the split slots the COSYdata homepage mounts.
@@ -113,11 +147,12 @@ const SLOTS = {
       if (/\b(?:expression|phrase|idiom)\b[^.!?]{0,20}\b(?:means?|is used)\b/i.test(x)) return false;
       return true;
     },
-    card(e) {
+    card(e, level) {
       const c = { id: e.id, word: e.word, definition: first(e.definitions), example: first(e.examples) };
       if (e.literal_meaning) c.literal_meaning = e.literal_meaning;
       if (e.emoji) c.emoji = e.emoji;
       if (e.audio) c.audio = e.audio;
+      Object.assign(c, relatedCardFields(e, level));
       return c;
     }
   },
@@ -147,7 +182,7 @@ const SLOTS = {
       if (['A0', 'A1', 'A2'].includes(level) && !e.emoji) return false; // beginners need the visual anchor
       return true;
     },
-    card(e) {
+    card(e, level) {
       const c = { id: e.id, word: e.word, pos: e.form, definition: wordDefinition(e), example: first(e.examples) };
       const ipa = cleanTranscription(e);
       if (ipa) c.transcription = ipa;
@@ -155,6 +190,7 @@ const SLOTS = {
       if (e.gender) c.gender = e.gender;
       if (e.emoji) c.emoji = e.emoji;
       if (e.audio) c.audio = e.audio;
+      Object.assign(c, relatedCardFields(e, level));
       return c;
     }
   }
@@ -211,15 +247,14 @@ SLOTS['phrasal-verb'] = {
     if (['A0', 'A1', 'A2'].includes(level) && !e.emoji) return false;
     return true;
   },
-  card(e) {
+  card(e, level) {
     const word = stripTo(e.word);
     const c = { id: e.id, word, definition: first(e.definitions), example: first(e.examples) };
     // "to stand out" has an IPA that may include the infinitive marker; only keep IPA that matches the cleaned headword
     const ipa = word === String(e.word).trim() ? cleanTranscription(e) : null;
     if (ipa) c.transcription = ipa;
     if (e.emoji) c.emoji = e.emoji;
-    const syn = (Array.isArray(e.synonyms) ? e.synonyms : []).filter((x) => typeof x === 'string' && x.trim()).slice(0, 2);
-    if (syn.length) c.synonyms = syn;
+    Object.assign(c, relatedCardFields(e, level, 2));
     const tool = (Array.isArray(e.related_forms) ? e.related_forms : []).find((r) => typeof r === 'string' && r.startsWith('COSYtools:'));
     if (tool) c.tool = tool.slice('COSYtools:'.length);
     return c;
@@ -296,6 +331,7 @@ function verbSlot(kind) {
           if (governedExample) c.example = governedExample;
         }
       }
+      Object.assign(c, relatedCardFields(e, slotLevel));
       return c;
     }
   };

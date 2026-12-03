@@ -59,11 +59,7 @@
         </p>
         <div class="dh-actions">
           <a href="#dictionaries" class="dh-btn dh-btn-primary">Browse the dictionaries</a>
-          <a href="./products/statistics/" class="dh-btn dh-btn-secondary">📊 Dataset statistics</a>
-          <a href="./products/validator/" class="dh-btn dh-btn-secondary">🩺 Validator</a>
-          <a href="./products/exporter/" class="dh-btn dh-btn-secondary">⬇️ Downloads</a>
           <a href="./top10-verbs.html" class="dh-btn dh-btn-secondary">✨ Core Verbs tool</a>
-          <a href="https://github.com/cosylanguages/COSYdata" class="dh-link" target="_blank" rel="noopener">Data on GitHub →</a>
         </div>
         <nav class="dh-chips" aria-label="Open a dictionary">
           <a class="dh-chip" href="./vocabulary/en/index.html">🇬🇧 English</a>
@@ -89,9 +85,6 @@
     <div class="language-grid" id="language-grid">
       <!-- Dynamically generated language cards -->
     </div>
-
-    <!-- Daily directory: link out to every repo's daily surface, keeping each element in its owner. -->
-    <div data-daily-directory data-compact="true" data-self="data" data-lang="en"></div>
   </main>
 
   <footer class="hub-footer">
@@ -137,6 +130,9 @@
         host.setAttribute('data-slots', slotOrder.filter((slot) => langsFor(slot).indexOf(code) > -1).join(','));
         host.setAttribute('data-compact', 'true');
         host.setAttribute('data-title', 'Daily vocabulary');
+        host.setAttribute('data-directory', 'true');
+        host.setAttribute('data-directory-self', 'data');
+        host.setAttribute('data-directory-exclude', 'platform');
         host.__dailyStripInstance = new window.COSY_DailyStrip(host);
       }
 

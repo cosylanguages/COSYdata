@@ -96,6 +96,7 @@ Vocabulary entries are JSON objects defined and validated against `schemas/vocab
 - `definitions` *(array of strings)*: Clear definition strings in the entry language. Required by the target quality profile; existing gaps are baselined.
 - `examples` *(array of strings)*: Example usage sentences in the entry language. Required by the target quality profile; existing gaps are baselined.
 - `synonyms` / `antonyms` *(arrays of strings, optional)*: Near-synonyms and opposite terms.
+- `derivatives` *(array of objects, optional)*: Word-family members with `term` and `form`, and an optional `entry` id. Daily cards show them from B1.
 - `domain` *(string, optional)*: Course track tags (`general`, `spoken`, `travel`, `relocation`, `exam`, `professional`).
 
 ---
@@ -149,8 +150,11 @@ out to them.
 | Cultural spotlights | [COSYevents](https://github.com/cosylanguages/COSYevents) |
 
 The page loads the shared hub strip and directory from COSYlanguages
-(`https://cosylanguages.github.io/COSYlanguages/js/daily-strip.js`, `.../js/daily-directory.js`) and
-mounts the directory with `<div data-daily-directory data-self="data">`. The calendars are prebuilt
-monthly by `scripts/build-daily-calendar.cjs`; the vocabulary of the day rotates by date.
+(`https://cosylanguages.github.io/COSYlanguages/js/daily-strip.js`, `.../js/daily-directory.js`). The
+strip mounts the directory itself (`data-directory="true"`, `data-directory-self="data"`,
+`data-directory-exclude="platform"`), so the cross-site links sit inside the daily box. Each card
+carries the definition and example, plus antonyms at every level and synonyms/derivatives from B1.
+The calendars are prebuilt monthly by `scripts/build-daily-calendar.cjs`; the vocabulary of the day
+rotates by date.
 
 Copyright (c) 2025-2026 COSY Languages. All rights reserved.

@@ -63,13 +63,17 @@ Each day carries a ready-to-show card, so a client needs one small request (abou
 
 | Slot | Pool | Cards carry |
 |---|---|---|
-| `idiom` | `vocabulary/<lang>/<level>/idioms.json` (or `idiom.json` where the plural file is empty) | word, definition, example, `literal_meaning`, emoji |
-| `word` | nouns, adjectives and adverbs from every vocabulary file (verbs are kept for a verb-of-the-day slot) | word, pos, definition, example, article, gender, IPA (only real IPA), emoji |
+| `idiom` | `vocabulary/<lang>/<level>/idioms.json` (or `idiom.json` where the plural file is empty) | word, definition, example, `literal_meaning`, emoji, plus `synonyms`/`antonyms`/`derivatives` where the dictionary stores them |
+| `word` | nouns, adjectives and adverbs from every vocabulary file (verbs are kept for a verb-of-the-day slot) | word, pos, definition, example, article, gender, IPA (only real IPA), emoji, plus `synonyms`/`antonyms`/`derivatives` where the dictionary stores them |
 | `noun` | nouns from every vocabulary file; same quality rules as `word` | same card as `word`, with `pos: "noun"` |
 | `adjective` | adjectives from every vocabulary file; same quality rules as `word` | same card as `word`, with `pos: "adjective"` |
-| `verb` | dictionary verbs that COSYtools can conjugate | word (lemma), `level` (the verb's own level), definition, example, IPA, emoji, `slot_level` and `review` |
-| `verb-prep` | dictionary verbs with governance data in COSYtools (preposition or case) | same card plus `preposition`/`prepositions`, `pattern`, `case` and `common_mistake`; `slot_level` and `review` mark a card drawn below the slot level |
+| `verb` | dictionary verbs that COSYtools can conjugate | word (lemma), `level` (the verb's own level), definition, example, IPA, emoji, relations, `slot_level` and `review` |
+| `verb-prep` | dictionary verbs with governance data in COSYtools (preposition or case) | same card plus `preposition`/`prepositions`, `pattern`, `case` and `common_mistake`; relations; `slot_level` and `review` mark a card drawn below the slot level |
 | `phrasal-verb` | `vocabulary/<lang>/<level>/phrasal_verbs.json` | word (without "to"), definition, example, IPA, emoji, up to 2 `synonyms`, `tool` (the COSYtools page for the verb, e.g. `en-verb-prep:wake up`) |
+
+- **Relations:** `antonyms` appear at every level when the entry has them; `synonyms` and `derivatives`
+  start at B1, matching the word-family work in the curriculum. Derivatives keep the part of speech,
+  e.g. `immune (adjective)`; placeholders such as `no_antonym` are dropped.
 
 - **Build:** `npm run build:daily` (also part of `npm run build`). Defaults to the current month plus 13.
   Existing month files are not re-picked, so published days stay stable; their cards are refreshed from the

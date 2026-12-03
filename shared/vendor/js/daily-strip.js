@@ -278,7 +278,10 @@
             pattern: c.pattern,
             common_mistake: c.common_mistake,
             review: Boolean(c.review),
-            slotLevel: c.slot_level || pick.level
+            slotLevel: c.slot_level || pick.level,
+            derivatives: c.derivatives,
+            antonyms: c.antonyms,
+            synonyms: c.synonyms
         };
         if (slot === 'word' || slot === 'noun' || slot === 'adjective') {
             // "la gare", "l'orage": no space after an elided article
@@ -293,7 +296,6 @@
         } else {
             item.idiom = c.word;
             item.transcription = c.transcription;
-            item.synonyms = c.synonyms;
         }
         return item;
     }
@@ -524,9 +526,17 @@
             if (meta) meta += ' • ';
             meta += `${t('strip_pattern', 'Pattern')}: ${item.pattern}`;
         }
+        if (Array.isArray(item.derivatives) && item.derivatives.length) {
+            if (meta) meta += ' • ';
+            meta += `${t('strip_derivatives', 'Derivatives')}: ${item.derivatives.join(', ')}`;
+        }
+        if (Array.isArray(item.antonyms) && item.antonyms.length) {
+            if (meta) meta += ' • ';
+            meta += `${t('strip_antonyms', 'Antonyms')}: ${item.antonyms.join(', ')}`;
+        }
         if (Array.isArray(item.synonyms) && item.synonyms.length) {
             if (meta) meta += ' • ';
-            meta += `${t('strip_similar', 'Similar')}: ${item.synonyms.join(', ')}`;
+            meta += `${t('strip_synonyms', 'Synonyms')}: ${item.synonyms.join(', ')}`;
         }
         if (item.literal_meaning) {
             if (meta) meta += ' • ';
@@ -702,7 +712,7 @@
                         </div>
                     `).join('')}
                 </div>
-                ${this.container.getAttribute('data-directory') === 'true' ? `<div class="daily-strip-directory" data-daily-directory data-compact="true" data-self="languages"${this.container.getAttribute('data-directory-exclude') ? ` data-exclude="${this.escapeHTML(this.container.getAttribute('data-directory-exclude'))}"` : ''}></div>` : ''}
+                ${this.container.getAttribute('data-directory') === 'true' ? `<div class="daily-strip-directory" data-daily-directory data-compact="true" data-self="${this.escapeHTML(this.container.getAttribute('data-directory-self') || 'languages')}"${this.container.getAttribute('data-directory-exclude') ? ` data-exclude="${this.escapeHTML(this.container.getAttribute('data-directory-exclude'))}"` : ''}></div>` : ''}
             `;
             this.mountDirectory();
         }

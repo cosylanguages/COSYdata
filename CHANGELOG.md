@@ -6,6 +6,8 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 
+- Daily vocabulary cards now carry `antonyms` at every level and `synonyms` / `derivatives` from B1, read from the dictionary relations. The strip shows them under the definition and example.
+- The homepage's Daily vocabulary box now carries the "More dailies" directory, matching COSYlanguages; the hero's statistics, validator, downloads and GitHub buttons were removed.
 - `noun` and `adjective` daily calendar slots, so the homepage's Daily vocabulary shows Noun of the Day, Verb of the Day, Adjective of the Day and Idiom of the Day. Twenty months were generated for en, fr, it, ru, el and de; levels below the 15-entry pool are skipped.
 - 40 core A1 entries that the beginner-slot audit found missing: Georgian 21 (`დიახ`, `არა`, `ვაჟიშვილი`, `კარი`, `ფანჯარა`, `მთა`, `თოვლი`, …) and Armenian 19 (`այո`, `որդի`, `դուռ`, `պատուհան`, `ինքնաթիռ`, `ձյուն`, …).
 - The core-vocabulary audit now covers Georgian and Armenian (10 of 14 languages); both report no missing slots. Five apparent holes were my accepted-form guesses, not gaps: `ნდომა`, `ნახვა`, `მოსმენა`, `պապ`, `մահճակալ`.
