@@ -5,7 +5,7 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const LIGHTWEIGHT_FIELDS = ['id', 'word', 'emoji', 'level', 'levels', 'form', 'theme', 'sub_theme', 'domain', 'tags', 'sense_label', 'derivatives'];
+const LIGHTWEIGHT_FIELDS = ['id', 'word', 'emoji', 'level', 'levels', 'form', 'theme', 'sub_theme', 'domain', 'tags', 'sense_label', 'derivatives', 'region', 'regional_equivalents', 'regional_notes', 'variant_type'];
 
 function getJsonFiles(dir) {
   let results = [];
@@ -55,6 +55,15 @@ function buildSearchIndexForLanguage(langDir) {
           if (entry[field] !== undefined) {
             lightweightEntry[field] = entry[field];
           }
+        }
+        // A variant row shows the sibling's IPA, so keep the transcription on
+        // the small set of entries that have regional equivalents.
+        if (
+          Array.isArray(entry.regional_equivalents) &&
+          entry.regional_equivalents.length > 0 &&
+          entry.transcription !== undefined
+        ) {
+          lightweightEntry.transcription = entry.transcription;
         }
         searchEntries.push(lightweightEntry);
       }

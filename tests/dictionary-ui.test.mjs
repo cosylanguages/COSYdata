@@ -454,3 +454,630 @@ test('definition and related-word search is lazy and finds matches', async () =>
     await close();
   }
 });
+
+test('a learner can choose a regional variety and see that variety first', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'US');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:en')), 'US');
+
+    await page.fill('.cosy-dict-search-input', 'flat');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const usWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(usWords.map((w) => w.toLowerCase()).includes('apartment'), `US variety shows 'apartment', got: ${usWords.join(' | ')}`);
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'UK');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:en')), 'UK');
+
+    await page.fill('.cosy-dict-search-input', 'apartment');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const ukWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(ukWords.map((w) => w.toLowerCase()).includes('flat'), `UK variety shows 'flat', got: ${ukWords.join(' | ')}`);
+
+    assert.deepEqual(errors, [], 'switching variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('Quebec French shows the Quebec form instead of the France form', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/fr/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'QC');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:fr')), 'QC');
+
+    await page.fill('.cosy-dict-search-input', 'parking');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const quebecWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      quebecWords.map((w) => w.toLowerCase()).includes('stationnement'),
+      `Quebec French shows 'stationnement', got: ${quebecWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'FR');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:fr')), 'FR');
+
+    await page.fill('.cosy-dict-search-input', 'stationnement');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const franceWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      franceWords.map((w) => w.toLowerCase()).includes('parking'),
+      `French of France shows 'parking', got: ${franceWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching French variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('Brazilian Portuguese shows the Brazilian form instead of the Portugal form', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/pt/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'BR');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:pt')), 'BR');
+
+    await page.fill('.cosy-dict-search-input', 'autocarro');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const brazilWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      brazilWords.map((w) => w.toLowerCase()).includes('ônibus'),
+      `Brazilian Portuguese shows 'ônibus', got: ${brazilWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'PT');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:pt')), 'PT');
+
+    await page.fill('.cosy-dict-search-input', 'ônibus');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const portugalWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      portugalWords.map((w) => w.toLowerCase()).includes('autocarro'),
+      `Portuguese of Portugal shows 'autocarro', got: ${portugalWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching Portuguese variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('Latin American Spanish shows the Latin American form instead of the Spain form', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/es/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'LATAM');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:es')), 'LATAM');
+
+    await page.fill('.cosy-dict-search-input', 'coche');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const latamWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      latamWords.map((w) => w.toLowerCase()).includes('carro'),
+      `Latin American Spanish shows 'carro', got: ${latamWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'ES');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:es')), 'ES');
+
+    await page.fill('.cosy-dict-search-input', 'carro');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const spainWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      spainWords.map((w) => w.toLowerCase()).includes('coche'),
+      `Spanish of Spain shows 'coche', got: ${spainWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching Spanish variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('Austrian German shows the Austrian form instead of the Germany form', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/de/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'AT');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:de')), 'AT');
+
+    await page.fill('.cosy-dict-search-input', 'Kartoffel');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const austrianWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      austrianWords.map((w) => w.toLowerCase()).includes('erdapfel'),
+      `Austrian German shows 'Erdapfel', got: ${austrianWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'DE');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:de')), 'DE');
+
+    await page.fill('.cosy-dict-search-input', 'Erdapfel');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const germanWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      germanWords.map((w) => w.toLowerCase()).includes('kartoffel'),
+      `German of Germany shows 'Kartoffel', got: ${germanWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching German variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('American English shows the American spelling instead of the British spelling', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'US');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:en')), 'US');
+
+    await page.fill('.cosy-dict-search-input', 'behaviour');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const usWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      usWords.map((w) => w.toLowerCase()).includes('behavior'),
+      `American English shows 'behavior', got: ${usWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'UK');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:en')), 'UK');
+
+    await page.fill('.cosy-dict-search-input', 'behavior');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const ukWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      ukWords.map((w) => w.toLowerCase()).includes('behaviour'),
+      `British English shows 'behaviour', got: ${ukWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching English variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('Swiss Italian shows the Swiss form instead of the Italy form', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/it/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'CH');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:it')), 'CH');
+
+    await page.fill('.cosy-dict-search-input', 'parcheggio');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const chWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      chWords.map((w) => w.toLowerCase()).includes('posteggio'),
+      `Swiss Italian shows 'posteggio', got: ${chWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'IT');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:it')), 'IT');
+
+    await page.fill('.cosy-dict-search-input', 'posteggio');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const itWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      itWords.map((w) => w.toLowerCase()).includes('parcheggio'),
+      `Italian of Italy shows 'parcheggio', got: ${itWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching Italian variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('Western Armenian shows the Western month name instead of the Eastern one', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/hy/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'WA');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:hy')), 'WA');
+
+    await page.fill('.cosy-dict-search-input', 'հունվար');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const waWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      waWords.map((w) => w.toLowerCase()).includes('յունուար'),
+      `Western Armenian shows 'յունուար', got: ${waWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'EA');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:hy')), 'EA');
+
+    await page.fill('.cosy-dict-search-input', 'յունուար');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const eaWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      eaWords.map((w) => w.toLowerCase()).includes('հունվար'),
+      `Eastern Armenian shows 'հունվար', got: ${eaWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching Armenian variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('Brazilian Portuguese shows notebook instead of the Portugal form', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/pt/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'BR');
+    await page.fill('.cosy-dict-search-input', 'portátil');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const brazilWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      brazilWords.map((w) => w.toLowerCase()).includes('notebook'),
+      `Brazilian Portuguese shows 'notebook', got: ${brazilWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'PT');
+    await page.fill('.cosy-dict-search-input', 'notebook');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const portugalWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      portugalWords.map((w) => w.toLowerCase()).includes('portátil'),
+      `Portuguese of Portugal shows 'portátil', got: ${portugalWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching Portuguese variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('Latin American Spanish shows manejar instead of the Spain form', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/es/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'LATAM');
+    await page.fill('.cosy-dict-search-input', 'conducir');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const latamWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      latamWords.map((w) => w.toLowerCase()).includes('manejar'),
+      `Latin American Spanish shows 'manejar', got: ${latamWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'ES');
+    await page.fill('.cosy-dict-search-input', 'manejar');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const spainWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      spainWords.map((w) => w.toLowerCase()).includes('conducir'),
+      `Spanish of Spain shows 'conducir', got: ${spainWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching Spanish variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('Quebec French shows soulier instead of the France form', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/fr/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'QC');
+    await page.fill('.cosy-dict-search-input', 'chaussure');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const quebecWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      quebecWords.map((w) => w.toLowerCase()).includes('soulier'),
+      `Quebec French shows 'soulier', got: ${quebecWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'FR');
+    await page.fill('.cosy-dict-search-input', 'soulier');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const franceWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      franceWords.map((w) => w.toLowerCase()).includes('chaussure'),
+      `French of France shows 'chaussure', got: ${franceWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching French variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('American English shows gasoline instead of the British form', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'US');
+    await page.fill('.cosy-dict-search-input', 'petrol');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const usWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      usWords.map((w) => w.toLowerCase()).includes('gasoline'),
+      `American English shows 'gasoline', got: ${usWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'UK');
+    await page.fill('.cosy-dict-search-input', 'gasoline');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const ukWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      ukWords.map((w) => w.toLowerCase()).includes('petrol'),
+      `British English shows 'petrol', got: ${ukWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching English variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('Brazilian Portuguese shows celular instead of the Portugal form', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/pt/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'BR');
+    await page.fill('.cosy-dict-search-input', 'telemóvel');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const brWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      brWords.map((w) => w.toLowerCase()).includes('celular'),
+      `Brazilian Portuguese shows 'celular', got: ${brWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'PT');
+    await page.fill('.cosy-dict-search-input', 'celular');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const ptWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      ptWords.map((w) => w.toLowerCase()).includes('telemóvel'),
+      `Portuguese of Portugal shows 'telemóvel', got: ${ptWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching Portuguese variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('Austrian German shows Sackerl instead of the Germany form', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/de/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'AT');
+    await page.fill('.cosy-dict-search-input', 'Tüte');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const atWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      atWords.map((w) => w.toLowerCase()).includes('sackerl'),
+      `Austrian German shows 'Sackerl', got: ${atWords.join(' | ')}`
+    );
+
+    await page.selectOption('.cosy-dict-variety-switcher select', 'DE');
+    await page.fill('.cosy-dict-search-input', 'Sackerl');
+    await page.waitForTimeout(500);
+    await page.locator('.cosy-dict-card').first().waitFor({ timeout: 10000 });
+    const deWords = await page.locator('.cosy-dict-headword').allInnerTexts();
+    assert.ok(
+      deWords.map((w) => w.toLowerCase()).includes('tüte'),
+      `German of Germany shows 'Tüte', got: ${deWords.join(' | ')}`
+    );
+
+    assert.deepEqual(errors, [], 'switching German variety raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('dictionary cards render OpenMoji SVG images', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+    await page.fill('.cosy-dict-search-input', 'apple');
+    await page.waitForTimeout(600);
+
+    await page.waitForFunction(() => {
+      const img = document.querySelector('.cosy-dict-card .cosy-emoji');
+      return img instanceof HTMLImageElement && img.complete && img.naturalWidth > 0;
+    }, { timeout: 10000 });
+
+    const image = page.locator('.cosy-dict-card .cosy-emoji').first();
+    const src = await image.getAttribute('src');
+    assert.match(src, /shared\/emoji\/openmoji\/color\/svg\/1F34E\.svg$/);
+    assert.deepEqual(errors, [], 'rendering OpenMoji raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('regional usage notes are visible without a sibling entry', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    await page.goto(base + 'vocabulary/fr/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
+    await page.fill('.cosy-dict-search-input', 'canapé');
+    await page.waitForTimeout(600);
+
+    const card = page.locator('.cosy-dict-card[data-entry-id="fr:canape:noun"]');
+    await card.locator('.cosy-dict-expand-btn').click();
+    await card.locator('.cosy-dict-expanded-details').waitFor({ state: 'visible', timeout: 10000 });
+    const notes = card.locator('.cosy-dict-regional-notes');
+    await notes.waitFor({ timeout: 10000 });
+    const text = await notes.innerText();
+    assert.match(text, /Quebec/);
+    assert.match(text, /divan/);
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+

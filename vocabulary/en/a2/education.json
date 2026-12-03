@@ -494,7 +494,7 @@
     ],
     "domain": "general, relocation, spoken, travel, professional, exam",
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-03",
     "plural_form": "timetables",
     "tags": [
       "spoken"
@@ -512,7 +512,11 @@
     "regional_equivalents": [
       "en:schedule:noun"
     ],
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "variant_type": "lexical",
+    "regional_notes": {
+      "US": "In the US, the usual word is « schedule »."
+    }
   },
   {
     "id": "en:schedule:noun",
@@ -530,7 +534,7 @@
     ],
     "domain": "general, relocation, spoken, travel, professional",
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-03",
     "plural_form": "schedules",
     "tags": [
       "spoken"
@@ -551,7 +555,11 @@
     "regional_equivalents": [
       "en:timetable:noun"
     ],
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "variant_type": "lexical",
+    "regional_notes": {
+      "UK": "In the UK, the usual word is « timetable »."
+    }
   },
   {
     "id": "en:term:noun",
@@ -1197,7 +1205,7 @@
     ],
     "domain": "general, relocation, professional, exam",
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-03",
     "transcription": "/ˈpraɪ.mər.i skuːl/",
     "transcription_variants": {
       "us": "/ˈpraɪ.mer.i skuːl/"
@@ -1206,7 +1214,17 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "primary schools",
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "region": [
+      "UK"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:elementary-school:noun"
+    ],
+    "regional_notes": {
+      "US": "In American English, the usual word is « elementary school »."
+    }
   },
   {
     "id": "en:recess:noun",
@@ -2178,5 +2196,41 @@
         "form": "noun"
       }
     ]
+  },
+  {
+    "id": "en:elementary-school:noun",
+    "word": "elementary school",
+    "language": "en",
+    "form": "noun",
+    "level": "A2",
+    "levels": [
+      "A2"
+    ],
+    "transcription": "/ˌel.əˈmen.tər.i skuːl/",
+    "emoji": "🏫",
+    "definitions": [
+      "A school for children from about five to eleven years old."
+    ],
+    "examples": [
+      "He teaches at an elementary school."
+    ],
+    "domain": "general, relocation, professional, exam",
+    "theme": "education",
+    "sub_theme": "school_subjects",
+    "updated": "2026-12-03",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "an",
+    "plural_form": "elementary schools",
+    "region": [
+      "US"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:primary-school:noun"
+    ],
+    "regional_notes": {
+      "UK": "In British English, the usual word is « primary school »."
+    }
   }
 ]

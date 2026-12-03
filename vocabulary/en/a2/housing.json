@@ -13,7 +13,7 @@
     ],
     "domain": "general, spoken, professional, exam",
     "theme": "housing",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "tags": [
       "spoken"
     ],
@@ -33,7 +33,11 @@
     ],
     "rooms": [
       "kitchen"
-    ]
+    ],
+    "variant_type": "lexical",
+    "regional_notes": {
+      "US": "In the US, the usual word is « garbage »."
+    }
   },
   {
     "id": "en:garbage:noun",
@@ -49,7 +53,7 @@
     ],
     "domain": "general, spoken, professional",
     "theme": "housing",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "tags": [
       "spoken"
     ],
@@ -72,7 +76,11 @@
     ],
     "rooms": [
       "kitchen"
-    ]
+    ],
+    "variant_type": "lexical",
+    "regional_notes": {
+      "UK": "In the UK, the usual word is « rubbish »."
+    }
   },
   {
     "id": "en:dust:verb",
@@ -356,12 +364,65 @@
     ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "article": "a",
     "plural_form": "stories",
     "region": [
       "US"
-    ]
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:storey:noun"
+    ],
+    "regional_notes": {
+      "UK": "In the UK, the usual word is « storey »."
+    }
+  },
+  {
+    "id": "en:storey:noun",
+    "word": "storey",
+    "language": "en",
+    "form": "noun",
+    "level": "A2",
+    "levels": [
+      "A2"
+    ],
+    "sense": "building-level",
+    "sense_label": "level of a building",
+    "definitions": [
+      "one of the levels of a building"
+    ],
+    "examples": [
+      "The office is on the third storey.",
+      "They live in a two-storey house."
+    ],
+    "domain": "general, spoken",
+    "theme": "housing",
+    "sub_theme": "building_types",
+    "transcription": "/ˈstɔː.ri/",
+    "transcription_variants": {
+      "us": "/ˈstɔːr.i/"
+    },
+    "emoji": "🏢",
+    "synonyms": [
+      "floor",
+      "level"
+    ],
+    "no_antonym": true,
+    "countability": "countable",
+    "updated": "2026-12-03",
+    "article": "a",
+    "plural_form": "storeys",
+    "region": [
+      "UK"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:story-floor:noun"
+    ],
+    "regional_notes": {
+      "US": "In the US, the usual word is « story »."
+    }
   },
   {
     "id": "en:floor-level:noun",
@@ -395,5 +456,77 @@
     "updated": "2026-12-02",
     "article": "a",
     "plural_form": "floors"
+  },
+  {
+    "id": "en:bin-bag:noun",
+    "word": "bin bag",
+    "language": "en",
+    "form": "noun",
+    "level": "A2",
+    "levels": [
+      "A2"
+    ],
+    "transcription": "/ˈbɪn bæɡ/",
+    "no_emoji": true,
+    "definitions": [
+      "A plastic bag used for household rubbish."
+    ],
+    "examples": [
+      "Put the rubbish in a bin bag."
+    ],
+    "domain": "general",
+    "theme": "housing",
+    "sub_theme": "chores",
+    "updated": "2026-12-03",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "a",
+    "plural_form": "bin bags",
+    "region": [
+      "UK"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:trash-bag:noun"
+    ],
+    "regional_notes": {
+      "US": "In American English, the usual word is « trash bag »."
+    }
+  },
+  {
+    "id": "en:trash-bag:noun",
+    "word": "trash bag",
+    "language": "en",
+    "form": "noun",
+    "level": "A2",
+    "levels": [
+      "A2"
+    ],
+    "transcription": "/ˈtræʃ bæɡ/",
+    "no_emoji": true,
+    "definitions": [
+      "A plastic bag used for household waste."
+    ],
+    "examples": [
+      "He tied up the trash bag."
+    ],
+    "domain": "general",
+    "theme": "housing",
+    "sub_theme": "chores",
+    "updated": "2026-12-03",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "a",
+    "plural_form": "trash bags",
+    "region": [
+      "US"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:bin-bag:noun"
+    ],
+    "regional_notes": {
+      "UK": "In British English, the usual word is « bin bag »."
+    }
   }
 ]

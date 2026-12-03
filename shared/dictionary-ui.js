@@ -988,6 +988,28 @@ function addRecentlyViewed(lang, entryId) {
   saveRecentlyViewed(lang, list);
 }
 
+// Helper: Learner's preferred regional variety
+function getVariety(lang) {
+  try {
+    if (typeof window !== 'undefined' && window.localStorage) {
+      return window.localStorage.getItem(`cosydata:variety:${lang}`) || null;
+    }
+  } catch (err) {
+    // Ignore storage error
+  }
+  return null;
+}
+
+function saveVariety(lang, code) {
+  try {
+    if (typeof window !== 'undefined' && window.localStorage) {
+      window.localStorage.setItem(`cosydata:variety:${lang}`, code);
+    }
+  } catch (err) {
+    // Ignore storage error
+  }
+}
+
 // Helper: Deterministic Word of the Day
 function getWordOfTheDay(entries) {
   if (!entries || entries.length === 0) return null;
@@ -1123,6 +1145,42 @@ async function loadSearchIndex(lang, baseUrl) {
 }
 
 /**
+ * Loads the regional variety registry.
+ */
+async function loadRegionalForms(baseUrl) {
+  const normalizedBaseUrl = (baseUrl || DEFAULT_BASE_URL).replace(/\/?$/, '/');
+  try {
+    const res = await fetch(`${normalizedBaseUrl}shared/regional-forms.json`);
+    if (!res.ok) {
+      console.warn(`[COSYdata UI] Failed to load regional-forms.json (${res.status})`);
+      return null;
+    }
+    return await res.json();
+  } catch (err) {
+    console.warn('[COSYdata UI] Error loading regional-forms.json:', err);
+    return null;
+  }
+}
+
+/**
+ * Loads the generated OpenMoji grapheme-to-hexcode map.
+ */
+async function loadOpenMojiMap(baseUrl) {
+  const normalizedBaseUrl = (baseUrl || DEFAULT_BASE_URL).replace(/\/?$/, '/');
+  try {
+    const res = await fetch(`${normalizedBaseUrl}shared/emoji/openmoji/map.json`);
+    if (!res.ok) {
+      console.warn(`[COSYdata UI] Failed to load OpenMoji map (${res.status})`);
+      return null;
+    }
+    return await res.json();
+  } catch (err) {
+    console.warn('[COSYdata UI] Error loading OpenMoji map:', err);
+    return null;
+  }
+}
+
+/**
  * Initializes the Dictionary UI Engine on a target container.
  */
 export async function initDictionaryUI(container, options = {}) {
@@ -1170,6 +1228,73 @@ export async function initDictionaryUI(container, options = {}) {
 
   // Fetch lightweight search index only
   const { entries, entryMap, letters, categories, levels, domains, subCategoryMap, levelThemeMap } = await loadSearchIndex(lang, baseUrl);
+
+  // Regional variety state. The registry names the teaching standard for the
+  // language and the varieties a learner may switch to.
+  const regionalForms = await loadRegionalForms(baseUrl);
+  const languageVarieties = regionalForms && regionalForms.languages ? regionalForms.languages[lang] : null;
+  const varietyOptions = languageVarieties && Array.isArray(languageVarieties.variants) ? languageVarieties.variants : [];
+  const varietyByCode = new Map(varietyOptions.map((v) => [v.code, v]));
+  let preferredVariety = getVariety(lang);
+  if (!preferredVariety || !varietyByCode.has(preferredVariety)) {
+    preferredVariety = languageVarieties && languageVarieties.default
+      ? languageVarieties.default
+      : (varietyOptions[0] ? varietyOptions[0].code : null);
+  }
+
+  // Sibling entries for each regional variant, built from the reciprocal links
+  // in the search index.
+  const variantSiblings = new Map();
+  for (const entry of entries) {
+    if (Array.isArray(entry.regional_equivalents) && entry.regional_equivalents.length) {
+      const siblings = entry.regional_equivalents.map((id) => entryMap.get(id)).filter(Boolean);
+      if (siblings.length) variantSiblings.set(entry.id, siblings);
+    }
+  }
+
+  function entryForVariety(entry) {
+    if (!entry || !preferredVariety) return entry;
+    if (Array.isArray(entry.region) && entry.region.includes(preferredVariety)) return entry;
+    const siblings = variantSiblings.get(entry.id) || [];
+    return siblings.find((s) => Array.isArray(s.region) && s.region.includes(preferredVariety)) || entry;
+  }
+
+  // OpenMoji graphics are used when the map has a record; otherwise the native
+  // Unicode glyph is shown. Composite strings are split into grapheme clusters.
+  const openmojiData = await loadOpenMojiMap(baseUrl);
+  const openmojiMap = openmojiData && openmojiData.map ? openmojiData.map : {};
+
+  function splitEmojiGraphemes(value) {
+    if (typeof Intl !== 'undefined' && typeof Intl.Segmenter === 'function') {
+      return Array.from(
+        new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(value),
+        (part) => part.segment
+      );
+    }
+    return Array.from(value);
+  }
+
+  function emojiHtml(emoji, options = {}) {
+    if (!emoji) return '';
+    const normalizedBaseUrl = (baseUrl || DEFAULT_BASE_URL).replace(/\/?$/, '/');
+    const className = options.className ? ` ${escapeHtml(options.className)}` : '';
+    const parts = splitEmojiGraphemes(emoji).map((grapheme) => {
+      const hexcode = openmojiMap[grapheme] || openmojiMap[grapheme.replace(/\uFE0F/g, '')];
+      if (hexcode) {
+        return `<img class="cosy-emoji" src="${escapeHtml(normalizedBaseUrl)}shared/emoji/openmoji/color/svg/${encodeURIComponent(hexcode)}.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">`;
+      }
+      return `<span class="cosy-emoji cosy-emoji-native" aria-hidden="true">${escapeHtml(grapheme)}</span>`;
+    });
+    return `<span class="cosy-emoji-group${className}">${parts.join('')}</span>`;
+  }
+
+  function emojiElement(emoji) {
+    const span = document.createElement('span');
+    span.className = 'cosy-dict-emoji';
+    span.innerHTML = emojiHtml(emoji);
+    return span;
+  }
+
   const favorites = getFavorites(lang);
   if (entries.length) {
     let pruned = false;
@@ -1192,7 +1317,7 @@ export async function initDictionaryUI(container, options = {}) {
     if (validRecentIds.length !== recentIds.length) saveRecentlyViewed(lang, validRecentIds);
   }
 
-  const wotdLightweight = getWordOfTheDay(entries);
+  const wotdLightweight = entryForVariety(getWordOfTheDay(entries));
 
   targetEl.innerHTML = '';
 
@@ -1369,6 +1494,28 @@ export async function initDictionaryUI(container, options = {}) {
   });
 
   titleRow.appendChild(langSelectWrapper);
+
+  if (varietyOptions.length > 1) {
+    const varietySelectWrapper = document.createElement('div');
+    varietySelectWrapper.className = 'cosy-dict-lang-switcher cosy-dict-variety-switcher';
+    varietySelectWrapper.innerHTML = `
+      <label for="cosy-variety-select" class="cosy-dict-lang-label">Variety:</label>
+      <select id="cosy-variety-select" class="cosy-dict-lang-select" aria-label="Choose the regional variety">
+        ${varietyOptions.map(
+          (v) => `<option value="${escapeHtml(v.code)}" ${v.code === preferredVariety ? 'selected' : ''}>${escapeHtml(v.label)}</option>`
+        ).join('')}
+      </select>
+    `;
+    const varietySelect = varietySelectWrapper.querySelector('#cosy-variety-select');
+    varietySelect.addEventListener('change', (e) => {
+      preferredVariety = e.target.value;
+      saveVariety(lang, preferredVariety);
+      activeState.visibleCount = PAGE_SIZE;
+      renderApp();
+    });
+    titleRow.appendChild(varietySelectWrapper);
+  }
+
   headerEl.appendChild(titleRow);
 
   // Hero Search Section
@@ -1427,8 +1574,15 @@ export async function initDictionaryUI(container, options = {}) {
     }
 
     const norm = normalizeText(query);
+    const seen = new Set();
     const matches = entries
-      .filter((e) => e && e.word && (normalizeText(e.word).includes(norm) || normalizeText(displayWord(e)).includes(norm)))
+      .map((e) => entryForVariety(e))
+      .filter((e) => {
+        if (!e || !e.word || seen.has(e.id)) return false;
+        if (!normalizeText(e.word).includes(norm) && !normalizeText(displayWord(e)).includes(norm)) return false;
+        seen.add(e.id);
+        return true;
+      })
       .slice(0, 6);
 
     if (matches.length === 0) {
@@ -1441,7 +1595,7 @@ export async function initDictionaryUI(container, options = {}) {
         (m, idx) => `
         <div class="cosy-dict-autocomplete-item" id="cosy-autocomplete-option-${idx}" data-autocomplete-idx="${idx}" data-entry-id="${escapeHtml(m.id)}" role="option" aria-selected="false">
           <div class="cosy-dict-autocomplete-left">
-            ${m.emoji ? `<span style="font-size: 16px;">${escapeHtml(m.emoji)}</span>` : ''}
+            ${m.emoji ? emojiHtml(m.emoji, { className: 'cosy-dict-autocomplete-emoji' }) : ''}
             <span class="cosy-dict-autocomplete-word">${escapeHtml(displayWord(m))}</span>
           </div>
           <div class="cosy-dict-autocomplete-badges">
@@ -1642,7 +1796,7 @@ export async function initDictionaryUI(container, options = {}) {
         <div class="cosy-dict-wotd-badge">Word of the Day</div>
         <div class="cosy-dict-wotd-card" id="cosy-wotd-card-body">
           <div class="cosy-dict-wotd-header">
-            ${wotdLightweight.emoji ? `<span class="cosy-dict-wotd-emoji">${escapeHtml(wotdLightweight.emoji)}</span>` : ''}
+            ${wotdLightweight.emoji ? emojiHtml(wotdLightweight.emoji, { className: 'cosy-dict-wotd-emoji' }) : ''}
             <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(wotdLightweight))}</strong>
             <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(wotdLightweight.form || '')}</span>
             <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((wotdLightweight.level || 'a1').toLowerCase())}">${escapeHtml(wotdLightweight.level || '')}</span>
@@ -1663,7 +1817,7 @@ export async function initDictionaryUI(container, options = {}) {
             const ex = (fullWotd.examples && fullWotd.examples[0]) || '';
             wotdCardBody.innerHTML = `
               <div class="cosy-dict-wotd-header">
-                ${fullWotd.emoji ? `<span class="cosy-dict-wotd-emoji">${escapeHtml(fullWotd.emoji)}</span>` : ''}
+                ${fullWotd.emoji ? emojiHtml(fullWotd.emoji, { className: 'cosy-dict-wotd-emoji' }) : ''}
                 <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(fullWotd))}</strong>
                 ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.transcription)}</span>` : ''}
                 <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(fullWotd.form || '')}</span>
@@ -1970,6 +2124,39 @@ export async function initDictionaryUI(container, options = {}) {
       filtered = filtered.filter((e) => e && e.sub_theme === activeState.filterSubTheme);
     }
 
+    // Pin the learner's regional form to the top of a search result set.
+    if (activeState.mode === 'search' && preferredVariety) {
+      const rank = (e) => {
+        if (!e) return 2;
+        if (Array.isArray(e.region) && e.region.includes(preferredVariety)) return 0;
+        if (Array.isArray(e.regional_equivalents)) {
+          const sibling = e.regional_equivalents
+            .map((id) => entryMap.get(id))
+            .find((s) => s && Array.isArray(s.region) && s.region.includes(preferredVariety));
+          if (sibling) return 1;
+        }
+        return 2;
+      };
+      filtered = filtered
+        .map((e, index) => ({ e, index, rank: rank(e) }))
+        .sort((a, b) => a.rank - b.rank || a.index - b.index)
+        .map((item) => item.e);
+    }
+
+    // Show the learner's preferred variety in place of the main form where a
+    // verified equivalent exists. Saved and recently viewed entries keep the
+    // exact entry the learner stored.
+    if (activeState.mode !== 'favorites' && activeState.mode !== 'recent' && preferredVariety) {
+      const seen = new Set();
+      filtered = filtered
+        .map((e) => entryForVariety(e))
+        .filter((e) => {
+          if (!e || seen.has(e.id)) return false;
+          seen.add(e.id);
+          return true;
+        });
+    }
+
     // Results Header Bar with Back Button
     const headerBar = document.createElement('div');
     headerBar.className = 'cosy-dict-results-header';
@@ -1995,6 +2182,14 @@ export async function initDictionaryUI(container, options = {}) {
     });
 
     mainEl.appendChild(headerBar);
+
+    if (varietyOptions.length > 1 && preferredVariety && languageVarieties && preferredVariety !== languageVarieties.default) {
+      const variety = varietyByCode.get(preferredVariety);
+      const banner = document.createElement('div');
+      banner.className = 'cosy-dict-variety-banner';
+      banner.textContent = `Showing ${variety ? variety.label : preferredVariety} forms where available.`;
+      mainEl.appendChild(banner);
+    }
 
     // Hierarchical Exploration Chips Section
     if (activeState.mode === 'category' && activeState.value) {
@@ -2247,10 +2442,7 @@ export async function initDictionaryUI(container, options = {}) {
     titleGroup.className = 'cosy-dict-title-group';
 
     if (lightweightEntry.emoji) {
-      const emojiSpan = document.createElement('span');
-      emojiSpan.className = 'cosy-dict-emoji';
-      emojiSpan.textContent = lightweightEntry.emoji;
-      titleGroup.appendChild(emojiSpan);
+      titleGroup.appendChild(emojiElement(lightweightEntry.emoji));
     }
 
     const wordSpan = document.createElement('h3');
@@ -2277,6 +2469,16 @@ export async function initDictionaryUI(container, options = {}) {
       lvlBadge.className = `cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${lightweightEntry.level.toLowerCase()}`;
       lvlBadge.textContent = lightweightEntry.level;
       titleGroup.appendChild(lvlBadge);
+    }
+
+    if (Array.isArray(lightweightEntry.region) && lightweightEntry.region.length) {
+      for (const code of lightweightEntry.region) {
+        const variety = varietyByCode.get(code);
+        const regionBadge = document.createElement('span');
+        regionBadge.className = 'cosy-dict-badge cosy-dict-badge-region';
+        regionBadge.textContent = variety ? variety.short : code;
+        titleGroup.appendChild(regionBadge);
+      }
     }
 
     header.appendChild(titleGroup);
@@ -2311,6 +2513,14 @@ export async function initDictionaryUI(container, options = {}) {
     header.appendChild(actionsGroup);
 
     card.appendChild(header);
+
+    if (varietyOptions.length > 1 && preferredVariety && languageVarieties && preferredVariety !== languageVarieties.default && variantSiblings.has(lightweightEntry.id)) {
+      const varietyNote = document.createElement('div');
+      varietyNote.className = 'cosy-dict-variety-note';
+      const label = varietyByCode.get(preferredVariety)?.label || preferredVariety;
+      varietyNote.textContent = `Preferred variety: ${label}`;
+      card.appendChild(varietyNote);
+    }
 
     // Category, Sub-Theme & Domain Tags Row
     if (lightweightEntry.domain || lightweightEntry.theme || lightweightEntry.sub_theme) {
@@ -2351,10 +2561,18 @@ export async function initDictionaryUI(container, options = {}) {
         let html = '';
 
         // IPA & Audio
-        if (fullEntry.transcription || fullEntry.audio) {
+        const preferredKey = preferredVariety ? preferredVariety.toLowerCase() : null;
+        const variantIpa = preferredKey && fullEntry.transcription_variants && typeof fullEntry.transcription_variants === 'object'
+          ? fullEntry.transcription_variants[preferredKey]
+          : null;
+        const displayIpa = variantIpa || fullEntry.transcription;
+        if (displayIpa || fullEntry.audio) {
           html += `<div class="cosy-dict-meta-row">`;
-          if (fullEntry.transcription) {
-            html += `<span class="cosy-dict-ipa">/ ${escapeHtml(fullEntry.transcription)} /</span>`;
+          if (displayIpa) {
+            const ipaText = displayIpa.startsWith('/') && displayIpa.endsWith('/')
+              ? displayIpa
+              : `/ ${displayIpa} /`;
+            html += `<span class="cosy-dict-ipa">${escapeHtml(ipaText)}</span>`;
           }
           if (fullEntry.audio) {
             html += `<button type="button" class="cosy-dict-audio-btn" data-audio-url="${escapeHtml(fullEntry.audio)}">🔊 Play Audio</button>`;
@@ -2373,11 +2591,63 @@ export async function initDictionaryUI(container, options = {}) {
           html += `</ol>`;
         }
 
+        // Regional usage notes for entries without a linked sibling form.
+        const siblingVariants = variantSiblings.get(fullEntry.id) || [];
+        if (siblingVariants.length === 0 && fullEntry.regional_notes && typeof fullEntry.regional_notes === 'object') {
+          const notes = Object.entries(fullEntry.regional_notes);
+          if (notes.length) {
+            html += `<div class="cosy-dict-regional-notes">`;
+            html += `<div class="cosy-dict-regional-notes-title">Regional usage</div>`;
+            for (const [code, note] of notes) {
+              const label = varietyByCode.get(code)?.label || code;
+              html += `<div class="cosy-dict-regional-note"><span class="cosy-dict-regional-note-region">${escapeHtml(label)}:</span> ${escapeHtml(note)}</div>`;
+            }
+            html += `</div>`;
+          }
+        }
+
         // Example Sentences
         if (Array.isArray(fullEntry.examples) && fullEntry.examples.length > 0) {
           html += `<div class="cosy-dict-examples">`;
           for (const ex of fullEntry.examples) {
             html += `<blockquote class="cosy-dict-example-item">"${escapeHtml(ex)}"</blockquote>`;
+          }
+          html += `</div>`;
+        }
+
+        // Regional variants
+        const variantEntries = [fullEntry, ...(variantSiblings.get(fullEntry.id) || [])];
+        const uniqueVariants = [];
+        const seenVariantIds = new Set();
+        for (const variant of variantEntries) {
+          if (!variant || !variant.id || seenVariantIds.has(variant.id)) continue;
+          seenVariantIds.add(variant.id);
+          uniqueVariants.push(variant);
+        }
+        if (uniqueVariants.length > 1) {
+          html += `<div class="cosy-dict-variants">`;
+          html += `<div class="cosy-dict-variants-title">Regional variants</div>`;
+          for (const variant of uniqueVariants) {
+            const codes = Array.isArray(variant.region) ? variant.region : [];
+            const labels = codes.map((code) => (varietyByCode.get(code)?.label || code)).join(' / ') || 'Regional';
+            const isCurrent = variant.id === fullEntry.id;
+            const isPreferred = preferredVariety && codes.includes(preferredVariety);
+            const note = variant.regional_notes && preferredVariety ? variant.regional_notes[preferredVariety] : null;
+            html += `<div class="cosy-dict-variant-row${isPreferred ? ' is-preferred' : ''}">`;
+            html += `<span class="cosy-dict-variant-region">${escapeHtml(labels)}</span>`;
+            html += `<span class="cosy-dict-variant-word">${escapeHtml(displayWord(variant))}</span>`;
+            if (variant.transcription) {
+              html += `<span class="cosy-dict-variant-ipa">${escapeHtml(variant.transcription)}</span>`;
+            }
+            if (isCurrent) {
+              html += `<span class="cosy-dict-variant-current">Current</span>`;
+            } else {
+              html += `<button type="button" class="cosy-dict-variant-add" data-variant-add="${escapeHtml(variant.id)}">Add to My List</button>`;
+            }
+            if (note) {
+              html += `<div class="cosy-dict-variant-note">${escapeHtml(note)}</div>`;
+            }
+            html += `</div>`;
           }
           html += `</div>`;
         }
@@ -2454,6 +2724,17 @@ export async function initDictionaryUI(container, options = {}) {
 
         detailsBox.innerHTML = html;
 
+        detailsBox.querySelectorAll('[data-variant-add]').forEach((btn) => {
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const variantId = btn.getAttribute('data-variant-add');
+            if (!variantId) return;
+            favorites.add(variantId);
+            saveFavorites(lang, favorites);
+            renderApp();
+          });
+        });
+
         detailsBox.querySelectorAll('[data-derivative-entry]').forEach((chip) => {
           chip.addEventListener('click', (e) => {
             e.stopPropagation();
@@ -2512,7 +2793,10 @@ export async function initDictionaryUI(container, options = {}) {
             } else if (speechText && typeof window !== 'undefined' && 'speechSynthesis' in window) {
               window.speechSynthesis.cancel();
               const u = new SpeechSynthesisUtterance(speechText);
-              u.lang = speechLocales[lang] || lang;
+              const preferredSpeech = preferredVariety && varietyByCode.get(preferredVariety)
+                ? varietyByCode.get(preferredVariety).speech
+                : null;
+              u.lang = preferredSpeech || speechLocales[lang] || lang;
               window.speechSynthesis.speak(u);
             }
           });

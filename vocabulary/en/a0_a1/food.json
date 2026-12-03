@@ -302,7 +302,7 @@
     ],
     "domain": "general, spoken, travel",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "plural_form": "bills",
     "tags": [
       "spoken"
@@ -323,7 +323,11 @@
     "sub_theme": "general",
     "regional_equivalents": [
       "en:check:noun"
-    ]
+    ],
+    "variant_type": "lexical",
+    "regional_notes": {
+      "US": "In the US, the usual word is « check »."
+    }
   },
   {
     "id": "en:order:noun",
@@ -1533,7 +1537,7 @@
     ],
     "domain": "general",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "plural_form": "biscuits",
     "transcription": "/ˈbɪs.kɪt/",
     "no_antonym": true,
@@ -1549,7 +1553,11 @@
       "A0"
     ],
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "variant_type": "lexical",
+    "regional_notes": {
+      "US": "In the US, the usual word is « cookie »."
+    }
   },
   {
     "id": "en:cookie:noun",
@@ -1565,7 +1573,7 @@
     ],
     "domain": "general, spoken, travel",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "plural_form": "cookies",
     "tags": [
       "spoken"
@@ -1584,7 +1592,11 @@
     "sub_theme": "general",
     "levels": [
       "A1"
-    ]
+    ],
+    "variant_type": "lexical",
+    "regional_notes": {
+      "UK": "In the UK, the usual word is « biscuit »."
+    }
   },
   {
     "id": "en:chocolate:noun",
@@ -1711,7 +1723,7 @@
     ],
     "domain": "general, spoken, travel",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "plural_form": "sweets",
     "tags": [
       "spoken"
@@ -1727,7 +1739,13 @@
       "A0"
     ],
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "region": ["UK"],
+    "variant_type": "lexical",
+    "regional_equivalents": ["en:candy:noun"],
+    "regional_notes": {
+      "US": "In American English, the usual word is « candy »."
+    }
   },
   {
     "id": "en:salty:noun",
@@ -1946,7 +1964,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "plural_form": "sodas",
     "transcription": "/ˈsəʊ.də/",
     "no_antonym": true,
@@ -1965,7 +1983,11 @@
     ],
     "levels": [
       "A1"
-    ]
+    ],
+    "variant_type": "lexical",
+    "regional_notes": {
+      "UK": "In the UK, the usual word is « fizzy drink »."
+    }
   },
   {
     "id": "en:pizza:noun",
@@ -2305,14 +2327,18 @@
     ],
     "domain": "general, travel",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "transcription": "/tʃɪps/",
     "emoji": "🍟",
     "no_antonym": true,
     "sub_theme": "general",
     "levels": [
       "A0"
-    ]
+    ],
+    "variant_type": "lexical",
+    "regional_notes": {
+      "US": "In the US, the usual word is « french fries »."
+    }
   },
   {
     "id": "en:cola:noun",
@@ -2546,7 +2572,8 @@
     "region": [
       "US"
     ],
-    "regional_equivalents": [
+    "see_also": [
+      "en:takeout:noun",
       "en:takeaway:noun"
     ],
     "definitions": [
@@ -2557,7 +2584,7 @@
     ],
     "domain": "general, travel",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "transcription": "/tuː ˈɡəʊ/",
     "transcription_variants": {
       "us": "/tuː ˈɡoʊ/"
@@ -2567,7 +2594,8 @@
     "sub_theme": "meals",
     "levels": [
       "A1"
-    ]
+    ],
+    "usage_note": "In British English, say « to take away »."
   },
   {
     "id": "en:fresh:adjective",
@@ -2698,13 +2726,17 @@
     "regional_equivalents": [
       "en:bill:noun"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "no_antonym": true,
     "levels": [
       "A1"
     ],
     "sense": "restaurant-bill",
-    "sense_label": "restaurant bill"
+    "sense_label": "restaurant bill",
+    "variant_type": "lexical",
+    "regional_notes": {
+      "UK": "In the UK, the usual word is « bill »."
+    }
   },
   {
     "id": "en:fizzy-drink:noun",
@@ -2732,11 +2764,15 @@
     "regional_equivalents": [
       "en:soda:noun"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "no_antonym": true,
     "levels": [
       "A1"
-    ]
+    ],
+    "variant_type": "lexical",
+    "regional_notes": {
+      "US": "In the US, the usual word is « soda »."
+    }
   },
   {
     "id": "en:eat:noun",
@@ -2794,11 +2830,15 @@
     "theme": "food",
     "sub_theme": "snacks_sweets",
     "concept": "food.snacks_sweets.french-fries",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "levels": [
       "A1",
       "A2"
-    ]
+    ],
+    "variant_type": "lexical",
+    "regional_notes": {
+      "UK": "In the UK, the usual word is « chips »."
+    }
   },
   {
     "id": "en:takeaway:noun",
@@ -2813,8 +2853,9 @@
       "UK"
     ],
     "regional_equivalents": [
-      "en:to-go:phrase"
+      "en:takeout:noun"
     ],
+    "variant_type": "lexical",
     "transcription": "/ˈteɪk.ə.weɪ/",
     "emoji": "🥡",
     "no_antonym": true,
@@ -2828,11 +2869,14 @@
     "theme": "food",
     "sub_theme": "meals",
     "concept": "food.meals.takeaway",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "levels": [
       "A1",
       "A2"
-    ]
+    ],
+    "regional_notes": {
+      "US": "In the US, the usual word is « takeout »."
+    }
   },
   {
     "id": "en:taste:noun",

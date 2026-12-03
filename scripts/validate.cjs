@@ -276,6 +276,95 @@ function main() {
     }
   }
 
+  // Regional variety checks
+  console.log(`Checking regional variety links...`);
+  let regionalForms = null;
+  const regionalFormsPath = path.join(rootDir, 'shared', 'regional-forms.json');
+  if (fs.existsSync(regionalFormsPath)) {
+    try {
+      regionalForms = JSON.parse(fs.readFileSync(regionalFormsPath, 'utf8'));
+    } catch (err) {
+      hasError = true;
+      console.error(`\n[REGIONAL ERROR] Could not parse shared/regional-forms.json: ${err.message}`);
+    }
+  }
+  if (regionalForms && regionalForms.languages) {
+    const validRegionCodes = (language) => {
+      const langEntry = regionalForms.languages[language];
+      return new Set(Array.isArray(langEntry && langEntry.variants) ? langEntry.variants.map((v) => v.code) : []);
+    };
+
+    for (const { entry, relPath } of vocabEntriesList) {
+      const lang = entry.language;
+      const codes = validRegionCodes(lang);
+      const where = `File ${relPath} (ID: ${entry.id})`;
+
+      if (entry.region !== undefined) {
+        if (!Array.isArray(entry.region) || entry.region.length === 0) {
+          hasError = true;
+          console.error(`\n[REGIONAL ERROR] ${where}: 'region' must be a non-empty array`);
+        } else {
+          for (const code of entry.region) {
+            if (!codes.has(code)) {
+              hasError = true;
+              console.error(`\n[REGIONAL ERROR] ${where}: region '${code}' is not a valid variety for language '${lang}'`);
+            }
+          }
+        }
+      }
+
+      if (entry.regional_equivalents !== undefined) {
+        if (!Array.isArray(entry.regional_equivalents) || entry.regional_equivalents.length === 0) {
+          hasError = true;
+          console.error(`\n[REGIONAL ERROR] ${where}: 'regional_equivalents' must be a non-empty array`);
+        } else {
+          for (const targetId of entry.regional_equivalents) {
+            if (targetId === entry.id) {
+              hasError = true;
+              console.error(`\n[REGIONAL ERROR] ${where}: 'regional_equivalents' must not point to itself`);
+              continue;
+            }
+            const target = vocabIdMap.get(targetId);
+            if (!target) {
+              hasError = true;
+              console.error(`\n[REGIONAL ERROR] ${where}: regional equivalent '${targetId}' does not exist`);
+              continue;
+            }
+            if (target.entry.language !== lang) {
+              hasError = true;
+              console.error(`\n[REGIONAL ERROR] ${where}: regional equivalent '${targetId}' is in language '${target.entry.language}', expected '${lang}'`);
+            }
+            const back = Array.isArray(target.entry.regional_equivalents) ? target.entry.regional_equivalents : [];
+            if (!back.includes(entry.id)) {
+              console.warn(`[WARNING] ${where}: link to '${targetId}' is not reciprocal`);
+            }
+            const ownRegions = new Set(Array.isArray(entry.region) ? entry.region : []);
+            const targetRegions = new Set(Array.isArray(target.entry.region) ? target.entry.region : []);
+            if (ownRegions.size > 0 && targetRegions.size > 0 && [...ownRegions].some((code) => targetRegions.has(code))) {
+              console.warn(`[WARNING] ${where}: regional equivalent '${targetId}' shares a region code`);
+            }
+          }
+        }
+      }
+
+      for (const field of ['transcription_variants', 'regional_notes', 'spelling_variants', 'audio_variants']) {
+        const value = entry[field];
+        if (value === undefined) continue;
+        if (!value || typeof value !== 'object' || Array.isArray(value)) {
+          hasError = true;
+          console.error(`\n[REGIONAL ERROR] ${where}: '${field}' must be an object`);
+          continue;
+        }
+        for (const key of Object.keys(value)) {
+          if (!codes.has(key.toUpperCase())) {
+            hasError = true;
+            console.error(`\n[REGIONAL ERROR] ${where}: '${field}' key '${key}' is not a valid variety for language '${lang}'`);
+          }
+        }
+      }
+    }
+  }
+
   // Taxonomy & concept resolution checks (warnings)
   console.log(`Checking theme taxonomy and concept resolution...`);
   for (const { entry, relPath } of vocabEntriesList) {

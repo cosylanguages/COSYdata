@@ -165,6 +165,118 @@ body { background-color: var(--cosy-dict-bg); }
   }
 }
 
+/* Regional variety switcher and variant block */
+.cosy-dict-variety-switcher {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cosy-dict-badge-region {
+  background: rgba(65, 107, 73, 0.12);
+  color: var(--cosy-dict-accent, #416b49);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.cosy-dict-variety-banner {
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  border: 1px solid var(--cosy-dict-border, #e0e0e0);
+  border-left: 4px solid var(--cosy-dict-accent, #416b49);
+  border-radius: 8px;
+  background: var(--cosy-dict-card-bg, #fff);
+  font-size: 14px;
+  color: var(--cosy-dict-text, #222);
+}
+
+.cosy-dict-variety-note {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--cosy-dict-text-muted, #666);
+}
+
+.cosy-dict-variants {
+  margin: 14px 0;
+  padding: 12px 14px;
+  border: 1px solid var(--cosy-dict-border, #e0e0e0);
+  border-radius: 8px;
+  background: rgba(65, 107, 73, 0.04);
+}
+
+.cosy-dict-variants-title {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--cosy-dict-text, #222);
+}
+
+.cosy-dict-variant-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  padding: 6px 0;
+  border-top: 1px dashed var(--cosy-dict-border, #e0e0e0);
+}
+
+.cosy-dict-variant-row:first-of-type {
+  border-top: 0;
+}
+
+.cosy-dict-variant-row.is-preferred .cosy-dict-variant-word {
+  color: var(--cosy-dict-accent, #416b49);
+}
+
+.cosy-dict-variant-region {
+  min-width: 90px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--cosy-dict-text-muted, #666);
+}
+
+.cosy-dict-variant-word {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.cosy-dict-variant-ipa {
+  font-size: 13px;
+  color: var(--cosy-dict-text-muted, #666);
+}
+
+.cosy-dict-variant-add {
+  margin-left: auto;
+  padding: 4px 10px;
+  border: 1px solid var(--cosy-dict-accent, #416b49);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--cosy-dict-accent, #416b49);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cosy-dict-variant-add:hover {
+  background: var(--cosy-dict-accent, #416b49);
+  color: #fff;
+}
+
+.cosy-dict-variant-current {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--cosy-dict-text-muted, #666);
+}
+
+.cosy-dict-variant-note {
+  flex-basis: 100%;
+  font-size: 12px;
+  color: var(--cosy-dict-text-muted, #666);
+}
+
 /* Search Hero Section */
 .cosy-dict-search-hero {
   margin-bottom: 24px;
@@ -1035,4 +1147,84 @@ html[data-theme="dark"] .cosy-dict-tag-domain {
 input::placeholder, textarea::placeholder {
   color: color-mix(in srgb, currentColor 70%, transparent);
   opacity: 1;
+}
+
+/* OpenMoji graphics: unmodified SVGs, native glyph fallback. */
+.cosy-emoji-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.08em;
+  line-height: 1;
+}
+
+.cosy-emoji {
+  width: 1.25em;
+  height: 1.25em;
+  object-fit: contain;
+  vertical-align: -0.2em;
+}
+
+.cosy-emoji-native {
+  font-size: 1em;
+  line-height: 1;
+}
+
+.cosy-dict-emoji .cosy-emoji,
+.cosy-dict-wotd-emoji .cosy-emoji {
+  width: 1em;
+  height: 1em;
+}
+
+.cosy-dict-autocomplete-emoji {
+  font-size: 16px;
+}
+
+.cosy-dict-autocomplete-emoji .cosy-emoji {
+  width: 1em;
+  height: 1em;
+}
+
+[data-theme="dark"] .cosy-emoji {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+}
+
+.cosy-dict-attribution {
+  max-width: 1100px;
+  margin: 24px auto 8px;
+  padding: 0 20px;
+  font-size: 12px;
+  color: var(--cosy-dict-text-muted);
+  text-align: center;
+}
+
+.cosy-dict-attribution a {
+  color: var(--cosy-dict-accent);
+}
+
+.cosy-dict-regional-notes {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--cosy-dict-accent);
+  background: color-mix(in srgb, var(--cosy-dict-accent) 8%, transparent);
+  border-radius: 6px;
+}
+
+.cosy-dict-regional-notes-title {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cosy-dict-text-muted);
+  margin-bottom: 4px;
+}
+
+.cosy-dict-regional-note {
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.cosy-dict-regional-note-region {
+  font-weight: 700;
+  color: var(--cosy-dict-accent);
 }

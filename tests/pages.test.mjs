@@ -48,9 +48,22 @@ test('every language with vocabulary files has a page', () => {
 });
 
 test('generated pages hold no page-level styles and no sibling-repository assets', () => {
+  // Navigation links are allowed by docs/independence.md; asset URLs are not.
+  const allowedExternal = [
+    'https://cosylanguages.github.io/COSYdata',
+    'https://openmoji.org',
+    'https://creativecommons.org/licenses/by-sa/4.0/'
+  ];
+
   for (const entry of DICTIONARIES) {
     const html = pageHtml(entry.code);
     assert.ok(!html.includes('<style'), `${entry.code}: no inline stylesheet`);
-    assert.ok(!/https?:\/\/(?!cosylanguages\.github\.io\/COSYdata)/.test(html), `${entry.code}: no external URLs`);
+    for (const match of html.matchAll(/https?:\/\/[^"'\s<]+/g)) {
+      const url = match[0];
+      assert.ok(
+        allowedExternal.some((allowed) => url.startsWith(allowed)),
+        `${entry.code}: external URL ${url}`
+      );
+    }
   }
 });
