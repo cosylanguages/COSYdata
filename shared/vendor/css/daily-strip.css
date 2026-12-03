@@ -310,7 +310,101 @@
 }
 
 .daily-strip-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
     font-size: 0.88rem;
+    color: var(--cosy-color-ink-muted, #5C5957);
+}
+
+.daily-strip-meta-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    align-items: center;
+}
+
+.daily-strip-fact {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.35rem;
+    padding: 0.18rem 0.55rem;
+    border-radius: var(--cosy-radius-full, 100px);
+    background: rgba(65, 107, 73, 0.07);
+    border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.18));
+    color: var(--cosy-color-ink-soft, #4A4A4A);
+    line-height: 1.35;
+}
+
+.daily-strip-fact-label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--cosy-color-ink-muted, #5C5957);
+}
+
+.daily-strip-fact-value {
+    font-weight: 600;
+}
+
+.daily-strip-fact-ipa .daily-strip-fact-value {
+    font-family: var(--font-mono, "SFMono-Regular", Consolas, "Liberation Mono", monospace);
+    font-weight: 500;
+}
+
+.daily-strip-meta-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.daily-strip-meta-row {
+    display: grid;
+    grid-template-columns: minmax(5.6rem, max-content) 1fr;
+    gap: 0.6rem;
+    align-items: baseline;
+}
+
+.daily-strip-meta-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--cosy-color-ink-muted, #5C5957);
+}
+
+.daily-strip-meta-value {
+    color: var(--cosy-color-ink-soft, #4A4A4A);
+    line-height: 1.45;
+}
+
+.daily-strip-example {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 0.55rem 0.75rem;
+    border-radius: var(--cosy-radius-sm, 8px);
+    background: rgba(65, 107, 73, 0.05);
+}
+
+.daily-strip-example-label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--cosy-color-ink-muted, #5C5957);
+}
+
+.daily-strip-example-text {
+    color: var(--cosy-color-ink-soft, #4A4A4A);
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.daily-strip-meta-note {
+    font-size: 0.78rem;
+    font-style: italic;
     color: var(--cosy-color-ink-muted, #5C5957);
 }
 
@@ -601,6 +695,39 @@ body.theme-dark .daily-strip-definition {
 
 html[data-theme="dark"] .daily-strip-meta,
 body.theme-dark .daily-strip-meta {
+    color: #9CA3AF;
+}
+
+html[data-theme="dark"] .daily-strip-fact,
+body.theme-dark .daily-strip-fact {
+    background: rgba(143, 177, 147, 0.12);
+    border-color: rgba(143, 177, 147, 0.3);
+    color: #D6E8D9;
+}
+
+html[data-theme="dark"] .daily-strip-fact-label,
+html[data-theme="dark"] .daily-strip-meta-label,
+html[data-theme="dark"] .daily-strip-example-label,
+body.theme-dark .daily-strip-fact-label,
+body.theme-dark .daily-strip-meta-label,
+body.theme-dark .daily-strip-example-label {
+    color: #9CA3AF;
+}
+
+html[data-theme="dark"] .daily-strip-meta-value,
+html[data-theme="dark"] .daily-strip-example-text,
+body.theme-dark .daily-strip-meta-value,
+body.theme-dark .daily-strip-example-text {
+    color: #D6E8D9;
+}
+
+html[data-theme="dark"] .daily-strip-example,
+body.theme-dark .daily-strip-example {
+    background: rgba(143, 177, 147, 0.1);
+}
+
+html[data-theme="dark"] .daily-strip-meta-note,
+body.theme-dark .daily-strip-meta-note {
     color: #9CA3AF;
 }
 

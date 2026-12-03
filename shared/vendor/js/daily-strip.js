@@ -539,73 +539,68 @@
     // Meta is assembled on every render, not once at parse time: the dictionary that
     // localizes its labels arrives after the data is fetched.
     function buildMeta(item) {
-        if (!item || typeof item === 'string') return '';
-        let meta = '';
-        if (item.level) meta += `${t('strip_cefr', 'CEFR')} ${item.level.toUpperCase()}`;
-        if (item.review) {
-            if (meta) meta += ' • ';
-            meta += item.slotLevel
+        const parts = buildMetaParts(item);
+        const bits = [];
+        parts.facts.forEach(fact => {
+            bits.push(fact.label ? `${fact.label}${fact.join || ': '}${fact.value}` : fact.value);
+        });
+        parts.details.forEach(detail => {
+            bits.push(`${detail.label}: ${detail.value}`);
+        });
+        if (parts.example) {
+            bits.push(`${t('strip_example', 'Example')}: "${parts.example}"`);
+        }
+        return bits.join(' • ');
+    }
+
+    // The card used to print every fact as one long bullet-separated line. Keep the
+    // string for callers that read item.meta, but render a structured version:
+    // small facts (level, part of speech, IPA, case, pattern) on one row, the
+    // dictionary notes as labelled rows, and the example as its own quiet quote.
+    function buildMetaParts(item) {
+        if (!item || typeof item === 'string') return { facts: [], details: [], example: '' };
+        const facts = [];
+        const details = [];
+        if (item.level) facts.push({ label: t('strip_cefr', 'CEFR'), value: item.level.toUpperCase(), join: ' ' });
+        if (item.review) facts.push({
+            value: item.slotLevel
                 ? t('strip_review_for', 'Review for {level}').replace('{level}', item.slotLevel.toUpperCase())
-                : t('strip_review', 'Review');
-        }
-        if (item.pos) {
-            if (meta) meta += ' • ';
-            meta += posLabel(item.pos);
-        }
-        if (item.transcription) {
-            if (meta) meta += ' • ';
-            meta += item.transcription;
-        }
+                : t('strip_review', 'Review')
+        });
+        if (item.pos) facts.push({ value: posLabel(item.pos) });
+        if (item.transcription) facts.push({ value: item.transcription, kind: 'ipa' });
         if (item.preposition) {
-            if (meta) meta += ' • ';
             const preps = Array.isArray(item.prepositions) && item.prepositions.length > 1
                 ? item.prepositions
                 : [item.preposition];
-            meta += item.preposition === 'none'
-                ? t('strip_no_preposition', 'No preposition (direct object)')
-                : `+ ${preps.join(' / ')}`;
+            facts.push({
+                value: item.preposition === 'none'
+                    ? t('strip_no_preposition', 'No preposition (direct object)')
+                    : `+ ${preps.join(' / ')}`
+            });
         }
-        if (item.case) {
-            if (meta) meta += ' • ';
-            meta += `${t('strip_case', 'Case')}: ${item.case}`;
-        }
-        if (item.pattern) {
-            if (meta) meta += ' • ';
-            meta += `${t('strip_pattern', 'Pattern')}: ${item.pattern}`;
-        }
+        if (item.case) facts.push({ label: t('strip_case', 'Case'), value: item.case });
+        if (item.pattern) facts.push({ label: t('strip_pattern', 'Pattern'), value: item.pattern });
         if (Array.isArray(item.derivatives) && item.derivatives.length) {
-            if (meta) meta += ' • ';
-            meta += `${t('strip_derivatives', 'Derivatives')}: ${item.derivatives.join(', ')}`;
+            details.push({ label: t('strip_derivatives', 'Derivatives'), value: item.derivatives.join(', ') });
         }
         if (Array.isArray(item.antonyms) && item.antonyms.length) {
-            if (meta) meta += ' • ';
-            meta += `${t('strip_antonyms', 'Antonyms')}: ${item.antonyms.join(', ')}`;
+            details.push({ label: t('strip_antonyms', 'Antonyms'), value: item.antonyms.join(', ') });
         }
         if (Array.isArray(item.synonyms) && item.synonyms.length) {
-            if (meta) meta += ' • ';
-            meta += `${t('strip_synonyms', 'Synonyms')}: ${item.synonyms.join(', ')}`;
+            details.push({ label: t('strip_synonyms', 'Synonyms'), value: item.synonyms.join(', ') });
         }
         if (item.literal_meaning) {
-            if (meta) meta += ' • ';
-            meta += `${t('strip_literally', 'Literally')}: "${item.literal_meaning}"`;
-        }
-        if (item.example) {
-            if (meta) meta += ' • ';
-            meta += `${t('strip_example', 'Example')}: "${item.example}"`;
+            details.push({ label: t('strip_literally', 'Literally'), value: `"${item.literal_meaning}"` });
         }
         if (item.common_mistake) {
-            if (meta) meta += ' • ';
-            meta += `${t('strip_common_mistake', 'Common mistake')}: ${item.common_mistake}`;
+            details.push({ label: t('strip_common_mistake', 'Common mistake'), value: item.common_mistake });
         }
         if (Array.isArray(item.phonemes) && item.phonemes.length) {
-            if (meta) meta += ' • ';
-            meta += `${t('strip_sounds', 'Sounds')}: ${item.phonemes.join(' ')}`;
+            details.push({ label: t('strip_sounds', 'Sounds'), value: item.phonemes.join(' ') });
         }
-        if (item.tip) {
-            if (meta) meta += ' • ';
-            meta += `${t('strip_tip', 'Tip')}: ${item.tip}`;
-        }
-        return meta;
+        if (item.tip) details.push({ label: t('strip_tip', 'Tip'), value: item.tip });
+        return { facts, details, example: item.example || '' };
     }
 
     // Parts of speech come from the data in English ("adverb"); show them in the UI language.
@@ -1001,7 +996,7 @@
                 const levelNote = item.fromCalendar && item.level && !item.review && !levelInBand(item.level, this.selectedLevel)
                     ? t('strip_nearest_level', 'Nearest available level: {level}').replace('{level}', item.level)
                     : '';
-                const meta = [item.raw ? buildMeta(item.raw) : item.meta, levelNote].filter(Boolean).join(' • ');
+                const metaHTML = this.buildMetaHTML(item.raw, levelNote);
 
                 const showLevelBar = (tab.id === 'speaking' || tab.id === 'writing' || tab.id === 'tongue-twister' || item.fromCalendar);
                 const allowedLevels = this.allowedLevels();
@@ -1066,7 +1061,7 @@
                 const answerHTML = `
                     ${item.definition ? `<div class="daily-strip-definition">${this.escapeHTML(item.definition)}</div>` : ''}
                     ${hasTranslation ? `<div class="daily-strip-translation" id="${this.uniqueId}_trans_${tab.id}" hidden>${this.escapeHTML(item.translation)}</div>` : ''}
-                    ${meta ? `<div class="daily-strip-meta">${this.escapeHTML(meta)}</div>` : ''}
+                    ${metaHTML}
                     ${isVocab ? translationButtonHTML : ''}
                 `;
                 const answerBlockHTML = isVocab
@@ -1186,6 +1181,37 @@
                     });
                 }
             });
+        }
+
+        buildMetaHTML(rawItem, levelNote) {
+            const parts = rawItem ? buildMetaParts(rawItem) : { facts: [], details: [], example: '' };
+            const factsHTML = parts.facts.length
+                ? `<div class="daily-strip-meta-facts">${parts.facts.map(fact => {
+                    const kind = fact.kind ? ` daily-strip-fact-${fact.kind}` : '';
+                    const label = fact.label
+                        ? `<span class="daily-strip-fact-label">${this.escapeHTML(fact.label)}</span>`
+                        : '';
+                    return `<span class="daily-strip-fact${kind}">${label}<span class="daily-strip-fact-value">${this.escapeHTML(fact.value)}</span></span>`;
+                }).join('')}</div>`
+                : '';
+            const detailsHTML = parts.details.length
+                ? `<div class="daily-strip-meta-details">${parts.details.map(detail => `
+                    <div class="daily-strip-meta-row">
+                        <span class="daily-strip-meta-label">${this.escapeHTML(detail.label)}</span>
+                        <span class="daily-strip-meta-value">${this.escapeHTML(detail.value)}</span>
+                    </div>`).join('')}</div>`
+                : '';
+            const exampleHTML = parts.example
+                ? `<div class="daily-strip-example">
+                        <span class="daily-strip-example-label">${this.escapeHTML(t('strip_example', 'Example'))}</span>
+                        <span class="daily-strip-example-text">“${this.escapeHTML(parts.example)}”</span>
+                    </div>`
+                : '';
+            const noteHTML = levelNote
+                ? `<div class="daily-strip-meta-note">${this.escapeHTML(levelNote)}</div>`
+                : '';
+            if (!factsHTML && !detailsHTML && !exampleHTML && !noteHTML) return '';
+            return `<div class="daily-strip-meta">${factsHTML}${detailsHTML}${exampleHTML}${noteHTML}</div>`;
         }
 
         handleMarkDone() {
@@ -1317,6 +1343,7 @@
         fetchCalendarDay,
         calendarCardToItem,
         parseDailyItem,
+        buildMetaParts,
         pickItemForLevel,
         getLocalFallback,
         formatDuration,
