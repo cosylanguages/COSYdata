@@ -190,3 +190,28 @@ This pass added only 8 entries and spent the rest of its effort reading the exis
 New entries, 8: `es:hacer pellas` (B1), `es:poner los pelos de punta` (B2), `pt:fazer uma vaquinha` (B2), `pt:dar um jeito` (B1), `de:jemandem die Leviten lesen` (C1), `de:auf den Keks gehen` (B1), `el:μου τη δίνει` (B1), `el:τα βρίσκω σκούρα` (B2). Each was checked against every existing headword in its language by token overlap before being written.
 
 Entries 37,233 → 37,212 (29 duplicates merged or removed, 8 added).
+
+## Twelfth pass: definitions that restate their own headword
+
+The rule is that a definition must not contain the unit it defines, and 5,150 entries broke it — one in seven of the whole dataset. The dominant shape was a circular lead-in: `Ambicioso es quien quiere lograr grandes metas.`, `Die Lösung ist die Antwort auf ein Problem.`, `A field is an area of study or work.`, `Релевантность — это важность чего-либо в данном контексте.`
+
+Fixed in three stages, each verified by re-scanning:
+
+1. **Strip the circular lead-in** (`word + copula`), keeping the predicate: `Ambicioso es quien quiere lograr grandes metas.` → `Quien quiere lograr grandes metas.` 3,677 entries.
+2. **Widen the pattern** to hyphenated reflexives (`candidatar-se é …`), a comma after the copula (`Verantwortungsvoll ist, wer …`), and more linking verbs (`heißt`, `σημαίνει`, `signifie`, `means`). 335 entries.
+3. **Function words and verbs** (`Con indica …`, `Und verbindet …`, `Preferire una cosa a un'altra`). 62 entries.
+
+That left 1,076 entries where the word sat inside the predicate instead of at its head, and those cannot be stripped mechanically without leaving a broken sentence. They were rewritten one by one, in the entry's own language and at its level:
+
+- Spanish 20, Portuguese 7, Italian 29, French 35, Russian 17, English 118, German 75, Greek 73.
+- 39 place names whose definition was a placeholder (`Франция - башҡорт телендәге һүҙ.` "France is a word in Bashkir"; `Γεωγραφική τοποθεσία ή πόλη με το όνομα …`) now say what the place is and, for countries, its capital.
+- 13 leftovers where the word hid inside a compound (`am Leben sein` for `leben`, `ασήμι` for `ασημί`, `en que ocurre` for `en`).
+
+Two things this exposed that are worth keeping:
+
+- **Accent and compound traps.** `ασημί` and `ασήμι` are different words but the same after accent stripping; `left` hides inside `left-hand`; `всё` and `все` collapse to one form. A substring test misses these; a token test catches them.
+- **The circular shape is a template, not a one-off.** The same "X is Y" pattern appears in all fourteen languages, which means it came from one import, not from fourteen authors.
+
+Remaining: 427 entries still contain their headword. 413 of them are in the six low-resource languages (`cv` 139, `br` 104, `ba` 46, `tt` 44, `ka` 41, `hy` 39), where the definitions are short native-language paraphrases (`Күҙ менән күреү` "to see with the eyes" for `күреү` "to see"). Rewriting those by pattern would invent language, so they are listed with ids in `reports/needs-review/definitions-containing-headword-2026-12-02.md` for a native reviewer. The other 14 are now fixed.
+
+On the CEFR side, a sample of A0–A1 entries shows the definitions are short and concrete (`things that people and animals eat`, `απουσία πολέμου και ταραχής`, `Светло-красный цвет`), which is what those levels need; the entries that were not level-appropriate were the circular ones, because a circular definition tells a beginner nothing.

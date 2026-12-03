@@ -1,0 +1,472 @@
+# Definitions that still contain the headword
+
+Generated 2026-12-02. 427 entries still restate the word inside their definition.
+These are in the six low-resource languages plus a handful of leftovers elsewhere.
+They need a native reviewer: rewriting them by pattern would invent language.
+
+## ba (46)
+
+- `ba:aksa:noun` — аҡса: Тәңкәләр йәки ҡағыҙ аҡса.
+- `ba:asai:noun` — әсәй: Әсәй булған ҡатын-ҡыҙ.
+- `ba:asyu:verb` — асыу: Ябыҡ нәмәне асыу.
+- `ba:atai:noun` — атай: Атай булған ир-ат.
+- `ba:ay:noun` — ай: Төнлә күктә күренә торган ай.
+- `ba:ayak:noun` — аяҡ: Кәүҙәнең аяҡ аҫтындағы өлешө.
+- `ba:balakay:adjective` — бәләкәй: Күләме бәләкәй булған.
+- `ba:bulyu:verb` — булыу: Бар булыу, ниндәйҙер хәлдә булыу.
+- `ba:ebareu:verb` — ебәреү: Берәй нәмәне ебәреү.
+- `ba:etareu:verb` — этәреү: Берәй нәмәне үҙеңдән этәреү.
+- `ba:hagynyu:verb` — һағыныу: Берәй кешене һағыныу йәки ваҡытты юғалтыу.
+- `ba:hikereu:verb` — һикереү: Ерҙән юғарыға һикереү.
+- `ba:horau:verb` — һорау: Берәй һорау биреү йәки үтенес белдереү.
+- `ba:hung:preposition` — һуң: Берәй ваҡиғанан йәки ваҡыттан һуң.
+- `ba:ir:noun` — ир: Өйләнгән ир.
+- `ba:isheteu:verb` — ишетеү: Ҡолаҡ менән ишетеү.
+- `ba:kalyu:verb` — ҡалыу: Берәй ерҙә ҡалыу.
+- `ba:katnashyu:verb` — ҡатнашыу: Йыйылышта ҡатнашыу.
+- `ba:katyn:noun` — ҡатын: Кейәүҙәге ҡатын.
+- `ba:keshe:noun` — кеше: Бер кеше.
+- `ba:kofe:noun` — кофе: Кофе сөгендеренән яһалған ҡайнар эсемлек.
+- `ba:kureu:verb` — күреү: Күҙ менән күреү.
+- `ba:mashina:noun` — машина: Дүрт тәгәрмәсле машина.
+- `ba:rakhmat:phrase` — рәхмәт: Рәхмәт белдереү һүҙе.
+- `ba:raslau:verb` — раҫлау: Дөрөҫлөгөн раҫлау.
+- `ba:tabyu:verb` — табыу: Берәй нәмәне эҙләп табыу.
+- `ba:tanyshtyryu:verb` — таныштырыу: Яңы кеше менән таныштырыу.
+- `ba:tartyu:verb` — тартыу: Үҙеңә табан тартыу.
+- `ba:telau:verb` — теләү: Берәй нәмәне теләү.
+- `ba:tikshereu:verb` — тикшереү: Берәй нәмәне тикшереү.
+- `ba:tizh:adjective` — тиҙ: Тиҙ хәрәкәт иткән.
+- `ba:togal:adjective` — төгәл: Хатаһыҙ һәм төгәл күрһәтелгән.
+- `ba:torlo:adjective` — төрлө: Төрлө һыйфаттарға ийә булған.
+- `ba:torou:verb` — тороу: Аяҡ өҫтөндә тороу.
+- `ba:toshou:verb` — төшөү: Өҫтән аҫҡа табан хәрәкәт итеү йәки аҫҡа төшөү.
+- `ba:turahynda:preposition` — тураһында: Берәй шәхес йәки тема тураһында һүҙ барғанда.
+- `ba:uyanyu:verb` — уяныу: Йоҡонан уяныу.
+- `ba:uynau:verb` — уйнау: Уйын уйнау.
+- `ba:yabyu:verb` — ябыу: Асыҡ нәмәне ябыу.
+- `ba:yal-iteu:verb` — ял итеү: Эштән һуң ял итеү.
+- `ba:yaratyu:verb` — яратыу: Берәй кешене йәки нәмәне ныҡ яратыу.
+- `ba:yayusy:noun` — яҙыусы: Әҙәби китаптар яҙыусы.
+- `ba:yozhou:verb` — йөҙөү: Һыуҙа йөҙөү.
+- `ba:yyrlau:verb` — йырлау: Йыр йырлау.
+- `ba:yyyyu:verb` — йыйыу: Сумкаға нәмәләр йыйыу.
+- `ba:zhur:adjective` — ҙур: Күләме ҙур булған.
+
+## br (104)
+
+- `br:adorin-1:verb` — adoriñ: Karet bras pe adoriñ un den pe un dra bennak.
+- `br:arc-hant:noun` — arc'hant: Pezhioù pe bilhedoù arc'hant.
+- `br:atav-1:adverb` — atav: Atav, hep paouez.
+- `br:azezan-1:verb` — azezañ: Azezañ war ur gador.
+- `br:bezan-1:verb` — bezañ: Bezañ ez-oberiat hag en amzerioù disheñvel.
+- `br:bihan-1:adjective` — bihan: Bihan e vent pe e niver.
+- `br:blenian-1:verb` — bleniañ: Bleniañ ur c'harr.
+- `br:bras-1:adjective` — bras: Bras e vent pe e niver.
+- `br:c-hoari-1:verb` — c'hoari: C'hoari ur c'hoari pe ur sport.
+- `br:chom-1:verb` — chom: Chom en ul lec'h bennak.
+- `br:dansal-1:verb` — dañsal: Dañsal gant sonerezh.
+- `br:degas-1:verb` — degas: Degas un dra bennak gant unan.
+- `br:degouezhout-1:verb` — degouezhout: Degouezhout en ul lec'h bennak.
+- `br:den-1:noun` — den: Un den bennak.
+- `br:derc-hel-1:verb` — derc'hel: Derc'hel un dra bennak gantañ.
+- `br:deskin-1:verb` — deskiñ: Deskiñ un dra bennak nevez.
+- `br:dibab-1:verb` — dibab: Dibab un dra bennak e-touez traoù all.
+- `br:digerin-1:verb` — digeriñ: Digeriñ un dra bennak serr.
+- `br:displegan-1:verb` — displegañ: Displegañ un dra bennak d'ur strollad tud.
+- `br:distrein-1:verb` — distreiñ: Distreiñ d'al lec'h ma oad.
+- `br:dleout-1:verb` — dleout: Dleout arc'hant da unan bennak.
+- `br:dont-1:verb` — dont: Dont d'ul lec'h bennak.
+- `br:dont-da-vezan-1:verb` — dont da vezañ: Dont da vezañ un dra bennak.
+- `br:e-barzh:preposition` — e-barzh: Kaout un dra bennak e-barzh.
+- `br:echuin-1:verb` — echuiñ: Echuiñ gant un dra bennak.
+- `br:evit-1:preposition` — evit: Evit un den bennak pe evit un pal.
+- `br:ezhomm-1:verb` — ezhomm: Kaout ezhomm eus un dra bennak.
+- `br:fazi-1:adjective` — fazi: Gant ur fazi.
+- `br:gant-1:preposition` — gant: Gant un den bennak pe gant un benveg.
+- `br:gervel-1:verb` — gervel: Gervel unan bennak dre bellgomz.
+- `br:gortoz-1:verb` — gortoz: Gortoz e-pad un tamm amzer.
+- `br:gouelan-1:verb` — gouelañ: Gouelañ gant an daeroù.
+- `br:goulenn-1:verb` — goulenn: Goulenn un dra bennak digant unan bennak.
+- `br:gounit-1:verb` — gounit: Gounit ur c'hoari pe ur genstrivadeg.
+- `br:gwelet-1:verb` — gwelet: Gwelet gant an daoulagad.
+- `br:gwirian-1:verb` — gwiriañ: Gwiriañ un dra bennak.
+- `br:gwirionez:noun` — gwirionez: Ar pezh a zo reizh ha fedel e gwirionez.
+- `br:hanvalout-1:verb` — hañvalout: Hañvalout bezañ un dra bennak.
+- `br:heulian-1:verb` — heuliañ: Heuliañ reolennoù pe urzhiadoù.
+- `br:kafe:noun` — kafe: Un evaj rous tomm graet gant greun kafe.
+- `br:kanan-1:verb` — kanañ: Kanañ gant e vouezh.
+- `br:kaout-1:verb` — kaout: Kaout amzer bremañ, amzer dremenet hag amzer da zont.
+- `br:kaozeal-1:verb` — kaozeal: Kaozeal gant unan bennak.
+- `br:kas-1:verb` — kas: Kas un dra bennak da unan bennak.
+- `br:kavout-1:verb` — kavout: Kavout un dra bennak a glasker.
+- `br:kejan-1:verb` — kejañ: Kejañ gant unan bennak.
+- `br:kemer-1:verb` — kemer: Kemer un dra bennak gant e zaouarn.
+- `br:kenavo:phrase` — kenavo: Ger evit lavaret kenavo pa vaer kuit.
+- `br:kenderc-hel-1:verb` — kenderc'hel: Kenderc'hel da ober un dra bennak.
+- `br:ket-1:adverb` — ket: Ger-nac'h e brezhoneg (ne ... ket).
+- `br:klask-1:verb` — klask: Klask ober un dra bennak.
+- `br:klevet-1:verb` — klevet: Klevet gant an divskouarn.
+- `br:klevout-1:verb` — klevout: Klevout gant an divskouarn.
+- `br:koll-1:verb` — koll: Koll un dra bennak.
+- `br:kompren-1:verb` — kompren: Kompren ster un dra bennak.
+- `br:komz-1:verb` — komz: Komz gant unan bennak.
+- `br:kouezhan-1:verb` — kouezhañ: Kouezhañ d'an douar.
+- `br:kregin-1:verb` — kregiñ: Kregiñ gant un ober bennak.
+- `br:krenv-1:adjective` — kreñv: Gant ur son kreñv.
+- `br:kreskin-1:verb` — kreskiñ: Kreskiñ e ment pe e niver.
+- `br:kuitaat-1:verb` — kuitaat: Kuitaat ul lec'h bennak.
+- `br:labour:noun` — labour: Ul labour; ul lec'h evit gounit arc'hant.
+- `br:lakaat-1:verb` — lakaat: Lakaat un dra bennak en ul lec'h.
+- `br:lavarout-1:verb` — lavarout: Lavarout un dra bennak gant ar genou.
+- `br:lenn-1:verb` — lenn: Lenn gerioù skrivet.
+- `br:lidat-1:verb` — lidat: Lidat un darvoud plijus.
+- `br:liorzh:noun` — liorzh: Ul liorzh foran pe ur bastell-vro c'hlas vras en ur gêr evit an holl.
+- `br:mankout-1:verb` — mankout: Mankout an tren pe bezañ trist abalamour da unan bennak.
+- `br:mat-1:adjective` — mat: Gant perzhioù mat.
+- `br:memes-1:adjective` — memes: Ar memes tra.
+- `br:meran-1:verb` — merañ: Merañ tud pe ur stad.
+- `br:mirout-1:verb` — mirout: Mirout ul lec'h pe ur servij a-raok.
+- `br:monet-1:verb` — monet: Monet / Mont amzer bremañ hag amzer dremenet.
+- `br:mont-1:verb` — mont: Mont d'ul lec'h bennak.
+- `br:neunvial-1:verb` — neuñvial: Neuñvial en dour.
+- `br:ober-1:verb` — ober: Ober en holl furmoù pennañ.
+- `br:ober-droug-1:verb` — ober droug: Ober droug pe santout droug.
+- `br:ober-sport-1:verb` — ober sport: Ober sport evit ar yec'hed.
+- `br:oranjez-1:adjective` — orañjez: Liv ar frouezh orañjez.
+- `br:paouez-1:verb` — paouez: Paouez gant un ober bennak.
+- `br:pe-1:conjunction` — pe: Diskouez ur c'hoant pe un dibab.
+- `br:pedin-1:verb` — pediñ: Pediñ unan bennak d'un darvoud.
+- `br:pousan-1:verb` — pousañ: Pousañ un dra bennak kuit ac'hanoc'h.
+- `br:ratrean-1:verb` — ratreañ: Ratreañ traoù torret.
+- `br:redek-1:verb` — redek: Redek buan gant e dreid.
+- `br:rein-1:verb` — reiñ: Reiñ un dra bennak da unan bennak.
+- `br:respont-1:verb` — respont: Respont d'ur goulenn.
+- `br:sachan-2:verb` — sachañ: Sachañ un dra bennak davedoc'h.
+- `br:saoz-1:adjective` — saoz: Eus Bro-Saoz.
+- `br:selaou-1:verb` — selaou: Selaou ouzh un dra bennak.
+- `br:sellet-1:verb` — sellet: Sellet ouzh un dra bennak e-pad un tamm amzer.
+- `br:sellout-1:verb` — sellout: Sellout ouzh un dra bennak.
+- `br:serrin-1:verb` — serriñ: Serriñ un dra bennak digor.
+- `br:skrivan-1:verb` — skrivañ: Skrivañ gerioù war baper pe war ur skramm.
+- `br:souezhet-1:adjective` — souezhet: Bezañ souezhet gant un dra bennak na oad ket o c'hortoz.
+- `br:studian-1:verb` — studiañ: Studiañ evit deskiñ traoù.
+- `br:tad:noun` — tad: Un den hag a zo tad pe vamm.
+- `br:talvout-1:verb` — talvout: Talvout kement hag un dra bennak.
+- `br:te:noun` — te: Un evaj tomm graet gant dour ha delioù te.
+- `br:terrin-1:verb` — terriñ: Terriñ un dra bennak e meur a damm.
+- `br:tremen-1:verb` — tremen: Tremen e-biou un dra bennak.
+- `br:troc-han-1:verb` — troc'hañ: Troc'hañ un dra bennak gant ur gontell.
+- `br:vi:noun` — vi: Un dra vi lakaet gant ur yar.
+- `br:war-1:preposition` — war: Doare ha lec'h war un dra bennak.
+
+## cv (139)
+
+- `cv:acha:noun` — ача: Çамрăк этем, ача-пăча:
+- `cv:alak:noun` — алăк: Çурт кĕрмелли алăк:
+- `cv:alshalli:noun` — алшалли: Мăйра тăхăнмалли алшалли:
+- `cv:anne:noun` — анне: Анне, иң çывăх çын:
+- `cv:appa:noun` — аппа: Асли аппа:
+- `cv:arcyn:noun` — арçын: Пысăк пӳллĕ арçын:
+- `cv:ash:noun` — аш: Аш-пăш, апат-çимĕç:
+- `cv:asha:adjective` — ăшă: Çемçе, ăшă температураллă:
+- `cv:ata:noun` — атă: Çиелти ура тумтирĕ, атă:
+- `cv:atte:noun` — атте: Атте, çемье пуçĕ:
+- `cv:avtobus:noun` — автобус: Çынсене турттаракан автобус:
+- `cv:bashkir:adjective` — башкир: Башкир халăхĕн çынни:
+- `cv:bazar:noun` — базар: Япаласем сутакан базар:
+- `cv:cam:noun` — çăм: Сурăхран тухнă ăшă çăм:
+- `cv:camal:adjective` — çăмăл: Йăтма çăмăл, йивĕр мар:
+- `cv:camarta:noun` — çăмарта: Чăх тунă çăмарта:
+- `cv:cantalak:noun` — çанталăк: Урамри çанталăк:
+- `cv:cecce:noun` — çĕççĕ: Çăкăр касмалли çĕççĕ:
+- `cv:cemce:adjective` — çемçе: Хытă мар, çемçе сĕтел-пукан:
+- `cv:chashak:noun` — чашăк: Апат ямалли чашăк:
+- `cv:chavash:adjective` — чăваш: Чăваш халăхĕн çынни яки чĕлхи:
+- `cv:chechek:noun` — чечек: Илемлĕ, хитре шăшлă чечек:
+- `cv:chei:noun` — чей: Вĕри ĕçме, чей япрахĕнчен пĕçернĕ:
+- `cv:chelkhe:noun` — чĕлхе: Калаçмалли орган яки чĕлхе:
+- `cv:chirlemen:adjective` — чирлемен: Сывă, чирлемен:
+- `cv:chureche:noun` — чӳрече: Çурта çутă яракан чӳрече:
+- `cv:cinchen:postposition` — çинчен: Пĕр-пĕр çын е тема çинчен калаçнă чухне.
+- `cv:cu:noun` — çу: Çăкăр çине сăрмалли çу:
+- `cv:cul:noun` — çул: Машинсем тата çынсем утнакан çул:
+- `cv:cuntarna:adjective` — çунтарнă: Кăмакара çунтарнă çăкăр:
+- `cv:curt:noun` — çурт: Пурăнмалли вырăн, çурт-кĕрĕт:
+- `cv:cyrla:noun` — çырла: Вăрманта тухакан хĕрлĕ çырла:
+- `cv:ec:noun` — ĕç: Ĕç-хĕл, тăрăшу:
+- `cv:iem:noun` — йĕм: Ура тумтирĕ, йĕм-шалавар:
+- `cv:irkhi:adjective` — ирхи: Ирхи вăхăтра пулакан:
+- `cv:ishetme:verb` — ишĕтме: Хăлхапа ишĕтме.
+- `cv:iyta:noun` — йытă: Çурт сыхлакан йытă:
+- `cv:k-rshe:adjective` — кӳршĕ: Çывăхри кӳршĕ çурт:
+- `cv:kackhi:adjective` — каçхи: Каçхи вăхăтра пулакан:
+- `cv:kaiak:noun` — кайăк: Пĕлĕтре вĕçекен кайăк:
+- `cv:kamaka:noun` — кăмака: Çурт ăшĕнче ăшă паракан кăмака:
+- `cv:kamal:noun` — кăмăл: Çыннăн кăмăл-тĕсĕ:
+- `cv:kampa:noun` — кăмпа: Вăрманра çумăр хыççăн тухакан кăмпа:
+- `cv:karandash:noun` — карандаш: Ӳкермелли карандаш:
+- `cv:kasakla:adjective` — кăсăклă: Интереслĕ, ăслама кăсăклă:
+- `cv:kashak:noun` — кашăк: Яшка çимелли кашăк:
+- `cv:kashna:adjective` — кашнă: Ĕçлесе ывăннă, кашнă:
+- `cv:keneke:noun` — кĕнеке: Вуламалли кĕнеке:
+- `cv:khalkhi:adjective` — хальхи: Çак вăхăтри, хальхи:
+- `cv:kharakan:adjective` — хăракан: Мĕнрен те пулин хăракан:
+- `cv:khavart:adjective` — хăвăрт: Вăхăта перекетлесе хăвăрт куçакан:
+- `cv:kheraram:noun` — хĕрарăм: Пысăк пӳллĕ хĕрарăм:
+- `cv:khisep:noun` — хисеп: Шутлав, хисеп ячĕ:
+- `cv:khula:noun` — хула: Нумай çуртлă пысăк хула:
+- `cv:khyccan:postposition` — хыççăн: Пĕр-пĕр ĕç е вăхăт хыççăн.
+- `cv:khypar:noun` — хыпар: Çĕнĕтен уçăлнă хыпар:
+- `cv:kilti:adjective` — килти: Килте бар, килти кушак:
+- `cv:kukal:noun` — кукăль: Çăмарта, çĕр улми яки улма-çырла хунă кукăль:
+- `cv:kule:noun` — кӳлĕ: Шăп шывлă кӳлĕ:
+- `cv:kurak:noun` — курăк: Çĕр çинче çусланакан симĕс курăк:
+- `cv:kurma:verb` — курма: Куçпа курма.
+- `cv:kushak:noun` — кушак: Килти пĕчĕк килти кушак:
+- `cv:lasha:noun` — лаша: Утмалли тата ĕçлемелли лаша:
+- `cv:lavkka:noun` — лавкка: Çăкăр тата апат сутакан лавкка:
+- `cv:layakh-kamalla:adjective` — лайăх кăмăллă: Питĕ ушлă та лайăх кăмăллă çын:
+- `cv:mari:adjective` — мари: Мари халăхĕн çынни:
+- `cv:mashina:noun` — машина: Урампа чупакан машина:
+- `cv:mordva:adjective` — мордва: Мордва халăхĕн çынни:
+- `cv:palartna:adjective` — палăртнă: Палăртнă, йĕркеленĕ:
+- `cv:pallaman:adjective` — палламан: Паллă мар, палламан çын:
+- `cv:par:noun` — пăр: Хĕллехи сивĕ пăр:
+- `cv:park:noun` — парк: Хулари уçăлмалли парк:
+- `cv:parta:noun` — партă: Урокра лармалли партă:
+- `cv:pasar:noun` — пасар: Базар, япаласем сутакан пасар:
+- `cv:pattar:adjective` — паттăр: Хăраман, паттăр кăмăллă:
+- `cv:pecerne:adjective` — пĕçернĕ: Çу өсĕпе пĕçернĕ апат:
+- `cv:pelet:noun` — пĕлĕт: Сывлăшри шурă яки кăвак пĕлĕт:
+- `cv:perlekhi:adjective` — пĕрлехи: Пĕрле тунă, пĕрлехи ĕç:
+- `cv:pichche:noun` — пичче: Асли пичче:
+- `cv:poezd:noun` — поезд: Çул çинче куçакан поезд:
+- `cv:pula:noun` — пулă: Шывра ишекен пулă:
+- `cv:pulem:noun` — пӳлĕм: Çурт ăшĕнчи пĕлĕм, пӳлĕм:
+- `cv:puranma:verb` — пурăнма: Пĕр-пĕр вырăнта пурăнма.
+- `cv:ruchka:noun` — ручка: Тетрадре çырмалли ручка:
+- `cv:sakhar:noun` — сахар: Чейме çимелли тутлă сахар:
+- `cv:samakh:noun` — сăмах: Калаçмалли сăмах:
+- `cv:setel:noun` — сĕтел: Апат çимĕç ямалли сĕтел-пукан:
+- `cv:shalakhi:adjective` — шалахи: Çурт ăшĕнчи, шалахи вырăн:
+- `cv:shalla:noun` — шăллă: Кĕçĕн шăллă:
+- `cv:shap:adjective` — шăп: Сас-хус çук, шăп вырăн:
+- `cv:sharttan:noun` — шăрттан: Чăваш халăхĕн йăла-йĕр апачĕ, аш-пăшран тунă шăрттан:
+- `cv:stakan:noun` — стакан: Шыв ĕçмелли стакан:
+- `cv:sumka:noun` — сумка: Кĕнекесем ямалли сумка:
+- `cv:surakh:noun` — сурăх: Çăм паракан сурăх:
+- `cv:syva:adjective` — сывă: Чирлемен, сывă ӳт-пӳллĕ:
+- `cv:syvlakh:noun` — сывлăх: Çыннăн сывлăх-пурнăçĕ:
+- `cv:syvlash:noun` — сывлăш: Сывламалли таса сывлăш:
+- `cv:taparcha:noun` — тăпăрчă: Сĕтрен тунă тăпăрчă, пĕçерме юрăхлă:
+- `cv:tasa:adjective` — таса: Вараланман, тап-таса япала:
+- `cv:tasha:noun` — ташă: Уяври хитре ташă:
+- `cv:tavan:adjective` — тăван: Çывăх, тăван çын яки чĕлхе:
+- `cv:tavar:noun` — тăвар: Апата хушмалли тăвар:
+- `cv:tavarla:adjective` — тăварлă: Тăвар хушнă, тăварлă шӳрпе:
+- `cv:teleyle:adjective` — телейлĕ: Çутă кăмăллă, телейлĕ çын:
+- `cv:tep:adjective` — тĕп: Тĕп, чи пĕлтерĕшлĕ:
+- `cv:teres:adjective` — тĕрĕс: Йăнăшсăр, тĕрĕс каланă:
+- `cv:tirpeyle:adjective` — тирпейлĕ: Йĕркеллĕ, таса та тирпейлĕ:
+- `cv:tulashri:adjective` — тулашри: Урамри, çурт тулашри:
+- `cv:tus:noun` — тус: Çывăх, шанчăклă тус-эш:
+- `cv:tutar:adjective` — тутар: Тутар халăхĕн çынни:
+- `cv:tutla:adjective` — тутлă: Çиме питĕ юрăхлă, тутлă апат:
+- `cv:ucalav:noun` — уçăлав: Сывлăшри уçăлав:
+- `cv:ucamla:adjective` — уçăмлă: Ăнланма çăмăл, уçăмлă:
+- `cv:uiakh:noun` — уйăх: Каçхи пĕлĕтре çутăртакан уйăх:
+- `cv:ukca:noun` — укçа: Япала туянмалли укçа:
+- `cv:ulma:noun` — улма: Йывăç çинчи улма-çырла:
+- `cv:uram:noun` — урам: Çуртсем хушшинчи урам:
+- `cv:usal:adjective` — усал: Çынсене усал тăвакан:
+- `cv:uyav:noun` — уяв: Савăнăçлă уяв кунĕ:
+- `cv:uyram:adjective` — уйрăм: Уйрăм ларакан, уйрăм çурт:
+- `cv:valli:postposition` — валли: Пĕр-пĕр çын е япала валли, тĕллевпе.
+- `cv:vayla:adjective` — вăйлă: Кăра, вăйлă, хăватлă:
+- `cv:velosiped:noun` — велосипед: Урапа яракан велосипед:
+- `cv:verenne:adjective` — вĕреннĕ: Пĕлӳ илнĕ, вĕреннĕ çын:
+- `cv:vyras:adjective` — вырăс: Вырăс халăхĕн çынни:
+- `cv:y-ce:adjective` — йӳçĕ: Лимон пек яки йӳçĕ тĕслĕ:
+- `cv:yal:noun` — ял: Çынсем пурăнакан пĕчĕк ял:
+- `cv:yalanakh:adverb` — яланах: Ĕмĕрĕпех, яланах.
+- `cv:yanash:adjective` — йăнăш: Тĕрĕс мар, йăнăш тунă:
+- `cv:yaprakh:noun` — япрах: Йывăç çинче çусланакан симĕс япрах:
+- `cv:yashka:noun` — яшка: Аш-пăшпа пĕçернĕ вĕри яшка:
+- `cv:yatla:adjective` — ятлă: Ят бар, ятлă кĕнеке:
+- `cv:yra:adjective` — ырă: Кам-ха бĕр çынна пулăшакан, ырă кăмăллă:
+- `cv:yukhanshyv:noun` — юханшыв: Пысăк куçакан шыв, юханшыв:
+- `cv:yultash:noun` — юлташ: Пĕрле ĕçлекен яки утнакан юлташ:
+- `cv:yumakh:noun` — юмах: Ачасемшăн калакан юмах:
+- `cv:yur:noun` — юр: Хĕлле çуйăнкан шурă юр:
+- `cv:yura:noun` — юрă: Сасăпа юрламалли юрă:
+- `cv:yyvar:adjective` — йывăр: Ăнланма йынăш яки тума йывăр:
+
+## de (1)
+
+- `de:leben:verb` — leben: Sein Zuhause an einem Ort haben; am Leben sein.
+
+## el (1)
+
+- `el:asimi:adjective` — ασημί: Χρώμα σαν του μετάλλου που λέγεται ασήμι.
+
+## en (6)
+
+- `en:america:noun` — America: the United States, in North America
+- `en:card:noun` — card: a plastic card from a bank used for paying
+- `en:left:adverb` — left: towards the left-hand side
+- `en:on-the-left:phrase` — on the left: situated on the left-hand side
+- `en:on-the-right:phrase` — on the right: situated on the right-hand side
+- `en:right:adverb` — right: towards the right-hand side
+
+## es (1)
+
+- `es:en:preposition` — en: Indica el lugar donde está algo o el tiempo en que ocurre.
+
+## fr (2)
+
+- `fr:le-plus:adverb` — le plus: Au degré le plus élevé.
+- `fr:sucre:adjective` — sucré: Qui contient du sucre ou en a le goût.
+
+## hy (39)
+
+- `hy:14byllk:noun` — ղեկավար: Կազմակերպության կամ թիմի ղեկավար:
+- `hy:ancnel:verb` — անցնել: Անցնել ինչ-որ բանի կողքով կամ հաջողել քննության ժամանակ:
+- `hy:anhrazhesht:adjective` — անհրաժեշտ: Անհրաժեշտ ինչ-որ բան անելու համար:
+- `hy:ashkhatank:noun` — աշխատանք: Աշխատանք, տեղ փող աշխատելու համար:
+- `hy:aygi:noun` — այգի: Հանրային այգի կամ մեծ կանաչ տարածք քաղաքում, որը հասանելի է բոլորին:
+- `hy:bardzr:adjective` — բարձր: Միջինից բարձր մակարդակի:
+- `hy:berel:verb` — բերել: Ինչ-որ բան բերել մի տեղից:
+- `hy:by3nrx:adjective` — երիտասարդական: Երիտասարդական էներգիայով լի:
+- `hy:catsr:adjective` — ցածր: Միջինից ցածր մակարդակի:
+- `hy:chisht:adjective` — ճիշտ: Ճիշտ; համապատասխան:
+- `hy:dnel:verb` — դնել: Ինչ-որ բան դնել մի տեղում:
+- `hy:dzo:noun` — ձու: Հավի ձու:
+- `hy:eghbayr:noun` — եղբայր: Տղա քույր-եղբայր:
+- `hy:grel:verb` — գրել: Բառեր գրել թղթի կամ էկրանի վրա:
+- `hy:gtnel:verb` — գտնել: Բացահայտել կամ գտնել ինչ-որ բան:
+- `hy:hacheli:adjective` — հաճելի: Հաճելի կամ բարի:
+- `hy:hangist:adjective` — հանգիստ: Հանգիստ; ոչ անհանգստացած կամ լարված:
+- `hy:heranal:verb` — հեռանալ: Հեռանալ մի տեղից:
+- `hy:hetevel:verb` — հետևել: Հետևել կանոններին կամ հրահանգներին:
+- `hy:hivand:adjective` — հիվանդ: Ոչ առողջ; հիվանդ:
+- `hy:karo-cel:verb` — կառուցել: Ինչ-որ բան կառուցել, զարգացնել ժամանակի ընթացքում:
+- `hy:khorovats:noun` — խորոված: Հայկական խորոված միս:
+- `hy:kin:noun` — կին: Ամուսնացած կին:
+- `hy:kuyr:noun` — քույր: Աղջիկ քույր-եղբայր:
+- `hy:linel:verb` — լինել: Գոյություն ունենալ, լինել որևէ վիճակում:
+- `hy:mekena:noun` — մեքենա: Չորս անիվով մեքենա:
+- `hy:mets:adjective` — մեծ: Մեծ չափերով կամ քանակով:
+- `hy:o-nenal:verb` — ունենալ: Ինչ-որ բան ունենալ:
+- `hy:och:pronoun` — ոչ: Ժխտական բառ (ոչ/չ)։
+- `hy:ogtagortsel:verb` — օգտագործել: Ինչ-որ բան օգտագործել որոշակի նպատակով:
+- `hy:phl76:adjective` — կեղծ: Ոչ իրական; կեղծ դատողությունների վրա հիմնված:
+- `hy:pokr:adjective` — փոքր: Փոքր չափերով կամ քանակով:
+- `hy:pordzel:verb` — փորձել: Փորձել ինչ-որ բան անել:
+- `hy:sharo-nakel:verb` — շարունակել: Շարունակել ինչ-որ բան անել առանց կանգ առնելու:
+- `hy:sksel:verb` — սկսել: Գործունեություն սկսել:
+- `hy:sovorakan:adjective` — սովորական: Բնական կամ սովորական; ոչ հատուկ:
+- `hy:stanal:verb` — ստանալ: Ընդունել, ստանալ կամ դառնալ:
+- `hy:sto-gel:verb` — ստուգել: Ուսումնասիրել կամ ստուգել ինչ-որ բան:
+- `hy:zgal:verb` — զգալ: Ֆիզիկական կամ հուզական վիճակ զգալ:
+
+## ka (41)
+
+- `ka:12fxqm9:verb` — გვერდის ავლით: სირთულისთვის ან დაბრკოლებისთვის გონივრულად გვერდის ავლით
+- `ka:1thq5ah:verb` — შეფერხება: რაიმეს პროგრესის გაძნელება ან შეფერხება
+- `ka:1w231mf:adjective` — ირიბი: არა პირდაპირი; ირიბი; არა ღია.
+- `ka:1xnmej:adjective` — ბუნდოვანი: გაურკვეველი; ბუნდოვანი და ცუდად განსაზღვრული.
+- `ka:1z4m3i:adjective` — ახალგაზრდული: ახალგაზრდული ენერგიით სავსე.
+- `ka:7hq8ay:verb` — დამოკიდებულება: რაიმეთი განსაზღვრა ან მასზე დამოკიდებულება
+- `ka:adgoma:verb` — ადგომა: ლოგინიდან ადგომა.
+- `ka:ageba:verb` — აღება: რაიმეს ხელში აღება ან გამოყენება.
+- `ka:avadmqopi:adjective` — ავადმყოფი: არა ჯანსაღი; ავადმყოფი.
+- `ka:bagi:noun` — ბაღი: საჯარო ბაღი ან დიდი გამწვანებული ადგილი ქალაქში, რომელიც ყველასთვის ხელმისაწვდომია.
+- `ka:chalageba:verb` — ჩალაგება: ნივთების ჩანთაში ჩალაგება მოგზაურობისთვის.
+- `ka:chveulebrivi:adjective` — ჩვეულებრივი: ჩვეულებრივი ან ნორმალური; არა სპეციალური.
+- `ka:dabali:adjective` — დაბალი: საშუალოზე დაბალი დონის.
+- `ka:dabruneba:verb` — დაბრუნება: უკან დაბრუნება სადმე.
+- `ka:datsqeba:verb` — დაწყება: საქმიანობის დაწყება.
+- `ka:didi:adjective` — დიდი: დიდი ზომის ან რაოდენობის.
+- `ka:gagrdzeleba:verb` — გაგრძელება: რაიმეს კეთების გაგრძელება შეუჩერებლად.
+- `ka:gagzavna:verb` — გაგზავნა: რაიმეს გაგზავნა ვინმესთან.
+- `ka:gaksna:verb` — გახსნა: დახურული რაიმეს გახსნა.
+- `ka:gamoqeneba:verb` — გამოყენება: რაიმეს გამოყენება მიზნისთვის.
+- `ka:gavla:verb` — გავლა: რაიმეს გვერდით გავლა ან გამოცდის ჩაბარება.
+- `ka:magali:adjective` — მაღალი: საშუალოზე მაღალი სიმაღლის.
+- `ka:mankana:noun` — მანქანა: ოთხბორბლიანი მანქანა.
+- `ka:martva:verb` — მართვა: სატრანსპორტო საშუალების მართვა.
+- `ka:mgzavroba:verb` — მგზავრობა: რეგულარული მგზავრობა სახლსა და სამუშაოს შორის.
+- `ka:migeba:verb` — მიღება: რაიმეს მიღება ან გახდომა.
+- `ka:mitsola:verb` — მიწოლა: რაიმეს მიწოლა თქვენგან შორს.
+- `ka:momzadeba:verb` — მომზადება: საკვების მომზადება.
+- `ka:motana:verb` — მოტანა: რაიმეს თან მოტანა.
+- `ka:patara:adjective` — პატარა: პატარა ზომის ან რაოდენობის.
+- `ka:qureba:verb` — ყურება: რაიმესთვის ყურება გარკვეული დროით.
+- `ka:r4yojx:verb` — მოხმობა: რაიმეს მოხმობა ან მასზე მითითება, როგორც ავტორიტეტზე
+- `ka:sachiro:adjective` — საჭირო: საჭირო რაღაცის გასაკეთებლად.
+- `ka:sheketeba:verb` — შეკეთება: გატეხილი რაიმეს შეკეთება.
+- `ka:shemotsmeba:verb` — შემოწმება: რაიმეს დათვალიერება ან შემოწმება.
+- `ka:stsori:adjective` — სწორი: სწორი; შესაბამისი.
+- `ka:tareba:verb` — ტარება: ტანსაცმლის ტარება ტანზე.
+- `ka:tbili:adjective` — თბილი: სასიამოვნოდ თბილი; გაცხელებული.
+- `ka:tsasvla:verb` — წასვლა: ადგილიდან წასვლა.
+- `ka:tskhovreba:verb` — ცხოვრება: ადგილზე ცხოვრება.
+- `ka:xsxvcn:verb` — გამორიცხვა: რაიმეს წინასწარ თავიდან აცილება ან გამორიცხვა
+
+## pt (1)
+
+- `pt:em:preposition` — em: Indica o lugar onde está algo ou o tempo em que ocorre.
+
+## ru (2)
+
+- `ru:dlya:preposition` — для: Предлог для указания назначения предмета.
+- `ru:vsyo:pronoun` — всё: Все предметы или вся имеющаяся информация.
+
+## tt (44)
+
+- `tt:achu:verb` — ачу: Ябык нәрсәне ачу.
+- `tt:ai:noun` — ай: Төнлә күктә күренә торган ай.
+- `tt:avyrtu:verb` — авырту: Авырту китерү.
+- `tt:bulu:verb` — булу: Бар булу, ниндидер хәлдә булу.
+- `tt:etaru:verb` — этәрү: Берәр нәрсәне үзеңнән этәрү.
+- `tt:iozu:verb` — йөзү: Суда йөзү.
+- `tt:ir:noun` — ир: Өйләнгән ир.
+- `tt:ishetu:verb` — ишетү: Колак белән ишетү.
+- `tt:kalu:verb` — калу: Берәр җирдә калу.
+- `tt:katnashu:verb` — катнашу: Җыелышта катнашу.
+- `tt:kechkena:adjective` — кечкенә: Күләме кечкенә булган.
+- `tt:khatyn:noun` — хатын: Кияүдәге хатын.
+- `tt:kofe:noun` — кофе: Кофе чөгендереннән ясалган кайнар эчемлек.
+- `tt:kuru:verb` — күрү: Күз белән күрү.
+- `tt:mai:noun` — май: Сөттән ясала торган май.
+- `tt:oshatu:verb` — ошату: Берәр нәрсәне ошату.
+- `tt:rakhmat:noun` — рәхмәт: Рәхмәт белдерү сүзе.
+- `tt:rasem-yasau:verb` — рәсем ясау: Каләм белән рәсем ясау.
+- `tt:raslau:verb` — раслау: Дөреслеген раслау.
+- `tt:sagynu:verb` — сагыну: Берәр кешене сагыну яки вакытны югалту.
+- `tt:sikeru:verb` — сикерү: Җирдән югарыга сикерү.
+- `tt:song:postposition` — соң: Берәр вакыйгадан яки вакыттан соң.
+- `tt:sorau:verb` — сорау: Берәр сорау бирү яки үтенес белдерү.
+- `tt:tabu:verb` — табу: Берәр нәрсәне эзләп табу.
+- `tt:tanyshtyru:verb` — таныштыру: Яңа кеше белән таныштыру.
+- `tt:tartu:verb` — тарту: Үзеңә таба тарту.
+- `tt:telau:verb` — теләү: Берәр нәрсәне теләү.
+- `tt:tiksheru:verb` — тикшерү: Берәр нәрсәне тикшерү.
+- `tt:tiz:adjective` — тиз: Тиз хәрәкәт иткән.
+- `tt:togal:adjective` — төгәл: Хатасыз һәм төгәл күрсәтелгән.
+- `tt:torle:adjective` — төрле: Төрле сыйфатларга ия булган.
+- `tt:toru:verb` — тору: Аяк өстендә тору.
+- `tt:turynda:postposition` — турында: Берәр шәхес яки тема турында сүз барганда.
+- `tt:uinau:verb` — уйнау: Уйын уйнау.
+- `tt:utyru:verb` — утыру: Урындыкта яки җирдә утыру.
+- `tt:uyanu:verb` — уяну: Йокыдан уяну.
+- `tt:yabu:verb` — ябу: Ачык нәрсәне ябу.
+- `tt:yal-itu:verb` — ял итү: Эштән соң ял итү.
+- `tt:yaratu:verb` — ярату: Берәр кешене яки нәрсәне нык ярату.
+- `tt:yazuchy:noun` — язучы: Әдәби китаплар язучы.
+- `tt:zhibaru:verb` — җибәрү: Берәр нәрсәне җибәрү.
+- `tt:zhyrlau:verb` — җырлау: Җыр җырлау.
+- `tt:zhyyu:verb` — җыю: Сумкага нәрсәләр җыю.
+- `tt:zur:adjective` — зур: Күләме зур булган.
+
