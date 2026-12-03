@@ -34,3 +34,11 @@ whether the dictionary should lemmatise it as `τρώω το συκώτι κάπ
 - Bashkir `Бер ҡул менән төйөн бәйләнмәй` —
   `/ˈber qul mɪˈnæn tʏˈjøn bæjlænˈmæj/` (vowel quality in `төйөн` and the
   stress pattern).
+
+## Third batch
+
+- Tatar `баш вату` — `/bɑʃ vɑˈtu/` (final vowel reduction).
+- Tatar `чебеннән фил ясау` — `/t͡ɕɪbɪnˈnæn fil jɑˈsɑu/` (the affricate and
+  the vowel in the second syllable).
+- Bashkir `Бер ҡаҙыҡҡа ике ат бәйләнмәй` —
+  `/ber qɑðɯqˈqɑ iˈkɪ ɑt bæjlænˈmæj/` (the `ҙ` reflex and vowel length).

@@ -142,3 +142,17 @@ Another 27 entries, chosen for what a B1–B2 learner actually meets rather than
 The Georgian `en el quinto pino` row first landed in a `city` theme, which exists in `shared/themes.json` but not in `schemas/themes.json`; validation caught it and it now sits under `travel/places_destinations`. The same trap applies to `money`: it has no `general` sub-theme, only `banking`, `finance`, `payments` and `legal-english`.
 
 Entries 37,150 → 37,177. The four new low-resource transcriptions were added to `reports/needs-review/idioms-2026-12-02-transcriptions.md`.
+
+## Ninth pass: third idiom batch
+
+28 more entries, again checked against the store first. Six candidates already existed (`quedarse de piedra`, `die Katze im Sack kaufen`, `das ist nicht mein Bier`, `pagar o pato`, `κάνω τα στραβά μάτια`) and were left alone.
+
+- Spanish 7: `no dar abasto` (B2), `pasarlo bomba` (B1), `estar como una cabra` (B2), `salirse con la suya` (B2), `tener la mosca detrás de la oreja` (C1), `irse de la lengua` (B2), `a duras penas` (B2).
+- German 6: `etwas unter den Tisch kehren`, `die Flinte ins Korn werfen`, `jemandem auf den Schlips treten`, `etwas durch die Blume sagen`, `jemandem einen Korb geben`, `den Vogel abschießen` (all B2).
+- Portuguese 6: `dar o braço a torcer` (C1), `estar entre a espada e a parede` (C1), `puxar a brasa à sua sardinha` (C1), `ir por água abaixo` (B2), `ter a faca e o queijo na mão` (C1), `fazer orelhas moucas` (C1).
+- Greek 6: `βάζω νερό στο κρασί μου` (C1), `τα λέω έξω από τα δόντια` (C1), `είναι άλλου παπά ευαγγέλιο` (C1), `έχω το πάνω χέρι` (B2), `βάζω την ουρά στα σκέλια` (C1), `βάζω το χέρι μου στη φωτιά` (C1).
+- Tatar 2: `баш вату` (B2), `чебеннән фил ясау` (B2), both from the Tatar phraseology list cited earlier. Bashkir 1: `Бер ҡаҙыҡҡа ике ат бәйләнмәй` (B2), from the Bashkir proverbs wikibook.
+
+The empty-ID failure came back for the six Greek rows (a slug built from a Greek headword is empty). Rather than fix it silently a third time, the rule is now written into `AGENTS.md` together with the two theme traps, so the next pass starts from it.
+
+Entries 37,177 → 37,205.

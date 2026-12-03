@@ -67,3 +67,8 @@ For policies, sources, domain rules, allowed forms, counting rules, and parity t
 - Add a bullet under "Unreleased" in `CHANGELOG.md` (counts of entries changed/added/removed).
 - PR description must contain: what changed with counts, the exact commands run and their result, sources used, and the list of items left in `reports/needs-review/`.
 - If the task is too large to finish safely, finish a coherent part, say precisely what is left, and stop. Do not leave the repo failing validation.
+
+## Gotchas found while adding idioms
+- **Theme source of truth for validation is `schemas/themes.json`, not `shared/themes.json`.** They differ: `city` exists only in `shared/themes.json`, so an entry themed `city` fails `validate`. `money` has no `general` sub-theme in the schema — only `banking`, `finance`, `payments`, `legal-english`.
+- **IDs for non-Latin scripts must be transliterated.** A slug built from a Greek, Cyrillic, Georgian or Armenian headword collapses to an empty string and produces `el::idiom`, which fails the id pattern. Follow the existing convention (`ru:zanoza-v-zadnitse`, `el:kano-tin-papia`, `ka:asjer-gazome-da-ertkhel-gacheri`).
+- **Idiom definitions must not contain the headword**, and examples should contain it (or a natural inflected core). Check both before writing; `test:quality` only catches the "definition equals word" case.
