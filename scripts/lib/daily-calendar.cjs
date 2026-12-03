@@ -69,6 +69,20 @@ function wordDefinition(e) {
 }
 const LEVELS_ALL = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
+// Nouns, adjectives and adverbs share one card shape and one set of quality rules. `word` keeps the
+// mixed pool; `noun` and `adjective` are the split slots the COSYdata homepage mounts.
+function collectWordEntries(lang, forms) {
+  const out = [];
+  for (const f of vocabFiles(lang)) {
+    for (const e of entriesOf(f.file)) {
+      const level = String(e.level || '').toUpperCase();
+      if (forms.includes(e.form) && LEVELS_ALL.includes(level)) out.push({ entry: e, level, meta: {} });
+    }
+  }
+  markTemplates(out);
+  return out;
+}
+
 const SLOTS = {
   idiom: {
     levels: ['A2', 'B1', 'B2', 'C1', 'C2'],
@@ -112,15 +126,7 @@ const SLOTS = {
   word: {
     levels: LEVELS_ALL,
     collect(lang) {
-      const out = [];
-      for (const f of vocabFiles(lang)) {
-        for (const e of entriesOf(f.file)) {
-          const level = String(e.level || '').toUpperCase();
-          if (WORD_POS.includes(e.form) && LEVELS_ALL.includes(level)) out.push({ entry: e, level, meta: {} });
-        }
-      }
-      markTemplates(out);
-      return out;
+      return collectWordEntries(lang, WORD_POS);
     },
     // Automatic quality rules; editorial exclusions live in daily/<lang>/calendar/exclude.json
     eligible(e, level, meta) {
@@ -152,6 +158,20 @@ const SLOTS = {
       return c;
     }
   }
+};
+
+// The homepage's Daily vocabulary shows the four parts separately. They reuse the word card and rules.
+SLOTS.noun = {
+  levels: LEVELS_ALL,
+  collect(lang) { return collectWordEntries(lang, ['noun']); },
+  eligible: SLOTS.word.eligible,
+  card: SLOTS.word.card
+};
+SLOTS.adjective = {
+  levels: LEVELS_ALL,
+  collect(lang) { return collectWordEntries(lang, ['adjective']); },
+  eligible: SLOTS.word.eligible,
+  card: SLOTS.word.card
 };
 
 // ---- phrasal-verb slot -------------------------------------------------------------------------------------

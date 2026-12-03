@@ -23,7 +23,6 @@
     const COSY_PLATFORM_DAILY_BASE = 'https://cosylanguages.github.io/COSYplatform/data/daily/';
 
     const COSY_PRACTICE_BASE = 'https://cosylanguages.github.io/COSYpractice/';
-    const COSY_TOOLS_DAILY_URL = 'https://cosylanguages.github.io/COSYtools/practice/daily/';
     const COSY_HUB_DATA_BASE = 'https://cosylanguages.github.io/COSYlanguages/data/daily/';
     const COSY_DAILY_BOARD_URL = 'https://cosylanguages.github.io/COSYlanguages/daily/';
 
@@ -44,11 +43,12 @@
         writing: { id: 'writing', label: 'Writing Prompt', labelKey: 'strip_tab_writing', icon: '✍️' },
         fact: { id: 'fact', label: 'Fun Fact', labelKey: 'strip_tab_fact', icon: '💡' },
         word: { id: 'word', label: 'Word of the Day', labelKey: 'strip_tab_word', icon: '📖', calendar: 'word' },
+        noun: { id: 'noun', label: 'Noun of the Day', labelKey: 'strip_tab_noun', icon: '📖', calendar: 'noun' },
+        adjective: { id: 'adjective', label: 'Adjective of the Day', labelKey: 'strip_tab_adjective', icon: '🎨', calendar: 'adjective' },
         idiom: { id: 'idiom', label: 'Idiom of the Day', labelKey: 'strip_tab_idiom', icon: '💬', calendar: 'idiom' },
-        'phrasal-verb': { id: 'phrasal-verb', label: 'Phrasal Verb of the Day', labelKey: 'strip_tab_phrasal_verb', icon: '🔗', calendar: 'phrasal-verb', toolsLabel: '🔗 Drill it in COSYtools', toolsKey: 'strip_tools_phrasal' },
-        // verbs COSYtools can drill; `toolsLabel` swaps the footer link for one into the COSYtools Daily page
-        verb: { id: 'verb', label: 'Verb of the Day', labelKey: 'strip_tab_verb', icon: '🔤', calendar: 'verb', toolsLabel: '🛠️ Conjugate it in COSYtools', toolsKey: 'strip_tools_conjugate' },
-        'verb-prep': { id: 'verb-prep', label: 'Verb + Preposition', labelKey: 'strip_tab_verb_prep', icon: '🧩', calendar: 'verb-prep', toolsLabel: '🎯 Guess the preposition in COSYtools', toolsKey: 'strip_tools_preposition' },
+        'phrasal-verb': { id: 'phrasal-verb', label: 'Phrasal Verb of the Day', labelKey: 'strip_tab_phrasal_verb', icon: '🔗', calendar: 'phrasal-verb' },
+        verb: { id: 'verb', label: 'Verb of the Day', labelKey: 'strip_tab_verb', icon: '🔤', calendar: 'verb' },
+        'verb-prep': { id: 'verb-prep', label: 'Verb + Preposition', labelKey: 'strip_tab_verb_prep', icon: '🧩', calendar: 'verb-prep' },
         'tongue-twister': { id: 'tongue-twister', label: 'Tongue Twister', labelKey: 'strip_tab_tongue_twister', icon: '👅' }
     };
     const TABS_CONFIG = ['speaking', 'writing', 'fact'].map(id => TAB_REGISTRY[id]);
@@ -216,7 +216,7 @@
         const pair = (a, b) => (odd ? [b, a] : [a, b]);
         if (selectedLevel === 'b1-b2') return pair('B1', 'B2');
         if (selectedLevel === 'c1-c2') return pair('C1', 'C2');
-        if (slot === 'word' || slot === 'verb' || slot === 'verb-prep') return selectedLevel === 'a2' ? ['A2'] : pair('A0', 'A1');
+        if (slot === 'word' || slot === 'noun' || slot === 'adjective' || slot === 'verb' || slot === 'verb-prep') return selectedLevel === 'a2' ? ['A2'] : pair('A0', 'A1');
         return ['A2'];
     }
 
@@ -280,7 +280,7 @@
             review: Boolean(c.review),
             slotLevel: c.slot_level || pick.level
         };
-        if (slot === 'word') {
+        if (slot === 'word' || slot === 'noun' || slot === 'adjective') {
             // "la gare", "l'orage": no space after an elided article
             const article = c.article ? c.article + (/['’]$/.test(c.article) ? '' : ' ') : '';
             item.text = article + c.word;
@@ -298,22 +298,6 @@
         return item;
     }
 
-
-    // General-course writing cards carry an activity key; the chip shows a readable label for it.
-    const WRITING_ACTIVITY_LABELS = {
-        describe: '🎨 Describe',
-        narrate: '📖 Tell a story',
-        inform: '📰 Inform',
-        persuade: '⚖️ Persuade',
-        explain: '🔍 Explain',
-        instruct: '🧭 Give instructions',
-        summarise: '🗂️ Summarise',
-        review: '⭐ Review',
-        'personal-message': '✉️ Personal message',
-        'formal-message': '📧 Formal message',
-        'creative-writing': '✨ Creative writing',
-        journal: '📔 Journal'
-    };
 
     // General-course speaking cards carry an activity key; the chip shows a readable label for it.
     const ACTIVITY_LABELS = {
@@ -339,17 +323,6 @@
         adults: 'adult', adult: 'adult',
         seniors: 'senior', senior: 'senior'
     };
-
-    // The switcher's public values match the site-wide preference in js/core/audience.js.
-    // "all" is the neutral default and maps to an empty card audience, which the ranking
-    // treats as suitable for everyone.
-    const AUDIENCE_OPTIONS = [
-        { value: 'all', labelKey: 'strip_audience_all', label: 'Everyone' },
-        { value: 'children', labelKey: 'strip_audience_children', label: 'Children' },
-        { value: 'teens', labelKey: 'strip_audience_teens', label: 'Teens' },
-        { value: 'adults', labelKey: 'strip_audience_adults', label: 'Adults' },
-        { value: 'seniors', labelKey: 'strip_audience_seniors', label: 'Seniors' }
-    ];
 
     function audiencePreference(audience) {
         const map = {
@@ -672,8 +645,6 @@
         renderShell() {
             const currentStreak = getUnifiedStreak();
             const isDoneToday = isPracticeDoneToday();
-            const todaySchedule = getTodaySchedule();
-            const challengeUrl = `${COSY_PRACTICE_BASE}#daily-challenge`;
             const doneCount = this.tabs.filter(tab => isTabDone(tab.id)).length;
             const progressPct = this.tabs.length ? Math.round((doneCount / this.tabs.length) * 100) : 0;
 
@@ -694,10 +665,6 @@
                             </svg>
                             <span class="daily-strip-progress-text">${doneCount}/${this.tabs.length}</span>
                         </div>
-                        <a href="${challengeUrl}" class="daily-strip-challenge-pill" title="${this.escapeHTML(t('strip_challenge_title', 'COSYpractice Daily Challenge: {topic}').replace('{topic}', this.scheduleLabel(todaySchedule)))}">
-                            <span class="daily-strip-challenge-icon">${todaySchedule.icon}</span>
-                            <span class="daily-strip-challenge-text">${this.escapeHTML(t('strip_today', 'Today:'))} <strong>${this.escapeHTML(this.scheduleLabel(todaySchedule))}</strong></span>
-                        </a>
                         <div class="daily-strip-streak" title="${this.escapeHTML(t('strip_streak_title', 'Your current practice streak across COSYpractice and COSYlanguages'))}">
                             🔥 <span class="daily-strip-streak-count">${currentStreak}</span> ${this.escapeHTML(t('strip_streak_days', 'day streak'))}
                         </div>
@@ -735,7 +702,7 @@
                         </div>
                     `).join('')}
                 </div>
-                ${this.container.getAttribute('data-directory') === 'true' ? '<div class="daily-strip-directory" data-daily-directory data-compact="true" data-self="languages"></div>' : ''}
+                ${this.container.getAttribute('data-directory') === 'true' ? `<div class="daily-strip-directory" data-daily-directory data-compact="true" data-self="languages"${this.container.getAttribute('data-directory-exclude') ? ` data-exclude="${this.escapeHTML(this.container.getAttribute('data-directory-exclude'))}"` : ''}></div>` : ''}
             `;
             this.mountDirectory();
         }
@@ -768,10 +735,8 @@
                 }
             });
 
-            // The site-wide audience engine announces a change. Ignore the event this
-            // component fired itself; its own click handler reloads the prompts.
+            // The site-wide audience engine announces a change; reload the prompts for the new age.
             document.addEventListener('cosyAudienceChanged', () => {
-                if (this._settingAudience) return;
                 const next = resolveAudience(this.container);
                 if (next === this.audience) return;
                 this.audience = next;
@@ -879,14 +844,10 @@
             this.bandGuide = await fetchBandGuide(this.lang);
         }
 
-        // Tab and schedule labels are resolved at render time, not at module load: the
-        // i18n engine fills the dictionary asynchronously, after this file is parsed.
+        // Tab labels are resolved at render time, not at module load: the i18n engine
+        // fills the dictionary asynchronously, after this file is parsed.
         tabLabel(tab) {
             return tab.labelKey ? t(tab.labelKey, tab.label) : tab.label;
-        }
-
-        scheduleLabel(schedule) {
-            return schedule.labelKey ? t(schedule.labelKey, schedule.label) : schedule.label;
         }
 
         activityLabel(map, prefix, key) {
@@ -900,26 +861,6 @@
         clampLevelToLanguage() {
             this.selectedLevel = clampLevel(this.selectedLevel, this.allowedLevels());
             return this.selectedLevel;
-        }
-
-        audienceValue() {
-            return audiencePreference(this.audience);
-        }
-
-        // The switcher writes the same key as the site-wide audience engine, so a choice
-        // made here also updates the audience attributes and any other page that reads it.
-        setAudience(value) {
-            const next = ['all', 'children', 'teens', 'adults', 'seniors'].includes(value) ? value : 'all';
-            // The site-wide engine calls the neutral choice "default"; the switcher calls it "all".
-            const stored = next === 'all' ? 'default' : next;
-            this._settingAudience = true;
-            try {
-                const api = typeof window !== 'undefined' && window.COSY && window.COSY.Audience;
-                if (api && typeof api.setAudience === 'function') api.setAudience(stored);
-                else localStorage.setItem('cosy_audience_preference', stored);
-            } catch (e) { /* storage blocked */ }
-            this.audience = next === 'all' ? '' : (AUDIENCE_ALIASES[next] || '');
-            this._settingAudience = false;
         }
 
         // Panel chrome (Level:, Prep, Speak, words, Follow-up questions, ...) follows the
@@ -947,8 +888,8 @@
                         this.categoryData[config.id] = parseDailyItem(calendarCardToItem(pick, config.calendar));
                         continue;
                     }
-                    if (config.id === 'word') {
-                        // the word tab has no legacy list to fall back on
+                    if (config.id === 'word' || config.id === 'noun' || config.id === 'adjective') {
+                        // these tabs have no legacy list to fall back on
                         this.categoryData[config.id] = parseDailyItem(null);
                         continue;
                     }
@@ -969,27 +910,6 @@
                 }
                 this.categoryData[config.id] = parseDailyItem(rawItem);
             }
-        }
-
-        ownerLink(tab) {
-            const lang = encodeURIComponent(this.lang);
-            if (tab.id === 'speaking' || tab.id === 'writing') {
-                return { url: `${COSY_PRACTICE_BASE}#daily-challenge`, label: t('strip_open_practice', 'Practice in COSYpractice') };
-            }
-            if (tab.id === 'fact') {
-                return { url: 'https://cosylanguages.github.io/COSYlanguages/', label: t('strip_open_languages', 'Explore COSYlanguages') };
-            }
-            if (tab.id === 'tongue-twister') {
-                return { url: 'https://cosylanguages.github.io/COSYplatform/profile.html', label: t('strip_open_platform', 'Open COSYplatform') };
-            }
-            if (tab.id === 'word' || tab.id === 'idiom') {
-                return { url: 'https://cosylanguages.github.io/COSYdata/', label: t('strip_open_data', 'Open COSYdata') };
-            }
-            return {
-                url: `${COSY_TOOLS_DAILY_URL}?lang=${lang}`,
-                label: t(tab.toolsKey || 'strip_open_tools', tab.toolsLabel || 'Drill it in COSYtools'),
-                title: t('strip_tools_title', 'Open today\'s verb in the COSYtools Daily page')
-            };
         }
 
         renderContent() {
@@ -1029,36 +949,14 @@
                     </div>
                 ` : '';
 
-                // Only the prompt tabs have age-tagged content. A host that pins data-audience
-                // has already chosen the audience, so the switcher is not shown there.
-                const pinnedAudience = (this.container.getAttribute('data-audience') || '').toLowerCase();
-                const showAudienceBar = (tab.id === 'speaking' || tab.id === 'writing')
-                    && !AUDIENCE_ALIASES[pinnedAudience];
-                const activeAudience = this.audienceValue();
-                const audienceSelectId = `${this.uniqueId}_audience_${tab.id}`;
-                const audienceBarHTML = showAudienceBar ? `
-                    <div class="daily-strip-audience-bar" role="group" aria-label="${this.escapeHTML(t('strip_audience_filter', 'Audience filter'))}">
-                        <label class="daily-strip-audience-label" for="${audienceSelectId}">${this.escapeHTML(t('strip_audience', 'For:'))}</label>
-                        <span class="daily-strip-audience-control">
-                            <select id="${audienceSelectId}" class="daily-strip-audience-select" data-audience-select aria-label="${this.escapeHTML(t('strip_audience_filter', 'Audience filter'))}">
-                                ${AUDIENCE_OPTIONS.map((option) => `
-                                    <option value="${option.value}"${activeAudience === option.value ? ' selected' : ''}>${this.escapeHTML(t(option.labelKey, option.label))}</option>
-                                `).join('')}
-                            </select>
-                        </span>
-                    </div>
-                ` : '';
-
-                // Writing keeps the word target and the time limit; speaking keeps the speaking
-                // timer. The prompt carries the task, so exam, part, task and genre are not chips.
+                // Writing shows only the word target and the time limit; speaking keeps the
+                // speaking timer. The prompt carries the task, so exam, part, task and genre
+                // are not chips.
                 const chips = [];
                 const isSpeaking = tab.id === 'speaking';
                 const isWriting = tab.id === 'writing';
-                // A0-A1 writing drops the time limit and the self-check list.
-                const isBeginnerWriting = isWriting && levelInBand(item.level, 'a0-a1');
                 // General-course cards practise the skill for its own sake: show the activity instead of an exam.
                 if (isSpeaking && !item.exam && item.activity) chips.push(`<span class="daily-strip-chip daily-strip-chip-activity">${this.escapeHTML(this.activityLabel(ACTIVITY_LABELS, 'strip_activity_', item.activity))}</span>`);
-                if (isWriting && !item.exam && item.activity) chips.push(`<span class="daily-strip-chip daily-strip-chip-activity">${this.escapeHTML(this.activityLabel(WRITING_ACTIVITY_LABELS, 'strip_writing_activity_', item.activity))}</span>`);
                 if (isSpeaking && item.speakSeconds) chips.push(`<span class="daily-strip-chip">🗣️ ${this.escapeHTML(chrome.speak)} ${this.escapeHTML(formatDuration(item.speakSeconds))}</span>`);
                 if (isWriting && (item.wordMin || item.wordMax)) {
                     const target = item.wordMin && item.wordMax
@@ -1066,7 +964,7 @@
                         : `${item.wordMin || item.wordMax}+ ${chrome.words}`;
                     chips.push(`<span class="daily-strip-chip">📝 ${this.escapeHTML(target)}</span>`);
                 }
-                if (isWriting && item.writeMinutes && !isBeginnerWriting) chips.push(`<span class="daily-strip-chip">⏱️ ${this.escapeHTML(item.writeMinutes)} min</span>`);
+                if (isWriting && item.writeMinutes) chips.push(`<span class="daily-strip-chip">⏱️ ${this.escapeHTML(item.writeMinutes)} min</span>`);
                 const chipsHTML = chips.length ? `<div class="daily-strip-chips">${chips.join('')}</div>` : '';
 
                 // Both prompt tabs can carry follow-ups: speaking answers them aloud, writing uses them to extend the draft.
@@ -1080,7 +978,9 @@
                 ` : '';
 
                 const isVocab = Boolean(tab.calendar);
-                const audienceFallback = showAudienceBar && this.audience
+                // The age is chosen outside the strip (data-audience or the site-wide preference),
+                // so say when the nearest card is tagged for a different age.
+                const audienceFallback = this.audience
                     && item.audience.length && !item.audience.includes(this.audience)
                     ? t('strip_audience_fallback', 'No card for this age at this level yet, so this is the closest match.')
                     : '';
@@ -1103,11 +1003,10 @@
                     ? `<button type="button" class="daily-strip-reveal-btn" data-target="${answerId}" aria-expanded="${this.recall ? 'false' : 'true'}" aria-label="${this.escapeHTML(this.recall ? t('strip_show_answer', 'Show answer') : t('strip_hide_answer', 'Hide answer'))}" title="${this.escapeHTML(this.recall ? t('strip_show_answer', 'Show answer') : t('strip_hide_answer', 'Hide answer'))}">${this.recall ? `👁️ ${this.escapeHTML(t('strip_show_answer', 'Show answer'))}` : `🙈 ${this.escapeHTML(t('strip_hide_answer', 'Hide answer'))}`}</button>`
                     : '';
                 const tabDone = isTabDone(tab.id);
-                const owner = this.ownerLink(tab);
                 const speakText = [item.text, item.definition].filter(Boolean).join('. ').slice(0, 500);
 
                 panel.innerHTML = `
-                    ${audienceBarHTML || levelBarHTML ? `<div class="daily-strip-filters">${audienceBarHTML}${levelBarHTML}</div>` : ''}
+                    ${levelBarHTML ? `<div class="daily-strip-filters">${levelBarHTML}</div>` : ''}
                     ${chipsHTML}
                     <div class="daily-strip-content-main">
                         <p class="daily-strip-prompt">${item.emoji ? `<span class="daily-strip-emoji" aria-hidden="true">${this.escapeHTML(item.emoji)}</span> ` : ''}${this.escapeHTML(item.text)}</p>
@@ -1123,13 +1022,6 @@
                             <button type="button" class="daily-strip-card-done ${tabDone ? 'completed' : ''}" data-done-tab="${tab.id}" aria-pressed="${tabDone}">${tabDone ? `✓ ${this.escapeHTML(t('strip_card_done', 'Done'))}` : `○ ${this.escapeHTML(t('strip_card_mark_done', 'Mark done'))}`}</button>
                             <button type="button" class="daily-strip-next-btn" data-next-tab>${this.escapeHTML(t('strip_next', 'Next'))} →</button>
                         </div>
-                        ${owner ? `
-                        <div class="daily-strip-actions-right">
-                            <a href="${owner.url}" class="daily-strip-practice-link" title="${this.escapeHTML(owner.title || owner.label)}">
-                                ${this.escapeHTML(owner.label)} <span class="daily-strip-ext-icon">↗</span>
-                            </a>
-                        </div>
-                        ` : ''}
                     </div>
                 `;
 
@@ -1149,21 +1041,6 @@
                             }
                         });
                     });
-                }
-
-                // Bind the audience select: the same key as the site-wide audience engine, so the
-                // choice follows the visitor to the rest of the site.
-                if (showAudienceBar) {
-                    const audienceSelect = panel.querySelector('.daily-strip-audience-select');
-                    if (audienceSelect) {
-                        audienceSelect.addEventListener('change', async (e) => {
-                            const newAudience = e.target.value;
-                            if (!newAudience || newAudience === this.audienceValue()) return;
-                            this.setAudience(newAudience);
-                            await this.loadAllCategories();
-                            this.renderContent();
-                        });
-                    }
                 }
 
                 // Bind translation toggle button
@@ -1307,20 +1184,6 @@
                     doneBtn.textContent = t('strip_mark_done', 'Mark done today');
                 }
             }
-
-            const challengePill = this.container.querySelector('.daily-strip-challenge-pill');
-            if (challengePill) {
-                const todaySchedule = getTodaySchedule();
-                const dcLast = localStorage.getItem('dc_last_completed');
-                const todayStr = getTodayKey();
-                if (dcLast === todayStr) {
-                    challengePill.classList.add('completed');
-                    challengePill.innerHTML = `
-                        <span class="daily-strip-challenge-icon">✓</span>
-                        <span class="daily-strip-challenge-text">${this.escapeHTML(t('strip_today', 'Today:'))} <strong>${this.escapeHTML(this.scheduleLabel(todaySchedule))}</strong> ${this.escapeHTML(t('strip_completed', 'completed'))}</span>
-                    `;
-                }
-            }
         }
 
         // Public: switch the strip's language (used by hosts that offer their own language picker).
@@ -1392,7 +1255,6 @@
         getLocalFallback,
         formatDuration,
         DAILY_SCHEDULE,
-        AUDIENCE_OPTIONS,
         AUDIENCE_ALIASES,
         audiencePreference,
         resolveAudience,

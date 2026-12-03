@@ -137,13 +137,13 @@ after reviewing the new findings.
 
 ## Daily vocabulary
 
-`index.html` shows "Today in the dictionary": the word, verb, verb + preposition, phrasal verb and
-idiom of the day. This repository owns that vocabulary; the other daily elements live where they
-belong and the page links out to them.
+`index.html` shows "Today in the dictionary": the noun, verb, adjective and idiom of the day. This
+repository owns that vocabulary; the other daily elements live where they belong and the page links
+out to them.
 
 | Element | Owner |
 |---|---|
-| Word, verb, verb + preposition, phrasal verb and idiom of the day | COSYdata (`daily/<lang>/calendar/<slot>/YYYY-MM.json`, `daily/<lang>/idioms.json`) |
+| Noun, verb, adjective and idiom of the day | COSYdata (`daily/<lang>/calendar/<slot>/YYYY-MM.json`, `daily/<lang>/idioms.json`) |
 | Speaking and writing prompts, Daily Challenge | [COSYpractice](https://github.com/cosylanguages/COSYpractice) |
 | Fun fact and the hub daily strip | [COSYlanguages](https://github.com/cosylanguages/COSYlanguages) |
 | Cultural spotlights | [COSYevents](https://github.com/cosylanguages/COSYevents) |

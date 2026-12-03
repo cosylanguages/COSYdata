@@ -102,7 +102,7 @@
   <script src="./shared/vendor/js/daily-strip.js" defer></script>
   <script src="./shared/vendor/js/daily-directory.js" defer></script>
   <script>
-    // "Today in the dictionary": word, verb, verb + preposition, phrasal verb and idiom of the day. Which languages and slots exist comes from
+    // "Today in the dictionary": noun, verb, adjective and idiom of the day. Which languages and slots exist comes from
     // daily/calendar-config.json, so adding a language there adds it to this picker. If the strip script or the
     // config is unavailable the whole section stays hidden and the page works as before.
     async function initToday() {
@@ -117,7 +117,7 @@
         config = await res.json();
       } catch (err) { return; }
 
-      const slotOrder = ['word', 'verb', 'verb-prep', 'phrasal-verb', 'idiom'];
+      const slotOrder = ['noun', 'verb', 'adjective', 'idiom'];
       const langsFor = (slot) => (config[slot] && config[slot].languages) || [];
       const langs = Array.from(new Set(slotOrder.reduce((all, slot) => all.concat(langsFor(slot)), [])));
       if (!langs.length) return;

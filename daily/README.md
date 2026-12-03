@@ -6,7 +6,7 @@ This directory contains standardized, static daily content strips for language l
 
 COSYdata holds **vocabulary only**, so what lives here is what the dictionary generates or still backs:
 
-- `calendar/<slot>/YYYY-MM.json`: the dictionary-backed idiom and word of the day (see below). This is the current source.
+- `calendar/<slot>/YYYY-MM.json`: the dictionary-backed noun, verb, adjective and idiom of the day (see below). This is the current source.
 - `idioms.json` (legacy): the original hand-written idiom lists. The strip uses them only for languages that have no idiom
   calendar yet; they will go once those languages have reviewed calendars.
 
@@ -65,6 +65,8 @@ Each day carries a ready-to-show card, so a client needs one small request (abou
 |---|---|---|
 | `idiom` | `vocabulary/<lang>/<level>/idioms.json` (or `idiom.json` where the plural file is empty) | word, definition, example, `literal_meaning`, emoji |
 | `word` | nouns, adjectives and adverbs from every vocabulary file (verbs are kept for a verb-of-the-day slot) | word, pos, definition, example, article, gender, IPA (only real IPA), emoji |
+| `noun` | nouns from every vocabulary file; same quality rules as `word` | same card as `word`, with `pos: "noun"` |
+| `adjective` | adjectives from every vocabulary file; same quality rules as `word` | same card as `word`, with `pos: "adjective"` |
 | `verb` | dictionary verbs that COSYtools can conjugate | word (lemma), `level` (the verb's own level), definition, example, IPA, emoji, `slot_level` and `review` |
 | `verb-prep` | dictionary verbs with governance data in COSYtools (preposition or case) | same card plus `preposition`/`prepositions`, `pattern`, `case` and `common_mistake`; `slot_level` and `review` mark a card drawn below the slot level |
 | `phrasal-verb` | `vocabulary/<lang>/<level>/phrasal_verbs.json` | word (without "to"), definition, example, IPA, emoji, up to 2 `synonyms`, `tool` (the COSYtools page for the verb, e.g. `en-verb-prep:wake up`) |
@@ -74,7 +76,7 @@ Each day carries a ready-to-show card, so a client needs one small request (abou
   dictionary on every run, a retired ID is re-pointed through `shared/id-aliases.json`, and a pick that is no
   longer eligible (entry removed, newly excluded, failing a quality rule) is replaced.
 - **Picking:** deterministic (slot, language, level, date); no repeat within min(90, pool/2) days at a level.
-- **Quality rules (`scripts/lib/daily-calendar.cjs`, shared by the build and the validator).** For `word`:
+- **Quality rules (`scripts/lib/daily-calendar.cjs`, shared by the build and the validator).** For `word`, `noun` and `adjective`:
   a single lexeme; a real definition (12+ characters, not the word or the example); an example that uses the word and
   is not a quotation of it; an emoji at A0-A2; not a template stub (a definition or example identical across 3+ headwords
   once the headword is masked, e.g. "Terme désignant X."); not a fragment of a longer phrase ("as in caveat emptor").
@@ -99,9 +101,10 @@ Each day carries a ready-to-show card, so a client needs one small request (abou
   and examples shorter than 15 characters; the card must show the expression in a real sentence.
 - **Hand edits:** `daily/<lang>/calendar/overrides.json`, `{"<slot>": {"2026-12-25": {"B1": "<entry id>"}}}`.
 - **Languages and levels:** only slots/languages in `daily/calendar-config.json` are built. A level whose eligible
-  pool is below `minPool` (15 for `word`, 15 for `verb`, 30 for `verb-prep`) is skipped, because it would repeat too often;
+  pool is below `minPool` (15 for `word`, `noun` and `adjective`, 15 for `verb`, 30 for `verb-prep`) is skipped, because it would repeat too often;
   clients fall back to the nearest published level and say so. Today: `idiom` en, fr, it, ru (A2-C2);
-  `word` en, fr, it, ru, el (A0-C2); `phrasal-verb` en (A2-C1, minPool 55); `verb` en, fr, it, ru, el, de;
+  `word` en, fr, it, ru, el (A0-C2); `noun` en, fr, it, ru, el, de; `adjective` en, fr, it, ru, el, de
+  (levels below a 15-entry pool are skipped); `phrasal-verb` en (A2-C1, minPool 55); `verb` en, fr, it, ru, el, de;
   `verb-prep` en (A1-C2), fr (A0-C2), it (A1-C2), el (A1-C2).
   The advanced `word` pools are thin (16-23 entries for C1), so a C1 word repeats within a 30-day month. Publishing the
   level with a few repeats is more useful than omitting C1 and showing the nearest level instead; the repeat gap is still

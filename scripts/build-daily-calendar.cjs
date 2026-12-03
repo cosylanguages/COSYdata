@@ -2,7 +2,7 @@
 /**
  * Builds the dictionary-backed daily calendars for the COSY daily strip.
  *
- *   daily/<lang>/calendar/<slot>/YYYY-MM.json      slots: idiom, word   (see scripts/lib/daily-calendar.cjs)
+ *   daily/<lang>/calendar/<slot>/YYYY-MM.json      slots: see scripts/lib/daily-calendar.cjs
  *
  * One entry per CEFR level per day. Each day carries a small card payload (word, definition, example, ...)
  * so clients make one tiny request instead of loading a vocabulary file.
@@ -20,7 +20,7 @@
  *    A level whose eligible pool is smaller than minPool is skipped (it would repeat too often); clients fall
  *    back to the nearest published level. Add a language after reviewing its pools.
  *
- * Usage: node scripts/build-daily-calendar.cjs [--from YYYY-MM-DD] [--months N] [--lang xx] [--slot idiom|word]
+ * Usage: node scripts/build-daily-calendar.cjs [--from YYYY-MM-DD] [--months N] [--lang xx] [--slot <name>]
  *        Defaults: first day of the current month, 14 months, every configured slot and language.
  */
 'use strict';
