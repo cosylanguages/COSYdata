@@ -125,14 +125,13 @@
         Array.prototype.forEach.call(picker.querySelectorAll('button'), (b) => {
           b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === code));
         });
+        if (host.__dailyStripInstance && host.__dailyStripInstance.destroy) host.__dailyStripInstance.destroy();
         host.innerHTML = '';
         host.setAttribute('data-lang', code);
         host.setAttribute('data-slots', slotOrder.filter((slot) => langsFor(slot).indexOf(code) > -1).join(','));
         host.setAttribute('data-compact', 'true');
-        host.setAttribute('data-title', 'Daily vocabulary');
         host.setAttribute('data-directory', 'true');
         host.setAttribute('data-directory-self', 'data');
-        host.setAttribute('data-directory-exclude', 'platform');
         host.__dailyStripInstance = new window.COSY_DailyStrip(host);
       }
 

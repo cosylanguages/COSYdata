@@ -11,10 +11,13 @@
 (function () {
     'use strict';
 
-    // Chrome labels come from data/ui/<lang>.json through window.t(). The English
-    // literal stays as the fallback: sibling repositories load this file without the
-    // i18n engine, and a missing key must degrade to English, not to an empty label.
+    // Chrome labels follow the language the strip is practising, not the interface
+    // language. The dictionary is fetched from data/ui/<lang>.json and cached for the
+    // session; English literals remain the last-resort fallback. `dailyUi` is null
+    // until the fetch settles, so the first paint can use window.t() if a host has it.
+    let dailyUi = null;
     const t = (key, fallback) => {
+        if (dailyUi) return dailyUi[key] || fallback;
         const value = (typeof window !== 'undefined' && window.t) ? window.t(key) : '';
         return value || fallback;
     };
@@ -24,6 +27,7 @@
 
     const COSY_PRACTICE_BASE = 'https://cosylanguages.github.io/COSYpractice/';
     const COSY_HUB_DATA_BASE = 'https://cosylanguages.github.io/COSYlanguages/data/daily/';
+    const COSY_UI_BASE = 'https://cosylanguages.github.io/COSYlanguages/data/ui/';
     const COSY_DAILY_BOARD_URL = 'https://cosylanguages.github.io/COSYlanguages/daily/';
 
     // A failed calendar fetch is remembered only for the life of the page. Caching it
@@ -206,6 +210,40 @@
             return data;
         } catch (err) {
             return null;
+        }
+    }
+
+    // The strip's own chrome (tabs, Level:, Follow-up questions, Listen, Mark done,
+    // Hide answer) is translated from the dictionary of the language being practised.
+    // The five interface languages have a full data/ui dictionary; the other daily
+    // languages fall back to data/daily/<lang>/strip-ui.json, then to the English
+    // literals in this file.
+    const UI_DICTIONARY_LANGS = ['en', 'fr', 'it', 'ru', 'el'];
+    async function fetchUiDictionary(lang) {
+        const cacheKey = `cosy_strip_ui_v2_${lang}`;
+        try {
+            const cached = sessionStorage.getItem(cacheKey);
+            if (cached) return JSON.parse(cached);
+        } catch (e) {
+            // Ignore sessionStorage access errors
+        }
+
+        try {
+            const url = UI_DICTIONARY_LANGS.includes(lang)
+                ? `${COSY_UI_BASE}${lang}.json`
+                : `${COSY_HUB_DATA_BASE}${lang}/strip-ui.json`;
+            const res = await fetch(url, { cache: 'no-cache' });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const data = await res.json();
+            if (!data || typeof data !== 'object') return {};
+            try {
+                sessionStorage.setItem(cacheKey, JSON.stringify(data));
+            } catch (e) {
+                // Ignore storage quota errors
+            }
+            return data;
+        } catch (err) {
+            return {};
         }
     }
 
@@ -643,17 +681,40 @@
             this.track = ['general', 'exam'].includes(trk) ? trk : '';
             this.categoryData = {};
             this.bandGuide = null;
+            this.destroyed = false;
             this.uniqueId = 'ds_' + Math.random().toString(36).substring(2, 9);
             this.init();
         }
 
+        destroy() {
+            this.destroyed = true;
+        }
+
         async init() {
-            this.renderShell();
-            this.bindEvents();
-            await this.loadBandGuide();
-            await this.loadAllCategories();
-            this.renderContent();
-            this.updateStreakUI();
+            const ready = await this.loadDailyUi();
+            if (this.destroyed) return;
+            if (ready) {
+                this.renderShell();
+                this.bindEvents();
+                await this.loadBandGuide();
+                if (this.destroyed) return;
+                await this.loadAllCategories();
+                if (this.destroyed) return;
+                this.renderContent();
+                this.updateStreakUI();
+            } else {
+                // A language switch landed while this dictionary was loading; the
+                // newer reload owns the first paint. Keep the shared listeners alive.
+                this.bindEvents();
+            }
+        }
+
+        async loadDailyUi() {
+            const lang = this.lang;
+            const dict = await fetchUiDictionary(lang);
+            if (this.destroyed || this.lang !== lang) return false;
+            dailyUi = dict;
+            return true;
         }
 
         // Resolved per render: the constructor runs before the dictionary is loaded.
@@ -732,8 +793,9 @@
             const slot = this.container.querySelector && this.container.querySelector('[data-daily-directory]');
             const dir = typeof window !== 'undefined' && window.COSY_DailyDirectory;
             if (slot && dir && typeof dir.renderCompact === 'function') {
-                // The directory's headings follow the interface language, not the
-                // language the prompts are practising, so its slot stays unpinned.
+                // The directory is part of the daily box, so its heading follows the
+                // language being practised, not the interface language.
+                slot.setAttribute('data-lang', this.lang);
                 dir.renderCompact(slot);
             }
         }
@@ -763,20 +825,13 @@
             });
 
             // The i18n engine announces a switch as cosyLanguageChanged; cosy:langchange is
-            // the older name other pages still fire. Either one relabels the chrome in place.
+            // the older name other pages still fire. A host with its own daily-language
+            // picker pins data-lang and owns the strip; otherwise the strip follows.
             const onLanguageChanged = async (e) => {
                 if (this.container.getAttribute('data-lang')) return;
                 const newLang = (e.detail && e.detail.lang) || localStorage.getItem('cosy.pinnedLang') || 'en';
-                if (newLang === this.lang) {
-                    this.renderShell();
-                    this.bindDomEvents();
-                    this.renderContent();
-                    this.updateStreakUI();
-                    return;
-                }
+                if (newLang === this.lang) return;
                 this.lang = newLang;
-                this.renderShell();
-                this.bindDomEvents();
                 await this.reloadForLang();
                 this.updateStreakUI();
             };
@@ -883,12 +938,11 @@
         }
 
         // Panel chrome (Level:, Prep, Speak, words, Follow-up questions, ...) follows the
-        // interface language. The band guide's chrome is written in the language being
-        // practised, so it is only a fallback for hosts that embed the strip with no UI
-        // dictionary of their own.
+        // language being practised. A language without a data/ui dictionary falls back
+        // to its band-guide chrome, then to the English literals.
         chrome() {
             const c = (this.bandGuide && this.bandGuide.chrome) || {};
-            const ui = key => t(key, '');
+            const ui = key => (dailyUi && dailyUi[key]) || '';
             return {
                 level: ui('strip_level') || c.level || 'Level:',
                 speak: ui('strip_speak') || c.speak || 'Speak', words: ui('strip_words') || c.words || 'words',
@@ -1039,7 +1093,6 @@
                             ${hasTranslation && !isVocab ? translationButtonHTML : ''}
                             ${speakText ? `<button type="button" class="daily-strip-listen-btn" data-speak="${this.escapeHTML(speakText)}">🔊 ${this.escapeHTML(t('strip_listen', 'Listen'))}</button>` : ''}
                             <button type="button" class="daily-strip-card-done ${tabDone ? 'completed' : ''}" data-done-tab="${tab.id}" aria-pressed="${tabDone}">${tabDone ? `✓ ${this.escapeHTML(t('strip_card_done', 'Done'))}` : `○ ${this.escapeHTML(t('strip_card_mark_done', 'Mark done'))}`}</button>
-                            <button type="button" class="daily-strip-next-btn" data-next-tab>${this.escapeHTML(t('strip_next', 'Next'))} →</button>
                         </div>
                     </div>
                 `;
@@ -1132,17 +1185,6 @@
                         window.speechSynthesis.speak(utterance);
                     });
                 }
-
-                const nextBtn = panel.querySelector('.daily-strip-next-btn');
-                if (nextBtn) {
-                    nextBtn.addEventListener('click', () => {
-                        const index = this.tabs.findIndex(itemTab => itemTab.id === tab.id);
-                        const next = this.tabs[(index + 1) % this.tabs.length];
-                        this.switchTab(next.id);
-                        const nextTabBtn = this.container.querySelector(`#${this.uniqueId}_tab_${next.id}`);
-                        if (nextTabBtn) nextTabBtn.focus();
-                    });
-                }
             });
         }
 
@@ -1210,6 +1252,7 @@
             if (!code || code === this.lang) return Promise.resolve();
             this.lang = code;
             this.container.setAttribute('data-lang', code);
+            dailyUi = null;
             return this.reloadForLang();
         }
 
@@ -1217,12 +1260,15 @@
             const stored = localStorage.getItem(`cosy.dailyLevel.${this.lang}`);
             if (stored) this.selectedLevel = stored;
             this.clampLevelToLanguage();
-            const langBadge = this.container.querySelector('.daily-strip-lang-badge');
-            if (langBadge) langBadge.textContent = this.lang.toUpperCase();
-            this.mountDirectory();
+            if (!await this.loadDailyUi() || this.destroyed) return;
+            this.renderShell();
+            this.bindDomEvents();
             await this.loadBandGuide();
+            if (this.destroyed) return;
             await this.loadAllCategories();
+            if (this.destroyed) return;
             this.renderContent();
+            this.updateStreakUI();
         }
 
         escapeHTML(str) {
@@ -1263,6 +1309,7 @@
         pickCalendarCard,
         fetchCategoryData,
         fetchBandGuide,
+        fetchUiDictionary,
         getDoneTabs,
         isTabDone,
         markTabDone,

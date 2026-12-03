@@ -437,8 +437,7 @@
 }
 
 .daily-strip-listen-btn,
-.daily-strip-card-done,
-.daily-strip-next-btn {
+.daily-strip-card-done {
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
@@ -454,8 +453,7 @@
     transition: all var(--cosy-transition-fast, 0.15s ease);
 }
 .daily-strip-listen-btn:hover,
-.daily-strip-card-done:hover,
-.daily-strip-next-btn:hover {
+.daily-strip-card-done:hover {
     background: var(--cosy-color-sage-light, #E8F0E9);
     border-color: var(--cosy-color-sage, #416B49);
 }
@@ -466,7 +464,6 @@
 }
 .daily-strip-listen-btn:focus-visible,
 .daily-strip-card-done:focus-visible,
-.daily-strip-next-btn:focus-visible,
 .daily-strip-all-link:focus-visible {
     outline: none;
     box-shadow: var(--focus-ring, 0 0 0 3px rgba(65, 107, 73, 0.4));
