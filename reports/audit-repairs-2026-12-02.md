@@ -89,3 +89,14 @@ An example sentence reused by two entries means at least one of them does not co
 - A derivative term that pointed at the merged `judgment` entry still spelled `judgement`, and the same entry listed that derivative twice; both fixed.
 
 Remaining shared examples: 19 in Chuvash, 1 in Tatar, 1 in Armenian, where rewriting needs a native speaker (logged for review). After the pass: entries 37,129 → 37,114, all 11 suites and `npm run validate` pass.
+
+## Fifth pass: placeholder definitions and stray English
+
+Scanning definitions for English function words in entries whose language is not English, and for Latin-script glosses inside Georgian, Greek and Armenian definitions, found three blocks of import damage.
+
+- **49 Portuguese entries had `Termo para <english word>.` as their definition** — English, tautological, and useless in a Portuguese dictionary. All 49 now carry a real Portuguese definition written for that word (`bolsa` → "Saco pequeno com alças, usado para transportar objetos pessoais.", `frigorífico` → "Eletrodoméstico que mantém os alimentos frios.", `relógio` → "Instrumento que indica as horas."). `porque` was also spelled `porquê` and used as a `pronoun` with the example `Porquê estudas português?`; it is now `porque`, an `adverb`, with `Porque estudas português?`. `como` became an `adverb` for the same reason.
+- **108 Georgian, Greek and Armenian definitions ended in an English gloss in parentheses** (`… (grapple with)`, `… (encapsulate)`), the trace of a bilingual import. The native part already defines the word, so the English gloss was removed.
+- **3 entries had their definition entirely in English**: Spanish `jardín`, German `Garten`, Portuguese `jardim`. Each now has a definition in its own language.
+- **13 single-word entries typed `phrase`** were retyped to their real part of speech: `Delhi` (noun), Italian `c'è` (verb), `se` (conjunction), `infatti` (adverb), French `d'habitude` (adverb), `c'est-à-dire` (conjunction), English `granted` (adverb), `regarding` (preposition), `ergo` (adverb), `vis-à-vis` (preposition), `opposite` (preposition), Portuguese `porque` and `como` (adverbs). The 80 single-word `phrase` entries that remain are greetings, farewells, thanks, yes/no and similar set expressions, where `phrase` is the right label.
+
+Entries stay at 37,114; `npm run validate` reports 0 new findings and all 11 suites pass.
