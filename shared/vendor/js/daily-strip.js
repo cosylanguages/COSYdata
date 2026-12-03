@@ -26,6 +26,10 @@
     const COSY_HUB_DATA_BASE = 'https://cosylanguages.github.io/COSYlanguages/data/daily/';
     const COSY_DAILY_BOARD_URL = 'https://cosylanguages.github.io/COSYlanguages/daily/';
 
+    // A failed calendar fetch is remembered only for the life of the page. Caching it
+    // for the session left the strip empty after a deploy until the tab was closed.
+    const missingCalendarKeys = new Set();
+
     // Each daily file has exactly one owner: COSYpractice publishes the speaking and
     // writing prompts, this repository publishes the fun facts. COSYdata holds the
     // vocabulary calendars only, so it is not a fallback for any of them.
@@ -245,13 +249,18 @@
         } catch (e) {
             // Ignore sessionStorage access/parse errors
         }
+        // Older versions cached a failed fetch as {missing:true}; ignore it so the
+        // calendar can heal as soon as the file exists.
+        if (cal && (cal.missing || !cal.days)) cal = null;
         if (!cal) {
+            if (missingCalendarKeys.has(cacheKey)) return null;
             try {
-                const res = await fetch(`${COSY_DATA_DAILY_BASE}${lang}/calendar/${slot}/${month}.json`);
+                const res = await fetch(`${COSY_DATA_DAILY_BASE}${lang}/calendar/${slot}/${month}.json`, { cache: 'no-store' });
                 if (!res.ok) throw new Error(`HTTP ${res.status}`);
                 cal = await res.json();
             } catch (err) {
-                cal = { missing: true };
+                missingCalendarKeys.add(cacheKey);
+                return null;
             }
             try {
                 sessionStorage.setItem(cacheKey, JSON.stringify(cal));
