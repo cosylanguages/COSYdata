@@ -112,3 +112,19 @@ Two more blocks of import residue, both visible only by looking at how a definit
 Checked and deliberately not changed: 1,066 Armenian and Chuvash definitions end with `:`. In this dataset `:` is the sentence terminator used by the overwhelming majority of entries in those two languages (656 of 700 Armenian definitions), so it is a convention, not a truncation.
 
 Entries 37,109. `npm run validate` 0 new findings; all 11 suites pass.
+
+## Seventh pass: idioms and expressions in the thin languages
+
+The idiom stock was extremely uneven: Italian 911, English 902, French 800, Russian 789, but Spanish 20, German 15, Portuguese 15, Greek 9, Armenian 8, Georgian 5, Breton 4, and none in Chuvash, Tatar or Bashkir. The common idioms (`break a leg`, `raining cats and dogs`, `once in a blue moon`, `cost an arm and a leg`) already existed in the four large languages, so the work went into the thin ones and into the specific expression the task asked for.
+
+41 entries added, each with a definition in the entry's own language that does not repeat the headword, an example that contains it, the level the expression really belongs to, and a theme with a valid sub-theme:
+
+- Spanish 8: `llover a cántaros` (B1), `de Pascuas a Ramos` (C1), `más vale tarde que nunca` (A2), `matar dos pájaros de un tiro` (B1), `un dolor de cabeza` (B1, labelled to separate it from the literal noun entry), `estar en la luna` (A2), `tirar la casa por la ventana` (B2), `quebrar el hielo` (B2).
+- Portuguese 9: `ser um pé no saco` (B2, noted as colloquial Brazilian), `de uvas a peras` (C1), `mais vale tarde do que nunca` (A2), `custar os olhos da cara` (B1), `matar dois coelhos com uma cajadada só` (B2), `acertar na mosca` (B1), `quebrar o gelo` (B2), `ficar a ver navios` (C1), `meter os pés pelas mãos` (B2).
+- Greek 8: `μου τρώει το συκώτι` (B2), `βρέχει με το τουλούμι` (C1), `κάλλιο αργά παρά ποτέ` (A2), `με ένα σμπάρο δύο τρυγόνια` (C1), `κοστίζει μια περιουσία` (B2), `έξω από τον χορό πολλά τραγούδια λέω` (C1), `όποιος βιάζεται σκοντάφτει` (B1), `σιγά τα ωά` (B2).
+- German 7: `ein Dorn im Auge` (B2), `Hals- und Beinbruch` (B1), `wie aus Eimern` (B1), `alle Jubeljahre` (B2), `besser spät als nie` (A2), `zwei Fliegen mit einer Klappe schlagen` (B1), `ein Heidengeld kosten` (B2).
+- Italian 2 (`una spina nel fianco`, `uccidere due piccioni con una fava`), English 1 (`pain in the ass`, marked vulgar), Russian 1 (`заноза в заднице`, marked vulgar), Tatar 1 (`ике куян артыннан куу`), Bashkir 1 (`ике ҡуян артынан ҡыуыу`), Armenian 1 (`Երկու նապաստակի հետևից ընկնողը ոչ մեկին չի հասնի`), Breton 1 (`Gwell eo ur c'had tapet evit div o redek`), Georgian 1 (`სჯობს გვიან, ვიდრე არასდროს`).
+
+Forms were checked before they were written down: the Tatar and Bashkir "chase two hares" units appear in Tatar lesson material and in the Bashkir phraseological dictionary (as synonyms of the same unit); the Armenian proverb appears in Armenian school material; the Breton proverb in a Breton proverb collection (kervarker.org); the Georgian sentence in current Georgian press. Chuvash is the only language left without an entry because no Chuvash form could be verified, and that is recorded in `reports/needs-review/idioms-2026-12-02-cv.md`. The five low-resource transcriptions are broad IPA from the orthography, listed for a speaker in `reports/needs-review/idioms-2026-12-02-transcriptions.md`.
+
+Entries 37,109 → 37,150.
