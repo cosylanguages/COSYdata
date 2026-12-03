@@ -77,7 +77,7 @@
         {
             key: 'tools', repo: 'COSYtools', icon: '🛠️',
             title: 'Daily Drills',
-            url: BASE + 'COSYtools/practice/daily/',
+            url: BASE + 'COSYtools/#daily',
             description: 'Drill today\'s verb conjugation and guess the preposition, tuned to the vocabulary of the day.',
             slots: [
                 { label: 'Conjugation Drill', icon: '🔤' },

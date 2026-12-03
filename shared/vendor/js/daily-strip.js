@@ -23,7 +23,6 @@
     };
 
     const COSY_DATA_DAILY_BASE = 'https://cosylanguages.github.io/COSYdata/daily/';
-    const COSY_PLATFORM_DAILY_BASE = 'https://cosylanguages.github.io/COSYplatform/data/daily/';
 
     const COSY_PRACTICE_BASE = 'https://cosylanguages.github.io/COSYpractice/';
     const COSY_HUB_DATA_BASE = 'https://cosylanguages.github.io/COSYlanguages/data/daily/';
@@ -40,8 +39,7 @@
     const DAILY_SOURCES = {
         speaking: [COSY_PRACTICE_BASE + 'data/daily/'],
         writing: [COSY_PRACTICE_BASE + 'data/daily/'],
-        facts: [COSY_HUB_DATA_BASE],
-        'tongue-twister': [COSY_PLATFORM_DAILY_BASE]
+        facts: [COSY_HUB_DATA_BASE]
     };
 
     // Every tab a strip can show. A host picks and orders them with data-slots="word,phrasal-verb";
@@ -56,8 +54,7 @@
         idiom: { id: 'idiom', label: 'Idiom of the Day', labelKey: 'strip_tab_idiom', icon: '💬', calendar: 'idiom' },
         'phrasal-verb': { id: 'phrasal-verb', label: 'Phrasal Verb of the Day', labelKey: 'strip_tab_phrasal_verb', icon: '🔗', calendar: 'phrasal-verb' },
         verb: { id: 'verb', label: 'Verb of the Day', labelKey: 'strip_tab_verb', icon: '🔤', calendar: 'verb' },
-        'verb-prep': { id: 'verb-prep', label: 'Verb + Preposition', labelKey: 'strip_tab_verb_prep', icon: '🧩', calendar: 'verb-prep' },
-        'tongue-twister': { id: 'tongue-twister', label: 'Tongue Twister', labelKey: 'strip_tab_tongue_twister', icon: '👅' }
+        'verb-prep': { id: 'verb-prep', label: 'Verb + Preposition', labelKey: 'strip_tab_verb_prep', icon: '🧩', calendar: 'verb-prep' }
     };
     const TABS_CONFIG = ['speaking', 'writing', 'fact'].map(id => TAB_REGISTRY[id]);
 
@@ -965,7 +962,7 @@
 
                 // Data files first (COSYpractice prompts, hub facts, COSYdata vocabulary), built-in last resort after
                 const isPrompt = config.id === 'speaking' || config.id === 'writing';
-                const levelAware = isPrompt || config.id === 'tongue-twister';
+                const levelAware = isPrompt;
                 const pickFrom = (list) => (levelAware
                     ? pickItemForLevel(list, this.selectedLevel, dayIdx, this.audience, this.track)
                     : list[dayIdx % list.length]);
@@ -998,7 +995,7 @@
                     : '';
                 const metaHTML = this.buildMetaHTML(item.raw, levelNote);
 
-                const showLevelBar = (tab.id === 'speaking' || tab.id === 'writing' || tab.id === 'tongue-twister' || item.fromCalendar);
+                const showLevelBar = (tab.id === 'speaking' || tab.id === 'writing' || item.fromCalendar);
                 const allowedLevels = this.allowedLevels();
                 const levelButtons = allowedLevels.map((band) => `
                     <button type="button" class="daily-strip-level-btn ${this.selectedLevel === band ? 'active' : ''}" data-level="${band}">${LEVEL_LABELS[band]}</button>
