@@ -156,3 +156,17 @@ Entries 37,150 → 37,177. The four new low-resource transcriptions were added t
 The empty-ID failure came back for the six Greek rows (a slug built from a Greek headword is empty). Rather than fix it silently a third time, the rule is now written into `AGENTS.md` together with the two theme traps, so the next pass starts from it.
 
 Entries 37,177 → 37,205.
+
+## Tenth pass: fourth idiom batch
+
+28 entries. Three candidates already existed (`ser uña y carne`, `den Faden verlieren`, `estar com a pulga atrás da orelha`, `δεν βλέπω την ώρα`) and were skipped.
+
+- Spanish 8: `no pegar ojo` (B1), `hacer el agosto` (B2), `ponerse manos a la obra` (B1), `hacer la pelota` (B2), `costar un riñón` (B2), `quedarse en blanco` (B2), `irse de las manos` (C1), `dar un plantón` (B2).
+- German 6: `die Rechnung ohne den Wirt machen` (C1), `im gleichen Boot sitzen`, `Öl ins Feuer gießen`, `auf großem Fuß leben`, `die Katze aus dem Sack lassen` (B2), `jemandem einen Strich durch die Rechnung machen` (C1).
+- Portuguese 6: `de mãos atadas` (C1), `dar água na boca` (B1), `ficar de cabelos em pé` (C1), `não ver a hora` (B2), `pôr lenha na fogueira` (C1), `quem não arrisca não petisca` (B2).
+- Greek 5: `μου τρέχουν τα σάλια` (B2), `ρίχνω λάδι στη φωτιά` (C1), `με το σταγονόμετρο` (C1), `χάνω τον ύπνο μου` (B2), `την πάτησα` (B2, colloquial).
+- Armenian 2: `գլուխը սապնել` (B2) and `գլխին նստել` (C1), both used as examples in the Armenian Wikipedia article on `դարձվածք` with their meanings given there (`խաբել`, `մեկի վրա իշխել`). Breton 1: `Gwell eo kenderc'hel eget difelc'hel`, from the kervarker proverb collection.
+
+Armenian now has idioms beyond the single proverb added in the first pass. The empty-Greek-ID problem recurred a fourth time and was fixed the same way; `AGENTS.md` already carries the rule, and the next batch must pass the transliterated id explicitly instead of deriving it from the headword.
+
+Entries 37,205 → 37,233.

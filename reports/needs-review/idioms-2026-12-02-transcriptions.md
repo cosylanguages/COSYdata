@@ -42,3 +42,12 @@ whether the dictionary should lemmatise it as `τρώω το συκώτι κάπ
   the vowel in the second syllable).
 - Bashkir `Бер ҡаҙыҡҡа ике ат бәйләнмәй` —
   `/ber qɑðɯqˈqɑ iˈkɪ ɑt bæjlænˈmæj/` (the `ҙ` reflex and vowel length).
+
+## Fourth batch
+
+- Armenian `գլուխը սապնել` — `/ɡluˈχə sɑpˈnɛl/` (the final schwa and the
+  position of stress).
+- Armenian `գլխին նստել` — `/ɡəlˈχin nəsˈtɛl/` (the reduced vowel in the first
+  syllable).
+- Breton `Gwell eo kenderc'hel eget difelc'hel` —
+  `/ˈɡwɛl e o kɛnˈdɛrɣɛl ˈeɡet diˈvɛlɣɛl/` (`c'h` and the internal clusters).
