@@ -100,3 +100,15 @@ Scanning definitions for English function words in entries whose language is not
 - **13 single-word entries typed `phrase`** were retyped to their real part of speech: `Delhi` (noun), Italian `c'è` (verb), `se` (conjunction), `infatti` (adverb), French `d'habitude` (adverb), `c'est-à-dire` (conjunction), English `granted` (adverb), `regarding` (preposition), `ergo` (adverb), `vis-à-vis` (preposition), `opposite` (preposition), Portuguese `porque` and `como` (adverbs). The 80 single-word `phrase` entries that remain are greetings, farewells, thanks, yes/no and similar set expressions, where `phrase` is the right label.
 
 Entries stay at 37,114; `npm run validate` reports 0 new findings and all 11 suites pass.
+
+## Sixth pass: register labels glued to definitions, and the place names
+
+Two more blocks of import residue, both visible only by looking at how a definition begins and how an example ends.
+
+- **872 English definitions began with a register label and a colon** — `Formal verb: …`, `Spoken English idiom: …`, `Formal / Literary noun: …`, in 227 distinct variants. That is metadata, not meaning: it now lives in `usage_note` (`Formal register.`, `Spoken, political register.`) and the definition starts with the meaning. The `form` field already carried the part of speech, so `Formal adjective` was saying it twice.
+- **5 entries were verbs typed `adjective`** whose definition described a different word: `persuade` (described *persuasive*), `criticize` (*critical*), `avoid` (*evasive*), `praise` (*laudatory*), `lie` (*lying*). The real adjectives already exist, so the five fake entries were deleted and aliased to them. `secret` was a genuine adjective but its definition described *covert*; it now describes `secret`.
+- **67 French and German place entries were placeholder rows**: `Terme désignant paris.` with the example `Nous utilisons Paris tous les jours.`, and `Geografischer Ort oder Name: Paris.` Each now has a definition that says what the place is (`Paris est la capitale de la France.`, `Frankfurt`-style rows corrected the same way) and an example that uses it naturally (`Paris me fait rêver.` / `Paris ist eine Reise wert.`). Countries keep their entries — they are normal A1 vocabulary — cities stay because the other languages already carry them with real definitions.
+
+Checked and deliberately not changed: 1,066 Armenian and Chuvash definitions end with `:`. In this dataset `:` is the sentence terminator used by the overwhelming majority of entries in those two languages (656 of 700 Armenian definitions), so it is a convention, not a truncation.
+
+Entries 37,109. `npm run validate` 0 new findings; all 11 suites pass.
