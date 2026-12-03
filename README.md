@@ -92,7 +92,7 @@ Vocabulary entries are JSON objects defined and validated against `schemas/vocab
 - `past_tense` / `past_participle` / `present_participle` / `is_irregular` / `prepositions`: Verb conjugation and preposition pattern details.
 
 ### Content & Learning Metadata
-- `emoji` *(string, required by the target quality profile unless `no_emoji: true`)*: Representative Unicode emoji or symbol. Existing gaps are baselined; new entries must supply an emoji or `no_emoji`.
+- `emoji` *(string, required by the target quality profile unless `no_emoji: true`)*: Representative Unicode emoji or symbol. The dictionary renders it with the vendored OpenMoji SVG when a record exists and falls back to the native glyph. Existing gaps are baselined; new entries must supply an emoji or `no_emoji`.
 - `definitions` *(array of strings)*: Clear definition strings in the entry language. Required by the target quality profile; existing gaps are baselined.
 - `examples` *(array of strings)*: Example usage sentences in the entry language. Required by the target quality profile; existing gaps are baselined.
 - `synonyms` / `antonyms` *(arrays of strings, optional)*: Near-synonyms and opposite terms.
@@ -156,5 +156,7 @@ strip mounts the directory itself (`data-directory="true"`, `data-directory-self
 carries the definition and example, plus antonyms at every level and synonyms/derivatives from B1.
 The calendars are prebuilt monthly by `scripts/build-daily-calendar.cjs`; the vocabulary of the day
 rotates by date.
+
+Emoji graphics: OpenMoji 17.0.0, CC BY-SA 4.0. See `THIRD_PARTY_NOTICES.md`.
 
 Copyright (c) 2025-2026 COSY Languages. All rights reserved.

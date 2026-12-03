@@ -458,7 +458,7 @@
     ],
     "domain": "general, exam",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "plural_form": "flavours",
     "transcription": "/ˈfleɪ.vər/",
     "emoji": "👅",
@@ -470,7 +470,14 @@
     "region": [
       "UK"
     ],
-    "sub_theme": "meals"
+    "sub_theme": "meals",
+    "variant_type": "spelling",
+    "regional_equivalents": [
+      "en:flavor:noun"
+    ],
+    "regional_notes": {
+      "US": "In the US, the spelling is « flavor »."
+    }
   },
   {
     "id": "en:flavor:noun",
@@ -488,7 +495,7 @@
     ],
     "domain": "general, spoken",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "plural_form": "flavors",
     "tags": [
       "spoken"
@@ -503,7 +510,17 @@
     "sub_theme": "meals",
     "synonyms": [
       "taste"
-    ]
+    ],
+    "region": [
+      "US"
+    ],
+    "variant_type": "spelling",
+    "regional_equivalents": [
+      "en:flavour:noun"
+    ],
+    "regional_notes": {
+      "UK": "In the UK, the spelling is « flavour »."
+    }
   },
   {
     "id": "en:vegetarian:noun",
@@ -600,7 +617,7 @@
     ],
     "domain": "general, spoken",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "tags": [
       "spoken"
     ],
@@ -614,7 +631,11 @@
     "regional_equivalents": [
       "en:takeaway:noun"
     ],
-    "sub_theme": "meals"
+    "variant_type": "lexical",
+    "sub_theme": "meals",
+    "regional_notes": {
+      "UK": "In the UK, the usual word is « takeaway »."
+    }
   },
   {
     "id": "en:starter:noun",
@@ -630,7 +651,7 @@
     ],
     "domain": "general, spoken, travel",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "plural_form": "starters",
     "tags": [
       "spoken"
@@ -650,7 +671,11 @@
     "regional_equivalents": [
       "en:appetizer:noun"
     ],
-    "sub_theme": "meals"
+    "sub_theme": "meals",
+    "variant_type": "lexical",
+    "regional_notes": {
+      "US": "In the US, the usual word is « appetizer »."
+    }
   },
   {
     "id": "en:main:noun",
@@ -1252,7 +1277,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "plural_form": "appetizers",
     "transcription": "/ˈæp.ə.taɪ.zər/",
     "emoji": "🥗",
@@ -1269,7 +1294,11 @@
     "regional_equivalents": [
       "en:starter:noun"
     ],
-    "sub_theme": "meals"
+    "sub_theme": "meals",
+    "variant_type": "lexical",
+    "regional_notes": {
+      "UK": "In the UK, the usual word is « starter »."
+    }
   },
   {
     "id": "en:main-course:noun",
@@ -1291,7 +1320,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "plural_form": "main courses",
     "transcription": "/ˌmeɪn ˈkɔːs/",
     "emoji": "🥩",
@@ -1305,9 +1334,52 @@
     ],
     "sub_theme": "meals",
     "synonyms": [
-      "entree",
       "primary dish"
-    ]
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:entree:noun"
+    ],
+    "regional_notes": {
+      "US": "In the US, the usual word is « entree »."
+    }
+  },
+  {
+    "id": "en:entree:noun",
+    "word": "entree",
+    "language": "en",
+    "form": "noun",
+    "level": "A2",
+    "definitions": [
+      "the main dish of a meal"
+    ],
+    "examples": [
+      "For my entree, I ordered the salmon."
+    ],
+    "domain": "spoken, travel",
+    "theme": "food",
+    "tags": [
+      "spoken",
+      "elementary"
+    ],
+    "updated": "2026-12-03",
+    "plural_form": "entrees",
+    "transcription": "/ˈɑːn.treɪ/",
+    "emoji": "🥩",
+    "countability": "countable",
+    "no_antonym": true,
+    "region": [
+      "US"
+    ],
+    "sub_theme": "meals",
+    "article": "an",
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:main-course:noun"
+    ],
+    "regional_notes": {
+      "UK": "In the UK, the usual word is « main course »."
+    }
   },
   {
     "id": "en:side-dish:noun",
@@ -1730,8 +1802,8 @@
     "region": [
       "UK"
     ],
-    "regional_equivalents": [
-      "en:takeout:noun"
+    "see_also": [
+      "en:takeaway:noun"
     ],
     "definitions": [
       "cooked meal purchased from a restaurant to be consumed elsewhere"
@@ -1741,7 +1813,7 @@
     ],
     "domain": "general, travel",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "transcription": "/ˈteɪk.ə.weɪ/",
     "emoji": "🥡",
     "no_antonym": true,
@@ -2103,5 +2175,224 @@
       "lactose-containing"
     ],
     "sub_theme": "meals"
+  },
+  {
+    "id": "en:aubergine:noun",
+    "word": "aubergine",
+    "language": "en",
+    "form": "noun",
+    "level": "A2",
+    "levels": [
+      "A2"
+    ],
+    "transcription": "/ˈəʊ.bə.ʒiːn/",
+    "emoji": "🍆",
+    "definitions": [
+      "A dark purple vegetable with a smooth skin."
+    ],
+    "examples": [
+      "She roasted an aubergine with olive oil."
+    ],
+    "domain": "general",
+    "theme": "food",
+    "sub_theme": "general",
+    "updated": "2026-12-03",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "an",
+    "plural_form": "aubergines",
+    "region": [
+      "UK"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:eggplant:noun"
+    ],
+    "regional_notes": {
+      "US": "In American English, the usual word is « eggplant »."
+    }
+  },
+  {
+    "id": "en:eggplant:noun",
+    "word": "eggplant",
+    "language": "en",
+    "form": "noun",
+    "level": "A2",
+    "levels": [
+      "A2"
+    ],
+    "transcription": "/ˈɛɡ.plænt/",
+    "emoji": "🍆",
+    "definitions": [
+      "A purple vegetable with a smooth, glossy skin."
+    ],
+    "examples": [
+      "He grilled eggplant with herbs."
+    ],
+    "domain": "general",
+    "theme": "food",
+    "sub_theme": "general",
+    "updated": "2026-12-03",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "an",
+    "plural_form": "eggplants",
+    "region": [
+      "US"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:aubergine:noun"
+    ],
+    "regional_notes": {
+      "UK": "In British English, the usual word is « aubergine »."
+    }
+  },
+  {
+    "id": "en:courgette:noun",
+    "word": "courgette",
+    "language": "en",
+    "form": "noun",
+    "level": "A2",
+    "levels": [
+      "A2"
+    ],
+    "transcription": "/kɔːˈʒɛt/",
+    "no_emoji": true,
+    "definitions": [
+      "A long green vegetable of the squash family."
+    ],
+    "examples": [
+      "Slice the courgette and fry it lightly."
+    ],
+    "domain": "general",
+    "theme": "food",
+    "sub_theme": "general",
+    "updated": "2026-12-03",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "a",
+    "plural_form": "courgettes",
+    "region": [
+      "UK"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:zucchini:noun"
+    ],
+    "regional_notes": {
+      "US": "In American English, the usual word is « zucchini »."
+    }
+  },
+  {
+    "id": "en:zucchini:noun",
+    "word": "zucchini",
+    "language": "en",
+    "form": "noun",
+    "level": "A2",
+    "levels": [
+      "A2"
+    ],
+    "transcription": "/zuːˈkiː.ni/",
+    "no_emoji": true,
+    "definitions": [
+      "A long green squash used as a vegetable."
+    ],
+    "examples": [
+      "Add the zucchini to the sauce."
+    ],
+    "domain": "general",
+    "theme": "food",
+    "sub_theme": "general",
+    "updated": "2026-12-03",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "a",
+    "plural_form": "zucchinis",
+    "usage_note": "The plural can also be « zucchini ».",
+    "region": [
+      "US"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:courgette:noun"
+    ],
+    "regional_notes": {
+      "UK": "In British English, the usual word is « courgette »."
+    }
+  },
+  {
+    "id": "en:tin:noun",
+    "word": "tin",
+    "language": "en",
+    "form": "noun",
+    "level": "A2",
+    "levels": [
+      "A2"
+    ],
+    "transcription": "/tɪn/",
+    "emoji": "🥫",
+    "definitions": [
+      "A metal container for food or drink."
+    ],
+    "examples": [
+      "She opened a tin of soup for lunch."
+    ],
+    "domain": "general",
+    "theme": "food",
+    "sub_theme": "general",
+    "updated": "2026-12-03",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "a",
+    "plural_form": "tins",
+    "sense": "container",
+    "region": [
+      "UK"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:can:noun"
+    ],
+    "regional_notes": {
+      "US": "In American English, the usual word is « can »."
+    }
+  },
+  {
+    "id": "en:can:noun",
+    "word": "can",
+    "language": "en",
+    "form": "noun",
+    "level": "A2",
+    "levels": [
+      "A2"
+    ],
+    "transcription": "/kæn/",
+    "emoji": "🥫",
+    "definitions": [
+      "A metal container for food or drink."
+    ],
+    "examples": [
+      "He put the empty can in the bin."
+    ],
+    "domain": "general",
+    "theme": "food",
+    "sub_theme": "general",
+    "updated": "2026-12-03",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "a",
+    "plural_form": "cans",
+    "sense": "container",
+    "region": [
+      "US"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:tin:noun"
+    ],
+    "regional_notes": {
+      "UK": "In British English, the usual word is « tin »."
+    }
   }
 ]
