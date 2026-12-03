@@ -170,3 +170,23 @@ Entries 37,177 → 37,205.
 Armenian now has idioms beyond the single proverb added in the first pass. The empty-Greek-ID problem recurred a fourth time and was fixed the same way; `AGENTS.md` already carries the rule, and the next batch must pass the transliterated id explicitly instead of deriving it from the headword.
 
 Entries 37,205 → 37,233.
+
+## Eleventh pass: reading back what the earlier passes wrote
+
+This pass added only 8 entries and spent the rest of its effort reading the existing idiom sets line by line. That found more than adding entries would have.
+
+**Duplicates inside the thin-language sets.** `hecho polvo` duplicated `estar hecho polvo` (B1). Portuguese had three: `dar uma mãozinha` duplicated `dar uma mão` (A2), `estar com a corda no pescoço` duplicated `estar com a corda ao pescoço`, and `ter a faca e o queijo na mão` duplicated `estar com a faca e o queijo na mão`. All four were mine, from the second and fourth batches. Merged into the older entry, aliases recorded.
+
+**Duplicates the earlier passes missed because the words differ.** Comparing definitions rather than headwords turned up 14 more pairs where one entry is the same idiom plus an object or a context phrase: `it:toccare-con-mano-la-realtà` beside `it:toccare-con-mano`, `ru:положить на обе лопатки соперника` beside `ru:положить на обе лопатки`, `en:keep-something-at-bay` beside `en:keep-at-bay`, and so on. Merged with aliases, keeping the shorter base form.
+
+**Spelling and inflection variants.** `fr:tirer les verres du nez` (verres, "glasses") beside the correct `tirer les vers du nez` (vers, "worms"); `fr:mettre la clef sous la porte` beside `mettre la clé sous la porte`; `fr:se regarder en chien de faïence` beside the plural form; `fr:dormir sur les deux oreilles` beside `dormir sur ses deux oreilles`; `en:Behind the 8-ball` beside `Behind the eight ball`; `ru:пуд соли съесть за годы службы` beside the base form. The `clé` entry absorbed the better definition and the B2 level of the `clef` entry.
+
+**One entry was not an idiom at all.** `it:prendere-la-strada` ("to take the road") carried the definition of `prendere la strada di non ritorno` ("to take the road of no return") and an example that contradicted it. Removed with a null alias rather than kept with a wrong gloss.
+
+**English headword case.** 890 of 901 English idioms are capitalised and 11 were not; one of those 11 was mine, from a misguided "fix" in this same session. All 11 now follow the file convention.
+
+**The daily calendar is the trap in all of this.** `npm run build:daily` with its default window only rewrites recent months, so removed ids stayed referenced in 2026-09…2028-04 and validation failed with `entry no longer exists`. Running it over a wider window fixed that but created 400 new month files that had never existed; those were deleted. The correct command is the one now in `AGENTS.md`: rebuild over exactly the months that already exist.
+
+New entries, 8: `es:hacer pellas` (B1), `es:poner los pelos de punta` (B2), `pt:fazer uma vaquinha` (B2), `pt:dar um jeito` (B1), `de:jemandem die Leviten lesen` (C1), `de:auf den Keks gehen` (B1), `el:μου τη δίνει` (B1), `el:τα βρίσκω σκούρα` (B2). Each was checked against every existing headword in its language by token overlap before being written.
+
+Entries 37,233 → 37,212 (29 duplicates merged or removed, 8 added).
