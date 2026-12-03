@@ -39,6 +39,7 @@ const RULES = {
   'native-script-transcription': 'The IPA field holds native script instead of IPA.',
   'id-form-mismatch': 'The id form segment does not match the form field.',
   'definition-equals-word': 'A definition just repeats the headword.',
+  'definition-contains-word': 'A definition contains the word it defines.',
   'template-example': 'An example is a fixed template sentence reused across entries.',
   'duplicate-word-form-sense': 'Several entries share language, word, form and sense.'
 };
@@ -85,6 +86,24 @@ function foldLetters(value) {
 
 function today() {
   return new Date().toISOString().slice(0, 10);
+}
+
+// Token comparison, not substring: 'portare' sits inside 'trasportare' and is a
+// different word, while 'left' hides inside 'left-hand' and must be caught.
+function definitionRestatesWord(definition, word) {
+  const split = (value) => String(value)
+    .normalize('NFD')
+    .toLowerCase()
+    .replace(/[\u0300-\u036f]/g, '')
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter(Boolean);
+  const head = split(word);
+  if (!head.length) return false;
+  const tokens = split(definition);
+  for (let i = 0; i + head.length <= tokens.length; i += 1) {
+    if (head.every((part, k) => tokens[i + k] === part)) return true;
+  }
+  return false;
 }
 
 function normalizeText(value) {
@@ -172,6 +191,8 @@ function collectFindings(entries) {
       const word = normalizeText(entry.word || '');
       if (word && entry.definitions.some((d) => normalizeText(d) === word)) {
         addFinding(findings, 'definition-equals-word', id, `definition repeats '${entry.word}'`);
+      } else if (word && entry.definitions.some((d) => definitionRestatesWord(d, entry.word))) {
+        addFinding(findings, 'definition-contains-word', id, `definition contains '${entry.word}'`);
       }
     }
 

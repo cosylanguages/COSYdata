@@ -3,15 +3,15 @@
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
   "entries": 37212,
-  "findings": 4888,
-  "entries_with_findings": 4888,
-  "findings_share": 13.1,
+  "findings": 5221,
+  "entries_with_findings": 5106,
+  "findings_share": 13.7,
   "baseline": {
-    "total": 4998,
-    "generated": "2026-12-02"
+    "total": 5221,
+    "generated": "2026-12-03"
   },
   "new": 0,
-  "resolved": 110,
+  "resolved": 0,
   "rules": [
     {
       "code": "missing-definitions",
@@ -128,6 +128,12 @@
       "new": 0
     },
     {
+      "code": "definition-contains-word",
+      "description": "A definition contains the word it defines.",
+      "findings": 333,
+      "new": 0
+    },
+    {
       "code": "template-example",
       "description": "An example is a fixed template sentence reused across entries.",
       "findings": 0,
@@ -155,27 +161,43 @@
         "ba:ike:number"
       ],
       "new": 0,
-      "share": 100
+      "share": 93.6
+    },
+    {
+      "code": "definition-contains-word",
+      "findings": 333,
+      "examples": [
+        "ba:bulyu:verb",
+        "ba:asyu:verb",
+        "ba:yabyu:verb",
+        "ba:tabyu:verb",
+        "ba:horau:verb",
+        "ba:telau:verb",
+        "ba:yaratyu:verb",
+        "ba:kureu:verb"
+      ],
+      "new": 0,
+      "share": 6.4
     }
   ],
   "by_language": [
     {
       "code": "ba",
-      "findings": 243,
+      "findings": 289,
       "entries": 677,
-      "share": 35.9
+      "share": 42.7
     },
     {
       "code": "br",
-      "findings": 255,
+      "findings": 359,
       "entries": 716,
-      "share": 35.6
+      "share": 50.1
     },
     {
       "code": "cv",
-      "findings": 443,
+      "findings": 582,
       "entries": 600,
-      "share": 73.8
+      "share": 97
     },
     {
       "code": "de",
@@ -239,9 +261,9 @@
     },
     {
       "code": "tt",
-      "findings": 553,
+      "findings": 597,
       "entries": 669,
-      "share": 82.7
+      "share": 89.2
     }
   ],
   "by_level": [
@@ -253,9 +275,9 @@
     },
     {
       "level": "A1",
-      "findings": 1769,
+      "findings": 2093,
       "entries": 9697,
-      "share": 18.2
+      "share": 21.6
     },
     {
       "level": "A2",
@@ -271,9 +293,9 @@
     },
     {
       "level": "B2",
-      "findings": 1053,
+      "findings": 1062,
       "entries": 4838,
-      "share": 21.8
+      "share": 22
     },
     {
       "level": "C1",
@@ -290,9 +312,9 @@
   ],
   "sample": [
     {
-      "code": "missing-transcription",
-      "subject": "ba:et:noun",
-      "detail": "transcription is absent or empty"
+      "code": "definition-contains-word",
+      "subject": "ba:bulyu:verb",
+      "detail": "definition contains 'булыу'"
     },
     {
       "code": "missing-transcription",
@@ -360,133 +382,133 @@
       "detail": "transcription is absent or empty"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:at:noun",
-      "detail": "transcription is absent or empty"
+      "code": "definition-contains-word",
+      "subject": "ba:asyu:verb",
+      "detail": "definition contains 'асыу'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:yabyu:verb",
+      "detail": "definition contains 'ябыу'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:tabyu:verb",
+      "detail": "definition contains 'табыу'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:horau:verb",
+      "detail": "definition contains 'һорау'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:telau:verb",
+      "detail": "definition contains 'теләү'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:yaratyu:verb",
+      "detail": "definition contains 'яратыу'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:kureu:verb",
+      "detail": "definition contains 'күреү'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:isheteu:verb",
+      "detail": "definition contains 'ишетеү'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:uyanyu:verb",
+      "detail": "definition contains 'уяныу'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:uynau:verb",
+      "detail": "definition contains 'уйнау'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:torou:verb",
+      "detail": "definition contains 'тороу'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:ebareu:verb",
+      "detail": "definition contains 'ебәреү'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:kalyu:verb",
+      "detail": "definition contains 'ҡалыу'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:tartyu:verb",
+      "detail": "definition contains 'тартыу'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:etareu:verb",
+      "detail": "definition contains 'этәреү'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:yyrlau:verb",
+      "detail": "definition contains 'йырлау'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:hikereu:verb",
+      "detail": "definition contains 'һикереү'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:yozhou:verb",
+      "detail": "definition contains 'йөҙөү'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:toshou:verb",
+      "detail": "definition contains 'төшөү'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:tikshereu:verb",
+      "detail": "definition contains 'тикшереү'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:katnashyu:verb",
+      "detail": "definition contains 'ҡатнашыу'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:yal-iteu:verb",
+      "detail": "definition contains 'ял итеү'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:yyyyu:verb",
+      "detail": "definition contains 'йыйыу'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:hagynyu:verb",
+      "detail": "definition contains 'һағыныу'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:tanyshtyryu:verb",
+      "detail": "definition contains 'таныштырыу'"
     },
     {
       "code": "missing-transcription",
-      "subject": "ba:al:adjective",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:as:adjective",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:ir:noun",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:nol:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:ber:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:ike:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:os:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:durt:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:bish:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:alty:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:zhide:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:higez:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:tuyz:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:un:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:un-ber:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:un-ike:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:un-os:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:un-durt:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:un-bish:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:un-alty:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:un-zhide:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:un-higez:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:un-tuyz:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:egerme:number",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ba:egerme-ber:number",
+      "subject": "ba:et:noun",
       "detail": "transcription is absent or empty"
     }
   ]

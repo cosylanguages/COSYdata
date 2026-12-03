@@ -215,3 +215,18 @@ Two things this exposed that are worth keeping:
 Remaining: 427 entries still contain their headword. 413 of them are in the six low-resource languages (`cv` 139, `br` 104, `ba` 46, `tt` 44, `ka` 41, `hy` 39), where the definitions are short native-language paraphrases (`Күҙ менән күреү` "to see with the eyes" for `күреү` "to see"). Rewriting those by pattern would invent language, so they are listed with ids in `reports/needs-review/definitions-containing-headword-2026-12-02.md` for a native reviewer. The other 14 are now fixed.
 
 On the CEFR side, a sample of A0–A1 entries shows the definitions are short and concrete (`things that people and animals eat`, `απουσία πολέμου και ταραχής`, `Светло-красный цвет`), which is what those levels need; the entries that were not level-appropriate were the circular ones, because a circular definition tells a beginner nothing.
+
+## Thirteenth pass: make the rule enforceable
+
+The repair in the twelfth pass was a one-off sweep. Nothing stopped the same shape from returning, and the quality audit only caught a definition that consisted of *nothing but* the headword (`definition-equals-word`), not one that contained it inside a sentence.
+
+So `scripts/quality-audit.cjs` now has a `definition-contains-word` rule. It compares tokens, not substrings, after accent folding and hyphen splitting, which is what the earlier passes needed: `portare` inside `trasportare` is a false alarm, `left` inside `left-hand` is not, and `ασημί`/`ασήμι` or `всё`/`все` collapse into each other only once accents are removed. The rule runs as part of `npm run validate`; the 333 known violations are recorded in `reports/quality-baseline.json`, so any new one fails the build.
+
+Two other things turned up while checking the data against the schema's own rules:
+
+- **1,072 definitions ended in a colon instead of a full stop** — 656 Armenian and 416 Chuvash. The definitions were complete; only the final punctuation was wrong, so this was a mechanical fix (`:` → `։` for Armenian, `:` → `.` for Chuvash).
+- **Examples that seem to miss the headword are almost always morphology.** A scan flagged 3,626, but sampling shows the example uses an inflected or mutated form (`ponerse las botas` → `nos pusimos las botas`, `kenstag` → `ar genstag`, `den Nagel auf den Kopf treffen` → `getroffen`). No systemic example problem, so nothing was changed there.
+
+80 more definitions rewritten by hand in the two languages where I could do it without guessing: 39 Armenian and 41 Georgian, all verbs, adjectives and function words (`զգալ`, `ստանալ`, `დაწყება`, `მართვა`).
+
+Remaining: 333, all in `cv` (139), `br` (104), `ba` (46) and `tt` (44), listed by id in `reports/needs-review/definitions-containing-headword-2026-12-02.md`.
