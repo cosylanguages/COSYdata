@@ -8,14 +8,16 @@ The slot list holds 84 beginner meanings. A slot counts as covered when any acce
 
 | Language | Entries | Missing slots |
 | --- | ---: | --- |
-| `de` | 1849 | none |
-| `el` | 2562 | none |
-| `en` | 13603 | none |
-| `es` | 1589 | none |
-| `fr` | 4327 | none |
-| `it` | 4140 | none |
-| `pt` | 1547 | none |
-| `ru` | 3607 | none |
+| `de` | 1876 | none |
+| `el` | 2586 | none |
+| `en` | 13531 | none |
+| `es` | 1617 | none |
+| `fr` | 4157 | none |
+| `it` | 3955 | none |
+| `pt` | 1574 | none |
+| `ru` | 3446 | none |
+| `ka` | 931 | none |
+| `hy` | 917 | none |
 
 ## Level at which each slot is first covered
 
@@ -31,6 +33,8 @@ A beginner meaning whose first entry sits at B1 or above is present but misplace
 | `it` | 36 | 47 | 1 | 0 | 0 | 0 | 0 |
 | `pt` | 7 | 73 | 4 | 0 | 0 | 0 | 0 |
 | `ru` | 60 | 24 | 0 | 0 | 0 | 0 | 0 |
+| `ka` | 0 | 84 | 0 | 0 | 0 | 0 | 0 |
+| `hy` | 0 | 84 | 0 | 0 | 0 | 0 | 0 |
 
 ## Slots covered only at B1 or above
 
@@ -42,3 +46,5 @@ A beginner meaning whose first entry sits at B1 or above is present but misplace
 - `it`: none
 - `pt`: none
 - `ru`: none
+- `ka`: none
+- `hy`: none

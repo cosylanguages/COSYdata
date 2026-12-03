@@ -6,6 +6,11 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 
+- 40 core A1 entries that the beginner-slot audit found missing: Georgian 21 (`დიახ`, `არა`, `ვაჟიშვილი`, `კარი`, `ფანჯარა`, `მთა`, `თოვლი`, …) and Armenian 19 (`այո`, `որդի`, `դուռ`, `պատուհան`, `ինքնաթիռ`, `ձյուն`, …).
+- The core-vocabulary audit now covers Georgian and Armenian (10 of 14 languages); both report no missing slots. Five apparent holes were my accepted-form guesses, not gaps: `ნდომა`, `ნახვა`, `მოსმენა`, `պապ`, `մահճակալ`.
+
+### Fixed
+
 - 8 idioms in the thin sets: `hacer pellas`, `poner los pelos de punta` (es), `fazer uma vaquinha`, `dar um jeito` (pt), `jemandem die Leviten lesen`, `auf den Keks gehen` (de), `μου τη δίνει`, `τα βρίσκω σκούρα` (el).
 
 ### Fixed

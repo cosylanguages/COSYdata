@@ -63,6 +63,7 @@
     "ka:dajavshna:verb",
     "ka:dakargva:verb",
     "ka:daketva:verb",
+    "ka:dakhurva:noun",
     "ka:dakmareba:verb",
     "ka:damateba:verb",
     "ka:damtavreba:verb",
@@ -439,6 +440,9 @@
     "ka:xyna2t:verb",
     "ka:zirylb:verb"
   ],
+  "actions/physical_actions": [
+    "ka:dakhurva:noun"
+  ],
   "animals": [
     "ka:datvi:noun",
     "ka:dzagli:noun",
@@ -501,9 +505,11 @@
     "ka:8xxo53:phrase",
     "ka:a71md7:phrase",
     "ka:ar-datankhmeba:verb",
+    "ka:ara:particle",
     "ka:asjuuw:phrase",
     "ka:c9vg9w:phrase",
     "ka:dgesastsauli:noun",
+    "ka:diakh:particle",
     "ka:dila-mshvidobisa:noun",
     "ka:f6mfj7:phrase",
     "ka:gamarjoba:noun",
@@ -525,6 +531,10 @@
     "ka:shens-pirs-shakari:idiom",
     "ka:ucegoq:phrase",
     "ka:xtulpx:phrase"
+  ],
+  "communication/courtesy": [
+    "ka:ara:particle",
+    "ka:diakh:particle"
   ],
   "communication/general": [
     "ka:11w4d4l:phrase",
@@ -993,17 +1003,21 @@
     "ka:adamiani:noun",
     "ka:bavshvi:noun",
     "ka:bebia:noun",
+    "ka:bichi:noun",
     "ka:da:noun",
     "ka:deda:noun",
     "ka:dzma:noun",
+    "ka:gogo:noun",
     "ka:kali:noun",
+    "ka:kalishvili:noun",
     "ka:katsi:noun",
     "ka:kmari:noun",
     "ka:mama:noun",
     "ka:megobari:noun",
     "ka:ojaki:noun",
     "ka:papa:noun",
-    "ka:tsoli:noun"
+    "ka:tsoli:noun",
+    "ka:vazhishvili:noun"
   ],
   "family/general": [
     "ka:adamiani:noun",
@@ -1021,11 +1035,22 @@
     "ka:papa:noun",
     "ka:tsoli:noun"
   ],
+  "family/immediate_family": [
+    "ka:kalishvili:noun",
+    "ka:vazhishvili:noun"
+  ],
+  "family/relationships": [
+    "ka:bichi:noun",
+    "ka:gogo:noun"
+  ],
   "food": [
     "ka:banani:noun",
+    "ka:bostneuli:noun",
     "ka:chai:noun",
     "ka:kachapuri:noun",
     "ka:karaki:noun",
+    "ka:khili:noun",
+    "ka:khortsi:noun",
     "ka:kinkali:noun",
     "ka:kvertski:noun",
     "ka:mtsvadi:noun",
@@ -1043,9 +1068,12 @@
   ],
   "food/general": [
     "ka:banani:noun",
+    "ka:bostneuli:noun",
     "ka:chai:noun",
     "ka:kachapuri:noun",
     "ka:karaki:noun",
+    "ka:khili:noun",
+    "ka:khortsi:noun",
     "ka:kinkali:noun",
     "ka:kvertski:noun",
     "ka:mtsvadi:noun",
@@ -1302,13 +1330,17 @@
     "ka:tvali:noun"
   ],
   "housing": [
+    "ka:abazana:noun",
     "ka:bagi:noun",
     "ka:gasagebi:noun",
     "ka:karada:noun",
+    "ka:kari:noun",
     "ka:kompiuteri:noun",
     "ka:magida:noun",
+    "ka:panjara:noun",
     "ka:pasi:noun",
     "ka:sakli:noun",
+    "ka:samzareulo:noun",
     "ka:satsoli:noun",
     "ka:skami:noun",
     "ka:teleponi:noun"
@@ -1325,8 +1357,14 @@
     "ka:skami:noun",
     "ka:teleponi:noun"
   ],
+  "housing/home_fixtures": [
+    "ka:kari:noun",
+    "ka:panjara:noun"
+  ],
   "housing/rooms_spaces": [
+    "ka:abazana:noun",
     "ka:bagi:noun",
+    "ka:samzareulo:noun",
     "ka:satsoli:noun"
   ],
   "media": [
@@ -1358,6 +1396,8 @@
     "ka:1kycfc7:noun",
     "ka:1sw1otz:adjective",
     "ka:lz75cf:adjective",
+    "ka:mta:noun",
+    "ka:plazhi:noun",
     "ka:ryhx13:verb"
   ],
   "nature/general": [
@@ -1367,6 +1407,8 @@
     "ka:1kycfc7:noun",
     "ka:1sw1otz:adjective",
     "ka:lz75cf:adjective",
+    "ka:mta:noun",
+    "ka:plazhi:noun",
     "ka:ryhx13:verb"
   ],
   "numbers": [
@@ -1650,6 +1692,7 @@
     "ka:7imwvp:noun",
     "ka:agvisto:noun",
     "ka:aprili:noun",
+    "ka:arasdros:adverb",
     "ka:bd2uuj:adjective",
     "ka:croyj6:adjective",
     "ka:dekemberi:noun",
@@ -1677,6 +1720,7 @@
     "ka:otkhshabati:noun",
     "ka:otki:noun",
     "ka:paraskevi:noun",
+    "ka:qoveltvis:adverb",
     "ka:rrwb2e:adjective",
     "ka:sagamo:noun",
     "ka:sami:noun",
@@ -1716,6 +1760,8 @@
     "ka:zapkhuli:noun"
   ],
   "time/frequency_duration": [
+    "ka:arasdros:adverb",
+    "ka:qoveltvis:adverb",
     "ka:sjobs-gvian-vidre-arasdros:idiom",
     "ka:tvalis-dakhamkhamebashi:idiom"
   ],
@@ -1746,6 +1792,12 @@
     "ka:rrwb2e:adjective",
     "ka:sagamo:noun",
     "ka:sami:noun"
+  ],
+  "transport": [
+    "ka:tvitmprinavi:noun"
+  ],
+  "transport/general": [
+    "ka:tvitmprinavi:noun"
   ],
   "travel": [
     "ka:avtobusi:noun",
@@ -1799,6 +1851,7 @@
   ],
   "weather": [
     "ka:grili:adjective",
+    "ka:kari-wind:noun",
     "ka:ke:noun",
     "ka:mdinare:noun",
     "ka:mshrali:adjective",
@@ -1807,6 +1860,7 @@
     "ka:mziani:adjective",
     "ka:sveli:adjective",
     "ka:tbili:adjective",
+    "ka:tovli:noun",
     "ka:tsivi:adjective",
     "ka:tskeli:adjective",
     "ka:tsvima:noun",
@@ -1828,6 +1882,12 @@
     "ka:tsvima:noun",
     "ka:tsvimiani:adjective",
     "ka:zgva:noun"
+  ],
+  "weather/precipitation_sky": [
+    "ka:tovli:noun"
+  ],
+  "weather/seasons_atmosphere": [
+    "ka:kari-wind:noun"
   ],
   "work": [
     "ka:12klv5c:verb",

@@ -230,3 +230,18 @@ Two other things turned up while checking the data against the schema's own rule
 80 more definitions rewritten by hand in the two languages where I could do it without guessing: 39 Armenian and 41 Georgian, all verbs, adjectives and function words (`զգալ`, `ստանալ`, `დაწყება`, `მართვა`).
 
 Remaining: 333, all in `cv` (139), `br` (104), `ba` (46) and `tt` (44), listed by id in `reports/needs-review/definitions-containing-headword-2026-12-02.md`.
+
+## Fourteenth pass: what the dictionaries are missing, not just what they say wrongly
+
+Everything so far asked whether existing entries were correct. The original question was whether the dictionaries are *complete*, and the repository already has a tool for that: `scripts/audit-core-vocabulary.cjs` checks 84 beginner meanings (greetings, family, body, food, house, weather, size, core verbs) against each language. It covered 8 of 14 languages.
+
+Extending it to Georgian and Armenian took two things: surface forms for the 84 slots, and an honest distinction between a hole and a spelling I guessed wrong. The first run reported 24 missing in Georgian and 23 in Armenian. Probing each one against the actual word lists showed that five were my fault, not the dictionary's: Georgian already has `ნდომა` (want), `ნახვა`/`დანახვა` (see) and `მოსმენა` (hear), and Armenian has `պապ`, `տատ`, `մահճակալ` and `սառը`. Those became accepted forms in the slot table.
+
+The rest were real holes — beginner vocabulary simply absent:
+
+- **Georgian, 21:** `დიახ` yes, `არა` no, `ყოველთვის` always, `არასდროს` never, `ვაჟიშვილი` son, `ქალიშვილი` daughter, `ბიჭი` boy, `გოგო` girl, `ხორცი` meat, `ბოსტნეული` vegetable, `ხილი` fruit, `სამზარეულო` kitchen, `აბაზანა` bathroom, `კარი` door, `ფანჯარა` window, `თვითმფრინავი` plane, `პლაჟი` beach, `მთა` mountain, `თოვლი` snow, `ქარი` wind, `დახურვა` close.
+- **Armenian, 19:** `այո` yes, `միշտ` always, `երբեք` never, `որդի` son, `դուստր` daughter, `տղա` boy, `աղջիկ` girl, `միս` meat, `միրգ` fruit, `բանջարեղեն` vegetable, `խոհանոց` kitchen, `լոգարան` bathroom, `դուռ` door, `պատուհան` window, `ինքնաթիռ` plane, `լողափ` beach, `լեռ` mountain, `ձյուն` snow, `քամի` wind.
+
+That a language with 910 entries was missing *yes*, *no*, *door* and *window* is the useful finding: volume says nothing about coverage, which is exactly why the slot audit exists. All 40 entries are A1, with IPA, a definition that does not contain the headword, an example that does, and countability plus plural form where the schema demands them (`მთა`/`მთები`, `դուռ`/`դռներ`). `hy:mis` carries `status: needs_review` because its real IPA `/mis/` is indistinguishable from its slug.
+
+Both languages now pass the core audit with no missing slots. The remaining four — `cv`, `br`, `ba`, `tt` — need native forms for the 84 slots before the audit can say anything about them; inventing those forms would produce a false report, which is worse than an absent one.
