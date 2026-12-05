@@ -1560,7 +1560,15 @@
       "get angry",
       "panic"
     ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "ambitransitive",
+    "valency": [
+      "sb"
+    ],
+    "separable": true,
+    "object_position": "either"
   },
   {
     "id": "en:comfortable:adjective",
@@ -2452,13 +2460,18 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/ɪn ə ɡʊd muːd/",
     "emoji": "😊",
     "antonyms": [
       "in a bad mood"
     ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "unit_type": "collocation",
+    "synonyms": [
+      "feeling happy"
+    ]
   },
   {
     "id": "en:in-a-bad-mood:adjective",
@@ -2478,13 +2491,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/ɪn ə bæd muːd/",
     "emoji": "😡",
     "antonyms": [
       "in a good mood"
     ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "unit_type": "collocation"
   },
   {
     "id": "en:cheer-up:phrasal_verb",
@@ -2511,57 +2526,15 @@
     "transcription_variants": {
       "us": "/tʃɪr ʌp/"
     },
-    "sub_theme": "positive_feelings"
-  },
-  {
-    "id": "en:get-upset:adjective",
-    "word": "get upset",
-    "language": "en",
-    "form": "adjective",
-    "level": "A2",
-    "definitions": [
-      "To become unhappy, worried, or angry."
+    "sub_theme": "positive_feelings",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "ambitransitive",
+    "valency": [
+      "sb"
     ],
-    "examples": [
-      "Do not get upset over small mistakes."
-    ],
-    "domain": "spoken",
-    "theme": "emotions",
-    "tags": [
-      "spoken",
-      "elementary"
-    ],
-    "updated": "2026-11-29",
-    "transcription": "/ɡet ʌpˈset/",
-    "emoji": "😭",
-    "antonyms": [
-      "calm down"
-    ],
-    "sub_theme": "positive_feelings"
-  },
-  {
-    "id": "en:feel-like:adjective",
-    "word": "feel like",
-    "language": "en",
-    "form": "adjective",
-    "level": "A2",
-    "definitions": [
-      "To have an inclination or desire for."
-    ],
-    "examples": [
-      "I feel like eating an ice cream."
-    ],
-    "domain": "spoken",
-    "theme": "emotions",
-    "tags": [
-      "spoken",
-      "elementary"
-    ],
-    "updated": "2026-11-29",
-    "transcription": "/fiːl laɪk/",
-    "emoji": "💭",
-    "no_antonym": true,
-    "sub_theme": "positive_feelings"
+    "separable": true,
+    "object_position": "either"
   },
   {
     "id": "en:disgusted:adjective",
@@ -2662,5 +2635,69 @@
       "satisfied"
     ],
     "sub_theme": "positive_feelings"
+  },
+  {
+    "id": "en:feel-like:phrasal_verb",
+    "word": "feel like",
+    "language": "en",
+    "form": "phrasal_verb",
+    "level": "A2",
+    "definitions": [
+      "To have an inclination or desire for."
+    ],
+    "examples": [
+      "I feel like eating an ice cream."
+    ],
+    "domain": "spoken",
+    "theme": "emotions",
+    "tags": [
+      "spoken",
+      "elementary"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/fiːl laɪk/",
+    "emoji": "💭",
+    "no_antonym": true,
+    "sub_theme": "positive_feelings",
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "sth",
+      "doing sth"
+    ],
+    "separable": false
+  },
+  {
+    "id": "en:get-upset:phrase",
+    "word": "get upset",
+    "language": "en",
+    "form": "phrase",
+    "level": "A2",
+    "definitions": [
+      "To become unhappy, worried, or angry."
+    ],
+    "examples": [
+      "Do not get upset over small mistakes."
+    ],
+    "domain": "spoken",
+    "theme": "emotions",
+    "tags": [
+      "spoken",
+      "elementary"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/ɡet ʌpˈset/",
+    "emoji": "😭",
+    "antonyms": [
+      "calm down"
+    ],
+    "sub_theme": "positive_feelings",
+    "pos": "verb",
+    "unit_type": "collocation",
+    "transitivity": "prepositional",
+    "valency": [
+      "about sth"
+    ]
   }
 ]

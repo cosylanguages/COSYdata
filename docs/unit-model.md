@@ -1,0 +1,193 @@
+# Unit model
+
+This page defines how a vocabulary entry describes its grammatical category, its structure,
+its senses, and its verb and noun grammar. The model is additive: existing entries keep
+working, and the new fields become required for new and changed entries first.
+
+The machine-readable definition is `schemas/vocabulary.schema.json`. The report-only audit is
+`npm run audit:units`; it writes `reports/unit-model.md` and `reports/unit-model.json`.
+
+## Core distinction: `form`, `pos`, `unit_type`
+
+- `form` is the entry kind used by the UI, indexes and IDs. It stays the primary field.
+- `pos` is the grammatical category of the whole unit.
+- `unit_type` is the structural type of a multiword unit.
+
+For a single word, `pos` normally equals `form`. The exception is `form: number`, whose `pos`
+is `numeral`.
+
+| Entry | `form` | `pos` | `unit_type` |
+| --- | --- | --- | --- |
+| `en:build:verb` | `verb` | `verb` | `word` |
+| `en:give-up:phrasal_verb` | `phrasal_verb` | `verb` | `phrasal_verb` |
+| `en:spill-the-beans:idiom` | `idiom` | `verb` | `idiom` |
+| `en:better-late-than-never:proverb` | `proverb` | `sentence` | `proverb` |
+| `en:thank-you:phrase` | `phrase` | `interjection` | `formula` |
+| `en:however:adverb` | `adverb` | `adverb` | `connector` |
+| `en:ouch:interjection` | `interjection` | `interjection` | `word` |
+
+Rules:
+
+- `pos` is required for `phrase`, `idiom`, `proverb`, `phrasal_verb`, `expression`,
+  `interjection`, and for any multiword unit.
+- `unit_type` is required for any multiword unit.
+- Do not use `form: idiom` for a phrasal verb, a proverb, a formula or a plain collocation.
+- New single-word interjections use `form: interjection`. A legacy single-token formula
+  may keep `form: phrase` and its ID, but must carry `pos` and `unit_type: formula` (or
+  `collocation` for an adverbial phrase such as `all'angolo`).
+- Add `proverb` to `form` when the unit is a proverb; use `unit_type: proverb` as well.
+
+## Verbs
+
+| Field | Values | Notes |
+| --- | --- | --- |
+| `transitivity` | `intransitive`, `transitive`, `ditransitive`, `ambitransitive`, `impersonal`, `copular`, `complex_transitive`, `prepositional` | Required for verbs at A1-B2 and for verb idioms. |
+| `valency` | array of strings | Complement patterns: `sth`, `sb`, `to sb`, `that-clause`, `to-infinitive`, `gerund`, `on sb/sth`. |
+| `governs_case` | string or array | Case government for languages that need it. |
+| `reflexive` | boolean | Citation form includes a reflexive pronoun, or the verb is inherently reflexive. |
+| `separable` | boolean | Separable verb, for example German `aufstehen`. |
+| `aktionsart` | `state`, `activity`, `accomplishment`, `achievement`, `semelfactive`, `iterative`, `causative` | Lexical aspect. Keep `aspect` for grammatical aspect. |
+| `object_position` | `before_particle`, `after_particle`, `either` | For separable phrasal verbs. |
+
+Example:
+
+```json
+{
+  "id": "en:depend:verb",
+  "form": "verb",
+  "pos": "verb",
+  "transitivity": "prepositional",
+  "prepositions": [
+    {
+      "preposition": "on",
+      "example": "It depends on the weather."
+    }
+  ],
+  "valency": ["on sb/sth"]
+}
+```
+
+English phrasal and prepositional verbs use `form: phrasal_verb`, `pos: verb`, and
+`unit_type: phrasal_verb` or `prepositional_verb`, together with `transitivity`,
+`valency`, `separable` and, when separable, `object_position`. Do not leave them as
+`form: idiom`. If an idiom duplicates an existing verb entry, merge it into that entry
+and alias the old ID; if it carries a different sense, split it into a separate entry
+with `sense` and `sense_label`.
+
+## Nouns
+
+| Field | Values | Notes |
+| --- | --- | --- |
+| `animacy` | `animate`, `inanimate` | Grammatical animacy. Required for Russian nouns at A1-B2; optional elsewhere. |
+| `semantic_class` | `person`, `animal`, `plant`, `object`, `place`, `abstract`, `collective`, `substance`, `event`, `other` | Teaching aid, not a grammatical category. |
+
+Rules:
+
+- `animacy` must agree with `semantic_class`: `person` and `animal` are animate; `object`,
+  `place`, `abstract` and `substance` are inanimate.
+- Do not add grammatical `animacy` to languages where it is not grammatical. Use
+  `semantic_class` if a teaching classification is useful.
+
+Example:
+
+```json
+{
+  "id": "ru:ryba-anim:noun",
+  "word": "рыба",
+  "form": "noun",
+  "sense": "animal",
+  "sense_label": "fish (animal)",
+  "animacy": "animate",
+  "semantic_class": "animal"
+}
+```
+
+## Senses
+
+Keep one entry per sense. Do not add a `senses` array: it would break stable IDs,
+level-per-sense, examples and UI filters.
+
+| Field | Notes |
+| --- | --- |
+| `sense` | Short slug that distinguishes homographs, for example `finance` or `river`. |
+| `sense_label` | Short English gloss. Required when `sense` is present. |
+| `sense_group` | Stable string shared by all senses of the same word/form, for example `en:bank`. |
+| `sense_index` | Integer order inside `sense_group`, starting at 1. |
+| `sense_register` | `neutral`, `formal`, `informal`, `slang`, `vulgar`, `dated`, `literary`. |
+| `sense_frequency` | `common`, `uncommon`, `rare`, `technical`. |
+
+If two entries share `(language, word, form)`, each must have a distinct `sense` and a
+non-empty `sense_label`. `definitions` should contain one definition for the sense. Split a
+true second sense; merge paraphrases.
+
+## Numbers
+
+`form: number` entries should carry `number_type`:
+
+- `cardinal`
+- `ordinal`
+- `multiplicative`
+- `fractional`
+- `collective`
+
+## Idioms, proverbs and interjections
+
+- `literal_meaning` is required for idioms, proverbs, similes and metaphorical formulas.
+- `register` is required for idioms, proverbs, interjections and formulas.
+- `usage_note` is required when the unit is restricted: negative, question, formal, dated,
+  regional or taboo.
+- `head_word` is optional, but useful for search and for `pos` validation.
+- A single-word interjection uses `form: interjection`, `pos: interjection`,
+  `unit_type: word`.
+- A multiword formula keeps `form: phrase`, but uses `pos: interjection` and
+  `unit_type: formula`.
+- A legacy single-token formula keeps `form: phrase` and its ID, but must carry `pos` and
+  `unit_type: formula` (or `collocation` for an adverbial phrase).
+
+Example:
+
+```json
+{
+  "id": "en:bear-in-mind:idiom",
+  "word": "bear in mind",
+  "form": "idiom",
+  "pos": "verb",
+  "unit_type": "idiom",
+  "transitivity": "transitive",
+  "valency": ["sth"],
+  "literal_meaning": "to carry something in your mind",
+  "register": "neutral"
+}
+```
+
+## Yes/no words
+
+Pick one convention per language and apply it consistently. Do not leave the same word split
+across `particle`, `interjection` and `adverb`.
+
+| Language | Recommended `pos` |
+| --- | --- |
+| German | `particle` |
+| Russian | `particle` |
+| Greek | `particle` |
+| Armenian | `particle` |
+| Georgian | `particle` |
+| English | `interjection` or `particle` (choose one) |
+| French, Italian, Spanish, Portuguese | `adverb` or `interjection` (choose one) |
+
+## Migration status
+
+The new fields are optional for existing entries. The high-volume fields stay report-only;
+`npm run check:units` gates new structural defects (single-token phrase/idiom,
+`pos`/`form` mismatch, `sense_label` and `sense_group`) against
+`reports/unit-model-baseline.json`. Make the other fields required for new and changed
+entries first, then backfill by priority:
+
+1. `pos` and `unit_type` for single-token phrases and idioms.
+2. `transitivity` and `valency` for verbs.
+3. `animacy` for Russian nouns.
+4. `sense_label` and `sense_group`/`sense_index` for polysemy.
+5. `number_type`, then `literal_meaning` and `register` for idioms, proverbs and
+   interjections.
+
+Do not make a field required for all entries until the backfill is complete.

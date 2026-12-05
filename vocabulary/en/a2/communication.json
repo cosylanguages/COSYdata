@@ -1534,9 +1534,11 @@
     ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-02",
+    "updated": "2026-12-05",
     "article": "a",
-    "plural_form": "notes"
+    "plural_form": "notes",
+    "sense_group": "en:note",
+    "sense_index": 2
   },
   {
     "id": "en:ring-phone:verb",
@@ -1596,7 +1598,9 @@
       "cry"
     ],
     "no_antonym": true,
-    "updated": "2026-12-02"
+    "updated": "2026-12-05",
+    "sense_group": "en:call",
+    "sense_index": 2
   },
   {
     "id": "en:subject-topic:noun",
@@ -1628,9 +1632,11 @@
     ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-02",
+    "updated": "2026-12-05",
     "article": "a",
-    "plural_form": "subjects"
+    "plural_form": "subjects",
+    "sense_group": "en:subject",
+    "sense_index": 2
   },
   {
     "id": "en:card-greeting:noun",
@@ -1660,9 +1666,11 @@
     ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-02",
+    "updated": "2026-12-05",
     "article": "a",
-    "plural_form": "cards"
+    "plural_form": "cards",
+    "sense_group": "en:card",
+    "sense_index": 2
   },
   {
     "id": "en:headline:noun",
@@ -1824,7 +1832,7 @@
     ],
     "domain": "general, professional",
     "theme": "communication",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "plural_form": "programs",
     "transcription": "/ˈprəʊ.ɡræm/",
     "emoji": "📺",
@@ -1835,7 +1843,9 @@
     },
     "sub_theme": "greetings",
     "sense": "broadcast",
-    "sense_label": "TV or radio show"
+    "sense_label": "TV or radio show",
+    "sense_group": "en:program",
+    "sense_index": 1
   },
   {
     "id": "en:programme:noun",
@@ -2906,14 +2916,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/lɒŋ taɪm nəʊ siː/",
     "emoji": "👋",
     "no_antonym": true,
     "transcription_variants": {
       "us": "/lɑːŋ taɪm noʊ siː/"
     },
-    "sub_theme": "greetings"
+    "sub_theme": "greetings",
+    "pos": "interjection",
+    "unit_type": "formula"
   },
   {
     "id": "en:what-s-up:phrase",
@@ -3014,11 +3026,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/teɪk ɪt ˈiː.zi/",
     "emoji": "🛋️",
     "no_antonym": true,
-    "sub_theme": "greetings"
+    "sub_theme": "greetings",
+    "pos": "verb",
+    "unit_type": "collocation",
+    "transitivity": "intransitive",
+    "valency": []
   },
   {
     "id": "en:catch-you-later:phrase",
@@ -3371,14 +3387,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/ɔːl ðə best/",
     "emoji": "🌟",
     "no_antonym": true,
     "transcription_variants": {
       "us": "/ɑːl ðə best/"
     },
-    "sub_theme": "greetings"
+    "sub_theme": "greetings",
+    "pos": "interjection",
+    "unit_type": "formula"
   },
   {
     "id": "en:take-care-of-yourself:phrase",
@@ -4266,14 +4284,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/ɪn ðə end/",
     "emoji": "🏁",
     "antonyms": [
       "at first",
       "in the beginning"
     ],
-    "sub_theme": "greetings"
+    "sub_theme": "greetings",
+    "pos": "adverb",
+    "unit_type": "connector"
   },
   {
     "id": "en:at-first:phrase",
@@ -4293,7 +4313,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/æt fɜːst/",
     "emoji": "1️⃣",
     "antonyms": [
@@ -4303,7 +4323,9 @@
     "transcription_variants": {
       "us": "/æt fɝːst/"
     },
-    "sub_theme": "greetings"
+    "sub_theme": "greetings",
+    "pos": "adverb",
+    "unit_type": "connector"
   },
   {
     "id": "en:later-on:phrase",
@@ -5236,26 +5258,6 @@
     "sub_theme": "greetings"
   },
   {
-    "id": "en:break-a-leg:phrase",
-    "word": "break a leg",
-    "language": "en",
-    "form": "phrase",
-    "level": "A2",
-    "definitions": [
-      "Used to wish good luck to a performer or speaker."
-    ],
-    "examples": [
-      "He wished his friend to break a leg before the show."
-    ],
-    "domain": "spoken",
-    "theme": "communication",
-    "updated": "2026-11-29",
-    "transcription": "/breɪk ə leɡ/",
-    "emoji": "🎭",
-    "no_antonym": true,
-    "sub_theme": "greetings"
-  },
-  {
     "id": "en:gain-weight:phrase",
     "word": "gain weight",
     "language": "en",
@@ -5639,35 +5641,6 @@
     "sub_theme": "greetings"
   },
   {
-    "id": "en:hit-the-road:phrase",
-    "word": "hit the road",
-    "language": "en",
-    "form": "phrase",
-    "level": "A2",
-    "domain": "general, travel",
-    "theme": "communication",
-    "updated": "2026-11-29",
-    "definitions": [
-      "To depart or begin a journey."
-    ],
-    "examples": [
-      "We packed our bags early and hit the road at dawn."
-    ],
-    "transcription": "/hɪt ðə rəʊd/",
-    "emoji": "🚗",
-    "synonyms": [
-      "set off",
-      "depart"
-    ],
-    "no_antonym": true,
-    "tags": [
-      "expressions",
-      "informal",
-      "travel"
-    ],
-    "sub_theme": "greetings"
-  },
-  {
     "id": "en:home-away-from-home:phrase",
     "word": "home away from home",
     "language": "en",
@@ -5717,36 +5690,6 @@
       "if acceptable"
     ],
     "no_antonym": true,
-    "tags": [
-      "expressions",
-      "travel"
-    ],
-    "sub_theme": "greetings"
-  },
-  {
-    "id": "en:off-the-beaten-track:phrase",
-    "word": "off the beaten track",
-    "language": "en",
-    "form": "phrase",
-    "level": "A2",
-    "domain": "general, travel",
-    "theme": "communication",
-    "updated": "2026-11-29",
-    "definitions": [
-      "In an isolated or quiet location away from crowded tourist spots."
-    ],
-    "examples": [
-      "We discovered a beautiful secluded cove slightly off the beaten track."
-    ],
-    "transcription": "/ɒf ðə biː.tən træk/",
-    "emoji": "🏕️",
-    "synonyms": [
-      "remote",
-      "secluded"
-    ],
-    "antonyms": [
-      "touristy"
-    ],
     "tags": [
       "expressions",
       "travel"
@@ -6075,9 +6018,11 @@
     ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-02",
+    "updated": "2026-12-05",
     "article": "a",
-    "plural_form": "waves"
+    "plural_form": "waves",
+    "sense_group": "en:wave",
+    "sense_index": 1
   },
   {
     "id": "en:under-the-weather:idiom",
@@ -6102,7 +6047,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-02"
+    "updated": "2026-12-05",
+    "pos": "adjective",
+    "unit_type": "idiom",
+    "register": "informal"
   },
   {
     "id": "en:once-in-a-blue-moon:idiom",
@@ -6128,7 +6076,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-02"
+    "updated": "2026-12-05",
+    "pos": "adverb",
+    "unit_type": "idiom",
+    "register": "informal"
   },
   {
     "id": "en:spill-the-beans:idiom",
@@ -6155,7 +6106,12 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-02"
+    "updated": "2026-12-05",
+    "pos": "verb",
+    "unit_type": "idiom",
+    "register": "informal",
+    "transitivity": "intransitive",
+    "valency": []
   },
   {
     "id": "en:lend-a-hand:idiom",
@@ -6257,7 +6213,12 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-02"
+    "updated": "2026-12-05",
+    "pos": "verb",
+    "unit_type": "idiom",
+    "register": "informal",
+    "transitivity": "intransitive",
+    "valency": []
   },
   {
     "id": "en:sleep-on-it:idiom",
@@ -6281,7 +6242,11 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-02"
+    "updated": "2026-12-05",
+    "pos": "verb",
+    "unit_type": "idiom",
+    "transitivity": "intransitive",
+    "valency": []
   },
   {
     "id": "en:break-the-ice:idiom",
@@ -6306,7 +6271,12 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-02"
+    "updated": "2026-12-05",
+    "pos": "verb",
+    "unit_type": "idiom",
+    "register": "neutral",
+    "transitivity": "intransitive",
+    "valency": []
   },
   {
     "id": "en:out-of-the-blue:idiom",
@@ -7471,25 +7441,6 @@
     "updated": "2026-12-02"
   },
   {
-    "id": "en:look-up-to:idiom",
-    "word": "Look up to",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Admire and respect someone"
-    ],
-    "examples": [
-      "Young athletes look up to world champion competitors."
-    ],
-    "transcription": "/lʊk ʌp tuː/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
     "id": "en:lose-ones-temper:idiom",
     "word": "Lose one's temper",
     "language": "en",
@@ -7653,25 +7604,6 @@
     "updated": "2026-12-02"
   },
   {
-    "id": "en:run-out-of:idiom",
-    "word": "Run out of",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Exhaust the supply of something"
-    ],
-    "examples": [
-      "We ran out of milk, so I need to go to the store."
-    ],
-    "transcription": "/rʌn aʊt ɒv/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
     "id": "en:see-the-light:idiom",
     "word": "See the light",
     "language": "en",
@@ -7753,25 +7685,6 @@
     "updated": "2026-12-02"
   },
   {
-    "id": "en:stand-out:idiom",
-    "word": "Stand out",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Be easily noticeable or superior"
-    ],
-    "examples": [
-      "Her bright red coat stood out in the crowd."
-    ],
-    "transcription": "/stænd aʊt/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
     "id": "en:take-for-granted:idiom",
     "word": "Take for granted",
     "language": "en",
@@ -7807,7 +7720,11 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-02"
+    "updated": "2026-12-05",
+    "pos": "verb",
+    "unit_type": "idiom",
+    "transitivity": "intransitive",
+    "valency": []
   },
   {
     "id": "en:through-the-grapevine:idiom",
@@ -8358,44 +8275,6 @@
     "updated": "2026-12-02"
   },
   {
-    "id": "en:die-out:idiom",
-    "word": "Die out",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Become extinct or disappear completely"
-    ],
-    "examples": [
-      "Many ancient customs slowly died out over centuries."
-    ],
-    "transcription": "/daɪ aʊt/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
-    "id": "en:do-your-best:idiom",
-    "word": "Do your best",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Exert maximum personal effort"
-    ],
-    "examples": [
-      "Do your best on the test and do not worry about the result."
-    ],
-    "transcription": "",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
     "id": "en:drop-a-line:idiom",
     "word": "Drop a line",
     "language": "en",
@@ -8453,49 +8332,6 @@
     "updated": "2026-12-02"
   },
   {
-    "id": "en:fall-behind:idiom",
-    "word": "Fall behind",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Fail to keep up with progress or payments"
-    ],
-    "examples": [
-      "He fell behind in his studies after being sick."
-    ],
-    "transcription": "/fɔːl bɪˈhaɪnd/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
-    "id": "en:fall-in-love:idiom",
-    "word": "Fall in love",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "levels": [
-      "A2",
-      "B1"
-    ],
-    "theme": "communication",
-    "definitions": [
-      "Begin to feel romantic love"
-    ],
-    "examples": [
-      "They fell in love during their summer holiday.",
-      "They fell in love while attending university together."
-    ],
-    "transcription": "/fɔːl ɪn lʌv/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
     "id": "en:feel-free:idiom",
     "word": "Feel free",
     "language": "en",
@@ -8509,25 +8345,6 @@
       "Feel free to ask any questions during the tour."
     ],
     "transcription": "/fiːl friː/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
-    "id": "en:figure-out:idiom",
-    "word": "Figure out",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Understand or solve a problem after thought"
-    ],
-    "examples": [
-      "I finally figured out how to assemble the bookshelf."
-    ],
-    "transcription": "/ˈfɪɡ.ər aʊt/",
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
@@ -8566,44 +8383,6 @@
       "She baked the chocolate cake from scratch."
     ],
     "transcription": "",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
-    "id": "en:get-rid-of:idiom",
-    "word": "Get rid of",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Eliminate or dispose of something unwanted"
-    ],
-    "examples": [
-      "We need to get rid of old clutter in the attic."
-    ],
-    "transcription": "",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
-    "id": "en:get-along-with:idiom",
-    "word": "Get along with",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Have a friendly relationship with someone"
-    ],
-    "examples": [
-      "I get along very well with my new housemates."
-    ],
-    "transcription": "/ɡet əˈlɒŋ wɪð/",
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
@@ -8685,25 +8464,6 @@
       "The funny cat video went viral overnight."
     ],
     "transcription": "/ɡəʊ ˈvaɪə.rəl/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
-    "id": "en:hand-down:idiom",
-    "word": "Hand down",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Pass knowledge or items to younger generations"
-    ],
-    "examples": [
-      "This antique ring was handed down through generations."
-    ],
-    "transcription": "/hænd daʊn/",
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
@@ -8829,25 +8589,6 @@
     "updated": "2026-12-02"
   },
   {
-    "id": "en:keep-track-of:idiom",
-    "word": "Keep track of",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Stay informed or monitor changes"
-    ],
-    "examples": [
-      "Use an app to keep track of your daily expenses."
-    ],
-    "transcription": "",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
     "id": "en:know-by-heart:idiom",
     "word": "Know by heart",
     "language": "en",
@@ -8904,25 +8645,6 @@
       "Please leave me alone while I am concentrating."
     ],
     "transcription": "/liːv əˈləʊn/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
-    "id": "en:look-forward-to:idiom",
-    "word": "Look forward to",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Anticipate with pleasure"
-    ],
-    "examples": [
-      "I look forward to meeting you next week."
-    ],
-    "transcription": "/lʊk ˈfɔː.wəd tuː/",
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
@@ -9010,25 +8732,6 @@
     "updated": "2026-12-02"
   },
   {
-    "id": "en:pay-a-visit:idiom",
-    "word": "Pay a visit",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Visit someone socially"
-    ],
-    "examples": [
-      "We decided to pay a visit to our grandparents."
-    ],
-    "transcription": "/peɪ ə ˈvɪz.ɪt/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
     "id": "en:run-late:idiom",
     "word": "Run late",
     "language": "en",
@@ -9061,30 +8764,6 @@
       "Senior managers should set a good example for staff."
     ],
     "transcription": "/sɛt ən ɪɡˈzɑːm.pəl/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
-    "id": "en:show-up:idiom",
-    "word": "Show up",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "levels": [
-      "A2",
-      "B1"
-    ],
-    "theme": "communication",
-    "definitions": [
-      "Arrive or appear at an event"
-    ],
-    "examples": [
-      "He failed to show up for the morning meeting.",
-      "He finally showed up an hour late to the meeting."
-    ],
-    "transcription": "/ʃəʊ ʌp/",
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
@@ -9124,28 +8803,29 @@
     ],
     "transcription": "/teɪk pɑːt ɪn/",
     "no_emoji": true,
-    "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
-    "id": "en:take-place:idiom",
-    "word": "Take place",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Occur or happen at a venue"
+    "updated": "2026-12-05",
+    "pos": "verb",
+    "unit_type": "idiom",
+    "transitivity": "prepositional",
+    "valency": [
+      "in sth"
     ],
-    "examples": [
-      "The music festival will take place in the central park."
+    "literal_meaning": "to have a part in something",
+    "register": "neutral",
+    "domain": "spoken, professional, exam",
+    "synonyms": [
+      "participate in",
+      "join in",
+      "engage in"
     ],
-    "transcription": "/teɪk pleɪs/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
+    "antonyms": [
+      "opt out of",
+      "abstain from"
+    ],
+    "transcription_variants": {
+      "us": "/teɪk pɑːrt ɪn/"
+    }
   },
   {
     "id": "en:under-pressure:idiom",
@@ -9161,25 +8841,6 @@
       "She performs well even when working under pressure."
     ],
     "transcription": "/ˈʌn.də ˈprɛʃə/",
-    "no_emoji": true,
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-02"
-  },
-  {
-    "id": "en:word-of-mouth:idiom",
-    "word": "Word of mouth",
-    "language": "en",
-    "form": "idiom",
-    "level": "A2",
-    "theme": "communication",
-    "definitions": [
-      "Spoken recommendations"
-    ],
-    "examples": [
-      "The restaurant became popular purely through word of mouth."
-    ],
-    "transcription": "/wɜːd ɒv maʊθ/",
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "general",
@@ -10011,11 +9672,13 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/ɪn maɪ əˈpɪn.jən/",
     "emoji": "💬",
     "no_antonym": true,
-    "sub_theme": "greetings"
+    "sub_theme": "greetings",
+    "pos": "adverb",
+    "unit_type": "expression"
   },
   {
     "id": "en:i-guess:phrase",
@@ -10602,14 +10265,26 @@
     ],
     "domain": "general, spoken, relocation",
     "theme": "communication",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/dɪˈpend/",
     "emoji": "🔗",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:en-verb-prep:depend"
     ],
-    "sub_theme": "greetings"
+    "sub_theme": "greetings",
+    "pos": "verb",
+    "unit_type": "word",
+    "transitivity": "prepositional",
+    "prepositions": [
+      {
+        "preposition": "on",
+        "example": "It depends on the weather."
+      }
+    ],
+    "valency": [
+      "on sb/sth"
+    ]
   },
   {
     "id": "en:exclude:verb",
@@ -10742,13 +10417,21 @@
     ],
     "domain": "general, spoken, relocation, professional, exam",
     "theme": "communication",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/siːm/",
     "emoji": "💭",
     "no_antonym": true,
     "sub_theme": "greetings",
     "synonyms": [
       "appear"
+    ],
+    "pos": "verb",
+    "unit_type": "word",
+    "transitivity": "copular",
+    "valency": [
+      "adjective",
+      "to-infinitive",
+      "that-clause"
     ]
   },
   {
@@ -11398,5 +11081,82 @@
     "sub_theme": "general",
     "updated": "2026-12-02",
     "domain": "general, relocation, travel, professional, exam"
+  },
+  {
+    "id": "en:die-out:phrasal_verb",
+    "word": "die out",
+    "language": "en",
+    "form": "phrasal_verb",
+    "level": "A2",
+    "theme": "communication",
+    "definitions": [
+      "Become extinct or disappear completely"
+    ],
+    "examples": [
+      "Many ancient customs slowly died out over centuries."
+    ],
+    "transcription": "/daɪ aʊt/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sub_theme": "general",
+    "updated": "2026-12-05",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "intransitive",
+    "valency": [],
+    "separable": false
+  },
+  {
+    "id": "en:get-rid-of:phrasal_verb",
+    "word": "get rid of",
+    "language": "en",
+    "form": "phrasal_verb",
+    "level": "A2",
+    "theme": "communication",
+    "definitions": [
+      "Eliminate or dispose of something unwanted"
+    ],
+    "examples": [
+      "We need to get rid of old clutter in the attic."
+    ],
+    "transcription": "/ɡet rɪd ɒv/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sub_theme": "general",
+    "updated": "2026-12-05",
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "of sb/sth"
+    ],
+    "separable": false
+  },
+  {
+    "id": "en:hand-down:phrasal_verb",
+    "word": "hand down",
+    "language": "en",
+    "form": "phrasal_verb",
+    "level": "A2",
+    "theme": "communication",
+    "definitions": [
+      "Pass knowledge or items to younger generations"
+    ],
+    "examples": [
+      "This antique ring was handed down through generations."
+    ],
+    "transcription": "/hænd daʊn/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sub_theme": "general",
+    "updated": "2026-12-05",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ],
+    "separable": true,
+    "object_position": "either"
   }
 ]

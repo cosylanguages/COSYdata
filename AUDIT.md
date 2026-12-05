@@ -138,7 +138,7 @@ Highest-impact problems:
 - **P25 merged 31 more duplicates and assigned 46 `sense` labels** to true homographs (for example `fr:bureau` desk vs office, `it:salvare` save vs rescue, `ru:ryba` food vs animal, `tt:mai` oil vs May). The strict same-sense duplicate signal is now **0**.
 - **Remaining word/form doublets are true polysemy:** for example `fr:poisson` food vs animal, `it:pesce` food vs animal, and `ru:ryba` food vs animal. P25 gave each a distinct `sense`; they are not duplicate records. Only 120 entries use `secondary_themes`.
 - **P24 merged the listed transliteration duplicates:** Greek calendar spellings, Georgian verb spellings and the Bashkir `yahau`/`yasau` pair now resolve to one entry each.
-- **371 IDs have numeric suffixes** (`-1`, `-2`). Some are legitimate (`en:catch-22:idiom`), but many are collision workarounds (`fr:soeur-1:noun`, `fr:oeil-1:noun`, `pt:alemanha-1:noun`, `br:bleiz-1:noun`). P22 removed the 122 `-a2` IDs.
+- **371 IDs have numeric suffixes** (`-1`, `-2`). Some are legitimate (`en:catch-22:noun`), but many are collision workarounds (`fr:soeur-1:noun`, `fr:oeil-1:noun`, `pt:alemanha-1:noun`, `br:bleiz-1:noun`). P22 removed the 122 `-a2` IDs.
 
 ### Q4 - POS/form is wrong for many entries (High)
 - **169 English entries** have a definition that does not match the declared form (171 entries match the three patterns below; 2 match both):

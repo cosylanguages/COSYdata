@@ -1,0 +1,56 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const {
+  tokenize,
+  containsSequence,
+  isEnglishContamination,
+  stripRomanNumerals,
+  scriptOf,
+  lookupLevel,
+} = require('../scripts/audit-content-rules.cjs');
+
+test('containsSequence catches the headword as a token sequence', () => {
+  assert.equal(containsSequence('Бар булыу, ниндәйҙер хәлдә булыу.', tokenize('булыу')), true);
+  assert.equal(containsSequence('to construct or produce something', tokenize('make')), false);
+});
+
+test('containsSequence catches a multiword headword', () => {
+  assert.equal(containsSequence('Do not spill the beans.', tokenize('spill the beans')), true);
+  assert.equal(containsSequence('The beans are on the table.', tokenize('spill the beans')), false);
+});
+
+test('containsSequence does not match a substring', () => {
+  assert.equal(containsSequence('Portare means to carry.', tokenize('portare')), true);
+  assert.equal(containsSequence('Trasportare means to transport.', tokenize('portare')), false);
+});
+
+test('isEnglishContamination detects an English sentence', () => {
+  assert.equal(isEnglishContamination('This is the correct answer for the test'), true);
+});
+
+test('isEnglishContamination ignores French and German sentences', () => {
+  assert.equal(isEnglishContamination('Ceci est une phrase française correcte'), false);
+  assert.equal(isEnglishContamination('Das ist ein deutscher Satz mit vielen Wörtern'), false);
+});
+
+test('stripRomanNumerals removes Roman numerals from Cyrillic text', () => {
+  const stripped = stripRomanNumerals('Петербург XIX века');
+  assert.equal(stripped.includes('XIX'), false);
+  assert.equal(stripped.includes('Петербург'), true);
+});
+
+test('scriptOf distinguishes Cyrillic from Latin diacritics', () => {
+  assert.equal(scriptOf('Пурӑнма').has('cyrillic'), true);
+  assert.equal(scriptOf('Пурӑнма').has('latin'), false);
+  assert.equal(scriptOf('Пурăнма').has('latin'), true);
+});
+
+test('lookupLevel finds exact forms and simple English inflections', () => {
+  const map = new Map([['build', { level: 1, id: 'en:build:verb' }]]);
+  assert.equal(lookupLevel(map, 'build', 'en'), 1);
+  assert.equal(lookupLevel(map, 'building', 'en'), 1);
+  assert.equal(lookupLevel(map, 'built', 'en'), null);
+});

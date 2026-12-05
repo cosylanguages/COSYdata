@@ -517,14 +517,17 @@
     "domain": "general, spoken",
     "theme": "communication",
     "sub_theme": "greetings",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/salˈvaː.re/",
     "emoji": "💾",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:it-coniugatore:salvare"
     ],
-    "sense": "save"
+    "sense": "save",
+    "sense_group": "it:salvare",
+    "sense_index": 1,
+    "sense_label": "save data"
   },
   {
     "id": "it:contattare:verb",
@@ -1606,24 +1609,6 @@
     "domain": "general"
   },
   {
-    "id": "it:sbrigarsi:idiom",
-    "word": "sbrigarsi",
-    "level": "A2",
-    "form": "idiom",
-    "language": "it",
-    "status": "needs_review",
-    "definitions": [
-      "Compiere un'azione in gran fretta."
-    ],
-    "examples": [
-      "Sbrigati altrimenti perdiamo il treno!"
-    ],
-    "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-02",
-    "transcription": "/zbriˈɡar.si/"
-  },
-  {
     "id": "it:abituarsi-a:idiom",
     "word": "abituarsi a",
     "level": "A2",
@@ -1641,10 +1626,10 @@
     "updated": "2026-11-29"
   },
   {
-    "id": "it:sbagliarsi:idiom",
+    "id": "it:sbagliarsi:verb",
     "word": "sbagliarsi",
     "level": "A2",
-    "form": "idiom",
+    "form": "verb",
     "language": "it",
     "status": "needs_review",
     "definitions": [
@@ -1655,17 +1640,22 @@
     ],
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/zbaʎˈʎarsi/",
     "emoji": "💬",
     "no_antonym": true,
-    "domain": "general"
+    "domain": "general",
+    "pos": "verb",
+    "unit_type": "word",
+    "register": "neutral",
+    "transitivity": "intransitive",
+    "reflexive": true
   },
   {
-    "id": "it:cavarsela:idiom",
+    "id": "it:cavarsela:verb",
     "word": "cavarsela",
     "level": "A2",
-    "form": "idiom",
+    "form": "verb",
     "language": "it",
     "status": "needs_review",
     "definitions": [
@@ -1676,11 +1666,16 @@
     ],
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-02",
+    "updated": "2026-12-05",
     "transcription": "/kaˈvar.se.la/",
     "emoji": "💬",
     "no_antonym": true,
-    "domain": "general"
+    "domain": "general",
+    "pos": "verb",
+    "unit_type": "word",
+    "register": "informal",
+    "transitivity": "intransitive",
+    "reflexive": false
   },
   {
     "id": "it:fare-a-meno-di:idiom",
@@ -1888,24 +1883,6 @@
     "sub_theme": "general",
     "updated": "2026-12-02",
     "transcription": "/kon.tʃenˈtrar.si su/"
-  },
-  {
-    "id": "it:riposarsi:idiom",
-    "word": "riposarsi",
-    "level": "A2",
-    "form": "idiom",
-    "language": "it",
-    "status": "needs_review",
-    "definitions": [
-      "Prendere una pausa di calma per recuperare."
-    ],
-    "examples": [
-      "Dopo l'allenamento ha bisogno di riposarsi."
-    ],
-    "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-11-29",
-    "transcription": "/ri.pɔ.ˈzar.si/"
   },
   {
     "id": "it:avere-memoria:idiom",
@@ -4010,12 +3987,15 @@
     "domain": "general, spoken",
     "theme": "communication",
     "sub_theme": "greetings",
-    "updated": "2026-12-02",
+    "updated": "2026-12-05",
     "transcription": "/ˈtʃɛr.to/",
     "emoji": "👍",
     "no_antonym": true,
     "sense": "agreement",
-    "sense_label": "Of course"
+    "sense_label": "Of course",
+    "pos": "adverb",
+    "unit_type": "formula",
+    "register": "neutral"
   },
   {
     "id": "it:a-proposito:phrase",
@@ -4216,10 +4196,13 @@
     "domain": "general, spoken",
     "theme": "communication",
     "sub_theme": "greetings",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/kon.ɡra.tu.latˈtsjoː.ni/",
     "emoji": "🎉",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral"
   },
   {
     "id": "it:abbi-cura-di-te:phrase",

@@ -1,0 +1,521 @@
+#!/usr/bin/env node
+/*
+ * Report-only audit for the content rules that are not yet part of `validate`:
+ *
+ *   1. A definition must not contain its own headword.
+ *   2. Definitions and examples must be monolingual (same language as the entry).
+ *   3. Definitions and examples should be understandable at the entry's CEFR level.
+ *
+ * The CEFR check is a heuristic, not a gate. It uses the dictionary itself as the
+ * lexicon: content words in a definition/example are looked up in the same language
+ * and compared with the entry's level. Unknown words are reported separately because
+ * they usually mean the language coverage is incomplete, not that the sentence is bad.
+ */
+'use strict';
+
+const fs = require('node:fs');
+const path = require('node:path');
+const { readEntries, LEVELS } = require('./lib/vocabulary-scan.cjs');
+
+const rootDir = path.resolve(__dirname, '..');
+const reportPath = path.join(rootDir, 'reports', 'content-rules.md');
+const jsonPath = path.join(rootDir, 'reports', 'content-rules.json');
+
+const LEVEL_VALUE = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6 };
+const LEVEL_NAME = { 1: 'A1', 2: 'A2', 3: 'B1', 4: 'B2', 5: 'C1', 6: 'C2' };
+
+const SCRIPT_PATTERNS = {
+  latin: /[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]/,
+  cyrillic: /[\u0400-\u04FF]/,
+  greek: /[\u0370-\u03FF\u1F00-\u1FFF]/,
+  armenian: /[\u0530-\u058F]/,
+  georgian: /[\u10A0-\u10FF\u2D00-\u2D2F]/,
+};
+
+// Chuvash Cyrillic uses ӑ ӗ ҫ ӳ. The data currently substitutes Latin ă ĕ ç ÿ,
+// which produces mixed-script strings. Keep this separate from foreign-script
+// contamination so the report does not hide the one systematic orthography defect.
+const CHUVASH_LATIN_SUBSTITUTIONS = /[ăĕçÿĂĔÇŸ]/g;
+
+const EXPECTED_SCRIPT = {
+  ru: 'cyrillic',
+  ba: 'cyrillic',
+  tt: 'cyrillic',
+  cv: 'cyrillic',
+  el: 'greek',
+  hy: 'armenian',
+  ka: 'georgian',
+  en: 'latin',
+  fr: 'latin',
+  it: 'latin',
+  de: 'latin',
+  es: 'latin',
+  pt: 'latin',
+  br: 'latin',
+};
+
+const CLOSED_CLASS_FORMS = new Set([
+  'pronoun',
+  'determiner',
+  'article',
+  'preposition',
+  'postposition',
+  'conjunction',
+  'particle',
+  'interjection',
+]);
+
+// Unambiguous English function words. Used only for Latin-script languages that
+// are not English. Short ambiguous forms ("a", "in", "on") are deliberately omitted.
+const ENGLISH_MARKERS = new Set([
+  'the', 'this', 'that', 'these', 'those', 'there', 'their', 'they', 'them',
+  'is', 'are', 'was', 'were', 'been', 'being', 'have', 'has', 'had', 'does', 'did',
+  'not', 'you', 'your', 'yours', 'our', 'ours', 'we', 'he', 'she', 'his', 'her',
+  'can', 'will', 'would', 'should', 'could', 'with', 'from', 'for', 'and', 'but',
+  'because', 'about', 'into', 'over', 'under', 'between', 'through', 'during',
+  'before', 'after', 'without', 'within', 'which', 'while', 'where', 'when',
+]);
+
+const ENGLISH_SUFFIXES = ['s', 'es', 'ed', 'ing', 'er', 'est', 'ly'];
+
+// Two deliberate Latin-script strings. Everything else must use the entry script.
+const SCRIPT_EXCEPTION_NOTES = new Map([
+  ['hy:toronto:noun', 'CN Tower is a proper noun.'],
+  ['ru:stavit-tochki-nad-i:idiom', 'The Latin i is part of the idiom.'],
+]);
+
+const SENTENCE_LIMIT = { A1: 14, A2: 18, B1: 22, B2: 28, C1: 34, C2: 40 };
+
+function normalize(value) {
+  return String(value)
+    .normalize('NFD')
+    .toLowerCase()
+    .replace(/[\u0300-\u036f]/g, '');
+}
+
+function tokenize(value) {
+  return normalize(value)
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter(Boolean);
+}
+
+function wordTokens(value) {
+  return tokenize(value).filter((token) => token.length >= 3);
+}
+
+function sentenceWordCounts(value) {
+  return String(value)
+    .split(/[.!?;]+/)
+    .map((sentence) => tokenize(sentence).length)
+    .filter((count) => count > 0);
+}
+
+function containsSequence(haystack, needle) {
+  if (!needle.length) return false;
+  const tokens = tokenize(haystack);
+  for (let i = 0; i + needle.length <= tokens.length; i += 1) {
+    if (needle.every((part, offset) => tokens[i + offset] === part)) return true;
+  }
+  return false;
+}
+
+function addToIndex(map, key, level, id) {
+  const normalized = normalize(key).trim();
+  if (!normalized || normalized.includes(' ')) return;
+  if (!map.has(normalized)) map.set(normalized, { level, id });
+}
+
+function addFormValues(map, value, level, id) {
+  if (typeof value === 'string') {
+    addToIndex(map, value, level, id);
+    return;
+  }
+  if (Array.isArray(value)) {
+    for (const item of value) addFormValues(map, item, level, id);
+    return;
+  }
+  if (value && typeof value === 'object') {
+    for (const item of Object.values(value)) addFormValues(map, item, level, id);
+  }
+}
+
+function buildLanguageIndex(entries) {
+  const byLanguage = new Map();
+  for (const { entry } of entries) {
+    const language = entry.language;
+    const level = LEVEL_VALUE[entry.level];
+    if (!language || !level) continue;
+    if (!byLanguage.has(language)) byLanguage.set(language, new Map());
+    const map = byLanguage.get(language);
+    addToIndex(map, entry.word, level, entry.id);
+    for (const field of [
+      'plural_form', 'past_tense', 'past_participle', 'present_participle',
+      'feminine', 'neuter', 'comparative', 'superlative',
+    ]) {
+      addFormValues(map, entry[field], level, entry.id);
+    }
+    addFormValues(map, entry.person_forms, level, entry.id);
+    addFormValues(map, entry.present_forms, level, entry.id);
+  }
+  return byLanguage;
+}
+
+function buildClosedClass(entries) {
+  const byLanguage = new Map();
+  for (const { entry } of entries) {
+    if (!CLOSED_CLASS_FORMS.has(entry.form)) continue;
+    if (!byLanguage.has(entry.language)) byLanguage.set(entry.language, new Set());
+    for (const token of tokenize(entry.word)) byLanguage.get(entry.language).add(token);
+  }
+  return byLanguage;
+}
+
+function lookupLevel(map, token, language) {
+  if (!map) return null;
+  if (map.has(token)) return map.get(token).level;
+  if (language === 'en') {
+    for (const suffix of ENGLISH_SUFFIXES) {
+      if (token.endsWith(suffix) && token.length - suffix.length >= 3) {
+        const base = token.slice(0, -suffix.length);
+        if (map.has(base)) return map.get(base).level;
+      }
+    }
+  }
+  return null;
+}
+
+function scriptOf(text) {
+  const found = new Set();
+  for (const [name, pattern] of Object.entries(SCRIPT_PATTERNS)) {
+    if (pattern.test(text)) found.add(name);
+  }
+  return found;
+}
+
+function isRomanNumeral(token) {
+  return /^[IVXLCDM]+$/i.test(token) && token.length <= 6;
+}
+
+function stripRomanNumerals(text) {
+  return text.replace(/\b[IVXLCDM]{1,6}\b/g, ' ');
+}
+
+function isEnglishContamination(text) {
+  const tokens = tokenize(text).filter((token) => token.length >= 3);
+  if (!tokens.length) return false;
+  const markers = tokens.filter((token) => ENGLISH_MARKERS.has(token));
+  return markers.length >= 3 && markers.length / tokens.length > 0.25;
+}
+
+function collect(entries) {
+  const index = buildLanguageIndex(entries);
+  const closedClass = buildClosedClass(entries);
+  const results = {
+    definitionContainsHeadword: [],
+    definitionEqualsHeadword: [],
+    wrongScript: [],
+    chuvashLatin: [],
+    englishInNonEnglish: [],
+    aboveLevel: [],
+    unknownWords: [],
+    longSentences: [],
+    byLanguage: {},
+  };
+
+  for (const { entry, file } of entries) {
+    const language = entry.language;
+    const level = LEVEL_VALUE[entry.level];
+    const headwordTokens = tokenize(entry.word || '');
+    const closed = closedClass.get(language) || new Set();
+    const languageIndex = index.get(language);
+    const record = {
+      id: entry.id,
+      language,
+      level: entry.level,
+      form: entry.form,
+      file: path.relative(rootDir, file).replace(/\\/g, '/'),
+    };
+
+    if (!results.byLanguage[language]) {
+      results.byLanguage[language] = {
+        entries: 0,
+        definitionContainsHeadword: 0,
+        wrongScript: 0,
+        chuvashLatin: 0,
+        englishInNonEnglish: 0,
+        aboveLevel: 0,
+        unknownWords: 0,
+        longSentences: 0,
+      };
+    }
+    results.byLanguage[language].entries += 1;
+
+    for (const definition of entry.definitions || []) {
+      if (containsSequence(definition, headwordTokens)) {
+        results.definitionContainsHeadword.push({ ...record, text: definition });
+        results.byLanguage[language].definitionContainsHeadword += 1;
+        if (normalize(definition).trim() === normalize(entry.word || '').trim()) {
+          results.definitionEqualsHeadword.push({ ...record, text: definition });
+        }
+      }
+    }
+
+    for (const field of ['definitions', 'examples']) {
+      for (const text of entry[field] || []) {
+        const expected = EXPECTED_SCRIPT[language];
+        let scriptText = text;
+        if (language === 'cv' && /[ăĕçÿĂĔÇŸ]/.test(text)) {
+          results.chuvashLatin.push({ ...record, field, text });
+          results.byLanguage[language].chuvashLatin += 1;
+          scriptText = scriptText.replace(CHUVASH_LATIN_SUBSTITUTIONS, '');
+        }
+        if (expected && expected !== 'latin') {
+          scriptText = stripRomanNumerals(scriptText);
+        }
+        const scripts = scriptOf(scriptText);
+        if (expected) {
+          const wrong = [...scripts].filter((script) => script !== expected);
+          if (wrong.length && !SCRIPT_EXCEPTION_NOTES.has(entry.id)) {
+            results.wrongScript.push({ ...record, field, text, scripts: wrong });
+            results.byLanguage[language].wrongScript += 1;
+          }
+        }
+        if (language !== 'en' && expected === 'latin' && isEnglishContamination(text)) {
+          results.englishInNonEnglish.push({ ...record, field, text });
+          results.byLanguage[language].englishInNonEnglish += 1;
+        }
+      }
+    }
+
+    if (!level) continue;
+    for (const field of ['definitions', 'examples']) {
+      for (const text of entry[field] || []) {
+        let content = 0;
+        let above = 0;
+        let unknown = 0;
+        const aboveWords = [];
+        const unknownWords = [];
+        for (const token of wordTokens(text)) {
+          if (token.length < 3) continue;
+          if (closed.has(token)) continue;
+          if (headwordTokens.includes(token)) continue;
+          if (isRomanNumeral(token)) continue;
+          content += 1;
+          const tokenLevel = lookupLevel(languageIndex, token, language);
+          if (tokenLevel === null) {
+            unknown += 1;
+            if (unknownWords.length < 8) unknownWords.push(token);
+          } else if (tokenLevel > level) {
+            above += 1;
+            if (aboveWords.length < 8) aboveWords.push(`${token}:${LEVEL_NAME[tokenLevel]}`);
+          }
+        }
+        if (content === 0) continue;
+        const aboveShare = above / content;
+        const unknownShare = unknown / content;
+        if (above >= 2 && aboveShare >= 0.15) {
+          results.aboveLevel.push({
+            ...record,
+            field,
+            text,
+            above,
+            content,
+            share: Number(aboveShare.toFixed(3)),
+            words: aboveWords,
+          });
+          results.byLanguage[language].aboveLevel += 1;
+        }
+        if (unknown >= 3 && unknownShare >= 0.4) {
+          results.unknownWords.push({
+            ...record,
+            field,
+            text,
+            unknown,
+            content,
+            share: Number(unknownShare.toFixed(3)),
+            words: unknownWords,
+          });
+          results.byLanguage[language].unknownWords += 1;
+        }
+        const limit = SENTENCE_LIMIT[entry.level];
+        const maxSentence = Math.max(...sentenceWordCounts(text), 0);
+        if (limit && maxSentence > limit) {
+          results.longSentences.push({
+            ...record,
+            field,
+            text,
+            maxSentence,
+            limit,
+          });
+          results.byLanguage[language].longSentences += 1;
+        }
+      }
+    }
+  }
+
+  return results;
+}
+
+function countByLanguage(items) {
+  const counts = new Map();
+  for (const item of items) counts.set(item.language, (counts.get(item.language) || 0) + 1);
+  return counts;
+}
+
+function tableRows(counts, languages) {
+  return languages.map((language) => `| ${language} | ${counts.get(language) || 0} |`).join('\n');
+}
+
+function sampleList(items, limit = 30) {
+  return items.slice(0, limit).map((item) => {
+    const location = `${item.id} (${item.level}, ${item.field || 'definitions'})`;
+    const extra = item.words ? ` [${item.words.join(', ')}]` : '';
+    return `- \`${location}\`: ${item.text}${extra}`;
+  }).join('\n');
+}
+
+function writeReport(results, languages) {
+  const totalEntries = languages.reduce((sum, language) => sum + (results.byLanguage[language]?.entries || 0), 0);
+  const lines = [];
+  lines.push('# Content-rule audit');
+  lines.push('');
+  lines.push('Generated by `npm run audit:content`. Report-only: this file does not fail `npm run validate`.');
+  lines.push('');
+  lines.push('The audit checks three rules:');
+  lines.push('');
+  lines.push('1. A definition must not contain its own headword.');
+  lines.push('2. Definitions and examples must be monolingual.');
+  lines.push('3. Definitions and examples should be understandable at the entry CEFR level.');
+  lines.push('');
+  lines.push('The CEFR check is a heuristic. It looks up content words in the same language dictionary and compares their level with the entry level. Closed-class words are excluded. Unknown words are reported separately because they usually mean the language coverage is incomplete, not that the sentence is wrong.');
+  lines.push('');
+  lines.push('## Summary');
+  lines.push('');
+  lines.push('| Check | Entries/strings |');
+  lines.push('| --- | ---: |');
+  lines.push(`| Entries scanned | ${totalEntries} |`);
+  lines.push(`| Definitions containing the headword | ${results.definitionContainsHeadword.length} |`);
+  lines.push(`| Definitions equal to the headword | ${results.definitionEqualsHeadword.length} |`);
+  lines.push(`| Wrong-script strings | ${results.wrongScript.length} |`);
+  lines.push(`| Chuvash Latin substitutions | ${results.chuvashLatin.length} |`);
+  lines.push(`| English-looking strings in non-English entries | ${results.englishInNonEnglish.length} |`);
+  lines.push(`| Strings with above-level content words | ${results.aboveLevel.length} |`);
+  lines.push(`| Strings with many unknown words | ${results.unknownWords.length} |`);
+  lines.push(`| Sentences above the level length limit | ${results.longSentences.length} |`);
+  lines.push('');
+  lines.push('## By language');
+  lines.push('');
+  lines.push('| Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |');
+  lines.push('| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |');
+  for (const language of languages) {
+    const row = results.byLanguage[language];
+    lines.push(`| ${language} | ${row.entries} | ${row.definitionContainsHeadword} | ${row.wrongScript} | ${row.chuvashLatin} | ${row.englishInNonEnglish} | ${row.aboveLevel} | ${row.unknownWords} | ${row.longSentences} |`);
+  }
+  lines.push('');
+  lines.push('All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.');
+  lines.push('');
+  lines.push('## 1. Definitions containing the headword');
+  lines.push('');
+  lines.push('These are exact token-sequence matches after accent folding. They are the clearest violations of the rule and should be fixed first.');
+  lines.push('');
+  lines.push(sampleList(results.definitionContainsHeadword, 80) || 'None.');
+  lines.push('');
+  lines.push('## 2. Monolingual check');
+  lines.push('');
+  lines.push('### 2.1 Wrong script');
+  lines.push('');
+  lines.push(sampleList(results.wrongScript, 80) || 'None.');
+  lines.push('');
+  lines.push('Accepted exceptions: `hy:toronto:noun` (the proper noun `CN Tower`) and `ru:stavit-tochki-nad-i:idiom` (the Latin `i` is part of the idiom).');
+  lines.push('');
+  lines.push('### 2.2 Chuvash Latin substitutions');
+  lines.push('');
+  lines.push('Chuvash Cyrillic uses `ӑ ӗ ҫ ӳ`. These strings use the Latin lookalikes `ă ĕ ç ÿ` instead, producing mixed-script text. This is a systematic orthography defect, not a foreign-language contamination.');
+  lines.push('');
+  lines.push(sampleList(results.chuvashLatin, 40) || 'None.');
+  lines.push('');
+  lines.push('### 2.3 English-looking strings in non-English entries');
+  lines.push('');
+  lines.push(sampleList(results.englishInNonEnglish, 40) || 'None.');
+  lines.push('');
+  lines.push('## 3. CEFR readability');
+  lines.push('');
+  lines.push('### 3.1 Strings with above-level content words');
+  lines.push('');
+  lines.push('A string is listed when it has at least two content words above the entry level and those words are at least 15% of its content words. The bracketed words are `token:level`.');
+  lines.push('');
+  lines.push(sampleList(results.aboveLevel, 100) || 'None.');
+  lines.push('');
+  lines.push('### 3.2 Strings with many unknown words');
+  lines.push('');
+  lines.push('A string is listed when at least three content words are not in the dictionary and they are at least 40% of its content words. This is usually a coverage signal, not a defect.');
+  lines.push('');
+  lines.push(sampleList(results.unknownWords, 60) || 'None.');
+  lines.push('');
+  lines.push('### 3.3 Sentences above the level length limit');
+  lines.push('');
+  lines.push(`Limits: A1 ${SENTENCE_LIMIT.A1}, A2 ${SENTENCE_LIMIT.A2}, B1 ${SENTENCE_LIMIT.B1}, B2 ${SENTENCE_LIMIT.B2}, C1 ${SENTENCE_LIMIT.C1}, C2 ${SENTENCE_LIMIT.C2} words.`);
+  lines.push('');
+  lines.push(sampleList(results.longSentences, 60) || 'None.');
+  lines.push('');
+  lines.push('## 4. Machine-readable output');
+  lines.push('');
+  lines.push('The same data is in `reports/content-rules.json`.');
+  lines.push('');
+  fs.writeFileSync(reportPath, `${lines.join('\n')}\n`, 'utf8');
+}
+
+function main() {
+  const { entries } = readEntries(path.join(rootDir, 'vocabulary'));
+  const results = collect(entries);
+  const languages = [...new Set(entries.map(({ entry }) => entry.language))].sort();
+  writeReport(results, languages);
+  fs.writeFileSync(jsonPath, `${JSON.stringify({
+    generated: new Date().toISOString(),
+    entries: entries.length,
+    summary: {
+      definitionContainsHeadword: results.definitionContainsHeadword.length,
+      definitionEqualsHeadword: results.definitionEqualsHeadword.length,
+      wrongScript: results.wrongScript.length,
+      chuvashLatin: results.chuvashLatin.length,
+      englishInNonEnglish: results.englishInNonEnglish.length,
+      aboveLevel: results.aboveLevel.length,
+      unknownWords: results.unknownWords.length,
+      longSentences: results.longSentences.length,
+    },
+    byLanguage: results.byLanguage,
+    samples: {
+      definitionContainsHeadword: results.definitionContainsHeadword.slice(0, 200),
+      wrongScript: results.wrongScript.slice(0, 200),
+      chuvashLatin: results.chuvashLatin.slice(0, 200),
+      englishInNonEnglish: results.englishInNonEnglish.slice(0, 200),
+      aboveLevel: results.aboveLevel.slice(0, 200),
+      unknownWords: results.unknownWords.slice(0, 200),
+      longSentences: results.longSentences.slice(0, 200),
+    },
+  }, null, 2)}\n`, 'utf8');
+  console.log(`content audit: ${entries.length} entries`);
+  console.log(`  definitions containing headword: ${results.definitionContainsHeadword.length}`);
+  console.log(`  wrong script: ${results.wrongScript.length}`);
+  console.log(`  Chuvash Latin substitutions: ${results.chuvashLatin.length}`);
+  console.log(`  English-looking non-English: ${results.englishInNonEnglish.length}`);
+  console.log(`  above-level strings: ${results.aboveLevel.length}`);
+  console.log(`  unknown-heavy strings: ${results.unknownWords.length}`);
+  console.log(`  long sentences: ${results.longSentences.length}`);
+  console.log(`  report: ${path.relative(rootDir, reportPath)}`);
+}
+
+if (require.main === module) main();
+
+module.exports = {
+  normalize,
+  tokenize,
+  containsSequence,
+  isEnglishContamination,
+  stripRomanNumerals,
+  scriptOf,
+  lookupLevel,
+  buildLanguageIndex,
+  buildClosedClass,
+  collect,
+};

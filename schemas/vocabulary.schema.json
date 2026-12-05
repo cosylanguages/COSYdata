@@ -34,6 +34,7 @@
         "adverb",
         "phrase",
         "idiom",
+        "proverb",
         "preposition",
         "pronoun",
         "determiner",
@@ -386,7 +387,11 @@
       "enum": [
         "formal",
         "neutral",
-        "informal"
+        "informal",
+        "slang",
+        "vulgar",
+        "dated",
+        "literary"
       ],
       "description": "Register or tone of the word"
     },
@@ -872,6 +877,159 @@
       },
       "minItems": 1,
       "description": "Cross-part-of-speech members of the entry's word family (noun, verb, adjective, adverb forms). Distinct from 'derivations', which records verb-to-verb prefix and aspect relations"
+    },
+    "pos": {
+      "type": "string",
+      "enum": [
+        "noun",
+        "verb",
+        "adjective",
+        "adverb",
+        "pronoun",
+        "determiner",
+        "article",
+        "preposition",
+        "postposition",
+        "conjunction",
+        "particle",
+        "interjection",
+        "numeral",
+        "sentence"
+      ],
+      "description": "Grammatical category of the whole unit. Required for multiword units; for single words it normally equals form (number -> numeral)."
+    },
+    "unit_type": {
+      "type": "string",
+      "enum": [
+        "word",
+        "compound",
+        "collocation",
+        "phrasal_verb",
+        "prepositional_verb",
+        "idiom",
+        "proverb",
+        "saying",
+        "formula",
+        "connector",
+        "binomial",
+        "simile",
+        "sentence",
+        "expression"
+      ],
+      "description": "Structural type of the unit. Required for multiword units and formulas; single words use word."
+    },
+    "transitivity": {
+      "type": "string",
+      "enum": [
+        "intransitive",
+        "transitive",
+        "ditransitive",
+        "ambitransitive",
+        "impersonal",
+        "copular",
+        "complex_transitive",
+        "prepositional"
+      ],
+      "description": "Verb transitivity. Required for verbs at A1-B2 and for verb idioms."
+    },
+    "valency": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "description": "Complement patterns, for example sth, sb, to sb, that-clause, to-infinitive, gerund, on sb/sth."
+    },
+    "separable": {
+      "type": "boolean",
+      "description": "True for separable verbs (German trennbare Verben, English phrasal verbs)."
+    },
+    "aktionsart": {
+      "type": "string",
+      "enum": [
+        "state",
+        "activity",
+        "accomplishment",
+        "achievement",
+        "semelfactive",
+        "iterative",
+        "causative"
+      ],
+      "description": "Lexical aspect (Aktionsart)."
+    },
+    "semantic_class": {
+      "type": "string",
+      "enum": [
+        "person",
+        "animal",
+        "plant",
+        "object",
+        "place",
+        "abstract",
+        "collective",
+        "substance",
+        "event",
+        "other"
+      ],
+      "description": "Teaching-oriented semantic class for nouns."
+    },
+    "sense_group": {
+      "type": "string",
+      "pattern": "^[a-z]{2}:[a-z0-9-]+$",
+      "description": "Stable group shared by all senses of the same word/form, for example en:bank."
+    },
+    "sense_index": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Order of the sense inside sense_group."
+    },
+    "sense_register": {
+      "type": "string",
+      "enum": [
+        "neutral",
+        "formal",
+        "informal",
+        "slang",
+        "vulgar",
+        "dated",
+        "literary"
+      ],
+      "description": "Register of this sense."
+    },
+    "sense_frequency": {
+      "type": "string",
+      "enum": [
+        "common",
+        "uncommon",
+        "rare",
+        "technical"
+      ],
+      "description": "Frequency of this sense."
+    },
+    "number_type": {
+      "type": "string",
+      "enum": [
+        "cardinal",
+        "ordinal",
+        "multiplicative",
+        "fractional",
+        "collective"
+      ],
+      "description": "Number type for form: number."
+    },
+    "object_position": {
+      "type": "string",
+      "enum": [
+        "before_particle",
+        "after_particle",
+        "either"
+      ],
+      "description": "Position of a pronominal object relative to the particle in a separable verb."
+    },
+    "head_word": {
+      "type": "string",
+      "description": "Head word of a multiword unit, used for search and part-of-speech validation."
     }
   },
   "allOf": [
