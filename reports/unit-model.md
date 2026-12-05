@@ -9,14 +9,14 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Check | Count |
 | --- | ---: |
 | Entries scanned | 37663 |
-| Entries with `pos` | 7112 |
-| Entries missing `pos` where required | 4145 |
+| Entries with `pos` | 8321 |
+| Entries missing `pos` where required | 2936 |
 | Entries with `unit_type` | 4547 |
 | Multiword entries missing `unit_type` | 6691 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) at A1-B2 missing `transitivity` | 5575 |
+| Verbs (and verb idioms) at A1-B2 missing `transitivity` | 6230 |
 | Russian nouns at A1-B2 missing `animacy` | 1388 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups missing `sense_group`/`sense_index` | 0 |
@@ -33,16 +33,16 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | ba | 681 | 25 | 92 | 181 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
 | br | 720 | 26 | 42 | 193 | 0 | 0 | 0 | 0 | 7 | 7 | 7 | 0 |
 | cv | 604 | 1 | 51 | 161 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 1911 | 60 | 32 | 355 | 0 | 0 | 0 | 0 | 42 | 42 | 17 | 0 |
+| de | 1911 | 54 | 32 | 360 | 0 | 0 | 0 | 0 | 42 | 42 | 17 | 0 |
 | el | 2605 | 62 | 256 | 332 | 0 | 0 | 0 | 0 | 25 | 25 | 22 | 10 |
 | en | 13701 | 1391 | 4099 | 1523 | 0 | 0 | 0 | 0 | 754 | 782 | 23 | 10 |
-| es | 1662 | 45 | 65 | 353 | 0 | 0 | 0 | 0 | 48 | 48 | 16 | 0 |
-| fr | 4189 | 672 | 803 | 610 | 0 | 0 | 0 | 0 | 781 | 781 | 22 | 10 |
+| es | 1662 | 33 | 65 | 363 | 0 | 0 | 0 | 0 | 48 | 48 | 16 | 0 |
+| fr | 4189 | 276 | 803 | 828 | 0 | 0 | 0 | 0 | 781 | 781 | 22 | 10 |
 | hy | 925 | 58 | 100 | 170 | 0 | 0 | 0 | 0 | 11 | 11 | 8 | 0 |
-| it | 3974 | 737 | 416 | 601 | 0 | 0 | 0 | 0 | 873 | 873 | 27 | 10 |
+| it | 3974 | 335 | 416 | 807 | 0 | 0 | 0 | 0 | 873 | 873 | 27 | 10 |
 | ka | 935 | 44 | 86 | 184 | 0 | 0 | 0 | 0 | 8 | 8 | 8 | 0 |
-| pt | 1618 | 34 | 53 | 342 | 0 | 0 | 0 | 0 | 42 | 42 | 15 | 0 |
-| ru | 3464 | 967 | 513 | 396 | 1388 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
+| pt | 1618 | 19 | 53 | 353 | 0 | 0 | 0 | 0 | 42 | 42 | 15 | 0 |
+| ru | 3464 | 589 | 513 | 601 | 1388 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
 | tt | 674 | 23 | 83 | 174 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
 
 ## Form counts
