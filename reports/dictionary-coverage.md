@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **37,664**
-- Entries inside declared scope: **32,950**
-- Missing against in-scope floors: **22,426** entries
+- Entries audited: **37,663**
+- Entries inside declared scope: **32,949**
+- Missing against in-scope floors: **22,427** entries
 - Missing IPA transcriptions: **4,847**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -32,7 +32,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `es` | **691** ! | **572** ! | - (104) | - (97) | - (66) | - (132) | 1662 | 837 |
 | `fr` | 1716 | **854** ! | **671** ! | **445** ! | **205** ! | - (298) | 4189 | 3025 |
 | `hy` | **555** ! | **18** ! | - (3) | - (131) | - (90) | - (128) | 925 | 1527 |
-| `it` | 1286 | **911** ! | **964** ! | **352** ! | - (166) | - (296) | 3975 | 1973 |
+| `it` | 1286 | **911** ! | **963** ! | **352** ! | - (166) | - (296) | 3974 | 1974 |
 | `ka` | **565** ! | **19** ! | - (2) | - (133) | - (90) | - (126) | 935 | 1516 |
 | `pt` | **682** ! | **574** ! | - (74) | - (80) | - (77) | - (131) | 1618 | 844 |
 | `ru` | 908 | 1277 | **418** ! | **383** ! | **190** ! | - (288) | 3464 | 3009 |
@@ -47,7 +47,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 1 | `fr` | 3891 | 3025 | 52 |
 | 2 | `ru` | 3176 | 3009 | 79 |
 | 3 | `el` | 2381 | 2957 | 43 |
-| 4 | `it` | 3513 | 1973 | 55 |
+| 4 | `it` | 3512 | 1974 | 55 |
 | 5 | `tt` | 548 | 1552 | 51 |
 | 6 | `ba` | 551 | 1549 | 51 |
 | 7 | `br` | 572 | 1528 | 52 |
@@ -152,13 +152,13 @@ Declared scope: A1 → A2. In-scope entries: 573. Missing against floors: **1527
 
 ### `it`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3513. Missing against floors: **1973**. Missing core themes: **55**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3512. Missing against floors: **1974**. Missing core themes: **55**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1286 | 900 | 0 | nature, society, sports, transport |
 | A2 | 911 | 1200 | 289 | animals, colors, crime, money, navigation, objects, philosophy, science, shapes, society, transport |
-| B1 | 964 | 1500 | 536 | activities, animals, arts, clothing, crime, food, internet, law, leisure, measurement, money, navigation, numbers, objects, philosophy, religion, shapes, shopping, transport, travel, weather |
+| B1 | 963 | 1500 | 537 | activities, animals, arts, clothing, crime, food, internet, law, leisure, measurement, money, navigation, numbers, objects, philosophy, religion, shapes, shopping, transport, travel, weather |
 | B2 | 352 | 1500 | 1148 | actions, activities, animals, business, crime, family, food, internet, measurement, nature, navigation, numbers, objects, personality, politics, religion, transport, travel, weather |
 
 ### `ka`

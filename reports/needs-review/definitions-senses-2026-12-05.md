@@ -27,9 +27,10 @@ or C1/C2 adjective with a noun-like definition remains.
 - `br:dedennus-1:adjective` and `br:pouezus-1:adjective` share
   "Gant kalz talvoudegezh." `pouezus` means important/weighty; `dedennus`
   means interesting. A Breton reviewer should separate them.
-- `it:restando-a-disposizione:phrase` and `it:resto-a-disposizione:phrase`
-  share one definition. They may be duplicate formula variants and should be
-  merged or given distinct usage labels.
+- `it:restando-a-disposizione:phrase` was merged into
+  `it:resto-a-disposizione:phrase`; the gerund is now a usage note. The IPA was
+  also corrected from *disponibilità* to *disposizione*. See
+  `reports/italian-formula-dedup-2026-12-05.md`.
 - Generic definitions for groups of countries, directions and cities remain
   (German cardinal directions, French Nordic countries, Russian North American
   countries). They are accurate but could name the distinguishing feature.
