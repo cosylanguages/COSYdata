@@ -19,31 +19,31 @@ const path = require('path');
 const rootDir = path.join(__dirname, '..');
 const vocabDir = path.join(rootDir, 'vocabulary');
 
-const LEVELS = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const LANGUAGES = ['ba', 'br', 'cv', 'de', 'el', 'en', 'es', 'fr', 'hy', 'it', 'ka', 'pt', 'ru', 'tt'];
 
 // Editorial floors. A level with fewer entries than its floor is under-built.
-// A0/A1 follow the repository's own parity target (474/1195); A2+ are conservative
+// A1 follows the repository's own parity target; A2+ are conservative
 // minimums informed by common CEFR vocabulary-size estimates (Milton & Alexiou 2009,
 // Nation 2006, English Profile). They are not official counts.
-const FLOORS = { A0: 400, A1: 900, A2: 1200, B1: 1500, B2: 1500, C1: 1000, C2: 800 };
+const FLOORS = { A1: 900, A2: 1200, B1: 1500, B2: 1500, C1: 1000, C2: 800 };
 
 // Declared product scope. Levels outside the scope are reported as extra, never as a deficit.
 const SCOPE = {
-  en: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1'],
-  fr: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1'],
-  ru: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1'],
-  it: ['A0', 'A1', 'A2', 'B1', 'B2'],
-  el: ['A0', 'A1', 'A2', 'B1', 'B2'],
-  ba: ['A0', 'A1', 'A2'],
-  br: ['A0', 'A1', 'A2'],
-  cv: ['A0', 'A1', 'A2'],
-  de: ['A0', 'A1', 'A2'],
-  es: ['A0', 'A1', 'A2'],
-  hy: ['A0', 'A1', 'A2'],
-  ka: ['A0', 'A1', 'A2'],
-  pt: ['A0', 'A1', 'A2'],
-  tt: ['A0', 'A1', 'A2'],
+  en: ['A1', 'A2', 'B1', 'B2', 'C1'],
+  fr: ['A1', 'A2', 'B1', 'B2', 'C1'],
+  ru: ['A1', 'A2', 'B1', 'B2', 'C1'],
+  it: ['A1', 'A2', 'B1', 'B2'],
+  el: ['A1', 'A2', 'B1', 'B2'],
+  ba: ['A1', 'A2'],
+  br: ['A1', 'A2'],
+  cv: ['A1', 'A2'],
+  de: ['A1', 'A2'],
+  es: ['A1', 'A2'],
+  hy: ['A1', 'A2'],
+  ka: ['A1', 'A2'],
+  pt: ['A1', 'A2'],
+  tt: ['A1', 'A2'],
 };
 
 const SKIP_FILES = new Set(['index.json', 'flat-index.json', 'search-index.json', 'themes-index.json']);

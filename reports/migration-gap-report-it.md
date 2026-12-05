@@ -1,15 +1,15 @@
-# Italian (A0/A1) Vocabulary Migration Gap Report
+# Italian (A1/A1) Vocabulary Migration Gap Report
 
 ## Executive Summary
-This report documents the resolution of the Italian (`it`) A0/A1 vocabulary migration gap between legacy COSYlanguages JS datasets (`vocabulary/it/A1/*.js`) and canonical COSYdata JSON datasets (`vocabulary/it/a0_a1/*.json`).
+This report documents the resolution of the Italian (`it`) A1/A1 vocabulary migration gap between legacy COSYlanguages JS datasets (`vocabulary/it/A1/*.js`) and canonical COSYdata JSON datasets (`vocabulary/it/a1/*.json`).
 
-Prior to migration, COSYlanguages contained 1,154 unique terms in A1, whereas COSYdata contained only 513 unique terms in `vocabulary/it/a0_a1/` (517 total entries).
+Prior to migration, COSYlanguages contained 1,154 unique terms in A1, whereas COSYdata contained only 513 unique terms in `vocabulary/it/a1/` (517 total entries).
 
 Through this migration effort:
-- **475 missing terms** were directly added as new schema-compliant JSON entries in `vocabulary/it/a0_a1/`.
+- **475 missing terms** were directly added as new schema-compliant JSON entries in `vocabulary/it/a1/`.
 - **251 terms** existing in higher levels (A2/B1/B2) were updated with `levels: ["A1", "<higher_level>"]` multi-level annotations without creating duplicate IDs.
-- **428 terms** were skipped as exact duplicates or existing A0/A1 entries.
-- The total entry count in `vocabulary/it/a0_a1/` expanded from **517 to 992 entries** (988 unique terms).
+- **428 terms** were skipped as exact duplicates or existing A1/A1 entries.
+- The total entry count in `vocabulary/it/a1/` expanded from **517 to 992 entries** (988 unique terms).
 - All migrated entries were verified against CILS A1 (*Sillabo CILS Uno-A1*) and CELI 1 beginner frameworks.
 
 ---
@@ -54,8 +54,8 @@ Work was executed incrementally in 6 logical batches by theme, running validatio
 
 | Metric | Pre-Migration | Post-Migration | Delta |
 | :--- | :---: | :---: | :---: |
-| **COSYdata A0/A1 Total Entries** | 517 | 992 | +475 |
-| **COSYdata A0/A1 Unique Terms** | 513 | 988 | +475 |
+| **COSYdata A1/A1 Total Entries** | 517 | 992 | +475 |
+| **COSYdata A1/A1 Unique Terms** | 513 | 988 | +475 |
 | **Multi-level Annotations Updated (A2/B1/B2)** | 38 | 289 | +251 |
 | **Schema Validation** | PASS | PASS | - |
 | **Index Mapping Check** | PASS | PASS | - |
@@ -63,4 +63,4 @@ Work was executed incrementally in 6 logical batches by theme, running validatio
 ---
 
 ## Conclusion
-The Italian A0/A1 vocabulary dataset is now fully integrated, validated, indexed, and aligned with CILS A1 / CELI 1 standards without missing terms or duplicate IDs.
+The Italian A1/A1 vocabulary dataset is now fully integrated, validated, indexed, and aligned with CILS A1 / CELI 1 standards without missing terms or duplicate IDs.

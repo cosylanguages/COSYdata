@@ -2,7 +2,7 @@
 
 *Generated on 2026-11-26*
 
-P9 repaired the 56 `vocabulary/es/a0_a1/places_transport.json` entries that used
+P9 repaired the 56 `vocabulary/es/a1/places_transport.json` entries that used
 `:other` IDs. Four duplicates were merged into existing A2 nouns and 52 entries
 were changed to `:noun`.
 

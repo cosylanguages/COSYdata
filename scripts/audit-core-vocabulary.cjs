@@ -25,7 +25,7 @@ const vocabDir = path.join(rootDir, 'vocabulary');
 const slotsFile = path.join(rootDir, 'shared', 'audit', 'core-slots.json');
 const reportFile = path.join(rootDir, 'reports', 'core-vocabulary.md');
 
-const LEVELS = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const SKIP_FILES = new Set(['index.json', 'flat-index.json', 'search-index.json', 'themes-index.json']);
 
 function walk(dir, out = []) {

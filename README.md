@@ -15,9 +15,9 @@ Chuvash (`cv`), Tatar (`tt`), Bashkir (`ba`) and Breton (`br`) currently stop at
 COSYdata/
 ├── vocabulary/               # Vocabulary datasets by language
 │   ├── <lang>/               # ISO language directory (en, fr, it, ru, el, es, de, pt, hy, ka, ba, br, cv, tt)
-│   │   ├── a0_a1/            # Beginner/A1 vocabulary entries (JSON files by theme)
-│   │   ├── a0/, a1/          # Split beginner level dirs used by some languages
-│   │   ├── <level>/housing/  # Optional nested theme dirs, e.g. a0_a1/housing/furniture/
+│   │   ├── a1/            # Beginner/A1 vocabulary entries (JSON files by theme)
+│   │   ├── a1/, a1/          # Split beginner level dirs used by some languages
+│   │   ├── <level>/housing/  # Optional nested theme dirs, e.g. a1/housing/furniture/
 │   │   ├── a2/               # Elementary level vocabulary entries
 │   │   ├── b1/               # Intermediate level vocabulary entries
 │   │   ├── b2/               # Upper-intermediate level vocabulary entries
@@ -41,8 +41,8 @@ COSYdata/
 │   ├── build-index.cjs       # Generates index.json and themes-index.json
 │   ├── build-flat-index.js   # Generates flat-index.json
 │   ├── build-search-index.js # Generates search-index.json
-│   ├── a0-a1-parity.cjs      # Cross-linguistic parity and benchmark reporting
-│   ├── audit-a0-a1.cjs       # CEFR A0-A1 dataset audit tool
+│   ├── a1-parity.cjs      # Cross-linguistic parity and benchmark reporting
+│   ├── audit-a1.cjs       # CEFR A1 dataset audit tool
 │   └── quality-audit.cjs     # Baseline-gated vocabulary quality audit
 ├── shared/                   # Ecosystem modules and client utilities
 │   ├── vocab-resolver.js     # Framework-free client-side word resolver
@@ -54,7 +54,7 @@ COSYdata/
     ├── theme-merges.md       # Proposed theme merge catalog
     ├── multi-theme-audit.md  # 13,615 English entries multi-theme audit summary
     ├── multi-theme-audit.json# Proposed primary/secondary theme and room re-mappings
-    ├── a0_a1_parity.md       # Multi-language parity status report
+    ├── a1_parity.md       # Multi-language parity status report
     └── quality-baseline.json # Accepted quality debt; new violations fail validation
 ```
 
@@ -69,7 +69,7 @@ Vocabulary entries are JSON objects defined and validated against `schemas/vocab
 - `word` *(string, required)*: The target headword term.
 - `language` *(string, required)*: 2-letter ISO language code (`en`, `fr`, `it`, `ru`, `el`, etc.).
 - `form` *(string, required)*: Grammatical form / part of speech (`noun`, `verb`, `adjective`, `adverb`, `preposition`, `pronoun`, `determiner`, `number`, `phrase`, `idiom`).
-- `level` *(string, optional)*: CEFR level (`A0`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`).
+- `level` *(string, optional)*: CEFR level (`A1`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`).
 - `levels` *(array of strings, optional)*: All CEFR levels across merged source entries.
 
 ### Phonetics & Dialect / Regional Variants

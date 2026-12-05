@@ -5,7 +5,7 @@ const vm = require('vm');
 
 const cosyDataDir = path.resolve(__dirname, '..');
 const brDir = path.join(cosyDataDir, 'vocabulary', 'br');
-const targetA0A1Dir = path.join(brDir, 'a0_a1');
+const targetA0A1Dir = path.join(brDir, 'a1');
 
 function fetchRaw(url) {
   return new Promise((resolve, reject) => {
@@ -172,14 +172,14 @@ async function runMigration() {
       const data = JSON.parse(fs.readFileSync(path.join(levelDir, f), 'utf8'));
       for (const e of data) {
         if (e.id) existingIds.add(e.id);
-        if (subdir === 'a0_a1' && original62Words.has(e.word)) {
+        if (subdir === 'a1' && original62Words.has(e.word)) {
           existingWords.set(e.word, e);
         }
       }
     }
   }
 
-  console.log(`Loaded ${existingWords.size} baseline unique words in COSYdata/vocabulary/br/a0_a1.`);
+  console.log(`Loaded ${existingWords.size} baseline unique words in COSYdata/vocabulary/br/a1.`);
 
   // Load existing target theme files and preserve only baseline original 62 items
   const themeFilesMap = {};

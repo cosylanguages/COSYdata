@@ -20,7 +20,7 @@ const path = require('path');
 const rootDir = path.join(__dirname, '..');
 const vocabDir = path.join(rootDir, 'vocabulary');
 const planPath = path.join(rootDir, 'scripts', 'data', 'relevel-plan.json');
-const LEVELS = ['a0', 'a0_a1', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+const LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
 
 function readJson(file, fallback) {
   try {

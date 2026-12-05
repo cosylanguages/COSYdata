@@ -1,10 +1,10 @@
-# Breton (`br`) A0–A1 Vocabulary Migration Gap Reconciliation Report
+# Breton (`br`) A1 Vocabulary Migration Gap Reconciliation Report
 
 ## Executive Summary
 
-This report documents the reconciliation and migration gap closure for Breton (`br`) A0–A1 core vocabulary between **COSYlanguages** (legacy UI repository) and **COSYdata** (canonical static data repository).
+This report documents the reconciliation and migration gap closure for Breton (`br`) A1 core vocabulary between **COSYlanguages** (legacy UI repository) and **COSYdata** (canonical static data repository).
 
-Prior to this task, `COSYdata/vocabulary/br/a0_a1/` contained 62 entries. `COSYlanguages/vocabulary/br/A1/*.js` contained 398 unique words across 32 JS files, leaving a gap of 336 words existing only in `COSYlanguages`.
+Prior to this task, `COSYdata/vocabulary/br/a1/` contained 62 entries. `COSYlanguages/vocabulary/br/A1/*.js` contained 398 unique words across 32 JS files, leaving a gap of 336 words existing only in `COSYlanguages`.
 
 Because Breton has no official EU CEFR certifying body, vocabulary selection and level calibration were conducted against the most authoritative published Breton beginner wordlists and curricula available:
 1. **Ofis Public ar Brezhoneg (OPLB / Office Public de la Langue Bretonne)** — *Diplôme d'Études en Langue Bretonne (DCL Breton Level A1 / Arbrezhoneg A1 Standard)*.
@@ -12,15 +12,15 @@ Because Breton has no official EU CEFR certifying body, vocabulary selection and
 
 Through automated gap extraction, schema conversion, and Breton orthographic normalization:
 - **62 duplicate terms** already present in `COSYdata` were identified and preserved without duplication.
-- **336 qualifying candidate terms** were converted to `COSYdata` schema and added across 18 theme JSON files in `COSYdata/vocabulary/br/a0_a1/`.
+- **336 qualifying candidate terms** were converted to `COSYdata` schema and added across 18 theme JSON files in `COSYdata/vocabulary/br/a1/`.
 
-Following this reconciliation, `COSYdata/vocabulary/br/a0_a1/` contains **398 total entries** (398 unique words), achieving 100% vocabulary gap closure with zero schema errors or linter warnings.
+Following this reconciliation, `COSYdata/vocabulary/br/a1/` contains **398 total entries** (398 unique words), achieving 100% vocabulary gap closure with zero schema errors or linter warnings.
 
 ---
 
 ## 1. Initial Gap Analysis & Methodology
 
-The candidate vocabulary list from `COSYlanguages` comprised 467 raw items across 32 JS files, representing 398 unique words. Each candidate item was evaluated against existing `COSYdata/vocabulary/br/a0_a1/` entries based on:
+The candidate vocabulary list from `COSYlanguages` comprised 467 raw items across 32 JS files, representing 398 unique words. Each candidate item was evaluated against existing `COSYdata/vocabulary/br/a1/` entries based on:
 1. **Exact Word Match**: Is the word already present in `COSYdata`?
 2. **Breton Orthography & Diacritics**: Does the term conform to standardized Peurunvan Breton orthography (e.g. `c'h`, `ñ`, `où`)?
 3. **CEFR A1 Syllabus Alignment**: Does the term align with OPLB / DCL Breton A1 core beginner communicative competencies?
@@ -29,7 +29,7 @@ The candidate vocabulary list from `COSYlanguages` comprised 467 raw items acros
 
 ## 2. Skipped Duplicates (62 Words)
 
-The 62 words originally present in `COSYdata/vocabulary/br/a0_a1/` were matched and skipped during migration to avoid duplicate entries:
+The 62 words originally present in `COSYdata/vocabulary/br/a1/` were matched and skipped during migration to avoid duplicate entries:
 
 | Word | COSYdata ID | Theme File |
 | :--- | :--- | :--- |
@@ -100,7 +100,7 @@ The 62 words originally present in `COSYdata/vocabulary/br/a0_a1/` were matched 
 
 ## 3. Breakdown of Migrated Qualifying Entries (336 Words)
 
-The 336 new words were converted and added to `COSYdata/vocabulary/br/a0_a1/*.json` theme files as summarized below:
+The 336 new words were converted and added to `COSYdata/vocabulary/br/a1/*.json` theme files as summarized below:
 
 | Target Theme JSON File | Count | Sample Migrated Terms |
 | :--- | :---: | :--- |
@@ -129,8 +129,8 @@ The 336 new words were converted and added to `COSYdata/vocabulary/br/a0_a1/*.js
 
 | Metric | Pre-Migration | Post-Migration | Change |
 | :--- | :---: | :---: | :---: |
-| **Total Entries in `vocabulary/br/a0_a1/`** | 62 | **398** | +336 |
-| **Unique Words in `vocabulary/br/a0_a1/`** | 62 | **398** | +336 |
+| **Total Entries in `vocabulary/br/a1/`** | 62 | **398** | +336 |
+| **Unique Words in `vocabulary/br/a1/`** | 62 | **398** | +336 |
 | **Index Entries (`vocabulary/br/index.json`)** | 78 | **414** | +336 |
 | **Flat Index Forms (`vocabulary/br/flat-index.json`)** | 177 | **513** | +336 |
 | **Schema Validation (`scripts/validate.cjs`)** | Pass | **Pass** | 0 errors |
@@ -140,4 +140,4 @@ The 336 new words were converted and added to `COSYdata/vocabulary/br/a0_a1/*.js
 
 ## 5. Conclusion
 
-The Breton (`br`) A0–A1 vocabulary reconciliation task is complete. All 398 beginner words from `COSYlanguages` are now integrated into `COSYdata` with accurate Breton grammatical metadata and zero validation failures.
+The Breton (`br`) A1 vocabulary reconciliation task is complete. All 398 beginner words from `COSYlanguages` are now integrated into `COSYdata` with accurate Breton grammatical metadata and zero validation failures.

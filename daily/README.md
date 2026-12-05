@@ -56,7 +56,7 @@ Each day carries a ready-to-show card, so a client needs one small request (abou
 
 ```json
 { "lang": "fr", "slot": "word", "month": "2026-11",
-  "days": { "2026-11-10": { "A0": { "id": "fr:gare:noun", "word": "gare", "pos": "noun", "article": "la", "gender": "feminine",
+  "days": { "2026-11-10": { "A1": { "id": "fr:gare:noun", "word": "gare", "pos": "noun", "article": "la", "gender": "feminine",
                                     "transcription": "/ɡaʁ/", "definition": "Bâtiment où s'arrêtent les trains.",
                                     "example": "Le train s'arrête à la gare centrale.", "emoji": "🚉" } } } }
 ```
@@ -82,7 +82,7 @@ Each day carries a ready-to-show card, so a client needs one small request (abou
 - **Picking:** deterministic (slot, language, level, date); no repeat within min(90, pool/2) days at a level.
 - **Quality rules (`scripts/lib/daily-calendar.cjs`, shared by the build and the validator).** For `word`, `noun` and `adjective`:
   a single lexeme; a real definition (12+ characters, not the word or the example); an example that uses the word and
-  is not a quotation of it; an emoji at A0-A2; not a template stub (a definition or example identical across 3+ headwords
+  is not a quotation of it; an emoji at A1-A2; not a template stub (a definition or example identical across 3+ headwords
   once the headword is masked, e.g. "Terme désignant X."); not a fragment of a longer phrase ("as in caveat emptor").
   Register labels such as "Formal / Literary noun:" are removed from the card definition.
 - **Phrasal-verb rules:** `phrasal_verbs.json` also holds modals ("Can I"), polite formulas, bare particles ("out") and
@@ -107,9 +107,9 @@ Each day carries a ready-to-show card, so a client needs one small request (abou
 - **Languages and levels:** only slots/languages in `daily/calendar-config.json` are built. A level whose eligible
   pool is below `minPool` (15 for `word`, `noun` and `adjective`, 15 for `verb`, 30 for `verb-prep`) is skipped, because it would repeat too often;
   clients fall back to the nearest published level and say so. Today: `idiom` en, fr, it, ru (A2-C2);
-  `word` en, fr, it, ru, el (A0-C2); `noun` en, fr, it, ru, el, de; `adjective` en, fr, it, ru, el, de
+  `word` en, fr, it, ru, el (A1-C2); `noun` en, fr, it, ru, el, de; `adjective` en, fr, it, ru, el, de
   (levels below a 15-entry pool are skipped); `phrasal-verb` en (A2-C1, minPool 55); `verb` en, fr, it, ru, el, de;
-  `verb-prep` en (A1-C2), fr (A0-C2), it (A1-C2), el (A1-C2).
+  `verb-prep` en (A1-C2), fr (A1-C2), it (A1-C2), el (A1-C2).
   The advanced `word` pools are thin (16-23 entries for C1), so a C1 word repeats within a 30-day month. Publishing the
   level with a few repeats is more useful than omitting C1 and showing the nearest level instead; the repeat gap is still
   at least `pool/2` days.

@@ -5,8 +5,8 @@
 This report documents the migration gap audit and reconciliation for English A1 vocabulary between **COSYlanguages** (legacy UI application repo) and **COSYdata** (canonical data repository).
 
 - **Source Dataset:** `COSYlanguages/vocabulary/en/A1/**/*.js` (1,298 unique words extracted from `window.vocabularyData['en']`, `window.A1_MANUAL_CANON_ADDITIONS`, `window.speakingData`, and `module.exports`).
-- **Target Dataset:** `COSYdata/vocabulary/en/a0_a1/*.json` (1,727 canonical entries across 22 thematic JSON files).
-- **Audit Outcome:** COSYdata's `vocabulary/en/a0_a1` dataset is a complete superset of COSYlanguages's `vocabulary/en/A1`. All 1,298 unique words from COSYlanguages are fully accounted for in COSYdata. Zero genuine vocabulary gaps were found.
+- **Target Dataset:** `COSYdata/vocabulary/en/a1/*.json` (1,727 canonical entries across 22 thematic JSON files).
+- **Audit Outcome:** COSYdata's `vocabulary/en/a1` dataset is a complete superset of COSYlanguages's `vocabulary/en/A1`. All 1,298 unique words from COSYlanguages are fully accounted for in COSYdata. Zero genuine vocabulary gaps were found.
 - **Actions Applied:** Added `synonyms` fields to existing COSYdata entries for alternate spelling, accent, and component variants (`cafe`, `yoghurt`, `fries`, `mall`, `shopping center`). Rebuilt repository indexes and verified dataset schemas.
 
 ---
@@ -65,14 +65,14 @@ In COSYlanguages, proper nouns and expressions were stored in lower case. In COS
 ## Dataset Updates & Maintenance
 
 1. **Vocabulary File Updates:**
-   - `vocabulary/en/a0_a1/places_transport.json`: Added `synonyms: ["cafe"]` to `en:cafe:noun`.
-   - `vocabulary/en/a0_a1/food_drink.json`: Added `synonyms: ["yoghurt"]` to `en:yogurt:noun`, and `synonyms: ["chips", "fries"]` to `en:chips-fries:noun`.
-   - `vocabulary/en/a0_a1/money_shopping.json`: Added `synonyms: ["shopping center", "mall"]` to `en:shopping-center-mall:noun`.
+   - `vocabulary/en/a1/places_transport.json`: Added `synonyms: ["cafe"]` to `en:cafe:noun`.
+   - `vocabulary/en/a1/food_drink.json`: Added `synonyms: ["yoghurt"]` to `en:yogurt:noun`, and `synonyms: ["chips", "fries"]` to `en:chips-fries:noun`.
+   - `vocabulary/en/a1/money_shopping.json`: Added `synonyms: ["shopping center", "mall"]` to `en:shopping-center-mall:noun`.
 2. **Index Generation:**
    - Rebuilt `vocabulary/en/index.json` (10,797 total English vocabulary entries indexed across all CEFR levels).
    - Rebuilt `vocabulary/en/flat-index.json` (13,905 surface form references indexed).
 3. **Audit & Validation Tooling Fixes:**
-   - `scripts/audit_vocabulary.cjs`: Updated directory scanning logic to recursively walk level subdirectories (`a0_a1/`, `a2/`, `b1/`, `b2/`, `c1/`, `c2/`) under `vocabulary/en/`.
+   - `scripts/audit_vocabulary.cjs`: Updated directory scanning logic to recursively walk level subdirectories (`a1/`, `a2/`, `b1/`, `b2/`, `c1/`, `c2/`) under `vocabulary/en/`.
    - `scripts/compare_a1_migration_gap.cjs`: Updated extraction logic to parse all four COSYlanguages assignment structures (`window.vocabularyData[lang]`, `window.A1_MANUAL_CANON_ADDITIONS`, `window.speakingData`, `module.exports`).
 
 ---
@@ -83,4 +83,4 @@ In COSYlanguages, proper nouns and expressions were stored in lower case. In COS
 - `node scripts/compare_a1_migration_gap.cjs`: Passed (generated `reports/migration-gap-report.md`).
 - `node scripts/audit_vocabulary.cjs`: Passed (generated `reports/content-audit.md`).
 
-Conclusion: COSYdata `vocabulary/en/a0_a1` is complete, fully validated, and ready for production use across consumer applications.
+Conclusion: COSYdata `vocabulary/en/a1` is complete, fully validated, and ready for production use across consumer applications.

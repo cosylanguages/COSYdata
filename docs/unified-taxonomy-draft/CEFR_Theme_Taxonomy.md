@@ -4,7 +4,7 @@ Companion to `CEFR_Unified_Reference.md`. Use this to tag lessons, exercises and
 
 ## How to use
 
-- Each sub-theme shows the **level at which it is first introduced systematically** (basic receptive + simple productive use). It is then **recycled and deepened** at higher levels (spiral curriculum). Level `A0` means *Pre-A1*.
+- Each sub-theme shows the **level at which it is first introduced systematically** (basic receptive + simple productive use). It is then **recycled and deepened** at higher levels (spiral curriculum). Level `A1` means *Pre-A1*.
 
 - Levels are **typical defaults**, not rules. Each language can override them with a `level_shift` (e.g. Georgian verb screeves later, Russian cases earlier) – see the language-module and profile sections.
 
@@ -811,20 +811,20 @@ Every vocabulary entry, lesson and event can be tagged with one or more tracks. 
 
 | Track | Name | Scope | Source |
 |---|---|---|---|
-| `general` | General | Standard CEFR course vocabulary and skills, A0–C2 | COSYlanguages README / COSYdata domain |
-| `spoken` | Spoken | Conversation-focused course, A0–C2 | COSYlanguages README / COSYdata domain |
-| `professional` | Professional | Work and business contexts; not used for A0–A1 vocabulary | COSYlanguages README; COSYdata policy |
-| `travel` | Travelling | Practical travel language; allowed at A0–A1 | COSYlanguages README; COSYdata policy |
-| `relocation` | Relocation | Moving abroad, residency, civic life; not used for A0–A1 | COSYlanguages README; COSYdata policy |
-| `exam` | Exam Prep | Preparation for certification exams; not used for A0–A1 | COSYlanguages README; COSYdata policy |
+| `general` | General | Standard CEFR course vocabulary and skills, A1–C2 | COSYlanguages README / COSYdata domain |
+| `spoken` | Spoken | Conversation-focused course, A1–C2 | COSYlanguages README / COSYdata domain |
+| `professional` | Professional | Work and business contexts; not used for A1 vocabulary | COSYlanguages README; COSYdata policy |
+| `travel` | Travelling | Practical travel language; allowed at A1 | COSYlanguages README; COSYdata policy |
+| `relocation` | Relocation | Moving abroad, residency, civic life; not used for A1 | COSYlanguages README; COSYdata policy |
+| `exam` | Exam Prep | Preparation for certification exams; not used for A1 | COSYlanguages README; COSYdata policy |
 
-Other course formats on COSYplatform: grammar course; phrasal verbs course; vocabulary practice course; introductory diagnostic (A0–C2).
+Other course formats on COSYplatform: grammar course; phrasal verbs course; vocabulary practice course; introductory diagnostic (A1–C2).
 
 
 ## 13. Level-assignment rules already used in COSYdata
 
-- A0 (Pre-A1) is a real level in COSYdata; A0 and A1 share one folder (`a0_a1`).
-- Non-transparent idioms and proverbs are NOT A0–A1: moved to A2 (Russian) or B1 (English, Italian) in the changelog.
+- A1 (Pre-A1) is a real level in COSYdata; A1 and A1 share one folder (`a1`).
+- Non-transparent idioms and proverbs are NOT A1: moved to A2 (Russian) or B1 (English, Italian) in the changelog.
 - Historical figures and over-level proper names go to A2 or higher.
 - Russian aspect pairs are stored as one headword (imperfective) with `aspect_pair`; motion verbs carry `motion_type`.
 - French, Italian and Greek: contracted prepositions and partitives are separate entries with `contraction` / `partitive` metadata.
@@ -923,9 +923,9 @@ Each module lists features that need their own lessons, with typical level, the 
 
 | Feature | Module | Level | Source | Note |
 |---|---|---|---|---|
-| Cyrillic, stress & vowel reduction | G01 | A0 | Src | Polyglot Club/provider |
+| Cyrillic, stress & vowel reduction | G01 | A1 | Src | Polyglot Club/provider |
 | Nominative, accusative, prepositional; genders & plurals | G02 | A1 | Src |  |
-| Genitive & dative (possession, absence, recipient) | G02 | A1–A2 | Src | Provider A0–A1 syllabus |
+| Genitive & dative (possession, absence, recipient) | G02 | A1–A2 | Src | Provider A1 syllabus |
 | Instrumental | G02 | A2 | Gen |  |
 | Present/past tense, быть, verbs of motion (basic) | G05 | A1 | Src |  |
 | Aspect pairs (perfective/imperfective) | G06 | A2–B1 | Gen |  |
@@ -937,7 +937,7 @@ Each module lists features that need their own lessons, with typical level, the 
 
 | Feature | Module | Level | Source | Note |
 |---|---|---|---|---|
-| Alphabet & pronunciation | G01 | A0 | Src | Omilo / Lambda |
+| Alphabet & pronunciation | G01 | A1 | Src | Omilo / Lambda |
 | Articles, gender, cases (nominative/accusative), adjectives | G02 | A1 | Src |  |
 | Present, past & future in A1 | G06 | A1 | Src | Lambda: grammar is front-loaded |
 | Genitive, comparison, conditionals, imperative | G02 | A2 | Src |  |
@@ -969,7 +969,7 @@ Each module lists features that need their own lessons, with typical level, the 
 | Clitic pronouns & placement (PT vs BR) | G03 | A2–B2 | Gen |  |
 | Future, conditional, present subjunctive; personal infinitive (intro) | G07 | B1 | Gen |  |
 | Imperfect & future subjunctive, passive, reported speech | G07 | B2 | Gen |  |
-| Standard choice (European vs Brazilian) | G01 | A0 | Gen | Course-design decision |
+| Standard choice (European vs Brazilian) | G01 | A1 | Gen | Course-design decision |
 
 ### Spanish (`es`)
 *Romance; ser/estar, subjunctive, por/para; regional variation*
@@ -988,7 +988,7 @@ Each module lists features that need their own lessons, with typical level, the 
 
 | Feature | Module | Level | Source | Note |
 |---|---|---|---|---|
-| Cyrillic with extra letters | G01 | A0 | Gen |  |
+| Cyrillic with extra letters | G01 | A1 | Gen |  |
 | Vowel harmony | G17 | A1 | Gen |  |
 | Plural, possessive & case suffixes | G02 | A1–A2 | Gen |  |
 | Present/past, copular & negative forms | G05 | A1–A2 | Gen |  |
@@ -1001,7 +1001,7 @@ Each module lists features that need their own lessons, with typical level, the 
 
 | Feature | Module | Level | Source | Note |
 |---|---|---|---|---|
-| Cyrillic with extra letters & consonant phonology | G01 | A0 | Gen |  |
+| Cyrillic with extra letters & consonant phonology | G01 | A1 | Gen |  |
 | Vowel harmony | G17 | A1 | Gen |  |
 | Case, plural & possessive suffixes | G02 | A1–A2 | Gen |  |
 | Tense/mood system | G05 | A2–B1 | Gen |  |
@@ -1013,19 +1013,19 @@ Each module lists features that need their own lessons, with typical level, the 
 
 | Feature | Module | Level | Source | Note |
 |---|---|---|---|---|
-| Cyrillic with extra letters | G01 | A0 | Web |  |
+| Cyrillic with extra letters | G01 | A1 | Web |  |
 | Harmony patterns (consult specialist grammar) | G17 | A1 | Gen |  |
 | Case, plural & possessive suffixes | G02 | A1–A2 | Gen |  |
 | Verb tenses & moods | G05 | A2–B1 | Gen |  |
 | Participles & converbs | G05 | B1–B2 | Gen |  |
-| No transfer assumptions from Tatar/Bashkir | G13 | A0 | Gen | Pedagogical note |
+| No transfer assumptions from Tatar/Bashkir | G13 | A1 | Gen | Pedagogical note |
 
 ### Breton (`br`)
 *Brittonic Celtic; initial mutations, conjugated prepositions, dialect/orthography issues*
 
 | Feature | Module | Level | Source | Note |
 |---|---|---|---|---|
-| Alphabet, sounds & orthography (peurunvan) | G01 | A0 | Gen |  |
+| Alphabet, sounds & orthography (peurunvan) | G01 | A1 | Gen |  |
 | Initial consonant mutations (soft, spirant, hard) | G17 | A1 | Gen |  |
 | Bezañ & periphrastic verb forms | G05 | A1–A2 | Gen |  |
 | Conjugated prepositions | G10 | A2 | Gen |  |
@@ -1038,8 +1038,8 @@ Each module lists features that need their own lessons, with typical level, the 
 
 | Feature | Module | Level | Source | Note |
 |---|---|---|---|---|
-| Alphabet & reading | G01 | A0 | Gen |  |
-| Choice of Eastern or Western Armenian | G01 | A0 | Gen | Course-design decision |
+| Alphabet & reading | G01 | A1 | Gen |  |
+| Choice of Eastern or Western Armenian | G01 | A1 | Gen | Course-design decision |
 | Case system & definiteness | G02 | A1–A2 | Gen |  |
 | Verb auxiliaries, tenses | G05 | A1–A2 | Gen |  |
 | Converbs & participles | G05 | B1–B2 | Gen |  |
@@ -1050,7 +1050,7 @@ Each module lists features that need their own lessons, with typical level, the 
 
 | Feature | Module | Level | Source | Note |
 |---|---|---|---|---|
-| Mkhedruli script & phonology (ejectives) | G01 | A0 | Web | CoE RLD A1–B2 exists |
+| Mkhedruli script & phonology (ejectives) | G01 | A1 | Web | CoE RLD A1–B2 exists |
 | Postpositions & case suffixes | G10 | A1–A2 | Gen |  |
 | Present, aorist & basic screeves | G19 | A2 | Web |  |
 | Preverbs, more screeves, case alternation | G19 | B1–B2 | Web |  |

@@ -123,7 +123,7 @@ function collectExistingIds(dir) {
   }
 }
 
-collectExistingIds(path.join(rootDir, 'vocabulary', 'ba', 'a0_a1'));
+collectExistingIds(path.join(rootDir, 'vocabulary', 'ba', 'a1'));
 
 const sourceDir = '/tmp/COSYlanguages/vocabulary/ba/A2';
 const targetDir = path.join(rootDir, 'vocabulary', 'ba', 'a2');

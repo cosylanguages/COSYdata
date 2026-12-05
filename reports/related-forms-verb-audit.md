@@ -10,19 +10,19 @@
 
 | File Path | Total Verbs | With COSYtools Link | Without COSYtools Link |
 | --- | --- | --- | --- |
-| `a0_a1/auxiliary_verbs.json` | 23 | 3 | 20 |
-| `a0_a1/classroom_phrases.json` | 3 | 3 | 0 |
-| `a0_a1/clothes.json` | 3 | 1 | 2 |
-| `a0_a1/common_nouns.json` | 3 | 0 | 3 |
-| `a0_a1/daily_verbs.json` | 75 | 15 | 60 |
-| `a0_a1/expressions.json` | 1 | 0 | 1 |
-| `a0_a1/family.json` | 1 | 0 | 1 |
-| `a0_a1/jobs.json` | 1 | 0 | 1 |
-| `a0_a1/phrasal_verbs.json` | 10 | 0 | 10 |
-| `a0_a1/school.json` | 1 | 1 | 0 |
-| `a0_a1/sports_hobbies.json` | 3 | 2 | 1 |
-| `a0_a1/time.json` | 1 | 0 | 1 |
-| `a0_a1/verbs.json` | 107 | 40 | 67 |
+| `a1/auxiliary_verbs.json` | 23 | 3 | 20 |
+| `a1/classroom_phrases.json` | 3 | 3 | 0 |
+| `a1/clothes.json` | 3 | 1 | 2 |
+| `a1/common_nouns.json` | 3 | 0 | 3 |
+| `a1/daily_verbs.json` | 75 | 15 | 60 |
+| `a1/expressions.json` | 1 | 0 | 1 |
+| `a1/family.json` | 1 | 0 | 1 |
+| `a1/jobs.json` | 1 | 0 | 1 |
+| `a1/phrasal_verbs.json` | 10 | 0 | 10 |
+| `a1/school.json` | 1 | 1 | 0 |
+| `a1/sports_hobbies.json` | 3 | 2 | 1 |
+| `a1/time.json` | 1 | 0 | 1 |
+| `a1/verbs.json` | 107 | 40 | 67 |
 | `a2/common_nouns.json` | 5 | 0 | 5 |
 | `a2/communication.json` | 16 | 0 | 16 |
 | `a2/consumer_items.json` | 4 | 0 | 4 |
@@ -122,7 +122,7 @@
 
 ## Entries Without COSYtools Link & Plausible Counterparts
 
-### `a0_a1/auxiliary_verbs.json` (20 unlinked / 23 total)
+### `a1/auxiliary_verbs.json` (20 unlinked / 23 total)
 
 | Entry ID | Word | Proposed COSYtools Link |
 | --- | --- | --- |
@@ -147,14 +147,14 @@
 | `en:should:verb` | should | no COSYtools counterpart yet |
 | `en:must:verb` | must | no COSYtools counterpart yet |
 
-### `a0_a1/clothes.json` (2 unlinked / 3 total)
+### `a1/clothes.json` (2 unlinked / 3 total)
 
 | Entry ID | Word | Proposed COSYtools Link |
 | --- | --- | --- |
 | `en:try:verb` | try | no COSYtools counterpart yet |
 | `en:try-on:verb` | try on | no COSYtools counterpart yet |
 
-### `a0_a1/common_nouns.json` (3 unlinked / 3 total)
+### `a1/common_nouns.json` (3 unlinked / 3 total)
 
 | Entry ID | Word | Proposed COSYtools Link |
 | --- | --- | --- |
@@ -162,7 +162,7 @@
 | `en:sound:verb` | sound | no COSYtools counterpart yet |
 | `en:taste:verb` | taste | no COSYtools counterpart yet |
 
-### `a0_a1/daily_verbs.json` (60 unlinked / 75 total)
+### `a1/daily_verbs.json` (60 unlinked / 75 total)
 
 | Entry ID | Word | Proposed COSYtools Link |
 | --- | --- | --- |
@@ -227,25 +227,25 @@
 | `en:check:verb` | check | no COSYtools counterpart yet |
 | `en:cross:verb` | cross | no COSYtools counterpart yet |
 
-### `a0_a1/expressions.json` (1 unlinked / 1 total)
+### `a1/expressions.json` (1 unlinked / 1 total)
 
 | Entry ID | Word | Proposed COSYtools Link |
 | --- | --- | --- |
 | `en:like:verb` | like | no COSYtools counterpart yet |
 
-### `a0_a1/family.json` (1 unlinked / 1 total)
+### `a1/family.json` (1 unlinked / 1 total)
 
 | Entry ID | Word | Proposed COSYtools Link |
 | --- | --- | --- |
 | `en:take-care-of:verb` | take care of | `COSYtools:en-verb-prep:take care of` |
 
-### `a0_a1/jobs.json` (1 unlinked / 1 total)
+### `a1/jobs.json` (1 unlinked / 1 total)
 
 | Entry ID | Word | Proposed COSYtools Link |
 | --- | --- | --- |
 | `en:work:verb` | work | `COSYtools:en-verb-prep:work` |
 
-### `a0_a1/phrasal_verbs.json` (10 unlinked / 10 total)
+### `a1/phrasal_verbs.json` (10 unlinked / 10 total)
 
 | Entry ID | Word | Proposed COSYtools Link |
 | --- | --- | --- |
@@ -260,19 +260,19 @@
 | `en:take-off:verb` | take off | `COSYtools:en-verb-prep:take off` |
 | `en:fill-in:verb` | fill in | no COSYtools counterpart yet |
 
-### `a0_a1/sports_hobbies.json` (1 unlinked / 3 total)
+### `a1/sports_hobbies.json` (1 unlinked / 3 total)
 
 | Entry ID | Word | Proposed COSYtools Link |
 | --- | --- | --- |
 | `en:score:verb` | score | no COSYtools counterpart yet |
 
-### `a0_a1/time.json` (1 unlinked / 1 total)
+### `a1/time.json` (1 unlinked / 1 total)
 
 | Entry ID | Word | Proposed COSYtools Link |
 | --- | --- | --- |
 | `en:date:verb` | date | no COSYtools counterpart yet |
 
-### `a0_a1/verbs.json` (67 unlinked / 107 total)
+### `a1/verbs.json` (67 unlinked / 107 total)
 
 | Entry ID | Word | Proposed COSYtools Link |
 | --- | --- | --- |

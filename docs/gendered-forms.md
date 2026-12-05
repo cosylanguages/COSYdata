@@ -37,5 +37,5 @@ the same for all genders). Greek adjectives add `feminine`, `neuter`,
 ## First pass
 
 All B1 and B2 adjectives in French, Italian, Russian and Greek now carry the
-forms their language needs. A0–A2 adjectives are filled gradually; the largest
+forms their language needs. A1–A2 adjectives are filled gradually; the largest
 existing block is Russian A2, which already had `feminine` and `neuter`.

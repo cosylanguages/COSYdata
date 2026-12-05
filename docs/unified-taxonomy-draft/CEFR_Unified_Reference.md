@@ -27,7 +27,7 @@ Five skills in the CoE grid: **Listening, Reading, Spoken Interaction, Spoken Pr
 ### Sub-levels used in practice (for internal codes)
 | Scheme | Where seen | Note |
 |---|---|---|
-| Pre-A1 / A0 | Several providers | Not in the 2001 core scale; "entry" level before A1 (Cyrillic/alphabet stage for RU, EL, HY, KA). [Src][Gen: Pre-A1 is in the 2020 Companion Volume] |
+| Pre-A1 / A1 | Several providers | Not in the 2001 core scale; "entry" level before A1 (Cyrillic/alphabet stage for RU, EL, HY, KA). [Src][Gen: Pre-A1 is in the 2020 Companion Volume] |
 | A2+, B1+, B2+ | Companion Volume; Exlinguo (B1+, B2+); Italian Dream Academy (A1+, A2+, B1+) | Intermediate steps. [Src][Gen] |
 | .1 / .2 / .3 | French school referential (A2.1–A2.2, B1.1–B1.2, B2.1–B2.3, C1.1–C1.3) | Course-session sub-levels. [Src] |
 | Numeric 1–6+ | Italian school (Levels 1, 1/2, 2, 2/3 … 6, 6+) | Internal scheme mapped to CEFR. [Src] |
@@ -121,7 +121,7 @@ Merged from all sources. "Typical use" is indicative, not official.
 
 | Level | Nickname | In one line | Typical real-world sufficiency [Src] |
 |---|---|---|---|
-| **Pre-A1 / A0** | Discovery / entry | A few words, cannot yet form a sentence; alphabet and sounds stage. | Nothing functional. |
+| **Pre-A1 / A1** | Discovery / entry | A few words, cannot yet form a sentence; alphabet and sounds stage. | Nothing functional. |
 | **A1** | Beginner / breakthrough / survival | Introductions, basic needs, slow clear speech, memorised chunks. | Very simple tourist interactions. Not enough for study or work. Some visa types (e.g. family reunification in Germany). |
 | **A2** | Elementary / waystage | Routine tasks, past events, plans, short social exchanges; cannot yet sustain conversation alone. | Tourism and light socialising; work limited to very familiar topics. Not enough for study or most media. Often the minimum in basic residency tests. |
 | **B1** | Intermediate / threshold | Independent in familiar situations; opinions, narration, travel. Plateau risk (e.g. subjunctive). | Everyday life in the country; entry-level work; many residency/citizenship thresholds; minimum for some university programmes. |
@@ -145,7 +145,7 @@ Merged from all sources. "Typical use" is indicative, not official.
 ### 6.2 Hours to advance FROM the previous level (per step)
 | Step | TEFL guide (English) | Alliance Française Lyon (French) | Indo-Berlin (German) | Russian Voice (Russian; 60-min lessons, 1 h = 45 min) |
 |---|---|---|---|---|
-| Pre-A1 → A1 | n/a | n/a | n/a | 60–80 (A0) then 100–120 (A1) |
+| Pre-A1 → A1 | n/a | n/a | n/a | 60–80 (A1) then 100–120 (A1) |
 | A1 → A2 | 90–100 | 100–150 | 80–100 (A2) | 120 (A2) |
 | A2 → B1 | 140–160 | 150–200 | 150–200 (B1) | 120 (B1) |
 | B1 → B2 | 180–200 | 200–250 | 150–200 (B2) | 160–200 (B2) |
@@ -248,7 +248,7 @@ Most general English classes for new teachers fall in A1–B2; C2 is rare in ord
 ### 9.2 French
 
 **Grammar/functions by level (Alexa course, lesson mapping; adapt if the project uses its own course).** [Src]
-- **A0:** greetings, numbers, months, days, colours, family, very basic grammar.
+- **A1:** greetings, numbers, months, days, colours, family, very basic grammar.
 - **A1:** *être* and *avoir*, *aller* + prepositions, regular and irregular verbs (present), simple negation, dictation and reading.
 - **A2:** adverbs, comparatives, possessive adjectives, irregular/complex adjectives, near future (*aller* + infinitive), past tenses, interrogatives.
 - **B1:** future, *imparfait*, conditional, relative pronouns (*qui/que*), direct/indirect object pronouns.
@@ -317,10 +317,10 @@ Most general English classes for new teachers fall in A1–B2; C2 is rare in ord
 - C1 / TRKI-3: required for executives at Russian firms, diplomats, Russian teachers, translators and interpreters.
 - One online school states a lower level certificate is needed for Russian citizenship and that higher levels are needed for Bachelor/Master/PhD study. ⚠ Verify against current official requirements.
 
-**Beginner course topics (A0–A1 syllabus, French training provider + Polyglot Club):** Cyrillic alphabet (upper/lowercase), stress and vowel reduction, greetings, introductions, personal pronouns, *быть* (to be, mostly implicit in present), three genders and plurals, subject–verb–object, nominative, accusative, genitive (possession/absence), dative, prepositional case, present and past tense, verbs of motion, adjective agreement, numbers and time, restaurant and directions, family vocabulary, comparatives/superlatives, culture (holidays, literature).
+**Beginner course topics (A1 syllabus, French training provider + Polyglot Club):** Cyrillic alphabet (upper/lowercase), stress and vowel reduction, greetings, introductions, personal pronouns, *быть* (to be, mostly implicit in present), three genders and plurals, subject–verb–object, nominative, accusative, genitive (possession/absence), dative, prepositional case, present and past tense, verbs of motion, adjective agreement, numbers and time, restaurant and directions, family vocabulary, comparatives/superlatives, culture (holidays, literature).
 
 **Learning goals per CEFR level (Russian Voice):** [Src]
-- A0 (60–80 h): read Cyrillic, pronunciation basics, introduce oneself, simple conversations.
+- A1 (60–80 h): read Cyrillic, pronunciation basics, introduce oneself, simple conversations.
 - A1 (100–120 h): shop, use transport, weather talk, read signs and short texts, write short notes.
 - A2 (120 h): talk confidently in daily life, tell about family/work/studies, read short texts.
 - B1 (120 h): wider grammar and vocabulary, understand most of lectures and TV in general meaning, extract information from documents.

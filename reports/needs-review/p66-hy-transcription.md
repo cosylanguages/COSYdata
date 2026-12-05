@@ -8,7 +8,7 @@ Source checked for every entry: the Armenian section of English Wiktionary (`htt
 
 The quality gate treats `/word/` as a pseudo-transcription. These short forms have genuine IPA equal to their spelling, so they were left empty rather than baselined as new findings.
 
-- `hy:mek:number` — մեկ (number, A0)
+- `hy:mek:number` — մեկ (number, A1)
 - `hy:hin:adjective` — հին (adjective, A1)
 - `hy:kin:noun` — կին (noun, A1)
 - `hy:mot:preposition` — մոտ (preposition, A1)

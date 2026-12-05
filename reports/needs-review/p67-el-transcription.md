@@ -8,22 +8,22 @@ Source checked for every entry: the Greek section of English Wiktionary (`https:
 
 The quality gate treats `/word/` as a pseudo-transcription. These short forms have genuine IPA equal to their spelling, so they were left empty rather than baselined as new findings.
 
-- `el:me:preposition` — με (preposition, A0)
-- `el:se:preposition` — σε (preposition, A0)
+- `el:me:preposition` — με (preposition, A1)
+- `el:se:preposition` — σε (preposition, A1)
 - `el:sti:preposition` — στη (preposition, A1)
 - `el:stin:preposition` — στην (preposition, A1)
 - `el:sto:preposition` — στο (preposition, A1)
 
 ## No usable `{{IPA|el|...}}` template
 
-- `el:roz:adjective` — ροζ (adjective, A0)
-- `el:diamerisma:noun` — διαμέρισμα (noun, A0)
-- `el:estia:noun` — εστία (noun, A0)
-- `el:ntoyziera:noun` — ντουζιέρα (noun, A0)
-- `el:patoma:noun` — πάτωμα (noun, A0)
-- `el:trapezaria:noun` — τραπεζαρία (noun, A0)
-- `el:mas:pronoun` — μας (pronoun, A0)
-- `el:ti:pronoun` — τι (pronoun, A0)
+- `el:roz:adjective` — ροζ (adjective, A1)
+- `el:diamerisma:noun` — διαμέρισμα (noun, A1)
+- `el:estia:noun` — εστία (noun, A1)
+- `el:ntoyziera:noun` — ντουζιέρα (noun, A1)
+- `el:patoma:noun` — πάτωμα (noun, A1)
+- `el:trapezaria:noun` — τραπεζαρία (noun, A1)
+- `el:mas:pronoun` — μας (pronoun, A1)
+- `el:ti:pronoun` — τι (pronoun, A1)
 - `el:mov:adjective` — μωβ (adjective, A1)
 - `el:akatastasia:noun` — ακαταστασία (noun, A1)
 - `el:gkaraz:noun` — γκαράζ (noun, A1)

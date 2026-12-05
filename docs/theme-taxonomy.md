@@ -1,12 +1,12 @@
 # Theme & Sub-Theme Taxonomy for COSYdata Vocabulary
 
-This document presents a proposed canonical theme and `sub_theme` taxonomy for vocabulary datasets (specifically targeting A0–A1 core vocabulary, such as `vocabulary/en/a0_a1/*.json`).
+This document presents a proposed canonical theme and `sub_theme` taxonomy for vocabulary datasets (specifically targeting A1 core vocabulary, such as `vocabulary/en/a1/*.json`).
 
 ---
 
 ## 1. Executive Summary & Mapping Table
 
-An audit of `vocabulary/en/a0_a1/*.json` revealed 50 distinct `theme` values currently in use. Many of these are near-duplicates or fragmented variants (e.g., `clothes` vs `clothing`, `house_furniture` vs `housing`, `sports_hobbies` vs `leisure`, `common_nouns` vs `general`, `verbs` vs `actions`).
+An audit of `vocabulary/en/a1/*.json` revealed 50 distinct `theme` values currently in use. Many of these are near-duplicates or fragmented variants (e.g., `clothes` vs `clothing`, `house_furniture` vs `housing`, `sports_hobbies` vs `leisure`, `common_nouns` vs `general`, `verbs` vs `actions`).
 
 Below is the complete mapping of all 50 existing theme values into **29 canonical theme names**:
 
@@ -300,7 +300,7 @@ Below are the 29 canonical themes along with a recommended set of `sub_theme` va
 ## 3. Note on Weather Terms Relocation (`animals.json` → `weather.json`)
 
 **Audit Observation:**
-In the existing dataset `vocabulary/en/a0_a1/`, `weather.json` currently contains only abstract terms (`temperature`, `degree`, `climate`, `season`, `plant`), whereas 19 core weather-related vocabulary entries (`weather`, `moon`, `cloud`, `sky`, `sun`, `star`, `rain`, `snow`, `wind`, `storm`, `hot`, `cold`, `warm`, `cool`, `sunny`, `rainy`, `cloudy`, `windy`, `snowy`) are misfiled inside `animals.json` (tagged with theme `"weather"`).
+In the existing dataset `vocabulary/en/a1/`, `weather.json` currently contains only abstract terms (`temperature`, `degree`, `climate`, `season`, `plant`), whereas 19 core weather-related vocabulary entries (`weather`, `moon`, `cloud`, `sky`, `sun`, `star`, `rain`, `snow`, `wind`, `storm`, `hot`, `cold`, `warm`, `cool`, `sunny`, `rainy`, `cloudy`, `windy`, `snowy`) are misfiled inside `animals.json` (tagged with theme `"weather"`).
 
 **Required Data Cleanup (Future Task):**
-All 19 weather entries should be moved out of `vocabulary/en/a0_a1/animals.json` and placed into `vocabulary/en/a0_a1/weather.json` under canonical theme `"weather"`, with appropriate `sub_theme` values (such as `precipitation_sky`, `temperature_climate`, or `seasons_atmosphere`).
+All 19 weather entries should be moved out of `vocabulary/en/a1/animals.json` and placed into `vocabulary/en/a1/weather.json` under canonical theme `"weather"`, with appropriate `sub_theme` values (such as `precipitation_sky`, `temperature_climate`, or `seasons_atmosphere`).

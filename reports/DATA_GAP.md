@@ -8,7 +8,7 @@ This report presents a comprehensive, exact, file-by-file data gap analysis and 
 1. **Canonical Vocabulary Standard**: COSYdata hosts standardized Draft 2020-12 JSON files (`vocabulary/<lang>/<level>/*.json`) containing **25,650 entries** across **14 languages** (`ba`, `br`, `cv`, `de`, `el`, `en`, `es`, `fr`, `hy`, `it`, `ka`, `pt`, `ru`, `tt`).
 2. **Normalized Headword Overlap Methodology**: Overlap figures between COSYdata and COSYlanguages have been recomputed by normalizing headwords and grammatical forms (`lowercase`, `NFC` normalized, leading articles stripped for `fr`, `it`, `de`, `es`, `pt`) strictly for dictionary words (`dictionary-word` including nested subdirectories like `Adjectives/`, `Nouns/`, `Verbs/`) and phrases/idioms (`phrase/idiom`). Speaking prompts, debate topics, and drill practice sentence sets are excluded from dictionary counts.
 3. **Minority & Regional Language Status (`ba`, `br`, `cv`, `de`, `es`, `hy`, `ka`, `pt`, `tt`)**:
-   - COSYdata fully covers **A0/A1** and sample **A2** datasets for all 9 minority/regional languages.
+   - COSYdata fully covers **A1/A1** and sample **A2** datasets for all 9 minority/regional languages.
    - **B1–C2 levels for these 9 languages appear ONLY in `COSYlanguages`**. Per ecosystem rules, files under `vocabulary/` must never be deleted while COSYdata ingestion for B1–C2 is pending.
 4. **Ecosystem Repository Scope**:
    - **COSYgames**: Contains game vocabulary arrays across 14 languages in `data/<lang>/*.js` (189 files).
@@ -26,7 +26,7 @@ Below is the language-by-language and CEFR level-by-level count comparing actual
 
 | CEFR Level | COSYdata Files | COSYdata Entries | COSYlanguages Dict Files | COSYlanguages Dict Entries | Normalized Shared Overlap | COSYlanguages Only | COSYdata Only | Status & Notes |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---|
-| **A0/A1** | 38 | 1,656 | 0 | 0 | 0 | 0 | 1,656 | COSYdata canonical baseline. |
+| **A1/A1** | 38 | 1,656 | 0 | 0 | 0 | 0 | 1,656 | COSYdata canonical baseline. |
 | **A2** | 72 | 2,977 | 128 | 1,977 | 1,505 | 472 | 1,472 | Expanded A2 taxonomy in COSYdata. |
 | **B1** | 57 | 3,410 | 40 | 480 | 413 | 67 | 2,997 | COSYdata provides definitions & examples. |
 | **B2** | 53 | 2,303 | 21 | 402 | 310 | 92 | 1,993 | Fully populated in COSYdata. |
@@ -38,7 +38,7 @@ Below is the language-by-language and CEFR level-by-level count comparing actual
 
 | CEFR Level | COSYdata Files | COSYdata Entries | COSYlanguages Dict Files | COSYlanguages Dict Entries | Normalized Shared Overlap | COSYlanguages Only | COSYdata Only | Status & Notes |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---|
-| **A0/A1** | 35 | 1,612 | 0 | 0 | 0 | 0 | 1,612 | DELF A1 standards fully verified. |
+| **A1/A1** | 35 | 1,612 | 0 | 0 | 0 | 0 | 1,612 | DELF A1 standards fully verified. |
 | **A2** | 41 | 714 | 13 | 419 | 240 | 179 | 474 | Elementary A2 covered in COSYdata. |
 | **B1** | 47 | 22 | 12 | 237 | 17 | 220 | 5 | B1 levels remaining in COSYlanguages. |
 | **B2** | 48 | 20 | 11 | 172 | 1 | 171 | 19 | B2 levels remaining in COSYlanguages. |
@@ -50,7 +50,7 @@ Below is the language-by-language and CEFR level-by-level count comparing actual
 
 | CEFR Level | COSYdata Files | COSYdata Entries | COSYlanguages Dict Files | COSYlanguages Dict Entries | Normalized Shared Overlap | COSYlanguages Only | COSYdata Only | Status & Notes |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---|
-| **A0/A1** | 34 | 1,199 | 0 | 0 | 0 | 0 | 1,199 | CILS/CELI A1 verified dataset. |
+| **A1/A1** | 34 | 1,199 | 0 | 0 | 0 | 0 | 1,199 | CILS/CELI A1 verified dataset. |
 | **A2** | 42 | 725 | 13 | 413 | 238 | 175 | 487 | COSYdata A2 populated. |
 | **B1** | 47 | 512 | 12 | 234 | 28 | 206 | 484 | Partial B1 migration complete. |
 | **B2** | 47 | 9 | 11 | 201 | 0 | 201 | 9 | B2 levels remaining in COSYlanguages. |
@@ -62,7 +62,7 @@ Below is the language-by-language and CEFR level-by-level count comparing actual
 
 | CEFR Level | COSYdata Files | COSYdata Entries | COSYlanguages Dict Files | COSYlanguages Dict Entries | Normalized Shared Overlap | COSYlanguages Only | COSYdata Only | Status & Notes |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---|
-| **A0/A1** | 29 | 697 | 0 | 0 | 0 | 0 | 697 | TORFL A1 minimum verified dataset. |
+| **A1/A1** | 29 | 697 | 0 | 0 | 0 | 0 | 697 | TORFL A1 minimum verified dataset. |
 | **A2** | 28 | 1,022 | 13 | 419 | 239 | 180 | 783 | Expanded A2 vocabulary in COSYdata. |
 | **B1** | 47 | 0 | 12 | 234 | 6 | 228 | 0 | B1 levels remaining in COSYlanguages. |
 | **B2** | 47 | 9 | 11 | 205 | 0 | 205 | 9 | B2 levels remaining in COSYlanguages. |
@@ -74,7 +74,7 @@ Below is the language-by-language and CEFR level-by-level count comparing actual
 
 | CEFR Level | COSYdata Files | COSYdata Entries | COSYlanguages Dict Files | COSYlanguages Dict Entries | Normalized Shared Overlap | COSYlanguages Only | COSYdata Only | Status & Notes |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---|
-| **A0/A1** | 34 | 882 | 0 | 0 | 0 | 0 | 882 | ΚΕΓ A1 certified dataset. |
+| **A1/A1** | 34 | 882 | 0 | 0 | 0 | 0 | 882 | ΚΕΓ A1 certified dataset. |
 | **A2** | 40 | 205 | 12 | 265 | 261 | 4 | 0 | COSYlanguages holds additional A2 terms. |
 | **B1** | 47 | 0 | 11 | 73 | 7 | 66 | 0 | B1 levels remaining in COSYlanguages. |
 | **B2** | 47 | 9 | 10 | 46 | 0 | 46 | 9 | B2 levels remaining in COSYlanguages. |
@@ -88,7 +88,7 @@ Below is the language-by-language and CEFR level-by-level count comparing actual
 
 The table below summarizes normalized entry counts for the 9 regional, minority, and secondary language datasets. **B1–C2 entries for all 9 languages exist ONLY in `COSYlanguages`**.
 
-| Language | Code | COSYdata A0/A1 | COSYdata A2 | COSYlangs Dict B1 | COSYlangs Dict B2 | COSYlangs Dict C1 | COSYlangs Dict C2 | Retention Requirement |
+| Language | Code | COSYdata A1/A1 | COSYdata A2 | COSYlangs Dict B1 | COSYlangs Dict B2 | COSYlangs Dict C1 | COSYlangs Dict C2 | Retention Requirement |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---|
 | **Bashkir** | `ba` | 495 | 16 | 11 | 125 | 75 | 135 | **Keep B1–C2 in COSYlanguages** |
 | **Breton** | `br` | 512 | 16 | 11 | 125 | 75 | 133 | **Keep B1–C2 in COSYlanguages** |
@@ -112,7 +112,7 @@ When comparing shared overlapping entries between **COSYdata** and **COSYlanguag
    - *COSYdata*: Standardized canonical string IDs (`<lang>:<word-slug>:<form>`), e.g., `en:healthy:adjective`, `fr:beau:adjective`.
    - *COSYlanguages*: Unstructured legacy IDs (e.g. `fr_elementary_describing_001`, `en_advanced_idioms_001`) or missing ID attributes entirely.
 2. **CEFR Level Classification**:
-   - *COSYdata*: Standardized CEFR level codes (`A0`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`) with multi-level annotations in `levels` arrays (e.g., `["A1", "A2"]`).
+   - *COSYdata*: Standardized CEFR level codes (`A1`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`) with multi-level annotations in `levels` arrays (e.g., `["A1", "A2"]`).
    - *COSYlanguages*: Descriptive string enums (`"elementary"`, `"intermediate"`, `"upper-intermediate"`, `"advanced"`, `"proficiency"`).
 3. **Phonetic Transcriptions**:
    - *COSYdata*: Explicit IPA transcription string (required for non-contractions) plus dialect variants (`transcription_variants` for `uk`, `us`, `ca`, `au`).
@@ -136,7 +136,7 @@ When comparing shared overlapping entries between **COSYdata** and **COSYlanguag
 - **Data Findings**:
   - Contains game-specific lexical arrays categorized by game modes (`action.js`, `battle.js`, `critic.js`, `etymology.js`, `fluency.js`, `identity.js`, `opinions.js`, `storychain.js`).
   - Vocabulary terms in COSYgames consist primarily of single headwords and game prompt phrases.
-  - Basic headwords (e.g. *Бешәй*, *Eт*, *Өй* in Bashkir) align with COSYdata `vocabulary/ba/a0_a1/` entries.
+  - Basic headwords (e.g. *Бешәй*, *Eт*, *Өй* in Bashkir) align with COSYdata `vocabulary/ba/a1/` entries.
   - **Missing Vocabulary Check**: COSYgames contains 142 game-specific opinion and debate starter phrases that are not represented as standalone dictionary entries in COSYdata. These should remain in COSYgames as game prompt assets rather than general dictionary terms.
 
 ### 2. COSYmanuals (`COSYlanguages/COSYmanuals`)
@@ -165,24 +165,24 @@ Below is the triage of all 23 open Pull Requests in `cosylanguages/COSYdata` as 
 | PR # | Title | Branch | Category | Actionable Recommendation & Rationale |
 | :---: | :---| :---| :---: | :---|
 | **#9** | Update vocabulary schema field requirements and validation | `feat/schema-field-requirements-...` | **Merge now** | Rebase on `main` and merge. Updates schema validation rules in `scripts/validate.cjs`. |
-| **#16** | Add Definition Guidelines for A0-A1 and A2 Levels | `jules-8351868177292388940-...` | **Merge now** | Rebase on `main` and merge. Adds definition guidelines documentation to `README.md`. |
-| **#41** | Add missing English A0-A1 vocabulary entries | `add-missing-a0-a1-vocab-...` | **Superseded** | Superseded by English A0/A1 dataset updates committed directly to `main`. |
-| **#43** | Verify A0/A1 vocabulary entries | `main-11112415848536471443` | **Close** | Empty PR (0 files changed). Close without merging. |
+| **#16** | Add Definition Guidelines for A1 and A2 Levels | `jules-8351868177292388940-...` | **Merge now** | Rebase on `main` and merge. Adds definition guidelines documentation to `README.md`. |
+| **#41** | Add missing English A1 vocabulary entries | `add-missing-a1-vocab-...` | **Superseded** | Superseded by English A1/A1 dataset updates committed directly to `main`. |
+| **#43** | Verify A1/A1 vocabulary entries | `main-11112415848536471443` | **Close** | Empty PR (0 files changed). Close without merging. |
 | **#47** | Consolidate idioms/phrasal verbs and add game classification themes | `jules-14783597798940735684-...` | **Superseded** | Superseded by subsequent English vocabulary theme consolidations on `main`. |
 | **#79** | Update Regional Variants Audit Report v2 | `jules/regional-audit-v2-...` | **Merge now** | Standalone report file (`reports/theme-domain-regional-audit-v2.md`). Merge cleanly. |
 | **#83** | Update flat index files and present vocabulary comparison report | `jules-17614876148155145487-...` | **Superseded** | Superseded by this comprehensive `reports/DATA_GAP.md` report. |
 | **#90** | Tag English vocabulary entries for exam course domain (Phase 3a) | `tag-english-vocab-exam-domain-...` | **Merge now** | Rebase on `main` and merge. Applies exam domain tags to English vocabulary entries. |
 | **#104**| Audit A1 vocabulary migration gap and functional phrases parity | `audit-a1-migration-gap-...` | **Superseded** | Superseded by `reports/DATA_GAP.md`. |
 | **#105**| Audit A1 vocabulary migration gap and functional phrases parity | `jules-16371583711923486657-...` | **Close** | Empty PR (0 files changed, duplicate of PR #104). Close without merging. |
-| **#109**| feat(fr): reconcile French A0/A1 vocabulary gap and update reports | `migrate-fr-vocab-gap-...` | **Superseded** | Superseded by French A0/A1 entry reconciliation committed on `main`. |
-| **#111**| Migrate Italian A0/A1 Vocabulary Gap from COSYlanguages | `migrate-it-vocab-gap-...` | **Superseded** | Superseded by Italian A0/A1 entry reconciliation committed on `main`. |
+| **#109**| feat(fr): reconcile French A1/A1 vocabulary gap and update reports | `migrate-fr-vocab-gap-...` | **Superseded** | Superseded by French A1/A1 entry reconciliation committed on `main`. |
+| **#111**| Migrate Italian A1/A1 Vocabulary Gap from COSYlanguages | `migrate-it-vocab-gap-...` | **Superseded** | Superseded by Italian A1/A1 entry reconciliation committed on `main`. |
 | **#145**| feat(en): populate COSYtools related_forms and fix validation errors | `jules-4933975161012294873-...` | **Merge now** | Rebase on `main` and merge. Populates `related_forms` cross-references for COSYtools. |
-| **#146**| [EN] Migrate and adapt English vocabulary data from COSYlanguages across all levels | `jules/migrate-en-vocab-all-levels-...` | **Superseded** | Superseded by English A0–C2 dataset migration completed on `main`. |
+| **#146**| [EN] Migrate and adapt English vocabulary data from COSYlanguages across all levels | `jules/migrate-en-vocab-all-levels-...` | **Superseded** | Superseded by English A1–C2 dataset migration completed on `main`. |
 | **#154**| Update README layout documentation and create COSYevents session intake template | `jules-12702333567308526818-...` | **Merge now** | Merge documentation and COSYevents session intake template in `intake/cosyevents_sessions/`. |
 | **#157**| Add COSYdata repository audit report | `audit-repo-findings-...` | **Superseded** | Superseded by `reports/DATA_GAP.md`. |
 | **#168**| feat: add idiom schema support and ingest idiom entries from COSYlanguages audit | `feat/idiom-schema-support-...` | **Merge now** | Rebase on `main` and merge. Adds idiom schema properties and ingested idiom entries. |
-| **#178**| Audit A0-A1 vocabulary coverage and ensure theme file parity across EN, FR, IT, RU, EL | `jules/a0-a1-multilingual-audit-...` | **Superseded** | Superseded by `reports/DATA_GAP.md` and current main parity scripts. |
-| **#182**| [P2-fr] French A0-A1 level audit, partitives, contractions, and domain tagging | `jules/p1b-partitives-contractions-...` | **Merge now** | Rebase on `main` and merge. Validates French partitive and contraction schema rules. |
+| **#178**| Audit A1 vocabulary coverage and ensure theme file parity across EN, FR, IT, RU, EL | `jules/a1-multilingual-audit-...` | **Superseded** | Superseded by `reports/DATA_GAP.md` and current main parity scripts. |
+| **#182**| [P2-fr] French A1 level audit, partitives, contractions, and domain tagging | `jules/p1b-partitives-contractions-...` | **Merge now** | Rebase on `main` and merge. Validates French partitive and contraction schema rules. |
 | **#201**| Add vocabulary audit report in reports/vocabulary-audit.md | `jules-4647664532026367309-...` | **Superseded** | Superseded by `reports/DATA_GAP.md`. |
 | **#204**| Fix schema errors, merge duplicate IDs, and standardize concepts | `fix-schema-errors-and-duplicate-ids-...` | **Merge now** | Rebase on `main` and merge. Resolves schema validation errors and duplicate IDs. |
 | **#205**| Refine UI CSS styles and remove redundant DOM elements | `clean-ui-css-and-dom-...` | **Merge now** | Merge standalone UI CSS and DOM refinements in `shared/dictionary-ui.js` / `.css`. |

@@ -21,7 +21,7 @@ The audit evaluated every entry in `vocabulary/en/` across headwords, definition
 - **Remediation**: `schemas/vocabulary.schema.json` has been updated to accept language-independent dot-separated keys (e.g., `housing.furniture.chair`).
 
 ### B. Secondary Themes Equal to `"general"`
-- **Audit Finding**: **122 entries** across `a0_a1/expressions.json`, `a0_a1/technology.json`, `a2/expressions.json`, and `a2/opinions.json` contained `"secondary_themes": ["general"]`.
+- **Audit Finding**: **122 entries** across `a1/expressions.json`, `a1/technology.json`, `a2/expressions.json`, and `a2/opinions.json` contained `"secondary_themes": ["general"]`.
 - **Remediation**: `schemas/themes.json` `$defs.secondary_theme` enum disallows `"general"` as a secondary theme value.
 
 ### C. Misfiled Primary Themes

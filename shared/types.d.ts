@@ -3,7 +3,7 @@
  * TypeScript interfaces and declarations for data models and client API wrappers.
  */
 
-export type CEFRLevel = 'A0' | 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
+export type CEFRLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
 
 export type LanguageCode =
   | 'en' | 'fr' | 'it' | 'de' | 'ru' | 'el' | 'es' | 'pt'

@@ -57,5185 +57,5185 @@ The vast majority of entries in the dataset contain automatically generated plac
 
 Only **10797 entries** across the entire dataset contain genuine, human-authored definitions and examples:
 
-- **`en:long:adjective`** in `a0_a1/adjectives.json`:
+- **`en:long:adjective`** in `a1/adjectives.json`:
   - *Definition*: "measuring a great distance from end to end"
   - *Example*: "We walked down a long street."
-- **`en:good:adjective`** in `a0_a1/adjectives.json`:
+- **`en:good:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of bad"
   - *Example*: "She is a very good student."
-- **`en:easy:adjective`** in `a0_a1/adjectives.json`:
+- **`en:easy:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of difficult"
   - *Example*: "This English test was very easy."
-- **`en:wrong:adjective`** in `a0_a1/adjectives.json`:
+- **`en:wrong:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of right"
   - *Example*: "He gave the wrong answer."
-- **`en:short:adjective`** in `a0_a1/adjectives.json`:
+- **`en:short:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of long or tall"
   - *Example*: "He wore short pants in summer."
-- **`en:open:adjective`** in `a0_a1/adjectives.json`:
+- **`en:open:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of closed"
   - *Example*: "The open window let cool air in."
-- **`en:full:adjective`** in `a0_a1/adjectives.json`:
+- **`en:full:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of empty"
   - *Example*: "The glass is full of water."
-- **`en:same:adjective`** in `a0_a1/adjectives.json`:
+- **`en:same:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of different"
   - *Example*: "We go to the same school."
-- **`en:true:adjective`** in `a0_a1/adjectives.json`:
+- **`en:true:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of false"
   - *Example*: "His story was true and honest."
-- **`en:single:adjective`** in `a0_a1/adjectives.json`:
+- **`en:single:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of married"
   - *Example*: "He is single and lives alone."
-- **`en:little:adjective`** in `a0_a1/adjectives.json`:
+- **`en:little:adjective`** in `a1/adjectives.json`:
   - *Definition*: "small in size or amount"
   - *Example*: "A little dog played in the garden."
-- **`en:similar:adjective`** in `a0_a1/adjectives.json`:
+- **`en:similar:adjective`** in `a1/adjectives.json`:
   - *Definition*: "almost the same as another thing"
   - *Example*: "They wear similar red coats today."
-- **`en:fast:adjective`** in `a0_a1/adjectives.json`:
+- **`en:fast:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of slow"
   - *Example*: "That fast car drove past us."
-- **`en:hard:adjective`** in `a0_a1/adjectives.json`:
+- **`en:hard:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of soft or easy"
   - *Example*: "The bed was too hard to sleep."
-- **`en:friendly:adjective`** in `a0_a1/adjectives.json`:
+- **`en:friendly:adjective`** in `a1/adjectives.json`:
   - *Definition*: "kind and pleasant toward other people"
   - *Example*: "Our friendly neighbor said hello today."
-- **`en:kind:adjective`** in `a0_a1/adjectives.json`:
+- **`en:kind:adjective`** in `a1/adjectives.json`:
   - *Definition*: "helpful and caring toward others"
   - *Example*: "The kind teacher helped the child."
-- **`en:funny:adjective`** in `a0_a1/adjectives.json`:
+- **`en:funny:adjective`** in `a1/adjectives.json`:
   - *Definition*: "making you laugh or smile"
   - *Example*: "He told a funny story in class."
-- **`en:quiet:adjective`** in `a0_a1/adjectives.json`:
+- **`en:quiet:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of noisy"
   - *Example*: "Please be quiet in the library."
-- **`en:nice:adjective`** in `a0_a1/adjectives.json`:
+- **`en:nice:adjective`** in `a1/adjectives.json`:
   - *Definition*: "pleasant and enjoyable"
   - *Example*: "Have a nice day at work."
-- **`en:happy:adjective`** in `a0_a1/adjectives.json`:
+- **`en:happy:adjective`** in `a1/adjectives.json`:
   - *Definition*: "how you feel when something good happens"
   - *Example*: "She felt happy on her birthday."
-- **`en:right:adjective`** in `a0_a1/adjectives.json`:
+- **`en:right:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of wrong"
   - *Example*: "Your answer is right and correct."
-- **`en:free:adjective`** in `a0_a1/adjectives.json`:
+- **`en:free:adjective`** in `a1/adjectives.json`:
   - *Definition*: "costing no money or having time"
   - *Example*: "Are you free this Saturday afternoon?"
-- **`en:clean:adjective`** in `a0_a1/adjectives.json`:
+- **`en:clean:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of dirty"
   - *Example*: "Keep your hands clean before dinner."
-- **`en:famous:adjective`** in `a0_a1/adjectives.json`:
+- **`en:famous:adjective`** in `a1/adjectives.json`:
   - *Definition*: "known by many people around the world"
   - *Example*: "A famous singer visited our town."
-- **`en:dangerous:adjective`** in `a0_a1/adjectives.json`:
+- **`en:dangerous:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of safe"
   - *Example*: "It is dangerous to play near the road."
-- **`en:dirty:adjective`** in `a0_a1/adjectives.json`:
+- **`en:dirty:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of clean"
   - *Example*: "His shoes were dirty after soccer."
-- **`en:big:adjective`** in `a0_a1/adjectives.json`:
+- **`en:big:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of small"
   - *Example*: "They live in a big house."
-- **`en:small:adjective`** in `a0_a1/adjectives.json`:
+- **`en:small:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of big"
   - *Example*: "A small mouse ran across the floor."
-- **`en:large:adjective`** in `a0_a1/adjectives.json`:
+- **`en:large:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of small"
   - *Example*: "He ordered a large cup of coffee."
-- **`en:tall:adjective`** in `a0_a1/adjectives.json`:
+- **`en:tall:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of short"
   - *Example*: "A tall tree stands near the house."
-- **`en:low:adjective`** in `a0_a1/adjectives.json`:
+- **`en:low:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of high"
   - *Example*: "The plane flew low over the hills."
-- **`en:high:adjective`** in `a0_a1/adjectives.json`:
+- **`en:high:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of low"
   - *Example*: "The sun is high in the sky."
-- **`en:slow:adjective`** in `a0_a1/adjectives.json`:
+- **`en:slow:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of fast"
   - *Example*: "The slow bus arrived late today."
-- **`en:old:adjective`** in `a0_a1/adjectives.json`:
+- **`en:old:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of new or young"
   - *Example*: "My grandfather lives in an old house."
-- **`en:new:adjective`** in `a0_a1/adjectives.json`:
+- **`en:new:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of old"
   - *Example*: "I bought a new blue shirt."
-- **`en:young:adjective`** in `a0_a1/adjectives.json`:
+- **`en:young:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of old"
   - *Example*: "The young boy learned to ride a bike."
-- **`en:empty:adjective`** in `a0_a1/adjectives.json`:
+- **`en:empty:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of full"
   - *Example*: "An empty box lay on the floor."
-- **`en:closed:adjective`** in `a0_a1/adjectives.json`:
+- **`en:closed:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of open"
   - *Example*: "The shop is closed on Sunday."
-- **`en:difficult:adjective`** in `a0_a1/adjectives.json`:
+- **`en:difficult:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of easy"
   - *Example*: "Math homework was difficult today."
-- **`en:simple:adjective`** in `a0_a1/adjectives.json`:
+- **`en:simple:adjective`** in `a1/adjectives.json`:
   - *Definition*: "easy to understand or do"
   - *Example*: "She gave a simple clear answer."
-- **`en:strong:adjective`** in `a0_a1/adjectives.json`:
+- **`en:strong:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of weak"
   - *Example*: "The strong horse pulled the cart."
-- **`en:weak:adjective`** in `a0_a1/adjectives.json`:
+- **`en:weak:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of strong"
   - *Example*: "He felt weak after being sick."
-- **`en:heavy:adjective`** in `a0_a1/adjectives.json`:
+- **`en:heavy:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of light"
   - *Example*: "This heavy box is hard to carry."
-- **`en:loud:adjective`** in `a0_a1/adjectives.json`:
+- **`en:loud:adjective`** in `a1/adjectives.json`:
   - *Definition*: "making a lot of noise"
   - *Example*: "We heard a loud music sound."
-- **`en:early:adjective`** in `a0_a1/adjectives.json`:
+- **`en:early:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of late"
   - *Example*: "He caught an early morning train."
-- **`en:late:adjective`** in `a0_a1/adjectives.json`:
+- **`en:late:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of early"
   - *Example*: "She arrived late for English class."
-- **`en:different:adjective`** in `a0_a1/adjectives.json`:
+- **`en:different:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of same"
   - *Example*: "They wore different color shoes."
-- **`en:false:adjective`** in `a0_a1/adjectives.json`:
+- **`en:false:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of true"
   - *Example*: "That false report was completely wrong."
-- **`en:tired:adjective`** in `a0_a1/adjectives.json`:
+- **`en:tired:adjective`** in `a1/adjectives.json`:
   - *Definition*: "feeling a need to rest"
   - *Example*: "The tired boy fell asleep early."
-- **`en:bad:adjective`** in `a0_a1/adjectives.json`:
+- **`en:bad:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of good"
   - *Example*: "The bad weather kept us inside."
-- **`en:sad:adjective`** in `a0_a1/adjectives.json`:
+- **`en:sad:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of happy"
   - *Example*: "The sad child cried in class."
-- **`en:angry:adjective`** in `a0_a1/adjectives.json`:
+- **`en:angry:adjective`** in `a1/adjectives.json`:
   - *Definition*: "feeling strong displeasure or upset"
   - *Example*: "An angry man shouted out loud."
-- **`en:afraid:adjective`** in `a0_a1/adjectives.json`:
+- **`en:afraid:adjective`** in `a1/adjectives.json`:
   - *Definition*: "feeling fear or worry about something"
   - *Example*: "She was afraid of dark rooms."
-- **`en:scared:adjective`** in `a0_a1/adjectives.json`:
+- **`en:scared:adjective`** in `a1/adjectives.json`:
   - *Definition*: "feeling frightened or afraid"
   - *Example*: "The scared dog hid under bed."
-- **`en:surprised:adjective`** in `a0_a1/adjectives.json`:
+- **`en:surprised:adjective`** in `a1/adjectives.json`:
   - *Definition*: "feeling wonder at an unexpected event"
   - *Example*: "He looked surprised by the gift."
-- **`en:excited:adjective`** in `a0_a1/adjectives.json`:
+- **`en:excited:adjective`** in `a1/adjectives.json`:
   - *Definition*: "feeling very happy and enthusiastic"
   - *Example*: "The excited kids cheered out loud."
-- **`en:beautiful:adjective`** in `a0_a1/adjectives.json`:
+- **`en:beautiful:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of ugly"
   - *Example*: "She sang a beautiful song today."
-- **`en:pretty:adjective`** in `a0_a1/adjectives.json`:
+- **`en:pretty:adjective`** in `a1/adjectives.json`:
   - *Definition*: "pleasant and nice to look at"
   - *Example*: "She wore a pretty flower dress."
-- **`en:handsome:adjective`** in `a0_a1/adjectives.json`:
+- **`en:handsome:adjective`** in `a1/adjectives.json`:
   - *Definition*: "good looking for a man"
   - *Example*: "He is a handsome young man."
-- **`en:ugly:adjective`** in `a0_a1/adjectives.json`:
+- **`en:ugly:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of beautiful"
   - *Example*: "An ugly bug crawled on the wall."
-- **`en:rich:adjective`** in `a0_a1/adjectives.json`:
+- **`en:rich:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of poor"
   - *Example*: "A rich man bought a boat."
-- **`en:poor:adjective`** in `a0_a1/adjectives.json`:
+- **`en:poor:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of rich"
   - *Example*: "The poor family needed fresh food."
-- **`en:noisy:adjective`** in `a0_a1/adjectives.json`:
+- **`en:noisy:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of quiet"
   - *Example*: "The noisy street woke me up."
-- **`en:boring:adjective`** in `a0_a1/adjectives.json`:
+- **`en:boring:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of interesting"
   - *Example*: "The boring movie made me sleep."
-- **`en:interesting:adjective`** in `a0_a1/adjectives.json`:
+- **`en:interesting:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of boring"
   - *Example*: "She read an interesting new book."
-- **`en:important:adjective`** in `a0_a1/adjectives.json`:
+- **`en:important:adjective`** in `a1/adjectives.json`:
   - *Definition*: "having great value or meaning"
   - *Example*: "This meeting is very important today."
-- **`en:safe:adjective`** in `a0_a1/adjectives.json`:
+- **`en:safe:adjective`** in `a1/adjectives.json`:
   - *Definition*: "the opposite of dangerous"
   - *Example*: "This quiet street is very safe."
-- **`en:busy:adjective`** in `a0_a1/adjectives.json`:
+- **`en:busy:adjective`** in `a1/adjectives.json`:
   - *Definition*: "having a lot of things to do"
   - *Example*: "My mother is busy in the kitchen."
-- **`en:married:adjective`** in `a0_a1/adjectives.json`:
+- **`en:married:adjective`** in `a1/adjectives.json`:
   - *Definition*: "having a husband or wife"
   - *Example*: "My married sister lives in London."
-- **`en:fake:adjective`** in `a0_a1/adjectives.json`:
+- **`en:fake:adjective`** in `a1/adjectives.json`:
   - *Definition*: "not genuine or real; imitation"
   - *Example*: "He wore a fake gold watch."
-- **`en:fat:adjective`** in `a0_a1/adjectives.json`:
+- **`en:fat:adjective`** in `a1/adjectives.json`:
   - *Definition*: "having a large amount of excess flesh"
   - *Example*: "A fat cat slept on the rug."
-- **`en:favorite:adjective`** in `a0_a1/adjectives.json`:
+- **`en:favorite:adjective`** in `a1/adjectives.json`:
   - *Definition*: "preferred above all others of the same kind"
   - *Example*: "Blue is my favorite color."
-- **`en:lazy:adjective`** in `a0_a1/adjectives.json`:
+- **`en:lazy:adjective`** in `a1/adjectives.json`:
   - *Definition*: "unwilling to work or use energy"
   - *Example*: "The lazy dog slept all afternoon."
-- **`en:main:adjective`** in `a0_a1/adjectives.json`:
+- **`en:main:adjective`** in `a1/adjectives.json`:
   - *Definition*: "chief in size, importance, or extent"
   - *Example*: "This is the main road into town."
-- **`en:normal:adjective`** in `a0_a1/adjectives.json`:
+- **`en:normal:adjective`** in `a1/adjectives.json`:
   - *Definition*: "conforming to a standard; usual or typical"
   - *Example*: "Store hours return to normal today."
-- **`en:own:adjective`** in `a0_a1/adjectives.json`:
+- **`en:own:adjective`** in `a1/adjectives.json`:
   - *Definition*: "belonging to oneself or itself"
   - *Example*: "He has his own room now."
-- **`en:polite:adjective`** in `a0_a1/adjectives.json`:
+- **`en:polite:adjective`** in `a1/adjectives.json`:
   - *Definition*: "having good manners and respect for others"
   - *Example*: "Be polite to your teacher."
-- **`en:rude:adjective`** in `a0_a1/adjectives.json`:
+- **`en:rude:adjective`** in `a1/adjectives.json`:
   - *Definition*: "offensively impolite or ill-mannered"
   - *Example*: "Do not be rude to elderly people."
-- **`en:special:adjective`** in `a0_a1/adjectives.json`:
+- **`en:special:adjective`** in `a1/adjectives.json`:
   - *Definition*: "better, greater, or otherwise different from usual"
   - *Example*: "We cooked a special meal today."
-- **`en:sure:adjective`** in `a0_a1/adjectives.json`:
+- **`en:sure:adjective`** in `a1/adjectives.json`:
   - *Definition*: "feeling confident in the truth of something"
   - *Example*: "I am sure of my answer."
-- **`en:terrible:adjective`** in `a0_a1/adjectives.json`:
+- **`en:terrible:adjective`** in `a1/adjectives.json`:
   - *Definition*: "extremely bad or serious"
   - *Example*: "We had terrible weather yesterday."
-- **`en:traditional:adjective`** in `a0_a1/adjectives.json`:
+- **`en:traditional:adjective`** in `a1/adjectives.json`:
   - *Definition*: "following customs or long-established habits"
   - *Example*: "They wore traditional clothes at the festival."
-- **`en:wonderful:adjective`** in `a0_a1/adjectives.json`:
+- **`en:wonderful:adjective`** in `a1/adjectives.json`:
   - *Definition*: "inspiring delight, pleasure, or admiration"
   - *Example*: "We had a wonderful trip."
-- **`en:of:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:of:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "indicating relationship between parts"
   - *Example*: "He ate a piece of cake."
-- **`en:but:conjunction`** in `a0_a1/adverbs_connectors.json`:
+- **`en:but:conjunction`** in `a1/adverbs_connectors.json`:
   - *Definition*: "shows a choice or difference"
   - *Example*: "He is small but very strong."
-- **`en:so:conjunction`** in `a0_a1/adverbs_connectors.json`:
+- **`en:so:conjunction`** in `a1/adverbs_connectors.json`:
   - *Definition*: "shows the result of an action"
   - *Example*: "It was cold so I closed door."
-- **`en:and:conjunction`** in `a0_a1/adverbs_connectors.json`:
+- **`en:and:conjunction`** in `a1/adverbs_connectors.json`:
   - *Definition*: "connects words or phrases together"
   - *Example*: "I want bread and fresh butter."
-- **`en:when:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:when:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "at what time or occasion"
   - *Example*: "When does the bus arrive today?"
-- **`en:after:preposition`** in `a0_a1/adverbs_connectors.json`:
+- **`en:after:preposition`** in `a1/adverbs_connectors.json`:
   - *Definition*: "later in time than an event"
   - *Example*: "We ate dinner after school."
-- **`en:too:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:too:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "more than is good or also"
   - *Example*: "The hot soup is too spicy."
-- **`en:very:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:very:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "to a high degree"
   - *Example*: "This cold water is very fresh."
-- **`en:quite:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:quite:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "to a degree or fairly much"
   - *Example*: "The weather was quite cold today."
-- **`en:while:conjunction`** in `a0_a1/adverbs_connectors.json`:
+- **`en:while:conjunction`** in `a1/adverbs_connectors.json`:
   - *Definition*: "during the time that something happens"
   - *Example*: "She sang while cooking food."
-- **`en:also:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:also:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "in addition or as well"
   - *Example*: "She likes tea and also coffee."
-- **`en:just:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:just:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "a short time ago or exactly"
   - *Example*: "I just finished my homework now."
-- **`en:only:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:only:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "no more than or solely one"
   - *Example*: "He has only one blue pen."
-- **`en:really:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:really:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "in fact or very much"
   - *Example*: "I really like this new book."
-- **`en:well:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:well:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "in a good or right way"
   - *Example*: "He speaks English very well."
-- **`en:badly:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:badly:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "in a bad or poor way"
   - *Example*: "He played soccer very badly today."
-- **`en:slowly:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:slowly:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "at a low speed"
   - *Example*: "The old cat walked slowly."
-- **`en:quickly:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:quickly:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "in a short time"
   - *Example*: "Finish your homework quickly now."
-- **`en:fast:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:fast:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "at a quick speed"
   - *Example*: "The brown rabbit ran fast."
-- **`en:hard:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:hard:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "with great effort and energy"
   - *Example*: "She studied hard for English test."
-- **`en:here:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:here:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "in or at this present place"
   - *Example*: "Sit down here with me."
-- **`en:there:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:there:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "in or at that place farther away"
   - *Example*: "Put your bag over there."
-- **`en:now:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:now:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "at this present moment"
   - *Example*: "Come to the kitchen right now."
-- **`en:then:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:then:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "at that time in past or future"
   - *Example*: "We ate dinner and then slept."
-- **`en:today:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:today:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "on this present day"
   - *Example*: "The sun shines bright today."
-- **`en:tomorrow:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:tomorrow:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "on the day after today"
   - *Example*: "We will start school tomorrow."
-- **`en:yesterday:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:yesterday:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "on the day before today"
   - *Example*: "Rain fell all day yesterday."
-- **`en:always:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:always:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "at all times without stopping"
   - *Example*: "She always drinks milk in the morning."
-- **`en:usually:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:usually:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "in a way that happens most times"
   - *Example*: "I usually walk to school daily."
-- **`en:often:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:often:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "many times or frequently"
   - *Example*: "They often visit their grandparents."
-- **`en:sometimes:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:sometimes:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "at some times but not always"
   - *Example*: "We sometimes play games after class."
-- **`en:never:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:never:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "not at any time ever"
   - *Example*: "He never eats meat on Friday."
-- **`en:again:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:again:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "one more time"
   - *Example*: "Please read the page again."
-- **`en:or:conjunction`** in `a0_a1/adverbs_connectors.json`:
+- **`en:or:conjunction`** in `a1/adverbs_connectors.json`:
   - *Definition*: "shows an alternative choice"
   - *Example*: "Do you want tea or coffee?"
-- **`en:because:conjunction`** in `a0_a1/adverbs_connectors.json`:
+- **`en:because:conjunction`** in `a1/adverbs_connectors.json`:
   - *Definition*: "gives a reason for something"
   - *Example*: "We stayed inside because it rained."
-- **`en:if:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:if:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "in case that something occurs"
   - *Example*: "Ask me if you need help."
-- **`en:before:preposition`** in `a0_a1/adverbs_connectors.json`:
+- **`en:before:preposition`** in `a1/adverbs_connectors.json`:
   - *Definition*: "earlier than a specific time"
   - *Example*: "Wash hands before eating food."
-- **`en:during:preposition`** in `a0_a1/adverbs_connectors.json`:
+- **`en:during:preposition`** in `a1/adverbs_connectors.json`:
   - *Definition*: "throughout the time of an event"
   - *Example*: "It rained heavily during the night."
-- **`en:since:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:since:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "from a specific time in past"
   - *Example*: "I have lived here since May."
-- **`en:until:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:until:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "up to the time when event happens"
   - *Example*: "We stayed until the movie ended."
-- **`en:although:conjunction`** in `a0_a1/adverbs_connectors.json`:
+- **`en:although:conjunction`** in `a1/adverbs_connectors.json`:
   - *Definition*: "even though a fact is true"
   - *Example*: "He walked home although it rained."
-- **`en:maybe:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:maybe:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "possibly or perhaps"
   - *Example*: "Maybe we will go tomorrow."
-- **`en:perhaps:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:perhaps:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "possibly or maybe occurring"
   - *Example*: "Perhaps we will visit them tomorrow."
-- **`en:still:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:still:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "continuing up to this present time"
   - *Example*: "She is still sleeping in bed."
-- **`en:yet:conjunction`** in `a0_a1/adverbs_connectors.json`:
+- **`en:yet:conjunction`** in `a1/adverbs_connectors.json`:
   - *Definition*: "until now or nevertheless"
   - *Example*: "He has not arrived home yet."
-- **`en:already:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:already:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "before now or earlier than expected"
   - *Example*: "We already ate our lunch today."
-- **`en:easily:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:easily:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "without difficulty or hard effort"
   - *Example*: "She won the game easily today."
-- **`en:together:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:together:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "with each other in a group"
   - *Example*: "They sang a happy song together."
-- **`en:alone:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:alone:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "without any other people present"
   - *Example*: "He walked home alone yesterday."
-- **`en:especially:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:especially:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "more than usual or particularly"
   - *Example*: "I love fruit especially red apples."
-- **`en:no:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:no:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "used to give negative answer"
   - *Example*: "No, I do not want milk."
-- **`en:too-much:adverb`** in `a0_a1/adverbs_connectors.json`:
+- **`en:too-much:adverb`** in `a1/adverbs_connectors.json`:
   - *Definition*: "an excessive degree or amount"
   - *Example*: "Don't worry too much about minor registration delays."
-- **`en:as:conjunction`** in `a0_a1/adverbs_connectors.json`:
+- **`en:as:conjunction`** in `a1/adverbs_connectors.json`:
   - *Definition*: "used to indicate that something happens during the time when something else is happening"
   - *Example*: "She sang as she walked."
-- **`en:weather:noun`** in `a0_a1/animals.json`:
+- **`en:weather:noun`** in `a1/animals.json`:
   - *Definition*: "the condition of air and sky outside"
   - *Example*: "Cold weather started this week."
-- **`en:moon:noun`** in `a0_a1/animals.json`:
+- **`en:moon:noun`** in `a1/animals.json`:
   - *Definition*: "the round object shining at night"
   - *Example*: "The moon shines in the dark sky."
-- **`en:tree:noun`** in `a0_a1/animals.json`:
+- **`en:tree:noun`** in `a1/animals.json`:
   - *Definition*: "a tall plant with wooden trunk"
   - *Example*: "Birds sit in the tall tree."
-- **`en:stone:noun`** in `a0_a1/animals.json`:
+- **`en:stone:noun`** in `a1/animals.json`:
   - *Definition*: "a small hard piece of rock"
   - *Example*: "He threw a stone into the river."
-- **`en:cloud:noun`** in `a0_a1/animals.json`:
+- **`en:cloud:noun`** in `a1/animals.json`:
   - *Definition*: "a white shape floating in sky"
   - *Example*: "A white cloud covers the sun."
-- **`en:elephant:noun`** in `a0_a1/animals.json`:
+- **`en:elephant:noun`** in `a1/animals.json`:
   - *Definition*: "a giant animal with a long trunk"
   - *Example*: "An elephant drinks water with its trunk."
-- **`en:world:noun`** in `a0_a1/animals.json`:
+- **`en:world:noun`** in `a1/animals.json`:
   - *Definition*: "the earth with all its land"
   - *Example*: "Many people live in the world."
-- **`en:cat:noun`** in `a0_a1/animals.json`:
+- **`en:cat:noun`** in `a1/animals.json`:
   - *Definition*: "a small soft pet catching mice"
   - *Example*: "The cat sleeps on warm sofa."
-- **`en:dog:noun`** in `a0_a1/animals.json`:
+- **`en:dog:noun`** in `a1/animals.json`:
   - *Definition*: "a loyal pet animal that barks"
   - *Example*: "The dog runs in a green park."
-- **`en:cow:noun`** in `a0_a1/animals.json`:
+- **`en:cow:noun`** in `a1/animals.json`:
   - *Definition*: "a large farm animal giving milk"
   - *Example*: "The cow eats fresh green grass."
-- **`en:horse:noun`** in `a0_a1/animals.json`:
+- **`en:horse:noun`** in `a1/animals.json`:
   - *Definition*: "a large farm animal people ride"
   - *Example*: "He rides a fast brown horse."
-- **`en:bird:noun`** in `a0_a1/animals.json`:
+- **`en:bird:noun`** in `a1/animals.json`:
   - *Definition*: "an animal with wings that flies"
   - *Example*: "A red bird sings in the tree."
-- **`en:fish:noun`** in `a0_a1/animals.json`:
+- **`en:fish:noun`** in `a1/animals.json`:
   - *Definition*: "an animal swimming in water"
   - *Example*: "Small fish swim in the lake."
-- **`en:mouse:noun`** in `a0_a1/animals.json`:
+- **`en:mouse:noun`** in `a1/animals.json`:
   - *Definition*: "a tiny animal with long tail"
   - *Example*: "The mouse ate cheese on the floor."
-- **`en:pig:noun`** in `a0_a1/animals.json`:
+- **`en:pig:noun`** in `a1/animals.json`:
   - *Definition*: "a pink farm animal liking mud"
   - *Example*: "The pig plays in wet mud."
-- **`en:sheep:noun`** in `a0_a1/animals.json`:
+- **`en:sheep:noun`** in `a1/animals.json`:
   - *Definition*: "a farm animal providing warm wool"
   - *Example*: "The white sheep stands on the hill."
-- **`en:hen:noun`** in `a0_a1/animals.json`:
+- **`en:hen:noun`** in `a1/animals.json`:
   - *Definition*: "a female bird laying farm eggs"
   - *Example*: "The hen lays a fresh egg."
-- **`en:animal:noun`** in `a0_a1/animals.json`:
+- **`en:animal:noun`** in `a1/animals.json`:
   - *Definition*: "a living creature that moves around"
   - *Example*: "A dog is a friendly animal."
-- **`en:animals:noun`** in `a0_a1/animals.json`:
+- **`en:animals:noun`** in `a1/animals.json`:
   - *Definition*: "living creatures moving and eating"
   - *Example*: "Wild animals live in the forest."
-- **`en:chicken:noun`** in `a0_a1/animals.json`:
+- **`en:chicken:noun`** in `a1/animals.json`:
   - *Definition*: "a farm bird raised for eggs"
   - *Example*: "The chicken walks around the farm."
-- **`en:duck:noun`** in `a0_a1/animals.json`:
+- **`en:duck:noun`** in `a1/animals.json`:
   - *Definition*: "a swimming bird with flat beak"
   - *Example*: "A yellow duck swims on the lake."
-- **`en:rabbit:noun`** in `a0_a1/animals.json`:
+- **`en:rabbit:noun`** in `a1/animals.json`:
   - *Definition*: "a small hopping animal long ears"
   - *Example*: "The rabbit hops across the garden."
-- **`en:lion:noun`** in `a0_a1/animals.json`:
+- **`en:lion:noun`** in `a1/animals.json`:
   - *Definition*: "a large wild cat called king"
   - *Example*: "The lion sleeps in warm sun."
-- **`en:tiger:noun`** in `a0_a1/animals.json`:
+- **`en:tiger:noun`** in `a1/animals.json`:
   - *Definition*: "a large wild cat with stripes"
   - *Example*: "A tiger walks through thick trees."
-- **`en:bear:noun`** in `a0_a1/animals.json`:
+- **`en:bear:noun`** in `a1/animals.json`:
   - *Definition*: "a large heavy animal thick fur"
   - *Example*: "The brown bear catches fresh fish."
-- **`en:monkey:noun`** in `a0_a1/animals.json`:
+- **`en:monkey:noun`** in `a1/animals.json`:
   - *Definition*: "a climbing animal with long tail"
   - *Example*: "The monkey eats a sweet banana."
-- **`en:snake:noun`** in `a0_a1/animals.json`:
+- **`en:snake:noun`** in `a1/animals.json`:
   - *Definition*: "a long legless reptile sliding ground"
   - *Example*: "A green snake moves in the grass."
-- **`en:flower:noun`** in `a0_a1/animals.json`:
+- **`en:flower:noun`** in `a1/animals.json`:
   - *Definition*: "the colorful blooming part plant"
   - *Example*: "She picked a beautiful red flower."
-- **`en:grass:noun`** in `a0_a1/animals.json`:
+- **`en:grass:noun`** in `a1/animals.json`:
   - *Definition*: "green plants covering ground"
   - *Example*: "The sheep eat fresh green grass."
-- **`en:leaf:noun`** in `a0_a1/animals.json`:
+- **`en:leaf:noun`** in `a1/animals.json`:
   - *Definition*: "a flat green part of tree"
   - *Example*: "A green leaf fell from the tree."
-- **`en:leaves:noun`** in `a0_a1/animals.json`:
+- **`en:leaves:noun`** in `a1/animals.json`:
   - *Definition*: "flat green parts on tree branches"
   - *Example*: "Yellow leaves fall in autumn time."
-- **`en:forest:noun`** in `a0_a1/animals.json`:
+- **`en:forest:noun`** in `a1/animals.json`:
   - *Definition*: "a large land covered with trees"
   - *Example*: "We walked through a dark forest."
-- **`en:wood:noun`** in `a0_a1/animals.json`:
+- **`en:wood:noun`** in `a1/animals.json`:
   - *Definition*: "hard material coming from trees"
   - *Example*: "This chair is made of wood."
-- **`en:mountain:noun`** in `a0_a1/animals.json`:
+- **`en:mountain:noun`** in `a1/animals.json`:
   - *Definition*: "a very high rocky hill land"
   - *Example*: "Snow covers top of mountain."
-- **`en:hill:noun`** in `a0_a1/animals.json`:
+- **`en:hill:noun`** in `a1/animals.json`:
   - *Definition*: "a raised area smaller than mountain"
   - *Example*: "We ran up the green hill."
-- **`en:river:noun`** in `a0_a1/animals.json`:
+- **`en:river:noun`** in `a1/animals.json`:
   - *Definition*: "a wide flowing body of water"
   - *Example*: "Clean water flows down river."
-- **`en:lake:noun`** in `a0_a1/animals.json`:
+- **`en:lake:noun`** in `a1/animals.json`:
   - *Definition*: "a large body water enclosed land"
   - *Example*: "They sailed a boat on the lake."
-- **`en:sea:noun`** in `a0_a1/animals.json`:
+- **`en:sea:noun`** in `a1/animals.json`:
   - *Definition*: "a large body of salt water"
   - *Example*: "We swam in the blue sea."
-- **`en:ocean:noun`** in `a0_a1/animals.json`:
+- **`en:ocean:noun`** in `a1/animals.json`:
   - *Definition*: "a vast body of salt water"
   - *Example*: "Ships cross the deep blue ocean."
-- **`en:beach:noun`** in `a0_a1/animals.json`:
+- **`en:beach:noun`** in `a1/animals.json`:
   - *Definition*: "sandy area beside the sea water"
   - *Example*: "Children play on a sunny beach."
-- **`en:island:noun`** in `a0_a1/animals.json`:
+- **`en:island:noun`** in `a1/animals.json`:
   - *Definition*: "land completely surrounded by water"
   - *Example*: "They lived on a small island."
-- **`en:sky:noun`** in `a0_a1/animals.json`:
+- **`en:sky:noun`** in `a1/animals.json`:
   - *Definition*: "the space above earth atmosphere"
   - *Example*: "The sky is bright blue today."
-- **`en:sun:noun`** in `a0_a1/animals.json`:
+- **`en:sun:noun`** in `a1/animals.json`:
   - *Definition*: "the star providing light to earth"
   - *Example*: "The sun gives light and heat."
-- **`en:star:noun`** in `a0_a1/animals.json`:
+- **`en:star:noun`** in `a1/animals.json`:
   - *Definition*: "a point of light in night"
   - *Example*: "A bright star shines at night."
-- **`en:rain:noun`** in `a0_a1/animals.json`:
+- **`en:rain:noun`** in `a1/animals.json`:
   - *Definition*: "water drops falling from clouds"
   - *Example*: "Cold rain fell on the street."
-- **`en:snow:noun`** in `a0_a1/animals.json`:
+- **`en:snow:noun`** in `a1/animals.json`:
   - *Definition*: "frozen white ice falling from sky"
   - *Example*: "White snow covers the cold road."
-- **`en:wind:noun`** in `a0_a1/animals.json`:
+- **`en:wind:noun`** in `a1/animals.json`:
   - *Definition*: "moving air outside on earth"
   - *Example*: "Strong wind blew through trees."
-- **`en:storm:noun`** in `a0_a1/animals.json`:
+- **`en:storm:noun`** in `a1/animals.json`:
   - *Definition*: "severe weather with heavy rain wind"
   - *Example*: "A heavy storm hit the town."
-- **`en:hot:adjective`** in `a0_a1/animals.json`:
+- **`en:hot:adjective`** in `a1/animals.json`:
   - *Definition*: "having high temperature heat"
   - *Example*: "Drink this hot tea now."
-- **`en:cold:adjective`** in `a0_a1/animals.json`:
+- **`en:cold:adjective`** in `a1/animals.json`:
   - *Definition*: "having low temperature heat"
   - *Example*: "I feel cold in winter time."
-- **`en:warm:adjective`** in `a0_a1/animals.json`:
+- **`en:warm:adjective`** in `a1/animals.json`:
   - *Definition*: "having pleasant mild heat temperature"
   - *Example*: "The sun feels warm today."
-- **`en:cool:adjective`** in `a0_a1/animals.json`:
+- **`en:cool:adjective`** in `a1/animals.json`:
   - *Definition*: "slightly cold in pleasant way"
   - *Example*: "A cool wind blew this morning."
-- **`en:sunny:adjective`** in `a0_a1/animals.json`:
+- **`en:sunny:adjective`** in `a1/animals.json`:
   - *Definition*: "bright with light from sun"
   - *Example*: "It is a sunny day outside."
-- **`en:rainy:adjective`** in `a0_a1/animals.json`:
+- **`en:rainy:adjective`** in `a1/animals.json`:
   - *Definition*: "having a lot of falling rain"
   - *Example*: "We stayed inside on rainy days."
-- **`en:cloudy:adjective`** in `a0_a1/animals.json`:
+- **`en:cloudy:adjective`** in `a1/animals.json`:
   - *Definition*: "covered with white or grey clouds"
   - *Example*: "The sky was cloudy all morning."
-- **`en:windy:adjective`** in `a0_a1/animals.json`:
+- **`en:windy:adjective`** in `a1/animals.json`:
   - *Definition*: "having strong moving air outside"
   - *Example*: "It was windy near the sea."
-- **`en:snowy:adjective`** in `a0_a1/animals.json`:
+- **`en:snowy:adjective`** in `a1/animals.json`:
   - *Definition*: "having a lot of falling snow"
   - *Example*: "They walked on snowy road."
-- **`en:earth:noun`** in `a0_a1/animals.json`:
+- **`en:earth:noun`** in `a1/animals.json`:
   - *Definition*: "the planet where humans live"
   - *Example*: "The earth moves around sun."
-- **`en:nature:noun`** in `a0_a1/animals.json`:
+- **`en:nature:noun`** in `a1/animals.json`:
   - *Definition*: "plants animals and outdoor land"
   - *Example*: "She loves to walk in nature."
-- **`en:rock:noun`** in `a0_a1/animals.json`:
+- **`en:rock:noun`** in `a1/animals.json`:
   - *Definition*: "a hard piece of stone land"
   - *Example*: "He sat on a large rock."
-- **`en:sand:noun`** in `a0_a1/animals.json`:
+- **`en:sand:noun`** in `a1/animals.json`:
   - *Definition*: "tiny particles of crushed rock beach"
   - *Example*: "Children built castles in sand."
-- **`en:goat:noun`** in `a0_a1/animals.json`:
+- **`en:goat:noun`** in `a1/animals.json`:
   - *Definition*: "a horned farm animal climbing rocks"
   - *Example*: "The goat jumped on rock."
-- **`en:frog:noun`** in `a0_a1/animals.json`:
+- **`en:frog:noun`** in `a1/animals.json`:
   - *Definition*: "a small green hopping amphibian water"
   - *Example*: "A green frog jumped in water."
-- **`en:spider:noun`** in `a0_a1/animals.json`:
+- **`en:spider:noun`** in `a1/animals.json`:
   - *Definition*: "an eight legged bug making webs"
   - *Example*: "A spider made a web wall."
-- **`en:bee:noun`** in `a0_a1/animals.json`:
+- **`en:bee:noun`** in `a1/animals.json`:
   - *Definition*: "a yellow buzzing bug making honey"
   - *Example*: "A bee flew over flower."
-- **`en:butterfly:noun`** in `a0_a1/animals.json`:
+- **`en:butterfly:noun`** in `a1/animals.json`:
   - *Definition*: "an insect with bright colorful wings"
   - *Example*: "A butterfly landed on hand."
-- **`en:ant:noun`** in `a0_a1/animals.json`:
+- **`en:ant:noun`** in `a1/animals.json`:
   - *Definition*: "a tiny insect living in colony"
   - *Example*: "An ant carried a piece food."
-- **`en:farm:noun`** in `a0_a1/animals.json`:
+- **`en:farm:noun`** in `a1/animals.json`:
   - *Definition*: "land used for growing food crops"
   - *Example*: "My uncle lives on farm."
-- **`en:insect:noun`** in `a0_a1/animals.json`:
+- **`en:insect:noun`** in `a1/animals.json`:
   - *Definition*: "a small animal with six legs and three body parts"
   - *Example*: "An insect landed on the leaf."
-- **`en:have:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:have:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "to possess or hold something"
   - *Example*: "They have two cats at home."
-- **`en:can:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:can:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "to be able to perform action"
   - *Example*: "He can swim across the river."
-- **`en:has:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:has:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "third person singular present have"
   - *Example*: "She has a new red coat."
-- **`en:be:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:be:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "to exist or have a state"
   - *Example*: "She wants to be happy today."
-- **`en:does:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:does:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "third person singular present do"
   - *Example*: "He does his work very well."
-- **`en:do:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:do:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "to perform an action or task"
   - *Example*: "I do my homework every evening."
-- **`en:is:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:is:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "third person singular present be"
   - *Example*: "She is at home right now."
-- **`en:are:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:are:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "plural present form of be"
   - *Example*: "They are my good friends."
-- **`en:may:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:may:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "used to ask or give permission"
   - *Example*: "May I open the window please?"
-- **`en:would:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:would:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "used to ask or offer politely"
   - *Example*: "Would you like a cup tea?"
-- **`en:being:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:being:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "present participle form of be"
   - *Example*: "He is being very helpful today."
-- **`en:could:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:could:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "used as past form of can"
   - *Example*: "She could read when four years."
-- **`en:might:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:might:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "used to show small possibility"
   - *Example*: "It might rain later this afternoon."
-- **`en:was:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:was:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "singular past form of be"
   - *Example*: "She was happy yesterday morning."
-- **`en:will:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:will:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "used to express future intention"
   - *Example*: "We will go to school tomorrow."
-- **`en:am:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:am:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "first person singular present be"
   - *Example*: "I am a student at school."
-- **`en:were:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:were:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "plural past form of be"
   - *Example*: "We were at home all day."
-- **`en:been:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:been:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "past participle form of be"
   - *Example*: "I have been to London twice."
-- **`en:had:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:had:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "past tense form of have"
   - *Example*: "They had a big brown dog."
-- **`en:did:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:did:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "past tense form of do"
   - *Example*: "He did his homework early today."
-- **`en:shall:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:shall:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "used to offer or suggest action"
   - *Example*: "Shall we start our meeting now?"
-- **`en:should:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:should:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "used to give or ask advice"
   - *Example*: "You should drink fresh water daily."
-- **`en:must:verb`** in `a0_a1/auxiliary_verbs.json`:
+- **`en:must:verb`** in `a1/auxiliary_verbs.json`:
   - *Definition*: "used to express absolute necessity"
   - *Example*: "Drivers must stop at red light."
-- **`en:doctor:noun`** in `a0_a1/body_health.json`:
+- **`en:doctor:noun`** in `a1/body_health.json`:
   - *Definition*: "a person treating sick patients job"
   - *Example*: "The doctor checked my sore throat."
-- **`en:nurse:noun`** in `a0_a1/body_health.json`:
+- **`en:nurse:noun`** in `a1/body_health.json`:
   - *Definition*: "a person assisting doctors care patients"
   - *Example*: "The nurse gave me medicine."
-- **`en:eye:noun`** in `a0_a1/body_health.json`:
+- **`en:eye:noun`** in `a1/body_health.json`:
   - *Definition*: "the body part used for seeing"
   - *Example*: "He closed his right eye."
-- **`en:hand:noun`** in `a0_a1/body_health.json`:
+- **`en:hand:noun`** in `a1/body_health.json`:
   - *Definition*: "the body part at end arm"
   - *Example*: "Wash your hands with soap."
-- **`en:head:noun`** in `a0_a1/body_health.json`:
+- **`en:head:noun`** in `a1/body_health.json`:
   - *Definition*: "the top body part with brain"
   - *Example*: "Wear a hat on your head."
-- **`en:face:noun`** in `a0_a1/body_health.json`:
+- **`en:face:noun`** in `a1/body_health.json`:
   - *Definition*: "the front part of head eyes"
   - *Example*: "She washed her face with water."
-- **`en:back:noun`** in `a0_a1/body_health.json`:
+- **`en:back:noun`** in `a1/body_health.json`:
   - *Definition*: "the rear surface of body neck"
   - *Example*: "Carry the heavy bag on back."
-- **`en:hospital:noun`** in `a0_a1/body_health.json`:
+- **`en:hospital:noun`** in `a1/body_health.json`:
   - *Definition*: "a place where sick people treated"
   - *Example*: "They took him to hospital."
-- **`en:hair:noun`** in `a0_a1/body_health.json`:
+- **`en:hair:noun`** in `a1/body_health.json`:
   - *Definition*: "thin strands growing on head"
   - *Example*: "She has long brown hair."
-- **`en:eyes:noun`** in `a0_a1/body_health.json`:
+- **`en:eyes:noun`** in `a1/body_health.json`:
   - *Definition*: "the two organs used for seeing"
   - *Example*: "She opened her blue eyes."
-- **`en:ear:noun`** in `a0_a1/body_health.json`:
+- **`en:ear:noun`** in `a1/body_health.json`:
   - *Definition*: "the body part used for hearing"
   - *Example*: "A dog has long soft ears."
-- **`en:ears:noun`** in `a0_a1/body_health.json`:
+- **`en:ears:noun`** in `a1/body_health.json`:
   - *Definition*: "the two organs used for hearing"
   - *Example*: "Rabbits have long soft ears."
-- **`en:nose:noun`** in `a0_a1/body_health.json`:
+- **`en:nose:noun`** in `a1/body_health.json`:
   - *Definition*: "the body part used for smelling"
   - *Example*: "She blew her nose tissue."
-- **`en:mouth:noun`** in `a0_a1/body_health.json`:
+- **`en:mouth:noun`** in `a1/body_health.json`:
   - *Definition*: "the body part used eating speaking"
   - *Example*: "Open your mouth and say ah."
-- **`en:teeth:noun`** in `a0_a1/body_health.json`:
+- **`en:teeth:noun`** in `a1/body_health.json`:
   - *Definition*: "hard white structures inside mouth"
   - *Example*: "Brush your teeth every morning."
-- **`en:tooth:noun`** in `a0_a1/body_health.json`:
+- **`en:tooth:noun`** in `a1/body_health.json`:
   - *Definition*: "a hard white structure in mouth"
   - *Example*: "The dentist checked my tooth."
-- **`en:tongue:noun`** in `a0_a1/body_health.json`:
+- **`en:tongue:noun`** in `a1/body_health.json`:
   - *Definition*: "the movable organ inside mouth tasting"
   - *Example*: "The cat licked its tongue."
-- **`en:neck:noun`** in `a0_a1/body_health.json`:
+- **`en:neck:noun`** in `a1/body_health.json`:
   - *Definition*: "the body part connecting head body"
   - *Example*: "Wear a scarf around your neck."
-- **`en:shoulder:noun`** in `a0_a1/body_health.json`:
+- **`en:shoulder:noun`** in `a1/body_health.json`:
   - *Definition*: "the joint connecting arm to neck"
   - *Example*: "He carried bag on his shoulder."
-- **`en:arm:noun`** in `a0_a1/body_health.json`:
+- **`en:arm:noun`** in `a1/body_health.json`:
   - *Definition*: "the upper limb between shoulder hand"
   - *Example*: "He hurt his arm playing soccer."
-- **`en:arms:noun`** in `a0_a1/body_health.json`:
+- **`en:arms:noun`** in `a1/body_health.json`:
   - *Definition*: "the two upper limbs of body"
   - *Example*: "He raised his arms high."
-- **`en:hands:noun`** in `a0_a1/body_health.json`:
+- **`en:hands:noun`** in `a1/body_health.json`:
   - *Definition*: "the end parts of human arms"
   - *Example*: "Wash your hands with soap."
-- **`en:finger:noun`** in `a0_a1/body_health.json`:
+- **`en:finger:noun`** in `a1/body_health.json`:
   - *Definition*: "one of five digits on hand"
   - *Example*: "She wears a ring on finger."
-- **`en:fingers:noun`** in `a0_a1/body_health.json`:
+- **`en:fingers:noun`** in `a1/body_health.json`:
   - *Definition*: "the five digits on hand"
   - *Example*: "Ten fingers are on hands."
-- **`en:thumb:noun`** in `a0_a1/body_health.json`:
+- **`en:thumb:noun`** in `a1/body_health.json`:
   - *Definition*: "the short thick digit on hand"
   - *Example*: "He hurt his left thumb."
-- **`en:chest:noun`** in `a0_a1/body_health.json`:
+- **`en:chest:noun`** in `a1/body_health.json`:
   - *Definition*: "the front top part of torso"
   - *Example*: "He felt pain in chest."
-- **`en:stomach:noun`** in `a0_a1/body_health.json`:
+- **`en:stomach:noun`** in `a1/body_health.json`:
   - *Definition*: "the front body part digesting food"
   - *Example*: "My stomach hurts after eating."
-- **`en:leg:noun`** in `a0_a1/body_health.json`:
+- **`en:leg:noun`** in `a1/body_health.json`:
   - *Definition*: "the body part used for standing"
   - *Example*: "He ran fast and hurt leg."
-- **`en:legs:noun`** in `a0_a1/body_health.json`:
+- **`en:legs:noun`** in `a1/body_health.json`:
   - *Definition*: "the two limbs used for walking"
   - *Example*: "My legs feel very tired."
-- **`en:knee:noun`** in `a0_a1/body_health.json`:
+- **`en:knee:noun`** in `a1/body_health.json`:
   - *Definition*: "the joint in middle of leg"
   - *Example*: "She fell down and hurt knee."
-- **`en:foot:noun`** in `a0_a1/body_health.json`:
+- **`en:foot:noun`** in `a1/body_health.json`:
   - *Definition*: "the body part at bottom leg"
   - *Example*: "Put your left foot in shoe."
-- **`en:feet:noun`** in `a0_a1/body_health.json`:
+- **`en:feet:noun`** in `a1/body_health.json`:
   - *Definition*: "the body parts at bottom legs"
   - *Example*: "My feet feel tired after walking."
-- **`en:toe:noun`** in `a0_a1/body_health.json`:
+- **`en:toe:noun`** in `a1/body_health.json`:
   - *Definition*: "one of five digits on foot"
   - *Example*: "He hurt his toe on rock."
-- **`en:toes:noun`** in `a0_a1/body_health.json`:
+- **`en:toes:noun`** in `a1/body_health.json`:
   - *Definition*: "the small digits on foot"
   - *Example*: "Wiggle your toes in sand."
-- **`en:body:noun`** in `a0_a1/body_health.json`:
+- **`en:body:noun`** in `a1/body_health.json`:
   - *Definition*: "the whole physical structure of human"
   - *Example*: "Exercise is good for your body."
-- **`en:skin:noun`** in `a0_a1/body_health.json`:
+- **`en:skin:noun`** in `a1/body_health.json`:
   - *Definition*: "the outer layer covering human body"
   - *Example*: "Sunlight feels warm on my skin."
-- **`en:bone:noun`** in `a0_a1/body_health.json`:
+- **`en:bone:noun`** in `a1/body_health.json`:
   - *Definition*: "a hard piece forming body skeleton"
   - *Example*: "A dog loves to chew bone."
-- **`en:heart:noun`** in `a0_a1/body_health.json`:
+- **`en:heart:noun`** in `a1/body_health.json`:
   - *Definition*: "the organ pumping blood in body"
   - *Example*: "Your heart beats fast when running."
-- **`en:blood:noun`** in `a0_a1/body_health.json`:
+- **`en:blood:noun`** in `a1/body_health.json`:
   - *Definition*: "the red liquid inside human body"
   - *Example*: "Red blood ran from the cut."
-- **`en:sick:noun`** in `a0_a1/body_health.json`:
+- **`en:sick:noun`** in `a1/body_health.json`:
   - *Definition*: "a state of being ill unwell"
   - *Example*: "She called in sick today."
-- **`en:ill:noun`** in `a0_a1/body_health.json`:
+- **`en:ill:noun`** in `a1/body_health.json`:
   - *Definition*: "a condition of bad health"
   - *Example*: "He fell ill last night."
-- **`en:healthy:adjective`** in `a0_a1/body_health.json`:
+- **`en:healthy:adjective`** in `a1/body_health.json`:
   - *Definition*: "having good physical health and strength"
   - *Example*: "Eating fruit keeps you healthy."
-- **`en:tired:noun`** in `a0_a1/body_health.json`:
+- **`en:tired:noun`** in `a1/body_health.json`:
   - *Definition*: "the state of feeling exhausted"
   - *Example*: "Rest will cure your tired."
-- **`en:hungry:noun`** in `a0_a1/body_health.json`:
+- **`en:hungry:noun`** in `a1/body_health.json`:
   - *Definition*: "the physical feeling of needing food"
   - *Example*: "Eat bread when hungry."
-- **`en:thirsty:noun`** in `a0_a1/body_health.json`:
+- **`en:thirsty:noun`** in `a1/body_health.json`:
   - *Definition*: "the physical feeling needing liquid"
   - *Example*: "Drink water if thirsty."
-- **`en:pain:noun`** in `a0_a1/body_health.json`:
+- **`en:pain:noun`** in `a1/body_health.json`:
   - *Definition*: "an unpleasant feeling of hurt body"
   - *Example*: "She felt a pain in arm."
-- **`en:hurt:noun`** in `a0_a1/body_health.json`:
+- **`en:hurt:noun`** in `a1/body_health.json`:
   - *Definition*: "a physical injury or pain body"
   - *Example*: "He suffered a small hurt."
-- **`en:medicine:noun`** in `a0_a1/body_health.json`:
+- **`en:medicine:noun`** in `a1/body_health.json`:
   - *Definition*: "substance taken to cure illness health"
   - *Example*: "Take your medicine after dinner."
-- **`en:pill:noun`** in `a0_a1/body_health.json`:
+- **`en:pill:noun`** in `a1/body_health.json`:
   - *Definition*: "a small hard piece of medicine"
   - *Example*: "He swallowed a small white pill."
-- **`en:cough:noun`** in `a0_a1/body_health.json`:
+- **`en:cough:noun`** in `a1/body_health.json`:
   - *Definition*: "a sudden noisy expulsion of air"
   - *Example*: "He had a dry cough night."
-- **`en:flu:noun`** in `a0_a1/body_health.json`:
+- **`en:flu:noun`** in `a1/body_health.json`:
   - *Definition*: "a common viral illness with fever"
   - *Example*: "Many children stayed home flu."
-- **`en:elbow:noun`** in `a0_a1/body_health.json`:
+- **`en:elbow:noun`** in `a1/body_health.json`:
   - *Definition*: "the joint in middle of arm"
   - *Example*: "She bumped her right elbow."
-- **`en:sunscreen:noun`** in `a0_a1/body_health.json`:
+- **`en:sunscreen:noun`** in `a1/body_health.json`:
   - *Definition*: "a lotion applied to protect skin from ultraviolet rays"
   - *Example*: "Apply sunscreen before spending time in direct sunlight."
-- **`en:shampoo:noun`** in `a0_a1/body_health.json`:
+- **`en:shampoo:noun`** in `a1/body_health.json`:
   - *Definition*: "a liquid preparation used for cleansing hair"
   - *Example*: "The hotel provided small bottles of shampoo in the bathroom."
-- **`en:toilet-paper:noun`** in `a0_a1/body_health.json`:
+- **`en:toilet-paper:noun`** in `a1/body_health.json`:
   - *Definition*: "soft absorbent paper used for personal hygiene in restrooms"
   - *Example*: "Please bring an extra roll of toilet paper to room 204."
-- **`en:toothpaste:noun`** in `a0_a1/body_health.json`:
+- **`en:toothpaste:noun`** in `a1/body_health.json`:
   - *Definition*: "a paste or gel used on a toothbrush to clean teeth"
   - *Example*: "I bought a travel-sized tube of toothpaste at the pharmacy."
-- **`en:headache:noun`** in `a0_a1/body_health.json`:
+- **`en:headache:noun`** in `a1/body_health.json`:
   - *Definition*: "a continuous pain in the head"
   - *Example*: "Take medicine if you have a headache."
-- **`en:x-ray:noun`** in `a0_a1/body_health.json`:
+- **`en:x-ray:noun`** in `a1/body_health.json`:
   - *Definition*: "a photograph of the inside of a body using radiation"
   - *Example*: "The doctor looked at the chest x-ray."
-- **`en:of:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:of:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "shows relation or belonging"
   - *Example*: "Take a page of paper."
-- **`en:up:preposition`** in `a0_a1/classroom_phrases.json`:
+- **`en:up:preposition`** in `a1/classroom_phrases.json`:
   - *Definition*: "towards a higher position"
   - *Example*: "Stand up when called upon."
-- **`en:your:pronoun`** in `a0_a1/classroom_phrases.json`:
+- **`en:your:pronoun`** in `a1/classroom_phrases.json`:
   - *Definition*: "belonging to person addressed"
   - *Example*: "Open your book now please."
-- **`en:raise-your-hand:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:raise-your-hand:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "the end part of your arm"
   - *Example*: "Raise your hand to speak."
-- **`en:take:verb`** in `a0_a1/classroom_phrases.json`:
+- **`en:take:verb`** in `a1/classroom_phrases.json`:
   - *Definition*: "to reach for and hold something"
   - *Example*: "Take out your blue pen."
-- **`en:think:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:think:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "to have an opinion or thought"
   - *Example*: "I think this answer is right."
-- **`en:that:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:that:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "refers to something mentioned earlier"
   - *Example*: "Can you repeat that please?"
-- **`en:you:pronoun`** in `a0_a1/classroom_phrases.json`:
+- **`en:you:pronoun`** in `a1/classroom_phrases.json`:
   - *Definition*: "refers to person spoken to"
   - *Example*: "How are you doing today?"
-- **`en:come:verb`** in `a0_a1/classroom_phrases.json`:
+- **`en:come:verb`** in `a1/classroom_phrases.json`:
   - *Definition*: "to move towards speaker"
   - *Example*: "Come to the board please."
-- **`en:go:verb`** in `a0_a1/classroom_phrases.json`:
+- **`en:go:verb`** in `a1/classroom_phrases.json`:
   - *Definition*: "to move away from speaker"
   - *Example*: "Go to your seat now."
-- **`en:for:preposition`** in `a0_a1/classroom_phrases.json`:
+- **`en:for:preposition`** in `a1/classroom_phrases.json`:
   - *Definition*: "intended to belong to someone"
   - *Example*: "This book is for you."
-- **`en:down:preposition`** in `a0_a1/classroom_phrases.json`:
+- **`en:down:preposition`** in `a1/classroom_phrases.json`:
   - *Definition*: "towards a lower position"
   - *Example*: "Sit down on your chair."
-- **`en:name:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:name:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "what a person or thing called"
   - *Example*: "What is your full name?"
-- **`en:look-at:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:look-at:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "to direct eyes towards something"
   - *Example*: "Look at page ten please."
-- **`en:as-well:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:as-well:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "used in as well or as far"
   - *Example*: "Read this page as well."
-- **`en:right-here:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:right-here:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "in or at this present position"
   - *Example*: "Write your name right here."
-- **`en:over-there:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:over-there:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "in or at that location"
   - *Example*: "Put the bag over there."
-- **`en:again:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:again:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "asking someone to repeat an action"
   - *Example*: "Please read the sentence again."
-- **`en:agree-with:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:agree-with:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "expressing same opinion as another person"
   - *Example*: "I agree with your answer today."
-- **`en:disagree-with:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:disagree-with:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "expressing different opinion from another person"
   - *Example*: "I disagree with that wrong idea."
-- **`en:i:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:i:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "refers to the person speaking"
   - *Example*: "I like to study English every day."
-- **`en:for-example:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:for-example:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "something shown to explain a rule"
   - *Example*: "Look at this example on board."
-- **`en:such:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:such:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "used to emphasize a high degree"
   - *Example*: "It is such a nice day."
-- **`en:problem:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:problem:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "something difficult needing a solution"
   - *Example*: "This math problem is very easy."
-- **`en:mean:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:mean:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "to have a specific sense or sign"
   - *Example*: "Red lights mean you must stop."
-- **`en:be-quiet:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:be-quiet:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "making very little or no sound"
   - *Example*: "Keep quiet during reading test."
-- **`en:listen-to:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:listen-to:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "to pay attention to sounds with ears"
   - *Example*: "Listen to the teacher carefully now."
-- **`en:carefully:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:carefully:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "giving close attention to details"
   - *Example*: "Read the questions carefully first."
-- **`en:repeat-after-me:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:repeat-after-me:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "to say or do something again"
   - *Example*: "Please repeat after me out loud."
-- **`en:what:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:what:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "asks for information about a thing"
   - *Example*: "What is your favorite school subject?"
-- **`en:does:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:does:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "used in questions for third person"
   - *Example*: "Does she speak English very well?"
-- **`en:this:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:this:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "refers to a nearby thing or person"
   - *Example*: "This pen belongs to my friend."
-- **`en:how:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:how:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "asks about manner or degree"
   - *Example*: "How do you spell your name?"
-- **`en:do:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:do:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "used to form questions present simple"
   - *Example*: "Do you have a blue pen?"
-- **`en:say:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:say:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "to express words with your voice"
   - *Example*: "Say your name out loud please."
-- **`en:is:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:is:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "present tense form of be"
   - *Example*: "This lesson is clear and easy."
-- **`en:nice:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:nice:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "giving pleasure or satisfaction"
   - *Example*: "It is nice to meet you."
-- **`en:soon:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:soon:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "in a short time from now"
   - *Example*: "The class will finish very soon."
-- **`en:take-care-of:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:take-care-of:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "serious attention to do things well"
   - *Example*: "Take care of your school books."
-- **`en:happy:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:happy:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "feeling pleasure and happiness"
   - *Example*: "We are happy to study here."
-- **`en:congratulations-on:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:congratulations-on:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "praising someone for success"
   - *Example*: "Congratulations on passing your big exam!"
-- **`en:you-are-welcome:phrase`** in `a0_a1/classroom_phrases.json`:
+- **`en:you-are-welcome:phrase`** in `a1/classroom_phrases.json`:
   - *Definition*: "polite response after someone thanks you"
   - *Example*: "You are welcome to ask questions."
-- **`en:try:verb`** in `a0_a1/clothes.json`:
+- **`en:try:verb`** in `a1/clothes.json`:
   - *Definition*: "to test clothes to see if fit"
   - *Example*: "Try on this shirt before buying."
-- **`en:on:preposition`** in `a0_a1/clothes.json`:
+- **`en:on:preposition`** in `a1/clothes.json`:
   - *Definition*: "touching upper surface of something"
   - *Example*: "Put your hat on your head."
-- **`en:off:preposition`** in `a0_a1/clothes.json`:
+- **`en:off:preposition`** in `a1/clothes.json`:
   - *Definition*: "away from or removing something"
   - *Example*: "Take off your wet shoes inside."
-- **`en:put:verb`** in `a0_a1/clothes.json`:
+- **`en:put:verb`** in `a1/clothes.json`:
   - *Definition*: "to place something in position"
   - *Example*: "Put your coat on hook."
-- **`en:size:noun`** in `a0_a1/clothes.json`:
+- **`en:size:noun`** in `a1/clothes.json`:
   - *Definition*: "how big or small something is"
   - *Example*: "What size shoes do you wear?"
-- **`en:dress:noun`** in `a0_a1/clothes.json`:
+- **`en:dress:noun`** in `a1/clothes.json`:
   - *Definition*: "clothing for women covering body"
   - *Example*: "She wore a yellow summer dress."
-- **`en:small:noun`** in `a0_a1/clothes.json`:
+- **`en:small:noun`** in `a1/clothes.json`:
   - *Definition*: "a little size in clothing items"
   - *Example*: "This shirt is a small size."
-- **`en:large:noun`** in `a0_a1/clothes.json`:
+- **`en:large:noun`** in `a1/clothes.json`:
   - *Definition*: "a big size in clothing items"
   - *Example*: "He ordered a large black jacket."
-- **`en:watch:noun`** in `a0_a1/clothes.json`:
+- **`en:watch:noun`** in `a1/clothes.json`:
   - *Definition*: "a small clock worn on wrist"
   - *Example*: "Look at your watch for time."
-- **`en:wear:noun`** in `a0_a1/clothes.json`:
+- **`en:wear:noun`** in `a1/clothes.json`:
   - *Definition*: "clothes worn on body"
   - *Example*: "I like casual sports wear."
-- **`en:put-on:noun`** in `a0_a1/clothes.json`:
+- **`en:put-on:noun`** in `a1/clothes.json`:
   - *Definition*: "the action of dressing in clothes"
   - *Example*: "Putting on warm boots takes time."
-- **`en:take-off:noun`** in `a0_a1/clothes.json`:
+- **`en:take-off:noun`** in `a1/clothes.json`:
   - *Definition*: "the action of removing clothing"
   - *Example*: "Take off your wet hat inside."
-- **`en:belt:noun`** in `a0_a1/clothes.json`:
+- **`en:belt:noun`** in `a1/clothes.json`:
   - *Definition*: "a band worn around waist trousers"
   - *Example*: "He wears a brown leather belt."
-- **`en:clothes:noun`** in `a0_a1/clothes.json`:
+- **`en:clothes:noun`** in `a1/clothes.json`:
   - *Definition*: "things worn to cover human body"
   - *Example*: "Wash your dirty clothes today."
-- **`en:shirt:noun`** in `a0_a1/clothes.json`:
+- **`en:shirt:noun`** in `a1/clothes.json`:
   - *Definition*: "clothing worn on upper body buttons"
   - *Example*: "He wore a clean white shirt."
-- **`en:t-shirt:noun`** in `a0_a1/clothes.json`:
+- **`en:t-shirt:noun`** in `a1/clothes.json`:
   - *Definition*: "a soft casual short sleeved shirt"
   - *Example*: "She wears a green t-shirt today."
-- **`en:trousers:noun`** in `a0_a1/clothes.json`:
+- **`en:trousers:noun`** in `a1/clothes.json`:
   - *Definition*: "clothing covering legs from waist down"
   - *Example*: "He bought new dark trousers yesterday."
-- **`en:pants:noun`** in `a0_a1/clothes.json`:
+- **`en:pants:noun`** in `a1/clothes.json`:
   - *Definition*: "clothing covering legs from waist down"
   - *Example*: "She wore long blue pants."
-- **`en:jeans:noun`** in `a0_a1/clothes.json`:
+- **`en:jeans:noun`** in `a1/clothes.json`:
   - *Definition*: "strong denim trousers usually blue"
   - *Example*: "I wear jeans on weekend."
-- **`en:skirt:noun`** in `a0_a1/clothes.json`:
+- **`en:skirt:noun`** in `a1/clothes.json`:
   - *Definition*: "clothing hanging from waist women"
   - *Example*: "She wore a red short skirt."
-- **`en:jacket:noun`** in `a0_a1/clothes.json`:
+- **`en:jacket:noun`** in `a1/clothes.json`:
   - *Definition*: "a short coat with sleeves zipper"
   - *Example*: "Put on your jacket outside."
-- **`en:coat:noun`** in `a0_a1/clothes.json`:
+- **`en:coat:noun`** in `a1/clothes.json`:
   - *Definition*: "a heavy clothing item worn over clothes"
   - *Example*: "A warm coat keeps you dry."
-- **`en:sweater:noun`** in `a0_a1/clothes.json`:
+- **`en:sweater:noun`** in `a1/clothes.json`:
   - *Definition*: "a knitted clothing item upper body"
   - *Example*: "He wore a soft wool sweater."
-- **`en:jumper:noun`** in `a0_a1/clothes.json`:
+- **`en:jumper:noun`** in `a1/clothes.json`:
   - *Definition*: "a knitted piece of warm clothing"
   - *Example*: "She put on a blue jumper."
-- **`en:shoes:noun`** in `a0_a1/clothes.json`:
+- **`en:shoes:noun`** in `a1/clothes.json`:
   - *Definition*: "outer coverings worn on human feet"
   - *Example*: "Put your shoes near door."
-- **`en:boots:noun`** in `a0_a1/clothes.json`:
+- **`en:boots:noun`** in `a1/clothes.json`:
   - *Definition*: "strong footwear covering foot ankle"
   - *Example*: "Wear rain boots in wet weather."
-- **`en:socks:noun`** in `a0_a1/clothes.json`:
+- **`en:socks:noun`** in `a1/clothes.json`:
   - *Definition*: "soft cloth worn on feet inside shoes"
   - *Example*: "He wore clean white socks."
-- **`en:hat:noun`** in `a0_a1/clothes.json`:
+- **`en:hat:noun`** in `a1/clothes.json`:
   - *Definition*: "a covering item worn on head"
   - *Example*: "Wear a warm hat outside."
-- **`en:cap:noun`** in `a0_a1/clothes.json`:
+- **`en:cap:noun`** in `a1/clothes.json`:
   - *Definition*: "a flat hat with a curved front visor"
   - *Example*: "He wore a red baseball cap."
-- **`en:gloves:noun`** in `a0_a1/clothes.json`:
+- **`en:gloves:noun`** in `a1/clothes.json`:
   - *Definition*: "coverings for hands with separate fingers"
   - *Example*: "Put on gloves in cold snow."
-- **`en:scarf:noun`** in `a0_a1/clothes.json`:
+- **`en:scarf:noun`** in `a1/clothes.json`:
   - *Definition*: "a strip of cloth worn around neck"
   - *Example*: "She wrapped a scarf around neck."
-- **`en:ring:noun`** in `a0_a1/clothes.json`:
+- **`en:ring:noun`** in `a1/clothes.json`:
   - *Definition*: "a circular band worn on finger"
   - *Example*: "She wears a silver ring."
-- **`en:medium:noun`** in `a0_a1/clothes.json`:
+- **`en:medium:noun`** in `a1/clothes.json`:
   - *Definition*: "a middle clothing size small large"
   - *Example*: "This shirt is a medium size."
-- **`en:jewelry:noun`** in `a0_a1/clothes.json`:
+- **`en:jewelry:noun`** in `a1/clothes.json`:
   - *Definition*: "valuable decorative items like rings"
   - *Example*: "She likes wearing gold jewelry."
-- **`en:necklace:noun`** in `a0_a1/clothes.json`:
+- **`en:necklace:noun`** in `a1/clothes.json`:
   - *Definition*: "a decorative chain worn around neck"
   - *Example*: "She wore a silver necklace."
-- **`en:pajamas:noun`** in `a0_a1/clothes.json`:
+- **`en:pajamas:noun`** in `a1/clothes.json`:
   - *Definition*: "soft clothes worn sleeping bed"
   - *Example*: "Put on your pajamas before bed."
-- **`en:pyjamas:noun`** in `a0_a1/clothes.json`:
+- **`en:pyjamas:noun`** in `a1/clothes.json`:
   - *Definition*: "soft clothes worn sleeping bed"
   - *Example*: "Put on your pyjamas before bed."
-- **`en:underwear:noun`** in `a0_a1/clothes.json`:
+- **`en:underwear:noun`** in `a1/clothes.json`:
   - *Definition*: "clothes worn under other clothes skin"
   - *Example*: "Change your underwear every morning."
-- **`en:tight:noun`** in `a0_a1/clothes.json`:
+- **`en:tight:noun`** in `a1/clothes.json`:
   - *Definition*: "clothes fitting very close to body"
   - *Example*: "These pants feel too tight."
-- **`en:loose:noun`** in `a0_a1/clothes.json`:
+- **`en:loose:noun`** in `a1/clothes.json`:
   - *Definition*: "clothes fitting loosely on body"
   - *Example*: "She likes wearing loose shirts."
-- **`en:clothing:noun`** in `a0_a1/clothes.json`:
+- **`en:clothing:noun`** in `a1/clothes.json`:
   - *Definition*: "items worn to cover the body"
   - *Example*: "Pack warm clothing for winter weather in your new city."
-- **`en:hoodie:noun`** in `a0_a1/clothes.json`:
+- **`en:hoodie:noun`** in `a1/clothes.json`:
   - *Definition*: "a casual hooded sweatshirt"
   - *Example*: "He put on a warm hoodie for the evening walk."
-- **`en:raincoat:noun`** in `a0_a1/clothes.json`:
+- **`en:raincoat:noun`** in `a1/clothes.json`:
   - *Definition*: "a water-resistant coat worn to protect from rain"
   - *Example*: "Wear a raincoat when walking to school during autumn."
-- **`en:suit:noun`** in `a0_a1/clothes.json`:
+- **`en:suit:noun`** in `a1/clothes.json`:
   - *Definition*: "a set of formal clothes made from matching fabric"
   - *Example*: "He wore a formal dark suit to the visa interview."
-- **`en:swimsuit:noun`** in `a0_a1/clothes.json`:
+- **`en:swimsuit:noun`** in `a1/clothes.json`:
   - *Definition*: "a garment worn for swimming"
   - *Example*: "Pack your swimsuit for trips to the public pool."
-- **`en:uniform:noun`** in `a0_a1/clothes.json`:
+- **`en:uniform:noun`** in `a1/clothes.json`:
   - *Definition*: "distinctive clothing worn by members of an organization"
   - *Example*: "Students must wear the navy school uniform daily."
-- **`en:handbag:noun`** in `a0_a1/clothes.json`:
+- **`en:handbag:noun`** in `a1/clothes.json`:
   - *Definition*: "a small bag carried by hand or shoulder strap for personal items"
   - *Example*: "She placed her passport and wallet inside her handbag."
-- **`en:sandals:noun`** in `a0_a1/clothes.json`:
+- **`en:sandals:noun`** in `a1/clothes.json`:
   - *Definition*: "light open footwear attached to the foot by straps"
   - *Example*: "He wore comfortable sandals while walking along the beach."
-- **`en:shorts:noun`** in `a0_a1/clothes.json`:
+- **`en:shorts:noun`** in `a1/clothes.json`:
   - *Definition*: "short trousers extending to the knees or upper thighs"
   - *Example*: "He packed three pairs of shorts for the warm weather trip."
-- **`en:tie:noun`** in `a0_a1/clothes.json`:
+- **`en:tie:noun`** in `a1/clothes.json`:
   - *Definition*: "a strip of material worn around the neck under a collar"
   - *Example*: "He wore a red tie to work."
-- **`en:try-on:verb`** in `a0_a1/clothes.json`:
+- **`en:try-on:verb`** in `a1/clothes.json`:
   - *Definition*: "to put on a garment to see if it fits"
   - *Example*: "Try on this coat before buying it."
-- **`en:blue:adjective`** in `a0_a1/colors.json`:
+- **`en:blue:adjective`** in `a1/colors.json`:
   - *Definition*: "the color of sky on clear day"
   - *Example*: "The sky is blue and bright today."
-- **`en:silver:adjective`** in `a0_a1/colors.json`:
+- **`en:silver:adjective`** in `a1/colors.json`:
   - *Definition*: "the color of shiny grey metal"
   - *Example*: "She wore a shiny silver ring."
-- **`en:red:adjective`** in `a0_a1/colors.json`:
+- **`en:red:adjective`** in `a1/colors.json`:
   - *Definition*: "the color of blood or tomatoes"
   - *Example*: "He drives a red car to work."
-- **`en:green:adjective`** in `a0_a1/colors.json`:
+- **`en:green:adjective`** in `a1/colors.json`:
   - *Definition*: "the color of fresh grass leaves"
   - *Example*: "The trees have green leaves now."
-- **`en:yellow:adjective`** in `a0_a1/colors.json`:
+- **`en:yellow:adjective`** in `a1/colors.json`:
   - *Definition*: "the color of sun or lemons"
   - *Example*: "He bought a bright yellow hat."
-- **`en:black:adjective`** in `a0_a1/colors.json`:
+- **`en:black:adjective`** in `a1/colors.json`:
   - *Definition*: "the opposite of white"
   - *Example*: "She wore a black coat today."
-- **`en:white:adjective`** in `a0_a1/colors.json`:
+- **`en:white:adjective`** in `a1/colors.json`:
   - *Definition*: "the opposite of black"
   - *Example*: "Fresh snow is bright white."
-- **`en:orange:adjective`** in `a0_a1/colors.json`:
+- **`en:orange:adjective`** in `a1/colors.json`:
   - *Definition*: "the color of ripe carrots oranges"
   - *Example*: "The cat has orange fur."
-- **`en:purple:adjective`** in `a0_a1/colors.json`:
+- **`en:purple:adjective`** in `a1/colors.json`:
   - *Definition*: "the color made mixing red blue"
   - *Example*: "She likes her purple dress."
-- **`en:pink:adjective`** in `a0_a1/colors.json`:
+- **`en:pink:adjective`** in `a1/colors.json`:
   - *Definition*: "the light red color of roses"
   - *Example*: "The girl picked a pink flower."
-- **`en:brown:adjective`** in `a0_a1/colors.json`:
+- **`en:brown:adjective`** in `a1/colors.json`:
   - *Definition*: "the color of earth and wood"
   - *Example*: "He wore brown leather shoes."
-- **`en:grey:adjective`** in `a0_a1/colors.json`:
+- **`en:grey:adjective`** in `a1/colors.json`:
   - *Definition*: "the color between black and white"
   - *Example*: "The sky turned grey before rain."
-- **`en:gray:adjective`** in `a0_a1/colors.json`:
+- **`en:gray:adjective`** in `a1/colors.json`:
   - *Definition*: "the color between black and white"
   - *Example*: "A small gray mouse ran away."
-- **`en:gold:adjective`** in `a0_a1/colors.json`:
+- **`en:gold:adjective`** in `a1/colors.json`:
   - *Definition*: "the color of shiny yellow metal"
   - *Example*: "She wore a gold ring."
-- **`en:light:adjective`** in `a0_a1/colors.json`:
+- **`en:light:adjective`** in `a1/colors.json`:
   - *Definition*: "the opposite of dark"
   - *Example*: "Wear a light blue shirt today."
-- **`en:dark:adjective`** in `a0_a1/colors.json`:
+- **`en:dark:adjective`** in `a1/colors.json`:
   - *Definition*: "the opposite of light"
   - *Example*: "He wore a dark blue coat."
-- **`en:colour:adjective`** in `a0_a1/colors.json`:
+- **`en:colour:adjective`** in `a1/colors.json`:
   - *Definition*: "having a specific visual shade"
   - *Example*: "What colour is your new car?"
-- **`en:color:adjective`** in `a0_a1/colors.json`:
+- **`en:color:adjective`** in `a1/colors.json`:
   - *Definition*: "having a specific visual shade"
   - *Example*: "What color is your dog?"
-- **`en:grey-gray:adjective`** in `a0_a1/colors.json`:
+- **`en:grey-gray:adjective`** in `a1/colors.json`:
   - *Definition*: "the color between black white"
   - *Example*: "Clouds look grey-gray today."
-- **`en:light-blue:adjective`** in `a0_a1/colors.json`:
+- **`en:light-blue:adjective`** in `a1/colors.json`:
   - *Definition*: "a blue shade that is light"
   - *Example*: "The sky is light-blue today."
-- **`en:dark-blue:adjective`** in `a0_a1/colors.json`:
+- **`en:dark-blue:adjective`** in `a1/colors.json`:
   - *Definition*: "a blue shade that is dark"
   - *Example*: "He wears dark-blue jeans."
-- **`en:colorful:adjective`** in `a0_a1/colors.json`:
+- **`en:colorful:adjective`** in `a1/colors.json`:
   - *Definition*: "having many different bright colors"
   - *Example*: "She wore a colorful summer dress."
-- **`en:piece:noun`** in `a0_a1/common_nouns.json`:
+- **`en:piece:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a portion or part of whole"
   - *Example*: "He ate a piece of cake."
-- **`en:end:verb`** in `a0_a1/common_nouns.json`:
+- **`en:end:verb`** in `a1/common_nouns.json`:
   - *Definition*: "to bring something to a finish"
   - *Example*: "The school class will end at three."
-- **`en:news:noun`** in `a0_a1/common_nouns.json`:
+- **`en:news:noun`** in `a1/common_nouns.json`:
   - *Definition*: "information about recent events"
   - *Example*: "We heard good news today."
-- **`en:tradition:noun`** in `a0_a1/common_nouns.json`:
+- **`en:tradition:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a custom passed down in family"
   - *Example*: "Painting eggs is an old tradition."
-- **`en:sound:verb`** in `a0_a1/common_nouns.json`:
+- **`en:sound:verb`** in `a1/common_nouns.json`:
   - *Definition*: "to make or seem like a noise"
   - *Example*: "That music sounds very pleasant today."
-- **`en:light:noun`** in `a0_a1/common_nouns.json`:
+- **`en:light:noun`** in `a1/common_nouns.json`:
   - *Definition*: "brightness allowing vision"
   - *Example*: "Turn on the room light."
-- **`en:dark:noun`** in `a0_a1/common_nouns.json`:
+- **`en:dark:noun`** in `a1/common_nouns.json`:
   - *Definition*: "absence of light in space"
   - *Example*: "Cats see well in dark."
-- **`en:group:noun`** in `a0_a1/common_nouns.json`:
+- **`en:group:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a number of people gathered together"
   - *Example*: "A group of students visited us."
-- **`en:whole:noun`** in `a0_a1/common_nouns.json`:
+- **`en:whole:noun`** in `a1/common_nouns.json`:
   - *Definition*: "the entire amount of something"
   - *Example*: "She ate the whole apple."
-- **`en:side:noun`** in `a0_a1/common_nouns.json`:
+- **`en:side:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a position to the left right"
   - *Example*: "Stand on the right side."
-- **`en:example:noun`** in `a0_a1/common_nouns.json`:
+- **`en:example:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a thing showing how something works"
   - *Example*: "Look at example on board."
-- **`en:idea:noun`** in `a0_a1/common_nouns.json`:
+- **`en:idea:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a thought formed in mind"
   - *Example*: "I have a good idea."
-- **`en:plan:noun`** in `a0_a1/common_nouns.json`:
+- **`en:plan:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a set of intended future actions"
   - *Example*: "We made a plan for weekend."
-- **`en:problem:noun`** in `a0_a1/common_nouns.json`:
+- **`en:problem:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a matter that is difficult solve"
   - *Example*: "We solved the math problem together."
-- **`en:solution:noun`** in `a0_a1/common_nouns.json`:
+- **`en:solution:noun`** in `a1/common_nouns.json`:
   - *Definition*: "an answer to a problem task"
   - *Example*: "He found a solution to sum."
-- **`en:reason:noun`** in `a0_a1/common_nouns.json`:
+- **`en:reason:noun`** in `a1/common_nouns.json`:
   - *Definition*: "an explanation for an event"
   - *Example*: "Tell me the reason for delay."
-- **`en:information:noun`** in `a0_a1/common_nouns.json`:
+- **`en:information:noun`** in `a1/common_nouns.json`:
   - *Definition*: "facts learned about something"
   - *Example*: "Ask for information at desk."
-- **`en:advice:noun`** in `a0_a1/common_nouns.json`:
+- **`en:advice:noun`** in `a1/common_nouns.json`:
   - *Definition*: "suggestions given to help someone"
   - *Example*: "Teacher gave good advice."
-- **`en:list:noun`** in `a0_a1/common_nouns.json`:
+- **`en:list:noun`** in `a1/common_nouns.json`:
   - *Definition*: "written items arranged in order"
   - *Example*: "Write a shopping list today."
-- **`en:team:noun`** in `a0_a1/common_nouns.json`:
+- **`en:team:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a group playing together in sport"
   - *Example*: "Our team won soccer game."
-- **`en:club:noun`** in `a0_a1/common_nouns.json`:
+- **`en:club:noun`** in `a1/common_nouns.json`:
   - *Definition*: "an association with shared interest"
   - *Example*: "She joined the chess club."
-- **`en:member:noun`** in `a0_a1/common_nouns.json`:
+- **`en:member:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a person belonging to group"
   - *Example*: "He is a member of club."
-- **`en:noise:noun`** in `a0_a1/common_nouns.json`:
+- **`en:noise:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a loud unpleasant sound"
   - *Example*: "Street noise woke me up."
-- **`en:voice:noun`** in `a0_a1/common_nouns.json`:
+- **`en:voice:noun`** in `a1/common_nouns.json`:
   - *Definition*: "sound produced when speaking"
   - *Example*: "She has a sweet voice."
-- **`en:smell:noun`** in `a0_a1/common_nouns.json`:
+- **`en:smell:noun`** in `a1/common_nouns.json`:
   - *Definition*: "quality noticed using nose"
   - *Example*: "Flowers have a sweet smell."
-- **`en:taste:verb`** in `a0_a1/common_nouns.json`:
+- **`en:taste:verb`** in `a1/common_nouns.json`:
   - *Definition*: "to test flavor of food in mouth"
   - *Example*: "Taste this fresh apple soup now."
-- **`en:touch:noun`** in `a0_a1/common_nouns.json`:
+- **`en:touch:noun`** in `a1/common_nouns.json`:
   - *Definition*: "putting hand on a surface"
   - *Example*: "Soft fur feels nice touch."
-- **`en:image:noun`** in `a0_a1/common_nouns.json`:
+- **`en:image:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a picture or visual representation"
   - *Example*: "Look at this colorful image."
-- **`en:drawing:noun`** in `a0_a1/common_nouns.json`:
+- **`en:drawing:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a picture made using pencil"
   - *Example*: "The child made a cat drawing."
-- **`en:shadow:noun`** in `a0_a1/common_nouns.json`:
+- **`en:shadow:noun`** in `a1/common_nouns.json`:
   - *Definition*: "dark area formed blocking light"
   - *Example*: "My shadow fell on the wall."
-- **`en:part:noun`** in `a0_a1/common_nouns.json`:
+- **`en:part:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a piece of a whole thing"
   - *Example*: "Read the first part of book."
-- **`en:beginning:noun`** in `a0_a1/common_nouns.json`:
+- **`en:beginning:noun`** in `a1/common_nouns.json`:
   - *Definition*: "the first part of something"
   - *Example*: "Read from beginning of story."
-- **`en:middle:noun`** in `a0_a1/common_nouns.json`:
+- **`en:middle:noun`** in `a1/common_nouns.json`:
   - *Definition*: "the center part of space"
   - *Example*: "Stand in middle of room."
-- **`en:chance:noun`** in `a0_a1/common_nouns.json`:
+- **`en:chance:noun`** in `a1/common_nouns.json`:
   - *Definition*: "an opportunity happening by luck"
   - *Example*: "This is your last chance."
-- **`en:luck:noun`** in `a0_a1/common_nouns.json`:
+- **`en:luck:noun`** in `a1/common_nouns.json`:
   - *Definition*: "good events happening by chance"
   - *Example*: "I wish you good luck today."
-- **`en:mistake:noun`** in `a0_a1/common_nouns.json`:
+- **`en:mistake:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a wrong action or decision"
   - *Example*: "I made a spelling mistake."
-- **`en:rule:noun`** in `a0_a1/common_nouns.json`:
+- **`en:rule:noun`** in `a1/common_nouns.json`:
   - *Definition*: "an official instruction for behavior"
   - *Example*: "Follow the school safety rule."
-- **`en:law:noun`** in `a0_a1/common_nouns.json`:
+- **`en:law:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a rule created by government"
   - *Example*: "Everyone must obey the law."
-- **`en:symbol:noun`** in `a0_a1/common_nouns.json`:
+- **`en:symbol:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a mark representing an idea"
   - *Example*: "Red heart is love symbol."
-- **`en:label:noun`** in `a0_a1/common_nouns.json`:
+- **`en:label:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a paper tag giving information"
   - *Example*: "Read label on the bottle."
-- **`en:custom:noun`** in `a0_a1/common_nouns.json`:
+- **`en:custom:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a traditional way behaving"
   - *Example*: "Shaking hands is old custom."
-- **`en:culture:noun`** in `a0_a1/common_nouns.json`:
+- **`en:culture:noun`** in `a1/common_nouns.json`:
   - *Definition*: "customs and arts of nation"
   - *Example*: "We learned about Italian culture."
-- **`en:war:noun`** in `a0_a1/common_nouns.json`:
+- **`en:war:noun`** in `a1/common_nouns.json`:
   - *Definition*: "armed conflict between countries"
   - *Example*: "Peace came after long war."
-- **`en:peace:noun`** in `a0_a1/common_nouns.json`:
+- **`en:peace:noun`** in `a1/common_nouns.json`:
   - *Definition*: "state of quiet without war"
   - *Example*: "We hope for world peace."
-- **`en:history:noun`** in `a0_a1/common_nouns.json`:
+- **`en:history:noun`** in `a1/common_nouns.json`:
   - *Definition*: "the study of past events"
   - *Example*: "We studied history in school."
-- **`en:future:noun`** in `a0_a1/common_nouns.json`:
+- **`en:future:noun`** in `a1/common_nouns.json`:
   - *Definition*: "the time coming later"
   - *Example*: "Work hard for your future."
-- **`en:present:noun`** in `a0_a1/common_nouns.json`:
+- **`en:present:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a gift or current time"
   - *Example*: "She received a birthday present."
-- **`en:dream:noun`** in `a0_a1/common_nouns.json`:
+- **`en:dream:noun`** in `a1/common_nouns.json`:
   - *Definition*: "thoughts while sleeping"
   - *Example*: "I had a sweet dream."
-- **`en:hope:noun`** in `a0_a1/common_nouns.json`:
+- **`en:hope:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a feeling of wanting good"
   - *Example*: "We hold hope for success."
-- **`en:wish:noun`** in `a0_a1/common_nouns.json`:
+- **`en:wish:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a desire for something good"
   - *Example*: "Make a wish on birthday."
-- **`en:secret:noun`** in `a0_a1/common_nouns.json`:
+- **`en:secret:noun`** in `a1/common_nouns.json`:
   - *Definition*: "something kept hidden from others"
   - *Example*: "She told me a secret."
-- **`en:surprise:noun`** in `a0_a1/common_nouns.json`:
+- **`en:surprise:noun`** in `a1/common_nouns.json`:
   - *Definition*: "an unexpected nice event"
   - *Example*: "The party was a surprise."
-- **`en:gift:noun`** in `a0_a1/common_nouns.json`:
+- **`en:gift:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a present given to person"
   - *Example*: "He bought a gift for mother."
-- **`en:prize:noun`** in `a0_a1/common_nouns.json`:
+- **`en:prize:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a reward given to winner"
   - *Example*: "She won first prize game."
-- **`en:reward:noun`** in `a0_a1/common_nouns.json`:
+- **`en:reward:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a thing given for good work"
   - *Example*: "He got a reward for honesty."
-- **`en:address:noun`** in `a0_a1/common_nouns.json`:
+- **`en:address:noun`** in `a1/common_nouns.json`:
   - *Definition*: "details of where house located"
   - *Example*: "Write your home address here."
-- **`en:story:noun`** in `a0_a1/common_nouns.json`:
+- **`en:story:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a description of real or imaginary events"
   - *Example*: "She told a funny story today."
-- **`en:place:noun`** in `a0_a1/common_nouns.json`:
+- **`en:place:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a specific location or area site"
   - *Example*: "This park is a nice place."
-- **`en:thing:noun`** in `a0_a1/common_nouns.json`:
+- **`en:thing:noun`** in `a1/common_nouns.json`:
   - *Definition*: "an object or item not person"
   - *Example*: "What is that red thing on table?"
-- **`en:type:noun`** in `a0_a1/common_nouns.json`:
+- **`en:type:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a category or kind of thing"
   - *Example*: "What type of food is this?"
-- **`en:moment:noun`** in `a0_a1/common_nouns.json`:
+- **`en:moment:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a very brief period time"
   - *Example*: "Wait here for a moment."
-- **`en:first-name:noun`** in `a0_a1/common_nouns.json`:
+- **`en:first-name:noun`** in `a1/common_nouns.json`:
   - *Definition*: "the personal name given to a person at birth"
   - *Example*: "Write your first name clearly on the visa application."
-- **`en:full-name:noun`** in `a0_a1/common_nouns.json`:
+- **`en:full-name:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a person's complete name including first and last name"
   - *Example*: "Please print your full name as shown on your passport."
-- **`en:last-name:noun`** in `a0_a1/common_nouns.json`:
+- **`en:last-name:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a family name passed down to family members"
   - *Example*: "Write your last name in capital letters on this form."
-- **`en:surname:noun`** in `a0_a1/common_nouns.json`:
+- **`en:surname:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a family name inherited by family members"
   - *Example*: "Please spell your surname clearly for the registrar."
-- **`en:madam:noun`** in `a0_a1/common_nouns.json`:
+- **`en:madam:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a polite and formal form of address for a woman"
   - *Example*: "May I help you with your luggage, madam?"
-- **`en:mister:noun`** in `a0_a1/common_nouns.json`:
+- **`en:mister:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a title or form of address used for a man"
   - *Example*: "Excuse me, mister, you dropped your ticket."
-- **`en:mr:noun`** in `a0_a1/common_nouns.json`:
+- **`en:mr:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a title used before a man's surname"
   - *Example*: "Mr. Brown checked into the hotel this morning."
-- **`en:mrs:noun`** in `a0_a1/common_nouns.json`:
+- **`en:mrs:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a title used before a married woman's surname"
   - *Example*: "Mrs. Green requested a quiet room on the third floor."
-- **`en:sir:noun`** in `a0_a1/common_nouns.json`:
+- **`en:sir:noun`** in `a1/common_nouns.json`:
   - *Definition*: "a polite and formal term of address for a man"
   - *Example*: "Good evening, sir, how may I assist you tonight?"
-- **`en:shop:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:shop:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to buy goods in a store"
   - *Example*: "We shop for fresh fruit on Saturday."
-- **`en:hang:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:hang:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to attach something from above"
   - *Example*: "Hang your coat on the hook."
-- **`en:in:preposition`** in `a0_a1/daily_verbs.json`:
+- **`en:in:preposition`** in `a1/daily_verbs.json`:
   - *Definition*: "shows that something is inside another thing"
   - *Example*: "The key is in my pocket."
-- **`en:run:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:run:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to move fast using your legs"
   - *Example*: "They run in the park every morning."
-- **`en:jump:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:jump:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to move off the ground into the air"
   - *Example*: "Children jump high on the grass."
-- **`en:throw:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:throw:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to send something through air with hand"
   - *Example*: "Throw the red ball to me."
-- **`en:weigh:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:weigh:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to measure how heavy something is"
   - *Example*: "Weigh the apples at the market."
-- **`en:push:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:push:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to move something away using hands"
   - *Example*: "Push the heavy door open."
-- **`en:walk:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:walk:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to move on foot at a regular speed"
   - *Example*: "We walk to school every morning."
-- **`en:hold:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:hold:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to carry something in hands or arms"
   - *Example*: "Hold my hand crossing the street."
-- **`en:water:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:water:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to pour liquid on plants to grow"
   - *Example*: "Water the green flowers every morning."
-- **`en:share:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:share:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to give a portion of something to another"
   - *Example*: "Share your food with your friend."
-- **`en:carry:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:carry:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to hold and move something with hands"
   - *Example*: "Carry the heavy bag to class."
-- **`en:drop:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:drop:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to let something fall to the floor"
   - *Example*: "Do not drop the glass cup."
-- **`en:catch:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:catch:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to stop and hold a moving ball"
   - *Example*: "Catch the ball with both hands."
-- **`en:point:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:point:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to show position using finger"
   - *Example*: "Point to the picture on board."
-- **`en:agree:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:agree:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to have the same opinion as another"
   - *Example*: "I agree with your good idea."
-- **`en:disagree:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:disagree:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to have a different opinion from another"
   - *Example*: "They disagree on the right answer."
-- **`en:guess:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:guess:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to give an answer without knowing facts"
   - *Example*: "Guess the answer to my question."
-- **`en:argue:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:argue:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to speak angrily with another person"
   - *Example*: "Do not argue with your brother."
-- **`en:touch:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:touch:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to put hand on a surface or item"
   - *Example*: "Touch the soft fur of dog."
-- **`en:spend:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:spend:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to pay money or time for something"
   - *Example*: "We spend money at the shop."
-- **`en:save:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:save:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to keep money or items for future"
   - *Example*: "Save your coins in a jar."
-- **`en:fly:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:fly:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to move through air using wings"
   - *Example*: "Birds fly high in blue sky."
-- **`en:dress:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:dress:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to put on clothes on body"
   - *Example*: "Dress warmly before going outside."
-- **`en:brush:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:brush:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to clean hair or teeth with tool"
   - *Example*: "Brush your hair before school."
-- **`en:lock:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:lock:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to secure a door with key"
   - *Example*: "Lock the door when you leave."
-- **`en:apologize:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:apologize:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to say sorry for a mistake"
   - *Example*: "Apologize to your teacher for delay."
-- **`en:forgive:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:forgive:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to stop feeling angry at someone"
   - *Example*: "Forgive your friend for the mistake."
-- **`en:shower:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:shower:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to wash body standing under water"
   - *Example*: "I shower every morning before breakfast."
-- **`en:bathe:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:bathe:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to wash body in a bath tub"
   - *Example*: "Bathe the dirty dog in water."
-- **`en:undress:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:undress:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to take off clothes from body"
   - *Example*: "Undress before taking a warm bath."
-- **`en:comb:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:comb:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to untangle hair using a comb"
   - *Example*: "Comb your hair in front mirror."
-- **`en:shave:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:shave:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to remove beard hair with razor"
   - *Example*: "He shaves his face every morning."
-- **`en:switch:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:switch:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to change or turn on a light"
   - *Example*: "Switch on the room light now."
-- **`en:plug:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:plug:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to connect electrical cord to wall"
   - *Example*: "Plug the charger into wall."
-- **`en:unplug:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:unplug:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to disconnect electrical cord from wall"
   - *Example*: "Unplug the television before leaving."
-- **`en:unlock:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:unlock:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to open a lock using a key"
   - *Example*: "Unlock the door with key."
-- **`en:fold:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:fold:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to bend paper or clothes neatly"
   - *Example*: "Fold your clean shirts carefully."
-- **`en:sweep:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:sweep:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to clean floor using a broom"
   - *Example*: "Sweep the kitchen floor today."
-- **`en:mop:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:mop:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to clean floor using wet cloth"
   - *Example*: "Mop the dirty kitchen floor."
-- **`en:pour:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:pour:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to flow liquid into a cup"
   - *Example*: "Pour fresh milk into glass."
-- **`en:mix:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:mix:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to combine ingredients together"
   - *Example*: "Mix flour and sugar in bowl."
-- **`en:stir:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:stir:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to move liquid around with spoon"
   - *Example*: "Stir your hot tea carefully."
-- **`en:bake:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:bake:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to cook food in a hot oven"
   - *Example*: "Bake a sweet cake for party."
-- **`en:fry:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:fry:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to cook food in hot oil"
   - *Example*: "Fry two eggs for breakfast."
-- **`en:boil:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:boil:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to cook food in boiling water"
   - *Example*: "Boil fresh potatoes for dinner."
-- **`en:roast:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:roast:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to cook food in an oven or over fire"
   - *Example*: "She roasts chicken for Sunday dinner."
-- **`en:pack:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:pack:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to put clothes into a bag for travel"
   - *Example*: "Pack your suitcase for the trip."
-- **`en:unpack:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:unpack:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to take items out of a bag after travel"
   - *Example*: "Unpack your clothes in the room."
-- **`en:repair:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:repair:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to fix something that is broken"
   - *Example*: "He repaired the broken bicycle today."
-- **`en:fix:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:fix:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to repair something that is damaged"
   - *Example*: "Can you fix my broken desk lamp?"
-- **`en:build:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:build:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to construct something from parts"
   - *Example*: "They build a house with strong stone."
-- **`en:paint:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:paint:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to cover a surface with color liquid"
   - *Example*: "She paints the wooden door red."
-- **`en:decorate:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:decorate:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to make something look attractive"
   - *Example*: "We decorate the room for birthday party."
-- **`en:borrow:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:borrow:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to use something belonging to another person"
   - *Example*: "Can I borrow your blue pen please?"
-- **`en:lend:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:lend:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to give something temporarily to someone"
   - *Example*: "I lend my pencil to my classmate."
-- **`en:count:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:count:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to name numbers in order to find total"
   - *Example*: "Count the books on the table."
-- **`en:measure:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:measure:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to find the size or weight of something"
   - *Example*: "Measure the height of the door."
-- **`en:laugh:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:laugh:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to make happy sounds when something is funny"
   - *Example*: "The children laugh at the funny story."
-- **`en:smile:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:smile:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to make a happy expression with mouth"
   - *Example*: "She smiled when she saw her mother."
-- **`en:cry:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:cry:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to shed tears when feeling sad"
   - *Example*: "Small babies cry when they are hungry."
-- **`en:shout:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:shout:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to speak very loudly with loud voice"
   - *Example*: "Do not shout inside the classroom."
-- **`en:whisper:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:whisper:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to speak very quietly to someone"
   - *Example*: "She whispered a secret in my ear."
-- **`en:pull:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:pull:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to move something towards yourself"
   - *Example*: "Pull the door open to enter."
-- **`en:lift:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:lift:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to raise something to a higher position"
   - *Example*: "He lifted the heavy box easily."
-- **`en:kick:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:kick:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to hit something with your foot"
   - *Example*: "Kick the soccer ball hard."
-- **`en:climb:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:climb:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to move up towards top of something"
   - *Example*: "Monkeys climb tall trees quickly."
-- **`en:swim:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:swim:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to move through water using arms legs"
   - *Example*: "We swim in the lake during summer."
-- **`en:dive:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:dive:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to jump head first into water"
   - *Example*: "He dived into the swimming pool."
-- **`en:crawl:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:crawl:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to move on hands and knees ground"
   - *Example*: "The baby crawled across the floor."
-- **`en:hug:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:hug:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to put your arms around someone fondly"
   - *Example*: "She hugged her mother with love."
-- **`en:kiss:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:kiss:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to touch someone with lips affectionately"
   - *Example*: "Mother kissed the baby on cheek."
-- **`en:check:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:check:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to examine something to confirm state"
   - *Example*: "Check your answers before submitting."
-- **`en:cross:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:cross:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to go from one side of a road or bridge to the other"
   - *Example*: "Always look both ways before you cross the street."
-- **`en:let:verb`** in `a0_a1/daily_verbs.json`:
+- **`en:let:verb`** in `a1/daily_verbs.json`:
   - *Definition*: "to allow or permit someone to do something"
   - *Example*: "Please let me check your identity card at the gate."
-- **`en:outside:adverb`** in `a0_a1/directions.json`:
+- **`en:outside:adverb`** in `a1/directions.json`:
   - *Definition*: "in the open air not in building"
   - *Example*: "Children play outside in the garden."
-- **`en:between:preposition`** in `a0_a1/directions.json`:
+- **`en:between:preposition`** in `a1/directions.json`:
   - *Definition*: "in the space separating two objects"
   - *Example*: "The shop is between two houses."
-- **`en:forward:adverb`** in `a0_a1/directions.json`:
+- **`en:forward:adverb`** in `a1/directions.json`:
   - *Definition*: "towards the direction in front"
   - *Example*: "Move forward in the queue please."
-- **`en:side:adverb`** in `a0_a1/directions.json`:
+- **`en:side:adverb`** in `a1/directions.json`:
   - *Definition*: "at or on the side edge"
   - *Example*: "Walk along the side of road."
-- **`en:middle:adverb`** in `a0_a1/directions.json`:
+- **`en:middle:adverb`** in `a1/directions.json`:
   - *Definition*: "in the center position"
   - *Example*: "Stand in the middle of room."
-- **`en:address:phrase`** in `a0_a1/directions.json`:
+- **`en:address:phrase`** in `a1/directions.json`:
   - *Definition*: "asking where a place is located"
   - *Example*: "What is your home address please?"
-- **`en:north:adverb`** in `a0_a1/directions.json`:
+- **`en:north:adverb`** in `a1/directions.json`:
   - *Definition*: "towards the northern direction"
   - *Example*: "Drive north along the highway."
-- **`en:south:adverb`** in `a0_a1/directions.json`:
+- **`en:south:adverb`** in `a1/directions.json`:
   - *Definition*: "towards the southern direction"
   - *Example*: "Birds fly south in autumn."
-- **`en:east:adverb`** in `a0_a1/directions.json`:
+- **`en:east:adverb`** in `a1/directions.json`:
   - *Definition*: "towards the eastern direction"
   - *Example*: "Look east to see sunrise."
-- **`en:west:adverb`** in `a0_a1/directions.json`:
+- **`en:west:adverb`** in `a1/directions.json`:
   - *Definition*: "towards the western direction"
   - *Example*: "The sun moves west in the evening."
-- **`en:left:adverb`** in `a0_a1/directions.json`:
+- **`en:left:adverb`** in `a1/directions.json`:
   - *Definition*: "towards the left side direction"
   - *Example*: "Turn left at the street corner."
-- **`en:right:adverb`** in `a0_a1/directions.json`:
+- **`en:right:adverb`** in `a1/directions.json`:
   - *Definition*: "towards the right side direction"
   - *Example*: "Turn right past the park."
-- **`en:straight:adjective`** in `a0_a1/directions.json`:
+- **`en:straight:adjective`** in `a1/directions.json`:
   - *Definition*: "without any curves or bends"
   - *Example*: "Draw a straight line with ruler."
-- **`en:ahead:adverb`** in `a0_a1/directions.json`:
+- **`en:ahead:adverb`** in `a1/directions.json`:
   - *Definition*: "further forward in space"
   - *Example*: "The park is straight ahead."
-- **`en:backward:adverb`** in `a0_a1/directions.json`:
+- **`en:backward:adverb`** in `a1/directions.json`:
   - *Definition*: "towards the direction behind"
   - *Example*: "He stepped backward in surprise."
-- **`en:inside:adverb`** in `a0_a1/directions.json`:
+- **`en:inside:adverb`** in `a1/directions.json`:
   - *Definition*: "within a building or room"
   - *Example*: "Come inside out of the rain."
-- **`en:indoors:adverb`** in `a0_a1/directions.json`:
+- **`en:indoors:adverb`** in `a1/directions.json`:
   - *Definition*: "inside a house or building"
   - *Example*: "We stayed indoors on rainy day."
-- **`en:outdoors:adverb`** in `a0_a1/directions.json`:
+- **`en:outdoors:adverb`** in `a1/directions.json`:
   - *Definition*: "outside in the open air"
   - *Example*: "We enjoy playing sports outdoors."
-- **`en:above:preposition`** in `a0_a1/directions.json`:
+- **`en:above:preposition`** in `a1/directions.json`:
   - *Definition*: "in a higher position than something"
   - *Example*: "The lamp hangs above the table."
-- **`en:below:preposition`** in `a0_a1/directions.json`:
+- **`en:below:preposition`** in `a1/directions.json`:
   - *Definition*: "in a lower position than something"
   - *Example*: "The cat slept below the desk."
-- **`en:beside:adverb`** in `a0_a1/directions.json`:
+- **`en:beside:adverb`** in `a1/directions.json`:
   - *Definition*: "at the side of something"
   - *Example*: "Sit beside me on bench."
-- **`en:among:adverb`** in `a0_a1/directions.json`:
+- **`en:among:adverb`** in `a1/directions.json`:
   - *Definition*: "surrounded by a group of things"
   - *Example*: "A flower grew among grass."
-- **`en:everywhere:adverb`** in `a0_a1/directions.json`:
+- **`en:everywhere:adverb`** in `a1/directions.json`:
   - *Definition*: "in all places or locations"
   - *Example*: "We looked everywhere for the key."
-- **`en:somewhere:adverb`** in `a0_a1/directions.json`:
+- **`en:somewhere:adverb`** in `a1/directions.json`:
   - *Definition*: "in or to an unknown place"
   - *Example*: "My pen is somewhere in bag."
-- **`en:nowhere:adverb`** in `a0_a1/directions.json`:
+- **`en:nowhere:adverb`** in `a1/directions.json`:
   - *Definition*: "not in any place"
   - *Example*: "The lost key was nowhere found."
-- **`en:anywhere:adverb`** in `a0_a1/directions.json`:
+- **`en:anywhere:adverb`** in `a1/directions.json`:
   - *Definition*: "in or to any place at all"
   - *Example*: "You can sit anywhere today."
-- **`en:top:adverb`** in `a0_a1/directions.json`:
+- **`en:top:adverb`** in `a1/directions.json`:
   - *Definition*: "at the highest position"
   - *Example*: "Put the book on top."
-- **`en:bottom:adverb`** in `a0_a1/directions.json`:
+- **`en:bottom:adverb`** in `a1/directions.json`:
   - *Definition*: "at the lowest position"
   - *Example*: "Write your name at bottom."
-- **`en:centre:adverb`** in `a0_a1/directions.json`:
+- **`en:centre:adverb`** in `a1/directions.json`:
   - *Definition*: "in or towards middle place"
   - *Example*: "We met in town centre."
-- **`en:center:adverb`** in `a0_a1/directions.json`:
+- **`en:center:adverb`** in `a1/directions.json`:
   - *Definition*: "in or towards middle place"
   - *Example*: "We met in town center."
-- **`en:corner:adverb`** in `a0_a1/directions.json`:
+- **`en:corner:adverb`** in `a1/directions.json`:
   - *Definition*: "at the meeting of streets"
   - *Example*: "Turn left at corner street."
-- **`en:edge:adverb`** in `a0_a1/directions.json`:
+- **`en:edge:adverb`** in `a1/directions.json`:
   - *Definition*: "at the outer boundary line"
   - *Example*: "Do not stand near edge."
-- **`en:where-is:phrase`** in `a0_a1/directions.json`:
+- **`en:where-is:phrase`** in `a1/directions.json`:
   - *Definition*: "asking about location of item"
   - *Example*: "Where is the train station?"
-- **`en:how-do-i-get-to:phrase`** in `a0_a1/directions.json`:
+- **`en:how-do-i-get-to:phrase`** in `a1/directions.json`:
   - *Definition*: "asking for directions to a place"
   - *Example*: "How do I get to the station?"
-- **`en:turn-left:phrase`** in `a0_a1/directions.json`:
+- **`en:turn-left:phrase`** in `a1/directions.json`:
   - *Definition*: "instruction to turn left"
   - *Example*: "Turn left at corner street."
-- **`en:turn-right:phrase`** in `a0_a1/directions.json`:
+- **`en:turn-right:phrase`** in `a1/directions.json`:
   - *Definition*: "instruction to turn right"
   - *Example*: "Turn right near big park."
-- **`en:go-straight:phrase`** in `a0_a1/directions.json`:
+- **`en:go-straight:phrase`** in `a1/directions.json`:
   - *Definition*: "instruction to move straight ahead"
   - *Example*: "Go straight down this street."
-- **`en:it-s-near:phrase`** in `a0_a1/directions.json`:
+- **`en:it-s-near:phrase`** in `a1/directions.json`:
   - *Definition*: "saying a place is close"
   - *Example*: "It's near the red building."
-- **`en:it-s-far:phrase`** in `a0_a1/directions.json`:
+- **`en:it-s-far:phrase`** in `a1/directions.json`:
   - *Definition*: "saying a place is distant"
   - *Example*: "It's far away from here."
-- **`en:excuse-me:phrase`** in `a0_a1/directions.json`:
+- **`en:excuse-me:phrase`** in `a1/directions.json`:
   - *Definition*: "asking directions politely"
   - *Example*: "Excuse me, where is bank?"
-- **`en:can-you-help-me:phrase`** in `a0_a1/directions.json`:
+- **`en:can-you-help-me:phrase`** in `a1/directions.json`:
   - *Definition*: "asking someone politely for assistance"
   - *Example*: "Can you help me find this street?"
-- **`en:i-m-lost:phrase`** in `a0_a1/directions.json`:
+- **`en:i-m-lost:phrase`** in `a1/directions.json`:
   - *Definition*: "saying you do not know way"
   - *Example*: "Help me, I'm lost here."
-- **`en:straight-ahead:phrase`** in `a0_a1/directions.json`:
+- **`en:straight-ahead:phrase`** in `a1/directions.json`:
   - *Definition*: "moving directly in front"
   - *Example*: "The shop is straight ahead."
-- **`en:next-to:phrase`** in `a0_a1/directions.json`:
+- **`en:next-to:phrase`** in `a1/directions.json`:
   - *Definition*: "beside something or someone"
   - *Example*: "Sit down next to me."
-- **`en:opposite:phrase`** in `a0_a1/directions.json`:
+- **`en:opposite:phrase`** in `a1/directions.json`:
   - *Definition*: "facing something across space"
   - *Example*: "The school is opposite park."
-- **`en:when:phrase`** in `a0_a1/expressions.json`:
+- **`en:when:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking about time of an event"
   - *Example*: "When does the movie start today?"
-- **`en:can:phrase`** in `a0_a1/expressions.json`:
+- **`en:can:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking if someone is able"
   - *Example*: "Can you help me with homework?"
-- **`en:fine:phrase`** in `a0_a1/expressions.json`:
+- **`en:fine:phrase`** in `a1/expressions.json`:
   - *Definition*: "feeling well or in good condition"
   - *Example*: "I am fine, thank you friend."
-- **`en:like:verb`** in `a0_a1/expressions.json`:
+- **`en:like:verb`** in `a1/expressions.json`:
   - *Definition*: "to find a person or thing pleasant"
   - *Example*: "I like to read books in the evening."
-- **`en:much:phrase`** in `a0_a1/expressions.json`:
+- **`en:much:phrase`** in `a1/expressions.json`:
   - *Definition*: "referring to a large quantity"
   - *Example*: "Thank you so much for help."
-- **`en:many:phrase`** in `a0_a1/expressions.json`:
+- **`en:many:phrase`** in `a1/expressions.json`:
   - *Definition*: "referring to a large number"
   - *Example*: "How many books are on desk?"
-- **`en:me:pronoun`** in `a0_a1/expressions.json`:
+- **`en:me:pronoun`** in `a1/expressions.json`:
   - *Definition*: "referring to the speaker as object"
   - *Example*: "Give me the blue pencil please."
-- **`en:who:phrase`** in `a0_a1/expressions.json`:
+- **`en:who:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking about identity of person"
   - *Example*: "Who is that new English teacher?"
-- **`en:where:phrase`** in `a0_a1/expressions.json`:
+- **`en:where:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking about place or location"
   - *Example*: "Where is the bus stop now?"
-- **`en:why:phrase`** in `a0_a1/expressions.json`:
+- **`en:why:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking for reason of something"
   - *Example*: "Why are you late for class?"
-- **`en:which:phrase`** in `a0_a1/expressions.json`:
+- **`en:which:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking to choose between items"
   - *Example*: "Which book do you want today?"
-- **`en:hello:phrase`** in `a0_a1/expressions.json`:
+- **`en:hello:phrase`** in `a1/expressions.json`:
   - *Definition*: "a friendly greeting to someone"
   - *Example*: "Hello, how are you doing today?"
-- **`en:hi:phrase`** in `a0_a1/expressions.json`:
+- **`en:hi:phrase`** in `a1/expressions.json`:
   - *Definition*: "a casual spoken greeting"
   - *Example*: "Hi, nice to see you today."
-- **`en:goodbye:phrase`** in `a0_a1/expressions.json`:
+- **`en:goodbye:phrase`** in `a1/expressions.json`:
   - *Definition*: "a formal or standard farewell wish"
   - *Example*: "Goodbye, have a pleasant afternoon ahead."
-- **`en:bye:phrase`** in `a0_a1/expressions.json`:
+- **`en:bye:phrase`** in `a1/expressions.json`:
   - *Definition*: "a short informal farewell wish"
   - *Example*: "Bye, see you again tomorrow morning."
-- **`en:good-morning:phrase`** in `a0_a1/expressions.json`:
+- **`en:good-morning:phrase`** in `a1/expressions.json`:
   - *Definition*: "the early part of day"
   - *Example*: "Good morning, teacher and my classmates."
-- **`en:good-afternoon:phrase`** in `a0_a1/expressions.json`:
+- **`en:good-afternoon:phrase`** in `a1/expressions.json`:
   - *Definition*: "the time between noon and evening"
   - *Example*: "Good afternoon, how are you doing?"
-- **`en:good-evening:phrase`** in `a0_a1/expressions.json`:
+- **`en:good-evening:phrase`** in `a1/expressions.json`:
   - *Definition*: "the end of day before night"
   - *Example*: "Good evening, welcome to our home."
-- **`en:good-night:phrase`** in `a0_a1/expressions.json`:
+- **`en:good-night:phrase`** in `a1/expressions.json`:
   - *Definition*: "the dark time when sun sets"
   - *Example*: "Good night, sleep well my friend."
-- **`en:please:phrase`** in `a0_a1/expressions.json`:
+- **`en:please:phrase`** in `a1/expressions.json`:
   - *Definition*: "used when asking for something politely"
   - *Example*: "Please pass me the water bottle."
-- **`en:thank:phrase`** in `a0_a1/expressions.json`:
+- **`en:thank:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing gratitude to a person"
   - *Example*: "Thanks for your help with homework."
-- **`en:thanks:phrase`** in `a0_a1/expressions.json`:
+- **`en:thanks:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing gratitude to a person"
   - *Example*: "Thanks for your help with homework."
-- **`en:sorry:phrase`** in `a0_a1/expressions.json`:
+- **`en:sorry:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing regret for an accident"
   - *Example*: "Sorry, I dropped the glass cup."
-- **`en:excuse:phrase`** in `a0_a1/expressions.json`:
+- **`en:excuse:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking for polite attention or permission"
   - *Example*: "Excuse me, where is the station?"
-- **`en:yes:phrase`** in `a0_a1/expressions.json`:
+- **`en:yes:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing agreement or affirmative answer"
   - *Example*: "Yes, I like sweet red apples."
-- **`en:are:phrase`** in `a0_a1/expressions.json`:
+- **`en:are:phrase`** in `a1/expressions.json`:
   - *Definition*: "present form used in questions"
   - *Example*: "Are you ready for the test?"
-- **`en:may:phrase`** in `a0_a1/expressions.json`:
+- **`en:may:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking permission to do action"
   - *Example*: "May I enter the classroom now?"
-- **`en:would:phrase`** in `a0_a1/expressions.json`:
+- **`en:would:phrase`** in `a1/expressions.json`:
   - *Definition*: "offering something politely"
   - *Example*: "Would you like some fresh water?"
-- **`en:don-t:phrase`** in `a0_a1/expressions.json`:
+- **`en:don-t:phrase`** in `a1/expressions.json`:
   - *Definition*: "short form of do not"
   - *Example*: "Don't run inside the classroom."
-- **`en:understand:phrase`** in `a0_a1/expressions.json`:
+- **`en:understand:phrase`** in `a1/expressions.json`:
   - *Definition*: "knowing the meaning of statement"
   - *Example*: "I understand the lesson very well."
-- **`en:see-you-soon:phrase`** in `a0_a1/expressions.json`:
+- **`en:see-you-soon:phrase`** in `a1/expressions.json`:
   - *Definition*: "a friendly farewell expecting quick meeting"
   - *Example*: "See you soon at the park."
-- **`en:how-are-you:phrase`** in `a0_a1/expressions.json`:
+- **`en:how-are-you:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking politely about someone state"
   - *Example*: "Hello friend, how are you today?"
-- **`en:i-m-fine:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-m-fine:phrase`** in `a1/expressions.json`:
   - *Definition*: "replying that you are in health"
   - *Example*: "I'm fine, thank you for asking."
-- **`en:i-m-good:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-m-good:phrase`** in `a1/expressions.json`:
   - *Definition*: "replying that you feel well"
   - *Example*: "I'm good, everything is going well."
-- **`en:i-m-okay:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-m-okay:phrase`** in `a1/expressions.json`:
   - *Definition*: "replying that your state is acceptable"
   - *Example*: "I'm okay, do not worry friend."
-- **`en:not-bad:phrase`** in `a0_a1/expressions.json`:
+- **`en:not-bad:phrase`** in `a1/expressions.json`:
   - *Definition*: "replying that your condition is fair"
   - *Example*: "Not bad, today was a good day."
-- **`en:and-you:phrase`** in `a0_a1/expressions.json`:
+- **`en:and-you:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking the same question in return"
   - *Example*: "I am well, and you friend?"
-- **`en:nice-to-meet-you-too:phrase`** in `a0_a1/expressions.json`:
+- **`en:nice-to-meet-you-too:phrase`** in `a1/expressions.json`:
   - *Definition*: "replying politely when introduced to someone"
   - *Example*: "Nice to meet you too today."
-- **`en:thank-you:phrase`** in `a0_a1/expressions.json`:
+- **`en:thank-you:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing gratitude politely to someone"
   - *Example*: "Thank you for the birthday gift."
-- **`en:thank-you-very-much:phrase`** in `a0_a1/expressions.json`:
+- **`en:thank-you-very-much:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing deep gratitude to someone"
   - *Example*: "Thank you very much for your help."
-- **`en:you-re-welcome:phrase`** in `a0_a1/expressions.json`:
+- **`en:you-re-welcome:phrase`** in `a1/expressions.json`:
   - *Definition*: "a polite response after someone thanks you"
   - *Example*: "You're welcome, happy to help you."
-- **`en:i-m-sorry:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-m-sorry:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing regret for a mistake made"
   - *Example*: "I'm sorry for being late today."
-- **`en:that-s-okay:phrase`** in `a0_a1/expressions.json`:
+- **`en:that-s-okay:phrase`** in `a1/expressions.json`:
   - *Definition*: "accepting an apology in a polite way"
   - *Example*: "That's okay, do not worry about it."
-- **`en:okay:phrase`** in `a0_a1/expressions.json`:
+- **`en:okay:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing agreement or acceptable condition"
   - *Example*: "Everything is okay with my work."
-- **`en:ok:phrase`** in `a0_a1/expressions.json`:
+- **`en:ok:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing agreement or acceptable condition"
   - *Example*: "Everything is okay with my work."
-- **`en:take-care:phrase`** in `a0_a1/expressions.json`:
+- **`en:take-care:phrase`** in `a1/expressions.json`:
   - *Definition*: "a friendly wish when saying goodbye"
   - *Example*: "Goodbye my friend, take care always."
-- **`en:have-a-nice-day:phrase`** in `a0_a1/expressions.json`:
+- **`en:have-a-nice-day:phrase`** in `a1/expressions.json`:
   - *Definition*: "a polite wish for a pleasant day"
   - *Example*: "Have a nice day at school today."
-- **`en:have-a-good-day:phrase`** in `a0_a1/expressions.json`:
+- **`en:have-a-good-day:phrase`** in `a1/expressions.json`:
   - *Definition*: "a polite wish when saying goodbye"
   - *Example*: "Goodbye sir, have a good day!"
-- **`en:see-you-tomorrow:phrase`** in `a0_a1/expressions.json`:
+- **`en:see-you-tomorrow:phrase`** in `a1/expressions.json`:
   - *Definition*: "saying goodbye until the next day"
   - *Example*: "See you tomorrow after class ends."
-- **`en:how-much:pronoun`** in `a0_a1/expressions.json`:
+- **`en:how-much:pronoun`** in `a1/expressions.json`:
   - *Definition*: "asking about price or amount"
   - *Example*: "How much is this red hat?"
-- **`en:how-many:pronoun`** in `a0_a1/expressions.json`:
+- **`en:how-many:pronoun`** in `a1/expressions.json`:
   - *Definition*: "asking about count of items"
   - *Example*: "How many apples did you buy?"
-- **`en:how-old:pronoun`** in `a0_a1/expressions.json`:
+- **`en:how-old:pronoun`** in `a1/expressions.json`:
   - *Definition*: "asking about age in years"
   - *Example*: "How old is your little sister?"
-- **`en:how-far:pronoun`** in `a0_a1/expressions.json`:
+- **`en:how-far:pronoun`** in `a1/expressions.json`:
   - *Definition*: "asking about distance between places"
   - *Example*: "How far is the train station?"
-- **`en:how-long:pronoun`** in `a0_a1/expressions.json`:
+- **`en:how-long:pronoun`** in `a1/expressions.json`:
   - *Definition*: "asking about duration of time"
   - *Example*: "How long is the school lesson?"
-- **`en:how-often:pronoun`** in `a0_a1/expressions.json`:
+- **`en:how-often:pronoun`** in `a1/expressions.json`:
   - *Definition*: "asking about frequency of action"
   - *Example*: "How often do you visit family?"
-- **`en:what-s-your-name:phrase`** in `a0_a1/expressions.json`:
+- **`en:what-s-your-name:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking someone what they are called"
   - *Example*: "Hello friend, what's your name?"
-- **`en:my-name-is:phrase`** in `a0_a1/expressions.json`:
+- **`en:my-name-is:phrase`** in `a1/expressions.json`:
   - *Definition*: "stating your name to another person"
   - *Example*: "My name is Sam and I live here."
-- **`en:how-old-are-you:phrase`** in `a0_a1/expressions.json`:
+- **`en:how-old-are-you:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking someone about their age in years"
   - *Example*: "How old are you, little boy?"
-- **`en:i-am-years-old:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-am-years-old:phrase`** in `a1/expressions.json`:
   - *Definition*: "stating your age in years to someone"
   - *Example*: "I am ten years old today."
-- **`en:where-are-you-from:phrase`** in `a0_a1/expressions.json`:
+- **`en:where-are-you-from:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking someone about their home country"
   - *Example*: "Where are you from, my friend?"
-- **`en:i-m-from:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-m-from:phrase`** in `a1/expressions.json`:
   - *Definition*: "stating the country where you were born"
   - *Example*: "I'm from a small town in Spain."
-- **`en:where-do-you-live:phrase`** in `a0_a1/expressions.json`:
+- **`en:where-do-you-live:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking someone about their home location"
   - *Example*: "Where do you live now?"
-- **`en:i-live-in:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-live-in:phrase`** in `a1/expressions.json`:
   - *Definition*: "stating the city or house where you reside"
   - *Example*: "I live in London with my family."
-- **`en:what-do-you-do:phrase`** in `a0_a1/expressions.json`:
+- **`en:what-do-you-do:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking someone about their job or work"
   - *Example*: "What do you do for work?"
-- **`en:i-m-a-teacher:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-m-a-teacher:phrase`** in `a1/expressions.json`:
   - *Definition*: "stating that your job is teaching students"
   - *Example*: "I'm a teacher at the local school."
-- **`en:do-you-speak-english:phrase`** in `a0_a1/expressions.json`:
+- **`en:do-you-speak-english:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking if someone knows the English language"
   - *Example*: "Do you speak English very well?"
-- **`en:i-don-t-understand:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-don-t-understand:phrase`** in `a1/expressions.json`:
   - *Definition*: "saying that you do not comprehend something"
   - *Example*: "Sorry, I don't understand this lesson."
-- **`en:can-you-repeat-that-please:phrase`** in `a0_a1/expressions.json`:
+- **`en:can-you-repeat-that-please:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking someone politely to say words again"
   - *Example*: "Can you repeat that please, teacher?"
-- **`en:can-you-speak-slowly-please:phrase`** in `a0_a1/expressions.json`:
+- **`en:can-you-speak-slowly-please:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking someone to speak with less speed"
   - *Example*: "Can you speak slowly please, sir?"
-- **`en:how-do-you-say-in-english:phrase`** in `a0_a1/expressions.json`:
+- **`en:how-do-you-say-in-english:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking how to translate a word to English"
   - *Example*: "How do you say cat in English?"
-- **`en:what-does-mean:phrase`** in `a0_a1/expressions.json`:
+- **`en:what-does-mean:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking about the meaning of a word"
   - *Example*: "What does this English word mean?"
-- **`en:i-don-t-know:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-don-t-know:phrase`** in `a1/expressions.json`:
   - *Definition*: "saying that you have no information"
   - *Example*: "I don't know the right answer."
-- **`en:i-think-so:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-think-so:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing gentle agreement or belief"
   - *Example*: "Yes, I think so too, my friend."
-- **`en:i-m-not-sure:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-m-not-sure:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing uncertainty about a fact"
   - *Example*: "I'm not sure about this answer."
-- **`en:can-i-help-you:phrase`** in `a0_a1/expressions.json`:
+- **`en:can-i-help-you:phrase`** in `a1/expressions.json`:
   - *Definition*: "offering assistance politely to a person"
   - *Example*: "Hello, can I help you today?"
-- **`en:i-need-help:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-need-help:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking someone for assistance with a task"
   - *Example*: "Teacher, I need help with homework."
-- **`en:what-time-is-it:phrase`** in `a0_a1/expressions.json`:
+- **`en:what-time-is-it:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking about the current clock time"
   - *Example*: "Excuse me, what time is it?"
-- **`en:how-much-is-it:phrase`** in `a0_a1/expressions.json`:
+- **`en:how-much-is-it:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking about the price of an item"
   - *Example*: "How much is it for this book?"
-- **`en:can-i-have:phrase`** in `a0_a1/expressions.json`:
+- **`en:can-i-have:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking politely for a food or item"
   - *Example*: "Can I have a glass of water?"
-- **`en:i-d-like:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-d-like:phrase`** in `a1/expressions.json`:
   - *Definition*: "requesting a drink or meal politely"
   - *Example*: "I'd like a cup of hot tea."
-- **`en:i-want:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-want:phrase`** in `a1/expressions.json`:
   - *Definition*: "stating a strong desire for something"
   - *Example*: "I want a red apple for lunch."
-- **`en:is-it-okay:phrase`** in `a0_a1/expressions.json`:
+- **`en:is-it-okay:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking for permission or approval"
   - *Example*: "Is it okay if I sit here?"
-- **`en:let-s-go:phrase`** in `a0_a1/expressions.json`:
+- **`en:let-s-go:phrase`** in `a1/expressions.json`:
   - *Definition*: "suggesting moving or starting an action"
   - *Example*: "Come on, let's go to the park."
-- **`en:wait-a-minute:phrase`** in `a0_a1/expressions.json`:
+- **`en:wait-a-minute:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking someone to pause briefly"
   - *Example*: "Wait a minute, I forgot my bag."
-- **`en:hurry-up:phrase`** in `a0_a1/expressions.json`:
+- **`en:hurry-up:phrase`** in `a1/expressions.json`:
   - *Definition*: "telling someone to move fast"
   - *Example*: "Hurry up, the bus is coming now!"
-- **`en:be-careful:phrase`** in `a0_a1/expressions.json`:
+- **`en:be-careful:phrase`** in `a1/expressions.json`:
   - *Definition*: "warning someone to act safely"
   - *Example*: "Be careful crossing the road."
-- **`en:look-out:phrase`** in `a0_a1/expressions.json`:
+- **`en:look-out:phrase`** in `a1/expressions.json`:
   - *Definition*: "warning someone of sudden danger"
   - *Example*: "Look out, a car is coming!"
-- **`en:watch-out:phrase`** in `a0_a1/expressions.json`:
+- **`en:watch-out:phrase`** in `a1/expressions.json`:
   - *Definition*: "warning someone to be cautious"
   - *Example*: "Watch out for the wet floor."
-- **`en:come-here:phrase`** in `a0_a1/expressions.json`:
+- **`en:come-here:phrase`** in `a1/expressions.json`:
   - *Definition*: "calling someone towards your position"
   - *Example*: "Come here and see this picture."
-- **`en:come-in:phrase`** in `a0_a1/expressions.json`:
+- **`en:come-in:phrase`** in `a1/expressions.json`:
   - *Definition*: "inviting someone inside a house or room"
   - *Example*: "Welcome, come in and sit down."
-- **`en:listen-carefully:phrase`** in `a0_a1/expressions.json`:
+- **`en:listen-carefully:phrase`** in `a1/expressions.json`:
   - *Definition*: "telling someone to pay attention to sound"
   - *Example*: "Listen carefully to the instructions."
-- **`en:look-at-me:phrase`** in `a0_a1/expressions.json`:
+- **`en:look-at-me:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking someone to direct eyes to you"
   - *Example*: "Look at me when I speak."
-- **`en:let-me-see:phrase`** in `a0_a1/expressions.json`:
+- **`en:let-me-see:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking to inspect or view an item"
   - *Example*: "Let me see your drawing book."
-- **`en:i-agree:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-agree:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing agreement with an opinion"
   - *Example*: "I agree with your good idea."
-- **`en:i-disagree:phrase`** in `a0_a1/expressions.json`:
+- **`en:i-disagree:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing disagreement with an opinion"
   - *Example*: "I disagree with that statement."
-- **`en:that-s-right:phrase`** in `a0_a1/expressions.json`:
+- **`en:that-s-right:phrase`** in `a1/expressions.json`:
   - *Definition*: "confirming an answer is correct"
   - *Example*: "Yes, that's right and correct."
-- **`en:that-s-wrong:phrase`** in `a0_a1/expressions.json`:
+- **`en:that-s-wrong:phrase`** in `a1/expressions.json`:
   - *Definition*: "stating that an answer is incorrect"
   - *Example*: "No, that's wrong and false."
-- **`en:well-done:phrase`** in `a0_a1/expressions.json`:
+- **`en:well-done:phrase`** in `a1/expressions.json`:
   - *Definition*: "praising someone for good work"
   - *Example*: "Well done, you passed the exam!"
-- **`en:don-t-worry:phrase`** in `a0_a1/expressions.json`:
+- **`en:don-t-worry:phrase`** in `a1/expressions.json`:
   - *Definition*: "reassuring someone not to feel anxious"
   - *Example*: "Don't worry, everything is fine."
-- **`en:it-s-okay:phrase`** in `a0_a1/expressions.json`:
+- **`en:it-s-okay:phrase`** in `a1/expressions.json`:
   - *Definition*: "reassuring someone that all is fine"
   - *Example*: "It's okay, no harm was done."
-- **`en:take-your-time:phrase`** in `a0_a1/expressions.json`:
+- **`en:take-your-time:phrase`** in `a1/expressions.json`:
   - *Definition*: "telling someone not to hurry"
   - *Example*: "Take your time finishing your work."
-- **`en:one-moment-please:phrase`** in `a0_a1/expressions.json`:
+- **`en:one-moment-please:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking someone politely to wait brief time"
   - *Example*: "One moment please, I am coming."
-- **`en:just-a-minute:phrase`** in `a0_a1/expressions.json`:
+- **`en:just-a-minute:phrase`** in `a1/expressions.json`:
   - *Definition*: "asking someone to wait for a minute"
   - *Example*: "Just a minute, I need my coat."
-- **`en:good-job:phrase`** in `a0_a1/expressions.json`:
+- **`en:good-job:phrase`** in `a1/expressions.json`:
   - *Definition*: "expressing pleasant wishes or approval"
   - *Example*: "Good job on your English test today!"
-- **`en:see-you:phrase`** in `a0_a1/expressions.json`:
+- **`en:see-you:phrase`** in `a1/expressions.json`:
   - *Definition*: "to notice or meet someone"
   - *Example*: "See you after class ends."
-- **`en:nice-to-meet-you:phrase`** in `a0_a1/expressions.json`:
+- **`en:nice-to-meet-you:phrase`** in `a1/expressions.json`:
   - *Definition*: "to see and talk to someone"
   - *Example*: "Nice to meet you today."
-- **`en:sit-down:phrase`** in `a0_a1/expressions.json`:
+- **`en:sit-down:phrase`** in `a1/expressions.json`:
   - *Definition*: "to rest on seat chair"
   - *Example*: "Sit down at your desk."
-- **`en:of-course:phrase`** in `a0_a1/expressions.json`:
+- **`en:of-course:phrase`** in `a1/expressions.json`:
   - *Definition*: "used in of course meaning certainly"
   - *Example*: "Of course you can borrow it."
-- **`en:no-problem:phrase`** in `a0_a1/expressions.json`:
+- **`en:no-problem:phrase`** in `a1/expressions.json`:
   - *Definition*: "used to indicate refusal problem"
   - *Example*: "There is no problem at all."
-- **`en:stand-up:phrase`** in `a0_a1/expressions.json`:
+- **`en:stand-up:phrase`** in `a1/expressions.json`:
   - *Definition*: "to be on feet vertical"
   - *Example*: "Stand up and speak clearly."
-- **`en:good-luck:phrase`** in `a0_a1/expressions.json`:
+- **`en:good-luck:phrase`** in `a1/expressions.json`:
   - *Definition*: "good events happening by chance"
   - *Example*: "Good luck on your English test!"
-- **`en:see-you-later:phrase`** in `a0_a1/expressions.json`:
+- **`en:see-you-later:phrase`** in `a1/expressions.json`:
   - *Definition*: "at a time in future"
   - *Example*: "See you later after class ends."
-- **`en:happy-birthday:phrase`** in `a0_a1/expressions.json`:
+- **`en:happy-birthday:phrase`** in `a1/expressions.json`:
   - *Definition*: "anniversary of the day someone born"
   - *Example*: "Happy birthday to my best friend!"
-- **`en:congratulations:phrase`** in `a0_a1/expressions.json`:
+- **`en:congratulations:phrase`** in `a1/expressions.json`:
   - *Definition*: "saying joyful praise for good success"
   - *Example*: "Congratulations on passing your exam!"
-- **`en:welcome:phrase`** in `a0_a1/expressions.json`:
+- **`en:welcome:phrase`** in `a1/expressions.json`:
   - *Definition*: "greeting someone warmly on arrival"
   - *Example*: "Welcome to our new school today!"
-- **`en:call-911:phrase`** in `a0_a1/expressions.json`:
+- **`en:call-911:phrase`** in `a1/expressions.json`:
   - *Definition*: "to dial emergency services for help"
   - *Example*: "In case of immediate danger, call 911 right away."
-- **`en:call-the-police:phrase`** in `a0_a1/expressions.json`:
+- **`en:call-the-police:phrase`** in `a1/expressions.json`:
   - *Definition*: "to telephone police officers during an emergency"
   - *Example*: "Please call the police if you notice suspicious activity."
-- **`en:are-there:phrase`** in `a0_a1/expressions.json`:
+- **`en:are-there:phrase`** in `a1/expressions.json`:
   - *Definition*: "used to ask if two or more items or people exist in a place"
   - *Example*: "Are there any vacant rooms in this hotel?"
-- **`en:is-there:phrase`** in `a0_a1/expressions.json`:
+- **`en:is-there:phrase`** in `a1/expressions.json`:
   - *Definition*: "used to ask if a single item or person exists in a location"
   - *Example*: "Is there a pharmacy near the train station?"
-- **`en:one-ticket:phrase`** in `a0_a1/expressions.json`:
+- **`en:one-ticket:phrase`** in `a1/expressions.json`:
   - *Definition*: "a request to purchase a single pass for admission or transport"
   - *Example*: "One ticket to the museum, please."
-- **`en:please-repeat:phrase`** in `a0_a1/expressions.json`:
+- **`en:please-repeat:phrase`** in `a1/expressions.json`:
   - *Definition*: "a polite request asking someone to say something again"
   - *Example*: "Please repeat the gate number for my flight."
-- **`en:cheers:phrase`** in `a0_a1/expressions.json`:
+- **`en:cheers:phrase`** in `a1/expressions.json`:
   - *Definition*: "an expression used when raising glasses to toast"
   - *Example*: "They raised glasses and said cheers."
-- **`en:family:noun`** in `a0_a1/family.json`:
+- **`en:family:noun`** in `a1/family.json`:
   - *Definition*: "a group of related people living together"
   - *Example*: "I love my family very much."
-- **`en:mother:noun`** in `a0_a1/family.json`:
+- **`en:mother:noun`** in `a1/family.json`:
   - *Definition*: "a female parent of a child"
   - *Example*: "My mother cooks delicious food."
-- **`en:father:noun`** in `a0_a1/family.json`:
+- **`en:father:noun`** in `a1/family.json`:
   - *Definition*: "a male parent of a child"
   - *Example*: "My father works in an office."
-- **`en:parent:noun`** in `a0_a1/family.json`:
+- **`en:parent:noun`** in `a1/family.json`:
   - *Definition*: "a mother or father person"
   - *Example*: "Each parent loves their child."
-- **`en:parents:noun`** in `a0_a1/family.json`:
+- **`en:parents:noun`** in `a1/family.json`:
   - *Definition*: "a mother and father together"
   - *Example*: "My parents visit us on weekend."
-- **`en:son:noun`** in `a0_a1/family.json`:
+- **`en:son:noun`** in `a1/family.json`:
   - *Definition*: "a male child of parents"
   - *Example*: "Their son goes to primary school."
-- **`en:daughter:noun`** in `a0_a1/family.json`:
+- **`en:daughter:noun`** in `a1/family.json`:
   - *Definition*: "a female child of parents"
   - *Example*: "Our daughter plays piano very well."
-- **`en:child:noun`** in `a0_a1/family.json`:
+- **`en:child:noun`** in `a1/family.json`:
   - *Definition*: "a young human boy or girl"
   - *Example*: "The child ran into the garden."
-- **`en:children:noun`** in `a0_a1/family.json`:
+- **`en:children:noun`** in `a1/family.json`:
   - *Definition*: "young human boys and girls"
   - *Example*: "The children sang a happy song."
-- **`en:baby:noun`** in `a0_a1/family.json`:
+- **`en:baby:noun`** in `a1/family.json`:
   - *Definition*: "a very young infant child"
   - *Example*: "The little baby sleeps peacefully now."
-- **`en:brother:noun`** in `a0_a1/family.json`:
+- **`en:brother:noun`** in `a1/family.json`:
   - *Definition*: "a boy or man with same parents"
   - *Example*: "My brother plays soccer with me."
-- **`en:sister:noun`** in `a0_a1/family.json`:
+- **`en:sister:noun`** in `a1/family.json`:
   - *Definition*: "a girl or woman with same parents"
   - *Example*: "My sister reads books at home."
-- **`en:grandmother:noun`** in `a0_a1/family.json`:
+- **`en:grandmother:noun`** in `a1/family.json`:
   - *Definition*: "the mother of your father or mother"
   - *Example*: "Grandmother baked a sweet apple cake."
-- **`en:grandfather:noun`** in `a0_a1/family.json`:
+- **`en:grandfather:noun`** in `a1/family.json`:
   - *Definition*: "the father of your father or mother"
   - *Example*: "My grandfather tells great stories."
-- **`en:grandparent:noun`** in `a0_a1/family.json`:
+- **`en:grandparent:noun`** in `a1/family.json`:
   - *Definition*: "a parent of your parent"
   - *Example*: "My grandparent lives in a village."
-- **`en:grandson:noun`** in `a0_a1/family.json`:
+- **`en:grandson:noun`** in `a1/family.json`:
   - *Definition*: "a son of your son or daughter"
   - *Example*: "Their grandson visits every Sunday."
-- **`en:granddaughter:noun`** in `a0_a1/family.json`:
+- **`en:granddaughter:noun`** in `a1/family.json`:
   - *Definition*: "a daughter of your son or daughter"
   - *Example*: "Our granddaughter started school today."
-- **`en:aunt:noun`** in `a0_a1/family.json`:
+- **`en:aunt:noun`** in `a1/family.json`:
   - *Definition*: "the sister of your father or mother"
   - *Example*: "Aunt Mary brought a nice gift."
-- **`en:uncle:noun`** in `a0_a1/family.json`:
+- **`en:uncle:noun`** in `a1/family.json`:
   - *Definition*: "the brother of your father or mother"
   - *Example*: "My uncle lives on a farm."
-- **`en:cousin:noun`** in `a0_a1/family.json`:
+- **`en:cousin:noun`** in `a1/family.json`:
   - *Definition*: "the child of your uncle or aunt"
   - *Example*: "My cousin plays games with me."
-- **`en:husband:noun`** in `a0_a1/family.json`:
+- **`en:husband:noun`** in `a1/family.json`:
   - *Definition*: "the man that a woman is married to"
   - *Example*: "Her husband works as a doctor."
-- **`en:wife:noun`** in `a0_a1/family.json`:
+- **`en:wife:noun`** in `a1/family.json`:
   - *Definition*: "the woman that a man is married to"
   - *Example*: "His wife cooks fresh vegetable soup."
-- **`en:man:noun`** in `a0_a1/family.json`:
+- **`en:man:noun`** in `a1/family.json`:
   - *Definition*: "an adult male human being"
   - *Example*: "A tall man walked inside."
-- **`en:woman:noun`** in `a0_a1/family.json`:
+- **`en:woman:noun`** in `a1/family.json`:
   - *Definition*: "an adult female human being"
   - *Example*: "A kind woman helped us."
-- **`en:men:noun`** in `a0_a1/family.json`:
+- **`en:men:noun`** in `a1/family.json`:
   - *Definition*: "adult male human beings"
   - *Example*: "Two men played football together."
-- **`en:women:noun`** in `a0_a1/family.json`:
+- **`en:women:noun`** in `a1/family.json`:
   - *Definition*: "adult female human beings"
   - *Example*: "Three women sat near window."
-- **`en:boy:noun`** in `a0_a1/family.json`:
+- **`en:boy:noun`** in `a1/family.json`:
   - *Definition*: "a young male child"
   - *Example*: "The young boy kicked the ball."
-- **`en:girl:noun`** in `a0_a1/family.json`:
+- **`en:girl:noun`** in `a1/family.json`:
   - *Definition*: "a young female child"
   - *Example*: "The little girl drew a picture."
-- **`en:friend:noun`** in `a0_a1/family.json`:
+- **`en:friend:noun`** in `a1/family.json`:
   - *Definition*: "a person you like and know"
   - *Example*: "I played games with my friend."
-- **`en:neighbour:noun`** in `a0_a1/family.json`:
+- **`en:neighbour:noun`** in `a1/family.json`:
   - *Definition*: "a person who lives near your house"
   - *Example*: "Our neighbour works at school."
-- **`en:neighbor:noun`** in `a0_a1/family.json`:
+- **`en:neighbor:noun`** in `a1/family.json`:
   - *Definition*: "a person who lives near your house"
   - *Example*: "Our neighbor works at school."
-- **`en:person:noun`** in `a0_a1/family.json`:
+- **`en:person:noun`** in `a1/family.json`:
   - *Definition*: "an individual human being"
   - *Example*: "A friendly person greeted us."
-- **`en:people:noun`** in `a0_a1/family.json`:
+- **`en:people:noun`** in `a1/family.json`:
   - *Definition*: "human beings in general"
   - *Example*: "Many people visited the park."
-- **`en:name:noun`** in `a0_a1/family.json`:
+- **`en:name:noun`** in `a1/family.json`:
   - *Definition*: "the word a person is called"
   - *Example*: "My name is Anna."
-- **`en:age:noun`** in `a0_a1/family.json`:
+- **`en:age:noun`** in `a1/family.json`:
   - *Definition*: "how old a person is in years"
   - *Example*: "What is your age friend?"
-- **`en:toddler:noun`** in `a0_a1/family.json`:
+- **`en:toddler:noun`** in `a1/family.json`:
   - *Definition*: "a young child learning to walk"
   - *Example*: "The toddler walked across room."
-- **`en:teenager:noun`** in `a0_a1/family.json`:
+- **`en:teenager:noun`** in `a1/family.json`:
   - *Definition*: "a person aged thirteen to nineteen"
   - *Example*: "The teenager rode his bicycle."
-- **`en:adult:noun`** in `a0_a1/family.json`:
+- **`en:adult:noun`** in `a1/family.json`:
   - *Definition*: "a fully grown human person"
   - *Example*: "An adult must guide children."
-- **`en:senior:noun`** in `a0_a1/family.json`:
+- **`en:senior:noun`** in `a1/family.json`:
   - *Definition*: "an elderly senior person"
   - *Example*: "The senior sat on the bench."
-- **`en:grown-up:noun`** in `a0_a1/family.json`:
+- **`en:grown-up:noun`** in `a1/family.json`:
   - *Definition*: "an adult human person"
   - *Example*: "Ask a grown-up for help."
-- **`en:mom:noun`** in `a0_a1/family.json`:
+- **`en:mom:noun`** in `a1/family.json`:
   - *Definition*: "an informal word for mother"
   - *Example*: "My mom made fresh orange juice."
-- **`en:mum:noun`** in `a0_a1/family.json`:
+- **`en:mum:noun`** in `a1/family.json`:
   - *Definition*: "an informal word for mother"
   - *Example*: "My mum made fresh orange juice."
-- **`en:dad:noun`** in `a0_a1/family.json`:
+- **`en:dad:noun`** in `a1/family.json`:
   - *Definition*: "an informal word for father"
   - *Example*: "Dad helped me build a toy car."
-- **`en:grandma:noun`** in `a0_a1/family.json`:
+- **`en:grandma:noun`** in `a1/family.json`:
   - *Definition*: "an informal word for grandmother"
   - *Example*: "Grandma knitted a warm sweater."
-- **`en:grandpa:noun`** in `a0_a1/family.json`:
+- **`en:grandpa:noun`** in `a1/family.json`:
   - *Definition*: "an informal word for grandfather"
   - *Example*: "Grandpa walked in the park today."
-- **`en:grandparents:noun`** in `a0_a1/family.json`:
+- **`en:grandparents:noun`** in `a1/family.json`:
   - *Definition*: "the parents of your parents"
   - *Example*: "We visit our grandparents every summer."
-- **`en:grandchild:noun`** in `a0_a1/family.json`:
+- **`en:grandchild:noun`** in `a1/family.json`:
   - *Definition*: "a child of your child"
   - *Example*: "Her grandchild visited on Sunday."
-- **`en:niece:noun`** in `a0_a1/family.json`:
+- **`en:niece:noun`** in `a1/family.json`:
   - *Definition*: "a daughter of your brother or sister"
   - *Example*: "My niece drew a pretty picture."
-- **`en:nephew:noun`** in `a0_a1/family.json`:
+- **`en:nephew:noun`** in `a1/family.json`:
   - *Definition*: "a son of your brother or sister"
   - *Example*: "My nephew plays basketball well."
-- **`en:kid:noun`** in `a0_a1/family.json`:
+- **`en:kid:noun`** in `a1/family.json`:
   - *Definition*: "an informal word for child"
   - *Example*: "The kid played in the garden."
-- **`en:twins:noun`** in `a0_a1/family.json`:
+- **`en:twins:noun`** in `a1/family.json`:
   - *Definition*: "two children born at same time"
   - *Example*: "The twins wear same shirt."
-- **`en:wake-up:noun`** in `a0_a1/family.json`:
+- **`en:wake-up:noun`** in `a1/family.json`:
   - *Definition*: "the act of waking up morning"
   - *Example*: "My wake-up time is six o clock."
-- **`en:get-up:noun`** in `a0_a1/family.json`:
+- **`en:get-up:noun`** in `a1/family.json`:
   - *Definition*: "getting out of bed morning"
   - *Example*: "My get-up routine is quick."
-- **`en:take-a-shower:noun`** in `a0_a1/family.json`:
+- **`en:take-a-shower:noun`** in `a1/family.json`:
   - *Definition*: "washing your body under water"
   - *Example*: "I take a shower every morning."
-- **`en:brush-teeth:noun`** in `a0_a1/family.json`:
+- **`en:brush-teeth:noun`** in `a1/family.json`:
   - *Definition*: "cleaning your teeth with brush"
   - *Example*: "Brushing teeth keeps them clean."
-- **`en:get-dressed:noun`** in `a0_a1/family.json`:
+- **`en:get-dressed:noun`** in `a1/family.json`:
   - *Definition*: "putting clothes on your body"
   - *Example*: "I get dressed before breakfast."
-- **`en:have-breakfast:noun`** in `a0_a1/family.json`:
+- **`en:have-breakfast:noun`** in `a1/family.json`:
   - *Definition*: "eating the first meal of day"
   - *Example*: "We have breakfast at eight."
-- **`en:go-to-work:noun`** in `a0_a1/family.json`:
+- **`en:go-to-work:noun`** in `a1/family.json`:
   - *Definition*: "traveling to your job place"
   - *Example*: "My father goes to work."
-- **`en:go-to-school:noun`** in `a0_a1/family.json`:
+- **`en:go-to-school:noun`** in `a1/family.json`:
   - *Definition*: "traveling to school to learn"
   - *Example*: "Children go to school early."
-- **`en:come-home:noun`** in `a0_a1/family.json`:
+- **`en:come-home:noun`** in `a1/family.json`:
   - *Definition*: "returning to your house place"
   - *Example*: "We come home after class."
-- **`en:have-lunch:noun`** in `a0_a1/family.json`:
+- **`en:have-lunch:noun`** in `a1/family.json`:
   - *Definition*: "eating the middle meal of day"
   - *Example*: "They have lunch at noon."
-- **`en:have-dinner:noun`** in `a0_a1/family.json`:
+- **`en:have-dinner:noun`** in `a1/family.json`:
   - *Definition*: "eating the main evening meal"
   - *Example*: "We have dinner at seven."
-- **`en:do-homework:noun`** in `a0_a1/family.json`:
+- **`en:do-homework:noun`** in `a1/family.json`:
   - *Definition*: "doing school tasks at home"
   - *Example*: "I do homework before playing."
-- **`en:watch-tv:noun`** in `a0_a1/family.json`:
+- **`en:watch-tv:noun`** in `a1/family.json`:
   - *Definition*: "looking at television programs"
   - *Example*: "They watch TV after dinner."
-- **`en:go-to-bed:noun`** in `a0_a1/family.json`:
+- **`en:go-to-bed:noun`** in `a1/family.json`:
   - *Definition*: "going to sleep in bed"
   - *Example*: "I go to bed at nine."
-- **`en:take-a-nap:noun`** in `a0_a1/family.json`:
+- **`en:take-a-nap:noun`** in `a1/family.json`:
   - *Definition*: "sleeping for short time afternoon"
   - *Example*: "Grandma takes a nap daily."
-- **`en:do-the-shopping:noun`** in `a0_a1/family.json`:
+- **`en:do-the-shopping:noun`** in `a1/family.json`:
   - *Definition*: "buying food at market shop"
   - *Example*: "We do the shopping together."
-- **`en:clean-the-house:noun`** in `a0_a1/family.json`:
+- **`en:clean-the-house:noun`** in `a1/family.json`:
   - *Definition*: "removing dirt from home"
   - *Example*: "Clean the house on Saturday."
-- **`en:wash-the-dishes:noun`** in `a0_a1/family.json`:
+- **`en:wash-the-dishes:noun`** in `a1/family.json`:
   - *Definition*: "washing plates after meal"
   - *Example*: "Wash the dishes after dinner."
-- **`en:do-the-laundry:noun`** in `a0_a1/family.json`:
+- **`en:do-the-laundry:noun`** in `a1/family.json`:
   - *Definition*: "washing dirty clothes"
   - *Example*: "I do the laundry today."
-- **`en:cook-dinner:noun`** in `a0_a1/family.json`:
+- **`en:cook-dinner:noun`** in `a1/family.json`:
   - *Definition*: "preparing evening meal"
   - *Example*: "Mother cooks dinner every night."
-- **`en:take-out-the-trash:noun`** in `a0_a1/family.json`:
+- **`en:take-out-the-trash:noun`** in `a1/family.json`:
   - *Definition*: "carrying garbage outside house"
   - *Example*: "Take out the trash now."
-- **`en:walk-the-dog:noun`** in `a0_a1/family.json`:
+- **`en:walk-the-dog:noun`** in `a1/family.json`:
   - *Definition*: "taking dog outside for walk"
   - *Example*: "I walk the dog daily."
-- **`en:take-care-of:noun`** in `a0_a1/family.json`:
+- **`en:take-care-of:noun`** in `a1/family.json`:
   - *Definition*: "looking after family member"
   - *Example*: "Take care of your sister."
-- **`en:family-member:noun`** in `a0_a1/family.json`:
+- **`en:family-member:noun`** in `a1/family.json`:
   - *Definition*: "a relative who belongs to the same family"
   - *Example*: "Each family member needs a valid passport for travel."
-- **`en:grandchildren:noun`** in `a0_a1/family.json`:
+- **`en:grandchildren:noun`** in `a1/family.json`:
   - *Definition*: "the children of one's son or daughter"
   - *Example*: "The grandparents invited all their grandchildren for dinner."
-- **`en:relative:noun`** in `a0_a1/family.json`:
+- **`en:relative:noun`** in `a1/family.json`:
   - *Definition*: "a person connected by blood or marriage"
   - *Example*: "Many of our relatives gathered to celebrate our arrival."
-- **`en:twin:noun`** in `a0_a1/family.json`:
+- **`en:twin:noun`** in `a1/family.json`:
   - *Definition*: "one of two children born at the same birth"
   - *Example*: "She gave birth to healthy twin boys last week."
-- **`en:boyfriend:noun`** in `a0_a1/family.json`:
+- **`en:boyfriend:noun`** in `a1/family.json`:
   - *Definition*: "a male romantic partner in a relationship"
   - *Example*: "She walked in the park with her boyfriend."
-- **`en:girlfriend:noun`** in `a0_a1/family.json`:
+- **`en:girlfriend:noun`** in `a1/family.json`:
   - *Definition*: "a female romantic partner in a relationship"
   - *Example*: "He gave his girlfriend a pretty flower."
-- **`en:partner:noun`** in `a0_a1/family.json`:
+- **`en:partner:noun`** in `a1/family.json`:
   - *Definition*: "a person with whom one shares a relationship or task"
   - *Example*: "Work with your partner on this activity."
-- **`en:shy:adjective`** in `a0_a1/feelings.json`:
+- **`en:shy:adjective`** in `a1/feelings.json`:
   - *Definition*: "feeling nervous around other people"
   - *Example*: "The shy child hid behind mother."
-- **`en:nervous:adjective`** in `a0_a1/feelings.json`:
+- **`en:nervous:adjective`** in `a1/feelings.json`:
   - *Definition*: "easily agitated or worried before test"
   - *Example*: "She felt nervous before exam started."
-- **`en:calm:adjective`** in `a0_a1/feelings.json`:
+- **`en:calm:adjective`** in `a1/feelings.json`:
   - *Definition*: "not showing excitement or anger"
   - *Example*: "Keep calm during the class test."
-- **`en:relaxed:adjective`** in `a0_a1/feelings.json`:
+- **`en:relaxed:adjective`** in `a1/feelings.json`:
   - *Definition*: "free from tension and anxiety"
   - *Example*: "He felt relaxed on a sunny beach."
-- **`en:proud:adjective`** in `a0_a1/feelings.json`:
+- **`en:proud:adjective`** in `a1/feelings.json`:
   - *Definition*: "feeling deep pleasure for achievements"
   - *Example*: "His parents were proud of him."
-- **`en:love:noun`** in `a0_a1/feelings.json`:
+- **`en:love:noun`** in `a1/feelings.json`:
   - *Definition*: "a strong feeling of affection and care"
   - *Example*: "She felt love for her family."
-- **`en:hate:adjective`** in `a0_a1/feelings.json`:
+- **`en:hate:adjective`** in `a1/feelings.json`:
   - *Definition*: "feeling strong dislike for something"
   - *Example*: "He expressed hate for cold rain."
-- **`en:hungry:adjective`** in `a0_a1/feelings.json`:
+- **`en:hungry:adjective`** in `a1/feelings.json`:
   - *Definition*: "needing or wanting food to eat"
   - *Example*: "The hungry boy ate two apples."
-- **`en:thirsty:adjective`** in `a0_a1/feelings.json`:
+- **`en:thirsty:adjective`** in `a1/feelings.json`:
   - *Definition*: "needing or wanting liquid to drink"
   - *Example*: "I am thirsty after running fast."
-- **`en:worried:adjective`** in `a0_a1/feelings.json`:
+- **`en:worried:adjective`** in `a1/feelings.json`:
   - *Definition*: "feeling anxious about possible problems"
   - *Example*: "Mother was worried about late bus."
-- **`en:bored:adjective`** in `a0_a1/feelings.json`:
+- **`en:bored:adjective`** in `a1/feelings.json`:
   - *Definition*: "feeling weary from lack of interest"
   - *Example*: "The bored student looked out window."
-- **`en:sleepy:adjective`** in `a0_a1/feelings.json`:
+- **`en:sleepy:adjective`** in `a1/feelings.json`:
   - *Definition*: "ready to fall asleep rest eyes"
   - *Example*: "The sleepy baby closed her eyes."
-- **`en:confused:adjective`** in `a0_a1/feelings.json`:
+- **`en:confused:adjective`** in `a1/feelings.json`:
   - *Definition*: "unable to think clearly about thing"
   - *Example*: "He looked confused by hard question."
-- **`en:feel:adjective`** in `a0_a1/feelings.json`:
+- **`en:feel:adjective`** in `a1/feelings.json`:
   - *Definition*: "experiencing an emotion or sensation"
   - *Example*: "I feel happy today friend."
-- **`en:feeling:adjective`** in `a0_a1/feelings.json`:
+- **`en:feeling:adjective`** in `a1/feelings.json`:
   - *Definition*: "an emotional state or reaction"
   - *Example*: "Joy is a wonderful feeling."
-- **`en:in-love:adjective`** in `a0_a1/feelings.json`:
+- **`en:in-love:adjective`** in `a1/feelings.json`:
   - *Definition*: "feeling strong romantic affection"
   - *Example*: "They are in love together."
-- **`en:glad:adjective`** in `a0_a1/feelings.json`:
+- **`en:glad:adjective`** in `a1/feelings.json`:
   - *Definition*: "feeling pleased and happy"
   - *Example*: "I am glad you came today."
-- **`en:mood:adjective`** in `a0_a1/feelings.json`:
+- **`en:mood:adjective`** in `a1/feelings.json`:
   - *Definition*: "a temporary state of mind feeling"
   - *Example*: "She is in a good mood."
-- **`en:cook:noun`** in `a0_a1/food_drink.json`:
+- **`en:cook:noun`** in `a1/food_drink.json`:
   - *Definition*: "a person who prepares food as job"
   - *Example*: "The cook made fresh soup."
-- **`en:waiter:noun`** in `a0_a1/food_drink.json`:
+- **`en:waiter:noun`** in `a1/food_drink.json`:
   - *Definition*: "a man serving food in restaurant"
   - *Example*: "The waiter brought our plates."
-- **`en:ice:noun`** in `a0_a1/food_drink.json`:
+- **`en:ice:noun`** in `a1/food_drink.json`:
   - *Definition*: "frozen solid water that is cold"
   - *Example*: "Put ice in my glass of water."
-- **`en:cake:noun`** in `a0_a1/food_drink.json`:
+- **`en:cake:noun`** in `a1/food_drink.json`:
   - *Definition*: "a sweet baked dessert from flour"
   - *Example*: "We ate chocolate cake at party."
-- **`en:water:noun`** in `a0_a1/food_drink.json`:
+- **`en:water:noun`** in `a1/food_drink.json`:
   - *Definition*: "a clear liquid essential for life"
   - *Example*: "Drink fresh water every morning."
-- **`en:salt:noun`** in `a0_a1/food_drink.json`:
+- **`en:salt:noun`** in `a1/food_drink.json`:
   - *Definition*: "white mineral used to flavor food"
   - *Example*: "Add salt to your soup."
-- **`en:orange:noun`** in `a0_a1/food_drink.json`:
+- **`en:orange:noun`** in `a1/food_drink.json`:
   - *Definition*: "a round citrus fruit with orange skin"
   - *Example*: "She peeled a sweet orange."
-- **`en:food:noun`** in `a0_a1/food_drink.json`:
+- **`en:food:noun`** in `a1/food_drink.json`:
   - *Definition*: "things that people and animals eat"
   - *Example*: "Fresh food keeps you healthy."
-- **`en:bill:noun`** in `a0_a1/food_drink.json`:
+- **`en:bill:noun`** in `a1/food_drink.json`:
   - *Definition*: "a paper showing cost of meal"
   - *Example*: "Pay the restaurant bill now."
-- **`en:order:noun`** in `a0_a1/food_drink.json`:
+- **`en:order:noun`** in `a1/food_drink.json`:
   - *Definition*: "a request for food in restaurant"
   - *Example*: "The waiter took our order."
-- **`en:drink:noun`** in `a0_a1/food_drink.json`:
+- **`en:drink:noun`** in `a1/food_drink.json`:
   - *Definition*: "a liquid that you swallow for thirst"
   - *Example*: "He ordered a cold drink."
-- **`en:drank:noun`** in `a0_a1/food_drink.json`:
+- **`en:drank:noun`** in `a1/food_drink.json`:
   - *Definition*: "past form of drink"
   - *Example*: "He drank cold water after run."
-- **`en:eaten:noun`** in `a0_a1/food_drink.json`:
+- **`en:eaten:noun`** in `a1/food_drink.json`:
   - *Definition*: "past participle form of eat"
   - *Example*: "We have eaten all our dinner."
-- **`en:breakfast:noun`** in `a0_a1/food_drink.json`:
+- **`en:breakfast:noun`** in `a1/food_drink.json`:
   - *Definition*: "the first meal of the day"
   - *Example*: "We eat eggs for breakfast."
-- **`en:lunch:noun`** in `a0_a1/food_drink.json`:
+- **`en:lunch:noun`** in `a1/food_drink.json`:
   - *Definition*: "the middle meal of the day"
   - *Example*: "I eat a sandwich for lunch."
-- **`en:dinner:noun`** in `a0_a1/food_drink.json`:
+- **`en:dinner:noun`** in `a1/food_drink.json`:
   - *Definition*: "the main evening meal of the day"
   - *Example*: "The family cooked dinner together."
-- **`en:meal:noun`** in `a0_a1/food_drink.json`:
+- **`en:meal:noun`** in `a1/food_drink.json`:
   - *Definition*: "food eaten at a specific time"
   - *Example*: "Enjoy your healthy meal today."
-- **`en:snack:noun`** in `a0_a1/food_drink.json`:
+- **`en:snack:noun`** in `a1/food_drink.json`:
   - *Definition*: "a small amount of food between meals"
   - *Example*: "Eat an apple as a snack."
-- **`en:bread:noun`** in `a0_a1/food_drink.json`:
+- **`en:bread:noun`** in `a1/food_drink.json`:
   - *Definition*: "a baked food made from flour"
   - *Example*: "Eat bread with fresh butter."
-- **`en:butter:noun`** in `a0_a1/food_drink.json`:
+- **`en:butter:noun`** in `a1/food_drink.json`:
   - *Definition*: "a yellow fat made from milk"
   - *Example*: "Spread butter on your bread."
-- **`en:cheese:noun`** in `a0_a1/food_drink.json`:
+- **`en:cheese:noun`** in `a1/food_drink.json`:
   - *Definition*: "a solid food made from milk"
   - *Example*: "A mouse ate yellow cheese."
-- **`en:egg:noun`** in `a0_a1/food_drink.json`:
+- **`en:egg:noun`** in `a1/food_drink.json`:
   - *Definition*: "an oval food laid by farm hens"
   - *Example*: "She fried an egg for breakfast."
-- **`en:eggs:noun`** in `a0_a1/food_drink.json`:
+- **`en:eggs:noun`** in `a1/food_drink.json`:
   - *Definition*: "oval food laid by farm hens"
   - *Example*: "We fried two eggs for breakfast."
-- **`en:milk:noun`** in `a0_a1/food_drink.json`:
+- **`en:milk:noun`** in `a1/food_drink.json`:
   - *Definition*: "white liquid produced by cows"
   - *Example*: "Cats love to drink warm milk."
-- **`en:rice:noun`** in `a0_a1/food_drink.json`:
+- **`en:rice:noun`** in `a1/food_drink.json`:
   - *Definition*: "small white cooked plant grains"
   - *Example*: "They eat rice every single day."
-- **`en:pasta:noun`** in `a0_a1/food_drink.json`:
+- **`en:pasta:noun`** in `a1/food_drink.json`:
   - *Definition*: "Italian food made from dough"
   - *Example*: "She cooked pasta with tomato."
-- **`en:soup:noun`** in `a0_a1/food_drink.json`:
+- **`en:soup:noun`** in `a1/food_drink.json`:
   - *Definition*: "hot liquid food cooked with vegetables"
   - *Example*: "Drink hot vegetable soup today."
-- **`en:salad:noun`** in `a0_a1/food_drink.json`:
+- **`en:salad:noun`** in `a1/food_drink.json`:
   - *Definition*: "a dish of raw green vegetables"
   - *Example*: "Eat fresh salad with dinner."
-- **`en:sandwich:noun`** in `a0_a1/food_drink.json`:
+- **`en:sandwich:noun`** in `a1/food_drink.json`:
   - *Definition*: "two bread slices with filling"
   - *Example*: "She made a cheese sandwich."
-- **`en:meat:noun`** in `a0_a1/food_drink.json`:
+- **`en:meat:noun`** in `a1/food_drink.json`:
   - *Definition*: "flesh of animals eaten as food"
   - *Example*: "They cooked fresh meat today."
-- **`en:beef:noun`** in `a0_a1/food_drink.json`:
+- **`en:beef:noun`** in `a1/food_drink.json`:
   - *Definition*: "meat from a cow used as food"
   - *Example*: "He cooked beef for lunch."
-- **`en:pork:noun`** in `a0_a1/food_drink.json`:
+- **`en:pork:noun`** in `a1/food_drink.json`:
   - *Definition*: "meat from a pig used as food"
   - *Example*: "Roast pork was served at dinner."
-- **`en:fruit:noun`** in `a0_a1/food_drink.json`:
+- **`en:fruit:noun`** in `a1/food_drink.json`:
   - *Definition*: "sweet edible part of a plant"
   - *Example*: "Fresh fruit is good for health."
-- **`en:apple:noun`** in `a0_a1/food_drink.json`:
+- **`en:apple:noun`** in `a1/food_drink.json`:
   - *Definition*: "a round firm fruit with red skin"
   - *Example*: "She ate a sweet red apple."
-- **`en:banana:noun`** in `a0_a1/food_drink.json`:
+- **`en:banana:noun`** in `a1/food_drink.json`:
   - *Definition*: "a long curved yellow fruit"
   - *Example*: "Monkeys love to eat bananas."
-- **`en:lemon:noun`** in `a0_a1/food_drink.json`:
+- **`en:lemon:noun`** in `a1/food_drink.json`:
   - *Definition*: "a sour yellow citrus fruit"
   - *Example*: "Squeeze a lemon into warm water."
-- **`en:grape:noun`** in `a0_a1/food_drink.json`:
+- **`en:grape:noun`** in `a1/food_drink.json`:
   - *Definition*: "a small sweet round fruit"
   - *Example*: "She ate a sweet red grape."
-- **`en:strawberry:noun`** in `a0_a1/food_drink.json`:
+- **`en:strawberry:noun`** in `a1/food_drink.json`:
   - *Definition*: "a small red sweet fruit with seeds"
   - *Example*: "I love fresh strawberry ice cream."
-- **`en:vegetable:noun`** in `a0_a1/food_drink.json`:
+- **`en:vegetable:noun`** in `a1/food_drink.json`:
   - *Definition*: "a plant grown to eat as food"
   - *Example*: "Eat green vegetables every day."
-- **`en:vegetables:noun`** in `a0_a1/food_drink.json`:
+- **`en:vegetables:noun`** in `a1/food_drink.json`:
   - *Definition*: "plants used as food in meals"
   - *Example*: "Eat fresh vegetables every day."
-- **`en:potato:noun`** in `a0_a1/food_drink.json`:
+- **`en:potato:noun`** in `a1/food_drink.json`:
   - *Definition*: "a round starchy root vegetable"
   - *Example*: "He baked a hot potato."
-- **`en:tomato:noun`** in `a0_a1/food_drink.json`:
+- **`en:tomato:noun`** in `a1/food_drink.json`:
   - *Definition*: "a soft red round salad fruit"
   - *Example*: "Cut a red tomato for salad."
-- **`en:onion:noun`** in `a0_a1/food_drink.json`:
+- **`en:onion:noun`** in `a1/food_drink.json`:
   - *Definition*: "a sharp bulb vegetable used cooking"
   - *Example*: "Chop an onion for the soup."
-- **`en:carrot:noun`** in `a0_a1/food_drink.json`:
+- **`en:carrot:noun`** in `a1/food_drink.json`:
   - *Definition*: "an orange root vegetable"
   - *Example*: "Rabbits love to eat carrots."
-- **`en:sugar:noun`** in `a0_a1/food_drink.json`:
+- **`en:sugar:noun`** in `a1/food_drink.json`:
   - *Definition*: "a sweet substance from plants"
   - *Example*: "Put sugar in your hot tea."
-- **`en:pepper:noun`** in `a0_a1/food_drink.json`:
+- **`en:pepper:noun`** in `a1/food_drink.json`:
   - *Definition*: "a hot spice or hollow vegetable"
   - *Example*: "Add black pepper to your soup."
-- **`en:oil:noun`** in `a0_a1/food_drink.json`:
+- **`en:oil:noun`** in `a1/food_drink.json`:
   - *Definition*: "a liquid fat used in cooking"
   - *Example*: "Pour oil into the frying pan."
-- **`en:juice:noun`** in `a0_a1/food_drink.json`:
+- **`en:juice:noun`** in `a1/food_drink.json`:
   - *Definition*: "liquid pressed from fresh fruit"
   - *Example*: "I want sweet orange juice."
-- **`en:tea:noun`** in `a0_a1/food_drink.json`:
+- **`en:tea:noun`** in `a1/food_drink.json`:
   - *Definition*: "a hot drink made from dried leaves"
   - *Example*: "She drinks hot tea with sugar."
-- **`en:coffee:noun`** in `a0_a1/food_drink.json`:
+- **`en:coffee:noun`** in `a1/food_drink.json`:
   - *Definition*: "a dark hot drink made from roasted beans"
   - *Example*: "He drinks black coffee at work."
-- **`en:wine:noun`** in `a0_a1/food_drink.json`:
+- **`en:wine:noun`** in `a1/food_drink.json`:
   - *Definition*: "an alcoholic grape drink"
   - *Example*: "She poured a glass of wine."
-- **`en:beer:noun`** in `a0_a1/food_drink.json`:
+- **`en:beer:noun`** in `a1/food_drink.json`:
   - *Definition*: "an alcoholic malt drink"
   - *Example*: "He drank cold beer with dinner."
-- **`en:biscuit:noun`** in `a0_a1/food_drink.json`:
+- **`en:biscuit:noun`** in `a1/food_drink.json`:
   - *Definition*: "a small crisp baked cake"
   - *Example*: "She ate a sweet biscuit."
-- **`en:cookie:noun`** in `a0_a1/food_drink.json`:
+- **`en:cookie:noun`** in `a1/food_drink.json`:
   - *Definition*: "a small flat sweet cake"
   - *Example*: "He bought a chocolate cookie."
-- **`en:chocolate:noun`** in `a0_a1/food_drink.json`:
+- **`en:chocolate:noun`** in `a1/food_drink.json`:
   - *Definition*: "a sweet brown cacao treat"
   - *Example*: "I love sweet dark chocolate."
-- **`en:cream:noun`** in `a0_a1/food_drink.json`:
+- **`en:cream:noun`** in `a1/food_drink.json`:
   - *Definition*: "the thick fatty part of milk"
   - *Example*: "Add cream to your hot coffee."
-- **`en:delicious:noun`** in `a0_a1/food_drink.json`:
+- **`en:delicious:noun`** in `a1/food_drink.json`:
   - *Definition*: "having a very pleasing taste"
   - *Example*: "This hot meal is delicious."
-- **`en:tasty:noun`** in `a0_a1/food_drink.json`:
+- **`en:tasty:noun`** in `a1/food_drink.json`:
   - *Definition*: "having a good savory flavor"
   - *Example*: "This dinner meal is very tasty."
-- **`en:sweet:noun`** in `a0_a1/food_drink.json`:
+- **`en:sweet:noun`** in `a1/food_drink.json`:
   - *Definition*: "a small piece of sugary candy"
   - *Example*: "The child ate a sweet."
-- **`en:salty:noun`** in `a0_a1/food_drink.json`:
+- **`en:salty:noun`** in `a1/food_drink.json`:
   - *Definition*: "tasting strongly of salt"
   - *Example*: "These chips taste very salty."
-- **`en:sour:noun`** in `a0_a1/food_drink.json`:
+- **`en:sour:noun`** in `a1/food_drink.json`:
   - *Definition*: "tasting like lemon or vinegar"
   - *Example*: "This green apple is sour."
-- **`en:spicy:noun`** in `a0_a1/food_drink.json`:
+- **`en:spicy:noun`** in `a1/food_drink.json`:
   - *Definition*: "having a hot strong flavor"
   - *Example*: "Indian curry can be spicy."
-- **`en:restaurant:noun`** in `a0_a1/food_drink.json`:
+- **`en:restaurant:noun`** in `a1/food_drink.json`:
   - *Definition*: "a place where meals are bought"
   - *Example*: "We ate at a nice restaurant."
-- **`en:menu:noun`** in `a0_a1/food_drink.json`:
+- **`en:menu:noun`** in `a1/food_drink.json`:
   - *Definition*: "a list of food available in restaurant"
   - *Example*: "Read menu before ordering food."
-- **`en:recipe:noun`** in `a0_a1/food_drink.json`:
+- **`en:recipe:noun`** in `a1/food_drink.json`:
   - *Definition*: "instructions for cooking a meal"
   - *Example*: "Read the cake recipe first."
-- **`en:soda:noun`** in `a0_a1/food_drink.json`:
+- **`en:soda:noun`** in `a1/food_drink.json`:
   - *Definition*: "a sweet fizzy cold drink"
   - *Example*: "He drank a cold soda."
-- **`en:pizza:noun`** in `a0_a1/food_drink.json`:
+- **`en:pizza:noun`** in `a1/food_drink.json`:
   - *Definition*: "baked dough with cheese on top"
   - *Example*: "They ordered hot cheese pizza."
-- **`en:ice-cream:noun`** in `a0_a1/food_drink.json`:
+- **`en:ice-cream:noun`** in `a1/food_drink.json`:
   - *Definition*: "a frozen sweet milk dessert"
   - *Example*: "Eat cold ice cream in summer."
-- **`en:garlic:noun`** in `a0_a1/food_drink.json`:
+- **`en:garlic:noun`** in `a1/food_drink.json`:
   - *Definition*: "a pungent bulb used to flavor food"
   - *Example*: "Add garlic to pasta sauce."
-- **`en:cucumber:noun`** in `a0_a1/food_drink.json`:
+- **`en:cucumber:noun`** in `a1/food_drink.json`:
   - *Definition*: "a long green salad vegetable"
   - *Example*: "Slice a cucumber for salad."
-- **`en:chips-fries:noun`** in `a0_a1/food_drink.json`:
+- **`en:chips-fries:noun`** in `a1/food_drink.json`:
   - *Definition*: "fried long pieces of potato"
   - *Example*: "We ate burger with hot fries."
-- **`en:coke:noun`** in `a0_a1/food_drink.json`:
+- **`en:coke:noun`** in `a1/food_drink.json`:
   - *Definition*: "a sweet dark carbonated drink"
   - *Example*: "He drank cold coke with lunch."
-- **`en:hamburger:noun`** in `a0_a1/food_drink.json`:
+- **`en:hamburger:noun`** in `a1/food_drink.json`:
   - *Definition*: "a round patty of beef in bun"
   - *Example*: "She ordered a hot beef hamburger."
-- **`en:yogurt:noun`** in `a0_a1/food_drink.json`:
+- **`en:yogurt:noun`** in `a1/food_drink.json`:
   - *Definition*: "a semi-solid sourish food prepared from milk fermented by bacteria"
   - *Example*: "I eat fresh Greek yogurt with fruit for breakfast."
-- **`en:bar:noun`** in `a0_a1/food_drink.json`:
+- **`en:bar:noun`** in `a1/food_drink.json`:
   - *Definition*: "an establishment where drinks and light snacks are served"
   - *Example*: "We sat at the hotel bar and ordered drinks."
-- **`en:burger:noun`** in `a0_a1/food_drink.json`:
+- **`en:burger:noun`** in `a1/food_drink.json`:
   - *Definition*: "a cooked patty of meat or vegetables inside a split bun"
   - *Example*: "I ordered a cheese burger for lunch at the airport café."
-- **`en:chips:noun`** in `a0_a1/food_drink.json`:
+- **`en:chips:noun`** in `a1/food_drink.json`:
   - *Definition*: "long hot pieces of fried potato served as a snack or side"
   - *Example*: "He ordered fish and chips at the seaside restaurant."
-- **`en:cola:noun`** in `a0_a1/food_drink.json`:
+- **`en:cola:noun`** in `a1/food_drink.json`:
   - *Definition*: "a sweet dark carbonated soft drink"
   - *Example*: "Can I have a cold glass of cola with ice?"
-- **`en:honey:noun`** in `a0_a1/food_drink.json`:
+- **`en:honey:noun`** in `a1/food_drink.json`:
   - *Definition*: "a sweet sticky fluid produced by bees from floral nectar"
   - *Example*: "She added fresh honey to her morning herbal tea."
-- **`en:no-meat:phrase`** in `a0_a1/food_drink.json`:
+- **`en:no-meat:phrase`** in `a1/food_drink.json`:
   - *Definition*: "specifying a dish or dietary order prepared without meat"
   - *Example*: "I requested a dish with no meat for my lunch."
-- **`en:no-sugar:phrase`** in `a0_a1/food_drink.json`:
+- **`en:no-sugar:phrase`** in `a1/food_drink.json`:
   - *Definition*: "specifying a beverage or dish prepared without sugar"
   - *Example*: "Please serve my iced coffee with no sugar."
-- **`en:noodles:noun`** in `a0_a1/food_drink.json`:
+- **`en:noodles:noun`** in `a1/food_drink.json`:
   - *Definition*: "long thin strips of pasta dough boiled in soup or stir-fried"
   - *Example*: "We enjoyed a hot bowl of noodle soup after our flight."
-- **`en:soft-drink:noun`** in `a0_a1/food_drink.json`:
+- **`en:soft-drink:noun`** in `a1/food_drink.json`:
   - *Definition*: "a non-alcoholic carbonated beverage"
   - *Example*: "The meal deal includes a burger and a soft drink."
-- **`en:sparkling-water:noun`** in `a0_a1/food_drink.json`:
+- **`en:sparkling-water:noun`** in `a1/food_drink.json`:
   - *Definition*: "drinking water infused with carbon dioxide gas bubbles"
   - *Example*: "Could you bring us a bottle of cold sparkling water?"
-- **`en:still-water:noun`** in `a0_a1/food_drink.json`:
+- **`en:still-water:noun`** in `a1/food_drink.json`:
   - *Definition*: "drinking water that is not carbonated"
   - *Example*: "I prefer still water rather than sparkling water with meals."
-- **`en:to-go:phrase`** in `a0_a1/food_drink.json`:
+- **`en:to-go:phrase`** in `a1/food_drink.json`:
   - *Definition*: "packaged for takeaway consumption away from the café or restaurant"
   - *Example*: "I would like two black coffees to go, please."
-- **`en:fresh:adjective`** in `a0_a1/food_drink.json`:
+- **`en:fresh:adjective`** in `a1/food_drink.json`:
   - *Definition*: "recently made or gathered; not stale"
   - *Example*: "We bought fresh bread from the bakery."
-- **`en:cereal:noun`** in `a0_a1/food_drink.json`:
+- **`en:cereal:noun`** in `a1/food_drink.json`:
   - *Definition*: "a breakfast food made from grain served with milk"
   - *Example*: "Eat a bowl of cereal in the morning."
-- **`en:flour:noun`** in `a0_a1/food_drink.json`:
+- **`en:flour:noun`** in `a1/food_drink.json`:
   - *Definition*: "a powder made by grinding grain, used in baking"
   - *Example*: "Mix flour and milk to make dough."
-- **`en:far:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:far:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of near"
   - *Example*: "His house is far away."
-- **`en:thin:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:thin:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of thick"
   - *Example*: "A thin paper lay on desk."
-- **`en:cheap:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:cheap:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of expensive"
   - *Example*: "We bought cheap apples."
-- **`en:expensive:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:expensive:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of cheap"
   - *Example*: "That coat is expensive."
-- **`en:near:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:near:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of far"
   - *Example*: "The park is near school."
-- **`en:modern:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:modern:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of ancient"
   - *Example*: "They live in a modern flat."
-- **`en:ancient:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:ancient:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of modern"
   - *Example*: "We saw an ancient city."
-- **`en:public:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:public:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of private"
   - *Example*: "This is a public park."
-- **`en:private:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:private:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of public"
   - *Example*: "Keep your private key safe."
-- **`en:flat:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:flat:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "having a smooth level surface"
   - *Example*: "The land was completely flat."
-- **`en:soft:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:soft:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of hard"
   - *Example*: "The pillow is soft."
-- **`en:tiny:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:tiny:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "extremely small in size"
   - *Example*: "A tiny bug crawled on the wall."
-- **`en:huge:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:huge:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "extremely large in size"
   - *Example*: "We saw a huge elephant."
-- **`en:wide:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:wide:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of narrow"
   - *Example*: "A wide river flows here."
-- **`en:narrow:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:narrow:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of wide"
   - *Example*: "Walk down a narrow street."
-- **`en:thick:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:thick:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of thin"
   - *Example*: "He wore a thick coat."
-- **`en:quick:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:quick:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of slow"
   - *Example*: "Take a quick shower now."
-- **`en:shut:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:shut:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of open"
   - *Example*: "The shop is shut now."
-- **`en:locked:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:locked:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "secured with a key lock"
   - *Example*: "The front door is locked."
-- **`en:complicated:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:complicated:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of simple"
   - *Example*: "This math rule is complicated."
-- **`en:silent:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:silent:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of noisy"
   - *Example*: "The forest was dark and silent."
-- **`en:bright:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:bright:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "giving off much light"
   - *Example*: "A bright sun shines today."
-- **`en:rough:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:rough:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of smooth"
   - *Example*: "The rock felt rough."
-- **`en:smooth:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:smooth:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of rough"
   - *Example*: "The table top feels smooth."
-- **`en:wet:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:wet:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of dry"
   - *Example*: "His coat got wet in rain."
-- **`en:dry:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:dry:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of wet"
   - *Example*: "Put on dry clothes."
-- **`en:close:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:close:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "near in distance or time"
   - *Example*: "My friend lives close by."
-- **`en:correct:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:correct:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of incorrect"
   - *Example*: "Her answer was correct."
-- **`en:incorrect:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:incorrect:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of correct"
   - *Example*: "That math sum is incorrect."
-- **`en:alive:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:alive:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of dead"
   - *Example*: "The green plant is alive."
-- **`en:dead:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:dead:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "the opposite of alive"
   - *Example*: "The dry leaf is dead."
-- **`en:curved:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:curved:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "having a rounded shape"
   - *Example*: "A curved road goes up."
-- **`en:round:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:round:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "shaped like a circle"
   - *Example*: "The ball is completely round."
-- **`en:square:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:square:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "shaped with four equal sides"
   - *Example*: "He bought a square table."
-- **`en:another:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:another:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "one more of same kind"
   - *Example*: "Give me another red pen."
-- **`en:each:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:each:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "every single one in a group"
   - *Example*: "Each student received a book."
-- **`en:real:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:real:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "actually existing and true"
   - *Example*: "Is that a real dog?"
-- **`en:ready:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:ready:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "prepared for immediate action"
   - *Example*: "We are ready for the test."
-- **`en:extra:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:extra:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "more than usual or necessary amount"
   - *Example*: "He asked for an extra key."
-- **`en:great:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:great:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "very good or remarkable in quality"
   - *Example*: "We had a great time today."
-- **`en:previous:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:previous:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "happening or existing before now"
   - *Example*: "I saw him on previous day."
-- **`en:usual:adjective`** in `a0_a1/general_adjectives.json`:
+- **`en:usual:adjective`** in `a1/general_adjectives.json`:
   - *Definition*: "happening or done most of time"
   - *Example*: "He sat in his usual chair."
-- **`en:country:noun`** in `a0_a1/geography.json`:
+- **`en:country:noun`** in `a1/geography.json`:
   - *Definition*: "a nation with its own land and government"
   - *Example*: "Spain is a warm country."
-- **`en:america:noun`** in `a0_a1/geography.json`:
+- **`en:america:noun`** in `a1/geography.json`:
   - *Definition*: "a country in North America"
   - *Example*: "They visited America last summer."
-- **`en:england:noun`** in `a0_a1/geography.json`:
+- **`en:england:noun`** in `a1/geography.json`:
   - *Definition*: "a country in the United Kingdom"
   - *Example*: "London is located in England."
-- **`en:capital:noun`** in `a0_a1/geography.json`:
+- **`en:capital:noun`** in `a1/geography.json`:
   - *Definition*: "the most important city of country"
   - *Example*: "London is the capital city."
-- **`en:continent:noun`** in `a0_a1/geography.json`:
+- **`en:continent:noun`** in `a1/geography.json`:
   - *Definition*: "one of main large land masses earth"
   - *Example*: "Asia is a huge continent."
-- **`en:europe:noun`** in `a0_a1/geography.json`:
+- **`en:europe:noun`** in `a1/geography.json`:
   - *Definition*: "a continent north of Africa"
   - *Example*: "France is located in Europe."
-- **`en:asia:noun`** in `a0_a1/geography.json`:
+- **`en:asia:noun`** in `a1/geography.json`:
   - *Definition*: "the largest continent on earth"
   - *Example*: "China is located in Asia."
-- **`en:africa:noun`** in `a0_a1/geography.json`:
+- **`en:africa:noun`** in `a1/geography.json`:
   - *Definition*: "a large continent south of Europe"
   - *Example*: "Egypt is located in Africa."
-- **`en:australia:noun`** in `a0_a1/geography.json`:
+- **`en:australia:noun`** in `a1/geography.json`:
   - *Definition*: "an island continent in southern hemisphere"
   - *Example*: "Kangaroos live in Australia."
-- **`en:scotland:noun`** in `a0_a1/geography.json`:
+- **`en:scotland:noun`** in `a1/geography.json`:
   - *Definition*: "a country north of England"
   - *Example*: "Edinburgh is in Scotland."
-- **`en:wales:noun`** in `a0_a1/geography.json`:
+- **`en:wales:noun`** in `a1/geography.json`:
   - *Definition*: "a country west of England"
   - *Example*: "Cardiff is located in Wales."
-- **`en:ireland:noun`** in `a0_a1/geography.json`:
+- **`en:ireland:noun`** in `a1/geography.json`:
   - *Definition*: "an island country in western Europe"
   - *Example*: "Dublin is capital of Ireland."
-- **`en:france:noun`** in `a0_a1/geography.json`:
+- **`en:france:noun`** in `a1/geography.json`:
   - *Definition*: "a country in western Europe"
   - *Example*: "Paris is capital of France."
-- **`en:germany:noun`** in `a0_a1/geography.json`:
+- **`en:germany:noun`** in `a1/geography.json`:
   - *Definition*: "a country in central Europe"
   - *Example*: "Berlin is capital of Germany."
-- **`en:spain:noun`** in `a0_a1/geography.json`:
+- **`en:spain:noun`** in `a1/geography.json`:
   - *Definition*: "a sunny country in southern Europe"
   - *Example*: "Madrid is capital of Spain."
-- **`en:italy:noun`** in `a0_a1/geography.json`:
+- **`en:italy:noun`** in `a1/geography.json`:
   - *Definition*: "a country in southern Europe"
   - *Example*: "Rome is capital of Italy."
-- **`en:portugal:noun`** in `a0_a1/geography.json`:
+- **`en:portugal:noun`** in `a1/geography.json`:
   - *Definition*: "a country west of Spain"
   - *Example*: "Lisbon is capital of Portugal."
-- **`en:russia:noun`** in `a0_a1/geography.json`:
+- **`en:russia:noun`** in `a1/geography.json`:
   - *Definition*: "a very large northern country"
   - *Example*: "Moscow is capital of Russia."
-- **`en:china:noun`** in `a0_a1/geography.json`:
+- **`en:china:noun`** in `a1/geography.json`:
   - *Definition*: "a large country in East Asia"
   - *Example*: "Beijing is capital of China."
-- **`en:japan:noun`** in `a0_a1/geography.json`:
+- **`en:japan:noun`** in `a1/geography.json`:
   - *Definition*: "an island country in East Asia"
   - *Example*: "Tokyo is capital of Japan."
-- **`en:india:noun`** in `a0_a1/geography.json`:
+- **`en:india:noun`** in `a1/geography.json`:
   - *Definition*: "a large country in South Asia"
   - *Example*: "Delhi is located in India."
-- **`en:canada:noun`** in `a0_a1/geography.json`:
+- **`en:canada:noun`** in `a1/geography.json`:
   - *Definition*: "a large country north of America"
   - *Example*: "Toronto is located in Canada."
-- **`en:mexico:noun`** in `a0_a1/geography.json`:
+- **`en:mexico:noun`** in `a1/geography.json`:
   - *Definition*: "a country south of United States"
   - *Example*: "They visited Mexico in winter."
-- **`en:brazil:noun`** in `a0_a1/geography.json`:
+- **`en:brazil:noun`** in `a1/geography.json`:
   - *Definition*: "a large country in South America"
   - *Example*: "The Amazon is in Brazil."
-- **`en:egypt:noun`** in `a0_a1/geography.json`:
+- **`en:egypt:noun`** in `a1/geography.json`:
   - *Definition*: "a country in North Africa"
   - *Example*: "Pyramids stand in Egypt."
-- **`en:city:noun`** in `a0_a1/geography.json`:
+- **`en:city:noun`** in `a1/geography.json`:
   - *Definition*: "a large town with many buildings and streets"
   - *Example*: "Paris is a famous city."
-- **`en:border:noun`** in `a0_a1/geography.json`:
+- **`en:border:noun`** in `a1/geography.json`:
   - *Definition*: "a line dividing two countries"
   - *Example*: "Cross the border into new country."
-- **`en:flag:noun`** in `a0_a1/geography.json`:
+- **`en:flag:noun`** in `a1/geography.json`:
   - *Definition*: "a cloth banner with national symbol"
   - *Example*: "The national flag flew high."
-- **`en:field:noun`** in `a0_a1/geography.json`:
+- **`en:field:noun`** in `a1/geography.json`:
   - *Definition*: "an open area of land used for crops or pasture"
   - *Example*: "Green fields surround the quiet suburban village."
-- **`en:ground:noun`** in `a0_a1/geography.json`:
+- **`en:ground:noun`** in `a1/geography.json`:
   - *Definition*: "the solid surface of the earth under our feet"
   - *Example*: "Rain made the grassy ground soft and wet."
-- **`en:room:noun`** in `a0_a1/house_furniture.json`:
+- **`en:room:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a divided space inside a building"
   - *Example*: "My room has a big bed."
-- **`en:wall:noun`** in `a0_a1/house_furniture.json`:
+- **`en:wall:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a vertical side of a room"
   - *Example*: "A picture hangs on the wall."
-- **`en:clean:noun`** in `a0_a1/house_furniture.json`:
+- **`en:clean:noun`** in `a1/house_furniture.json`:
   - *Definition*: "the state of being free dirt"
   - *Example*: "Keep your house clean always."
-- **`en:house:noun`** in `a0_a1/house_furniture.json`:
+- **`en:house:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a building where a family lives"
   - *Example*: "We live in a white house."
-- **`en:home:noun`** in `a0_a1/house_furniture.json`:
+- **`en:home:noun`** in `a1/house_furniture.json`:
   - *Definition*: "the place where a person lives"
   - *Example*: "It feels nice to be home."
-- **`en:flat:noun`** in `a0_a1/house_furniture.json`:
+- **`en:flat:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a set of rooms on one floor"
   - *Example*: "They live in a modern flat."
-- **`en:apartment:noun`** in `a0_a1/house_furniture.json`:
+- **`en:apartment:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a set of rooms inside building"
   - *Example*: "She rented a small apartment."
-- **`en:rooms:noun`** in `a0_a1/house_furniture.json`:
+- **`en:rooms:noun`** in `a1/house_furniture.json`:
   - *Definition*: "divided spaces inside a building"
   - *Example*: "The house has five rooms."
-- **`en:kitchen:noun`** in `a0_a1/house_furniture.json`:
+- **`en:kitchen:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a room used for cooking food"
   - *Example*: "Mother cooks in the kitchen."
-- **`en:bedroom:noun`** in `a0_a1/house_furniture.json`:
+- **`en:bedroom:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a room used for sleeping in bed"
   - *Example*: "I sleep in my bedroom."
-- **`en:bathroom:noun`** in `a0_a1/house_furniture.json`:
+- **`en:bathroom:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a room with toilet and shower"
   - *Example*: "Wash hands in the bathroom."
-- **`en:living:noun`** in `a0_a1/house_furniture.json`:
+- **`en:living:noun`** in `a1/house_furniture.json`:
   - *Definition*: "the act of residing in home"
   - *Example*: "Living in a quiet town feels nice."
-- **`en:dining:noun`** in `a0_a1/house_furniture.json`:
+- **`en:dining:noun`** in `a1/house_furniture.json`:
   - *Definition*: "the activity of eating meals"
   - *Example*: "We met at dining table."
-- **`en:garden:noun`** in `a0_a1/house_furniture.json`:
+- **`en:garden:noun`** in `a1/house_furniture.json`:
   - *Definition*: "an outdoor area with plants grass"
   - *Example*: "Flowers grow in our garden."
-- **`en:garage:noun`** in `a0_a1/house_furniture.json`:
+- **`en:garage:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a building used for parking a car"
   - *Example*: "He parked his car in garage."
-- **`en:door:noun`** in `a0_a1/house_furniture.json`:
+- **`en:door:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a barrier used to enter room"
   - *Example*: "Open the door for grandmother."
-- **`en:window:noun`** in `a0_a1/house_furniture.json`:
+- **`en:window:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a glass opening in a wall"
   - *Example*: "Look out the bright window."
-- **`en:floor:noun`** in `a0_a1/house_furniture.json`:
+- **`en:floor:noun`** in `a1/house_furniture.json`:
   - *Definition*: "the flat bottom surface of room"
   - *Example*: "Clean the wooden floor today."
-- **`en:ceiling:noun`** in `a0_a1/house_furniture.json`:
+- **`en:ceiling:noun`** in `a1/house_furniture.json`:
   - *Definition*: "the top interior surface of room"
   - *Example*: "A lamp hangs from ceiling."
-- **`en:roof:noun`** in `a0_a1/house_furniture.json`:
+- **`en:roof:noun`** in `a1/house_furniture.json`:
   - *Definition*: "the outer top covering of house"
   - *Example*: "Rain fell on the roof."
-- **`en:stairs:noun`** in `a0_a1/house_furniture.json`:
+- **`en:stairs:noun`** in `a1/house_furniture.json`:
   - *Definition*: "steps used for going between floors"
   - *Example*: "Walk up the wooden stairs."
-- **`en:table:noun`** in `a0_a1/house_furniture.json`:
+- **`en:table:noun`** in `a1/house_furniture.json`:
   - *Definition*: "furniture with legs and flat top"
   - *Example*: "Plates sat on the table."
-- **`en:chair:noun`** in `a0_a1/house_furniture.json`:
+- **`en:chair:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a seat for one person"
   - *Example*: "Sit down on this chair."
-- **`en:sofa:noun`** in `a0_a1/house_furniture.json`:
+- **`en:sofa:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a long comfortable seat for people"
   - *Example*: "We sat on the soft sofa."
-- **`en:couch:noun`** in `a0_a1/house_furniture.json`:
+- **`en:couch:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a comfortable seat for sitting"
   - *Example*: "He rested on the couch."
-- **`en:bed:noun`** in `a0_a1/house_furniture.json`:
+- **`en:bed:noun`** in `a1/house_furniture.json`:
   - *Definition*: "furniture used for sleeping night"
   - *Example*: "Sleep in your warm bed."
-- **`en:desk:noun`** in `a0_a1/house_furniture.json`:
+- **`en:desk:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a table used for reading writing"
   - *Example*: "My computer is on desk."
-- **`en:shelf:noun`** in `a0_a1/house_furniture.json`:
+- **`en:shelf:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a flat board for holding books"
   - *Example*: "Put books on the shelf."
-- **`en:cupboard:noun`** in `a0_a1/house_furniture.json`:
+- **`en:cupboard:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a cabinet with doors for plates"
   - *Example*: "Keep cups inside the cupboard."
-- **`en:wardrobe:noun`** in `a0_a1/house_furniture.json`:
+- **`en:wardrobe:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a tall cabinet for hanging clothes"
   - *Example*: "Hang coats in the wardrobe."
-- **`en:lamp:noun`** in `a0_a1/house_furniture.json`:
+- **`en:lamp:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a device that produces light room"
   - *Example*: "Turn on the reading lamp."
-- **`en:clock:noun`** in `a0_a1/house_furniture.json`:
+- **`en:clock:noun`** in `a1/house_furniture.json`:
   - *Definition*: "an instrument showing time on wall"
   - *Example*: "The wall clock says noon."
-- **`en:curtain:noun`** in `a0_a1/house_furniture.json`:
+- **`en:curtain:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a cloth hanging at a window"
   - *Example*: "Close the curtain at night."
-- **`en:plate:noun`** in `a0_a1/house_furniture.json`:
+- **`en:plate:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a flat dish used for food"
   - *Example*: "Put bread on your plate."
-- **`en:cup:noun`** in `a0_a1/house_furniture.json`:
+- **`en:cup:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a small container used drinking tea"
   - *Example*: "Drink hot tea from cup."
-- **`en:glass:noun`** in `a0_a1/house_furniture.json`:
+- **`en:glass:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a clear container for drinking water"
   - *Example*: "Pour water in a glass."
-- **`en:bowl:noun`** in `a0_a1/house_furniture.json`:
+- **`en:bowl:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a round deep dish for soup"
   - *Example*: "Eat soup from a bowl."
-- **`en:spoon:noun`** in `a0_a1/house_furniture.json`:
+- **`en:spoon:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a utensil used for eating soup"
   - *Example*: "Eat soup with a spoon."
-- **`en:fork:noun`** in `a0_a1/house_furniture.json`:
+- **`en:fork:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a prongs utensil used eating food"
   - *Example*: "Eat meat with a fork."
-- **`en:pan:noun`** in `a0_a1/house_furniture.json`:
+- **`en:pan:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a shallow metal container frying food"
   - *Example*: "Fry eggs in a pan."
-- **`en:pot:noun`** in `a0_a1/house_furniture.json`:
+- **`en:pot:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a deep cooking vessel for soup"
   - *Example*: "Boil soup in a pot."
-- **`en:fridge:noun`** in `a0_a1/house_furniture.json`:
+- **`en:fridge:noun`** in `a1/house_furniture.json`:
   - *Definition*: "an appliance keeping food cold"
   - *Example*: "Put milk in the fridge."
-- **`en:refrigerator:noun`** in `a0_a1/house_furniture.json`:
+- **`en:refrigerator:noun`** in `a1/house_furniture.json`:
   - *Definition*: "an appliance for keeping food cool"
   - *Example*: "The refrigerator holds fresh food."
-- **`en:oven:noun`** in `a0_a1/house_furniture.json`:
+- **`en:oven:noun`** in `a1/house_furniture.json`:
   - *Definition*: "an enclosed compartment baking cake"
   - *Example*: "Bake cake in hot oven."
-- **`en:stove:noun`** in `a0_a1/house_furniture.json`:
+- **`en:stove:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a heating appliance for cooking meals"
   - *Example*: "Cook soup on the stove."
-- **`en:microwave:noun`** in `a0_a1/house_furniture.json`:
+- **`en:microwave:noun`** in `a1/house_furniture.json`:
   - *Definition*: "an appliance heating food quickly"
   - *Example*: "Heat soup in the microwave."
-- **`en:washing:noun`** in `a0_a1/house_furniture.json`:
+- **`en:washing:noun`** in `a1/house_furniture.json`:
   - *Definition*: "the act of cleaning clothes water"
   - *Example*: "Do the clothes washing today."
-- **`en:machine:noun`** in `a0_a1/house_furniture.json`:
+- **`en:machine:noun`** in `a1/house_furniture.json`:
   - *Definition*: "an electrical apparatus doing work"
   - *Example*: "The washing machine cleaned clothes."
-- **`en:soap:noun`** in `a0_a1/house_furniture.json`:
+- **`en:soap:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a substance used with water washing"
   - *Example*: "Wash hands with clean soap."
-- **`en:toothbrush:noun`** in `a0_a1/house_furniture.json`:
+- **`en:toothbrush:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a small brush for cleaning teeth"
   - *Example*: "Clean teeth with a toothbrush."
-- **`en:key:noun`** in `a0_a1/house_furniture.json`:
+- **`en:key:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a metal object opening door locks"
   - *Example*: "Unlock the door with key."
-- **`en:lock:noun`** in `a0_a1/house_furniture.json`:
+- **`en:lock:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a device securing a door closed"
   - *Example*: "Turn the key in lock."
-- **`en:dirty:noun`** in `a0_a1/house_furniture.json`:
+- **`en:dirty:noun`** in `a1/house_furniture.json`:
   - *Definition*: "the state of being covered dirt"
   - *Example*: "Wash the dirty plates now."
-- **`en:tidy:noun`** in `a0_a1/house_furniture.json`:
+- **`en:tidy:noun`** in `a1/house_furniture.json`:
   - *Definition*: "having everything neat in place"
   - *Example*: "Keep your bedroom tidy daily."
-- **`en:messy:noun`** in `a0_a1/house_furniture.json`:
+- **`en:messy:noun`** in `a1/house_furniture.json`:
   - *Definition*: "untidy and full of clutter"
   - *Example*: "Clean up your messy room."
-- **`en:napkin:noun`** in `a0_a1/house_furniture.json`:
+- **`en:napkin:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a piece of paper wiping mouth"
   - *Example*: "Wipe hands with a napkin."
-- **`en:living-room:noun`** in `a0_a1/house_furniture.json`:
+- **`en:living-room:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a main room for relaxing together"
   - *Example*: "We watch TV in living room."
-- **`en:dining-room:noun`** in `a0_a1/house_furniture.json`:
+- **`en:dining-room:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a room used for eating meals"
   - *Example*: "We eat dinner in dining room."
-- **`en:closet:noun`** in `a0_a1/house_furniture.json`:
+- **`en:closet:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a small room or cabinet for storage"
   - *Example*: "Put shoes in the closet."
-- **`en:carpet:noun`** in `a0_a1/house_furniture.json`:
+- **`en:carpet:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a heavy thick floor covering"
   - *Example*: "A red carpet covers floor."
-- **`en:cleaning:noun`** in `a0_a1/house_furniture.json`:
+- **`en:cleaning:noun`** in `a1/house_furniture.json`:
   - *Definition*: "the process of removing dirt from rooms or items"
   - *Example*: "Deep cleaning is required before returning apartment keys."
-- **`en:cooker:noun`** in `a0_a1/house_furniture.json`:
+- **`en:cooker:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a large appliance used for cooking food"
   - *Example*: "The apartment kitchen has a new gas cooker."
-- **`en:faucet:noun`** in `a0_a1/house_furniture.json`:
+- **`en:faucet:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a device controlling the flow of water into a sink"
   - *Example*: "Turn off the kitchen faucet tightly to save water."
-- **`en:fire-alarm:noun`** in `a0_a1/house_furniture.json`:
+- **`en:fire-alarm:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a device that makes a loud sound to warn of fire"
   - *Example*: "Test the smoke detector and fire alarm every month."
-- **`en:freezer:noun`** in `a0_a1/house_furniture.json`:
+- **`en:freezer:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a cold appliance used to store frozen food"
   - *Example*: "Store the frozen meat inside the kitchen freezer."
-- **`en:moving:noun`** in `a0_a1/house_furniture.json`:
+- **`en:moving:noun`** in `a1/house_furniture.json`:
   - *Definition*: "the process of relocating to a new home"
   - *Example*: "Moving to a foreign city requires careful preparation."
-- **`en:rug:noun`** in `a0_a1/house_furniture.json`:
+- **`en:rug:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a floor covering made of thick woven fabric"
   - *Example*: "They placed a soft wool rug in the living room."
-- **`en:seat:noun`** in `a0_a1/house_furniture.json`:
+- **`en:seat:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a place designed for sitting down"
   - *Example*: "Please take a seat in the waiting area until called."
-- **`en:tap:noun`** in `a0_a1/house_furniture.json`:
+- **`en:tap:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a device that controls the flow of liquid from a pipe"
   - *Example*: "Turn off the bathroom tap after washing your hands."
-- **`en:toilet:noun`** in `a0_a1/house_furniture.json`:
+- **`en:toilet:noun`** in `a1/house_furniture.json`:
   - *Definition*: "a fixture used for getting rid of body waste"
   - *Example*: "Wash hands after using the toilet."
-- **`en:job:noun`** in `a0_a1/jobs.json`:
+- **`en:job:noun`** in `a1/jobs.json`:
   - *Definition*: "the regular work a person does for money"
   - *Example*: "He found a new job in the city."
-- **`en:work:verb`** in `a0_a1/jobs.json`:
+- **`en:work:verb`** in `a1/jobs.json`:
   - *Definition*: "to perform a job or physical effort"
   - *Example*: "My father works in a bank."
-- **`en:worker:noun`** in `a0_a1/jobs.json`:
+- **`en:worker:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who does physical or office work"
   - *Example*: "A factory worker built this table."
-- **`en:teacher:noun`** in `a0_a1/jobs.json`:
+- **`en:teacher:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who teaches students in school"
   - *Example*: "Our teacher helps us learn English."
-- **`en:student:noun`** in `a0_a1/jobs.json`:
+- **`en:student:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who attends school to learn"
   - *Example*: "Every student reads a book."
-- **`en:dentist:noun`** in `a0_a1/jobs.json`:
+- **`en:dentist:noun`** in `a1/jobs.json`:
   - *Definition*: "a doctor who takes care of teeth"
   - *Example*: "The dentist cleaned my teeth today."
-- **`en:farmer:noun`** in `a0_a1/jobs.json`:
+- **`en:farmer:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who works on a farm"
   - *Example*: "The farmer feeds his cows daily."
-- **`en:driver:noun`** in `a0_a1/jobs.json`:
+- **`en:driver:noun`** in `a1/jobs.json`:
   - *Definition*: "a person whose job is driving vehicles"
   - *Example*: "The bus driver stopped at station."
-- **`en:police:noun`** in `a0_a1/jobs.json`:
+- **`en:police:noun`** in `a1/jobs.json`:
   - *Definition*: "an official force maintaining law order"
   - *Example*: "Call the police in emergency."
-- **`en:officer:noun`** in `a0_a1/jobs.json`:
+- **`en:officer:noun`** in `a1/jobs.json`:
   - *Definition*: "a person holding a position of authority"
   - *Example*: "The officer checked my passport."
-- **`en:policeman:noun`** in `a0_a1/jobs.json`:
+- **`en:policeman:noun`** in `a1/jobs.json`:
   - *Definition*: "a male police officer enforcing law"
   - *Example*: "A policeman guided the traffic."
-- **`en:fireman:noun`** in `a0_a1/jobs.json`:
+- **`en:fireman:noun`** in `a1/jobs.json`:
   - *Definition*: "a male firefighter stopping fires"
   - *Example*: "The fireman rescued the cat."
-- **`en:chef:noun`** in `a0_a1/jobs.json`:
+- **`en:chef:noun`** in `a1/jobs.json`:
   - *Definition*: "a professional cook in a restaurant"
   - *Example*: "The chef cooked delicious pizza."
-- **`en:shopkeeper:noun`** in `a0_a1/jobs.json`:
+- **`en:shopkeeper:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who owns or manages a small shop"
   - *Example*: "The shopkeeper sold fresh bread."
-- **`en:shop:noun`** in `a0_a1/jobs.json`:
+- **`en:shop:noun`** in `a1/jobs.json`:
   - *Definition*: "a building where goods are sold to public"
   - *Example*: "We bought milk at the shop."
-- **`en:assistant:noun`** in `a0_a1/jobs.json`:
+- **`en:assistant:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who helps another in work"
   - *Example*: "The shop assistant helped us."
-- **`en:engineer:noun`** in `a0_a1/jobs.json`:
+- **`en:engineer:noun`** in `a1/jobs.json`:
   - *Definition*: "a person designing machines or bridges"
   - *Example*: "An engineer designed this bridge."
-- **`en:scientist:noun`** in `a0_a1/jobs.json`:
+- **`en:scientist:noun`** in `a1/jobs.json`:
   - *Definition*: "a person studying natural science facts"
   - *Example*: "The scientist tested new medicine."
-- **`en:artist:noun`** in `a0_a1/jobs.json`:
+- **`en:artist:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who paints pictures or art"
   - *Example*: "An artist painted this picture."
-- **`en:writer:noun`** in `a0_a1/jobs.json`:
+- **`en:writer:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who writes books or stories"
   - *Example*: "The writer published a new book."
-- **`en:singer:noun`** in `a0_a1/jobs.json`:
+- **`en:singer:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who sings songs for audience"
   - *Example*: "The singer performed on stage."
-- **`en:actor:noun`** in `a0_a1/jobs.json`:
+- **`en:actor:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who acts in movies or plays"
   - *Example*: "A famous actor visited our town."
-- **`en:manager:noun`** in `a0_a1/jobs.json`:
+- **`en:manager:noun`** in `a1/jobs.json`:
   - *Definition*: "a person in charge of a business shop"
   - *Example*: "The shop manager greeted us warmly."
-- **`en:boss:noun`** in `a0_a1/jobs.json`:
+- **`en:boss:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who manages workers in job"
   - *Example*: "My boss gave me important work."
-- **`en:employee:noun`** in `a0_a1/jobs.json`:
+- **`en:employee:noun`** in `a1/jobs.json`:
   - *Definition*: "a person working for a company salary"
   - *Example*: "Every employee attended the meeting."
-- **`en:office:noun`** in `a0_a1/jobs.json`:
+- **`en:office:noun`** in `a1/jobs.json`:
   - *Definition*: "a room where business work is done"
   - *Example*: "He works in a quiet office."
-- **`en:company:noun`** in `a0_a1/jobs.json`:
+- **`en:company:noun`** in `a1/jobs.json`:
   - *Definition*: "a business organization selling goods"
   - *Example*: "She works for a tech company."
-- **`en:business:noun`** in `a0_a1/jobs.json`:
+- **`en:business:noun`** in `a1/jobs.json`:
   - *Definition*: "the activity of buying and selling goods"
   - *Example*: "They started a small business."
-- **`en:salary:noun`** in `a0_a1/jobs.json`:
+- **`en:salary:noun`** in `a1/jobs.json`:
   - *Definition*: "fixed money paid monthly for work"
   - *Example*: "He receives his salary every month."
-- **`en:money:noun`** in `a0_a1/jobs.json`:
+- **`en:money:noun`** in `a1/jobs.json`:
   - *Definition*: "coins and notes used to buy goods"
   - *Example*: "She paid money for the coat."
-- **`en:pay:noun`** in `a0_a1/jobs.json`:
+- **`en:pay:noun`** in `a1/jobs.json`:
   - *Definition*: "the money given for work done"
   - *Example*: "Workers receive good pay here."
-- **`en:waitress:noun`** in `a0_a1/jobs.json`:
+- **`en:waitress:noun`** in `a1/jobs.json`:
   - *Definition*: "a woman who serves food in restaurant"
   - *Example*: "The waitress brought cold drinks."
-- **`en:police-officer:noun`** in `a0_a1/jobs.json`:
+- **`en:police-officer:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who enforces laws and safety"
   - *Example*: "A police officer stopped the car."
-- **`en:firefighter:noun`** in `a0_a1/jobs.json`:
+- **`en:firefighter:noun`** in `a1/jobs.json`:
   - *Definition*: "a person whose job is putting out fires"
   - *Example*: "Firefighters put out the big fire."
-- **`en:shop-assistant:noun`** in `a0_a1/jobs.json`:
+- **`en:shop-assistant:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who helps customers in shop"
   - *Example*: "The shop assistant sold shoes."
-- **`en:salesperson:noun`** in `a0_a1/jobs.json`:
+- **`en:salesperson:noun`** in `a1/jobs.json`:
   - *Definition*: "a person whose job is selling items"
   - *Example*: "The salesperson showed us cars."
-- **`en:pilot:noun`** in `a0_a1/jobs.json`:
+- **`en:pilot:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who flies airplanes in sky"
   - *Example*: "The pilot flew the airplane safely."
-- **`en:soldier:noun`** in `a0_a1/jobs.json`:
+- **`en:soldier:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who serves in army force"
   - *Example*: "The soldier protected the town."
-- **`en:lawyer:noun`** in `a0_a1/jobs.json`:
+- **`en:lawyer:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who advises on legal matters"
   - *Example*: "The lawyer advised his client."
-- **`en:secretary:noun`** in `a0_a1/jobs.json`:
+- **`en:secretary:noun`** in `a1/jobs.json`:
   - *Definition*: "a person managing office notes and calls"
   - *Example*: "The secretary answered the phone call."
-- **`en:hairdresser:noun`** in `a0_a1/jobs.json`:
+- **`en:hairdresser:noun`** in `a1/jobs.json`:
   - *Definition*: "a person whose job is cutting hair"
   - *Example*: "The hairdresser cut my hair short."
-- **`en:mechanic:noun`** in `a0_a1/jobs.json`:
+- **`en:mechanic:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who repairs car engines"
   - *Example*: "The mechanic fixed our broken car."
-- **`en:builder:noun`** in `a0_a1/jobs.json`:
+- **`en:builder:noun`** in `a1/jobs.json`:
   - *Definition*: "a person whose job is building houses"
   - *Example*: "The builder built a new house."
-- **`en:cleaner:noun`** in `a0_a1/jobs.json`:
+- **`en:cleaner:noun`** in `a1/jobs.json`:
   - *Definition*: "a person who cleans offices or rooms"
   - *Example*: "The cleaner washed the floor clean."
-- **`en:actress:noun`** in `a0_a1/jobs.json`:
+- **`en:actress:noun`** in `a1/jobs.json`:
   - *Definition*: "a woman who acts in movies or plays"
   - *Example*: "The famous actress starred in a new movie."
-- **`en:businessman:noun`** in `a0_a1/jobs.json`:
+- **`en:businessman:noun`** in `a1/jobs.json`:
   - *Definition*: "a man who works in commercial business"
   - *Example*: "The businessman attends an important meeting today."
-- **`en:businesswoman:noun`** in `a0_a1/jobs.json`:
+- **`en:businesswoman:noun`** in `a1/jobs.json`:
   - *Definition*: "a woman who works in commercial business"
   - *Example*: "The businesswoman manages a successful company."
-- **`en:colleague:noun`** in `a0_a1/jobs.json`:
+- **`en:colleague:noun`** in `a1/jobs.json`:
   - *Definition*: "a person with whom one works in a profession"
   - *Example*: "She ate lunch with her office colleague."
-- **`en:metre:noun`** in `a0_a1/measurement.json`:
+- **`en:metre:noun`** in `a1/measurement.json`:
   - *Definition*: "a metric unit of length equal to hundred centimeters"
   - *Example*: "Walk one metre towards the door."
-- **`en:meter:noun`** in `a0_a1/measurement.json`:
+- **`en:meter:noun`** in `a1/measurement.json`:
   - *Definition*: "a metric unit of length equal to hundred centimeters"
   - *Example*: "The wooden table is one meter long."
-- **`en:kilometre:noun`** in `a0_a1/measurement.json`:
+- **`en:kilometre:noun`** in `a1/measurement.json`:
   - *Definition*: "a metric unit of length equal to thousand meters"
   - *Example*: "Drive ten kilometres to the city."
-- **`en:kilometer:noun`** in `a0_a1/measurement.json`:
+- **`en:kilometer:noun`** in `a1/measurement.json`:
   - *Definition*: "a metric unit of length equal to thousand meters"
   - *Example*: "We walked one kilometer today."
-- **`en:centimetre:noun`** in `a0_a1/measurement.json`:
+- **`en:centimetre:noun`** in `a1/measurement.json`:
   - *Definition*: "a metric unit of length equal to hundredth meter"
   - *Example*: "Measure five centimetres on paper."
-- **`en:centimeter:noun`** in `a0_a1/measurement.json`:
+- **`en:centimeter:noun`** in `a1/measurement.json`:
   - *Definition*: "a metric unit of length equal to hundredth meter"
   - *Example*: "The bug is one centimeter long."
-- **`en:kilogram:noun`** in `a0_a1/measurement.json`:
+- **`en:kilogram:noun`** in `a1/measurement.json`:
   - *Definition*: "a unit of weight equal to thousand grams"
   - *Example*: "Buy one kilogram of red apples."
-- **`en:kilo:noun`** in `a0_a1/measurement.json`:
+- **`en:kilo:noun`** in `a1/measurement.json`:
   - *Definition*: "a short word for kilogram unit"
   - *Example*: "I bought a kilo of flour today."
-- **`en:gram:noun`** in `a0_a1/measurement.json`:
+- **`en:gram:noun`** in `a1/measurement.json`:
   - *Definition*: "a metric unit of mass and weight"
   - *Example*: "Add one gram of salt to soup."
-- **`en:litre:noun`** in `a0_a1/measurement.json`:
+- **`en:litre:noun`** in `a1/measurement.json`:
   - *Definition*: "a unit of liquid volume measure"
   - *Example*: "Buy a litre of fresh milk."
-- **`en:liter:noun`** in `a0_a1/measurement.json`:
+- **`en:liter:noun`** in `a1/measurement.json`:
   - *Definition*: "a unit of liquid volume measure"
   - *Example*: "Drink one liter of water daily."
-- **`en:dozen:noun`** in `a0_a1/measurement.json`:
+- **`en:dozen:noun`** in `a1/measurement.json`:
   - *Definition*: "a set or group of twelve items"
   - *Example*: "Buy a dozen eggs at the market."
-- **`en:percent:noun`** in `a0_a1/measurement.json`:
+- **`en:percent:noun`** in `a1/measurement.json`:
   - *Definition*: "one part in every hundred parts"
   - *Example*: "Ten percent of students were absent."
-- **`en:number:noun`** in `a0_a1/measurement.json`:
+- **`en:number:noun`** in `a1/measurement.json`:
   - *Definition*: "a sign used for counting measuring"
   - *Example*: "Write down your phone number."
-- **`en:amount:noun`** in `a0_a1/measurement.json`:
+- **`en:amount:noun`** in `a1/measurement.json`:
   - *Definition*: "a quantity of something measure"
   - *Example*: "Add a small amount of sugar."
-- **`en:plus:noun`** in `a0_a1/measurement.json`:
+- **`en:plus:noun`** in `a1/measurement.json`:
   - *Definition*: "a mathematical sign for addition"
   - *Example*: "Two plus two equals four."
-- **`en:minus:noun`** in `a0_a1/measurement.json`:
+- **`en:minus:noun`** in `a1/measurement.json`:
   - *Definition*: "a mathematical sign for subtraction"
   - *Example*: "Five minus one equals four."
-- **`en:equal:noun`** in `a0_a1/measurement.json`:
+- **`en:equal:noun`** in `a1/measurement.json`:
   - *Definition*: "having the same quantity or value"
   - *Example*: "All sides are equal length."
-- **`en:total:noun`** in `a0_a1/measurement.json`:
+- **`en:total:noun`** in `a1/measurement.json`:
   - *Definition*: "the whole sum or total amount"
   - *Example*: "What is the total price?"
-- **`en:receipt:noun`** in `a0_a1/money_shopping.json`:
+- **`en:receipt:noun`** in `a1/money_shopping.json`:
   - *Definition*: "a paper proving payment was made"
   - *Example*: "Keep your shopping receipt safe."
-- **`en:card:noun`** in `a0_a1/money_shopping.json`:
+- **`en:card:noun`** in `a1/money_shopping.json`:
   - *Definition*: "a plastic bank card used paying"
   - *Example*: "Pay with credit card at shop."
-- **`en:cash:noun`** in `a0_a1/money_shopping.json`:
+- **`en:cash:noun`** in `a1/money_shopping.json`:
   - *Definition*: "money in the form of notes coins"
   - *Example*: "He paid with cash at shop."
-- **`en:coin:noun`** in `a0_a1/money_shopping.json`:
+- **`en:coin:noun`** in `a1/money_shopping.json`:
   - *Definition*: "a flat round piece of metal money"
   - *Example*: "He dropped a metal coin."
-- **`en:note:noun`** in `a0_a1/money_shopping.json`:
+- **`en:note:noun`** in `a1/money_shopping.json`:
   - *Definition*: "a piece of paper money currency"
   - *Example*: "She paid with a ten pound note."
-- **`en:bank:noun`** in `a0_a1/money_shopping.json`:
+- **`en:bank:noun`** in `a1/money_shopping.json`:
   - *Definition*: "a building where money is kept"
   - *Example*: "Deposit money in the bank."
-- **`en:price:noun`** in `a0_a1/money_shopping.json`:
+- **`en:price:noun`** in `a1/money_shopping.json`:
   - *Definition*: "the amount of money a thing costs"
   - *Example*: "What is the price of coat?"
-- **`en:cost:noun`** in `a0_a1/money_shopping.json`:
+- **`en:cost:noun`** in `a1/money_shopping.json`:
   - *Definition*: "the price paid for buying something"
   - *Example*: "The cost was ten pounds total."
-- **`en:cheap:noun`** in `a0_a1/money_shopping.json`:
+- **`en:cheap:noun`** in `a1/money_shopping.json`:
   - *Definition*: "costing very little money price"
   - *Example*: "Buy cheap apples at the market."
-- **`en:expensive:noun`** in `a0_a1/money_shopping.json`:
+- **`en:expensive:noun`** in `a1/money_shopping.json`:
   - *Definition*: "costing a lot of money price"
   - *Example*: "That car is very expensive."
-- **`en:free:noun`** in `a0_a1/money_shopping.json`:
+- **`en:free:noun`** in `a1/money_shopping.json`:
   - *Definition*: "costing no money at all"
   - *Example*: "Water is free in restaurant."
-- **`en:buy:noun`** in `a0_a1/money_shopping.json`:
+- **`en:buy:noun`** in `a1/money_shopping.json`:
   - *Definition*: "the act of purchasing goods"
   - *Example*: "This coat was a good buy."
-- **`en:sell:noun`** in `a0_a1/money_shopping.json`:
+- **`en:sell:noun`** in `a1/money_shopping.json`:
   - *Definition*: "the act of offering goods for money"
   - *Example*: "Items are for sell here."
-- **`en:spend:noun`** in `a0_a1/money_shopping.json`:
+- **`en:spend:noun`** in `a1/money_shopping.json`:
   - *Definition*: "the amount of money paid out"
   - *Example*: "Check your weekly spend money."
-- **`en:shopping:noun`** in `a0_a1/money_shopping.json`:
+- **`en:shopping:noun`** in `a1/money_shopping.json`:
   - *Definition*: "the activity of buying goods shops"
   - *Example*: "We go shopping on Saturday."
-- **`en:store:noun`** in `a0_a1/money_shopping.json`:
+- **`en:store:noun`** in `a1/money_shopping.json`:
   - *Definition*: "a place where goods are sold retail"
   - *Example*: "The grocery store opened early today."
-- **`en:market:noun`** in `a0_a1/money_shopping.json`:
+- **`en:market:noun`** in `a1/money_shopping.json`:
   - *Definition*: "a place where people buy sell food"
   - *Example*: "Fresh fruit is sold at the market."
-- **`en:credit-card:noun`** in `a0_a1/money_shopping.json`:
+- **`en:credit-card:noun`** in `a1/money_shopping.json`:
   - *Definition*: "a plastic card used to buy goods on credit"
   - *Example*: "She paid for clothes with a credit card."
-- **`en:shopping-center-mall:noun`** in `a0_a1/money_shopping.json`:
+- **`en:shopping-center-mall:noun`** in `a1/money_shopping.json`:
   - *Definition*: "a large building containing many shops"
   - *Example*: "We bought clothes at shopping mall."
-- **`en:discount:noun`** in `a0_a1/money_shopping.json`:
+- **`en:discount:noun`** in `a1/money_shopping.json`:
   - *Definition*: "a reduction in the usual price of something"
   - *Example*: "She got a ten percent discount at the store."
-- **`en:sale:noun`** in `a0_a1/money_shopping.json`:
+- **`en:sale:noun`** in `a1/money_shopping.json`:
   - *Definition*: "an event for selling goods at reduced prices"
   - *Example*: "She bought shoes at the summer sale."
-- **`en:nation:noun`** in `a0_a1/nationalities.json`:
+- **`en:nation:noun`** in `a1/nationalities.json`:
   - *Definition*: "a with its own people and land"
   - *Example*: "Every nation has a national flag."
-- **`en:nationality:noun`** in `a0_a1/nationalities.json`:
+- **`en:nationality:noun`** in `a1/nationalities.json`:
   - *Definition*: "the legal status of belonging to"
   - *Example*: "What is your nationality my friend?"
-- **`en:language:noun`** in `a0_a1/nationalities.json`:
+- **`en:language:noun`** in `a1/nationalities.json`:
   - *Definition*: "the system of words spoken by people"
   - *Example*: "English is a widely spoken language."
-- **`en:english:noun`** in `a0_a1/nationalities.json`:
+- **`en:english:noun`** in `a1/nationalities.json`:
   - *Definition*: "the language spoken in Britain and America"
   - *Example*: "We study English in school daily."
-- **`en:french:noun`** in `a0_a1/nationalities.json`:
+- **`en:french:noun`** in `a1/nationalities.json`:
   - *Definition*: "the language spoken in France"
   - *Example*: "She speaks French with her mother."
-- **`en:spanish:noun`** in `a0_a1/nationalities.json`:
+- **`en:spanish:noun`** in `a1/nationalities.json`:
   - *Definition*: "the language spoken in Spain"
   - *Example*: "They learn Spanish in school class."
-- **`en:german:noun`** in `a0_a1/nationalities.json`:
+- **`en:german:noun`** in `a1/nationalities.json`:
   - *Definition*: "the language spoken in Germany"
   - *Example*: "He understands the German language well."
-- **`en:italian:noun`** in `a0_a1/nationalities.json`:
+- **`en:italian:noun`** in `a1/nationalities.json`:
   - *Definition*: "the language spoken in Italy"
   - *Example*: "We ate delicious Italian food today."
-- **`en:chinese:noun`** in `a0_a1/nationalities.json`:
+- **`en:chinese:noun`** in `a1/nationalities.json`:
   - *Definition*: "the language spoken in China"
   - *Example*: "She learned Chinese in the city school."
-- **`en:japanese:noun`** in `a0_a1/nationalities.json`:
+- **`en:japanese:noun`** in `a1/nationalities.json`:
   - *Definition*: "the language spoken in Japan"
   - *Example*: "He bought a Japanese car today."
-- **`en:russian:noun`** in `a0_a1/nationalities.json`:
+- **`en:russian:noun`** in `a1/nationalities.json`:
   - *Definition*: "the language spoken in Russia"
   - *Example*: "Moscow is a Russian city."
-- **`en:arabic:noun`** in `a0_a1/nationalities.json`:
+- **`en:arabic:noun`** in `a1/nationalities.json`:
   - *Definition*: "the language spoken in Arab countries"
   - *Example*: "He reads Arabic books at home."
-- **`en:american:noun`** in `a0_a1/nationalities.json`:
+- **`en:american:noun`** in `a1/nationalities.json`:
   - *Definition*: "a person from the United States"
   - *Example*: "An American student joined our class."
-- **`en:britain:noun`** in `a0_a1/nationalities.json`:
+- **`en:britain:noun`** in `a1/nationalities.json`:
   - *Definition*: "an island in western Europe"
   - *Example*: "London is located in Britain."
-- **`en:british:noun`** in `a0_a1/nationalities.json`:
+- **`en:british:noun`** in `a1/nationalities.json`:
   - *Definition*: "belonging to Great Britain or UK"
   - *Example*: "She loves drinking British tea daily."
-- **`en:portuguese:noun`** in `a0_a1/nationalities.json`:
+- **`en:portuguese:noun`** in `a1/nationalities.json`:
   - *Definition*: "the language spoken in Portugal"
   - *Example*: "They speak Portuguese in Brazil."
-- **`en:canadian:noun`** in `a0_a1/nationalities.json`:
+- **`en:canadian:noun`** in `a1/nationalities.json`:
   - *Definition*: "a person from Canada"
   - *Example*: "A Canadian traveler visited our town."
-- **`en:australian:noun`** in `a0_a1/nationalities.json`:
+- **`en:australian:noun`** in `a1/nationalities.json`:
   - *Definition*: "a person from Australia"
   - *Example*: "Kangaroos are native Australian animals."
-- **`en:united-kingdom:noun`** in `a0_a1/nationalities.json`:
+- **`en:united-kingdom:noun`** in `a1/nationalities.json`:
   - *Definition*: "a country in northwestern Europe"
   - *Example*: "London is the capital of the United Kingdom."
-- **`en:united-states:noun`** in `a0_a1/nationalities.json`:
+- **`en:united-states:noun`** in `a1/nationalities.json`:
   - *Definition*: "a country in North America"
   - *Example*: "Washington is in the United States."
-- **`en:last:number`** in `a0_a1/numbers.json`:
+- **`en:last:number`** in `a1/numbers.json`:
   - *Definition*: "coming after all others in order"
   - *Example*: "He came last in the running race."
-- **`en:second:number`** in `a0_a1/numbers.json`:
+- **`en:second:number`** in `a1/numbers.json`:
   - *Definition*: "coming after the first in order"
   - *Example*: "Turn right at second street."
-- **`en:first:number`** in `a0_a1/numbers.json`:
+- **`en:first:number`** in `a1/numbers.json`:
   - *Definition*: "coming before all others in order"
   - *Example*: "She won first prize game."
-- **`en:much:number`** in `a0_a1/numbers.json`:
+- **`en:much:number`** in `a1/numbers.json`:
   - *Definition*: "a large amount of something"
   - *Example*: "Thank you very much for help."
-- **`en:many:number`** in `a0_a1/numbers.json`:
+- **`en:many:number`** in `a1/numbers.json`:
   - *Definition*: "a large number of people or things"
   - *Example*: "Many people visited the park."
-- **`en:all:number`** in `a0_a1/numbers.json`:
+- **`en:all:number`** in `a1/numbers.json`:
   - *Definition*: "the whole quantity or every member"
   - *Example*: "All students passed the test."
-- **`en:next:number`** in `a0_a1/numbers.json`:
+- **`en:next:number`** in `a1/numbers.json`:
   - *Definition*: "coming immediately after in order"
   - *Example*: "Turn right at the next street."
-- **`en:zero:number`** in `a0_a1/numbers.json`:
+- **`en:zero:number`** in `a1/numbers.json`:
   - *Definition*: "the number representing no quantity at all"
   - *Example*: "The score was zero to zero."
-- **`en:one:number`** in `a0_a1/numbers.json`:
+- **`en:one:number`** in `a1/numbers.json`:
   - *Definition*: "the number after zero and before two"
   - *Example*: "I have one red pen in bag."
-- **`en:two:number`** in `a0_a1/numbers.json`:
+- **`en:two:number`** in `a1/numbers.json`:
   - *Definition*: "the number after one and before three"
   - *Example*: "She bought two green apples."
-- **`en:three:number`** in `a0_a1/numbers.json`:
+- **`en:three:number`** in `a1/numbers.json`:
   - *Definition*: "the number after two and before four"
   - *Example*: "Three birds sat in the tree."
-- **`en:four:number`** in `a0_a1/numbers.json`:
+- **`en:four:number`** in `a1/numbers.json`:
   - *Definition*: "the number after three and before five"
   - *Example*: "A dog has four legs."
-- **`en:five:number`** in `a0_a1/numbers.json`:
+- **`en:five:number`** in `a1/numbers.json`:
   - *Definition*: "the number after four and before six"
   - *Example*: "He has five fingers on hand."
-- **`en:six:number`** in `a0_a1/numbers.json`:
+- **`en:six:number`** in `a1/numbers.json`:
   - *Definition*: "the number after five and before seven"
   - *Example*: "School finishes at six o clock."
-- **`en:seven:number`** in `a0_a1/numbers.json`:
+- **`en:seven:number`** in `a1/numbers.json`:
   - *Definition*: "the number after six and before eight"
   - *Example*: "There are seven days in week."
-- **`en:eight:number`** in `a0_a1/numbers.json`:
+- **`en:eight:number`** in `a1/numbers.json`:
   - *Definition*: "the number after seven and before nine"
   - *Example*: "I sleep eight hours night."
-- **`en:nine:number`** in `a0_a1/numbers.json`:
+- **`en:nine:number`** in `a1/numbers.json`:
   - *Definition*: "the number after eight and before ten"
   - *Example*: "Class starts at nine morning."
-- **`en:ten:number`** in `a0_a1/numbers.json`:
+- **`en:ten:number`** in `a1/numbers.json`:
   - *Definition*: "the number after nine and before eleven"
   - *Example*: "Count ten coins on table."
-- **`en:eleven:number`** in `a0_a1/numbers.json`:
+- **`en:eleven:number`** in `a1/numbers.json`:
   - *Definition*: "the number after ten and before twelve"
   - *Example*: "An hour has eleven players team."
-- **`en:twelve:number`** in `a0_a1/numbers.json`:
+- **`en:twelve:number`** in `a1/numbers.json`:
   - *Definition*: "the number after eleven and before thirteen"
   - *Example*: "There are twelve months in year."
-- **`en:thirteen:number`** in `a0_a1/numbers.json`:
+- **`en:thirteen:number`** in `a1/numbers.json`:
   - *Definition*: "the number after twelve and before fourteen"
   - *Example*: "A teenager turns thirteen years old."
-- **`en:fourteen:number`** in `a0_a1/numbers.json`:
+- **`en:fourteen:number`** in `a1/numbers.json`:
   - *Definition*: "the number after thirteen and before fifteen"
   - *Example*: "She is fourteen years old now."
-- **`en:fifteen:number`** in `a0_a1/numbers.json`:
+- **`en:fifteen:number`** in `a1/numbers.json`:
   - *Definition*: "the number after fourteen and before sixteen"
   - *Example*: "Class lasts fifteen minutes more."
-- **`en:sixteen:number`** in `a0_a1/numbers.json`:
+- **`en:sixteen:number`** in `a1/numbers.json`:
   - *Definition*: "the number after fifteen and before seventeen"
   - *Example*: "He bought sixteen sweet apples."
-- **`en:seventeen:number`** in `a0_a1/numbers.json`:
+- **`en:seventeen:number`** in `a1/numbers.json`:
   - *Definition*: "the number after sixteen and before eighteen"
   - *Example*: "She counted seventeen red birds."
-- **`en:eighteen:number`** in `a0_a1/numbers.json`:
+- **`en:eighteen:number`** in `a1/numbers.json`:
   - *Definition*: "the number after seventeen and before nineteen"
   - *Example*: "An adult turns eighteen years old."
-- **`en:nineteen:number`** in `a0_a1/numbers.json`:
+- **`en:nineteen:number`** in `a1/numbers.json`:
   - *Definition*: "the number after eighteen and before twenty"
   - *Example*: "Read page nineteen in book."
-- **`en:twenty:number`** in `a0_a1/numbers.json`:
+- **`en:twenty:number`** in `a1/numbers.json`:
   - *Definition*: "the number after nineteen and before twenty one"
   - *Example*: "There are twenty students in class."
-- **`en:thirty:number`** in `a0_a1/numbers.json`:
+- **`en:thirty:number`** in `a1/numbers.json`:
   - *Definition*: "the number after twenty nine"
   - *Example*: "Thirty minutes make half an hour."
-- **`en:forty:number`** in `a0_a1/numbers.json`:
+- **`en:forty:number`** in `a1/numbers.json`:
   - *Definition*: "the number after thirty nine"
   - *Example*: "My mother is forty years old."
-- **`en:fifty:number`** in `a0_a1/numbers.json`:
+- **`en:fifty:number`** in `a1/numbers.json`:
   - *Definition*: "the number after forty nine"
   - *Example*: "Fifty coins fell on the floor."
-- **`en:sixty:number`** in `a0_a1/numbers.json`:
+- **`en:sixty:number`** in `a1/numbers.json`:
   - *Definition*: "the number after fifty nine"
   - *Example*: "Sixty seconds make one minute."
-- **`en:seventy:number`** in `a0_a1/numbers.json`:
+- **`en:seventy:number`** in `a1/numbers.json`:
   - *Definition*: "the number after sixty nine"
   - *Example*: "Grandpa is seventy years old."
-- **`en:eighty:number`** in `a0_a1/numbers.json`:
+- **`en:eighty:number`** in `a1/numbers.json`:
   - *Definition*: "the number after seventy nine"
   - *Example*: "Eighty cars passed on road."
-- **`en:ninety:number`** in `a0_a1/numbers.json`:
+- **`en:ninety:number`** in `a1/numbers.json`:
   - *Definition*: "the number after eighty nine"
   - *Example*: "Ninety people sat in hall."
-- **`en:hundred:number`** in `a0_a1/numbers.json`:
+- **`en:hundred:number`** in `a1/numbers.json`:
   - *Definition*: "the number equal to ten times ten"
   - *Example*: "One hundred cents make one dollar."
-- **`en:thousand:number`** in `a0_a1/numbers.json`:
+- **`en:thousand:number`** in `a1/numbers.json`:
   - *Definition*: "the number equal to ten hundred"
   - *Example*: "One thousand people visited museum."
-- **`en:million:number`** in `a0_a1/numbers.json`:
+- **`en:million:number`** in `a1/numbers.json`:
   - *Definition*: "the number equal to thousand thousand"
   - *Example*: "A million stars shine night."
-- **`en:third:number`** in `a0_a1/numbers.json`:
+- **`en:third:number`** in `a1/numbers.json`:
   - *Definition*: "coming after the second in order"
   - *Example*: "Read the third page now."
-- **`en:fourth:number`** in `a0_a1/numbers.json`:
+- **`en:fourth:number`** in `a1/numbers.json`:
   - *Definition*: "coming after the third in order"
   - *Example*: "July is fourth month year."
-- **`en:fifth:number`** in `a0_a1/numbers.json`:
+- **`en:fifth:number`** in `a1/numbers.json`:
   - *Definition*: "coming after the fourth in order"
   - *Example*: "Friday is fifth day week."
-- **`en:sixth:number`** in `a0_a1/numbers.json`:
+- **`en:sixth:number`** in `a1/numbers.json`:
   - *Definition*: "coming after fifth in order"
   - *Example*: "Saturday is the sixth day."
-- **`en:seventh:number`** in `a0_a1/numbers.json`:
+- **`en:seventh:number`** in `a1/numbers.json`:
   - *Definition*: "coming after sixth in order"
   - *Example*: "Sunday is seventh day of week."
-- **`en:eighth:number`** in `a0_a1/numbers.json`:
+- **`en:eighth:number`** in `a1/numbers.json`:
   - *Definition*: "coming after seventh in order"
   - *Example*: "August is eighth month year."
-- **`en:ninth:number`** in `a0_a1/numbers.json`:
+- **`en:ninth:number`** in `a1/numbers.json`:
   - *Definition*: "coming after eighth in order"
   - *Example*: "September is ninth month year."
-- **`en:tenth:number`** in `a0_a1/numbers.json`:
+- **`en:tenth:number`** in `a1/numbers.json`:
   - *Definition*: "coming after ninth in order"
   - *Example*: "October is tenth month year."
-- **`en:half:number`** in `a0_a1/numbers.json`:
+- **`en:half:number`** in `a1/numbers.json`:
   - *Definition*: "one of two equal parts whole"
   - *Example*: "Cut the red apple in half."
-- **`en:pair:number`** in `a0_a1/numbers.json`:
+- **`en:pair:number`** in `a1/numbers.json`:
   - *Definition*: "a set of two matching things"
   - *Example*: "Buy a new pair of shoes."
-- **`en:few:number`** in `a0_a1/numbers.json`:
+- **`en:few:number`** in `a1/numbers.json`:
   - *Definition*: "a small number of things"
   - *Example*: "A few students stayed after class."
-- **`en:some:number`** in `a0_a1/numbers.json`:
+- **`en:some:number`** in `a1/numbers.json`:
   - *Definition*: "an unspecified amount or number"
   - *Example*: "I bought some fresh apples."
-- **`en:any:number`** in `a0_a1/numbers.json`:
+- **`en:any:number`** in `a1/numbers.json`:
   - *Definition*: "one or some of any kind"
   - *Example*: "Do you have any questions now?"
-- **`en:none:number`** in `a0_a1/numbers.json`:
+- **`en:none:number`** in `a1/numbers.json`:
   - *Definition*: "not any or no amount at all"
   - *Example*: "None of the milk was spilled."
-- **`en:twenty-one:number`** in `a0_a1/numbers.json`:
+- **`en:twenty-one:number`** in `a1/numbers.json`:
   - *Definition*: "the number after twenty and before twenty-two"
   - *Example*: "She turns twenty-one years old today."
-- **`en:eleventh:number`** in `a0_a1/numbers.json`:
+- **`en:eleventh:number`** in `a1/numbers.json`:
   - *Definition*: "coming after tenth in order"
   - *Example*: "November is eleventh month year."
-- **`en:twelfth:number`** in `a0_a1/numbers.json`:
+- **`en:twelfth:number`** in `a1/numbers.json`:
   - *Definition*: "coming after eleventh in order"
   - *Example*: "December is twelfth month year."
-- **`en:ball:noun`** in `a0_a1/objects.json`:
+- **`en:ball:noun`** in `a1/objects.json`:
   - *Definition*: "a round object used in games"
   - *Example*: "Kick the soccer ball hard."
-- **`en:box:noun`** in `a0_a1/objects.json`:
+- **`en:box:noun`** in `a1/objects.json`:
   - *Definition*: "a rectangular container with sides"
   - *Example*: "Open the cardboard box carefully."
-- **`en:towel:noun`** in `a0_a1/objects.json`:
+- **`en:towel:noun`** in `a1/objects.json`:
   - *Definition*: "a cloth used drying body water"
   - *Example*: "Dry hands with a towel."
-- **`en:envelope:noun`** in `a0_a1/objects.json`:
+- **`en:envelope:noun`** in `a1/objects.json`:
   - *Definition*: "a paper cover sending letters"
   - *Example*: "Put letter inside an envelope."
-- **`en:newspaper:noun`** in `a0_a1/objects.json`:
+- **`en:newspaper:noun`** in `a1/objects.json`:
   - *Definition*: "printed sheets giving daily news"
   - *Example*: "He reads morning newspaper."
-- **`en:magazine:noun`** in `a0_a1/objects.json`:
+- **`en:magazine:noun`** in `a1/objects.json`:
   - *Definition*: "a paper book with articles photos"
   - *Example*: "She read a fashion magazine."
-- **`en:sign:noun`** in `a0_a1/objects.json`:
+- **`en:sign:noun`** in `a1/objects.json`:
   - *Definition*: "a board giving information direction"
   - *Example*: "Read the street sign carefully."
-- **`en:umbrella:noun`** in `a0_a1/objects.json`:
+- **`en:umbrella:noun`** in `a1/objects.json`:
   - *Definition*: "a device keeping off falling rain"
   - *Example*: "Open umbrella in heavy rain."
-- **`en:suitcase:noun`** in `a0_a1/objects.json`:
+- **`en:suitcase:noun`** in `a1/objects.json`:
   - *Definition*: "a bag carrying clothes travel"
   - *Example*: "Pack clothes in suitcase."
-- **`en:map:noun`** in `a0_a1/objects.json`:
+- **`en:map:noun`** in `a1/objects.json`:
   - *Definition*: "a drawing showing roads land"
   - *Example*: "Look at map for route."
-- **`en:mirror:noun`** in `a0_a1/objects.json`:
+- **`en:mirror:noun`** in `a1/objects.json`:
   - *Definition*: "a glass surface reflecting image"
   - *Example*: "Look at yourself in mirror."
-- **`en:knife:noun`** in `a0_a1/objects.json`:
+- **`en:knife:noun`** in `a1/objects.json`:
   - *Definition*: "a sharp tool used for cutting"
   - *Example*: "Cut bread with a knife."
-- **`en:brush:noun`** in `a0_a1/objects.json`:
+- **`en:brush:noun`** in `a1/objects.json`:
   - *Definition*: "a tool bristles cleaning sweeping"
   - *Example*: "Clean shoes with a brush."
-- **`en:letter:noun`** in `a0_a1/objects.json`:
+- **`en:letter:noun`** in `a1/objects.json`:
   - *Definition*: "a written message sent in mail"
   - *Example*: "He wrote a letter friend."
-- **`en:comb:noun`** in `a0_a1/objects.json`:
+- **`en:comb:noun`** in `a1/objects.json`:
   - *Definition*: "a plastic strip tidying hair"
   - *Example*: "Comb your hair in mirror."
-- **`en:bag:noun`** in `a0_a1/objects.json`:
+- **`en:bag:noun`** in `a1/objects.json`:
   - *Definition*: "a container used carrying items"
   - *Example*: "Carry your school bag now."
-- **`en:glasses:noun`** in `a0_a1/objects.json`:
+- **`en:glasses:noun`** in `a1/objects.json`:
   - *Definition*: "lenses worn on face helping see"
   - *Example*: "Grandfather wears reading glasses."
-- **`en:bottle:noun`** in `a0_a1/objects.json`:
+- **`en:bottle:noun`** in `a1/objects.json`:
   - *Definition*: "a narrow glass container liquid"
   - *Example*: "Drink water from bottle."
-- **`en:basket:noun`** in `a0_a1/objects.json`:
+- **`en:basket:noun`** in `a1/objects.json`:
   - *Definition*: "a container woven thin wood"
   - *Example*: "Put fresh fruit in basket."
-- **`en:toy:noun`** in `a0_a1/objects.json`:
+- **`en:toy:noun`** in `a1/objects.json`:
   - *Definition*: "an object for children to play"
   - *Example*: "The child played with toy."
-- **`en:toys:noun`** in `a0_a1/objects.json`:
+- **`en:toys:noun`** in `a1/objects.json`:
   - *Definition*: "objects for children to play"
   - *Example*: "Kids put away their toys."
-- **`en:doll:noun`** in `a0_a1/objects.json`:
+- **`en:doll:noun`** in `a1/objects.json`:
   - *Definition*: "a toy looking like small person"
   - *Example*: "The girl played with doll."
-- **`en:wallet:noun`** in `a0_a1/objects.json`:
+- **`en:wallet:noun`** in `a1/objects.json`:
   - *Definition*: "a small case carrying paper cash"
   - *Example*: "He kept money in wallet."
-- **`en:purse:noun`** in `a0_a1/objects.json`:
+- **`en:purse:noun`** in `a1/objects.json`:
   - *Definition*: "a small bag carrying coin money"
   - *Example*: "She put coins in purse."
-- **`en:keys:noun`** in `a0_a1/objects.json`:
+- **`en:keys:noun`** in `a1/objects.json`:
   - *Definition*: "metal objects opening door locks"
   - *Example*: "Do not lose your keys."
-- **`en:sunglasses:noun`** in `a0_a1/objects.json`:
+- **`en:sunglasses:noun`** in `a1/objects.json`:
   - *Definition*: "dark glasses protecting eyes sun"
   - *Example*: "Wear sunglasses on a sunny beach."
-- **`en:stamp:noun`** in `a0_a1/objects.json`:
+- **`en:stamp:noun`** in `a1/objects.json`:
   - *Definition*: "a small paper stuck on envelope"
   - *Example*: "Stick stamp on letter."
-- **`en:candle:noun`** in `a0_a1/objects.json`:
+- **`en:candle:noun`** in `a1/objects.json`:
   - *Definition*: "a stick of wax burned light"
   - *Example*: "Light candle in dark room."
-- **`en:match:noun`** in `a0_a1/objects.json`:
+- **`en:match:noun`** in `a1/objects.json`:
   - *Definition*: "a small wooden stick making fire"
   - *Example*: "Light candle with a match."
-- **`en:matches:noun`** in `a0_a1/objects.json`:
+- **`en:matches:noun`** in `a1/objects.json`:
   - *Definition*: "small wooden sticks making fire"
   - *Example*: "Keep matches away from kids."
-- **`en:lighter:noun`** in `a0_a1/objects.json`:
+- **`en:lighter:noun`** in `a1/objects.json`:
   - *Definition*: "a device making small flame"
   - *Example*: "He lit candle with lighter."
-- **`en:battery:noun`** in `a0_a1/objects.json`:
+- **`en:battery:noun`** in `a1/objects.json`:
   - *Definition*: "a device providing electrical power"
   - *Example*: "The wall clock needs a new battery."
-- **`en:charger:noun`** in `a0_a1/objects.json`:
+- **`en:charger:noun`** in `a1/objects.json`:
   - *Definition*: "a device used for charging phone battery"
   - *Example*: "Plug your phone into charger."
-- **`en:cable:noun`** in `a0_a1/objects.json`:
+- **`en:cable:noun`** in `a1/objects.json`:
   - *Definition*: "a thick wire carrying electricity data"
   - *Example*: "Connect the cable to computer."
-- **`en:wire:noun`** in `a0_a1/objects.json`:
+- **`en:wire:noun`** in `a1/objects.json`:
   - *Definition*: "a thin metal strand carrying current"
   - *Example*: "Do not touch the broken wire."
-- **`en:razor:noun`** in `a0_a1/objects.json`:
+- **`en:razor:noun`** in `a1/objects.json`:
   - *Definition*: "a sharp tool used for shaving hair"
   - *Example*: "He shaved with a clean razor."
-- **`en:blanket:noun`** in `a0_a1/objects.json`:
+- **`en:blanket:noun`** in `a1/objects.json`:
   - *Definition*: "a warm cloth cover used on bed"
   - *Example*: "Cover yourself with a warm blanket."
-- **`en:pillow:noun`** in `a0_a1/objects.json`:
+- **`en:pillow:noun`** in `a1/objects.json`:
   - *Definition*: "a soft cushion for resting head bed"
   - *Example*: "Rest your head on soft pillow."
-- **`en:sheet:noun`** in `a0_a1/objects.json`:
+- **`en:sheet:noun`** in `a1/objects.json`:
   - *Definition*: "a thin cloth cover placed on bed"
   - *Example*: "Put a clean sheet on bed."
-- **`en:broom:noun`** in `a0_a1/objects.json`:
+- **`en:broom:noun`** in `a1/objects.json`:
   - *Definition*: "a long brush used for sweeping floor"
   - *Example*: "Sweep floor with a broom."
-- **`en:bucket:noun`** in `a0_a1/objects.json`:
+- **`en:bucket:noun`** in `a1/objects.json`:
   - *Definition*: "an open container carrying water"
   - *Example*: "Fill the plastic bucket with water."
-- **`en:compass:noun`** in `a0_a1/objects.json`:
+- **`en:compass:noun`** in `a1/objects.json`:
   - *Definition*: "an instrument pointing to magnetic north"
   - *Example*: "Check compass for direction."
-- **`en:scissors:noun`** in `a0_a1/objects.json`:
+- **`en:scissors:noun`** in `a1/objects.json`:
   - *Definition*: "a tool used for cutting paper cloth"
   - *Example*: "Cut paper with scissors."
-- **`en:rope:noun`** in `a0_a1/objects.json`:
+- **`en:rope:noun`** in `a1/objects.json`:
   - *Definition*: "a strong thick cord used for tying"
   - *Example*: "Tie the wooden box with rope."
-- **`en:string:noun`** in `a0_a1/objects.json`:
+- **`en:string:noun`** in `a1/objects.json`:
   - *Definition*: "a thin cord used for tying packages"
   - *Example*: "Tie parcel with string."
-- **`en:tape:noun`** in `a0_a1/objects.json`:
+- **`en:tape:noun`** in `a1/objects.json`:
   - *Definition*: "a sticky strip joining paper"
   - *Example*: "Stick paper with tape."
-- **`en:glue:noun`** in `a0_a1/objects.json`:
+- **`en:glue:noun`** in `a1/objects.json`:
   - *Definition*: "a sticky liquid joining things"
   - *Example*: "Join paper together with glue."
-- **`en:bell:noun`** in `a0_a1/objects.json`:
+- **`en:bell:noun`** in `a1/objects.json`:
   - *Definition*: "a hollow metal object that rings"
   - *Example*: "The school bell rang out loud."
-- **`en:cartoon:noun`** in `a0_a1/objects.json`:
+- **`en:cartoon:noun`** in `a1/objects.json`:
   - *Definition*: "an animated film or TV show made for entertainment"
   - *Example*: "Children love watching morning cartoons on weekends."
-- **`en:copy:noun`** in `a0_a1/objects.json`:
+- **`en:copy:noun`** in `a1/objects.json`:
   - *Definition*: "a duplicate of an original document or file"
   - *Example*: "Please provide a printed copy of your passport."
-- **`en:lunchbox:noun`** in `a0_a1/objects.json`:
+- **`en:lunchbox:noun`** in `a1/objects.json`:
   - *Definition*: "a container used to carry a packed meal to school or work"
   - *Example*: "She packed a fresh sandwich into her child's lunchbox."
-- **`en:stuff:noun`** in `a0_a1/objects.json`:
+- **`en:stuff:noun`** in `a1/objects.json`:
   - *Definition*: "unspecified personal belongings, items, or matter"
   - *Example*: "Unpack your stuff and put it in the closet drawers."
-- **`en:teddy-bear:noun`** in `a0_a1/objects.json`:
+- **`en:teddy-bear:noun`** in `a1/objects.json`:
   - *Definition*: "a soft toy bear stuffed with fluffy material"
   - *Example*: "The little child slept holding a soft teddy bear."
-- **`en:trolley:noun`** in `a0_a1/objects.json`:
+- **`en:trolley:noun`** in `a1/objects.json`:
   - *Definition*: "a wheeled cart used for carrying luggage or groceries"
   - *Example*: "Load your heavy suitcases onto an airport trolley."
-- **`en:wheelchair:noun`** in `a0_a1/objects.json`:
+- **`en:wheelchair:noun`** in `a1/objects.json`:
   - *Definition*: "a chair fitted with wheels for use by people with mobility needs"
   - *Example*: "The airport provides wheelchair assistance upon request."
-- **`en:far:noun`** in `a0_a1/places_transport.json`:
+- **`en:far:noun`** in `a1/places_transport.json`:
   - *Definition*: "a great distance away in space"
   - *Example*: "They traveled to a far town."
-- **`en:walk:noun`** in `a0_a1/places_transport.json`:
+- **`en:walk:noun`** in `a1/places_transport.json`:
   - *Definition*: "a journey made on foot for exercise"
   - *Example*: "We went for a morning walk."
-- **`en:here:noun`** in `a0_a1/places_transport.json`:
+- **`en:here:noun`** in `a1/places_transport.json`:
   - *Definition*: "this present place or location"
   - *Example*: "This place right here is nice."
-- **`en:there:noun`** in `a0_a1/places_transport.json`:
+- **`en:there:noun`** in `a1/places_transport.json`:
   - *Definition*: "that place away from speaker"
   - *Example*: "Look at that shop over there."
-- **`en:post:noun`** in `a0_a1/places_transport.json`:
+- **`en:post:noun`** in `a1/places_transport.json`:
   - *Definition*: "the system for delivering mail letters"
   - *Example*: "Send the letter by post today."
-- **`en:train:noun`** in `a0_a1/places_transport.json`:
+- **`en:train:noun`** in `a1/places_transport.json`:
   - *Definition*: "connected cars moving on track"
   - *Example*: "The train arrived on track."
-- **`en:trip:noun`** in `a0_a1/places_transport.json`:
+- **`en:trip:noun`** in `a1/places_transport.json`:
   - *Definition*: "a journey to a place and back"
   - *Example*: "We enjoyed our weekend trip."
-- **`en:journey:noun`** in `a0_a1/places_transport.json`:
+- **`en:journey:noun`** in `a1/places_transport.json`:
   - *Definition*: "an act of traveling from one place to another"
   - *Example*: "The long train journey took hours."
-- **`en:airport:noun`** in `a0_a1/places_transport.json`:
+- **`en:airport:noun`** in `a1/places_transport.json`:
   - *Definition*: "a place where airplanes land take off"
   - *Example*: "Planes land at the airport."
-- **`en:hotel:noun`** in `a0_a1/places_transport.json`:
+- **`en:hotel:noun`** in `a1/places_transport.json`:
   - *Definition*: "a building where travelers sleep room"
   - *Example*: "They stayed at a hotel."
-- **`en:left:noun`** in `a0_a1/places_transport.json`:
+- **`en:left:noun`** in `a1/places_transport.json`:
   - *Definition*: "the left side or direction"
   - *Example*: "The shop is on your left."
-- **`en:right:noun`** in `a0_a1/places_transport.json`:
+- **`en:right:noun`** in `a1/places_transport.json`:
   - *Definition*: "the right side or direction"
   - *Example*: "Turn right at the corner street."
-- **`en:corner:noun`** in `a0_a1/places_transport.json`:
+- **`en:corner:noun`** in `a1/places_transport.json`:
   - *Definition*: "the place where two streets meet"
   - *Example*: "Meet me at the street corner."
-- **`en:near:noun`** in `a0_a1/places_transport.json`:
+- **`en:near:noun`** in `a1/places_transport.json`:
   - *Definition*: "a position short distance away"
   - *Example*: "The park is in the near area."
-- **`en:town:noun`** in `a0_a1/places_transport.json`:
+- **`en:town:noun`** in `a1/places_transport.json`:
   - *Definition*: "a place where people live smaller than city"
   - *Example*: "They live in a quiet town."
-- **`en:village:noun`** in `a0_a1/places_transport.json`:
+- **`en:village:noun`** in `a1/places_transport.json`:
   - *Definition*: "a small group of houses in country"
   - *Example*: "He was born in a village."
-- **`en:street:noun`** in `a0_a1/places_transport.json`:
+- **`en:street:noun`** in `a1/places_transport.json`:
   - *Definition*: "a public road in town or city"
   - *Example*: "Walk down the quiet street."
-- **`en:road:noun`** in `a0_a1/places_transport.json`:
+- **`en:road:noun`** in `a1/places_transport.json`:
   - *Definition*: "a route for vehicles to drive"
   - *Example*: "Cars drive fast on road."
-- **`en:school:noun`** in `a0_a1/places_transport.json`:
+- **`en:school:noun`** in `a1/places_transport.json`:
   - *Definition*: "a place where children go learn"
   - *Example*: "Walk to school every morning."
-- **`en:college:noun`** in `a0_a1/places_transport.json`:
+- **`en:college:noun`** in `a1/places_transport.json`:
   - *Definition*: "an educational institution higher learning"
   - *Example*: "She studies history at college."
-- **`en:university:noun`** in `a0_a1/places_transport.json`:
+- **`en:university:noun`** in `a1/places_transport.json`:
   - *Definition*: "an institution of higher education degree"
   - *Example*: "He attends the city university."
-- **`en:library:noun`** in `a0_a1/places_transport.json`:
+- **`en:library:noun`** in `a1/places_transport.json`:
   - *Definition*: "a building holding books for reading"
   - *Example*: "Read books in quiet library."
-- **`en:museum:noun`** in `a0_a1/places_transport.json`:
+- **`en:museum:noun`** in `a1/places_transport.json`:
   - *Definition*: "a building exhibiting historical items"
   - *Example*: "We visited the art museum."
-- **`en:church:noun`** in `a0_a1/places_transport.json`:
+- **`en:church:noun`** in `a1/places_transport.json`:
   - *Definition*: "a building for religious worship services"
   - *Example*: "A historic church stands in town."
-- **`en:supermarket:noun`** in `a0_a1/places_transport.json`:
+- **`en:supermarket:noun`** in `a1/places_transport.json`:
   - *Definition*: "a large self service food shop"
   - *Example*: "Buy food at the supermarket."
-- **`en:station:noun`** in `a0_a1/places_transport.json`:
+- **`en:station:noun`** in `a1/places_transport.json`:
   - *Definition*: "a place where trains or buses stop"
   - *Example*: "Wait for train at station."
-- **`en:bus:noun`** in `a0_a1/places_transport.json`:
+- **`en:bus:noun`** in `a1/places_transport.json`:
   - *Definition*: "a large vehicle carrying passengers"
   - *Example*: "Take the bus to school."
-- **`en:stop:noun`** in `a0_a1/places_transport.json`:
+- **`en:stop:noun`** in `a1/places_transport.json`:
   - *Definition*: "a place where buses pick up people"
   - *Example*: "Wait at the bus stop."
-- **`en:park:noun`** in `a0_a1/places_transport.json`:
+- **`en:park:noun`** in `a1/places_transport.json`:
   - *Definition*: "a public green area for relaxing"
   - *Example*: "Children play in the park."
-- **`en:zoo:noun`** in `a0_a1/places_transport.json`:
+- **`en:zoo:noun`** in `a1/places_transport.json`:
   - *Definition*: "a park where wild animals kept"
   - *Example*: "Lions live in the city zoo."
-- **`en:cinema:noun`** in `a0_a1/places_transport.json`:
+- **`en:cinema:noun`** in `a1/places_transport.json`:
   - *Definition*: "a theater where movies are shown"
   - *Example*: "We watched film at cinema."
-- **`en:theatre:noun`** in `a0_a1/places_transport.json`:
+- **`en:theatre:noun`** in `a1/places_transport.json`:
   - *Definition*: "a building where plays are performed"
   - *Example*: "They saw a play in theatre."
-- **`en:theater:noun`** in `a0_a1/places_transport.json`:
+- **`en:theater:noun`** in `a1/places_transport.json`:
   - *Definition*: "a building where plays are performed"
   - *Example*: "They saw a play in theater."
-- **`en:car:noun`** in `a0_a1/places_transport.json`:
+- **`en:car:noun`** in `a1/places_transport.json`:
   - *Definition*: "a road vehicle with four wheels"
   - *Example*: "He drove his car home."
-- **`en:plane:noun`** in `a0_a1/places_transport.json`:
+- **`en:plane:noun`** in `a1/places_transport.json`:
   - *Definition*: "a flying vehicle with wings"
   - *Example*: "The plane flew in sky."
-- **`en:airplane:noun`** in `a0_a1/places_transport.json`:
+- **`en:airplane:noun`** in `a1/places_transport.json`:
   - *Definition*: "a flying vehicle with wings"
   - *Example*: "An airplane landed safely."
-- **`en:bicycle:noun`** in `a0_a1/places_transport.json`:
+- **`en:bicycle:noun`** in `a1/places_transport.json`:
   - *Definition*: "a two wheeled vehicle pedaled legs"
   - *Example*: "He rides his bicycle daily."
-- **`en:bike:noun`** in `a0_a1/places_transport.json`:
+- **`en:bike:noun`** in `a1/places_transport.json`:
   - *Definition*: "an informal word for bicycle"
   - *Example*: "Ride your bike in the park."
-- **`en:taxi:noun`** in `a0_a1/places_transport.json`:
+- **`en:taxi:noun`** in `a1/places_transport.json`:
   - *Definition*: "a car driven by driver fee"
   - *Example*: "We took a taxi home."
-- **`en:boat:noun`** in `a0_a1/places_transport.json`:
+- **`en:boat:noun`** in `a1/places_transport.json`:
   - *Definition*: "a small water vehicle sailing"
   - *Example*: "They sailed a boat on the lake."
-- **`en:ship:noun`** in `a0_a1/places_transport.json`:
+- **`en:ship:noun`** in `a1/places_transport.json`:
   - *Definition*: "a large water vessel sea"
   - *Example*: "The ship crossed the ocean."
-- **`en:ticket:noun`** in `a0_a1/places_transport.json`:
+- **`en:ticket:noun`** in `a1/places_transport.json`:
   - *Definition*: "a paper showing permission travel"
   - *Example*: "Show your bus ticket."
-- **`en:travel:noun`** in `a0_a1/places_transport.json`:
+- **`en:travel:noun`** in `a1/places_transport.json`:
   - *Definition*: "the activity of visiting distant places"
   - *Example*: "Air travel is fast and easy."
-- **`en:drive:noun`** in `a0_a1/places_transport.json`:
+- **`en:drive:noun`** in `a1/places_transport.json`:
   - *Definition*: "a trip in a car or vehicle"
   - *Example*: "We took a long drive home."
-- **`en:fly:noun`** in `a0_a1/places_transport.json`:
+- **`en:fly:noun`** in `a1/places_transport.json`:
   - *Definition*: "a small flying insect bug"
   - *Example*: "A tiny fly buzzed in room."
-- **`en:ride:noun`** in `a0_a1/places_transport.json`:
+- **`en:ride:noun`** in `a1/places_transport.json`:
   - *Definition*: "a journey in a vehicle or bicycle"
   - *Example*: "Enjoy your bicycle ride today."
-- **`en:post-office:noun`** in `a0_a1/places_transport.json`:
+- **`en:post-office:noun`** in `a1/places_transport.json`:
   - *Definition*: "a place where letters are mailed"
   - *Example*: "Send letter at post office."
-- **`en:police-station:noun`** in `a0_a1/places_transport.json`:
+- **`en:police-station:noun`** in `a1/places_transport.json`:
   - *Definition*: "the office building of police force"
   - *Example*: "Report the lost key at police-station."
-- **`en:bus-stop:noun`** in `a0_a1/places_transport.json`:
+- **`en:bus-stop:noun`** in `a1/places_transport.json`:
   - *Definition*: "a marked place where bus stops"
   - *Example*: "Wait at the bus-stop for bus."
-- **`en:cafe:noun`** in `a0_a1/places_transport.json`:
+- **`en:cafe:noun`** in `a1/places_transport.json`:
   - *Definition*: "a small restaurant serving coffee cakes"
   - *Example*: "Drink tea at the corner café."
-- **`en:movie-theater:noun`** in `a0_a1/places_transport.json`:
+- **`en:movie-theater:noun`** in `a1/places_transport.json`:
   - *Definition*: "a venue where films are screened"
   - *Example*: "We watched a movie at movie-theater."
-- **`en:pool:noun`** in `a0_a1/places_transport.json`:
+- **`en:pool:noun`** in `a1/places_transport.json`:
   - *Definition*: "a container filled with water swimming"
   - *Example*: "Swim in the cool pool."
-- **`en:swimming-pool:noun`** in `a0_a1/places_transport.json`:
+- **`en:swimming-pool:noun`** in `a1/places_transport.json`:
   - *Definition*: "a artificial pool for swimming sports"
   - *Example*: "The outdoor swimming-pool is open."
-- **`en:playground:noun`** in `a0_a1/places_transport.json`:
+- **`en:playground:noun`** in `a1/places_transport.json`:
   - *Definition*: "an outdoor area for children playing"
   - *Example*: "Children play in the playground."
-- **`en:building:noun`** in `a0_a1/places_transport.json`:
+- **`en:building:noun`** in `a1/places_transport.json`:
   - *Definition*: "a structure with roof and walls"
   - *Example*: "That tall building is a hospital."
-- **`en:apartment-building:noun`** in `a0_a1/places_transport.json`:
+- **`en:apartment-building:noun`** in `a1/places_transport.json`:
   - *Definition*: "a large building holding many flats"
   - *Example*: "They live in a tall apartment-building."
-- **`en:bridge:noun`** in `a0_a1/places_transport.json`:
+- **`en:bridge:noun`** in `a1/places_transport.json`:
   - *Definition*: "a structure carrying a road across water"
   - *Example*: "They walked across the stone bridge."
-- **`en:the-usa:noun`** in `a0_a1/places_transport.json`:
+- **`en:the-usa:noun`** in `a1/places_transport.json`:
   - *Definition*: "a large country in North America"
   - *Example*: "They live in the USA now."
-- **`en:blocks:noun`** in `a0_a1/places_transport.json`:
+- **`en:blocks:noun`** in `a1/places_transport.json`:
   - *Definition*: "buildings or city street units bounded by streets"
   - *Example*: "Walk two blocks down this street to find the station."
-- **`en:tram:noun`** in `a0_a1/places_transport.json`:
+- **`en:tram:noun`** in `a1/places_transport.json`:
   - *Definition*: "a passenger vehicle powered by overhead electric rails"
   - *Example*: "Take line 4 on the tram to reach the downtown station."
-- **`en:way:noun`** in `a0_a1/places_transport.json`:
+- **`en:way:noun`** in `a1/places_transport.json`:
   - *Definition*: "a direction, path, or route to a destination"
   - *Example*: "Can you tell me the best way to get to the subway station?"
-- **`en:cab:noun`** in `a0_a1/places_transport.json`:
+- **`en:cab:noun`** in `a1/places_transport.json`:
   - *Definition*: "a taxi automobile used for hired transport"
   - *Example*: "We took a cab directly to the airport terminal."
-- **`en:on-foot:phrase`** in `a0_a1/places_transport.json`:
+- **`en:on-foot:phrase`** in `a1/places_transport.json`:
   - *Definition*: "traveling by walking rather than riding a vehicle"
   - *Example*: "It takes ten minutes to reach the cathedral on foot."
-- **`en:arrive:noun`** in `a0_a1/places_transport.json`:
+- **`en:arrive:noun`** in `a1/places_transport.json`:
   - *Definition*: "the act of reaching a place"
   - *Example*: "Check train arrive time."
-- **`en:leave:noun`** in `a0_a1/places_transport.json`:
+- **`en:leave:noun`** in `a1/places_transport.json`:
   - *Definition*: "going away from a place"
   - *Example*: "Bus leave time is nine."
-- **`en:motorbike:noun`** in `a0_a1/places_transport.json`:
+- **`en:motorbike:noun`** in `a1/places_transport.json`:
   - *Definition*: "a two wheeled motor vehicle"
   - *Example*: "He rides a fast motorbike."
-- **`en:truck:noun`** in `a0_a1/places_transport.json`:
+- **`en:truck:noun`** in `a1/places_transport.json`:
   - *Definition*: "a large heavy road vehicle"
   - *Example*: "The truck carried heavy boxes."
-- **`en:traffic-light:noun`** in `a0_a1/places_transport.json`:
+- **`en:traffic-light:noun`** in `a1/places_transport.json`:
   - *Definition*: "a set of signal lights road"
   - *Example*: "Stop at the red traffic-light."
-- **`en:factory:noun`** in `a0_a1/places_transport.json`:
+- **`en:factory:noun`** in `a1/places_transport.json`:
   - *Definition*: "a large building where goods are manufactured"
   - *Example*: "His father works in a car factory."
-- **`en:passport:noun`** in `a0_a1/places_transport.json`:
+- **`en:passport:noun`** in `a1/places_transport.json`:
   - *Definition*: "an official travel document issued by a government"
   - *Example*: "Show your passport at the airport gate."
-- **`en:train-station:noun`** in `a0_a1/places_transport.json`:
+- **`en:train-station:noun`** in `a1/places_transport.json`:
   - *Definition*: "a place where trains stop for passengers"
   - *Example*: "We met at the central train station."
-- **`en:of:preposition`** in `a0_a1/prepositions.json`:
+- **`en:of:preposition`** in `a1/prepositions.json`:
   - *Definition*: "expressing origin or relationship"
   - *Example*: "She is a friend of mine."
-- **`en:under:preposition`** in `a0_a1/prepositions.json`:
+- **`en:under:preposition`** in `a1/prepositions.json`:
   - *Definition*: "below or lower than something else"
   - *Example*: "The cat slept under bed."
-- **`en:out:preposition`** in `a0_a1/prepositions.json`:
+- **`en:out:preposition`** in `a1/prepositions.json`:
   - *Definition*: "away from the inside of place"
   - *Example*: "Walk out of the classroom now."
-- **`en:far:preposition`** in `a0_a1/prepositions.json`:
+- **`en:far:preposition`** in `a1/prepositions.json`:
   - *Definition*: "at a great distance from something"
   - *Example*: "Live far from the noisy city."
-- **`en:from:preposition`** in `a0_a1/prepositions.json`:
+- **`en:from:preposition`** in `a1/prepositions.json`:
   - *Definition*: "indicating origin or starting point"
   - *Example*: "She came from Spain today."
-- **`en:with:preposition`** in `a0_a1/prepositions.json`:
+- **`en:with:preposition`** in `a1/prepositions.json`:
   - *Definition*: "accompanied by a person or tool"
   - *Example*: "Write with a blue pen."
-- **`en:by:preposition`** in `a0_a1/prepositions.json`:
+- **`en:by:preposition`** in `a1/prepositions.json`:
   - *Definition*: "near or beside something else"
   - *Example*: "Sit down by the window."
-- **`en:at:preposition`** in `a0_a1/prepositions.json`:
+- **`en:at:preposition`** in `a1/prepositions.json`:
   - *Definition*: "expressing location or point in time"
   - *Example*: "Meet me at school gate."
-- **`en:about:preposition`** in `a0_a1/prepositions.json`:
+- **`en:about:preposition`** in `a1/prepositions.json`:
   - *Definition*: "concerning or on topic of"
   - *Example*: "Read a story about birds."
-- **`en:across:preposition`** in `a0_a1/prepositions.json`:
+- **`en:across:preposition`** in `a1/prepositions.json`:
   - *Definition*: "from one side to other side"
   - *Example*: "Walk across the street safely."
-- **`en:into:preposition`** in `a0_a1/prepositions.json`:
+- **`en:into:preposition`** in `a1/prepositions.json`:
   - *Definition*: "to the inside of a container"
   - *Example*: "Pour milk into the glass."
-- **`en:over:preposition`** in `a0_a1/prepositions.json`:
+- **`en:over:preposition`** in `a1/prepositions.json`:
   - *Definition*: "above or across something else"
   - *Example*: "Birds flew over the house."
-- **`en:through:preposition`** in `a0_a1/prepositions.json`:
+- **`en:through:preposition`** in `a1/prepositions.json`:
   - *Definition*: "moving in one side out other"
   - *Example*: "Walk through the green park."
-- **`en:behind:preposition`** in `a0_a1/prepositions.json`:
+- **`en:behind:preposition`** in `a1/prepositions.json`:
   - *Definition*: "at the rear side of something"
   - *Example*: "A cat hid behind door."
-- **`en:next-to:preposition`** in `a0_a1/prepositions.json`:
+- **`en:next-to:preposition`** in `a1/prepositions.json`:
   - *Definition*: "beside or adjacent to something"
   - *Example*: "Sit next-to me on bench."
-- **`en:without:preposition`** in `a0_a1/prepositions.json`:
+- **`en:without:preposition`** in `a1/prepositions.json`:
   - *Definition*: "not having or lacking something"
   - *Example*: "He walked without shoes."
-- **`en:front:preposition`** in `a0_a1/prepositions.json`:
+- **`en:front:preposition`** in `a1/prepositions.json`:
   - *Definition*: "the part that faces forward"
   - *Example*: "Wait in front of school gate."
-- **`en:next:preposition`** in `a0_a1/prepositions.json`:
+- **`en:next:preposition`** in `a1/prepositions.json`:
   - *Definition*: "immediately following in order position"
   - *Example*: "Sit next to your friend."
-- **`en:near:preposition`** in `a0_a1/prepositions.json`:
+- **`en:near:preposition`** in `a1/prepositions.json`:
   - *Definition*: "short distance away from place"
   - *Example*: "Live near the primary school."
-- **`en:onto:preposition`** in `a0_a1/prepositions.json`:
+- **`en:onto:preposition`** in `a1/prepositions.json`:
   - *Definition*: "moving to a position on surface"
   - *Example*: "The cat jumped onto table."
-- **`en:in-front-of:preposition`** in `a0_a1/prepositions.json`:
+- **`en:in-front-of:preposition`** in `a1/prepositions.json`:
   - *Definition*: "further forward than something"
   - *Example*: "Wait in front of school."
-- **`en:far-from:preposition`** in `a0_a1/prepositions.json`:
+- **`en:far-from:preposition`** in `a1/prepositions.json`:
   - *Definition*: "separated by a large distance"
   - *Example*: "His house is far-from school."
-- **`en:out-of:preposition`** in `a0_a1/prepositions.json`:
+- **`en:out-of:preposition`** in `a1/prepositions.json`:
   - *Definition*: "moving from inside to outside"
   - *Example*: "He walked out of the room."
-- **`en:around:preposition`** in `a0_a1/prepositions.json`:
+- **`en:around:preposition`** in `a1/prepositions.json`:
   - *Definition*: "in a circle or in different directions near a place"
   - *Example*: "We walked around the town center today."
-- **`en:along:preposition`** in `a0_a1/prepositions.json`:
+- **`en:along:preposition`** in `a1/prepositions.json`:
   - *Definition*: "moving in a constant direction on a path"
   - *Example*: "Walk along the river bank."
-- **`en:it:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:it:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "refers to thing or animal mentioned"
   - *Example*: "It is a small dog."
-- **`en:that:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:that:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "refers to person or thing farther"
   - *Example*: "That is a tall tree."
-- **`en:when:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:when:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "asks about time or date"
   - *Example*: "When does train arrive?"
-- **`en:its:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:its:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "possessive form of it indicating ownership"
   - *Example*: "The cat licked its paws."
-- **`en:here:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:here:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "this place where speaker is"
   - *Example*: "Sit down right here with me."
-- **`en:there:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:there:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "that place away from speaker"
   - *Example*: "Put your bag over there."
-- **`en:my:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:my:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "possessive form of I indicating ownership"
   - *Example*: "This is my new coat."
-- **`en:i:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:i:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "used by speaker referring to self"
   - *Example*: "I like to read books."
-- **`en:what:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:what:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "asks for information about thing"
   - *Example*: "What is in your bag?"
-- **`en:this:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:this:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "refers to person or thing nearby"
   - *Example*: "This is my favorite book."
-- **`en:how:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:how:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "asks about manner or condition"
   - *Example*: "How are you feeling today?"
-- **`en:he:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:he:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "refers to male person previously mentioned"
   - *Example*: "He walks to school daily."
-- **`en:she:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:she:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "refers to female person previously mentioned"
   - *Example*: "She plays soccer very well."
-- **`en:we:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:we:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "refers to speaker and others together"
   - *Example*: "We live in white house."
-- **`en:they:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:they:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "refers to two or more people"
   - *Example*: "They sang songs together today."
-- **`en:him:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:him:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "objective form of he used object"
   - *Example*: "I saw him at school."
-- **`en:her:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:her:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "objective form of she used object"
   - *Example*: "Help her carry the bag."
-- **`en:us:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:us:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "objective form of we used object"
   - *Example*: "The teacher greeted us kindly."
-- **`en:them:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:them:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "objective form of they used object"
   - *Example*: "Call them on phone now."
-- **`en:his:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:his:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "possessive form of he indicating ownership"
   - *Example*: "He drove his red car."
-- **`en:our:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:our:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "possessive form of we indicating ownership"
   - *Example*: "This is our friendly school."
-- **`en:their:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:their:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "possessive form of they indicating ownership"
   - *Example*: "They cleaned their quiet room."
-- **`en:mine:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:mine:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "possessive pronoun belonging to me"
   - *Example*: "That blue pen is mine."
-- **`en:yours:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:yours:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "possessive pronoun belonging to you"
   - *Example*: "Is this red book yours?"
-- **`en:hers:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:hers:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "possessive pronoun belonging to her"
   - *Example*: "The yellow dress is hers."
-- **`en:ours:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:ours:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "possessive pronoun belonging to us"
   - *Example*: "That house in town ours."
-- **`en:theirs:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:theirs:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "possessive pronoun belonging to them"
   - *Example*: "The big garden is theirs."
-- **`en:these:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:these:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "refers to plural items nearby"
   - *Example*: "These are my school books."
-- **`en:those:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:those:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "refers to plural items farther"
   - *Example*: "Those are high mountains far."
-- **`en:who:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:who:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "asks about identity of person"
   - *Example*: "Who is that new teacher?"
-- **`en:where:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:where:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "asks about place or location"
   - *Example*: "Where do you live friend?"
-- **`en:why:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:why:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "asks for reason or cause"
   - *Example*: "Why are you late today?"
-- **`en:which:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:which:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "asks about choice between options"
   - *Example*: "Which book do you prefer?"
-- **`en:whose:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:whose:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "asks about ownership of something"
   - *Example*: "Whose blue coat is this?"
-- **`en:whom:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:whom:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "used as objective form of who"
   - *Example*: "To whom did you give letter?"
-- **`en:myself:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:myself:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "used when I affected by action"
   - *Example*: "I hurt myself playing sports."
-- **`en:himself:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:himself:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "used when he affected by action"
   - *Example*: "He bought himself a new book."
-- **`en:herself:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:herself:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "used when she affected by action"
   - *Example*: "She made herself a cup tea."
-- **`en:someone:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:someone:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "an unknown or unspecified person"
   - *Example*: "Someone knocked at the door."
-- **`en:somebody:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:somebody:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "an unknown or unspecified person"
   - *Example*: "Somebody left a bag here."
-- **`en:anyone:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:anyone:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "any person at all"
   - *Example*: "Does anyone know the answer?"
-- **`en:anybody:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:anybody:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "any person at all"
   - *Example*: "Is anybody inside the house?"
-- **`en:no-one:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:no-one:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "no person at all"
   - *Example*: "No one answered the phone."
-- **`en:nobody:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:nobody:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "no person at all"
   - *Example*: "Nobody came to party early."
-- **`en:everyone:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:everyone:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "every person in a group"
   - *Example*: "Everyone enjoys a sunny day."
-- **`en:everybody:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:everybody:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "every person in a group"
   - *Example*: "Everybody enjoyed the movie."
-- **`en:something:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:something:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "an unspecified thing"
   - *Example*: "I heard something in garden."
-- **`en:anything:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:anything:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "any thing at all"
   - *Example*: "I do not need anything else."
-- **`en:nothing:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:nothing:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "no thing at all"
   - *Example*: "Nothing was inside the empty box."
-- **`en:everything:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:everything:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "all things in a situation"
   - *Example*: "Everything is clean and tidy."
-- **`en:other:pronoun`** in `a0_a1/pronouns.json`:
+- **`en:other:pronoun`** in `a1/pronouns.json`:
   - *Definition*: "used to refer to a person or thing that is different"
   - *Example*: "Choose the other coat on the chair."
-- **`en:learn:noun`** in `a0_a1/school.json`:
+- **`en:learn:noun`** in `a1/school.json`:
   - *Definition*: "the process of gaining knowledge"
   - *Example*: "School is a place to learn."
-- **`en:draw:verb`** in `a0_a1/school.json`:
+- **`en:draw:verb`** in `a1/school.json`:
   - *Definition*: "to make a picture using pencil"
   - *Example*: "Draw a cat on paper."
-- **`en:music:noun`** in `a0_a1/school.json`:
+- **`en:music:noun`** in `a1/school.json`:
   - *Definition*: "sounds arranged in pleasing way to listen"
   - *Example*: "They sang songs in music."
-- **`en:read:noun`** in `a0_a1/school.json`:
+- **`en:read:noun`** in `a1/school.json`:
   - *Definition*: "the activity of reading books"
   - *Example*: "I enjoy a good read."
-- **`en:science:noun`** in `a0_a1/school.json`:
+- **`en:science:noun`** in `a1/school.json`:
   - *Definition*: "the study of natural world and nature"
   - *Example*: "Science class was fun today."
-- **`en:class:noun`** in `a0_a1/school.json`:
+- **`en:class:noun`** in `a1/school.json`:
   - *Definition*: "a group of students learning together"
   - *Example*: "Our class started at nine o clock."
-- **`en:art:noun`** in `a0_a1/school.json`:
+- **`en:art:noun`** in `a1/school.json`:
   - *Definition*: "the activity of drawing and painting"
   - *Example*: "She painted a flower in art."
-- **`en:book:noun`** in `a0_a1/school.json`:
+- **`en:book:noun`** in `a1/school.json`:
   - *Definition*: "bound printed pages for reading"
   - *Example*: "Open your book to page ten."
-- **`en:sentence:noun`** in `a0_a1/school.json`:
+- **`en:sentence:noun`** in `a1/school.json`:
   - *Definition*: "a set of words making complete sense"
   - *Example*: "Write a simple English sentence."
-- **`en:subject:noun`** in `a0_a1/school.json`:
+- **`en:subject:noun`** in `a1/school.json`:
   - *Definition*: "an area of study in school"
   - *Example*: "English is my favorite subject."
-- **`en:exam:noun`** in `a0_a1/school.json`:
+- **`en:exam:noun`** in `a1/school.json`:
   - *Definition*: "a formal test of knowledge in subject"
   - *Example*: "She studied hard for exam."
-- **`en:test:noun`** in `a0_a1/school.json`:
+- **`en:test:noun`** in `a1/school.json`:
   - *Definition*: "an exam checking student knowledge"
   - *Example*: "We took an English test."
-- **`en:homework:noun`** in `a0_a1/school.json`:
+- **`en:homework:noun`** in `a1/school.json`:
   - *Definition*: "schoolwork done at home by students"
   - *Example*: "Finish your homework before dinner."
-- **`en:paper:noun`** in `a0_a1/school.json`:
+- **`en:paper:noun`** in `a1/school.json`:
   - *Definition*: "sheets used for writing or drawing"
   - *Example*: "Take out a sheet paper."
-- **`en:answer:noun`** in `a0_a1/school.json`:
+- **`en:answer:noun`** in `a1/school.json`:
   - *Definition*: "a reply to a question asked"
   - *Example*: "She gave the right answer."
-- **`en:teach:noun`** in `a0_a1/school.json`:
+- **`en:teach:noun`** in `a1/school.json`:
   - *Definition*: "the action of instructing students"
   - *Example*: "Her job is to teach."
-- **`en:classroom:noun`** in `a0_a1/school.json`:
+- **`en:classroom:noun`** in `a1/school.json`:
   - *Definition*: "a room where students are taught in school"
   - *Example*: "Clean the classroom after lesson."
-- **`en:lesson:noun`** in `a0_a1/school.json`:
+- **`en:lesson:noun`** in `a1/school.json`:
   - *Definition*: "a period of teaching in school"
   - *Example*: "The English lesson was interesting."
-- **`en:pen:noun`** in `a0_a1/school.json`:
+- **`en:pen:noun`** in `a1/school.json`:
   - *Definition*: "an instrument used for writing with ink"
   - *Example*: "Write your answer with pen."
-- **`en:pencil:noun`** in `a0_a1/school.json`:
+- **`en:pencil:noun`** in `a1/school.json`:
   - *Definition*: "a tool used for writing or drawing"
   - *Example*: "Draw a cat with pencil."
-- **`en:notebook:noun`** in `a0_a1/school.json`:
+- **`en:notebook:noun`** in `a1/school.json`:
   - *Definition*: "a book with blank pages for writing"
   - *Example*: "Write notes in your notebook."
-- **`en:board:noun`** in `a0_a1/school.json`:
+- **`en:board:noun`** in `a1/school.json`:
   - *Definition*: "a flat surface for writing in class"
   - *Example*: "Look at board near teacher."
-- **`en:eraser:noun`** in `a0_a1/school.json`:
+- **`en:eraser:noun`** in `a1/school.json`:
   - *Definition*: "a piece of rubber removing pencil marks"
   - *Example*: "Erase mistake with eraser."
-- **`en:ruler:noun`** in `a0_a1/school.json`:
+- **`en:ruler:noun`** in `a1/school.json`:
   - *Definition*: "a straight strip used to measure lines"
   - *Example*: "Draw a line with ruler."
-- **`en:pupil:noun`** in `a0_a1/school.json`:
+- **`en:pupil:noun`** in `a1/school.json`:
   - *Definition*: "a young student in school"
   - *Example*: "The pupil answered the question."
-- **`en:math:noun`** in `a0_a1/school.json`:
+- **`en:math:noun`** in `a1/school.json`:
   - *Definition*: "the study of numbers and shapes"
   - *Example*: "We solved math sums today."
-- **`en:maths:noun`** in `a0_a1/school.json`:
+- **`en:maths:noun`** in `a1/school.json`:
   - *Definition*: "mathematics subject in school"
   - *Example*: "We solved maths sums today."
-- **`en:geography:noun`** in `a0_a1/school.json`:
+- **`en:geography:noun`** in `a1/school.json`:
   - *Definition*: "the study of earth and maps"
   - *Example*: "We studied geography in class."
-- **`en:question:noun`** in `a0_a1/school.json`:
+- **`en:question:noun`** in `a1/school.json`:
   - *Definition*: "a query asked to gain information"
   - *Example*: "Ask teacher a question now."
-- **`en:word:noun`** in `a0_a1/school.json`:
+- **`en:word:noun`** in `a1/school.json`:
   - *Definition*: "a unit of language with meaning"
   - *Example*: "Spell this English word."
-- **`en:backpack:noun`** in `a0_a1/school.json`:
+- **`en:backpack:noun`** in `a1/school.json`:
   - *Definition*: "a bag carried on your back"
   - *Example*: "He wore a blue backpack."
-- **`en:whiteboard:noun`** in `a0_a1/school.json`:
+- **`en:whiteboard:noun`** in `a1/school.json`:
   - *Definition*: "a smooth white board written on marker"
   - *Example*: "The whiteboard is clean now."
-- **`en:page:noun`** in `a0_a1/school.json`:
+- **`en:page:noun`** in `a1/school.json`:
   - *Definition*: "one side of a sheet of paper"
   - *Example*: "Turn to page five now."
-- **`en:mathematics:noun`** in `a0_a1/school.json`:
+- **`en:mathematics:noun`** in `a1/school.json`:
   - *Definition*: "the science of numbers and shapes"
   - *Example*: "Mathematics is an important subject."
-- **`en:crayon:noun`** in `a0_a1/school.json`:
+- **`en:crayon:noun`** in `a1/school.json`:
   - *Definition*: "a stick of colored wax used for drawing"
   - *Example*: "The children drew pictures using bright crayons."
-- **`en:sticker:noun`** in `a0_a1/school.json`:
+- **`en:sticker:noun`** in `a1/school.json`:
   - *Definition*: "an adhesive label or decorative paper item"
   - *Example*: "The teacher put a reward sticker on her report card."
-- **`en:storybook:noun`** in `a0_a1/school.json`:
+- **`en:storybook:noun`** in `a1/school.json`:
   - *Definition*: "a book containing stories written for children"
   - *Example*: "He reads a bedtime storybook to his daughter every night."
-- **`en:course:noun`** in `a0_a1/school.json`:
+- **`en:course:noun`** in `a1/school.json`:
   - *Definition*: "a series of lessons or lectures in a subject"
   - *Example*: "She took an English course this summer."
-- **`en:meeting:noun`** in `a0_a1/school.json`:
+- **`en:meeting:noun`** in `a1/school.json`:
   - *Definition*: "an assembly of people for discussion"
   - *Example*: "We held a brief meeting at school."
-- **`en:classmate:noun`** in `a0_a1/school.json`:
+- **`en:classmate:noun`** in `a1/school.json`:
   - *Definition*: "a member of the same class in a school"
   - *Example*: "He studied with his classmate for the exam."
-- **`en:line:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:line:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a long thin mark on surface"
   - *Example*: "Draw a straight line with ruler."
-- **`en:circle:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:circle:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a perfectly round shape like a ring"
   - *Example*: "Draw a round circle on paper."
-- **`en:colour:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:colour:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "red green or blue shade"
   - *Example*: "What colour is your coat?"
-- **`en:plastic:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:plastic:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a light strong artificial material"
   - *Example*: "Water bottles are made of plastic."
-- **`en:big:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:big:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a large size or scale"
   - *Example*: "Think of something big."
-- **`en:tiny:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:tiny:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a very small size"
   - *Example*: "The ant is tiny."
-- **`en:huge:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:huge:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a very large size"
   - *Example*: "The elephant is huge."
-- **`en:curved:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:curved:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a rounded non straight line shape"
   - *Example*: "The road has a curved line."
-- **`en:round:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:round:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a circular shape or form"
   - *Example*: "The ball is round."
-- **`en:square:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:square:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a flat shape with four equal sides"
   - *Example*: "A chessboard is a square."
-- **`en:weight:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:weight:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "how heavy a thing is"
   - *Example*: "Check the weight of box."
-- **`en:triangle:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:triangle:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a flat shape with three straight sides"
   - *Example*: "The road sign has a triangle shape."
-- **`en:rectangle:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:rectangle:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a four sided shape with right angles"
   - *Example*: "Draw a rectangle on board."
-- **`en:oval:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:oval:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "an egg like rounded shape"
   - *Example*: "An egg has an oval shape."
-- **`en:metal:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:metal:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a hard shiny material like iron"
   - *Example*: "Keys are made of metal."
-- **`en:cotton:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:cotton:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "a soft white cloth fiber from plant"
   - *Example*: "She wears a cotton t-shirt."
-- **`en:wool:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:wool:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "soft thick hair from sheep cloth"
   - *Example*: "Wear a wool sweater in winter."
-- **`en:leather:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:leather:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "animal skin treated for making shoes"
   - *Example*: "He wears brown leather boots."
-- **`en:shape:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:shape:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "the outer form of an object"
   - *Example*: "What shape is this table?"
-- **`en:giant:noun`** in `a0_a1/shapes_materials.json`:
+- **`en:giant:noun`** in `a1/shapes_materials.json`:
   - *Definition*: "an extremely large person or thing"
   - *Example*: "A giant tree stood tall."
-- **`en:lose:verb`** in `a0_a1/sports_hobbies.json`:
+- **`en:lose:verb`** in `a1/sports_hobbies.json`:
   - *Definition*: "the opposite of win in game"
   - *Example*: "Do not lose the soccer game."
-- **`en:play:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:play:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a theatrical show or game activity"
   - *Example*: "We watched a school play."
-- **`en:vacation:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:vacation:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a holiday trip away from work"
   - *Example*: "We went on summer vacation."
-- **`en:score:verb`** in `a0_a1/sports_hobbies.json`:
+- **`en:score:verb`** in `a1/sports_hobbies.json`:
   - *Definition*: "to gain a point in game"
   - *Example*: "He scored a goal today."
-- **`en:game:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:game:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "an activity played for fun or score"
   - *Example*: "We played a board game together."
-- **`en:party:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:party:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a social gathering with food games"
   - *Example*: "We enjoyed the birthday party."
-- **`en:paint:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:paint:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "colored liquid used for drawing pictures"
   - *Example*: "Use red paint on paper."
-- **`en:sport:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:sport:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a physical game or activity played for fun"
   - *Example*: "Football is a popular sport."
-- **`en:sports:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:sports:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "physical games like soccer or tennis"
   - *Example*: "He plays many sports daily."
-- **`en:football:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:football:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a game played by kicking a round ball"
   - *Example*: "He plays football with friends."
-- **`en:soccer:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:soccer:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a game played by kicking a round ball"
   - *Example*: "They played soccer in the park."
-- **`en:basketball:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:basketball:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a game throwing a ball into net basket"
   - *Example*: "She plays basketball at school."
-- **`en:tennis:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:tennis:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a game hitting ball across net with racket"
   - *Example*: "They play tennis on court."
-- **`en:swimming:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:swimming:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "the sport or activity of moving in water"
   - *Example*: "Swimming in the lake is fun."
-- **`en:running:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:running:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "the sport or activity of moving fast on foot"
   - *Example*: "He goes running every morning."
-- **`en:games:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:games:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "activities played for fun and scores"
   - *Example*: "Children love playing board games."
-- **`en:player:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:player:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a person who plays a sport"
   - *Example*: "The soccer player scored a goal."
-- **`en:win:verb`** in `a0_a1/sports_hobbies.json`:
+- **`en:win:verb`** in `a1/sports_hobbies.json`:
   - *Definition*: "the opposite of lose in game"
   - *Example*: "Our team hopes to win."
-- **`en:song:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:song:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a piece of music sung by human voice"
   - *Example*: "They sang a happy song."
-- **`en:sing:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:sing:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "the act of singing songs"
   - *Example*: "She loves a good sing."
-- **`en:dance:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:dance:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "moving your body to music rhythms"
   - *Example*: "She loves to dance fast."
-- **`en:dancing:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:dancing:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "the activity or art of moving to music"
   - *Example*: "Dancing makes people very happy."
-- **`en:reading:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:reading:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "the activity of reading books stories"
   - *Example*: "Reading is my favorite hobby."
-- **`en:movie:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:movie:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a moving film story watched on screen"
   - *Example*: "We watched a funny movie."
-- **`en:film:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:film:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a moving picture story on screen"
   - *Example*: "They saw a new film."
-- **`en:photography:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:photography:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "the art of taking photographs"
   - *Example*: "Photography is a creative hobby."
-- **`en:gardening:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:gardening:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "the activity of growing plants in garden"
   - *Example*: "Grandma enjoys gardening very much."
-- **`en:cooking:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:cooking:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "the activity of preparing hot food"
   - *Example*: "My father enjoys cooking dinner."
-- **`en:hobby:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:hobby:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "an activity done for pleasure in free time"
   - *Example*: "Gardening is my quiet hobby."
-- **`en:fun:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:fun:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "enjoyment or amusement in activity"
   - *Example*: "Playing games is great fun."
-- **`en:singing:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:singing:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "the activity of making musical sounds"
   - *Example*: "Her singing sounded very sweet."
-- **`en:traveling:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:traveling:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "the activity of visiting different places"
   - *Example*: "Traveling to new cities is fun."
-- **`en:gaming:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:gaming:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "the activity of playing video games"
   - *Example*: "He spends hours on gaming."
-- **`en:race:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:race:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a contest of speed in running"
   - *Example*: "He won the running race."
-- **`en:free-time:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:free-time:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "time when you are not working or studying"
   - *Example*: "How do you like to spend your free time on weekends?"
-- **`en:slide:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:slide:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a playground structure with a smooth slope for sliding down"
   - *Example*: "Children love playing on the playground slide."
-- **`en:swing:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:swing:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a seat suspended from chains used by children for swinging"
   - *Example*: "The kids played on the park swings after class."
-- **`en:walking:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:walking:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "the activity or recreation of traveling on foot"
   - *Example*: "Walking through the historical city center is enjoyable."
-- **`en:gym:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:gym:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a building equipped for sports and physical exercise"
   - *Example*: "He exercises at the gym every evening."
-- **`en:volleyball:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:volleyball:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a game in which two teams hit a ball over a net"
   - *Example*: "We played volleyball on the beach."
-- **`en:yoga:noun`** in `a0_a1/sports_hobbies.json`:
+- **`en:yoga:noun`** in `a1/sports_hobbies.json`:
   - *Definition*: "a system of physical exercises and breathing control"
   - *Example*: "She practices yoga every morning."
-- **`en:call:noun`** in `a0_a1/technology.json`:
+- **`en:call:noun`** in `a1/technology.json`:
   - *Definition*: "a phone conversation between people"
   - *Example*: "I made a phone call."
-- **`en:internet:noun`** in `a0_a1/technology.json`:
+- **`en:internet:noun`** in `a1/technology.json`:
   - *Definition*: "a global computer network providing information"
   - *Example*: "Search information on internet."
-- **`en:password:noun`** in `a0_a1/technology.json`:
+- **`en:password:noun`** in `a1/technology.json`:
   - *Definition*: "a secret word to log in computer"
   - *Example*: "Keep your password secret always."
-- **`en:message:noun`** in `a0_a1/technology.json`:
+- **`en:message:noun`** in `a1/technology.json`:
   - *Definition*: "a short piece of written text"
   - *Example*: "She received a text message."
-- **`en:picture:noun`** in `a0_a1/technology.json`:
+- **`en:picture:noun`** in `a1/technology.json`:
   - *Definition*: "an image or photo taken camera"
   - *Example*: "She took a pretty picture."
-- **`en:photo:noun`** in `a0_a1/technology.json`:
+- **`en:photo:noun`** in `a1/technology.json`:
   - *Definition*: "a photograph taken with a camera"
   - *Example*: "Take a photo of the family."
-- **`en:phone:noun`** in `a0_a1/technology.json`:
+- **`en:phone:noun`** in `a1/technology.json`:
   - *Definition*: "a telephone device for calling and talking"
   - *Example*: "Answer your phone right now."
-- **`en:telephone:noun`** in `a0_a1/technology.json`:
+- **`en:telephone:noun`** in `a1/technology.json`:
   - *Definition*: "a device used for talking long distances"
   - *Example*: "The office telephone rang loudly."
-- **`en:mobile:noun`** in `a0_a1/technology.json`:
+- **`en:mobile:noun`** in `a1/technology.json`:
   - *Definition*: "a portable cellular phone device"
   - *Example*: "Check your mobile for message."
-- **`en:smartphone:noun`** in `a0_a1/technology.json`:
+- **`en:smartphone:noun`** in `a1/technology.json`:
   - *Definition*: "a mobile phone with internet access"
   - *Example*: "He bought a new smartphone."
-- **`en:computer:noun`** in `a0_a1/technology.json`:
+- **`en:computer:noun`** in `a1/technology.json`:
   - *Definition*: "an electronic machine used for working with information"
   - *Example*: "He works on computer daily."
-- **`en:laptop:noun`** in `a0_a1/technology.json`:
+- **`en:laptop:noun`** in `a1/technology.json`:
   - *Definition*: "a small portable personal computer"
   - *Example*: "She brought her laptop to school."
-- **`en:tablet:noun`** in `a0_a1/technology.json`:
+- **`en:tablet:noun`** in `a1/technology.json`:
   - *Definition*: "a small flat portable computer screen"
   - *Example*: "She reads stories on tablet."
-- **`en:email:noun`** in `a0_a1/technology.json`:
+- **`en:email:noun`** in `a1/technology.json`:
   - *Definition*: "messages sent electronically by computer"
   - *Example*: "Send me an email message."
-- **`en:text:noun`** in `a0_a1/technology.json`:
+- **`en:text:noun`** in `a1/technology.json`:
   - *Definition*: "a written message sent by phone"
   - *Example*: "Send a quick text now."
-- **`en:television:noun`** in `a0_a1/technology.json`:
+- **`en:television:noun`** in `a1/technology.json`:
   - *Definition*: "a device receiving moving video broadcasts"
   - *Example*: "We watch television in the evening."
-- **`en:tv:noun`** in `a0_a1/technology.json`:
+- **`en:tv:noun`** in `a1/technology.json`:
   - *Definition*: "a television receiver set"
   - *Example*: "Turn off the TV set."
-- **`en:radio:noun`** in `a0_a1/technology.json`:
+- **`en:radio:noun`** in `a1/technology.json`:
   - *Definition*: "a device that receives sound broadcasts"
   - *Example*: "Listen to music on radio."
-- **`en:camera:noun`** in `a0_a1/technology.json`:
+- **`en:camera:noun`** in `a1/technology.json`:
   - *Definition*: "a device for taking photographs video"
   - *Example*: "Take photos with new camera."
-- **`en:video:noun`** in `a0_a1/technology.json`:
+- **`en:video:noun`** in `a1/technology.json`:
   - *Definition*: "a recording of moving visual images"
   - *Example*: "We watched a funny video."
-- **`en:screen:noun`** in `a0_a1/technology.json`:
+- **`en:screen:noun`** in `a1/technology.json`:
   - *Definition*: "the flat display part of device"
   - *Example*: "Look at computer screen now."
-- **`en:button:noun`** in `a0_a1/technology.json`:
+- **`en:button:noun`** in `a1/technology.json`:
   - *Definition*: "a small knob pressed start device"
   - *Example*: "Press the start button now."
-- **`en:receive:noun`** in `a0_a1/technology.json`:
+- **`en:receive:noun`** in `a1/technology.json`:
   - *Definition*: "the action of getting a message"
   - *Example*: "Check your inbox for receive."
-- **`en:chat:noun`** in `a0_a1/technology.json`:
+- **`en:chat:noun`** in `a1/technology.json`:
   - *Definition*: "an informal conversation on internet"
   - *Example*: "We had an online chat."
-- **`en:mobile-phone:noun`** in `a0_a1/technology.json`:
+- **`en:mobile-phone:noun`** in `a1/technology.json`:
   - *Definition*: "a cellular phone carried in pocket"
   - *Example*: "He called me on mobile phone."
-- **`en:keyboard:noun`** in `a0_a1/technology.json`:
+- **`en:keyboard:noun`** in `a1/technology.json`:
   - *Definition*: "a set of keys for typing on computer"
   - *Example*: "Type words on the keyboard."
-- **`en:wi-fi:noun`** in `a0_a1/technology.json`:
+- **`en:wi-fi:noun`** in `a1/technology.json`:
   - *Definition*: "wireless internet connection for devices"
   - *Example*: "Connect your phone to wi-fi."
-- **`en:remote-control:noun`** in `a0_a1/technology.json`:
+- **`en:remote-control:noun`** in `a1/technology.json`:
   - *Definition*: "a device used to operate TV from far"
   - *Example*: "Use remote control to change channel."
-- **`en:game-console:noun`** in `a0_a1/technology.json`:
+- **`en:game-console:noun`** in `a1/technology.json`:
   - *Definition*: "an electronic device playing video games"
   - *Example*: "He bought a new game console."
-- **`en:computer-game:noun`** in `a0_a1/technology.json`:
+- **`en:computer-game:noun`** in `a1/technology.json`:
   - *Definition*: "a game played on a personal computer"
   - *Example*: "My son enjoys playing a computer game after school."
-- **`en:headphones:noun`** in `a0_a1/technology.json`:
+- **`en:headphones:noun`** in `a1/technology.json`:
   - *Definition*: "a pair of small speakers worn over or in the ears"
   - *Example*: "Put on headphones to listen to language lessons privately."
-- **`en:cell-phone:noun`** in `a0_a1/technology.json`:
+- **`en:cell-phone:noun`** in `a1/technology.json`:
   - *Definition*: "a portable wireless phone carried for communication"
   - *Example*: "She checked her flight details on her cell phone."
-- **`en:website:noun`** in `a0_a1/technology.json`:
+- **`en:website:noun`** in `a1/technology.json`:
   - *Definition*: "a set of related web pages on the internet"
   - *Example*: "Visit our school website for news."
-- **`en:app:noun`** in `a0_a1/technology.json`:
+- **`en:app:noun`** in `a1/technology.json`:
   - *Definition*: "an application software program on a device"
   - *Example*: "Download the language app on your phone."
-- **`en:email-address:noun`** in `a0_a1/technology.json`:
+- **`en:email-address:noun`** in `a1/technology.json`:
   - *Definition*: "the address used to send and receive electronic mail"
   - *Example*: "Write your email address on the form."
-- **`en:phone-number:noun`** in `a0_a1/technology.json`:
+- **`en:phone-number:noun`** in `a1/technology.json`:
   - *Definition*: "a sequence of digits used to call a phone"
   - *Example*: "Call this phone number for help."
-- **`en:printer:noun`** in `a0_a1/technology.json`:
+- **`en:printer:noun`** in `a1/technology.json`:
   - *Definition*: "a machine for printing text or pictures onto paper"
   - *Example*: "The office printer is out of paper."
-- **`en:time:noun`** in `a0_a1/time.json`:
+- **`en:time:noun`** in `a1/time.json`:
   - *Definition*: "what is measured in seconds and hours"
   - *Example*: "What time is it now?"
-- **`en:second:noun`** in `a0_a1/time.json`:
+- **`en:second:noun`** in `a1/time.json`:
   - *Definition*: "a small unit of time sixty in minute"
   - *Example*: "Wait one second for me."
-- **`en:to:preposition`** in `a0_a1/time.json`:
+- **`en:to:preposition`** in `a1/time.json`:
   - *Definition*: "indicating minutes before an hour"
   - *Example*: "It is ten minutes to five."
-- **`en:day:noun`** in `a0_a1/time.json`:
+- **`en:day:noun`** in `a1/time.json`:
   - *Definition*: "a period of twenty four hours"
   - *Example*: "Have a nice day friend."
-- **`en:fall:noun`** in `a0_a1/time.json`:
+- **`en:fall:noun`** in `a1/time.json`:
   - *Definition*: "autumn season in American English"
   - *Example*: "Cool wind blows in fall."
-- **`en:now:noun`** in `a0_a1/time.json`:
+- **`en:now:noun`** in `a1/time.json`:
   - *Definition*: "the present time"
   - *Example*: "Do your homework right now."
-- **`en:then:noun`** in `a0_a1/time.json`:
+- **`en:then:noun`** in `a1/time.json`:
   - *Definition*: "that time in past or future"
   - *Example*: "We lived in London then."
-- **`en:today:noun`** in `a0_a1/time.json`:
+- **`en:today:noun`** in `a1/time.json`:
   - *Definition*: "the present day we are in"
   - *Example*: "Today is a sunny day."
-- **`en:tomorrow:noun`** in `a0_a1/time.json`:
+- **`en:tomorrow:noun`** in `a1/time.json`:
   - *Definition*: "the day after today"
   - *Example*: "We will travel home tomorrow."
-- **`en:yesterday:noun`** in `a0_a1/time.json`:
+- **`en:yesterday:noun`** in `a1/time.json`:
   - *Definition*: "the day before today"
   - *Example*: "It rained heavily yesterday."
-- **`en:always:noun`** in `a0_a1/time.json`:
+- **`en:always:noun`** in `a1/time.json`:
   - *Definition*: "at all times"
   - *Example*: "She always smiles at school."
-- **`en:usually:noun`** in `a0_a1/time.json`:
+- **`en:usually:noun`** in `a1/time.json`:
   - *Definition*: "most of the time"
   - *Example*: "I usually drink tea morning."
-- **`en:often:noun`** in `a0_a1/time.json`:
+- **`en:often:noun`** in `a1/time.json`:
   - *Definition*: "many times frequently"
   - *Example*: "He often reads in the park."
-- **`en:sometimes:noun`** in `a0_a1/time.json`:
+- **`en:sometimes:noun`** in `a1/time.json`:
   - *Definition*: "on some occasions"
   - *Example*: "We sometimes play chess."
-- **`en:never:noun`** in `a0_a1/time.json`:
+- **`en:never:noun`** in `a1/time.json`:
   - *Definition*: "at no time ever"
   - *Example*: "I never eat raw meat."
-- **`en:past:noun`** in `a0_a1/time.json`:
+- **`en:past:noun`** in `a1/time.json`:
   - *Definition*: "the time before the present"
   - *Example*: "Learn from events in past."
-- **`en:later:noun`** in `a0_a1/time.json`:
+- **`en:later:noun`** in `a1/time.json`:
   - *Definition*: "a future time"
   - *Example*: "See you later after class."
-- **`en:soon:noun`** in `a0_a1/time.json`:
+- **`en:soon:noun`** in `a1/time.json`:
   - *Definition*: "in a short time from now"
   - *Example*: "The movie starts very soon."
-- **`en:birthday:noun`** in `a0_a1/time.json`:
+- **`en:birthday:noun`** in `a1/time.json`:
   - *Definition*: "the anniversary of your birth"
   - *Example*: "We celebrated her birthday today."
-- **`en:holiday:noun`** in `a0_a1/time.json`:
+- **`en:holiday:noun`** in `a1/time.json`:
   - *Definition*: "a period of rest from work"
   - *Example*: "We go on holiday summer."
-- **`en:morning:noun`** in `a0_a1/time.json`:
+- **`en:morning:noun`** in `a1/time.json`:
   - *Definition*: "the early part of day before noon"
   - *Example*: "The sun rises in the morning."
-- **`en:afternoon:noun`** in `a0_a1/time.json`:
+- **`en:afternoon:noun`** in `a1/time.json`:
   - *Definition*: "the part of day between noon and evening"
   - *Example*: "We study English this afternoon."
-- **`en:evening:noun`** in `a0_a1/time.json`:
+- **`en:evening:noun`** in `a1/time.json`:
   - *Definition*: "the end part of day before night"
   - *Example*: "We eat dinner in the evening."
-- **`en:night:noun`** in `a0_a1/time.json`:
+- **`en:night:noun`** in `a1/time.json`:
   - *Definition*: "the dark time when sun is gone"
   - *Example*: "Stars shine bright at night."
-- **`en:may:noun`** in `a0_a1/time.json`:
+- **`en:may:noun`** in `a1/time.json`:
   - *Definition*: "the fifth month of year"
   - *Example*: "May brings warm sunny days."
-- **`en:weekend:noun`** in `a0_a1/time.json`:
+- **`en:weekend:noun`** in `a1/time.json`:
   - *Definition*: "Saturday and Sunday together rest"
   - *Example*: "Have a nice weekend friend."
-- **`en:early:noun`** in `a0_a1/time.json`:
+- **`en:early:noun`** in `a1/time.json`:
   - *Definition*: "a time before usual"
   - *Example*: "Wake up early in the morning."
-- **`en:late:noun`** in `a0_a1/time.json`:
+- **`en:late:noun`** in `a1/time.json`:
   - *Definition*: "a time after expected"
   - *Example*: "Do not arrive late class."
-- **`en:date:verb`** in `a0_a1/time.json`:
+- **`en:date:verb`** in `a1/time.json`:
   - *Definition*: "to write date on something"
   - *Example*: "Date your paper at top."
-- **`en:hour:noun`** in `a0_a1/time.json`:
+- **`en:hour:noun`** in `a1/time.json`:
   - *Definition*: "a unit of time sixty minutes"
   - *Example*: "I sleep eight hours night."
-- **`en:monday:noun`** in `a0_a1/time.json`:
+- **`en:monday:noun`** in `a1/time.json`:
   - *Definition*: "the first day of week school"
   - *Example*: "Class starts on Monday morning."
-- **`en:tuesday:noun`** in `a0_a1/time.json`:
+- **`en:tuesday:noun`** in `a1/time.json`:
   - *Definition*: "the second day of week"
   - *Example*: "We play soccer on Tuesday."
-- **`en:wednesday:noun`** in `a0_a1/time.json`:
+- **`en:wednesday:noun`** in `a1/time.json`:
   - *Definition*: "the third day of week"
   - *Example*: "Midweek comes on Wednesday."
-- **`en:thursday:noun`** in `a0_a1/time.json`:
+- **`en:thursday:noun`** in `a1/time.json`:
   - *Definition*: "the fourth day of week"
   - *Example*: "She reads books on Thursday."
-- **`en:friday:noun`** in `a0_a1/time.json`:
+- **`en:friday:noun`** in `a1/time.json`:
   - *Definition*: "the fifth day of week"
   - *Example*: "Weekend starts after Friday class."
-- **`en:saturday:noun`** in `a0_a1/time.json`:
+- **`en:saturday:noun`** in `a1/time.json`:
   - *Definition*: "the sixth day of week weekend"
   - *Example*: "We visit market on Saturday."
-- **`en:sunday:noun`** in `a0_a1/time.json`:
+- **`en:sunday:noun`** in `a1/time.json`:
   - *Definition*: "the seventh day of week weekend"
   - *Example*: "Family rests on Sunday home."
-- **`en:january:noun`** in `a0_a1/time.json`:
+- **`en:january:noun`** in `a1/time.json`:
   - *Definition*: "the first month of year"
   - *Example*: "Snow falls in cold January."
-- **`en:february:noun`** in `a0_a1/time.json`:
+- **`en:february:noun`** in `a1/time.json`:
   - *Definition*: "the second month of year"
   - *Example*: "February is a short month."
-- **`en:march:noun`** in `a0_a1/time.json`:
+- **`en:march:noun`** in `a1/time.json`:
   - *Definition*: "the third month of year"
   - *Example*: "Flowers bloom in March spring."
-- **`en:april:noun`** in `a0_a1/time.json`:
+- **`en:april:noun`** in `a1/time.json`:
   - *Definition*: "the fourth month of year"
   - *Example*: "Rain falls during April spring."
-- **`en:june:noun`** in `a0_a1/time.json`:
+- **`en:june:noun`** in `a1/time.json`:
   - *Definition*: "the sixth month of year"
   - *Example*: "Summer starts in warm June."
-- **`en:july:noun`** in `a0_a1/time.json`:
+- **`en:july:noun`** in `a1/time.json`:
   - *Definition*: "the seventh month of year"
   - *Example*: "We go swimming in July."
-- **`en:august:noun`** in `a0_a1/time.json`:
+- **`en:august:noun`** in `a1/time.json`:
   - *Definition*: "the eighth month of year"
   - *Example*: "August is a hot month."
-- **`en:september:noun`** in `a0_a1/time.json`:
+- **`en:september:noun`** in `a1/time.json`:
   - *Definition*: "the ninth month of year"
   - *Example*: "School starts in September morning."
-- **`en:october:noun`** in `a0_a1/time.json`:
+- **`en:october:noun`** in `a1/time.json`:
   - *Definition*: "the tenth month of year"
   - *Example*: "Leaves fall in October autumn."
-- **`en:november:noun`** in `a0_a1/time.json`:
+- **`en:november:noun`** in `a1/time.json`:
   - *Definition*: "the eleventh month of year"
   - *Example*: "November weather feels cold now."
-- **`en:december:noun`** in `a0_a1/time.json`:
+- **`en:december:noun`** in `a1/time.json`:
   - *Definition*: "the twelfth month of year"
   - *Example*: "Winter starts in cold December."
-- **`en:spring:noun`** in `a0_a1/time.json`:
+- **`en:spring:noun`** in `a1/time.json`:
   - *Definition*: "the season between winter and summer"
   - *Example*: "Flowers bloom in green spring."
-- **`en:summer:noun`** in `a0_a1/time.json`:
+- **`en:summer:noun`** in `a1/time.json`:
   - *Definition*: "the warmest season of year"
   - *Example*: "The sun shines hot summer."
-- **`en:autumn:noun`** in `a0_a1/time.json`:
+- **`en:autumn:noun`** in `a1/time.json`:
   - *Definition*: "the season when leaves fall trees"
   - *Example*: "Yellow leaves fall in autumn."
-- **`en:winter:noun`** in `a0_a1/time.json`:
+- **`en:winter:noun`** in `a1/time.json`:
   - *Definition*: "the coldest season of year"
   - *Example*: "Snow covers ground in winter."
-- **`en:noon:noun`** in `a0_a1/time.json`:
+- **`en:noon:noun`** in `a1/time.json`:
   - *Definition*: "twelve o clock in middle of day"
   - *Example*: "We eat lunch at noon."
-- **`en:midnight:noun`** in `a0_a1/time.json`:
+- **`en:midnight:noun`** in `a1/time.json`:
   - *Definition*: "twelve o clock in middle of night"
   - *Example*: "He slept before midnight came."
-- **`en:week:noun`** in `a0_a1/time.json`:
+- **`en:week:noun`** in `a1/time.json`:
   - *Definition*: "a period of seven days"
   - *Example*: "We meet once a week."
-- **`en:month:noun`** in `a0_a1/time.json`:
+- **`en:month:noun`** in `a1/time.json`:
   - *Definition*: "one of twelve periods in year"
   - *Example*: "May is a warm month."
-- **`en:year:noun`** in `a0_a1/time.json`:
+- **`en:year:noun`** in `a1/time.json`:
   - *Definition*: "a period of twelve months"
   - *Example*: "They moved here last year."
-- **`en:minute:noun`** in `a0_a1/time.json`:
+- **`en:minute:noun`** in `a1/time.json`:
   - *Definition*: "a unit of time sixty seconds"
   - *Example*: "Class starts in ten minutes."
-- **`en:o-clock:noun`** in `a0_a1/time.json`:
+- **`en:o-clock:noun`** in `a1/time.json`:
   - *Definition*: "the hour specified on clock"
   - *Example*: "Meet at five o'clock."
-- **`en:quarter:noun`** in `a0_a1/time.json`:
+- **`en:quarter:noun`** in `a1/time.json`:
   - *Definition*: "fifteen minutes or fourth part"
   - *Example*: "It is quarter past seven."
-- **`en:autumn-fall:noun`** in `a0_a1/time.json`:
+- **`en:autumn-fall:noun`** in `a1/time.json`:
   - *Definition*: "the cool season when leaves fall"
   - *Example*: "Leaves turn yellow in autumn-fall."
-- **`en:half-past:noun`** in `a0_a1/time.json`:
+- **`en:half-past:noun`** in `a1/time.json`:
   - *Definition*: "thirty minutes after hour"
   - *Example*: "Class ends half-past ten."
-- **`en:every-day:noun`** in `a0_a1/time.json`:
+- **`en:every-day:noun`** in `a1/time.json`:
   - *Definition*: "each daily day"
   - *Example*: "I practice English every day."
-- **`en:ago:noun`** in `a0_a1/time.json`:
+- **`en:ago:noun`** in `a1/time.json`:
   - *Definition*: "in the past before now"
   - *Example*: "He left two hours ago."
-- **`en:o-clock:adverb`** in `a0_a1/time.json`:
+- **`en:o-clock:adverb`** in `a1/time.json`:
   - *Definition*: "used after a number to specify the hour of the day"
   - *Example*: "The consulate appointment is scheduled for ten o'clock."
-- **`en:quarter-past:phrase`** in `a0_a1/time.json`:
+- **`en:quarter-past:phrase`** in `a1/time.json`:
   - *Definition*: "fifteen minutes after a specific specified hour"
   - *Example*: "The guided tour starts at a quarter past ten."
-- **`en:quarter-to:phrase`** in `a0_a1/time.json`:
+- **`en:quarter-to:phrase`** in `a1/time.json`:
   - *Definition*: "fifteen minutes before a specific specified hour"
   - *Example*: "We reached the boarding gate at a quarter to nine."
-- **`en:weekday:noun`** in `a0_a1/time.json`:
+- **`en:weekday:noun`** in `a1/time.json`:
   - *Definition*: "any day of the week except Saturday and Sunday"
   - *Example*: "We go to school on every weekday."
-- **`en:cook:verb`** in `a0_a1/verbs.json`:
+- **`en:cook:verb`** in `a1/verbs.json`:
   - *Definition*: "to prepare food using heat"
   - *Example*: "Cook fresh rice for dinner."
-- **`en:pay:verb`** in `a0_a1/verbs.json`:
+- **`en:pay:verb`** in `a1/verbs.json`:
   - *Definition*: "to give money for goods"
   - *Example*: "Pay cash for green apples."
-- **`en:break:verb`** in `a0_a1/verbs.json`:
+- **`en:break:verb`** in `a1/verbs.json`:
   - *Definition*: "to separate into pieces by force"
   - *Example*: "Do not break glass cup."
-- **`en:get:verb`** in `a0_a1/verbs.json`:
+- **`en:get:verb`** in `a1/verbs.json`:
   - *Definition*: "to receive or obtain something"
   - *Example*: "I get a gift today."
-- **`en:give:verb`** in `a0_a1/verbs.json`:
+- **`en:give:verb`** in `a1/verbs.json`:
   - *Definition*: "to hand over to someone"
   - *Example*: "Give me your red bag."
-- **`en:keep:verb`** in `a0_a1/verbs.json`:
+- **`en:keep:verb`** in `a1/verbs.json`:
   - *Definition*: "to continue holding or preserving"
   - *Example*: "Keep your room clean always."
-- **`en:make:verb`** in `a0_a1/verbs.json`:
+- **`en:make:verb`** in `a1/verbs.json`:
   - *Definition*: "to construct or produce something"
   - *Example*: "She makes cake on Sunday."
-- **`en:learn:verb`** in `a0_a1/verbs.json`:
+- **`en:learn:verb`** in `a1/verbs.json`:
   - *Definition*: "to gain knowledge skill study"
   - *Example*: "We learn new words in class."
-- **`en:see:verb`** in `a0_a1/verbs.json`:
+- **`en:see:verb`** in `a1/verbs.json`:
   - *Definition*: "to notice things with eyes"
   - *Example*: "We see a bird in the tree."
-- **`en:speak:verb`** in `a0_a1/verbs.json`:
+- **`en:speak:verb`** in `a1/verbs.json`:
   - *Definition*: "to express words out loud"
   - *Example*: "Speak clearly during reading test."
-- **`en:think:verb`** in `a0_a1/verbs.json`:
+- **`en:think:verb`** in `a1/verbs.json`:
   - *Definition*: "to use mind to consider"
   - *Example*: "I think this book is good."
-- **`en:turn:verb`** in `a0_a1/verbs.json`:
+- **`en:turn:verb`** in `a1/verbs.json`:
   - *Definition*: "to move in new direction"
   - *Example*: "Turn left at corner street."
-- **`en:call:verb`** in `a0_a1/verbs.json`:
+- **`en:call:verb`** in `a1/verbs.json`:
   - *Definition*: "to speak by telephone device"
   - *Example*: "Call me when you arrive."
-- **`en:meet:verb`** in `a0_a1/verbs.json`:
+- **`en:meet:verb`** in `a1/verbs.json`:
   - *Definition*: "to come together with person"
   - *Example*: "Meet me at school gate."
-- **`en:move:verb`** in `a0_a1/verbs.json`:
+- **`en:move:verb`** in `a1/verbs.json`:
   - *Definition*: "to change position or location"
   - *Example*: "Move your chair near desk."
-- **`en:open:verb`** in `a0_a1/verbs.json`:
+- **`en:open:verb`** in `a1/verbs.json`:
   - *Definition*: "to unfasten or move barrier"
   - *Example*: "Open window for fresh air."
-- **`en:read:verb`** in `a0_a1/verbs.json`:
+- **`en:read:verb`** in `a1/verbs.json`:
   - *Definition*: "to look at comprehend words"
   - *Example*: "Read book every evening in bed."
-- **`en:sit:verb`** in `a0_a1/verbs.json`:
+- **`en:sit:verb`** in `a1/verbs.json`:
   - *Definition*: "to rest body on chair"
   - *Example*: "Sit down on soft chair."
-- **`en:play:verb`** in `a0_a1/verbs.json`:
+- **`en:play:verb`** in `a1/verbs.json`:
   - *Definition*: "to do fun activities games"
   - *Example*: "Children play in a green park."
-- **`en:wake-up:verb`** in `a0_a1/verbs.json`:
+- **`en:wake-up:verb`** in `a1/verbs.json`:
   - *Definition*: "to stop sleeping in morning"
   - *Example*: "I wake up at six."
-- **`en:get-up:verb`** in `a0_a1/verbs.json`:
+- **`en:get-up:verb`** in `a1/verbs.json`:
   - *Definition*: "to rise from bed after sleep"
   - *Example*: "Get up and eat breakfast."
-- **`en:wake:verb`** in `a0_a1/verbs.json`:
+- **`en:wake:verb`** in `a1/verbs.json`:
   - *Definition*: "to become awake from sleep"
   - *Example*: "Wake early for school."
-- **`en:look:verb`** in `a0_a1/verbs.json`:
+- **`en:look:verb`** in `a1/verbs.json`:
   - *Definition*: "to direct eyes toward something"
   - *Example*: "Look at that red car."
-- **`en:find:verb`** in `a0_a1/verbs.json`:
+- **`en:find:verb`** in `a1/verbs.json`:
   - *Definition*: "to discover something after searching"
   - *Example*: "I find my lost keys under bed."
-- **`en:grow:verb`** in `a0_a1/verbs.json`:
+- **`en:grow:verb`** in `a1/verbs.json`:
   - *Definition*: "to increase size or develop"
   - *Example*: "Plants grow fast in summer."
-- **`en:stand:verb`** in `a0_a1/verbs.json`:
+- **`en:stand:verb`** in `a1/verbs.json`:
   - *Definition*: "to be upright on feet"
   - *Example*: "Stand up when called upon."
-- **`en:decide:verb`** in `a0_a1/verbs.json`:
+- **`en:decide:verb`** in `a1/verbs.json`:
   - *Definition*: "to make a choice about something"
   - *Example*: "Decide which shirt to wear."
-- **`en:choose:verb`** in `a0_a1/verbs.json`:
+- **`en:choose:verb`** in `a1/verbs.json`:
   - *Definition*: "to select from options"
   - *Example*: "Choose a good red apple."
-- **`en:plan:verb`** in `a0_a1/verbs.json`:
+- **`en:plan:verb`** in `a1/verbs.json`:
   - *Definition*: "to arrange actions in advance"
   - *Example*: "Plan your weekend trip now."
-- **`en:type:verb`** in `a0_a1/verbs.json`:
+- **`en:type:verb`** in `a1/verbs.json`:
   - *Definition*: "to write using a keyboard"
   - *Example*: "Type a letter on computer."
-- **`en:listen:verb`** in `a0_a1/verbs.json`:
+- **`en:listen:verb`** in `a1/verbs.json`:
   - *Definition*: "to pay attention to sounds"
   - *Example*: "Listen to music on radio."
-- **`en:say:verb`** in `a0_a1/verbs.json`:
+- **`en:say:verb`** in `a1/verbs.json`:
   - *Definition*: "to express words with voice"
   - *Example*: "Say hello to your teacher."
-- **`en:send:verb`** in `a0_a1/verbs.json`:
+- **`en:send:verb`** in `a1/verbs.json`:
   - *Definition*: "to cause to go dispatch"
   - *Example*: "Send email to teacher now."
-- **`en:receive:verb`** in `a0_a1/verbs.json`:
+- **`en:receive:verb`** in `a1/verbs.json`:
   - *Definition*: "to get something given sent"
   - *Example*: "Receive a gift on birthday."
-- **`en:cost:verb`** in `a0_a1/verbs.json`:
+- **`en:cost:verb`** in `a1/verbs.json`:
   - *Definition*: "to require payment of price"
   - *Example*: "The coat costs twenty pounds."
-- **`en:buy:verb`** in `a0_a1/verbs.json`:
+- **`en:buy:verb`** in `a1/verbs.json`:
   - *Definition*: "to purchase goods with money"
   - *Example*: "Buy fresh bread at the market."
-- **`en:sell:verb`** in `a0_a1/verbs.json`:
+- **`en:sell:verb`** in `a1/verbs.json`:
   - *Definition*: "to give goods for money"
   - *Example*: "He sells apples at shop."
-- **`en:stop:verb`** in `a0_a1/verbs.json`:
+- **`en:stop:verb`** in `a1/verbs.json`:
   - *Definition*: "to cease moving or acting"
   - *Example*: "Stop running inside class room."
-- **`en:travel:verb`** in `a0_a1/verbs.json`:
+- **`en:travel:verb`** in `a1/verbs.json`:
   - *Definition*: "to go on a journey"
   - *Example*: "We travel to Spain in summer."
-- **`en:clean:verb`** in `a0_a1/verbs.json`:
+- **`en:clean:verb`** in `a1/verbs.json`:
   - *Definition*: "to remove dirt from room"
   - *Example*: "Clean your room every Saturday."
-- **`en:sit-down:verb`** in `a0_a1/verbs.json`:
+- **`en:sit-down:verb`** in `a1/verbs.json`:
   - *Definition*: "to take a seat on chair"
   - *Example*: "Sit down at your desk."
-- **`en:stand-up:verb`** in `a0_a1/verbs.json`:
+- **`en:stand-up:verb`** in `a1/verbs.json`:
   - *Definition*: "to rise onto your feet"
   - *Example*: "Stand up when teacher enters."
-- **`en:close:verb`** in `a0_a1/verbs.json`:
+- **`en:close:verb`** in `a1/verbs.json`:
   - *Definition*: "to shut a door or window"
   - *Example*: "Close the window against rain."
-- **`en:invite:verb`** in `a0_a1/verbs.json`:
+- **`en:invite:verb`** in `a1/verbs.json`:
   - *Definition*: "to ask someone to party"
   - *Example*: "Invite your friend to dinner."
-- **`en:watch:verb`** in `a0_a1/verbs.json`:
+- **`en:watch:verb`** in `a1/verbs.json`:
   - *Definition*: "to look at for time"
   - *Example*: "Watch TV program after dinner."
-- **`en:know:verb`** in `a0_a1/verbs.json`:
+- **`en:know:verb`** in `a1/verbs.json`:
   - *Definition*: "to hold facts in mind"
   - *Example*: "I know the right answer."
-- **`en:want:verb`** in `a0_a1/verbs.json`:
+- **`en:want:verb`** in `a1/verbs.json`:
   - *Definition*: "to feel desire for something"
   - *Example*: "I want a glass of water."
-- **`en:need:verb`** in `a0_a1/verbs.json`:
+- **`en:need:verb`** in `a1/verbs.json`:
   - *Definition*: "to require something essential life"
   - *Example*: "We need food every day."
-- **`en:love:verb`** in `a0_a1/verbs.json`:
+- **`en:love:verb`** in `a1/verbs.json`:
   - *Definition*: "to feel strong deep affection"
   - *Example*: "I love my friendly family."
-- **`en:hate:verb`** in `a0_a1/verbs.json`:
+- **`en:hate:verb`** in `a1/verbs.json`:
   - *Definition*: "to dislike something very strongly"
   - *Example*: "He hates cold winter rain."
-- **`en:tell:verb`** in `a0_a1/verbs.json`:
+- **`en:tell:verb`** in `a1/verbs.json`:
   - *Definition*: "to speak information to person"
   - *Example*: "Tell me a funny story."
-- **`en:ask:verb`** in `a0_a1/verbs.json`:
+- **`en:ask:verb`** in `a1/verbs.json`:
   - *Definition*: "to put question to someone"
   - *Example*: "Ask teacher for help now."
-- **`en:answer:verb`** in `a0_a1/verbs.json`:
+- **`en:answer:verb`** in `a1/verbs.json`:
   - *Definition*: "to reply to a question"
   - *Example*: "Answer the question clearly now."
-- **`en:talk:verb`** in `a0_a1/verbs.json`:
+- **`en:talk:verb`** in `a1/verbs.json`:
   - *Definition*: "to speak words to person"
   - *Example*: "Talk with your classmate now."
-- **`en:hear:verb`** in `a0_a1/verbs.json`:
+- **`en:hear:verb`** in `a1/verbs.json`:
   - *Definition*: "to perceive sound with ears"
   - *Example*: "I hear a bird singing."
-- **`en:eat:verb`** in `a0_a1/verbs.json`:
+- **`en:eat:verb`** in `a1/verbs.json`:
   - *Definition*: "to put food in mouth"
   - *Example*: "Eat bread with fresh butter."
-- **`en:drink:verb`** in `a0_a1/verbs.json`:
+- **`en:drink:verb`** in `a1/verbs.json`:
   - *Definition*: "to swallow liquid into body"
   - *Example*: "Drink fresh water every morning."
-- **`en:sleep:verb`** in `a0_a1/verbs.json`:
+- **`en:sleep:verb`** in `a1/verbs.json`:
   - *Definition*: "to rest eyes closed night"
   - *Example*: "Sleep eight hours every night."
-- **`en:stay:verb`** in `a0_a1/verbs.json`:
+- **`en:stay:verb`** in `a1/verbs.json`:
   - *Definition*: "to remain in same place"
   - *Example*: "Stay at home during rain."
-- **`en:start:verb`** in `a0_a1/verbs.json`:
+- **`en:start:verb`** in `a1/verbs.json`:
   - *Definition*: "to begin an action task"
   - *Example*: "Class starts at nine morning."
-- **`en:begin:verb`** in `a0_a1/verbs.json`:
+- **`en:begin:verb`** in `a1/verbs.json`:
   - *Definition*: "to start an activity task"
   - *Example*: "Begin reading page five now."
-- **`en:finish:verb`** in `a0_a1/verbs.json`:
+- **`en:finish:verb`** in `a1/verbs.json`:
   - *Definition*: "to complete a task or lesson"
   - *Example*: "Finish your homework before bed."
-- **`en:write:verb`** in `a0_a1/verbs.json`:
+- **`en:write:verb`** in `a1/verbs.json`:
   - *Definition*: "to form letters using pen"
   - *Example*: "Write your name on paper."
-- **`en:study:verb`** in `a0_a1/verbs.json`:
+- **`en:study:verb`** in `a1/verbs.json`:
   - *Definition*: "to learn a subject in school"
   - *Example*: "Study English every single day."
-- **`en:teach:verb`** in `a0_a1/verbs.json`:
+- **`en:teach:verb`** in `a1/verbs.json`:
   - *Definition*: "to give instruction to students"
   - *Example*: "Our teacher teaches math well."
-- **`en:help:verb`** in `a0_a1/verbs.json`:
+- **`en:help:verb`** in `a1/verbs.json`:
   - *Definition*: "to assist someone with task"
   - *Example*: "Help your mother cook dinner."
-- **`en:visit:verb`** in `a0_a1/verbs.json`:
+- **`en:visit:verb`** in `a1/verbs.json`:
   - *Definition*: "to go to see someone"
   - *Example*: "Visit your grandmother this weekend."
-- **`en:live:verb`** in `a0_a1/verbs.json`:
+- **`en:live:verb`** in `a1/verbs.json`:
   - *Definition*: "to make home in place"
   - *Example*: "They live in small town."
-- **`en:wash:verb`** in `a0_a1/verbs.json`:
+- **`en:wash:verb`** in `a1/verbs.json`:
   - *Definition*: "to clean using water soap"
   - *Example*: "Wash hands before eating food."
-- **`en:wait:verb`** in `a0_a1/verbs.json`:
+- **`en:wait:verb`** in `a1/verbs.json`:
   - *Definition*: "to stay until event happens"
   - *Example*: "Wait for bus at stop."
-- **`en:use:verb`** in `a0_a1/verbs.json`:
+- **`en:use:verb`** in `a1/verbs.json`:
   - *Definition*: "to employ something for purpose"
   - *Example*: "Use a pen to write."
-- **`en:remember:verb`** in `a0_a1/verbs.json`:
+- **`en:remember:verb`** in `a1/verbs.json`:
   - *Definition*: "to retain in memory recall"
   - *Example*: "Remember to bring book tomorrow."
-- **`en:forget:verb`** in `a0_a1/verbs.json`:
+- **`en:forget:verb`** in `a1/verbs.json`:
   - *Definition*: "to fail to remember thing"
   - *Example*: "Do not forget your key."
-- **`en:wear:verb`** in `a0_a1/verbs.json`:
+- **`en:wear:verb`** in `a1/verbs.json`:
   - *Definition*: "to have clothing on body"
   - *Example*: "Wear a warm coat outside."
-- **`en:arrive:verb`** in `a0_a1/verbs.json`:
+- **`en:arrive:verb`** in `a1/verbs.json`:
   - *Definition*: "to reach a destination place"
   - *Example*: "The bus arrived on time."
-- **`en:leave:verb`** in `a0_a1/verbs.json`:
+- **`en:leave:verb`** in `a1/verbs.json`:
   - *Definition*: "to go away from place"
   - *Example*: "We leave house at eight."
-- **`en:come-back:verb`** in `a0_a1/verbs.json`:
+- **`en:come-back:verb`** in `a1/verbs.json`:
   - *Definition*: "to return to original place"
   - *Example*: "Come back home before dark."
-- **`en:return:verb`** in `a0_a1/verbs.json`:
+- **`en:return:verb`** in `a1/verbs.json`:
   - *Definition*: "to go or give back"
   - *Example*: "Return the book to the library."
-- **`en:enjoy:verb`** in `a0_a1/verbs.json`:
+- **`en:enjoy:verb`** in `a1/verbs.json`:
   - *Definition*: "to get pleasure from activity"
   - *Example*: "Enjoy your meal with family."
-- **`en:continue:verb`** in `a0_a1/verbs.json`:
+- **`en:continue:verb`** in `a1/verbs.json`:
   - *Definition*: "to keep going without stopping"
   - *Example*: "Continue reading page six now."
-- **`en:turn-on:verb`** in `a0_a1/verbs.json`:
+- **`en:turn-on:verb`** in `a1/verbs.json`:
   - *Definition*: "to start light or device"
   - *Example*: "Turn on the reading lamp."
-- **`en:turn-off:verb`** in `a0_a1/verbs.json`:
+- **`en:turn-off:verb`** in `a1/verbs.json`:
   - *Definition*: "to stop light or device"
   - *Example*: "Turn off the TV now."
-- **`en:put-on:verb`** in `a0_a1/verbs.json`:
+- **`en:put-on:verb`** in `a1/verbs.json`:
   - *Definition*: "to dress in clothing item"
   - *Example*: "Put on your warm boots."
-- **`en:take-off:verb`** in `a0_a1/verbs.json`:
+- **`en:take-off:verb`** in `a1/verbs.json`:
   - *Definition*: "to remove clothing from body"
   - *Example*: "Take off your wet hat."
-- **`en:hide:verb`** in `a0_a1/verbs.json`:
+- **`en:hide:verb`** in `a1/verbs.json`:
   - *Definition*: "to put something out of sight"
   - *Example*: "Cats hide under the bed when scared."
-- **`en:die:verb`** in `a0_a1/verbs.json`:
+- **`en:die:verb`** in `a1/verbs.json`:
   - *Definition*: "to cease living or existing"
   - *Example*: "Dry plants die without water."
-- **`en:born:verb`** in `a0_a1/verbs.json`:
+- **`en:born:verb`** in `a1/verbs.json`:
   - *Definition*: "to come into life birth"
   - *Example*: "He was born in London."
-- **`en:marry:verb`** in `a0_a1/verbs.json`:
+- **`en:marry:verb`** in `a1/verbs.json`:
   - *Definition*: "to become husband and wife"
   - *Example*: "They plan to marry in June."
-- **`en:worry:verb`** in `a0_a1/verbs.json`:
+- **`en:worry:verb`** in `a1/verbs.json`:
   - *Definition*: "to feel anxious about problems"
   - *Example*: "Do not worry about test."
-- **`en:promise:verb`** in `a0_a1/verbs.json`:
+- **`en:promise:verb`** in `a1/verbs.json`:
   - *Definition*: "to give your word to do"
   - *Example*: "Promise to help me tomorrow."
-- **`en:spell:verb`** in `a0_a1/verbs.json`:
+- **`en:spell:verb`** in `a1/verbs.json`:
   - *Definition*: "to form word with letters"
   - *Example*: "Spell your name out loud."
-- **`en:describe:verb`** in `a0_a1/verbs.json`:
+- **`en:describe:verb`** in `a1/verbs.json`:
   - *Definition*: "to say what someone is like"
   - *Example*: "Describe your house to class."
-- **`en:fill-in:verb`** in `a0_a1/verbs.json`:
+- **`en:fill-in:verb`** in `a1/verbs.json`:
   - *Definition*: "to write answers in form"
   - *Example*: "Fill in the form now."
-- **`en:print:verb`** in `a0_a1/verbs.json`:
+- **`en:print:verb`** in `a1/verbs.json`:
   - *Definition*: "to produce text on paper"
   - *Example*: "Print the document on paper."
-- **`en:delete:verb`** in `a0_a1/verbs.json`:
+- **`en:delete:verb`** in `a1/verbs.json`:
   - *Definition*: "to remove text or computer file"
   - *Example*: "Delete the wrong text line."
-- **`en:click:verb`** in `a0_a1/verbs.json`:
+- **`en:click:verb`** in `a1/verbs.json`:
   - *Definition*: "to press button on mouse"
   - *Example*: "Click the link on screen."
-- **`en:believe:verb`** in `a0_a1/verbs.json`:
+- **`en:believe:verb`** in `a1/verbs.json`:
   - *Definition*: "to accept that something is true or real"
   - *Example*: "I believe your story completely."
-- **`en:bring:verb`** in `a0_a1/verbs.json`:
+- **`en:bring:verb`** in `a1/verbs.json`:
   - *Definition*: "to carry or take someone or something to a place"
   - *Example*: "Bring your book to class tomorrow."
-- **`en:care:verb`** in `a0_a1/verbs.json`:
+- **`en:care:verb`** in `a1/verbs.json`:
   - *Definition*: "to feel concern or interest for someone or something"
   - *Example*: "Parents care deeply for their children."
-- **`en:change:verb`** in `a0_a1/verbs.json`:
+- **`en:change:verb`** in `a1/verbs.json`:
   - *Definition*: "to make or become different"
   - *Example*: "Change your clothes before dinner."
-- **`en:cut:verb`** in `a0_a1/verbs.json`:
+- **`en:cut:verb`** in `a1/verbs.json`:
   - *Definition*: "to divide something using a sharp tool"
   - *Example*: "Cut the bread into thin slices."
-- **`en:fit:verb`** in `a0_a1/verbs.json`:
+- **`en:fit:verb`** in `a1/verbs.json`:
   - *Definition*: "to be the correct shape and size for someone"
   - *Example*: "These shoes fit my feet perfectly."
-- **`en:follow:verb`** in `a0_a1/verbs.json`:
+- **`en:follow:verb`** in `a1/verbs.json`:
   - *Definition*: "to go or come after someone or something"
   - *Example*: "Follow the guide through the museum."
-- **`en:raise:verb`** in `a0_a1/verbs.json`:
+- **`en:raise:verb`** in `a1/verbs.json`:
   - *Definition*: "to lift or move to a higher position"
   - *Example*: "Raise your hand to ask a question."
-- **`en:relax:verb`** in `a0_a1/verbs.json`:
+- **`en:relax:verb`** in `a1/verbs.json`:
   - *Definition*: "to rest and stop feeling nervous or tired"
   - *Example*: "Relax on the sofa after work."
-- **`en:repeat:verb`** in `a0_a1/verbs.json`:
+- **`en:repeat:verb`** in `a1/verbs.json`:
   - *Definition*: "to say or do something again"
   - *Example*: "Please repeat the last sentence."
-- **`en:show:verb`** in `a0_a1/verbs.json`:
+- **`en:show:verb`** in `a1/verbs.json`:
   - *Definition*: "to allow something to be seen; display"
   - *Example*: "Show me your drawing now."
-- **`en:temperature:noun`** in `a0_a1/weather.json`:
+- **`en:temperature:noun`** in `a1/weather.json`:
   - *Definition*: "how hot or cold air feels outside"
   - *Example*: "The temperature fell below zero."
-- **`en:degree:noun`** in `a0_a1/weather.json`:
+- **`en:degree:noun`** in `a1/weather.json`:
   - *Definition*: "a unit for measuring temperature"
   - *Example*: "It is twenty degrees outside."
-- **`en:climate:noun`** in `a0_a1/weather.json`:
+- **`en:climate:noun`** in `a1/weather.json`:
   - *Definition*: "the regular weather pattern of an area"
   - *Example*: "Spain has a warm climate."
-- **`en:season:noun`** in `a0_a1/weather.json`:
+- **`en:season:noun`** in `a1/weather.json`:
   - *Definition*: "one of four weather times of year"
   - *Example*: "Spring is a beautiful season."
-- **`en:plant:noun`** in `a0_a1/weather.json`:
+- **`en:plant:noun`** in `a1/weather.json`:
   - *Definition*: "a living organism growing in soil"
   - *Example*: "Water the green plant daily."
 - **`en:purpose:noun`** in `a2/abstract_nouns.json`:
@@ -32457,7 +32457,7 @@ Only **10797 entries** across the entire dataset contain genuine, human-authored
 
 | CEFR Level | Templated Entries Count | Percentage of Templated Total | Percentage of All Entries |
 |------------|------------------------|------------------------------|--------------------------|
-| **A0** | 0 | NaN% | 0.00% |
+| **A1** | 0 | NaN% | 0.00% |
 | **A1** | 0 | NaN% | 0.00% |
 | **A2** | 0 | NaN% | 0.00% |
 | **B1** | 0 | NaN% | 0.00% |
@@ -32468,42 +32468,42 @@ Only **10797 entries** across the entire dataset contain genuine, human-authored
 
 ### 3.2 Breakdown by Theme File and CEFR Level
 
-| Theme File | A0 | A1 | A2 | B1 | B2 | C1 | C2 | Total Templated | Total File Entries |
+| Theme File | A1 | A1 | A2 | B1 | B2 | C1 | C2 | Total Templated | Total File Entries |
 |------------|----|----|----|----|----|----|----|-----------------|--------------------|
-| `a0_a1/adjectives.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 83 |
-| `a0_a1/adverbs_connectors.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 53 |
-| `a0_a1/animals.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 69 |
-| `a0_a1/auxiliary_verbs.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 23 |
-| `a0_a1/body_health.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 58 |
-| `a0_a1/classroom_phrases.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 42 |
-| `a0_a1/clothes.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 51 |
-| `a0_a1/colors.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 22 |
-| `a0_a1/common_nouns.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 70 |
-| `a0_a1/daily_verbs.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 76 |
-| `a0_a1/directions.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 45 |
-| `a0_a1/expressions.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 122 |
-| `a0_a1/family.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 81 |
-| `a0_a1/feelings.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 18 |
-| `a0_a1/food_drink.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 89 |
-| `a0_a1/general_adjectives.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 42 |
-| `a0_a1/geography.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 30 |
-| `a0_a1/house_furniture.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 70 |
-| `a0_a1/jobs.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 48 |
-| `a0_a1/measurement.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 19 |
-| `a0_a1/money_shopping.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 21 |
-| `a0_a1/nationalities.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 20 |
-| `a0_a1/numbers.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 55 |
-| `a0_a1/objects.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 55 |
-| `a0_a1/places_transport.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 71 |
-| `a0_a1/prepositions.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 25 |
-| `a0_a1/pronouns.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 51 |
-| `a0_a1/school.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 40 |
-| `a0_a1/shapes_materials.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 20 |
-| `a0_a1/sports_hobbies.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 41 |
-| `a0_a1/technology.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 37 |
-| `a0_a1/time.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 68 |
-| `a0_a1/verbs.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 107 |
-| `a0_a1/weather.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 5 |
+| `a1/adjectives.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 83 |
+| `a1/adverbs_connectors.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 53 |
+| `a1/animals.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 69 |
+| `a1/auxiliary_verbs.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 23 |
+| `a1/body_health.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 58 |
+| `a1/classroom_phrases.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 42 |
+| `a1/clothes.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 51 |
+| `a1/colors.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 22 |
+| `a1/common_nouns.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 70 |
+| `a1/daily_verbs.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 76 |
+| `a1/directions.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 45 |
+| `a1/expressions.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 122 |
+| `a1/family.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 81 |
+| `a1/feelings.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 18 |
+| `a1/food_drink.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 89 |
+| `a1/general_adjectives.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 42 |
+| `a1/geography.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 30 |
+| `a1/house_furniture.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 70 |
+| `a1/jobs.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 48 |
+| `a1/measurement.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 19 |
+| `a1/money_shopping.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 21 |
+| `a1/nationalities.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 20 |
+| `a1/numbers.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 55 |
+| `a1/objects.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 55 |
+| `a1/places_transport.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 71 |
+| `a1/prepositions.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 25 |
+| `a1/pronouns.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 51 |
+| `a1/school.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 40 |
+| `a1/shapes_materials.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 20 |
+| `a1/sports_hobbies.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 41 |
+| `a1/technology.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 37 |
+| `a1/time.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 68 |
+| `a1/verbs.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 107 |
+| `a1/weather.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 5 |
 | `a2/abstract_nouns.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 46 |
 | `a2/adverbs_connectors.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 39 |
 | `a2/animals.json` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | 46 |
@@ -32728,40 +32728,40 @@ Across the 245 theme files, many JSON files use broader taxonomy categories for 
 
 | Theme File | Total Entries | Entry `theme` Values Present & Counts |
 |------------|---------------|----------------------------------------|
-| `a0_a1/adjectives.json` | 83 | `descriptors`: 69, `adjectives`: 14 |
-| `a0_a1/adverbs_connectors.json` | 53 | `grammar`: 50, `communication`: 1, `adverbs_connectors`: 2 |
-| `a0_a1/animals.json` | 69 | `weather`: 19, `nature`: 20, `animals`: 30 |
-| `a0_a1/auxiliary_verbs.json` | 23 | `grammar`: 23 |
-| `a0_a1/body_health.json` | 58 | `health`: 52, `body_health`: 6 |
-| `a0_a1/classroom_phrases.json` | 42 | `education`: 42 |
-| `a0_a1/clothes.json` | 51 | `clothing`: 40, `clothes`: 11 |
-| `a0_a1/colors.json` | 22 | `colors`: 22 |
-| `a0_a1/common_nouns.json` | 70 | `general`: 61, `common_nouns`: 9 |
-| `a0_a1/daily_verbs.json` | 76 | `activities`: 74, `daily_verbs`: 2 |
-| `a0_a1/directions.json` | 45 | `navigation`: 45 |
-| `a0_a1/expressions.json` | 122 | `communication`: 115, `expressions`: 7 |
-| `a0_a1/family.json` | 81 | `family`: 59, `activities`: 22 |
-| `a0_a1/feelings.json` | 18 | `emotions`: 18 |
-| `a0_a1/food_drink.json` | 89 | `food`: 85, `food_drink`: 4 |
-| `a0_a1/general_adjectives.json` | 42 | `descriptors`: 38, `descriptions`: 4 |
-| `a0_a1/geography.json` | 30 | `geography`: 30 |
-| `a0_a1/house_furniture.json` | 70 | `housing`: 60, `house_furniture`: 10 |
-| `a0_a1/jobs.json` | 48 | `work`: 47, `jobs`: 1 |
-| `a0_a1/measurement.json` | 19 | `measurement`: 19 |
-| `a0_a1/money_shopping.json` | 21 | `shopping`: 19, `money_shopping`: 2 |
-| `a0_a1/nationalities.json` | 20 | `geography`: 18, `nationalities`: 2 |
-| `a0_a1/numbers.json` | 55 | `numbers`: 55 |
-| `a0_a1/objects.json` | 55 | `objects`: 55 |
-| `a0_a1/places_transport.json` | 71 | `travel`: 42, `education`: 4, `shopping`: 1, `leisure`: 9, `food`: 1, `housing`: 2, `geography`: 1, `places_transport`: 6, `transport`: 5 |
-| `a0_a1/prepositions.json` | 25 | `grammar`: 22, `positions`: 1, `prepositions`: 2 |
-| `a0_a1/pronouns.json` | 51 | `grammar`: 50, `pronouns`: 1 |
-| `a0_a1/school.json` | 40 | `education`: 34, `school`: 6 |
-| `a0_a1/shapes_materials.json` | 20 | `shapes`: 20 |
-| `a0_a1/sports_hobbies.json` | 41 | `leisure`: 34, `sports_hobbies`: 7 |
-| `a0_a1/technology.json` | 37 | `technology`: 37 |
-| `a0_a1/time.json` | 68 | `time`: 68 |
-| `a0_a1/verbs.json` | 107 | `actions`: 96, `verbs`: 11 |
-| `a0_a1/weather.json` | 5 | `weather`: 5 |
+| `a1/adjectives.json` | 83 | `descriptors`: 69, `adjectives`: 14 |
+| `a1/adverbs_connectors.json` | 53 | `grammar`: 50, `communication`: 1, `adverbs_connectors`: 2 |
+| `a1/animals.json` | 69 | `weather`: 19, `nature`: 20, `animals`: 30 |
+| `a1/auxiliary_verbs.json` | 23 | `grammar`: 23 |
+| `a1/body_health.json` | 58 | `health`: 52, `body_health`: 6 |
+| `a1/classroom_phrases.json` | 42 | `education`: 42 |
+| `a1/clothes.json` | 51 | `clothing`: 40, `clothes`: 11 |
+| `a1/colors.json` | 22 | `colors`: 22 |
+| `a1/common_nouns.json` | 70 | `general`: 61, `common_nouns`: 9 |
+| `a1/daily_verbs.json` | 76 | `activities`: 74, `daily_verbs`: 2 |
+| `a1/directions.json` | 45 | `navigation`: 45 |
+| `a1/expressions.json` | 122 | `communication`: 115, `expressions`: 7 |
+| `a1/family.json` | 81 | `family`: 59, `activities`: 22 |
+| `a1/feelings.json` | 18 | `emotions`: 18 |
+| `a1/food_drink.json` | 89 | `food`: 85, `food_drink`: 4 |
+| `a1/general_adjectives.json` | 42 | `descriptors`: 38, `descriptions`: 4 |
+| `a1/geography.json` | 30 | `geography`: 30 |
+| `a1/house_furniture.json` | 70 | `housing`: 60, `house_furniture`: 10 |
+| `a1/jobs.json` | 48 | `work`: 47, `jobs`: 1 |
+| `a1/measurement.json` | 19 | `measurement`: 19 |
+| `a1/money_shopping.json` | 21 | `shopping`: 19, `money_shopping`: 2 |
+| `a1/nationalities.json` | 20 | `geography`: 18, `nationalities`: 2 |
+| `a1/numbers.json` | 55 | `numbers`: 55 |
+| `a1/objects.json` | 55 | `objects`: 55 |
+| `a1/places_transport.json` | 71 | `travel`: 42, `education`: 4, `shopping`: 1, `leisure`: 9, `food`: 1, `housing`: 2, `geography`: 1, `places_transport`: 6, `transport`: 5 |
+| `a1/prepositions.json` | 25 | `grammar`: 22, `positions`: 1, `prepositions`: 2 |
+| `a1/pronouns.json` | 51 | `grammar`: 50, `pronouns`: 1 |
+| `a1/school.json` | 40 | `education`: 34, `school`: 6 |
+| `a1/shapes_materials.json` | 20 | `shapes`: 20 |
+| `a1/sports_hobbies.json` | 41 | `leisure`: 34, `sports_hobbies`: 7 |
+| `a1/technology.json` | 37 | `technology`: 37 |
+| `a1/time.json` | 68 | `time`: 68 |
+| `a1/verbs.json` | 107 | `actions`: 96, `verbs`: 11 |
+| `a1/weather.json` | 5 | `weather`: 5 |
 | `a2/abstract_nouns.json` | 46 | `general`: 45, `thought`: 1 |
 | `a2/adverbs_connectors.json` | 39 | `grammar`: 35, `adverbs_connectors`: 4 |
 | `a2/animals.json` | 46 | `nature`: 45, `animals`: 1 |

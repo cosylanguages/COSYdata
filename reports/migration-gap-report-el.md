@@ -1,22 +1,22 @@
-# Greek (`el`) A0–A1 Vocabulary Migration Gap Reconciliation Report
+# Greek (`el`) A1 Vocabulary Migration Gap Reconciliation Report
 
 ## Executive Summary
 
-This report documents the reconciliation and migration gap closure for Greek (`el`) A0–A1 core vocabulary between **COSYlanguages** (legacy UI repo) and **COSYdata** (canonical static data repository).
+This report documents the reconciliation and migration gap closure for Greek (`el`) A1 core vocabulary between **COSYlanguages** (legacy UI repo) and **COSYdata** (canonical static data repository).
 
-Prior to this task, `COSYdata/vocabulary/el/a0_a1/` contained 516 entries (509 unique words). While `COSYdata` was already larger overall than `COSYlanguages/vocabulary/el/A1/` (301 unique words), 179 candidate terms existed in `COSYlanguages` that had not yet been reconciled into `COSYdata`.
+Prior to this task, `COSYdata/vocabulary/el/a1/` contained 516 entries (509 unique words). While `COSYdata` was already larger overall than `COSYlanguages/vocabulary/el/A1/` (301 unique words), 179 candidate terms existed in `COSYlanguages` that had not yet been reconciled into `COSYdata`.
 
 Through automated diffing, linguistic analysis, and CEFR A1 syllabus alignment against the **Centre for the Greek Language (ΚΕΓ - Κέντρο Ελληνικής Γλώσσας)** standards:
 - **18 candidate terms** were identified as direct duplicates, conjugation variants (e.g. `-ώ` vs `-άω`), adjective neuter variants (e.g. `-ο` vs `-ος`), or greeting variants, and were intentionally skipped.
-- **161 candidate terms** qualified as distinct, valuable beginner terms and were fully converted and incorporated into `COSYdata/vocabulary/el/a0_a1/*.json`.
+- **161 candidate terms** qualified as distinct, valuable beginner terms and were fully converted and incorporated into `COSYdata/vocabulary/el/a1/*.json`.
 
-Following this reconciliation, `COSYdata/vocabulary/el/a0_a1/` contains **677 total entries** (670 unique words), achieving 100% vocabulary coverage with zero schema errors or linter failures.
+Following this reconciliation, `COSYdata/vocabulary/el/a1/` contains **677 total entries** (670 unique words), achieving 100% vocabulary coverage with zero schema errors or linter failures.
 
 ---
 
 ## 1. Initial Gap Analysis & Methodology
 
-The candidate list from `COSYlanguages` comprised 179 unique terms. Each candidate word was evaluated against existing `COSYdata/vocabulary/el/a0_a1/` entries across the following criteria:
+The candidate list from `COSYlanguages` comprised 179 unique terms. Each candidate word was evaluated against existing `COSYdata/vocabulary/el/a1/` entries across the following criteria:
 1. **Exact Word Match**: Is the word already present in `COSYdata`?
 2. **Conjugation / Inflection Variant**: Is the verb a `-ώ` vs `-άω` variant of a verb already present (e.g. `αγαπώ` vs `αγαπάω`)?
 3. **Gender / Form Variant**: Is the term a neuter adjective form of a masculine headword already present (e.g. `κίτρινο` vs `κίτρινος`)?
@@ -53,7 +53,7 @@ The following 18 words were skipped during migration as they represent existing 
 
 ## 3. Migrated Qualifying Entries (161 Words)
 
-The remaining 161 words were converted and added to `COSYdata/vocabulary/el/a0_a1/*.json` files. Each entry includes:
+The remaining 161 words were converted and added to `COSYdata/vocabulary/el/a1/*.json` files. Each entry includes:
 - Canonical ID convention: `el:<slug>:<pos>`
 - Monolingual Greek definitions written in CEFR A1-calibrated vocabulary.
 - Individualized 6–10 word example sentences containing the headword naturally.
@@ -256,8 +256,8 @@ The remaining 161 words were converted and added to `COSYdata/vocabulary/el/a0_a
 
 | Metric | Pre-Migration | Post-Migration | Change |
 | :--- | :---: | :---: | :---: |
-| **Total Entries in `vocabulary/el/a0_a1/`** | 516 | **677** | +161 |
-| **Unique Words in `vocabulary/el/a0_a1/`** | 509 | **670** | +161 |
+| **Total Entries in `vocabulary/el/a1/`** | 516 | **677** | +161 |
+| **Unique Words in `vocabulary/el/a1/`** | 509 | **670** | +161 |
 | **Index Entries (`vocabulary/el/index.json`)** | 721 | **882** | +161 |
 | **Flat Index Forms (`vocabulary/el/flat-index.json`)** | 988 | **1149** | +161 |
 | **Schema Validation Errors (`scripts/validate.cjs`)** | 0 | **0** | Pass |
@@ -267,4 +267,4 @@ The remaining 161 words were converted and added to `COSYdata/vocabulary/el/a0_a
 
 ## 5. Conclusion
 
-The Greek (`el`) A0–A1 vocabulary reconciliation task is complete. All distinct beginner concepts from `COSYlanguages` are now integrated into `COSYdata` with complete metadata and zero validation failures.
+The Greek (`el`) A1 vocabulary reconciliation task is complete. All distinct beginner concepts from `COSYlanguages` are now integrated into `COSYdata` with complete metadata and zero validation failures.

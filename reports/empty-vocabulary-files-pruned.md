@@ -8,21 +8,21 @@ Removed 688 JSON files that contained exactly `[]` and were not referenced by an
 
 | Language | Level | Removed |
 |---|---:|---:|
-| el | a0_a1 | 1 |
+| el | a1 | 1 |
 | el | a2 | 31 |
 | el | b1 | 46 |
 | el | b2 | 45 |
 | el | c1 | 43 |
 | el | c2 | 27 |
-| en | a0_a1 | 3 |
-| fr | a0 | 1 |
-| fr | a0_a1 | 2 |
+| en | a1 | 3 |
+| fr | a1 | 1 |
+| fr | a1 | 2 |
 | fr | a2 | 19 |
 | fr | b1 | 36 |
 | fr | b2 | 41 |
 | fr | c1 | 43 |
 | fr | c2 | 27 |
-| it | a0_a1 | 1 |
+| it | a1 | 1 |
 | it | a1 | 1 |
 | it | a2 | 17 |
 | it | b1 | 27 |
@@ -39,7 +39,7 @@ Removed 688 JSON files that contained exactly `[]` and were not referenced by an
 
 ## Removed paths
 
-- `vocabulary/el/a0_a1/home/furniture/office.json`
+- `vocabulary/el/a1/home/furniture/office.json`
 - `vocabulary/el/a2/abstract_nouns.json`
 - `vocabulary/el/a2/adverbs_connectors.json`
 - `vocabulary/el/a2/animals.json`
@@ -232,12 +232,12 @@ Removed 688 JSON files that contained exactly `[]` and were not referenced by an
 - `vocabulary/el/c2/society.json`
 - `vocabulary/el/c2/synonyms.json`
 - `vocabulary/el/c2/teachers_scientists.json`
-- `vocabulary/en/a0_a1/idioms.json`
-- `vocabulary/en/a0_a1/shopping.json`
-- `vocabulary/en/a0_a1/transport.json`
-- `vocabulary/fr/a0/home/homes.json`
-- `vocabulary/fr/a0_a1/home/furniture/bathroom.json`
-- `vocabulary/fr/a0_a1/home/furniture/office.json`
+- `vocabulary/en/a1/idioms.json`
+- `vocabulary/en/a1/shopping.json`
+- `vocabulary/en/a1/transport.json`
+- `vocabulary/fr/a1/home/homes.json`
+- `vocabulary/fr/a1/home/furniture/bathroom.json`
+- `vocabulary/fr/a1/home/furniture/office.json`
 - `vocabulary/fr/a2/adverbs_connectors.json`
 - `vocabulary/fr/a2/animals.json`
 - `vocabulary/fr/a2/common_nouns.json`
@@ -404,7 +404,7 @@ Removed 688 JSON files that contained exactly `[]` and were not referenced by an
 - `vocabulary/fr/c2/society.json`
 - `vocabulary/fr/c2/synonyms.json`
 - `vocabulary/fr/c2/teachers_scientists.json`
-- `vocabulary/it/a0_a1/home/furniture/office.json`
+- `vocabulary/it/a1/home/furniture/office.json`
 - `vocabulary/it/a1/home/furniture/living_room.json`
 - `vocabulary/it/a2/animals.json`
 - `vocabulary/it/a2/common_nouns.json`

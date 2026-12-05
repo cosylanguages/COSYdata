@@ -10,19 +10,19 @@
     {
       "id": "en:clean:adjective",
       "word": "clean",
-      "file": "vocabulary/en/a0_a1/descriptors.json",
+      "file": "vocabulary/en/a1/descriptors.json",
       "reason": "General adjective/noun/verb misplaced in home/furniture directory."
     },
     {
       "id": "en:cup:noun",
       "word": "cup",
-      "file": "vocabulary/en/a0_a1/food.json",
+      "file": "vocabulary/en/a1/food.json",
       "reason": "General adjective/noun/verb misplaced in home/furniture directory."
     },
     {
       "id": "en:dirty:adjective",
       "word": "dirty",
-      "file": "vocabulary/en/a0_a1/descriptors.json",
+      "file": "vocabulary/en/a1/descriptors.json",
       "reason": "General adjective/noun/verb misplaced in home/furniture directory."
     },
     {
@@ -546,22 +546,22 @@
     {
       "id": "en:blanket:noun",
       "word": "blanket",
-      "current_file": "vocabulary/en/a0_a1/objects.json",
-      "proposed_owner": "vocabulary/en/a0_a1/housing/furniture/bedroom.json",
+      "current_file": "vocabulary/en/a1/objects.json",
+      "proposed_owner": "vocabulary/en/a1/housing/furniture/bedroom.json",
       "note": "Essential household bedding item currently categorized under general objects."
     },
     {
       "id": "en:broom:noun",
       "word": "broom",
-      "current_file": "vocabulary/en/a0_a1/objects.json",
-      "proposed_owner": "vocabulary/en/a0_a1/housing/furniture/utility_laundry.json",
+      "current_file": "vocabulary/en/a1/objects.json",
+      "proposed_owner": "vocabulary/en/a1/housing/furniture/utility_laundry.json",
       "note": "Household cleaning tool currently categorized under personal/general objects."
     },
     {
       "id": "en:bucket:noun",
       "word": "bucket",
-      "current_file": "vocabulary/en/a0_a1/objects.json",
-      "proposed_owner": "vocabulary/en/a0_a1/housing/furniture/utility_laundry.json",
+      "current_file": "vocabulary/en/a1/objects.json",
+      "proposed_owner": "vocabulary/en/a1/housing/furniture/utility_laundry.json",
       "note": "Household cleaning container currently categorized under general objects."
     },
     {
@@ -595,8 +595,8 @@
     {
       "id": "en:block-of-flats:noun",
       "word": "block of flats",
-      "current_file": "vocabulary/en/a0_a1/places_transport.json",
-      "proposed_owner": "vocabulary/en/a0_a1/housing/homes.json",
+      "current_file": "vocabulary/en/a1/places_transport.json",
+      "proposed_owner": "vocabulary/en/a1/housing/homes.json",
       "note": "Multi-family residential building concept currently in places_transport.json."
     },
     {
@@ -628,16 +628,16 @@
         {
           "id": "en:apartment:noun",
           "word": "apartment",
-          "file": "vocabulary/en/a0/housing/homes.json",
+          "file": "vocabulary/en/a1/housing/homes.json",
           "region": "US",
-          "canonical_owner": "vocabulary/en/a0_a1/housing/homes.json"
+          "canonical_owner": "vocabulary/en/a1/housing/homes.json"
         },
         {
           "id": "en:flat:noun",
           "word": "flat",
-          "file": "vocabulary/en/a0/housing/homes.json",
+          "file": "vocabulary/en/a1/housing/homes.json",
           "region": "UK",
-          "canonical_owner": "vocabulary/en/a0_a1/housing/homes.json"
+          "canonical_owner": "vocabulary/en/a1/housing/homes.json"
         },
         {
           "id": "en:apartment-building:noun",
@@ -649,9 +649,9 @@
         {
           "id": "en:block-of-flats:noun",
           "word": "block of flats",
-          "file": "vocabulary/en/a0_a1/housing/homes.json",
+          "file": "vocabulary/en/a1/housing/homes.json",
           "region": "UK",
-          "canonical_owner": "vocabulary/en/a0_a1/housing/homes.json"
+          "canonical_owner": "vocabulary/en/a1/housing/homes.json"
         }
       ],
       "proposal": "Co-locate residential building synonyms under vocabulary/en/<level>/housing/homes.json, establishing regional links between US (apartment, apartment building) and UK (flat, block of flats) equivalents."
@@ -664,17 +664,17 @@
           "word": "bath",
           "file": "vocabulary/en/a2/housing/home_fixtures/bathroom.json",
           "region": "UK/general",
-          "canonical_owner": "vocabulary/en/a0_a1/housing/furniture/bathroom.json"
+          "canonical_owner": "vocabulary/en/a1/housing/furniture/bathroom.json"
         },
         {
           "id": "en:bathtub:noun",
           "word": "bathtub",
           "file": "vocabulary/en/a1/housing/home_fixtures/bathroom.json",
           "region": "US",
-          "canonical_owner": "vocabulary/en/a0_a1/housing/furniture/bathroom.json"
+          "canonical_owner": "vocabulary/en/a1/housing/furniture/bathroom.json"
         }
       ],
-      "proposal": "Keep both entries in vocabulary/en/a0_a1/housing/furniture/bathroom.json, adding regional_equivalents cross-references."
+      "proposal": "Keep both entries in vocabulary/en/a1/housing/furniture/bathroom.json, adding regional_equivalents cross-references."
     },
     {
       "concept": "trash can / bin / dustbin / recycling bin",
@@ -752,7 +752,7 @@
     {
       "id": "en:sofa:noun",
       "word": "sofa",
-      "file": "vocabulary/en/a0/housing/furniture/living_room.json",
+      "file": "vocabulary/en/a1/housing/furniture/living_room.json",
       "region": "neutral/UK",
       "equivalent": "en:couch:noun (US)"
     },
@@ -787,14 +787,14 @@
     {
       "id": "en:apartment:noun",
       "word": "apartment",
-      "file": "vocabulary/en/a0/housing/homes.json",
+      "file": "vocabulary/en/a1/housing/homes.json",
       "region": "US",
       "equivalent": "en:flat:noun (UK)"
     },
     {
       "id": "en:flat:noun",
       "word": "flat",
-      "file": "vocabulary/en/a0/housing/homes.json",
+      "file": "vocabulary/en/a1/housing/homes.json",
       "region": "UK",
       "equivalent": "en:apartment:noun (US)"
     },
@@ -808,7 +808,7 @@
     {
       "id": "en:garden:noun",
       "word": "garden",
-      "file": "vocabulary/en/a0/housing/rooms.json",
+      "file": "vocabulary/en/a1/housing/rooms.json",
       "region": "UK",
       "equivalent": "en:yard:noun (US)"
     },
@@ -837,13 +837,13 @@
   "task5_level_discrepancies": [
     {
       "word": "bed, chair, table, sofa, desk, apartment, flat, home, house, bathroom, bedroom, dining room, kitchen, living room, room",
-      "issue": "Split across separate `a0` subfolder (`vocabulary/en/a0/housing/`) vs standard `vocabulary/en/a0_a1/` or `vocabulary/en/a1/housing/`.",
-      "recommendation": "Consolidate `a0` and `a1` home subdirectories into unified `vocabulary/en/a0_a1/housing/` structure with `levels: [\"A0\", \"A1\"]` property."
+      "issue": "Split across separate `a1` subfolder (`vocabulary/en/a1/housing/`) vs standard `vocabulary/en/a1/` or `vocabulary/en/a1/housing/`.",
+      "recommendation": "Consolidate `a1` and `a1` home subdirectories into unified `vocabulary/en/a1/housing/` structure with `levels: [\"A1\", \"A1\"]` property."
     },
     {
       "word": "ceiling, floor, wall, door, window, roof",
-      "issue": "Ceiling is in `a1/housing/rooms.json`, while roof, wall, door, window, floor appear in `a0_a1/` or `a1/` across different files.",
-      "recommendation": "Place basic structural room/building parts in `vocabulary/en/a0_a1/housing/rooms.json` or `vocabulary/en/a0_a1/housing/homes.json` consistently at A1 level."
+      "issue": "Ceiling is in `a1/housing/rooms.json`, while roof, wall, door, window, floor appear in `a1/` or `a1/` across different files.",
+      "recommendation": "Place basic structural room/building parts in `vocabulary/en/a1/housing/rooms.json` or `vocabulary/en/a1/housing/homes.json` consistently at A1 level."
     },
     {
       "word": "lease, rent, suburb",
@@ -944,7 +944,7 @@
     },
     {
       "term": "flat",
-      "status": "present (`en:flat:noun` in `vocabulary/en/a0/housing/homes.json`)",
+      "status": "present (`en:flat:noun` in `vocabulary/en/a1/housing/homes.json`)",
       "recommendation": "Keep; add explicit regional mapping to `apartment`."
     },
     {
@@ -962,51 +962,51 @@
     {
       "current_id": "en:shower:noun",
       "word": "shower",
-      "current_file": "vocabulary/en/a0/housing/furniture/bathroom.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/bathroom.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "bathroom",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/bathroom.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/bathroom.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:toilet:noun",
       "word": "toilet",
-      "current_file": "vocabulary/en/a0/housing/furniture/bathroom.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/bathroom.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "bathroom",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/bathroom.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/bathroom.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:bed:noun",
       "word": "bed",
-      "current_file": "vocabulary/en/a0/housing/furniture/bedroom.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/bedroom.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "bedroom",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/bedroom.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/bedroom.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:chair:noun",
       "word": "chair",
-      "current_file": "vocabulary/en/a0/housing/furniture/general.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/general.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/general.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/general.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:clean:adjective",
       "word": "clean",
-      "current_file": "vocabulary/en/a0/housing/furniture/general.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/general.json",
       "proposed_theme": "descriptors",
       "proposed_sub_theme": "general",
       "proposed_room": "none",
@@ -1017,29 +1017,29 @@
     {
       "current_id": "en:clock:noun",
       "word": "clock",
-      "current_file": "vocabulary/en/a0/housing/furniture/general.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/general.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/general.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/general.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:cup:noun",
       "word": "cup",
-      "current_file": "vocabulary/en/a0/housing/furniture/general.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/general.json",
       "proposed_theme": "food_drink",
       "proposed_sub_theme": "tableware",
       "proposed_room": "none",
-      "proposed_owner_file": "vocabulary/en/a0_a1/food_drink.json",
+      "proposed_owner_file": "vocabulary/en/a1/food_drink.json",
       "action": "move_and_retheme",
       "notes": "General adjective/noun/verb misplaced in home/furniture directory."
     },
     {
       "current_id": "en:dirty:adjective",
       "word": "dirty",
-      "current_file": "vocabulary/en/a0/housing/furniture/general.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/general.json",
       "proposed_theme": "descriptors",
       "proposed_sub_theme": "general",
       "proposed_room": "none",
@@ -1050,200 +1050,200 @@
     {
       "current_id": "en:kitchen:noun",
       "word": "kitchen",
-      "current_file": "vocabulary/en/a0/housing/furniture/general.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/general.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/general.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/general.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:lamp:noun",
       "word": "lamp",
-      "current_file": "vocabulary/en/a0/housing/furniture/general.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/general.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/general.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/general.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:table:noun",
       "word": "table",
-      "current_file": "vocabulary/en/a0/housing/furniture/general.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/general.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/general.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/general.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:sofa:noun",
       "word": "sofa",
-      "current_file": "vocabulary/en/a0/housing/furniture/living_room.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/living_room.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "living_room",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/living_room.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/living_room.json",
       "action": "tag-region",
       "notes": "Tag region: UK and cross-reference US equivalent."
     },
     {
       "current_id": "en:desk:noun",
       "word": "desk",
-      "current_file": "vocabulary/en/a0/housing/furniture/office.json",
+      "current_file": "vocabulary/en/a1/housing/furniture/office.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "office",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/office.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/office.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:apartment:noun",
       "word": "apartment",
-      "current_file": "vocabulary/en/a0/housing/homes.json",
+      "current_file": "vocabulary/en/a1/housing/homes.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "building_types",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/homes.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/homes.json",
       "action": "tag-region",
       "notes": "Tag region: US and cross-reference UK equivalent."
     },
     {
       "current_id": "en:flat:noun",
       "word": "flat",
-      "current_file": "vocabulary/en/a0/housing/homes.json",
+      "current_file": "vocabulary/en/a1/housing/homes.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "building_types",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/homes.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/homes.json",
       "action": "tag-region",
       "notes": "Tag region: UK and cross-reference US equivalent."
     },
     {
       "current_id": "en:home:noun",
       "word": "home",
-      "current_file": "vocabulary/en/a0/housing/homes.json",
+      "current_file": "vocabulary/en/a1/housing/homes.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "building_types",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/homes.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/homes.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:house:noun",
       "word": "house",
-      "current_file": "vocabulary/en/a0/housing/homes.json",
+      "current_file": "vocabulary/en/a1/housing/homes.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "building_types",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/homes.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/homes.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:bathroom:noun",
       "word": "bathroom",
-      "current_file": "vocabulary/en/a0/housing/rooms.json",
+      "current_file": "vocabulary/en/a1/housing/rooms.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "rooms_spaces",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/rooms.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/rooms.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:bedroom:noun",
       "word": "bedroom",
-      "current_file": "vocabulary/en/a0/housing/rooms.json",
+      "current_file": "vocabulary/en/a1/housing/rooms.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "rooms_spaces",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/rooms.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/rooms.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:dining-room:noun",
       "word": "dining room",
-      "current_file": "vocabulary/en/a0/housing/rooms.json",
+      "current_file": "vocabulary/en/a1/housing/rooms.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "rooms_spaces",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/rooms.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/rooms.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:door:noun",
       "word": "door",
-      "current_file": "vocabulary/en/a0/housing/rooms.json",
+      "current_file": "vocabulary/en/a1/housing/rooms.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "rooms_spaces",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/rooms.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/rooms.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:floor:noun",
       "word": "floor",
-      "current_file": "vocabulary/en/a0/housing/rooms.json",
+      "current_file": "vocabulary/en/a1/housing/rooms.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "rooms_spaces",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/rooms.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/rooms.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:garden:noun",
       "word": "garden",
-      "current_file": "vocabulary/en/a0/housing/rooms.json",
+      "current_file": "vocabulary/en/a1/housing/rooms.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "rooms_spaces",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/rooms.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/rooms.json",
       "action": "tag-region",
       "notes": "Tag region: UK and cross-reference US equivalent."
     },
     {
       "current_id": "en:room:noun",
       "word": "room",
-      "current_file": "vocabulary/en/a0/housing/rooms.json",
+      "current_file": "vocabulary/en/a1/housing/rooms.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "rooms_spaces",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/rooms.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/rooms.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:wall:noun",
       "word": "wall",
-      "current_file": "vocabulary/en/a0/housing/rooms.json",
+      "current_file": "vocabulary/en/a1/housing/rooms.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "rooms_spaces",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/rooms.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/rooms.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:window:noun",
       "word": "window",
-      "current_file": "vocabulary/en/a0/housing/rooms.json",
+      "current_file": "vocabulary/en/a1/housing/rooms.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "rooms_spaces",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/rooms.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/rooms.json",
       "action": "move",
-      "notes": "Consolidate from legacy a0/ directory to standard a0_a1/ directory structure."
+      "notes": "Consolidate from legacy a1/ directory to standard a1/ directory structure."
     },
     {
       "current_id": "en:bathtub:noun",
@@ -4240,35 +4240,35 @@
     {
       "current_id": "en:blanket:noun",
       "word": "blanket",
-      "current_file": "vocabulary/en/a0_a1/objects.json",
+      "current_file": "vocabulary/en/a1/objects.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/bedroom.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/bedroom.json",
       "action": "move",
-      "notes": "External home item currently in vocabulary/en/a0_a1/objects.json: Essential household bedding item currently categorized under general objects."
+      "notes": "External home item currently in vocabulary/en/a1/objects.json: Essential household bedding item currently categorized under general objects."
     },
     {
       "current_id": "en:broom:noun",
       "word": "broom",
-      "current_file": "vocabulary/en/a0_a1/objects.json",
+      "current_file": "vocabulary/en/a1/objects.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/utility_laundry.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/utility_laundry.json",
       "action": "move",
-      "notes": "External home item currently in vocabulary/en/a0_a1/objects.json: Household cleaning tool currently categorized under personal/general objects."
+      "notes": "External home item currently in vocabulary/en/a1/objects.json: Household cleaning tool currently categorized under personal/general objects."
     },
     {
       "current_id": "en:bucket:noun",
       "word": "bucket",
-      "current_file": "vocabulary/en/a0_a1/objects.json",
+      "current_file": "vocabulary/en/a1/objects.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/furniture/utility_laundry.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/furniture/utility_laundry.json",
       "action": "move",
-      "notes": "External home item currently in vocabulary/en/a0_a1/objects.json: Household cleaning container currently categorized under general objects."
+      "notes": "External home item currently in vocabulary/en/a1/objects.json: Household cleaning container currently categorized under general objects."
     },
     {
       "current_id": "en:alarm-clock:noun",
@@ -4317,13 +4317,13 @@
     {
       "current_id": "en:block-of-flats:noun",
       "word": "block of flats",
-      "current_file": "vocabulary/en/a0_a1/places_transport.json",
+      "current_file": "vocabulary/en/a1/places_transport.json",
       "proposed_theme": "housing",
       "proposed_sub_theme": "furniture",
       "proposed_room": "general",
-      "proposed_owner_file": "vocabulary/en/a0_a1/housing/homes.json",
+      "proposed_owner_file": "vocabulary/en/a1/housing/homes.json",
       "action": "move",
-      "notes": "External home item currently in vocabulary/en/a0_a1/places_transport.json: Multi-family residential building concept currently in places_transport.json."
+      "notes": "External home item currently in vocabulary/en/a1/places_transport.json: Multi-family residential building concept currently in places_transport.json."
     },
     {
       "current_id": "en:dustbin:noun",

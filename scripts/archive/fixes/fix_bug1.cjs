@@ -10,7 +10,7 @@ function slugify(text) {
     .replace(/^-+|-+$/g, '');
 }
 
-const cefrOrder = { A0: 0, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6 };
+const cefrOrder = { A1: 0, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6 };
 
 // Curated mapping of truncated phrase IDs to their full canonical phrases
 const ID_TO_PHRASE = {
@@ -42,7 +42,7 @@ const ID_TO_PHRASE = {
   "en:congratulations:phrase": "congratulations on",
   "en:welcome:phrase": "you are welcome",
 
-  // expressions.json (a0_a1)
+  // expressions.json (a1)
   "en:morning:phrase": "good morning",
   "en:afternoon:phrase": "good afternoon",
   "en:evening:phrase": "good evening",

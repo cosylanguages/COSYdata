@@ -618,7 +618,7 @@ const pronounWords = new Set([
   "qué", "cómo", "cuántos", "porquê", "quantos", "quién", "dónde", "cuándo", "por qué", "quem", "onde", "quando", "como", "o quê"
 ]);
 
-// A0 words
+// A1 words
 const a0Words = new Set([
   "danke", "gracias", "obrigado", "de nada", "disculpe", "com licença", "desculpe",
   "¿cómo estás?", "como está?", "mucho gusto", "muito prazer",
@@ -664,7 +664,7 @@ async function convertAll() {
       const targetThemeFile = getTargetTheme(item);
       const themeName = targetThemeFile.replace(".json", "");
 
-      const level = a0Words.has(wLower) ? "A0" : "A1";
+      const level = a0Words.has(wLower) ? "A1" : "A1";
 
       // ALWAYS force true IPA from ipaDict if present
       let transcription = (ipaDict[lang] && ipaDict[lang][word]) || (ipaDict[lang] && ipaDict[lang][item.word]) || item.transcription;
@@ -729,7 +729,7 @@ async function convertAll() {
       themeMap[targetThemeFile].push(entry);
     }
 
-    const targetDir = path.join(__dirname, "..", "vocabulary", lang, "a0_a1");
+    const targetDir = path.join(__dirname, "..", "vocabulary", lang, "a1");
     if (!fs.existsSync(targetDir)) {
       fs.mkdirSync(targetDir, { recursive: true });
     }

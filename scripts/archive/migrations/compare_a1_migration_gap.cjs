@@ -136,7 +136,7 @@ function extractCosyLanguagesA1Words(lang) {
 
 // Extract words from COSYdata JSON files
 function extractCosyDataA0A1Words(lang) {
-  const langDir = path.join(cosyDataDir, 'vocabulary', lang, 'a0_a1');
+  const langDir = path.join(cosyDataDir, 'vocabulary', lang, 'a1');
   const wordMap = new Map(); // word -> array of file origins
   if (!fs.existsSync(langDir)) return wordMap;
 
@@ -291,14 +291,14 @@ function runAudit() {
 This report presents a comprehensive per-language audit comparing A1 level vocabulary and functional phrases between **COSYlanguages** (legacy UI repo) and **COSYdata** (canonical data repository).
 
 - **COSYlanguages Source Directory:** \`vocabulary/<lang>/A1/**/*.js\` (parsed from IIFE arrays)
-- **COSYdata Target Directory:** \`vocabulary/<lang>/a0_a1/*.json\`
+- **COSYdata Target Directory:** \`vocabulary/<lang>/a1/*.json\`
 - **Functional Phrases Source/Target:** \`COSYdata/functional-phrases/en\` vs COSYlanguages \`communication/\`, \`practice/types/\`, and \`vocabulary/en/A1/\`
 
 ---
 
 ## Executive Summary Table
 
-| Language | Code | COSYlanguages A1 Words | COSYdata A0/A1 Words | Exact Overlap | Candidates to Migrate (Only in COSYlanguages) | Kept / Extra in COSYdata | Likely Near-Duplicates | Classification |
+| Language | Code | COSYlanguages A1 Words | COSYdata A1/A1 Words | Exact Overlap | Candidates to Migrate (Only in COSYlanguages) | Kept / Extra in COSYdata | Likely Near-Duplicates | Classification |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 `;
 
@@ -334,7 +334,7 @@ ${Object.entries(functionalPhrasesAnalysis.cosyDataBreakdownByLevel).map(([lvl, 
     md += `### ${a.lang.toUpperCase()} (\`${a.lang}\`)
 
 - **COSYlanguages A1 Word Count:** ${a.jsTotal}
-- **COSYdata A0/A1 Word Count:** ${a.jsonTotal}
+- **COSYdata A1/A1 Word Count:** ${a.jsonTotal}
 - **Exact Overlap Count:** ${a.exactOverlapTotal}
 - **Candidates to Migrate (Only in COSYlanguages):** ${a.onlyJsWords.length} words
 - **COSYdata Unique Words (To Keep):** ${a.onlyJsonWords.length} words

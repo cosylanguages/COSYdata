@@ -10,7 +10,7 @@ This report evaluates the performance impact and data loading architecture of th
 ### Before (Full Dataset Bulk Fetching):
 - **Files Fetched on Load:**
   - `vocabulary/en/index.json` (~280 KB)
-  - **110+ full theme JSON files** (`vocabulary/en/a0_a1/*.json`, `vocabulary/en/a2/*.json`, `vocabulary/en/b1/*.json`, `vocabulary/en/b2/*.json`, `vocabulary/en/c1/*.json`, `vocabulary/en/c2/*.json`)
+  - **110+ full theme JSON files** (`vocabulary/en/a1/*.json`, `vocabulary/en/a2/*.json`, `vocabulary/en/b1/*.json`, `vocabulary/en/b2/*.json`, `vocabulary/en/c1/*.json`, `vocabulary/en/c2/*.json`)
 - **Total Network Requests:** ~112 HTTP GET requests
 - **Total Uncompressed Transferred Size:** **~5.2 MB**
 - **Data Load Pattern:** Downloaded full definitions, example sentences, collocations, related forms, synonyms, antonyms, and IPA transcriptions for all 10,840 words before rendering the UI.

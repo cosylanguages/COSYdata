@@ -5,7 +5,7 @@
  *
  * Alignment source: seasons.months.days.json (same 23 items, same order, per language).
  * Entry data (word, IPA, gender, article) is read recursively from the canonical
- * vocabulary/<lang>/a0_a1/<theme>.json files, so vocabulary stays the single source.
+ * vocabulary/<lang>/a1/<theme>.json files, so vocabulary stays the single source.
  *
  * Usage:  node scripts/build-comparative.cjs          write comparative/concepts/calendar.json
  *         node scripts/build-comparative.cjs --check  fail if the file is stale or any check fails
@@ -50,13 +50,13 @@ function buildConcepts() {
   const align = readJson('seasons.months.days.json').languages;
   const concepts = [];
   const spec = [
-    ...DAYS.map((s, i) => ({ kind: 'weekday', slug: s, cat: 'days_of_week', level: 'A0', idx: i })),
+    ...DAYS.map((s, i) => ({ kind: 'weekday', slug: s, cat: 'days_of_week', level: 'A1', idx: i })),
     ...MONTHS.map((s, i) => ({ kind: 'month', slug: s, cat: 'months', level: 'A1', idx: i })),
     ...SEASONS.map((s, i) => ({ kind: 'season', slug: s, cat: 'seasons', level: 'A1', idx: i })),
   ];
   const entries = {};
   for (const l of LANGS) {
-    const list = loadLevelEntries(l, 'a0_a1');
+    const list = loadLevelEntries(l, 'a1');
     entries[l] = Object.fromEntries(list.map((e) => [e.id, e]));
     if (!align[l]) fail(`${l}: missing from seasons.months.days.json`);
   }
@@ -84,7 +84,7 @@ function buildConcepts() {
       forms,
     });
   }
-  return { schemaVersion: 1, set: 'calendar', generated_from: ['seasons.months.days.json', 'vocabulary/<lang>/a0_a1/<theme>.json'], languages: LANGS, concepts };
+  return { schemaVersion: 1, set: 'calendar', generated_from: ['seasons.months.days.json', 'vocabulary/<lang>/a1/<theme>.json'], languages: LANGS, concepts };
 }
 
 function checkLinguistics(concepts) {

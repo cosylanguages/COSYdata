@@ -5,7 +5,7 @@ These scripts are preserved for historical reference and record-keeping only. Th
 For active maintenance, validation, and dataset updates in COSYdata, use the active scripts located at the `scripts/` root directory:
 
 * `scripts/validate.cjs` – Main repository validator enforcing JSON schemas, ID uniqueness, theme taxonomy alignment, ID alias resolution, and index freshness. Executed in CI (`.github/workflows/validate-vocabulary.yml`).
-* `scripts/audit-a0-a1.cjs` – Linter and audit tool evaluating CEFR A0/A1 data quality and field coverage across all 14 languages (`npm run audit`).
+* `scripts/audit-a1.cjs` – Linter and audit tool evaluating CEFR A1/A1 data quality and field coverage across all 14 languages (`npm run audit`).
 * `scripts/build-index.cjs` – Generates `<category>/<lang>/index.json` maps (`npm run build:index`).
 * `scripts/build-flat-index.js` – Generates `vocabulary/<lang>/flat-index.json` mappings (`npm run build:flat-index`).
 * `scripts/build-search-index.js` – Generates `vocabulary/<lang>/search-index.json` datasets (`npm run build:search-index`).
@@ -19,7 +19,7 @@ For active maintenance, validation, and dataset updates in COSYdata, use the act
 Contains per-language and batch migration scripts used during initial extractions to convert legacy COSYlanguages dataset structures into schema-compliant JSON theme files under `vocabulary/`.
 
 * `compare_a1_migration_gap.cjs` – Evaluated coverage gaps between legacy COSYlanguages JS datasets and migrated COSYdata A1 JSON files.
-* `migrate_ba_a1_gap.cjs` – Migrated missing Bashkir A1 vocabulary entries into `vocabulary/ba/a0_a1/` JSON files.
+* `migrate_ba_a1_gap.cjs` – Migrated missing Bashkir A1 vocabulary entries into `vocabulary/ba/a1/` JSON files.
 * `migrate_ba_a2.cjs` – Extracted and converted Bashkir A2 vocabulary entries into `vocabulary/ba/a2/` JSON files.
 * `migrate_batch1.cjs` – Converted Batch 1 legacy vocabulary items into schema-compliant JSON theme files.
 * `migrate_batch2.cjs` – Converted Batch 2 legacy vocabulary items into schema-compliant JSON theme files.
@@ -27,22 +27,22 @@ Contains per-language and batch migration scripts used during initial extraction
 * `migrate_batch4.cjs` – Converted Batch 4 legacy vocabulary items into schema-compliant JSON theme files.
 * `migrate_batch5.cjs` – Converted Batch 5 legacy vocabulary items into schema-compliant JSON theme files.
 * `migrate_batch6.cjs` – Converted Batch 6 legacy vocabulary items into schema-compliant JSON theme files.
-* `migrate_br_a1_gap.cjs` – Migrated missing Breton A1 vocabulary gap items into `vocabulary/br/a0_a1/` JSON files.
+* `migrate_br_a1_gap.cjs` – Migrated missing Breton A1 vocabulary gap items into `vocabulary/br/a1/` JSON files.
 * `migrate_br_a2.cjs` – Converted Breton A2 vocabulary items into `vocabulary/br/a2/` JSON files.
-* `migrate_de_a1.cjs` – Extracted and structured German A1 vocabulary into `vocabulary/de/a0_a1/` JSON files.
+* `migrate_de_a1.cjs` – Extracted and structured German A1 vocabulary into `vocabulary/de/a1/` JSON files.
 * `migrate_de_a2.cjs` – Extracted and structured German A2 vocabulary into `vocabulary/de/a2/` JSON files.
-* `migrate_el_a1_gap.cjs` – Migrated Greek A1 vocabulary gap entries into `vocabulary/el/a0_a1/` JSON files.
+* `migrate_el_a1_gap.cjs` – Migrated Greek A1 vocabulary gap entries into `vocabulary/el/a1/` JSON files.
 * `migrate_el_a2.cjs` – Migrated Greek A2 vocabulary entries into `vocabulary/el/a2/` JSON files.
 * `migrate_es_a2.cjs` – Migrated Spanish A2 vocabulary entries into `vocabulary/es/a2/` JSON files.
-* `migrate_fr_a1.cjs` – Extracted and structured French A1 vocabulary into `vocabulary/fr/a0_a1/` JSON files.
-* `migrate_hy_a1.cjs` – Extracted and structured Armenian A1 vocabulary into `vocabulary/hy/a0_a1/` JSON files.
+* `migrate_fr_a1.cjs` – Extracted and structured French A1 vocabulary into `vocabulary/fr/a1/` JSON files.
+* `migrate_hy_a1.cjs` – Extracted and structured Armenian A1 vocabulary into `vocabulary/hy/a1/` JSON files.
 * `migrate_hy_a2.cjs` – Extracted and structured Armenian A2 vocabulary into `vocabulary/hy/a2/` JSON files.
-* `migrate_ka_a1_gap.cjs` – Migrated Georgian A1 vocabulary gap entries into `vocabulary/ka/a0_a1/` JSON files.
+* `migrate_ka_a1_gap.cjs` – Migrated Georgian A1 vocabulary gap entries into `vocabulary/ka/a1/` JSON files.
 * `migrate_ka_a2.cjs` – Migrated Georgian A2 vocabulary entries into `vocabulary/ka/a2/` JSON files.
-* `migrate_pt_a1_gap.cjs` – Migrated Portuguese A1 vocabulary gap entries into `vocabulary/pt/a0_a1/` JSON files.
+* `migrate_pt_a1_gap.cjs` – Migrated Portuguese A1 vocabulary gap entries into `vocabulary/pt/a1/` JSON files.
 * `migrate_pt_a2.cjs` – Migrated Portuguese A2 vocabulary entries into `vocabulary/pt/a2/` JSON files.
-* `migrate_ru_a1.cjs` – Extracted and structured Russian A1 vocabulary into `vocabulary/ru/a0_a1/` JSON files.
-* `migrate_tt_a1_gap.cjs` – Migrated Tatar A1 vocabulary gap entries into `vocabulary/tt/a0_a1/` JSON files.
+* `migrate_ru_a1.cjs` – Extracted and structured Russian A1 vocabulary into `vocabulary/ru/a1/` JSON files.
+* `migrate_tt_a1_gap.cjs` – Migrated Tatar A1 vocabulary gap entries into `vocabulary/tt/a1/` JSON files.
 * `migrate_tt_a2.cjs` – Migrated Tatar A2 vocabulary entries into `vocabulary/tt/a2/` JSON files.
 
 ### `archive/fixes/`
@@ -82,7 +82,7 @@ Contains dataset assembly, batch generation, transformation, and parsing scripts
 ### `archive/checks/`
 Contains one-off audit, duplicate merging, example sentence verification, and report generation scripts used during initial dataset consolidation phases.
 
-* `audit_vocabulary.cjs` – Performed linter checks and quality reporting across all vocabulary files prior to `audit-a0-a1.cjs`.
+* `audit_vocabulary.cjs` – Performed linter checks and quality reporting across all vocabulary files prior to `audit-a1.cjs`.
 * `generate_and_write_all.cjs` – Generated and updated index files and verified cross-file consistency.
 * `generate_ru_report.cjs` – Audited Russian dataset coverage and outputted Russian vocabulary status reports.
 * `merge_duplicates.cjs` – Detected duplicate headwords and merged conflicting entry definitions.

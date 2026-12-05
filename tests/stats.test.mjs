@@ -54,7 +54,7 @@ test('the artifact is self-describing for consumers', () => {
   assert.equal(STATS.schema_version, 1);
   assert.ok(STATS.counting_rule.length > 40, 'counting rule is documented in the file');
   assert.match(STATS.data_updated, /^\d{4}-\d{2}-\d{2}$/, 'data_updated is an ISO date');
-  assert.deepEqual(Object.keys(STATS.by_level), ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+  assert.deepEqual(Object.keys(STATS.by_level), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
   assert.equal(STATS.totals.themes, Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, 'schemas', 'themes.json'), 'utf8')).themes).length);
   assert.ok(STATS.themes.length > 0 && STATS.themes.every((theme) => theme.entries > 0));
   assert.ok(STATS.functional_phrases.entries === sum(STATS.functional_phrases.by_language.map((row) => row.entries)));

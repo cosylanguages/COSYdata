@@ -67,7 +67,7 @@ function wordDefinition(e) {
   const d = raw.replace(LABEL, '');
   return d === raw ? raw : d.charAt(0).toUpperCase() + d.slice(1);
 }
-const LEVELS_ALL = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const LEVELS_ALL = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const RELATED_LEVELS = new Set(['B1', 'B2', 'C1', 'C2']);
 const RELATION_PLACEHOLDERS = new Set(['no_antonym', 'no_synonym', 'no_antonyms', 'no_synonyms']);
 
@@ -179,7 +179,7 @@ const SLOTS = {
       const stem = wl.length < 4 ? wl : wl.slice(0, Math.max(4, wl.length - 2));
       if (!x.toLowerCase().includes(stem)) return false;          // example must actually use the word
       if (new RegExp('["«“„]\\s*' + wl.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(x.toLowerCase())) return false; // meta example
-      if (['A0', 'A1', 'A2'].includes(level) && !e.emoji) return false; // beginners need the visual anchor
+      if (['A1', 'A2'].includes(level) && !e.emoji) return false; // beginners need the visual anchor
       return true;
     },
     card(e, level) {
@@ -244,7 +244,7 @@ SLOTS['phrasal-verb'] = {
     if (d.length < 12 || norm(d) === norm(e.word) || norm(d) === norm(x)) return false;
     if (x.length < 15) return false;
     if (!new RegExp('\\b' + toks[idx] + '\\b', 'i').test(x)) return false; // the example must use the particle
-    if (['A0', 'A1', 'A2'].includes(level) && !e.emoji) return false;
+    if (['A1', 'A2'].includes(level) && !e.emoji) return false;
     return true;
   },
   card(e, level) {
@@ -309,7 +309,7 @@ function verbSlot(kind) {
       const x = first(e.examples);
       if (d.length < 12 || norm(d) === norm(e.word) || norm(d) === norm(x)) return false;
       if (x.length < 15) return false;
-      if (['A0', 'A1', 'A2'].includes(level) && !e.emoji) return false;
+      if (['A1', 'A2'].includes(level) && !e.emoji) return false;
       return true;
     },
     card(e, slotLevel, lang) {

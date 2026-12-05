@@ -5,8 +5,8 @@
 This report documents the migration gap audit and reconciliation for Spanish A1 vocabulary between **COSYlanguages** (legacy UI application repo) and **COSYdata** (canonical static data repository).
 
 - **Source Dataset:** `COSYlanguages/vocabulary/es/A1/**/*.js` (391 unique terms).
-- **Initial Target Dataset:** `COSYdata/vocabulary/es/a0_a1/*.json` (123 existing entries across 12 files).
-- **Migrated Dataset:** `COSYdata/vocabulary/es/a0_a1/*.json` (482 canonical entries across 17 thematic files).
+- **Initial Target Dataset:** `COSYdata/vocabulary/es/a1/*.json` (123 existing entries across 12 files).
+- **Migrated Dataset:** `COSYdata/vocabulary/es/a1/*.json` (482 canonical entries across 17 thematic files).
 - **CEFR Reference Framework:** Instituto Cervantes Plan Curricular del Instituto Cervantes (Nivel A1 / DELE A1).
 
 ---
@@ -19,7 +19,7 @@ This report documents the migration gap audit and reconciliation for Spanish A1 
 | **COSYlanguages ES Unique Words** | 391 | 100.00% | Total unique Spanish A1 terms extracted from JS files. |
 | **Existing Overlaps Skipped** | 32 | 8.18% | Terms already present in COSYdata (`gato`, `perro`, `madre`, `padre`, `llave`, `silla`, `coche`, `libro`, `bolígrafo`, `sol`, `lluvia`, etc.). |
 | **Newly Converted & Migrated Entries** | **359** | **91.82%** | **New qualifying entries converted and integrated into COSYdata.** |
-| **Final COSYdata ES Entries** | **482** | — | **Total canonical Spanish A0/A1 vocabulary entries.** |
+| **Final COSYdata ES Entries** | **482** | — | **Total canonical Spanish A1/A1 vocabulary entries.** |
 
 ---
 
@@ -52,7 +52,7 @@ This report documents the migration gap audit and reconciliation for Spanish A1 
 
 1. **Instituto Cervantes Plan Curricular A1 Verification:**
    - Every migrated term was evaluated against the Instituto Cervantes Plan Curricular (Nivel A1).
-   - Core beginner terms retain primary `level: "A0"` or `"A1"`.
+   - Core beginner terms retain primary `level: "A1"` or `"A1"`.
    - Multi-level senses (e.g. `alto`, `bajo`, `bueno`, `malo`, `grande`, `sol`, `lluvia`) are annotated using the `levels` array property (`levels: ["A1", "A2"]`).
 2. **Peninsular Spanish Conventions:**
    - Consistent with existing COSYdata Spanish entries, Peninsular Spanish terms and spelling variants were preserved as dominant (e.g. `coche` over `carro`, `autobús` over `colectivo`, `ordenador` over `computadora`).
@@ -70,4 +70,4 @@ This report documents the migration gap audit and reconciliation for Spanish A1 
 - `node scripts/audit_vocabulary.cjs`: Passed (updated `reports/content-audit.md`).
 - `node scripts/compare_a1_migration_gap.cjs`: Passed (updated `reports/migration-gap-report.md`).
 
-Conclusion: Spanish A0/A1 vocabulary migration is complete, validated, and fully compliant with COSYdata repository standards.
+Conclusion: Spanish A1/A1 vocabulary migration is complete, validated, and fully compliant with COSYdata repository standards.

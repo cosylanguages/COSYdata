@@ -4,7 +4,7 @@ const vm = require('vm');
 
 const rootDir = path.join(__dirname, '..');
 const targetRoot = path.join(rootDir, 'vocabulary');
-const levelOrder = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const levelOrder = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const sourceLevels = new Set(['A2', 'B1', 'B2', 'C1', 'C2']);
 
 function parseArgs() {

@@ -44,7 +44,7 @@ own `id`, `level`, `definitions`, `examples`, `synonyms`, `antonyms` and
 The `level` of the entry is the level of **that meaning**, established with the
 same sources as any other entry (Oxford 3000/5000 sense-aware tags, EVP,
 Cambridge, Larousse, Treccani, Babiniotis, Ozhegov and the language policy in
-`docs/a0-a1-policy.md`). If a meaning is used at more than one level, list every
+`docs/a1-policy.md`). If a meaning is used at more than one level, list every
 level in `levels` and keep `level` equal to the lowest one.
 
 Definitions and examples must be understandable at the entry's own level. For a

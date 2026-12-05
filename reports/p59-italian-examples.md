@@ -1,7 +1,7 @@
 # P59 Italian examples
 P59 added the missing examples for all Italian entries.
 ## Coverage
-- 4 A0 nouns: orologio, lampada, giardino, divano
+- 4 A1 nouns: orologio, lampada, giardino, divano
 - 103 A2 idioms and phrases
 - 14 A2 adjectives
 - 49 A2 verbs

@@ -62,10 +62,10 @@ jobs:
       - name: Validate Verb Inventory
         run: npm run test:verb-inventory
 
-      - name: Audit A0/A1 Data
+      - name: Audit A1/A1 Data
         run: npm run audit
 
-      - name: Build A0/A1 Parity Report
+      - name: Build A1/A1 Parity Report
         run: npm run parity
 
       - name: Test Quality Rules

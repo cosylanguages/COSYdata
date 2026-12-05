@@ -2,9 +2,9 @@
 
 ## Executive Summary
 
-This report documents the migration of Bashkir A1 vocabulary from **COSYlanguages** (`vocabulary/ba/A1/*.js`) to **COSYdata** (`vocabulary/ba/a0_a1/*.json`).
+This report documents the migration of Bashkir A1 vocabulary from **COSYlanguages** (`vocabulary/ba/A1/*.js`) to **COSYdata** (`vocabulary/ba/a1/*.json`).
 
-Prior to this migration, `COSYdata/vocabulary/ba/a0_a1/` contained only a baseline placeholder set of 61 entries across 11 files. Following this migration, **318 new candidate entries** have been converted, schema-validated, and integrated, bringing the total Bashkir A0/A1 dataset to **379 entries across 18 theme files**.
+Prior to this migration, `COSYdata/vocabulary/ba/a1/` contained only a baseline placeholder set of 61 entries across 11 files. Following this migration, **318 new candidate entries** have been converted, schema-validated, and integrated, bringing the total Bashkir A1/A1 dataset to **379 entries across 18 theme files**.
 
 All 379 unique Bashkir words present in the legacy `COSYlanguages` codebase are now fully covered and reconciled in `COSYdata`.
 
@@ -16,9 +16,9 @@ All 379 unique Bashkir words present in the legacy `COSYlanguages` codebase are 
 | :--- | :---: | :--- |
 | **Source Raw JS Items** | 379 | Extracted from 33 JS files in `COSYlanguages/vocabulary/ba/A1/*.js` |
 | **Source Unique Words** | 379 | Case-insensitive unique headwords in source JS files |
-| **Pre-Migration COSYdata A0/A1 Entries** | 61 | Initial placeholder set in `COSYdata/vocabulary/ba/a0_a1/*.json` |
-| **New Entries Migrated** | 318 | Converted and written to `COSYdata/vocabulary/ba/a0_a1/*.json` |
-| **Post-Migration COSYdata A0/A1 Total** | 379 | Total canonical entries in `vocabulary/ba/a0_a1/` |
+| **Pre-Migration COSYdata A1/A1 Entries** | 61 | Initial placeholder set in `COSYdata/vocabulary/ba/a1/*.json` |
+| **New Entries Migrated** | 318 | Converted and written to `COSYdata/vocabulary/ba/a1/*.json` |
+| **Post-Migration COSYdata A1/A1 Total** | 379 | Total canonical entries in `vocabulary/ba/a1/` |
 | **Exact Word Overlap** | 379 | Words present in both COSYlanguages and post-migration COSYdata |
 | **Remaining COSYlanguages Only Words** | 0 | 100% of unique COSYlanguages words are covered |
 | **Reference Standard Alignment** | Bashkir Curriculum A1 | Audited against Ministry of Education and Science of RT (Башҡорт теле буйынса уҡыу программаһы / A1 Lexical Minimum) |
@@ -29,14 +29,14 @@ All 379 unique Bashkir words present in the legacy `COSYlanguages` codebase are 
 
 ## Standard Reference Alignment & Citation Discipline
 
-Bashkir has no official EU CEFR certifying body. Per project citation discipline guidelines in `reports/a0_a1_cefr_audit.md`, all entries are aligned with:
+Bashkir has no official EU CEFR certifying body. Per project citation discipline guidelines in `reports/a1_cefr_audit.md`, all entries are aligned with:
 - **Reference Standard**: **Ministry of Education and Science of the Republic of Bashkortostan (Башҡорт теле буйынса уҡыу программаһы / A1 Lexical Minimum)**.
 - **Compliant A1 Core Lexicon**: All 379 entries correspond to foundational communicative requirements at level A1 (greetings, family, numbers, food, housing, daily routines, weather, basic travel, country names, and core verbs/adjectives).
 - **Multi-Level Sense Tagging**: 10 entries (e.g. `бесәй`, `эт`, `аяҡ`, `ҡул`, `икмәк`, `ҡояш`) represent core A1 concrete nouns with extended A2/B1 usages in Bashkir fable or compound contexts. In accordance with COSYdata conventions, these retain primary `level: "A1"` while incorporating `levels: ["A1", "A2"]`.
 
 ---
 
-## File Breakdown in `vocabulary/ba/a0_a1/`
+## File Breakdown in `vocabulary/ba/a1/`
 
 | Theme File | Pre-Migration Count | Migrated New Entries | Post-Migration Total | Primary Theme Tag |
 | :--- | :---: | :---: | :---: | :--- |

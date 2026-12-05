@@ -12,7 +12,7 @@ This document establishes the intake specification, data file layout, schema ali
 
 ## 2. Intake Directory File Structure
 
-The `intake/cosyevents_sessions/` batch folder follows the standard `intake/` pattern established in `intake/a0_a1_fr_it_ru_el/`:
+The `intake/cosyevents_sessions/` batch folder follows the standard `intake/` pattern established in `intake/a1_fr_it_ru_el/`:
 
 ```
 intake/cosyevents_sessions/
@@ -36,7 +36,7 @@ intake/cosyevents_sessions/
 | `Category` | Yes | Thematic topic / category (e.g., `Technology`, `Business`, `Travel`, `Daily Life`). |
 | `English` | Yes | English reference gloss or concept name. |
 | `Word` | Yes | Target headword in the target language (e.g., `réunion`, `Schlüssel`). |
-| `CEFR_Level` | Yes | Estimated CEFR level (`A0`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`). |
+| `CEFR_Level` | Yes | Estimated CEFR level (`A1`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`). |
 | `Part_Of_Speech` | Yes | Grammatical form (`noun`, `verb`, `adjective`, `adverb`, `phrase`). |
 | `Context_Notes` | No | Session context, sentence fragment, or usage notes from the live event. |
 

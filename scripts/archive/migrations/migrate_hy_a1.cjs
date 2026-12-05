@@ -19,7 +19,7 @@ function findCosyLanguagesDir() {
 const cosyLanguagesDir = findCosyLanguagesDir();
 const cosyLangDir = path.join(cosyLanguagesDir, 'vocabulary/hy/A1');
 const cosyDataHyDir = path.resolve(__dirname, '../vocabulary/hy');
-const cosyDataA0A1Dir = path.join(cosyDataHyDir, 'a0_a1');
+const cosyDataA0A1Dir = path.join(cosyDataHyDir, 'a1');
 
 function transliterate(text) {
   const map = {
@@ -814,7 +814,7 @@ function processHyMigration() {
     }
     const updatedContent = [...existingContent, ...entries];
     fs.writeFileSync(filePath, JSON.stringify(updatedContent, null, 2) + '\n', 'utf8');
-    console.log(`Wrote/Appended ${entries.length} entries to vocabulary/hy/a0_a1/${file}`);
+    console.log(`Wrote/Appended ${entries.length} entries to vocabulary/hy/a1/${file}`);
   }
 
   console.log(`Armenian migration execution complete! Total non-duplicate entries added: ${addedCount}`);

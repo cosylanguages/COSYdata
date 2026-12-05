@@ -1,10 +1,10 @@
-# Tatar (`tt`) A0–A1 Vocabulary Migration Gap Report
+# Tatar (`tt`) A1 Vocabulary Migration Gap Report
 
 ## Executive Summary
 
-This report documents the reconciliation and migration gap closure for Tatar (`tt`) A0–A1 core vocabulary between **COSYlanguages** (`vocabulary/tt/A1/**/*.js`) and **COSYdata** (`vocabulary/tt/a0_a1/*.json`).
+This report documents the reconciliation and migration gap closure for Tatar (`tt`) A1 core vocabulary between **COSYlanguages** (`vocabulary/tt/A1/**/*.js`) and **COSYdata** (`vocabulary/tt/a1/*.json`).
 
-Prior to this migration, `COSYdata/vocabulary/tt/a0_a1/` contained a baseline placeholder set of 61 entries across 11 files. Following this migration, **316 new qualifying candidate entries** have been converted, schema-validated, and integrated, bringing the total Tatar A0/A1 dataset to **377 unique entries across 17 theme files**.
+Prior to this migration, `COSYdata/vocabulary/tt/a1/` contained a baseline placeholder set of 61 entries across 11 files. Following this migration, **316 new qualifying candidate entries** have been converted, schema-validated, and integrated, bringing the total Tatar A1/A1 dataset to **377 unique entries across 17 theme files**.
 
 All 377 unique Tatar words present in the legacy `COSYlanguages` codebase are now fully covered and reconciled in `COSYdata`.
 
@@ -15,7 +15,7 @@ All 377 unique Tatar words present in the legacy `COSYlanguages` codebase are no
 Tatar has no official EU CEFR certifying body. To ensure rigorous, objective level assignments, all entries were verified against the most authoritative published Tatar beginner/foreign-language wordlist:
 
 - **Source Reference**: **G. Ibragimov Institute of Language, Literature and Art of the Academy of Sciences of the Republic of Tatarstan (ИЯЛИ АН РТ — Татар теле буенча лексик минимум A1)**.
-- **Citation Discipline**: Cited explicitly per entry in `reports/a0_a1_cefr_audit.md` as `Tatar A1 Minimum (ИЯЛИ АН РТ)`.
+- **Citation Discipline**: Cited explicitly per entry in `reports/a1_cefr_audit.md` as `Tatar A1 Minimum (ИЯЛИ АН РТ)`.
 
 ---
 
@@ -25,9 +25,9 @@ Tatar has no official EU CEFR certifying body. To ensure rigorous, objective lev
 | :--- | :---: | :--- |
 | **Source Raw JS Items** | 453 | Extracted from JS files in `COSYlanguages/vocabulary/tt/A1/**/*.js` |
 | **Source Unique Words** | 377 | Case-insensitive unique headwords in source JS files |
-| **Pre-Migration COSYdata A0/A1 Entries** | 61 | Initial placeholder set in `COSYdata/vocabulary/tt/a0_a1/*.json` |
-| **New Entries Migrated** | 316 | Converted and written to `COSYdata/vocabulary/tt/a0_a1/*.json` |
-| **Post-Migration COSYdata A0/A1 Total** | 377 | Total canonical entries in `vocabulary/tt/a0_a1/` |
+| **Pre-Migration COSYdata A1/A1 Entries** | 61 | Initial placeholder set in `COSYdata/vocabulary/tt/a1/*.json` |
+| **New Entries Migrated** | 316 | Converted and written to `COSYdata/vocabulary/tt/a1/*.json` |
+| **Post-Migration COSYdata A1/A1 Total** | 377 | Total canonical entries in `vocabulary/tt/a1/` |
 | **Exact Word Overlap** | 377 | Words present in both COSYlanguages and post-migration COSYdata |
 | **Remaining COSYlanguages Only Words** | 0 | 100% of unique COSYlanguages words are covered |
 | **CEFR Framework Alignment** | ИЯЛИ АН РТ | Audited against ИЯЛИ АН РТ A1 Lexical Minimum |
@@ -35,7 +35,7 @@ Tatar has no official EU CEFR certifying body. To ensure rigorous, objective lev
 
 ---
 
-## File Breakdown in `vocabulary/tt/a0_a1/`
+## File Breakdown in `vocabulary/tt/a1/`
 
 | Theme File | Pre-Migration Count | Migrated New Entries | Post-Migration Total | Primary Theme Tag |
 | :--- | :---: | :---: | :---: | :--- |

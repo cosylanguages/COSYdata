@@ -6,10 +6,10 @@ Source checked for every entry: the Russian section of English Wiktionary (`http
 
 ## Rejected because the template argument did not match the headword
 
-- `ru:dver:noun` — дверь (noun, A0)
-- `ru:odinnadtsat:number` — одиннадцать (number, A0)
-- `ru:sem:number` — семь (number, A0)
-- `ru:chetyre:number` — четыре (number, A0)
+- `ru:dver:noun` — дверь (noun, A1)
+- `ru:odinnadtsat:number` — одиннадцать (number, A1)
+- `ru:sem:number` — семь (number, A1)
+- `ru:chetyre:number` — четыре (number, A1)
 - `ru:nyu-york:noun` — Нью-Йорк (noun, A2)
 - `ru:borshch:noun` — борщ (noun, A2)
 - `ru:ubezhishche:noun` — убежище (noun, A2)
@@ -17,13 +17,13 @@ Source checked for every entry: the Russian section of English Wiktionary (`http
 
 ## No usable `ru-IPA` template
 
-- `ru:vannaya-komnata:noun` — ванная комната (noun, A0)
-- `ru:dom:noun` — дом (noun, A0)
-- `ru:pol:noun` — пол (noun, A0)
-- `ru:nol:number` — ноль (number, A0)
-- `ru:pyat:number` — пять (number, A0)
-- `ru:tri:number` — три (number, A0)
-- `ru:shest:number` — шесть (number, A0)
+- `ru:vannaya-komnata:noun` — ванная комната (noun, A1)
+- `ru:dom:noun` — дом (noun, A1)
+- `ru:pol:noun` — пол (noun, A1)
+- `ru:nol:number` — ноль (number, A1)
+- `ru:pyat:number` — пять (number, A1)
+- `ru:tri:number` — три (number, A1)
+- `ru:shest:number` — шесть (number, A1)
 - `ru:deshevyi:adjective` — дешевый (adjective, A1)
 - `ru:ogorchennyy:adjective` — огорчённый (adjective, A1)
 - `ru:dnem:adverb` — днём (adverb, A1)

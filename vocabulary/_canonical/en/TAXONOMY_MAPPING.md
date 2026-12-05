@@ -1,6 +1,6 @@
 # Master Flat Topic Taxonomy & Legacy Source Mapping
 
-This document establishes the canonical flat topic taxonomy for A0–A1 English vocabulary in COSYlanguages. It maps every legacy topic, domain, unit, and section across the existing ecosystem sources onto a single, unified set of 25 flat, learner-facing topics.
+This document establishes the canonical flat topic taxonomy for A1 English vocabulary in COSYlanguages. It maps every legacy topic, domain, unit, and section across the existing ecosystem sources onto a single, unified set of 25 flat, learner-facing topics.
 
 ---
 

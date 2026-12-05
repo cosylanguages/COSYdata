@@ -36,7 +36,7 @@ checked only by the automatic quality rules in `scripts/lib/daily-calendar.cjs`,
 
 These tools build review sheets for *new* speaking/writing prompts, to fill a level band that has too few. As of November 2026 no band needs them:
 after the prompt expansion in COSYpractice every band of every language has 10-35 distinct prompts a year. `prompt_drafts.json` (174 prompts drafted
-earlier, when A0-A1 and C1-C2 had only 2-3) is therefore **not needed and has not been applied**. Keep the tools for a new language or a band that
+earlier, when A1 and C1-C2 had only 2-3) is therefore **not needed and has not been applied**. Keep the tools for a new language or a band that
 falls thin, and check the real pool sizes in the current data before drafting anything.
 
 1. `python scripts/review/make_prompt_draft_sheets.py --out prompt-draft-sheets` builds `prompt-drafts-<lang>.xlsx` (Verdict OK / Fix / Remove, corrected prompt,

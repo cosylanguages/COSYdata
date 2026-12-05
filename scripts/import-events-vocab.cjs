@@ -16,13 +16,13 @@ function slugify(text) {
 function normalizeLevel(levelStr) {
   if (!levelStr || typeof levelStr !== 'string') return null;
   const upper = levelStr.trim().toUpperCase();
-  const validLevels = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  const validLevels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   if (validLevels.includes(upper)) return upper;
   return null;
 }
 
 function levelToDir(level) {
-  if (level === 'A0' || level === 'A1') return 'a0_a1';
+  if (level === 'A1') return 'a1';
   if (level === 'A2') return 'a2';
   if (level === 'B1') return 'b1';
   if (level === 'B2') return 'b2';

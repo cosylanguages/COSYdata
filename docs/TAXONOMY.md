@@ -4,7 +4,7 @@ This directory contains the canonical, single-source-of-truth unified CEFR taxon
 
 ## Overview & Directory Structure
 
-- `taxonomy/levels.json`: Definitions for CEFR proficiency levels (A0 through C2), human labels, canonical lowercase directory codes (`a0_a1`, `a2`, `b1`, `b2`, `c1`, `c2`), and alias mappings (`a0_a1` -> `["a0", "a1"]`).
+- `taxonomy/levels.json`: Definitions for CEFR proficiency levels (A1 through C2), human labels, canonical lowercase directory codes (`a1`, `a2`, `b1`, `b2`, `c1`, `c2`), and alias mappings (`a1` -> `["a1", "a1"]`).
 - `taxonomy/tracks.json`: Definitions for core course tracks (`general`, `spoken`, `professional`, `travelling`, `relocation`, `exam`) and extra tracks (`cinema`, `karaoke`, `discussion`, `pronunciation`), including repository ownership, track aliases (`travel` -> `travelling`), and level availability rules.
 - `taxonomy/themes.json`: Comprehensive domain taxonomy incorporating all CEFR classification axes:
   - **V**: Vocabulary themes
@@ -32,7 +32,7 @@ This directory contains the canonical, single-source-of-truth unified CEFR taxon
   `V22` target-language community had no slug at all, so *appointment*, *please* and *regional accent* had no home
   in the dictionary; the 47th and 48th slugs are `administration` and `customs`, added with their sub-themes and
   no entries yet. Nothing was re-filed by adding them: a word moves only when an entry names the new slug.
-- `taxonomy/CHANGES.md`: Changelog documenting specific `level_min` adjustments made to align the unified taxonomy with COSYdata A0–A1 vocabulary content.
+- `taxonomy/CHANGES.md`: Changelog documenting specific `level_min` adjustments made to align the unified taxonomy with COSYdata A1 vocabulary content.
 
 ## Consumption via Raw GitHub URLs
 

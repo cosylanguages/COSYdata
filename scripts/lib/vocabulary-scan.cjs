@@ -21,7 +21,7 @@ const INDEX_FILES = new Set([
   'themes-index.json'
 ]);
 
-const LEVELS = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 function listEntryFiles(dir, { includeCanonical = false } = {}) {
   const files = [];

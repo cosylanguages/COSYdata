@@ -51,7 +51,7 @@ The English, French, Italian and Russian idiom sets were produced in one batch a
 
 ## 2. Entries per language and level
 
-| Language | A0 | A1 | A2 | B1 | B2 | C1 | C2 | Total |
+| Language | A1 | A1 | A2 | B1 | B2 | C1 | C2 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `en` | 476 | 1,280 | 3,161 | 3,098 | 2,516 | 1,914 | 1,160 | 13,605 |
 | `fr` | 1,061 | 654 | 995 | 665 | 445 | 206 | 301 | 4,327 |
@@ -70,8 +70,8 @@ The English, French, Italian and Russian idiom sets were produced in one batch a
 
 Three shapes stand out, and each means something different:
 
-1. **English is the only dictionary with a full CEFR ladder.** 13,605 entries, every level over its floor. It is the reference for A0–A1, so this is expected.
-2. **The Romance and Greek sets are top-heavy at A1–A2 and thin at B1–C2.** French has 1,061 A0 entries and 206 C1; Italian 275 A0 against 185 C1; Greek 977 A1 against 72 C1. A learner who finishes A2 runs out of dictionary at B1. The missing mass is B1–B2 general vocabulary, not more beginner words.
+1. **English is the only dictionary with a full CEFR ladder.** 13,605 entries, every level over its floor. It is the reference for A1, so this is expected.
+2. **The Romance and Greek sets are top-heavy at A1–A2 and thin at B1–C2.** French has 1,061 A1 entries and 206 C1; Italian 275 A1 against 185 C1; Greek 977 A1 against 72 C1. A learner who finishes A2 runs out of dictionary at B1. The missing mass is B1–B2 general vocabulary, not more beginner words.
 3. **Breton, Bashkir, Chuvash, Tatar, Georgian and Armenian are A1-only shells with a B2–C2 appendix.** `cv` has exactly 0 entries at A2, B1, B2, C1 and C2. `br`, `tt`, `ba`, `ka`, `hy` have 17 A2 entries each — the same 17 rows copied across languages. This is not a dictionary yet; it is a starter set plus a separate advanced list.
 
 ## 3. Themes and sub-themes
@@ -102,7 +102,7 @@ Entries live in `vocabulary/<lang>/<level>/<theme>/...json`, and the folder name
 | Pattern | Entries | Explanation |
 | --- | --- | --- |
 | `…/housing/furniture/*.json` with `theme: housing` | 116 `el`, 115 `it`, 27 `es`, 6 `ka`, 6 `tt` | Legitimate: the folder is a sub-folder of `housing`, the theme is the parent. Not a defect, but it means folder name is not a reliable theme key. |
-| `…/a0/communication.json` | 1 `el`, 2 `el` family | Entries filed in an `a0` folder whose level is not A0. |
+| `…/a1/communication.json` | 1 `el`, 2 `el` family | Entries filed in an `a1` folder whose level is not A1. |
 | `…/home_fixtures`, `…/appliances` | 17 | Sub-folders of `housing`. |
 
 Action taken: none, because the occurrence is structural and the taxonomy validator already guarantees the `theme` value itself is valid. The follow-up is to make the build derive the folder from `theme` + `sub_theme` rather than duplicate the relationship by hand.
@@ -113,7 +113,7 @@ Action taken: none, because the occurrence is structural and the taxonomy valida
 
 | Level | 4+ tokens | 6+ tokens |
 | --- | --- | --- |
-| A0 | 16 | 0 |
+| A1 | 16 | 0 |
 | A1 | 56 | 1 |
 | A2 | 450 | 35 |
 | B1 | 532 | 70 |
@@ -123,7 +123,7 @@ Action taken: none, because the occurrence is structural and the taxonomy valida
 
 The 6+ token entries at C1–C2 (371 of them) are idioms and fixed expressions, which is where they belong. The problem is the low end: 35 six-token entries at A2 and 450 four-token entries at A2. A2 learners need chunks, but a six-word chunk is a sentence to memorise, not a unit.
 
-The A0/A1 five-token list is mostly legitimate (`maillot de bain une pièce`, `au coin de la rue`, Breton numbers written out as `unan ha dek ha tri-ugent`). The Breton number spelling is correct but is a spelling rule, not vocabulary, and inflates A1 by dozens of entries per language. That is why `br`, `tt`, `ba` show 495–523 A1 entries while having almost nothing at A2.
+The A1/A1 five-token list is mostly legitimate (`maillot de bain une pièce`, `au coin de la rue`, Breton numbers written out as `unan ha dek ha tri-ugent`). The Breton number spelling is correct but is a spelling rule, not vocabulary, and inflates A1 by dozens of entries per language. That is why `br`, `tt`, `ba` show 495–523 A1 entries while having almost nothing at A2.
 
 ### The same word at two levels: 112 words, 240 entries
 
@@ -139,8 +139,8 @@ These are the same lemma and the same part of speech entered twice at different 
 
 - `it` **raggiungere**: B1 `it:raggiungere:verb` and A2 `it:raggiungere-arrive:verb`
 - `it` **presto**: A1 `it:presto:adverb` and A2 `it:presto-a-breve:adverb`
-- `it` **perché**: A0 `it:perche:phrase` and A2 `it:perche-causa:phrase`
-- `it` **orologio**: A0 `it:orologio:noun` and A2 `it:orologio-polso:noun`
+- `it` **perché**: A1 `it:perche:phrase` and A2 `it:perche-causa:phrase`
+- `it` **orologio**: A1 `it:orologio:noun` and A2 `it:orologio-polso:noun`
 
 The `-arrive`, `-causa`, `-budget` suffixes show what happened: a sense was split off and given its own level, then the original was never removed or re-levelled. A learner sees the same word listed twice at two difficulties, with two ids, two examples and two sets of relations. These need merging into one entry per lemma, or a `sense` field on a single entry. This audit did not merge them: choosing the surviving id and rewriting the references is a separate, careful pass. They are listed so the next task can start from a known set.
 
@@ -184,13 +184,13 @@ Note the broken slugs on the removed rows (`japn`, `sdney`, `pekn`): the accents
 | Empty transcription | 5,107 | `en` 597, `it` 556, `tt` 555, `ka` 542, `cv` 446, `de` 437, `es` 308, `hy` 285, `el` 283, `br` 254, `ba` 245, `ru` 242, `fr` 186, `pt` 171 |
 | Single-token entries typed `phrase` | 252 | `en` 113, `it` 29, `es` 22, `fr` 21, `ru` 17, `el` 13, `hy` 8, `ba` 7, `ka` 5, `de` 5, `pt` 4, `br` 3, `cv` 3, `tt` 2 |
 | Same word and form at two levels | 112 words / 240 entries | `en` 85, `it` 12, `fr` 12, `ru` 2, `br` 1 |
-| Proper place names carrying vocabulary levels | 348 | 187 at A1, 73 at A2, 61 at A0, 27 at B1 |
+| Proper place names carrying vocabulary levels | 348 | 187 at A1, 73 at A2, 61 at A1, 27 at B1 |
 
-Place names are legitimate A1–A2 vocabulary (countries, capitals, nationalities are on every CEFR list). The issue is not their presence but their level: 61 country names at A0 crowds out basic function words, and 187 at A1 makes A1 look fuller than it is.
+Place names are legitimate A1–A2 vocabulary (countries, capitals, nationalities are on every CEFR list). The issue is not their presence but their level: 61 country names at A1 crowds out basic function words, and 187 at A1 makes A1 look fuller than it is.
 
 ## 6. Recommendations, by level
 
-- **A0** — keep to function words, greetings, numbers, family, colours, and the 61 place names should drop to A1. Target: no multiword units longer than three tokens.
+- **A1** — keep to function words, greetings, numbers, family, colours, and the 61 place names should drop to A1. Target: no multiword units longer than three tokens.
 - **A1** — the largest single source of false volume is spelled-out numbers (Breton, Tatar, Bashkir). Keep the ten numerals; the compounds belong in a grammar table, not as entries.
 - **A2** — the 35 six-token entries and 450 four-token entries should be reduced to chunks a learner can reuse (`au coin de la rue`, `dar las gracias`), not full clauses.
 - **B1–B2** — the real gap. French, Italian, Greek, Spanish and Portuguese have 69–96 B1 entries between them in several themes and 206–445 total at B1, against 3,098 for English. This is where the next vocabulary expansion should go.

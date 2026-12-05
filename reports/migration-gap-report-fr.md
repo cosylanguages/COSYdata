@@ -1,21 +1,21 @@
-# French (`fr`) A0–A1 Vocabulary Migration Gap Reconciliation Report
+# French (`fr`) A1 Vocabulary Migration Gap Reconciliation Report
 
 ## Executive Summary
 
-This report documents the reconciliation and migration gap closure for French (`fr`) A0–A1 core vocabulary between intake candidate sources and **COSYdata** (canonical static data repository).
+This report documents the reconciliation and migration gap closure for French (`fr`) A1 core vocabulary between intake candidate sources and **COSYdata** (canonical static data repository).
 
-Prior to this reconciliation, `COSYdata/vocabulary/fr/a0_a1/` contained 966 entries (964 unique words). Following a comprehensive extraction and diffing of candidate A0/A1 vocabulary lists (including `intake/a0_a1_fr_it_ru_el/french.csv` and previous intake iterations) against `COSYdata/vocabulary/fr/a0_a1/*.json` and all level directories:
+Prior to this reconciliation, `COSYdata/vocabulary/fr/a1/` contained 966 entries (964 unique words). Following a comprehensive extraction and diffing of candidate A1/A1 vocabulary lists (including `intake/a1_fr_it_ru_el/french.csv` and previous intake iterations) against `COSYdata/vocabulary/fr/a1/*.json` and all level directories:
 - **12 missing candidate terms** were extracted from the intake dataset.
 - **12 terms** were evaluated against the **DELF A1 (France Éducation International)** reference standard.
-- All qualifying candidate entries were converted to schema-compliant entries and added to `COSYdata/vocabulary/fr/a0_a1/*.json`.
+- All qualifying candidate entries were converted to schema-compliant entries and added to `COSYdata/vocabulary/fr/a1/*.json`.
 
-Following this reconciliation, `COSYdata/vocabulary/fr/a0_a1/` contains **978 total entries** (976 unique words), achieving complete coverage with zero schema errors or linter failures.
+Following this reconciliation, `COSYdata/vocabulary/fr/a1/` contains **978 total entries** (976 unique words), achieving complete coverage with zero schema errors or linter failures.
 
 ---
 
 ## 1. Candidate Extraction & Gap Analysis
 
-The candidate list from `intake/a0_a1_fr_it_ru_el/french.csv` was diffed against `COSYdata/vocabulary/fr/a0_a1/*.json`. Out of 516 rows, 504 terms already existed in COSYdata A0/A1. The remaining 12 terms were evaluated across all French level directories to check for duplicates, level placement, or multi-level scope.
+The candidate list from `intake/a1_fr_it_ru_el/french.csv` was diffed against `COSYdata/vocabulary/fr/a1/*.json`. Out of 516 rows, 504 terms already existed in COSYdata A1/A1. The remaining 12 terms were evaluated across all French level directories to check for duplicates, level placement, or multi-level scope.
 
 ---
 
@@ -57,8 +57,8 @@ Each candidate term was verified against the **DELF A1 (France Éducation Intern
 
 | Metric | Pre-Migration | Post-Migration | Change |
 | :--- | :---: | :---: | :---: |
-| **Total Entries in `vocabulary/fr/a0_a1/`** | 966 | **978** | +12 |
-| **Unique Words in `vocabulary/fr/a0_a1/`** | 964 | **976** | +12 |
+| **Total Entries in `vocabulary/fr/a1/`** | 966 | **978** | +12 |
+| **Unique Words in `vocabulary/fr/a1/`** | 964 | **976** | +12 |
 | **Index Entries (`vocabulary/fr/index.json`)** | 1,714 | **1,726** | +12 |
 | **Flat Index Forms (`vocabulary/fr/flat-index.json`)** | 2,282 | **2,294** | +12 |
 | **Schema Validation (`scripts/validate.cjs`)** | Pass | **Pass** | Clean |
@@ -68,4 +68,4 @@ Each candidate term was verified against the **DELF A1 (France Éducation Intern
 
 ## 5. Conclusion
 
-The French (`fr`) A0–A1 vocabulary migration gap reconciliation is complete. All 12 missing candidate terms from intake datasets have been incorporated into `vocabulary/fr/a0_a1/` with full schema compliance and validated against DELF A1 reference standards.
+The French (`fr`) A1 vocabulary migration gap reconciliation is complete. All 12 missing candidate terms from intake datasets have been incorporated into `vocabulary/fr/a1/` with full schema compliance and validated against DELF A1 reference standards.

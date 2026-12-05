@@ -3,7 +3,7 @@ const path = require('path');
 
 const cosyDataDir = path.resolve(__dirname, '..');
 const elDir = path.join(cosyDataDir, 'vocabulary', 'el');
-const targetA0A1Dir = path.join(elDir, 'a0_a1');
+const targetA0A1Dir = path.join(elDir, 'a1');
 
 // Helper to generate Greek slugs
 function slugifyGreek(text) {
@@ -1055,7 +1055,7 @@ const entriesToMigrate = [
 function runMigration() {
   console.log(`Starting migration of Greek gap entries...`);
 
-  const targetDir = path.join(cosyDataDir, 'vocabulary', 'el', 'a0_a1');
+  const targetDir = path.join(cosyDataDir, 'vocabulary', 'el', 'a1');
   const allExistingIds = new Set();
   const subdirs = fs.readdirSync(path.join(cosyDataDir, 'vocabulary', 'el')).filter(d => fs.statSync(path.join(cosyDataDir, 'vocabulary', 'el', d)).isDirectory());
   subdirs.forEach(subdir => {

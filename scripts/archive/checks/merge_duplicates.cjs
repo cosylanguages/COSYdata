@@ -4,7 +4,7 @@ const path = require('path');
 const vocabDir = path.join(__dirname, '..', 'vocabulary', 'en');
 const files = fs.readdirSync(vocabDir).filter(f => f.endsWith('.json') && f !== 'index.json').sort();
 
-const cefrOrder = { A0: 0, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6 };
+const cefrOrder = { A1: 0, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6 };
 
 function isReal(str) {
   if (!str) return false;

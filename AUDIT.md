@@ -10,13 +10,13 @@
 
 ## Executive verdict
 
-The repository is **not yet a reliable 14-language A0-C2 dataset**. English is substantially populated; most other languages are partial scaffolds. Validators pass because they check schema shape, unique IDs, index coverage and theme names, but they do **not** enforce definitions, examples, real IPA, correct POS, level progression, or same-word/same-form uniqueness. The repo therefore contains large blocks of placeholder, duplicate and mislabeled entries that consumers will render as real vocabulary.
+The repository is **not yet a reliable 14-language A1-C2 dataset**. English is substantially populated; most other languages are partial scaffolds. Validators pass because they check schema shape, unique IDs, index coverage and theme names, but they do **not** enforce definitions, examples, real IPA, correct POS, level progression, or same-word/same-form uniqueness. The repo therefore contains large blocks of placeholder, duplicate and mislabeled entries that consumers will render as real vocabulary.
 
 Highest-impact problems:
 
 1. **Level coverage is not a progression.** German, Spanish and Portuguese have zero B2 and C1 entries; Chuvash has zero A2, B1, B2 and C1; Armenian, Georgian, Bashkir, Tatar and Breton have only 17 A2 and 11 B1 entries but 88-140 B2/C1 entries.
 2. **688 of the original 1,850 vocabulary JSON files were empty (37%).** P1 pruned them; 1,140 data files remain, with 0 empty files.
-3. **No entry lacks a definition or an example.** P29 removed 628 template examples; P30 added definitions and examples for 52 place/animal entries; P31 added Russian definitions and examples for 88 entries; P32 added Greek definitions and examples for 60 entries; P33 fixed the last 18 headword-only definitions; P56 removed the last 66 empty B1 placeholders; P57 added Greek C2 and Portuguese examples; P58 cleared Armenian and Georgian; P59 cleared Italian; P60 cleared French A0–A1; P61 cleared French A2; P62 cleared Russian. No definition now equals its headword.
+3. **No entry lacks a definition or an example.** P29 removed 628 template examples; P30 added definitions and examples for 52 place/animal entries; P31 added Russian definitions and examples for 88 entries; P32 added Greek definitions and examples for 60 entries; P33 fixed the last 18 headword-only definitions; P56 removed the last 66 empty B1 placeholders; P57 added Greek C2 and Portuguese examples; P58 cleared Armenian and Georgian; P59 cleared Italian; P60 cleared French A1; P61 cleared French A2; P62 cleared Russian. No definition now equals its headword.
 4. **100 entries share the same word and the same form with another entry; 0 share word, form and sense.** P9 removed the four Spanish country/city duplicates. P22 resolved all 122 `-a2` IDs: 9 distinct senses were renamed with `sense`, and 113 level variants were merged into their base entries. P24 merged 43 exact or malformed duplicate entries; P25 merged 31 more and labelled 46 true homographs, reducing the duplicate groups from 123 to 50 and the same-sense duplicates to 0.
 5. **205 IDs violated their own `lang:slug:form` contract** (145 French, 56 Spanish, 4 Italian), but passed the schema; 76 failed the stricter quality ID pattern outright. P8 repaired 19 French IDs, P9 repaired all 56 Spanish IDs, P10 renamed 126 French `avoir …` IDs, and P11 repaired the last 4 Italian IDs and P12 fixed the final non-ASCII slug; none remain, with 0 strict failures.
 6. **Pronunciation data has been cleaned of known corruptions:** P35 removed 1,993 slug-only values, 1,045 native-script values and 275 `-` placeholders. 5,580 entries now have no transcription. P63 filled 1,175 French entries, P64 filled 497 Italian entries, P65 filled 500 Russian entries, P66 filled 373 Armenian entries and P67 filled 202 Greek entries from Wiktionary; real IPA still needs to be written for the rest.
@@ -30,8 +30,8 @@ Highest-impact problems:
 | `npm run validate` | Passes with no empty-file warnings. It now also runs the quality regression gate; existing debt is accepted in the baseline. |
 | `npm run quality` | Passes against the baseline: 31,498 entries, 5,580 recorded findings, 0 new. |
 | `npm run build` | Passes; generated indexes, daily calendars and comparative artifacts are in sync with the vocabulary data. |
-| `npm run audit` | Passes; writes `reports/audit-a0-a1.md`, but does not fail on the defects below. |
-| `npm run parity` | Passes after P2; now includes nested `a0_a1/housing/**` entries but still covers only its five target languages. |
+| `npm run audit` | Passes; writes `reports/audit-a1.md`, but does not fail on the defects below. |
+| `npm run parity` | Passes after P2; now includes nested `a1/housing/**` entries but still covers only its five target languages. |
 | `npm run test:verb-inventory` | Passes: 53 concepts, 55 senses, 772 translations, 14 languages. |
 | `npm run test:conjugation` | Passes: 4 tests, including the browser render test. |
 
@@ -44,7 +44,7 @@ Highest-impact problems:
 - The validator only warns. Empty files look like supported themes/levels to consumers and make coverage reports misleading.
 
 ### S2 - Level directories and level coverage are inconsistent (Critical)
-- `de`, `es` and `pt` have no `a0` and no `b2` directory. `cv` has only `a0_a1` and `a1`.
+- `de`, `es` and `pt` have no `a1` and no `b2` directory. `cv` has only `a1` and `a1`.
 - P23 capped `cv`, `tt`, `ba` and `br` at B2: their C1/C2 directories and 661 entries were removed, and all old IDs are null aliases.
 - P26 removed 51 contradictory `no_antonym: true` flags from entries that already had `antonyms`, and removed 9 synonyms that repeated the headword. Quality counts did not change; these were structural contradictions the quality gate did not cover.
 - P27 repaired 23 broken `translation_of` targets and removed one broken internal `related_forms` reference. These are cross-reference fixes; no dictionary content or quality counts changed.
@@ -58,21 +58,21 @@ Highest-impact problems:
 - P35 removed 3,313 invalid transcription values (slug-only, native-script and `-`); they are now empty strings and counted as missing rather than false IPA.
 - P36 added `npm run test:integrity`, which fails if any previously fixed defect class or removed real-person entry returns.
 - P37 added French definitions and examples for 208 housing entries, reducing findings from 11,708 to 11,292.
-- P38 added Italian A0/A1 definitions and examples for 64 housing entries, reducing findings to 11,164.
+- P38 added Italian A1/A1 definitions and examples for 64 housing entries, reducing findings to 11,164.
 - P39 added Italian A2 definitions and examples for 97 housing entries, reducing findings to 10,970.
 - P40 added Italian B1/B2 definitions and examples for 63 housing entries; the Italian housing theme is now complete, findings 10,844.
-- P41 added Greek A0/A1 definitions and examples for 72 housing entries, reducing findings to 10,700.
+- P41 added Greek A1/A1 definitions and examples for 72 housing entries, reducing findings to 10,700.
 - P42 added Greek A2 definitions and examples for 100 housing entries, reducing findings to 10,500; one headword order issue is in needs-review.
 - P43 added Greek B1/B2 definitions and examples for 64 housing entries; the Greek housing theme is now complete except two nonstandard headwords in needs-review, findings 10,372.
-- P44 added Russian A0/A1 definitions and examples for 61 housing entries, reducing findings to 10,250.
+- P44 added Russian A1/A1 definitions and examples for 61 housing entries, reducing findings to 10,250.
 - P45 added Russian A2 definitions and examples for 99 housing entries, reducing findings to 10,052.
 - P46 added Russian B1/B2 definitions and examples for 61 housing entries; the Russian housing theme is now complete except one nonstandard headword in needs-review, findings 9,930.
-- P47 added French A0 definitions and examples for 44 basic entries, reducing findings to 9,842.
+- P47 added French A1 definitions and examples for 44 basic entries, reducing findings to 9,842.
 - P48 added French A1 definitions and examples for 71 basic entries, reducing findings to 9,700.
-- P49 added Italian A0 definitions and examples for 52 food, travel and everyday-object entries, reducing findings to 9,596.
-- P50 added Italian A0 definitions and examples for 37 verb and communication-phrase entries, reducing findings to 9,522.
-- P51 added Italian A0 definitions and examples for 24 grammar-term and function-word entries, reducing findings to 9,474.
-- P52 added Italian A0 definitions and examples for the last 26 identity, time, navigation and school entries; Italian A0 is now complete apart from 9 B1/C1 outliers, findings 9,422.
+- P49 added Italian A1 definitions and examples for 52 food, travel and everyday-object entries, reducing findings to 9,596.
+- P50 added Italian A1 definitions and examples for 37 verb and communication-phrase entries, reducing findings to 9,522.
+- P51 added Italian A1 definitions and examples for 24 grammar-term and function-word entries, reducing findings to 9,474.
+- P52 added Italian A1 definitions and examples for the last 26 identity, time, navigation and school entries; Italian A1 is now complete apart from 9 B1/C1 outliers, findings 9,422.
 - P53 defined the eight Italian B1 place names, fixed their themes, and removed a duplicate C1 verb entry for `infrastruttura`; Italian now has no missing definitions, findings 9,403.
 - P54 defined eleven Greek B1 place names and renamed two malformed Greek housing headwords, clearing Greek missing definitions, findings 9,377.
 - P55 fixed the last French, Portuguese and Russian definition gaps, removed a named-person entry and duplicate verbs, and renamed three malformed IDs; findings 9,351.
@@ -80,7 +80,7 @@ Highest-impact problems:
 - P57 added examples for 58 Greek C2 adjectives and corrected the Portuguese July definition, findings 9,094.
 - P58 added examples for 58 Armenian and 58 Georgian C2 adjectives and corrected three mismatched headwords, findings 8,978.
 - P59 added examples for 171 Italian A2 entries, findings 8,807.
-- P60 added examples for 70 French A0–A1 entries and replaced 65 example-shaped definitions, findings 8,737.
+- P60 added examples for 70 French A1 entries and replaced 65 example-shaped definitions, findings 8,737.
 - P61 added examples for 160 French A2 entries, findings 8,577.
 - P62 added examples for 249 Russian entries, removed one duplicate idiom and fixed six malformed headwords, findings 8,327.
 - P63 added French transcriptions for 1,175 entries from French Wiktionary, findings 7,152.
@@ -88,11 +88,11 @@ Highest-impact problems:
 - P65 added Russian transcriptions for 500 entries from English Wiktionary, findings 6,155.
 - P66 added Armenian transcriptions for 373 entries from English Wiktionary, findings 5,782.
 - P67 added Greek transcriptions for 202 entries from English Wiktionary, findings 5,580.
-- `en`, `fr`, `it`, `ru` and `el` have three overlapping beginner schemes: `a0/`, `a0_a1/`, `a1/`.
+- `en`, `fr`, `it`, `ru` and `el` have three overlapping beginner schemes: `a1/`, `a1/`, `a1/`.
 - Nested `housing/furniture/**` directories exist across all 14 languages, in addition to flat theme files. They are valid data but outside the documented flat layout and outside the parity scan.
 - Entries by level (including nested):
 
-| Lang | A0 | A1 | A2 | B1 | B2 | C1 | C2 | Total |
+| Lang | A1 | A1 | A2 | B1 | B2 | C1 | C2 | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | en | 478 | 1,264 | 3,071 | 2,704 | 2,281 | 1,811 | 1,163 | 12,772 |
 | fr | 1,062 | 611 | 972 | 278 | 211 | 187 | 301 | 3,622 |
@@ -110,10 +110,10 @@ Highest-impact problems:
 | tt | 31 | 495 | 17 | 11 | 123 | 0 | 0 | 677 |
 
 - **German/Spanish/Portuguese C2-only blocks:** `de` has 133 C2 entries and zero B2/C1; `es` 132; `pt` 131. The C2 files look like real philosophical vocabulary but are `status: needs_review`; the level jump is not credible and needs review.
-- **French A0/A1 imbalance:** 1,062 A0 vs 611 A1, while the parity target is 474 A0 / 1,195 A1. This looks like mass A0 labeling, not progression.
+- **French A1/A1 imbalance:** 1,062 A1 vs 611 A1, while the parity target is 474 A1 / 1,195 A1. This looks like mass A1 labeling, not progression.
 
 ### S3 - Stray, dead and duplicate artefacts (Low/Medium)
-- `vocabulary/_canonical/` is an unconsumed second English source: `A0-A1_master.json` has 1,262 words with a different ID scheme (`en_preposition_about`) and definitions such as `"Basic A1 English preposition: 'about'."`; `flat-index.json` is `{}` and `search-index.json` is `[]`. It is not built or validated.
+- `vocabulary/_canonical/` is an unconsumed second English source: `A1_master.json` has 1,262 words with a different ID scheme (`en_preposition_about`) and definitions such as `"Basic A1 English preposition: 'about'."`; `flat-index.json` is `{}` and `search-index.json` is `[]`. It is not built or validated.
 - P16 removed 57 exact duplicate files from `reports/archive/`; 3 unique historical files remain (136 KB). `reports/` is now much smaller.
 - Pre-existing reports already flag unresolved data: `reports/idiom-duplicates.json` has 786 duplicate idiom groups, `reports/placeholder_merged_entries.json` has 866 entries, and `reports/home-audit.json` (2026-10-11) lists 89 non-home entries in home files, 11 home entries outside home, 4 duplicates, 4 level discrepancies and 20 missing home words.
 
@@ -121,7 +121,7 @@ Highest-impact problems:
 
 ### Q1 - Missing definitions and examples (Critical)
 - **0 entries have no `definitions`.** P56 removed the last 66 empty B1 placeholders; every remaining entry has at least one definition.
-- **0 entries have no `examples`.** P57 cleared Greek and Portuguese; P58 cleared Armenian and Georgian; P59 cleared Italian; P60 cleared French A0–A1; P61 cleared French A2; P62 cleared Russian. P29 removed the 628 template examples listed in `reports/needs-review/p29-template-examples.md`; P30–P33 added real examples for 135 entries.
+- **0 entries have no `examples`.** P57 cleared Greek and Portuguese; P58 cleared Armenian and Georgian; P59 cleared Italian; P60 cleared French A1; P61 cleared French A2; P62 cleared Russian. P29 removed the 628 template examples listed in `reports/needs-review/p29-template-examples.md`; P30–P33 added real examples for 135 entries.
 - All remaining gaps are examples only; no entry is missing both fields.
 - Cause: the JSON Schema requires only `id`, `word`, `language` and `form`; `definitions` is only constrained to `minItems: 1` **if present**. The "placeholder definitions" check cannot see an absent field.
 
@@ -152,7 +152,7 @@ Highest-impact problems:
 ### Q5 - ID integrity is not enforced (Critical)
 - Schema pattern is `^[a-z]{2}:[^:]+:[^:]+$`; the description says `<form>`, but any third token passes.
 - **0 ID/form mismatches and 0 strict ID-pattern failures.** The last four Italian IDs were fixed in P11; P12 changed `fr:fêter-un-anniversaire:phrase` to `fr:feter-un-anniversaire:phrase`.
-  - The 126 French `avoir …` entries in `vocabulary/fr/a0_a1/common_nouns.json` had IDs ending `:idiom` while `form` was `phrase`; P10 renamed them to `:phrase` and added aliases.
+  - The 126 French `avoir …` entries in `vocabulary/fr/a1/common_nouns.json` had IDs ending `:idiom` while `form` was `phrase`; P10 renamed them to `:phrase` and added aliases.
   - **19 French sports entries** previously put IPA in the ID: `fr:dessiner:/de.si.ne/`, etc. P8 fixed all 19 (8 became unique verbs, 11 were duplicates of existing verbs).
   - The 56 Spanish `:other` entries were repaired in P9: four were merged into canonical nouns and 52 now use `:noun`.
   - **4 Italian entries:** `it:ma:phrase`/`it:e:phrase`/`it:o:phrase` had `form: conjunction`; `it:non-piacere:verb` had `form: phrase`. P11 renamed them to `:conjunction` and `:phrase`; the latter duplicated an existing phrase entry, which now remains as the single canonical entry.
@@ -199,7 +199,7 @@ The validator's "placeholder definitions and examples" check only checks values 
 - `taxonomy/` also contains `languages.json`, `levels.json`, `tracks.json` and `crosswalk-themes.json`.
 - Six narrative taxonomy documents (`TAXONOMY.md`, `docs/TAXONOMY.md`, `docs/theme-taxonomy.md`, `docs/domain-and-tagging-conventions.md`, `docs/unified-taxonomy-draft/*.md`) describe overlapping models. `shared/themes.json` says 57; README calls `schemas/themes.json` "canonical (48 themes)".
 - **`concept` is split:** 2,664 values are valid `en:` entry IDs; 199 are dotted semantic keys such as `actions.daily_life.be`, including all 80 English values. README describes the dotted form as canonical and claims "all 48 existing concept values in vocabulary/en are self-references"; the actual data has 80 English values, all dotted and none self-referential. `concept` is documented as optional, but 2,783 non-English entries have it.
-- **`_canonical/en/A0-A1_master.json`** is a third English source with 1,262 words and a fourth ID convention; it is not consumed by build or validation.
+- **`_canonical/en/A1_master.json`** is a third English source with 1,262 words and a fourth ID convention; it is not consumed by build or validation.
 
 ### T3 - Cross-reference integrity (Medium)
 - **`translation_of`:** 119 values, 23 unresolved (7 unique targets). Most target `en:have-to:phrase`, but only `en:have-to:verb` exists; others target `en:be-able_to:phrase` (underscore typo), `en:need:phrase`, `en:dislike:phrase`, `en:watch:phrase`, `en:understand:verb`, none of which exist as referenced.
@@ -231,7 +231,7 @@ The validator's "placeholder definitions and examples" check only checks values 
 - `top10-verbs.html` previously inserted values from `shared/top10-verbs.json` into HTML without escaping. P4 added `escapeHtml` around every interpolated verb/conjugation field.
 
 ### C3 - Parity tool undercounted and covers only five languages (High; recursion fixed in P2)
-- Before P2, `a0-a1-parity.cjs` read only top-level `vocabulary/<lang>/a0_a1/*.json` and ignored nested `a0_a1/home/**`. P2 now recurses; the historical top-level counts were:
+- Before P2, `a1-parity.cjs` read only top-level `vocabulary/<lang>/a1/*.json` and ignored nested `a1/home/**`. P2 now recurses; the historical top-level counts were:
   - EN reported 1,657; actual with nested 29 entries **1,686**; target 1,669 -> actual **+17**, not -12.
   - FR reported 1,620; actual 1,628 after the P8 cleanup; target 1,669 -> -41, not -49.
   - IT reported 1,210; actual 1,235 -> -434, not -459.
@@ -239,14 +239,14 @@ The validator's "placeholder definitions and examples" check only checks values 
   - EL reported 906; actual 934 -> -735, not -763.
 - Consequently, "missing essentials" includes false positives: `house`, `room`, `kitchen`, `bedroom`, `bathroom`, `door`, `window`, `table`, `chair`, `bed`, `toilet`, `clock` all exist in English nested home files. Truly absent English essentials include `garden`, `apartment` and `key`.
 - The parity report has no section for `de`, `es`, `pt`, `br`, `cv`, `hy`, `ka`, `ba` or `tt`; 9 of 14 languages are outside the parity target.
-- Real parity violations that remain: FR A0 1,072 vs 474 and A1 635 vs 1,195; IT `it:digitare:verb` domain `professional` at A0-A1 and `it:scrivania:noun` level mismatch; RU `ru:dolzhenstvovat:verb` at A2; EL `el:pliktrologio:verb` domain `professional` and `el:grafeio:noun` level mismatch; 10 EL duplicate word+form+sense groups; 4 FR, 4 RU; missing FR contractions `au`, `aux`, `du`, `des`.
-- `reports/a0_a1_parity.md` was regenerated after P2 and now reflects the nested files; the five-language target limitation remains. P18 fixed the five English furniture entries that were missing a domain, so the EN structural-violation count is now 0.
+- Real parity violations that remain: FR A1 1,072 vs 474 and A1 635 vs 1,195; IT `it:digitare:verb` domain `professional` at A1 and `it:scrivania:noun` level mismatch; RU `ru:dolzhenstvovat:verb` at A2; EL `el:pliktrologio:verb` domain `professional` and `el:grafeio:noun` level mismatch; 10 EL duplicate word+form+sense groups; 4 FR, 4 RU; missing FR contractions `au`, `aux`, `du`, `des`.
+- `reports/a1_parity.md` was regenerated after P2 and now reflects the nested files; the five-language target limitation remains. P18 fixed the five English furniture entries that were missing a domain, so the EN structural-violation count is now 0.
 
 ## Documentation findings
 
 - `README.md` says `transcription` is "required for non-contractions" and `emoji` is "required unless `no_emoji: true`"; data has 5,779 missing transcriptions and 3,287 entries with neither emoji nor `no_emoji`.
 - P19 corrected README's `concept` description: the data has 80 dotted English keys and 2,664 non-English `en:` IDs, with no self-references.
-- README previously documented a flat `a0_a1/` layout and omitted `a0/`, `a1/` and nested `home/furniture/`; P7 now documents them.
+- README previously documented a flat `a1/` layout and omitted `a1/`, `a1/` and nested `home/furniture/`; P7 now documents them.
 - README/`schemas/themes.json` describe 48 themes as canonical; `shared/themes.json` has 57 and 379 pairs (9 extra themes and 133 extra sub-themes). README now states both counts; the two files remain separate sources.
 - Previous `AUDIT.md` said CI currently fails with 78 retired IDs and that `KNOWN_FORMS` lacks `idiom`/`phrasal_verb`; both are false on this revision.
 - `top10-verbs.html` is titled "Top 10 Verbs … Part 1, Part 2 & Part 3", but `shared/top10-verbs.json` has **40 verbs**, with part counts 12/11/17. P7 retitled the page and link to "Core Verbs" and removed the stale "Top 10" claim; the filename keeps its historical name.
@@ -275,7 +275,7 @@ The validator's "placeholder definitions and examples" check only checks values 
    - add cross-field rules: exactly one of `emoji`/`no_emoji`, exactly one of `antonyms`/`no_antonym`.
 2. **Make `npm run validate` call the same checks as CI and fail on quality**, not only IDs/themes. Add a generated quality report with per-language/per-level counts.
 3. **Done in P1: deleted the 688 empty scaffold files.** The removal is listed in `reports/empty-vocabulary-files-pruned.md`; no indexes or generated artifacts changed.
-4. **Choose one level layout** (`a0_a1` or `a0`+`a1`) and one home layout (flat theme file or nested `home/`); migrate consistently and make parity/build/validator walk recursively.
+4. **Choose one level layout** (`a1` or `a1`+`a1`) and one home layout (flat theme file or nested `home/`); migrate consistently and make parity/build/validator walk recursively.
 
 ### P1 - data correction, by cluster
 5. **Deduplicate the remaining 247 same-word/same-form entries.** Keep the richest entry, merge definitions/examples/forms, add `"old": "new"` aliases to `shared/id-aliases.json`, and update every `regional_equivalents`, `synonyms`, `related_forms`, `concept`, index and consumer reference. The 122 `-a2` IDs were completed in P22.
@@ -284,7 +284,7 @@ The validator's "placeholder definitions and examples" check only checks values 
 8. **Examples are complete.** All 31,498 entries now have at least one definition and one example; P62 finished Russian and removed one duplicate idiom.
 9. **Rebuild pronunciation data:** remove `-` and pseudo-IPA; use real IPA from authoritative sources or omit `transcription`; standardize on one delimiter and remove the UI's extra `/ … /` wrapper. P6 decoded all double-escaped values; P21 fixed six French phrase IPA values that used `_` as a separator and recorded the remaining 126 phrase pseudo-transcriptions in `reports/needs-review/p21-fr-phrase-ipa.md`. P63 filled 1,175 French entries from French Wiktionary; 432 French gaps remain in `reports/needs-review/p63-fr-transcription.md`. P64 filled 497 Italian entries from Italian and French Wiktionary; 931 Italian gaps remain in `reports/needs-review/p64-it-transcription.md`. P65 filled 500 Russian entries from English Wiktionary; 242 Russian gaps remain in `reports/needs-review/p65-ru-transcription.md`. P66 filled 373 Armenian entries from English Wiktionary; 286 Armenian gaps remain in `reports/needs-review/p66-hy-transcription.md`. P67 filled 202 Greek entries from English Wiktionary; 323 Greek gaps remain in `reports/needs-review/p67-el-transcription.md`.
 10. **Spanish `:other` batch:** fixed in P9; review the remaining `:phrase` homographs for redundancy.
-11. **Fill the level gaps or stop advertising them:** either add A2/B1/B2/C1 for de/es/pt/cv and A2/B1 for hy/ka/ba/tt/br, or mark those levels unsupported; re-level FR A0/A1 and de/es/pt C2 entries.
+11. **Fill the level gaps or stop advertising them:** either add A2/B1/B2/C1 for de/es/pt/cv and A2/B1 for hy/ka/ba/tt/br, or mark those levels unsupported; re-level FR A1/A1 and de/es/pt C2 entries.
 12. **Parity recursion is fixed in P2 for the five target languages.** Extending parity to all 14 languages still needs essentials columns and targets for the other nine; the report now distinguishes the rechecked five-language result from that unstarted expansion.
 
 ### P2 - references, taxonomy, security, hygiene

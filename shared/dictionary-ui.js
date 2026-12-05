@@ -895,7 +895,7 @@ function formatSlugLabelLocalized(str, lang) {
 }
 
 const DEFAULT_BASE_URL = 'https://cosylanguages.github.io/COSYdata/';
-const ALL_CEFR_LEVELS = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const ALL_CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const KNOWN_DOMAINS = [
   'general',
   'travelling',
@@ -1840,7 +1840,7 @@ export async function initDictionaryUI(container, options = {}) {
         });
     }
 
-    // 2. Primary Category Level (Level 1): CEFR Level Cards (A0–C2)
+    // 2. Primary Category Level (Level 1): CEFR Level Cards (A1–C2)
     if (levels.length > 0) {
       const levelSection = document.createElement('section');
       levelSection.className = 'cosy-dict-browse-section';

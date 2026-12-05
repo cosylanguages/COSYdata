@@ -14,7 +14,7 @@ Please align COSYmanuals content structure and taxonomy indexing with the master
    - Ensure all grammar and communication manual files are organized under manuals/<lang>/<level>/grammar/ and manuals/<lang>/<level>/communication/.
 
 2. CEFR Level & Topic Alignment:
-   - Ensure folder structure follows ISO 639-1 language code -> CEFR level (A0–C2) -> topic.
+   - Ensure folder structure follows ISO 639-1 language code -> CEFR level (A1–C2) -> topic.
    - Verify that all grammar lesson links reference valid COSYmanuals URLs ({ topic_id, manual_url }).
 
 3. Monolingual Learning Standard:
@@ -36,7 +36,7 @@ Please update COSYplatform course curriculums and lesson activities to enforce e
    - Ensure lesson files link to COSYdata vocabulary entry IDs (e.g. en:apartment:noun) and COSYmanuals grammar/communication URLs rather than duplicating raw headword datasets.
 
 2. Three-Tier Category Navigation:
-   - Structure course drill selections by Level 1: CEFR Level (A0–C2), Level 2: Primary Lexical/Functional Theme, and Level 3: Sub-Theme.
+   - Structure course drill selections by Level 1: CEFR Level (A1–C2), Level 2: Primary Lexical/Functional Theme, and Level 3: Sub-Theme.
 
 3. Monolingual UI & Localized Labels:
    - Ensure lesson interface controls, category tags, and feedback messages render in the target language.
@@ -95,7 +95,7 @@ Please update COSYgames practice games and flashcard drills:
 
 2. Data Consumption:
    - Fetch vocabulary data dynamically from COSYdata search-index.json (https://cosylanguages.github.io/COSYdata/vocabulary/<lang>/search-index.json).
-   - Organize game level selection by CEFR Level (A0–C2) first, followed by primary lexical themes and sub-themes.
+   - Organize game level selection by CEFR Level (A1–C2) first, followed by primary lexical themes and sub-themes.
 
 3. Verification:
    - Verify game rendering and score tracking across all 14 supported languages.

@@ -1,6 +1,6 @@
 # Georgian numerals — transcription needed (2026-12-02)
 
-`vocabulary/ka/a0_a1/numbers.json` has 112 numeral entries. Every one of them stored the
+`vocabulary/ka/a1/numbers.json` has 112 numeral entries. Every one of them stored the
 Georgian spelling in `transcription` (`ნული` → `/ნული/`), which is not a pronunciation:
 IPA for Georgian is written in Latin letters. The values were emptied rather than
 invented, so the factor is visible in `reports/quality.json` (`missing-transcription`).

@@ -13,7 +13,7 @@
 >    - *Impact*: Section 3(c) count reduced from 75 to 72 entries; total Regional findings reduced from 123 to 120.
 >
 > 2. **Resolution of `en:bill:noun` Sense Collision**:
->    - In `vocabulary/en/a0_a1/food_drink.json`, `en:bill:noun` is defined strictly as *"a paper showing cost of meal"* with example *"Pay the restaurant bill now."*
+>    - In `vocabulary/en/a1/food_drink.json`, `en:bill:noun` is defined strictly as *"a paper showing cost of meal"* with example *"Pay the restaurant bill now."*
 >    - In British English, *bill* is the standard term for restaurant payment (US counterpart: *check*). In American English, *bill* refers to paper money (UK counterpart: *banknote* or *note*).
 >    - The original report incorrectly combined these distinct senses onto `en:bill:noun`, treating it simultaneously as the US counterpart of `en:note:noun` (money), the UK counterpart of `check` (restaurant), and the UK term for missing `banknote`.
 >    - **Recommendation**: Narrow the regional metadata on `en:bill:noun` (`food_drink.json`) to its actual defined sense (UK restaurant bill, paired with US `check`). Do not link `en:bill:noun` to `en:note:noun` (money) or `en:banknote:noun`. If a separate entry for paper money (*bill*) is desired in American English, it should be created as a distinct sense-specific ID (e.g. `en:bill-banknote:noun`).
@@ -31,7 +31,7 @@
 
 ## Executive Summary
 
-This audit evaluates the entire English dataset (`vocabulary/en/`) across **7,393 vocabulary entries** in all six CEFR level directories (`a0_a1`, `a2`, `b1`, `b2`, `c1`, `c2`).
+This audit evaluates the entire English dataset (`vocabulary/en/`) across **7,393 vocabulary entries** in all six CEFR level directories (`a1`, `a2`, `b1`, `b2`, `c1`, `c2`).
 
 This task is **audit-only** — no vocabulary files have been modified.
 
@@ -59,7 +59,7 @@ For each entry, its `theme` value was audited against what the word actually mea
 2. **`environment.json` Mismatches**: Non-environmental terms assigned misfit theme tags (e.g. `headline` tagged `communication`, `reporter` and `mayor` tagged `work`).
 3. **`media.json` Mismatches**: Traditional journalism and publishing terms tagged with `theme: "technology"` instead of `theme: "media"`.
 
-### Level: A0 / A1 (Beginner / Elementary) (a0_a1)
+### Level: A1 / A1 (Beginner / Elementary) (a1)
 
 #### File: `animals.json` (39 flagged)
 
@@ -278,7 +278,7 @@ Only one side of the regional pair exists in the dataset. Verified against dicti
 - **`-ise` / `-isation` forms**: Exclusively British/Commonwealth English. Tagged `["UK"]`.
 - **Non-ize regional spellings** (e.g. `-our`/`-or`, double-`l`/single-`l`, `-re`/`-er`): Tagged with their specific region (`["UK"]` or `["US"]`).
 
-#### Level: A0 / A1 (Beginner / Elementary) (a0_a1)
+#### Level: A1 / A1 (Beginner / Elementary) (a1)
 
 | Entry ID | Word | Spelling Type | Recommended Region Tag | Regional Counterpart | Notes |
 | :--- | :--- | :--- | :---: | :--- | :--- |

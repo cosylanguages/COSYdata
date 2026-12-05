@@ -14,7 +14,7 @@ from data import part6_house_animals_nature
 from data import part7_places_jobs_school
 from data import part8_prepositions_adverbs_nationalities_common
 
-out_dir = os.path.join(os.path.dirname(__file__), '..', 'vocabulary', 'ru', 'a0_a1')
+out_dir = os.path.join(os.path.dirname(__file__), '..', 'vocabulary', 'ru', 'a1')
 os.makedirs(out_dir, exist_ok=True)
 
 files_data = {}

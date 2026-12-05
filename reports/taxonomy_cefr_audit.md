@@ -16,7 +16,7 @@ Level 1: CEFR Proficiency Levels (Primary Category)
 ```
 
 ### Level 1: CEFR Proficiency Levels
-* **A0 (Pre-A1):** Absolute beginners, formulaic expressions, basic script/alphabet, core numbers, survival phrases.
+* **A1 (Pre-A1):** Absolute beginners, formulaic expressions, basic script/alphabet, core numbers, survival phrases.
 * **A1 (Breakthrough):** Essential concrete vocabulary, basic everyday needs, personal identity, family, immediate environment.
 * **A2 (Waystage):** Elementary social routines, direct exchanges, routine daily life, housing, health, travel basics.
 * **B1 (Threshold):** Independent intermediate contexts, work, education, travel problems, opinions, narrative accounts.
@@ -33,9 +33,9 @@ Level 1: CEFR Proficiency Levels (Primary Category)
 | Taxonomy Domain | Domain Code | Primary Themes Count | Primary Level Scope | Focus & Educational Objective |
 | :--- | :---: | :---: | :---: | :--- |
 | **Vocabulary Themes** | `V01–V24` | 24 | A1 → C2 | Topical lexical sets (Family, Housing, Food, Work, Technology, Science). |
-| **Lexical Types** | `LT01–LT04` | 4 | A0 → C2 | Axis independent of topic (Word classes, Collocations, Idioms, Academic terms). |
-| **Grammar Themes (Core)** | `G01–G14` | 14 | A0 → C2 | Structural progression (Script, Nouns, Pronouns, Tenses, Modality, Syntax). |
-| **Grammar Themes (Optional)** | `G15–G20` | 6 | A0 → C2 | Language-specific features (Tones, Classifiers, Vowel Harmony, Screeves). |
+| **Lexical Types** | `LT01–LT04` | 4 | A1 → C2 | Axis independent of topic (Word classes, Collocations, Idioms, Academic terms). |
+| **Grammar Themes (Core)** | `G01–G14` | 14 | A1 → C2 | Structural progression (Script, Nouns, Pronouns, Tenses, Modality, Syntax). |
+| **Grammar Themes (Optional)** | `G15–G20` | 6 | A1 → C2 | Language-specific features (Tones, Classifiers, Vowel Harmony, Screeves). |
 | **Speaking Functions** | `S01–S10` | 10 | A1 → C1 | Communicative functions (Social interaction, Opinions, Debate, Monologue). |
 | **Writing Text Types** | `W01–W11` | 11 | A1 → C2 | Production formats (Forms, Emails, Essays, Reports, Creative writing). |
 | **Receptive Skills** | `R01–R03` | 3 | A1 → C2 | Listening/Reading text types and strategies (Scanning, Gist, Style analysis). |
@@ -55,8 +55,8 @@ Evaluating the consistency between `taxonomy/themes.json`, `schemas/themes.json`
 * **Unmapped Legacy Keys:** 114 legacy dataset file theme keys (e.g. `B1_idioms_candidates`, `abstract_concepts`, `food_drink`, `body_health`, `art-culture`) are cataloged in `taxonomy/crosswalk-themes.json` for ongoing migration.
 
 ### B. Track & Course Availability Rules
-* **Allowed at A0–A1:** `general`, `spoken`, `travelling`.
-* **Restricted from A0–A1 (A2+ Only):** `professional`, `relocation`, `exam`.
+* **Allowed at A1:** `general`, `spoken`, `travelling`.
+* **Restricted from A1 (A2+ Only):** `professional`, `relocation`, `exam`.
 
 ---
 
@@ -87,7 +87,7 @@ To maintain a clean separation of concerns across the COSYlanguages ecosystem, t
 
 ## 5. Key Recommendations for Taxonomy Harmonization
 
-1. **Maintain Three-Tier Practice Structure:** Always expose CEFR Levels (`A0`–`C2`) as the entry-point primary cards, followed by primary Lexical Themes and detailed Sub-Themes.
+1. **Maintain Three-Tier Practice Structure:** Always expose CEFR Levels (`A1`–`C2`) as the entry-point primary cards, followed by primary Lexical Themes and detailed Sub-Themes.
 2. **Schema & Index Integration:** Ensure search indexes across all 14 languages maintain `sub_theme` attributes to power fine-grained educational filtering.
 3. **Crosswalk Cleanup:** Gradually map dataset theme filenames (`food_drink.json`, `body_health.json`) to canonical taxonomy IDs (`V06`, `V14`) using `taxonomy/crosswalk-themes.json`.
 4. **Repository Consistency:** Keep `schemas/themes.json` and `shared/themes.json` synchronized when adding new sub-themes.

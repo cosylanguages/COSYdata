@@ -1,7 +1,7 @@
 # COSYdata Home Topic Audit Report (`vocabulary/en`)
 
 ## Executive Summary
-An exhaustive audit of the **Home / Housing** topic in `vocabulary/en` was conducted across all 30 dedicated files under `vocabulary/en/<level>/home/` (totaling **298 entries**) as well as non-home files across levels A0 through B2.
+An exhaustive audit of the **Home / Housing** topic in `vocabulary/en` was conducted across all 30 dedicated files under `vocabulary/en/<level>/home/` (totaling **298 entries**) as well as non-home files across levels A1 through B2.
 
 ### Summary Statistics
 - **Total entries in `/home/` files audited**: 298
@@ -18,9 +18,9 @@ The following **89 entries** reside inside `vocabulary/en/<level>/home/` files b
 
 | Current ID | Word | Current File | Flag Reason / Justification |
 | --- | --- | --- | --- |
-| `en:clean:adjective` | **clean** | `vocabulary/en/a0/home/furniture/general.json` | General adjective/noun/verb misplaced in home/furniture directory. |
-| `en:cup:noun` | **cup** | `vocabulary/en/a0/home/furniture/general.json` | General adjective/noun/verb misplaced in home/furniture directory. |
-| `en:dirty:adjective` | **dirty** | `vocabulary/en/a0/home/furniture/general.json` | General adjective/noun/verb misplaced in home/furniture directory. |
+| `en:clean:adjective` | **clean** | `vocabulary/en/a1/home/furniture/general.json` | General adjective/noun/verb misplaced in home/furniture directory. |
+| `en:cup:noun` | **cup** | `vocabulary/en/a1/home/furniture/general.json` | General adjective/noun/verb misplaced in home/furniture directory. |
+| `en:dirty:adjective` | **dirty** | `vocabulary/en/a1/home/furniture/general.json` | General adjective/noun/verb misplaced in home/furniture directory. |
 | `en:adjusted:adjective` | **adjusted** | `vocabulary/en/a2/home/furniture/general.json` | General descriptor adjective, not specific to home structure, room, furniture, or appliance. |
 | `en:bind:verb` | **bind** | `vocabulary/en/a2/home/furniture/general.json` | General action verb meaning to tie or fasten, not a home structure, furniture, or utility concept. |
 | `en:noisy:noun` | **noisy** | `vocabulary/en/a2/home/rooms.json` | General adjective/noun/verb misplaced in home/furniture directory. |
@@ -115,14 +115,14 @@ The following terms belong to the Home / Housing domain but currently reside in 
 
 | Entry ID | Word | Current File | Proposed Owner File | Audit Findings & Notes |
 | --- | --- | --- | --- | --- |
-| `en:blanket:noun` | **blanket** | `vocabulary/en/a0_a1/objects.json` | `vocabulary/en/a0_a1/home/furniture/bedroom.json` | Essential household bedding item currently categorized under general objects. |
-| `en:broom:noun` | **broom** | `vocabulary/en/a0_a1/objects.json` | `vocabulary/en/a0_a1/home/furniture/utility_laundry.json` | Household cleaning tool currently categorized under personal/general objects. |
-| `en:bucket:noun` | **bucket** | `vocabulary/en/a0_a1/objects.json` | `vocabulary/en/a0_a1/home/furniture/utility_laundry.json` | Household cleaning container currently categorized under general objects. |
+| `en:blanket:noun` | **blanket** | `vocabulary/en/a1/objects.json` | `vocabulary/en/a1/home/furniture/bedroom.json` | Essential household bedding item currently categorized under general objects. |
+| `en:broom:noun` | **broom** | `vocabulary/en/a1/objects.json` | `vocabulary/en/a1/home/furniture/utility_laundry.json` | Household cleaning tool currently categorized under personal/general objects. |
+| `en:bucket:noun` | **bucket** | `vocabulary/en/a1/objects.json` | `vocabulary/en/a1/home/furniture/utility_laundry.json` | Household cleaning container currently categorized under general objects. |
 | `en:alarm-clock:noun` | **alarm clock** | `vocabulary/en/a2/objects.json` | `vocabulary/en/a2/home/furniture/bedroom.json` | Bedroom clock/fixture currently categorized under general objects. |
 | `en:coat-rack:noun` | **coat rack** | `vocabulary/en/a2/general.json` | `vocabulary/en/a2/home/furniture/general.json` | Hallway/entryway furniture piece currently in general.json. |
 | `en:cabin:noun` | **cabin** | `vocabulary/en/a2/tourism.json` | `vocabulary/en/a2/home/homes.json` | Residential building type (rustic timber home) currently categorized under tourism. |
 | `en:castle:noun` | **castle** | `vocabulary/en/a2/tourism.json` | `vocabulary/en/a2/home/homes.json` | Historic residential building type currently categorized under tourism. |
-| `en:block-of-flats:noun` | **block of flats** | `vocabulary/en/a0_a1/places_transport.json` | `vocabulary/en/a0_a1/home/homes.json` | Multi-family residential building concept currently in places_transport.json. |
+| `en:block-of-flats:noun` | **block of flats** | `vocabulary/en/a1/places_transport.json` | `vocabulary/en/a1/home/homes.json` | Multi-family residential building concept currently in places_transport.json. |
 | `en:dustbin:noun` | **dustbin** | `vocabulary/en/a2/general.json` | `vocabulary/en/a2/home/furniture/utility_laundry.json` | Household waste receptacle currently in general.json. |
 | `en:recycling-bin:noun` | **recycling bin** | `vocabulary/en/a2/nature.json` | `vocabulary/en/a2/home/furniture/utility_laundry.json` | Household waste sorting receptacle currently in nature.json. |
 | `en:dresser:noun` | **dresser** | `vocabulary/en/a2/general.json` | `vocabulary/en/a2/home/furniture/bedroom.json` | Bedroom furniture piece currently in general.json. |
@@ -136,10 +136,10 @@ The following duplicate and near-duplicate terms were identified across the voca
 
 | ID | Word | Current File | Region | Proposed Canonical Owner File |
 | --- | --- | --- | --- | --- |
-| `en:apartment:noun` | **apartment** | `vocabulary/en/a0/home/homes.json` | US | `vocabulary/en/a0_a1/home/homes.json` |
-| `en:flat:noun` | **flat** | `vocabulary/en/a0/home/homes.json` | UK | `vocabulary/en/a0_a1/home/homes.json` |
+| `en:apartment:noun` | **apartment** | `vocabulary/en/a1/home/homes.json` | US | `vocabulary/en/a1/home/homes.json` |
+| `en:flat:noun` | **flat** | `vocabulary/en/a1/home/homes.json` | UK | `vocabulary/en/a1/home/homes.json` |
 | `en:apartment-building:noun` | **apartment building** | `vocabulary/en/a2/home/homes.json` | US | `vocabulary/en/a2/home/homes.json` |
-| `en:block-of-flats:noun` | **block of flats** | `vocabulary/en/a0_a1/places_transport.json` | UK | `vocabulary/en/a0_a1/home/homes.json` |
+| `en:block-of-flats:noun` | **block of flats** | `vocabulary/en/a1/places_transport.json` | UK | `vocabulary/en/a1/home/homes.json` |
 
 **Proposal / Action**: Co-locate residential building synonyms under vocabulary/en/<level>/home/homes.json, establishing regional links between US (apartment, apartment building) and UK (flat, block of flats) equivalents.
 
@@ -147,10 +147,10 @@ The following duplicate and near-duplicate terms were identified across the voca
 
 | ID | Word | Current File | Region | Proposed Canonical Owner File |
 | --- | --- | --- | --- | --- |
-| `en:bath:noun` | **bath** | `vocabulary/en/a0/home/furniture/bathroom.json` | UK/general | `vocabulary/en/a0_a1/home/furniture/bathroom.json` |
-| `en:bathtub:noun` | **bathtub** | `vocabulary/en/a1/home/furniture/bathroom.json` | US | `vocabulary/en/a0_a1/home/furniture/bathroom.json` |
+| `en:bath:noun` | **bath** | `vocabulary/en/a1/home/furniture/bathroom.json` | UK/general | `vocabulary/en/a1/home/furniture/bathroom.json` |
+| `en:bathtub:noun` | **bathtub** | `vocabulary/en/a1/home/furniture/bathroom.json` | US | `vocabulary/en/a1/home/furniture/bathroom.json` |
 
-**Proposal / Action**: Keep both entries in vocabulary/en/a0_a1/home/furniture/bathroom.json, adding regional_equivalents cross-references.
+**Proposal / Action**: Keep both entries in vocabulary/en/a1/home/furniture/bathroom.json, adding regional_equivalents cross-references.
 
 ### 3. Concept: trash can / bin / dustbin / recycling bin
 
@@ -182,15 +182,15 @@ The following terms represent regional variants (US vs. UK English) in the Home 
 | `en:closet:noun` | **closet** | `vocabulary/en/a1/home/furniture/bedroom.json` | **US** | en:wardrobe:noun (UK) |
 | `en:wardrobe:noun` | **wardrobe** | `vocabulary/en/a1/home/furniture/bedroom.json` | **UK** | en:closet:noun (US) |
 | `en:couch:noun` | **couch** | `vocabulary/en/a1/home/furniture/living_room.json` | **US** | en:sofa:noun (neutral/UK) |
-| `en:sofa:noun` | **sofa** | `vocabulary/en/a0/home/furniture/living_room.json` | **neutral/UK** | en:couch:noun (US) |
+| `en:sofa:noun` | **sofa** | `vocabulary/en/a1/home/furniture/living_room.json` | **neutral/UK** | en:couch:noun (US) |
 | `en:faucet:noun` | **faucet** | `vocabulary/en/a1/home/furniture/general.json` | **US** | en:tap:noun (UK) |
 | `en:tap:noun` | **tap** | `vocabulary/en/a1/home/furniture/general.json` | **UK** | en:faucet:noun (US) |
 | `en:cooker:noun` | **cooker** | `vocabulary/en/a1/home/furniture/kitchen.json` | **UK** | en:stove:noun (US) |
 | `en:stove:noun` | **stove** | `vocabulary/en/a1/home/furniture/kitchen.json` | **US** | en:cooker:noun (UK) |
-| `en:apartment:noun` | **apartment** | `vocabulary/en/a0/home/homes.json` | **US** | en:flat:noun (UK) |
-| `en:flat:noun` | **flat** | `vocabulary/en/a0/home/homes.json` | **UK** | en:apartment:noun (US) |
+| `en:apartment:noun` | **apartment** | `vocabulary/en/a1/home/homes.json` | **US** | en:flat:noun (UK) |
+| `en:flat:noun` | **flat** | `vocabulary/en/a1/home/homes.json` | **UK** | en:apartment:noun (US) |
 | `en:yard:noun` | **yard** | `vocabulary/en/a2/home/rooms.json` | **US** | en:garden:noun (UK) |
-| `en:garden:noun` | **garden** | `vocabulary/en/a0/home/rooms.json` | **UK** | en:yard:noun (US) |
+| `en:garden:noun` | **garden** | `vocabulary/en/a1/home/rooms.json` | **UK** | en:yard:noun (US) |
 | `en:elevator:noun` | **elevator** | `vocabulary/en/a2/home/rooms.json` | **US** | lift:noun (UK - missing) |
 | `en:dustbin:noun` | **dustbin** | `vocabulary/en/a2/general.json` | **UK** | trash can (US - missing) |
 | `en:dresser:noun` | **dresser** | `vocabulary/en/a2/general.json` | **US** | chest of drawers (UK - missing) |
@@ -200,12 +200,12 @@ The following terms represent regional variants (US vs. UK English) in the Home 
 ## Task 5: Level Discrepancies & CEFR Level Alignments
 
 ### 1. Focus Terms: bed, chair, table, sofa, desk, apartment, flat, home, house, bathroom, bedroom, dining room, kitchen, living room, room
-- **Issue Identified**: Split across separate `a0` subfolder (`vocabulary/en/a0/home/`) vs standard `vocabulary/en/a0_a1/` or `vocabulary/en/a1/home/`.
-- **CEFR Recommendation**: Consolidate `a0` and `a1` home subdirectories into unified `vocabulary/en/a0_a1/home/` structure with `levels: ["A0", "A1"]` property.
+- **Issue Identified**: Split across separate `a1` subfolder (`vocabulary/en/a1/home/`) vs standard `vocabulary/en/a1/` or `vocabulary/en/a1/home/`.
+- **CEFR Recommendation**: Consolidate `a1` and `a1` home subdirectories into unified `vocabulary/en/a1/home/` structure with `levels: ["A1", "A1"]` property.
 
 ### 2. Focus Terms: ceiling, floor, wall, door, window, roof
-- **Issue Identified**: Ceiling is in `a1/home/rooms.json`, while roof, wall, door, window, floor appear in `a0_a1/` or `a1/` across different files.
-- **CEFR Recommendation**: Place basic structural room/building parts in `vocabulary/en/a0_a1/home/rooms.json` or `vocabulary/en/a0_a1/home/homes.json` consistently at A1 level.
+- **Issue Identified**: Ceiling is in `a1/home/rooms.json`, while roof, wall, door, window, floor appear in `a1/` or `a1/` across different files.
+- **CEFR Recommendation**: Place basic structural room/building parts in `vocabulary/en/a1/home/rooms.json` or `vocabulary/en/a1/home/homes.json` consistently at A1 level.
 
 ### 3. Focus Terms: lease, rent, suburb
 - **Issue Identified**: `lease:verb` and `rent:noun` are in `a2/home/rooms.json`, while `lease:noun` is in `b1/home/furniture/general.json` with `levels: ["A2", "B1"]`.
@@ -239,7 +239,7 @@ Checking presence or absence of standard beginner and intermediate Home vocabula
 | **dishwasher** | present (`en:dishwasher:noun` in `vocabulary/en/a2/home/furniture/kitchen.json`) | Keep. |
 | **curtain** | present (`en:curtain:noun` in `vocabulary/en/a1/home/homes.json`) | Move from `home/homes.json` to `home/furniture/living_room.json` or `bedroom.json`. |
 | **cupboard** | present (`en:cupboard:noun` in `vocabulary/en/a1/home/furniture/kitchen.json`) | Keep. |
-| **flat** | present (`en:flat:noun` in `vocabulary/en/a0/home/homes.json`) | Keep; add explicit regional mapping to `apartment`. |
+| **flat** | present (`en:flat:noun` in `vocabulary/en/a1/home/homes.json`) | Keep; add explicit regional mapping to `apartment`. |
 | **lift** | missing as noun in Home (`en:lift:verb` exists in `daily_verbs.json`) | Add `lift:noun` (UK) to `vocabulary/en/a2/home/rooms.json` as regional equivalent of `elevator`. |
 | **tap** | present (`en:tap:noun` in `vocabulary/en/a1/home/furniture/general.json`) | Keep; move to `bathroom.json`/`kitchen.json` and map to `faucet`. |
 
@@ -250,32 +250,32 @@ The table below maps all **309 entries** (current home entries + external home e
 
 | Current ID | Word | Current File | Proposed Theme | Proposed Sub-Theme | Room | Proposed Owner File | Proposed Action | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `en:shower:noun` | **shower** | `vocabulary/en/a0/home/furniture/bathroom.json` | `housing` | `furniture` | `bathroom` | `vocabulary/en/a0_a1/home/furniture/bathroom.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:toilet:noun` | **toilet** | `vocabulary/en/a0/home/furniture/bathroom.json` | `housing` | `furniture` | `bathroom` | `vocabulary/en/a0_a1/home/furniture/bathroom.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:bed:noun` | **bed** | `vocabulary/en/a0/home/furniture/bedroom.json` | `housing` | `furniture` | `bedroom` | `vocabulary/en/a0_a1/home/furniture/bedroom.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:chair:noun` | **chair** | `vocabulary/en/a0/home/furniture/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a0_a1/home/furniture/general.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:clean:adjective` | **clean** | `vocabulary/en/a0/home/furniture/general.json` | `descriptors` | `general` | `none` | `vocabulary/en/a2/general_adjectives.json` | **move_and_retheme** | General adjective/noun/verb misplaced in home/furniture directory. |
-| `en:clock:noun` | **clock** | `vocabulary/en/a0/home/furniture/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a0_a1/home/furniture/general.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:cup:noun` | **cup** | `vocabulary/en/a0/home/furniture/general.json` | `food_drink` | `tableware` | `none` | `vocabulary/en/a0_a1/food_drink.json` | **move_and_retheme** | General adjective/noun/verb misplaced in home/furniture directory. |
-| `en:dirty:adjective` | **dirty** | `vocabulary/en/a0/home/furniture/general.json` | `descriptors` | `general` | `none` | `vocabulary/en/a2/general_adjectives.json` | **move_and_retheme** | General adjective/noun/verb misplaced in home/furniture directory. |
-| `en:kitchen:noun` | **kitchen** | `vocabulary/en/a0/home/furniture/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a0_a1/home/furniture/general.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:lamp:noun` | **lamp** | `vocabulary/en/a0/home/furniture/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a0_a1/home/furniture/general.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:table:noun` | **table** | `vocabulary/en/a0/home/furniture/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a0_a1/home/furniture/general.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:sofa:noun` | **sofa** | `vocabulary/en/a0/home/furniture/living_room.json` | `housing` | `furniture` | `living_room` | `vocabulary/en/a0_a1/home/furniture/living_room.json` | **tag-region** | Tag region: UK and cross-reference US equivalent. |
-| `en:desk:noun` | **desk** | `vocabulary/en/a0/home/furniture/office.json` | `housing` | `furniture` | `office` | `vocabulary/en/a0_a1/home/furniture/office.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:apartment:noun` | **apartment** | `vocabulary/en/a0/home/homes.json` | `housing` | `building_types` | `general` | `vocabulary/en/a0_a1/home/homes.json` | **tag-region** | Tag region: US and cross-reference UK equivalent. |
-| `en:flat:noun` | **flat** | `vocabulary/en/a0/home/homes.json` | `housing` | `building_types` | `general` | `vocabulary/en/a0_a1/home/homes.json` | **tag-region** | Tag region: UK and cross-reference US equivalent. |
-| `en:home:noun` | **home** | `vocabulary/en/a0/home/homes.json` | `housing` | `building_types` | `general` | `vocabulary/en/a0_a1/home/homes.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:house:noun` | **house** | `vocabulary/en/a0/home/homes.json` | `housing` | `building_types` | `general` | `vocabulary/en/a0_a1/home/homes.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:bathroom:noun` | **bathroom** | `vocabulary/en/a0/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a0_a1/home/rooms.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:bedroom:noun` | **bedroom** | `vocabulary/en/a0/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a0_a1/home/rooms.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:dining-room:noun` | **dining room** | `vocabulary/en/a0/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a0_a1/home/rooms.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:door:noun` | **door** | `vocabulary/en/a0/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a0_a1/home/rooms.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:floor:noun` | **floor** | `vocabulary/en/a0/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a0_a1/home/rooms.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:garden:noun` | **garden** | `vocabulary/en/a0/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a0_a1/home/rooms.json` | **tag-region** | Tag region: UK and cross-reference US equivalent. |
-| `en:room:noun` | **room** | `vocabulary/en/a0/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a0_a1/home/rooms.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:wall:noun` | **wall** | `vocabulary/en/a0/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a0_a1/home/rooms.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
-| `en:window:noun` | **window** | `vocabulary/en/a0/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a0_a1/home/rooms.json` | **move** | Consolidate from legacy a0/ directory to standard a0_a1/ directory structure. |
+| `en:shower:noun` | **shower** | `vocabulary/en/a1/home/furniture/bathroom.json` | `housing` | `furniture` | `bathroom` | `vocabulary/en/a1/home/furniture/bathroom.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:toilet:noun` | **toilet** | `vocabulary/en/a1/home/furniture/bathroom.json` | `housing` | `furniture` | `bathroom` | `vocabulary/en/a1/home/furniture/bathroom.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:bed:noun` | **bed** | `vocabulary/en/a1/home/furniture/bedroom.json` | `housing` | `furniture` | `bedroom` | `vocabulary/en/a1/home/furniture/bedroom.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:chair:noun` | **chair** | `vocabulary/en/a1/home/furniture/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a1/home/furniture/general.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:clean:adjective` | **clean** | `vocabulary/en/a1/home/furniture/general.json` | `descriptors` | `general` | `none` | `vocabulary/en/a2/general_adjectives.json` | **move_and_retheme** | General adjective/noun/verb misplaced in home/furniture directory. |
+| `en:clock:noun` | **clock** | `vocabulary/en/a1/home/furniture/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a1/home/furniture/general.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:cup:noun` | **cup** | `vocabulary/en/a1/home/furniture/general.json` | `food_drink` | `tableware` | `none` | `vocabulary/en/a1/food_drink.json` | **move_and_retheme** | General adjective/noun/verb misplaced in home/furniture directory. |
+| `en:dirty:adjective` | **dirty** | `vocabulary/en/a1/home/furniture/general.json` | `descriptors` | `general` | `none` | `vocabulary/en/a2/general_adjectives.json` | **move_and_retheme** | General adjective/noun/verb misplaced in home/furniture directory. |
+| `en:kitchen:noun` | **kitchen** | `vocabulary/en/a1/home/furniture/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a1/home/furniture/general.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:lamp:noun` | **lamp** | `vocabulary/en/a1/home/furniture/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a1/home/furniture/general.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:table:noun` | **table** | `vocabulary/en/a1/home/furniture/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a1/home/furniture/general.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:sofa:noun` | **sofa** | `vocabulary/en/a1/home/furniture/living_room.json` | `housing` | `furniture` | `living_room` | `vocabulary/en/a1/home/furniture/living_room.json` | **tag-region** | Tag region: UK and cross-reference US equivalent. |
+| `en:desk:noun` | **desk** | `vocabulary/en/a1/home/furniture/office.json` | `housing` | `furniture` | `office` | `vocabulary/en/a1/home/furniture/office.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:apartment:noun` | **apartment** | `vocabulary/en/a1/home/homes.json` | `housing` | `building_types` | `general` | `vocabulary/en/a1/home/homes.json` | **tag-region** | Tag region: US and cross-reference UK equivalent. |
+| `en:flat:noun` | **flat** | `vocabulary/en/a1/home/homes.json` | `housing` | `building_types` | `general` | `vocabulary/en/a1/home/homes.json` | **tag-region** | Tag region: UK and cross-reference US equivalent. |
+| `en:home:noun` | **home** | `vocabulary/en/a1/home/homes.json` | `housing` | `building_types` | `general` | `vocabulary/en/a1/home/homes.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:house:noun` | **house** | `vocabulary/en/a1/home/homes.json` | `housing` | `building_types` | `general` | `vocabulary/en/a1/home/homes.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:bathroom:noun` | **bathroom** | `vocabulary/en/a1/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a1/home/rooms.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:bedroom:noun` | **bedroom** | `vocabulary/en/a1/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a1/home/rooms.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:dining-room:noun` | **dining room** | `vocabulary/en/a1/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a1/home/rooms.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:door:noun` | **door** | `vocabulary/en/a1/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a1/home/rooms.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:floor:noun` | **floor** | `vocabulary/en/a1/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a1/home/rooms.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:garden:noun` | **garden** | `vocabulary/en/a1/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a1/home/rooms.json` | **tag-region** | Tag region: UK and cross-reference US equivalent. |
+| `en:room:noun` | **room** | `vocabulary/en/a1/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a1/home/rooms.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:wall:noun` | **wall** | `vocabulary/en/a1/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a1/home/rooms.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
+| `en:window:noun` | **window** | `vocabulary/en/a1/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/a1/home/rooms.json` | **move** | Consolidate from legacy a1/ directory to standard a1/ directory structure. |
 | `en:bathtub:noun` | **bathtub** | `vocabulary/en/a1/home/furniture/bathroom.json` | `housing` | `furniture` | `bathroom` | `vocabulary/en/a1/home/furniture/bathroom.json` | **keep** | Valid Home/Housing topic entry. |
 | `en:closet:noun` | **closet** | `vocabulary/en/a1/home/furniture/bedroom.json` | `housing` | `furniture` | `bedroom` | `vocabulary/en/a1/home/furniture/bedroom.json` | **tag-region** | Tag region: US and cross-reference UK equivalent. |
 | `en:wardrobe:noun` | **wardrobe** | `vocabulary/en/a1/home/furniture/bedroom.json` | `housing` | `furniture` | `bedroom` | `vocabulary/en/a1/home/furniture/bedroom.json` | **tag-region** | Tag region: UK and cross-reference US equivalent. |
@@ -548,14 +548,14 @@ The table below maps all **309 entries** (current home entries + external home e
 | `en:wear-and-tear:noun` | **wear and tear** | `vocabulary/en/b2/home/homes.json` | `housing` | `building_types` | `general` | `vocabulary/en/b2/home/homes.json` | **keep** | Valid Home/Housing topic entry. |
 | `en:assisted-living:noun` | **assisted living** | `vocabulary/en/b2/home/rooms.json` | `housing` | `rooms_spaces` | `general` | `vocabulary/en/b2/home/rooms.json` | **keep** | Valid Home/Housing topic entry. |
 | `en:food-desert:noun` | **food desert** | `vocabulary/en/b2/home/rooms.json` | `travel` | `general` | `none` | `vocabulary/en/b1/travel.json` | **move_and_retheme** | Sociological/geographical term for areas lacking fresh food options, not a residential room or home concept. |
-| `en:blanket:noun` | **blanket** | `vocabulary/en/a0_a1/objects.json` | `housing` | `furniture` | `general` | `vocabulary/en/a0_a1/home/furniture/bedroom.json` | **move** | External home item currently in vocabulary/en/a0_a1/objects.json: Essential household bedding item currently categorized under general objects. |
-| `en:broom:noun` | **broom** | `vocabulary/en/a0_a1/objects.json` | `housing` | `furniture` | `general` | `vocabulary/en/a0_a1/home/furniture/utility_laundry.json` | **move** | External home item currently in vocabulary/en/a0_a1/objects.json: Household cleaning tool currently categorized under personal/general objects. |
-| `en:bucket:noun` | **bucket** | `vocabulary/en/a0_a1/objects.json` | `housing` | `furniture` | `general` | `vocabulary/en/a0_a1/home/furniture/utility_laundry.json` | **move** | External home item currently in vocabulary/en/a0_a1/objects.json: Household cleaning container currently categorized under general objects. |
+| `en:blanket:noun` | **blanket** | `vocabulary/en/a1/objects.json` | `housing` | `furniture` | `general` | `vocabulary/en/a1/home/furniture/bedroom.json` | **move** | External home item currently in vocabulary/en/a1/objects.json: Essential household bedding item currently categorized under general objects. |
+| `en:broom:noun` | **broom** | `vocabulary/en/a1/objects.json` | `housing` | `furniture` | `general` | `vocabulary/en/a1/home/furniture/utility_laundry.json` | **move** | External home item currently in vocabulary/en/a1/objects.json: Household cleaning tool currently categorized under personal/general objects. |
+| `en:bucket:noun` | **bucket** | `vocabulary/en/a1/objects.json` | `housing` | `furniture` | `general` | `vocabulary/en/a1/home/furniture/utility_laundry.json` | **move** | External home item currently in vocabulary/en/a1/objects.json: Household cleaning container currently categorized under general objects. |
 | `en:alarm-clock:noun` | **alarm clock** | `vocabulary/en/a2/objects.json` | `housing` | `furniture` | `general` | `vocabulary/en/a2/home/furniture/bedroom.json` | **move** | External home item currently in vocabulary/en/a2/objects.json: Bedroom clock/fixture currently categorized under general objects. |
 | `en:coat-rack:noun` | **coat rack** | `vocabulary/en/a2/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a2/home/furniture/general.json` | **move** | External home item currently in vocabulary/en/a2/general.json: Hallway/entryway furniture piece currently in general.json. |
 | `en:cabin:noun` | **cabin** | `vocabulary/en/a2/tourism.json` | `housing` | `furniture` | `general` | `vocabulary/en/a2/home/homes.json` | **move** | External home item currently in vocabulary/en/a2/tourism.json: Residential building type (rustic timber home) currently categorized under tourism. |
 | `en:castle:noun` | **castle** | `vocabulary/en/a2/tourism.json` | `housing` | `furniture` | `general` | `vocabulary/en/a2/home/homes.json` | **move** | External home item currently in vocabulary/en/a2/tourism.json: Historic residential building type currently categorized under tourism. |
-| `en:block-of-flats:noun` | **block of flats** | `vocabulary/en/a0_a1/places_transport.json` | `housing` | `furniture` | `general` | `vocabulary/en/a0_a1/home/homes.json` | **move** | External home item currently in vocabulary/en/a0_a1/places_transport.json: Multi-family residential building concept currently in places_transport.json. |
+| `en:block-of-flats:noun` | **block of flats** | `vocabulary/en/a1/places_transport.json` | `housing` | `furniture` | `general` | `vocabulary/en/a1/home/homes.json` | **move** | External home item currently in vocabulary/en/a1/places_transport.json: Multi-family residential building concept currently in places_transport.json. |
 | `en:dustbin:noun` | **dustbin** | `vocabulary/en/a2/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a2/home/furniture/utility_laundry.json` | **move** | External home item currently in vocabulary/en/a2/general.json: Household waste receptacle currently in general.json. |
 | `en:recycling-bin:noun` | **recycling bin** | `vocabulary/en/a2/nature.json` | `housing` | `furniture` | `general` | `vocabulary/en/a2/home/furniture/utility_laundry.json` | **move** | External home item currently in vocabulary/en/a2/nature.json: Household waste sorting receptacle currently in nature.json. |
 | `en:dresser:noun` | **dresser** | `vocabulary/en/a2/general.json` | `housing` | `furniture` | `general` | `vocabulary/en/a2/home/furniture/bedroom.json` | **move** | External home item currently in vocabulary/en/a2/general.json: Bedroom furniture piece currently in general.json. |

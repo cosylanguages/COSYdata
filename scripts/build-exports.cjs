@@ -31,7 +31,7 @@ const SCHEMA_VERSION = '1.0.0';
 const CSV_COLUMNS = [
   ['id', 'Stable entry id: language, slug, part of speech.'],
   ['language', 'ISO code of the dictionary the entry belongs to.'],
-  ['level', 'CEFR level: A0, A1, A2, B1, B2, C1 or C2.'],
+  ['level', 'CEFR level: A1, A2, B1, B2, C1 or C2.'],
   ['word', 'The headword as displayed.'],
   ['form', 'Grammatical form: noun, verb, adjective, phrase and so on.'],
   ['transcription', 'IPA transcription, empty when the entry has none.'],

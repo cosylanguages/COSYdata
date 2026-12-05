@@ -2,9 +2,9 @@
 
 ## Executive Summary
 
-This report documents the migration of German A1 vocabulary from **COSYlanguages** (`vocabulary/de/A1/*.js`) to **COSYdata** (`vocabulary/de/a0_a1/*.json`).
+This report documents the migration of German A1 vocabulary from **COSYlanguages** (`vocabulary/de/A1/*.js`) to **COSYdata** (`vocabulary/de/a1/*.json`).
 
-Prior to this migration, `COSYdata/vocabulary/de/a0_a1/` contained only a baseline placeholder set of 61 entries across 11 files. Following this migration, **432 new candidate entries** have been converted, schema-validated, and integrated, bringing the total German A0/A1 dataset to **494 entries across 21 theme files**.
+Prior to this migration, `COSYdata/vocabulary/de/a1/` contained only a baseline placeholder set of 61 entries across 11 files. Following this migration, **432 new candidate entries** have been converted, schema-validated, and integrated, bringing the total German A1/A1 dataset to **494 entries across 21 theme files**.
 
 All 479 unique German words present in the legacy `COSYlanguages` codebase are now fully covered and reconciled in `COSYdata`.
 
@@ -16,9 +16,9 @@ All 479 unique German words present in the legacy `COSYlanguages` codebase are n
 | :--- | :---: | :--- |
 | **Source Raw JS Items** | 504 | Extracted from 31 JS files in `COSYlanguages/vocabulary/de/A1/*.js` |
 | **Source Unique Words** | 479 | Case-insensitive unique headwords in source JS files |
-| **Pre-Migration COSYdata A0/A1 Entries** | 61 | Initial placeholder set in `COSYdata/vocabulary/de/a0_a1/*.json` |
-| **New Entries Migrated** | 432 | Converted and written to `COSYdata/vocabulary/de/a0_a1/*.json` |
-| **Post-Migration COSYdata A0/A1 Total** | 494 | Total canonical entries in `vocabulary/de/a0_a1/` |
+| **Pre-Migration COSYdata A1/A1 Entries** | 61 | Initial placeholder set in `COSYdata/vocabulary/de/a1/*.json` |
+| **New Entries Migrated** | 432 | Converted and written to `COSYdata/vocabulary/de/a1/*.json` |
+| **Post-Migration COSYdata A1/A1 Total** | 494 | Total canonical entries in `vocabulary/de/a1/` |
 | **Exact Word Overlap** | 454 | Words present in both COSYlanguages and post-migration COSYdata |
 | **Remaining COSYlanguages Only Words** | 0 | 100% of unique COSYlanguages words are covered |
 | **CEFR Framework Alignment** | Goethe A1 | Audited against Goethe-Institut A1 (Start Deutsch 1 / Profile deutsch) |
@@ -36,7 +36,7 @@ All migrated German entries were verified against the **Goethe-Institut A1 (Star
 
 ---
 
-## File Breakdown in `vocabulary/de/a0_a1/`
+## File Breakdown in `vocabulary/de/a1/`
 
 | Theme File | Pre-Migration Count | Migrated New Entries | Post-Migration Total | Primary Theme Tag |
 | :--- | :---: | :---: | :---: | :--- |

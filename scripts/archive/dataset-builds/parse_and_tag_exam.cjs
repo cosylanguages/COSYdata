@@ -4,7 +4,7 @@ const path = require('path');
 const sourceDocs = {
   A2: `
 A2 English Vocabulary List — Exam Preparation Course
-Foundation Level (covers A0–A1–A2 as one combined "A2" stage)
+Foundation Level (covers A1–A2 as one combined "A2" stage)
 
 1. Greetings, Basic Phrases & Everyday Expressions
 hello, hi, good morning, good afternoon, good evening, good night, goodbye, bye, see you, see you later, see you soon, take care, welcome, nice to meet you, how are you, I'm fine, not bad, so-so, and you, please, thank you, thanks, thanks a lot, you're welcome, no problem, excuse me, sorry, I'm sorry, pardon, yes, no, OK, okay, sure, of course, maybe, I don't know, I don't understand, can you repeat that, can you help me, what does it mean, how do you say, congratulations, happy birthday, good luck, cheers, enjoy your meal, bless you, well done, no worries
@@ -542,7 +542,7 @@ function parseDocument(docLevel, docText) {
 
 function loadVocabFiles() {
   const rootDir = path.resolve(__dirname, '../vocabulary/en');
-  const levelDirs = ['a0_a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+  const levelDirs = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
   const files = [];
 
   for (const levelDir of levelDirs) {
@@ -587,7 +587,7 @@ function determineExamSubTheme(item, sectionTitle) {
 }
 
 const CEFR_ORDER = {
-  'A0': 0,
+  'A1': 0,
   'A1': 1,
   'A2': 2,
   'B1': 3,
@@ -600,8 +600,8 @@ function checkLevelMismatch(entryLevel, sourceDocLevel) {
   const eLvl = (entryLevel || 'A2').toUpperCase();
   const sLvl = sourceDocLevel.toUpperCase();
 
-  // A2 source document explicitly folds A0/A1 into A2
-  if (sLvl === 'A2' && (eLvl === 'A0' || eLvl === 'A1' || eLvl === 'A2')) {
+  // A2 source document explicitly folds A1/A1 into A2
+  if (sLvl === 'A2' && (eLvl === 'A1' || eLvl === 'A1' || eLvl === 'A2')) {
     return false;
   }
 

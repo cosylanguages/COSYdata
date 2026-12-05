@@ -146,7 +146,7 @@ function getTargetThemeFile(item) {
 }
 
 const langDir = '/tmp/COSYlanguages/vocabulary/tt/A1';
-const cosyDataDir = path.resolve('vocabulary/tt/a0_a1');
+const cosyDataDir = path.resolve('vocabulary/tt/a1');
 
 // Clean out previous generated theme files to perform clean migration
 const existingFiles = fs.readdirSync(cosyDataDir).filter(f => f.endsWith('.json'));

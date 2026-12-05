@@ -11,9 +11,9 @@ This report documents all 89 vocabulary entries removed in commit `bafad07` (com
 
 | # | Entry ID | Word | Form | Level | Action | Target File / Rationale | Primary Theme | Sub-theme |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | `en:clean:adjective` | clean | adjective | A0 | **Restored** | `vocabulary/en/a0_a1/general_adjectives.json` | `descriptors` | `quality_condition` |
-| 2 | `en:cup:noun` | cup | noun | A0 | **Restored** | `vocabulary/en/a0_a1/food_drink.json` | `food` | `drinks` |
-| 3 | `en:dirty:adjective` | dirty | adjective | A0 | **Restored** | `vocabulary/en/a0_a1/general_adjectives.json` | `descriptors` | `quality_condition` |
+| 1 | `en:clean:adjective` | clean | adjective | A1 | **Restored** | `vocabulary/en/a1/general_adjectives.json` | `descriptors` | `quality_condition` |
+| 2 | `en:cup:noun` | cup | noun | A1 | **Restored** | `vocabulary/en/a1/food_drink.json` | `food` | `drinks` |
+| 3 | `en:dirty:adjective` | dirty | adjective | A1 | **Restored** | `vocabulary/en/a1/general_adjectives.json` | `descriptors` | `quality_condition` |
 | 4 | `en:adjusted:adjective` | adjusted | adjective | A2 | **Restored** | `vocabulary/en/a2/general_adjectives.json` | `descriptors` | `quality_condition` |
 | 5 | `en:bind:verb` | bind | verb | A2 | **Restored** | `vocabulary/en/a2/actions.json` | `actions` | `physical_actions` |
 | 6 | `en:noisy:noun` | noisy | noun | A2 | **Dropped** | Wrong part-of-speech artifact | N/A | N/A |

@@ -3,7 +3,7 @@ const path = require('path');
 
 const cosyDataDir = path.resolve(__dirname, '..');
 const ptDir = path.join(cosyDataDir, 'vocabulary', 'pt');
-const targetA0A1Dir = path.join(ptDir, 'a0_a1');
+const targetA0A1Dir = path.join(ptDir, 'a1');
 
 function slugify(text) {
   return text
@@ -567,7 +567,7 @@ function runMigration() {
     totalSaved += content.length;
   }
 
-  console.log(`Migration complete! Total Portuguese entries across a0_a1: ${totalSaved}`);
+  console.log(`Migration complete! Total Portuguese entries across a1: ${totalSaved}`);
 }
 
 runMigration();

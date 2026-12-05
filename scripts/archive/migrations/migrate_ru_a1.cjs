@@ -19,7 +19,7 @@ function findCosyLanguagesDir() {
 const cosyLanguagesDir = findCosyLanguagesDir();
 const cosyLangDir = path.join(cosyLanguagesDir, 'vocabulary/ru/A1');
 const cosyDataRuDir = path.resolve(__dirname, '../vocabulary/ru');
-const cosyDataA0A1Dir = path.join(cosyDataRuDir, 'a0_a1');
+const cosyDataA0A1Dir = path.join(cosyDataRuDir, 'a1');
 
 function cyrillicToAsciiSlug(text) {
   const map = {
@@ -212,7 +212,7 @@ function generateExampleSentence(word, form) {
 function processRuMigration() {
   console.log('Starting Russian A1 strict gap migration (with total deduplication)...');
 
-  // 1. Get existing Russian words and IDs across vocabulary/ru/ (a0_a1 and a2)
+  // 1. Get existing Russian words and IDs across vocabulary/ru/ (a1 and a2)
   const { existingWords, existingIds } = getAllExistingRuWordsAndIds();
   console.log(`Existing Russian words in repo: ${existingWords.size}`);
   console.log(`Existing Russian IDs in repo: ${existingIds.size}`);
@@ -397,7 +397,7 @@ function processRuMigration() {
     const existingContent = JSON.parse(fs.readFileSync(filePath, 'utf8'));
     const updatedContent = [...existingContent, ...entries];
     fs.writeFileSync(filePath, JSON.stringify(updatedContent, null, 2) + '\n', 'utf8');
-    console.log(`Added ${entries.length} entries to vocabulary/ru/a0_a1/${file}`);
+    console.log(`Added ${entries.length} entries to vocabulary/ru/a1/${file}`);
   }
 
   console.log(`Migration execution complete! Total non-duplicate entries added: ${addedCount}`);

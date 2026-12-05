@@ -13,14 +13,14 @@
         "properties": {
           "id": {
             "type": "string",
-            "enum": ["A0", "A1", "A2", "B1", "B2", "C1", "C2"]
+            "enum": ["A1", "A2", "B1", "B2", "C1", "C2"]
           },
           "label": {
             "type": "string"
           },
           "folder_code": {
             "type": "string",
-            "enum": ["a0_a1", "a2", "b1", "b2", "c1", "c2"]
+            "enum": ["a1", "a2", "b1", "b2", "c1", "c2"]
           },
           "description": {
             "type": "string"
@@ -35,7 +35,7 @@
         "type": "array",
         "items": {
           "type": "string",
-          "enum": ["a0", "a1", "a2", "b1", "b2", "c1", "c2", "A0", "A1", "A2", "B1", "B2", "C1", "C2"]
+          "enum": ["a1", "a2", "b1", "b2", "c1", "c2", "A1", "A2", "B1", "B2", "C1", "C2"]
         }
       }
     }

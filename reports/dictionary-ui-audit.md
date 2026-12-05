@@ -31,26 +31,26 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (21 files)</summary>
 
-- `vocabulary/ba/a0_a1/adverbs_connectors.json`
-- `vocabulary/ba/a0_a1/animals.json`
-- `vocabulary/ba/a0_a1/body_health.json`
-- `vocabulary/ba/a0_a1/clothes.json`
-- `vocabulary/ba/a0_a1/colors.json`
-- `vocabulary/ba/a0_a1/daily_verbs.json`
-- `vocabulary/ba/a0_a1/expressions.json`
-- `vocabulary/ba/a0_a1/family.json`
-- `vocabulary/ba/a0_a1/food_drink.json`
-- `vocabulary/ba/a0_a1/general_adjectives.json`
-- `vocabulary/ba/a0_a1/geography.json`
-- `vocabulary/ba/a0_a1/house_furniture.json`
-- `vocabulary/ba/a0_a1/jobs.json`
-- `vocabulary/ba/a0_a1/nationalities.json`
-- `vocabulary/ba/a0_a1/numbers.json`
-- `vocabulary/ba/a0_a1/places_transport.json`
-- `vocabulary/ba/a0_a1/pronouns.json`
-- `vocabulary/ba/a0_a1/school.json`
-- `vocabulary/ba/a0_a1/time.json`
-- `vocabulary/ba/a0_a1/weather.json`
+- `vocabulary/ba/a1/adverbs_connectors.json`
+- `vocabulary/ba/a1/animals.json`
+- `vocabulary/ba/a1/body_health.json`
+- `vocabulary/ba/a1/clothes.json`
+- `vocabulary/ba/a1/colors.json`
+- `vocabulary/ba/a1/daily_verbs.json`
+- `vocabulary/ba/a1/expressions.json`
+- `vocabulary/ba/a1/family.json`
+- `vocabulary/ba/a1/food_drink.json`
+- `vocabulary/ba/a1/general_adjectives.json`
+- `vocabulary/ba/a1/geography.json`
+- `vocabulary/ba/a1/house_furniture.json`
+- `vocabulary/ba/a1/jobs.json`
+- `vocabulary/ba/a1/nationalities.json`
+- `vocabulary/ba/a1/numbers.json`
+- `vocabulary/ba/a1/places_transport.json`
+- `vocabulary/ba/a1/pronouns.json`
+- `vocabulary/ba/a1/school.json`
+- `vocabulary/ba/a1/time.json`
+- `vocabulary/ba/a1/weather.json`
 - `vocabulary/ba/a2/places_transport.json`
 
 </details>
@@ -60,27 +60,27 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (22 files)</summary>
 
-- `vocabulary/br/a0_a1/adverbs_connectors.json`
-- `vocabulary/br/a0_a1/animals.json`
-- `vocabulary/br/a0_a1/body_health.json`
-- `vocabulary/br/a0_a1/clothes.json`
-- `vocabulary/br/a0_a1/colors.json`
-- `vocabulary/br/a0_a1/common_nouns.json`
-- `vocabulary/br/a0_a1/daily_verbs.json`
-- `vocabulary/br/a0_a1/expressions.json`
-- `vocabulary/br/a0_a1/family.json`
-- `vocabulary/br/a0_a1/food_drink.json`
-- `vocabulary/br/a0_a1/general_adjectives.json`
-- `vocabulary/br/a0_a1/house_furniture.json`
-- `vocabulary/br/a0_a1/jobs.json`
-- `vocabulary/br/a0_a1/nationalities.json`
-- `vocabulary/br/a0_a1/numbers.json`
-- `vocabulary/br/a0_a1/places_transport.json`
-- `vocabulary/br/a0_a1/prepositions.json`
-- `vocabulary/br/a0_a1/pronouns.json`
-- `vocabulary/br/a0_a1/school.json`
-- `vocabulary/br/a0_a1/time.json`
-- `vocabulary/br/a0_a1/weather.json`
+- `vocabulary/br/a1/adverbs_connectors.json`
+- `vocabulary/br/a1/animals.json`
+- `vocabulary/br/a1/body_health.json`
+- `vocabulary/br/a1/clothes.json`
+- `vocabulary/br/a1/colors.json`
+- `vocabulary/br/a1/common_nouns.json`
+- `vocabulary/br/a1/daily_verbs.json`
+- `vocabulary/br/a1/expressions.json`
+- `vocabulary/br/a1/family.json`
+- `vocabulary/br/a1/food_drink.json`
+- `vocabulary/br/a1/general_adjectives.json`
+- `vocabulary/br/a1/house_furniture.json`
+- `vocabulary/br/a1/jobs.json`
+- `vocabulary/br/a1/nationalities.json`
+- `vocabulary/br/a1/numbers.json`
+- `vocabulary/br/a1/places_transport.json`
+- `vocabulary/br/a1/prepositions.json`
+- `vocabulary/br/a1/pronouns.json`
+- `vocabulary/br/a1/school.json`
+- `vocabulary/br/a1/time.json`
+- `vocabulary/br/a1/weather.json`
 - `vocabulary/br/a2/places_transport.json`
 
 </details>
@@ -90,27 +90,27 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (21 files)</summary>
 
-- `vocabulary/cv/a0_a1/adjectives.json`
-- `vocabulary/cv/a0_a1/adverbs_connectors.json`
-- `vocabulary/cv/a0_a1/animals.json`
-- `vocabulary/cv/a0_a1/body_health.json`
-- `vocabulary/cv/a0_a1/clothes.json`
-- `vocabulary/cv/a0_a1/common_nouns.json`
-- `vocabulary/cv/a0_a1/daily_verbs.json`
-- `vocabulary/cv/a0_a1/expressions.json`
-- `vocabulary/cv/a0_a1/family.json`
-- `vocabulary/cv/a0_a1/feelings.json`
-- `vocabulary/cv/a0_a1/food_drink.json`
-- `vocabulary/cv/a0_a1/general_adjectives.json`
-- `vocabulary/cv/a0_a1/geography.json`
-- `vocabulary/cv/a0_a1/house_furniture.json`
-- `vocabulary/cv/a0_a1/jobs.json`
-- `vocabulary/cv/a0_a1/nationalities.json`
-- `vocabulary/cv/a0_a1/numbers.json`
-- `vocabulary/cv/a0_a1/places_transport.json`
-- `vocabulary/cv/a0_a1/school.json`
-- `vocabulary/cv/a0_a1/time.json`
-- `vocabulary/cv/a0_a1/weather.json`
+- `vocabulary/cv/a1/adjectives.json`
+- `vocabulary/cv/a1/adverbs_connectors.json`
+- `vocabulary/cv/a1/animals.json`
+- `vocabulary/cv/a1/body_health.json`
+- `vocabulary/cv/a1/clothes.json`
+- `vocabulary/cv/a1/common_nouns.json`
+- `vocabulary/cv/a1/daily_verbs.json`
+- `vocabulary/cv/a1/expressions.json`
+- `vocabulary/cv/a1/family.json`
+- `vocabulary/cv/a1/feelings.json`
+- `vocabulary/cv/a1/food_drink.json`
+- `vocabulary/cv/a1/general_adjectives.json`
+- `vocabulary/cv/a1/geography.json`
+- `vocabulary/cv/a1/house_furniture.json`
+- `vocabulary/cv/a1/jobs.json`
+- `vocabulary/cv/a1/nationalities.json`
+- `vocabulary/cv/a1/numbers.json`
+- `vocabulary/cv/a1/places_transport.json`
+- `vocabulary/cv/a1/school.json`
+- `vocabulary/cv/a1/time.json`
+- `vocabulary/cv/a1/weather.json`
 
 </details>
 
@@ -119,27 +119,27 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (22 files)</summary>
 
-- `vocabulary/de/a0_a1/adverbs_connectors.json`
-- `vocabulary/de/a0_a1/animals.json`
-- `vocabulary/de/a0_a1/auxiliary_verbs.json`
-- `vocabulary/de/a0_a1/body_health.json`
-- `vocabulary/de/a0_a1/clothes.json`
-- `vocabulary/de/a0_a1/colors.json`
-- `vocabulary/de/a0_a1/common_nouns.json`
-- `vocabulary/de/a0_a1/daily_verbs.json`
-- `vocabulary/de/a0_a1/expressions.json`
-- `vocabulary/de/a0_a1/family.json`
-- `vocabulary/de/a0_a1/food_drink.json`
-- `vocabulary/de/a0_a1/general_adjectives.json`
-- `vocabulary/de/a0_a1/house_furniture.json`
-- `vocabulary/de/a0_a1/jobs.json`
-- `vocabulary/de/a0_a1/nationalities.json`
-- `vocabulary/de/a0_a1/numbers.json`
-- `vocabulary/de/a0_a1/places_transport.json`
-- `vocabulary/de/a0_a1/pronouns.json`
-- `vocabulary/de/a0_a1/school.json`
-- `vocabulary/de/a0_a1/time.json`
-- `vocabulary/de/a0_a1/weather.json`
+- `vocabulary/de/a1/adverbs_connectors.json`
+- `vocabulary/de/a1/animals.json`
+- `vocabulary/de/a1/auxiliary_verbs.json`
+- `vocabulary/de/a1/body_health.json`
+- `vocabulary/de/a1/clothes.json`
+- `vocabulary/de/a1/colors.json`
+- `vocabulary/de/a1/common_nouns.json`
+- `vocabulary/de/a1/daily_verbs.json`
+- `vocabulary/de/a1/expressions.json`
+- `vocabulary/de/a1/family.json`
+- `vocabulary/de/a1/food_drink.json`
+- `vocabulary/de/a1/general_adjectives.json`
+- `vocabulary/de/a1/house_furniture.json`
+- `vocabulary/de/a1/jobs.json`
+- `vocabulary/de/a1/nationalities.json`
+- `vocabulary/de/a1/numbers.json`
+- `vocabulary/de/a1/places_transport.json`
+- `vocabulary/de/a1/pronouns.json`
+- `vocabulary/de/a1/school.json`
+- `vocabulary/de/a1/time.json`
+- `vocabulary/de/a1/weather.json`
 - `vocabulary/de/a2/places_transport.json`
 
 </details>
@@ -149,40 +149,40 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (246 files)</summary>
 
-- `vocabulary/el/a0_a1/adjectives.json`
-- `vocabulary/el/a0_a1/adverbs_connectors.json`
-- `vocabulary/el/a0_a1/animals.json`
-- `vocabulary/el/a0_a1/auxiliary_verbs.json`
-- `vocabulary/el/a0_a1/body_health.json`
-- `vocabulary/el/a0_a1/classroom_phrases.json`
-- `vocabulary/el/a0_a1/clothes.json`
-- `vocabulary/el/a0_a1/colors.json`
-- `vocabulary/el/a0_a1/common_nouns.json`
-- `vocabulary/el/a0_a1/daily_verbs.json`
-- `vocabulary/el/a0_a1/directions.json`
-- `vocabulary/el/a0_a1/expressions.json`
-- `vocabulary/el/a0_a1/family.json`
-- `vocabulary/el/a0_a1/feelings.json`
-- `vocabulary/el/a0_a1/food_drink.json`
-- `vocabulary/el/a0_a1/general_adjectives.json`
-- `vocabulary/el/a0_a1/geography.json`
-- `vocabulary/el/a0_a1/house_furniture.json`
-- `vocabulary/el/a0_a1/jobs.json`
-- `vocabulary/el/a0_a1/measurement.json`
-- `vocabulary/el/a0_a1/money_shopping.json`
-- `vocabulary/el/a0_a1/nationalities.json`
-- `vocabulary/el/a0_a1/numbers.json`
-- `vocabulary/el/a0_a1/objects.json`
-- `vocabulary/el/a0_a1/places_transport.json`
-- `vocabulary/el/a0_a1/prepositions.json`
-- `vocabulary/el/a0_a1/pronouns.json`
-- `vocabulary/el/a0_a1/school.json`
-- `vocabulary/el/a0_a1/shapes_materials.json`
-- `vocabulary/el/a0_a1/sports_hobbies.json`
-- `vocabulary/el/a0_a1/technology.json`
-- `vocabulary/el/a0_a1/time.json`
-- `vocabulary/el/a0_a1/verbs.json`
-- `vocabulary/el/a0_a1/weather.json`
+- `vocabulary/el/a1/adjectives.json`
+- `vocabulary/el/a1/adverbs_connectors.json`
+- `vocabulary/el/a1/animals.json`
+- `vocabulary/el/a1/auxiliary_verbs.json`
+- `vocabulary/el/a1/body_health.json`
+- `vocabulary/el/a1/classroom_phrases.json`
+- `vocabulary/el/a1/clothes.json`
+- `vocabulary/el/a1/colors.json`
+- `vocabulary/el/a1/common_nouns.json`
+- `vocabulary/el/a1/daily_verbs.json`
+- `vocabulary/el/a1/directions.json`
+- `vocabulary/el/a1/expressions.json`
+- `vocabulary/el/a1/family.json`
+- `vocabulary/el/a1/feelings.json`
+- `vocabulary/el/a1/food_drink.json`
+- `vocabulary/el/a1/general_adjectives.json`
+- `vocabulary/el/a1/geography.json`
+- `vocabulary/el/a1/house_furniture.json`
+- `vocabulary/el/a1/jobs.json`
+- `vocabulary/el/a1/measurement.json`
+- `vocabulary/el/a1/money_shopping.json`
+- `vocabulary/el/a1/nationalities.json`
+- `vocabulary/el/a1/numbers.json`
+- `vocabulary/el/a1/objects.json`
+- `vocabulary/el/a1/places_transport.json`
+- `vocabulary/el/a1/prepositions.json`
+- `vocabulary/el/a1/pronouns.json`
+- `vocabulary/el/a1/school.json`
+- `vocabulary/el/a1/shapes_materials.json`
+- `vocabulary/el/a1/sports_hobbies.json`
+- `vocabulary/el/a1/technology.json`
+- `vocabulary/el/a1/time.json`
+- `vocabulary/el/a1/verbs.json`
+- `vocabulary/el/a1/weather.json`
 - `vocabulary/el/a2/abstract_nouns.json`
 - `vocabulary/el/a2/adverbs_connectors.json`
 - `vocabulary/el/a2/animals.json`
@@ -403,44 +403,44 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (253 files)</summary>
 
-- `vocabulary/en/a0_a1/adjectives.json`
-- `vocabulary/en/a0_a1/adverbs_connectors.json`
-- `vocabulary/en/a0_a1/animals.json`
-- `vocabulary/en/a0_a1/auxiliary_verbs.json`
-- `vocabulary/en/a0_a1/body_health.json`
-- `vocabulary/en/a0_a1/classroom_phrases.json`
-- `vocabulary/en/a0_a1/clothes.json`
-- `vocabulary/en/a0_a1/colors.json`
-- `vocabulary/en/a0_a1/common_nouns.json`
-- `vocabulary/en/a0_a1/daily_verbs.json`
-- `vocabulary/en/a0_a1/directions.json`
-- `vocabulary/en/a0_a1/expressions.json`
-- `vocabulary/en/a0_a1/family.json`
-- `vocabulary/en/a0_a1/feelings.json`
-- `vocabulary/en/a0_a1/food_drink.json`
-- `vocabulary/en/a0_a1/general_adjectives.json`
-- `vocabulary/en/a0_a1/geography.json`
-- `vocabulary/en/a0_a1/house_furniture.json`
-- `vocabulary/en/a0_a1/idioms.json`
-- `vocabulary/en/a0_a1/jobs.json`
-- `vocabulary/en/a0_a1/measurement.json`
-- `vocabulary/en/a0_a1/money_shopping.json`
-- `vocabulary/en/a0_a1/nationalities.json`
-- `vocabulary/en/a0_a1/numbers.json`
-- `vocabulary/en/a0_a1/objects.json`
-- `vocabulary/en/a0_a1/phrasal_verbs.json`
-- `vocabulary/en/a0_a1/places_transport.json`
-- `vocabulary/en/a0_a1/prepositions.json`
-- `vocabulary/en/a0_a1/pronouns.json`
-- `vocabulary/en/a0_a1/school.json`
-- `vocabulary/en/a0_a1/shapes_materials.json`
-- `vocabulary/en/a0_a1/shopping.json`
-- `vocabulary/en/a0_a1/sports_hobbies.json`
-- `vocabulary/en/a0_a1/technology.json`
-- `vocabulary/en/a0_a1/time.json`
-- `vocabulary/en/a0_a1/transport.json`
-- `vocabulary/en/a0_a1/verbs.json`
-- `vocabulary/en/a0_a1/weather.json`
+- `vocabulary/en/a1/adjectives.json`
+- `vocabulary/en/a1/adverbs_connectors.json`
+- `vocabulary/en/a1/animals.json`
+- `vocabulary/en/a1/auxiliary_verbs.json`
+- `vocabulary/en/a1/body_health.json`
+- `vocabulary/en/a1/classroom_phrases.json`
+- `vocabulary/en/a1/clothes.json`
+- `vocabulary/en/a1/colors.json`
+- `vocabulary/en/a1/common_nouns.json`
+- `vocabulary/en/a1/daily_verbs.json`
+- `vocabulary/en/a1/directions.json`
+- `vocabulary/en/a1/expressions.json`
+- `vocabulary/en/a1/family.json`
+- `vocabulary/en/a1/feelings.json`
+- `vocabulary/en/a1/food_drink.json`
+- `vocabulary/en/a1/general_adjectives.json`
+- `vocabulary/en/a1/geography.json`
+- `vocabulary/en/a1/house_furniture.json`
+- `vocabulary/en/a1/idioms.json`
+- `vocabulary/en/a1/jobs.json`
+- `vocabulary/en/a1/measurement.json`
+- `vocabulary/en/a1/money_shopping.json`
+- `vocabulary/en/a1/nationalities.json`
+- `vocabulary/en/a1/numbers.json`
+- `vocabulary/en/a1/objects.json`
+- `vocabulary/en/a1/phrasal_verbs.json`
+- `vocabulary/en/a1/places_transport.json`
+- `vocabulary/en/a1/prepositions.json`
+- `vocabulary/en/a1/pronouns.json`
+- `vocabulary/en/a1/school.json`
+- `vocabulary/en/a1/shapes_materials.json`
+- `vocabulary/en/a1/shopping.json`
+- `vocabulary/en/a1/sports_hobbies.json`
+- `vocabulary/en/a1/technology.json`
+- `vocabulary/en/a1/time.json`
+- `vocabulary/en/a1/transport.json`
+- `vocabulary/en/a1/verbs.json`
+- `vocabulary/en/a1/weather.json`
 - `vocabulary/en/a2/abstract_nouns.json`
 - `vocabulary/en/a2/adverbs_connectors.json`
 - `vocabulary/en/a2/animals.json`
@@ -664,23 +664,23 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (18 files)</summary>
 
-- `vocabulary/es/a0_a1/adjectives.json`
-- `vocabulary/es/a0_a1/adverbs_connectors.json`
-- `vocabulary/es/a0_a1/animals.json`
-- `vocabulary/es/a0_a1/body_health.json`
-- `vocabulary/es/a0_a1/clothes.json`
-- `vocabulary/es/a0_a1/expressions.json`
-- `vocabulary/es/a0_a1/family.json`
-- `vocabulary/es/a0_a1/food_drink.json`
-- `vocabulary/es/a0_a1/house_furniture.json`
-- `vocabulary/es/a0_a1/jobs.json`
-- `vocabulary/es/a0_a1/nationalities.json`
-- `vocabulary/es/a0_a1/numbers.json`
-- `vocabulary/es/a0_a1/places_transport.json`
-- `vocabulary/es/a0_a1/school.json`
-- `vocabulary/es/a0_a1/time.json`
-- `vocabulary/es/a0_a1/verbs.json`
-- `vocabulary/es/a0_a1/weather.json`
+- `vocabulary/es/a1/adjectives.json`
+- `vocabulary/es/a1/adverbs_connectors.json`
+- `vocabulary/es/a1/animals.json`
+- `vocabulary/es/a1/body_health.json`
+- `vocabulary/es/a1/clothes.json`
+- `vocabulary/es/a1/expressions.json`
+- `vocabulary/es/a1/family.json`
+- `vocabulary/es/a1/food_drink.json`
+- `vocabulary/es/a1/house_furniture.json`
+- `vocabulary/es/a1/jobs.json`
+- `vocabulary/es/a1/nationalities.json`
+- `vocabulary/es/a1/numbers.json`
+- `vocabulary/es/a1/places_transport.json`
+- `vocabulary/es/a1/school.json`
+- `vocabulary/es/a1/time.json`
+- `vocabulary/es/a1/verbs.json`
+- `vocabulary/es/a1/weather.json`
 - `vocabulary/es/a2/places_transport.json`
 
 </details>
@@ -690,40 +690,40 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (247 files)</summary>
 
-- `vocabulary/fr/a0_a1/adjectives.json`
-- `vocabulary/fr/a0_a1/adverbs_connectors.json`
-- `vocabulary/fr/a0_a1/animals.json`
-- `vocabulary/fr/a0_a1/auxiliary_verbs.json`
-- `vocabulary/fr/a0_a1/body_health.json`
-- `vocabulary/fr/a0_a1/classroom_phrases.json`
-- `vocabulary/fr/a0_a1/clothes.json`
-- `vocabulary/fr/a0_a1/colors.json`
-- `vocabulary/fr/a0_a1/common_nouns.json`
-- `vocabulary/fr/a0_a1/daily_verbs.json`
-- `vocabulary/fr/a0_a1/directions.json`
-- `vocabulary/fr/a0_a1/expressions.json`
-- `vocabulary/fr/a0_a1/family.json`
-- `vocabulary/fr/a0_a1/feelings.json`
-- `vocabulary/fr/a0_a1/food_drink.json`
-- `vocabulary/fr/a0_a1/general_adjectives.json`
-- `vocabulary/fr/a0_a1/geography.json`
-- `vocabulary/fr/a0_a1/house_furniture.json`
-- `vocabulary/fr/a0_a1/jobs.json`
-- `vocabulary/fr/a0_a1/measurement.json`
-- `vocabulary/fr/a0_a1/money_shopping.json`
-- `vocabulary/fr/a0_a1/nationalities.json`
-- `vocabulary/fr/a0_a1/numbers.json`
-- `vocabulary/fr/a0_a1/objects.json`
-- `vocabulary/fr/a0_a1/places_transport.json`
-- `vocabulary/fr/a0_a1/prepositions.json`
-- `vocabulary/fr/a0_a1/pronouns.json`
-- `vocabulary/fr/a0_a1/school.json`
-- `vocabulary/fr/a0_a1/shapes_materials.json`
-- `vocabulary/fr/a0_a1/sports_hobbies.json`
-- `vocabulary/fr/a0_a1/technology.json`
-- `vocabulary/fr/a0_a1/time.json`
-- `vocabulary/fr/a0_a1/verbs.json`
-- `vocabulary/fr/a0_a1/weather.json`
+- `vocabulary/fr/a1/adjectives.json`
+- `vocabulary/fr/a1/adverbs_connectors.json`
+- `vocabulary/fr/a1/animals.json`
+- `vocabulary/fr/a1/auxiliary_verbs.json`
+- `vocabulary/fr/a1/body_health.json`
+- `vocabulary/fr/a1/classroom_phrases.json`
+- `vocabulary/fr/a1/clothes.json`
+- `vocabulary/fr/a1/colors.json`
+- `vocabulary/fr/a1/common_nouns.json`
+- `vocabulary/fr/a1/daily_verbs.json`
+- `vocabulary/fr/a1/directions.json`
+- `vocabulary/fr/a1/expressions.json`
+- `vocabulary/fr/a1/family.json`
+- `vocabulary/fr/a1/feelings.json`
+- `vocabulary/fr/a1/food_drink.json`
+- `vocabulary/fr/a1/general_adjectives.json`
+- `vocabulary/fr/a1/geography.json`
+- `vocabulary/fr/a1/house_furniture.json`
+- `vocabulary/fr/a1/jobs.json`
+- `vocabulary/fr/a1/measurement.json`
+- `vocabulary/fr/a1/money_shopping.json`
+- `vocabulary/fr/a1/nationalities.json`
+- `vocabulary/fr/a1/numbers.json`
+- `vocabulary/fr/a1/objects.json`
+- `vocabulary/fr/a1/places_transport.json`
+- `vocabulary/fr/a1/prepositions.json`
+- `vocabulary/fr/a1/pronouns.json`
+- `vocabulary/fr/a1/school.json`
+- `vocabulary/fr/a1/shapes_materials.json`
+- `vocabulary/fr/a1/sports_hobbies.json`
+- `vocabulary/fr/a1/technology.json`
+- `vocabulary/fr/a1/time.json`
+- `vocabulary/fr/a1/verbs.json`
+- `vocabulary/fr/a1/weather.json`
 - `vocabulary/fr/a2/abstract_nouns.json`
 - `vocabulary/fr/a2/adverbs_connectors.json`
 - `vocabulary/fr/a2/animals.json`
@@ -945,27 +945,27 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (22 files)</summary>
 
-- `vocabulary/hy/a0_a1/adverbs_connectors.json`
-- `vocabulary/hy/a0_a1/animals.json`
-- `vocabulary/hy/a0_a1/auxiliary_verbs.json`
-- `vocabulary/hy/a0_a1/body_health.json`
-- `vocabulary/hy/a0_a1/clothes.json`
-- `vocabulary/hy/a0_a1/daily_verbs.json`
-- `vocabulary/hy/a0_a1/expressions.json`
-- `vocabulary/hy/a0_a1/family.json`
-- `vocabulary/hy/a0_a1/feelings.json`
-- `vocabulary/hy/a0_a1/food_drink.json`
-- `vocabulary/hy/a0_a1/general_adjectives.json`
-- `vocabulary/hy/a0_a1/house_furniture.json`
-- `vocabulary/hy/a0_a1/jobs.json`
-- `vocabulary/hy/a0_a1/nationalities.json`
-- `vocabulary/hy/a0_a1/numbers.json`
-- `vocabulary/hy/a0_a1/places_transport.json`
-- `vocabulary/hy/a0_a1/prepositions.json`
-- `vocabulary/hy/a0_a1/pronouns.json`
-- `vocabulary/hy/a0_a1/school.json`
-- `vocabulary/hy/a0_a1/time.json`
-- `vocabulary/hy/a0_a1/weather.json`
+- `vocabulary/hy/a1/adverbs_connectors.json`
+- `vocabulary/hy/a1/animals.json`
+- `vocabulary/hy/a1/auxiliary_verbs.json`
+- `vocabulary/hy/a1/body_health.json`
+- `vocabulary/hy/a1/clothes.json`
+- `vocabulary/hy/a1/daily_verbs.json`
+- `vocabulary/hy/a1/expressions.json`
+- `vocabulary/hy/a1/family.json`
+- `vocabulary/hy/a1/feelings.json`
+- `vocabulary/hy/a1/food_drink.json`
+- `vocabulary/hy/a1/general_adjectives.json`
+- `vocabulary/hy/a1/house_furniture.json`
+- `vocabulary/hy/a1/jobs.json`
+- `vocabulary/hy/a1/nationalities.json`
+- `vocabulary/hy/a1/numbers.json`
+- `vocabulary/hy/a1/places_transport.json`
+- `vocabulary/hy/a1/prepositions.json`
+- `vocabulary/hy/a1/pronouns.json`
+- `vocabulary/hy/a1/school.json`
+- `vocabulary/hy/a1/time.json`
+- `vocabulary/hy/a1/weather.json`
 - `vocabulary/hy/a2/places_transport.json`
 
 </details>
@@ -975,40 +975,40 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (247 files)</summary>
 
-- `vocabulary/it/a0_a1/adjectives.json`
-- `vocabulary/it/a0_a1/adverbs_connectors.json`
-- `vocabulary/it/a0_a1/animals.json`
-- `vocabulary/it/a0_a1/auxiliary_verbs.json`
-- `vocabulary/it/a0_a1/body_health.json`
-- `vocabulary/it/a0_a1/classroom_phrases.json`
-- `vocabulary/it/a0_a1/clothes.json`
-- `vocabulary/it/a0_a1/colors.json`
-- `vocabulary/it/a0_a1/common_nouns.json`
-- `vocabulary/it/a0_a1/daily_verbs.json`
-- `vocabulary/it/a0_a1/directions.json`
-- `vocabulary/it/a0_a1/expressions.json`
-- `vocabulary/it/a0_a1/family.json`
-- `vocabulary/it/a0_a1/feelings.json`
-- `vocabulary/it/a0_a1/food_drink.json`
-- `vocabulary/it/a0_a1/general_adjectives.json`
-- `vocabulary/it/a0_a1/geography.json`
-- `vocabulary/it/a0_a1/house_furniture.json`
-- `vocabulary/it/a0_a1/jobs.json`
-- `vocabulary/it/a0_a1/measurement.json`
-- `vocabulary/it/a0_a1/money_shopping.json`
-- `vocabulary/it/a0_a1/nationalities.json`
-- `vocabulary/it/a0_a1/numbers.json`
-- `vocabulary/it/a0_a1/objects.json`
-- `vocabulary/it/a0_a1/places_transport.json`
-- `vocabulary/it/a0_a1/prepositions.json`
-- `vocabulary/it/a0_a1/pronouns.json`
-- `vocabulary/it/a0_a1/school.json`
-- `vocabulary/it/a0_a1/shapes_materials.json`
-- `vocabulary/it/a0_a1/sports_hobbies.json`
-- `vocabulary/it/a0_a1/technology.json`
-- `vocabulary/it/a0_a1/time.json`
-- `vocabulary/it/a0_a1/verbs.json`
-- `vocabulary/it/a0_a1/weather.json`
+- `vocabulary/it/a1/adjectives.json`
+- `vocabulary/it/a1/adverbs_connectors.json`
+- `vocabulary/it/a1/animals.json`
+- `vocabulary/it/a1/auxiliary_verbs.json`
+- `vocabulary/it/a1/body_health.json`
+- `vocabulary/it/a1/classroom_phrases.json`
+- `vocabulary/it/a1/clothes.json`
+- `vocabulary/it/a1/colors.json`
+- `vocabulary/it/a1/common_nouns.json`
+- `vocabulary/it/a1/daily_verbs.json`
+- `vocabulary/it/a1/directions.json`
+- `vocabulary/it/a1/expressions.json`
+- `vocabulary/it/a1/family.json`
+- `vocabulary/it/a1/feelings.json`
+- `vocabulary/it/a1/food_drink.json`
+- `vocabulary/it/a1/general_adjectives.json`
+- `vocabulary/it/a1/geography.json`
+- `vocabulary/it/a1/house_furniture.json`
+- `vocabulary/it/a1/jobs.json`
+- `vocabulary/it/a1/measurement.json`
+- `vocabulary/it/a1/money_shopping.json`
+- `vocabulary/it/a1/nationalities.json`
+- `vocabulary/it/a1/numbers.json`
+- `vocabulary/it/a1/objects.json`
+- `vocabulary/it/a1/places_transport.json`
+- `vocabulary/it/a1/prepositions.json`
+- `vocabulary/it/a1/pronouns.json`
+- `vocabulary/it/a1/school.json`
+- `vocabulary/it/a1/shapes_materials.json`
+- `vocabulary/it/a1/sports_hobbies.json`
+- `vocabulary/it/a1/technology.json`
+- `vocabulary/it/a1/time.json`
+- `vocabulary/it/a1/verbs.json`
+- `vocabulary/it/a1/weather.json`
 - `vocabulary/it/a2/abstract_nouns.json`
 - `vocabulary/it/a2/adverbs_connectors.json`
 - `vocabulary/it/a2/animals.json`
@@ -1230,23 +1230,23 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (18 files)</summary>
 
-- `vocabulary/ka/a0_a1/adjectives.json`
-- `vocabulary/ka/a0_a1/adverbs_connectors.json`
-- `vocabulary/ka/a0_a1/animals.json`
-- `vocabulary/ka/a0_a1/body_health.json`
-- `vocabulary/ka/a0_a1/clothes.json`
-- `vocabulary/ka/a0_a1/daily_verbs.json`
-- `vocabulary/ka/a0_a1/family.json`
-- `vocabulary/ka/a0_a1/feelings.json`
-- `vocabulary/ka/a0_a1/food_drink.json`
-- `vocabulary/ka/a0_a1/greetings.json`
-- `vocabulary/ka/a0_a1/house_furniture.json`
-- `vocabulary/ka/a0_a1/jobs.json`
-- `vocabulary/ka/a0_a1/nationalities.json`
-- `vocabulary/ka/a0_a1/places_transport.json`
-- `vocabulary/ka/a0_a1/school.json`
-- `vocabulary/ka/a0_a1/time.json`
-- `vocabulary/ka/a0_a1/weather.json`
+- `vocabulary/ka/a1/adjectives.json`
+- `vocabulary/ka/a1/adverbs_connectors.json`
+- `vocabulary/ka/a1/animals.json`
+- `vocabulary/ka/a1/body_health.json`
+- `vocabulary/ka/a1/clothes.json`
+- `vocabulary/ka/a1/daily_verbs.json`
+- `vocabulary/ka/a1/family.json`
+- `vocabulary/ka/a1/feelings.json`
+- `vocabulary/ka/a1/food_drink.json`
+- `vocabulary/ka/a1/greetings.json`
+- `vocabulary/ka/a1/house_furniture.json`
+- `vocabulary/ka/a1/jobs.json`
+- `vocabulary/ka/a1/nationalities.json`
+- `vocabulary/ka/a1/places_transport.json`
+- `vocabulary/ka/a1/school.json`
+- `vocabulary/ka/a1/time.json`
+- `vocabulary/ka/a1/weather.json`
 - `vocabulary/ka/a2/places_transport.json`
 
 </details>
@@ -1256,29 +1256,29 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (24 files)</summary>
 
-- `vocabulary/pt/a0_a1/adjectives.json`
-- `vocabulary/pt/a0_a1/adverbs_connectors.json`
-- `vocabulary/pt/a0_a1/animals.json`
-- `vocabulary/pt/a0_a1/auxiliary_verbs.json`
-- `vocabulary/pt/a0_a1/body_health.json`
-- `vocabulary/pt/a0_a1/clothes.json`
-- `vocabulary/pt/a0_a1/common_nouns.json`
-- `vocabulary/pt/a0_a1/daily_verbs.json`
-- `vocabulary/pt/a0_a1/expressions.json`
-- `vocabulary/pt/a0_a1/family.json`
-- `vocabulary/pt/a0_a1/feelings.json`
-- `vocabulary/pt/a0_a1/food_drink.json`
-- `vocabulary/pt/a0_a1/general_adjectives.json`
-- `vocabulary/pt/a0_a1/geography.json`
-- `vocabulary/pt/a0_a1/house_furniture.json`
-- `vocabulary/pt/a0_a1/jobs.json`
-- `vocabulary/pt/a0_a1/nationalities.json`
-- `vocabulary/pt/a0_a1/numbers.json`
-- `vocabulary/pt/a0_a1/places_transport.json`
-- `vocabulary/pt/a0_a1/pronouns.json`
-- `vocabulary/pt/a0_a1/school.json`
-- `vocabulary/pt/a0_a1/time.json`
-- `vocabulary/pt/a0_a1/weather.json`
+- `vocabulary/pt/a1/adjectives.json`
+- `vocabulary/pt/a1/adverbs_connectors.json`
+- `vocabulary/pt/a1/animals.json`
+- `vocabulary/pt/a1/auxiliary_verbs.json`
+- `vocabulary/pt/a1/body_health.json`
+- `vocabulary/pt/a1/clothes.json`
+- `vocabulary/pt/a1/common_nouns.json`
+- `vocabulary/pt/a1/daily_verbs.json`
+- `vocabulary/pt/a1/expressions.json`
+- `vocabulary/pt/a1/family.json`
+- `vocabulary/pt/a1/feelings.json`
+- `vocabulary/pt/a1/food_drink.json`
+- `vocabulary/pt/a1/general_adjectives.json`
+- `vocabulary/pt/a1/geography.json`
+- `vocabulary/pt/a1/house_furniture.json`
+- `vocabulary/pt/a1/jobs.json`
+- `vocabulary/pt/a1/nationalities.json`
+- `vocabulary/pt/a1/numbers.json`
+- `vocabulary/pt/a1/places_transport.json`
+- `vocabulary/pt/a1/pronouns.json`
+- `vocabulary/pt/a1/school.json`
+- `vocabulary/pt/a1/time.json`
+- `vocabulary/pt/a1/weather.json`
 - `vocabulary/pt/a2/places_transport.json`
 
 </details>
@@ -1288,40 +1288,40 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (247 files)</summary>
 
-- `vocabulary/ru/a0_a1/adjectives.json`
-- `vocabulary/ru/a0_a1/adverbs_connectors.json`
-- `vocabulary/ru/a0_a1/animals.json`
-- `vocabulary/ru/a0_a1/auxiliary_verbs.json`
-- `vocabulary/ru/a0_a1/body_health.json`
-- `vocabulary/ru/a0_a1/classroom_phrases.json`
-- `vocabulary/ru/a0_a1/clothes.json`
-- `vocabulary/ru/a0_a1/colors.json`
-- `vocabulary/ru/a0_a1/common_nouns.json`
-- `vocabulary/ru/a0_a1/daily_verbs.json`
-- `vocabulary/ru/a0_a1/directions.json`
-- `vocabulary/ru/a0_a1/expressions.json`
-- `vocabulary/ru/a0_a1/family.json`
-- `vocabulary/ru/a0_a1/feelings.json`
-- `vocabulary/ru/a0_a1/food_drink.json`
-- `vocabulary/ru/a0_a1/general_adjectives.json`
-- `vocabulary/ru/a0_a1/geography.json`
-- `vocabulary/ru/a0_a1/house_furniture.json`
-- `vocabulary/ru/a0_a1/jobs.json`
-- `vocabulary/ru/a0_a1/measurement.json`
-- `vocabulary/ru/a0_a1/money_shopping.json`
-- `vocabulary/ru/a0_a1/nationalities.json`
-- `vocabulary/ru/a0_a1/numbers.json`
-- `vocabulary/ru/a0_a1/objects.json`
-- `vocabulary/ru/a0_a1/places_transport.json`
-- `vocabulary/ru/a0_a1/prepositions.json`
-- `vocabulary/ru/a0_a1/pronouns.json`
-- `vocabulary/ru/a0_a1/school.json`
-- `vocabulary/ru/a0_a1/shapes_materials.json`
-- `vocabulary/ru/a0_a1/sports_hobbies.json`
-- `vocabulary/ru/a0_a1/technology.json`
-- `vocabulary/ru/a0_a1/time.json`
-- `vocabulary/ru/a0_a1/verbs.json`
-- `vocabulary/ru/a0_a1/weather.json`
+- `vocabulary/ru/a1/adjectives.json`
+- `vocabulary/ru/a1/adverbs_connectors.json`
+- `vocabulary/ru/a1/animals.json`
+- `vocabulary/ru/a1/auxiliary_verbs.json`
+- `vocabulary/ru/a1/body_health.json`
+- `vocabulary/ru/a1/classroom_phrases.json`
+- `vocabulary/ru/a1/clothes.json`
+- `vocabulary/ru/a1/colors.json`
+- `vocabulary/ru/a1/common_nouns.json`
+- `vocabulary/ru/a1/daily_verbs.json`
+- `vocabulary/ru/a1/directions.json`
+- `vocabulary/ru/a1/expressions.json`
+- `vocabulary/ru/a1/family.json`
+- `vocabulary/ru/a1/feelings.json`
+- `vocabulary/ru/a1/food_drink.json`
+- `vocabulary/ru/a1/general_adjectives.json`
+- `vocabulary/ru/a1/geography.json`
+- `vocabulary/ru/a1/house_furniture.json`
+- `vocabulary/ru/a1/jobs.json`
+- `vocabulary/ru/a1/measurement.json`
+- `vocabulary/ru/a1/money_shopping.json`
+- `vocabulary/ru/a1/nationalities.json`
+- `vocabulary/ru/a1/numbers.json`
+- `vocabulary/ru/a1/objects.json`
+- `vocabulary/ru/a1/places_transport.json`
+- `vocabulary/ru/a1/prepositions.json`
+- `vocabulary/ru/a1/pronouns.json`
+- `vocabulary/ru/a1/school.json`
+- `vocabulary/ru/a1/shapes_materials.json`
+- `vocabulary/ru/a1/sports_hobbies.json`
+- `vocabulary/ru/a1/technology.json`
+- `vocabulary/ru/a1/time.json`
+- `vocabulary/ru/a1/verbs.json`
+- `vocabulary/ru/a1/weather.json`
 - `vocabulary/ru/a2/abstract_nouns.json`
 - `vocabulary/ru/a2/adverbs_connectors.json`
 - `vocabulary/ru/a2/animals.json`
@@ -1543,24 +1543,24 @@ There are **14 language directories** present under `vocabulary/` (`ba`, `br`, `
 <details>
 <summary>Click to expand theme files list (19 files)</summary>
 
-- `vocabulary/tt/a0_a1/adverbs_connectors.json`
-- `vocabulary/tt/a0_a1/animals.json`
-- `vocabulary/tt/a0_a1/body_health.json`
-- `vocabulary/tt/a0_a1/clothes.json`
-- `vocabulary/tt/a0_a1/colors.json`
-- `vocabulary/tt/a0_a1/daily_verbs.json`
-- `vocabulary/tt/a0_a1/expressions.json`
-- `vocabulary/tt/a0_a1/family.json`
-- `vocabulary/tt/a0_a1/food_drink.json`
-- `vocabulary/tt/a0_a1/general_adjectives.json`
-- `vocabulary/tt/a0_a1/house_furniture.json`
-- `vocabulary/tt/a0_a1/jobs.json`
-- `vocabulary/tt/a0_a1/nationalities.json`
-- `vocabulary/tt/a0_a1/numbers.json`
-- `vocabulary/tt/a0_a1/places_transport.json`
-- `vocabulary/tt/a0_a1/school.json`
-- `vocabulary/tt/a0_a1/time.json`
-- `vocabulary/tt/a0_a1/weather.json`
+- `vocabulary/tt/a1/adverbs_connectors.json`
+- `vocabulary/tt/a1/animals.json`
+- `vocabulary/tt/a1/body_health.json`
+- `vocabulary/tt/a1/clothes.json`
+- `vocabulary/tt/a1/colors.json`
+- `vocabulary/tt/a1/daily_verbs.json`
+- `vocabulary/tt/a1/expressions.json`
+- `vocabulary/tt/a1/family.json`
+- `vocabulary/tt/a1/food_drink.json`
+- `vocabulary/tt/a1/general_adjectives.json`
+- `vocabulary/tt/a1/house_furniture.json`
+- `vocabulary/tt/a1/jobs.json`
+- `vocabulary/tt/a1/nationalities.json`
+- `vocabulary/tt/a1/numbers.json`
+- `vocabulary/tt/a1/places_transport.json`
+- `vocabulary/tt/a1/school.json`
+- `vocabulary/tt/a1/time.json`
+- `vocabulary/tt/a1/weather.json`
 - `vocabulary/tt/a2/places_transport.json`
 
 </details>
@@ -1750,21 +1750,21 @@ Below is the summary of all **14 language codes** found and their respective tot
 
 | ISO 639-1 Code | Language Name | Total Word Count | CEFR Level Coverage |
 | --- | --- | --- | --- |
-| `ba` | Bashkir | 393 | A0_A1, A2 |
-| `br` | Breton | 414 | A0_A1, A2 |
-| `cv` | Chuvash | 445 | A0_A1 |
-| `de` | German | 510 | A0_A1, A2 |
-| `el` | Greek | 1,023 | A0_A1, A2, B1, B2, C1, C2 |
-| `en` | English | 11,898 | A0_A1, A2, B1, B2, C1, C2 |
-| `es` | Spanish | 498 | A0_A1, A2 |
-| `fr` | French | 1,837 | A0_A1, A2, B1, B2, C1, C2 |
-| `hy` | Armenian | 407 | A0_A1, A2 |
-| `it` | Italian | 2,235 | A0_A1, A2, B1, B2, C1, C2 |
-| `ka` | Georgian | 403 | A0_A1, A2 |
-| `pt` | Portuguese | 492 | A0_A1, A2 |
-| `ru` | Russian | 1,677 | A0_A1, A2, B1, B2, C1, C2 |
-| `tt` | Tatar | 393 | A0_A1, A2 |
-| **Total** | **14 Languages** | **22,625** | **A0-C2 Datasets** |
+| `ba` | Bashkir | 393 | A1, A2 |
+| `br` | Breton | 414 | A1, A2 |
+| `cv` | Chuvash | 445 | A1 |
+| `de` | German | 510 | A1, A2 |
+| `el` | Greek | 1,023 | A1, A2, B1, B2, C1, C2 |
+| `en` | English | 11,898 | A1, A2, B1, B2, C1, C2 |
+| `es` | Spanish | 498 | A1, A2 |
+| `fr` | French | 1,837 | A1, A2, B1, B2, C1, C2 |
+| `hy` | Armenian | 407 | A1, A2 |
+| `it` | Italian | 2,235 | A1, A2, B1, B2, C1, C2 |
+| `ka` | Georgian | 403 | A1, A2 |
+| `pt` | Portuguese | 492 | A1, A2 |
+| `ru` | Russian | 1,677 | A1, A2, B1, B2, C1, C2 |
+| `tt` | Tatar | 393 | A1, A2 |
+| **Total** | **14 Languages** | **22,625** | **A1-C2 Datasets** |
 
 ## Implication Summary for Dictionary UI Developers
 

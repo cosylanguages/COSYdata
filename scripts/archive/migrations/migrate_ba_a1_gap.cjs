@@ -3,7 +3,7 @@ const path = require('path');
 const vm = require('vm');
 
 const rootDir = path.resolve(__dirname, '..');
-const cosyDataBaDir = path.join(rootDir, 'vocabulary/ba/a0_a1');
+const cosyDataBaDir = path.join(rootDir, 'vocabulary/ba/a1');
 const sourceJsDir = '/tmp/COSYlanguages/vocabulary/ba/A1';
 
 function cyrillicToAsciiSlug(text) {
@@ -123,7 +123,7 @@ const verbOverrides = {
 const existingWords = new Set();
 const existingIds = new Set();
 
-// Clean up previous run files in vocabulary/ba/a0_a1/
+// Clean up previous run files in vocabulary/ba/a1/
 for (const file of fs.readdirSync(cosyDataBaDir)) {
   if (file.endsWith('.json') && file !== 'index.json') {
     const filePath = path.join(cosyDataBaDir, file);

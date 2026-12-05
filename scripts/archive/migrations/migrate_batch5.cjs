@@ -21,7 +21,7 @@ function formatIpa(transcription) {
 }
 
 const clDir = '/tmp/COSYlanguages/vocabulary/it/A1';
-const cdDir = path.join(__dirname, '../vocabulary/it/a0_a1');
+const cdDir = path.join(__dirname, '../vocabulary/it/a1');
 
 // Index ALL IDs and words across ALL COSYdata files in ALL levels
 const allDataIds = new Map();
@@ -78,7 +78,7 @@ sources.forEach(src => {
     let existing = allDataIds.get(id) || allDataWords.get(wordKey);
 
     if (existing) {
-      if (existing.file.includes('a0_a1')) {
+      if (existing.file.includes('a1')) {
         skippedDuplicates++;
         return;
       }
@@ -156,4 +156,4 @@ sources.forEach(src => {
   });
 });
 
-console.log(`Batch 5 Complete: Added ${addedNew} new entries, updated ${updatedLevels} levels in higher files, skipped ${skippedDuplicates} existing A0/A1 duplicates.`);
+console.log(`Batch 5 Complete: Added ${addedNew} new entries, updated ${updatedLevels} levels in higher files, skipped ${skippedDuplicates} existing A1/A1 duplicates.`);

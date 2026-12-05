@@ -41,13 +41,13 @@ Total Mismatches Recorded: 312
 | work | `en:work:noun` | A2 | B2 | 25. Common Verbs |
 | think | `en:think:adjective` | A2 | C1 | 25. Common Verbs |
 | use | `en:use:noun` | A2 | B2 | 25. Common Verbs |
-| I agree | `en:i-agree:phrase` | B1 | A0 | 1. Opinions, Agreeing & Disagreeing |
-| I disagree | `en:i-disagree:phrase` | B1 | A0 | 1. Opinions, Agreeing & Disagreeing |
+| I agree | `en:i-agree:phrase` | B1 | A1 | 1. Opinions, Agreeing & Disagreeing |
+| I disagree | `en:i-disagree:phrase` | B1 | A1 | 1. Opinions, Agreeing & Disagreeing |
 | argue | `en:argue:verb` | B1 | A1 | 1. Opinions, Agreeing & Disagreeing |
 | persuade | `en:persuade:adjective` | B1 | C2 | 1. Opinions, Agreeing & Disagreeing |
 | agree with | `en:agree-with:phrase` | B1 | A1 | 1. Opinions, Agreeing & Disagreeing |
 | disagree with | `en:disagree-with:phrase` | B1 | A1 | 1. Opinions, Agreeing & Disagreeing |
-| mood | `en:mood:adjective` | B1 | A0 | 2. Abstract Feelings, Mental States & Personality |
+| mood | `en:mood:adjective` | B1 | A1 | 2. Abstract Feelings, Mental States & Personality |
 | relaxed | `en:relaxed:adjective` | B1 | A1 | 2. Abstract Feelings, Mental States & Personality |
 | argue | `en:argue:verb` | B1 | A1 | 3. Relationships & Social Life |
 | apologize | `en:apologize:verb` | B1 | A1 | 3. Relationships & Social Life |
@@ -67,11 +67,11 @@ Total Mismatches Recorded: 312
 | cloud | `en:cloud:noun` | B1 | A1 | 8. Technology & the Internet |
 | customs | `en:custom:noun` | B1 | A1 | 9. Travel & Tourism |
 | law | `en:law:noun` | B1 | A1 | 11. Crime & Law |
-| lawyer | `en:lawyer:noun` | B1 | A0 | 11. Crime & Law |
+| lawyer | `en:lawyer:noun` | B1 | A1 | 11. Crime & Law |
 | sentence | `en:sentence:noun` | B1 | A1 | 11. Crime & Law |
 | fine | `en:fine:phrase` | B1 | A1 | 11. Crime & Law |
 | police | `en:police:noun` | B1 | A1 | 11. Crime & Law |
-| police officer | `en:police-officer:noun` | B1 | A0 | 11. Crime & Law |
+| police officer | `en:police-officer:noun` | B1 | A1 | 11. Crime & Law |
 | bill | `en:bill:noun` | B1 | A1 | 12. Money & Economy |
 | market | `en:market:noun` | B1 | A1 | 12. Money & Economy |
 | culture | `en:culture:noun` | B1 | A1 | 13. Society & Culture |
@@ -108,7 +108,7 @@ Total Mismatches Recorded: 312
 | criticize | `en:criticize:adjective` | B1 | C2 | 22. Verbs of Opinion, Communication & Cognition |
 | praise | `en:praise:adjective` | B1 | C2 | 22. Verbs of Opinion, Communication & Cognition |
 | apologize | `en:apologize:verb` | B1 | A1 | 22. Verbs of Opinion, Communication & Cognition |
-| promise | `en:promise:verb` | B1 | A0 | 22. Verbs of Opinion, Communication & Cognition |
+| promise | `en:promise:verb` | B1 | A1 | 22. Verbs of Opinion, Communication & Cognition |
 | agree | `en:agree:verb` | B1 | A1 | 22. Verbs of Opinion, Communication & Cognition |
 | disagree | `en:disagree:verb` | B1 | A1 | 22. Verbs of Opinion, Communication & Cognition |
 | avoid | `en:avoid:adjective` | B1 | C2 | 23. Verbs — General & Phrasal (B1 Level) |

@@ -4,7 +4,7 @@ const path = require('path');
 // Raw source text from user prompt
 const sourceDocs = {
   A2: `
-## PART 1 — GENERAL PROFESSIONAL CORE (A0–A2)
+## PART 1 — GENERAL PROFESSIONAL CORE (A1–A2)
 
 ### 1. Numbers & Quantities
 one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, twenty, thirty,

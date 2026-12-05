@@ -21,7 +21,7 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 Missing themes are measured against the English theme set at the same level: they show what English covers there and this language does not. They are a warning about breadth, not a rule that every language must teach every theme at every level.
 
-| Language | A0 | A1 | A2 | B1 | B2 | C1 | C2 | Total | In-scope deficit |
+| Language | A1 | A1 | A2 | B1 | B2 | C1 | C2 | Total | In-scope deficit |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `ba` | **32** ! | **498** ! | **17** ! | - (0) | - (127) | - (0) | - (0) | 674 | 1953 |
 | `br` | **29** ! | **523** ! | **17** ! | - (0) | - (141) | - (3) | - (0) | 713 | 1931 |
@@ -63,51 +63,51 @@ Languages sorted by the number of entries missing inside their declared scope. S
 
 ### `ba`
 
-Declared scope: A0 → A1 → A2. In-scope entries: 547. Missing against floors: **1953**. Missing core themes: **74**.
+Declared scope: A1 → A1 → A2. In-scope entries: 547. Missing against floors: **1953**. Missing core themes: **74**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 32 | 400 | 368 | activities, animals, clothing, colors, descriptors, education, emotions, family, food, general, geography, grammar, health, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
+| A1 | 32 | 400 | 368 | activities, animals, clothing, colors, descriptors, education, emotions, family, food, general, geography, grammar, health, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
 | A1 | 498 | 900 | 402 | activities, general, leisure, measurement, nature, navigation, objects, personality, shapes, society, sports, technology, transport |
 | A2 | 17 | 1200 | 1183 | activities, animals, arts, colors, communication, crime, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, weather, work |
 
 ### `br`
 
-Declared scope: A0 → A1 → A2. In-scope entries: 569. Missing against floors: **1931**. Missing core themes: **77**.
+Declared scope: A1 → A1 → A2. In-scope entries: 569. Missing against floors: **1931**. Missing core themes: **77**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 29 | 400 | 371 | activities, animals, clothing, colors, communication, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
+| A1 | 29 | 400 | 371 | activities, animals, clothing, colors, communication, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
 | A1 | 523 | 900 | 377 | activities, leisure, measurement, nature, navigation, objects, personality, shapes, shopping, society, sports, technology, transport |
 | A2 | 17 | 1200 | 1183 | activities, animals, arts, colors, communication, crime, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, weather, work |
 
 ### `cv`
 
-Declared scope: A0 → A1 → A2. In-scope entries: 600. Missing against floors: **1900**. Missing core themes: **81**.
+Declared scope: A1 → A1 → A2. In-scope entries: 600. Missing against floors: **1900**. Missing core themes: **81**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 28 | 400 | 372 | actions, activities, animals, clothing, colors, communication, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
+| A1 | 28 | 400 | 372 | actions, activities, animals, clothing, colors, communication, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
 | A1 | 572 | 900 | 328 | activities, colors, leisure, measurement, nature, navigation, objects, personality, shapes, shopping, society, sports, technology, transport |
 | A2 | 0 | 1200 | 1200 | actions, activities, animals, arts, colors, communication, crime, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, travel, weather, work |
 
 ### `de`
 
-Declared scope: A0 → A1 → A2. In-scope entries: 1451. Missing against floors: **1049**. Missing core themes: **42**.
+Declared scope: A1 → A1 → A2. In-scope entries: 1451. Missing against floors: **1049**. Missing core themes: **42**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 105 | 400 | 295 | actions, activities, animals, clothing, descriptors, education, emotions, general, geography, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
+| A1 | 105 | 400 | 295 | actions, activities, animals, clothing, descriptors, education, emotions, general, geography, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
 | A1 | 732 | 900 | 168 | measurement, nature, navigation, personality, shapes, society, sports, transport |
 | A2 | 614 | 1200 | 586 | activities, colors, crime, grammar, numbers, objects, personality, philosophy, science, shapes |
 
 ### `el`
 
-Declared scope: A0 → A1 → A2 → B1 → B2. In-scope entries: 2350. Missing against floors: **3227**. Missing core themes: **52**.
+Declared scope: A1 → A1 → A2 → B1 → B2. In-scope entries: 2350. Missing against floors: **3227**. Missing core themes: **52**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 157 | 400 | 243 | activities, clothing, descriptors, general, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, weather |
+| A1 | 157 | 400 | 243 | activities, clothing, descriptors, general, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, weather |
 | A1 | 977 | 900 | 0 | activities, navigation, personality, sports, transport |
 | A2 | 733 | 1200 | 467 | numbers |
 | B1 | 265 | 1500 | 1235 | activities, animals, business, crime, descriptors, internet, leisure, measurement, navigation, objects, personality, philosophy, religion, shapes, shopping, time, transport, weather |
@@ -115,11 +115,11 @@ Declared scope: A0 → A1 → A2 → B1 → B2. In-scope entries: 2350. Missing 
 
 ### `en`
 
-Declared scope: A0 → A1 → A2 → B1 → B2 → C1. In-scope entries: 12443. Missing against floors: **0**. Missing core themes: **0**.
+Declared scope: A1 → A1 → A2 → B1 → B2 → C1. In-scope entries: 12443. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 475 | 400 | 0 | — |
+| A1 | 475 | 400 | 0 | — |
 | A1 | 1280 | 900 | 0 | — |
 | A2 | 3157 | 1200 | 0 | — |
 | B1 | 3101 | 1500 | 0 | — |
@@ -128,21 +128,21 @@ Declared scope: A0 → A1 → A2 → B1 → B2 → C1. In-scope entries: 12443. 
 
 ### `es`
 
-Declared scope: A0 → A1 → A2. In-scope entries: 1216. Missing against floors: **1284**. Missing core themes: **52**.
+Declared scope: A1 → A1 → A2. In-scope entries: 1216. Missing against floors: **1284**. Missing core themes: **52**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 35 | 400 | 365 | actions, activities, animals, clothing, colors, descriptors, education, emotions, general, geography, grammar, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
+| A1 | 35 | 400 | 365 | actions, activities, animals, clothing, colors, descriptors, education, emotions, general, geography, grammar, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
 | A1 | 634 | 900 | 266 | activities, colors, leisure, measurement, nature, navigation, objects, personality, shapes, shopping, society, sports, technology, transport |
 | A2 | 547 | 1200 | 653 | activities, arts, colors, crime, geography, measurement, numbers, personality, philosophy, science, shapes, sports |
 
 ### `fr`
 
-Declared scope: A0 → A1 → A2 → B1 → B2 → C1. In-scope entries: 4026. Missing against floors: **3134**. Missing core themes: **53**.
+Declared scope: A1 → A1 → A2 → B1 → B2 → C1. In-scope entries: 4026. Missing against floors: **3134**. Missing core themes: **53**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 1060 | 400 | 0 | activities, media, nature, sports |
+| A1 | 1060 | 400 | 0 | activities, media, nature, sports |
 | A1 | 654 | 900 | 246 | colors, measurement, personality, sports, transport |
 | A2 | 996 | 1200 | 204 | activities, animals, arts, colors, education, geography, measurement, money, personality, philosophy, shapes, transport |
 | B1 | 665 | 1500 | 835 | activities, crime, internet, leisure, measurement, nature, navigation, religion, shapes, shopping, weather |
@@ -151,21 +151,21 @@ Declared scope: A0 → A1 → A2 → B1 → B2 → C1. In-scope entries: 4026. M
 
 ### `hy`
 
-Declared scope: A0 → A1 → A2. In-scope entries: 546. Missing against floors: **1954**. Missing core themes: **79**.
+Declared scope: A1 → A1 → A2. In-scope entries: 546. Missing against floors: **1954**. Missing core themes: **79**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 29 | 400 | 371 | activities, animals, clothing, colors, communication, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
+| A1 | 29 | 400 | 371 | activities, animals, clothing, colors, communication, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
 | A1 | 500 | 900 | 400 | activities, colors, general, leisure, measurement, nature, navigation, objects, personality, shapes, shopping, society, sports, technology, transport |
 | A2 | 17 | 1200 | 1183 | activities, animals, arts, colors, communication, crime, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, weather, work |
 
 ### `it`
 
-Declared scope: A0 → A1 → A2 → B1 → B2. In-scope entries: 3659. Missing against floors: **1947**. Missing core themes: **63**.
+Declared scope: A1 → A1 → A2 → B1 → B2. In-scope entries: 3659. Missing against floors: **1947**. Missing core themes: **63**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 275 | 400 | 125 | activities, clothing, descriptors, emotions, health, leisure, measurement, media, nature, shapes, shopping, sports, technology, weather |
+| A1 | 275 | 400 | 125 | activities, clothing, descriptors, emotions, health, leisure, measurement, media, nature, shapes, shopping, sports, technology, weather |
 | A1 | 1006 | 900 | 0 | nature, society, sports, transport |
 | A2 | 1070 | 1200 | 130 | animals, colors, crime, money, navigation, objects, philosophy, science, shapes, society, transport |
 | B1 | 955 | 1500 | 545 | activities, animals, arts, crime, food, internet, law, leisure, measurement, money, navigation, objects, philosophy, religion, shapes, shopping, transport, travel, weather |
@@ -173,31 +173,31 @@ Declared scope: A0 → A1 → A2 → B1 → B2. In-scope entries: 3659. Missing 
 
 ### `ka`
 
-Declared scope: A0 → A1 → A2. In-scope entries: 558. Missing against floors: **1942**. Missing core themes: **80**.
+Declared scope: A1 → A1 → A2. In-scope entries: 558. Missing against floors: **1942**. Missing core themes: **80**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 28 | 400 | 372 | actions, activities, animals, clothing, colors, communication, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
+| A1 | 28 | 400 | 372 | actions, activities, animals, clothing, colors, communication, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
 | A1 | 513 | 900 | 387 | activities, colors, general, leisure, measurement, nature, navigation, objects, personality, shapes, shopping, society, sports, technology, transport |
 | A2 | 17 | 1200 | 1183 | activities, animals, arts, colors, communication, crime, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, weather, work |
 
 ### `pt`
 
-Declared scope: A0 → A1 → A2. In-scope entries: 1211. Missing against floors: **1289**. Missing core themes: **53**.
+Declared scope: A1 → A1 → A2. In-scope entries: 1211. Missing against floors: **1289**. Missing core themes: **53**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 36 | 400 | 364 | actions, activities, animals, clothing, colors, descriptors, education, emotions, general, geography, grammar, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
+| A1 | 36 | 400 | 364 | actions, activities, animals, clothing, colors, descriptors, education, emotions, general, geography, grammar, health, housing, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
 | A1 | 629 | 900 | 271 | activities, colors, leisure, measurement, nature, navigation, objects, personality, shapes, shopping, society, sports, technology, transport |
 | A2 | 546 | 1200 | 654 | activities, colors, crime, general, geography, measurement, media, numbers, personality, philosophy, science, shapes, sports |
 
 ### `ru`
 
-Declared scope: A0 → A1 → A2 → B1 → B2 → C1. In-scope entries: 3317. Missing against floors: **3413**. Missing core themes: **89**.
+Declared scope: A1 → A1 → A2 → B1 → B2 → C1. In-scope entries: 3317. Missing against floors: **3413**. Missing core themes: **89**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 215 | 400 | 185 | activities, animals, clothing, emotions, general, geography, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, weather, work |
+| A1 | 215 | 400 | 185 | activities, animals, clothing, emotions, general, geography, leisure, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, weather, work |
 | A1 | 688 | 900 | 212 | colors, measurement, objects, personality, shapes, sports, transport |
 | A2 | 1430 | 1200 | 0 | animals, colors, crime, education, media, money, numbers, personality, science, shapes, sports, transport |
 | B1 | 411 | 1500 | 1089 | activities, animals, body, crime, descriptors, geography, internet, law, leisure, measurement, navigation, objects, personality, politics, religion, shapes, shopping, transport, travel, weather |
@@ -206,11 +206,11 @@ Declared scope: A0 → A1 → A2 → B1 → B2 → C1. In-scope entries: 3317. M
 
 ### `tt`
 
-Declared scope: A0 → A1 → A2. In-scope entries: 543. Missing against floors: **1957**. Missing core themes: **76**.
+Declared scope: A1 → A1 → A2. In-scope entries: 543. Missing against floors: **1957**. Missing core themes: **76**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A0 | 31 | 400 | 369 | activities, animals, clothing, colors, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
+| A1 | 31 | 400 | 369 | activities, animals, clothing, colors, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, measurement, media, nature, navigation, objects, shapes, shopping, sports, technology, travel, weather, work |
 | A1 | 495 | 900 | 405 | activities, general, leisure, measurement, nature, navigation, objects, personality, shapes, society, sports, technology, transport, travel |
 | A2 | 17 | 1200 | 1183 | activities, animals, arts, colors, communication, crime, descriptors, education, emotions, family, food, general, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, travel, weather, work |
 

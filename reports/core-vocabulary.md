@@ -8,33 +8,33 @@ The slot list holds 84 beginner meanings. A slot counts as covered when any acce
 
 | Language | Entries | Missing slots |
 | --- | ---: | --- |
-| `de` | 1876 | none |
+| `de` | 1901 | none |
 | `el` | 2586 | none |
-| `en` | 13531 | none |
-| `es` | 1617 | none |
-| `fr` | 4157 | none |
-| `it` | 3955 | none |
-| `pt` | 1574 | none |
+| `en` | 13798 | none |
+| `es` | 1652 | none |
+| `fr` | 4177 | none |
+| `it` | 3957 | none |
+| `pt` | 1608 | none |
 | `ru` | 3446 | none |
 | `ka` | 931 | none |
-| `hy` | 917 | none |
+| `hy` | 921 | none |
 
 ## Level at which each slot is first covered
 
 A beginner meaning whose first entry sits at B1 or above is present but misplaced: a learner cannot reach it at the level where the word is needed.
 
-| Language | A0 | A1 | A2 | B1 | B2 | C1 | C2 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `de` | 7 | 76 | 1 | 0 | 0 | 0 | 0 |
-| `el` | 39 | 44 | 1 | 0 | 0 | 0 | 0 |
-| `en` | 61 | 23 | 0 | 0 | 0 | 0 | 0 |
-| `es` | 7 | 74 | 3 | 0 | 0 | 0 | 0 |
-| `fr` | 80 | 4 | 0 | 0 | 0 | 0 | 0 |
-| `it` | 36 | 47 | 1 | 0 | 0 | 0 | 0 |
-| `pt` | 7 | 73 | 4 | 0 | 0 | 0 | 0 |
-| `ru` | 60 | 24 | 0 | 0 | 0 | 0 | 0 |
-| `ka` | 0 | 84 | 0 | 0 | 0 | 0 | 0 |
-| `hy` | 0 | 84 | 0 | 0 | 0 | 0 | 0 |
+| Language | A1 | A2 | B1 | B2 | C1 | C2 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `de` | 83 | 1 | 0 | 0 | 0 | 0 |
+| `el` | 83 | 1 | 0 | 0 | 0 | 0 |
+| `en` | 84 | 0 | 0 | 0 | 0 | 0 |
+| `es` | 81 | 3 | 0 | 0 | 0 | 0 |
+| `fr` | 84 | 0 | 0 | 0 | 0 | 0 |
+| `it` | 83 | 1 | 0 | 0 | 0 | 0 |
+| `pt` | 80 | 4 | 0 | 0 | 0 | 0 |
+| `ru` | 84 | 0 | 0 | 0 | 0 | 0 |
+| `ka` | 84 | 0 | 0 | 0 | 0 | 0 |
+| `hy` | 84 | 0 | 0 | 0 | 0 | 0 |
 
 ## Slots covered only at B1 or above
 

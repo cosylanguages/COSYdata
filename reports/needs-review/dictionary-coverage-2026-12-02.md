@@ -6,11 +6,11 @@ Counts come from `npm run audit:coverage` (`reports/dictionary-coverage.md` / `.
 
 Declared scope used for the review:
 
-- `en`, `fr`, `ru`: A0 → C1 (C2 is extra)
-- `it`, `el`: A0 → B2 (C1/C2 are extra)
-- `ba`, `br`, `cv`, `de`, `es`, `hy`, `ka`, `pt`, `tt`: A0 → A2
+- `en`, `fr`, `ru`: A1 → C1 (C2 is extra)
+- `it`, `el`: A1 → B2 (C1/C2 are extra)
+- `ba`, `br`, `cv`, `de`, `es`, `hy`, `ka`, `pt`, `tt`: A1 → A2
 
-The floors in the audit (A0 400, A1 900, A2 1200, B1 1500, B2 1500, C1 1000) are
+The floors in the audit (A1 400, A1 900, A2 1200, B1 1500, B2 1500, C1 1000) are
 minimum editorial targets, not official CEFR word counts.
 
 ## What is still missing
@@ -65,8 +65,8 @@ the declared floors but rose from 27 to 71 entries.
 | `fr` | 951 | 602 | 403 | 191 |
 | `ru` | 1425 | 411 | 383 | 190 |
 
-French A0 is also overloaded: 1,061 A0 versus 653 A1, while the repository's own
-parity target is 474 A0 / 1,195 A1. This looks like mass A0 labelling rather than
+French A1 is also overloaded: 1,061 A1 versus 653 A1, while the repository's own
+parity target is 474 A1 / 1,195 A1. This looks like mass A1 labelling rather than
 a learning progression. The audit does not reclassify those entries automatically
 because each move needs level evidence; the parity report is the starting point.
 
@@ -162,7 +162,7 @@ languages. The Latin-script ones are a separate, softer case (see below).
 | Language | Entries | What was wrong | What was done |
 | --- | ---: | --- | --- |
 | `el` | 112 | numerals stored the Greek spelling, e.g. `δύο` → `/δύο/` | real IPA written: `δύο` `/ˈðio/`, `χίλια` `/ˈçi.ʎa/`, `εκατό` `/e.kaˈto/` |
-| `el` | 40 | A0/A1 housing and function words had no IPA at all | filled, e.g. `διαμέρισμα` `/ði.ˈa.me.ɾi.zma/`, `ντουζιέρα` `/du.ˈzʝe.ɾa/` |
+| `el` | 40 | A1/A1 housing and function words had no IPA at all | filled, e.g. `διαμέρισμα` `/ði.ˈa.me.ɾi.zma/`, `ντουζιέρα` `/du.ˈzʝe.ɾa/` |
 | `de` | 112 | 30 numerals stored the spelling (`fünf` → `/fünf/`), 82 had no IPA | filled from German Wiktionary (see sources below) |
 | `ka` | 112 | numerals stored the Georgian spelling (`ნული` → `/ნული/`) | field emptied; no Georgian source was available here (see below) |
 
@@ -265,7 +265,7 @@ also carry wrong symbols (`/pʁaxadʲitʲ/` uses the French uvular `ʁ`).
 
 - `reports/quality.json`: 5,604 → 5,564 findings, all of them now `missing-transcription`
   (the copy rule reports 0).
-- `node scripts/audit-a0-a1.cjs`, check `9_transcription_empty_or_spelling`: German
+- `node scripts/audit-a1.cjs`, check `9_transcription_empty_or_spelling`: German
   414 → 302, Greek 122 → 10, no language got worse.
 - Spanish stress pass: 136 values rewritten, `npm run validate` green, quality findings
   unchanged (the rule only counts empty transcriptions).
@@ -335,14 +335,14 @@ languages. This round added 79 entries and repaired one theming defect.
 | French clitics | 214 filled | a clitic layer (`le`, `la`, `les`, `du`, `au`, `aux`, `se`, `ne`, `que`, `qui`, and the elided `l'`, `d'`, `s'`, `n'`, `j'`, `qu'`) was added to the composer, which now splits and rejoins elided forms with the corpus liaison mark: `l'éponge` `/l‿e.pɔ̃ʒ/`, `en effet` `/ɑ̃.n‿e.fɛ/`. 214 of the 343 empty French phrases were rebuilt; 331 remained and needed content words with no entry at all — `épée`, `larme`, `flou`, `voile`, `désarroi`, `fumer`, `calumet`, `cognée`, `manche`, `puces` |
 | French content words (4th pass) | +115 entries, 115 phrases composed | the blocked list was cleared by adding the missing lemmas instead of guessing them: 54 A2/B1/B2 nouns and 27 verbs and 2 adjectives, including everyday words the corpus lacked (`coup`, `fil`, `besoin`, `décision`, `début`, `faim`, `doigt`, `bruit`, `risque`), idiomatic material (`épée`, `larme`, `manche`, `flou`, `voile`, `désarroi`, `cognée`, `calumet`), home and work vocabulary (`pompe`, `câblage`, `isolation`, `thermique`, `panne`, `location`, `sécurité`) and action verbs (`poser`, `mordre`, `séparer`, `tailler`, `reprendre`, `valoir`, `traverser`, `écraser`, `entretenir`, `subir`, `troquer`). The phrase composer gained a plural rule (silent `-s`, so `coups` uses `coup` `/ku/`) plus an irregular map (`yeux` `/jø/`), which rebuilt 115 of the 331 blocked phrases. 24 entries carry real `derivatives` families (`moule` → `mouler`, `moulage`, `moulé`; `usure` → `user`, `usé`, `usager`), and 8 rare words moved to C1 (`cognée`, `calumet`, `proue`, `désarroi`, `dragée`, `péniche`, `retordre`, `trac`). 216 phrases remained empty |
 | French content words (5th pass) | +50 entries, 44 phrases composed | a second batch of everyday nouns and verbs that were missing (`succès`, `vertu`, `sein`, `échange`, `permis`, `plainte`, `mécanique`, `milieu`, `quart`, `bouchon`, `virage`, `parti`, `torchon`, `faïence`, `coude`, `colle`, `rouage`, `assaut`, `pèlerin`, `cognition`, `neutralité`) and the reflexive verbs listed with their pronoun (`s'habituer`, `s'intéresser`, `s'étonner`, `s'adapter`, `s'incliner`, `s'attirer`, `s'accorder`, `s'attribuer`). 15 entries gained derivative families. The composer now accepts a verified IPA that equals the spelling when the entry is flagged `status: needs_review`, which released `fil` `/fil/`. 172 phrases remain empty |
-| Greek duplicate definitions and examples | 9 rewritten | the A0–A1 audit showed two pairs sharing one definition (`άσπρος`/`λευκός`, `δυνατός`/`πιθανός`) and four example sentences reused across two entries (`ακούω`/`μουσική`, `παίζω`/`πάρκο`, `πλένω`/`χέρι`, `νόστιμος`/`φαγητό`). Each definition now describes its own word, each example belongs to one entry. Greek audit lines 5 and 6 are now 0/0 |
+| Greek duplicate definitions and examples | 9 rewritten | the A1 audit showed two pairs sharing one definition (`άσπρος`/`λευκός`, `δυνατός`/`πιθανός`) and four example sentences reused across two entries (`ακούω`/`μουσική`, `παίζω`/`πάρκο`, `πλένω`/`χέρι`, `νόστιμος`/`φαγητό`). Each definition now describes its own word, each example belongs to one entry. Greek audit lines 5 and 6 are now 0/0 |
 | Greek A2 breadth (2nd pass) | +57 entries | 40 everyday words that were absent from the whole Greek corpus, then 17 more: body (`νύχι`, `συκώτι`, `νεφρό`, `λαρύγγι`), home (`πετσέτα`, `καθρέφτης`, `σεντόνι`, `μαξιλάρι`, `πλυντήριο`, `ρεύμα`, `ίντερνετ`, `ταράτσα`), tools and trades (`μάστορας`, `εργαλείο`, `κατσαβίδι`, `σφυρί`, `καρφί`, `βίδα`), shops (`παντοπωλείο`, `χασάπικο`, `μανάβικο`, `περίπτερο`), school (`γόμα`, `δίπλωμα`, `εξάμηνο`, `διάλεξη`), clothes (`κάλτσα`, `γραβάτα`), feelings (`μίσος`, `ντροπή`, `ζηλεύω`, `ντρέπομαι`, `βαριέμαι`, `ανησυχώ`, `εκπλήσσομαι`, `ζηλιάρης`), discourse adverbs (`μόλις`, `επομένως`, `βέβαια`, `τουλάχιστον`, `σχεδόν`, `αμέσως`, `παντού`, `πουθενά`), paperwork (`δήλωση`, `βεβαίωση`), life events (`χωρισμός`, `κηδεία`, `βάφτιση`, `γαμήλιος`), health (`εγχείρηση`), travel (`στάση`, `συνοριακός`). Each carries a Greek definition and example containing the headword, IPA with stress, gender/article/plural for nouns |
 | Iberian numbers | 80 filled, 138 phrases composed | `es` 43 and `pt` 37 number entries gained IPA (cardinals to `cien`/`cem`, ordinals `primero`…`noveno`), then 66 Spanish and 72 Portuguese compound numerals were recomposed (`treinta y uno` `/ˈtɾejnta i ˈuno/`, `vinte e um` `/ˈvĩt(ɨ) i ˈũ/`) |
 | French/Breton clones | 28 filled, 204 cleared | 28 French phrases composed from verified words; 127 French and 77 Breton phrase-clone transcriptions removed and recorded in the baseline, because their components (clitics `la`, `se`, `du`, `au`, `l'`) have no IPA yet |
 | Georgian | 1 filled | `ka:germania` was the last `/.../` in the corpus |
-| English core IPA | 145 filled | every A0–A2 English single-word entry without a transcription: all cardinals and ordinals through `hundred`/`thousand`, the `-ty` compounds (`twenty-one`…`ninety-nine`), and basic nouns/verbs `bed`, `desk`, `pen`, `red`, `help`, `test`, `belt`, `best`, `hen`, `left`, `lend`, `let`, `send`, `spend`, `west`, `wet`, `bend`, `bet`, `nest`, `pet`, `rent`, `rest`, `tend`, `tent`, `vet` |
+| English core IPA | 145 filled | every A1–A2 English single-word entry without a transcription: all cardinals and ordinals through `hundred`/`thousand`, the `-ty` compounds (`twenty-one`…`ninety-nine`), and basic nouns/verbs `bed`, `desk`, `pen`, `red`, `help`, `test`, `belt`, `best`, `hen`, `left`, `lend`, `let`, `send`, `spend`, `west`, `wet`, `bend`, `bet`, `nest`, `pet`, `rent`, `rest`, `tend`, `tent`, `vet` |
 | English fake IPA | 1,096 removed; 34 flagged | 733 recomposed word by word from verified components (with a plural/possessive rule: `one's` `/wʌnz/`, `words` `/wɜːdz/`), 11 written by hand (`philosopher`, `mug`, `tray`, `dog-eat-dog`, `catch-22`), 363 left empty and recorded in the baseline because their components are not in the corpus yet. 34 entries whose true IPA equals the id slug (`send` `/send/`, `help` `/help/`, `bed` `/bed/`) carry `status: needs_review`, because the slug-copy check cannot tell a correct monosyllabic transcription from a fabricated one |
-| Italian IPA | 71 filled | every single-word Italian entry that had an empty transcription: the A0–A1 function words `il`, `i`, `le`, `un`, `in`, `a`, `tu`, `ne`, `e`, `o`, `sì`, `se`, the contracted prepositions `all'`, `dell'`, `nell'`, `sull'`, `dal`, `dall'`, the `-tré` numerals (`ventitré`…`novantatré`), A1–A2 words (`microonde`, `tappetino`, `frullatore`, `ristrutturare`, `cavarsela`) and C2 vocabulary (`reificazione`, `ubiquo`, `tautologico`, `quiasmo`) |
+| Italian IPA | 71 filled | every single-word Italian entry that had an empty transcription: the A1 function words `il`, `i`, `le`, `un`, `in`, `a`, `tu`, `ne`, `e`, `o`, `sì`, `se`, the contracted prepositions `all'`, `dell'`, `nell'`, `sull'`, `dal`, `dall'`, the `-tré` numerals (`ventitré`…`novantatré`), A1–A2 words (`microonde`, `tappetino`, `frullatore`, `ristrutturare`, `cavarsela`) and C2 vocabulary (`reificazione`, `ubiquo`, `tautologico`, `quiasmo`) |
 | Spanish definitions | 50 repaired | every entry whose definition read `Objeto o concepto: X.` now has a real Spanish definition, and 29 of them also gained IPA |
 | Spanish A1 | +38 → 630 | 8 food, 8 animals, 5 family, 5 clothing, 4 body parts, 3 weather, 3 emotions, 2 time (`mes`, `año`); `año` and `mes` were missing from every Spanish level |
 | Portuguese A1 | +37 → 625 | the same set in European Portuguese (`sumo`, `bolacha`, `meias`, `luvas`, `bebé`), with EP pronunciation (`coração` `/kuɾɐˈsɐ̃w/`, `cerveja` `/sɨɾˈvɐjʒɐ/`) |
@@ -355,7 +355,7 @@ Two findings from the work itself:
   `entre/entre`, `desde/desde`, `hasta/até`, `durante/durante` — was absent from every
   level of both languages, which is why `grammar` showed 0 at A2 while English held
   121 there. Both are now filled at A2. Greek, by contrast, already had its
-  prepositions at A0/A1.
+  prepositions at A1/A1.
 - **Greek homograph on the way in**: `μέτρο` (the unit) and `μετρό` (the underground)
   transliterate to the same slug. The unit takes the id `el:metro-monada:noun` with
   `sense: measurement`, following the repository's `it:conoscenza-sapere:noun`
@@ -375,10 +375,10 @@ lingua italiana inventory) or accepting 1,066 as the practical ceiling.
 German is the opposite case: A1 now sits at 729 of 900, and the words added were core
 beginner items (`Tasse`, `Teller`, `Seife`, `Regenschirm`, `Sekunde`, `Wochenende`,
 `Suppe`, `Schokolade`, `Löwe`, `Angst`, `spazieren`, `wandern`), so each one earns its
-place. German A0 (105 entries) is not a comparable gap: its content is 57 function words,
+place. German A1 (105 entries) is not a comparable gap: its content is 57 function words,
 24 numerals, 12 time words and a handful of greetings, which is what a German pre-A1 layer
-actually is. The 400-entry A0 floor is derived from English and has no German equivalent
-(Goethe and telc start at A1), so German A0 should be excluded from the floor comparison
+actually is. The 400-entry A1 floor is derived from English and has no German equivalent
+(Goethe and telc start at A1), so German A1 should be excluded from the floor comparison
 rather than filled.
 
 Spanish carried a defect class that no gate catches: 50 entries had the placeholder
@@ -437,14 +437,14 @@ Where the floors stand after this round:
 | `ba` `br` `cv` `hy` `ka` `tt` | ~17 each | 500 | ~483 each |
 
 The six smaller languages cannot be closed without a named reference per language;
-that is stated in `docs/a0-a1-policy.md` and has not changed.
+that is stated in `docs/a1-policy.md` and has not changed.
 
 ## Recommended order of work
 
-1. Decide the A0/A1 labelling policy before adding more German A0. The A0 count rose from 40 to 103 with function words, but the substantive beginner vocabulary (rot, gut, Mann, Kind, Januar) sits at A1. French keeps the same material at A0 (1061) with 653 at A1, so the two languages are not comparable at the beginner end. Fixing this means re-levelling several hundred German entries from A1 to A0 — an editorial decision, not a data gap — and should be applied uniformly across languages.
+1. Decide the A1/A1 labelling policy before adding more German A1. The A1 count rose from 40 to 103 with function words, but the substantive beginner vocabulary (rot, gut, Mann, Kind, Januar) sits at A1. French keeps the same material at A1 (1061) with 653 at A1, so the two languages are not comparable at the beginner end. Fixing this means re-levelling several hundred German entries from A1 to A1 — an editorial decision, not a data gap — and should be applied uniformly across languages.
 2. All four everyday A2 layers are now built from the same gap analysis: German 608, Greek 560, Spanish 557, Portuguese 539. Obvious A2 topics are full in each, so the next A2 round would need lower-frequency vocabulary (abstract nouns, secondary senses, collocations) rather than more categories. Consider stopping A2 here and moving to the B1/B2/C1 gaps, which are an order of magnitude larger.
 3. Continue Greek B1 beyond 264, B2 beyond 212 and C1 beyond 71.
-4. Rebalance French A0 → A1 against the parity target.
+4. Rebalance French A1 → A1 against the parity target.
 5. Continue French B1 beyond 602 and B2 beyond 403; Russian B1 beyond 411 and B2 beyond 383.
 6. Continue Italian B2 beyond 353.
 7. Run the core-vocabulary necessity check in the six minority languages (ba, br, cv, hy, ka, tt) and Russian's remaining themes. It has only been applied to es, pt, de, it, el and ru so far, and it finds errors that volume counts hide.

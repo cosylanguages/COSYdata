@@ -4,7 +4,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 
 ## Executive Summary
 
-1. **English Migration**: All genuine B1, C1, and C2 idioms and A0–A1 core vocabulary terms (such as `thanks` and `repeat`) have been migrated into `COSYdata/vocabulary/en/` in compliance with `schemas/vocabulary.schema.json`.
+1. **English Migration**: All genuine B1, C1, and C2 idioms and A1 core vocabulary terms (such as `thanks` and `repeat`) have been migrated into `COSYdata/vocabulary/en/` in compliance with `schemas/vocabulary.schema.json`.
 2. **COSYlanguages Local Directory Audit**: Across COSYlanguages' 683 local files, remaining unmigrated items are categorized into:
    - **Core Vocabulary Terms**: High-level or regional terms.
    - **Idioms**: French, Italian, and Russian idiom lists.

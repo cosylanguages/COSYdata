@@ -21,7 +21,7 @@ function formatIpa(transcription) {
 }
 
 const clDir = '/tmp/COSYlanguages/vocabulary/it/A1';
-const cdDir = path.join(__dirname, '../vocabulary/it/a0_a1');
+const cdDir = path.join(__dirname, '../vocabulary/it/a1');
 
 // Index ALL IDs and words across ALL COSYdata files in ALL levels
 const allDataIds = new Map(); // id -> { file, item }
@@ -55,7 +55,7 @@ const sandbox = { window: {}, module: { exports: {} } };
 vm.runInNewContext(code, sandbox);
 const items = sandbox.window.vocabularyData?.it || sandbox.module.exports || [];
 
-// Target files in A0_A1
+// Target files in A1
 const adjFile = path.join(cdDir, 'adjectives.json');
 const genAdjFile = path.join(cdDir, 'general_adjectives.json');
 const weatherFile = path.join(cdDir, 'weather.json');
@@ -79,7 +79,7 @@ items.forEach(item => {
   let existing = allDataIds.get(id) || allDataWords.get(wordKey);
 
   if (existing) {
-    if (existing.file.includes('a0_a1')) {
+    if (existing.file.includes('a1')) {
       skippedDuplicates++;
       return;
     }
@@ -156,4 +156,4 @@ fs.writeFileSync(adjFile, JSON.stringify(adjData, null, 2) + '\n');
 fs.writeFileSync(genAdjFile, JSON.stringify(genAdjData, null, 2) + '\n');
 fs.writeFileSync(weatherFile, JSON.stringify(weatherData, null, 2) + '\n');
 
-console.log(`Batch 1 Complete: Added ${addedNew} new entries, updated ${updatedLevels} levels in higher files, skipped ${skippedDuplicates} existing A0/A1 duplicates.`);
+console.log(`Batch 1 Complete: Added ${addedNew} new entries, updated ${updatedLevels} levels in higher files, skipped ${skippedDuplicates} existing A1/A1 duplicates.`);

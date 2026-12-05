@@ -1,8 +1,8 @@
 # Agent instructions for COSYdata
 
 ## Repo facts
-- Vocabulary lives in `vocabulary/<lang>/<level>/*.json` (each file is a JSON array of entries). Levels: a0_a1, a2, b1, b2, c1, c2. Languages: ba br cv de el en es fr hy it ka pt ru tt.
-- English is the size reference for A0–A1 only. Dictionaries are independent; `concept` is optional, never required, never created for non-English entries; existing values are left untouched.
+- Vocabulary lives in `vocabulary/<lang>/<level>/*.json` (each file is a JSON array of entries). Levels: a1, a2, b1, b2, c1, c2. Languages: ba br cv de el en es fr hy it ka pt ru tt.
+- English is the size reference for A1 only. Dictionaries are independent; `concept` is optional, never required, never created for non-English entries; existing values are left untouched.
 - Schema: `schemas/vocabulary.schema.json` (+ fixtures in `schemas/examples/`). Indexes: `vocabulary/<lang>/index.json`, `flat-index.json`, and `search-index.json`.
 - Theme taxonomy: `docs/theme-taxonomy.md` and its machine-readable copy `shared/themes.json`.
 - `shared/data/vocabulary-relations.json` is **generated** from the `antonyms`/`synonyms` fields of every entry: `npm run build:relations` after touching either field, `npm run check:relations` verifies freshness (part of `validate`). The dictionary page itself reads relations from the entry and fetches nothing.
@@ -13,7 +13,7 @@
     npm ci
     npm run build
     npm run validate
-    node scripts/audit-a0-a1.cjs        # once it exists; must not report NEW problems compared with main
+    node scripts/audit-a1.cjs        # once it exists; must not report NEW problems compared with main
     npm run audit:coverage              # writes reports/dictionary-coverage.md: per-language/level counts, floors, missing themes, objective defects
     npm run audit:core                  # writes reports/core-vocabulary.md: beginner necessity slots in shared/audit/core-slots.json; add -- --check to fail on a hole
 
@@ -57,8 +57,8 @@ Products live in `products/<name>/` as three files plus a README; `test:products
 - Definitions and examples must be written in the entry's own language, must describe THAT word (never copy another word's definition), and must contain the headword.
 - Do not add real named people, brands or copyrighted material as vocabulary.
 
-## A0–A1 programme
-For policies, sources, domain rules, allowed forms, counting rules, and parity targets for CEFR A0–A1 vocabulary, see [docs/a0-a1-policy.md](docs/a0-a1-policy.md).
+## A1 programme
+For policies, sources, domain rules, allowed forms, counting rules, and parity targets for CEFR A1 vocabulary, see [docs/a1-policy.md](docs/a1-policy.md).
 
 ## Field decisions (names are fixed; P01 adds them to the schema)
 - `concept`: string, optional ID of an English entry. Dictionaries are independent monolingual reference sets; `concept` is optional, never required, never created for non-English entries, and existing values are left untouched.
@@ -91,4 +91,4 @@ For policies, sources, domain rules, allowed forms, counting rules, and parity t
 - **A definition must not contain its own headword.** Check with token matching after accent stripping, not substring matching: substring misses nothing but produces false positives (`portare` inside `trasportare`), while tokens catch compounds (`am Leben sein` for `leben`, `left-hand` for `left`) and accent collisions (`ασημί`/`ασήμι`, `всё`/`все`). The historical pattern was a circular lead-in (`X is Y`) in all fourteen languages; `reports/needs-review/definitions-containing-headword-2026-12-02.md` lists what is left.
 - **`definition-contains-word` is enforced by `npm run validate`.** It tokenises after accent folding, so it catches compounds and accent collisions but not substring coincidences. Known violations live in `reports/quality-baseline.json`; a new one fails the build. When you fix a baselined entry, run `npm run quality:update-baseline` and `npm run build:quality-report`, or validation complains that the baseline is stale.
 - **Coverage is measured, not counted.** `scripts/audit-core-vocabulary.cjs` checks 84 beginner meanings per language from `shared/audit/core-slots.json`; it covers de, el, en, es, fr, it, pt, ru, ka, hy. Georgian and Armenian once had 900+ entries and no word for "door". Adding a language needs accepted surface forms for all 84 slots; check each reported hole against the word list before believing it, because a wrong form looks exactly like a gap.
-- **Noun entries need `countability`, and countable nouns at A0–A2 also need `plural_form`.** Uncountable nouns must not carry `plural_form`. A real IPA that equals the slug (`hy:mis` `/mis/`) must carry `status: needs_review` or the audit calls it a pseudo-transcription.
+- **Noun entries need `countability`, and countable nouns at A1–A2 also need `plural_form`.** Uncountable nouns must not carry `plural_form`. A real IPA that equals the slug (`hy:mis` `/mis/`) must carry `status: needs_review` or the audit calls it a pseudo-transcription.

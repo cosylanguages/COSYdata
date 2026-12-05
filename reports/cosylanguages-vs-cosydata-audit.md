@@ -9,10 +9,10 @@ This report presents a language-by-language, level-by-level, and word-level comp
    - **COSYdata**: 407 total vocabulary files across **5 core languages** (`el`, `en`, `fr`, `it`, `ru`).
 2. **Format Differences**:
    - **COSYlanguages**: Uses client-side JavaScript wrapped modules (`(function() { const data = [...]; window.vocabularyData = ...; })();`) in `.js` format (with occasional `.json` files). Folder structure uses uppercase level codes (`A1`, `A2`, `B1`, `B2`, `C1`, `C2`).
-   - **COSYdata**: Uses standardized Draft 2020-12 JSON files (`.json`) with unified schemas (`id`, `word`, `language`, `form`, `level`, `transcription`, `emoji`, `definitions`, `examples`, `domain`, `theme`). Folder structure uses lowercase level codes (`a0_a1`, `a2`, `b1`, `b2`, `c1`, `c2`).
+   - **COSYdata**: Uses standardized Draft 2020-12 JSON files (`.json`) with unified schemas (`id`, `word`, `language`, `form`, `level`, `transcription`, `emoji`, `definitions`, `examples`, `domain`, `theme`). Folder structure uses lowercase level codes (`a1`, `a2`, `b1`, `b2`, `c1`, `c2`).
 3. **Data Overlap & Unique Scope**:
-   - **English (`en`)**: COSYdata is vastly larger (10,350 unique words across A0-C2 vs 2,194 unique words in COSYlanguages). 1,252 words overlap.
-   - **French (`fr`), Italian (`it`), Russian (`ru`), Greek (`el`)**: COSYlanguages contains more unique word entries at higher levels (B1-C2) than COSYdata currently has populated (COSYdata currently covers A0-A1 and A2 for FR, IT, RU, and A0-A1 for EL).
+   - **English (`en`)**: COSYdata is vastly larger (10,350 unique words across A1-C2 vs 2,194 unique words in COSYlanguages). 1,252 words overlap.
+   - **French (`fr`), Italian (`it`), Russian (`ru`), Greek (`el`)**: COSYlanguages contains more unique word entries at higher levels (B1-C2) than COSYdata currently has populated (COSYdata currently covers A1 and A2 for FR, IT, RU, and A1 for EL).
    - **Other 9 Languages (`ba`, `br`, `cv`, `de`, `es`, `hy`, `ka`, `pt`, `tt`)**: Present **only** in COSYlanguages (0 files in COSYdata).
 
 ---
@@ -42,12 +42,12 @@ This report presents a language-by-language, level-by-level, and word-level comp
 
 ### 1. English (`en`)
 - **COSYlanguages Levels**: `A1` (118 files), `A2` (128 files), `B1` (40 files), `B2` (21 files), `C1` (26 files), `C2` (16 files). Total unique words: **2,194**.
-- **COSYdata Levels**: `a0_a1` (36 files), `a2` (42 files), `b1` (52 files), `b2` (44 files), `c1` (39 files), `c2` (23 files). Total unique words: **10,350**.
+- **COSYdata Levels**: `a1` (36 files), `a2` (42 files), `b1` (52 files), `b2` (44 files), `c1` (39 files), `c2` (23 files). Total unique words: **10,350**.
 - **Analysis**: COSYdata contains a superset of English vocabulary for all CEFR levels.
 
 ### 2. French (`fr`), Italian (`it`), Russian (`ru`), Greek (`el`)
 - **COSYlanguages**: Contains full A1-C2 coverage.
-- **COSYdata**: Contains `a0_a1` and `a2` (FR, IT, RU) or `a0_a1` (EL).
+- **COSYdata**: Contains `a1` and `a2` (FR, IT, RU) or `a1` (EL).
 - **Analysis**: Higher CEFR levels (B1, B2, C1, C2) for these languages must be retained in COSYlanguages until COSYdata completes intake for higher levels.
 
 ### 3. Minority & Additional Languages (`ba`, `br`, `cv`, `de`, `es`, `hy`, `ka`, `pt`, `tt`)
@@ -63,7 +63,7 @@ All downstream applications across the COSYlanguages ecosystem (**COSYmanuals**,
 
 1. **Static HTTP Serving**: Served over GitHub Pages at `https://cosylanguages.github.io/COSYdata/`.
 2. **Index Lookups**:
-   - `vocabulary/<lang>/index.json`: Resolves entry IDs (`en:cat:noun`) to relative file paths (`a0_a1/animals.json`).
+   - `vocabulary/<lang>/index.json`: Resolves entry IDs (`en:cat:noun`) to relative file paths (`a1/animals.json`).
    - `vocabulary/<lang>/flat-index.json`: Resolves surface forms (`cats`, `cat`) to `{ id, field }` references.
 3. **Shared Modules**:
    - `shared/vocab-resolver.js`: `resolveVocab(ref)` and `hydrateVocabElements(root)` for DOM hydration.
@@ -80,4 +80,4 @@ All downstream applications across the COSYlanguages ecosystem (**COSYmanuals**,
 3. **Phased Upstream Porting**:
    - Port missing B1–C2 levels for `fr`, `it`, `ru`, `el` and datasets for `ba`, `br`, `cv`, `de`, `es`, `hy`, `ka`, `pt`, `tt` into COSYdata JSON format, validating against `schemas/vocabulary.schema.json`.
 4. **Phased Unit Deletion**:
-   - Once the remote fetch adapter is active and passing CI, delete local duplicate JS files for `en` (A1-C2) and `a0_a1`/`a2` for `fr`, `it`, `ru`, `el` in consumer repos.
+   - Once the remote fetch adapter is active and passing CI, delete local duplicate JS files for `en` (A1-C2) and `a1`/`a2` for `fr`, `it`, `ru`, `el` in consumer repos.

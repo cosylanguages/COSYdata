@@ -16,7 +16,7 @@ not valid IPA:
 
 ## Still unresolved
 
-`vocabulary/fr/a0_a1/common_nouns.json` contains **126 phrase entries whose
+`vocabulary/fr/a1/common_nouns.json` contains **126 phrase entries whose
 transcription is only the ID slug**, for example `/avoir-faim/`, `/d-accord/`
 and `/en-ville/`. These are pseudo-transcriptions and are included in the
 quality baseline.

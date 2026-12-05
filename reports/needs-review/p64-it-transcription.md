@@ -8,14 +8,14 @@ Sources checked for every entry: the Italian section of Italian Wiktionary (`htt
 
 The quality gate treats `/word/` as a pseudo-transcription. These short forms have genuine IPA equal to their spelling, so they were left empty rather than baselined as new findings.
 
-- `it:i:determiner` — i (determiner, A0)
-- `it:il:determiner` — il (determiner, A0)
-- `it:le:determiner` — le (determiner, A0)
-- `it:un:determiner` — un (determiner, A0)
-- `it:si:phrase` — sì (phrase, A0)
-- `it:a:preposition` — a (preposition, A0)
-- `it:ne:pronoun` — ne (pronoun, A0)
-- `it:tu:pronoun` — tu (pronoun, A0)
+- `it:i:determiner` — i (determiner, A1)
+- `it:il:determiner` — il (determiner, A1)
+- `it:le:determiner` — le (determiner, A1)
+- `it:un:determiner` — un (determiner, A1)
+- `it:si:phrase` — sì (phrase, A1)
+- `it:a:preposition` — a (preposition, A1)
+- `it:ne:pronoun` — ne (pronoun, A1)
+- `it:tu:pronoun` — tu (pronoun, A1)
 - `it:e:conjunction` — e (conjunction, A1)
 - `it:o:conjunction` — o (conjunction, A1)
 - `it:in:preposition` — in (preposition, A1)

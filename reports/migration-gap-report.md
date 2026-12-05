@@ -3,14 +3,14 @@
 This report presents a comprehensive per-language audit comparing A1 level vocabulary and functional phrases between **COSYlanguages** (legacy UI repo) and **COSYdata** (canonical data repository).
 
 - **COSYlanguages Source Directory:** `vocabulary/<lang>/A1/**/*.js` (parsed from IIFE arrays)
-- **COSYdata Target Directory:** `vocabulary/<lang>/a0_a1/*.json`
+- **COSYdata Target Directory:** `vocabulary/<lang>/a1/*.json`
 - **Functional Phrases Source/Target:** `COSYdata/functional-phrases/en` vs COSYlanguages `communication/`, `practice/types/`, and `vocabulary/en/A1/`
 
 ---
 
 ## Executive Summary Table
 
-| Language | Code | COSYlanguages A1 Words | COSYdata A0/A1 Words | Exact Overlap | Candidates to Migrate (Only in COSYlanguages) | Kept / Extra in COSYdata | Likely Near-Duplicates | Classification |
+| Language | Code | COSYlanguages A1 Words | COSYdata A1/A1 Words | Exact Overlap | Candidates to Migrate (Only in COSYlanguages) | Kept / Extra in COSYdata | Likely Near-Duplicates | Classification |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | BA | `ba` | 379 | 61 | 61 | 318 | 0 | 0 | (b) Incomplete Migration |
 | BR | `br` | 397 | 62 | 62 | 335 | 0 | 0 | (b) Incomplete Migration |
@@ -61,7 +61,7 @@ Conclusion: COSYdata's `functional-phrases/en` is the advanced single source of 
 ### BA (`ba`)
 
 - **COSYlanguages A1 Word Count:** 379
-- **COSYdata A0/A1 Word Count:** 61
+- **COSYdata A1/A1 Word Count:** 61
 - **Exact Overlap Count:** 61
 - **Candidates to Migrate (Only in COSYlanguages):** 318 words
 - **COSYdata Unique Words (To Keep):** 0 words
@@ -83,7 +83,7 @@ Conclusion: COSYdata's `functional-phrases/en` is the advanced single source of 
 ### BR (`br`)
 
 - **COSYlanguages A1 Word Count:** 397
-- **COSYdata A0/A1 Word Count:** 62
+- **COSYdata A1/A1 Word Count:** 62
 - **Exact Overlap Count:** 62
 - **Candidates to Migrate (Only in COSYlanguages):** 335 words
 - **COSYdata Unique Words (To Keep):** 0 words
@@ -105,7 +105,7 @@ adzlavarout, aes, amann, amposupl, anit / atav, ankounac'haat, aoniek, aozañ ar
 ### CV (`cv`)
 
 - **COSYlanguages A1 Word Count:** 449
-- **COSYdata A0/A1 Word Count:** 132
+- **COSYdata A1/A1 Word Count:** 132
 - **Exact Overlap Count:** 132
 - **Candidates to Migrate (Only in COSYlanguages):** 317 words
 - **COSYdata Unique Words (To Keep):** 0 words
@@ -127,7 +127,7 @@ adzlavarout, aes, amann, amposupl, anit / atav, ankounac'haat, aoniek, aozañ ar
 ### DE (`de`)
 
 - **COSYlanguages A1 Word Count:** 556
-- **COSYdata A0/A1 Word Count:** 62
+- **COSYdata A1/A1 Word Count:** 62
 - **Exact Overlap Count:** 46
 - **Candidates to Migrate (Only in COSYlanguages):** 510 words
 - **COSYdata Unique Words (To Keep):** 16 words
@@ -158,7 +158,7 @@ Abend, Abendessen, Arbeit, Ehefrau, Ehemann, Ei, Essen, Familie, Frühstück, Ga
 ### EL (`el`)
 
 - **COSYlanguages A1 Word Count:** 301
-- **COSYdata A0/A1 Word Count:** 509
+- **COSYdata A1/A1 Word Count:** 509
 - **Exact Overlap Count:** 122
 - **Candidates to Migrate (Only in COSYlanguages):** 179 words
 - **COSYdata Unique Words (To Keep):** 387 words
@@ -194,7 +194,7 @@ Abend, Abendessen, Arbeit, Ehefrau, Ehemann, Ei, Essen, Familie, Frühstück, Ga
 ### EN (`en`)
 
 - **COSYlanguages A1 Word Count:** 1298
-- **COSYdata A0/A1 Word Count:** 1601
+- **COSYdata A1/A1 Word Count:** 1601
 - **Exact Overlap Count:** 1274
 - **Candidates to Migrate (Only in COSYlanguages):** 24 words
 - **COSYdata Unique Words (To Keep):** 327 words
@@ -233,7 +233,7 @@ Africa, ago, agree with, America, And you, animals, ant, anybody, anyone, anythi
 ### ES (`es`)
 
 - **COSYlanguages A1 Word Count:** 468
-- **COSYdata A0/A1 Word Count:** 123
+- **COSYdata A1/A1 Word Count:** 123
 - **Exact Overlap Count:** 32
 - **Candidates to Migrate (Only in COSYlanguages):** 436 words
 - **COSYdata Unique Words (To Keep):** 91 words
@@ -264,7 +264,7 @@ almuerzo, armario, autobús, bienvenido, boca, bolígrafo, bolsa, bosque, botell
 ### FR (`fr`)
 
 - **COSYlanguages A1 Word Count:** 1185
-- **COSYdata A0/A1 Word Count:** 514
+- **COSYdata A1/A1 Word Count:** 514
 - **Exact Overlap Count:** 372
 - **Candidates to Migrate (Only in COSYlanguages):** 813 words
 - **COSYdata Unique Words (To Keep):** 142 words
@@ -305,7 +305,7 @@ almuerzo, armario, autobús, bienvenido, boca, bolígrafo, bolsa, bosque, botell
 ### HY (`hy`)
 
 - **COSYlanguages A1 Word Count:** 391
-- **COSYdata A0/A1 Word Count:** 61
+- **COSYdata A1/A1 Word Count:** 61
 - **Exact Overlap Count:** 61
 - **Candidates to Migrate (Only in COSYlanguages):** 330 words
 - **COSYdata Unique Words (To Keep):** 0 words
@@ -327,7 +327,7 @@ almuerzo, armario, autobús, bienvenido, boca, bolígrafo, bolsa, bosque, botell
 ### IT (`it`)
 
 - **COSYlanguages A1 Word Count:** 1325
-- **COSYdata A0/A1 Word Count:** 513
+- **COSYdata A1/A1 Word Count:** 513
 - **Exact Overlap Count:** 401
 - **Candidates to Migrate (Only in COSYlanguages):** 924 words
 - **COSYdata Unique Words (To Keep):** 112 words
@@ -367,7 +367,7 @@ a chi, abbastanza, albergo, albero, America, amore, anatra, anche, aria, arrived
 ### KA (`ka`)
 
 - **COSYlanguages A1 Word Count:** 387
-- **COSYdata A0/A1 Word Count:** 61
+- **COSYdata A1/A1 Word Count:** 61
 - **Exact Overlap Count:** 61
 - **Candidates to Migrate (Only in COSYlanguages):** 326 words
 - **COSYdata Unique Words (To Keep):** 0 words
@@ -389,7 +389,7 @@ a chi, abbastanza, albergo, albero, America, amore, anatra, anche, aria, arrived
 ### PT (`pt`)
 
 - **COSYlanguages A1 Word Count:** 470
-- **COSYdata A0/A1 Word Count:** 124
+- **COSYdata A1/A1 Word Count:** 124
 - **Exact Overlap Count:** 33
 - **Candidates to Migrate (Only in COSYlanguages):** 437 words
 - **COSYdata Unique Words (To Keep):** 91 words
@@ -420,7 +420,7 @@ almoço, amanhã, armário, autocarro, banana, bem-vindo, boca, bolsa, caixa, ca
 ### RU (`ru`)
 
 - **COSYlanguages A1 Word Count:** 641
-- **COSYdata A0/A1 Word Count:** 545
+- **COSYdata A1/A1 Word Count:** 545
 - **Exact Overlap Count:** 133
 - **Candidates to Migrate (Only in COSYlanguages):** 508 words
 - **COSYdata Unique Words (To Keep):** 412 words
@@ -457,7 +457,7 @@ almoço, amanhã, armário, autocarro, banana, bem-vindo, boca, bolsa, caixa, ca
 ### TT (`tt`)
 
 - **COSYlanguages A1 Word Count:** 377
-- **COSYdata A0/A1 Word Count:** 61
+- **COSYdata A1/A1 Word Count:** 61
 - **Exact Overlap Count:** 61
 - **Candidates to Migrate (Only in COSYlanguages):** 316 words
 - **COSYdata Unique Words (To Keep):** 0 words

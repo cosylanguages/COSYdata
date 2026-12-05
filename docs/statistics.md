@@ -44,7 +44,7 @@ total, so "31,498 entries" cannot mean two different things in two reports.
 | `counting_rule` | The definition above, repeated in the file for consumers. |
 | `data_updated` | Newest `updated` date in the data (`YYYY-MM-DD`). |
 | `totals` | Languages, entries, data files, levels, themes, sub-themes, functional phrases. |
-| `by_level` | Entry count per CEFR level, always all seven keys in A0–C2 order. |
+| `by_level` | Entry count per CEFR level, always all seven keys in A1–C2 order. |
 | `by_form` | Ranked list of `{name, entries}` for noun, verb, adjective, idiom, phrase and the rest. |
 | `coverage` | Percentage of entries where each optional field is present and non-empty. |
 | `languages[]` | Per language: `code`, `entries`, `by_level`, `coverage`, `updated`. |

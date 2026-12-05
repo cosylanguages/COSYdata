@@ -3,7 +3,7 @@
 ## Probable data errors in existing dictionary entries
 | Entry | Current | Issue |
 |---|---|---|
-| `br` June (`vocabulary/br/a0_a1/calendar.json`) | `mehefin` | `mehefin` is the **Welsh** word. Breton June is `Mezheven` (checked against a Breton month list: Genver, C'hwevrer, Meurzh, Ebrel, Mae, Mezheven, Gouere, Eost, Gwengolo, Here, Du, Kerzu). Not changed here (out of scope: vocabulary is untouched). |
+| `br` June (`vocabulary/br/a1/calendar.json`) | `mehefin` | `mehefin` is the **Welsh** word. Breton June is `Mezheven` (checked against a Breton month list: Genver, C'hwevrer, Meurzh, Ebrel, Mae, Mezheven, Gouere, Eost, Gwengolo, Here, Du, Kerzu). Not changed here (out of scope: vocabulary is untouched). |
 | `ba` Thursday | `кесеуач` | Could not confirm this form. Search results suggest other Bashkir Thursday forms (e.g. `кесе йома`); check a Bashkir dictionary. |
 | `ba` Saturday | `шимбә` | Check against standard `шәмбе` (Tatar uses `шимбә`). |
 | `br` weekdays | `lun`, `meurzh`, `merc'her`, `yaou`, `gwener`, `sadorn`, `sul` | Breton normally prefixes `di-` (Dilun...). Bare forms are acceptable as stems but the dictionary should say so. |

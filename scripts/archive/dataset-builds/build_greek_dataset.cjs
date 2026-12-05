@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const outDir = path.join(__dirname, '..', 'vocabulary', 'el', 'a0_a1');
+const outDir = path.join(__dirname, '..', 'vocabulary', 'el', 'a1');
 if (!fs.existsSync(outDir)) {
   fs.mkdirSync(outDir, { recursive: true });
 }

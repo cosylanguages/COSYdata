@@ -22,7 +22,7 @@ const files = getJsonFiles(dir);
 let totalEntries = 0;
 const idMap = {};
 const templatedEntriesByFileLevel = {};
-const levelTotals = { A0: 0, A1: 0, A2: 0, B1: 0, B2: 0, C1: 0, C2: 0 };
+const levelTotals = { A1: 0, A1: 0, A2: 0, B1: 0, B2: 0, C1: 0, C2: 0 };
 let totalTemplated = 0;
 const nonTemplated = [];
 const mergedPlaceholderEntries = [];
@@ -42,7 +42,7 @@ files.forEach(filePath => {
   const content = JSON.parse(fs.readFileSync(filePath, 'utf8'));
   const baseName = path.basename(file, '.json');
 
-  templatedEntriesByFileLevel[file] = { A0: 0, A1: 0, A2: 0, B1: 0, B2: 0, C1: 0, C2: 0, total: 0, fileTotal: content.length };
+  templatedEntriesByFileLevel[file] = { A1: 0, A1: 0, A2: 0, B1: 0, B2: 0, C1: 0, C2: 0, total: 0, fileTotal: content.length };
 
   const themeCounts = {};
 
@@ -187,14 +187,14 @@ md += `| **Total** | **${totalTemplated.toLocaleString()}** | **100.00%** | **${
 
 md += `\n### 3.2 Breakdown by Theme File and CEFR Level
 
-| Theme File | A0 | A1 | A2 | B1 | B2 | C1 | C2 | Total Templated | Total File Entries |
+| Theme File | A1 | A1 | A2 | B1 | B2 | C1 | C2 | Total Templated | Total File Entries |
 |------------|----|----|----|----|----|----|----|-----------------|--------------------|
 `;
 
 files.forEach(filePath => {
   const file = path.relative(dir, filePath);
   const stats = templatedEntriesByFileLevel[file];
-  md += `| \`${file}\` | ${stats.A0} | ${stats.A1} | ${stats.A2} | ${stats.B1} | ${stats.B2} | ${stats.C1} | ${stats.C2} | **${stats.total}** | ${stats.fileTotal} |\n`;
+  md += `| \`${file}\` | ${stats.A1} | ${stats.A1} | ${stats.A2} | ${stats.B1} | ${stats.B2} | ${stats.C1} | ${stats.C2} | **${stats.total}** | ${stats.fileTotal} |\n`;
 });
 
 md += `\n---\n\n## 4. Theme Field and Topic Mismatches

@@ -1,4 +1,4 @@
-# Useful A1 Model Sentences / Phrases Found in A0-A1 Audit
+# Useful A1 Model Sentences / Phrases Found in A1 Audit
 
 - `поднимите руку`: поднять руку чтобы задать вопрос в классе
 - `откройте книгу`: открыть учебник на нужной странице

@@ -53,4 +53,4 @@ P24 removed **43 duplicate entries** and redirected their IDs through `shared/id
 - Empty or transliteration-only variants were merged only where the meaning was the same.
 - Distinct senses with different definitions were left separate; they are for the next duplicate pass.
 - Natural examples were combined; template examples and headword-only definitions were not copied into survivors.
-- Greek calendar entries inside `a0_a1/calendar.json` were kept as the survivors because `seasons.months.days.json` and `build-comparative.cjs` read that file.
+- Greek calendar entries inside `a1/calendar.json` were kept as the survivors because `seasons.months.days.json` and `build-comparative.cjs` read that file.

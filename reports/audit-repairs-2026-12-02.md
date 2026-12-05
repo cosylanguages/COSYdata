@@ -16,13 +16,13 @@ Follow-up to `reports/vocabulary-theme-level-audit-2026-12-02.md`. This file rec
   - 8 conjunctions (`albeit`, `inasmuch`, `whereupon`; `mais`, `et`, `ou`, `si`, `perché`)
   - 2 determiners (`such`, `other`)
   - by language: en 98, it 8, fr 8, ru 8, hy 5, ka 5, el 5, ba 5, cv 3, tt 2
-- **27 duplicate rows deleted**: 18 place names that duplicated a `noun` entry (Spanish `Alemania`, `Madrid`, `Berlín`, `México`, `Canadá`, `Egipto`, `Turquía`, `Portugal`, `Armenia`, `Georgia`, `Lisboa`, `Estambul`, `Ereván`, `Tiflis`, `Kazán`, `Toronto`, `Río de Janeiro`, Portuguese `Rio de Janeiro`), 8 form-duplicates that already existed as a correctly typed entry (`dismiss`, `postpone`, `confirm`, `would`, `memory`, `event`, `fr:et`, and `en:exactly` where the noun copy was an adverb), and `fr:faire la fête` at A0 against the richer A1 entry. Each one has an alias to the surviving id.
+- **27 duplicate rows deleted**: 18 place names that duplicated a `noun` entry (Spanish `Alemania`, `Madrid`, `Berlín`, `México`, `Canadá`, `Egipto`, `Turquía`, `Portugal`, `Armenia`, `Georgia`, `Lisboa`, `Estambul`, `Ereván`, `Tiflis`, `Kazán`, `Toronto`, `Río de Janeiro`, Portuguese `Rio de Janeiro`), 8 form-duplicates that already existed as a correctly typed entry (`dismiss`, `postpone`, `confirm`, `would`, `memory`, `event`, `fr:et`, and `en:exactly` where the noun copy was an adverb), and `fr:faire la fête` at A1 against the richer A1 entry. Each one has an alias to the surviving id.
 - Multiword place names (`Rio de Janeiro`, `Los Angeles`, `Mexico City`, `Le Caire`) are now `form: noun` with `countability: invariable`.
 - **13 duplicate lemmas gained a `sense` slug** (`it:raggiungere` → `achieve`, `fr:visiter` → `visit`, `en:mean` → `signify`), so the dictionary shows why the same word appears at two levels.
 
 ### Transcriptions
 
-- 61 A0–A1 entries that had no IPA now have it: French 25 (pronouns `il`, `y`, determiners `sa`/`la`/`ta`/`ma`, surviving phrases, three compound nouns), Russian 33 (numbers `ноль`–`сто`, `дом`, `дверь`, `пол`, `шкаф`, `ключ`, the housing compounds), Italian 3 (`scaffale per libri`, `tavolino da salotto`, `posto a sedere`).
+- 61 A1 entries that had no IPA now have it: French 25 (pronouns `il`, `y`, determiners `sa`/`la`/`ta`/`ma`, surviving phrases, three compound nouns), Russian 33 (numbers `ноль`–`сто`, `дом`, `дверь`, `пол`, `шкаф`, `ключ`, the housing compounds), Italian 3 (`scaffale per libri`, `tavolino da salotto`, `posto a sedere`).
 - 32 more were filled for the entries renamed above, so a rename did not leave an empty field behind.
 - Eight French clitics whose real IPA equals the spelling (`il` `/il/`, `la`, `ma`, `ta`, `sa`, `mal`, `film`) are marked `status: needs_review`, which is the documented escape from the pseudo-transcription heuristic.
 - Empty transcriptions overall: 5,109 → 4,998.
@@ -39,7 +39,7 @@ What can be fixed without guessing: the process defect. `scripts/backfill-form-t
 
 English 149/299/157/150/149, French 157/164/163/160/156, Italian 158/292/157/159/156, Russian 159/160/160/159/152 across A2–C2. A near-perfect split by five is an artefact, not a CEFR judgement, and real idiom knowledge is skewed to B2–C1. Re-levelling 3,400 entries needs a per-idiom decision (transparent → B1, common figurative → B2, opaque or culturally bound → C1/C2). That is the same linguistic pass as the theme problem and was not attempted.
 
-One policy-backed correction is available separately: `docs/a0-a1-policy.md` forbids `idiom` at A0–A1, and the corpus obeys that, but 623 idioms sit at A2 across the four large sets. CEFR lists essentially no idioms at A2. Moving them to B1 would be defensible but changes 623 entries and the level totals, so it needs a decision rather than a script.
+One policy-backed correction is available separately: `docs/a1-policy.md` forbids `idiom` at A1, and the corpus obeys that, but 623 idioms sit at A2 across the four large sets. CEFR lists essentially no idioms at A2. Moving them to B1 would be defensible but changes 623 entries and the level totals, so it needs a decision rather than a script.
 
 ### Remaining empty transcriptions (4,998)
 
@@ -47,11 +47,11 @@ By language: it 556, tt 555, ka 542, cv 446, de 437, es 308, hy 286, el 283, br 
 
 ### 100 single-token `phrase` entries left
 
-83 of them are greetings and answer words (`hello`, `thanks`, `hola`, `gracias`, `danke`, `здравствуйте`, `γεια`, `merci`) in theme `communication`. `docs/a0-a1-policy.md` explicitly allows `phrase` for "fixed greetings and survival expressions" at A0–A1, so they are correct as they are. The rest are borderline items (`d'accord`, `Let's`, `шито-крыто`) where the phrase reading is defensible.
+83 of them are greetings and answer words (`hello`, `thanks`, `hola`, `gracias`, `danke`, `здравствуйте`, `γεια`, `merci`) in theme `communication`. `docs/a1-policy.md` explicitly allows `phrase` for "fixed greetings and survival expressions" at A1, so they are correct as they are. The rest are borderline items (`d'accord`, `Let's`, `шито-крыто`) where the phrase reading is defensible.
 
 ### Spelled-out numerals in Breton, Tatar and Bashkir
 
-Breton has 74 multiword numerals, Tatar 81, Bashkir 81, and they sit at A0–A1. Spanish has 63, Portuguese 72, Russian 72, Greek 72 and Armenian 72, and English/French/Italian/German/Kazakh have 112 single-token numbers each. The multiword forms are exactly what makes `ru` and `el` reach the A0–A1 quantitative parity target against `en`/`fr`/`it` (the policy's parity rule), so deleting them from `br`/`tt`/`ba` alone would make the corpus less consistent, not more. The policy itself says "Numbers 0–20", which suggests the parity block was built on a wider set than the policy describes. This needs a policy decision before any deletion.
+Breton has 74 multiword numerals, Tatar 81, Bashkir 81, and they sit at A1. Spanish has 63, Portuguese 72, Russian 72, Greek 72 and Armenian 72, and English/French/Italian/German/Kazakh have 112 single-token numbers each. The multiword forms are exactly what makes `ru` and `el` reach the A1 quantitative parity target against `en`/`fr`/`it` (the policy's parity rule), so deleting them from `br`/`tt`/`ba` alone would make the corpus less consistent, not more. The policy itself says "Numbers 0–20", which suggests the parity block was built on a wider set than the policy describes. This needs a policy decision before any deletion.
 
 ## Second pass: duplicate entries and misplaced themes
 
@@ -71,7 +71,7 @@ All 11 test suites pass and `npm run validate` reports 0 new findings. Entries: 
 The second pass matched entries whose definitions were identical. Expressions that had been typed with slightly different wording were still doubled, and some pairs had landed at different levels. Matching by normalized word within a language found the rest.
 
 - **48 pairs where a `phrase` entry shadowed a real part of speech**: 18 were `idiom`+`phrase` (the idiom wins), 30 were `phrase`+`verb`/`noun`/`adverb`/`conjunction`/`preposition` (the grammatical form wins: `next to` keeps `preposition`, `deal with` `verb`, `salle à manger` `noun`, `secondo me` `adverb`). Two keepers had the wrong form themselves and were retyped: `get used to` and `take responsibility` were nouns, now verbs.
-- **32 pairs of the same expression at two levels** (`parce que` conjunction A0 beside phrase A2, `sac à dos` noun A1 beside phrase A0, `for example` in three forms at A1/A2/B1). Merged into one entry with the form that matches the expression, keeping the lower level unless the higher one is the defensible one (`by contrast` moved C1 → B2, `give rise to`, `take into account` and `sostenere che` moved down to B1, `beaucoup` A2 → A1). `exceed expectations`, `fall short of` were adjectives and are now verbs; `far` gained the `adverb` entry it lacked instead of keeping a third `phrase` copy.
+- **32 pairs of the same expression at two levels** (`parce que` conjunction A1 beside phrase A2, `sac à dos` noun A1 beside phrase A1, `for example` in three forms at A1/A2/B1). Merged into one entry with the form that matches the expression, keeping the lower level unless the higher one is the defensible one (`by contrast` moved C1 → B2, `give rise to`, `take into account` and `sostenere che` moved down to B1, `beaucoup` A2 → A1). `exceed expectations`, `fall short of` were adjectives and are now verbs; `far` gained the `adverb` entry it lacked instead of keeping a third `phrase` copy.
 - **6 spelling-variant duplicates** merged: `nonrenewable`/`non-renewable`, `socioeconomic`/`socio-economic`, `wellbeing`/`well-being`, `hyper-vigilance`/`hypervigilance`, `wifi`/`wi-fi`, and the Russian idiom entered twice as `…-2`.
 - **15 sense labels** added where the same word is genuinely two things, so the dictionary shows why both entries exist: Italian `piacere` (greeting / to please), `certo` (of course / certain), Greek `συγγνώμη` (sorry / apology), French `salut` (hi / a greeting), Russian `пока` (bye / while), English `checkout` (shop / hotel), Italian `un'` (feminine elision).
 
@@ -214,7 +214,7 @@ Two things this exposed that are worth keeping:
 
 Remaining: 427 entries still contain their headword. 413 of them are in the six low-resource languages (`cv` 139, `br` 104, `ba` 46, `tt` 44, `ka` 41, `hy` 39), where the definitions are short native-language paraphrases (`Күҙ менән күреү` "to see with the eyes" for `күреү` "to see"). Rewriting those by pattern would invent language, so they are listed with ids in `reports/needs-review/definitions-containing-headword-2026-12-02.md` for a native reviewer. The other 14 are now fixed.
 
-On the CEFR side, a sample of A0–A1 entries shows the definitions are short and concrete (`things that people and animals eat`, `απουσία πολέμου και ταραχής`, `Светло-красный цвет`), which is what those levels need; the entries that were not level-appropriate were the circular ones, because a circular definition tells a beginner nothing.
+On the CEFR side, a sample of A1 entries shows the definitions are short and concrete (`things that people and animals eat`, `απουσία πολέμου και ταραχής`, `Светло-красный цвет`), which is what those levels need; the entries that were not level-appropriate were the circular ones, because a circular definition tells a beginner nothing.
 
 ## Thirteenth pass: make the rule enforceable
 

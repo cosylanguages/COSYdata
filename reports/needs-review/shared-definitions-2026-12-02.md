@@ -1,7 +1,7 @@
 # Shared definitions and examples left for native review
 
 Date: 2026-12-02
-Scope: A0–A1 entries that share a whole definition or a whole example sentence with another entry of the same language.
+Scope: A1 entries that share a whole definition or a whole example sentence with another entry of the same language.
 
 English, Spanish, French, German, Italian, Portuguese, Russian, Greek and Georgian are fixed (188 entries rewritten). The four languages below are left untouched on purpose: I can check a Greek or a Russian sentence against a dictionary, but I cannot verify Breton, Bashkir, Chuvash or Tatar usage. Rewriting them by guessing would replace a duplicate with a wrong sentence.
 

@@ -20,7 +20,7 @@ from openpyxl.formatting.rule import CellIsRule
 from make_review_sheets import NAMES, FONT, GREEN, INPUT_FILL, HEAD_FILL, LOCK_FILL, style
 
 LAST = 500
-LEVEL_HELP = ('A0-A1: a complete beginner. Very short, concrete tasks in the present tense about the learner and their surroundings. '
+LEVEL_HELP = ('A1: a complete beginner. Very short, concrete tasks in the present tense about the learner and their surroundings. '
               'C1-C2: an advanced learner. Abstract or argumentative topics that call for precise, nuanced language.')
 REGISTER = {'fr': 'formal (vous)', 'ru': 'formal (вы)', 'el': 'formal (plural)', 'de': 'formal (Sie)', 'it': 'informal (tu)',
             'es': 'informal (tú)', 'pt': 'formal (o senhor / a senhora form, as in the existing prompts)', 'en': ''}
@@ -74,7 +74,7 @@ def build_draft_sheet(lang, drafts, out_dir):
             for p in prompts:
                 n += 1
                 rows.append([f'{lang}:{cat}:d{n}', 'Speaking prompt' if cat == 'speaking' else 'Writing prompt', band, p])
-    # ids must be d1.. per category, in the order band A0-A1 then C1-C2
+    # ids must be d1.. per category, in the order band A1 then C1-C2
     wb = Workbook()
     ins = wb.active
     ins.title = 'Instructions'
@@ -135,7 +135,7 @@ def build_translate_sheet(lang, source, out_dir):
         ins.column_dimensions[col].width = w
     ins.cell(1, 1, f'COSYlanguages: {name} beginner prompts to translate').font = Font(name=FONT, bold=True, size=16, color=GREEN)
     blocks = [
-        ('What this is', f'Learners of {name} see one speaking prompt a day for their level. Below are {len(rows)} short English prompts for complete beginners (A0-A1). Please write each one in {name}, the way a teacher would say it to a beginner.'),
+        ('What this is', f'Learners of {name} see one speaking prompt a day for their level. Below are {len(rows)} short English prompts for complete beginners (A1). Please write each one in {name}, the way a teacher would say it to a beginner.'),
         ('How to translate', 'Type the prompt in the cream "Translation" column. Translate naturally, not word for word. Keep it very short and simple (present tense, everyday words). Use one address form (formal or informal) for all of them, and say which in a Comment. Leave a row empty to skip it. Save the file and send it back.'),
         ('Please do not change', 'The grey columns or the order of the rows.'),
     ]

@@ -49,11 +49,11 @@ Every `ContentObject` includes a standardized metadata payload containing all 13
 {
   "id": "obj_voc_01J8A2B3C4D5E6F7G8H9I0J1",
   "type": "Vocabulary",
-  "title": "A0 Basic Greeting: Hello",
+  "title": "A1 Basic Greeting: Hello",
   "description": "Standard friendly greeting used when meeting someone.",
   "metadata": {
     "language": "en",
-    "cefr": "A0",
+    "cefr": "A1",
     "theme": "social_life/greetings",
     "grammar": ["present_simple", "salutations"],
     "skills": ["speaking", "listening"],
@@ -84,7 +84,7 @@ Every `ContentObject` includes a standardized metadata payload containing all 13
 ### Detailed Metadata Specifications
 
 1. **Language** (`string` / ISO 639-1 code): Target language code (e.g., `en`, `fr`, `es`, `de`, `it`, `ru`, `el`, `hy`, `ka`, `ba`, `br`, `cv`, `tt`, `pt`).
-2. **CEFR** (`enum`): `A0`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`.
+2. **CEFR** (`enum`): `A1`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`.
 3. **Theme** (`string`): Primary taxonomy theme and sub-theme (e.g., `food/dining`, `travel/airport`, `grammar/verbs`).
 4. **Grammar** (`array[string]`): Linked grammatical topics or rule IDs governed by or featured in the object (e.g., `["past_perfect", "irregular_verbs"]`).
 5. **Skills** (`array[enum]`): Target language skills practiced: `reading`, `writing`, `listening`, `speaking`, `grammar`, `vocabulary`, `pronunciation`.

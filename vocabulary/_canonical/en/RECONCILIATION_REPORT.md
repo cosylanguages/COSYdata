@@ -1,13 +1,13 @@
-# English A0–A1 Master Vocabulary Reconciliation Report
+# English A1 Master Vocabulary Reconciliation Report
 
-This report documents the reconciliation methodology, quantitative breakdown, inclusion/exclusion rationale, and complete audit trail for `vocabulary/_canonical/en/A0-A1_master.json`.
+This report documents the reconciliation methodology, quantitative breakdown, inclusion/exclusion rationale, and complete audit trail for `vocabulary/_canonical/en/A1_master.json`.
 
 ---
 
 ## 1. Executive Summary & Final Stats
 
-- **Total Canonical Unique A0–A1 Words**: `1,262` unique tokens covering letters **A through Z**
-- **Target Size Range**: `900–1,300` unique words (CEFR A0–A1 beginner scope standard)
+- **Total Canonical Unique A1 Words**: `1,262` unique tokens covering letters **A through Z**
+- **Target Size Range**: `900–1,300` unique words (CEFR A1 beginner scope standard)
 - **Idioms Routed**: `899` candidate items routed to `vocabulary/_canonical/en/B1_idioms_candidates.json`
 - **Max Word Length per Entry**: `2` words maximum (zero phrases > 2 words)
 - **Schema Conformance**: 100% compliant with `vocabulary/_schema/vocab.schema.json`
@@ -66,7 +66,7 @@ Word tokens in the canonical master list were reconciled across six input source
 2. `practice` (`vocabulary/en/A1/**/*.js`): 894 words matched (70.8% coverage)
 3. `general_course_b`: 861 words matched (68.2% coverage)
 4. `manual` (`manuals/en/vocabulary/a1/topics/*.html`): 328 words matched (26.0% coverage)
-5. `blog` (`blog/top-100-a0-a1-english.html`): 245 words matched (19.4% coverage)
+5. `blog` (`blog/top-100-a1-english.html`): 245 words matched (19.4% coverage)
 6. `curriculum` (`curriculum/en/general/A1.json`): 244 words matched (19.3% coverage)
 
 ---
@@ -138,7 +138,7 @@ Every candidate entry excluded from the canonical master list was categorized un
 ## 5. Justification for Included Words & Source Unifications
 
 The 1,262 canonical master list words were compiled from:
-1. **General Course Intersection (754 Core Words)**: Automatically included as high-confidence core A0–A1 vocabulary.
+1. **General Course Intersection (754 Core Words)**: Automatically included as high-confidence core A1 vocabulary.
 2. **General Course A & B Unifications (508 Words)**: Concrete, high-frequency daily words across A–Z (e.g. `apple`, `banana`, `doctor`, `teacher`, `bed`, `chair`, `water`, `coffee`, `window`, `weather`, `world`, `year`, `yellow`, `zoo`, `uncle`, `understand`, `university`, `very`, `village`, `walk`, `wall`, `warm`, `wash`, `watch`, `you`, `yes`, `zip`).
 3. **Cross-Referenced In-Repo Additions**: Key concrete vocabulary present in `manual`, `curriculum`, `blog`, and `practice` JS files matching A1 beginner frequency criteria (e.g., `bus stop`, `police officer`, `shopping center`, `ice cream`, `mobile phone`, `game console`, `x-ray`).
 
@@ -146,19 +146,19 @@ The 1,262 canonical master list words were compiled from:
 
 ## 6. Audit Trail & Verification
 
-- `vocabulary/_canonical/en/A0-A1_master.json` validated against draft-07 JSON Schema.
+- `vocabulary/_canonical/en/A1_master.json` validated against draft-07 JSON Schema.
 - Practice data files in `vocabulary/en/A1/`, `vocabulary/en/A2/`, and `vocabulary/en/B1/` updated to align 100% with the canonical master list.
 
 ---
 
 ## 7. Post-Upload Residual Diff Audit
 
-This section details the audit of residual word tokens from input sources `general_course_a.txt` (1,158 total unique tokens) and `general_course_b.txt` (882 total unique tokens) that were not matched in `A0-A1_master.json` and not present in `B1_idioms_candidates.json`.
+This section details the audit of residual word tokens from input sources `general_course_a.txt` (1,158 total unique tokens) and `general_course_b.txt` (882 total unique tokens) that were not matched in `A1_master.json` and not present in `B1_idioms_candidates.json`.
 
 ### A. Residual Word Audit & Classification Summary
 
 Each residual token was classified into one of three categories:
-- **(a)** Genuinely missing (should be added to `A0-A1_master.json` following `vocab.schema.json`)
+- **(a)** Genuinely missing (should be added to `A1_master.json` following `vocab.schema.json`)
 - **(b)** Duplicate/variant of an existing entry
 - **(c)** Correctly excluded (redundant regular plural, phrase > 2 words, abstract term, etc.)
 
@@ -185,4 +185,4 @@ Each residual token was classified into one of three categories:
 ### B. Audit Outcome & Master List Reconciliation
 
 - **Genuinely Missing Words Added**: `0`
-- **Master File Modifications**: None required (`A0-A1_master.json` remains intact and 100% compliant with `vocabulary/_schema/vocab.schema.json`).
+- **Master File Modifications**: None required (`A1_master.json` remains intact and 100% compliant with `vocabulary/_schema/vocab.schema.json`).

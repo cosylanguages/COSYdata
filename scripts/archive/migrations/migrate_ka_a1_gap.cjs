@@ -5,7 +5,7 @@ const vm = require('vm');
 const cosyDataDir = path.resolve(__dirname, '..');
 const cosyLanguagesDir = '/tmp/COSYlanguages';
 const kaSourceDir = path.join(cosyLanguagesDir, 'vocabulary', 'ka', 'A1');
-const kaTargetDir = path.join(cosyDataDir, 'vocabulary', 'ka', 'a0_a1');
+const kaTargetDir = path.join(cosyDataDir, 'vocabulary', 'ka', 'a1');
 
 // Transliterate Georgian script to ASCII slug
 function transliterateGeorgian(text) {
@@ -131,7 +131,7 @@ function getTargetThemeFile(sourceFile, form, raw) {
 }
 
 function runMigration() {
-  console.log('Reading existing COSYdata ka/a0_a1 files...');
+  console.log('Reading existing COSYdata ka/a1 files...');
   const allExistingIds = new Set();
   const existingWords = new Set();
   const targetThemeData = {};
@@ -322,7 +322,7 @@ function runMigration() {
     fs.writeFileSync(filePath, JSON.stringify(data, null, 2) + '\n', 'utf8');
   }
 
-  console.log(`Successfully migrated ${migratedCount} Georgian entries into COSYdata ka/a0_a1!`);
+  console.log(`Successfully migrated ${migratedCount} Georgian entries into COSYdata ka/a1!`);
 }
 
 runMigration();

@@ -244,18 +244,18 @@ const exactNounDb = {
 // Map numbers, greetings, pronouns, adverbs, prepositions
 const specialMap = {
   // Numbers
-  'eins': { form: 'number', level: 'A0', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 1.', ex: 'Ich habe eins für dich.' },
-  'zwei': { form: 'number', level: 'A0', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 2.', ex: 'Zwei Katzen spielen im Garten.' },
-  'drei': { form: 'number', level: 'A0', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 3.', ex: 'Es gibt drei Äpfel auf dem Tisch.' },
-  'vier': { form: 'number', level: 'A0', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 4.', ex: 'Ein Stuhl hat vier Beine.' },
-  'fünf': { form: 'number', level: 'A0', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 5.', ex: 'Die Hand hat fünf Finger.' },
-  'sechs': { form: 'number', level: 'A0', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 6.', ex: 'Der Würfel hat sechs Seiten.' },
-  'sieben': { form: 'number', level: 'A0', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 7.', ex: 'Eine Woche hat sieben Tage.' },
-  'acht': { form: 'number', level: 'A0', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 8.', ex: 'Acht Kinder spielen im Park.' },
-  'neun': { form: 'number', level: 'A0', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 9.', ex: 'Neun Katzen schlafen auf der Straße.' },
-  'zehn': { form: 'number', level: 'A0', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 10.', ex: 'Wir haben zehn Minuten Zeit.' },
-  'elf': { form: 'number', level: 'A0', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 11.', ex: 'Es ist elf Uhr am Morgen.' },
-  'zwölf': { form: 'number', level: 'A0', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 12.', ex: 'Ein Jahr hat zwölf Monate.' },
+  'eins': { form: 'number', level: 'A1', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 1.', ex: 'Ich habe eins für dich.' },
+  'zwei': { form: 'number', level: 'A1', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 2.', ex: 'Zwei Katzen spielen im Garten.' },
+  'drei': { form: 'number', level: 'A1', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 3.', ex: 'Es gibt drei Äpfel auf dem Tisch.' },
+  'vier': { form: 'number', level: 'A1', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 4.', ex: 'Ein Stuhl hat vier Beine.' },
+  'fünf': { form: 'number', level: 'A1', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 5.', ex: 'Die Hand hat fünf Finger.' },
+  'sechs': { form: 'number', level: 'A1', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 6.', ex: 'Der Würfel hat sechs Seiten.' },
+  'sieben': { form: 'number', level: 'A1', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 7.', ex: 'Eine Woche hat sieben Tage.' },
+  'acht': { form: 'number', level: 'A1', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 8.', ex: 'Acht Kinder spielen im Park.' },
+  'neun': { form: 'number', level: 'A1', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 9.', ex: 'Neun Katzen schlafen auf der Straße.' },
+  'zehn': { form: 'number', level: 'A1', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 10.', ex: 'Wir haben zehn Minuten Zeit.' },
+  'elf': { form: 'number', level: 'A1', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 11.', ex: 'Es ist elf Uhr am Morgen.' },
+  'zwölf': { form: 'number', level: 'A1', theme: 'numbers', targetFile: 'numbers.json', def: 'Die Zahl 12.', ex: 'Ein Jahr hat zwölf Monate.' },
 
   // Greetings & Expressions
   'hallo': { word: 'hallo', form: 'phrase', theme: 'expressions', targetFile: 'expressions.json', def: 'Freundliche Begrüßung.', ex: 'Hallo, wie geht es dir heute?' },
@@ -289,13 +289,13 @@ const specialMap = {
   'online': { word: 'online', form: 'adverb', theme: 'adverbs_connectors', targetFile: 'adverbs_connectors.json', def: 'Mit dem Internet verbunden.', ex: 'Wir kaufen die Fahrkarten online.' },
 
   // Pronouns
-  'ich': { word: 'ich', form: 'pronoun', level: 'A0', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Erste Person Singular.', ex: 'Ich wohne in Deutschland.' },
-  'du': { word: 'du', form: 'pronoun', level: 'A0', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Zweite Person Singular.', ex: 'Kommst du heute Abend mit?' },
-  'er': { word: 'er', form: 'pronoun', level: 'A0', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Dritte Person Singular männlich.', ex: 'Er liest ein interessantes Buch.' },
-  'sie': { word: 'sie', form: 'pronoun', level: 'A0', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Dritte Person Singular weiblich oder Plural.', ex: 'Sie wohnt in Berlin.' },
-  'wir': { word: 'wir', form: 'pronoun', level: 'A0', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Erste Person Plural.', ex: 'Wir lernen zusammen Deutsch.' },
-  'mein': { word: 'mein', form: 'pronoun', level: 'A0', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Possessivpronomen erste Person.', ex: 'Das ist mein neues Auto.' },
-  'dein': { word: 'dein', form: 'pronoun', level: 'A0', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Possessivpronomen zweite Person.', ex: 'Wo ist dein Schlüssel?' }
+  'ich': { word: 'ich', form: 'pronoun', level: 'A1', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Erste Person Singular.', ex: 'Ich wohne in Deutschland.' },
+  'du': { word: 'du', form: 'pronoun', level: 'A1', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Zweite Person Singular.', ex: 'Kommst du heute Abend mit?' },
+  'er': { word: 'er', form: 'pronoun', level: 'A1', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Dritte Person Singular männlich.', ex: 'Er liest ein interessantes Buch.' },
+  'sie': { word: 'sie', form: 'pronoun', level: 'A1', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Dritte Person Singular weiblich oder Plural.', ex: 'Sie wohnt in Berlin.' },
+  'wir': { word: 'wir', form: 'pronoun', level: 'A1', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Erste Person Plural.', ex: 'Wir lernen zusammen Deutsch.' },
+  'mein': { word: 'mein', form: 'pronoun', level: 'A1', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Possessivpronomen erste Person.', ex: 'Das ist mein neues Auto.' },
+  'dein': { word: 'dein', form: 'pronoun', level: 'A1', theme: 'pronouns', targetFile: 'pronouns.json', def: 'Possessivpronomen zweite Person.', ex: 'Wo ist dein Schlüssel?' }
 };
 
 // Colors mapping
@@ -399,7 +399,7 @@ function processGermanMigration() {
 
   console.log(`Unique candidate words to convert: ${uniqueCandidatesMap.size}`);
 
-  const targetA0A1Dir = path.join(cosyDataDeDir, 'a0_a1');
+  const targetA0A1Dir = path.join(cosyDataDeDir, 'a1');
   if (!fs.existsSync(targetA0A1Dir)) fs.mkdirSync(targetA0A1Dir, { recursive: true });
 
   const convertedByFile = {};
@@ -581,7 +581,7 @@ function processGermanMigration() {
 
     const updatedContent = [...existingContent, ...newEntries];
     fs.writeFileSync(filePath, JSON.stringify(updatedContent, null, 2) + '\n', 'utf8');
-    console.log(`Wrote ${newEntries.length} new entries to a0_a1/${file}`);
+    console.log(`Wrote ${newEntries.length} new entries to a1/${file}`);
     totalAdded += newEntries.length;
   }
 

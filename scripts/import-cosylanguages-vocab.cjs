@@ -19,7 +19,7 @@ const vm = require('vm');
 
 const rootDir = path.join(__dirname, '..');
 const targetRoot = path.join(rootDir, 'vocabulary');
-const levelOrder = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const levelOrder = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const sourceLevels = ['A2', 'B1', 'B2', 'C1', 'C2'];
 
 const POS_FORMS = new Set([
@@ -287,7 +287,7 @@ function toTargetEntry(item, usedIds, knownThemes) {
   if (DOMAINS.has(domain)) out.domain = domain;
 
   // The schema requires countability for every noun, with no needs_review waiver, and
-  // a plural_form for countable nouns at A0-B1. Use the source values when valid;
+  // a plural_form for countable nouns at A1-B1. Use the source values when valid;
   // otherwise default to countable and mark the entry needs_review so a human confirms.
   if (item.form === 'noun') {
     const COUNTABILITY = new Set(['countable', 'uncountable', 'pluralia_tantum', 'invariable', 'false_plural']);
@@ -298,7 +298,7 @@ function toTargetEntry(item, usedIds, knownThemes) {
     const plural = String(src.plural_form || '').trim();
     if (plural) {
       out.plural_form = plural;
-    } else if (out.countability === 'countable' && ['A0', 'A1', 'A2', 'B1'].includes(item.level)) {
+    } else if (out.countability === 'countable' && ['A1', 'A2', 'B1'].includes(item.level)) {
       // No source plural form. Reuse the headword so the required field is present;
       // needs_review marks it for a human to replace with the real plural.
       out.plural_form = out.word;

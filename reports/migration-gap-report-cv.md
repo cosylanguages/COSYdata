@@ -1,18 +1,18 @@
-# Chuvash (`cv`) A0–A1 Vocabulary Migration Gap Report
+# Chuvash (`cv`) A1 Vocabulary Migration Gap Report
 
 ## Executive Summary
 
-This report documents the completed migration and reconciliation of Chuvash (`cv`) A1 vocabulary from **COSYlanguages** (`vocabulary/cv/A1/**/*.js`) into **COSYdata** (`vocabulary/cv/a0_a1/*.json`).
+This report documents the completed migration and reconciliation of Chuvash (`cv`) A1 vocabulary from **COSYlanguages** (`vocabulary/cv/A1/**/*.js`) into **COSYdata** (`vocabulary/cv/a1/*.json`).
 
 ### Dataset Comparison Overview
 
 | Metric | Count | Notes |
 | :--- | :---: | :--- |
 | **COSYlanguages cv A1 Unique Words** | **445** | Extracted from 8 JS source files in `COSYlanguages/vocabulary/cv/A1/` |
-| **COSYdata cv A0/A1 Pre-Migration Entries** | **132** | Initial baseline set in `COSYdata/vocabulary/cv/a0_a1/*.json` |
+| **COSYdata cv A1/A1 Pre-Migration Entries** | **132** | Initial baseline set in `COSYdata/vocabulary/cv/a1/*.json` |
 | **Exact Word Overlap** | **132** | All 132 baseline entries were present in COSYlanguages |
 | **Migrated Gap Candidate Terms** | **313** | Distinct unique words present only in COSYlanguages converted and merged |
-| **Total Post-Migration COSYdata Entries** | **445** | Canonical Chuvash A0/A1 vocabulary entries in COSYdata |
+| **Total Post-Migration COSYdata Entries** | **445** | Canonical Chuvash A1/A1 vocabulary entries in COSYdata |
 
 ---
 
@@ -21,13 +21,13 @@ This report documents the completed migration and reconciliation of Chuvash (`cv
 As Chuvash has no official EU CEFR certifying body, all entries were audited and validated against the most authoritative published Chuvash beginner/foreign-language lexical minimum standard:
 
 - **Source Standard Citation**: **Ministry of Education and Youth Policy of the Chuvash Republic (Чăваш Республикин Вĕрентӳ министерстви) & Chuvash State Institute of Humanities (Чăваш патшалăх гуманитари ăслăлăхĕсен институчĕ)** — *Чăваш чĕлхин калаçу минимумĕ / A1 Beginner Lexical Minimum for Chuvash as a Second/Foreign Language*.
-- **Citation Discipline**: In accordance with the citation discipline in `reports/a0_a1_cefr_audit.md`, every entry maintains A0/A1 beginner communicative alignment (family, greetings, numbers, daily activities, food, clothing, nature, animals, and common verbs/adjectives).
+- **Citation Discipline**: In accordance with the citation discipline in `reports/a1_cefr_audit.md`, every entry maintains A1/A1 beginner communicative alignment (family, greetings, numbers, daily activities, food, clothing, nature, animals, and common verbs/adjectives).
 
 ---
 
-## File Breakdown in `vocabulary/cv/a0_a1/`
+## File Breakdown in `vocabulary/cv/a1/`
 
-The 313 migrated gap entries were mapped to 21 theme files in `vocabulary/cv/a0_a1/` based on part-of-speech and semantic domain:
+The 313 migrated gap entries were mapped to 21 theme files in `vocabulary/cv/a1/` based on part-of-speech and semantic domain:
 
 | Theme File | Pre-Migration Count | Migrated New Entries | Post-Migration Total | Primary POS / Domain |
 | :--- | :---: | :---: | :---: | :--- |

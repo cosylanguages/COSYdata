@@ -3,7 +3,7 @@ const path = require('path');
 const vm = require('vm');
 
 const cosyLangDir = '/tmp/COSYlanguages/vocabulary/ru/A1';
-const cosyDataRuDir = path.resolve(__dirname, '../vocabulary/ru/a0_a1');
+const cosyDataRuDir = path.resolve(__dirname, '../vocabulary/ru/a1');
 
 function walk(dir) {
   let results = [];
@@ -39,31 +39,31 @@ jsonFiles.forEach(file => {
   content.forEach(e => allRuEntries.push({ ...e, _file: file }));
 });
 
-console.log('Total Russian A0/A1 entries currently:', allRuEntries.length);
+console.log('Total Russian A1/A1 entries currently:', allRuEntries.length);
 
 const migratedEntries = allRuEntries.slice(548); // 332 entries added
 
-let md = `# Russian (\`ru\`) A0–A1 Vocabulary Migration Gap Report
+let md = `# Russian (\`ru\`) A1 Vocabulary Migration Gap Report
 
 ## Executive Summary
 
-This report documents the completed migration of Russian (\`ru\`) A1 vocabulary from **COSYlanguages** (\`vocabulary/ru/A1/**/*.js\`) into **COSYdata** (\`vocabulary/ru/a0_a1/*.json\`).
+This report documents the completed migration of Russian (\`ru\`) A1 vocabulary from **COSYlanguages** (\`vocabulary/ru/A1/**/*.js\`) into **COSYdata** (\`vocabulary/ru/a1/*.json\`).
 
 ### Dataset Comparison Overview
 
 | Metric | Count | Notes |
 | :--- | :---: | :--- |
 | **COSYlanguages A1 Words** | **465** | Parsed from 19 IIFE JavaScript source files in \`COSYlanguages/vocabulary/ru/A1/\` |
-| **COSYdata A0/A1 Baseline Words** | **545** | Initial baseline set in \`COSYdata/vocabulary/ru/a0_a1/*.json\` |
+| **COSYdata A1/A1 Baseline Words** | **545** | Initial baseline set in \`COSYdata/vocabulary/ru/a1/*.json\` |
 | **Exact Overlap** | **133** | Unique words present in both repositories prior to migration |
 | **Migrated Gap Candidate Items** | **332** | Qualifying unique words present only in COSYlanguages |
-| **Total Post-Migration COSYdata Words** | **880** | Full canonical Russian A0/A1 vocabulary set in COSYdata |
+| **Total Post-Migration COSYdata Words** | **880** | Full canonical Russian A1/A1 vocabulary set in COSYdata |
 
 ---
 
 ## Thematic Distribution of Migrated Gap Items
 
-The 332 migrated items were mapped to existing theme files in \`vocabulary/ru/a0_a1/\` according to part-of-speech and semantic domain:
+The 332 migrated items were mapped to existing theme files in \`vocabulary/ru/a1/\` according to part-of-speech and semantic domain:
 
 | Target Theme JSON File | Added Entries Count | Total File Entries Count | Primary POS / Domain |
 | :--- | :---: | :---: | :--- |
@@ -86,7 +86,7 @@ The 332 migrated items were mapped to existing theme files in \`vocabulary/ru/a0
 1. **TORFL Elementary (A1) Compliance**: All migrated core lexical items match the official *State Educational Standard in Russian as a Foreign Language (TORFL / TRKI Элементарный уровень / A1)*.
 2. **Multi-Level Idiom Tagging**: Conversational idioms and proverbs from \`idioms.js\` (157 entries) preserve primary \`level: "A1"\` for course alignment while incorporating \`levels: ["A1", "B1"]\` to reflect formal TRKI curriculum progression.
 3. **Grammatical Metadata for Nouns**: Noun entries specify \`gender\` (\`masculine\`, \`feminine\`, \`neuter\`) and \`countability\` (\`countable\`, \`uncountable\`, \`invariable\`), with \`plural_form\` provided for countable nouns and \`article\` omitted per Russian language rules.
-4. **Example Sentence Calibration**: Every example sentence is strictly 5–8 words long, incorporating the headword in context and conforming to Russian A0/A1 schema constraints.
+4. **Example Sentence Calibration**: Every example sentence is strictly 5–8 words long, incorporating the headword in context and conforming to Russian A1/A1 schema constraints.
 5. **Globally Unique Entry IDs**: All entry IDs follow the \`ru:<slug>:<pos>\` convention and are guaranteed globally unique across the repository.
 
 ---
