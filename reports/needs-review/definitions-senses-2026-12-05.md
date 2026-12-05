@@ -14,25 +14,33 @@ The full list and the original definitions are in
 `reports/needs-review/definitions-containing-headword-2026-12-02.md`. These need
 a native speaker because a pattern rewrite would invent language.
 
-## English form/definition mismatches
+## Remaining English form/definition mismatches
 
-A heuristic pass found English entries whose `form` does not match the
-definition. These are not part of the current batch because changing `form`
-also changes the ID and needs a coordinated migration with aliases.
+The A1-B2 mismatch set was fixed in `reports/english-pos-definition-batch-2026-12-05.md`.
+The C2 descriptor set still contains noun phrases typed as adjectives:
 
-Examples:
+- `en:a-stroke-of-luck:adjective`
+- `en:a-twist-of-fate:adjective`
+- `en:tangible-tension:adjective`
+- `en:an-undercurrent-of:adjective`
+- `en:a-veneer-of:adjective`
+- `en:a-patina-of:adjective`
+- `en:a-thin-veneer-of-civility:adjective`
+- `en:the-underbelly-of:adjective`
+- `en:the-soft-underbelly:adjective`
+- `en:a-house-of-cards:adjective`
+- `en:a-poisoned-chalice:adjective`
+- `en:a-gordian-knot:adjective`
+- `en:a-sisyphean-task:adjective`
+- `en:a-pyrrhic-victory:adjective`
+- `en:a-faustian-bargain:adjective`
+- `en:an-inflection-point:adjective`
+- `en:a-crucible:adjective`
+- `en:a-reckoning:adjective`
+- `en:a-tipping-point-long-foreseen:adjective`
+- `en:ironic-detachment:adjective`
 
-- `en:salty:noun`, `en:sour:noun` — definitions are adjectives
-- `en:feeling:adjective`, `en:mood:adjective` — definitions are nouns
-- `en:suburb:adjective`, `en:outskirts:adjective`, `en:skyline:adjective`,
-  `en:landmark:adjective`, `en:monument:adjective`, `en:density:adjective` —
-  definitions are nouns
-- `en:difference:verb`, `en:argument:verb`, `en:example:verb`,
-  `en:choice:verb` — definitions are nouns
-- `en:favourite:verb`, `en:favorite:verb` — definitions are adjectives
-- `en:moustache:adjective`, `en:mustache:adjective` — definitions are nouns
-- `en:organizational:noun`, `en:organisational:noun` — definitions are adjectives
-- `en:generalization:verb`, `en:generalisation:verb` — definitions are nouns
+They need a coordinated C2 `form`/`id` migration with aliases.
 
 ## Other definition checks
 

@@ -6,8 +6,8 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **37,683**
-- Entries inside declared scope: **32,968**
+- Entries audited: **37,664**
+- Entries inside declared scope: **32,950**
 - Missing against in-scope floors: **22,426** entries
 - Missing IPA transcriptions: **4,847**
 - Foreign-script contamination: **0** field(s)
@@ -28,7 +28,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `cv` | **603** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 604 | 1496 |
 | `de` | **851** ! | **636** ! | - (133) | - (90) | - (68) | - (133) | 1911 | 613 |
 | `el` | 1138 | **735** ! | **278** ! | **230** ! | - (84) | - (140) | 2605 | 2957 |
-| `en` | 1765 | 3219 | 3123 | 2560 | 1902 | - (1151) | 13720 | 0 |
+| `en` | 1765 | 3203 | 3121 | 2560 | 1902 | - (1150) | 13701 | 0 |
 | `es` | **691** ! | **572** ! | - (104) | - (97) | - (66) | - (132) | 1662 | 837 |
 | `fr` | 1716 | **854** ! | **671** ! | **445** ! | **205** ! | - (298) | 4189 | 3025 |
 | `hy` | **555** ! | **18** ! | - (3) | - (131) | - (90) | - (128) | 925 | 1527 |
@@ -57,7 +57,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 11 | `pt` | 1256 | 844 | 28 |
 | 12 | `es` | 1263 | 837 | 28 |
 | 13 | `de` | 1487 | 613 | 19 |
-| 14 | `en` | 12569 | 0 | 0 |
+| 14 | `en` | 12551 | 0 | 0 |
 
 ## Per-language detail
 
@@ -110,13 +110,13 @@ Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2381. Missing against
 
 ### `en`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12569. Missing against floors: **0**. Missing core themes: **0**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12551. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1765 | 900 | 0 | — |
-| A2 | 3219 | 1200 | 0 | — |
-| B1 | 3123 | 1500 | 0 | — |
+| A2 | 3203 | 1200 | 0 | — |
+| B1 | 3121 | 1500 | 0 | — |
 | B2 | 2560 | 1500 | 0 | — |
 | C1 | 1902 | 1000 | 0 | — |
 
