@@ -16,7 +16,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) at A1-B2 missing `transitivity` | 5892 |
+| Verbs (and verb idioms) at A1-B2 missing `transitivity` | 5853 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups missing `sense_group`/`sense_index` | 0 |
@@ -42,7 +42,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | it | 3974 | 335 | 416 | 807 | 0 | 0 | 0 | 0 | 873 | 873 | 27 | 10 |
 | ka | 935 | 44 | 86 | 184 | 0 | 0 | 0 | 0 | 8 | 8 | 8 | 0 |
 | pt | 1618 | 19 | 53 | 353 | 0 | 0 | 0 | 0 | 42 | 42 | 15 | 0 |
-| ru | 3463 | 589 | 512 | 263 | 0 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
+| ru | 3463 | 589 | 512 | 224 | 0 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
 | tt | 674 | 23 | 83 | 174 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
 
 ## Form counts
