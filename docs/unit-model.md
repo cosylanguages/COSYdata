@@ -141,9 +141,11 @@ true second sense; merge paraphrases.
 - `literal_terms` is optional. It lists vocabulary entry IDs for content words in the literal
   reading, so the learner can practise those words separately. Use it for the colour in
   `once in a blue moon`, the body parts in `cost an arm and a leg`, or the animal in
-  `let the cat out of the bag`. Do not use `theme` or `secondary_themes` for this: an idiom
-  containing a colour is not necessarily about colours. The literal word's own entry keeps
-  its real theme.
+  `let the cat out of the bag`.
+- Keep `theme` as the idiom's real topic. If the idiom should also appear on a literal-word
+  theme page, add that theme to `secondary_themes` (for example `colors` for
+  `once in a blue moon`, `animals` for `let the cat out of the bag`, `body` for
+  `cost an arm and a leg`). Never change `theme` to the literal word's theme.
 - `register` is required for idioms, proverbs, interjections and formulas.
 - `usage_note` is required when the unit is restricted: negative, question, formal, dated,
   regional or taboo.

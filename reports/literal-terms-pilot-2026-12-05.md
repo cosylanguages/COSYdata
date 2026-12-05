@@ -7,8 +7,9 @@ blue moon` contains a colour; `cost an arm and a leg` contains two body parts;
 `let the cat out of the bag` contains an animal. But the idiom itself is not
 about colours, body parts or animals.
 
-Using `theme` or `secondary_themes` for this would be wrong: it would put
-`once in a blue moon` into the colour theme and make theme browsing misleading.
+Changing only `theme` would be wrong: it would replace the idiom's real topic
+with the literal word's topic. The model therefore separates two things: a
+literal-term link, and an optional secondary theme for discovery.
 
 ## The model
 
@@ -17,6 +18,8 @@ New optional field `literal_terms`:
 ```json
 {
   "id": "en:once-in-a-blue-moon:idiom",
+  "theme": "time",
+  "secondary_themes": ["colors"],
   "literal_terms": ["en:blue:adjective"]
 }
 ```
@@ -37,7 +40,9 @@ This lets a product show:
 > **once in a blue moon** — literally “once when the moon is blue”
 > Practise the words inside: **blue** (colour), **moon** (nature)
 
-without pretending the idiom belongs to the colour theme.
+while the idiom keeps its real primary theme. The optional secondary theme is
+only a discovery aid: it puts the idiom on the colour page without claiming the
+idiom is about colour.
 
 ## Pilot coverage
 
@@ -66,9 +71,28 @@ Examples:
 | `white elephant` | `en:white:adjective`, `en:elephant:noun` |
 | `straw that broke the camel's back` | `en:camel:noun`, `en:back:noun` |
 
+## Theme-page visibility
+
+The 104 pilot entries also carry a `secondary_themes` value derived from their
+literal terms, so they appear on the relevant theme page without changing their
+real primary theme:
+
+| Secondary theme | Idioms/proverbs |
+| --- | ---: |
+| `body` | 73 |
+| `animals` | 24 |
+| `colors` | 12 |
+
+The counts overlap: `green thumb` is `body` + `colors`, `white elephant` is
+`animals` + `colors`, and `from the horse's mouth` is `animals` + `body`.
+
+For example, `once in a blue moon` keeps `theme: time`, gets
+`secondary_themes: ["colors"]`, and now appears in `vocabulary/en/themes-index.json`
+under `colors`. Its `literal_terms` still points at `en:blue:adjective`.
+
 ## What was not done
 
-- No `theme` or `secondary_themes` values were changed.
+- No primary `theme` value was changed.
 - No literal word was duplicated.
 - Terms with no dictionary entry yet (`worm`, `pigeon`, `albatross`, `sow`,
   `gold` as a noun) were left out of `literal_terms` rather than linked to a
@@ -81,8 +105,9 @@ Examples:
 1. Add `literal_terms` to the remaining English idioms with clear body-part,
    colour and animal words.
 2. Extend the same field to proverbs and fixed expressions in other languages.
-3. Use the target entries' themes to build practice groups such as
-   “idioms with body parts”, “idioms with colours” and “idioms with animals”.
+3. The theme index now groups these entries under `body`, `animals` and
+   `colors` through `secondary_themes`; extend that pattern to the remaining
+   idioms.
 4. Show `literal_terms` in the idiom card next to `literal_meaning`.
 
 ## Verification

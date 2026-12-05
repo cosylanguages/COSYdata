@@ -85,7 +85,7 @@ Vocabulary entries are JSON objects defined and validated against `schemas/vocab
 - `rooms` *(array of strings, optional)*: Associated rooms or house spaces (`entrance`, `hallway`, `living_room`, `dining_room`, `kitchen`, `pantry`, `bedroom`, `nursery`, `childrens_room`, `bathroom`, `study`, `laundry_room`, `garage`, `basement`, `attic`, `balcony`, `terrace`, `garden`, `storage`, `shared`).
 - `verbs` *(array of strings, optional)*: Action verb entry IDs associated with the term (e.g., `["en:clean:verb", "en:wash:verb"]`).
 - `see_also` *(array of strings, optional)*: Related entry IDs (e.g., `["en:broom:noun"]`).
-- `literal_terms` *(array of strings, optional)*: Entry IDs for the content words in an idiom's literal reading, e.g. `["en:blue:adjective"]` for `once in a blue moon`. This is not a theme; it lets learners practise the literal word separately.
+- `literal_terms` *(array of strings, optional)*: Entry IDs for the content words in an idiom's literal reading, e.g. `["en:blue:adjective"]` for `once in a blue moon`. Keep `theme` as the idiom's real topic; add the literal word's theme to `secondary_themes` (e.g. `colors`) when the idiom should also appear on that theme page.
 - `concept` *(string, optional)*: Legacy concept key. The data currently contains 80 dotted English keys (e.g., `housing.furniture.chair`) and 2,664 non-English `en:<entry-id>` references; no value is a self-reference. New entries should follow the current optional-English-ID convention in `AGENTS.md`, not the old dotted form.
 
 ### Grammar & Morphology
