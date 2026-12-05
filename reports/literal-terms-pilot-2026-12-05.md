@@ -48,12 +48,12 @@ idiom is about colour.
 
 | Measure | Count |
 | --- | ---: |
-| English idioms/proverbs with `literal_terms` | 104 |
-| Literal-term links | 112 |
-| Unique target entries | 45 |
-| Entries containing a body-part term | 69 |
-| Entries containing an animal term | 23 |
-| Entries containing a colour term | 12 |
+| English idioms/proverbs with `literal_terms` | 150 |
+| Literal-term links | 163 |
+| Unique target entries | 53 |
+| Entries containing a body-part term | 104 |
+| Entries containing an animal term | 36 |
+| Entries containing a colour term | 15 |
 
 The category counts overlap because some idioms contain more than one kind of
 term, for example `green thumb` (colour + body part) and `white elephant`
@@ -73,15 +73,15 @@ Examples:
 
 ## Theme-page visibility
 
-The 104 pilot entries also carry a `secondary_themes` value derived from their
+The 150 pilot entries also carry a `secondary_themes` value derived from their
 literal terms, so they appear on the relevant theme page without changing their
 real primary theme:
 
 | Secondary theme | Idioms/proverbs |
 | --- | ---: |
-| `body` | 73 |
-| `animals` | 24 |
-| `colors` | 12 |
+| `body` | 104 |
+| `animals` | 36 |
+| `colors` | 15 |
 
 The counts overlap: `green thumb` is `body` + `colors`, `white elephant` is
 `animals` + `colors`, and `from the horse's mouth` is `animals` + `body`.
@@ -95,8 +95,8 @@ under `colors`. Its `literal_terms` still points at `en:blue:adjective`.
 - No primary `theme` value was changed.
 - No literal word was duplicated.
 - Terms with no dictionary entry yet (`worm`, `pigeon`, `albatross`, `sow`,
-  `gold` as a noun) were left out of `literal_terms` rather than linked to a
-  wrong sense.
+  `gold` as a noun, `wolf`, `goose`, `bull`, `pony`, `gnat`) were left out of
+  `literal_terms` rather than linked to a wrong sense.
 - The pilot is English-only. Other languages need their own word-to-entry
   mapping.
 
