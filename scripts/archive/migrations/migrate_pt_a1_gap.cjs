@@ -3,7 +3,7 @@ const path = require('path');
 
 const cosyDataDir = path.resolve(__dirname, '..');
 const ptDir = path.join(cosyDataDir, 'vocabulary', 'pt');
-const targetA0A1Dir = path.join(ptDir, 'a1');
+const targetA1Dir = path.join(ptDir, 'a1');
 
 function slugify(text) {
   return text
@@ -547,7 +547,7 @@ function runMigration() {
 
     if (!themeFilesMap[themeFile]) {
       // Read existing file if present, else empty array
-      const filePath = path.join(targetA0A1Dir, themeFile);
+      const filePath = path.join(targetA1Dir, themeFile);
       if (fs.existsSync(filePath)) {
         themeFilesMap[themeFile] = JSON.parse(fs.readFileSync(filePath, 'utf8'));
       } else {
@@ -561,7 +561,7 @@ function runMigration() {
   // Write files
   let totalSaved = 0;
   for (const [f, content] of Object.entries(themeFilesMap)) {
-    const filePath = path.join(targetA0A1Dir, f);
+    const filePath = path.join(targetA1Dir, f);
     fs.writeFileSync(filePath, JSON.stringify(content, null, 2) + '\n', 'utf8');
     console.log(`Saved ${content.length} total entries to ${f}`);
     totalSaved += content.length;

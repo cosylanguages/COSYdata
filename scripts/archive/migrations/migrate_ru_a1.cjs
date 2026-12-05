@@ -19,7 +19,7 @@ function findCosyLanguagesDir() {
 const cosyLanguagesDir = findCosyLanguagesDir();
 const cosyLangDir = path.join(cosyLanguagesDir, 'vocabulary/ru/A1');
 const cosyDataRuDir = path.resolve(__dirname, '../vocabulary/ru');
-const cosyDataA0A1Dir = path.join(cosyDataRuDir, 'a1');
+const cosyDataA1Dir = path.join(cosyDataRuDir, 'a1');
 
 function cyrillicToAsciiSlug(text) {
   const map = {
@@ -276,7 +276,7 @@ function processRuMigration() {
   console.log(`Strict non-duplicate candidates to convert: ${candidateItems.length}`);
 
   // 4. Convert candidate items into COSYdata schema format
-  const jsonFiles = fs.readdirSync(cosyDataA0A1Dir).filter(f => f.endsWith('.json') && f !== 'index.json');
+  const jsonFiles = fs.readdirSync(cosyDataA1Dir).filter(f => f.endsWith('.json') && f !== 'index.json');
   const convertedByFile = {};
   jsonFiles.forEach(f => { convertedByFile[f] = []; });
 
@@ -393,7 +393,7 @@ function processRuMigration() {
   // 5. Append converted entries
   for (const [file, entries] of Object.entries(convertedByFile)) {
     if (entries.length === 0) continue;
-    const filePath = path.join(cosyDataA0A1Dir, file);
+    const filePath = path.join(cosyDataA1Dir, file);
     const existingContent = JSON.parse(fs.readFileSync(filePath, 'utf8'));
     const updatedContent = [...existingContent, ...entries];
     fs.writeFileSync(filePath, JSON.stringify(updatedContent, null, 2) + '\n', 'utf8');

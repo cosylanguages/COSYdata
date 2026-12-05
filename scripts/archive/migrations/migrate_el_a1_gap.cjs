@@ -3,7 +3,7 @@ const path = require('path');
 
 const cosyDataDir = path.resolve(__dirname, '..');
 const elDir = path.join(cosyDataDir, 'vocabulary', 'el');
-const targetA0A1Dir = path.join(elDir, 'a1');
+const targetA1Dir = path.join(elDir, 'a1');
 
 // Helper to generate Greek slugs
 function slugifyGreek(text) {
@@ -1070,8 +1070,8 @@ function runMigration() {
   });
 
   const themeFilesMap = {};
-  const a0a1Files = fs.readdirSync(targetDir).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== 'flat-index.json');
-  a0a1Files.forEach(f => {
+  const a1Files = fs.readdirSync(targetDir).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== 'flat-index.json');
+  a1Files.forEach(f => {
     themeFilesMap[f] = JSON.parse(fs.readFileSync(path.join(targetDir, f), 'utf8'));
   });
 

@@ -399,8 +399,8 @@ function processGermanMigration() {
 
   console.log(`Unique candidate words to convert: ${uniqueCandidatesMap.size}`);
 
-  const targetA0A1Dir = path.join(cosyDataDeDir, 'a1');
-  if (!fs.existsSync(targetA0A1Dir)) fs.mkdirSync(targetA0A1Dir, { recursive: true });
+  const targetA1Dir = path.join(cosyDataDeDir, 'a1');
+  if (!fs.existsSync(targetA1Dir)) fs.mkdirSync(targetA1Dir, { recursive: true });
 
   const convertedByFile = {};
 
@@ -569,7 +569,7 @@ function processGermanMigration() {
   let totalAdded = 0;
   for (const [file, entries] of Object.entries(convertedByFile)) {
     if (entries.length === 0) continue;
-    const filePath = path.join(targetA0A1Dir, file);
+    const filePath = path.join(targetA1Dir, file);
 
     let existingContent = [];
     if (fs.existsSync(filePath)) {

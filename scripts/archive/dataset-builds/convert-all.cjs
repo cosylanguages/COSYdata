@@ -618,13 +618,6 @@ const pronounWords = new Set([
   "qué", "cómo", "cuántos", "porquê", "quantos", "quién", "dónde", "cuándo", "por qué", "quem", "onde", "quando", "como", "o quê"
 ]);
 
-// A1 words
-const a0Words = new Set([
-  "danke", "gracias", "obrigado", "de nada", "disculpe", "com licença", "desculpe",
-  "¿cómo estás?", "como está?", "mucho gusto", "muito prazer",
-  "agua", "água", "wasser", "pan", "pão", "brot",
-  "madre", "mãe", "mutter", "padre", "pai", "vater", "hola", "olá", "adiós", "adeus"
-]);
 
 async function convertAll() {
   const langs = ["hy", "ka", "tt"];
@@ -664,7 +657,7 @@ async function convertAll() {
       const targetThemeFile = getTargetTheme(item);
       const themeName = targetThemeFile.replace(".json", "");
 
-      const level = a0Words.has(wLower) ? "A1" : "A1";
+      const level = "A1";
 
       // ALWAYS force true IPA from ipaDict if present
       let transcription = (ipaDict[lang] && ipaDict[lang][word]) || (ipaDict[lang] && ipaDict[lang][item.word]) || item.transcription;
