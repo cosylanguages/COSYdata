@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **37,688**
-- Entries inside declared scope: **32,973**
-- Missing against in-scope floors: **22,422** entries
+- Entries audited: **37,683**
+- Entries inside declared scope: **32,968**
+- Missing against in-scope floors: **22,426** entries
 - Missing IPA transcriptions: **4,847**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -30,7 +30,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `el` | 1138 | **735** ! | **278** ! | **230** ! | - (84) | - (140) | 2605 | 2957 |
 | `en` | 1765 | 3219 | 3123 | 2560 | 1902 | - (1151) | 13720 | 0 |
 | `es` | **691** ! | **572** ! | - (104) | - (97) | - (66) | - (132) | 1662 | 837 |
-| `fr` | 1717 | **858** ! | **671** ! | **445** ! | **205** ! | - (298) | 4194 | 3021 |
+| `fr` | 1716 | **854** ! | **671** ! | **445** ! | **205** ! | - (298) | 4189 | 3025 |
 | `hy` | **555** ! | **18** ! | - (3) | - (131) | - (90) | - (128) | 925 | 1527 |
 | `it` | 1286 | **911** ! | **964** ! | **352** ! | - (166) | - (296) | 3975 | 1973 |
 | `ka` | **565** ! | **19** ! | - (2) | - (133) | - (90) | - (126) | 935 | 1516 |
@@ -44,7 +44,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | `fr` | 3896 | 3021 | 52 |
+| 1 | `fr` | 3891 | 3025 | 52 |
 | 2 | `ru` | 3176 | 3009 | 79 |
 | 3 | `el` | 2381 | 2957 | 43 |
 | 4 | `it` | 3513 | 1973 | 55 |
@@ -131,12 +131,12 @@ Declared scope: A1 → A2. In-scope entries: 1263. Missing against floors: **837
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 3896. Missing against floors: **3021**. Missing core themes: **52**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 3891. Missing against floors: **3025**. Missing core themes: **52**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1717 | 900 | 0 | media, personality, sports, transport |
-| A2 | 858 | 1200 | 342 | activities, animals, arts, business, clothing, colors, education, geography, measurement, personality, philosophy, shapes, transport |
+| A1 | 1716 | 900 | 0 | media, personality, sports, transport |
+| A2 | 854 | 1200 | 346 | activities, animals, arts, business, clothing, colors, education, geography, measurement, personality, philosophy, shapes, transport |
 | B1 | 671 | 1500 | 829 | activities, crime, internet, leisure, measurement, nature, navigation, numbers, religion, shapes, shopping, weather |
 | B2 | 445 | 1500 | 1055 | activities, crime, grammar, internet, measurement, navigation, numbers, objects, transport, weather |
 | C1 | 205 | 1000 | 795 | arts, body, business, crime, descriptors, education, environment, family, grammar, health, media, money, personality |
