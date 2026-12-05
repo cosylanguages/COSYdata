@@ -53,11 +53,9 @@ UK IPA and a `us` variant.
 - Nineteen sentence-like entries still use `form: idiom` with `pos: sentence`.
   Some are proverbs, some are imperative formulas or sayings. They need a
   proverb/saying/formula decision.
-- Similes such as `as good as new`, `fit as a fiddle` and `clear as a bell`
-  still use `unit_type: idiom`; `unit_type: simile` is the more precise value.
-- Idiom `synonyms` contain placeholder strings such as `tacit expression`,
-  `nuanced form` and `subtle indication`. These are not synonyms and should be
-  removed or replaced.
+- Closed 2026-12-05: 10 clear similes now use `unit_type: simile`; 136 idiom
+  entries with placeholder `synonyms` had the field removed. See
+  `reports/safe-unit-cleanups-2026-12-05.md`.
 
 ## Verification
 
