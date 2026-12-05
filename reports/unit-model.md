@@ -9,14 +9,14 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Check | Count |
 | --- | ---: |
 | Entries scanned | 37663 |
-| Entries with `pos` | 549 |
-| Entries missing `pos` where required | 10708 |
+| Entries with `pos` | 1529 |
+| Entries missing `pos` where required | 9728 |
 | Entries with `unit_type` | 3715 |
 | Multiword entries missing `unit_type` | 7523 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) at A1-B2 missing `transitivity` | 4969 |
+| Verbs (and verb idioms) at A1-B2 missing `transitivity` | 5575 |
 | Russian nouns at A1-B2 missing `animacy` | 1388 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups missing `sense_group`/`sense_index` | 0 |
@@ -31,18 +31,18 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Literal missing | Register missing | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 681 | 176 | 176 | 181 | 0 | 0 | 0 | 112 | 3 | 3 | 6 | 0 |
-| br | 720 | 123 | 123 | 193 | 0 | 0 | 0 | 112 | 7 | 7 | 7 | 0 |
+| br | 720 | 121 | 123 | 193 | 0 | 0 | 0 | 112 | 7 | 7 | 7 | 0 |
 | cv | 604 | 132 | 132 | 161 | 0 | 0 | 0 | 112 | 0 | 0 | 4 | 0 |
 | de | 1911 | 74 | 74 | 355 | 0 | 0 | 0 | 112 | 42 | 42 | 17 | 0 |
-| el | 2605 | 353 | 328 | 330 | 0 | 0 | 0 | 112 | 25 | 25 | 22 | 10 |
-| en | 13701 | 4831 | 4099 | 1334 | 0 | 0 | 0 | 0 | 754 | 782 | 23 | 10 |
-| es | 1662 | 176 | 176 | 339 | 0 | 0 | 0 | 112 | 48 | 48 | 16 | 0 |
-| fr | 4189 | 1584 | 803 | 410 | 0 | 0 | 0 | 112 | 781 | 781 | 22 | 10 |
+| el | 2605 | 348 | 328 | 332 | 0 | 0 | 0 | 112 | 25 | 25 | 22 | 10 |
+| en | 13701 | 4509 | 4099 | 1523 | 0 | 0 | 0 | 0 | 754 | 782 | 23 | 10 |
+| es | 1662 | 161 | 176 | 353 | 0 | 0 | 0 | 112 | 48 | 48 | 16 | 0 |
+| fr | 4189 | 1252 | 803 | 610 | 0 | 0 | 0 | 112 | 781 | 781 | 22 | 10 |
 | hy | 925 | 183 | 183 | 170 | 0 | 0 | 0 | 112 | 11 | 11 | 8 | 0 |
-| it | 3974 | 1289 | 416 | 429 | 0 | 0 | 0 | 112 | 873 | 873 | 27 | 10 |
+| it | 3974 | 1036 | 416 | 601 | 0 | 0 | 0 | 112 | 873 | 873 | 27 | 10 |
 | ka | 935 | 94 | 94 | 184 | 0 | 0 | 0 | 112 | 8 | 8 | 8 | 0 |
-| pt | 1618 | 167 | 167 | 329 | 0 | 0 | 0 | 112 | 42 | 42 | 15 | 0 |
-| ru | 3464 | 1359 | 585 | 380 | 1388 | 0 | 0 | 112 | 774 | 774 | 19 | 10 |
+| pt | 1618 | 145 | 167 | 342 | 0 | 0 | 0 | 112 | 42 | 42 | 15 | 0 |
+| ru | 3464 | 1330 | 585 | 396 | 1388 | 0 | 0 | 112 | 774 | 774 | 19 | 10 |
 | tt | 674 | 167 | 167 | 174 | 0 | 0 | 0 | 112 | 3 | 3 | 6 | 0 |
 
 ## Form counts
