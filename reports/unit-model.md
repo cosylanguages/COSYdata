@@ -9,10 +9,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Check | Count |
 | --- | ---: |
 | Entries scanned | 37663 |
-| Entries with `pos` | 1529 |
-| Entries missing `pos` where required | 9728 |
-| Entries with `unit_type` | 3715 |
-| Multiword entries missing `unit_type` | 7523 |
+| Entries with `pos` | 6642 |
+| Entries missing `pos` where required | 4615 |
+| Entries with `unit_type` | 3879 |
+| Multiword entries missing `unit_type` | 7359 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
@@ -30,20 +30,20 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Literal missing | Register missing | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 681 | 176 | 176 | 181 | 0 | 0 | 0 | 112 | 3 | 3 | 6 | 0 |
-| br | 720 | 121 | 123 | 193 | 0 | 0 | 0 | 112 | 7 | 7 | 7 | 0 |
-| cv | 604 | 132 | 132 | 161 | 0 | 0 | 0 | 112 | 0 | 0 | 4 | 0 |
-| de | 1911 | 74 | 74 | 355 | 0 | 0 | 0 | 112 | 42 | 42 | 17 | 0 |
-| el | 2605 | 348 | 328 | 332 | 0 | 0 | 0 | 112 | 25 | 25 | 22 | 10 |
-| en | 13701 | 4509 | 4099 | 1523 | 0 | 0 | 0 | 0 | 754 | 782 | 23 | 10 |
-| es | 1662 | 161 | 176 | 353 | 0 | 0 | 0 | 112 | 48 | 48 | 16 | 0 |
-| fr | 4189 | 1252 | 803 | 610 | 0 | 0 | 0 | 112 | 781 | 781 | 22 | 10 |
-| hy | 925 | 183 | 183 | 170 | 0 | 0 | 0 | 112 | 11 | 11 | 8 | 0 |
-| it | 3974 | 1036 | 416 | 601 | 0 | 0 | 0 | 112 | 873 | 873 | 27 | 10 |
-| ka | 935 | 94 | 94 | 184 | 0 | 0 | 0 | 112 | 8 | 8 | 8 | 0 |
-| pt | 1618 | 145 | 167 | 342 | 0 | 0 | 0 | 112 | 42 | 42 | 15 | 0 |
-| ru | 3464 | 1330 | 585 | 396 | 1388 | 0 | 0 | 112 | 774 | 774 | 19 | 10 |
-| tt | 674 | 167 | 167 | 174 | 0 | 0 | 0 | 112 | 3 | 3 | 6 | 0 |
+| ba | 681 | 25 | 173 | 181 | 0 | 0 | 0 | 112 | 3 | 3 | 6 | 0 |
+| br | 720 | 32 | 116 | 193 | 0 | 0 | 0 | 112 | 7 | 7 | 7 | 0 |
+| cv | 604 | 1 | 132 | 161 | 0 | 0 | 0 | 112 | 0 | 0 | 4 | 0 |
+| de | 1911 | 61 | 32 | 355 | 0 | 0 | 0 | 112 | 42 | 42 | 17 | 0 |
+| el | 2605 | 77 | 328 | 332 | 0 | 0 | 0 | 112 | 25 | 25 | 22 | 10 |
+| en | 13701 | 1712 | 4099 | 1523 | 0 | 0 | 0 | 0 | 754 | 782 | 23 | 10 |
+| es | 1662 | 48 | 128 | 353 | 0 | 0 | 0 | 112 | 48 | 48 | 16 | 0 |
+| fr | 4189 | 751 | 803 | 610 | 0 | 0 | 0 | 112 | 781 | 781 | 22 | 10 |
+| hy | 925 | 58 | 172 | 170 | 0 | 0 | 0 | 112 | 11 | 11 | 8 | 0 |
+| it | 3974 | 763 | 416 | 601 | 0 | 0 | 0 | 112 | 873 | 873 | 27 | 10 |
+| ka | 935 | 44 | 86 | 184 | 0 | 0 | 0 | 112 | 8 | 8 | 8 | 0 |
+| pt | 1618 | 39 | 125 | 342 | 0 | 0 | 0 | 112 | 42 | 42 | 15 | 0 |
+| ru | 3464 | 981 | 585 | 396 | 1388 | 0 | 0 | 112 | 774 | 774 | 19 | 10 |
+| tt | 674 | 23 | 164 | 174 | 0 | 0 | 0 | 112 | 3 | 3 | 6 | 0 |
 
 ## Form counts
 
@@ -74,45 +74,45 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 `pos` is required for multiword units and for the forms `phrase`, `idiom`, `proverb`, `phrasal_verb`, `expression` and `interjection`.
 
 - `ba:telar-ine:phrase` (phrase, A1)
-- `ba:hatyp-alyu:verb` (verb, A1)
-- `ba:eya-bulyu:verb` (verb, A1)
-- `ba:yarzham-iteu:verb` (verb, A1)
-- `ba:yauap-bireu:verb` (verb, A1)
-- `ba:yayau-yorou:verb` (verb, A1)
-- `ba:mashina-yorotou:verb` (verb, A1)
-- `ba:kilep-eteu:verb` (verb, A1)
-- `ba:sayakhat-iteu:verb` (verb, A1)
-- `ba:ash-beshereu:verb` (verb, A1)
-- `ba:karak-bulyu:verb` (verb, A1)
-- `ba:nafrat-iteu:verb` (verb, A1)
-- `ba:omit-iteu:verb` (verb, A1)
-- `ba:karar-iteu:verb` (verb, A1)
-- `ba:lazzat-alyu:verb` (verb, A1)
-- `ba:riza-bulyu:verb` (verb, A1)
-- `ba:hurat-toshorou:verb` (verb, A1)
-- `ba:eshka-yorou:verb` (verb, A1)
-- `ba:kurtymga-alyu:verb` (verb, A1)
-- `ba:kunegeuzhar-eshlau:verb` (verb, A1)
-- `ba:irtange-ashty-ashau:verb` (verb, A1)
-- `ba:yoklarga-yatyu:verb` (verb, A1)
-- `ba:takdim-iteu:verb` (verb, A1)
-- `ba:idara-iteu:verb` (verb, A1)
-- `ba:tulau-alyu:verb` (verb, A1)
-- `ba:buldyra-alyu:verb` (verb, A1)
-- `ba:burysly-bulyu:verb` (verb, A1)
-- `ba:eshlap-alyu:verb` (verb, A1)
-- `ba:bayram-iteu:verb` (verb, A1)
-- `ba:yal-iteu:verb` (verb, A1)
-- `ba:zakaz-bireu:verb` (verb, A1)
-- `ba:rakhmat-ayteu:verb` (verb, A1)
-- `ba:dauam-iteu:verb` (verb, A1)
-- `ba:uzh-esena-alyu:verb` (verb, A1)
-- `ba:iya-bulyu:verb` (verb, A1)
-- `ba:ala-alyu:verb` (verb, A1)
 - `ba:kadir-bulyu:phrase` (phrase, A1)
-- `ba:tiesh-bulyu:verb` (verb, A1)
-- `ba:sarf-iteu:verb` (verb, A1)
-- `ba:ayak-kieme:noun` (noun, A1)
+- `ba:hau-bulygyzh:phrase` (phrase, A1)
+- `ba:khayerle-irta:phrase` (phrase, A1)
+- `ba:ber-qul-menen-toyon-baylanmay:idiom` (idiom, B1)
+- `ba:ike-quyan-artynan-qyuyu:idiom` (idiom, B2)
+- `ba:ber-qazyqqa-ike-at-baylanmay:idiom` (idiom, B2)
+- `ba:klimat-uzgareu:phrase` (phrase, B2)
+- `ba:yashtar-ham-kilasak:phrase` (phrase, B2)
+- `ba:khemat-khay-tigelege:phrase` (phrase, B2)
+- `ba:fan-ham-itisad:phrase` (phrase, B2)
+- `ba:matbugat-irege:phrase` (phrase, B2)
+- `ba:totrolo-energetika:phrase` (phrase, B2)
+- `ba:erlek-useshe:phrase` (phrase, B2)
+- `ba:asy-belem:phrase` (phrase, B2)
+- `ba:yarlylya-arshy-korash:phrase` (phrase, B2)
+- `ba:imenlekta-yashau:phrase` (phrase, B2)
+- `ba:kilasak-honarare:phrase` (phrase, B2)
+- `ba:baylyty-buleu:phrase` (phrase, B2)
+- `ba:teldare-halau:phrase` (phrase, B2)
+- `ba:chista-transport:phrase` (phrase, B2)
+- `ba:tsirkulyar-itisad:phrase` (phrase, B2)
+- `ba:esh-vayty-tigelege:phrase` (phrase, B2)
+- `ba:tekhnologiya-ham-an:phrase` (phrase, B2)
+- `ba:khalytar-duslygy:phrase` (phrase, B2)
+- `br:ezhomm-kaout-1:phrase` (phrase, A1)
+- `br:rankout-beazn-1:phrase` (phrase, A1)
+- `br:gouest-bezan-1:phrase` (phrase, A1)
+- `br:kaout-ezhomm-1:phrase` (phrase, A1)
+- `br:noz-vat:phrase` (phrase, A1)
+- `br:a-du-bezan-1:phrase` (phrase, A1)
+- `br:chom-hep-plijout-1:phrase` (phrase, A1)
+- `br:ne-c-heller-ket-kana-ha-c-hwitellat-war-an-dro:idiom` (idiom, B2)
+- `br:gwell-eo-ur-c-had-tapet-evit-div-o-redek:idiom` (idiom, B2)
+- `br:gwelloc-h-eo-plega-evit-terri:idiom` (idiom, B2)
+- `br:gwell-eo-kenderc-hel-eget-difelc-hel:idiom` (idiom, B2)
+- `br:kemmo-hin:phrase` (phrase, B2)
+- `br:surentez-urzhiataerel:phrase` (phrase, B2)
+- `br:iaouankiz-ha-dazed:phrase` (phrase, B2)
+- `br:ingalded-ar-gopro:phrase` (phrase, B2)
 
 ### 2. `unit_type` missing on multiword units
 
