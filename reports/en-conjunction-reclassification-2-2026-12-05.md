@@ -54,3 +54,10 @@ remaining cases are:
 - `npm run validate`
 - `npm run audit:units`
 - all 14 test suites pass
+
+## Post-merge note
+
+After merging `4b832a0` (seven new English adjectives and repaired headwords),
+the current audit is `pos missing: 2,903` and `unit_type missing: 6,647` over
+37,657 entries. The figures in the table above are the values at this batch's
+own commit.
