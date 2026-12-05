@@ -1,38 +1,34 @@
-# Russian verb transitivity follow-up, 2026-12-05
+# Russian verb transitivity, 2026-12-05
 
-Filled the remaining Russian `form: verb` entries that have a clear
-transitivity pattern.
-
-## Counts
+Tagged **51** Russian verbs that had no `transitivity`.
 
 | Value | Entries |
 | --- | ---: |
-| `transitive` | 20 |
-| `intransitive` | 14 |
-| `ambitransitive` | 3 |
-| `complex_transitive` | 1 |
-| `prepositional` | 1 |
-| **Total** | **39** |
+| `transitive` | 44 |
+| `intransitive` | 4 |
+| `prepositional` | 3 |
 
-`transitivity missing`: 5,892 → 5,853.
+The validator's `transitivity missing` count fell from 6,175 to 6,124.
 
-## Deliberate exclusions
+## Notes
 
-Three entries were left unset because the form is modal or the object case is
-not a clear accusative pattern:
+- `зависеть от`, `бороться с` and `ссылаться` are `prepositional` because the
+  object is introduced by a fixed preposition.
+- `служить примером`, `препятствовать`, `стоить` and `быть должным` are
+  `intransitive`: they do not take a direct accusative object.
+- The remaining Russian verbs with a direct object are `transitive`.
 
-- `ru:dolzhen:verb` — modal predicative, not a normal verb.
-- `ru:stoit:verb` — cost verb with genitive government; transitivity label is
-  disputed.
-- `ru:byt-dolzhnym:verb` — modal/owe construction with dative government.
+## Left for review
 
-The remaining 221 gaps are verb idioms. Those need per-idiom review because the
-object is often part of the fixed expression.
+Two entries are not verbs and were deliberately left without `transitivity`:
+
+- `ru:smena-paradigmy:verb` — the headword `смена парадигмы` is a noun phrase.
+- `ru:dolzhen:verb` — `должен` is a short predicative modal, not a lexical verb.
+
+See `reports/needs-review/russian-transitivity-2026-12-05.md`.
 
 ## Verification
 
 - `npm run build`
-- `npm run build:daily -- --from 2026-09-01 --months 20`
 - `npm run validate`
-- `npm run audit:units`: `transitivity missing: 5,853`
 - all 14 test suites pass
