@@ -1224,66 +1224,6 @@
     "sub_theme": "general"
   },
   {
-    "id": "en:hone-a-skill:adjective",
-    "word": "hone a skill",
-    "language": "en",
-    "form": "adjective",
-    "level": "B2",
-    "definitions": [
-      "to refine, polish, or perfect an ability or capability through practice and dedication"
-    ],
-    "examples": [
-      "Attending workshops allowed writers to hone-their-skills and improve storytelling techniques before publishing novels."
-    ],
-    "domain": "spoken",
-    "theme": "work",
-    "tags": [
-      "spoken",
-      "upper-intermediate"
-    ],
-    "updated": "2026-12-02",
-    "transcription": "",
-    "emoji": "💼",
-    "synonyms": [
-      "sharpen a skill",
-      "refine a skill"
-    ],
-    "antonyms": [
-      "neglect a skill"
-    ],
-    "sub_theme": "general"
-  },
-  {
-    "id": "en:master-a-skill:adjective",
-    "word": "master a skill",
-    "language": "en",
-    "form": "adjective",
-    "level": "B2",
-    "definitions": [
-      "to acquire complete knowledge, command, or supreme proficiency in a specific capability"
-    ],
-    "examples": [
-      "It requires years of disciplined practice to master-a-skill like classical violin or complex coding."
-    ],
-    "domain": "spoken",
-    "theme": "work",
-    "tags": [
-      "spoken",
-      "upper-intermediate"
-    ],
-    "updated": "2026-12-02",
-    "transcription": "/ˈmɑː.stər ə skɪl/",
-    "emoji": "💼",
-    "synonyms": [
-      "perfect a skill",
-      "excel in"
-    ],
-    "antonyms": [
-      "fail to grasp"
-    ],
-    "sub_theme": "general"
-  },
-  {
     "id": "en:fine-tune:verb",
     "word": "fine-tune",
     "language": "en",
@@ -1347,37 +1287,6 @@
     "antonyms": [
       "degrade",
       "spoil"
-    ],
-    "sub_theme": "general"
-  },
-  {
-    "id": "en:excel-at:adjective",
-    "word": "excel at",
-    "language": "en",
-    "form": "adjective",
-    "level": "B2",
-    "definitions": [
-      "to be exceptionally good at or proficient in performing a specific activity or skill"
-    ],
-    "examples": [
-      "She managed to excel-at project management by combining technical knowledge with strong interpersonal communication skills."
-    ],
-    "domain": "spoken",
-    "theme": "work",
-    "tags": [
-      "spoken",
-      "upper-intermediate"
-    ],
-    "updated": "2026-12-02",
-    "transcription": "",
-    "emoji": "💼",
-    "synonyms": [
-      "shine in",
-      "surpass in"
-    ],
-    "antonyms": [
-      "fail at",
-      "struggle with"
     ],
     "sub_theme": "general"
   },
@@ -2890,7 +2799,7 @@
     ],
     "domain": "relocation, exam",
     "theme": "work",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "levels": [
       "B2"
     ],
@@ -2907,7 +2816,15 @@
       "hire",
       "employ"
     ],
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "transitive",
+    "valency": [
+      "sb"
+    ],
+    "separable": true,
+    "object_position": "either"
   },
   {
     "id": "en:telecommute:verb",
@@ -3102,5 +3019,115 @@
     ],
     "no_antonym": true,
     "sub_theme": "office_business"
+  },
+  {
+    "id": "en:excel-at:phrasal_verb",
+    "word": "excel at",
+    "language": "en",
+    "form": "phrasal_verb",
+    "level": "B2",
+    "definitions": [
+      "To be exceptionally good at or proficient in performing a specific activity or skill."
+    ],
+    "examples": [
+      "She managed to excel at project management by combining technical knowledge with strong interpersonal communication skills."
+    ],
+    "domain": "spoken",
+    "theme": "work",
+    "tags": [
+      "spoken",
+      "upper-intermediate"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/ɪkˈsel æt/",
+    "emoji": "💼",
+    "synonyms": [
+      "shine in",
+      "surpass in"
+    ],
+    "antonyms": [
+      "fail at",
+      "struggle with"
+    ],
+    "sub_theme": "general",
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "at sth"
+    ],
+    "separable": false
+  },
+  {
+    "id": "en:hone-a-skill:phrase",
+    "word": "hone a skill",
+    "language": "en",
+    "form": "phrase",
+    "level": "B2",
+    "definitions": [
+      "To refine, polish, or perfect an ability or capability through practice and dedication."
+    ],
+    "examples": [
+      "Attending workshops allowed writers to hone their skills and improve their storytelling before publishing novels."
+    ],
+    "domain": "spoken",
+    "theme": "work",
+    "tags": [
+      "spoken",
+      "upper-intermediate"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/həʊn ə skɪl/",
+    "emoji": "💼",
+    "synonyms": [
+      "sharpen a skill",
+      "refine a skill"
+    ],
+    "antonyms": [
+      "neglect a skill"
+    ],
+    "sub_theme": "general",
+    "pos": "verb",
+    "unit_type": "collocation",
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ]
+  },
+  {
+    "id": "en:master-a-skill:phrase",
+    "word": "master a skill",
+    "language": "en",
+    "form": "phrase",
+    "level": "B2",
+    "definitions": [
+      "To acquire complete knowledge, command, or supreme proficiency in a specific capability."
+    ],
+    "examples": [
+      "It requires years of disciplined practice to master a skill like classical violin or complex coding."
+    ],
+    "domain": "spoken",
+    "theme": "work",
+    "tags": [
+      "spoken",
+      "upper-intermediate"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/ˈmɑː.stər ə skɪl/",
+    "emoji": "💼",
+    "synonyms": [
+      "perfect a skill",
+      "excel in"
+    ],
+    "antonyms": [
+      "fail to grasp"
+    ],
+    "sub_theme": "general",
+    "pos": "verb",
+    "unit_type": "collocation",
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ]
   }
 ]

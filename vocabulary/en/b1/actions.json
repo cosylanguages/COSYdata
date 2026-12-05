@@ -2645,7 +2645,9 @@
       "discharge"
     ],
     "no_antonym": true,
-    "updated": "2026-12-02"
+    "updated": "2026-12-05",
+    "sense_group": "en:fire",
+    "sense_index": 1
   },
   {
     "id": "en:tap-knock:verb",
@@ -4344,7 +4346,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/kʌm əˈkrɒs/",
     "emoji": "🔍",
     "synonyms": [
@@ -4359,7 +4361,14 @@
     "sub_theme": "general",
     "related_forms": [
       "COSYtools:en-verb-prep:come across"
-    ]
+    ],
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ],
+    "separable": false
   },
   {
     "id": "en:come-up-with:verb",
@@ -4638,7 +4647,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/lʊk ʌp tuː/",
     "emoji": "⭐",
     "synonyms": [
@@ -4652,7 +4661,14 @@
     "sub_theme": "general",
     "related_forms": [
       "COSYtools:en-verb-prep:look up to"
-    ]
+    ],
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "to sb"
+    ],
+    "separable": false
   },
   {
     "id": "en:take-after:verb",
@@ -5140,7 +5156,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/fɔːl bɪˈhaɪnd/",
     "emoji": "⏳",
     "synonyms": [
@@ -5154,7 +5170,14 @@
     "transcription_variants": {
       "us": "/fɑːl bɪˈhaɪnd/"
     },
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "intransitive",
+    "valency": [
+      "with sth"
+    ],
+    "separable": false
   },
   {
     "id": "en:fall-for:verb",
@@ -5864,7 +5887,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/stænd aʊt/",
     "emoji": "🌟",
     "synonyms": [
@@ -5873,7 +5896,12 @@
     "antonyms": [
       "blend in"
     ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "intransitive",
+    "valency": [],
+    "separable": false
   },
   {
     "id": "en:stand-up-for:verb",
@@ -7095,5 +7123,35 @@
     "sub_theme": "general",
     "updated": "2026-12-02",
     "no_antonym": true
+  },
+  {
+    "id": "en:check-out-inspect:phrasal_verb",
+    "word": "check out",
+    "language": "en",
+    "form": "phrasal_verb",
+    "level": "B1",
+    "theme": "actions",
+    "definitions": [
+      "Inspect or examine something interesting"
+    ],
+    "examples": [
+      "Check out that magnificent art gallery down the street."
+    ],
+    "transcription": "/tʃek aʊt/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sub_theme": "general",
+    "updated": "2026-12-05",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ],
+    "separable": true,
+    "object_position": "either",
+    "domain": "general",
+    "sense": "inspect",
+    "sense_label": "inspect or examine"
   }
 ]

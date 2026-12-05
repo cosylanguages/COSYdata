@@ -106,7 +106,7 @@
     ],
     "domain": "general, spoken, relocation, professional, exam",
     "theme": "education",
-    "updated": "2026-12-02",
+    "updated": "2026-12-05",
     "plural_form": "passes",
     "tags": [
       "spoken"
@@ -125,7 +125,9 @@
     },
     "sub_theme": "school_subjects",
     "sense": "exam-success",
-    "sense_label": "successful exam result"
+    "sense_label": "successful exam result",
+    "sense_group": "en:pass",
+    "sense_index": 1
   },
   {
     "id": "en:understand:noun",
@@ -577,7 +579,7 @@
     ],
     "domain": "general, relocation, spoken, travel, professional, exam",
     "theme": "education",
-    "updated": "2026-11-28",
+    "updated": "2026-12-05",
     "plural_form": "terms",
     "tags": [
       "spoken"
@@ -591,7 +593,9 @@
     },
     "sub_theme": "school_subjects",
     "sense": "school-period",
-    "sense_label": "part of a school year"
+    "sense_label": "part of a school year",
+    "sense_group": "en:term",
+    "sense_index": 1
   },
   {
     "id": "en:semester:noun",
@@ -1010,36 +1014,6 @@
     "antonyms": [
       "present"
     ],
-    "sub_theme": "school_subjects"
-  },
-  {
-    "id": "en:skip-class:noun",
-    "word": "skip class",
-    "language": "en",
-    "form": "noun",
-    "level": "A2",
-    "definitions": [
-      "To deliberately not attend a scheduled lesson."
-    ],
-    "examples": [
-      "It is a bad idea to skip class."
-    ],
-    "domain": "spoken",
-    "theme": "education",
-    "tags": [
-      "spoken",
-      "elementary"
-    ],
-    "updated": "2025-05-20",
-    "countability": "uncountable",
-    "transcription": "/skɪp klɑːs/",
-    "emoji": "🏃",
-    "antonyms": [
-      "attend class"
-    ],
-    "transcription_variants": {
-      "us": "/skɪp klæs/"
-    },
     "sub_theme": "school_subjects"
   },
   {
@@ -1726,9 +1700,11 @@
     ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-02",
+    "updated": "2026-12-05",
     "article": "a",
-    "plural_form": "classes"
+    "plural_form": "classes",
+    "sense_group": "en:class",
+    "sense_index": 2
   },
   {
     "id": "en:phrase:noun",
@@ -2230,5 +2206,40 @@
     "regional_notes": {
       "UK": "In British English, the usual word is « primary school »."
     }
+  },
+  {
+    "id": "en:skip-class:phrase",
+    "word": "skip class",
+    "language": "en",
+    "form": "phrase",
+    "level": "A2",
+    "definitions": [
+      "To deliberately not attend a scheduled lesson."
+    ],
+    "examples": [
+      "It is a bad idea to skip class."
+    ],
+    "domain": "spoken",
+    "theme": "education",
+    "tags": [
+      "spoken",
+      "elementary"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/skɪp klɑːs/",
+    "emoji": "🏃",
+    "antonyms": [
+      "attend class"
+    ],
+    "transcription_variants": {
+      "us": "/skɪp klæs/"
+    },
+    "sub_theme": "school_subjects",
+    "pos": "verb",
+    "unit_type": "collocation",
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ]
   }
 ]

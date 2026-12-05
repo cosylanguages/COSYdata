@@ -1,0 +1,134 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const Ajv2020 = require('ajv/dist/2020');
+const addFormats = require('ajv-formats');
+const { tokenCount, isMultiword, expectedPos, collect } = require('../scripts/audit-unit-model.cjs');
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const schema = JSON.parse(fs.readFileSync(path.join(ROOT, 'schemas/vocabulary.schema.json'), 'utf8'));
+const ajv = new Ajv2020({ allErrors: true, strict: false });
+addFormats(ajv);
+ajv.addSchema(JSON.parse(fs.readFileSync(path.join(ROOT, 'schemas/themes.json'), 'utf8')), 'themes.json');
+const validateEntry = ajv.compile(schema);
+
+const completeEntry = {
+  id: 'en:spill-the-beans:idiom',
+  word: 'spill the beans',
+  language: 'en',
+  form: 'idiom',
+  level: 'B1',
+  emoji: '🫘',
+  transcription: '/spɪl ðə biːnz/',
+  no_antonym: true,
+  pos: 'verb',
+  unit_type: 'idiom',
+  transitivity: 'transitive',
+  valency: ['sth'],
+  literal_meaning: 'to let the beans fall out of a container',
+  register: 'neutral',
+  sense: 'reveal',
+  sense_label: 'reveal a secret',
+  sense_group: 'en:spill-the-beans',
+  sense_index: 1,
+};
+
+const base = {
+  id: 'en:test:noun',
+  word: 'test',
+  language: 'en',
+  form: 'noun',
+  level: 'A1',
+};
+
+function findingsFor(entries) {
+  return collect(entries.map((entry) => ({ entry, file: 'test.json' })));
+}
+
+test('tokenCount counts whitespace-delimited tokens', () => {
+  assert.equal(tokenCount('hello'), 1);
+  assert.equal(tokenCount('give up'), 2);
+  assert.equal(tokenCount('  give   up  '), 2);
+});
+
+test('isMultiword detects multiword units', () => {
+  assert.equal(isMultiword({ word: 'hello' }), false);
+  assert.equal(isMultiword({ word: 'give up' }), true);
+});
+
+test('expectedPos maps number to numeral', () => {
+  assert.equal(expectedPos('number'), 'numeral');
+  assert.equal(expectedPos('noun'), 'noun');
+});
+
+test('flags an unclassified single-token phrase and allows a classified formula', () => {
+  const results = findingsFor([
+    { ...base, id: 'en:hello:phrase', word: 'hello', form: 'phrase' },
+    { ...base, id: 'de:danke:phrase', word: 'danke', form: 'phrase', pos: 'interjection', unit_type: 'formula' },
+    { ...base, id: 'it:all-angolo:phrase', word: "all'angolo", form: 'phrase', pos: 'adverb', unit_type: 'collocation' },
+    { ...base, id: 'en:so-so:idiom', word: 'So-so', form: 'idiom' },
+  ]);
+  assert.deepEqual(results.singleWordPhrase.map((r) => r.id), ['en:hello:phrase']);
+  assert.deepEqual(results.singleWordIdiom.map((r) => r.id), ['en:so-so:idiom']);
+});
+
+test('flags a core-level verb without transitivity', () => {
+  const results = findingsFor([{ ...base, id: 'en:build:verb', word: 'build', form: 'verb' }]);
+  assert.deepEqual(results.transitivityMissing.map((r) => r.id), ['en:build:verb']);
+});
+
+test('flags a Russian core-level noun without animacy', () => {
+  const results = findingsFor([{ ...base, id: 'ru:ryba:noun', word: 'рыба', language: 'ru' }]);
+  assert.deepEqual(results.animacyMissing.map((r) => r.id), ['ru:ryba:noun']);
+});
+
+test('flags sense without sense_label', () => {
+  const results = findingsFor([{ ...base, id: 'en:bank:noun', sense: 'finance' }]);
+  assert.deepEqual(results.senseLabelMissing.map((r) => r.id), ['en:bank:noun']);
+});
+
+test('flags a polysemy group without sense_group and sense_index', () => {
+  const results = findingsFor([
+    { ...base, id: 'en:bank:noun', sense: 'finance', sense_label: 'financial institution' },
+    { ...base, id: 'en:bank-river:noun', sense: 'river', sense_label: 'land beside a river' },
+  ]);
+  assert.equal(results.senseGroupMissing.length, 1);
+  assert.deepEqual(results.senseGroupMissing[0].ids, ['en:bank:noun', 'en:bank-river:noun']);
+});
+
+test('flags number without number_type and idiom without literal_meaning/register', () => {
+  const results = findingsFor([
+    { ...base, id: 'en:one:number', word: 'one', form: 'number' },
+    { ...base, id: 'en:spill-the-beans:idiom', word: 'spill the beans', form: 'idiom' },
+  ]);
+  assert.deepEqual(results.numberTypeMissing.map((r) => r.id), ['en:one:number']);
+  assert.deepEqual(results.literalMeaningMissing.map((r) => r.id), ['en:spill-the-beans:idiom']);
+  assert.deepEqual(results.registerMissing.map((r) => r.id), ['en:spill-the-beans:idiom']);
+});
+
+test('accepts a complete multiword entry', () => {
+  const results = findingsFor([completeEntry]);
+  assert.deepEqual(results.posMissing, []);
+  assert.deepEqual(results.unitTypeMissing, []);
+  assert.deepEqual(results.transitivityMissing, []);
+  assert.deepEqual(results.literalMeaningMissing, []);
+  assert.deepEqual(results.registerMissing, []);
+});
+
+test('the schema accepts the new unit-model fields', () => {
+  assert.equal(validateEntry(completeEntry), true, JSON.stringify(validateEntry.errors));
+  assert.equal(validateEntry({ ...completeEntry, form: 'proverb', pos: 'sentence', unit_type: 'proverb' }), true, JSON.stringify(validateEntry.errors));
+  assert.equal(validateEntry({ ...completeEntry, register: 'slang' }), true, JSON.stringify(validateEntry.errors));
+});
+
+test('the schema rejects invalid unit-model values', () => {
+  assert.equal(validateEntry({ ...completeEntry, transitivity: 'unknown' }), false);
+  assert.equal(validateEntry({ ...completeEntry, pos: 'unknown' }), false);
+  assert.equal(validateEntry({ ...completeEntry, unit_type: 'unknown' }), false);
+  assert.equal(validateEntry({ ...completeEntry, sense_index: 0 }), false);
+});

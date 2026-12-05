@@ -1855,7 +1855,7 @@
     ],
     "domain": "general, spoken, relocation, professional, exam",
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "tags": [
       "spoken"
     ],
@@ -1893,7 +1893,9 @@
       }
     ],
     "sense": "give-assistance",
-    "sense_label": "give help or approval"
+    "sense_label": "give help or approval",
+    "sense_group": "en:support-verb",
+    "sense_index": 1
   },
   {
     "id": "en:loyalty:verb",
@@ -2539,7 +2541,14 @@
     "transcription_variants": {
       "us": "/fɑːl aʊt wɪð/"
     },
-    "sub_theme": "relationships"
+    "sub_theme": "relationships",
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "with sb"
+    ],
+    "separable": false
   },
   {
     "id": "en:hold-a-grudge:idiom",
@@ -3016,131 +3025,6 @@
     "sub_theme": "relationships"
   },
   {
-    "id": "en:get-to-know:noun",
-    "word": "get to know",
-    "language": "en",
-    "form": "noun",
-    "level": "B1",
-    "definitions": [
-      "To become acquainted with someone gradually over time through interaction."
-    ],
-    "examples": [
-      "I spent the weekend getting to know my new neighbors better."
-    ],
-    "domain": "spoken",
-    "theme": "family",
-    "tags": [
-      "spoken",
-      "intermediate"
-    ],
-    "updated": "2026-11-29",
-    "transcription": "/ɡet tuː nəʊ/",
-    "emoji": "🤝",
-    "countability": "uncountable",
-    "synonyms": [
-      "become familiar with"
-    ],
-    "no_antonym": true,
-    "transcription_variants": {
-      "us": "/ɡet tuː noʊ/"
-    },
-    "sub_theme": "relationships"
-  },
-  {
-    "id": "en:bond-with:noun",
-    "word": "bond with",
-    "language": "en",
-    "form": "noun",
-    "level": "B1",
-    "definitions": [
-      "To establish a close relationship or connection with someone through shared activities."
-    ],
-    "examples": [
-      "Camping trips provided an opportunity for the father to bond with his son."
-    ],
-    "domain": "spoken",
-    "theme": "family",
-    "tags": [
-      "spoken",
-      "intermediate"
-    ],
-    "updated": "2026-11-29",
-    "transcription": "/bɒnd wɪð/",
-    "emoji": "🔗",
-    "countability": "uncountable",
-    "synonyms": [
-      "connect with"
-    ],
-    "antonyms": [
-      "alienate from"
-    ],
-    "transcription_variants": {
-      "us": "/bɑːnd wɪð/"
-    },
-    "sub_theme": "relationships"
-  },
-  {
-    "id": "en:connect-with:noun",
-    "word": "connect with",
-    "language": "en",
-    "form": "noun",
-    "level": "B1",
-    "definitions": [
-      "To form a good relationship or emotional rapport with someone."
-    ],
-    "examples": [
-      "She found it easy to connect with people from different backgrounds."
-    ],
-    "domain": "spoken",
-    "theme": "family",
-    "tags": [
-      "spoken",
-      "intermediate"
-    ],
-    "updated": "2026-11-29",
-    "transcription": "/kəˈnekt wɪð/",
-    "emoji": "🔗",
-    "countability": "uncountable",
-    "synonyms": [
-      "bond with",
-      "relate to"
-    ],
-    "antonyms": [
-      "disconnect from"
-    ],
-    "sub_theme": "relationships"
-  },
-  {
-    "id": "en:click-with-someone:noun",
-    "word": "click with someone",
-    "language": "en",
-    "form": "noun",
-    "level": "B1",
-    "definitions": [
-      "To immediately like and understand someone upon meeting them."
-    ],
-    "examples": [
-      "They clicked with someone special immediately at the university party."
-    ],
-    "domain": "spoken",
-    "theme": "family",
-    "tags": [
-      "spoken",
-      "intermediate"
-    ],
-    "updated": "2026-11-29",
-    "transcription": "/klɪk wɪð ˈsʌm.wʌn/",
-    "emoji": "✨",
-    "countability": "uncountable",
-    "synonyms": [
-      "hit it off"
-    ],
-    "antonyms": [
-      "clash with someone"
-    ],
-    "sub_theme": "relationships"
-  },
-  {
     "id": "en:drift-apart:phrasal_verb",
     "word": "drift apart",
     "language": "en",
@@ -3171,7 +3055,12 @@
     "transcription_variants": {
       "us": "/drɪft əˈpɑːrt/"
     },
-    "sub_theme": "relationships"
+    "sub_theme": "relationships",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "intransitive",
+    "valency": [],
+    "separable": false
   },
   {
     "id": "en:grow-apart:phrasal_verb",
@@ -3203,37 +3092,12 @@
     "transcription_variants": {
       "us": "/ɡroʊ əˈpɑːrt/"
     },
-    "sub_theme": "relationships"
-  },
-  {
-    "id": "en:stay-in-touch:noun",
-    "word": "stay in touch",
-    "language": "en",
-    "form": "noun",
-    "level": "B1",
-    "definitions": [
-      "To maintain regular communication with someone after moving or parting."
-    ],
-    "examples": [
-      "We promised to stay in touch via email after the course finished."
-    ],
-    "domain": "spoken",
-    "theme": "family",
-    "tags": [
-      "spoken",
-      "intermediate"
-    ],
-    "updated": "2026-11-29",
-    "transcription": "/steɪ ɪn tʌtʃ/",
-    "emoji": "📱",
-    "countability": "uncountable",
-    "synonyms": [
-      "keep in touch"
-    ],
-    "antonyms": [
-      "lose touch"
-    ],
-    "sub_theme": "relationships"
+    "sub_theme": "relationships",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "intransitive",
+    "valency": [],
+    "separable": false
   },
   {
     "id": "en:separation:noun",
@@ -3627,6 +3491,189 @@
     "synonyms": [
       "admire",
       "esteem"
+    ]
+  },
+  {
+    "id": "en:bond-with:phrasal_verb",
+    "word": "bond with",
+    "language": "en",
+    "form": "phrasal_verb",
+    "level": "B1",
+    "definitions": [
+      "To establish a close relationship or connection with someone through shared activities."
+    ],
+    "examples": [
+      "Camping trips provided an opportunity for the father to bond with his son."
+    ],
+    "domain": "spoken",
+    "theme": "family",
+    "tags": [
+      "spoken",
+      "intermediate"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/bɒnd wɪð/",
+    "emoji": "🔗",
+    "synonyms": [
+      "connect with"
+    ],
+    "antonyms": [
+      "alienate from"
+    ],
+    "transcription_variants": {
+      "us": "/bɑːnd wɪð/"
+    },
+    "sub_theme": "relationships",
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "with sb"
+    ],
+    "separable": false
+  },
+  {
+    "id": "en:connect-with:phrasal_verb",
+    "word": "connect with",
+    "language": "en",
+    "form": "phrasal_verb",
+    "level": "B1",
+    "definitions": [
+      "To form a good relationship or emotional rapport with someone."
+    ],
+    "examples": [
+      "She found it easy to connect with people from different backgrounds."
+    ],
+    "domain": "spoken",
+    "theme": "family",
+    "tags": [
+      "spoken",
+      "intermediate"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/kəˈnekt wɪð/",
+    "emoji": "🔗",
+    "synonyms": [
+      "bond with",
+      "relate to"
+    ],
+    "antonyms": [
+      "disconnect from"
+    ],
+    "sub_theme": "relationships",
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "with sb"
+    ],
+    "separable": false
+  },
+  {
+    "id": "en:click-with-someone:phrasal_verb",
+    "word": "click with someone",
+    "language": "en",
+    "form": "phrasal_verb",
+    "level": "B1",
+    "definitions": [
+      "To immediately like and understand someone upon meeting them."
+    ],
+    "examples": [
+      "They clicked with someone immediately at the university party."
+    ],
+    "domain": "spoken",
+    "theme": "family",
+    "tags": [
+      "spoken",
+      "intermediate"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/klɪk wɪð ˈsʌm.wʌn/",
+    "emoji": "✨",
+    "synonyms": [
+      "hit it off"
+    ],
+    "antonyms": [
+      "clash with someone"
+    ],
+    "sub_theme": "relationships",
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "with sb"
+    ],
+    "separable": false
+  },
+  {
+    "id": "en:get-to-know:phrase",
+    "word": "get to know",
+    "language": "en",
+    "form": "phrase",
+    "level": "B1",
+    "definitions": [
+      "To become acquainted with someone gradually over time through interaction."
+    ],
+    "examples": [
+      "I spent the weekend getting to know my new neighbours better."
+    ],
+    "domain": "spoken",
+    "theme": "family",
+    "tags": [
+      "spoken",
+      "intermediate"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/ɡet tuː nəʊ/",
+    "emoji": "🤝",
+    "synonyms": [
+      "become familiar with"
+    ],
+    "no_antonym": true,
+    "transcription_variants": {
+      "us": "/ɡet tuː noʊ/"
+    },
+    "sub_theme": "relationships",
+    "pos": "verb",
+    "unit_type": "collocation",
+    "transitivity": "transitive",
+    "valency": [
+      "sb/sth"
+    ]
+  },
+  {
+    "id": "en:stay-in-touch:phrase",
+    "word": "stay in touch",
+    "language": "en",
+    "form": "phrase",
+    "level": "B1",
+    "definitions": [
+      "To maintain regular communication with someone after moving or parting."
+    ],
+    "examples": [
+      "We promised to stay in touch via email after the course finished."
+    ],
+    "domain": "spoken",
+    "theme": "family",
+    "tags": [
+      "spoken",
+      "intermediate"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/steɪ ɪn tʌtʃ/",
+    "emoji": "📱",
+    "synonyms": [
+      "keep in touch"
+    ],
+    "antonyms": [
+      "lose touch"
+    ],
+    "sub_theme": "relationships",
+    "pos": "verb",
+    "unit_type": "collocation",
+    "transitivity": "prepositional",
+    "valency": [
+      "with sb"
     ]
   }
 ]

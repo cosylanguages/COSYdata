@@ -390,7 +390,7 @@
     ],
     "domain": "general, spoken, travel",
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "tags": [
       "spoken"
     ],
@@ -420,6 +420,12 @@
     "related_forms": [
       "COSYtools:en-irregular-verbs:go",
       "to go"
+    ],
+    "pos": "verb",
+    "unit_type": "word",
+    "transitivity": "intransitive",
+    "valency": [
+      "to a place"
     ]
   },
   {
@@ -486,32 +492,6 @@
     "sub_theme": "general"
   },
   {
-    "id": "en:look-at:phrase",
-    "word": "look at",
-    "language": "en",
-    "form": "phrase",
-    "level": "A1",
-    "definitions": [
-      "to direct eyes towards something"
-    ],
-    "examples": [
-      "Look at page ten please."
-    ],
-    "domain": "general, spoken",
-    "theme": "education",
-    "updated": "2026-11-29",
-    "tags": [
-      "spoken"
-    ],
-    "transcription": "/lʊk/",
-    "no_antonym": true,
-    "emoji": "👀",
-    "sub_theme": "general",
-    "levels": [
-      "A1"
-    ]
-  },
-  {
     "id": "en:as-well:phrase",
     "word": "as well",
     "language": "en",
@@ -525,7 +505,7 @@
     ],
     "domain": "general, spoken",
     "theme": "education",
-    "updated": "2026-12-02",
+    "updated": "2026-12-05",
     "levels": [
       "A1",
       "B2"
@@ -533,7 +513,9 @@
     "transcription": "/æz/",
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "unit_type": "connector"
   },
   {
     "id": "en:right-here:phrase",
@@ -690,7 +672,7 @@
     ],
     "domain": "general, spoken",
     "theme": "education",
-    "updated": "2026-12-02",
+    "updated": "2026-12-05",
     "tags": [
       "spoken"
     ],
@@ -701,7 +683,10 @@
     "levels": [
       "A1"
     ],
-    "sense": "signify"
+    "sense": "signify",
+    "sense_group": "en:mean-verb",
+    "sense_index": 1,
+    "sense_label": "signify"
   },
   {
     "id": "en:be-quiet:phrase",
@@ -729,32 +714,6 @@
       "loud"
     ],
     "sub_theme": "classroom_language",
-    "levels": [
-      "A1"
-    ]
-  },
-  {
-    "id": "en:listen-to:phrase",
-    "word": "listen to",
-    "language": "en",
-    "form": "phrase",
-    "level": "A1",
-    "definitions": [
-      "to pay attention to sounds with ears"
-    ],
-    "examples": [
-      "Listen to the teacher carefully now."
-    ],
-    "domain": "general, spoken",
-    "theme": "education",
-    "updated": "2026-11-29",
-    "tags": [
-      "spoken"
-    ],
-    "transcription": "/ˈlɪs.ən/",
-    "no_antonym": true,
-    "emoji": "👂",
-    "sub_theme": "general",
     "levels": [
       "A1"
     ]
@@ -857,7 +816,7 @@
     ],
     "domain": "general, spoken",
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "tags": [
       "spoken"
     ],
@@ -867,7 +826,9 @@
     "transcription": "/ˈwel.kəm/",
     "no_antonym": true,
     "emoji": "🤗",
-    "sub_theme": "classroom_language"
+    "sub_theme": "classroom_language",
+    "pos": "interjection",
+    "unit_type": "formula"
   },
   {
     "id": "en:draw:verb",
@@ -1005,7 +966,7 @@
     ],
     "domain": "general, spoken",
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "plural_form": "classes",
     "tags": [
       "spoken"
@@ -1023,7 +984,9 @@
     "article": "a",
     "sub_theme": "general",
     "sense": "student-group",
-    "sense_label": "group of students"
+    "sense_label": "group of students",
+    "sense_group": "en:class",
+    "sense_index": 1
   },
   {
     "id": "en:art:noun",
@@ -1070,7 +1033,7 @@
     ],
     "domain": "general, spoken, travel",
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "plural_form": "books",
     "tags": [
       "spoken"
@@ -1085,7 +1048,9 @@
     "article": "a",
     "sub_theme": "general",
     "sense": "reading",
-    "sense_label": "pages for reading"
+    "sense_label": "pages for reading",
+    "sense_group": "en:book",
+    "sense_index": 1
   },
   {
     "id": "en:sentence:noun",
@@ -1127,7 +1092,7 @@
     ],
     "domain": "general, spoken, travel",
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "plural_form": "subjects",
     "tags": [
       "spoken"
@@ -1143,7 +1108,9 @@
     "article": "a",
     "sub_theme": "general",
     "sense": "school-subject",
-    "sense_label": "area of study"
+    "sense_label": "area of study",
+    "sense_group": "en:subject",
+    "sense_index": 1
   },
   {
     "id": "en:exam:noun",
@@ -1250,7 +1217,7 @@
     ],
     "domain": "general, spoken, travel",
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "tags": [
       "spoken"
     ],
@@ -1266,7 +1233,9 @@
     },
     "sub_theme": "general",
     "sense": "material",
-    "sense_label": "material for writing"
+    "sense_label": "material for writing",
+    "sense_group": "en:paper",
+    "sense_index": 1
   },
   {
     "id": "en:answer:noun",
@@ -1478,7 +1447,7 @@
     ],
     "domain": "general, spoken, travel",
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "plural_form": "boards",
     "tags": [
       "spoken"
@@ -1496,7 +1465,9 @@
     "article": "a",
     "sub_theme": "general",
     "sense": "flat-surface",
-    "sense_label": "flat surface"
+    "sense_label": "flat surface",
+    "sense_group": "en:board",
+    "sense_index": 1
   },
   {
     "id": "en:eraser:noun",
@@ -1748,7 +1719,7 @@
     ],
     "domain": "general, spoken",
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "plural_form": "words",
     "tags": [
       "spoken"
@@ -1766,7 +1737,9 @@
       "A1"
     ],
     "sense": "language-unit",
-    "sense_label": "unit of language"
+    "sense_label": "unit of language",
+    "sense_group": "en:word",
+    "sense_index": 1
   },
   {
     "id": "en:backpack:noun",
@@ -1861,7 +1834,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "plural_form": "pages",
     "transcription": "/peɪdʒ/",
     "no_antonym": true,
@@ -1873,7 +1846,9 @@
       "A1"
     ],
     "sense": "paper",
-    "sense_label": "page of paper"
+    "sense_label": "page of paper",
+    "sense_group": "en:page",
+    "sense_index": 1
   },
   {
     "id": "en:mathematics:noun",
@@ -2225,5 +2200,71 @@
     "regional_notes": {
       "US": "In American English, the usual word is « backpack »."
     }
+  },
+  {
+    "id": "en:listen-to:phrasal_verb",
+    "word": "listen to",
+    "language": "en",
+    "form": "phrasal_verb",
+    "level": "A1",
+    "definitions": [
+      "to pay attention to sounds with ears"
+    ],
+    "examples": [
+      "Listen to the teacher carefully now."
+    ],
+    "domain": "general, spoken",
+    "theme": "education",
+    "updated": "2026-12-05",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/ˈlɪs.ən tuː/",
+    "no_antonym": true,
+    "emoji": "👂",
+    "sub_theme": "general",
+    "levels": [
+      "A1"
+    ],
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "to sb/sth"
+    ],
+    "separable": false
+  },
+  {
+    "id": "en:look-at:phrasal_verb",
+    "word": "look at",
+    "language": "en",
+    "form": "phrasal_verb",
+    "level": "A1",
+    "definitions": [
+      "to direct eyes towards something"
+    ],
+    "examples": [
+      "Look at page ten please."
+    ],
+    "domain": "general, spoken",
+    "theme": "education",
+    "updated": "2026-12-05",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/lʊk æt/",
+    "no_antonym": true,
+    "emoji": "👀",
+    "sub_theme": "general",
+    "levels": [
+      "A1"
+    ],
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "at sb/sth"
+    ],
+    "separable": false
   }
 ]

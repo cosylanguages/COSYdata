@@ -119,7 +119,9 @@
       "operate"
     ],
     "no_antonym": true,
-    "updated": "2026-11-28"
+    "updated": "2026-12-05",
+    "sense_group": "en:work-verb",
+    "sense_index": 2
   },
   {
     "id": "en:keep-continue:verb",
@@ -149,7 +151,9 @@
       "carry on"
     ],
     "no_antonym": true,
-    "updated": "2026-12-02"
+    "updated": "2026-12-05",
+    "sense_group": "en:keep",
+    "sense_index": 2
   },
   {
     "id": "en:set-place:verb",
@@ -180,7 +184,9 @@
       "lay"
     ],
     "no_antonym": true,
-    "updated": "2026-12-02"
+    "updated": "2026-12-05",
+    "sense_group": "en:set",
+    "sense_index": 1
   },
   {
     "id": "en:spread:verb",
@@ -223,7 +229,7 @@
     ],
     "domain": "general, professional",
     "theme": "actions",
-    "updated": "2026-12-02",
+    "updated": "2026-12-05",
     "emoji": "⚙️",
     "no_antonym": true,
     "related_forms": [
@@ -231,7 +237,9 @@
     ],
     "sub_theme": "daily_routines",
     "sense": "begin",
-    "sense_label": "begin an action or journey"
+    "sense_label": "begin an action or journey",
+    "sense_group": "en:set",
+    "sense_index": 2
   },
   {
     "id": "en:forward:verb",
@@ -554,14 +562,21 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/lʊk fɔːr/",
     "emoji": "🔍",
     "no_antonym": true,
     "sub_theme": "daily_routines",
     "related_forms": [
       "COSYtools:en-verb-prep:look for"
-    ]
+    ],
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "for sb/sth"
+    ],
+    "separable": false
   },
   {
     "id": "en:look-after:verb",
@@ -614,7 +629,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/lʊk ˈfɔː.wəd tuː/",
     "emoji": "🤩",
     "antonyms": [
@@ -626,7 +641,15 @@
     "sub_theme": "daily_routines",
     "related_forms": [
       "COSYtools:en-verb-prep:look forward to"
-    ]
+    ],
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "to sth",
+      "to doing sth"
+    ],
+    "separable": false
   },
   {
     "id": "en:look-up:verb",
@@ -670,11 +693,20 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/faɪnd aʊt/",
     "emoji": "💡",
     "no_antonym": true,
-    "sub_theme": "daily_routines"
+    "sub_theme": "daily_routines",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "transitive",
+    "valency": [
+      "sth",
+      "that-clause"
+    ],
+    "separable": true,
+    "object_position": "either"
   },
   {
     "id": "en:work-out:verb",
@@ -724,7 +756,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/ˈfɪɡ.ər aʊt/",
     "emoji": "💡",
     "no_antonym": true,
@@ -734,7 +766,15 @@
     "sub_theme": "daily_routines",
     "related_forms": [
       "COSYtools:en-verb-prep:figure out"
-    ]
+    ],
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ],
+    "separable": true,
+    "object_position": "either"
   },
   {
     "id": "en:turn-up:verb",
@@ -848,7 +888,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/pɪk ʌp/",
     "emoji": "📦",
     "antonyms": [
@@ -858,7 +898,15 @@
     "sub_theme": "daily_routines",
     "related_forms": [
       "COSYtools:en-verb-prep:pick up"
-    ]
+    ],
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "transitive",
+    "valency": [
+      "sb/sth"
+    ],
+    "separable": true,
+    "object_position": "either"
   },
   {
     "id": "en:drop-off:verb",
@@ -1025,14 +1073,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/kʌm ɒn/",
     "emoji": "👏",
     "no_antonym": true,
     "transcription_variants": {
       "us": "/kʌm ɑːn/"
     },
-    "sub_theme": "daily_routines"
+    "sub_theme": "daily_routines",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "intransitive",
+    "valency": [],
+    "separable": false
   },
   {
     "id": "en:run-out-of:verb",
@@ -1052,7 +1105,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/rʌn aʊt ɒv/",
     "emoji": "🪫",
     "no_antonym": true,
@@ -1062,7 +1115,14 @@
     "sub_theme": "daily_routines",
     "related_forms": [
       "COSYtools:en-verb-prep:run out of"
-    ]
+    ],
+    "pos": "verb",
+    "unit_type": "prepositional_verb",
+    "transitivity": "prepositional",
+    "valency": [
+      "of sth"
+    ],
+    "separable": false
   },
   {
     "id": "en:break-down:verb",
@@ -1254,7 +1314,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/θrəʊ əˈweɪ/",
     "emoji": "🗑️",
     "antonyms": [
@@ -1264,7 +1324,15 @@
     "transcription_variants": {
       "us": "/θroʊ əˈweɪ/"
     },
-    "sub_theme": "daily_routines"
+    "sub_theme": "daily_routines",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ],
+    "separable": true,
+    "object_position": "either"
   },
   {
     "id": "en:clean-up:verb",
@@ -1316,7 +1384,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/ɡrəʊ ʌp/",
     "emoji": "🌱",
     "no_antonym": true,
@@ -1326,7 +1394,12 @@
     "sub_theme": "daily_routines",
     "related_forms": [
       "COSYtools:en-verb-prep:grow up"
-    ]
+    ],
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "intransitive",
+    "valency": [],
+    "separable": false
   },
   {
     "id": "en:calm-down:verb",
@@ -1401,7 +1474,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "transcription": "/ʃəʊ ʌp/",
     "emoji": "🙋",
     "antonyms": [
@@ -1411,7 +1484,12 @@
     "transcription_variants": {
       "us": "/ʃoʊ ʌp/"
     },
-    "sub_theme": "daily_routines"
+    "sub_theme": "daily_routines",
+    "pos": "verb",
+    "unit_type": "phrasal_verb",
+    "transitivity": "intransitive",
+    "valency": [],
+    "separable": false
   },
   {
     "id": "en:end-up:verb",

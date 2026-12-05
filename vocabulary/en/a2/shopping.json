@@ -814,64 +814,6 @@
     "sub_theme": "money_currency"
   },
   {
-    "id": "en:on-sale:noun",
-    "word": "on sale",
-    "language": "en",
-    "form": "noun",
-    "level": "A2",
-    "definitions": [
-      "Available to buy at a reduced price."
-    ],
-    "examples": [
-      "These summer shoes are now on sale."
-    ],
-    "domain": "spoken",
-    "theme": "shopping",
-    "tags": [
-      "spoken",
-      "elementary"
-    ],
-    "updated": "2025-05-20",
-    "transcription": "/ɒn seɪl/",
-    "emoji": "🏷️",
-    "countability": "uncountable",
-    "no_antonym": true,
-    "transcription_variants": {
-      "us": "/ɑːn seɪl/"
-    },
-    "sub_theme": "money_currency"
-  },
-  {
-    "id": "en:out-of-stock:noun",
-    "word": "out of stock",
-    "language": "en",
-    "form": "noun",
-    "level": "A2",
-    "definitions": [
-      "Not available for immediate purchase in store."
-    ],
-    "examples": [
-      "The popular laptop is out of stock today."
-    ],
-    "domain": "spoken, exam",
-    "theme": "shopping",
-    "tags": [
-      "spoken",
-      "elementary"
-    ],
-    "updated": "2025-05-20",
-    "transcription": "/aʊt əv stɒk/",
-    "emoji": "❌",
-    "countability": "uncountable",
-    "antonyms": [
-      "in stock"
-    ],
-    "transcription_variants": {
-      "us": "/aʊt əv stɑːk/"
-    },
-    "sub_theme": "money_currency"
-  },
-  {
     "id": "en:in-stock:noun",
     "word": "in stock",
     "language": "en",
@@ -1016,60 +958,6 @@
     "sub_theme": "money_currency"
   },
   {
-    "id": "en:save-money:noun",
-    "word": "save money",
-    "language": "en",
-    "form": "noun",
-    "level": "A2",
-    "definitions": [
-      "To keep money for future use or pay less."
-    ],
-    "examples": [
-      "Shop at local markets to save money."
-    ],
-    "domain": "spoken, exam",
-    "theme": "shopping",
-    "tags": [
-      "spoken",
-      "elementary"
-    ],
-    "updated": "2025-05-20",
-    "transcription": "/seɪv ˈmʌn.i/",
-    "emoji": "🐖",
-    "countability": "uncountable",
-    "antonyms": [
-      "spend money"
-    ],
-    "sub_theme": "money_currency"
-  },
-  {
-    "id": "en:spend-money:noun",
-    "word": "spend money",
-    "language": "en",
-    "form": "noun",
-    "level": "A2",
-    "definitions": [
-      "To pay out money to buy items."
-    ],
-    "examples": [
-      "Do not spend money on unnecessary items."
-    ],
-    "domain": "spoken",
-    "theme": "shopping",
-    "tags": [
-      "spoken",
-      "elementary"
-    ],
-    "updated": "2025-05-20",
-    "transcription": "/spend ˈmʌn.i/",
-    "emoji": "💸",
-    "countability": "uncountable",
-    "antonyms": [
-      "save money"
-    ],
-    "sub_theme": "money_currency"
-  },
-  {
     "id": "en:expenses:noun",
     "word": "expenses",
     "language": "en",
@@ -1186,7 +1074,9 @@
     ],
     "sub_theme": "money_currency",
     "variant_type": "lexical",
-    "regional_equivalents": ["en:cash-machine:noun"],
+    "regional_equivalents": [
+      "en:cash-machine:noun"
+    ],
     "regional_notes": {
       "UK": "In the UK, the usual word is « cash machine »."
     }
@@ -1274,9 +1164,13 @@
     "synonyms": [
       "ATM"
     ],
-    "region": ["UK"],
+    "region": [
+      "UK"
+    ],
     "variant_type": "lexical",
-    "regional_equivalents": ["en:atm:noun"],
+    "regional_equivalents": [
+      "en:atm:noun"
+    ],
     "regional_notes": {
       "US": "In the US, the usual word is « ATM »."
     }
@@ -3336,5 +3230,133 @@
     "plural_form": "tracking numbers",
     "no_antonym": true,
     "sub_theme": "money_currency"
+  },
+  {
+    "id": "en:save-money:phrase",
+    "word": "save money",
+    "language": "en",
+    "form": "phrase",
+    "level": "A2",
+    "definitions": [
+      "To keep money for future use or pay less."
+    ],
+    "examples": [
+      "Shop at local markets to save money."
+    ],
+    "domain": "spoken, exam",
+    "theme": "shopping",
+    "tags": [
+      "spoken",
+      "elementary"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/seɪv ˈmʌn.i/",
+    "emoji": "🐖",
+    "antonyms": [
+      "spend money"
+    ],
+    "sub_theme": "money_currency",
+    "pos": "verb",
+    "unit_type": "collocation",
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ]
+  },
+  {
+    "id": "en:spend-money:phrase",
+    "word": "spend money",
+    "language": "en",
+    "form": "phrase",
+    "level": "A2",
+    "definitions": [
+      "To pay out money to buy items."
+    ],
+    "examples": [
+      "Do not spend money on unnecessary items."
+    ],
+    "domain": "spoken",
+    "theme": "shopping",
+    "tags": [
+      "spoken",
+      "elementary"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/spend ˈmʌn.i/",
+    "emoji": "💸",
+    "antonyms": [
+      "save money"
+    ],
+    "sub_theme": "money_currency",
+    "pos": "verb",
+    "unit_type": "collocation",
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ]
+  },
+  {
+    "id": "en:on-sale:phrase",
+    "word": "on sale",
+    "language": "en",
+    "form": "phrase",
+    "level": "A2",
+    "definitions": [
+      "Available to buy at a reduced price."
+    ],
+    "examples": [
+      "These summer shoes are now on sale."
+    ],
+    "domain": "spoken",
+    "theme": "shopping",
+    "tags": [
+      "spoken",
+      "elementary"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/ɒn seɪl/",
+    "emoji": "🏷️",
+    "no_antonym": true,
+    "transcription_variants": {
+      "us": "/ɑːn seɪl/"
+    },
+    "sub_theme": "money_currency",
+    "pos": "adjective",
+    "unit_type": "collocation",
+    "synonyms": [
+      "available to buy",
+      "reduced in price"
+    ]
+  },
+  {
+    "id": "en:out-of-stock:phrase",
+    "word": "out of stock",
+    "language": "en",
+    "form": "phrase",
+    "level": "A2",
+    "definitions": [
+      "Not available for immediate purchase in store."
+    ],
+    "examples": [
+      "The popular laptop is out of stock today."
+    ],
+    "domain": "spoken, exam",
+    "theme": "shopping",
+    "tags": [
+      "spoken",
+      "elementary"
+    ],
+    "updated": "2026-12-05",
+    "transcription": "/aʊt əv stɒk/",
+    "emoji": "❌",
+    "antonyms": [
+      "in stock"
+    ],
+    "transcription_variants": {
+      "us": "/aʊt əv stɑːk/"
+    },
+    "sub_theme": "money_currency",
+    "pos": "adjective",
+    "unit_type": "collocation"
   }
 ]
