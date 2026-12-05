@@ -1,5 +1,9 @@
 # English idiom POS, 2026-12-05
 
+> Correction, 2026-12-05: 23 of these entries were literal fixed phrases,
+> not idioms. They are now `form: phrase` with `unit_type: collocation`. See
+> `reports/english-idiom-classification-2026-12-05.md`.
+
 Added `pos` to 118 English idioms whose function is unambiguous from their
 definition and normal use.
 
