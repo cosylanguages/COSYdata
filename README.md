@@ -16,7 +16,6 @@ COSYdata/
 ├── vocabulary/               # Vocabulary datasets by language
 │   ├── <lang>/               # ISO language directory (en, fr, it, ru, el, es, de, pt, hy, ka, ba, br, cv, tt)
 │   │   ├── a1/            # Beginner/A1 vocabulary entries (JSON files by theme)
-│   │   ├── a1/, a1/          # Split beginner level dirs used by some languages
 │   │   ├── <level>/housing/  # Optional nested theme dirs, e.g. a1/housing/furniture/
 │   │   ├── a2/               # Elementary level vocabulary entries
 │   │   ├── b1/               # Intermediate level vocabulary entries
