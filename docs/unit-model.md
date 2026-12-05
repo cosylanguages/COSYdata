@@ -32,9 +32,11 @@ Rules:
   `interjection`, and for any multiword unit.
 - `unit_type` is required for any multiword unit.
 - Do not use `form: idiom` for a phrasal verb, a proverb, a formula or a plain collocation.
-- New single-word interjections use `form: interjection`. A legacy single-token formula
-  may keep `form: phrase` and its ID, but must carry `pos` and `unit_type: formula` (or
-  `collocation` for an adverbial phrase such as `all'angolo`).
+- Single-word interjections use `form: interjection`, `pos: interjection` and
+  `unit_type: word`. The 2026-12-05 migration moved all single-token formulas to this model.
+  Only contractions such as `d'accordo`/`d'accord` remain `form: phrase` with
+  `unit_type: formula`, and adverbial phrases such as `all'angolo` remain `form: phrase`
+  with `pos: adverb` and `unit_type: collocation`.
 - Add `proverb` to `form` when the unit is a proverb; use `unit_type: proverb` as well.
 
 ## Verbs
@@ -141,8 +143,9 @@ true second sense; merge paraphrases.
   `unit_type: word`.
 - A multiword formula keeps `form: phrase`, but uses `pos: interjection` and
   `unit_type: formula`.
-- A legacy single-token formula keeps `form: phrase` and its ID, but must carry `pos` and
-  `unit_type: formula` (or `collocation` for an adverbial phrase).
+- Single-token formulas now use `form: interjection` and their IDs end in `:interjection`.
+  Only contractions (`d'accordo`, `d'accord`) remain `form: phrase`; adverbial phrases keep
+  `pos: adverb` and `unit_type: collocation`.
 
 Example:
 

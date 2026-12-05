@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 37545,
-  "findings": 5189,
-  "entries_with_findings": 5074,
+  "entries": 37650,
+  "findings": 5179,
+  "entries_with_findings": 5065,
   "findings_share": 13.5,
   "baseline": {
-    "total": 5189,
+    "total": 5179,
     "generated": "2026-12-05"
   },
   "new": 0,
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 4856,
+      "findings": 4848,
       "new": 0
     },
     {
@@ -130,7 +130,7 @@
     {
       "code": "definition-contains-word",
       "description": "A definition contains the word it defines.",
-      "findings": 333,
+      "findings": 331,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 4856,
+      "findings": 4848,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -165,7 +165,7 @@
     },
     {
       "code": "definition-contains-word",
-      "findings": 333,
+      "findings": 331,
       "examples": [
         "ba:bulyu:verb",
         "ba:asyu:verb",
@@ -183,106 +183,106 @@
   "by_language": [
     {
       "code": "ba",
-      "findings": 289,
-      "entries": 677,
-      "share": 42.7
+      "findings": 288,
+      "entries": 681,
+      "share": 42.3
     },
     {
       "code": "br",
-      "findings": 359,
-      "entries": 716,
-      "share": 50.1
+      "findings": 355,
+      "entries": 720,
+      "share": 49.3
     },
     {
       "code": "cv",
       "findings": 582,
-      "entries": 600,
-      "share": 97
+      "entries": 604,
+      "share": 96.4
     },
     {
       "code": "de",
       "findings": 437,
-      "entries": 1901,
-      "share": 23
+      "entries": 1911,
+      "share": 22.9
     },
     {
       "code": "el",
       "findings": 281,
-      "entries": 2586,
-      "share": 10.9
+      "entries": 2596,
+      "share": 10.8
     },
     {
       "code": "en",
       "findings": 561,
-      "entries": 13706,
+      "entries": 13716,
       "share": 4.1
     },
     {
       "code": "es",
-      "findings": 288,
-      "entries": 1652,
-      "share": 17.4
+      "findings": 287,
+      "entries": 1662,
+      "share": 17.3
     },
     {
       "code": "fr",
       "findings": 129,
-      "entries": 4177,
+      "entries": 4187,
       "share": 3.1
     },
     {
       "code": "hy",
       "findings": 285,
-      "entries": 921,
-      "share": 30.9
+      "entries": 925,
+      "share": 30.8
     },
     {
       "code": "it",
       "findings": 471,
-      "entries": 3955,
+      "entries": 3965,
       "share": 11.9
     },
     {
       "code": "ka",
       "findings": 537,
-      "entries": 931,
-      "share": 57.7
+      "entries": 935,
+      "share": 57.4
     },
     {
       "code": "pt",
-      "findings": 166,
-      "entries": 1608,
-      "share": 10.3
+      "findings": 164,
+      "entries": 1618,
+      "share": 10.1
     },
     {
       "code": "ru",
       "findings": 207,
-      "entries": 3446,
+      "entries": 3456,
       "share": 6
     },
     {
       "code": "tt",
-      "findings": 597,
-      "entries": 669,
-      "share": 89.2
+      "findings": 595,
+      "entries": 674,
+      "share": 88.3
     }
   ],
   "by_level": [
     {
       "level": "A1",
-      "findings": 2202,
-      "entries": 12315,
-      "share": 17.9
+      "findings": 2192,
+      "entries": 12378,
+      "share": 17.7
     },
     {
       "level": "A2",
       "findings": 265,
-      "entries": 8843,
+      "entries": 8874,
       "share": 3
     },
     {
       "level": "B1",
       "findings": 321,
-      "entries": 5727,
+      "entries": 5738,
       "share": 5.6
     },
     {
