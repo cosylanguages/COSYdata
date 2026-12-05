@@ -2,21 +2,23 @@
 
 Date: 2026-12-05
 
-Scope: `vocabulary/**/*.json` (37,650 entries, 14 languages), `schemas/vocabulary.schema.json`,
+Scope: `vocabulary/**/*.json` (37,688 entries, 14 languages), `schemas/vocabulary.schema.json`,
 `inventory/multilingual-verb-inventory.json`, `reports/dictionary-coverage.md`, `AUDIT.md`.
 
 Status: audit plus the unit-model backfills listed in section 8. Generated artifacts are
-rebuilt and `npm run validate` passes.
+rebuilt and `npm run validate` passes. The 2026-12-05 proverb batch raised the total to
+37,688 entries and added 50 `form: proverb` entries; `reports/unit-model.md` is the
+authoritative generated count table.
 
 ## 1. Executive summary
 
 The mechanical layer is healthy. The content layer is not yet uniformly trustworthy.
 
-- 37,650 entries, 14 languages, 0 duplicate IDs, 0 missing definitions/examples, 0 duplicate
+- 37,688 entries, 14 languages, 0 duplicate IDs, 0 missing definitions/examples, 0 duplicate
   word+form+sense groups, 0 level/folder mismatches, 0 foreign-script contamination.
 - 6,238 entries (16.6%) are explicitly `status: needs_review`. That is honest, but it means
   roughly one in six units is not yet signed off.
-- 4,848 entries (12.9%) have no usable transcription. A further large block has a transcription
+- 4,847 entries (12.9%) have no usable transcription. A further large block has a transcription
   that is not real IPA: Breton 307 pseudo-transcriptions, Russian 790 Latin transliterations and
   1,142 transcriptions without stress, Greek 318 without stress.
 - 331 definitions contain their own headword: cv 139, br 103, ba 45, tt 44. This is the
@@ -33,8 +35,8 @@ The mechanical layer is healthy. The content layer is not yet uniformly trustwor
   are labelled `phrase` (80 formulas were migrated to `form: interjection` on 2026-12-05),
   0 single-token entries are labelled `idiom` (the 28 were reclassified on 2026-12-05), the
   36-entry English phrasal/prepositional cluster is cleared (30 duplicate idiom entries were
-  merged or split on 2026-12-05), at least 46 known proverbs are labelled `idiom` or
-  `phrase`, and 43 entries use `form: phrasal_verb`.
+  merged or split on 2026-12-05), 50 proverbs now use `form: proverb` (12 converted from
+  `idiom`/`phrase`), and 43 entries use `form: phrasal_verb`.
 - The grammar fields that already exist are mostly unused: `animacy` 13 entries after the
   pilot, `reflexive` 5, `case_forms` 0, `initial_mutations` 0, `stress` 0,
   `present_forms`/`person_forms`/`stems` 0, `conjugation_class` 3, `separable_prefix` 2. The
@@ -76,7 +78,7 @@ Recommended order:
 | ba | 677 |
 | tt | 669 |
 | cv | 600 |
-| **Total** | **37,650** |
+| **Total** | **37,688** |
 
 ### 2.2 Entries by level
 
@@ -120,7 +122,7 @@ There are no entries with `form: expression`, `prefix` or `suffix`.
 
 - `status: needs_review`: 6,238 entries (16.6%).
 - `reports/quality.json`: 5,179 findings, 5,065 entries with findings, 13.5% share.
-- Findings are only two rules: `missing-transcription` 4,848 and
+- Findings are only two rules: `missing-transcription` 4,847 and
   `definition-contains-word` 331. The other 20 rules currently report 0.
 
 ## 3. What is healthy
@@ -436,7 +438,7 @@ Coverage of the basic noun fields is uneven:
 
 ### 4.8 Transcription quality
 
-The `missing-transcription` count (4,848) is only part of the problem. Many entries have a
+The `missing-transcription` count (4,847) is only part of the problem. Many entries have a
 value that is not usable IPA.
 
 - Breton: 307 of 461 transcriptions are the word itself in slashes (`/heoliek/`, `/glavek/`,

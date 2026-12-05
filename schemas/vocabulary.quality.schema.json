@@ -15,7 +15,7 @@
   "properties": {
     "id": {
       "type": "string",
-      "pattern": "^[a-z]{2}:[a-z0-9]+(?:-[a-z0-9]+)*:(noun|verb|adjective|adverb|phrase|idiom|preposition|pronoun|determiner|conjunction|interjection|expression|number|article|postposition|particle|phrasal_verb|prefix|suffix)$"
+      "pattern": "^[a-z]{2}:[a-z0-9]+(?:-[a-z0-9]+)*:(noun|verb|adjective|adverb|phrase|idiom|proverb|preposition|pronoun|determiner|conjunction|interjection|expression|number|article|postposition|particle|phrasal_verb|prefix|suffix)$"
     },
     "word": {
       "type": "string",
@@ -34,6 +34,7 @@
         "adverb",
         "phrase",
         "idiom",
+        "proverb",
         "preposition",
         "pronoun",
         "determiner",
