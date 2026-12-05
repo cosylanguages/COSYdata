@@ -29,6 +29,7 @@ All notable changes to this project will be documented in this file.
 
 ### Fixed
 
+- Corrected the part of speech of 41 English entries whose definitions were verbs but were typed noun/adjective (e.g. `nurture`, `spoil`, `peak`, `upload`, `calm down`, `fall out with`, `hold a grudge`): `form` and `id` changed (old ids added to `shared/id-aliases.json`), noun-only fields removed, daily calendars re-pointed, and missing IPA added for `empower`, `fine-tune`, `overachieve`, `refine`, `underperform`. 32 id collisions and 25 ambiguous multi-word entries are listed in `reports/needs-review/en-pos-defects-en.md`.
 - Corrected schema-invalid `domain` values on 39 English nouns added in `en-oxford-nouns-1` (theme names such as `objects` are not allowed in `domain`), and removed two emoji (`🤴`, `👸`) from `prince` and `princess` that are not in the bundled OpenMoji set, so `npm run validate` passes again.
 - 8 idioms in the thin sets: `hacer pellas`, `poner los pelos de punta` (es), `fazer uma vaquinha`, `dar um jeito` (pt), `jemandem die Leviten lesen`, `auf den Keks gehen` (de), `μου τη δίνει`, `τα βρίσκω σκούρα` (el).
 

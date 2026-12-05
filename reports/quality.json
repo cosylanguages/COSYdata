@@ -3,15 +3,15 @@
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
   "entries": 37639,
-  "findings": 5216,
-  "entries_with_findings": 5101,
-  "findings_share": 13.6,
+  "findings": 5211,
+  "entries_with_findings": 5096,
+  "findings_share": 13.5,
   "baseline": {
     "total": 5216,
     "generated": "2026-12-03"
   },
   "new": 0,
-  "resolved": 0,
+  "resolved": 5,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 4883,
+      "findings": 4878,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 4883,
+      "findings": 4878,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -213,9 +213,9 @@
     },
     {
       "code": "en",
-      "findings": 575,
+      "findings": 570,
       "entries": 13798,
-      "share": 4.2
+      "share": 4.1
     },
     {
       "code": "es",
@@ -293,9 +293,9 @@
     },
     {
       "level": "B2",
-      "findings": 1062,
+      "findings": 1057,
       "entries": 4905,
-      "share": 21.7
+      "share": 21.5
     },
     {
       "level": "C1",
