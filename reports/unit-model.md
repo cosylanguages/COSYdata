@@ -17,7 +17,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
 | Verbs (and verb idioms) at A1-B2 missing `transitivity` | 5892 |
-| Russian nouns at A1-B2 missing `animacy` | 265 |
+| Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups missing `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
@@ -42,7 +42,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | it | 3974 | 335 | 416 | 807 | 0 | 0 | 0 | 0 | 873 | 873 | 27 | 10 |
 | ka | 935 | 44 | 86 | 184 | 0 | 0 | 0 | 0 | 8 | 8 | 8 | 0 |
 | pt | 1618 | 19 | 53 | 353 | 0 | 0 | 0 | 0 | 42 | 42 | 15 | 0 |
-| ru | 3463 | 589 | 512 | 263 | 265 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
+| ru | 3463 | 589 | 512 | 263 | 0 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
 | tt | 674 | 23 | 83 | 174 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
 
 ## Form counts
@@ -218,46 +218,7 @@ None.
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
-- `ru:koshka:noun` (A1)
-- `ru:lev:noun` (A1)
-- `ru:volk:noun` (A1)
-- `ru:utka:noun` (A1)
-- `ru:babochka:noun` (A1)
-- `ru:primerochnaya:noun` (A1)
-- `ru:shlyapa:noun` (A1)
-- `ru:domashneye-zadaniye:noun` (A1)
-- `ru:praktika:noun` (A1)
-- `ru:pismennyi-stol:noun` (A1)
-- `ru:yazyk:noun` (A1)
-- `ru:frukt:noun` (A1)
-- `ru:rastitelnoe-maslo:noun` (A1)
-- `ru:nomer-telefona:noun` (A1)
-- `ru:lyubov:noun` (A1)
-- `ru:tsvet:noun` (A1)
-- `ru:zvezda:noun` (A1)
-- `ru:more:noun` (A1)
-- `ru:gora:noun` (A1)
-- `ru:russkiy:noun` (A1)
-- `ru:golova:noun` (A1)
-- `ru:litso:noun` (A1)
-- `ru:rot:noun` (A1)
-- `ru:zhivot:noun` (A1)
-- `ru:kukhonnaya-plita:noun` (A1)
-- `ru:stennoy-shkaf:noun` (A1)
-- `ru:prikrovatnyy-stolik:noun` (A1)
-- `ru:priyom-pishchi:noun` (A1)
-- `ru:pozharnaya-signalizatsiya:noun` (A1)
-- `ru:skovoroda:noun` (A1)
-- `ru:nebolshoy-kovyor:noun` (A1)
-- `ru:zubnaya-shchyotka:noun` (A1)
-- `ru:musornoe-vedro:noun` (A1)
-- `ru:knizhnaya-polka:noun` (A1)
-- `ru:zhurnalnyy-stolik:noun` (A1)
-- `ru:zhiloy-dom:noun` (A1)
-- `ru:mnogokvartirnyy-dom:noun` (A1)
-- `ru:vannaya-komnata:noun` (A1)
-- `ru:pol:noun` (A1)
-- `ru:den-rozhdeniya:noun` (A1)
+None.
 
 ### 7. `sense_label` missing when `sense` is present
 
