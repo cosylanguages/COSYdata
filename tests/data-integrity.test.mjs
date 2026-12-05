@@ -59,6 +59,21 @@ test('the dataset has no structural or quality defects outside missing fields', 
   }
 });
 
+test('literal_terms point to existing same-language entries', () => {
+  const byId = new Map(entries.map(({ entry }) => [entry.id, entry]));
+  const bad = [];
+  for (const { entry } of entries) {
+    if (!Array.isArray(entry.literal_terms)) continue;
+    for (const targetId of entry.literal_terms) {
+      const target = byId.get(targetId);
+      if (!target || targetId === entry.id || target.language !== entry.language) {
+        bad.push(`${entry.id} -> ${targetId}`);
+      }
+    }
+  }
+  assert.deepEqual(bad, []);
+});
+
 test('no entry has a placeholder, slug-only or native-script transcription', () => {
   const bad = [];
   for (const { entry } of entries) {

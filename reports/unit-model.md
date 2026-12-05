@@ -21,10 +21,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups missing `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
-| Idioms/proverbs missing `literal_meaning` | 3332 |
-| Idioms/proverbs/interjections/formulas missing `register` | 3353 |
+| Idioms/proverbs missing `literal_meaning` | 3325 |
+| Idioms/proverbs/interjections/formulas missing `register` | 3346 |
 | Interjections | 200 |
-| Proverbs | 62 |
+| Proverbs | 69 |
 
 ## By language
 
@@ -35,7 +35,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | cv | 604 | 1 | 51 | 161 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 1911 | 54 | 32 | 360 | 0 | 0 | 0 | 0 | 42 | 42 | 17 | 0 |
 | el | 2605 | 62 | 255 | 332 | 0 | 0 | 0 | 0 | 25 | 25 | 22 | 10 |
-| en | 13696 | 1055 | 4050 | 1578 | 0 | 0 | 0 | 0 | 715 | 736 | 23 | 22 |
+| en | 13696 | 1055 | 4050 | 1578 | 0 | 0 | 0 | 0 | 708 | 729 | 23 | 29 |
 | es | 1662 | 33 | 65 | 363 | 0 | 0 | 0 | 0 | 48 | 48 | 16 | 0 |
 | fr | 4189 | 276 | 801 | 828 | 0 | 0 | 0 | 0 | 781 | 781 | 22 | 10 |
 | hy | 925 | 58 | 100 | 170 | 0 | 0 | 0 | 0 | 11 | 11 | 8 | 0 |
@@ -52,7 +52,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | noun | 17372 |
 | verb | 6004 |
 | adjective | 5110 |
-| idiom | 3413 |
+| idiom | 3406 |
 | phrase | 2267 |
 | number | 1588 |
 | adverb | 882 |
@@ -60,8 +60,8 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | preposition | 238 |
 | interjection | 200 |
 | conjunction | 115 |
+| proverb | 69 |
 | determiner | 68 |
-| proverb | 62 |
 | phrasal_verb | 43 |
 | particle | 12 |
 | postposition | 8 |

@@ -276,6 +276,31 @@ function main() {
     }
   }
 
+  // Literal term links: an idiom/proverb may point at the dictionary entries for
+  // the words inside its literal reading.
+  console.log(`Checking literal term links...`);
+  for (const { entry, relPath } of vocabEntriesList) {
+    if (!Array.isArray(entry.literal_terms)) continue;
+    const where = `File ${relPath} (ID: ${entry.id})`;
+    for (const targetId of entry.literal_terms) {
+      if (targetId === entry.id) {
+        hasError = true;
+        console.error(`\n[LITERAL TERM ERROR] ${where}: 'literal_terms' must not point to itself`);
+        continue;
+      }
+      const target = vocabIdMap.get(targetId);
+      if (!target) {
+        hasError = true;
+        console.error(`\n[LITERAL TERM ERROR] ${where}: literal term '${targetId}' does not exist`);
+        continue;
+      }
+      if (target.entry.language !== entry.language) {
+        hasError = true;
+        console.error(`\n[LITERAL TERM ERROR] ${where}: literal term '${targetId}' is in language '${target.entry.language}', expected '${entry.language}'`);
+      }
+    }
+  }
+
   // Regional variety checks
   console.log(`Checking regional variety links...`);
   let regionalForms = null;

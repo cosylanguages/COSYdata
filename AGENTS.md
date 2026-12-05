@@ -72,6 +72,7 @@ For policies, sources, domain rules, allowed forms, counting rules, and parity t
 - `sense`: short slug that distinguishes homographs (e.g. "animal" / "food").
 - `sense_group` is `lang:slug`; `sense_index` is 1-based inside it. When one word has senses under more than one `form`, append the form (`en:right-noun`, `en:right-adjective`). `sense_label` is required whenever `sense` is present.
 - `usage_note`: one short sentence of usage guidance in English.
+- `literal_terms`: optional array of same-language vocabulary entry IDs for content words in an idiom's literal reading (the colour in `once in a blue moon`). It is not a theme; never use `secondary_themes` to record words that merely appear inside an idiom.
 - Language-specific grammar fields are listed in the P01 prompt and in `schemas/vocabulary.schema.json`.
 
 ## Regional varieties

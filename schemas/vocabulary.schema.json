@@ -270,6 +270,16 @@
       "type": "string",
       "description": "Idioms and fixed expressions only: what the words say when read literally, in the entry's own language. Optional; used for the daily idiom card and literal-vs-figurative exercises"
     },
+    "literal_terms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z]{2}:[a-z0-9-]+:[a-z0-9-]+$"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Vocabulary entry IDs for content words in the literal reading of an idiom, proverb or expression. Lets learners practise the literal words separately, for example the colour in 'once in a blue moon'."
+    },
     "stress": {
       "type": "string",
       "description": "Headword with combining acute accent U+0301 on stressed vowel"
