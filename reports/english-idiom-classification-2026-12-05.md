@@ -47,9 +47,9 @@ UK IPA and a `us` variant.
 
 ## Still to review
 
-- Four literal phrases remain `form: idiom`: `in person`, `in public`,
-  `on holiday`, `out of town`. They were left because the same phrase also
-  works as an adjective in some contexts.
+- Closed 2026-12-05: the last four literal phrases (`in person`, `in public`,
+  `on holiday`, `out of town`) are now `form: phrase` with `pos: adverb` and
+  `unit_type: collocation`. See `reports/english-verb-idiom-pos-2026-12-05.md`.
 - Nineteen sentence-like entries still use `form: idiom` with `pos: sentence`.
   Some are proverbs, some are imperative formulas or sayings. They need a
   proverb/saying/formula decision.

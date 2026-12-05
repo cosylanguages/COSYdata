@@ -9,20 +9,20 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Check | Count |
 | --- | ---: |
 | Entries scanned | 37657 |
-| Entries with `pos` | 8580 |
-| Entries missing `pos` where required | 2758 |
+| Entries with `pos` | 8684 |
+| Entries missing `pos` where required | 2654 |
 | Entries with `unit_type` | 4603 |
 | Multiword entries missing `unit_type` | 6634 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) at A1-B2 missing `transitivity` | 5853 |
+| Verbs (and verb idioms) at A1-B2 missing `transitivity` | 5908 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups missing `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
-| Idioms/proverbs missing `literal_meaning` | 3336 |
-| Idioms/proverbs/interjections/formulas missing `register` | 3357 |
+| Idioms/proverbs missing `literal_meaning` | 3332 |
+| Idioms/proverbs/interjections/formulas missing `register` | 3353 |
 | Interjections | 200 |
 | Proverbs | 62 |
 
@@ -35,7 +35,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | cv | 604 | 1 | 51 | 161 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 1911 | 54 | 32 | 360 | 0 | 0 | 0 | 0 | 42 | 42 | 17 | 0 |
 | el | 2605 | 62 | 255 | 332 | 0 | 0 | 0 | 0 | 25 | 25 | 22 | 10 |
-| en | 13696 | 1213 | 4050 | 1523 | 0 | 0 | 0 | 0 | 719 | 740 | 23 | 22 |
+| en | 13696 | 1109 | 4050 | 1578 | 0 | 0 | 0 | 0 | 715 | 736 | 23 | 22 |
 | es | 1662 | 33 | 65 | 363 | 0 | 0 | 0 | 0 | 48 | 48 | 16 | 0 |
 | fr | 4189 | 276 | 801 | 828 | 0 | 0 | 0 | 0 | 781 | 781 | 22 | 10 |
 | hy | 925 | 58 | 100 | 170 | 0 | 0 | 0 | 0 | 11 | 11 | 8 | 0 |
@@ -52,8 +52,8 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | noun | 17372 |
 | verb | 6004 |
 | adjective | 5110 |
-| idiom | 3417 |
-| phrase | 2263 |
+| idiom | 3413 |
+| phrase | 2267 |
 | number | 1588 |
 | adverb | 882 |
 | pronoun | 272 |
