@@ -9,10 +9,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Check | Count |
 | --- | ---: |
 | Entries scanned | 37656 |
-| Entries with `pos` | 8398 |
-| Entries missing `pos` where required | 2927 |
-| Entries with `unit_type` | 4556 |
-| Multiword entries missing `unit_type` | 6675 |
+| Entries with `pos` | 8407 |
+| Entries missing `pos` where required | 2923 |
+| Entries with `unit_type` | 4578 |
+| Multiword entries missing `unit_type` | 6653 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
@@ -34,15 +34,15 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | br | 720 | 26 | 42 | 193 | 0 | 0 | 0 | 0 | 7 | 7 | 7 | 0 |
 | cv | 604 | 1 | 51 | 161 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 1911 | 54 | 32 | 360 | 0 | 0 | 0 | 0 | 42 | 42 | 17 | 0 |
-| el | 2605 | 62 | 256 | 332 | 0 | 0 | 0 | 0 | 25 | 25 | 22 | 10 |
-| en | 13695 | 1382 | 4084 | 1523 | 0 | 0 | 0 | 0 | 754 | 782 | 23 | 10 |
+| el | 2605 | 62 | 255 | 332 | 0 | 0 | 0 | 0 | 25 | 25 | 22 | 10 |
+| en | 13695 | 1378 | 4069 | 1523 | 0 | 0 | 0 | 0 | 754 | 782 | 23 | 10 |
 | es | 1662 | 33 | 65 | 363 | 0 | 0 | 0 | 0 | 48 | 48 | 16 | 0 |
-| fr | 4189 | 276 | 803 | 828 | 0 | 0 | 0 | 0 | 781 | 781 | 22 | 10 |
+| fr | 4189 | 276 | 801 | 828 | 0 | 0 | 0 | 0 | 781 | 781 | 22 | 10 |
 | hy | 925 | 58 | 100 | 170 | 0 | 0 | 0 | 0 | 11 | 11 | 8 | 0 |
-| it | 3974 | 335 | 416 | 807 | 0 | 0 | 0 | 0 | 873 | 873 | 27 | 10 |
+| it | 3974 | 335 | 413 | 807 | 0 | 0 | 0 | 0 | 873 | 873 | 27 | 10 |
 | ka | 935 | 44 | 86 | 184 | 0 | 0 | 0 | 0 | 8 | 8 | 8 | 0 |
 | pt | 1618 | 19 | 53 | 353 | 0 | 0 | 0 | 0 | 42 | 42 | 15 | 0 |
-| ru | 3463 | 589 | 512 | 224 | 0 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
+| ru | 3463 | 589 | 511 | 224 | 0 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
 | tt | 674 | 23 | 83 | 174 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
 
 ## Form counts
@@ -55,11 +55,11 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | idiom | 3452 |
 | phrase | 2230 |
 | number | 1588 |
-| adverb | 866 |
+| adverb | 871 |
 | pronoun | 272 |
-| preposition | 229 |
+| preposition | 233 |
 | interjection | 200 |
-| conjunction | 154 |
+| conjunction | 145 |
 | determiner | 68 |
 | proverb | 50 |
 | phrasal_verb | 43 |
