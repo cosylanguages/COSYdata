@@ -8,9 +8,17 @@ characters.
 
 | Entry | Reason |
 | --- | --- |
-| `ru:peterburg-xix-veka:noun` | A specific place plus era, not a lexical unit. The id is now mapped to `null` in `shared/id-aliases.json`. |
+| `ru:peterburg-xix-veka:noun` | A specific place plus era, not a lexical unit. |
+| `en:barnum-effect:noun` | Eponymous effect term. |
+| `en:benjamin-franklin-effect:noun` | Eponymous effect term. |
+| `en:dunning-kruger-effect:noun` | Eponymous effect term. |
+| `en:ikea-effect:noun` | Brand-derived effect term. |
+| `en:google-effect:noun` | Brand-derived effect term. |
+| `en:pygmalion-effect:noun` | Mythological eponymous effect term. |
 
-Entry count: **37,663 → 37,662**.
+All seven ids are mapped to `null` in `shared/id-aliases.json`.
+
+Entry count: **37,663 → 37,656**.
 
 ## Examples rewritten
 
@@ -23,8 +31,7 @@ sentences while keeping the headword:
 `rainforest`, `urban isolation`, and the Italian idiom
 `avere l'impronta dell'assoluto`.
 
-The remaining examples name no real person or brand. The only two brand words
-left are inside the headwords `IKEA effect` and `google effect`.
+No example now names a real person or brand.
 
 ## Retained as useful vocabulary
 
@@ -33,15 +40,16 @@ left are inside the headwords `IKEA effect` and `google effect`.
 - Lexicalised eponymous idioms such as `Achilles' heel`, `Gordian knot`,
   `Pyrrhic victory`, `Sisyphean task`, `Pandora's box`, `Midas touch`,
   `Hobson's choice`, `Damocles' sword` and `Davy Jones' locker`.
-- Standard eponymous concepts: `Barnum effect`, `Benjamin Franklin effect`,
-  `Dunning-Kruger effect`, `Overton window` and `Byzantine fault tolerance`.
-- `IKEA effect` and `google effect`: standard psychology terms, but derived
-  from brand names. They are listed in
-  `reports/needs-review/proper-names-2026-12-05.md` for confirmation.
+- Ordinary effect vocabulary: `effect`, `side effect`, `cause and effect`,
+  `have an effect`, `greenhouse effect`, `second-order effect`,
+  `understatement for comic effect` and `hyperbole for effect`.
+- Generic psychological effect terms such as `placebo effect`, `halo effect`,
+  `bystander effect`, `framing effect` and `recency effect`.
 
 ## Effect
 
-- `unit_type` missing: 6,691 → 6,690
+- Entry count: 37,663 → 37,656
+- `unit_type` missing: 6,691 → 6,684
 - Russian `animacy` missing: 266 → 265
 - `pos`, `transitivity`, `number_type` and quality findings unchanged
 
