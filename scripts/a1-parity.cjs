@@ -177,13 +177,11 @@ function main() {
       if (e.id) allEntriesMap.set(e.id, e);
     });
 
-    let a0Count = 0;
     let a1Count = 0;
     const themeCounts = {};
 
     entries.forEach((e) => {
-      if (e.level === 'A1') a0Count++;
-      else if (e.level === 'A1') a1Count++;
+      if (e.level === 'A1') a1Count++;
 
       const theme = e.theme || 'unassigned';
       themeCounts[theme] = (themeCounts[theme] || 0) + 1;
@@ -192,7 +190,6 @@ function main() {
     langData[lang] = {
       entries,
       total: entries.length,
-      a0Count,
       a1Count,
       themeCounts
     };
@@ -440,11 +437,11 @@ function main() {
 
   // Console output
   console.log('====================================================');
-  console.log('         COSYdata A1/A1 PARITY REPORT              ');
+  console.log('         COSYdata A1 PARITY REPORT                 ');
   console.log('====================================================\n');
 
   if (targetData && targetData.target) {
-    console.log(`Target Set: Total = ${targetData.target.total}, A1 = ${targetData.target.A1}, A1 = ${targetData.target.A1}\n`);
+    console.log(`Target Set: Total = ${targetData.target.total}, A1 = ${targetData.target.A1}\n`);
   } else {
     console.log('Target File: Absent (reports/a1_target.json not found). Reporting current counts only.\n');
   }
@@ -453,14 +450,12 @@ function main() {
     const data = langData[lang];
     console.log(`=== Language: ${lang.toUpperCase()} ===`);
     console.log(`  Total: ${data.total}`);
-    console.log(`  A1:    ${data.a0Count}`);
     console.log(`  A1:    ${data.a1Count}`);
 
     if (targetData && targetData.target) {
       const defTotal = targetData.target.total - data.total;
-      const defA0 = targetData.target.A1 - data.a0Count;
       const defA1 = targetData.target.A1 - data.a1Count;
-      console.log(`  Deficit/Surplus vs Target: Total ${defTotal <= 0 ? '+' + Math.abs(defTotal) : '-' + defTotal}, A1 ${defA0 <= 0 ? '+' + Math.abs(defA0) : '-' + defA0}, A1 ${defA1 <= 0 ? '+' + Math.abs(defA1) : '-' + defA1}`);
+      console.log(`  Deficit/Surplus vs Target: Total ${defTotal <= 0 ? '+' + Math.abs(defTotal) : '-' + defTotal}, A1 ${defA1 <= 0 ? '+' + Math.abs(defA1) : '-' + defA1}`);
     }
 
     const v = violations[lang];
@@ -499,28 +494,24 @@ function main() {
   if (targetData && targetData.target) {
     md += `## Target Metrics\n\n`;
     md += `- **Target Total**: ${targetData.target.total}\n`;
-    md += `- **Target A1**: ${targetData.target.A1}\n`;
     md += `- **Target A1**: ${targetData.target.A1}\n\n`;
   } else {
     md += `## Target Metrics\n\n*No target file present (\`reports/a1_target.json\` is missing). Current counts reported below.*\n\n`;
   }
 
   md += `## Summary Table\n\n`;
-  md += `| Language | Total | A1 | A1 | Deficit/Surplus (Total) | Deficit (A1) | Deficit (A1) | Violations | Missing Essentials |\n`;
-  md += `| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n`;
+  md += `| Language | Total | A1 | Deficit/Surplus (Total) | Deficit (A1) | Violations | Missing Essentials |\n`;
+  md += `| --- | --- | --- | --- | --- | --- | --- |\n`;
 
   TARGET_LANGS.forEach((lang) => {
     const data = langData[lang];
     let defTotalStr = 'N/A';
-    let defA0Str = 'N/A';
     let defA1Str = 'N/A';
 
     if (targetData && targetData.target) {
       const defTotal = targetData.target.total - data.total;
-      const defA0 = targetData.target.A1 - data.a0Count;
       const defA1 = targetData.target.A1 - data.a1Count;
       defTotalStr = defTotal <= 0 ? `+${Math.abs(defTotal)}` : `-${defTotal}`;
-      defA0Str = defA0 <= 0 ? `+${Math.abs(defA0)}` : `-${defA0}`;
       defA1Str = defA1 <= 0 ? `+${Math.abs(defA1)}` : `-${defA1}`;
     }
 
@@ -533,7 +524,7 @@ function main() {
       violations[lang].missingPartitives.length +
       violations[lang].missingContractions.length;
 
-    md += `| ${lang.toUpperCase()} | ${data.total} | ${data.a0Count} | ${data.a1Count} | ${defTotalStr} | ${defA0Str} | ${defA1Str} | ${vCount} | ${missingEssentials[lang].length} |\n`;
+    md += `| ${lang.toUpperCase()} | ${data.total} | ${data.a1Count} | ${defTotalStr} | ${defA1Str} | ${vCount} | ${missingEssentials[lang].length} |\n`;
   });
   md += `\n`;
 

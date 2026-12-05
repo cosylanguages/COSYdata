@@ -6,17 +6,16 @@
 
 - **Target Total**: 1669
 - **Target A1**: 1195
-- **Target A1**: 1195
 
 ## Summary Table
 
-| Language | Total | A1 | A1 | Deficit/Surplus (Total) | Deficit (A1) | Deficit (A1) | Violations | Missing Essentials |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EN | 1758 | 1758 | 0 | +89 | +563 | -1195 | 21 | 5 |
-| FR | 1711 | 1711 | 0 | +42 | +516 | -1195 | 66 | 19 |
-| IT | 1281 | 1281 | 0 | -388 | +86 | -1195 | 66 | 7 |
-| RU | 903 | 903 | 0 | -766 | -292 | -1195 | 64 | 40 |
-| EL | 1132 | 1132 | 0 | -537 | -63 | -1195 | 225 | 35 |
+| Language | Total | A1 | Deficit/Surplus (Total) | Deficit (A1) | Violations | Missing Essentials |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 1758 | 1758 | +89 | +563 | 21 | 5 |
+| FR | 1711 | 1711 | +42 | +516 | 66 | 19 |
+| IT | 1281 | 1281 | -388 | +86 | 66 | 7 |
+| RU | 903 | 903 | -766 | -292 | 64 | 40 |
+| EL | 1132 | 1132 | -537 | -63 | 225 | 35 |
 
 ### Details: EN
 
