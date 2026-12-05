@@ -1,0 +1,14 @@
+# Needs review: en-batch3 (en)
+
+66 entries: 14 ordinal numbers, 13 adverbs, 39 adjectives. Levels are editorial estimates (cefrpy + frequency); no EVP lookup was available.
+
+| Item | Question |
+| --- | --- |
+| Antonyms omitted | `backwards` -> `forwards` and `visible` -> `invisible`: target entries do not exist yet (both are worth adding). |
+| `twentieth` | The earlier pilot entry lacks a US IPA variant (/ˈtwen.t̬i.əθ/), unlike the new tens ordinals here. Add for consistency. |
+| Directions | `northern`, `southern`, `eastern`, `western` placed under descriptors/general, B1; confirm the theme (geography?) with maintainers. |
+| `electronic` | Placed under technology/devices_hardware, B1; compare with existing `electric` (C2), which looks too high. |
+| `lovely` | Treated as an adjective only; the Oxford list marks it adjective. |
+| `proper`, `pure`, `minor`, `ideal`, `absolute`, `regional` | Several have more than one sense (e.g. `minor` as a noun for a young person); only the main adjective sense is defined. |
+| Comparatives | Not added to adjectives (`sticky`, `shiny`, `untidy`), matching most existing adjective entries; decide whether to add `comparative`/`superlative`. |
+| Still held back | Sensitive-topic words (`death`, `weapon`, `cancer`, ...) pending a policy decision, and the multi-sense nouns/verbs (`range`, `step`, `pitch`, `fashion`, ...). |
