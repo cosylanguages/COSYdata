@@ -2,7 +2,7 @@
 
 Date: 2026-12-05
 
-Scope: `vocabulary/**/*.json` (37,545 entries, 14 languages), `schemas/vocabulary.schema.json`,
+Scope: `vocabulary/**/*.json` (37,650 entries, 14 languages), `schemas/vocabulary.schema.json`,
 `inventory/multilingual-verb-inventory.json`, `reports/dictionary-coverage.md`, `AUDIT.md`.
 
 Status: audit plus the unit-model backfills listed in section 8. Generated artifacts are
@@ -12,14 +12,14 @@ rebuilt and `npm run validate` passes.
 
 The mechanical layer is healthy. The content layer is not yet uniformly trustworthy.
 
-- 37,545 entries, 14 languages, 0 duplicate IDs, 0 missing definitions/examples, 0 duplicate
+- 37,650 entries, 14 languages, 0 duplicate IDs, 0 missing definitions/examples, 0 duplicate
   word+form+sense groups, 0 level/folder mismatches, 0 foreign-script contamination.
-- 6,207 entries (16.5%) are explicitly `status: needs_review`. That is honest, but it means
+- 6,238 entries (16.6%) are explicitly `status: needs_review`. That is honest, but it means
   roughly one in six units is not yet signed off.
-- 4,856 entries (13.0%) have no usable transcription. A further large block has a transcription
+- 4,848 entries (12.9%) have no usable transcription. A further large block has a transcription
   that is not real IPA: Breton 307 pseudo-transcriptions, Russian 790 Latin transliterations and
   1,142 transcriptions without stress, Greek 318 without stress.
-- 333 definitions contain their own headword: cv 139, br 104, ba 46, tt 44. This is the
+- 331 definitions contain their own headword: cv 139, br 103, ba 45, tt 44. This is the
   existing `definition-contains-word` baseline, now visible as a single list.
 - The monolingual check is clean for the Latin-script languages: 0 English-looking strings.
   The first pass found 1,014 Chuvash strings that used Latin `ă ĕ ç ÿ` instead of Cyrillic
@@ -29,17 +29,17 @@ The mechanical layer is healthy. The content layer is not yet uniformly trustwor
 - The CEFR readability heuristic flags 1,707 strings with above-level content words and 29
   over-long sentences. Examples: German A1 definitions use B2 `produzieren`/`verursachen`;
   Greek A1 definitions use B1 `συσκευή`; English A1 `make` is defined with C1 `construct`.
-- Part of speech is unreliable for multiword units and function words: 82 single-token entries
-  are labelled `phrase` (now classified as formulas with `pos`/`unit_type`), 0 single-token
-  entries are labelled `idiom` (the 28 were reclassified on 2026-12-05), the 36-entry
-  English phrasal/prepositional cluster is cleared (30 duplicate idiom entries were merged or
-  split on 2026-12-05), at least 46 known proverbs are labelled `idiom` or `phrase`, and
-  35 entries use `form: phrasal_verb`.
+- Part of speech is unreliable for multiword units and function words: 0 single-token entries
+  are labelled `phrase` (80 formulas were migrated to `form: interjection` on 2026-12-05),
+  0 single-token entries are labelled `idiom` (the 28 were reclassified on 2026-12-05), the
+  36-entry English phrasal/prepositional cluster is cleared (30 duplicate idiom entries were
+  merged or split on 2026-12-05), at least 46 known proverbs are labelled `idiom` or
+  `phrase`, and 43 entries use `form: phrasal_verb`.
 - The grammar fields that already exist are mostly unused: `animacy` 13 entries after the
   pilot, `reflexive` 5, `case_forms` 0, `initial_mutations` 0, `stress` 0,
   `present_forms`/`person_forms`/`stems` 0, `conjugation_class` 3, `separable_prefix` 2. The
   schema now defines `transitivity`, `valency`, `separable`, `aktionsart`, `semantic_class`
-  and the sense fields; 4,979 verbs still lack `transitivity`.
+  and the sense fields; 4,978 verbs still lack `transitivity`.
 - Senses are the strongest part of the content model. There are 150 polysemy groups (317
   entries), 0 same-sense duplicates, and the one-entry-per-sense rule is working. The gaps are
   4 groups whose base entry has no `sense`, and 86 entries that still carry more than one
@@ -62,7 +62,7 @@ Recommended order:
 
 | Language | Entries |
 | --- | ---: |
-| en | 13,706 |
+| en | 13,716 |
 | fr | 4,177 |
 | it | 3,955 |
 | ru | 3,446 |
@@ -76,7 +76,7 @@ Recommended order:
 | ba | 677 |
 | tt | 669 |
 | cv | 600 |
-| **Total** | **37,545** |
+| **Total** | **37,650** |
 
 ### 2.2 Entries by level
 
@@ -97,31 +97,31 @@ coverage floor. This explains the bimodal distribution in the smaller languages.
 
 | Form | Entries |
 | --- | ---: |
-| noun | 17,368 |
-| verb | 6,015 |
+| noun | 17,362 |
+| verb | 6,014 |
 | adjective | 5,138 |
 | idiom | 3,458 |
-| phrase | 2,311 |
+| phrase | 2,233 |
 | number | 1,588 |
-| adverb | 871 |
-| pronoun | 275 |
+| adverb | 866 |
+| pronoun | 274 |
 | preposition | 229 |
 | conjunction | 154 |
 | determiner | 68 |
-| particle | 14 |
+| particle | 12 |
 | phrasal_verb | 43 |
 | postposition | 8 |
 | article | 3 |
-| interjection | 2 |
+| interjection | 200 |
 
 There are no entries with `form: expression`, `prefix` or `suffix`.
 
 ### 2.4 Status and quality baseline
 
-- `status: needs_review`: 6,207 entries (16.5%).
-- `reports/quality.json`: 5,189 findings, 5,074 entries with findings, 13.5% share.
-- Findings are only two rules: `missing-transcription` 4,856 and
-  `definition-contains-word` 333. The other 20 rules currently report 0.
+- `status: needs_review`: 6,238 entries (16.6%).
+- `reports/quality.json`: 5,179 findings, 5,065 entries with findings, 13.5% share.
+- Findings are only two rules: `missing-transcription` 4,848 and
+  `definition-contains-word` 331. The other 20 rules currently report 0.
 
 ## 3. What is healthy
 
@@ -168,14 +168,12 @@ assigned from the file/theme rather than from the word's part of speech.
 
 #### 4.1.2 Single-token entries labelled as multiword units
 
-- 82 single-token entries have `form: phrase`. They are greetings and politeness formulas:
-  de 5 (`hallo`, `danke`, `bitte`, `tschüss`, `entschuldigung`), en 12 (`hello`, `hi`,
-  `goodbye`, `bye`, `please`, `sorry`, `yes`, `Okay`, `congratulations`, `welcome`,
-  `cheers`, `thanks`), fr 10, it 15, el 11, ru 9, es 5, pt 3, hy 3, br 3, ba 2. They now
-  carry `pos` (`interjection`, `particle`, or `adverb`) and `unit_type: formula` (or
-  `collocation` for `all'angolo`), so the audit reports 0 unclassified single-token
-  phrases. Their IDs keep the `:phrase` suffix to avoid a mass rename; new single-word
-  interjections use `form: interjection`.
+- 0 single-token entries have `form: phrase`. On 2026-12-05 the 80 single-token
+  greeting/politeness formulas were migrated to `form: interjection`, `pos: interjection`,
+  `unit_type: word`; their IDs were renamed from `:phrase` to `:interjection` and the old
+  IDs aliased. `d'accordo`/`d'accord` remain `phrase` because they are contractions of two
+  words. The four Italian adverbial phrases (`all'inizio`, `all'improvviso`, `all'aperto`,
+  `all'angolo`) remain `phrase` + `pos: adverb` + `unit_type: collocation`.
 - 0 single-token entries have `form: idiom`. The 28 were reclassified on 2026-12-05:
   `voltagabbana` became a noun; `figurati` an interjection; `invece`, `inoltre`, `comunque`,
   `purtroppo`, `subito`, `contemporaneamente`, `talvolta`, `raramente` adverbs; `cantando`,
@@ -265,8 +263,9 @@ uses them.
   `phrasal_verb` + `unit_type: prepositional_verb`. Three duplicate idiom entries (`keep in
   touch`, `get married`, `fall in love`) were merged into their phrase entries. All old IDs
   are aliased.
-- 82 single-token phrases (section 4.1.2) are formulas, not phrases; they now carry
-  `pos`, `unit_type` and `register`.
+- The 80 single-token formulas (section 4.1.2) were migrated from `phrase` to
+  `interjection`; the inventory now has 200 interjections with `pos`, `unit_type`,
+  `register`, `transcription`, `emoji` and `usage_note`.
 - The 19 single-token Italian idioms (section 4.1.2) were ordinary words and are now
   reclassified; no single-token `idiom` remains.
 - At least 46 known proverbs are currently labelled `idiom` or `phrase`: en 27, ru 9, fr 3,
@@ -321,28 +320,20 @@ Missing transcriptions are concentrated in Italian (410/883) and English (278/79
 
 ### 4.3 Interjections and formulas
 
-There is exactly one `form: interjection` entry (`el:geia:interjection`). Greetings and
-politeness formulas are scattered across `phrase`, `particle`, `adverb`, `noun`, `verb`,
-`pronoun` and `preposition`:
+The inventory now has 200 `form: interjection` entries across all 14 languages. On
+2026-12-05, 80 single-token greeting/politeness formulas were migrated from `phrase` to
+`interjection`, 13 answer/greeting words were converted from noun, verb, particle, adverb or
+pronoun, and 105 interjections were added (72 in the first batch, 32 in the expansion and one
+Tatar interjection sense beside the existing noun). Every interjection carries `pos`,
+`unit_type`, `register`, `transcription`, `emoji` and `usage_note`; 32 carry
+`status: needs_review` for native-speaker checking of IPA, definition or example.
 
-- German `hallo`, `danke`, `bitte`, `tschüss`, `entschuldigung` are `phrase`.
-- English `hello`, `hi`, `goodbye`, `bye`, `please`, `sorry`, `yes`, `okay`,
-  `congratulations`, `welcome`, `cheers`, `thanks` are `phrase`.
-- French `salut`, `merci`, `oui`, `désolé`, `bonjour`, `bonsoir`, `enchanté`, `bienvenue`,
-  `pardon`, `félicitations` are `phrase`.
-- Italian 15 formulas are `phrase`; Spanish 5; Portuguese 3; Russian 9; Greek 11;
-  Armenian 3; Bashkir 2; Breton 3.
-- Georgian `გამარჯობა` (hello) and `ნახვამდის` (goodbye) are `noun`; `მადლობა` (thanks) is
-  `verb`.
-- Tatar `исәнмесез` (hello) and `рәхмәт` (thanks) are `noun`.
-- Russian `пока` (bye) is a `phrase` alongside the preposition homograph; `да`/`нет` are
-  `phrase`/`particle`.
-- Armenian `ոչ` (no) is a `pronoun`.
-- German `ja`/`nein` are `particle`; English `no` is `adverb`; French/Italian/Spanish/Portuguese
-  `non`/`no` are `adverb`.
+The per-language inventory is in `reports/interjection-inventory.md`. Counts:
+en 23, de 17, fr 22, es 16, it 27, pt 15, ru 19, el 22, hy 8, ka 8, ba 6, br 7, cv 4, tt 6.
 
-This is not a small edge case. Greetings and politeness formulas are among the first units a
-learner needs, and they currently have no consistent POS or metadata.
+Only Tatar `рәхмәт` keeps a noun entry beside its new interjection sense, because the noun
+means "gratitude" and has a plural. The multiword greetings `ka:dila-mshvidobisa` and
+`tt:khaerle-irta` became `phrase` + `pos: interjection` + `unit_type: formula`.
 
 ### 4.4 Senses and polysemy
 
@@ -445,7 +436,7 @@ Coverage of the basic noun fields is uneven:
 
 ### 4.8 Transcription quality
 
-The `missing-transcription` count (4,856) is only part of the problem. Many entries have a
+The `missing-transcription` count (4,848) is only part of the problem. Many entries have a
 value that is not usable IPA.
 
 - Breton: 307 of 461 transcriptions are the word itself in slashes (`/heoliek/`, `/glavek/`,
@@ -512,26 +503,27 @@ Closed-class coverage is very uneven. Counts below are entries with the given `f
 
 | Language | pronoun | preposition | postposition | conjunction | determiner | article | particle | interjection |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| en | 66 | 63 | 0 | 95 | 12 | 3 | 0 | 0 |
-| de | 17 | 0 | 0 | 4 | 0 | 0 | 2 | 0 |
-| el | 21 | 22 | 0 | 9 | 17 | 0 | 5 | 1 |
-| es | 12 | 15 | 0 | 2 | 2 | 0 | 0 | 0 |
-| fr | 79 | 22 | 0 | 8 | 22 | 0 | 0 | 0 |
-| it | 33 | 59 | 0 | 15 | 11 | 0 | 0 | 0 |
-| pt | 12 | 14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| ru | 30 | 19 | 0 | 2 | 0 | 0 | 1 | 0 |
-| ka | 0 | 0 | 0 | 4 | 0 | 0 | 2 | 0 |
-| hy | 3 | 4 | 0 | 4 | 0 | 0 | 1 | 0 |
-| ba | 2 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
-| br | 0 | 7 | 0 | 4 | 2 | 0 | 0 | 0 |
-| cv | 0 | 0 | 4 | 4 | 0 | 0 | 2 | 0 |
-| tt | 0 | 0 | 4 | 4 | 2 | 0 | 1 | 0 |
+| en | 66 | 63 | 0 | 94 | 12 | 3 | 0 | 23 |
+| de | 17 | 0 | 0 | 4 | 0 | 0 | 0 | 17 |
+| el | 21 | 22 | 0 | 9 | 17 | 0 | 5 | 22 |
+| es | 12 | 15 | 0 | 2 | 2 | 0 | 0 | 16 |
+| fr | 79 | 22 | 0 | 8 | 22 | 0 | 0 | 22 |
+| it | 33 | 59 | 0 | 15 | 11 | 0 | 0 | 27 |
+| pt | 12 | 14 | 0 | 0 | 0 | 0 | 0 | 15 |
+| ru | 30 | 19 | 0 | 2 | 0 | 0 | 1 | 19 |
+| ka | 0 | 0 | 0 | 4 | 0 | 0 | 2 | 8 |
+| hy | 2 | 4 | 0 | 4 | 0 | 0 | 1 | 8 |
+| ba | 2 | 4 | 0 | 0 | 0 | 0 | 0 | 6 |
+| br | 0 | 7 | 0 | 4 | 2 | 0 | 0 | 7 |
+| cv | 0 | 0 | 4 | 4 | 0 | 0 | 2 | 4 |
+| tt | 0 | 0 | 4 | 4 | 2 | 0 | 1 | 6 |
 
-German has no prepositions, determiners, articles or interjections. Portuguese has no
-conjunctions, determiners or interjections. Georgian has no pronouns, prepositions,
-determiners or interjections. Armenian has 3 pronouns and no determiners/interjections.
-Bashkir has no postpositions despite being a postposition language. Chuvash and Tatar have no
-pronouns or prepositions. This is a major A1-A2 gap, not an advanced-level nicety.
+German has no prepositions, determiners or articles. Portuguese has no conjunctions or
+determiners. Georgian has no pronouns, prepositions or determiners. Armenian has 2 pronouns
+and no determiners. Bashkir has no postpositions despite being a postposition language.
+Chuvash and Tatar have no pronouns or prepositions. Interjection coverage is now present in
+all 14 languages, but remains thin outside the eight larger languages. This is a major
+A1-A2 gap, not an advanced-level nicety.
 
 The core-slot audit does not cover function words. It checks 84 content meanings. A separate
 function-word slot file is needed (section 7, P7).
@@ -609,7 +601,7 @@ The first implementation is report-only: `npm run audit:content` writes
 
 #### 4.13.1 Definition contains headword
 
-333 definitions contain their own headword: cv 139, br 104, ba 46, tt 44. This is exactly the
+331 definitions contain their own headword: cv 139, br 103, ba 45, tt 44. This is exactly the
 existing `definition-contains-word` baseline, now visible as one list. Examples:
 
 - `ba:bulyu:verb` -> `Бар булыу, ниндәйҙер хәлдә булыу.` (contains `булыу`)
@@ -1101,7 +1093,7 @@ The plan is ordered by risk and value. Counts are approximate and come from the 
   and `reports/unit-model.json`.
 - Documented the model in `docs/unit-model.md`, with allowed values and examples.
 - Current backfill: 10,922 entries need `pos`, 10,921 multiword entries need `unit_type`,
-  4,979 verbs need `transitivity`, 1,388 Russian nouns need `animacy`, 0 entries need
+  4,978 verbs need `transitivity`, 1,388 Russian nouns need `animacy`, 0 entries need
   `sense_label`, 0 polysemy groups need `sense_group`/`sense_index` (150 groups covered),
   1,456 numbers need `number_type`, 3,470 idioms/proverbs need `literal_meaning`, and 3,493
   entries need `register`.
@@ -1147,7 +1139,7 @@ The plan is ordered by risk and value. Counts are approximate and come from the 
 
 ### P2 - transitivity and valency (2-4 weeks)
 
-- Start with English verbs (6,015). Use Wiktionary/Oxford/ldoceonline and the inventory
+- Start with English verbs (6,014). Use Wiktionary/Oxford/ldoceonline and the inventory
   schema's enum.
 - Then French, Italian, Spanish, Portuguese, German, Russian.
 - Add `valency` to verb idioms and phrasal verbs.
@@ -1181,21 +1173,26 @@ The plan is ordered by risk and value. Counts are approximate and come from the 
 - Add the 807 missing idiom transcriptions.
 - Add `regional_equivalents` for regional idioms.
 
-### P6 - interjections and formulas (2-3 weeks)
+### P6 - interjections and formulas (started 2026-12-05)
 
-- Add 30-50 interjections per language (emotion, pain, surprise, greeting, farewell,
-  politeness, hesitation, agreement/disagreement).
-- Reclassify the greeting/formula block.
-- Add `register`, `usage_note`, `emoji`, `transcription`.
+- Inventory done: 80 single-token formulas migrated from `phrase`, 13 answer/greeting words
+  converted, 105 interjections added, and 200 interjections now carry `register`,
+  `usage_note`, `emoji` and `transcription`. See `reports/interjection-inventory.md`.
+- Still to do: reach 30-50 interjections per language (emotion, pain, surprise, greeting,
+  farewell, politeness, hesitation, agreement/disagreement).
+- Native-speaker review of the 32 flagged interjections, mainly the Armenian, Georgian,
+  Bashkir, Breton, Chuvash and Tatar additions and the pseudo-IPA answer words.
+- Expand beyond the current 4-27 entries per language; the next batch is hesitation,
+  agreement/disagreement, disgust and sympathy.
 
 ### P7 - function words and coverage (ongoing)
 
 - Create `shared/audit/function-word-slots.json` with pronouns, determiners, articles,
   prepositions/postpositions, conjunctions, particles and interjections per language.
 - Add an audit script and a report.
-- Fill the gaps: German prepositions/determiners/articles/interjections; Portuguese
-  conjunctions/determiners; Georgian pronouns/prepositions/determiners; Armenian
-  determiners; Bashkir postpositions; Chuvash/Tatar pronouns/prepositions.
+- Fill the gaps: German prepositions/determiners/articles; Portuguese conjunctions/
+  determiners; Georgian pronouns/prepositions/determiners; Armenian determiners; Bashkir
+  postpositions; Chuvash/Tatar pronouns/prepositions.
 - Keep the 26,980 missing in-scope entries as the top coverage priority. Do not let
   metadata work block A2/B1 coverage.
 
