@@ -192,11 +192,11 @@ function processFrenchMigration() {
   console.log(`Refined candidate items to convert and migrate: ${candidateItems.length}`);
 
   // 4. Convert candidate items to COSYdata schema
-  const targetA0A1Dir = path.join(cosyDataFrDir, 'a1');
-  const a0a1Files = fs.readdirSync(targetA0A1Dir).filter(f => f.endsWith('.json') && f !== 'index.json');
+  const targetA1Dir = path.join(cosyDataFrDir, 'a1');
+  const a1Files = fs.readdirSync(targetA1Dir).filter(f => f.endsWith('.json') && f !== 'index.json');
 
   const convertedByFile = {};
-  a0a1Files.forEach(f => { convertedByFile[f] = []; });
+  a1Files.forEach(f => { convertedByFile[f] = []; });
 
   candidateItems.forEach(item => {
     const rawWord = item.word.trim();
@@ -345,7 +345,7 @@ function processFrenchMigration() {
   let totalAdded = 0;
   for (const [file, entries] of Object.entries(convertedByFile)) {
     if (entries.length === 0) continue;
-    const filePath = path.join(targetA0A1Dir, file);
+    const filePath = path.join(targetA1Dir, file);
     const existingContent = JSON.parse(fs.readFileSync(filePath, 'utf8'));
     const updatedContent = [...existingContent, ...entries];
     fs.writeFileSync(filePath, JSON.stringify(updatedContent, null, 2) + '\n', 'utf8');

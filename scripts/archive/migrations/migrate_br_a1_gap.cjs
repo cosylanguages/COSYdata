@@ -5,7 +5,7 @@ const vm = require('vm');
 
 const cosyDataDir = path.resolve(__dirname, '..');
 const brDir = path.join(cosyDataDir, 'vocabulary', 'br');
-const targetA0A1Dir = path.join(brDir, 'a1');
+const targetA1Dir = path.join(brDir, 'a1');
 
 function fetchRaw(url) {
   return new Promise((resolve, reject) => {
@@ -183,9 +183,9 @@ async function runMigration() {
 
   // Load existing target theme files and preserve only baseline original 62 items
   const themeFilesMap = {};
-  const targetFiles = fs.readdirSync(targetA0A1Dir).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== 'flat-index.json');
+  const targetFiles = fs.readdirSync(targetA1Dir).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== 'flat-index.json');
   for (const f of targetFiles) {
-    const data = JSON.parse(fs.readFileSync(path.join(targetA0A1Dir, f), 'utf8'));
+    const data = JSON.parse(fs.readFileSync(path.join(targetA1Dir, f), 'utf8'));
     themeFilesMap[f] = data.filter(e => original62Words.has(e.word));
   }
 
@@ -320,14 +320,14 @@ async function runMigration() {
   for (const f of Object.keys(themeFilesMap)) {
     if (themeFilesMap[f].length === 0) {
       delete themeFilesMap[f];
-      const p = path.join(targetA0A1Dir, f);
+      const p = path.join(targetA1Dir, f);
       if (fs.existsSync(p)) fs.unlinkSync(p);
     }
   }
 
   // Save all non-empty theme files
   for (const [f, content] of Object.entries(themeFilesMap)) {
-    const filePath = path.join(targetA0A1Dir, f);
+    const filePath = path.join(targetA1Dir, f);
     fs.writeFileSync(filePath, JSON.stringify(content, null, 2) + '\n', 'utf8');
   }
 

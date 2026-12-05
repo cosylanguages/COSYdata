@@ -135,7 +135,7 @@ function extractCosyLanguagesA1Words(lang) {
 }
 
 // Extract words from COSYdata JSON files
-function extractCosyDataA0A1Words(lang) {
+function extractCosyDataA1Words(lang) {
   const langDir = path.join(cosyDataDir, 'vocabulary', lang, 'a1');
   const wordMap = new Map(); // word -> array of file origins
   if (!fs.existsSync(langDir)) return wordMap;
@@ -166,7 +166,7 @@ function extractCosyDataA0A1Words(lang) {
 
 function analyzeLanguage(lang) {
   const jsWordMap = extractCosyLanguagesA1Words(lang);
-  const jsonWordMap = extractCosyDataA0A1Words(lang);
+  const jsonWordMap = extractCosyDataA1Words(lang);
 
   const jsWords = new Set(jsWordMap.keys());
   const jsonWords = new Set(jsonWordMap.keys());
