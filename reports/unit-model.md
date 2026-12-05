@@ -9,10 +9,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Check | Count |
 | --- | ---: |
 | Entries scanned | 37663 |
-| Entries with `pos` | 6642 |
-| Entries missing `pos` where required | 4615 |
-| Entries with `unit_type` | 3879 |
-| Multiword entries missing `unit_type` | 7359 |
+| Entries with `pos` | 6952 |
+| Entries missing `pos` where required | 4305 |
+| Entries with `unit_type` | 4547 |
+| Multiword entries missing `unit_type` | 6691 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
@@ -20,7 +20,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Russian nouns at A1-B2 missing `animacy` | 1388 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups missing `sense_group`/`sense_index` | 0 |
-| Numbers missing `number_type` | 1456 |
+| Numbers missing `number_type` | 0 |
 | Idioms/proverbs missing `literal_meaning` | 3371 |
 | Idioms/proverbs/interjections/formulas missing `register` | 3399 |
 | Interjections | 200 |
@@ -30,20 +30,20 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Literal missing | Register missing | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 681 | 25 | 173 | 181 | 0 | 0 | 0 | 112 | 3 | 3 | 6 | 0 |
-| br | 720 | 32 | 116 | 193 | 0 | 0 | 0 | 112 | 7 | 7 | 7 | 0 |
-| cv | 604 | 1 | 132 | 161 | 0 | 0 | 0 | 112 | 0 | 0 | 4 | 0 |
-| de | 1911 | 61 | 32 | 355 | 0 | 0 | 0 | 112 | 42 | 42 | 17 | 0 |
-| el | 2605 | 77 | 328 | 332 | 0 | 0 | 0 | 112 | 25 | 25 | 22 | 10 |
-| en | 13701 | 1712 | 4099 | 1523 | 0 | 0 | 0 | 0 | 754 | 782 | 23 | 10 |
-| es | 1662 | 48 | 128 | 353 | 0 | 0 | 0 | 112 | 48 | 48 | 16 | 0 |
-| fr | 4189 | 751 | 803 | 610 | 0 | 0 | 0 | 112 | 781 | 781 | 22 | 10 |
-| hy | 925 | 58 | 172 | 170 | 0 | 0 | 0 | 112 | 11 | 11 | 8 | 0 |
-| it | 3974 | 763 | 416 | 601 | 0 | 0 | 0 | 112 | 873 | 873 | 27 | 10 |
-| ka | 935 | 44 | 86 | 184 | 0 | 0 | 0 | 112 | 8 | 8 | 8 | 0 |
-| pt | 1618 | 39 | 125 | 342 | 0 | 0 | 0 | 112 | 42 | 42 | 15 | 0 |
-| ru | 3464 | 981 | 585 | 396 | 1388 | 0 | 0 | 112 | 774 | 774 | 19 | 10 |
-| tt | 674 | 23 | 164 | 174 | 0 | 0 | 0 | 112 | 3 | 3 | 6 | 0 |
+| ba | 681 | 25 | 92 | 181 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
+| br | 720 | 26 | 42 | 193 | 0 | 0 | 0 | 0 | 7 | 7 | 7 | 0 |
+| cv | 604 | 1 | 51 | 161 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| de | 1911 | 60 | 32 | 355 | 0 | 0 | 0 | 0 | 42 | 42 | 17 | 0 |
+| el | 2605 | 62 | 256 | 332 | 0 | 0 | 0 | 0 | 25 | 25 | 22 | 10 |
+| en | 13701 | 1551 | 4099 | 1523 | 0 | 0 | 0 | 0 | 754 | 782 | 23 | 10 |
+| es | 1662 | 45 | 65 | 353 | 0 | 0 | 0 | 0 | 48 | 48 | 16 | 0 |
+| fr | 4189 | 672 | 803 | 610 | 0 | 0 | 0 | 0 | 781 | 781 | 22 | 10 |
+| hy | 925 | 58 | 100 | 170 | 0 | 0 | 0 | 0 | 11 | 11 | 8 | 0 |
+| it | 3974 | 737 | 416 | 601 | 0 | 0 | 0 | 0 | 873 | 873 | 27 | 10 |
+| ka | 935 | 44 | 86 | 184 | 0 | 0 | 0 | 0 | 8 | 8 | 8 | 0 |
+| pt | 1618 | 34 | 53 | 342 | 0 | 0 | 0 | 0 | 42 | 42 | 15 | 0 |
+| ru | 3464 | 967 | 513 | 396 | 1388 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
+| tt | 674 | 23 | 83 | 174 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
 
 ## Form counts
 
@@ -99,12 +99,9 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 - `ba:tekhnologiya-ham-an:phrase` (phrase, B2)
 - `ba:khalytar-duslygy:phrase` (phrase, B2)
 - `br:ezhomm-kaout-1:phrase` (phrase, A1)
-- `br:rankout-beazn-1:phrase` (phrase, A1)
 - `br:gouest-bezan-1:phrase` (phrase, A1)
-- `br:kaout-ezhomm-1:phrase` (phrase, A1)
 - `br:noz-vat:phrase` (phrase, A1)
 - `br:a-du-bezan-1:phrase` (phrase, A1)
-- `br:chom-hep-plijout-1:phrase` (phrase, A1)
 - `br:ne-c-heller-ket-kana-ha-c-hwitellat-war-an-dro:idiom` (idiom, B2)
 - `br:gwell-eo-ur-c-had-tapet-evit-div-o-redek:idiom` (idiom, B2)
 - `br:gwelloc-h-eo-plega-evit-terri:idiom` (idiom, B2)
@@ -113,6 +110,9 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 - `br:surentez-urzhiataerel:phrase` (phrase, B2)
 - `br:iaouankiz-ha-dazed:phrase` (phrase, B2)
 - `br:ingalded-ar-gopro:phrase` (phrase, B2)
+- `br:mora-ar-skiant:phrase` (phrase, B2)
+- `br:frankiz-an-embann:phrase` (phrase, B2)
+- `br:energietlezh-padus:phrase` (phrase, B2)
 
 ### 2. `unit_type` missing on multiword units
 
@@ -269,46 +269,7 @@ None.
 
 ### 9. `number_type` missing on numbers
 
-- `ba:nol:number` (A1)
-- `ba:ber:number` (A1)
-- `ba:ike:number` (A1)
-- `ba:os:number` (A1)
-- `ba:durt:number` (A1)
-- `ba:bish:number` (A1)
-- `ba:alty:number` (A1)
-- `ba:zhide:number` (A1)
-- `ba:higez:number` (A1)
-- `ba:tuyz:number` (A1)
-- `ba:un:number` (A1)
-- `ba:un-ber:number` (A1)
-- `ba:un-ike:number` (A1)
-- `ba:un-os:number` (A1)
-- `ba:un-durt:number` (A1)
-- `ba:un-bish:number` (A1)
-- `ba:un-alty:number` (A1)
-- `ba:un-zhide:number` (A1)
-- `ba:un-higez:number` (A1)
-- `ba:un-tuyz:number` (A1)
-- `ba:egerme:number` (A1)
-- `ba:egerme-ber:number` (A1)
-- `ba:egerme-ike:number` (A1)
-- `ba:egerme-os:number` (A1)
-- `ba:egerme-durt:number` (A1)
-- `ba:egerme-bish:number` (A1)
-- `ba:egerme-alty:number` (A1)
-- `ba:egerme-zhide:number` (A1)
-- `ba:egerme-higez:number` (A1)
-- `ba:egerme-tuyz:number` (A1)
-- `ba:utyz:number` (A1)
-- `ba:utyz-ber:number` (A1)
-- `ba:utyz-ike:number` (A1)
-- `ba:utyz-os:number` (A1)
-- `ba:utyz-durt:number` (A1)
-- `ba:utyz-bish:number` (A1)
-- `ba:utyz-alty:number` (A1)
-- `ba:utyz-zhide:number` (A1)
-- `ba:utyz-higez:number` (A1)
-- `ba:utyz-tuyz:number` (A1)
+None.
 
 ### 10. `literal_meaning` missing on idioms/proverbs
 
