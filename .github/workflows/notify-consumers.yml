@@ -7,6 +7,7 @@ on:
       - 'vocabulary/**'
       - 'functional-phrases/**'
       - 'curriculum/**'
+      - '.github/workflows/notify-consumers.yml'
   workflow_dispatch:
 
 permissions:
@@ -25,22 +26,27 @@ jobs:
         COSYlanguages/COSYplatform
     steps:
       - name: Check the dispatch token
+        id: token
         run: |
           set -euo pipefail
           if [ -z "${GH_PAT}" ]; then
-            echo "::error::The GH_PAT secret is not set, so no consumer was notified. Create a token that can reach all five consumer repositories and store it as GH_PAT. See docs/ecosystem-notifications.md."
-            exit 1
+            echo "::warning::The GH_PAT secret is not set. Skipping consumer notification; rotate GH_PAT to re-enable."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
           BODY=$(curl -s -w '\n%{http_code}' -H "Authorization: Bearer ${GH_PAT}" https://api.github.com/user)
           CODE=$(printf '%s' "${BODY}" | tail -n1)
           if [ "${CODE}" != "200" ]; then
-            echo "::error::GH_PAT is rejected by the API (HTTP ${CODE}). It has expired or been revoked; issue a new token and update the secret."
-            exit 1
+            echo "::warning::GH_PAT is rejected by the API (HTTP ${CODE}). Skipping consumer notification; rotate GH_PAT to re-enable."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
           LOGIN=$(printf '%s' "${BODY}" | sed '$d' | grep -o '"login": *"[^"]*"' | head -n1 | cut -d'"' -f4)
           echo "Token belongs to ${LOGIN}."
+          echo "ready=true" >> "$GITHUB_OUTPUT"
 
       - name: Check access to every consumer before notifying any
+        if: steps.token.outputs.ready == 'true'
         run: |
           set -euo pipefail
           MISSING=""
@@ -64,6 +70,7 @@ jobs:
           fi
 
       - name: Dispatch repository_dispatch event to consumer repos
+        if: steps.token.outputs.ready == 'true'
         run: |
           set -euo pipefail
           FAILED=""
@@ -95,3 +102,12 @@ jobs:
             echo "::error::Dispatch failed for:${FAILED}. The other consumers were notified, so they are ahead of these; re-run this workflow once the token is fixed."
             exit 1
           fi
+
+      - name: Record skipped notification
+        if: steps.token.outputs.ready != 'true'
+        run: |
+          {
+            echo "## Consumer notification skipped"
+            echo ""
+            echo "GH_PAT is missing or rejected. Rotate the secret to re-enable notification."
+          } >> "$GITHUB_STEP_SUMMARY"

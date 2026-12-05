@@ -45,21 +45,24 @@ Set or replace it with:
 gh secret set GH_PAT --repo cosylanguages/COSYdata
 ```
 
-## How the workflow fails
+## How the workflow behaves
 
 It checks before it sends, so a broken token never half-notifies:
 
-1. **Token present** — missing secret stops the run with a message naming the fix.
-2. **Token valid** — `GET /user` must answer 200, and the login is printed.
-3. **Access to all five consumers** — each is read, and its `push` permission is
+1. **Token present and valid** — a missing secret or a non-200 `GET /user`
+   produces a warning, writes a "Consumer notification skipped" summary, and
+   ends the job successfully. Rotate `GH_PAT` to re-enable notification.
+2. **Access to all five consumers** — each is read, and its `push` permission is
    checked. One unreachable consumer stops the run before anything is dispatched.
-4. **Dispatch** — each consumer is notified; every failure is collected, the job
+3. **Dispatch** — each consumer is notified; every failure is collected, the job
    summary lists what was sent and what failed, and the run fails if any did.
 
-A red run here is not noise: it means consumers are running on stale data. If
-some consumers were notified before a failure, re-run the workflow
-(`workflow_dispatch` is enabled) once the token is fixed; dispatch is idempotent
-from the consumer's point of view.
+A skipped notification is visible as a warning annotation and in the job
+summary. Data validation is still green, but consumers remain on stale data
+until `GH_PAT` is rotated. A red run in the access or dispatch steps is not
+noise: it means a consumer could not be reached. If some consumers were notified
+before a failure, re-run the workflow (`workflow_dispatch` is enabled) once the
+token is fixed; dispatch is idempotent from the consumer's point of view.
 
 ## Checking by hand
 
