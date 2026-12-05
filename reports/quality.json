@@ -3,15 +3,15 @@
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
   "entries": 37657,
-  "findings": 5163,
-  "entries_with_findings": 5049,
-  "findings_share": 13.4,
+  "findings": 4390,
+  "entries_with_findings": 4276,
+  "findings_share": 11.4,
   "baseline": {
-    "total": 5176,
+    "total": 4390,
     "generated": "2026-12-05"
   },
   "new": 0,
-  "resolved": 13,
+  "resolved": 0,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 4832,
+      "findings": 4059,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 4832,
+      "findings": 4059,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -161,7 +161,7 @@
         "ba:ike:number"
       ],
       "new": 0,
-      "share": 93.6
+      "share": 92.5
     },
     {
       "code": "definition-contains-word",
@@ -177,7 +177,7 @@
         "ba:kureu:verb"
       ],
       "new": 0,
-      "share": 6.4
+      "share": 7.5
     }
   ],
   "by_language": [
@@ -213,9 +213,9 @@
     },
     {
       "code": "en",
-      "findings": 545,
+      "findings": 281,
       "entries": 13696,
-      "share": 4
+      "share": 2.1
     },
     {
       "code": "es",
@@ -225,9 +225,9 @@
     },
     {
       "code": "fr",
-      "findings": 129,
+      "findings": 30,
       "entries": 4189,
-      "share": 3.1
+      "share": 0.7
     },
     {
       "code": "hy",
@@ -237,9 +237,9 @@
     },
     {
       "code": "it",
-      "findings": 471,
+      "findings": 61,
       "entries": 3974,
-      "share": 11.9
+      "share": 1.5
     },
     {
       "code": "ka",
@@ -275,33 +275,33 @@
     },
     {
       "level": "A2",
-      "findings": 262,
+      "findings": 181,
       "entries": 8856,
-      "share": 3
+      "share": 2
     },
     {
       "level": "B1",
-      "findings": 313,
+      "findings": 170,
       "entries": 5770,
-      "share": 5.4
+      "share": 2.9
     },
     {
       "level": "B2",
-      "findings": 1052,
+      "findings": 918,
       "entries": 4892,
-      "share": 21.5
+      "share": 18.8
     },
     {
       "level": "C1",
-      "findings": 330,
+      "findings": 158,
       "entries": 2940,
-      "share": 11.2
+      "share": 5.4
     },
     {
       "level": "C2",
-      "findings": 1014,
+      "findings": 771,
       "entries": 2822,
-      "share": 35.9
+      "share": 27.3
     }
   ],
   "sample": [
@@ -332,7 +332,7 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "en:lend-a-hand:idiom",
+      "subject": "en:stem:verb",
       "detail": "transcription is absent or empty"
     },
     {
@@ -342,7 +342,7 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "fr:en-avoir-marre-de:idiom",
+      "subject": "fr:en-surpoids:adjective",
       "detail": "transcription is absent or empty"
     },
     {
@@ -352,7 +352,7 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "it:piantare-in-asso:idiom",
+      "subject": "it:valere-la-pena:adjective",
       "detail": "transcription is absent or empty"
     },
     {

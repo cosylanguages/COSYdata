@@ -55,7 +55,7 @@ Products live in `products/<name>/` as three files plus a README; `test:products
 3. Never rename or delete an existing `id` unless the task explicitly says so. When you do remove or rename one, add `"<old id>": "<new id or null>"` to `shared/id-aliases.json` and fix every reference (`regional_equivalents`, `synonyms`, `related_forms`, `concept`, index files) across the whole repo (search all levels and languages).
 4. Set `"updated"` to today's date (YYYY-MM-DD) on every entry you change. Do not touch `updated` on other entries.
 5. `domain` is a comma-separated string with `general` first when present. Keep existing values.
-6. New entries need every field required by the schema and the language's conventions: id `<lang>:<slug>:<form>` (use the slug style already used in that language), word, language, form, level, transcription (real IPA), emoji or `no_emoji`, antonyms or `no_antonym`, definitions (in the entry's own language), examples (one natural sentence containing the headword), domain, theme, sub_theme, concept, updated.
+6. New entries need every field required by the schema and the language's conventions: id `<lang>:<slug>:<form>` (use the slug style already used in that language), word, language, form, level, transcription (real IPA, optional for idioms and proverbs), emoji or `no_emoji`, antonyms or `no_antonym`, definitions (in the entry's own language), examples (one natural sentence containing the headword), domain, theme, sub_theme, concept, updated.
 
 ## Linguistic accuracy (most important)
 - Never invent forms. Use authoritative sources (reputable dictionaries, Wiktionary inflection tables, official grammars) and list them in the PR description.

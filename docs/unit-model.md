@@ -134,6 +134,9 @@ true second sense; merge paraphrases.
 
 ## Idioms, proverbs and interjections
 
+- `transcription` is optional for idioms and proverbs. They are long units, mostly taught at
+  B1 and above, and learners at those levels already read the headword. Existing IPA may stay;
+  new idiom and proverb entries do not need it.
 - `literal_meaning` is required for idioms, proverbs, similes and metaphorical formulas.
 - `register` is required for idioms, proverbs, interjections and formulas.
 - `usage_note` is required when the unit is restricted: negative, question, formal, dated,

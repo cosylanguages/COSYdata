@@ -203,9 +203,10 @@ function collectFindings(entries) {
     }
 
     const transcription = typeof entry.transcription === 'string' ? entry.transcription.trim() : '';
-    if (!transcription) {
+    const transcriptionOptional = entry.form === 'idiom' || entry.form === 'proverb';
+    if (!transcription && !transcriptionOptional) {
       addFinding(findings, 'missing-transcription', id, 'transcription is absent or empty');
-    } else {
+    } else if (transcription) {
       const slug = idParts.length >= 2 ? idParts[1] : '';
       // A monosyllabic clitic's real IPA can equal its Latin transliteration
       // (Greek να /na/), which this heuristic cannot distinguish from a copied

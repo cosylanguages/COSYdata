@@ -24,6 +24,20 @@ test('accepts a complete entry', () => {
   assert.deepEqual(findingsFor([validEntry]), {});
 });
 
+test('accepts idioms and proverbs without a transcription', () => {
+  const idiom = { ...validEntry, id: 'en:spill-the-beans:idiom', word: 'spill the beans', form: 'idiom' };
+  delete idiom.transcription;
+  const proverb = { ...validEntry, id: 'en:practice-makes-perfect:proverb', word: 'practice makes perfect', form: 'proverb' };
+  delete proverb.transcription;
+  assert.deepEqual(findingsFor([idiom, proverb]), {});
+});
+
+test('still requires a transcription for phrases', () => {
+  const phrase = { ...validEntry, id: 'en:by-car:phrase', word: 'by car', form: 'phrase' };
+  delete phrase.transcription;
+  assert.deepEqual(findingsFor([phrase]), { 'missing-transcription': ['en:by-car:phrase'] });
+});
+
 test('reports missing definitions and examples', () => {
   const entry = { ...validEntry };
   delete entry.definitions;

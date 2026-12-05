@@ -73,7 +73,7 @@ Vocabulary entries are JSON objects defined and validated against `schemas/vocab
 - `levels` *(array of strings, optional)*: All CEFR levels across merged source entries.
 
 ### Phonetics & Dialect / Regional Variants
-- `transcription` *(string, required by the target quality profile)*: Primary IPA pronunciation transcription. Existing gaps are recorded in `reports/quality-baseline.json`; new entries must supply real IPA.
+- `transcription` *(string, required by the target quality profile except for idioms and proverbs)*: Primary IPA pronunciation transcription. Idioms and proverbs may omit it because they are long units taught at B1 and above. Existing gaps are recorded in `reports/quality-baseline.json`; other new entries must supply real IPA.
 - `transcription_variants` *(object, optional)*: Dialect IPA variants by regional code (`uk`, `us`, `ca`, `au`, `nz`).
 - `region` *(array of strings, optional)*: Regional preference tags (`UK`, `US`, `CA`, `AU`, `NZ`, `PT`, `BR`, `EA`, `WA`, `ES`, `LATAM`).
 - `regional_equivalents` *(array of strings, optional)*: Array of entry IDs pointing to equivalent terms in other dialects (e.g., `en:apartment:noun` <-> `en:flat:noun`).
