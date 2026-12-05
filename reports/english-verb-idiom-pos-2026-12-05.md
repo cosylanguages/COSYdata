@@ -38,9 +38,9 @@ report-only backlog, not a validation failure.
 
 ## Remaining English idiom POS
 
-101 English idioms still have no `pos`. Most are sentence-like sayings,
-participial adjectives or adverbial phrases whose primary label needs a
-decision. They are listed in the unit-model report.
+101 English idioms still had no `pos` after this batch. A second batch of 54
+closed most of the clear adverb, adjective, noun and interjection cases; 47
+remain. See `reports/english-idiom-pos-2-2026-12-05.md`.
 
 ## Verification
 
