@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **4348**
-Entries with a complement-taking transitivity but no `valency`: **531** (report-only)
+Entries with `valency`: **4378**
+Entries with a complement-taking transitivity but no `valency`: **501** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -11,7 +11,7 @@ Invalid patterns or transitivity conflicts: **0**
 | Language | Entries with valency |
 | --- | ---: |
 | `ba` | 123 |
-| `br` | 0 |
+| `br` | 30 |
 | `cv` | 92 |
 | `de` | 381 |
 | `el` | 247 |
@@ -32,13 +32,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 276 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4019 |
+| `verb` | 4049 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1149 |
+| A1 | 1179 |
 | A2 | 1199 |
 | B1 | 629 |
 | B2 | 474 |
@@ -49,9 +49,9 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 2756 |
-| `sb/sth` | 401 |
-| `sb` | 385 |
+| `sth` | 2781 |
+| `sb/sth` | 405 |
+| `sb` | 386 |
 | `that-clause` | 152 |
 | `to-infinitive` | 140 |
 | `sth to sb` | 129 |
@@ -142,62 +142,32 @@ Invalid patterns or transitivity conflicts: **0**
 | `br:bezan-1:verb` | A1 | `verb` | `copular` |
 | `br:kaout-1:verb` | A1 | `verb` | `transitive` |
 | `br:ober-1:verb` | A1 | `verb` | `transitive` |
-| `br:prenan-1:verb` | A1 | `verb` | `transitive` |
-| `br:gwerzhan-1:verb` | A1 | `verb` | `transitive` |
 | `br:santout-1:verb` | A1 | `verb` | `transitive` |
 | `br:rein-1:verb` | A1 | `verb` | `ditransitive` |
-| `br:kemer-1:verb` | A1 | `verb` | `transitive` |
-| `br:implijout-1:verb` | A1 | `verb` | `transitive` |
-| `br:digerin-1:verb` | A1 | `verb` | `transitive` |
-| `br:serrin-1:verb` | A1 | `verb` | `transitive` |
 | `br:kregin-1:verb` | A1 | `verb` | `prepositional` |
 | `br:echuin-1:verb` | A1 | `verb` | `prepositional` |
 | `br:sikour-1:verb` | A1 | `verb` | `transitive` |
 | `br:diskouez-1:verb` | A1 | `verb` | `ditransitive` |
-| `br:kavout-1:verb` | A1 | `verb` | `transitive` |
-| `br:derc-hel-1:verb` | A1 | `verb` | `transitive` |
-| `br:koll-1:verb` | A1 | `verb` | `transitive` |
 | `br:lavarout-1:verb` | A1 | `verb` | `ditransitive` |
 | `br:kontan-1:verb` | A1 | `verb` | `ditransitive` |
 | `br:goulenn-1:verb` | A1 | `verb` | `ditransitive` |
 | `br:komz-1:verb` | A1 | `verb` | `prepositional` |
 | `br:kaozeal-1:verb` | A1 | `verb` | `prepositional` |
-| `br:gervel-1:verb` | A1 | `verb` | `transitive` |
 | `br:respont-1:verb` | A1 | `verb` | `prepositional` |
-| `br:blenian-1:verb` | A1 | `verb` | `transitive` |
-| `br:kuitaat-1:verb` | A1 | `verb` | `transitive` |
-| `br:paean-1:verb` | A1 | `verb` | `transitive` |
-| `br:dispendin-1:verb` | A1 | `verb` | `transitive` |
-| `br:espern-1:verb` | A1 | `verb` | `transitive` |
 | `br:sonjal-1:verb` | A1 | `verb` | `prepositional` |
-| `br:karet-1:verb` | A1 | `verb` | `transitive` |
-| `br:karout-1:verb` | A1 | `verb` | `transitive` |
-| `br:kazout-1:verb` | A1 | `verb` | `transitive` |
-| `br:kompren-1:verb` | A1 | `verb` | `transitive` |
 | `br:divizout-1:verb` | A1 | `verb` | `complex_transitive` |
 | `br:sellet-1:verb` | A1 | `verb` | `prepositional` |
 | `br:sellout-1:verb` | A1 | `verb` | `prepositional` |
 | `br:kejan-1:verb` | A1 | `verb` | `prepositional` |
 | `br:chench-1:verb` | A1 | `verb` | `transitive` |
 | `br:paouez-1:verb` | A1 | `verb` | `prepositional` |
-| `br:ouzhpennan-1:verb` | A1 | `verb` | `transitive` |
-| `br:gounit-1:verb` | A1 | `verb` | `transitive` |
 | `br:kas-1:verb` | A1 | `verb` | `ditransitive` |
-| `br:sachan-2:verb` | A1 | `verb` | `transitive` |
-| `br:pousan-1:verb` | A1 | `verb` | `transitive` |
-| `br:terrin-1:verb` | A1 | `verb` | `transitive` |
-| `br:resev-1:verb` | A1 | `verb` | `transitive` |
 | `br:emglev-1:verb` | A1 | `verb` | `prepositional` |
-| `br:treset-1:verb` | A1 | `verb` | `transitive` |
-| `br:lodennan-1:verb` | A1 | `verb` | `transitive` |
-| `br:feurmin-1:verb` | A1 | `verb` | `transitive` |
 | `br:ober-sport-1:verb` | A1 | `verb` | `transitive` |
 | `br:pedin-1:verb` | A1 | `verb` | `transitive` |
 | `br:gwirian-1:verb` | A1 | `verb` | `transitive` |
 | `br:displegan-1:verb` | A1 | `verb` | `ditransitive` |
 | `br:kemer-perzh-1:verb` | A1 | `verb` | `prepositional` |
-| `br:meran-1:verb` | A1 | `verb` | `transitive` |
-| `br:fakturin-1:verb` | A1 | `verb` | `transitive` |
 | `br:gellet-paean-1:verb` | A1 | `verb` | `complex_transitive` |
 | `br:dleout-1:verb` | A1 | `verb` | `ditransitive` |
 | `br:gounit-arc-hant-1:verb` | A1 | `verb` | `transitive` |
@@ -639,5 +609,35 @@ Invalid patterns or transitivity conflicts: **0**
 | `ka:1b3xgrw:verb` | C2 | `verb` | `transitive` |
 | `ka:10uvev8:verb` | C2 | `verb` | `transitive` |
 | `ka:1sxq2z6:verb` | C2 | `verb` | `transitive` |
-| … | | | 31 more |
+| `ka:1mx00ab:verb` | C2 | `verb` | `transitive` |
+| `ka:zirylb:verb` | C2 | `verb` | `transitive` |
+| `ka:4avgg1:verb` | C2 | `verb` | `transitive` |
+| `ka:10jmdx4:verb` | C2 | `verb` | `transitive` |
+| `ka:wyb2o8:verb` | C2 | `verb` | `prepositional` |
+| `ka:1m9fgnx:verb` | C2 | `verb` | `transitive` |
+| `ka:5ciz5t:verb` | C2 | `verb` | `transitive` |
+| `ka:ae0p6g:verb` | C2 | `verb` | `transitive` |
+| `ka:xsxvcn:verb` | C2 | `verb` | `transitive` |
+| `ka:136rfdf:verb` | C2 | `verb` | `transitive` |
+| `ka:1c4u95t:verb` | C2 | `verb` | `transitive` |
+| `ka:13sv0oh:verb` | C2 | `verb` | `transitive` |
+| `ka:12fxqm9:verb` | C2 | `verb` | `transitive` |
+| `ka:1hz00na:verb` | C2 | `verb` | `transitive` |
+| `ka:fjla20:verb` | C2 | `verb` | `transitive` |
+| `ka:15ev1c8:verb` | C2 | `verb` | `transitive` |
+| `ka:1xjh7uu:verb` | C2 | `verb` | `transitive` |
+| `ka:1e3immc:verb` | C2 | `verb` | `transitive` |
+| `ka:1a4f7be:verb` | C2 | `verb` | `transitive` |
+| `ka:zj9tl4:verb` | C2 | `verb` | `transitive` |
+| `ka:12klv5c:verb` | C2 | `verb` | `transitive` |
+| `ka:1thq5ah:verb` | C2 | `verb` | `transitive` |
+| `ka:5890qc:verb` | C2 | `verb` | `transitive` |
+| `ka:nne5vv:verb` | C2 | `verb` | `transitive` |
+| `ka:rkvn4h:verb` | C2 | `verb` | `transitive` |
+| `ka:bq8ypx:verb` | C2 | `verb` | `transitive` |
+| `ka:eu9o8v:verb` | C2 | `verb` | `transitive` |
+| `ka:1gjugwr:verb` | C2 | `verb` | `transitive` |
+| `ka:1k29smb:verb` | C2 | `verb` | `transitive` |
+| `ka:7hq8ay:verb` | C2 | `verb` | `prepositional` |
+| … | | | 1 more |
 
