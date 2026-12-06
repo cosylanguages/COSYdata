@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **3283**
-Entries with a complement-taking transitivity but no `valency`: **1634** (report-only)
+Entries with `valency`: **3302**
+Entries with a complement-taking transitivity but no `valency`: **1615** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -15,13 +15,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv` | 0 |
 | `de` | 381 |
 | `el` | 0 |
-| `en` | 1745 |
+| `en` | 1746 |
 | `es` | 295 |
 | `fr` | 347 |
 | `hy` | 0 |
 | `it` | 355 |
 | `ka` | 0 |
-| `pt` | 160 |
+| `pt` | 178 |
 | `ru` | 0 |
 | `tt` | 0 |
 
@@ -30,9 +30,9 @@ Invalid patterns or transitivity conflicts: **0**
 | Form | Entries with valency |
 | --- | ---: |
 | `idiom` | 196 |
-| `phrasal_verb` | 36 |
+| `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 3035 |
+| `verb` | 3053 |
 
 ## Coverage by level
 
@@ -40,8 +40,8 @@ Invalid patterns or transitivity conflicts: **0**
 | --- | ---: |
 | A1 | 690 |
 | A2 | 915 |
-| B1 | 589 |
-| B2 | 399 |
+| B1 | 607 |
+| B2 | 400 |
 | C1 | 290 |
 | C2 | 400 |
 
@@ -49,8 +49,8 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 1984 |
-| `sb/sth` | 339 |
+| `sth` | 1999 |
+| `sb/sth` | 342 |
 | `sb` | 302 |
 | `that-clause` | 147 |
 | `to-infinitive` | 120 |
@@ -73,7 +73,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `into sth` | 17 |
 | `about sb/sth` | 16 |
 | `with sb/sth` | 16 |
-| `about sth` | 13 |
+| `about sth` | 14 |
 | `at sth` | 13 |
 | `for sb/sth` | 13 |
 | `in a place` | 13 |
@@ -84,12 +84,12 @@ Invalid patterns or transitivity conflicts: **0**
 | `at sb/sth` | 9 |
 | `at sb` | 7 |
 | `of sb/sth` | 7 |
+| `sth with sth` | 7 |
 | `against sth` | 6 |
 | `out of sth` | 6 |
 | `sb do sth` | 6 |
 | `sth into sth` | 6 |
 | `sth to sth` | 6 |
-| `sth with sth` | 6 |
 | `like sb/sth` | 5 |
 | `sb sb` | 5 |
 | `at a place` | 4 |
@@ -639,5 +639,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:idryo:verb` | A2 | `verb` | `transitive` |
 | `el:anakalypto:verb` | A2 | `verb` | `transitive` |
 | `el:dieytheto:verb` | A2 | `verb` | `transitive` |
-| … | | | 1134 more |
+| … | | | 1115 more |
 
