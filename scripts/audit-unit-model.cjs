@@ -71,7 +71,11 @@ function isMultiword(entry) {
 }
 
 function expectedPos(form) {
-  return form === 'number' ? 'numeral' : form;
+  if (form === 'number') return 'numeral';
+  // An expression is a unit type, not a grammatical category: it may be a
+  // verb, an interjection or a full sentence.
+  if (form === 'expression') return null;
+  return form;
 }
 
 function bump(map, key) {
@@ -158,8 +162,9 @@ function collect(entries) {
       && tokenCount(entry.word) === 1
       && entry.pos
       && LEGACY_SINGLE_TOKEN_TYPES.has(entry.unit_type);
-    if (entry.pos && tokenCount(entry.word) === 1 && !legacyFormula && entry.pos !== expectedPos(entry.form)) {
-      results.posFormMismatch.push({ ...record, pos: entry.pos, expected: expectedPos(entry.form) });
+    const expected = expectedPos(entry.form);
+    if (entry.pos && tokenCount(entry.word) === 1 && !legacyFormula && expected && entry.pos !== expected) {
+      results.posFormMismatch.push({ ...record, pos: entry.pos, expected });
     }
 
     if (entry.form === 'phrase' && tokenCount(entry.word) === 1) {

@@ -9,8 +9,8 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Check | Count |
 | --- | ---: |
 | Entries scanned | 37830 |
-| Entries with `pos` | 9637 |
-| Entries missing `pos` where required | 1694 |
+| Entries with `pos` | 11331 |
+| Entries missing `pos` where required | 0 |
 | Entries with `unit_type` | 4605 |
 | Multiword entries missing `unit_type` | 6624 |
 | `pos` / `form` mismatches on single tokens | 0 |
@@ -30,20 +30,20 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Literal missing | Register missing | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 681 | 22 | 92 | 0 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
-| br | 720 | 21 | 42 | 0 | 0 | 0 | 0 | 0 | 7 | 7 | 7 | 0 |
-| cv | 604 | 1 | 51 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 1912 | 18 | 32 | 0 | 0 | 0 | 0 | 0 | 42 | 42 | 17 | 0 |
-| el | 2605 | 42 | 255 | 0 | 0 | 0 | 0 | 0 | 25 | 25 | 22 | 10 |
-| en | 13863 | 1009 | 4040 | 0 | 0 | 0 | 0 | 0 | 708 | 729 | 23 | 29 |
-| es | 1663 | 11 | 65 | 0 | 0 | 0 | 0 | 0 | 48 | 48 | 16 | 0 |
-| fr | 4190 | 180 | 801 | 0 | 0 | 0 | 0 | 0 | 781 | 781 | 22 | 10 |
-| hy | 925 | 47 | 100 | 0 | 0 | 0 | 0 | 0 | 11 | 11 | 8 | 0 |
-| it | 3975 | 97 | 413 | 0 | 0 | 0 | 0 | 0 | 873 | 873 | 27 | 10 |
-| ka | 935 | 36 | 86 | 0 | 0 | 0 | 0 | 0 | 8 | 8 | 8 | 0 |
-| pt | 1619 | 13 | 53 | 0 | 0 | 0 | 0 | 0 | 42 | 42 | 15 | 0 |
-| ru | 3464 | 177 | 511 | 0 | 0 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
-| tt | 674 | 20 | 83 | 0 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
+| ba | 681 | 0 | 92 | 0 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
+| br | 720 | 0 | 42 | 0 | 0 | 0 | 0 | 0 | 7 | 7 | 7 | 0 |
+| cv | 604 | 0 | 51 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| de | 1912 | 0 | 32 | 0 | 0 | 0 | 0 | 0 | 42 | 42 | 17 | 0 |
+| el | 2605 | 0 | 255 | 0 | 0 | 0 | 0 | 0 | 25 | 25 | 22 | 10 |
+| en | 13863 | 0 | 4040 | 0 | 0 | 0 | 0 | 0 | 708 | 729 | 23 | 29 |
+| es | 1663 | 0 | 65 | 0 | 0 | 0 | 0 | 0 | 48 | 48 | 16 | 0 |
+| fr | 4190 | 0 | 801 | 0 | 0 | 0 | 0 | 0 | 781 | 781 | 22 | 10 |
+| hy | 925 | 0 | 100 | 0 | 0 | 0 | 0 | 0 | 11 | 11 | 8 | 0 |
+| it | 3975 | 0 | 413 | 0 | 0 | 0 | 0 | 0 | 873 | 873 | 27 | 10 |
+| ka | 935 | 0 | 86 | 0 | 0 | 0 | 0 | 0 | 8 | 8 | 8 | 0 |
+| pt | 1619 | 0 | 53 | 0 | 0 | 0 | 0 | 0 | 42 | 42 | 15 | 0 |
+| ru | 3464 | 0 | 511 | 0 | 0 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
+| tt | 674 | 0 | 83 | 0 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
 
 ## Form counts
 
@@ -74,46 +74,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 `pos` is required for multiword units and for the forms `phrase`, `idiom`, `proverb`, `phrasal_verb`, `expression` and `interjection`.
 
-- `ba:telar-ine:phrase` (phrase, A1)
-- `ba:kadir-bulyu:phrase` (phrase, A1)
-- `ba:hau-bulygyzh:phrase` (phrase, A1)
-- `ba:khayerle-irta:phrase` (phrase, A1)
-- `ba:klimat-uzgareu:phrase` (phrase, B2)
-- `ba:yashtar-ham-kilasak:phrase` (phrase, B2)
-- `ba:khemat-khay-tigelege:phrase` (phrase, B2)
-- `ba:fan-ham-itisad:phrase` (phrase, B2)
-- `ba:matbugat-irege:phrase` (phrase, B2)
-- `ba:totrolo-energetika:phrase` (phrase, B2)
-- `ba:erlek-useshe:phrase` (phrase, B2)
-- `ba:asy-belem:phrase` (phrase, B2)
-- `ba:yarlylya-arshy-korash:phrase` (phrase, B2)
-- `ba:imenlekta-yashau:phrase` (phrase, B2)
-- `ba:kilasak-honarare:phrase` (phrase, B2)
-- `ba:baylyty-buleu:phrase` (phrase, B2)
-- `ba:teldare-halau:phrase` (phrase, B2)
-- `ba:chista-transport:phrase` (phrase, B2)
-- `ba:tsirkulyar-itisad:phrase` (phrase, B2)
-- `ba:esh-vayty-tigelege:phrase` (phrase, B2)
-- `ba:tekhnologiya-ham-an:phrase` (phrase, B2)
-- `ba:khalytar-duslygy:phrase` (phrase, B2)
-- `br:ezhomm-kaout-1:phrase` (phrase, A1)
-- `br:gouest-bezan-1:phrase` (phrase, A1)
-- `br:noz-vat:phrase` (phrase, A1)
-- `br:a-du-bezan-1:phrase` (phrase, A1)
-- `br:kemmo-hin:phrase` (phrase, B2)
-- `br:surentez-urzhiataerel:phrase` (phrase, B2)
-- `br:iaouankiz-ha-dazed:phrase` (phrase, B2)
-- `br:ingalded-ar-gopro:phrase` (phrase, B2)
-- `br:mora-ar-skiant:phrase` (phrase, B2)
-- `br:frankiz-an-embann:phrase` (phrase, B2)
-- `br:energietlezh-padus:phrase` (phrase, B2)
-- `br:deskadurezh-digor:phrase` (phrase, B2)
-- `br:beva-e-surentez:phrase` (phrase, B2)
-- `br:micherio-an-dazont:phrase` (phrase, B2)
-- `br:ranna-ar-mado:phrase` (phrase, B2)
-- `br:treuzdougen-glan:phrase` (phrase, B2)
-- `br:ekonomiezh-kelchiek:phrase` (phrase, B2)
-- `br:reizhidigezh-an-havo:phrase` (phrase, B2)
+None.
 
 ### 2. `unit_type` missing on multiword units
 
