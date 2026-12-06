@@ -75,6 +75,7 @@ If an authoritative source cannot be reached or consulted for an entry, do not g
   - `determiner`
   - `number`
   - `phrase` (restricted strictly to fixed greetings and survival expressions)
+  - `interjection` (restricted to fixed greetings, answers and survival expressions)
 - **Disallowed at A1**:
   - `idiom`
   - Phrasal verbs beyond explicit English A1 reference sources.

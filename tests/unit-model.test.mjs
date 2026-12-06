@@ -103,6 +103,15 @@ test('flags a polysemy group without sense_group and sense_index', () => {
   assert.deepEqual(results.senseGroupMissing[0].ids, ['en:bank:noun', 'en:bank-river:noun']);
 });
 
+test('flags a cross-form sense group without sense_index', () => {
+  const results = findingsFor([
+    { ...base, id: 'en:dead-end:idiom', word: 'dead end', form: 'idiom', pos: 'noun', unit_type: 'idiom', sense: 'situation', sense_label: 'hopeless situation', sense_group: 'en:dead-end' },
+    { ...base, id: 'en:dead-end:noun', word: 'dead end', sense: 'road', sense_label: 'road with no exit', sense_group: 'en:dead-end' },
+  ]);
+  assert.equal(results.senseGroupMissing.length, 1);
+  assert.deepEqual(results.senseGroupMissing[0].ids, ['en:dead-end:idiom', 'en:dead-end:noun']);
+});
+
 test('flags number without number_type and idiom without register', () => {
   const results = findingsFor([
     { ...base, id: 'en:one:number', word: 'one', form: 'number' },

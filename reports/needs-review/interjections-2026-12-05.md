@@ -25,29 +25,45 @@ interjection entry. `d'accordo` / `d'accord` remain `phrase` because they are co
 two words. The four Italian adverbial phrases (`all'inizio`, `all'improvviso`, `all'aperto`,
 `all'angolo`) remain `phrase` + `pos: adverb` + `unit_type: collocation`.
 
-## Items marked `needs_review`
+## Review update (2026-12-05)
 
-Thirty-two interjections carry `status: needs_review`. The 24 smaller-language additions need
-a native-speaker check of definition, example and IPA:
+The first review resolved 15 of the 32 flags:
 
-- Armenian: `hy:oh`, `hy:akh`, `hy:vay`, `hy:hey`
-- Georgian: `ka:oh`, `ka:akh`, `ka:vai`, `ka:hei`
+- Wiktionary language categories confirm `hy:akh`, `hy:vay`, `hy:oh`, `ka:vai`, `tt:rakhmat`,
+  `el:a` and `el:o`.
+- [Tatarica](https://tatarica.org/ru/razdely/narody/tatary/tatarskij-yazyk/sovremennyj-tatarskij-literaturnyj-yazyk/mezhdometie)
+  confirms `tt:ay`, `tt:akh` and `tt:uf`.
+- Six pseudo-IPA flags were corrected with stress or phonetic brackets: `el:a`, `el:o`,
+  `es:no`, `es:uf`, `it:si` and `ru:fu`. Three more (`hy:oh`, `ka:vai`, `tt:uf`) moved to
+  phonetic brackets after their review flags were removed. `el:ei` keeps its review flag for
+  the headword itself.
+- Breton `siwazh` is an adverb, not an interjection; it is now `br:siwazh:adverb`, and the old
+  ID is aliased.
+- French `salut` and Italian `ciao` are split into greeting and farewell sense entries with
+  shared `sense_group` values.
+
+## Items still marked `needs_review` (17)
+
+These need a native-speaker check of definition, example or IPA:
+
 - Bashkir: `ba:ah`, `ba:ay`, `ba:uy`, `ba:hay`
-- Breton: `br:o`, `br:a`, `br:aiou`, `br:siwazh`
+- Breton: `br:o`, `br:a`, `br:aiou`
 - Chuvash: `cv:akh`, `cv:ay`, `cv:ey`, `cv:fu`
-- Tatar: `tt:akh`, `tt:ay`, `tt:ey`, `tt:uf`, `tt:rakhmat`
-
-Seven more carry the flag because the real IPA equals the slug, which the quality audit
-treats as a pseudo-transcription: `el:a`, `el:ei`, `el:o`, `es:no`, `es:uf`, `ru:fu` and
-`it:si` (the latter was already flagged before this batch).
+- Armenian: `hy:hey`
+- Georgian: `ka:oh`, `ka:akh`, `ka:hei`
+- Tatar: `tt:ey`
+- Greek: `el:ei`
 
 ## Sources checked
 
 - Wiktionary entries and language categories for the 14 languages, especially
   [Bashkir interjections](https://en.wiktionary.org/wiki/Category:Bashkir_interjections),
   [Chuvash interjections](https://en.wiktionary.org/wiki/Category:Chuvash_interjections),
-  [Tatar interjections](https://en.wiktionary.org/wiki/Category:Tatar_interjections) and
-  [Breton interjections](https://en.wiktionary.org/wiki/Category:Breton_interjections).
+  [Tatar interjections](https://en.wiktionary.org/wiki/Category:Tatar_interjections),
+  [Breton interjections](https://en.wiktionary.org/wiki/Category:Breton_interjections),
+  [Armenian interjections](https://en.wiktionary.org/wiki/Category:Armenian_interjections),
+  [Georgian interjections](https://en.wiktionary.org/wiki/Category:Georgian_interjections)
+  and [Greek interjections](https://en.wiktionary.org/wiki/Category:Greek_interjections).
 - Cambridge Dictionary, Oxford Learner's Dictionaries and Merriam-Webster for the
   major-language headwords, register and IPA conventions.
 - [Tatarica encyclopedia, “Междометие”](https://tatarica.org/ru/razdely/narody/tatary/tatarskij-yazyk/sovremennyj-tatarskij-literaturnyj-yazyk/mezhdometie)
@@ -60,9 +76,11 @@ treats as a pseudo-transcription: `el:a`, `el:ei`, `el:o`, `es:no`, `es:uf`, `ru
 
 ## Remaining work
 
-- Native-speaker review of the 32 flagged interjections, especially the 24 smaller-language
-  additions and the pseudo-IPA answer words.
-- Expand beyond the current 4–27 entries per language. The next useful batch is hesitation,
+- Native-speaker review of the 17 flagged interjections listed above.
+- Expand beyond the current 4–28 entries per language. The next useful batch is hesitation,
   agreement/disagreement, disgust and sympathy interjections.
 - Audit multiword greetings and politeness formulas for `pos` and `unit_type`; many are still
   plain `phrase` entries even when their definition is formula-like.
+- Review the remaining single-entry interjections whose usage note covers two functions
+  (`en:cheers`, `de:bitte`, `it:prego`, `en:sorry`) and split a second sense only when a
+  dictionary lists it as a separate lexical sense.

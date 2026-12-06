@@ -13,7 +13,8 @@ const ALLOWED_FORMS = new Set([
   'conjunction',
   'determiner',
   'number',
-  'phrase'
+  'phrase',
+  'interjection'
 ]);
 
 const ALLOWED_DOMAINS = new Set(['general', 'spoken', 'travel']);

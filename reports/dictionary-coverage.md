@@ -6,8 +6,8 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **37,818**
-- Entries inside declared scope: **33,099**
+- Entries audited: **37,820**
+- Entries inside declared scope: **33,101**
 - Missing against in-scope floors: **22,428** entries
 - Missing IPA transcriptions: **4,832**
 - Foreign-script contamination: **0** field(s)
@@ -30,9 +30,9 @@ Missing themes are measured against the English theme set at the same level: the
 | `el` | 1138 | **735** ! | **278** ! | **230** ! | - (84) | - (140) | 2605 | 2957 |
 | `en` | 1765 | 3248 | 3183 | 2616 | 1890 | - (1149) | 13851 | 0 |
 | `es` | **691** ! | **572** ! | - (104) | - (97) | - (66) | - (133) | 1663 | 837 |
-| `fr` | 1716 | **854** ! | **671** ! | **445** ! | **205** ! | - (299) | 4190 | 3025 |
+| `fr` | 1717 | **854** ! | **671** ! | **445** ! | **205** ! | - (299) | 4191 | 3025 |
 | `hy` | **555** ! | **18** ! | - (3) | - (131) | - (90) | - (128) | 925 | 1527 |
-| `it` | 1286 | **911** ! | **963** ! | **352** ! | - (166) | - (297) | 3975 | 1974 |
+| `it` | 1287 | **911** ! | **963** ! | **352** ! | - (166) | - (297) | 3976 | 1974 |
 | `ka` | **565** ! | **19** ! | - (2) | - (133) | - (90) | - (126) | 935 | 1516 |
 | `pt` | **682** ! | **574** ! | - (74) | - (80) | - (77) | - (132) | 1619 | 844 |
 | `ru` | 908 | 1277 | **417** ! | **383** ! | **190** ! | - (289) | 3464 | 3010 |
@@ -44,10 +44,10 @@ Languages sorted by the number of entries missing inside their declared scope. S
 
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | `fr` | 3891 | 3025 | 52 |
+| 1 | `fr` | 3892 | 3025 | 52 |
 | 2 | `ru` | 3175 | 3010 | 79 |
 | 3 | `el` | 2381 | 2957 | 43 |
-| 4 | `it` | 3512 | 1974 | 55 |
+| 4 | `it` | 3513 | 1974 | 55 |
 | 5 | `tt` | 548 | 1552 | 51 |
 | 6 | `ba` | 551 | 1549 | 51 |
 | 7 | `br` | 572 | 1528 | 52 |
@@ -131,11 +131,11 @@ Declared scope: A1 → A2. In-scope entries: 1263. Missing against floors: **837
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 3891. Missing against floors: **3025**. Missing core themes: **52**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 3892. Missing against floors: **3025**. Missing core themes: **52**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1716 | 900 | 0 | media, personality, sports, transport |
+| A1 | 1717 | 900 | 0 | media, personality, sports, transport |
 | A2 | 854 | 1200 | 346 | activities, animals, arts, business, clothing, colors, education, geography, measurement, personality, philosophy, shapes, transport |
 | B1 | 671 | 1500 | 829 | activities, crime, internet, leisure, measurement, nature, navigation, numbers, religion, shapes, shopping, weather |
 | B2 | 445 | 1500 | 1055 | activities, crime, grammar, internet, measurement, navigation, numbers, objects, transport, weather |
@@ -152,11 +152,11 @@ Declared scope: A1 → A2. In-scope entries: 573. Missing against floors: **1527
 
 ### `it`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3512. Missing against floors: **1974**. Missing core themes: **55**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3513. Missing against floors: **1974**. Missing core themes: **55**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1286 | 900 | 0 | nature, society, sports, transport |
+| A1 | 1287 | 900 | 0 | nature, society, sports, transport |
 | A2 | 911 | 1200 | 289 | animals, colors, crime, money, navigation, objects, philosophy, science, shapes, society, transport |
 | B1 | 963 | 1500 | 537 | activities, animals, arts, clothing, crime, food, internet, law, leisure, measurement, money, navigation, numbers, objects, philosophy, religion, shapes, shopping, transport, travel, weather |
 | B2 | 352 | 1500 | 1148 | actions, activities, animals, business, crime, family, food, internet, measurement, nature, navigation, numbers, objects, personality, politics, religion, transport, travel, weather |

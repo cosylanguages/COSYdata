@@ -1,6 +1,6 @@
 # A1 Parity Report
 
-*Generated automatically on 2026-12-05*
+*Generated automatically on 2026-12-06*
 
 ## Target Metrics
 
@@ -11,15 +11,15 @@
 
 | Language | Total | A1 | Deficit/Surplus (Total) | Deficit (A1) | Violations | Missing Essentials |
 | --- | --- | --- | --- | --- | --- | --- |
-| EN | 1765 | 1765 | +96 | +570 | 44 | 5 |
-| FR | 1716 | 1716 | +47 | +521 | 82 | 19 |
-| IT | 1286 | 1286 | -383 | +91 | 85 | 7 |
-| RU | 908 | 908 | -761 | -287 | 77 | 40 |
-| EL | 1138 | 1138 | -531 | -57 | 242 | 35 |
+| EN | 1765 | 1765 | +96 | +570 | 24 | 5 |
+| FR | 1716 | 1716 | +47 | +521 | 67 | 19 |
+| IT | 1287 | 1287 | -382 | +92 | 66 | 7 |
+| RU | 908 | 908 | -761 | -287 | 64 | 40 |
+| EL | 1138 | 1138 | -531 | -57 | 224 | 35 |
 
 ### Details: EN
 
-#### Structural & Policy Violations (44)
+#### Structural & Policy Violations (24)
 
 ##### Domain Violations (21)
 - Entry 'en:prefer:verb' domain tag 'relocation' not allowed at A1
@@ -39,23 +39,10 @@
 - Entry 'en:emergency:noun' domain tag 'professional' not allowed at A1
 - *...and 6 more*
 
-##### Form Violations (23)
-- Entry 'en:no:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'en:hello:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'en:hi:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'en:goodbye:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'en:bye:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'en:please:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'en:sorry:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'en:yes:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'en:okay:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'en:congratulations:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'en:welcome:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'en:cheers:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'en:thanks:interjection' form 'interjection' is not an allowed form at A1
+##### Form Violations (3)
 - Entry 'en:come-in:phrasal_verb' form 'phrasal_verb' is not an allowed form at A1
-- Entry 'en:oh:interjection' form 'interjection' is not an allowed form at A1
-- *...and 8 more*
+- Entry 'en:listen-to:phrasal_verb' form 'phrasal_verb' is not an allowed form at A1
+- Entry 'en:look-at:phrasal_verb' form 'phrasal_verb' is not an allowed form at A1
 
 #### Missing Essentials (5)
 
@@ -67,7 +54,7 @@
 
 ### Details: FR
 
-#### Structural & Policy Violations (71)
+#### Structural & Policy Violations (55)
 
 ##### Domain Violations (53)
 - Entry 'fr:accent:noun' domain tag 'exam' not allowed at A1
@@ -87,35 +74,18 @@
 - Entry 'fr:vie-quotidienne:noun' has missing domain
 - *...and 38 more*
 
-##### Form Violations (16)
-- Entry 'fr:salut:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:merci:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:oui:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:non:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:excusez-moi:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:desole:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:bonjour:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:bonsoir:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:enchante:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:bienvenue:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:pardon:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:oh:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:ah:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:aie:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'fr:he:interjection' form 'interjection' is not an allowed form at A1
-- *...and 1 more*
-
 ##### Duplicate Word+Form+Sense (2)
 - Word+form+sense 'ce soir::phrase::' duplicated across IDs: fr:a-ce-soir:phrase, fr:ce-soir:phrase
 - Word+form+sense 'qui::pronoun::' duplicated across IDs: fr:qui:pronoun, fr:a-qui:pronoun
 
-##### Missing Partitives (7)
+##### Missing Partitives (8)
 - Noun 'faim' (fr:faim:noun, countability 'uncountable') missing required partitive
 - Noun 'identité' (fr:identite:noun, countability 'uncountable') missing required partitive
 - Noun 'nettoyage' (fr:nettoyage:noun, countability 'uncountable') missing required partitive
 - Noun 'vie quotidienne' (fr:vie-quotidienne:noun, countability 'uncountable') missing required partitive
 - Noun 'désordre' (fr:desordre:noun, countability 'uncountable') missing required partitive
 - Noun 'lessive' (fr:lessive:noun, countability 'uncountable') missing required partitive
+- Noun 'est' (fr:est:noun, countability 'uncountable') missing required partitive
 - Noun 'monnaie' (fr:monnaie:noun, countability 'uncountable') missing required partitive
 
 ##### Missing Contractions (4)
@@ -148,7 +118,7 @@
 
 ### Details: IT
 
-#### Structural & Policy Violations (80)
+#### Structural & Policy Violations (61)
 
 ##### Domain Violations (60)
 - Entry 'it:fornello:noun' has missing domain
@@ -167,24 +137,6 @@
 - Entry 'it:cassettiera:noun' has missing domain
 - Entry 'it:tappeto:noun' has missing domain
 - *...and 45 more*
-
-##### Form Violations (19)
-- Entry 'it:ciao:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:arrivederci:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:grazie:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:prego:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:si:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:no:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:scusa:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:buongiorno:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:buonasera:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:buonanotte:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:piacere:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:benvenuto:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:scusi:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:auguri:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'it:oh:interjection' form 'interjection' is not an allowed form at A1
-- *...and 4 more*
 
 ##### Duplicate Word+Form+Sense (1)
 - Word+form+sense 'chi::pronoun::' duplicated across IDs: it:chi:pronoun, it:a-chi:pronoun
@@ -208,7 +160,7 @@
 
 ### Details: RU
 
-#### Structural & Policy Violations (77)
+#### Structural & Policy Violations (64)
 
 ##### Domain Violations (62)
 - Entry 'ru:plita:noun' has missing domain
@@ -228,21 +180,8 @@
 - Entry 'ru:uborka:noun' has missing domain
 - *...and 47 more*
 
-##### Form Violations (14)
+##### Form Violations (1)
 - Entry 'ru:net:particle' form 'particle' is not an allowed form at A1
-- Entry 'ru:zdravstvuite:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'ru:privet:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'ru:poka:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'ru:pozhaluista:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'ru:spasibo:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'ru:da:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'ru:izvinite:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'ru:prostite:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'ru:okh:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'ru:akh:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'ru:ai:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'ru:oi:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'ru:ei:interjection' form 'interjection' is not an allowed form at A1
 
 ##### Duplicate Word+Form+Sense (1)
 - Word+form+sense 'дешевыи::adjective::' duplicated across IDs: ru:deshevyi:adjective, ru:deshyovyi:adjective
@@ -278,7 +217,7 @@
 
 ### Details: EL
 
-#### Structural & Policy Violations (242)
+#### Structural & Policy Violations (224)
 
 ##### Domain Violations (218)
 - Entry 'el:kratao:verb' has missing domain
@@ -298,23 +237,12 @@
 - Entry 'el:zita:noun' has missing domain
 - *...and 203 more*
 
-##### Form Violations (23)
-- Entry 'el:geia:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:antio:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:parakalo:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:efcharisto:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:parakalo-welcome:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:nai:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:ochi:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:syggnomi:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:kalimera:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:kalispera:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:kalynychta:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:charika:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:o:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:a:interjection' form 'interjection' is not an allowed form at A1
-- Entry 'el:ach:interjection' form 'interjection' is not an allowed form at A1
-- *...and 8 more*
+##### Form Violations (5)
+- Entry 'el:as:particle' form 'particle' is not an allowed form at A1
+- Entry 'el:den:particle' form 'particle' is not an allowed form at A1
+- Entry 'el:tha:particle' form 'particle' is not an allowed form at A1
+- Entry 'el:min:particle' form 'particle' is not an allowed form at A1
+- Entry 'el:na:particle' form 'particle' is not an allowed form at A1
 
 ##### Duplicate Word+Form+Sense (1)
 - Word+form+sense 'ποτε::adverb::' duplicated across IDs: el:pote:adverb, el:pote-never:adverb
