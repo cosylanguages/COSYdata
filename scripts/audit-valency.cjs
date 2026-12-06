@@ -119,6 +119,7 @@ const COMPLEX_TRANSITIVE = new Set([
   'that-clause',
   'sb on sth',
   'sb to sb',
+  'to sb/sth',
   'sb/sth as sth',
   'sb about sth',
   'sb from gerund',
