@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **4685**
-Entries with a complement-taking transitivity but no `valency`: **194** (report-only)
+Entries with `valency`: **4715**
+Entries with a complement-taking transitivity but no `valency`: **164** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -20,7 +20,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr` | 347 |
 | `hy` | 191 |
 | `it` | 355 |
-| `ka` | 0 |
+| `ka` | 30 |
 | `pt` | 276 |
 | `ru` | 368 |
 | `tt` | 118 |
@@ -32,13 +32,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 281 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4351 |
+| `verb` | 4381 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1369 |
+| A1 | 1399 |
 | A2 | 1201 |
 | B1 | 630 |
 | B2 | 525 |
@@ -49,14 +49,14 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 2986 |
+| `sth` | 3013 |
 | `sb/sth` | 417 |
-| `sb` | 407 |
+| `sb` | 410 |
 | `to-infinitive` | 156 |
 | `that-clause` | 153 |
 | `sth to sb` | 145 |
 | `sb sth` | 78 |
-| `adj` | 68 |
+| `adj` | 69 |
 | `to sth` | 63 |
 | `in sth` | 56 |
 | `to sb` | 45 |
@@ -139,44 +139,14 @@ Invalid patterns or transitivity conflicts: **0**
 
 | ID | Level | Form | Transitivity |
 | --- | --- | --- | --- |
-| `ka:qidva:verb` | A1 | `verb` | `transitive` |
 | `ka:qopna:verb` | A1 | `verb` | `copular` |
-| `ka:kona:verb` | A1 | `verb` | `transitive` |
-| `ka:grdznoba:verb` | A1 | `verb` | `transitive` |
 | `ka:mitsema:verb` | A1 | `verb` | `ditransitive` |
-| `ka:ageba:verb` | A1 | `verb` | `transitive` |
-| `ka:migeba:verb` | A1 | `verb` | `transitive` |
-| `ka:dadeba:verb` | A1 | `verb` | `transitive` |
-| `ka:gaketeba:verb` | A1 | `verb` | `transitive` |
-| `ka:keteba:verb` | A1 | `verb` | `transitive` |
-| `ka:gamoqeneba:verb` | A1 | `verb` | `transitive` |
-| `ka:gaksna:verb` | A1 | `verb` | `transitive` |
-| `ka:daketva:verb` | A1 | `verb` | `transitive` |
-| `ka:datsqeba:verb` | A1 | `verb` | `transitive` |
-| `ka:damtavreba:verb` | A1 | `verb` | `transitive` |
-| `ka:dakmareba:verb` | A1 | `verb` | `transitive` |
 | `ka:tsda:verb` | A1 | `verb` | `complex_transitive` |
 | `ka:chveneba:verb` | A1 | `verb` | `ditransitive` |
-| `ka:povna:verb` | A1 | `verb` | `transitive` |
-| `ka:shenakva:verb` | A1 | `verb` | `transitive` |
-| `ka:dakargva:verb` | A1 | `verb` | `transitive` |
-| `ka:chra:verb` | A1 | `verb` | `transitive` |
-| `ka:motana:verb` | A1 | `verb` | `transitive` |
 | `ka:tkma:verb` | A1 | `verb` | `ditransitive` |
 | `ka:tkroba:verb` | A1 | `verb` | `ditransitive` |
 | `ka:kitkva:verb` | A1 | `verb` | `ditransitive` |
 | `ka:darekva:verb` | A1 | `verb` | `transitive` |
-| `ka:tsera:verb` | A1 | `verb` | `transitive` |
-| `ka:mosmena:verb` | A1 | `verb` | `transitive` |
-| `ka:pasuki:verb` | A1 | `verb` | `transitive` |
-| `ka:gameoreba:verb` | A1 | `verb` | `transitive` |
-| `ka:martva:verb` | A1 | `verb` | `transitive` |
-| `ka:chama:verb` | A1 | `verb` | `transitive` |
-| `ka:sma:verb` | A1 | `verb` | `transitive` |
-| `ka:momzadeba:verb` | A1 | `verb` | `transitive` |
-| `ka:dasuptaveba:verb` | A1 | `verb` | `transitive` |
-| `ka:tareba:verb` | A1 | `verb` | `transitive` |
-| `ka:retskva:verb` | A1 | `verb` | `transitive` |
 | `ka:gadakda:verb` | A1 | `verb` | `transitive` |
 | `ka:karjva:verb` | A1 | `verb` | `transitive` |
 | `ka:dazogva:verb` | A1 | `verb` | `transitive` |
