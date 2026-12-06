@@ -2,15 +2,15 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **4225**
-Entries with a complement-taking transitivity but no `valency`: **660** (report-only)
+Entries with `valency`: **4255**
+Entries with a complement-taking transitivity but no `valency`: **630** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
 
 | Language | Entries with valency |
 | --- | ---: |
-| `ba` | 0 |
+| `ba` | 30 |
 | `br` | 0 |
 | `cv` | 92 |
 | `de` | 381 |
@@ -32,13 +32,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 276 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 3896 |
+| `verb` | 3926 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1050 |
+| A1 | 1080 |
 | A2 | 1198 |
 | B1 | 629 |
 | B2 | 451 |
@@ -49,8 +49,8 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 2665 |
-| `sb/sth` | 397 |
+| `sth` | 2691 |
+| `sb/sth` | 401 |
 | `sb` | 378 |
 | `that-clause` | 152 |
 | `to-infinitive` | 135 |
@@ -139,54 +139,24 @@ Invalid patterns or transitivity conflicts: **0**
 
 | ID | Level | Form | Transitivity |
 | --- | --- | --- | --- |
-| `ba:hatyp-alyu:verb` | A1 | `verb` | `transitive` |
 | `ba:bulyu:verb` | A1 | `verb` | `copular` |
 | `ba:eya-bulyu:verb` | A1 | `verb` | `copular` |
 | `ba:toyou:verb` | A1 | `verb` | `transitive` |
 | `ba:bireu:verb` | A1 | `verb` | `ditransitive` |
 | `ba:alyu:verb` | A1 | `verb` | `transitive` |
-| `ba:halyu:verb` | A1 | `verb` | `transitive` |
 | `ba:eshlau:verb` | A1 | `verb` | `transitive` |
-| `ba:kullanyu:verb` | A1 | `verb` | `transitive` |
-| `ba:asyu:verb` | A1 | `verb` | `transitive` |
 | `ba:yabyu:verb` | A1 | `verb` | `transitive` |
-| `ba:tamamlau:verb` | A1 | `verb` | `transitive` |
 | `ba:yarzham-iteu:verb` | A1 | `verb` | `transitive` |
 | `ba:kurhateu:verb` | A1 | `verb` | `ditransitive` |
-| `ba:tabyu:verb` | A1 | `verb` | `transitive` |
-| `ba:haklau:verb` | A1 | `verb` | `transitive` |
-| `ba:yugaltyu:verb` | A1 | `verb` | `transitive` |
-| `ba:kiseu:verb` | A1 | `verb` | `transitive` |
-| `ba:kiltereu:verb` | A1 | `verb` | `transitive` |
 | `ba:ayteu:verb` | A1 | `verb` | `ditransitive` |
 | `ba:hoylau:verb` | A1 | `verb` | `ditransitive` |
-| `ba:horau:verb` | A1 | `verb` | `transitive` |
 | `ba:shynggyrtyu:verb` | A1 | `verb` | `transitive` |
-| `ba:yazhyu:verb` | A1 | `verb` | `transitive` |
-| `ba:ukyu:verb` | A1 | `verb` | `transitive` |
-| `ba:tynglau:verb` | A1 | `verb` | `transitive` |
 | `ba:yauap-bireu:verb` | A1 | `verb` | `transitive` |
 | `ba:kabatlau:verb` | A1 | `verb` | `transitive` |
-| `ba:mashina-yorotou:verb` | A1 | `verb` | `transitive` |
-| `ba:ashau:verb` | A1 | `verb` | `transitive` |
-| `ba:eseu:verb` | A1 | `verb` | `transitive` |
-| `ba:ash-beshereu:verb` | A1 | `verb` | `transitive` |
-| `ba:tazhartyu:verb` | A1 | `verb` | `transitive` |
-| `ba:keyeu:verb` | A1 | `verb` | `transitive` |
-| `ba:yyuyu:verb` | A1 | `verb` | `transitive` |
-| `ba:tulau:verb` | A1 | `verb` | `transitive` |
-| `ba:totonou:verb` | A1 | `verb` | `transitive` |
-| `ba:beleu:verb` | A1 | `verb` | `transitive` |
-| `ba:telau:verb` | A1 | `verb` | `transitive` |
 | `ba:karak-bulyu:verb` | A1 | `verb` | `copular` |
 | `ba:oshatyu:verb` | A1 | `verb` | `transitive` |
-| `ba:yaratyu:verb` | A1 | `verb` | `transitive` |
 | `ba:nafrat-iteu:verb` | A1 | `verb` | `transitive` |
-| `ba:khaterlau:verb` | A1 | `verb` | `transitive` |
-| `ba:onotou:verb` | A1 | `verb` | `transitive` |
-| `ba:anglau:verb` | A1 | `verb` | `transitive` |
 | `ba:lazzat-alyu:verb` | A1 | `verb` | `transitive` |
-| `ba:kureu:verb` | A1 | `verb` | `transitive` |
 | `ba:isheteu:verb` | A1 | `verb` | `transitive` |
 | `ba:karau:verb` | A1 | `verb` | `transitive` |
 | `ba:oyraneu:verb` | A1 | `verb` | `transitive` |
@@ -639,5 +609,35 @@ Invalid patterns or transitivity conflicts: **0**
 | `ka:martva:verb` | A1 | `verb` | `transitive` |
 | `ka:chama:verb` | A1 | `verb` | `transitive` |
 | `ka:sma:verb` | A1 | `verb` | `transitive` |
-| … | | | 160 more |
+| `ka:momzadeba:verb` | A1 | `verb` | `transitive` |
+| `ka:dasuptaveba:verb` | A1 | `verb` | `transitive` |
+| `ka:tareba:verb` | A1 | `verb` | `transitive` |
+| `ka:retskva:verb` | A1 | `verb` | `transitive` |
+| `ka:gadakda:verb` | A1 | `verb` | `transitive` |
+| `ka:karjva:verb` | A1 | `verb` | `transitive` |
+| `ka:dazogva:verb` | A1 | `verb` | `transitive` |
+| `ka:tsodna:verb` | A1 | `verb` | `transitive` |
+| `ka:ndoma:verb` | A1 | `verb` | `complex_transitive` |
+| `ka:sachiroeba:verb` | A1 | `verb` | `complex_transitive` |
+| `ka:motsoneba:verb` | A1 | `verb` | `transitive` |
+| `ka:qvareba:verb` | A1 | `verb` | `transitive` |
+| `ka:sdzuleba:verb` | A1 | `verb` | `transitive` |
+| `ka:imedovneba:verb` | A1 | `verb` | `complex_transitive` |
+| `ka:gakseneba:verb` | A1 | `verb` | `transitive` |
+| `ka:davitsqeba:verb` | A1 | `verb` | `transitive` |
+| `ka:gageba:verb` | A1 | `verb` | `transitive` |
+| `ka:gadatsqveta:verb` | A1 | `verb` | `complex_transitive` |
+| `ka:siamovneba:verb` | A1 | `verb` | `transitive` |
+| `ka:danakva:verb` | A1 | `verb` | `transitive` |
+| `ka:gagoneba:verb` | A1 | `verb` | `transitive` |
+| `ka:qureba:verb` | A1 | `verb` | `transitive` |
+| `ka:stsavla:verb` | A1 | `verb` | `transitive` |
+| `ka:shetsvla:verb` | A1 | `verb` | `transitive` |
+| `ka:gachereba:verb` | A1 | `verb` | `transitive` |
+| `ka:damateba:verb` | A1 | `verb` | `transitive` |
+| `ka:mogeba:verb` | A1 | `verb` | `transitive` |
+| `ka:gagzavna:verb` | A1 | `verb` | `ditransitive` |
+| `ka:gavla:verb` | A1 | `verb` | `transitive` |
+| `ka:gaqidva:verb` | A1 | `verb` | `transitive` |
+| … | | | 130 more |
 
