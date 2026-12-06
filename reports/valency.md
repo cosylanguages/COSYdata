@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **4494**
-Entries with a complement-taking transitivity but no `valency`: **385** (report-only)
+Entries with `valency`: **4524**
+Entries with a complement-taking transitivity but no `valency`: **355** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -18,7 +18,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `en` | 1746 |
 | `es` | 295 |
 | `fr` | 347 |
-| `hy` | 0 |
+| `hy` | 30 |
 | `it` | 355 |
 | `ka` | 0 |
 | `pt` | 276 |
@@ -32,13 +32,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 276 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4165 |
+| `verb` | 4195 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1265 |
+| A1 | 1295 |
 | A2 | 1200 |
 | B1 | 629 |
 | B2 | 503 |
@@ -49,8 +49,8 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 2846 |
-| `sb/sth` | 410 |
+| `sth` | 2875 |
+| `sb/sth` | 411 |
 | `sb` | 392 |
 | `that-clause` | 153 |
 | `to-infinitive` | 150 |
@@ -140,50 +140,20 @@ Invalid patterns or transitivity conflicts: **0**
 | ID | Level | Form | Transitivity |
 | --- | --- | --- | --- |
 | `hy:kozenayi:verb` | A1 | `verb` | `complex_transitive` |
-| `hy:gnel:verb` | A1 | `verb` | `transitive` |
 | `hy:zgal:verb` | A1 | `verb` | `transitive` |
 | `hy:tal:verb` | A1 | `verb` | `ditransitive` |
-| `hy:vercnel:verb` | A1 | `verb` | `transitive` |
-| `hy:stanal:verb` | A1 | `verb` | `transitive` |
-| `hy:dnel:verb` | A1 | `verb` | `transitive` |
-| `hy:patrastel:verb` | A1 | `verb` | `transitive` |
-| `hy:anel:verb` | A1 | `verb` | `transitive` |
-| `hy:ogtagortsel:verb` | A1 | `verb` | `transitive` |
-| `hy:bacel:verb` | A1 | `verb` | `transitive` |
-| `hy:pakel:verb` | A1 | `verb` | `transitive` |
-| `hy:sksel:verb` | A1 | `verb` | `transitive` |
-| `hy:avartel:verb` | A1 | `verb` | `transitive` |
 | `hy:ognel:verb` | A1 | `verb` | `transitive` |
 | `hy:pordzel:verb` | A1 | `verb` | `complex_transitive` |
 | `hy:co-yc-tal:verb` | A1 | `verb` | `ditransitive` |
-| `hy:gtnel:verb` | A1 | `verb` | `transitive` |
-| `hy:pahel:verb` | A1 | `verb` | `transitive` |
-| `hy:korcnel:verb` | A1 | `verb` | `transitive` |
-| `hy:ktrel:verb` | A1 | `verb` | `transitive` |
-| `hy:pttel:verb` | A1 | `verb` | `transitive` |
-| `hy:berel:verb` | A1 | `verb` | `transitive` |
 | `hy:asel:verb` | A1 | `verb` | `ditransitive` |
 | `hy:patmel:verb` | A1 | `verb` | `ditransitive` |
 | `hy:harcnel:verb` | A1 | `verb` | `transitive` |
 | `hy:zangel:verb` | A1 | `verb` | `transitive` |
-| `hy:grel:verb` | A1 | `verb` | `transitive` |
-| `hy:kardal:verb` | A1 | `verb` | `transitive` |
-| `hy:lsel:verb` | A1 | `verb` | `transitive` |
 | `hy:pataskhanel:verb` | A1 | `verb` | `transitive` |
-| `hy:krknel:verb` | A1 | `verb` | `transitive` |
-| `hy:varel:verb` | A1 | `verb` | `transitive` |
-| `hy:o-tel:verb` | A1 | `verb` | `transitive` |
-| `hy:khmel:verb` | A1 | `verb` | `transitive` |
-| `hy:epel:verb` | A1 | `verb` | `transitive` |
-| `hy:makrel:verb` | A1 | `verb` | `transitive` |
-| `hy:hagnel:verb` | A1 | `verb` | `transitive` |
-| `hy:lvanal:verb` | A1 | `verb` | `transitive` |
 | `hy:vcharel:verb` | A1 | `verb` | `transitive` |
 | `hy:tsakhsel:verb` | A1 | `verb` | `transitive` |
 | `hy:khnayel:verb` | A1 | `verb` | `transitive` |
-| `hy:imanal:verb` | A1 | `verb` | `transitive` |
 | `hy:havanel:verb` | A1 | `verb` | `transitive` |
-| `hy:sirel:verb` | A1 | `verb` | `transitive` |
 | `hy:atel:verb` | A1 | `verb` | `transitive` |
 | `hy:hishel:verb` | A1 | `verb` | `transitive` |
 | `hy:moranal:verb` | A1 | `verb` | `transitive` |
