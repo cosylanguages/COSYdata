@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **3768**
-Entries with a complement-taking transitivity but no `valency`: **1138** (report-only)
+Entries with `valency`: **3850**
+Entries with a complement-taking transitivity but no `valency`: **1055** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -14,7 +14,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `br` | 0 |
 | `cv` | 0 |
 | `de` | 381 |
-| `el` | 0 |
+| `el` | 82 |
 | `en` | 1746 |
 | `es` | 295 |
 | `fr` | 347 |
@@ -32,13 +32,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 272 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 3443 |
+| `verb` | 3525 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 780 |
+| A1 | 862 |
 | A2 | 1087 |
 | B1 | 627 |
 | B2 | 427 |
@@ -49,14 +49,14 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 2340 |
-| `sb/sth` | 369 |
-| `sb` | 348 |
+| `sth` | 2391 |
+| `sb/sth` | 382 |
+| `sb` | 355 |
 | `that-clause` | 150 |
 | `to-infinitive` | 124 |
-| `sth to sb` | 103 |
+| `sth to sb` | 110 |
 | `sb sth` | 78 |
-| `adj` | 56 |
+| `adj` | 60 |
 | `in sth` | 52 |
 | `to sth` | 51 |
 | `on sth` | 44 |
@@ -66,8 +66,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `to a place` | 30 |
 | `sb to do sth` | 28 |
 | `to sb` | 25 |
+| `in a place` | 24 |
 | `to sb/sth` | 24 |
-| `in a place` | 23 |
 | `with sth` | 23 |
 | `from sth` | 20 |
 | `for sth` | 19 |
@@ -78,7 +78,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `for sb/sth` | 14 |
 | `at sth` | 13 |
 | `through sth` | 13 |
-| `wh-clause` | 12 |
+| `wh-clause` | 13 |
 | `bare infinitive` | 11 |
 | `of sth` | 10 |
 | `at sb/sth` | 9 |
@@ -91,16 +91,17 @@ Invalid patterns or transitivity conflicts: **0**
 | `sth into sth` | 6 |
 | `sth to sth` | 6 |
 | `like sb/sth` | 5 |
+| `sb about sth` | 5 |
 | `sb sb` | 5 |
 | `sth from sb` | 5 |
 | `at a place` | 4 |
 | `from a place` | 4 |
-| `sb about sth` | 4 |
 | `sb to sth` | 4 |
 | `on sb` | 3 |
 | `over sth` | 3 |
 | `sb adj` | 3 |
 | `sb for sth` | 3 |
+| `sb to sb` | 3 |
 | `sb/sth as sth` | 3 |
 | `sth on sth` | 3 |
 | `after sb/sth` | 2 |
@@ -108,13 +109,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `around sb/sth` | 2 |
 | `from sb/sth` | 2 |
 | `if-clause` | 2 |
-| `sb to sb` | 2 |
 | `sb with sth` | 2 |
 | `sth for sb` | 2 |
 | `sth from sth` | 2 |
 | `sth in sth` | 2 |
 | `sth on sb` | 2 |
 | `sth onto sb` | 2 |
+| `sth with sb` | 2 |
 | `upon sb/sth` | 2 |
 | `without sth` | 2 |
 | `after sb` | 1 |
@@ -131,7 +132,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `sth against sth` | 1 |
 | `sth in sb` | 1 |
 | `sth towards sth` | 1 |
-| `sth with sb` | 1 |
 | `to gerund` | 1 |
 | `towards sb/sth` | 1 |
 
@@ -512,89 +512,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv:ilmesh:verb` | A1 | `verb` | `transitive` |
 | `cv:tiesh-pulmash:verb` | A1 | `verb` | `copular` |
 | `cv:ishetme:verb` | A1 | `verb` | `transitive` |
-| `el:apagorevo:verb` | A1 | `verb` | `ditransitive` |
-| `el:kratao:verb` | A1 | `verb` | `transitive` |
-| `el:parakoloytho:verb` | A1 | `verb` | `transitive` |
-| `el:kano:verb` | A1 | `verb` | `transitive` |
-| `el:thelo:verb` | A1 | `verb` | `transitive` |
-| `el:xero:verb` | A1 | `verb` | `transitive` |
-| `el:vlepo:verb` | A1 | `verb` | `transitive` |
-| `el:leo:verb` | A1 | `verb` | `ditransitive` |
-| `el:akoyo:verb` | A1 | `verb` | `transitive` |
-| `el:koitazo:verb` | A1 | `verb` | `transitive` |
-| `el:katalavaino:verb` | A1 | `verb` | `transitive` |
-| `el:agapao:verb` | A1 | `verb` | `transitive` |
-| `el:chreiazomai:verb` | A1 | `verb` | `transitive` |
-| `el:agorazo:verb` | A1 | `verb` | `transitive` |
-| `el:poulao:verb` | A1 | `verb` | `transitive` |
-| `el:plyrono:verb` | A1 | `verb` | `transitive` |
-| `el:dino:verb` | A1 | `verb` | `ditransitive` |
-| `el:pairno:verb` | A1 | `verb` | `transitive` |
-| `el:perimeno:verb` | A1 | `verb` | `transitive` |
-| `el:psachno:verb` | A1 | `verb` | `transitive` |
-| `el:vrisko:verb` | A1 | `verb` | `transitive` |
-| `el:rotao:verb` | A1 | `verb` | `ditransitive` |
-| `el:voithao:verb` | A1 | `verb` | `transitive` |
-| `el:thymamai:verb` | A1 | `verb` | `transitive` |
-| `el:xechnao:verb` | A1 | `verb` | `transitive` |
-| `el:niotho:verb` | A1 | `verb` | `transitive` |
-| `el:ferno:verb` | A1 | `verb` | `transitive` |
-| `el:kouvalao:verb` | A1 | `verb` | `transitive` |
-| `el:katharizo:verb` | A1 | `verb` | `transitive` |
-| `el:pleno:verb` | A1 | `verb` | `transitive` |
-| `el:didasko:verb` | A1 | `verb` | `ditransitive` |
-| `el:akoloytho:verb` | A1 | `verb` | `transitive` |
-| `el:akyrono:verb` | A1 | `verb` | `transitive` |
-| `el:apolamvano:verb` | A1 | `verb` | `transitive` |
-| `el:vazo:verb` | A1 | `verb` | `transitive` |
-| `el:ginomai:verb` | A1 | `verb` | `copular` |
-| `el:deichno:verb` | A1 | `verb` | `ditransitive` |
-| `el:diacheirizomai:verb` | A1 | `verb` | `transitive` |
-| `el:elegcho:verb` | A1 | `verb` | `transitive` |
-| `el:exigo:verb` | A1 | `verb` | `ditransitive` |
-| `el:epanalamvano:verb` | A1 | `verb` | `transitive` |
-| `el:epilego:verb` | A1 | `verb` | `transitive` |
-| `el:episkeptomai:verb` | A1 | `verb` | `transitive` |
-| `el:episkeyazo:verb` | A1 | `verb` | `transitive` |
-| `el:kalo:verb` | A1 | `verb` | `transitive` |
-| `el:kovo:verb` | A1 | `verb` | `transitive` |
-| `el:krato:verb` | A1 | `verb` | `transitive` |
-| `el:lamvano:verb` | A1 | `verb` | `transitive` |
-| `el:miso:verb` | A1 | `verb` | `transitive` |
-| `el:moirazomai:verb` | A1 | `verb` | `transitive` |
-| `el:noikiazo:verb` | A1 | `verb` | `transitive` |
-| `el:xodeyo:verb` | A1 | `verb` | `transitive` |
-| `el:organono:verb` | A1 | `verb` | `transitive` |
-| `el:paraggelno:verb` | A1 | `verb` | `transitive` |
-| `el:paroysiazo:verb` | A1 | `verb` | `ditransitive` |
-| `el:perilamvano:verb` | A1 | `verb` | `transitive` |
-| `el:prostheto:verb` | A1 | `verb` | `transitive` |
-| `el:proskalo:verb` | A1 | `verb` | `transitive` |
-| `el:simaino:verb` | A1 | `verb` | `transitive` |
-| `el:spao:verb` | A1 | `verb` | `transitive` |
-| `el:sprochno:verb` | A1 | `verb` | `transitive` |
-| `el:stelno:verb` | A1 | `verb` | `ditransitive` |
-| `el:synanto:verb` | A1 | `verb` | `transitive` |
-| `el:synisto:verb` | A1 | `verb` | `transitive` |
-| `el:systino:verb` | A1 | `verb` | `ditransitive` |
-| `el:schediazo:verb` | A1 | `verb` | `transitive` |
-| `el:travo:verb` | A1 | `verb` | `transitive` |
-| `el:fainomai:verb` | A1 | `verb` | `copular` |
-| `el:forao:verb` | A1 | `verb` | `transitive` |
-| `el:ftiachno:verb` | A1 | `verb` | `transitive` |
-| `el:chano:verb` | A1 | `verb` | `transitive` |
-| `el:chreono:verb` | A1 | `verb` | `ditransitive` |
-| `el:chrisimopoio:verb` | A1 | `verb` | `transitive` |
-| `el:chrosto:verb` | A1 | `verb` | `ditransitive` |
-| `el:chtizo:verb` | A1 | `verb` | `transitive` |
-| `el:xechno:verb` | A1 | `verb` | `transitive` |
-| `el:legomai:verb` | A1 | `verb` | `copular` |
-| `el:katalaves:verb` | A1 | `verb` | `transitive` |
-| `el:aisthanomai:verb` | A1 | `verb` | `transitive` |
-| `el:latreyo:verb` | A1 | `verb` | `transitive` |
-| `el:agapo:verb` | A1 | `verb` | `transitive` |
-| `el:eimai:verb` | A1 | `verb` | `copular` |
-| `el:echo:verb` | A1 | `verb` | `transitive` |
 | `el:voyrtsizo-ta-dontia:verb` | A2 | `verb` | `transitive` |
 | `el:rythmizo:verb` | A2 | `verb` | `transitive` |
 | `el:dimioyrgo:verb` | A2 | `verb` | `transitive` |
@@ -639,5 +556,88 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:idryo:verb` | A2 | `verb` | `transitive` |
 | `el:anakalypto:verb` | A2 | `verb` | `transitive` |
 | `el:dieytheto:verb` | A2 | `verb` | `transitive` |
-| … | | | 638 more |
+| `el:frontizo:verb` | A2 | `verb` | `transitive` |
+| `el:periorizo:verb` | A2 | `verb` | `transitive` |
+| `el:analamvano:verb` | A2 | `verb` | `transitive` |
+| `el:aporripto:verb` | A2 | `verb` | `transitive` |
+| `el:anavallo:verb` | A2 | `verb` | `transitive` |
+| `el:chrostao:verb` | A2 | `verb` | `ditransitive` |
+| `el:epivevaiono:verb` | A2 | `verb` | `transitive` |
+| `el:apodechomai:verb` | A2 | `verb` | `transitive` |
+| `el:meiono:verb` | A2 | `verb` | `transitive` |
+| `el:veltiono-tis-dexiotites:verb` | A2 | `verb` | `transitive` |
+| `el:parecho:verb` | A2 | `verb` | `ditransitive` |
+| `el:lyno:verb` | A2 | `verb` | `transitive` |
+| `el:periecho:verb` | A2 | `verb` | `transitive` |
+| `el:antikathisto:verb` | A2 | `verb` | `transitive` |
+| `el:spatalo:verb` | A2 | `verb` | `transitive` |
+| `el:dialego:verb` | A2 | `verb` | `transitive` |
+| `el:typono:verb` | A2 | `verb` | `transitive` |
+| `el:katevazo:verb` | A2 | `verb` | `transitive` |
+| `el:anevazo:verb` | A2 | `verb` | `transitive` |
+| `el:nomizo:verb` | A2 | `verb` | `transitive` |
+| `el:zitao:verb` | A2 | `verb` | `transitive` |
+| `el:psino:verb` | A2 | `verb` | `transitive` |
+| `el:gemizo:verb` | A2 | `verb` | `transitive` |
+| `el:spazo:verb` | A2 | `verb` | `transitive` |
+| `el:diorthono:verb` | A2 | `verb` | `transitive` |
+| `el:metafrazo:verb` | A2 | `verb` | `transitive` |
+| `el:xarizo:verb` | A2 | `verb` | `ditransitive` |
+| `el:sygkrino:verb` | A2 | `verb` | `transitive` |
+| `el:dexome:verb` | A2 | `verb` | `transitive` |
+| `el:ypologizo:verb` | A2 | `verb` | `transitive` |
+| `el:metro:verb` | A2 | `verb` | `transitive` |
+| `el:zygizo:verb` | A2 | `verb` | `transitive` |
+| `el:ravo:verb` | A2 | `verb` | `transitive` |
+| `el:siderono:verb` | A2 | `verb` | `transitive` |
+| `el:skoupizo:verb` | A2 | `verb` | `transitive` |
+| `el:potizo:verb` | A2 | `verb` | `transitive` |
+| `el:fytevo:verb` | A2 | `verb` | `transitive` |
+| `el:taizo:verb` | A2 | `verb` | `transitive` |
+| `el:kryvo:verb` | A2 | `verb` | `transitive` |
+| `el:kataferno:verb` | A2 | `verb` | `transitive` |
+| `el:metrao:verb` | A2 | `verb` | `transitive` |
+| `el:taxinomo:verb` | A2 | `verb` | `transitive` |
+| `el:exasfalizo:verb` | A2 | `verb` | `transitive` |
+| `el:diiagoumai:verb` | A2 | `verb` | `ditransitive` |
+| `el:sxoliazo:verb` | A2 | `verb` | `transitive` |
+| `el:anakoinono:verb` | A2 | `verb` | `transitive` |
+| `el:xaireto:verb` | A2 | `verb` | `transitive` |
+| `el:kritikaro:verb` | A2 | `verb` | `transitive` |
+| `el:theto:verb` | A2 | `verb` | `transitive` |
+| `el:theoro:verb` | A2 | `verb` | `transitive` |
+| `el:skoypizo-me-ilektriki-skoypa:verb` | A2 | `verb` | `transitive` |
+| `el:parateino:verb` | A2 | `verb` | `transitive` |
+| `el:ananeono:verb` | A2 | `verb` | `transitive` |
+| `el:apokathisto:verb` | A2 | `verb` | `transitive` |
+| `el:koitazo-epimona:verb` | A2 | `verb` | `transitive` |
+| `el:epekteino:verb` | A2 | `verb` | `transitive` |
+| `el:epiplono:verb` | A2 | `verb` | `transitive` |
+| `el:ekmisthono:verb` | A2 | `verb` | `transitive` |
+| `el:anakainizo:verb` | A2 | `verb` | `transitive` |
+| `el:taktopoio:verb` | A2 | `verb` | `transitive` |
+| `el:adeiazo:verb` | A2 | `verb` | `transitive` |
+| `el:trivo:verb` | A2 | `verb` | `transitive` |
+| `el:travo-to-kazanaki:verb` | A2 | `verb` | `transitive` |
+| `el:koyreyo-to-grasidi:verb` | A2 | `verb` | `transitive` |
+| `el:dokimazo:verb` | A2 | `verb` | `transitive` |
+| `el:fortizo:verb` | A2 | `verb` | `transitive` |
+| `el:koyno:verb` | A2 | `verb` | `transitive` |
+| `el:anagnorizo:verb` | B1 | `verb` | `transitive` |
+| `el:epireazo:verb` | B1 | `verb` | `transitive` |
+| `el:ischyrizontai-oti:verb` | B2 | `verb` | `transitive` |
+| `el:kano-ta-strava-matia:idiom` | B2 | `idiom` | `transitive` |
+| `el:ta-kano-thalassa:idiom` | B2 | `idiom` | `transitive` |
+| `el:troo-porta:idiom` | B2 | `idiom` | `transitive` |
+| `el:mou-troei-to-sykoti:idiom` | B2 | `idiom` | `transitive` |
+| `el:ton-ipia:idiom` | B2 | `idiom` | `transitive` |
+| `el:chano-ton-ypno-mou:idiom` | B2 | `idiom` | `transitive` |
+| `el:tin-patisa:idiom` | B2 | `idiom` | `transitive` |
+| `el:ypenoikiazo:verb` | B2 | `verb` | `transitive` |
+| `el:kostizei-mia-periousia:idiom` | B2 | `idiom` | `transitive` |
+| `el:ta-leo-exo-apo-ta-dontia:idiom` | C1 | `idiom` | `transitive` |
+| `el:vazo-to-cheri-mou-sti-fotia:idiom` | C1 | `idiom` | `prepositional` |
+| `el:pragmopoio:verb` | C2 | `verb` | `transitive` |
+| `el:exidanikeyo:verb` | C2 | `verb` | `transitive` |
+| … | | | 555 more |
 
