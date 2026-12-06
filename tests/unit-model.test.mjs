@@ -121,6 +121,16 @@ test('flags number without number_type and idiom without register', () => {
   assert.deepEqual(results.registerMissing.map((r) => r.id), ['en:spill-the-beans:idiom']);
 });
 
+test('flags invalid gender and article-like plural forms', () => {
+  const results = findingsFor([
+    { ...base, id: 'it:librone:noun', language: 'it', gender: 'i', plural_form: 'librone' },
+    { ...base, id: 'it:portone:noun', language: 'it', gender: 'masculine', plural_form: 'il' },
+    { ...base, id: 'ru:botinki:noun', language: 'ru', gender: 'plural', plural_form: 'ботинки' },
+  ]);
+  assert.deepEqual(results.genderInvalid.map((r) => r.id), ['it:librone:noun']);
+  assert.deepEqual(results.pluralFormArticle.map((r) => r.id), ['it:portone:noun']);
+});
+
 test('accepts a complete multiword entry', () => {
   const results = findingsFor([completeEntry]);
   assert.deepEqual(results.posMissing, []);
@@ -140,4 +150,14 @@ test('the schema rejects invalid unit-model values', () => {
   assert.equal(validateEntry({ ...completeEntry, pos: 'unknown' }), false);
   assert.equal(validateEntry({ ...completeEntry, unit_type: 'unknown' }), false);
   assert.equal(validateEntry({ ...completeEntry, sense_index: 0 }), false);
+  const noun = {
+    ...base,
+    countability: 'countable',
+    plural_form: 'tests',
+    emoji: '🧪',
+    no_antonym: true,
+    transcription: '/test/',
+  };
+  assert.equal(validateEntry({ ...noun, gender: 'i' }), false);
+  assert.equal(validateEntry({ ...noun, gender: 'plural' }), true);
 });
