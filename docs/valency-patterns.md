@@ -69,8 +69,9 @@ short mapping for each language. The important mappings are:
    8 C1 verb idioms, plus 173 C2 lexical verbs and 5 C2 verb idioms, carry `valency`.
    The 15 lexical verbs without it are intransitive and have no selected complement.
 6. German. **Done for all levels:** 145 A1, 108 A2, 24 B1, 28 B2, 27 C1 and 49 C2 entries carry `valency` and `governs_case`. 34 transitivity values were corrected: 13 dative-object verbs became `transitive`; four A1 verbs with a recipient became `ditransitive`; three verbs with a direct object plus a prepositional object became `complex_transitive`; 13 A2 intransitive verbs with a selected preposition or dative object became `prepositional` or `transitive`; and two copular idioms with a fixed prepositional phrase became `prepositional`.
-7. Spanish, French, Italian, Portuguese, Greek, Russian.
-8. Armenian, Georgian, Bashkir, Breton, Chuvash, Tatar.
+7. Spanish. **Done for A1:** 82 entries carry `valency`. Direct objects use `governs_case: "accusative"`; ditransitive verbs use `sb sth` with `["accusative", "dative"]`; `presentar` uses `sb sb`. Copular `estar` uses `adj` and `in a place`; `in a place` is now accepted for copular verbs. No transitivity value needed correction.
+8. French, Italian, Portuguese, Greek, Russian.
+9. Armenian, Georgian, Bashkir, Breton, Chuvash, Tatar.
 
 When a verb has more than one sense, keep the valency on the entry that owns the sense.
 If a second sense needs a different pattern, split the entry and give each sense its own

@@ -102,7 +102,7 @@ const PREPOSITIONAL = new Set([
 ]);
 
 const DITRANSITIVE = new Set(['sb sth', 'sb sb', 'sth to sb', 'sth for sb', 'sb for sth']);
-const COPULAR = new Set(['adj', 'as adj', 'sb', 'sth', 'sb/sth', 'to-infinitive', 'that-clause']);
+const COPULAR = new Set(['adj', 'as adj', 'sb', 'sth', 'sb/sth', 'in a place', 'to-infinitive', 'that-clause']);
 const COMPLEX_TRANSITIVE = new Set([
   'sb adj',
   'sb to do sth',
