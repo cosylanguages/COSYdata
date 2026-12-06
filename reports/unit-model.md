@@ -11,8 +11,8 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Entries scanned | 37830 |
 | Entries with `pos` | 11331 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 4605 |
-| Multiword entries missing `unit_type` | 6624 |
+| Entries with `unit_type` | 11229 |
+| Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
@@ -22,7 +22,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Polysemy groups missing `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
 | Idioms/proverbs missing `literal_meaning` | 3325 |
-| Idioms/proverbs/interjections/formulas missing `register` | 3346 |
+| Idioms/proverbs/interjections/formulas missing `register` | 3467 |
 | Interjections | 200 |
 | Proverbs | 69 |
 
@@ -30,20 +30,20 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Literal missing | Register missing | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 681 | 0 | 92 | 0 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
-| br | 720 | 0 | 42 | 0 | 0 | 0 | 0 | 0 | 7 | 7 | 7 | 0 |
-| cv | 604 | 0 | 51 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 1912 | 0 | 32 | 0 | 0 | 0 | 0 | 0 | 42 | 42 | 17 | 0 |
-| el | 2605 | 0 | 255 | 0 | 0 | 0 | 0 | 0 | 25 | 25 | 22 | 10 |
-| en | 13863 | 0 | 4040 | 0 | 0 | 0 | 0 | 0 | 708 | 729 | 23 | 29 |
-| es | 1663 | 0 | 65 | 0 | 0 | 0 | 0 | 0 | 48 | 48 | 16 | 0 |
-| fr | 4190 | 0 | 801 | 0 | 0 | 0 | 0 | 0 | 781 | 781 | 22 | 10 |
-| hy | 925 | 0 | 100 | 0 | 0 | 0 | 0 | 0 | 11 | 11 | 8 | 0 |
-| it | 3975 | 0 | 413 | 0 | 0 | 0 | 0 | 0 | 873 | 873 | 27 | 10 |
-| ka | 935 | 0 | 86 | 0 | 0 | 0 | 0 | 0 | 8 | 8 | 8 | 0 |
-| pt | 1619 | 0 | 53 | 0 | 0 | 0 | 0 | 0 | 42 | 42 | 15 | 0 |
-| ru | 3464 | 0 | 511 | 0 | 0 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
-| tt | 674 | 0 | 83 | 0 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
+| ba | 681 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 5 | 6 | 0 |
+| br | 720 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 8 | 7 | 0 |
+| cv | 604 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| de | 1912 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 42 | 49 | 17 | 0 |
+| el | 2605 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 25 | 28 | 22 | 10 |
+| en | 13863 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 708 | 785 | 23 | 29 |
+| es | 1663 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 48 | 50 | 16 | 0 |
+| fr | 4190 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 781 | 801 | 22 | 10 |
+| hy | 925 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 11 | 12 | 8 | 0 |
+| it | 3975 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 873 | 886 | 27 | 10 |
+| ka | 935 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 8 | 8 | 0 |
+| pt | 1619 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 42 | 44 | 15 | 0 |
+| ru | 3464 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 774 | 788 | 19 | 10 |
+| tt | 674 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
 
 ## Form counts
 
@@ -78,46 +78,7 @@ None.
 
 ### 2. `unit_type` missing on multiword units
 
-- `ba:telar-ine:phrase` (phrase, A1)
-- `ba:hatyp-alyu:verb` (verb, A1)
-- `ba:eya-bulyu:verb` (verb, A1)
-- `ba:yarzham-iteu:verb` (verb, A1)
-- `ba:yauap-bireu:verb` (verb, A1)
-- `ba:yayau-yorou:verb` (verb, A1)
-- `ba:mashina-yorotou:verb` (verb, A1)
-- `ba:kilep-eteu:verb` (verb, A1)
-- `ba:sayakhat-iteu:verb` (verb, A1)
-- `ba:ash-beshereu:verb` (verb, A1)
-- `ba:karak-bulyu:verb` (verb, A1)
-- `ba:nafrat-iteu:verb` (verb, A1)
-- `ba:omit-iteu:verb` (verb, A1)
-- `ba:karar-iteu:verb` (verb, A1)
-- `ba:lazzat-alyu:verb` (verb, A1)
-- `ba:riza-bulyu:verb` (verb, A1)
-- `ba:hurat-toshorou:verb` (verb, A1)
-- `ba:eshka-yorou:verb` (verb, A1)
-- `ba:kurtymga-alyu:verb` (verb, A1)
-- `ba:kunegeuzhar-eshlau:verb` (verb, A1)
-- `ba:irtange-ashty-ashau:verb` (verb, A1)
-- `ba:yoklarga-yatyu:verb` (verb, A1)
-- `ba:takdim-iteu:verb` (verb, A1)
-- `ba:idara-iteu:verb` (verb, A1)
-- `ba:tulau-alyu:verb` (verb, A1)
-- `ba:buldyra-alyu:verb` (verb, A1)
-- `ba:burysly-bulyu:verb` (verb, A1)
-- `ba:eshlap-alyu:verb` (verb, A1)
-- `ba:bayram-iteu:verb` (verb, A1)
-- `ba:yal-iteu:verb` (verb, A1)
-- `ba:zakaz-bireu:verb` (verb, A1)
-- `ba:rakhmat-ayteu:verb` (verb, A1)
-- `ba:dauam-iteu:verb` (verb, A1)
-- `ba:uzh-esena-alyu:verb` (verb, A1)
-- `ba:iya-bulyu:verb` (verb, A1)
-- `ba:ala-alyu:verb` (verb, A1)
-- `ba:kadir-bulyu:phrase` (phrase, A1)
-- `ba:tiesh-bulyu:verb` (verb, A1)
-- `ba:sarf-iteu:verb` (verb, A1)
-- `ba:ayak-kieme:noun` (noun, A1)
+None.
 
 ### 3. `pos` / `form` mismatch on single tokens
 
@@ -200,9 +161,12 @@ None.
 
 ### 11. `register` missing on idioms/proverbs/interjections/formulas
 
+- `ba:hau-bulygyzh:phrase` (phrase, A1)
+- `ba:khayerle-irta:phrase` (phrase, A1)
 - `ba:ber-qul-menen-toyon-baylanmay:idiom` (idiom, B1)
 - `ba:ike-quyan-artynan-qyuyu:idiom` (idiom, B2)
 - `ba:ber-qazyqqa-ike-at-baylanmay:idiom` (idiom, B2)
+- `br:noz-vat:phrase` (phrase, A1)
 - `br:ne-c-heller-ket-kana-ha-c-hwitellat-war-an-dro:idiom` (idiom, B2)
 - `br:gwell-eo-ur-c-had-tapet-evit-div-o-redek:idiom` (idiom, B2)
 - `br:gwelloc-h-eo-plega-evit-terri:idiom` (idiom, B2)
@@ -210,6 +174,13 @@ None.
 - `br:mont-da-gerc-hat-dour-gant-ur-bouteg:idiom` (idiom, C1)
 - `br:mont-da-glask-avalo-er-dervenn:idiom` (idiom, C1)
 - `br:pa-vez-brasa-ar-brezel-e-vez-tostoc-h-ar-peoc-h:idiom` (idiom, C1)
+- `de:guten-morgen:phrase` (phrase, A1)
+- `de:guten-tag:phrase` (phrase, A1)
+- `de:guten-abend:phrase` (phrase, A1)
+- `de:gute-nacht:phrase` (phrase, A1)
+- `de:auf-wiedersehen:phrase` (phrase, A1)
+- `de:vielen-dank:phrase` (phrase, A1)
+- `de:bis-bald:phrase` (phrase, A1)
 - `de:daumen-dr-cken:idiom` (idiom, A2)
 - `de:besser-sp-t-als-nie:idiom` (idiom, A2)
 - `de:zwei-fliegen-mit-einer-klappe-schlagen:idiom` (idiom, B1)
@@ -230,16 +201,6 @@ None.
 - `de:um-den-hei-en-brei-herumreden:idiom` (idiom, B2)
 - `de:den-faden-verlieren:idiom` (idiom, B2)
 - `de:jemandem-einen-b-ren-aufbinden:idiom` (idiom, B2)
-- `de:die-kirche-im-dorf-lassen:idiom` (idiom, B2)
-- `de:etwas-unter-den-tisch-kehren:idiom` (idiom, B2)
-- `de:jemandem-auf-den-schlips-treten:idiom` (idiom, B2)
-- `de:etwas-durch-die-blume-sagen:idiom` (idiom, B2)
-- `de:jemandem-einen-korb-geben:idiom` (idiom, B2)
-- `de:den-vogel-abschie-en:idiom` (idiom, B2)
-- `de:l-ins-feuer-gie-en:idiom` (idiom, B2)
-- `de:die-katze-aus-dem-sack-lassen:idiom` (idiom, B2)
-- `de:ein-dorn-im-auge:idiom` (idiom, B2)
-- `de:ins-gras-bei-en:idiom` (idiom, B2)
 
 ## Recommended order
 
