@@ -77,6 +77,9 @@ For policies, sources, domain rules, allowed forms, counting rules, and parity t
 - `literal_terms`: optional array of same-language vocabulary entry IDs for content words in an idiom's literal reading (the colour in `once in a blue moon`). Keep `theme` as the idiom's real topic; `secondary_themes` may mirror the literal word's theme for discovery (for example `colors`, `animals`, `body`).
 - Language-specific grammar fields are listed in the P01 prompt and in `schemas/vocabulary.schema.json`.
 
+## Latin and other loan phrases
+- Legal Latin and other established loan phrases are entries in the language that uses them, not in a separate `la` language. Put legal terms in `theme: law` (usually `sub_theme: legal-english` or `court_procedures`), use `form`/`pos` matching their function (noun, adjective, adverb), and `unit_type: compound` for multiword terms. Definitions stay in the entry language and must not contain the headword; examples must contain it.
+
 ## Regional varieties
 - `shared/regional-forms.json` holds the teaching default and the selectable varieties for each language. The dictionary header persists the learner's choice in `localStorage`; search pins that variety's form to the top of the results.
 - Entries carry `region` (variety codes), `variant_type`, `regional_equivalents` (reciprocal IDs) and `regional_notes` (keyed by the other variety). The validator rejects dangling or self links and warns on non-reciprocal links.
