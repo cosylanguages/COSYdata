@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **4015**
-Entries with a complement-taking transitivity but no `valency`: **882** (report-only)
+Entries with `valency`: **4045**
+Entries with a complement-taking transitivity but no `valency`: **852** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -12,7 +12,7 @@ Invalid patterns or transitivity conflicts: **0**
 | --- | ---: |
 | `ba` | 0 |
 | `br` | 0 |
-| `cv` | 0 |
+| `cv` | 30 |
 | `de` | 381 |
 | `el` | 247 |
 | `en` | 1746 |
@@ -32,13 +32,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 275 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 3687 |
+| `verb` | 3717 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 862 |
+| A1 | 892 |
 | A2 | 1197 |
 | B1 | 629 |
 | B2 | 430 |
@@ -49,8 +49,8 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 2517 |
-| `sb/sth` | 392 |
+| `sth` | 2546 |
+| `sb/sth` | 393 |
 | `sb` | 365 |
 | `that-clause` | 152 |
 | `to-infinitive` | 126 |
@@ -415,21 +415,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `br:astenn:verb` | B2 | `verb` | `transitive` |
 | `br:peurechui:verb` | B2 | `verb` | `transitive` |
 | `cv:pulma:verb` | A1 | `verb` | `copular` |
-| `cv:vulama:verb` | A1 | `verb` | `transitive` |
-| `cv:cyrma:verb` | A1 | `verb` | `transitive` |
-| `cv:verenme:verb` | A1 | `verb` | `transitive` |
-| `cv:pakhma:verb` | A1 | `verb` | `transitive` |
-| `cv:cime:verb` | A1 | `verb` | `transitive` |
-| `cv:ecme:verb` | A1 | `verb` | `transitive` |
-| `cv:pecerme:verb` | A1 | `verb` | `transitive` |
-| `cv:yuratma:verb` | A1 | `verb` | `transitive` |
-| `cv:pelme:verb` | A1 | `verb` | `transitive` |
-| `cv:ilme:verb` | A1 | `verb` | `transitive` |
 | `cv:parma:verb` | A1 | `verb` | `ditransitive` |
-| `cv:tuma:verb` | A1 | `verb` | `transitive` |
-| `cv:ucma:verb` | A1 | `verb` | `transitive` |
-| `cv:khupma:verb` | A1 | `verb` | `transitive` |
-| `cv:iltme:verb` | A1 | `verb` | `transitive` |
 | `cv:kalama:verb` | A1 | `verb` | `ditransitive` |
 | `cv:yytma:verb` | A1 | `verb` | `transitive` |
 | `cv:khuravlama:verb` | A1 | `verb` | `transitive` |
@@ -440,29 +426,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv:usa-kurma:verb` | A1 | `verb` | `transitive` |
 | `cv:pulashma:verb` | A1 | `verb` | `transitive` |
 | `cv:enenme:verb` | A1 | `verb` | `transitive` |
-| `cv:shutlama:verb` | A1 | `verb` | `transitive` |
-| `cv:anlanma:verb` | A1 | `verb` | `transitive` |
-| `cv:manma:verb` | A1 | `verb` | `transitive` |
-| `cv:ketme:verb` | A1 | `verb` | `transitive` |
-| `cv:tupma:verb` | A1 | `verb` | `transitive` |
-| `cv:cukhatma:verb` | A1 | `verb` | `transitive` |
-| `cv:sykhlama:verb` | A1 | `verb` | `transitive` |
-| `cv:tytma:verb` | A1 | `verb` | `transitive` |
 | `cv:verentme:verb` | A1 | `verb` | `ditransitive` |
 | `cv:uyavlama:verb` | A1 | `verb` | `transitive` |
 | `cv:salamlama:verb` | A1 | `verb` | `transitive` |
 | `cv:kharama:verb` | A1 | `verb` | `transitive` |
 | `cv:uyav-pulma:verb` | A1 | `verb` | `copular` |
-| `cv:lartma:verb` | A1 | `verb` | `transitive` |
-| `cv:curatma:verb` | A1 | `verb` | `transitive` |
-| `cv:yatma:verb` | A1 | `verb` | `transitive` |
 | `cv:khisepleme:verb` | A1 | `verb` | `transitive` |
-| `cv:parakhma:verb` | A1 | `verb` | `transitive` |
-| `cv:citerme:verb` | A1 | `verb` | `transitive` |
-| `cv:teresleme:verb` | A1 | `verb` | `transitive` |
-| `cv:kucarma:verb` | A1 | `verb` | `transitive` |
 | `cv:shutlav-tuma:verb` | A1 | `verb` | `transitive` |
-| `cv:tuyma:verb` | A1 | `verb` | `transitive` |
 | `cv:pelterme:verb` | A1 | `verb` | `transitive` |
 | `cv:palartma:verb` | A1 | `verb` | `transitive` |
 | `cv:khavarma:verb` | A1 | `verb` | `transitive` |
@@ -639,5 +609,35 @@ Invalid patterns or transitivity conflicts: **0**
 | `hy:17oruwv:verb` | B2 | `verb` | `transitive` |
 | `hy:sapeh1:verb` | B2 | `verb` | `transitive` |
 | `hy:19tw2cx:verb` | B2 | `verb` | `transitive` |
-| … | | | 382 more |
+| `hy:14ein4j:verb` | B2 | `verb` | `transitive` |
+| `hy:1yu1un5:verb` | C1 | `verb` | `transitive` |
+| `hy:10se28c:verb` | C1 | `verb` | `transitive` |
+| `hy:14h56f6:verb` | C1 | `verb` | `prepositional` |
+| `hy:m6nyes:verb` | C1 | `verb` | `transitive` |
+| `hy:1h4gwrx:verb` | C1 | `verb` | `transitive` |
+| `hy:mcmwo0:verb` | C1 | `verb` | `transitive` |
+| `hy:achki-luysi-pes-pahel:idiom` | C1 | `idiom` | `transitive` |
+| `hy:glkhin-nstel:idiom` | C1 | `idiom` | `transitive` |
+| `hy:ouztal:verb` | C1 | `verb` | `transitive` |
+| `hy:iz8q5s:verb` | C1 | `verb` | `prepositional` |
+| `hy:chbjib:verb` | C1 | `verb` | `transitive` |
+| `hy:1b3j7xi:verb` | C1 | `verb` | `transitive` |
+| `hy:1bgh07t:verb` | C1 | `verb` | `transitive` |
+| `hy:1rnegv1:verb` | C1 | `verb` | `transitive` |
+| `hy:153aw5t:verb` | C1 | `verb` | `transitive` |
+| `hy:15jkzg1:verb` | C1 | `verb` | `transitive` |
+| `hy:1aggj0o:verb` | C1 | `verb` | `transitive` |
+| `hy:2lwges:verb` | C2 | `verb` | `transitive` |
+| `hy:10627c3:verb` | C2 | `verb` | `transitive` |
+| `hy:zva5mk:verb` | C2 | `verb` | `transitive` |
+| `hy:h1ssv5:verb` | C2 | `verb` | `transitive` |
+| `hy:lvjolf:verb` | C2 | `verb` | `transitive` |
+| `hy:9ih84w:verb` | C2 | `verb` | `transitive` |
+| `hy:pqscc:verb` | C2 | `verb` | `transitive` |
+| `hy:c5lgm:verb` | C2 | `verb` | `transitive` |
+| `hy:mpx1lo:verb` | C2 | `verb` | `transitive` |
+| `hy:f61shn:verb` | C2 | `verb` | `transitive` |
+| `hy:17fmnem:verb` | C2 | `verb` | `transitive` |
+| `hy:h73tgc:verb` | C2 | `verb` | `transitive` |
+| … | | | 352 more |
 
