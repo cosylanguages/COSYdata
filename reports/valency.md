@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **4107**
-Entries with a complement-taking transitivity but no `valency`: **784** (report-only)
+Entries with `valency`: **4137**
+Entries with a complement-taking transitivity but no `valency`: **754** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -23,7 +23,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `ka` | 0 |
 | `pt` | 276 |
 | `ru` | 368 |
-| `tt` | 0 |
+| `tt` | 30 |
 
 ## Coverage by form
 
@@ -32,13 +32,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 275 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 3779 |
+| `verb` | 3809 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 954 |
+| A1 | 984 |
 | A2 | 1197 |
 | B1 | 629 |
 | B2 | 430 |
@@ -49,8 +49,8 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 2581 |
-| `sb/sth` | 393 |
+| `sth` | 2607 |
+| `sb/sth` | 397 |
 | `sb` | 371 |
 | `that-clause` | 152 |
 | `to-infinitive` | 133 |
@@ -639,5 +639,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `ka:martva:verb` | A1 | `verb` | `transitive` |
 | `ka:chama:verb` | A1 | `verb` | `transitive` |
 | `ka:sma:verb` | A1 | `verb` | `transitive` |
-| … | | | 284 more |
+| … | | | 254 more |
 
