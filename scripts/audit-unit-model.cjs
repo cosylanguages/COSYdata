@@ -4,7 +4,7 @@
  *
  * Checks the P0 classification fields added to the vocabulary schema:
  * pos, unit_type, transitivity, valency, animacy, sense_group/sense_index,
- * number_type, literal_meaning and register.
+ * number_type and register.
  *
  * It does not fail `npm run validate`. The goal is to measure the backfill
  * before any field becomes required for existing entries.
@@ -34,12 +34,11 @@ const RULE_KEYS = [
   'senseLabelMissing',
   'senseGroupMissing',
   'numberTypeMissing',
-  'literalMeaningMissing',
   'registerMissing',
 ];
 
 // Only low-volume structural defects are gated. The high-volume backfill fields
-// (pos, unit_type, transitivity, animacy, number_type, literal_meaning, register)
+// (pos, unit_type, transitivity, animacy, number_type, register)
 // stay report-only until their migration is complete.
 const GATED_RULES = new Set([
   'posFormMismatch',
@@ -58,7 +57,6 @@ function findingKey(rule, item) {
 }
 
 const POS_REQUIRED_FORMS = new Set(['phrase', 'idiom', 'proverb', 'phrasal_verb', 'expression', 'interjection']);
-const IDIOM_FORMS = new Set(['idiom', 'proverb']);
 const REGISTER_FORMS = new Set(['idiom', 'proverb', 'interjection']);
 const CORE_LEVELS = new Set(['A1', 'A2', 'B1', 'B2']);
 
@@ -92,7 +90,6 @@ function newLanguageRow() {
     senseLabelMissing: 0,
     senseGroupMissing: 0,
     numberTypeMissing: 0,
-    literalMeaningMissing: 0,
     registerMissing: 0,
     interjections: 0,
     proverbs: 0,
@@ -111,7 +108,6 @@ function collect(entries) {
     senseLabelMissing: [],
     senseGroupMissing: [],
     numberTypeMissing: [],
-    literalMeaningMissing: [],
     registerMissing: [],
     formCounts: {},
     posCounts: {},
@@ -197,11 +193,6 @@ function collect(entries) {
       row.numberTypeMissing += 1;
     }
 
-    if (IDIOM_FORMS.has(entry.form) && !entry.literal_meaning) {
-      results.literalMeaningMissing.push(record);
-      row.literalMeaningMissing += 1;
-    }
-
     if ((REGISTER_FORMS.has(entry.form) || entry.unit_type === 'formula') && !entry.register) {
       results.registerMissing.push(record);
       row.registerMissing += 1;
@@ -265,7 +256,6 @@ function buildReport(entries, results) {
   lines.push(`| Entries with \`sense\` but no \`sense_label\` | ${results.senseLabelMissing.length} |`);
   lines.push(`| Polysemy groups missing \`sense_group\`/\`sense_index\` | ${results.senseGroupMissing.length} |`);
   lines.push(`| Numbers missing \`number_type\` | ${results.numberTypeMissing.length} |`);
-  lines.push(`| Idioms/proverbs missing \`literal_meaning\` | ${results.literalMeaningMissing.length} |`);
   lines.push(`| Idioms/proverbs/interjections/formulas missing \`register\` | ${results.registerMissing.length} |`);
   lines.push(`| Interjections | ${sum('interjections')} |`);
   lines.push(`| Proverbs | ${sum('proverbs')} |`);
@@ -273,11 +263,11 @@ function buildReport(entries, results) {
 
   lines.push('## By language');
   lines.push('');
-  lines.push(tableRow(['Language', 'Entries', 'Pos missing', 'Unit type missing', 'Transitivity missing', 'Animacy missing', 'Sense label missing', 'Sense groups missing', 'Number type missing', 'Literal missing', 'Register missing', 'Interjections', 'Proverbs']));
-  lines.push('| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |');
+  lines.push(tableRow(['Language', 'Entries', 'Pos missing', 'Unit type missing', 'Transitivity missing', 'Animacy missing', 'Sense label missing', 'Sense groups missing', 'Number type missing', 'Register missing', 'Interjections', 'Proverbs']));
+  lines.push('| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |');
   for (const language of languages) {
     const row = results.byLanguage[language];
-    lines.push(tableRow([language, row.entries, row.posMissing, row.unitTypeMissing, row.transitivityMissing, row.animacyMissing, row.senseLabelMissing, row.senseGroupMissing, row.numberTypeMissing, row.literalMeaningMissing, row.registerMissing, row.interjections, row.proverbs]));
+    lines.push(tableRow([language, row.entries, row.posMissing, row.unitTypeMissing, row.transitivityMissing, row.animacyMissing, row.senseLabelMissing, row.senseGroupMissing, row.numberTypeMissing, row.registerMissing, row.interjections, row.proverbs]));
   }
   lines.push('');
 
@@ -348,12 +338,7 @@ function buildReport(entries, results) {
   lines.push(sampleList(results.numberTypeMissing, 40, (r) => `- \`${r.id}\` (${r.level})`) || 'None.');
   lines.push('');
 
-  lines.push('### 10. `literal_meaning` missing on idioms/proverbs');
-  lines.push('');
-  lines.push(sampleList(results.literalMeaningMissing, 40, (r) => `- \`${r.id}\` (${r.level})`) || 'None.');
-  lines.push('');
-
-  lines.push('### 11. `register` missing on idioms/proverbs/interjections/formulas');
+  lines.push('### 10. `register` missing on idioms/proverbs/interjections/formulas');
   lines.push('');
   lines.push(sampleList(results.registerMissing, 40, (r) => `- \`${r.id}\` (${r.form}, ${r.level})`) || 'None.');
   lines.push('');
@@ -364,7 +349,7 @@ function buildReport(entries, results) {
   lines.push('2. Fill `transitivity` and `valency` for English verbs at A1-B2, then the other languages.');
   lines.push('3. Fill `animacy` for Russian nouns at A1-B2.');
   lines.push('4. Fill `sense_label` and `sense_group`/`sense_index` for the polysemy groups.');
-  lines.push('5. Fill `number_type` for numbers, then `literal_meaning` and `register` for idioms, proverbs and interjections.');
+  lines.push('5. Fill `number_type` for numbers, then `register` for idioms, proverbs and interjections.');
   lines.push('');
   lines.push('Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.');
   lines.push('');
@@ -403,7 +388,6 @@ function main() {
       senseLabelMissing: results.senseLabelMissing.length,
       senseGroupMissing: results.senseGroupMissing.length,
       numberTypeMissing: results.numberTypeMissing.length,
-      literalMeaningMissing: results.literalMeaningMissing.length,
       registerMissing: results.registerMissing.length,
     },
     formCounts: results.formCounts,
@@ -424,7 +408,6 @@ function main() {
       senseLabelMissing: results.senseLabelMissing.slice(0, 200),
       senseGroupMissing: results.senseGroupMissing.slice(0, 200),
       numberTypeMissing: results.numberTypeMissing.slice(0, 200),
-      literalMeaningMissing: results.literalMeaningMissing.slice(0, 200),
       registerMissing: results.registerMissing.slice(0, 200),
     },
   }, null, 2)}\n`, 'utf8');
@@ -447,7 +430,6 @@ function main() {
   console.log(`  sense_label missing: ${results.senseLabelMissing.length}`);
   console.log(`  sense_group missing: ${results.senseGroupMissing.length}`);
   console.log(`  number_type missing: ${results.numberTypeMissing.length}`);
-  console.log(`  literal_meaning missing: ${results.literalMeaningMissing.length}`);
   console.log(`  register missing: ${results.registerMissing.length}`);
   console.log(`  report: ${path.relative(rootDir, reportPath)}`);
 

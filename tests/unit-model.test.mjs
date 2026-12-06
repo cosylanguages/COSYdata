@@ -30,7 +30,6 @@ const completeEntry = {
   unit_type: 'idiom',
   transitivity: 'transitive',
   valency: ['sth'],
-  literal_meaning: 'to let the beans fall out of a container',
   register: 'neutral',
   sense: 'reveal',
   sense_label: 'reveal a secret',
@@ -101,13 +100,12 @@ test('flags a polysemy group without sense_group and sense_index', () => {
   assert.deepEqual(results.senseGroupMissing[0].ids, ['en:bank:noun', 'en:bank-river:noun']);
 });
 
-test('flags number without number_type and idiom without literal_meaning/register', () => {
+test('flags number without number_type and idiom without register', () => {
   const results = findingsFor([
     { ...base, id: 'en:one:number', word: 'one', form: 'number' },
     { ...base, id: 'en:spill-the-beans:idiom', word: 'spill the beans', form: 'idiom' },
   ]);
   assert.deepEqual(results.numberTypeMissing.map((r) => r.id), ['en:one:number']);
-  assert.deepEqual(results.literalMeaningMissing.map((r) => r.id), ['en:spill-the-beans:idiom']);
   assert.deepEqual(results.registerMissing.map((r) => r.id), ['en:spill-the-beans:idiom']);
 });
 
@@ -116,7 +114,6 @@ test('accepts a complete multiword entry', () => {
   assert.deepEqual(results.posMissing, []);
   assert.deepEqual(results.unitTypeMissing, []);
   assert.deepEqual(results.transitivityMissing, []);
-  assert.deepEqual(results.literalMeaningMissing, []);
   assert.deepEqual(results.registerMissing, []);
 });
 

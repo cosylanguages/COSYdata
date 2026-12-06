@@ -63,7 +63,7 @@ Each day carries a ready-to-show card, so a client needs one small request (abou
 
 | Slot | Pool | Cards carry |
 |---|---|---|
-| `idiom` | `vocabulary/<lang>/<level>/idioms.json` (or `idiom.json` where the plural file is empty) | word, definition, example, `literal_meaning`, emoji, plus `synonyms`/`antonyms`/`derivatives` where the dictionary stores them |
+| `idiom` | `vocabulary/<lang>/<level>/idioms.json` (or `idiom.json` where the plural file is empty) | word, definition, example, emoji, plus `synonyms`/`antonyms`/`derivatives` where the dictionary stores them |
 | `word` | nouns, adjectives and adverbs from every vocabulary file (verbs are kept for a verb-of-the-day slot) | word, pos, definition, example, article, gender, IPA (only real IPA), emoji, plus `synonyms`/`antonyms`/`derivatives` where the dictionary stores them |
 | `noun` | nouns from every vocabulary file; same quality rules as `word` | same card as `word`, with `pos: "noun"` |
 | `adjective` | adjectives from every vocabulary file; same quality rules as `word` | same card as `word`, with `pos: "adjective"` |
@@ -141,7 +141,6 @@ The legacy idiom files follow [`schemas/daily.schema.json`](../schemas/daily.sch
   {
     "id": "en:idiom:1",
     "idiom": "Piece of cake",
-    "literal_meaning": "A single slice of baked cake",
     "real_meaning": "Something that is very easy to accomplish",
     "example": "Don't worry about the grammar quiz; it will be a piece of cake!",
     "audio": null

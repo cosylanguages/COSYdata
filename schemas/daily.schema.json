@@ -69,7 +69,6 @@
       "required": [
         "id",
         "idiom",
-        "literal_meaning",
         "real_meaning",
         "example"
       ],
@@ -79,9 +78,6 @@
           "pattern": "^[a-z]{2}:idiom:[a-zA-Z0-9_-]+$"
         },
         "idiom": {
-          "type": "string"
-        },
-        "literal_meaning": {
           "type": "string"
         },
         "real_meaning": {

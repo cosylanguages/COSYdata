@@ -21,29 +21,28 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups missing `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
-| Idioms/proverbs missing `literal_meaning` | 3037 |
 | Idioms/proverbs/interjections/formulas missing `register` | 0 |
 | Interjections | 200 |
 | Proverbs | 69 |
 
 ## By language
 
-| Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Literal missing | Register missing | Interjections | Proverbs |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 681 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 6 | 0 |
-| br | 720 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 | 7 | 0 |
-| cv | 604 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 1912 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 42 | 0 | 17 | 0 |
-| el | 2605 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 25 | 0 | 22 | 10 |
-| en | 13863 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 420 | 0 | 23 | 29 |
-| es | 1663 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 48 | 0 | 16 | 0 |
-| fr | 4190 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 781 | 0 | 22 | 10 |
-| hy | 925 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 11 | 0 | 8 | 0 |
-| it | 3975 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 873 | 0 | 27 | 10 |
-| ka | 935 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 | 8 | 0 |
-| pt | 1619 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 42 | 0 | 15 | 0 |
-| ru | 3464 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 774 | 0 | 19 | 10 |
-| tt | 674 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 6 | 0 |
+| Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Interjections | Proverbs |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| ba | 681 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| br | 720 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
+| cv | 604 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| de | 1912 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
+| el | 2605 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
+| en | 13863 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 29 |
+| es | 1663 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
+| fr | 4190 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
+| hy | 925 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
+| it | 3975 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 27 | 10 |
+| ka | 935 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
+| pt | 1619 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
+| ru | 3464 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
+| tt | 674 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 
 ## Form counts
 
@@ -116,50 +115,7 @@ None.
 
 None.
 
-### 10. `literal_meaning` missing on idioms/proverbs
-
-- `ba:ber-qul-menen-toyon-baylanmay:idiom` (B1)
-- `ba:ike-quyan-artynan-qyuyu:idiom` (B2)
-- `ba:ber-qazyqqa-ike-at-baylanmay:idiom` (B2)
-- `br:ne-c-heller-ket-kana-ha-c-hwitellat-war-an-dro:idiom` (B2)
-- `br:gwell-eo-ur-c-had-tapet-evit-div-o-redek:idiom` (B2)
-- `br:gwelloc-h-eo-plega-evit-terri:idiom` (B2)
-- `br:gwell-eo-kenderc-hel-eget-difelc-hel:idiom` (B2)
-- `br:mont-da-gerc-hat-dour-gant-ur-bouteg:idiom` (C1)
-- `br:mont-da-glask-avalo-er-dervenn:idiom` (C1)
-- `br:pa-vez-brasa-ar-brezel-e-vez-tostoc-h-ar-peoc-h:idiom` (C1)
-- `de:daumen-dr-cken:idiom` (A2)
-- `de:besser-sp-t-als-nie:idiom` (A2)
-- `de:zwei-fliegen-mit-einer-klappe-schlagen:idiom` (B1)
-- `de:hals-und-beinbruch:idiom` (B1)
-- `de:ein-kinderspiel:idiom` (B1)
-- `de:die-nase-voll-haben:idiom` (B1)
-- `de:auf-den-keks-gehen:idiom` (B1)
-- `de:einen-kater-haben:idiom` (B1)
-- `de:wie-aus-eimern:idiom` (B1)
-- `de:tomaten-auf-den-augen-haben:idiom` (B2)
-- `de:sich-die-beine-vertreten:idiom` (B2)
-- `de:das-ist-nicht-mein-bier:idiom` (B2)
-- `de:auf-dem-holzweg-sein:idiom` (B2)
-- `de:in-den-sauren-apfel-bei-en:idiom` (B2)
-- `de:die-flinte-ins-korn-werfen:idiom` (B2)
-- `de:im-gleichen-boot-sitzen:idiom` (B2)
-- `de:den-nagel-auf-den-kopf-treffen:idiom` (B2)
-- `de:um-den-hei-en-brei-herumreden:idiom` (B2)
-- `de:den-faden-verlieren:idiom` (B2)
-- `de:jemandem-einen-b-ren-aufbinden:idiom` (B2)
-- `de:die-kirche-im-dorf-lassen:idiom` (B2)
-- `de:etwas-unter-den-tisch-kehren:idiom` (B2)
-- `de:jemandem-auf-den-schlips-treten:idiom` (B2)
-- `de:etwas-durch-die-blume-sagen:idiom` (B2)
-- `de:jemandem-einen-korb-geben:idiom` (B2)
-- `de:den-vogel-abschie-en:idiom` (B2)
-- `de:l-ins-feuer-gie-en:idiom` (B2)
-- `de:die-katze-aus-dem-sack-lassen:idiom` (B2)
-- `de:ein-dorn-im-auge:idiom` (B2)
-- `de:ins-gras-bei-en:idiom` (B2)
-
-### 11. `register` missing on idioms/proverbs/interjections/formulas
+### 10. `register` missing on idioms/proverbs/interjections/formulas
 
 None.
 
@@ -169,7 +125,7 @@ None.
 2. Fill `transitivity` and `valency` for English verbs at A1-B2, then the other languages.
 3. Fill `animacy` for Russian nouns at A1-B2.
 4. Fill `sense_label` and `sense_group`/`sense_index` for the polysemy groups.
-5. Fill `number_type` for numbers, then `literal_meaning` and `register` for idioms, proverbs and interjections.
+5. Fill `number_type` for numbers, then `register` for idioms, proverbs and interjections.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 

@@ -137,7 +137,6 @@ true second sense; merge paraphrases.
 - `transcription` is optional for idioms and proverbs. They are long units, mostly taught at
   B1 and above, and learners at those levels already read the headword. Existing IPA may stay;
   new idiom and proverb entries do not need it.
-- `literal_meaning` is required for idioms, proverbs, similes and metaphorical formulas.
 - `literal_terms` is optional. It lists vocabulary entry IDs for content words in the literal
   reading, so the learner can practise those words separately. Use it for the colour in
   `once in a blue moon`, the body parts in `cost an arm and a leg`, or the animal in
@@ -169,7 +168,6 @@ Example:
   "unit_type": "idiom",
   "transitivity": "transitive",
   "valency": ["sth"],
-  "literal_meaning": "to carry something in your mind",
   "register": "neutral"
 }
 ```
@@ -201,7 +199,7 @@ entries first, then backfill by priority:
 2. `transitivity` and `valency` for verbs.
 3. `animacy` for Russian nouns.
 4. `sense_label` and `sense_group`/`sense_index` for polysemy.
-5. `number_type`, then `literal_meaning` and `register` for idioms, proverbs and
+5. `number_type`, then `register` for idioms, proverbs and
    interjections.
 
 Do not make a field required for all entries until the backfill is complete.

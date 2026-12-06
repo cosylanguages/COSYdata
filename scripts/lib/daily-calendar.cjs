@@ -149,7 +149,6 @@ const SLOTS = {
     },
     card(e, level) {
       const c = { id: e.id, word: e.word, definition: first(e.definitions), example: first(e.examples) };
-      if (e.literal_meaning) c.literal_meaning = e.literal_meaning;
       if (e.emoji) c.emoji = e.emoji;
       if (e.audio) c.audio = e.audio;
       Object.assign(c, relatedCardFields(e, level));
