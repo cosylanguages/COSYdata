@@ -20,7 +20,7 @@ Missing valency is report-only.
 | Family | Examples | Meaning |
 | --- | --- | --- |
 | Direct object | `sth`, `sb`, `sb/sth` | The verb takes a thing, a person, or either. |
-| Two objects | `sb sth`, `sth to sb`, `sth for sb`, `sb for sth` | Recipient/beneficiary plus thing. |
+| Two objects | `sb sth`, `sb sb`, `sth to sb`, `sth for sb`, `sb for sth` | Recipient/beneficiary plus thing, or two person objects. |
 | Prepositional object | `to sb`, `with sb/sth`, `about sb/sth`, `about sth`, `on sb`, `on sb/sth`, `on sth`, `in sth`, `at sb/sth`, `for sb`, `for sb/sth`, `of sb/sth`, `of sth`, `from sb/sth`, `from sth`, `through sth`, `after sb`, `after sb/sth`, `over sth`, `without sth`, `against sth`, `between sth`, `as sth`, `into sth`, `into sb/sth`, `out of sth`, `like sb/sth`, `upon sb/sth`, `against sb/sth`, `onto sb/sth`, `around sb/sth`, `towards sb/sth` | The verb selects a preposition and an object. |
 | Clause | `that-clause`, `wh-clause`, `if-clause` | A finite clause complement. |
 | Non-finite | `to-infinitive`, `bare infinitive`, `gerund`, `to gerund` | An infinitival or gerund complement. |
@@ -40,7 +40,7 @@ short mapping for each language. The important mappings are:
 | Language | `sth` | `sb` | `to sb` | Notes |
 | --- | --- | --- | --- | --- |
 | en | thing object | person object | recipient | `bare infinitive` for modals; `as adj` for `come across as`. |
-| de | `etw` | `jdn` | `jdm` | Record accusative/dative in `governs_case`; no gerund. |
+| de | `etw` | `jdn` | `jdm` | Record accusative/dative in `governs_case`; no gerund. Dative-object verbs use `transitive` with `governs_case: "dative"`. Ditransitive verbs use `sb sth` with `governs_case: ["accusative", "dative"]`. |
 | es | `algo` | `alguien` | `a alguien` | Personal `a` does not change the `sb` label. |
 | fr | `qqch` | `qqn` | `à qqn` | Record `à`/`de` in the pattern label. |
 | it | `qc` | `qn` | `a qn` | Clitic doubling does not change the label. |
@@ -68,8 +68,9 @@ short mapping for each language. The important mappings are:
 5. English C1 and C2 lexical verbs and verb idioms. **Done:** 204 C1 lexical verbs and
    8 C1 verb idioms, plus 173 C2 lexical verbs and 5 C2 verb idioms, carry `valency`.
    The 15 lexical verbs without it are intransitive and have no selected complement.
-6. German, Spanish, French, Italian, Portuguese, Greek, Russian.
-7. Armenian, Georgian, Bashkir, Breton, Chuvash, Tatar.
+6. German. **Done for A1-B1:** 145 A1, 108 A2 and 24 B1 entries carry `valency` and `governs_case`. 32 transitivity values were corrected: 13 dative-object verbs became `transitive`; four A1 verbs with a recipient became `ditransitive`; two A1 verbs with a direct object plus a prepositional object became `complex_transitive`; and 13 A2 intransitive verbs with a selected preposition or dative object became `prepositional` or `transitive`.
+7. Spanish, French, Italian, Portuguese, Greek, Russian.
+8. Armenian, Georgian, Bashkir, Breton, Chuvash, Tatar.
 
 When a verb has more than one sense, keep the valency on the entry that owns the sense.
 If a second sense needs a different pattern, split the entry and give each sense its own

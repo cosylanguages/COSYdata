@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **1731**
-Entries with a complement-taking transitivity but no `valency`: **3081** (report-only)
+Entries with `valency`: **2008**
+Entries with a complement-taking transitivity but no `valency`: **2907** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -13,7 +13,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `ba` | 0 |
 | `br` | 0 |
 | `cv` | 0 |
-| `de` | 0 |
+| `de` | 277 |
 | `el` | 0 |
 | `en` | 1731 |
 | `es` | 0 |
@@ -29,18 +29,18 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 50 |
+| `idiom` | 51 |
 | `phrasal_verb` | 36 |
 | `phrase` | 16 |
-| `verb` | 1629 |
+| `verb` | 1905 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 223 |
-| A2 | 406 |
-| B1 | 430 |
+| A1 | 368 |
+| A2 | 514 |
+| B1 | 454 |
 | B2 | 278 |
 | C1 | 214 |
 | C2 | 180 |
@@ -49,40 +49,40 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 967 |
-| `sb/sth` | 175 |
-| `sb` | 157 |
-| `that-clause` | 84 |
+| `sth` | 1142 |
+| `sb/sth` | 199 |
+| `sb` | 186 |
+| `that-clause` | 91 |
+| `to-infinitive` | 54 |
+| `sb sth` | 47 |
 | `to sth` | 42 |
-| `to-infinitive` | 40 |
+| `on sth` | 33 |
+| `with sb` | 33 |
 | `gerund` | 32 |
-| `on sth` | 32 |
 | `sth to sb` | 29 |
+| `on sb/sth` | 28 |
 | `to a place` | 28 |
-| `with sb` | 28 |
-| `on sb/sth` | 27 |
-| `in sth` | 24 |
+| `adj` | 25 |
+| `in sth` | 25 |
 | `sb to do sth` | 24 |
 | `to sb` | 23 |
-| `sb sth` | 22 |
-| `to sb/sth` | 22 |
-| `adj` | 21 |
-| `with sth` | 20 |
-| `from sth` | 19 |
-| `into sth` | 16 |
-| `for sth` | 15 |
+| `to sb/sth` | 23 |
+| `with sth` | 21 |
+| `from sth` | 20 |
+| `for sth` | 17 |
+| `into sth` | 17 |
+| `about sb/sth` | 16 |
 | `with sb/sth` | 14 |
-| `about sb/sth` | 12 |
-| `for sb/sth` | 12 |
+| `about sth` | 13 |
+| `for sb/sth` | 13 |
 | `through sth` | 12 |
 | `bare infinitive` | 11 |
 | `in a place` | 11 |
 | `of sth` | 10 |
-| `about sth` | 9 |
 | `at sth` | 9 |
+| `wh-clause` | 8 |
 | `at sb` | 7 |
 | `at sb/sth` | 7 |
-| `wh-clause` | 7 |
 | `sb do sth` | 6 |
 | `sth into sth` | 6 |
 | `sth to sth` | 6 |
@@ -95,6 +95,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `sth from sb` | 4 |
 | `on sb` | 3 |
 | `over sth` | 3 |
+| `sb about sth` | 3 |
 | `sb for sth` | 3 |
 | `sb to sth` | 3 |
 | `sth on sth` | 3 |
@@ -121,10 +122,10 @@ Invalid patterns or transitivity conflicts: **0**
 | `in sb/sth` | 1 |
 | `into sb/sth` | 1 |
 | `onto sb/sth` | 1 |
-| `sb about sth` | 1 |
 | `sb from gerund` | 1 |
 | `sb of sth` | 1 |
 | `sb on sth` | 1 |
+| `sb sb` | 1 |
 | `sb to sb` | 1 |
 | `sb/sth as sth` | 1 |
 | `sth against sth` | 1 |
@@ -511,132 +512,132 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv:ilmesh:verb` | A1 | `verb` | `transitive` |
 | `cv:tiesh-pulmash:verb` | A1 | `verb` | `copular` |
 | `cv:ishetme:verb` | A1 | `verb` | `transitive` |
-| `de:holen:verb` | A1 | `verb` | `transitive` |
-| `de:legen:verb` | A1 | `verb` | `transitive` |
-| `de:werfen:verb` | A1 | `verb` | `transitive` |
-| `de:fangen:verb` | A1 | `verb` | `transitive` |
-| `de:reservieren:verb` | A1 | `verb` | `transitive` |
-| `de:buchstabieren:verb` | A1 | `verb` | `transitive` |
-| `de:kaufen:verb` | A1 | `verb` | `transitive` |
-| `de:geben:verb` | A1 | `verb` | `ditransitive` |
-| `de:nehmen:verb` | A1 | `verb` | `transitive` |
-| `de:bekommen:verb` | A1 | `verb` | `transitive` |
-| `de:stellen:verb` | A1 | `verb` | `transitive` |
-| `de:machen:verb` | A1 | `verb` | `transitive` |
-| `de:tun:verb` | A1 | `verb` | `transitive` |
-| `de:benutzen:verb` | A1 | `verb` | `transitive` |
-| `de:beenden:verb` | A1 | `verb` | `transitive` |
-| `de:versuchen:verb` | A1 | `verb` | `transitive` |
-| `de:zeigen:verb` | A1 | `verb` | `ditransitive` |
-| `de:finden:verb` | A1 | `verb` | `transitive` |
-| `de:behalten:verb` | A1 | `verb` | `transitive` |
-| `de:verlieren:verb` | A1 | `verb` | `transitive` |
-| `de:schneiden:verb` | A1 | `verb` | `transitive` |
-| `de:bringen:verb` | A1 | `verb` | `ditransitive` |
-| `de:sagen:verb` | A1 | `verb` | `ditransitive` |
-| `de:erzaehlen:verb` | A1 | `verb` | `ditransitive` |
-| `de:fragen:verb` | A1 | `verb` | `transitive` |
-| `de:anrufen:verb` | A1 | `verb` | `transitive` |
-| `de:schreiben:verb` | A1 | `verb` | `transitive` |
-| `de:lesen:verb` | A1 | `verb` | `transitive` |
-| `de:hoeren:verb` | A1 | `verb` | `transitive` |
-| `de:wiederholen:verb` | A1 | `verb` | `transitive` |
-| `de:verlassen:verb` | A1 | `verb` | `transitive` |
-| `de:reinigen:verb` | A1 | `verb` | `transitive` |
-| `de:tragen:verb` | A1 | `verb` | `transitive` |
-| `de:waschen:verb` | A1 | `verb` | `transitive` |
-| `de:ausgeben:verb` | A1 | `verb` | `transitive` |
-| `de:denken:verb` | A1 | `verb` | `prepositional` |
-| `de:wissen:verb` | A1 | `verb` | `transitive` |
-| `de:brauchen:verb` | A1 | `verb` | `transitive` |
-| `de:lieben:verb` | A1 | `verb` | `transitive` |
-| `de:hassen:verb` | A1 | `verb` | `transitive` |
-| `de:hoffen:verb` | A1 | `verb` | `prepositional` |
-| `de:vergessen:verb` | A1 | `verb` | `transitive` |
-| `de:verstehen:verb` | A1 | `verb` | `transitive` |
-| `de:geniessen:verb` | A1 | `verb` | `transitive` |
-| `de:sehen:verb` | A1 | `verb` | `transitive` |
-| `de:treffen:verb` | A1 | `verb` | `transitive` |
-| `de:hinzufuegen:verb` | A1 | `verb` | `transitive` |
-| `de:warten:verb` | A1 | `verb` | `prepositional` |
-| `de:senden:verb` | A1 | `verb` | `ditransitive` |
-| `de:bleiben:verb` | A1 | `verb` | `copular` |
-| `de:verkaufen:verb` | A1 | `verb` | `transitive` |
-| `de:druecken:verb` | A1 | `verb` | `transitive` |
-| `de:empfangen:verb` | A1 | `verb` | `transitive` |
-| `de:teilen:verb` | A1 | `verb` | `transitive` |
-| `de:lehren:verb` | A1 | `verb` | `transitive` |
-| `de:mieten:verb` | A1 | `verb` | `transitive` |
-| `de:kosten:verb` | A1 | `verb` | `transitive` |
-| `de:einladen:verb` | A1 | `verb` | `transitive` |
-| `de:pruefen:verb` | A1 | `verb` | `transitive` |
-| `de:praesentieren:verb` | A1 | `verb` | `transitive` |
-| `de:besuchen:verb` | A1 | `verb` | `transitive` |
-| `de:leiten:verb` | A1 | `verb` | `transitive` |
-| `de:berechnen:verb` | A1 | `verb` | `transitive` |
-| `de:schulden:verb` | A1 | `verb` | `ditransitive` |
-| `de:empfehlen:verb` | A1 | `verb` | `ditransitive` |
-| `de:buchen:verb` | A1 | `verb` | `transitive` |
-| `de:packen:verb` | A1 | `verb` | `transitive` |
-| `de:stornieren:verb` | A1 | `verb` | `transitive` |
-| `de:verpassen:verb` | A1 | `verb` | `transitive` |
-| `de:bestellen:verb` | A1 | `verb` | `transitive` |
-| `de:erklaeren:verb` | A1 | `verb` | `ditransitive` |
-| `de:vorstellen:verb` | A1 | `verb` | `ditransitive` |
-| `de:reparieren:verb` | A1 | `verb` | `transitive` |
-| `de:scheinen:verb` | A1 | `verb` | `copular` |
-| `de:bedeuten:verb` | A1 | `verb` | `transitive` |
-| `de:fortsetzen:verb` | A1 | `verb` | `transitive` |
-| `de:beinhalten:verb` | A1 | `verb` | `transitive` |
-| `de:waehlen:verb` | A1 | `verb` | `transitive` |
-| `de:organisieren:verb` | A1 | `verb` | `transitive` |
-| `de:moechte:verb` | A1 | `verb` | `transitive` |
-| `de:schicken:verb` | A1 | `verb` | `ditransitive` |
-| `de:anbeten:verb` | A1 | `verb` | `transitive` |
-| `de:sein:verb` | A1 | `verb` | `copular` |
-| `de:haben:verb` | A1 | `verb` | `transitive` |
-| `de:wollen:verb` | A1 | `verb` | `transitive` |
-| `de:moegen:verb` | A1 | `verb` | `transitive` |
-| `de:werden:verb` | A1 | `verb` | `copular` |
-| `de:verschwenden:verb` | A2 | `verb` | `transitive` |
-| `de:abholen:verb` | A2 | `verb` | `transitive` |
-| `de:abgeben:verb` | A2 | `verb` | `transitive` |
-| `de:anbieten:verb` | A2 | `verb` | `ditransitive` |
-| `de:mitbringen:verb` | A2 | `verb` | `ditransitive` |
-| `de:mitnehmen:verb` | A2 | `verb` | `transitive` |
-| `de:vorbereiten:verb` | A2 | `verb` | `transitive` |
-| `de:vorschlagen:verb` | A2 | `verb` | `ditransitive` |
-| `de:anziehen:verb` | A2 | `verb` | `transitive` |
-| `de:leihen:verb` | A2 | `verb` | `ditransitive` |
-| `de:verletzen:verb` | A2 | `verb` | `transitive` |
-| `de:verschieben:verb` | A2 | `verb` | `transitive` |
-| `de:wuenschen:verb` | A2 | `verb` | `ditransitive` |
-| `de:ansehen:verb` | A2 | `verb` | `transitive` |
-| `de:nachdenken:verb` | A2 | `verb` | `prepositional` |
-| `de:nennen:verb` | A2 | `verb` | `complex_transitive` |
-| `de:probieren:verb` | A2 | `verb` | `transitive` |
-| `de:putzen:verb` | A2 | `verb` | `transitive` |
-| `de:sammeln:verb` | A2 | `verb` | `transitive` |
-| `de:suchen:verb` | A2 | `verb` | `transitive` |
-| `de:uebernehmen:verb` | A2 | `verb` | `transitive` |
-| `de:verbieten:verb` | A2 | `verb` | `ditransitive` |
-| `de:einzahlen:verb` | A2 | `verb` | `transitive` |
-| `de:ueberweisen:verb` | A2 | `verb` | `ditransitive` |
-| `de:buegeln:verb` | A2 | `verb` | `transitive` |
-| `de:wischen:verb` | A2 | `verb` | `transitive` |
-| `de:spuelen:verb` | A2 | `verb` | `transitive` |
-| `de:schaelen:verb` | A2 | `verb` | `transitive` |
-| `de:anzuenden:verb` | A2 | `verb` | `transitive` |
-| `de:ausmachen:verb` | A2 | `verb` | `transitive` |
-| `de:aufhaengen:verb` | A2 | `verb` | `transitive` |
-| `de:fegen:verb` | A2 | `verb` | `transitive` |
-| `de:giessen:verb` | A2 | `verb` | `transitive` |
-| `de:renovieren:verb` | A2 | `verb` | `transitive` |
-| `de:untersuchen:verb` | A2 | `verb` | `transitive` |
-| `de:behandeln:verb` | A2 | `verb` | `transitive` |
-| `de:messen:verb` | A2 | `verb` | `transitive` |
-| `de:anprobieren:verb` | A2 | `verb` | `transitive` |
-| `de:notieren:verb` | A2 | `verb` | `transitive` |
-| `de:unterstreichen:verb` | A2 | `verb` | `transitive` |
-| … | | | 2581 more |
+| `de:anerkennen:verb` | B2 | `verb` | `transitive` |
+| `de:beeinflussen:verb` | B2 | `verb` | `transitive` |
+| `de:begruenden:verb` | B2 | `verb` | `transitive` |
+| `de:beitragen:verb` | B2 | `verb` | `prepositional` |
+| `de:beobachten:verb` | B2 | `verb` | `transitive` |
+| `de:beruecksichtigen:verb` | B2 | `verb` | `transitive` |
+| `de:beschaeftigen:verb` | B2 | `verb` | `transitive` |
+| `de:bewerten:verb` | B2 | `verb` | `transitive` |
+| `de:darstellen:verb` | B2 | `verb` | `transitive` |
+| `de:durchfuehren:verb` | B2 | `verb` | `transitive` |
+| `de:einschaetzen:verb` | B2 | `verb` | `transitive` |
+| `de:foerdern:verb` | B2 | `verb` | `transitive` |
+| `de:gewaehrleisten:verb` | B2 | `verb` | `transitive` |
+| `de:interpretieren:verb` | B2 | `verb` | `transitive` |
+| `de:kritisieren:verb` | B2 | `verb` | `transitive` |
+| `de:ermoeglichen:verb` | B2 | `verb` | `ditransitive` |
+| `de:nachweisen:verb` | B2 | `verb` | `transitive` |
+| `de:produzieren:verb` | B2 | `verb` | `transitive` |
+| `de:reduzieren:verb` | B2 | `verb` | `transitive` |
+| `de:umsetzen:verb` | B2 | `verb` | `transitive` |
+| `de:verursachen:verb` | B2 | `verb` | `transitive` |
+| `de:auf-dem-holzweg-sein:idiom` | B2 | `idiom` | `copular` |
+| `de:jemandem-einen-b-ren-aufbinden:idiom` | B2 | `idiom` | `ditransitive` |
+| `de:etwas-unter-den-tisch-kehren:idiom` | B2 | `idiom` | `transitive` |
+| `de:jemandem-auf-den-schlips-treten:idiom` | B2 | `idiom` | `transitive` |
+| `de:etwas-durch-die-blume-sagen:idiom` | B2 | `idiom` | `transitive` |
+| `de:jemandem-einen-korb-geben:idiom` | B2 | `idiom` | `ditransitive` |
+| `de:etwas-auf-die-lange-bank-schieben:idiom` | B2 | `idiom` | `transitive` |
+| `de:eroertern:verb` | C1 | `verb` | `transitive` |
+| `de:darlegen:verb` | C1 | `verb` | `transitive` |
+| `de:aufzeigen:verb` | C1 | `verb` | `transitive` |
+| `de:anfuehren:verb` | C1 | `verb` | `transitive` |
+| `de:erlaeutern:verb` | C1 | `verb` | `transitive` |
+| `de:verdeutlichen:verb` | C1 | `verb` | `transitive` |
+| `de:hervorheben:verb` | C1 | `verb` | `transitive` |
+| `de:betonen:verb` | C1 | `verb` | `transitive` |
+| `de:widerlegen:verb` | C1 | `verb` | `transitive` |
+| `de:belegen:verb` | C1 | `verb` | `transitive` |
+| `de:bewaeltigen:verb` | C1 | `verb` | `transitive` |
+| `de:erzielen:verb` | C1 | `verb` | `transitive` |
+| `de:optimieren:verb` | C1 | `verb` | `transitive` |
+| `de:koordinieren:verb` | C1 | `verb` | `transitive` |
+| `de:delegieren:verb` | C1 | `verb` | `transitive` |
+| `de:implementieren:verb` | C1 | `verb` | `transitive` |
+| `de:realisieren:verb` | C1 | `verb` | `transitive` |
+| `de:konzipieren:verb` | C1 | `verb` | `transitive` |
+| `de:strukturieren:verb` | C1 | `verb` | `transitive` |
+| `de:priorisieren:verb` | C1 | `verb` | `transitive` |
+| `de:differenzieren:verb` | C1 | `verb` | `transitive` |
+| `de:ableiten:verb` | C1 | `verb` | `transitive` |
+| `de:abwaegen:verb` | C1 | `verb` | `transitive` |
+| `de:hinterfragen:verb` | C1 | `verb` | `transitive` |
+| `de:jemandem-einen-strich-durch-die-rechnung-machen:idiom` | C1 | `idiom` | `transitive` |
+| `de:jemandem-die-leviten-lesen:idiom` | C1 | `idiom` | `transitive` |
+| `de:aus-dem-h-uschen-sein:idiom` | C1 | `idiom` | `copular` |
+| `de:reifizieren:verb` | C2 | `verb` | `transitive` |
+| `de:sublimieren:verb` | C2 | `verb` | `transitive` |
+| `de:basieren-auf:verb` | C2 | `verb` | `prepositional` |
+| `de:instanziieren:verb` | C2 | `verb` | `transitive` |
+| `de:negieren:verb` | C2 | `verb` | `transitive` |
+| `de:transzendieren:verb` | C2 | `verb` | `transitive` |
+| `de:elidieren:verb` | C2 | `verb` | `transitive` |
+| `de:verschleiern:verb` | C2 | `verb` | `transitive` |
+| `de:sich-berufen-auf:verb` | C2 | `verb` | `prepositional` |
+| `de:in-den-vordergrund-stellen:verb` | C2 | `verb` | `transitive` |
+| `de:rekuperieren:verb` | C2 | `verb` | `transitive` |
+| `de:destabilisieren:verb` | C2 | `verb` | `transitive` |
+| `de:kommodifizieren:verb` | C2 | `verb` | `transitive` |
+| `de:instrumentalisieren:verb` | C2 | `verb` | `transitive` |
+| `de:valorisieren:verb` | C2 | `verb` | `transitive` |
+| `de:fetischisieren:verb` | C2 | `verb` | `transitive` |
+| `de:hegemonisieren:verb` | C2 | `verb` | `transitive` |
+| `de:entfremden:verb` | C2 | `verb` | `transitive` |
+| `de:demarkieren:verb` | C2 | `verb` | `transitive` |
+| `de:eingrenzen:verb` | C2 | `verb` | `transitive` |
+| `de:beeintrchtigen:verb` | C2 | `verb` | `transitive` |
+| `de:bestreiten:verb` | C2 | `verb` | `transitive` |
+| `de:aufheben:verb` | C2 | `verb` | `transitive` |
+| `de:dekonstruieren:verb` | C2 | `verb` | `transitive` |
+| `de:problematisieren:verb` | C2 | `verb` | `transitive` |
+| `de:analysieren:verb` | C2 | `verb` | `transitive` |
+| `de:ausschlieen:verb` | C2 | `verb` | `transitive` |
+| `de:dialektisieren:verb` | C2 | `verb` | `transitive` |
+| `de:verstoen-gegen:verb` | C2 | `verb` | `prepositional` |
+| `de:subsumieren:verb` | C2 | `verb` | `transitive` |
+| `de:akzentuieren:verb` | C2 | `verb` | `transitive` |
+| `de:einwilligen:verb` | C2 | `verb` | `prepositional` |
+| `de:lindern:verb` | C2 | `verb` | `transitive` |
+| `de:besttigen:verb` | C2 | `verb` | `transitive` |
+| `de:zusammenfassen:verb` | C2 | `verb` | `transitive` |
+| `de:hervorrufen:verb` | C2 | `verb` | `transitive` |
+| `de:verschlimmern:verb` | C2 | `verb` | `transitive` |
+| `de:exemplifizieren:verb` | C2 | `verb` | `transitive` |
+| `de:behindern:verb` | C2 | `verb` | `transitive` |
+| `de:mildern:verb` | C2 | `verb` | `transitive` |
+| `de:verpflichten:verb` | C2 | `verb` | `transitive` |
+| `de:vereinbaren:verb` | C2 | `verb` | `transitive` |
+| `de:untermauern:verb` | C2 | `verb` | `transitive` |
+| `de:rechtfertigen:verb` | C2 | `verb` | `transitive` |
+| `de:abhngen-von:verb` | C2 | `verb` | `prepositional` |
+| `de:ringen-mit:verb` | C2 | `verb` | `prepositional` |
+| `de:beschnigen:verb` | C2 | `verb` | `transitive` |
+| `de:kaschieren:verb` | C2 | `verb` | `transitive` |
+| `de:ersetzen:verb` | C2 | `verb` | `transitive` |
+| `el:apagorevo:verb` | A1 | `verb` | `ditransitive` |
+| `el:kratao:verb` | A1 | `verb` | `transitive` |
+| `el:parakoloytho:verb` | A1 | `verb` | `transitive` |
+| `el:kano:verb` | A1 | `verb` | `transitive` |
+| `el:thelo:verb` | A1 | `verb` | `transitive` |
+| `el:xero:verb` | A1 | `verb` | `transitive` |
+| `el:vlepo:verb` | A1 | `verb` | `transitive` |
+| `el:leo:verb` | A1 | `verb` | `ditransitive` |
+| `el:akoyo:verb` | A1 | `verb` | `transitive` |
+| `el:koitazo:verb` | A1 | `verb` | `transitive` |
+| `el:katalavaino:verb` | A1 | `verb` | `transitive` |
+| `el:agapao:verb` | A1 | `verb` | `transitive` |
+| `el:chreiazomai:verb` | A1 | `verb` | `transitive` |
+| `el:agorazo:verb` | A1 | `verb` | `transitive` |
+| `el:poulao:verb` | A1 | `verb` | `transitive` |
+| `el:plyrono:verb` | A1 | `verb` | `transitive` |
+| `el:dino:verb` | A1 | `verb` | `ditransitive` |
+| `el:pairno:verb` | A1 | `verb` | `transitive` |
+| `el:perimeno:verb` | A1 | `verb` | `transitive` |
+| `el:psachno:verb` | A1 | `verb` | `transitive` |
+| `el:vrisko:verb` | A1 | `verb` | `transitive` |
+| `el:rotao:verb` | A1 | `verb` | `ditransitive` |
+| `el:voithao:verb` | A1 | `verb` | `transitive` |
+| … | | | 2407 more |
 

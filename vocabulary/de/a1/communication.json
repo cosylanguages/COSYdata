@@ -393,7 +393,11 @@
     "updated": "2026-12-05",
     "concept": "en:listen:verb",
     "separable_prefix": "zu",
-    "transitivity": "intransitive"
+    "transitivity": "transitive",
+    "valency": [
+      "sb"
+    ],
+    "governs_case": "dative"
   },
   {
     "id": "de:widersprechen:verb",
@@ -417,7 +421,11 @@
     "sub_theme": "social_expressions",
     "updated": "2026-12-05",
     "concept": "en:disagree:verb",
-    "transitivity": "intransitive"
+    "transitivity": "transitive",
+    "valency": [
+      "sb"
+    ],
+    "governs_case": "dative"
   },
   {
     "id": "de:schicken:verb",
@@ -441,7 +449,14 @@
     "sub_theme": "social_expressions",
     "updated": "2026-12-05",
     "concept": "en:send:verb",
-    "transitivity": "ditransitive"
+    "transitivity": "ditransitive",
+    "valency": [
+      "sb sth"
+    ],
+    "governs_case": [
+      "accusative",
+      "dative"
+    ]
   },
   {
     "id": "de:vielen-dank:phrase",

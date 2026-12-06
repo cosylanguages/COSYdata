@@ -26,6 +26,7 @@ const DIRECT_OBJECT = new Set([
   'sb',
   'sb/sth',
   'sb sth',
+  'sb sb',
   'sth to sb',
   'sth for sb',
   'sb for sth',
@@ -100,7 +101,7 @@ const PREPOSITIONAL = new Set([
   'sth onto sb',
 ]);
 
-const DITRANSITIVE = new Set(['sb sth', 'sth to sb', 'sth for sb', 'sb for sth']);
+const DITRANSITIVE = new Set(['sb sth', 'sb sb', 'sth to sb', 'sth for sb', 'sb for sth']);
 const COPULAR = new Set(['adj', 'as adj', 'sb', 'sth', 'sb/sth', 'to-infinitive', 'that-clause']);
 const COMPLEX_TRANSITIVE = new Set([
   'sb adj',
