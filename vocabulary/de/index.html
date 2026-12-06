@@ -26,9 +26,11 @@
   <link rel="stylesheet" href="../../shared/vendor/tokens.css" />
   <link rel="stylesheet" href="../../shared/dictionary-ui.css" />
   <link rel="stylesheet" href="../../shared/vendor/css/ecosystem-strip.css?v=20261202-3">
+  <link rel="stylesheet" href="../../shared/handmade.css" />
 </head>
 <body>
-  <button type="button" class="cosy-theme-fab" data-cosy-theme-toggle aria-label="Switch theme">🌙</button>
+  <button type="button" class="cosy-theme-fab" data-cosy-theme-toggle data-keep-label aria-label="Switch theme">Theme</button>
+  <a class="cosy-dict-home-link" href="../../index.html">← The catalogue</a>
   <div id="dictionary-app" data-dictionary-lang="de" data-base-url="../../">
     <h1 class="cosy-dict-title">Deutsches Wörterbuch — COSYdata</h1>
   </div>
@@ -41,5 +43,6 @@
     initDictionaryUI('#dictionary-app', { lang: 'de', baseUrl: '../../' });
   </script>
   <script src="../../shared/vendor/js/ecosystem-strip.js?v=20261202-3" defer></script>
+  <script src="../../shared/handmade.js" defer></script>
 </body>
 </html>

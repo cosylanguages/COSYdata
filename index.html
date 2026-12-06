@@ -29,26 +29,27 @@
   <link rel="stylesheet" href="./shared/vendor/css/daily-directory.css?v=20261202-3" />
   <link rel="stylesheet" href="./shared/home.css" />
   <link rel="stylesheet" href="./shared/vendor/css/ecosystem-strip.css?v=20261202-3">
+  <link rel="stylesheet" href="./shared/handmade.css" />
 </head>
 <body>
   <div data-ecosystem-strip data-self="data"></div>
 
   <div class="dh-topbar">
     <a class="dh-brand" href="./index.html" aria-label="COSYdata home">
-      <span class="dh-brand-mark" aria-hidden="true">📚</span>
+      <span class="dh-brand-mark" aria-hidden="true">C</span>
       <span>COSYdata</span>
     </a>
     <div style="display:flex;align-items:center;gap:8px;margin-left:auto;min-width:0;">
       <nav class="cosy-global-links" data-ecosystem-links aria-label="COSYlanguages ecosystem"></nav>
       <div class="cosy-global-tools" data-ecosystem-tools></div>
-      <button type="button" class="dh-theme-btn" data-cosy-theme-toggle aria-label="Switch theme">🌙</button>
+      <button type="button" class="dh-theme-btn" data-cosy-theme-toggle data-keep-label aria-label="Switch theme">Theme</button>
     </div>
   </div>
 
   <header class="dh-hero" id="top">
     <div class="dh-hero-inner">
       <div class="dh-hero-copy">
-        <p class="dh-eyebrow">📚 Vocabulary &amp; data</p>
+        <p class="dh-eyebrow">COSYdata · Vol. I</p>
         <h1 class="dh-title">The dictionary behind <em>COSY.</em></h1>
         <p class="dh-sub">
           Oxford/Cambridge-style dictionaries and machine-readable vocabulary, phrases and curriculum data, shared by
@@ -59,15 +60,15 @@
         </p>
         <div class="dh-actions">
           <a href="#dictionaries" class="dh-btn dh-btn-primary">Browse the dictionaries</a>
-          <a href="./top10-verbs.html" class="dh-btn dh-btn-secondary">✨ Core Verbs tool</a>
+          <a href="./top10-verbs.html" class="dh-btn dh-btn-secondary">Core Verbs ledger</a>
         </div>
         <nav class="dh-chips" aria-label="Open a dictionary">
-          <a class="dh-chip" href="./vocabulary/en/index.html">🇬🇧 English</a>
-          <a class="dh-chip" href="./vocabulary/fr/index.html">🇫🇷 French</a>
-          <a class="dh-chip" href="./vocabulary/it/index.html">🇮🇹 Italian</a>
-          <a class="dh-chip" href="./vocabulary/ru/index.html">🇷🇺 Russian</a>
-          <a class="dh-chip" href="./vocabulary/el/index.html">🇬🇷 Greek</a>
-          <a class="dh-chip dh-chip-more" href="#dictionaries">+ 9 more</a>
+          <a class="dh-chip" href="./vocabulary/en/index.html"><span class="dh-chip-code">EN</span>English</a>
+          <a class="dh-chip" href="./vocabulary/fr/index.html"><span class="dh-chip-code">FR</span>French</a>
+          <a class="dh-chip" href="./vocabulary/it/index.html"><span class="dh-chip-code">IT</span>Italian</a>
+          <a class="dh-chip" href="./vocabulary/ru/index.html"><span class="dh-chip-code">RU</span>Russian</a>
+          <a class="dh-chip" href="./vocabulary/el/index.html"><span class="dh-chip-code">EL</span>Greek</a>
+          <a class="dh-chip dh-chip-more" href="#dictionaries"><span class="dh-chip-code">+9</span>more</a>
         </nav>
       </div>
 
@@ -81,7 +82,8 @@
 
   <main class="hub-container">
 
-    <h2 class="hub-section-title" id="dictionaries">Available Language Dictionaries</h2>
+    <h2 class="hub-section-title" id="dictionaries">The catalogue</h2>
+    <p class="hub-section-sub">Fourteen dictionaries. Each compiled independently.</p>
     <div class="language-grid" id="language-grid">
       <!-- Dynamically generated language cards -->
     </div>
@@ -155,20 +157,20 @@
   </script>
   <script type="module">
     const languages = [
-      { code: 'en', name: 'English', flag: '🇬🇧' },
-      { code: 'fr', name: 'French', flag: '🇫🇷' },
-      { code: 'it', name: 'Italian', flag: '🇮🇹' },
-      { code: 'de', name: 'German', flag: '🇩🇪' },
-      { code: 'ru', name: 'Russian', flag: '🇷🇺' },
-      { code: 'el', name: 'Greek', flag: '🇬🇷' },
-      { code: 'es', name: 'Spanish', flag: '🇪🇸' },
-      { code: 'pt', name: 'Portuguese', flag: '🇵🇹' },
-      { code: 'br', name: 'Breton', flag: '🏴' },
-      { code: 'cv', name: 'Chuvash', flag: '🌐' },
-      { code: 'hy', name: 'Armenian', flag: '🇦🇲' },
-      { code: 'ka', name: 'Georgian', flag: '🇬🇪' },
-      { code: 'ba', name: 'Bashkir', flag: '🌐' },
-      { code: 'tt', name: 'Tatar', flag: '🌐' }
+      { code: 'en', name: 'English' },
+      { code: 'fr', name: 'French' },
+      { code: 'it', name: 'Italian' },
+      { code: 'de', name: 'German' },
+      { code: 'ru', name: 'Russian' },
+      { code: 'el', name: 'Greek' },
+      { code: 'es', name: 'Spanish' },
+      { code: 'pt', name: 'Portuguese' },
+      { code: 'br', name: 'Breton' },
+      { code: 'cv', name: 'Chuvash' },
+      { code: 'hy', name: 'Armenian' },
+      { code: 'ka', name: 'Georgian' },
+      { code: 'ba', name: 'Bashkir' },
+      { code: 'tt', name: 'Tatar' }
     ];
 
     async function loadWordCounts() {
@@ -181,14 +183,14 @@
         card.href = `./vocabulary/${lang.code}/index.html`;
 
         card.innerHTML = `
-          <div>
+          <div class="lang-card-main">
             <div class="lang-card-header">
-              <span class="lang-name">${lang.flag} ${lang.name}</span>
+              <span class="lang-name">${lang.name}</span>
               <span class="lang-code">${lang.code}</span>
             </div>
             <div class="lang-count" id="count-${lang.code}">Loading word count...</div>
           </div>
-          <div class="lang-action">Browse Dictionary →</div>
+          <div class="lang-action">Open <span aria-hidden="true">→</span></div>
         `;
 
         grid.appendChild(card);
@@ -215,5 +217,6 @@
     loadWordCounts();
   </script>
   <script src="./shared/vendor/js/ecosystem-strip.js?v=20261202-3" defer></script>
+  <script src="./shared/handmade.js" defer></script>
 </body>
 </html>

@@ -375,11 +375,32 @@ function buildReport(entries, results) {
 
   lines.push('## Recommended order');
   lines.push('');
-  lines.push('1. Fill `pos` and `unit_type` for the 78 single-token `phrase` entries and the 15 single-token Italian `idiom` entries.');
-  lines.push('2. Fill `transitivity` and `valency` for English verbs at A1-B2, then the other languages.');
-  lines.push('3. Fill `animacy` for Russian nouns at A1-B2.');
-  lines.push('4. Fill `sense_label` and `sense_group`/`sense_index` for the polysemy groups.');
-  lines.push('5. Fill `number_type` for numbers, then `register` for idioms, proverbs and interjections.');
+  let step = 1;
+  const addStep = (text) => {
+    lines.push(`${step}. ${text}`);
+    step += 1;
+  };
+  if (results.singleWordPhrase.length || results.singleWordIdiom.length) {
+    addStep('Fill `pos` and `unit_type` for the single-token `phrase` and `idiom` entries listed above.');
+  }
+  if (results.transitivityMissing.length) {
+    addStep(`Fill \`transitivity\` for the ${results.transitivityMissing.length} verb(s) listed above.`);
+  }
+  if (results.animacyMissing.length) {
+    addStep(`Fill \`animacy\` for the ${results.animacyMissing.length} Russian noun(s) at A1-B2 listed above.`);
+  }
+  if (results.senseLabelMissing.length || results.senseGroupMissing.length) {
+    addStep('Fill `sense_label` and `sense_group`/`sense_index` for the polysemy groups listed above.');
+  }
+  if (results.numberTypeMissing.length) {
+    addStep(`Fill \`number_type\` for the ${results.numberTypeMissing.length} number(s) listed above.`);
+  }
+  if (results.registerMissing.length) {
+    addStep(`Fill \`register\` for the ${results.registerMissing.length} idiom(s), proverb(s), interjection(s) or formula(s) listed above.`);
+  }
+  if (step === 1) {
+    addStep('No gated unit-model gaps remain. Continue the report-only valency backfill with `npm run audit:valency`.');
+  }
   lines.push('');
   lines.push('Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.');
   lines.push('');

@@ -48,6 +48,13 @@ Products live in `products/<name>/` as three files plus a README; `test:products
 - After adding a new `emoji` value, run `npm run build:emoji`. `npm run check:emoji` (part of `validate`) fails when the map or the SVG hashes are stale.
 - Attribution and the license carve-out live in `THIRD_PARTY_NOTICES.md`, `LICENSE`, and the dictionary footer. Do not recolor, edit, or sprite-sheet the SVGs; that would create a CC BY-SA adaptation.
 
+## Frontend design
+- Public pages load `shared/handmade.css` **last**, after `tokens.css`, the component CSS and `shared/vendor/`. Keep it that way: it overrides the vendored rounded/card defaults without editing `shared/vendor/`.
+- The house style is a printed working lexicon: warm paper, ink rules, Fraunces display, Commissioner small caps, Literata reading text, one vermilion accent, square corners and hard offset shadows. Avoid pill buttons, floating rounded cards, gradient buttons and emoji-led headings.
+- `shared/handmade.js` removes the leading emoji from the vendored daily-strip, daily-directory and ecosystem-dock labels. If a vendor component changes its class names, update the selector list there rather than editing the vendored file.
+- Dictionary pages are generated from `templates/dictionary-page.html`; after changing the template run `npm run build:pages`. The page template links `shared/handmade.css` after the ecosystem strip so the local overrides win.
+- `test:dictionary` reads rendered `innerText`, so CSS `text-transform` is observable. Keep counts and controls that tests assert on (for example `.cosy-dict-tile-count` and `.cosy-dict-show-all-btn`) in sentence case.
+
 ## Ecosystem notifications
 `.github/workflows/notify-consumers.yml` sends `repository_dispatch` (`event_type: vocabulary_updated`) to the consumer repositories when `vocabulary/`, `functional-phrases/` or `curriculum/` change. It needs the `GH_PAT` secret: a token with access to all five consumers. See `docs/ecosystem-notifications.md`.
 

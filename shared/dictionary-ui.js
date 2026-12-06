@@ -12,6 +12,13 @@
 
 import { resolveVocab, hydrateVocabElements } from './vocab-resolver.js';
 
+// Section labels in the shared taxonomy carry a leading emoji. The hand-set
+// dictionary page uses typographic section marks instead, so strip only the
+// leading symbol and keep the translated words.
+function cleanLabel(value, fallback) {
+  return String(value || fallback).replace(/^[^\p{L}\p{N}]+/u, '');
+}
+
 
 const TAXONOMY_LOCALIZATIONS = {
   en: {
@@ -1526,7 +1533,7 @@ export async function initDictionaryUI(container, options = {}) {
 
   searchHeroSection.innerHTML = `
     <div class="cosy-dict-search-box">
-      <span class="cosy-dict-search-icon" aria-hidden="true">🔍</span>
+      <span class="cosy-dict-search-icon" aria-hidden="true"></span>
       <input type="text" class="cosy-dict-search-input" id="cosy-hero-search-input" placeholder="${i18n.searchPlaceholder || "Search words..."}" aria-label="Search words" role="combobox" aria-autocomplete="list" aria-controls="cosy-autocomplete-list" aria-expanded="false" autofocus autocomplete="off" />
       <button type="button" class="cosy-dict-search-clear-btn" aria-label="Clear search" style="display: none;">×</button>
       <div class="cosy-dict-autocomplete" id="cosy-autocomplete-list" style="display: none;" role="listbox" aria-label="Search suggestions"></div>
@@ -1846,7 +1853,7 @@ export async function initDictionaryUI(container, options = {}) {
       const levelSection = document.createElement('section');
       levelSection.className = 'cosy-dict-browse-section';
       levelSection.innerHTML = `
-        <h2 class="cosy-dict-section-title">${i18n.primaryCategoryTitle || "🎯 Primary Category: CEFR Proficiency Level"}</h2>
+        <h2 class="cosy-dict-section-title">${escapeHtml(cleanLabel(i18n.primaryCategoryTitle, "Primary Category: CEFR Proficiency Level"))}</h2>
         <p class="cosy-dict-section-subtitle" style="margin-bottom: 12px; color: var(--cosy-dict-text-muted); font-size: 14px;">${i18n.primaryCategorySubtitle || "Select a level:"}</p>
         <div class="cosy-dict-level-grid">
           ${levels
@@ -1887,7 +1894,7 @@ export async function initDictionaryUI(container, options = {}) {
       const catSection = document.createElement('section');
       catSection.className = 'cosy-dict-browse-section';
       catSection.innerHTML = `
-        <h2 class="cosy-dict-section-title">${i18n.secondaryCategoryTitle || "📚 Secondary Category: Lexical Themes & Sub-Themes"}</h2>
+        <h2 class="cosy-dict-section-title">${escapeHtml(cleanLabel(i18n.secondaryCategoryTitle, "Secondary Category: Lexical Themes & Sub-Themes"))}</h2>
         <p class="cosy-dict-section-subtitle" style="margin-bottom: 12px; color: var(--cosy-dict-text-muted); font-size: 14px;">${i18n.secondaryCategorySubtitle || "Explore vocabulary:"}</p>
         <div class="cosy-dict-tile-grid">
           ${visibleCategories
@@ -1937,7 +1944,7 @@ export async function initDictionaryUI(container, options = {}) {
       const letterSection = document.createElement('section');
       letterSection.className = 'cosy-dict-browse-section';
       letterSection.innerHTML = `
-        <h2 class="cosy-dict-section-title">${i18n.browseAlphabetTitle || "🔤 Browse by Alphabet"}</h2>
+        <h2 class="cosy-dict-section-title">${escapeHtml(cleanLabel(i18n.browseAlphabetTitle, "Browse by Alphabet"))}</h2>
         <div class="cosy-dict-letter-row">
           ${letters
             .map((ltr) => `<button type="button" class="cosy-dict-letter-btn" data-letter="${ltr}">${ltr}</button>`)
@@ -1977,7 +1984,7 @@ export async function initDictionaryUI(container, options = {}) {
             </div>
           </button>
           <button type="button" class="cosy-dict-user-card" id="cosy-recents-btn">
-            <span class="cosy-dict-user-icon">🕒</span>
+            <span class="cosy-dict-user-icon">↺</span>
             <div class="cosy-dict-user-info">
               <strong>Recently Viewed</strong>
               <span>${recents.length} word(s)</span>
@@ -2197,17 +2204,16 @@ export async function initDictionaryUI(container, options = {}) {
       const subThemesSet = subCategoryMap.get(activeState.value);
       if (subThemesSet && subThemesSet.size > 0) {
         const subNavSection = document.createElement('div');
-        subNavSection.className = 'cosy-dict-subnav-section';
-        subNavSection.style.cssText = 'margin: -10px 0 16px 0; padding: 12px 16px; background: var(--cosy-dict-card-bg, #fff); border: 1px solid var(--cosy-dict-border, #e0e0e0); border-radius: var(--cosy-dict-radius, 8px);';
+        subNavSection.className = 'cosy-dict-subnav';
 
-        let subNavHtml = `<div style="font-size: 13px; font-weight: 700; color: var(--cosy-dict-text-muted); margin-bottom: 8px;">Sub-Themes in ${escapeHtml(formatSlugLabel(activeState.value))}:</div>`;
-        subNavHtml += `<div class="cosy-dict-subnav-chips" style="display: flex; flex-wrap: wrap; gap: 8px;">`;
-        subNavHtml += `<button type="button" class="cosy-dict-chip ${!activeState.subValue ? 'is-active' : ''}" data-subnav="ALL" style="padding: 4px 10px; border-radius: 12px; font-size: 13px; cursor: pointer; border: 1px solid #ccc; background: ${!activeState.subValue ? 'var(--cosy-dict-accent, #416b49)' : '#fff'}; color: ${!activeState.subValue ? '#fff' : '#333'};">All Sub-Themes</button>`;
+        let subNavHtml = `<div class="cosy-dict-subnav-label">Sub-Themes in ${escapeHtml(formatSlugLabel(activeState.value))}:</div>`;
+        subNavHtml += `<div class="cosy-dict-subnav-chips">`;
+        subNavHtml += `<button type="button" class="cosy-dict-chip ${!activeState.subValue ? 'is-active' : ''}" data-subnav="ALL">All Sub-Themes</button>`;
 
         for (const st of Array.from(subThemesSet).sort()) {
           const stCount = entries.filter((e) => e.theme === activeState.value && e.sub_theme === st).length;
           const isActive = activeState.subValue === st;
-          subNavHtml += `<button type="button" class="cosy-dict-chip ${isActive ? 'is-active' : ''}" data-subnav="${st}" style="padding: 4px 10px; border-radius: 12px; font-size: 13px; cursor: pointer; border: 1px solid #ccc; background: ${isActive ? 'var(--cosy-dict-accent, #416b49)' : '#fff'}; color: ${isActive ? '#fff' : '#333'};">${escapeHtml(formatSlugLabelLocalized(st, lang))} (${stCount})</button>`;
+          subNavHtml += `<button type="button" class="cosy-dict-chip ${isActive ? 'is-active' : ''}" data-subnav="${st}">${escapeHtml(formatSlugLabelLocalized(st, lang))} (${stCount})</button>`;
         }
         subNavHtml += `</div>`;
         subNavSection.innerHTML = subNavHtml;
@@ -2227,17 +2233,16 @@ export async function initDictionaryUI(container, options = {}) {
       const themesSet = levelThemeMap.get(activeState.value);
       if (themesSet && themesSet.size > 0) {
         const subNavSection = document.createElement('div');
-        subNavSection.className = 'cosy-dict-subnav-section';
-        subNavSection.style.cssText = 'margin: -10px 0 16px 0; padding: 12px 16px; background: var(--cosy-dict-card-bg, #fff); border: 1px solid var(--cosy-dict-border, #e0e0e0); border-radius: var(--cosy-dict-radius, 8px);';
+        subNavSection.className = 'cosy-dict-subnav';
 
-        let subNavHtml = `<div style="font-size: 13px; font-weight: 700; color: var(--cosy-dict-text-muted); margin-bottom: 8px;">Themes in Level ${activeState.value}:</div>`;
-        subNavHtml += `<div class="cosy-dict-subnav-chips" style="display: flex; flex-wrap: wrap; gap: 8px;">`;
-        subNavHtml += `<button type="button" class="cosy-dict-chip ${!activeState.subValue ? 'is-active' : ''}" data-subnav-theme="ALL" style="padding: 4px 10px; border-radius: 12px; font-size: 13px; cursor: pointer; border: 1px solid #ccc; background: ${!activeState.subValue ? 'var(--cosy-dict-accent, #416b49)' : '#fff'}; color: ${!activeState.subValue ? '#fff' : '#333'};">All Themes</button>`;
+        let subNavHtml = `<div class="cosy-dict-subnav-label">Themes in Level ${activeState.value}:</div>`;
+        subNavHtml += `<div class="cosy-dict-subnav-chips">`;
+        subNavHtml += `<button type="button" class="cosy-dict-chip ${!activeState.subValue ? 'is-active' : ''}" data-subnav-theme="ALL">All Themes</button>`;
 
         for (const th of Array.from(themesSet).sort()) {
           const thCount = entries.filter((e) => e.level === activeState.value && e.theme === th).length;
           const isActive = activeState.subValue === th;
-          subNavHtml += `<button type="button" class="cosy-dict-chip ${isActive ? 'is-active' : ''}" data-subnav-theme="${th}" style="padding: 4px 10px; border-radius: 12px; font-size: 13px; cursor: pointer; border: 1px solid #ccc; background: ${isActive ? 'var(--cosy-dict-accent, #416b49)' : '#fff'}; color: ${isActive ? '#fff' : '#333'};">${escapeHtml(formatSlugLabelLocalized(th, lang))} (${thCount})</button>`;
+          subNavHtml += `<button type="button" class="cosy-dict-chip ${isActive ? 'is-active' : ''}" data-subnav-theme="${th}">${escapeHtml(formatSlugLabelLocalized(th, lang))} (${thCount})</button>`;
         }
         subNavHtml += `</div>`;
         subNavSection.innerHTML = subNavHtml;
@@ -2314,7 +2319,7 @@ export async function initDictionaryUI(container, options = {}) {
       const exportBtn = document.createElement('button');
       exportBtn.type = 'button';
       exportBtn.className = 'cosy-dict-export-btn';
-      exportBtn.innerHTML = '📥 Export My List (CSV)';
+      exportBtn.innerHTML = 'Export my list (CSV)';
       exportBtn.addEventListener('click', () => {
         const favEntries = Array.from(favorites).map((id) => entryMap.get(id)).filter(Boolean);
         if (favEntries.length === 0) return;
@@ -2576,9 +2581,9 @@ export async function initDictionaryUI(container, options = {}) {
             html += `<span class="cosy-dict-ipa">${escapeHtml(ipaText)}</span>`;
           }
           if (fullEntry.audio) {
-            html += `<button type="button" class="cosy-dict-audio-btn" data-audio-url="${escapeHtml(fullEntry.audio)}">🔊 Play Audio</button>`;
+            html += `<button type="button" class="cosy-dict-audio-btn" data-audio-url="${escapeHtml(fullEntry.audio)}">Play audio</button>`;
           } else if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-            html += `<button type="button" class="cosy-dict-audio-btn" data-speech-text="${escapeHtml(displayWord(fullEntry))}">🔊 Listen</button>`;
+            html += `<button type="button" class="cosy-dict-audio-btn" data-speech-text="${escapeHtml(displayWord(fullEntry))}">Listen</button>`;
           }
           html += `</div>`;
         }

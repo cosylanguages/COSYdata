@@ -8,21 +8,21 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 37820 |
-| Entries with `pos` | 11322 |
+| Entries scanned | 37957 |
+| Entries with `pos` | 11394 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 11219 |
+| Entries with `unit_type` | 11291 |
 | Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) missing `transitivity` | 0 |
+| Verbs (and verb idioms) missing `transitivity` | 14 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
 | Idioms/proverbs/interjections/formulas missing `register` | 0 |
-| Interjections | 201 |
+| Interjections | 202 |
 | Proverbs | 69 |
 
 ## By language
@@ -32,32 +32,32 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | ba | 681 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | br | 720 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | cv | 604 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 1912 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
-| el | 2605 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
-| en | 13851 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 29 |
-| es | 1663 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 4191 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
+| de | 1920 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
+| el | 2608 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
+| en | 13942 | 0 | 0 | 14 | 0 | 0 | 0 | 0 | 0 | 24 | 29 |
+| es | 1671 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
+| fr | 4199 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
 | hy | 925 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| it | 3976 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
+| it | 3984 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
 | ka | 935 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| pt | 1619 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| ru | 3464 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
+| pt | 1627 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
+| ru | 3467 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
 | tt | 674 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 17524 |
-| verb | 5938 |
-| adjective | 5151 |
+| noun | 17606 |
+| verb | 5952 |
+| adjective | 5177 |
 | idiom | 3406 |
 | phrase | 2285 |
 | number | 1588 |
-| adverb | 894 |
-| pronoun | 272 |
-| preposition | 240 |
-| interjection | 201 |
+| adverb | 903 |
+| pronoun | 274 |
+| preposition | 243 |
+| interjection | 202 |
 | conjunction | 115 |
 | proverb | 69 |
 | determiner | 68 |
@@ -97,7 +97,20 @@ None.
 
 ### 5. `transitivity` missing on verbs and verb idioms
 
-None.
+- `en:shoot:verb` (B1)
+- `en:dare:verb` (B1)
+- `en:swear:verb` (B1)
+- `en:punch:verb` (B2)
+- `en:gamble:verb` (B2)
+- `en:cast:verb` (B2)
+- `en:curb:verb` (B2)
+- `en:curl:verb` (B2)
+- `en:engage:verb` (B2)
+- `en:mount:verb` (B2)
+- `en:pose:verb` (B2)
+- `en:seal:verb` (B2)
+- `en:stroke:verb` (B2)
+- `en:trace:verb` (B2)
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
@@ -121,11 +134,7 @@ None.
 
 ## Recommended order
 
-1. Fill `pos` and `unit_type` for the 78 single-token `phrase` entries and the 15 single-token Italian `idiom` entries.
-2. Fill `transitivity` and `valency` for English verbs at A1-B2, then the other languages.
-3. Fill `animacy` for Russian nouns at A1-B2.
-4. Fill `sense_label` and `sense_group`/`sense_index` for the polysemy groups.
-5. Fill `number_type` for numbers, then `register` for idioms, proverbs and interjections.
+1. Fill `transitivity` for the 14 verb(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 

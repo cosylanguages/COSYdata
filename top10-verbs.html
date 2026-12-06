@@ -14,21 +14,22 @@
   <link rel="stylesheet" href="./shared/dictionary-ui.css" />
   <link rel="stylesheet" href="./shared/top10-verbs.css" />
   <link rel="stylesheet" href="./shared/vendor/css/ecosystem-strip.css?v=20261202-3">
+  <link rel="stylesheet" href="./shared/handmade.css" />
 </head>
 <body>
-  <button type="button" class="cosy-theme-fab" data-cosy-theme-toggle aria-label="Switch theme">🌙</button>
+  <button type="button" class="cosy-theme-fab" data-cosy-theme-toggle data-keep-label aria-label="Switch theme">Theme</button>
   <!-- Top Ecosystem Strip Nav -->
   <div data-ecosystem-strip data-self="data"></div>
 
   <header class="hero">
-    <span class="hero-badge">COSYmagazine Series</span>
+    <span class="hero-badge">COSYdata · Working Paper No. 03</span>
     <h1 class="hero-title">Core Verbs Conjugation Engine</h1>
     <p class="hero-subtitle">
       Present simple conjugation tables for 40 core verbs across 14 languages (Part 1, Part 2 &amp; Part 3).
     </p>
     <div class="hero-pills">
-      <a href="./index.html" class="pill-btn">← Back to COSYdata Hub</a>
-      <a href="https://cosylanguages.github.io/COSYlanguages/" target="_blank" class="pill-btn">COSYlanguages Main Site 🌐</a>
+      <a href="./index.html" class="pill-btn">← Back to the catalogue</a>
+      <a href="https://cosylanguages.github.io/COSYlanguages/" target="_blank" class="pill-btn">COSYlanguages</a>
     </div>
   </header>
 
@@ -45,20 +46,20 @@
       <div class="filter-group">
         <span class="filter-label">Target Language:</span>
         <select id="lang-select" onchange="renderVerbs()">
-          <option value="en">🇬🇧 English (en)</option>
-          <option value="fr" selected>🇫🇷 Français (fr)</option>
-          <option value="it">🇮🇹 Italiano (it)</option>
-          <option value="de">🇩🇪 Deutsch (de)</option>
-          <option value="ru">🇷🇺 Русский (ru)</option>
-          <option value="el">🇬🇷 Ελληνικά (el)</option>
-          <option value="es">🇪🇸 Español (es)</option>
-          <option value="pt">🇵🇹 Português (pt)</option>
-          <option value="hy">🇦🇲 Հայերեն (hy)</option>
-          <option value="ka">🇬🇪 ქართული (ka)</option>
-          <option value="ba">🌐 Башҡортса (ba)</option>
-          <option value="br">🏴 Brezhoneg (br)</option>
-          <option value="cv">🌐 Чӑвашла (cv)</option>
-          <option value="tt">🌐 Татарча (tt)</option>
+          <option value="en">English (en)</option>
+          <option value="fr" selected>Français (fr)</option>
+          <option value="it">Italiano (it)</option>
+          <option value="de">Deutsch (de)</option>
+          <option value="ru">Русский (ru)</option>
+          <option value="el">Ελληνικά (el)</option>
+          <option value="es">Español (es)</option>
+          <option value="pt">Português (pt)</option>
+          <option value="hy">Հայերեն (hy)</option>
+          <option value="ka">ქართული (ka)</option>
+          <option value="ba">Башҡортса (ba)</option>
+          <option value="br">Brezhoneg (br)</option>
+          <option value="cv">Чӑвашла (cv)</option>
+          <option value="tt">Татарча (tt)</option>
         </select>
 
         <input type="text" id="search-input" placeholder="Search verbs..." oninput="renderVerbs()" />
@@ -78,10 +79,6 @@
     let verbsData = [];
     let currentPart = 0;
 
-    const flags = {
-      en: '🇬🇧', fr: '🇫🇷', it: '🇮🇹', de: '🇩🇪', ru: '🇷🇺', el: '🇬🇷', es: '🇪🇸', pt: '🇵🇹',
-      hy: '🇦🇲', ka: '🇬🇪', ba: '🌐', br: '🏴', cv: '🌐', tt: '🌐'
-    };
 
     async function init() {
       try {
@@ -131,8 +128,6 @@
 
       grid.innerHTML = filtered.map(v => {
         const langInfo = v.languages[lang] || { infinitive: 'N/A', notes: 'No notes', conjugation: {} };
-        const flag = flags[lang] || '🌐';
-
         const conjRows = Object.entries(langInfo.conjugation || {}).map(([pronoun, form]) => `
           <tr>
             <td class="pronoun-col">${escapeHtml(pronoun)}</td>
@@ -147,7 +142,7 @@
                 <h3 class="verb-title"><span>${escapeHtml(v.emoji)}</span> ${escapeHtml(v.english_title)}</h3>
                 <span class="part-badge">Part ${escapeHtml(v.part)}</span>
               </div>
-              <div class="verb-infinitive">${escapeHtml(flag)} ${escapeHtml(langInfo.infinitive)}</div>
+              <div class="verb-infinitive">${escapeHtml(langInfo.infinitive)}</div>
               <div class="verb-notes">${escapeHtml(langInfo.notes || 'Standard present simple conjugation.')}</div>
             </div>
             <table class="conjugation-table">
@@ -169,5 +164,6 @@
     init();
   </script>
   <script src="./shared/vendor/js/ecosystem-strip.js?v=20261202-3" defer></script>
+  <script src="./shared/handmade.js" defer></script>
 </body>
 </html>
