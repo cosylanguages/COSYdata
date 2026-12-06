@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **3322**
-Entries with a complement-taking transitivity but no `valency`: **1594** (report-only)
+Entries with `valency`: **3400**
+Entries with a complement-taking transitivity but no `valency`: **1512** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -21,7 +21,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `hy` | 0 |
 | `it` | 355 |
 | `ka` | 0 |
-| `pt` | 198 |
+| `pt` | 276 |
 | `ru` | 0 |
 | `tt` | 0 |
 
@@ -32,7 +32,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 197 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 3072 |
+| `verb` | 3150 |
 
 ## Coverage by level
 
@@ -42,37 +42,37 @@ Invalid patterns or transitivity conflicts: **0**
 | A2 | 915 |
 | B1 | 607 |
 | B2 | 420 |
-| C1 | 290 |
-| C2 | 400 |
+| C1 | 316 |
+| C2 | 452 |
 
 ## Pattern frequency
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 2014 |
-| `sb/sth` | 344 |
-| `sb` | 302 |
-| `that-clause` | 148 |
+| `sth` | 2081 |
+| `sb/sth` | 348 |
+| `sb` | 303 |
+| `that-clause` | 149 |
 | `to-infinitive` | 120 |
 | `sth to sb` | 95 |
 | `sb sth` | 78 |
 | `adj` | 56 |
-| `to sth` | 49 |
+| `to sth` | 51 |
 | `in sth` | 48 |
 | `on sth` | 41 |
 | `with sb` | 34 |
 | `gerund` | 33 |
-| `on sb/sth` | 32 |
+| `on sb/sth` | 33 |
 | `to a place` | 28 |
-| `sb to do sth` | 24 |
+| `sb to do sth` | 25 |
 | `to sb/sth` | 24 |
 | `to sb` | 23 |
 | `with sth` | 22 |
 | `from sth` | 20 |
 | `for sth` | 18 |
 | `into sth` | 17 |
+| `with sb/sth` | 17 |
 | `about sb/sth` | 16 |
-| `with sb/sth` | 16 |
 | `about sth` | 14 |
 | `at sth` | 13 |
 | `for sb/sth` | 13 |
@@ -82,10 +82,10 @@ Invalid patterns or transitivity conflicts: **0**
 | `bare infinitive` | 11 |
 | `of sth` | 10 |
 | `at sb/sth` | 9 |
+| `sth with sth` | 8 |
+| `against sth` | 7 |
 | `at sb` | 7 |
 | `of sb/sth` | 7 |
-| `sth with sth` | 7 |
-| `against sth` | 6 |
 | `out of sth` | 6 |
 | `sb do sth` | 6 |
 | `sth into sth` | 6 |
@@ -639,5 +639,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:idryo:verb` | A2 | `verb` | `transitive` |
 | `el:anakalypto:verb` | A2 | `verb` | `transitive` |
 | `el:dieytheto:verb` | A2 | `verb` | `transitive` |
-| … | | | 1094 more |
+| … | | | 1012 more |
 
