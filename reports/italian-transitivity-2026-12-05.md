@@ -1,35 +1,51 @@
-# Italian A1 verb transitivity, 2026-12-05
+# Italian core verb transitivity, 2026-12-05
 
-Added `transitivity` to all **178** Italian A1 verbs.
+Added `transitivity` to all **434** Italian verbs at A1-B2.
+
+| Level | Entries |
+| --- | ---: |
+| A1 | 178 |
+| A2 | 167 |
+| B1 | 87 |
+| B2 | 2 |
+| **Total** | **434** |
+
+## Values
 
 | Value | Entries |
 | --- | ---: |
-| `transitive` | 74 |
-| `intransitive` | 63 |
-| `ambitransitive` | 30 |
-| `ditransitive` | 9 |
-| `copular` | 2 |
+| `transitive` | 209 |
+| `intransitive` | 143 |
+| `ambitransitive` | 49 |
+| `ditransitive` | 29 |
+| `copular` | 4 |
 
-The validator's `transitivity missing` count fell from 3,750 to **3,572**.
+The Italian batch removed 251 missing values in A2-B2. The validator total
+fell from 3,572 to **3,321**.
 
 ## Decisions
 
-- `essere` and `chiamarsi` are `copular`.
+- `essere`, `sembrare`, `diventare` and `chiamarsi` are `copular`.
 - Verbs with both direct-object and objectless uses are `ambitransitive`,
   for example `aprire`, `chiudere`, `mangiare`, `bere`, `cambiare`,
-  `passare`, `suonare`, `giocare`.
+  `passare`, `suonare`, `giocare`, `migliorare`, `aumentare`.
 - Verbs with direct and indirect objects are `ditransitive`, for example
   `dare`, `dire`, `chiedere`, `insegnare`, `mostrare`, `consigliare`,
-  `domandare`, `raccontare`, `mandare`.
+  `domandare`, `raccontare`, `mandare`, `offrire`, `spiegare`,
+  `presentare`, `inviare`, `prestare`.
 - Reflexive/pronominal verbs such as `svegliarsi`, `alzarsi`, `fermarsi`,
   `perdersi`, `orientarsi`, `pettinarsi`, `incontrarsi`, `sedersi`,
-  `sdraiarsi`, `spogliarsi`, `arrampicarsi` are `intransitive`.
+  `sdraiarsi`, `spogliarsi`, `arrampicarsi`, `annoiarsi`, `preoccuparsi`,
+  `lamentarsi`, `scusarsi`, `adattarsi`, `decidersi` are `intransitive`.
 - Fixed-object expressions such as `fare le valigie`, `fare il pendolare`,
-  `far male`, `aver bisogno`, `avere bisogno` are `intransitive`.
+  `far male`, `aver bisogno`, `avere bisogno`, `lavarsi i denti`,
+  `farsi la doccia`, `tirare lo scarico`, `passare l'aspirapolvere` are
+  `intransitive`.
 
 ## Remaining Italian units
 
-Italian A2-B2 verbs and all Italian verb idioms still need the field.
+Italian verb idioms still need `transitivity`. They are the next Italian
+batch.
 
 ## Verification
 
