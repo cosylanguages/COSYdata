@@ -16,7 +16,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) missing `transitivity` | 14 |
+| Verbs (and verb idioms) missing `transitivity` | 0 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
@@ -36,7 +36,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | cv | 604 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 1920 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | el | 2608 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
-| en | 13942 | 0 | 0 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 29 |
+| en | 13942 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 29 |
 | es | 1671 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
 | fr | 4199 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
 | hy | 925 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
@@ -99,20 +99,7 @@ None.
 
 ### 5. `transitivity` missing on verbs and verb idioms
 
-- `en:shoot:verb` (B1)
-- `en:dare:verb` (B1)
-- `en:swear:verb` (B1)
-- `en:punch:verb` (B2)
-- `en:gamble:verb` (B2)
-- `en:cast:verb` (B2)
-- `en:curb:verb` (B2)
-- `en:curl:verb` (B2)
-- `en:engage:verb` (B2)
-- `en:mount:verb` (B2)
-- `en:pose:verb` (B2)
-- `en:seal:verb` (B2)
-- `en:stroke:verb` (B2)
-- `en:trace:verb` (B2)
+None.
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
@@ -148,7 +135,7 @@ None.
 
 ## Recommended order
 
-1. Fill `transitivity` for the 14 verb(s) listed above.
+1. No gated unit-model gaps remain. Continue the report-only valency backfill with `npm run audit:valency`.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 

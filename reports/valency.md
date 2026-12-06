@@ -2,7 +2,7 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **3269**
+Entries with `valency`: **3283**
 Entries with a complement-taking transitivity but no `valency`: **1634** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
@@ -15,7 +15,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv` | 0 |
 | `de` | 381 |
 | `el` | 0 |
-| `en` | 1731 |
+| `en` | 1745 |
 | `es` | 295 |
 | `fr` | 347 |
 | `hy` | 0 |
@@ -32,7 +32,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 196 |
 | `phrasal_verb` | 36 |
 | `phrase` | 16 |
-| `verb` | 3021 |
+| `verb` | 3035 |
 
 ## Coverage by level
 
@@ -40,8 +40,8 @@ Invalid patterns or transitivity conflicts: **0**
 | --- | ---: |
 | A1 | 690 |
 | A2 | 915 |
-| B1 | 586 |
-| B2 | 388 |
+| B1 | 589 |
+| B2 | 399 |
 | C1 | 290 |
 | C2 | 400 |
 
@@ -49,17 +49,17 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 1977 |
-| `sb/sth` | 336 |
-| `sb` | 301 |
+| `sth` | 1984 |
+| `sb/sth` | 339 |
+| `sb` | 302 |
 | `that-clause` | 147 |
-| `to-infinitive` | 119 |
+| `to-infinitive` | 120 |
 | `sth to sb` | 93 |
 | `sb sth` | 78 |
 | `adj` | 56 |
 | `to sth` | 49 |
 | `in sth` | 48 |
-| `on sth` | 40 |
+| `on sth` | 41 |
 | `with sb` | 34 |
 | `gerund` | 33 |
 | `on sb/sth` | 32 |
@@ -69,7 +69,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `to sb` | 23 |
 | `with sth` | 22 |
 | `from sth` | 20 |
-| `for sth` | 17 |
+| `for sth` | 18 |
 | `into sth` | 17 |
 | `about sb/sth` | 16 |
 | `with sb/sth` | 16 |
@@ -81,8 +81,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `wh-clause` | 12 |
 | `bare infinitive` | 11 |
 | `of sth` | 10 |
+| `at sb/sth` | 9 |
 | `at sb` | 7 |
-| `at sb/sth` | 7 |
 | `of sb/sth` | 7 |
 | `against sth` | 6 |
 | `out of sth` | 6 |
@@ -107,6 +107,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `if-clause` | 2 |
 | `sb adj` | 2 |
 | `sb with sth` | 2 |
+| `sb/sth as sth` | 2 |
 | `sth for sb` | 2 |
 | `sth from sth` | 2 |
 | `sth in sth` | 2 |
@@ -127,7 +128,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `sb of sth` | 1 |
 | `sb on sth` | 1 |
 | `sb to sb` | 1 |
-| `sb/sth as sth` | 1 |
 | `sth against sth` | 1 |
 | `sth in sb` | 1 |
 | `sth towards sth` | 1 |
