@@ -79,7 +79,7 @@ For policies, sources, domain rules, allowed forms, counting rules, and parity t
 
 ## Latin and other loan phrases
 - Legal Latin and other established loan phrases are entries in the language that uses them, not in a separate `la` language. Put legal terms in `theme: law` (usually `sub_theme: legal-english` or `court_procedures`), use `form`/`pos` matching their function (noun, adjective, adverb), and `unit_type: compound` for multiword terms. Definitions stay in the entry language and must not contain the headword; examples must contain it.
-- Current Latin batches: English `c2/law.json` has 20 legal terms plus 5 maxims; French, Spanish, Italian, Portuguese and German `c2/law.json` each have 5 common phrases plus 3 maxims. The English terms use `legal-english` or `court_procedures`; the other five use `legal_system`. Pronunciation-only `status: needs_review` is used across these batches.
+- Current Latin batches: English `c2/law.json` has 20 legal terms plus 5 maxims; French, Spanish, Italian, Portuguese and German `c2/law.json` each have 5 common phrases plus 3 maxims; Greek and Russian `c2/law.json` each have 3 maxims. The English terms use `legal-english` or `court_procedures`; the others use `legal_system`. Pronunciation-only `status: needs_review` is used across these batches.
 
 ## Regional varieties
 - `shared/regional-forms.json` holds the teaching default and the selectable varieties for each language. The dictionary header persists the learner's choice in `localStorage`; search pins that variety's form to the top of the results.
