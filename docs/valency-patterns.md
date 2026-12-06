@@ -21,12 +21,12 @@ Missing valency is report-only.
 | --- | --- | --- |
 | Direct object | `sth`, `sb`, `sb/sth` | The verb takes a thing, a person, or either. |
 | Two objects | `sb sth`, `sth to sb`, `sth for sb`, `sb for sth` | Recipient/beneficiary plus thing. |
-| Prepositional object | `to sb`, `with sb/sth`, `about sb/sth`, `on sb/sth`, `in sth`, `at sb/sth`, `for sb/sth`, `of sb/sth`, `from sb/sth`, `as sth`, `into sth`, `out of sth`, `like sb/sth` | The verb selects a preposition and an object. |
+| Prepositional object | `to sb`, `with sb/sth`, `about sb/sth`, `on sb/sth`, `on sth`, `in sth`, `at sb/sth`, `for sb/sth`, `of sb/sth`, `from sb/sth`, `from sth`, `through sth`, `after sb/sth`, `as sth`, `into sth`, `out of sth`, `like sb/sth` | The verb selects a preposition and an object. |
 | Clause | `that-clause`, `wh-clause`, `if-clause` | A finite clause complement. |
 | Non-finite | `to-infinitive`, `bare infinitive`, `gerund`, `to gerund` | An infinitival or gerund complement. |
 | Predicative | `adj`, `as adj`, `sb adj` | An adjective complement, with or without an object. |
 | Place | `to a place`, `from a place`, `in a place`, `at a place`, `for a place` | A place complement where the preposition is part of the verb's meaning. |
-| Complex | `sth with sth`, `sth on sth`, `sth in sth`, `sth into sth`, `sth from sb`, `sb/sth from sth`, `sb/sth from gerund`, `sb to sth` | Two complements where the second is selected by the verb. |
+| Complex | `sth with sth`, `sth on sth`, `sth in sth`, `sth into sth`, `sth from sb`, `sb/sth from sth`, `sb/sth from gerund`, `sb to sth`, `sb on sth`, `sb to sb`, `sb/sth as sth`, `sb with sth` | Two complements where the second is selected by the verb. |
 
 Use the smallest set that describes the entry. Do not add a new pattern for a one-off
 sentence; add it to `shared/valency-patterns.json` only when it recurs or when a
@@ -56,8 +56,10 @@ short mapping for each language. The important mappings are:
 1. English A1 lexical verbs. **Done:** 223 of 243 A1 verbs carry `valency`; the 20
    without it are intransitive, impersonal or ambitransitive verbs with no selected
    complement.
-2. English A2, B1, B2, C1, C2 lexical verbs.
-3. English verb idioms and remaining phrasal verbs.
+2. English A2 lexical verbs and A2 verb idioms. **Done:** 379 lexical verbs and 9 verb
+   idioms carry `valency`; the 10 verbs without it are intransitive and have no selected
+   complement.
+3. English B1, B2, C1, C2 lexical verbs and verb idioms.
 4. German, Spanish, French, Italian, Portuguese, Greek, Russian.
 5. Armenian, Georgian, Bashkir, Breton, Chuvash, Tatar.
 
