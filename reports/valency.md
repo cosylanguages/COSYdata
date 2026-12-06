@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **2008**
-Entries with a complement-taking transitivity but no `valency`: **2907** (report-only)
+Entries with `valency`: **2112**
+Entries with a complement-taking transitivity but no `valency`: **2803** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -13,7 +13,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `ba` | 0 |
 | `br` | 0 |
 | `cv` | 0 |
-| `de` | 277 |
+| `de` | 381 |
 | `el` | 0 |
 | `en` | 1731 |
 | `es` | 0 |
@@ -29,10 +29,10 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 51 |
+| `idiom` | 61 |
 | `phrasal_verb` | 36 |
 | `phrase` | 16 |
-| `verb` | 1905 |
+| `verb` | 1999 |
 
 ## Coverage by level
 
@@ -41,29 +41,29 @@ Invalid patterns or transitivity conflicts: **0**
 | A1 | 368 |
 | A2 | 514 |
 | B1 | 454 |
-| B2 | 278 |
-| C1 | 214 |
-| C2 | 180 |
+| B2 | 306 |
+| C1 | 241 |
+| C2 | 229 |
 
 ## Pattern frequency
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 1142 |
-| `sb/sth` | 199 |
-| `sb` | 186 |
+| `sth` | 1221 |
+| `sb/sth` | 206 |
+| `sb` | 192 |
 | `that-clause` | 91 |
 | `to-infinitive` | 54 |
-| `sb sth` | 47 |
-| `to sth` | 42 |
-| `on sth` | 33 |
+| `sb sth` | 50 |
+| `to sth` | 43 |
+| `on sth` | 34 |
 | `with sb` | 33 |
 | `gerund` | 32 |
+| `on sb/sth` | 31 |
 | `sth to sb` | 29 |
-| `on sb/sth` | 28 |
 | `to a place` | 28 |
+| `in sth` | 26 |
 | `adj` | 25 |
-| `in sth` | 25 |
 | `sb to do sth` | 24 |
 | `to sb` | 23 |
 | `to sb/sth` | 23 |
@@ -72,7 +72,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `for sth` | 17 |
 | `into sth` | 17 |
 | `about sb/sth` | 16 |
-| `with sb/sth` | 14 |
+| `with sb/sth` | 15 |
 | `about sth` | 13 |
 | `for sb/sth` | 13 |
 | `through sth` | 12 |
@@ -83,16 +83,17 @@ Invalid patterns or transitivity conflicts: **0**
 | `wh-clause` | 8 |
 | `at sb` | 7 |
 | `at sb/sth` | 7 |
+| `out of sth` | 6 |
 | `sb do sth` | 6 |
 | `sth into sth` | 6 |
 | `sth to sth` | 6 |
 | `sth with sth` | 6 |
 | `like sb/sth` | 5 |
 | `of sb/sth` | 5 |
-| `out of sth` | 5 |
 | `at a place` | 4 |
 | `from a place` | 4 |
 | `sth from sb` | 4 |
+| `against sth` | 3 |
 | `on sb` | 3 |
 | `over sth` | 3 |
 | `sb about sth` | 3 |
@@ -100,7 +101,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `sb to sth` | 3 |
 | `sth on sth` | 3 |
 | `against sb/sth` | 2 |
-| `against sth` | 2 |
 | `from sb/sth` | 2 |
 | `sb adj` | 2 |
 | `sb with sth` | 2 |
@@ -512,110 +512,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv:ilmesh:verb` | A1 | `verb` | `transitive` |
 | `cv:tiesh-pulmash:verb` | A1 | `verb` | `copular` |
 | `cv:ishetme:verb` | A1 | `verb` | `transitive` |
-| `de:anerkennen:verb` | B2 | `verb` | `transitive` |
-| `de:beeinflussen:verb` | B2 | `verb` | `transitive` |
-| `de:begruenden:verb` | B2 | `verb` | `transitive` |
-| `de:beitragen:verb` | B2 | `verb` | `prepositional` |
-| `de:beobachten:verb` | B2 | `verb` | `transitive` |
-| `de:beruecksichtigen:verb` | B2 | `verb` | `transitive` |
-| `de:beschaeftigen:verb` | B2 | `verb` | `transitive` |
-| `de:bewerten:verb` | B2 | `verb` | `transitive` |
-| `de:darstellen:verb` | B2 | `verb` | `transitive` |
-| `de:durchfuehren:verb` | B2 | `verb` | `transitive` |
-| `de:einschaetzen:verb` | B2 | `verb` | `transitive` |
-| `de:foerdern:verb` | B2 | `verb` | `transitive` |
-| `de:gewaehrleisten:verb` | B2 | `verb` | `transitive` |
-| `de:interpretieren:verb` | B2 | `verb` | `transitive` |
-| `de:kritisieren:verb` | B2 | `verb` | `transitive` |
-| `de:ermoeglichen:verb` | B2 | `verb` | `ditransitive` |
-| `de:nachweisen:verb` | B2 | `verb` | `transitive` |
-| `de:produzieren:verb` | B2 | `verb` | `transitive` |
-| `de:reduzieren:verb` | B2 | `verb` | `transitive` |
-| `de:umsetzen:verb` | B2 | `verb` | `transitive` |
-| `de:verursachen:verb` | B2 | `verb` | `transitive` |
-| `de:auf-dem-holzweg-sein:idiom` | B2 | `idiom` | `copular` |
-| `de:jemandem-einen-b-ren-aufbinden:idiom` | B2 | `idiom` | `ditransitive` |
-| `de:etwas-unter-den-tisch-kehren:idiom` | B2 | `idiom` | `transitive` |
-| `de:jemandem-auf-den-schlips-treten:idiom` | B2 | `idiom` | `transitive` |
-| `de:etwas-durch-die-blume-sagen:idiom` | B2 | `idiom` | `transitive` |
-| `de:jemandem-einen-korb-geben:idiom` | B2 | `idiom` | `ditransitive` |
-| `de:etwas-auf-die-lange-bank-schieben:idiom` | B2 | `idiom` | `transitive` |
-| `de:eroertern:verb` | C1 | `verb` | `transitive` |
-| `de:darlegen:verb` | C1 | `verb` | `transitive` |
-| `de:aufzeigen:verb` | C1 | `verb` | `transitive` |
-| `de:anfuehren:verb` | C1 | `verb` | `transitive` |
-| `de:erlaeutern:verb` | C1 | `verb` | `transitive` |
-| `de:verdeutlichen:verb` | C1 | `verb` | `transitive` |
-| `de:hervorheben:verb` | C1 | `verb` | `transitive` |
-| `de:betonen:verb` | C1 | `verb` | `transitive` |
-| `de:widerlegen:verb` | C1 | `verb` | `transitive` |
-| `de:belegen:verb` | C1 | `verb` | `transitive` |
-| `de:bewaeltigen:verb` | C1 | `verb` | `transitive` |
-| `de:erzielen:verb` | C1 | `verb` | `transitive` |
-| `de:optimieren:verb` | C1 | `verb` | `transitive` |
-| `de:koordinieren:verb` | C1 | `verb` | `transitive` |
-| `de:delegieren:verb` | C1 | `verb` | `transitive` |
-| `de:implementieren:verb` | C1 | `verb` | `transitive` |
-| `de:realisieren:verb` | C1 | `verb` | `transitive` |
-| `de:konzipieren:verb` | C1 | `verb` | `transitive` |
-| `de:strukturieren:verb` | C1 | `verb` | `transitive` |
-| `de:priorisieren:verb` | C1 | `verb` | `transitive` |
-| `de:differenzieren:verb` | C1 | `verb` | `transitive` |
-| `de:ableiten:verb` | C1 | `verb` | `transitive` |
-| `de:abwaegen:verb` | C1 | `verb` | `transitive` |
-| `de:hinterfragen:verb` | C1 | `verb` | `transitive` |
-| `de:jemandem-einen-strich-durch-die-rechnung-machen:idiom` | C1 | `idiom` | `transitive` |
-| `de:jemandem-die-leviten-lesen:idiom` | C1 | `idiom` | `transitive` |
-| `de:aus-dem-h-uschen-sein:idiom` | C1 | `idiom` | `copular` |
-| `de:reifizieren:verb` | C2 | `verb` | `transitive` |
-| `de:sublimieren:verb` | C2 | `verb` | `transitive` |
-| `de:basieren-auf:verb` | C2 | `verb` | `prepositional` |
-| `de:instanziieren:verb` | C2 | `verb` | `transitive` |
-| `de:negieren:verb` | C2 | `verb` | `transitive` |
-| `de:transzendieren:verb` | C2 | `verb` | `transitive` |
-| `de:elidieren:verb` | C2 | `verb` | `transitive` |
-| `de:verschleiern:verb` | C2 | `verb` | `transitive` |
-| `de:sich-berufen-auf:verb` | C2 | `verb` | `prepositional` |
-| `de:in-den-vordergrund-stellen:verb` | C2 | `verb` | `transitive` |
-| `de:rekuperieren:verb` | C2 | `verb` | `transitive` |
-| `de:destabilisieren:verb` | C2 | `verb` | `transitive` |
-| `de:kommodifizieren:verb` | C2 | `verb` | `transitive` |
-| `de:instrumentalisieren:verb` | C2 | `verb` | `transitive` |
-| `de:valorisieren:verb` | C2 | `verb` | `transitive` |
-| `de:fetischisieren:verb` | C2 | `verb` | `transitive` |
-| `de:hegemonisieren:verb` | C2 | `verb` | `transitive` |
-| `de:entfremden:verb` | C2 | `verb` | `transitive` |
-| `de:demarkieren:verb` | C2 | `verb` | `transitive` |
-| `de:eingrenzen:verb` | C2 | `verb` | `transitive` |
-| `de:beeintrchtigen:verb` | C2 | `verb` | `transitive` |
-| `de:bestreiten:verb` | C2 | `verb` | `transitive` |
-| `de:aufheben:verb` | C2 | `verb` | `transitive` |
-| `de:dekonstruieren:verb` | C2 | `verb` | `transitive` |
-| `de:problematisieren:verb` | C2 | `verb` | `transitive` |
-| `de:analysieren:verb` | C2 | `verb` | `transitive` |
-| `de:ausschlieen:verb` | C2 | `verb` | `transitive` |
-| `de:dialektisieren:verb` | C2 | `verb` | `transitive` |
-| `de:verstoen-gegen:verb` | C2 | `verb` | `prepositional` |
-| `de:subsumieren:verb` | C2 | `verb` | `transitive` |
-| `de:akzentuieren:verb` | C2 | `verb` | `transitive` |
-| `de:einwilligen:verb` | C2 | `verb` | `prepositional` |
-| `de:lindern:verb` | C2 | `verb` | `transitive` |
-| `de:besttigen:verb` | C2 | `verb` | `transitive` |
-| `de:zusammenfassen:verb` | C2 | `verb` | `transitive` |
-| `de:hervorrufen:verb` | C2 | `verb` | `transitive` |
-| `de:verschlimmern:verb` | C2 | `verb` | `transitive` |
-| `de:exemplifizieren:verb` | C2 | `verb` | `transitive` |
-| `de:behindern:verb` | C2 | `verb` | `transitive` |
-| `de:mildern:verb` | C2 | `verb` | `transitive` |
-| `de:verpflichten:verb` | C2 | `verb` | `transitive` |
-| `de:vereinbaren:verb` | C2 | `verb` | `transitive` |
-| `de:untermauern:verb` | C2 | `verb` | `transitive` |
-| `de:rechtfertigen:verb` | C2 | `verb` | `transitive` |
-| `de:abhngen-von:verb` | C2 | `verb` | `prepositional` |
-| `de:ringen-mit:verb` | C2 | `verb` | `prepositional` |
-| `de:beschnigen:verb` | C2 | `verb` | `transitive` |
-| `de:kaschieren:verb` | C2 | `verb` | `transitive` |
-| `de:ersetzen:verb` | C2 | `verb` | `transitive` |
 | `el:apagorevo:verb` | A1 | `verb` | `ditransitive` |
 | `el:kratao:verb` | A1 | `verb` | `transitive` |
 | `el:parakoloytho:verb` | A1 | `verb` | `transitive` |
@@ -639,5 +535,109 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:vrisko:verb` | A1 | `verb` | `transitive` |
 | `el:rotao:verb` | A1 | `verb` | `ditransitive` |
 | `el:voithao:verb` | A1 | `verb` | `transitive` |
-| … | | | 2407 more |
+| `el:thymamai:verb` | A1 | `verb` | `transitive` |
+| `el:xechnao:verb` | A1 | `verb` | `transitive` |
+| `el:niotho:verb` | A1 | `verb` | `transitive` |
+| `el:ferno:verb` | A1 | `verb` | `transitive` |
+| `el:kouvalao:verb` | A1 | `verb` | `transitive` |
+| `el:katharizo:verb` | A1 | `verb` | `transitive` |
+| `el:pleno:verb` | A1 | `verb` | `transitive` |
+| `el:didasko:verb` | A1 | `verb` | `ditransitive` |
+| `el:akoloytho:verb` | A1 | `verb` | `transitive` |
+| `el:akyrono:verb` | A1 | `verb` | `transitive` |
+| `el:apolamvano:verb` | A1 | `verb` | `transitive` |
+| `el:vazo:verb` | A1 | `verb` | `transitive` |
+| `el:ginomai:verb` | A1 | `verb` | `copular` |
+| `el:deichno:verb` | A1 | `verb` | `ditransitive` |
+| `el:diacheirizomai:verb` | A1 | `verb` | `transitive` |
+| `el:elegcho:verb` | A1 | `verb` | `transitive` |
+| `el:exigo:verb` | A1 | `verb` | `ditransitive` |
+| `el:epanalamvano:verb` | A1 | `verb` | `transitive` |
+| `el:epilego:verb` | A1 | `verb` | `transitive` |
+| `el:episkeptomai:verb` | A1 | `verb` | `transitive` |
+| `el:episkeyazo:verb` | A1 | `verb` | `transitive` |
+| `el:kalo:verb` | A1 | `verb` | `transitive` |
+| `el:kovo:verb` | A1 | `verb` | `transitive` |
+| `el:krato:verb` | A1 | `verb` | `transitive` |
+| `el:lamvano:verb` | A1 | `verb` | `transitive` |
+| `el:miso:verb` | A1 | `verb` | `transitive` |
+| `el:moirazomai:verb` | A1 | `verb` | `transitive` |
+| `el:noikiazo:verb` | A1 | `verb` | `transitive` |
+| `el:xodeyo:verb` | A1 | `verb` | `transitive` |
+| `el:organono:verb` | A1 | `verb` | `transitive` |
+| `el:paraggelno:verb` | A1 | `verb` | `transitive` |
+| `el:paroysiazo:verb` | A1 | `verb` | `ditransitive` |
+| `el:perilamvano:verb` | A1 | `verb` | `transitive` |
+| `el:prostheto:verb` | A1 | `verb` | `transitive` |
+| `el:proskalo:verb` | A1 | `verb` | `transitive` |
+| `el:simaino:verb` | A1 | `verb` | `transitive` |
+| `el:spao:verb` | A1 | `verb` | `transitive` |
+| `el:sprochno:verb` | A1 | `verb` | `transitive` |
+| `el:stelno:verb` | A1 | `verb` | `ditransitive` |
+| `el:synanto:verb` | A1 | `verb` | `transitive` |
+| `el:synisto:verb` | A1 | `verb` | `transitive` |
+| `el:systino:verb` | A1 | `verb` | `ditransitive` |
+| `el:schediazo:verb` | A1 | `verb` | `transitive` |
+| `el:travo:verb` | A1 | `verb` | `transitive` |
+| `el:fainomai:verb` | A1 | `verb` | `copular` |
+| `el:forao:verb` | A1 | `verb` | `transitive` |
+| `el:ftiachno:verb` | A1 | `verb` | `transitive` |
+| `el:chano:verb` | A1 | `verb` | `transitive` |
+| `el:chreono:verb` | A1 | `verb` | `ditransitive` |
+| `el:chrisimopoio:verb` | A1 | `verb` | `transitive` |
+| `el:chrosto:verb` | A1 | `verb` | `ditransitive` |
+| `el:chtizo:verb` | A1 | `verb` | `transitive` |
+| `el:xechno:verb` | A1 | `verb` | `transitive` |
+| `el:legomai:verb` | A1 | `verb` | `copular` |
+| `el:katalaves:verb` | A1 | `verb` | `transitive` |
+| `el:aisthanomai:verb` | A1 | `verb` | `transitive` |
+| `el:latreyo:verb` | A1 | `verb` | `transitive` |
+| `el:agapo:verb` | A1 | `verb` | `transitive` |
+| `el:eimai:verb` | A1 | `verb` | `copular` |
+| `el:echo:verb` | A1 | `verb` | `transitive` |
+| `el:voyrtsizo-ta-dontia:verb` | A2 | `verb` | `transitive` |
+| `el:rythmizo:verb` | A2 | `verb` | `transitive` |
+| `el:dimioyrgo:verb` | A2 | `verb` | `transitive` |
+| `el:epitrepo:verb` | A2 | `verb` | `ditransitive` |
+| `el:prosfero:verb` | A2 | `verb` | `ditransitive` |
+| `el:exetazo:verb` | A2 | `verb` | `transitive` |
+| `el:skotono:verb` | A2 | `verb` | `transitive` |
+| `el:proteino:verb` | A2 | `verb` | `ditransitive` |
+| `el:sikono:verb` | A2 | `verb` | `transitive` |
+| `el:apaito:verb` | A2 | `verb` | `transitive` |
+| `el:anafero:verb` | A2 | `verb` | `transitive` |
+| `el:anaptysso:verb` | A2 | `verb` | `transitive` |
+| `el:echo-tin-oikonomiki-dynatotita:verb` | A2 | `verb` | `transitive` |
+| `el:anakyklono:verb` | A2 | `verb` | `transitive` |
+| `el:chtypo:verb` | A2 | `verb` | `transitive` |
+| `el:parago:verb` | A2 | `verb` | `transitive` |
+| `el:antimetopizo:verb` | A2 | `verb` | `transitive` |
+| `el:kalypto:verb` | A2 | `verb` | `transitive` |
+| `el:perigrafo:verb` | A2 | `verb` | `transitive` |
+| `el:piano:verb` | A2 | `verb` | `transitive` |
+| `el:proslamvano:verb` | A2 | `verb` | `transitive` |
+| `el:proago:verb` | A2 | `verb` | `transitive` |
+| `el:apolyo:verb` | A2 | `verb` | `transitive` |
+| `el:anatheto:verb` | A2 | `verb` | `ditransitive` |
+| `el:axiologo:verb` | A2 | `verb` | `transitive` |
+| `el:programmatizo:verb` | A2 | `verb` | `transitive` |
+| `el:daneizomai:verb` | A2 | `verb` | `transitive` |
+| `el:daneizo:verb` | A2 | `verb` | `ditransitive` |
+| `el:proypologizo:verb` | A2 | `verb` | `transitive` |
+| `el:kano-analipsi:verb` | A2 | `verb` | `transitive` |
+| `el:metafero:verb` | A2 | `verb` | `transitive` |
+| `el:diekdiko:verb` | A2 | `verb` | `transitive` |
+| `el:empisteyomai:verb` | A2 | `verb` | `transitive` |
+| `el:ypostirizo:verb` | A2 | `verb` | `transitive` |
+| `el:sygchoro:verb` | A2 | `verb` | `transitive` |
+| `el:diagignosko:verb` | A2 | `verb` | `transitive` |
+| `el:therapeyo:verb` | A2 | `verb` | `transitive` |
+| `el:prolamvano:verb` | A2 | `verb` | `transitive` |
+| `el:veltiono:verb` | A2 | `verb` | `transitive` |
+| `el:katecho:verb` | A2 | `verb` | `transitive` |
+| `el:diakosmo:verb` | A2 | `verb` | `transitive` |
+| `el:idryo:verb` | A2 | `verb` | `transitive` |
+| `el:anakalypto:verb` | A2 | `verb` | `transitive` |
+| `el:dieytheto:verb` | A2 | `verb` | `transitive` |
+| … | | | 2303 more |
 

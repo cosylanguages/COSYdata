@@ -68,7 +68,7 @@ short mapping for each language. The important mappings are:
 5. English C1 and C2 lexical verbs and verb idioms. **Done:** 204 C1 lexical verbs and
    8 C1 verb idioms, plus 173 C2 lexical verbs and 5 C2 verb idioms, carry `valency`.
    The 15 lexical verbs without it are intransitive and have no selected complement.
-6. German. **Done for A1-B1:** 145 A1, 108 A2 and 24 B1 entries carry `valency` and `governs_case`. 32 transitivity values were corrected: 13 dative-object verbs became `transitive`; four A1 verbs with a recipient became `ditransitive`; two A1 verbs with a direct object plus a prepositional object became `complex_transitive`; and 13 A2 intransitive verbs with a selected preposition or dative object became `prepositional` or `transitive`.
+6. German. **Done for all levels:** 145 A1, 108 A2, 24 B1, 28 B2, 27 C1 and 49 C2 entries carry `valency` and `governs_case`. 34 transitivity values were corrected: 13 dative-object verbs became `transitive`; four A1 verbs with a recipient became `ditransitive`; three verbs with a direct object plus a prepositional object became `complex_transitive`; 13 A2 intransitive verbs with a selected preposition or dative object became `prepositional` or `transitive`; and two copular idioms with a fixed prepositional phrase became `prepositional`.
 7. Spanish, French, Italian, Portuguese, Greek, Russian.
 8. Armenian, Georgian, Bashkir, Breton, Chuvash, Tatar.
 
