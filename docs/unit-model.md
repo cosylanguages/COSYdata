@@ -44,7 +44,7 @@ Rules:
 | Field | Values | Notes |
 | --- | --- | --- |
 | `transitivity` | `intransitive`, `transitive`, `ditransitive`, `ambitransitive`, `impersonal`, `copular`, `complex_transitive`, `prepositional` | Required for verbs at A1-B2 and for verb idioms. |
-| `valency` | array of strings | Complement patterns: `sth`, `sb`, `to sb`, `that-clause`, `to-infinitive`, `gerund`, `on sb/sth`. |
+| `valency` | array of strings | Canonical complement patterns from `shared/valency-patterns.json`: `sth`, `sb`, `to sb`, `that-clause`, `to-infinitive`, `gerund`, `on sb/sth`. |
 | `governs_case` | string or array | Case government for languages that need it. |
 | `reflexive` | boolean | Citation form includes a reflexive pronoun, or the verb is inherently reflexive. |
 | `separable` | boolean | Separable verb, for example German `aufstehen`. |
@@ -210,9 +210,11 @@ entries first, then backfill by priority:
 5. `number_type`, then `register` for idioms, proverbs and
    interjections.
 
-Current transitivity coverage: every English C1/C2 lexical verb and every verb idiom now
-carries `transitivity`. The remaining 537 verbs without it are C1/C2 entries in the other
-thirteen languages. `valency` is still sparse: it is present on the phrasal verbs and a
-small set of lexical verbs, not on the wider verb inventory.
+Current transitivity coverage: every lexical verb and every verb idiom now carries
+`transitivity` in all fourteen languages. `valency` is the next layer. The canonical
+pattern set lives in `shared/valency-patterns.json`; the English A1 lexical verbs, the
+English phrasal verbs and the verb idioms that already had it now carry `valency`.
+The remaining work is English A2-C2, then the other thirteen languages, using the same
+labels and recording language-specific case government in `governs_case`.
 
 Do not make a field required for all entries until the backfill is complete.

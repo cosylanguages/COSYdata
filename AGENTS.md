@@ -18,8 +18,10 @@
     npm run audit:core                  # writes reports/core-vocabulary.md: beginner necessity slots in shared/audit/core-slots.json; add -- --check to fail on a hole
     npm run audit:content               # report-only: definitions containing the headword, monolingual check, CEFR readability heuristic
     npm run audit:units                 # report-only: pos, unit_type, transitivity, animacy, senses, number_type, idiom/proverb metadata; writes reports/unit-model.md
+    npm run audit:valency               # report-only: canonical valency patterns and coverage; writes reports/valency.md
     npm run audit:units:baseline        # rewrite reports/unit-model-baseline.json after a deliberate change
     npm run check:units                 # fail on new gated unit-model findings (part of validate)
+    npm run check:valency               # fail on invalid valency patterns or transitivity conflicts (part of validate)
 
 Generated artifacts and the gate that keeps each one honest (all of these are part of `npm run validate`):
 
@@ -102,3 +104,4 @@ For policies, sources, domain rules, allowed forms, counting rules, and parity t
 - **`definition-contains-word` is enforced by `npm run validate`.** It tokenises after accent folding, so it catches compounds and accent collisions but not substring coincidences. Known violations live in `reports/quality-baseline.json`; a new one fails the build. When you fix a baselined entry, run `npm run quality:update-baseline` and `npm run build:quality-report`, or validation complains that the baseline is stale.
 - **Coverage is measured, not counted.** `scripts/audit-core-vocabulary.cjs` checks 84 beginner meanings per language from `shared/audit/core-slots.json`; it covers de, el, en, es, fr, it, pt, ru, ka, hy. Georgian and Armenian once had 900+ entries and no word for "door". Adding a language needs accepted surface forms for all 84 slots; check each reported hole against the word list before believing it, because a wrong form looks exactly like a gap.
 - **Noun entries need `countability`, and countable nouns at A1–A2 also need `plural_form`.** Uncountable nouns must not carry `plural_form`. A real IPA that equals the slug (`hy:mis` `/mis/`) must carry `status: needs_review` or the audit calls it a pseudo-transcription.
+- **Valency labels are canonical, not free text.** Add a new label to `shared/valency-patterns.json` and to the language's `allowed` list before using it; `npm run check:valency` rejects unknown labels and transitivity conflicts. Intransitive, impersonal and ambitransitive verbs with no selected complement should have no `valency`, not an empty array. Use `governs_case` for case government, not a second pattern vocabulary.
