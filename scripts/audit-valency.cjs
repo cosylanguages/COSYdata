@@ -78,7 +78,16 @@ const PREPOSITIONAL = new Set([
   'from sth',
   'through sth',
   'after sb/sth',
+  'without sth',
+  'of sth',
+  'over sth',
+  'into sb/sth',
+  'after sb',
+  'against sth',
+  'between sth',
   'sb with sth',
+  'for sb',
+  'sb of sth',
 ]);
 
 const DITRANSITIVE = new Set(['sb sth', 'sth to sb', 'sth for sb', 'sb for sth']);
@@ -100,6 +109,10 @@ const COMPLEX_TRANSITIVE = new Set([
   'sb on sth',
   'sb to sb',
   'sb/sth as sth',
+  'sb about sth',
+  'sb from gerund',
+  'sb that-clause',
+  'sb of sth',
 ]);
 
 function isVerbEntry(entry) {

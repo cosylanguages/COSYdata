@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **672**
-Entries with a complement-taking transitivity but no `valency`: **4008** (report-only)
+Entries with `valency`: **1071**
+Entries with a complement-taking transitivity but no `valency`: **3671** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -15,7 +15,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv` | 0 |
 | `de` | 0 |
 | `el` | 0 |
-| `en` | 672 |
+| `en` | 1071 |
 | `es` | 0 |
 | `fr` | 0 |
 | `hy` | 0 |
@@ -29,10 +29,10 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 11 |
+| `idiom` | 21 |
 | `phrasal_verb` | 36 |
 | `phrase` | 16 |
-| `verb` | 609 |
+| `verb` | 998 |
 
 ## Coverage by level
 
@@ -40,7 +40,7 @@ Invalid patterns or transitivity conflicts: **0**
 | --- | ---: |
 | A1 | 223 |
 | A2 | 406 |
-| B1 | 31 |
+| B1 | 430 |
 | B2 | 8 |
 | C1 | 2 |
 | C2 | 2 |
@@ -49,56 +49,67 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 351 |
-| `sb/sth` | 66 |
-| `sb` | 49 |
-| `to-infinitive` | 30 |
-| `that-clause` | 25 |
-| `to a place` | 24 |
-| `to sb` | 20 |
-| `adj` | 19 |
-| `gerund` | 18 |
-| `sb sth` | 16 |
-| `sb to do sth` | 16 |
-| `with sb` | 16 |
-| `sth to sb` | 15 |
-| `to sb/sth` | 14 |
-| `in sth` | 13 |
-| `to sth` | 13 |
+| `sth` | 588 |
+| `sb/sth` | 116 |
+| `sb` | 76 |
+| `that-clause` | 62 |
+| `to-infinitive` | 38 |
+| `gerund` | 28 |
+| `to a place` | 28 |
+| `sth to sb` | 23 |
+| `to sth` | 23 |
+| `with sb` | 23 |
+| `adj` | 21 |
+| `sb to do sth` | 21 |
+| `to sb` | 21 |
+| `sb sth` | 19 |
+| `on sth` | 16 |
+| `to sb/sth` | 16 |
+| `in sth` | 15 |
+| `on sb/sth` | 14 |
+| `for sth` | 13 |
+| `with sb/sth` | 13 |
 | `about sb/sth` | 12 |
 | `bare infinitive` | 11 |
-| `for sth` | 9 |
-| `on sb/sth` | 9 |
-| `for sb/sth` | 8 |
-| `in a place` | 8 |
-| `at sb/sth` | 6 |
-| `from sth` | 6 |
+| `from sth` | 11 |
+| `for sb/sth` | 10 |
+| `in a place` | 10 |
+| `with sth` | 10 |
+| `at sb/sth` | 7 |
+| `wh-clause` | 7 |
+| `at sth` | 6 |
 | `sb do sth` | 6 |
-| `wh-clause` | 6 |
 | `at sb` | 5 |
 | `like sb/sth` | 5 |
-| `on sth` | 5 |
+| `of sb/sth` | 5 |
 | `out of sth` | 5 |
-| `with sth` | 5 |
+| `through sth` | 5 |
 | `at a place` | 4 |
-| `of sb/sth` | 4 |
-| `with sb/sth` | 4 |
+| `into sth` | 4 |
+| `from a place` | 3 |
 | `sb for sth` | 3 |
 | `sth from sb` | 3 |
+| `sth into sth` | 3 |
 | `sth with sth` | 3 |
-| `at sth` | 2 |
-| `into sth` | 2 |
+| `of sth` | 2 |
 | `sb adj` | 2 |
 | `sb to sth` | 2 |
 | `sth for sb` | 2 |
-| `sth into sth` | 2 |
 | `sth on sth` | 2 |
-| `through sth` | 2 |
+| `without sth` | 2 |
+| `after sb` | 1 |
 | `after sb/sth` | 1 |
+| `against sth` | 1 |
 | `as adj` | 1 |
 | `for a place` | 1 |
+| `for sb` | 1 |
 | `if-clause` | 1 |
 | `in sb/sth` | 1 |
+| `into sb/sth` | 1 |
+| `over sth` | 1 |
+| `sb about sth` | 1 |
+| `sb from gerund` | 1 |
+| `sb of sth` | 1 |
 | `sb on sth` | 1 |
 | `sb to sb` | 1 |
 | `sb with sth` | 1 |
@@ -611,5 +622,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `de:anprobieren:verb` | A2 | `verb` | `transitive` |
 | `de:notieren:verb` | A2 | `verb` | `transitive` |
 | `de:unterstreichen:verb` | A2 | `verb` | `transitive` |
-| … | | | 3508 more |
+| … | | | 3171 more |
 
