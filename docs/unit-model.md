@@ -212,9 +212,9 @@ entries first, then backfill by priority:
 
 Current transitivity coverage: every lexical verb and every verb idiom now carries
 `transitivity` in all fourteen languages. `valency` is the next layer. The canonical
-pattern set lives in `shared/valency-patterns.json`; English A1-B2 lexical verbs,
-the English phrasal verbs and the A1-B2 verb idioms now carry `valency`.
-The remaining work is English C1-C2, then the other thirteen languages, using the same
+pattern set lives in `shared/valency-patterns.json`; English A1-C2 lexical verbs,
+the English phrasal verbs and the A1-C2 verb idioms now carry `valency`.
+The remaining work is the other thirteen languages, using the same
 labels and recording language-specific case government in `governs_case`.
 
 Do not make a field required for all entries until the backfill is complete.
