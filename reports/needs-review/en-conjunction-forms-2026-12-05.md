@@ -1,21 +1,25 @@
-# English entries still typed as conjunction, 2026-12-05
+# English entries typed as conjunction, 2026-12-05
 
-13 English entries still carry `form: conjunction` and no `pos`. These are not conjunctions and need a linguistically checked `form`, `pos`, `unit_type` and, where the form changes, a new ID plus an alias. Do not infer the POS from the current `form`.
+Resolved on 2026-12-06. All 13 remaining entries were checked against the
+existing noun, adverb, verb, pronoun and conjunction entries. Nine were exact
+duplicates of an existing correct entry and were removed; four needed a new
+form and ID. Old IDs are in `shared/id-aliases.json`.
 
-Fixed on 2026-12-05: five adverbs (`hypothetically`, `realistically`, `ideally`, `theoretically`, `instead`), four prepositions (`because of`, `due to`, `such as`, `in lieu of`), eleven more adverbs, five prepositions, three adjectives, seven true conjunction phrases, nine sentence-like formulas (`form: phrase`, `pos: sentence`, `unit_type: formula`), and two nouns (`odds`, `scenario`). Old IDs are in `shared/id-aliases.json`.
-
-| ID | Word | First definition |
+| Old ID | New ID | Decision |
 | --- | --- | --- |
-| `en:as-as:conjunction` | as...as | Used to make comparisons between two equal things. |
-| `en:assumption:conjunction` | assumption | A thing that is accepted as true without proof or verification. |
-| `en:case:conjunction` | case | An instance of a particular situation or set of circumstances. |
-| `en:chance:conjunction` | chance | A possibility of something happening, or an opportunity to do something. |
-| `en:however:conjunction` | however | Used to introduce a statement that contrasts with something already said. |
-| `en:in-juxtaposition:conjunction` | in juxtaposition | Placed side by side or together specifically to highlight contrasting qualities, features, or effects. |
-| `en:in-order-to:conjunction` | in order to | With the purpose or goal of doing something. |
-| `en:only:conjunction` | only | And no one or nothing more; solely or exclusively in circumstances. |
-| `en:otherwise:conjunction` | otherwise | In different circumstances; or else if the condition is not met. |
-| `en:probability:conjunction` | probability | The extent to which something is probable; the likelihood of something happening. |
-| `en:secondly:conjunction` | secondly | In the second place in a series. |
-| `en:were:conjunction` | were | Subjunctive form used in hypothetical or conditional statements about unreal events. |
-| `en:what:conjunction` | what | Used in questions or conditional phrases to ask about possibilities. |
+| `en:assumption:conjunction` | `en:assumption:noun` | duplicate noun removed |
+| `en:case:conjunction` | `en:in-case:conjunction` | duplicate of the existing `in case` conjunction |
+| `en:chance:conjunction` | `en:chance:noun` | duplicate noun removed |
+| `en:however:conjunction` | `en:however:adverb` | duplicate adverb removed |
+| `en:only:conjunction` | `en:only:adverb` | duplicate adverb removed |
+| `en:otherwise:conjunction` | `en:otherwise:adverb` | duplicate adverb removed |
+| `en:probability:conjunction` | `en:probability:noun` | reclassified as a noun |
+| `en:secondly:conjunction` | `en:secondly:adverb` | duplicate adverb removed |
+| `en:were:conjunction` | `en:were:verb` | duplicate verb removed |
+| `en:what:conjunction` | `en:what:pronoun` | duplicate pronoun removed |
+| `en:as-as:conjunction` | `en:as-as:phrase` | comparative formula, `pos: adverb` |
+| `en:in-order-to:conjunction` | `en:in-order-to:phrase` | purpose connector, `pos: conjunction` |
+| `en:in-juxtaposition:conjunction` | `en:in-juxtaposition:phrase` | adverbial collocation, `pos: adverb` |
+
+The remaining check is editorial: `as...as` is treated as a comparative formula
+rather than a conjunction, following the pattern used for other formula entries.
