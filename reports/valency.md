@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **2950**
-Entries with a complement-taking transitivity but no `valency`: **1961** (report-only)
+Entries with `valency`: **3109**
+Entries with a complement-taking transitivity but no `valency`: **1794** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -19,7 +19,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `es` | 295 |
 | `fr` | 347 |
 | `hy` | 0 |
-| `it` | 196 |
+| `it` | 355 |
 | `ka` | 0 |
 | `pt` | 0 |
 | `ru` | 0 |
@@ -29,10 +29,10 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 146 |
+| `idiom` | 195 |
 | `phrasal_verb` | 36 |
 | `phrase` | 16 |
-| `verb` | 2752 |
+| `verb` | 2862 |
 
 ## Coverage by level
 
@@ -40,26 +40,26 @@ Invalid patterns or transitivity conflicts: **0**
 | --- | ---: |
 | A1 | 613 |
 | A2 | 832 |
-| B1 | 511 |
-| B2 | 373 |
-| C1 | 275 |
-| C2 | 346 |
+| B1 | 586 |
+| B2 | 388 |
+| C1 | 290 |
+| C2 | 400 |
 
 ## Pattern frequency
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 1775 |
-| `sb/sth` | 300 |
-| `sb` | 272 |
-| `that-clause` | 134 |
-| `to-infinitive` | 100 |
+| `sth` | 1867 |
+| `sb/sth` | 320 |
+| `sb` | 291 |
+| `that-clause` | 140 |
+| `to-infinitive` | 107 |
 | `sb sth` | 78 |
-| `sth to sb` | 67 |
-| `adj` | 48 |
-| `to sth` | 46 |
-| `in sth` | 38 |
-| `on sth` | 38 |
+| `sth to sb` | 73 |
+| `adj` | 52 |
+| `in sth` | 48 |
+| `to sth` | 48 |
+| `on sth` | 40 |
 | `with sb` | 34 |
 | `gerund` | 33 |
 | `on sb/sth` | 32 |
@@ -74,8 +74,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `about sb/sth` | 16 |
 | `with sb/sth` | 16 |
 | `about sth` | 13 |
+| `at sth` | 13 |
 | `for sb/sth` | 13 |
-| `at sth` | 12 |
 | `in a place` | 12 |
 | `through sth` | 12 |
 | `wh-clause` | 12 |
@@ -84,12 +84,12 @@ Invalid patterns or transitivity conflicts: **0**
 | `at sb` | 7 |
 | `at sb/sth` | 7 |
 | `of sb/sth` | 7 |
+| `against sth` | 6 |
 | `out of sth` | 6 |
 | `sb do sth` | 6 |
 | `sth into sth` | 6 |
 | `sth to sth` | 6 |
 | `sth with sth` | 6 |
-| `against sth` | 5 |
 | `like sb/sth` | 5 |
 | `at a place` | 4 |
 | `from a place` | 4 |
@@ -102,6 +102,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `sb to sth` | 3 |
 | `sth on sth` | 3 |
 | `against sb/sth` | 2 |
+| `around sb/sth` | 2 |
 | `from sb/sth` | 2 |
 | `sb adj` | 2 |
 | `sb with sth` | 2 |
@@ -114,7 +115,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `without sth` | 2 |
 | `after sb` | 1 |
 | `after sb/sth` | 1 |
-| `around sb/sth` | 1 |
 | `as adj` | 1 |
 | `between sth` | 1 |
 | `for a place` | 1 |
@@ -639,5 +639,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:idryo:verb` | A2 | `verb` | `transitive` |
 | `el:anakalypto:verb` | A2 | `verb` | `transitive` |
 | `el:dieytheto:verb` | A2 | `verb` | `transitive` |
-| … | | | 1461 more |
+| … | | | 1294 more |
 

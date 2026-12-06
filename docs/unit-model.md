@@ -215,8 +215,8 @@ Current transitivity coverage: every lexical verb and every verb idiom now carri
 pattern set lives in `shared/valency-patterns.json`; English A1-C2 lexical verbs,
 the English phrasal verbs and the A1-C2 verb idioms now carry `valency`.
 German, Spanish and French are complete A1-C2 and carry `valency`; German and Spanish
-also carry `governs_case`. Italian A1-A2 also carries `valency`. The remaining work is the
-nine other languages, using the same
+also carry `governs_case`. Italian is also complete A1-C2. The remaining work is the nine
+other languages, using the same
 labels and recording language-specific case government in `governs_case`.
 
 Do not make a field required for all entries until the backfill is complete.
