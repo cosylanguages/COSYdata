@@ -924,6 +924,18 @@
       ],
       "description": "Structural type of the unit. Required for multiword units and formulas; single words use word."
     },
+    "verb_form": {
+      "type": "string",
+      "enum": [
+        "infinitive",
+        "finite",
+        "modal",
+        "participle",
+        "gerund",
+        "imperative"
+      ],
+      "description": "Form of an English verb entry. Omit for the citation infinitive; set finite, modal, participle, gerund or imperative so the UI does not add 'to'."
+    },
     "transitivity": {
       "type": "string",
       "enum": [

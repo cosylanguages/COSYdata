@@ -1194,13 +1194,14 @@ export async function initDictionaryUI(container, options = {}) {
 
   const lang = options.lang || targetEl.getAttribute('data-dictionary-lang') || targetEl.getAttribute('data-lang') || 'en';
 
-  // English verbs are displayed with the infinitive marker; the stored word
-  // stays bare so ids, examples, derivatives and exports keep working.
+  // English lexical verbs are displayed with the infinitive marker; the stored
+  // word stays bare so ids, examples, derivatives and exports keep working.
   function displayWord(entry) {
     if (!entry || !entry.word) return '';
     const word = String(entry.word);
     const language = entry.language || lang;
-    if (language !== 'en' || entry.form !== 'verb') return word;
+    if (language !== 'en' || (entry.form !== 'verb' && entry.form !== 'phrasal_verb')) return word;
+    if (entry.verb_form && entry.verb_form !== 'infinitive') return word;
     return /^to\s/i.test(word) ? word : `to ${word}`;
   }
 

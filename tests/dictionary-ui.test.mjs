@@ -196,6 +196,48 @@ test('English verbs display with to, and search accepts both forms', async () =>
     const standOut = page.locator('.cosy-dict-card[data-entry-id="en:stand-out:verb"]').first();
     await standOut.waitFor({ timeout: 10000 });
     assert.equal(await standOut.locator('.cosy-dict-headword').innerText(), 'to stand out');
+
+    await page.fill('.cosy-dict-search-input', 'excel at');
+    await page.keyboard.press('Enter');
+    const excelAt = page.locator('.cosy-dict-card[data-entry-id="en:excel-at:phrasal_verb"]').first();
+    await excelAt.waitFor({ timeout: 10000 });
+    assert.equal(await excelAt.locator('.cosy-dict-headword').innerText(), 'to excel at');
+
+    await page.fill('.cosy-dict-search-input', 'brush off');
+    await page.keyboard.press('Enter');
+    const brushOff = page.locator('.cosy-dict-card[data-entry-id="en:brush-off:phrasal_verb"]').first();
+    await brushOff.waitFor({ timeout: 10000 });
+    assert.equal(await brushOff.locator('.cosy-dict-headword').innerText(), 'to brush off');
+
+    await page.fill('.cosy-dict-search-input', 'backpedal');
+    await page.keyboard.press('Enter');
+    const backpedal = page.locator('.cosy-dict-card[data-entry-id="en:backpedal:verb"]').first();
+    await backpedal.waitFor({ timeout: 10000 });
+    assert.equal(await backpedal.locator('.cosy-dict-headword').innerText(), 'to backpedal');
+
+    await page.fill('.cosy-dict-search-input', 'can i');
+    await page.keyboard.press('Enter');
+    const canI = page.locator('.cosy-dict-card[data-entry-id="en:can-i:phrase"]').first();
+    await canI.waitFor({ timeout: 10000 });
+    assert.equal(await canI.locator('.cosy-dict-headword').innerText(), 'Can I');
+
+    await page.fill('.cosy-dict-search-input', 'can');
+    await page.keyboard.press('Enter');
+    const can = page.locator('.cosy-dict-card[data-entry-id="en:can:verb"]').first();
+    await can.waitFor({ timeout: 10000 });
+    assert.equal(await can.locator('.cosy-dict-headword').innerText(), 'can');
+
+    await page.fill('.cosy-dict-search-input', 'would like');
+    await page.keyboard.press('Enter');
+    const wouldLike = page.locator('.cosy-dict-card[data-entry-id="en:would-like:verb"]').first();
+    await wouldLike.waitFor({ timeout: 10000 });
+    assert.equal(await wouldLike.locator('.cosy-dict-headword').innerText(), 'would like');
+
+    await page.fill('.cosy-dict-search-input', 'been');
+    await page.keyboard.press('Enter');
+    const been = page.locator('.cosy-dict-card[data-entry-id="en:been:verb"]').first();
+    await been.waitFor({ timeout: 10000 });
+    assert.equal(await been.locator('.cosy-dict-headword').innerText(), 'been');
   } finally {
     await browser.close();
     await close();

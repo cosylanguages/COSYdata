@@ -6,10 +6,10 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **37,663**
-- Entries inside declared scope: **32,949**
-- Missing against in-scope floors: **22,427** entries
-- Missing IPA transcriptions: **4,847**
+- Entries audited: **37,818**
+- Entries inside declared scope: **33,099**
+- Missing against in-scope floors: **22,428** entries
+- Missing IPA transcriptions: **4,832**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **0**
@@ -26,16 +26,16 @@ Missing themes are measured against the English theme set at the same level: the
 | `ba` | **532** ! | **19** ! | - (1) | - (129) | - (0) | - (0) | 681 | 1549 |
 | `br` | **555** ! | **17** ! | - (1) | - (144) | - (3) | - (0) | 720 | 1528 |
 | `cv` | **603** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 604 | 1496 |
-| `de` | **851** ! | **636** ! | - (133) | - (90) | - (68) | - (133) | 1911 | 613 |
+| `de` | **851** ! | **636** ! | - (133) | - (90) | - (68) | - (134) | 1912 | 613 |
 | `el` | 1138 | **735** ! | **278** ! | **230** ! | - (84) | - (140) | 2605 | 2957 |
-| `en` | 1765 | 3203 | 3121 | 2560 | 1902 | - (1150) | 13701 | 0 |
-| `es` | **691** ! | **572** ! | - (104) | - (97) | - (66) | - (132) | 1662 | 837 |
-| `fr` | 1716 | **854** ! | **671** ! | **445** ! | **205** ! | - (298) | 4189 | 3025 |
+| `en` | 1765 | 3248 | 3183 | 2616 | 1890 | - (1149) | 13851 | 0 |
+| `es` | **691** ! | **572** ! | - (104) | - (97) | - (66) | - (133) | 1663 | 837 |
+| `fr` | 1716 | **854** ! | **671** ! | **445** ! | **205** ! | - (299) | 4190 | 3025 |
 | `hy` | **555** ! | **18** ! | - (3) | - (131) | - (90) | - (128) | 925 | 1527 |
-| `it` | 1286 | **911** ! | **963** ! | **352** ! | - (166) | - (296) | 3974 | 1974 |
+| `it` | 1286 | **911** ! | **963** ! | **352** ! | - (166) | - (297) | 3975 | 1974 |
 | `ka` | **565** ! | **19** ! | - (2) | - (133) | - (90) | - (126) | 935 | 1516 |
-| `pt` | **682** ! | **574** ! | - (74) | - (80) | - (77) | - (131) | 1618 | 844 |
-| `ru` | 908 | 1277 | **418** ! | **383** ! | **190** ! | - (288) | 3464 | 3009 |
+| `pt` | **682** ! | **574** ! | - (74) | - (80) | - (77) | - (132) | 1619 | 844 |
+| `ru` | 908 | 1277 | **417** ! | **383** ! | **190** ! | - (289) | 3464 | 3010 |
 | `tt` | **530** ! | **18** ! | - (0) | - (126) | - (0) | - (0) | 674 | 1552 |
 
 ## Priority ranking
@@ -45,7 +45,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `fr` | 3891 | 3025 | 52 |
-| 2 | `ru` | 3176 | 3009 | 79 |
+| 2 | `ru` | 3175 | 3010 | 79 |
 | 3 | `el` | 2381 | 2957 | 43 |
 | 4 | `it` | 3512 | 1974 | 55 |
 | 5 | `tt` | 548 | 1552 | 51 |
@@ -57,7 +57,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 11 | `pt` | 1256 | 844 | 28 |
 | 12 | `es` | 1263 | 837 | 28 |
 | 13 | `de` | 1487 | 613 | 19 |
-| 14 | `en` | 12551 | 0 | 0 |
+| 14 | `en` | 12702 | 0 | 0 |
 
 ## Per-language detail
 
@@ -110,15 +110,15 @@ Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2381. Missing against
 
 ### `en`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12551. Missing against floors: **0**. Missing core themes: **0**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12702. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1765 | 900 | 0 | — |
-| A2 | 3203 | 1200 | 0 | — |
-| B1 | 3121 | 1500 | 0 | — |
-| B2 | 2560 | 1500 | 0 | — |
-| C1 | 1902 | 1000 | 0 | — |
+| A2 | 3248 | 1200 | 0 | — |
+| B1 | 3183 | 1500 | 0 | — |
+| B2 | 2616 | 1500 | 0 | — |
+| C1 | 1890 | 1000 | 0 | — |
 
 ### `es`
 
@@ -181,13 +181,13 @@ Declared scope: A1 → A2. In-scope entries: 1256. Missing against floors: **844
 
 ### `ru`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 3176. Missing against floors: **3009**. Missing core themes: **79**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 3175. Missing against floors: **3010**. Missing core themes: **79**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 908 | 900 | 0 | measurement, media, objects, personality, shapes, sports, transport |
 | A2 | 1277 | 1200 | 0 | animals, body, business, clothing, colors, crime, education, media, money, numbers, personality, science, shapes, sports, transport |
-| B1 | 418 | 1500 | 1082 | activities, animals, body, clothing, crime, descriptors, geography, internet, law, leisure, measurement, navigation, numbers, objects, personality, politics, religion, shapes, shopping, transport, travel, weather |
+| B1 | 417 | 1500 | 1083 | activities, animals, body, clothing, crime, descriptors, geography, internet, law, leisure, measurement, navigation, numbers, objects, personality, politics, religion, shapes, shopping, transport, travel, weather |
 | B2 | 383 | 1500 | 1117 | activities, animals, business, crime, family, food, internet, measurement, navigation, numbers, objects, personality, religion, transport, travel, weather |
 | C1 | 190 | 1000 | 810 | actions, arts, body, business, crime, descriptors, education, environment, family, grammar, health, law, media, money, personality, politics, science, society, time |
 
@@ -214,7 +214,7 @@ None.
 - `en:far:adverb` is in `b1/` but carries level A2 (en/b1/communication.json).
 - `en:give-rise-to:verb` is in `b2/` but carries level B1 (en/b2/general.json).
 - `en:take-into-account:verb` is in `b2/` but carries level B1 (en/b2/general.json).
-- `en:by-contrast:conjunction` is in `c1/` but carries level B2 (en/c1/grammar.json).
+- `en:by-contrast:adverb` is in `c1/` but carries level B2 (en/c1/grammar.json).
 - `fr:beaucoup:adverb` is in `a2/` but carries level A1 (fr/a2/general.json).
 - `fr:mettre-la-cl-sous-la-porte:idiom` is in `c2/` but carries level B2 (fr/c2/communication.json).
 - `it:sostenere-che:verb` is in `b2/` but carries level B1 (it/b2/actions.json).

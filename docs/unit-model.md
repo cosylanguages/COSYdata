@@ -76,6 +76,14 @@ English phrasal and prepositional verbs use `form: phrasal_verb`, `pos: verb`, a
 and alias the old ID; if it carries a different sense, split it into a separate entry
 with `sense` and `sense_label`.
 
+English lexical verbs store the bare infinitive (`go`, `take off`). The dictionary UI
+adds `to` at display time for `form: verb` and `form: phrasal_verb`, so IDs, search,
+examples and exports keep the bare form. Do not store a leading `to` in `word` or `id`.
+Set `verb_form` to `finite`, `modal`, `participle`, `gerund` or `imperative` when the
+entry is not a citation infinitive; the UI then leaves it unchanged. Fixed sentence patterns such as
+`Can I`, `You should` or `It's necessary` are `form: phrase`, `pos: sentence`,
+`unit_type: formula`; they never receive `to`.
+
 ## Nouns
 
 | Field | Values | Notes |

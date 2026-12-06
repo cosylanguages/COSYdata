@@ -5,7 +5,7 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const LIGHTWEIGHT_FIELDS = ['id', 'word', 'emoji', 'level', 'levels', 'form', 'theme', 'sub_theme', 'domain', 'tags', 'sense_label', 'derivatives', 'region', 'regional_equivalents', 'regional_notes', 'variant_type'];
+const LIGHTWEIGHT_FIELDS = ['id', 'word', 'emoji', 'level', 'levels', 'form', 'verb_form', 'theme', 'sub_theme', 'domain', 'tags', 'sense_label', 'derivatives', 'region', 'regional_equivalents', 'regional_notes', 'variant_type'];
 
 function getJsonFiles(dir) {
   let results = [];

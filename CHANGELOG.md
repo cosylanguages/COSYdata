@@ -43,6 +43,10 @@ All notable changes to this project will be documented in this file.
 - 40 core A1 entries that the beginner-slot audit found missing: Georgian 21 (`დიახ`, `არა`, `ვაჟიშვილი`, `კარი`, `ფანჯარა`, `მთა`, `თოვლი`, …) and Armenian 19 (`այո`, `որդի`, `դուռ`, `պատուհան`, `ինքնաթիռ`, `ձյուն`, …).
 - The core-vocabulary audit now covers Georgian and Armenian (10 of 14 languages); both report no missing slots. Five apparent holes were my accepted-form guesses, not gaps: `ნდომა`, `ნახვა`, `მოსმენა`, `պապ`, `մահճակալ`.
 
+### Changed
+
+- English verb display and classification cleanup (66 entries changed, 0 added, 12 removed): removed the stored `to` from 16 C1 verbs and renamed their IDs to the bare lemma; merged 12 duplicate `to-` entries into their existing bare entries; moved 14 sentence patterns (`Can I`, `You should`, `It's necessary`, …) from `form: verb` to `form: phrase` with `pos: sentence` and `unit_type: formula`; renamed the gerund `brushing off` to `brush off`; added the optional `verb_form` field and set it on 23 finite, modal and participle verbs so the UI does not produce `to can`, `to is` or `to been`; removed self-referential `related_forms` such as `to can`; and extended the dictionary UI to add `to` to `form: phrasal_verb` as well as lexical `form: verb`. All 43 old IDs are aliased. Details in `reports/english-verb-display-2026-12-05.md`.
+
 ### Removed
 
 - Removed the `literal_meaning` field from the schema, all 438 vocabulary entries that carried it, the daily calendar cards, the audit and the documentation. The field was judged not useful; `literal_terms` remains for literal-word practice.

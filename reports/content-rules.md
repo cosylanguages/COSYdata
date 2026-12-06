@@ -14,34 +14,34 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 37637 |
-| Definitions containing the headword | 333 |
+| Entries scanned | 37818 |
+| Definitions containing the headword | 331 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 0 |
-| Chuvash Latin substitutions | 0 |
+| Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1707 |
-| Strings with many unknown words | 22009 |
-| Sentences above the level length limit | 29 |
+| Strings with above-level content words | 1888 |
+| Strings with many unknown words | 21829 |
+| Sentences above the level length limit | 28 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 677 | 46 | 0 | 0 | 0 | 0 | 561 | 0 |
-| br | 716 | 104 | 0 | 0 | 0 | 1 | 581 | 4 |
-| cv | 600 | 139 | 0 | 0 | 0 | 0 | 291 | 0 |
-| de | 1901 | 0 | 0 | 0 | 0 | 30 | 2214 | 0 |
-| el | 2586 | 0 | 0 | 0 | 0 | 22 | 2263 | 0 |
-| en | 13798 | 0 | 0 | 0 | 0 | 1196 | 1036 | 10 |
-| es | 1652 | 0 | 0 | 0 | 0 | 86 | 1085 | 1 |
-| fr | 4177 | 0 | 0 | 0 | 0 | 121 | 2631 | 11 |
-| hy | 921 | 0 | 0 | 0 | 0 | 0 | 1188 | 0 |
-| it | 3955 | 0 | 0 | 0 | 0 | 191 | 2829 | 3 |
-| ka | 931 | 0 | 0 | 0 | 0 | 0 | 926 | 0 |
-| pt | 1608 | 0 | 0 | 0 | 0 | 36 | 1279 | 0 |
-| ru | 3446 | 0 | 0 | 0 | 0 | 24 | 4614 | 0 |
-| tt | 669 | 44 | 0 | 0 | 0 | 0 | 511 | 0 |
+| ba | 681 | 45 | 0 | 0 | 0 | 0 | 567 | 0 |
+| br | 720 | 103 | 0 | 0 | 0 | 1 | 583 | 4 |
+| cv | 604 | 139 | 0 | 8 | 0 | 0 | 296 | 0 |
+| de | 1912 | 0 | 0 | 0 | 0 | 30 | 2230 | 0 |
+| el | 2605 | 0 | 0 | 0 | 0 | 22 | 2281 | 0 |
+| en | 13851 | 0 | 0 | 0 | 0 | 1371 | 759 | 9 |
+| es | 1663 | 0 | 0 | 0 | 0 | 88 | 1091 | 1 |
+| fr | 4190 | 0 | 0 | 0 | 0 | 122 | 2641 | 11 |
+| hy | 925 | 0 | 0 | 0 | 0 | 0 | 1186 | 0 |
+| it | 3975 | 0 | 0 | 0 | 0 | 193 | 2848 | 3 |
+| ka | 935 | 0 | 0 | 0 | 0 | 0 | 929 | 0 |
+| pt | 1619 | 0 | 0 | 0 | 0 | 37 | 1278 | 0 |
+| ru | 3464 | 0 | 0 | 0 | 0 | 24 | 4627 | 0 |
+| tt | 674 | 44 | 0 | 0 | 0 | 0 | 513 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
 
@@ -75,7 +75,6 @@ These are exact token-sequence matches after accent folding. They are the cleare
 - `ba:yyyyu:verb (A1, definitions)`: Сумкаға нәмәләр йыйыу.
 - `ba:hagynyu:verb (A1, definitions)`: Берәй кешене һағыныу йәки ваҡытты юғалтыу.
 - `ba:tanyshtyryu:verb (A1, definitions)`: Яңы кеше менән таныштырыу.
-- `ba:rakhmat:phrase (A1, definitions)`: Рәхмәт белдереү һүҙе.
 - `ba:zhur:adjective (A1, definitions)`: Күләме ҙур булған.
 - `ba:balakay:adjective (A1, definitions)`: Күләме бәләкәй булған.
 - `ba:tizh:adjective (A1, definitions)`: Тиҙ хәрәкәт иткән.
@@ -129,6 +128,7 @@ These are exact token-sequence matches after accent folding. They are the cleare
 - `br:azezan-1:verb (A1, definitions)`: Azezañ war ur gador.
 - `br:kejan-1:verb (A1, definitions)`: Kejañ gant unan bennak.
 - `br:paouez-1:verb (A1, definitions)`: Paouez gant un ober bennak.
+- `br:gounit-1:verb (A1, definitions)`: Gounit ur c'hoari pe ur genstrivadeg.
 
 ## 2. Monolingual check
 
@@ -142,7 +142,14 @@ Accepted exceptions: `hy:toronto:noun` (the proper noun `CN Tower`) and `ru:stav
 
 Chuvash Cyrillic uses `ӑ ӗ ҫ ӳ`. These strings use the Latin lookalikes `ă ĕ ç ÿ` instead, producing mixed-script text. This is a systematic orthography defect, not a foreign-language contamination.
 
-None.
+- `cv:akh:interjection (A1, definitions)`: Ӳкĕнӳ туйăмне кăтартать.
+- `cv:akh:interjection (A1, examples)`: Ах, вăхăта манса кайрăм!
+- `cv:ay:interjection (A1, definitions)`: Хăвăрт ыратассине кăтартать.
+- `cv:ay:interjection (A1, examples)`: Ай, алла касрăм!
+- `cv:fu:interjection (A1, definitions)`: Йĕрĕнӳ туйăмне кăтартать.
+- `cv:fu:interjection (A1, examples)`: Фу, ку тутлă мар!
+- `cv:ey:interjection (A2, definitions)`: Асăрхатас тесе калаççĕ.
+- `cv:ey:interjection (A2, examples)`: Эй, мана кĕт!
 
 ### 2.3 English-looking strings in non-English entries
 
@@ -214,6 +221,7 @@ A string is listed when it has at least two content words above the entry level 
 - `en:speak:verb (A1, definitions)`: to express words out loud [express:A2, loud:A2]
 - `en:think:verb (A1, definitions)`: to use mind to consider [mind:A2, consider:B1]
 - `en:move:verb (A1, definitions)`: to change position or location [position:B1, location:A2]
+- `en:wake:verb (A1, definitions)`: to become awake from sleep [become:A2, awake:A2]
 - `en:find:verb (A1, definitions)`: to discover something after searching [discover:B1, searching:A2]
 - `en:grow:verb (A1, definitions)`: to increase size or develop [increase:A2, develop:B1]
 - `en:choose:verb (A1, definitions)`: to select from options [select:A2, options:B1]
@@ -230,10 +238,12 @@ A string is listed when it has at least two content words above the entry level 
 - `en:finish:verb (A1, definitions)`: to complete a task or lesson [complete:B1, task:A2]
 - `en:help:verb (A1, definitions)`: to assist someone with a job or task [assist:B2, task:A2]
 - `en:wait:verb (A1, definitions)`: to stay until event happens [event:A2, happens:A2]
+- `en:use:verb (A1, definitions)`: to employ something for purpose [employ:B2, purpose:A2]
 - `en:remember:verb (A1, definitions)`: to retain in memory recall [retain:B2, memory:A2, recall:A2]
 - `en:arrive:verb (A1, definitions)`: to reach a destination place [reach:A2, destination:A2]
+- `en:enjoy:verb (A1, definitions)`: to get pleasure from activity [pleasure:A2, activity:A2]
 - `en:die:verb (A1, definitions)`: to cease living or existing [cease:C1, existing:A2]
-- `en:born:verb (A1, definitions)`: to come into life birth [life:B2, birth:A2]
+- `en:born:verb (A1, definitions)`: to come into life birth [life:A2, birth:A2]
 - `en:print:verb (A1, examples)`: He printed his boarding pass. [boarding:A2, pass:A2]
 - `en:delete:verb (A1, definitions)`: to remove text or computer file [remove:B1, file:A2]
 - `en:click:verb (A1, examples)`: Double-click the file icon. [double:A2, file:A2]
@@ -247,13 +257,10 @@ A string is listed when it has at least two content words above the entry level 
 - `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
 - `en:let:verb (A1, examples)`: Please let me check your identity card at the gate. [identity:A2, gate:A2]
 - `en:walk:verb (A1, definitions)`: to move on foot at a regular speed [regular:A2, speed:A2]
+- `en:touch:verb (A1, definitions)`: to put hand on a surface or item [surface:B1, item:A2]
 - `en:fly:verb (A1, definitions)`: to move through air using wings [air:A2, wings:A2]
 - `en:shave:verb (A1, definitions)`: to remove beard hair with razor [remove:B1, beard:A2]
 - `en:plug:verb (A1, definitions)`: to connect electrical cord to wall [connect:A2, electrical:C2]
-- `en:mix:verb (A1, definitions)`: to combine ingredients together [combine:A2, ingredients:A2]
-- `en:smile:verb (A1, definitions)`: to curve your mouth upwards when you are happy [curve:A2, upwards:B2]
-- `en:kiss:verb (A1, definitions)`: to touch someone with your lips to show love or greeting [lips:A2, greeting:B1]
-- `en:world:noun (A1, definitions)`: the earth with all its land [earth:A2, land:A2]
 
 ### 3.2 Strings with many unknown words
 
@@ -337,7 +344,6 @@ Limits: A1 14, A2 18, B1 22, B2 28, C1 34, C2 40 words.
 - `en:bungalow:noun (A2, definitions)`: A low-built house, typically with a single storey or a small upper room built into a sloping roof.
 - `en:eclipse:noun (B1, definitions)`: A noun referring to an obscuring of light from one celestial body by another, such as the moon passing in front of the sun.
 - `en:payroll:noun (B1, definitions)`: A noun referring to a list of a company's employees and the amount of money to be paid to each, such as monthly wages.
-- `en:benjamin-franklin-effect:noun (B2, definitions)`: A proposed psychological phenomenon: a person who has already performed a favor for another is more likely to do another favor for the other than if they had received a favor from that person.
 - `es:irlanda:noun (A1, definitions)`: El país que ocupa la mayor parte de la isla al oeste de Gran Bretaña.
 - `fr:cacher:verb (A1, definitions)`: Mettre quelque chose ou quelqu'un dans un endroit où on ne peut pas le voir.
 - `fr:accent:noun (A1, definitions)`: les particularités de prononciation par lesquelles on reconnaît la langue ou la région de quelqu'un
