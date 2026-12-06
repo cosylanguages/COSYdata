@@ -9,14 +9,14 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Check | Count |
 | --- | ---: |
 | Entries scanned | 37820 |
-| Entries with `pos` | 11321 |
+| Entries with `pos` | 11322 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 11218 |
+| Entries with `unit_type` | 11219 |
 | Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) missing `transitivity` | 537 |
+| Verbs (and verb idioms) missing `transitivity` | 0 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
@@ -32,24 +32,24 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | ba | 681 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | br | 720 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | cv | 604 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 1912 | 0 | 0 | 82 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
-| el | 2605 | 0 | 0 | 50 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
+| de | 1912 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
+| el | 2605 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
 | en | 13851 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 29 |
-| es | 1663 | 0 | 0 | 81 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 4191 | 0 | 0 | 57 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
-| hy | 925 | 0 | 0 | 68 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| it | 3976 | 0 | 0 | 52 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
-| ka | 935 | 0 | 0 | 66 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| pt | 1619 | 0 | 0 | 80 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| ru | 3464 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
+| es | 1663 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
+| fr | 4191 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
+| hy | 925 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
+| it | 3976 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
+| ka | 935 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
+| pt | 1619 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
+| ru | 3464 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
 | tt | 674 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 17517 |
-| verb | 5945 |
+| noun | 17524 |
+| verb | 5938 |
 | adjective | 5151 |
 | idiom | 3406 |
 | phrase | 2285 |
@@ -97,46 +97,7 @@ None.
 
 ### 5. `transitivity` missing on verbs and verb idioms
 
-- `de:eroertern:verb` (C1)
-- `de:darlegen:verb` (C1)
-- `de:aufzeigen:verb` (C1)
-- `de:anfuehren:verb` (C1)
-- `de:erlaeutern:verb` (C1)
-- `de:verdeutlichen:verb` (C1)
-- `de:hervorheben:verb` (C1)
-- `de:betonen:verb` (C1)
-- `de:widerlegen:verb` (C1)
-- `de:belegen:verb` (C1)
-- `de:bewaeltigen:verb` (C1)
-- `de:erzielen:verb` (C1)
-- `de:optimieren:verb` (C1)
-- `de:koordinieren:verb` (C1)
-- `de:delegieren:verb` (C1)
-- `de:implementieren:verb` (C1)
-- `de:integrieren:verb` (C1)
-- `de:etablieren:verb` (C1)
-- `de:realisieren:verb` (C1)
-- `de:konzipieren:verb` (C1)
-- `de:strukturieren:verb` (C1)
-- `de:priorisieren:verb` (C1)
-- `de:differenzieren:verb` (C1)
-- `de:ableiten:verb` (C1)
-- `de:abwaegen:verb` (C1)
-- `de:hinterfragen:verb` (C1)
-- `de:reifizieren:verb` (C2)
-- `de:sublimieren:verb` (C2)
-- `de:basieren-auf:verb` (C2)
-- `de:instanziieren:verb` (C2)
-- `de:negieren:verb` (C2)
-- `de:transzendieren:verb` (C2)
-- `de:vermitteln:verb` (C2)
-- `de:elidieren:verb` (C2)
-- `de:verschleiern:verb` (C2)
-- `de:verschmelzen:verb` (C2)
-- `de:sich-berufen-auf:verb` (C2)
-- `de:in-den-vordergrund-stellen:verb` (C2)
-- `de:rekuperieren:verb` (C2)
-- `de:destabilisieren:verb` (C2)
+None.
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 

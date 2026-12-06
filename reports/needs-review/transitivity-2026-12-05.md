@@ -141,3 +141,7 @@ These English verbs were classified `transitive` even though a VerbNet frame sug
 `attain`, `condone`, `denounce`, `incriminate`, `reprimand`, `scrutinize`, `synthesize`, `thrash out`.
 In each case the entry has one direct object in the definition/example; the extra VerbNet frame describes a clause or a prepositional complement, not a second object.
 
+## Non-English C1/C2 backfill (2026-12-05)
+
+The remaining 530 non-English C1/C2 verbs now carry `transitivity`; the unit-model audit reports zero verbs without the field. Values are 459 `transitive`, 41 `prepositional`, 17 `ambitransitive` and 13 `intransitive`. Seven noun phrases that had been stored as verbs are now nouns with aliases. The method, the full non-transitive list and the seven reclassifications are in `reports/transitivity-non-english.md`. The Armenian and Georgian non-transitive values, which are the least certain, are listed for native review in `reports/needs-review/transitivity-non-english-2026-12-05.md`.
+

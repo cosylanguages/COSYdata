@@ -9,7 +9,7 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 - Entries audited: **37,820**
 - Entries inside declared scope: **33,101**
 - Missing against in-scope floors: **22,428** entries
-- Missing IPA transcriptions: **4,832**
+- Missing IPA transcriptions: **4,825**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **0**
