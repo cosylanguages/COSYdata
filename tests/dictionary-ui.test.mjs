@@ -193,7 +193,7 @@ test('English verbs display with to, and search accepts both forms', async () =>
 
     await page.fill('.cosy-dict-search-input', 'to stand out');
     await page.keyboard.press('Enter');
-    const standOut = page.locator('.cosy-dict-card[data-entry-id="en:to-stand-out:verb"]').first();
+    const standOut = page.locator('.cosy-dict-card[data-entry-id="en:stand-out:verb"]').first();
     await standOut.waitFor({ timeout: 10000 });
     assert.equal(await standOut.locator('.cosy-dict-headword').innerText(), 'to stand out');
   } finally {
