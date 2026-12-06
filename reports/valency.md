@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **3662**
-Entries with a complement-taking transitivity but no `valency`: **1245** (report-only)
+Entries with `valency`: **3768**
+Entries with a complement-taking transitivity but no `valency`: **1138** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -22,17 +22,17 @@ Invalid patterns or transitivity conflicts: **0**
 | `it` | 355 |
 | `ka` | 0 |
 | `pt` | 276 |
-| `ru` | 262 |
+| `ru` | 368 |
 | `tt` | 0 |
 
 ## Coverage by form
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 215 |
+| `idiom` | 272 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 3394 |
+| `verb` | 3443 |
 
 ## Coverage by level
 
@@ -40,34 +40,35 @@ Invalid patterns or transitivity conflicts: **0**
 | --- | ---: |
 | A1 | 780 |
 | A2 | 1087 |
-| B1 | 607 |
-| B2 | 420 |
-| C1 | 316 |
-| C2 | 452 |
+| B1 | 627 |
+| B2 | 427 |
+| C1 | 328 |
+| C2 | 519 |
 
 ## Pattern frequency
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 2270 |
-| `sb/sth` | 368 |
-| `sb` | 327 |
-| `that-clause` | 149 |
+| `sth` | 2340 |
+| `sb/sth` | 369 |
+| `sb` | 348 |
+| `that-clause` | 150 |
 | `to-infinitive` | 124 |
 | `sth to sb` | 103 |
 | `sb sth` | 78 |
 | `adj` | 56 |
 | `in sth` | 52 |
 | `to sth` | 51 |
-| `on sth` | 42 |
+| `on sth` | 44 |
+| `on sb/sth` | 34 |
 | `with sb` | 34 |
 | `gerund` | 33 |
-| `on sb/sth` | 33 |
 | `to a place` | 30 |
 | `sb to do sth` | 28 |
 | `to sb` | 25 |
 | `to sb/sth` | 24 |
-| `with sth` | 22 |
+| `in a place` | 23 |
+| `with sth` | 23 |
 | `from sth` | 20 |
 | `for sth` | 19 |
 | `into sth` | 17 |
@@ -75,7 +76,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `about sb/sth` | 16 |
 | `about sth` | 14 |
 | `for sb/sth` | 14 |
-| `in a place` | 14 |
 | `at sth` | 13 |
 | `through sth` | 13 |
 | `wh-clause` | 12 |
@@ -639,5 +639,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:idryo:verb` | A2 | `verb` | `transitive` |
 | `el:anakalypto:verb` | A2 | `verb` | `transitive` |
 | `el:dieytheto:verb` | A2 | `verb` | `transitive` |
-| … | | | 745 more |
+| … | | | 638 more |
 
