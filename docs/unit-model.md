@@ -210,4 +210,9 @@ entries first, then backfill by priority:
 5. `number_type`, then `register` for idioms, proverbs and
    interjections.
 
+Current transitivity coverage: every English C1/C2 lexical verb and every verb idiom now
+carries `transitivity`. The remaining 537 verbs without it are C1/C2 entries in the other
+thirteen languages. `valency` is still sparse: it is present on the phrasal verbs and a
+small set of lexical verbs, not on the wider verb inventory.
+
 Do not make a field required for all entries until the backfill is complete.

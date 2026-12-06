@@ -173,7 +173,7 @@ function collect(entries) {
     }
 
     const verbUnit = entry.form === 'verb' || (entry.form === 'idiom' && entry.pos === 'verb');
-    if (verbUnit && !entry.transitivity && CORE_LEVELS.has(entry.level)) {
+    if (verbUnit && !entry.transitivity) {
       results.transitivityMissing.push(record);
       row.transitivityMissing += 1;
     }
@@ -251,7 +251,7 @@ function buildReport(entries, results) {
   lines.push(`| \`pos\` / \`form\` mismatches on single tokens | ${results.posFormMismatch.length} |`);
   lines.push(`| Single-token \`phrase\` entries without formula classification | ${results.singleWordPhrase.length} |`);
   lines.push(`| Single-token entries labelled \`idiom\` | ${results.singleWordIdiom.length} |`);
-  lines.push(`| Verbs (and verb idioms) at A1-B2 missing \`transitivity\` | ${results.transitivityMissing.length} |`);
+  lines.push(`| Verbs (and verb idioms) missing \`transitivity\` | ${results.transitivityMissing.length} |`);
   lines.push(`| Russian nouns at A1-B2 missing \`animacy\` | ${results.animacyMissing.length} |`);
   lines.push(`| Entries with \`sense\` but no \`sense_label\` | ${results.senseLabelMissing.length} |`);
   lines.push(`| Polysemy groups missing \`sense_group\`/\`sense_index\` | ${results.senseGroupMissing.length} |`);

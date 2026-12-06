@@ -76,9 +76,12 @@ test('flags an unclassified single-token phrase and allows a classified formula'
   assert.deepEqual(results.singleWordIdiom.map((r) => r.id), ['en:so-so:idiom']);
 });
 
-test('flags a core-level verb without transitivity', () => {
-  const results = findingsFor([{ ...base, id: 'en:build:verb', word: 'build', form: 'verb' }]);
-  assert.deepEqual(results.transitivityMissing.map((r) => r.id), ['en:build:verb']);
+test('flags a verb without transitivity at any level', () => {
+  const results = findingsFor([
+    { ...base, id: 'en:build:verb', word: 'build', form: 'verb' },
+    { ...base, id: 'en:abnegate:verb', word: 'abnegate', form: 'verb', level: 'C2' },
+  ]);
+  assert.deepEqual(results.transitivityMissing.map((r) => r.id), ['en:build:verb', 'en:abnegate:verb']);
 });
 
 test('flags a Russian core-level noun without animacy', () => {
