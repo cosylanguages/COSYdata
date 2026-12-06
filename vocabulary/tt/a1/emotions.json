@@ -20,10 +20,14 @@
     "sub_theme": "positive_feelings",
     "translation_of": "en:adore:verb",
     "concept": "feelings.emotions.adore",
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "transitive"
+    "transitivity": "prepositional",
+    "valency": [
+      "to sth"
+    ],
+    "governs_case": "dative"
   },
   {
     "id": "tt:yaratmau:verb",
@@ -46,10 +50,14 @@
     "sub_theme": "positive_feelings",
     "translation_of": "en:dislike:verb",
     "concept": "feelings.emotions.dislike",
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ],
+    "governs_case": "accusative"
   },
   {
     "id": "tt:zhek-kuru:verb",
@@ -71,12 +79,16 @@
     "domain": "general, spoken",
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "concept": "en:hate:verb",
     "harmony": "front",
     "pos": "verb",
     "transitivity": "transitive",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "valency": [
+      "sth"
+    ],
+    "governs_case": "accusative"
   },
   {
     "id": "tt:xis-itu:verb",
@@ -98,11 +110,15 @@
     "domain": "general, spoken",
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "concept": "en:feel:verb",
     "harmony": "front",
     "pos": "verb",
-    "transitivity": "transitive",
-    "unit_type": "collocation"
+    "transitivity": "ambitransitive",
+    "unit_type": "collocation",
+    "valency": [
+      "sb",
+      "adj"
+    ]
   }
 ]
