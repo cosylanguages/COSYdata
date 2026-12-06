@@ -2,8 +2,8 @@
 
 Generated: 2026-12-06
 
-Entries with `valency`: **3109**
-Entries with a complement-taking transitivity but no `valency`: **1794** (report-only)
+Entries with `valency`: **3269**
+Entries with a complement-taking transitivity but no `valency`: **1634** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -21,7 +21,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `hy` | 0 |
 | `it` | 355 |
 | `ka` | 0 |
-| `pt` | 0 |
+| `pt` | 160 |
 | `ru` | 0 |
 | `tt` | 0 |
 
@@ -29,17 +29,17 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 195 |
+| `idiom` | 196 |
 | `phrasal_verb` | 36 |
 | `phrase` | 16 |
-| `verb` | 2862 |
+| `verb` | 3021 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 613 |
-| A2 | 832 |
+| A1 | 690 |
+| A2 | 915 |
 | B1 | 586 |
 | B2 | 388 |
 | C1 | 290 |
@@ -49,16 +49,16 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 1867 |
-| `sb/sth` | 320 |
-| `sb` | 291 |
-| `that-clause` | 140 |
-| `to-infinitive` | 107 |
+| `sth` | 1977 |
+| `sb/sth` | 336 |
+| `sb` | 301 |
+| `that-clause` | 147 |
+| `to-infinitive` | 119 |
+| `sth to sb` | 93 |
 | `sb sth` | 78 |
-| `sth to sb` | 73 |
-| `adj` | 52 |
+| `adj` | 56 |
+| `to sth` | 49 |
 | `in sth` | 48 |
-| `to sth` | 48 |
 | `on sth` | 40 |
 | `with sb` | 34 |
 | `gerund` | 33 |
@@ -76,7 +76,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `about sth` | 13 |
 | `at sth` | 13 |
 | `for sb/sth` | 13 |
-| `in a place` | 12 |
+| `in a place` | 13 |
 | `through sth` | 12 |
 | `wh-clause` | 12 |
 | `bare infinitive` | 11 |
@@ -91,9 +91,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `sth to sth` | 6 |
 | `sth with sth` | 6 |
 | `like sb/sth` | 5 |
+| `sb sb` | 5 |
 | `at a place` | 4 |
 | `from a place` | 4 |
-| `sb sb` | 4 |
 | `sth from sb` | 4 |
 | `on sb` | 3 |
 | `over sth` | 3 |
@@ -104,6 +104,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `against sb/sth` | 2 |
 | `around sb/sth` | 2 |
 | `from sb/sth` | 2 |
+| `if-clause` | 2 |
 | `sb adj` | 2 |
 | `sb with sth` | 2 |
 | `sth for sb` | 2 |
@@ -119,7 +120,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `between sth` | 1 |
 | `for a place` | 1 |
 | `for sb` | 1 |
-| `if-clause` | 1 |
 | `in sb/sth` | 1 |
 | `into sb/sth` | 1 |
 | `onto sb/sth` | 1 |
@@ -639,5 +639,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:idryo:verb` | A2 | `verb` | `transitive` |
 | `el:anakalypto:verb` | A2 | `verb` | `transitive` |
 | `el:dieytheto:verb` | A2 | `verb` | `transitive` |
-| … | | | 1294 more |
+| … | | | 1134 more |
 
