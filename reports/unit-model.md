@@ -8,15 +8,15 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 37657 |
-| Entries with `pos` | 8738 |
-| Entries missing `pos` where required | 2600 |
-| Entries with `unit_type` | 4603 |
-| Multiword entries missing `unit_type` | 6634 |
+| Entries scanned | 37824 |
+| Entries with `pos` | 9637 |
+| Entries missing `pos` where required | 1694 |
+| Entries with `unit_type` | 4605 |
+| Multiword entries missing `unit_type` | 6624 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) at A1-B2 missing `transitivity` | 5908 |
+| Verbs (and verb idioms) at A1-B2 missing `transitivity` | 0 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups missing `sense_group`/`sense_index` | 0 |
@@ -30,42 +30,43 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Literal missing | Register missing | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 681 | 25 | 92 | 181 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
-| br | 720 | 26 | 42 | 193 | 0 | 0 | 0 | 0 | 7 | 7 | 7 | 0 |
-| cv | 604 | 1 | 51 | 161 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 1911 | 54 | 32 | 360 | 0 | 0 | 0 | 0 | 42 | 42 | 17 | 0 |
-| el | 2605 | 62 | 255 | 332 | 0 | 0 | 0 | 0 | 25 | 25 | 22 | 10 |
-| en | 13696 | 1055 | 4050 | 1578 | 0 | 0 | 0 | 0 | 708 | 729 | 23 | 29 |
-| es | 1662 | 33 | 65 | 363 | 0 | 0 | 0 | 0 | 48 | 48 | 16 | 0 |
-| fr | 4189 | 276 | 801 | 828 | 0 | 0 | 0 | 0 | 781 | 781 | 22 | 10 |
-| hy | 925 | 58 | 100 | 170 | 0 | 0 | 0 | 0 | 11 | 11 | 8 | 0 |
-| it | 3974 | 335 | 413 | 807 | 0 | 0 | 0 | 0 | 873 | 873 | 27 | 10 |
-| ka | 935 | 44 | 86 | 184 | 0 | 0 | 0 | 0 | 8 | 8 | 8 | 0 |
-| pt | 1618 | 19 | 53 | 353 | 0 | 0 | 0 | 0 | 42 | 42 | 15 | 0 |
-| ru | 3463 | 589 | 511 | 224 | 0 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
-| tt | 674 | 23 | 83 | 174 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
+| ba | 681 | 22 | 92 | 0 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
+| br | 720 | 21 | 42 | 0 | 0 | 0 | 0 | 0 | 7 | 7 | 7 | 0 |
+| cv | 604 | 1 | 51 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| de | 1911 | 18 | 32 | 0 | 0 | 0 | 0 | 0 | 42 | 42 | 17 | 0 |
+| el | 2605 | 42 | 255 | 0 | 0 | 0 | 0 | 0 | 25 | 25 | 22 | 10 |
+| en | 13863 | 1009 | 4040 | 0 | 0 | 0 | 0 | 0 | 708 | 729 | 23 | 29 |
+| es | 1662 | 11 | 65 | 0 | 0 | 0 | 0 | 0 | 48 | 48 | 16 | 0 |
+| fr | 4189 | 180 | 801 | 0 | 0 | 0 | 0 | 0 | 781 | 781 | 22 | 10 |
+| hy | 925 | 47 | 100 | 0 | 0 | 0 | 0 | 0 | 11 | 11 | 8 | 0 |
+| it | 3974 | 97 | 413 | 0 | 0 | 0 | 0 | 0 | 873 | 873 | 27 | 10 |
+| ka | 935 | 36 | 86 | 0 | 0 | 0 | 0 | 0 | 8 | 8 | 8 | 0 |
+| pt | 1618 | 13 | 53 | 0 | 0 | 0 | 0 | 0 | 42 | 42 | 15 | 0 |
+| ru | 3463 | 177 | 511 | 0 | 0 | 0 | 0 | 0 | 774 | 774 | 19 | 10 |
+| tt | 674 | 20 | 83 | 0 | 0 | 0 | 0 | 0 | 3 | 3 | 6 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 17372 |
-| verb | 6004 |
-| adjective | 5110 |
+| noun | 17517 |
+| verb | 5971 |
+| adjective | 5145 |
 | idiom | 3406 |
-| phrase | 2267 |
+| phrase | 2271 |
 | number | 1588 |
-| adverb | 882 |
+| adverb | 893 |
 | pronoun | 272 |
-| preposition | 238 |
+| preposition | 240 |
 | interjection | 200 |
 | conjunction | 115 |
 | proverb | 69 |
 | determiner | 68 |
-| phrasal_verb | 43 |
+| phrasal_verb | 45 |
 | particle | 12 |
 | postposition | 8 |
 | article | 3 |
+| expression | 1 |
 
 ## Findings
 
@@ -77,9 +78,6 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 - `ba:kadir-bulyu:phrase` (phrase, A1)
 - `ba:hau-bulygyzh:phrase` (phrase, A1)
 - `ba:khayerle-irta:phrase` (phrase, A1)
-- `ba:ber-qul-menen-toyon-baylanmay:idiom` (idiom, B1)
-- `ba:ike-quyan-artynan-qyuyu:idiom` (idiom, B2)
-- `ba:ber-qazyqqa-ike-at-baylanmay:idiom` (idiom, B2)
 - `ba:klimat-uzgareu:phrase` (phrase, B2)
 - `ba:yashtar-ham-kilasak:phrase` (phrase, B2)
 - `ba:khemat-khay-tigelege:phrase` (phrase, B2)
@@ -102,10 +100,6 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 - `br:gouest-bezan-1:phrase` (phrase, A1)
 - `br:noz-vat:phrase` (phrase, A1)
 - `br:a-du-bezan-1:phrase` (phrase, A1)
-- `br:ne-c-heller-ket-kana-ha-c-hwitellat-war-an-dro:idiom` (idiom, B2)
-- `br:gwell-eo-ur-c-had-tapet-evit-div-o-redek:idiom` (idiom, B2)
-- `br:gwelloc-h-eo-plega-evit-terri:idiom` (idiom, B2)
-- `br:gwell-eo-kenderc-hel-eget-difelc-hel:idiom` (idiom, B2)
 - `br:kemmo-hin:phrase` (phrase, B2)
 - `br:surentez-urzhiataerel:phrase` (phrase, B2)
 - `br:iaouankiz-ha-dazed:phrase` (phrase, B2)
@@ -113,6 +107,13 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 - `br:mora-ar-skiant:phrase` (phrase, B2)
 - `br:frankiz-an-embann:phrase` (phrase, B2)
 - `br:energietlezh-padus:phrase` (phrase, B2)
+- `br:deskadurezh-digor:phrase` (phrase, B2)
+- `br:beva-e-surentez:phrase` (phrase, B2)
+- `br:micherio-an-dazont:phrase` (phrase, B2)
+- `br:ranna-ar-mado:phrase` (phrase, B2)
+- `br:treuzdougen-glan:phrase` (phrase, B2)
+- `br:ekonomiezh-kelchiek:phrase` (phrase, B2)
+- `br:reizhidigezh-an-havo:phrase` (phrase, B2)
 
 ### 2. `unit_type` missing on multiword units
 
@@ -175,46 +176,7 @@ None.
 
 ### 5. `transitivity` missing on verbs at A1-B2
 
-- `ba:hatyp-alyu:verb` (A1)
-- `ba:bulyu:verb` (A1)
-- `ba:eya-bulyu:verb` (A1)
-- `ba:toyou:verb` (A1)
-- `ba:bireu:verb` (A1)
-- `ba:alyu:verb` (A1)
-- `ba:halyu:verb` (A1)
-- `ba:eshlau:verb` (A1)
-- `ba:kullanyu:verb` (A1)
-- `ba:asyu:verb` (A1)
-- `ba:yabyu:verb` (A1)
-- `ba:bashlau:verb` (A1)
-- `ba:tamamlau:verb` (A1)
-- `ba:yarzham-iteu:verb` (A1)
-- `ba:tyryshyu:verb` (A1)
-- `ba:kurhateu:verb` (A1)
-- `ba:tabyu:verb` (A1)
-- `ba:haklau:verb` (A1)
-- `ba:yugaltyu:verb` (A1)
-- `ba:kiseu:verb` (A1)
-- `ba:borou:verb` (A1)
-- `ba:kiltereu:verb` (A1)
-- `ba:ayteu:verb` (A1)
-- `ba:hoylau:verb` (A1)
-- `ba:horau:verb` (A1)
-- `ba:shynggyrtyu:verb` (A1)
-- `ba:yazhyu:verb` (A1)
-- `ba:ukyu:verb` (A1)
-- `ba:tynglau:verb` (A1)
-- `ba:yauap-bireu:verb` (A1)
-- `ba:kabatlau:verb` (A1)
-- `ba:baryu:verb` (A1)
-- `ba:kileu:verb` (A1)
-- `ba:yayau-yorou:verb` (A1)
-- `ba:mashina-yorotou:verb` (A1)
-- `ba:osou:verb` (A1)
-- `ba:kilep-eteu:verb` (A1)
-- `ba:kiteu:verb` (A1)
-- `ba:kuseu:verb` (A1)
-- `ba:kaytyu:verb` (A1)
+None.
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
