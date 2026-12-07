@@ -8,10 +8,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 37948 |
-| Entries with `pos` | 11395 |
+| Entries scanned | 37962 |
+| Entries with `pos` | 11854 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 11292 |
+| Entries with `unit_type` | 11173 |
 | Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
@@ -31,32 +31,32 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 681 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| br | 720 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| cv | 604 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 1920 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
-| el | 2608 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
-| en | 13933 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 29 |
-| es | 1671 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 4199 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
-| hy | 925 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| it | 3984 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
-| ka | 935 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| pt | 1627 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| ru | 3467 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
-| tt | 674 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| ba | 683 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| br | 733 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| cv | 598 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| de | 1994 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
+| el | 2651 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
+| en | 13670 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 29 |
+| es | 1693 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
+| fr | 4209 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
+| hy | 938 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
+| it | 4014 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
+| ka | 948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
+| pt | 1645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
+| ru | 3526 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
+| tt | 660 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 17607 |
-| verb | 5952 |
-| adjective | 5177 |
+| noun | 17496 |
+| verb | 5954 |
+| adjective | 5351 |
 | idiom | 3406 |
-| phrase | 2288 |
+| phrase | 2247 |
 | number | 1588 |
-| adverb | 903 |
+| adverb | 896 |
 | pronoun | 274 |
 | preposition | 243 |
 | interjection | 202 |
@@ -66,7 +66,6 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | phrasal_verb | 45 |
 | particle | 12 |
 | postposition | 8 |
-| article | 3 |
 | expression | 1 |
 
 ## Findings

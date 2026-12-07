@@ -78,6 +78,36 @@ const ENGLISH_MARKERS = new Set([
 
 const ENGLISH_SUFFIXES = ['s', 'es', 'ed', 'ing', 'er', 'est', 'ly'];
 
+// Common English inflection spellings that a single suffix strip misses:
+// cause/caused/causing, produce/produced, study/studies/studied, stop/stopped,
+// happy/happier, leaf/leaves, gentle/gently.
+function englishCandidates(token) {
+  const candidates = new Set([token]);
+  const add = (candidate) => {
+    if (candidate && candidate.length >= 3) candidates.add(candidate);
+  };
+
+  for (const suffix of ENGLISH_SUFFIXES) {
+    if (!token.endsWith(suffix) || token.length - suffix.length < 3) continue;
+    const base = token.slice(0, -suffix.length);
+    add(base);
+    add(`${base}e`);
+    if (suffix === 'ly') add(`${base}le`);
+    if (base.length > 3 && base[base.length - 1] === base[base.length - 2]) {
+      add(base.slice(0, -1));
+    }
+    if (base.endsWith('i')) add(`${base.slice(0, -1)}y`);
+  }
+
+  if (token.endsWith('ies') && token.length > 4) add(`${token.slice(0, -3)}y`);
+  if (token.endsWith('ves') && token.length > 4) {
+    add(`${token.slice(0, -3)}f`);
+    add(`${token.slice(0, -3)}fe`);
+  }
+
+  return candidates;
+}
+
 // One deliberate Latin-script string. Everything else must use the entry script.
 const SCRIPT_EXCEPTION_NOTES = new Map([
   ['ru:stavit-tochki-nad-i:idiom', 'The Latin i is part of the idiom.'],
@@ -99,7 +129,7 @@ function tokenize(value) {
 }
 
 function wordTokens(value) {
-  return tokenize(value).filter((token) => token.length >= 3);
+  return tokenize(value).filter((token) => token.length >= 3 && !/^\d+$/.test(token));
 }
 
 function sentenceWordCounts(value) {
@@ -149,7 +179,7 @@ function buildLanguageIndex(entries) {
     addToIndex(map, entry.word, level, entry.id);
     for (const field of [
       'plural_form', 'past_tense', 'past_participle', 'present_participle',
-      'feminine', 'neuter', 'comparative', 'superlative',
+      'feminine', 'neuter', 'comparative', 'superlative', 'spelling_variants',
     ]) {
       addFormValues(map, entry[field], level, entry.id);
     }
@@ -173,11 +203,8 @@ function lookupLevel(map, token, language) {
   if (!map) return null;
   if (map.has(token)) return map.get(token).level;
   if (language === 'en') {
-    for (const suffix of ENGLISH_SUFFIXES) {
-      if (token.endsWith(suffix) && token.length - suffix.length >= 3) {
-        const base = token.slice(0, -suffix.length);
-        if (map.has(base)) return map.get(base).level;
-      }
+    for (const candidate of englishCandidates(token)) {
+      if (map.has(candidate)) return map.get(candidate).level;
     }
   }
   return null;

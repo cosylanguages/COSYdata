@@ -6,7 +6,7 @@
     "form": "determiner",
     "language": "en",
     "status": "needs_review",
-    "transcription": "ˈmeni",
+    "transcription": "/ˈmeni/",
     "emoji": "🔢",
     "definitions": [
       "A large number of countable nouns."
@@ -14,9 +14,10 @@
     "examples": [
       "There are many books on the shelf."
     ],
+    "domain": "general, spoken, exam",
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-11-29"
+    "updated": "2026-12-07"
   },
   {
     "id": "en:much:determiner",
@@ -25,7 +26,7 @@
     "form": "determiner",
     "language": "en",
     "status": "needs_review",
-    "transcription": "mʌtʃ",
+    "transcription": "/mʌtʃ/",
     "emoji": "📊",
     "definitions": [
       "A large amount of uncountable noun."
@@ -33,9 +34,10 @@
     "examples": [
       "Do you have much free time?"
     ],
+    "domain": "general, spoken, exam",
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-11-29"
+    "updated": "2026-12-07"
   },
   {
     "id": "en:as:adverb",
@@ -1256,7 +1258,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "transcription": "/fər ɪɡˈzɑːm.pəl/",
     "emoji": "💡",
     "no_antonym": true,
@@ -1265,9 +1267,9 @@
     },
     "sub_theme": "pronouns",
     "levels": [
-      "A1"
+      "A1",
+      "A2"
     ],
-    "no_emoji": true,
     "pos": "adverb",
     "unit_type": "collocation"
   },
@@ -1758,31 +1760,6 @@
     "no_emoji": true,
     "antonyms": [
       "little"
-    ],
-    "sub_theme": "pronouns"
-  },
-  {
-    "id": "en:many:adverb",
-    "word": "many",
-    "language": "en",
-    "form": "adverb",
-    "level": "A2",
-    "definitions": [
-      "A large number of people or things."
-    ],
-    "examples": [
-      "Many people attended the free concert."
-    ],
-    "domain": "general, spoken, travel, professional, exam",
-    "theme": "grammar",
-    "updated": "2026-11-29",
-    "tags": [
-      "spoken"
-    ],
-    "transcription": "/ˈmen.i/",
-    "no_emoji": true,
-    "antonyms": [
-      "few"
     ],
     "sub_theme": "pronouns"
   },
@@ -2326,47 +2303,57 @@
     "sub_theme": "pronouns"
   },
   {
-    "id": "en:bit:adverb",
+    "id": "en:bit:noun",
     "word": "bit",
     "language": "en",
-    "form": "adverb",
+    "form": "noun",
     "level": "A2",
     "definitions": [
       "A small amount or piece."
     ],
     "examples": [
-      "I am a bit tired after work."
+      "She gave me a bit of paper."
     ],
     "domain": "general, exam",
-    "theme": "grammar",
-    "updated": "2026-11-29",
+    "theme": "general",
+    "updated": "2026-12-07",
     "transcription": "/bɪt/",
     "emoji": "🤏",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "unit_type": "word",
+    "countability": "countable",
+    "plural_form": "bits",
+    "article": "a"
   },
   {
-    "id": "en:lot:adverb",
+    "id": "en:lot:noun",
     "word": "lot",
     "language": "en",
-    "form": "adverb",
+    "form": "noun",
     "level": "A2",
     "definitions": [
       "A large amount or large number."
     ],
     "examples": [
-      "Thanks a lot for your assistance."
+      "A lot of people attended the concert."
     ],
     "domain": "general",
-    "theme": "grammar",
-    "updated": "2026-11-29",
+    "theme": "general",
+    "updated": "2026-12-07",
     "transcription": "/lɒt/",
     "emoji": "📦",
     "no_antonym": true,
     "transcription_variants": {
       "us": "/lɑːt/"
     },
-    "sub_theme": "pronouns"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "unit_type": "word",
+    "countability": "countable",
+    "plural_form": "lots",
+    "article": "a"
   },
   {
     "id": "en:more-expensive:adverb",
@@ -2432,7 +2419,7 @@
     "form": "adverb",
     "level": "A2",
     "definitions": [
-      "Attracting more attention or curiosity."
+      "making you want to know more"
     ],
     "examples": [
       "History became more interesting with this book."
@@ -2443,7 +2430,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "transcription": "/mɔːr ˈɪn.trəs.tɪŋ/",
     "emoji": "🧐",
     "antonyms": [
@@ -2463,7 +2450,7 @@
     "form": "adverb",
     "level": "A2",
     "definitions": [
-      "Attracting smaller attention or curiosity."
+      "making you want to know less"
     ],
     "examples": [
       "The sequel was less interesting than the first."
@@ -2474,7 +2461,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "transcription": "/les ˈɪn.trəs.tɪŋ/",
     "emoji": "🥱",
     "antonyms": [
@@ -3040,14 +3027,14 @@
     "form": "verb",
     "level": "A2",
     "definitions": [
-      "To cease to be visible; pass out of sight completely."
+      "to stop being seen"
     ],
     "examples": [
       "The sun began to disappear behind dark storm clouds quickly."
     ],
     "domain": "general",
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "transcription": "/ˌdɪs.əˈpɪə/",
     "emoji": "👻",
     "synonyms": [
@@ -3125,7 +3112,7 @@
     "form": "pronoun",
     "level": "A2",
     "definitions": [
-      "The form used when a thing or an animal is both the one that acts and the one that is affected."
+      "the word used when a thing acts on the same thing"
     ],
     "examples": [
       "The cat washed itself in the sun."
@@ -3133,7 +3120,7 @@
     "domain": "general, spoken",
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-04",
+    "updated": "2026-12-07",
     "transcription": "/ɪtˈself/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3768,5 +3755,29 @@
       "A2"
     ],
     "sub_theme": "general"
+  },
+  {
+    "id": "en:noun:noun",
+    "word": "noun",
+    "language": "en",
+    "form": "noun",
+    "level": "A2",
+    "definitions": [
+      "a word for a person, place, or thing"
+    ],
+    "examples": [
+      "The word 'book' is a noun."
+    ],
+    "domain": "general, exam",
+    "theme": "grammar",
+    "sub_theme": "general",
+    "updated": "2026-12-07",
+    "transcription": "/naʊn/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "noun",
+    "unit_type": "word",
+    "countability": "countable",
+    "plural_form": "nouns"
   }
 ]

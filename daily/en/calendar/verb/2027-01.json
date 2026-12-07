@@ -46,24 +46,24 @@
         "review": true
       },
       "B2": {
-        "id": "en:strike-hit:verb",
-        "word": "strike",
-        "level": "B1",
-        "definition": "to hit someone or something",
-        "example": "Do not strike the animal.",
-        "transcription": "/straɪk/",
-        "emoji": "👊",
+        "id": "en:undertake:verb",
+        "word": "undertake",
+        "level": "B2",
+        "definition": "commit oneself to and begin a enterprise, task, or responsibility",
+        "example": "Before moving, families must undertake thorough research regarding host country living costs.",
+        "transcription": "/ˌʌn.dəˈteɪk/",
+        "emoji": "🚀",
         "synonyms": [
-          "hit",
-          "beat",
-          "knock"
+          "engage in",
+          "embark on",
+          "tackle",
+          "assume"
         ],
         "derivatives": [
-          "striker (noun)",
-          "striking (adjective)"
+          "undertaking (noun)"
         ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
         "id": "en:undergo:verb",
@@ -108,7 +108,7 @@
         "id": "en:make:verb",
         "word": "make",
         "level": "A1",
-        "definition": "to construct or produce something",
+        "definition": "to create or build something",
         "example": "She makes cake on Sunday.",
         "transcription": "/meɪk/",
         "emoji": "🛠️",
@@ -150,13 +150,12 @@
         "review": true
       },
       "C1": {
-        "id": "en:breed:verb",
-        "word": "breed",
-        "level": "A2",
-        "definition": "To keep animals or plants to produce young ones.",
-        "example": "They breed dogs on their family farm.",
-        "transcription": "/briːd/",
-        "emoji": "🐕",
+        "id": "en:dare:verb",
+        "word": "dare",
+        "level": "B1",
+        "definition": "to be brave enough to do something",
+        "example": "I would never dare to climb that wall.",
+        "transcription": "/deə/",
         "slot_level": "C1",
         "review": true
       },
@@ -454,14 +453,19 @@
         "review": true
       },
       "B2": {
-        "id": "en:cast:verb",
-        "word": "cast",
-        "level": "B2",
-        "definition": "to choose actors for the parts in a film or play",
-        "example": "They plan to cast a famous actor as the king.",
-        "transcription": "/kɑːst/",
+        "id": "en:keep:verb",
+        "word": "keep",
+        "level": "A1",
+        "definition": "to continue holding or preserving",
+        "example": "Keep your room clean always.",
+        "transcription": "/kiːp/",
+        "emoji": "🔒",
+        "antonyms": [
+          "give away",
+          "discard"
+        ],
         "slot_level": "B2",
-        "review": false
+        "review": true
       },
       "C1": {
         "id": "en:hold:verb",
@@ -537,15 +541,14 @@
         "review": true
       },
       "B2": {
-        "id": "en:have:verb",
-        "word": "have",
-        "level": "A1",
-        "definition": "to possess or hold something",
-        "example": "They have two cats at home.",
-        "transcription": "/hæv/",
-        "emoji": "🤲",
+        "id": "en:cast:verb",
+        "word": "cast",
+        "level": "B2",
+        "definition": "to choose actors for the parts in a film or play",
+        "example": "They plan to cast a famous actor as the king.",
+        "transcription": "/kɑːst/",
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
         "id": "en:build:verb",
@@ -693,12 +696,12 @@
         "review": true
       },
       "C1": {
-        "id": "en:cast:verb",
-        "word": "cast",
-        "level": "B2",
-        "definition": "to choose actors for the parts in a film or play",
-        "example": "They plan to cast a famous actor as the king.",
-        "transcription": "/kɑːst/",
+        "id": "en:swing:verb",
+        "word": "swing",
+        "level": "B1",
+        "definition": "to move from side to side",
+        "example": "The door swung open in the wind.",
+        "transcription": "/swɪŋ/",
         "slot_level": "C1",
         "review": true
       },
@@ -748,28 +751,18 @@
         "review": true
       },
       "B1": {
-        "id": "en:lead:verb",
-        "word": "lead",
-        "level": "B1",
-        "definition": "To result in or cause a particular situation over time.",
-        "example": "Poor communication can lead to serious misunderstandings between team members.",
-        "transcription": "/liːd/",
-        "emoji": "👉",
+        "id": "en:build:verb",
+        "word": "build",
+        "level": "A1",
+        "definition": "to construct something from parts",
+        "example": "They build a house with strong stone.",
+        "transcription": "/bɪld/",
+        "emoji": "🏗️",
         "antonyms": [
-          "follow"
-        ],
-        "synonyms": [
-          "guide",
-          "direct",
-          "heading"
-        ],
-        "derivatives": [
-          "leader (noun)",
-          "leadership (noun)",
-          "leading (adjective)"
+          "destroy"
         ],
         "slot_level": "B1",
-        "review": false
+        "review": true
       },
       "B2": {
         "id": "en:think:verb",
@@ -837,18 +830,28 @@
         "review": true
       },
       "B1": {
-        "id": "en:become:verb",
-        "word": "become",
-        "level": "A2",
-        "definition": "To start to be something.",
-        "example": "She became a manager after just two years in the role.",
-        "transcription": "/bɪˈkəm/",
-        "emoji": "✨",
+        "id": "en:lead:verb",
+        "word": "lead",
+        "level": "B1",
+        "definition": "To result in or cause a particular situation over time.",
+        "example": "Poor communication can lead to serious misunderstandings between team members.",
+        "transcription": "/liːd/",
+        "emoji": "👉",
         "antonyms": [
-          "remain"
+          "follow"
+        ],
+        "synonyms": [
+          "guide",
+          "direct",
+          "heading"
+        ],
+        "derivatives": [
+          "leader (noun)",
+          "leadership (noun)",
+          "leading (adjective)"
         ],
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
         "id": "en:throw:verb",
@@ -865,22 +868,13 @@
         "review": true
       },
       "C1": {
-        "id": "en:undertake:verb",
-        "word": "undertake",
-        "level": "B2",
-        "definition": "commit oneself to and begin a enterprise, task, or responsibility",
-        "example": "Before moving, families must undertake thorough research regarding host country living costs.",
-        "transcription": "/ˌʌn.dəˈteɪk/",
-        "emoji": "🚀",
-        "synonyms": [
-          "engage in",
-          "embark on",
-          "tackle",
-          "assume"
-        ],
-        "derivatives": [
-          "undertaking (noun)"
-        ],
+        "id": "en:breed:verb",
+        "word": "breed",
+        "level": "A2",
+        "definition": "To keep animals or plants to produce young ones.",
+        "example": "They breed dogs on their family farm.",
+        "transcription": "/briːd/",
+        "emoji": "🐕",
         "slot_level": "C1",
         "review": true
       },
@@ -929,13 +923,15 @@
         "review": false
       },
       "B1": {
-        "id": "en:mean:verb",
-        "word": "mean",
+        "id": "en:send:verb",
+        "word": "send",
         "level": "A1",
-        "definition": "To have a particular meaning or to be a sign of something.",
-        "example": "Red lights mean you must stop.",
-        "transcription": "/miːn/",
-        "emoji": "💡",
+        "definition": "to cause to go dispatch",
+        "example": "Send email to teacher now.",
+        "emoji": "📤",
+        "antonyms": [
+          "receive"
+        ],
         "slot_level": "B1",
         "review": true
       },
@@ -969,16 +965,13 @@
         "review": true
       },
       "C2": {
-        "id": "en:lose:verb",
-        "word": "lose",
+        "id": "en:fly:verb",
+        "word": "fly",
         "level": "A1",
-        "definition": "to fail to win a game, match, or race",
-        "example": "Do not lose the soccer game.",
-        "transcription": "/luːz/",
-        "emoji": "💔",
-        "antonyms": [
-          "win"
-        ],
+        "definition": "to move through air using wings",
+        "example": "Birds fly high in blue sky.",
+        "transcription": "/flaɪ/",
+        "emoji": "✈️",
         "slot_level": "C2",
         "review": true
       }
@@ -1048,21 +1041,15 @@
         "review": true
       },
       "C2": {
-        "id": "en:fall:verb",
-        "word": "fall",
-        "level": "B1",
-        "definition": "To become lower in size, amount, level, or value.",
-        "example": "Temperatures are expected to fall rapidly during the late evening hours.",
-        "transcription": "/fɔːl/",
-        "emoji": "📉",
+        "id": "en:understand:verb",
+        "word": "understand",
+        "level": "A1",
+        "definition": "knowing the meaning of statement",
+        "example": "I understand the lesson very well.",
+        "transcription": "/ˌʌn.dəˈstænd/",
+        "emoji": "💡",
         "antonyms": [
-          "rise",
-          "increase"
-        ],
-        "synonyms": [
-          "drop",
-          "decrease",
-          "decline"
+          "misunderstand"
         ],
         "slot_level": "C2",
         "review": true
@@ -1365,13 +1352,13 @@
         "review": true
       },
       "B1": {
-        "id": "en:tell:verb",
-        "word": "tell",
+        "id": "en:see:verb",
+        "word": "see",
         "level": "A1",
-        "definition": "to speak information to person",
-        "example": "Tell me a funny story.",
-        "transcription": "/tel/",
-        "emoji": "💬",
+        "definition": "to notice things with eyes",
+        "example": "We see a bird in the tree.",
+        "transcription": "/siː/",
+        "emoji": "👀",
         "slot_level": "B1",
         "review": true
       },
@@ -1420,7 +1407,7 @@
         "word": "sell",
         "level": "A1",
         "definition": "to give goods for money",
-        "example": "He sells apples at shop.",
+        "example": "He sells apples at the shop.",
         "transcription": "/sel/",
         "emoji": "🏷️",
         "antonyms": [
@@ -1476,25 +1463,15 @@
         "review": true
       },
       "C2": {
-        "id": "en:mislead:verb",
-        "word": "mislead",
-        "level": "B1",
-        "definition": "To cause someone to have a wrong idea or impression intentionally.",
-        "example": "Advertisements should not mislead consumers about product quality or performance.",
-        "transcription": "/ˌmɪsˈliːd/",
-        "emoji": "🔀",
+        "id": "en:lose:verb",
+        "word": "lose",
+        "level": "A1",
+        "definition": "to fail to win a game, match, or race",
+        "example": "Do not lose the soccer game.",
+        "transcription": "/luːz/",
+        "emoji": "💔",
         "antonyms": [
-          "guide",
-          "inform"
-        ],
-        "synonyms": [
-          "deceive",
-          "misinform",
-          "delude"
-        ],
-        "derivatives": [
-          "misleader (noun)",
-          "misleading (adjective)"
+          "win"
         ],
         "slot_level": "C2",
         "review": true
@@ -1517,7 +1494,7 @@
         "word": "sell",
         "level": "A1",
         "definition": "to give goods for money",
-        "example": "He sells apples at shop.",
+        "example": "He sells apples at the shop.",
         "transcription": "/sel/",
         "emoji": "🏷️",
         "antonyms": [
@@ -1633,16 +1610,13 @@
         "review": true
       },
       "B1": {
-        "id": "en:bend:verb",
-        "word": "bend",
-        "level": "A2",
-        "definition": "To shape or force something straight into a curve or angle.",
-        "example": "Bend your knees when lifting heavy boxes.",
-        "emoji": "🧘",
-        "synonyms": [
-          "flex",
-          "curve"
-        ],
+        "id": "en:mean:verb",
+        "word": "mean",
+        "level": "A1",
+        "definition": "To have a particular meaning or to be a sign of something.",
+        "example": "Red lights mean you must stop.",
+        "transcription": "/miːn/",
+        "emoji": "💡",
         "slot_level": "B1",
         "review": true
       },
@@ -1679,16 +1653,12 @@
         "review": true
       },
       "C2": {
-        "id": "en:overtake:verb",
-        "word": "overtake",
-        "level": "A2",
-        "definition": "To come from behind another vehicle and go past it.",
-        "example": "It's dangerous to overtake on a corner.",
-        "transcription": "/ˌoʊvərˈteɪk/",
-        "emoji": "🏎️",
-        "synonyms": [
-          "pass"
-        ],
+        "id": "en:weep:verb",
+        "word": "weep",
+        "level": "B1",
+        "definition": "to cry tears",
+        "example": "She began to weep at the news.",
+        "transcription": "/wiːp/",
         "slot_level": "C2",
         "review": true
       }
@@ -1712,7 +1682,7 @@
         "id": "en:buy:verb",
         "word": "buy",
         "level": "A1",
-        "definition": "to purchase goods with money",
+        "definition": "to get something by paying money",
         "example": "Buy fresh bread at the market.",
         "transcription": "/baɪ/",
         "emoji": "🛒",
@@ -1748,35 +1718,31 @@
         "review": true
       },
       "C1": {
-        "id": "en:drive:verb",
-        "word": "drive",
-        "level": "A1",
-        "definition": "to control a car or other motor vehicle and make it move",
-        "example": "She learns to drive a car.",
-        "transcription": "/draɪv/",
-        "emoji": "🚗",
+        "id": "en:cast:verb",
+        "word": "cast",
+        "level": "B2",
+        "definition": "to choose actors for the parts in a film or play",
+        "example": "They plan to cast a famous actor as the king.",
+        "transcription": "/kɑːst/",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:cut:verb",
-        "word": "cut",
+        "id": "en:fall:verb",
+        "word": "fall",
         "level": "B1",
-        "definition": "To reduce the size, amount, or quantity of something deliberately.",
-        "example": "She cut the cake into eight pieces.",
-        "transcription": "/kʌt/",
-        "emoji": "✂️",
+        "definition": "To become lower in size, amount, level, or value.",
+        "example": "Temperatures are expected to fall rapidly during the late evening hours.",
+        "transcription": "/fɔːl/",
+        "emoji": "📉",
         "antonyms": [
-          "attach",
+          "rise",
           "increase"
         ],
         "synonyms": [
-          "slice",
-          "trim",
-          "reduce"
-        ],
-        "derivatives": [
-          "cutting (noun)"
+          "drop",
+          "decrease",
+          "decline"
         ],
         "slot_level": "C2",
         "review": true
@@ -1838,34 +1804,26 @@
         "review": true
       },
       "C1": {
-        "id": "en:withdraw:verb",
-        "word": "withdraw",
-        "level": "A2",
-        "definition": "To take money out of a bank account.",
-        "example": "I withdraw cash every Monday for the week.",
-        "transcription": "/wɪðˈdrɔː/",
-        "emoji": "🏧",
-        "antonyms": [
-          "deposit"
-        ],
-        "synonyms": [
-          "take out",
-          "remove"
-        ],
+        "id": "en:drive:verb",
+        "word": "drive",
+        "level": "A1",
+        "definition": "to control a car or other motor vehicle and make it move",
+        "example": "She learns to drive a car.",
+        "transcription": "/draɪv/",
+        "emoji": "🚗",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:set-place:verb",
-        "word": "set",
+        "id": "en:overtake:verb",
+        "word": "overtake",
         "level": "A2",
-        "definition": "to put something in a particular place",
-        "example": "She set the plates on the table.",
-        "emoji": "🍽️",
+        "definition": "To come from behind another vehicle and go past it.",
+        "example": "It's dangerous to overtake on a corner.",
+        "transcription": "/ˌoʊvərˈteɪk/",
+        "emoji": "🏎️",
         "synonyms": [
-          "put",
-          "place",
-          "lay"
+          "pass"
         ],
         "slot_level": "C2",
         "review": true
@@ -1913,52 +1871,56 @@
         "review": true
       },
       "B2": {
-        "id": "en:withstand:verb",
-        "word": "withstand",
-        "level": "B2",
-        "definition": "to remain undamaged or unaffected when subjected to strong pressure, force, or hardship",
-        "example": "The newly constructed bridge was designed to withstand extreme hurricane winds that frequently affect coastal regions.",
-        "transcription": "/wɪðˈstænd/",
-        "emoji": "🛡️",
+        "id": "en:sell:verb",
+        "word": "sell",
+        "level": "A1",
+        "definition": "to give goods for money",
+        "example": "He sells apples at the shop.",
+        "transcription": "/sel/",
+        "emoji": "🏷️",
         "antonyms": [
-          "succumb to",
-          "yield to"
-        ],
-        "synonyms": [
-          "resist",
-          "endure",
-          "bear"
-        ],
-        "derivatives": [
-          "withstander (noun)"
+          "buy"
         ],
         "slot_level": "B2",
-        "review": false
+        "review": true
       },
       "C1": {
-        "id": "en:oversleep:verb",
-        "word": "oversleep",
+        "id": "en:withdraw:verb",
+        "word": "withdraw",
         "level": "A2",
-        "definition": "To sleep longer than you intended to.",
-        "example": "If you oversleep, you will miss your train.",
-        "transcription": "/ˌəʊ.vəˈsliːp/",
-        "emoji": "😴",
+        "definition": "To take money out of a bank account.",
+        "example": "I withdraw cash every Monday for the week.",
+        "transcription": "/wɪðˈdrɔː/",
+        "emoji": "🏧",
         "antonyms": [
-          "wake up early"
+          "deposit"
+        ],
+        "synonyms": [
+          "take out",
+          "remove"
         ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:dream:verb",
-        "word": "dream",
-        "level": "A2",
-        "definition": "To experience pictures or ideas in your mind while sleeping.",
-        "example": "I dreamed about a holiday last night.",
-        "transcription": "/driːm/",
-        "emoji": "💭",
+        "id": "en:cut:verb",
+        "word": "cut",
+        "level": "B1",
+        "definition": "To reduce the size, amount, or quantity of something deliberately.",
+        "example": "She cut the cake into eight pieces.",
+        "transcription": "/kʌt/",
+        "emoji": "✂️",
+        "antonyms": [
+          "attach",
+          "increase"
+        ],
         "synonyms": [
-          "imagine"
+          "slice",
+          "trim",
+          "reduce"
+        ],
+        "derivatives": [
+          "cutting (noun)"
         ],
         "slot_level": "C2",
         "review": true
@@ -2003,53 +1965,59 @@
         "review": true
       },
       "B2": {
-        "id": "en:overeat:verb",
-        "word": "overeat",
-        "level": "B1",
-        "definition": "To eat excessive amounts of food beyond what your body needs.",
-        "example": "People tend to overeat when watching television or feeling stressed emotionally.",
-        "transcription": "/ˌəʊ.vərˈiːt/",
-        "emoji": "🍔",
+        "id": "en:withstand:verb",
+        "word": "withstand",
+        "level": "B2",
+        "definition": "to remain undamaged or unaffected when subjected to strong pressure, force, or hardship",
+        "example": "The newly constructed bridge was designed to withstand extreme hurricane winds that frequently affect coastal regions.",
+        "transcription": "/wɪðˈstænd/",
+        "emoji": "🛡️",
         "antonyms": [
-          "fast",
-          "starve"
+          "succumb to",
+          "yield to"
         ],
         "synonyms": [
-          "gorge",
-          "binge",
-          "overindulge"
+          "resist",
+          "endure",
+          "bear"
         ],
         "derivatives": [
-          "overeating (noun)"
+          "withstander (noun)"
         ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
-        "id": "en:wake:verb",
-        "word": "wake",
-        "level": "A1",
-        "definition": "to become awake from sleep",
-        "example": "Wake early for school.",
-        "transcription": "/weɪk/",
-        "emoji": "👁️",
-        "antonyms": [
-          "sleep"
+        "id": "en:undertake:verb",
+        "word": "undertake",
+        "level": "B2",
+        "definition": "commit oneself to and begin a enterprise, task, or responsibility",
+        "example": "Before moving, families must undertake thorough research regarding host country living costs.",
+        "transcription": "/ˌʌn.dəˈteɪk/",
+        "emoji": "🚀",
+        "synonyms": [
+          "engage in",
+          "embark on",
+          "tackle",
+          "assume"
+        ],
+        "derivatives": [
+          "undertaking (noun)"
         ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:leave:verb",
-        "word": "leave",
-        "level": "A1",
-        "definition": "to go away from place",
-        "example": "We leave house at eight.",
-        "transcription": "/liːv/",
-        "emoji": "🛫",
-        "antonyms": [
-          "arrive",
-          "stay"
+        "id": "en:set-place:verb",
+        "word": "set",
+        "level": "A2",
+        "definition": "to put something in a particular place",
+        "example": "She set the plates on the table.",
+        "emoji": "🍽️",
+        "synonyms": [
+          "put",
+          "place",
+          "lay"
         ],
         "slot_level": "C2",
         "review": true
@@ -2112,30 +2080,29 @@
         "review": true
       },
       "C1": {
-        "id": "en:buy:verb",
-        "word": "buy",
-        "level": "A1",
-        "definition": "to purchase goods with money",
-        "example": "Buy fresh bread at the market.",
-        "transcription": "/baɪ/",
-        "emoji": "🛒",
+        "id": "en:oversleep:verb",
+        "word": "oversleep",
+        "level": "A2",
+        "definition": "To sleep longer than you intended to.",
+        "example": "If you oversleep, you will miss your train.",
+        "transcription": "/ˌəʊ.vəˈsliːp/",
+        "emoji": "😴",
         "antonyms": [
-          "sell"
+          "wake up early"
         ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:keep:verb",
-        "word": "keep",
-        "level": "A1",
-        "definition": "to continue holding or preserving",
-        "example": "Keep your room clean always.",
-        "transcription": "/kiːp/",
-        "emoji": "🔒",
-        "antonyms": [
-          "give away",
-          "discard"
+        "id": "en:dream:verb",
+        "word": "dream",
+        "level": "A2",
+        "definition": "To experience pictures or ideas in your mind while sleeping.",
+        "example": "I dreamed about a holiday last night.",
+        "transcription": "/driːm/",
+        "emoji": "💭",
+        "synonyms": [
+          "imagine"
         ],
         "slot_level": "C2",
         "review": true
@@ -2193,27 +2160,31 @@
         "review": true
       },
       "C1": {
-        "id": "en:get:verb",
-        "word": "get",
+        "id": "en:wake:verb",
+        "word": "wake",
         "level": "A1",
-        "definition": "to receive or obtain something",
-        "example": "I get a gift today.",
-        "transcription": "/ɡet/",
-        "emoji": "🤲",
+        "definition": "to become awake from sleep",
+        "example": "Wake early for school.",
+        "transcription": "/weɪk/",
+        "emoji": "👁️",
         "antonyms": [
-          "give"
+          "sleep"
         ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:think:verb",
-        "word": "think",
+        "id": "en:leave:verb",
+        "word": "leave",
         "level": "A1",
-        "definition": "to use mind to consider",
-        "example": "I think this book is good.",
-        "transcription": "/θɪŋk/",
-        "emoji": "💭",
+        "definition": "to go away from place",
+        "example": "We leave house at eight.",
+        "transcription": "/liːv/",
+        "emoji": "🛫",
+        "antonyms": [
+          "arrive",
+          "stay"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -2273,27 +2244,31 @@
         "review": true
       },
       "C1": {
-        "id": "en:bet:verb",
-        "word": "bet",
-        "level": "A2",
-        "definition": "To risk a sum of money on the outcome of an unpredictable event.",
-        "example": "I bet five dollars on the horse race.",
-        "emoji": "🎲",
-        "synonyms": [
-          "wager",
-          "gamble"
+        "id": "en:buy:verb",
+        "word": "buy",
+        "level": "A1",
+        "definition": "to get something by paying money",
+        "example": "Buy fresh bread at the market.",
+        "transcription": "/baɪ/",
+        "emoji": "🛒",
+        "antonyms": [
+          "sell"
         ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:draw:verb",
-        "word": "draw",
+        "id": "en:keep:verb",
+        "word": "keep",
         "level": "A1",
-        "definition": "to make a picture using pencil",
-        "example": "Draw a cat on paper.",
-        "transcription": "/drɔː/",
-        "emoji": "🎨",
+        "definition": "to continue holding or preserving",
+        "example": "Keep your room clean always.",
+        "transcription": "/kiːp/",
+        "emoji": "🔒",
+        "antonyms": [
+          "give away",
+          "discard"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -2346,36 +2321,27 @@
         "review": true
       },
       "C1": {
-        "id": "en:say:verb",
-        "word": "say",
+        "id": "en:get:verb",
+        "word": "get",
         "level": "A1",
-        "definition": "to express words with voice",
-        "example": "Say hello to your teacher.",
-        "transcription": "/seɪ/",
-        "emoji": "💬",
+        "definition": "to receive or obtain something",
+        "example": "I get a gift today.",
+        "transcription": "/ɡet/",
+        "emoji": "🤲",
+        "antonyms": [
+          "give"
+        ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:overeat:verb",
-        "word": "overeat",
-        "level": "B1",
-        "definition": "To eat excessive amounts of food beyond what your body needs.",
-        "example": "People tend to overeat when watching television or feeling stressed emotionally.",
-        "transcription": "/ˌəʊ.vərˈiːt/",
-        "emoji": "🍔",
-        "antonyms": [
-          "fast",
-          "starve"
-        ],
-        "synonyms": [
-          "gorge",
-          "binge",
-          "overindulge"
-        ],
-        "derivatives": [
-          "overeating (noun)"
-        ],
+        "id": "en:think:verb",
+        "word": "think",
+        "level": "A1",
+        "definition": "to use mind to consider",
+        "example": "I think this book is good.",
+        "transcription": "/θɪŋk/",
+        "emoji": "💭",
         "slot_level": "C2",
         "review": true
       }
@@ -2429,30 +2395,27 @@
         "review": true
       },
       "C1": {
-        "id": "en:forget:verb",
-        "word": "forget",
-        "level": "A1",
-        "definition": "to fail to remember thing",
-        "example": "Do not forget your key.",
-        "transcription": "/fəˈɡet/",
-        "emoji": "🤷",
-        "antonyms": [
-          "remember"
+        "id": "en:bet:verb",
+        "word": "bet",
+        "level": "A2",
+        "definition": "to risk money on the result of a game or race",
+        "example": "I bet five dollars on the horse race.",
+        "emoji": "🎲",
+        "synonyms": [
+          "wager",
+          "gamble"
         ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:become:verb",
-        "word": "become",
-        "level": "A2",
-        "definition": "To start to be something.",
-        "example": "She became a manager after just two years in the role.",
-        "transcription": "/bɪˈkəm/",
-        "emoji": "✨",
-        "antonyms": [
-          "remain"
-        ],
+        "id": "en:draw:verb",
+        "word": "draw",
+        "level": "A1",
+        "definition": "to make a picture using pencil",
+        "example": "Draw a cat on paper.",
+        "transcription": "/drɔː/",
+        "emoji": "🎨",
         "slot_level": "C2",
         "review": true
       }
@@ -2473,7 +2436,7 @@
         "id": "en:bet:verb",
         "word": "bet",
         "level": "A2",
-        "definition": "To risk a sum of money on the outcome of an unpredictable event.",
+        "definition": "to risk money on the result of a game or race",
         "example": "I bet five dollars on the horse race.",
         "emoji": "🎲",
         "slot_level": "A2",
@@ -2505,29 +2468,35 @@
         "review": true
       },
       "C1": {
-        "id": "en:lose:verb",
-        "word": "lose",
+        "id": "en:say:verb",
+        "word": "say",
         "level": "A1",
-        "definition": "to fail to win a game, match, or race",
-        "example": "Do not lose the soccer game.",
-        "transcription": "/luːz/",
-        "emoji": "💔",
-        "antonyms": [
-          "win"
-        ],
+        "definition": "to express words with voice",
+        "example": "Say hello to your teacher.",
+        "transcription": "/seɪ/",
+        "emoji": "💬",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:buy:verb",
-        "word": "buy",
-        "level": "A1",
-        "definition": "to purchase goods with money",
-        "example": "Buy fresh bread at the market.",
-        "transcription": "/baɪ/",
-        "emoji": "🛒",
+        "id": "en:overeat:verb",
+        "word": "overeat",
+        "level": "B1",
+        "definition": "To eat excessive amounts of food beyond what your body needs.",
+        "example": "People tend to overeat when watching television or feeling stressed emotionally.",
+        "transcription": "/ˌəʊ.vərˈiːt/",
+        "emoji": "🍔",
         "antonyms": [
-          "sell"
+          "fast",
+          "starve"
+        ],
+        "synonyms": [
+          "gorge",
+          "binge",
+          "overindulge"
+        ],
+        "derivatives": [
+          "overeating (noun)"
         ],
         "slot_level": "C2",
         "review": true
@@ -2571,38 +2540,53 @@
         "review": true
       },
       "B2": {
-        "id": "en:teach:verb",
-        "word": "teach",
-        "level": "A1",
-        "definition": "to give instruction to students",
-        "example": "Our teacher teaches math well.",
-        "transcription": "/tiːtʃ/",
-        "emoji": "👩‍🏫",
+        "id": "en:overeat:verb",
+        "word": "overeat",
+        "level": "B1",
+        "definition": "To eat excessive amounts of food beyond what your body needs.",
+        "example": "People tend to overeat when watching television or feeling stressed emotionally.",
+        "transcription": "/ˌəʊ.vərˈiːt/",
+        "emoji": "🍔",
         "antonyms": [
-          "learn"
+          "fast",
+          "starve"
+        ],
+        "synonyms": [
+          "gorge",
+          "binge",
+          "overindulge"
+        ],
+        "derivatives": [
+          "overeating (noun)"
         ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "en:pay:verb",
-        "word": "pay",
+        "id": "en:forget:verb",
+        "word": "forget",
         "level": "A1",
-        "definition": "to give money for goods",
-        "example": "Pay cash for green apples.",
-        "transcription": "/peɪ/",
-        "emoji": "💳",
+        "definition": "to fail to remember thing",
+        "example": "Do not forget your key.",
+        "transcription": "/fəˈɡet/",
+        "emoji": "🤷",
+        "antonyms": [
+          "remember"
+        ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:write:verb",
-        "word": "write",
-        "level": "A1",
-        "definition": "to form letters using pen",
-        "example": "Write your name on paper.",
-        "transcription": "/raɪt/",
-        "emoji": "✍️",
+        "id": "en:become:verb",
+        "word": "become",
+        "level": "A2",
+        "definition": "To start to be something.",
+        "example": "She became a manager after just two years in the role.",
+        "transcription": "/bɪˈkəm/",
+        "emoji": "✨",
+        "antonyms": [
+          "remain"
+        ],
         "slot_level": "C2",
         "review": true
       }

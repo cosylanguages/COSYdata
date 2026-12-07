@@ -14,34 +14,34 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 37820 |
-| Definitions containing the headword | 331 |
+| Entries scanned | 38075 |
+| Definitions containing the headword | 316 |
 | Definitions equal to the headword | 0 |
-| Wrong-script strings | 0 |
+| Wrong-script strings | 7 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1888 |
-| Strings with many unknown words | 21833 |
-| Sentences above the level length limit | 28 |
+| Strings with above-level content words | 1783 |
+| Strings with many unknown words | 21297 |
+| Sentences above the level length limit | 19 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 681 | 45 | 0 | 0 | 0 | 0 | 567 | 0 |
-| br | 720 | 103 | 0 | 0 | 0 | 1 | 584 | 4 |
-| cv | 604 | 139 | 0 | 8 | 0 | 0 | 296 | 0 |
-| de | 1912 | 0 | 0 | 0 | 0 | 30 | 2230 | 0 |
-| el | 2605 | 0 | 0 | 0 | 0 | 22 | 2282 | 0 |
-| en | 13851 | 0 | 0 | 0 | 0 | 1371 | 759 | 9 |
-| es | 1663 | 0 | 0 | 0 | 0 | 88 | 1091 | 1 |
-| fr | 4191 | 0 | 0 | 0 | 0 | 122 | 2642 | 11 |
-| hy | 925 | 0 | 0 | 0 | 0 | 0 | 1186 | 0 |
-| it | 3976 | 0 | 0 | 0 | 0 | 193 | 2849 | 3 |
-| ka | 935 | 0 | 0 | 0 | 0 | 0 | 929 | 0 |
-| pt | 1619 | 0 | 0 | 0 | 0 | 37 | 1278 | 0 |
-| ru | 3464 | 0 | 0 | 0 | 0 | 24 | 4627 | 0 |
-| tt | 674 | 44 | 0 | 0 | 0 | 0 | 513 | 0 |
+| ba | 683 | 45 | 0 | 0 | 0 | 0 | 595 | 0 |
+| br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
+| cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
+| de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
+| el | 2651 | 0 | 4 | 0 | 0 | 22 | 2226 | 0 |
+| en | 13783 | 0 | 0 | 0 | 0 | 1264 | 78 | 0 |
+| es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
+| fr | 4209 | 0 | 0 | 0 | 0 | 120 | 2651 | 11 |
+| hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
+| it | 4014 | 0 | 0 | 0 | 0 | 194 | 2873 | 3 |
+| ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
+| pt | 1645 | 0 | 0 | 0 | 0 | 37 | 1292 | 0 |
+| ru | 3526 | 0 | 3 | 0 | 0 | 22 | 4622 | 0 |
+| tt | 660 | 44 | 0 | 0 | 0 | 0 | 509 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
 
@@ -134,9 +134,15 @@ These are exact token-sequence matches after accent folding. They are the cleare
 
 ### 2.1 Wrong script
 
-None.
+- `el:kano-analipsi:verb (A2, examples)`: Κάνω ανάληψη μετρητών από το ATM.
+- `el:in-dubio-pro-reo:noun (C2, examples)`: Το δικαστήριο αθώωσε τον κατηγορούμενο in dubio pro reo.
+- `el:nulla-poena-sine-lege:noun (C2, examples)`: Η καταδίκη ακυρώθηκε για παραβίαση της αρχής nulla poena sine lege.
+- `el:ne-bis-in-idem:noun (C2, examples)`: Η νέα δίκη παραβίασε την αρχή ne bis in idem.
+- `ru:in-dubio-pro-reo:noun (C2, examples)`: Суд оправдал подсудимого in dubio pro reo.
+- `ru:nulla-poena-sine-lege:noun (C2, examples)`: Приговор был отменён из-за нарушения принципа nulla poena sine lege.
+- `ru:ne-bis-in-idem:noun (C2, examples)`: Новый процесс нарушил принцип ne bis in idem.
 
-Accepted exceptions: `hy:toronto:noun` (the proper noun `CN Tower`) and `ru:stavit-tochki-nad-i:idiom` (the Latin `i` is part of the idiom).
+Accepted exception: `ru:stavit-tochki-nad-i:idiom` (the Latin `i` is part of the idiom).
 
 ### 2.2 Chuvash Latin substitutions
 
@@ -179,9 +185,18 @@ A string is listed when it has at least two content words above the entry level 
 - `de:weh-tun:phrase (A1, definitions)`: Schmerzen verursachen. [schmerzen:A2, verursachen:B2]
 - `de:heiss:adjective (A1, definitions)`: Eine hohe Temperatur habend. [hohe:A2, temperatur:A2]
 - `de:gut:adjective (A1, definitions)`: Von hoher Qualität oder angenehm. [qualitat:B1, angenehm:A2]
+- `de:einfach:adjective (A1, definitions)`: Ohne große Mühe zu schaffen. [große:A2, schaffen:B1]
 - `de:erstaunlich:adjective (A1, definitions)`: Große Überraschung verursachend. [große:A2, uberraschung:A2]
 - `de:gelangweilt:adjective (A1, examples)`: Er fühlt sich in langen Besprechungen gelangweilt. [langen:A2, besprechungen:A2]
 - `de:suppe:noun (A1, definitions)`: Ein warmes Gericht aus Wasser und Zutaten. [gericht:A2, zutaten:A2]
+- `de:deutsch:adjective (A1, definitions)`: Aus Deutschland stammend oder Deutschland betreffend. [deutschland:A2, deutschland:A2]
+- `de:kanadisch:adjective (A1, definitions)`: Aus Kanada stammend oder Kanada betreffend. [kanada:A2, kanada:A2]
+- `de:tuerkisch:adjective (A1, definitions)`: Aus der Türkei stammend oder die Türkei betreffend. [turkei:A2, turkei:A2]
+- `de:portugiesisch:adjective (A1, definitions)`: Aus Portugal stammend oder Portugal betreffend. [portugal:A2, portugal:A2]
+- `de:china:noun (A1, examples)`: China hat eine lange Geschichte. [lange:A2, geschichte:A2]
+- `de:brasilien:noun (A1, examples)`: Brasilien ist für seinen Fußball bekannt. [fußball:A2, bekannt:A2]
+- `de:australisch:adjective (A1, examples)`: Die australische Landschaft ist vielfältig. [landschaft:A2, vielfaltig:C2]
+- `de:irland:noun (A1, examples)`: Irland ist für seine Landschaft bekannt. [landschaft:A2, bekannt:A2]
 - `de:zimmer:noun (A1, examples)`: Das Zimmer ist hell und ruhig. [hell:A2, ruhig:A2]
 - `de:buerste:noun (A1, definitions)`: Ein Werkzeug mit Borsten zum Säubern oder Kämmen. [werkzeug:A2, kammen:A2]
 - `de:batterie:noun (A1, definitions)`: Speichert Energie und gibt Strom. [energie:B1, strom:A2]
@@ -216,7 +231,6 @@ A string is listed when it has at least two content words above the entry level 
 - `el:epitheorisi:noun (B1, definitions)`: Λεπτομερής έλεγχος ενός χώρου. [λεπτομερης:C2, ελεγχος:B2]
 - `en:lie-down:phrase (A1, definitions)`: to rest in a flat position [rest:A2, position:B1]
 - `en:break:verb (A1, definitions)`: to separate into pieces by force [separate:A2, force:A2]
-- `en:make:verb (A1, definitions)`: to construct or produce something [construct:C1, produce:A2]
 - `en:learn:verb (A1, definitions)`: to gain knowledge skill study [gain:B1, knowledge:A2, skill:A2]
 - `en:speak:verb (A1, definitions)`: to express words out loud [express:A2, loud:A2]
 - `en:think:verb (A1, definitions)`: to use mind to consider [mind:A2, consider:B1]
@@ -225,10 +239,9 @@ A string is listed when it has at least two content words above the entry level 
 - `en:find:verb (A1, definitions)`: to discover something after searching [discover:B1, searching:A2]
 - `en:grow:verb (A1, definitions)`: to increase size or develop [increase:A2, develop:B1]
 - `en:choose:verb (A1, definitions)`: to select from options [select:A2, options:B1]
-- `en:plan:verb (A1, definitions)`: to arrange actions in advance [arrange:A2, advance:A2]
+- `en:plan:verb (A1, definitions)`: to arrange actions in advance [arrange:A2, actions:A2, advance:A2]
 - `en:cost:verb (A1, definitions)`: to require payment of price [require:B1, payment:A2]
-- `en:buy:verb (A1, definitions)`: to purchase goods with money [purchase:B2, goods:A2]
-- `en:stop:verb (A1, definitions)`: to cease moving or acting [cease:C1, acting:A2]
+- `en:stop:verb (A1, definitions)`: to end an action or movement [action:A2, movement:C1]
 - `en:know:verb (A1, definitions)`: to hold facts in mind [facts:A2, mind:A2]
 - `en:love:verb (A1, definitions)`: to feel strong deep affection [deep:A2, affection:B1]
 - `en:hate:verb (A1, definitions)`: to dislike something very strongly [dislike:A2, strongly:A2]
@@ -236,19 +249,16 @@ A string is listed when it has at least two content words above the entry level 
 - `en:sleep:verb (A1, definitions)`: to rest your body and mind with your eyes closed at night [rest:A2, mind:A2]
 - `en:begin:verb (A1, definitions)`: to start an activity task [activity:A2, task:A2]
 - `en:finish:verb (A1, definitions)`: to complete a task or lesson [complete:B1, task:A2]
-- `en:help:verb (A1, definitions)`: to assist someone with a job or task [assist:B2, task:A2]
 - `en:wait:verb (A1, definitions)`: to stay until event happens [event:A2, happens:A2]
-- `en:use:verb (A1, definitions)`: to employ something for purpose [employ:B2, purpose:A2]
-- `en:remember:verb (A1, definitions)`: to retain in memory recall [retain:B2, memory:A2, recall:A2]
 - `en:arrive:verb (A1, definitions)`: to reach a destination place [reach:A2, destination:A2]
 - `en:enjoy:verb (A1, definitions)`: to get pleasure from activity [pleasure:A2, activity:A2]
-- `en:die:verb (A1, definitions)`: to cease living or existing [cease:C1, existing:A2]
 - `en:born:verb (A1, definitions)`: to come into life birth [life:A2, birth:A2]
 - `en:print:verb (A1, examples)`: He printed his boarding pass. [boarding:A2, pass:A2]
 - `en:delete:verb (A1, definitions)`: to remove text or computer file [remove:B1, file:A2]
-- `en:click:verb (A1, examples)`: Double-click the file icon. [double:A2, file:A2]
+- `en:click:verb (A1, examples)`: Double-click the file icon. [double:B1, file:A2]
 - `en:care:verb (A1, definitions)`: to feel concern or interest for someone or something [concern:A2, interest:A2]
 - `en:fit:verb (A1, examples)`: These shoes fit my feet perfectly. [shoes:A2, perfectly:A2]
+- `en:fit:verb (A1, examples)`: These new shoes fit me perfectly. [shoes:A2, perfectly:A2]
 - `en:raise:verb (A1, examples)`: The campaign raised awareness of workplace mental health. [campaign:A2, awareness:B1, workplace:B1, mental:B1, health:B1]
 - `en:show:verb (A1, definitions)`: to allow something to be seen; display [allow:A2, display:A2]
 - `en:smell:verb (A1, definitions)`: to perceive or notice a scent using your nose [perceive:B1, notice:A2]
@@ -256,11 +266,7 @@ A string is listed when it has at least two content words above the entry level 
 - `en:look:noun (A1, definitions)`: an act of directing your eyes toward something [act:A2, directing:A2]
 - `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
 - `en:let:verb (A1, examples)`: Please let me check your identity card at the gate. [identity:A2, gate:A2]
-- `en:walk:verb (A1, definitions)`: to move on foot at a regular speed [regular:A2, speed:A2]
-- `en:touch:verb (A1, definitions)`: to put hand on a surface or item [surface:B1, item:A2]
-- `en:fly:verb (A1, definitions)`: to move through air using wings [air:A2, wings:A2]
-- `en:shave:verb (A1, definitions)`: to remove beard hair with razor [remove:B1, beard:A2]
-- `en:plug:verb (A1, definitions)`: to connect electrical cord to wall [connect:A2, electrical:C2]
+- `en:clean-the-house:noun (A1, definitions)`: removing dirt from home [removing:B1, dirt:B1]
 
 ### 3.2 Strings with many unknown words
 
@@ -274,15 +280,15 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәи, нәмәне, кешегә]
 - `ba:bireu:verb (A1, examples)`: Ул миңә күп эш бирә. [миңә, күп, бирә]
 - `ba:alyu:verb (A1, definitions)`: Берәй нәмәне тотоу йәки ҡулланыу. [берәи, нәмәне, тотоу, иәки]
-- `ba:alyu:verb (A1, examples)`: Мин эшкә автобус менән барам. [мин, эшкә, менән, барам]
+- `ba:alyu:verb (A1, examples)`: Мин кибеттән икмәк алам. [мин, кибеттән, алам]
 - `ba:halyu:verb (A1, definitions)`: Берәй нәмәне билдәле бер урынға ҡуйыу. [берәи, нәмәне, билдәле, урынға, ҡуиыу]
 - `ba:halyu:verb (A1, examples)`: Сумкаңды бында һал. [сумкаңды, бында, һал]
 - `ba:eshlau:verb (A1, definitions)`: Берәй нәмәне булдырыу йәки сығарыу. [берәи, нәмәне, иәки, сығарыу]
-- `ba:eshlau:verb (A1, examples)`: Мин иртән кофе эшләйем. [мин, иртән, эшләием]
+- `ba:eshlau:verb (A1, examples)`: Мин иртән эшләйем. [мин, иртән, эшләием]
 - `ba:kullanyu:verb (A1, definitions)`: Берәй нәмәне ниндәйҙер маҡсатта файҙаланыу. [берәи, нәмәне, ниндәиҙер, маҡсатта, фаиҙаланыу]
 - `ba:kullanyu:verb (A1, examples)`: Мин телефонымды бөтә нәмә өсөн дә ҡулланам. [мин, телефонымды, бөтә, нәмә, ҡулланам]
 - `ba:asyu:verb (A1, examples)`: Ул офисты иртәнге һағат һигеҙҙә аса. [офисты, иртәнге, һағат, һигеҙҙә, аса]
-- `ba:yabyu:verb (A1, examples)`: Офис алтыла ябыла. [офис, алтыла, ябыла]
+- `ba:yabyu:verb (A1, examples)`: Ул офисты алтыла яба. [офисты, алтыла, яба]
 - `ba:bashlau:verb (A1, definitions)`: Берәй эште башлап ебәреү. [берәи, эште, башлап]
 - `ba:bashlau:verb (A1, examples)`: Мин эшкә һигеҙ тулыуҙа башлайым. [мин, эшкә, тулыуҙа, башлаиым]
 - `ba:tamamlau:verb (A1, examples)`: Ул эшен биштә тамамлай. [эшен, биштә, тамамлаи]
@@ -335,15 +341,6 @@ Limits: A1 14, A2 18, B1 22, B2 28, C1 34, C2 40 words.
 - `br:disantet-1:adjective (A1, definitions)`: Bezañ trist abalamour d'un dra bennak n'eo ket bet ken mat ha ma oa rakwelet.
 - `br:kenderc-hel-1:verb (A1, examples)`: Kendalc'het en deus da labourat goude c'hwec'h eur daoust ma ne oa ket e-tailh.
 - `br:liorzh:noun (A1, definitions)`: Ul liorzh foran pe ur bastell-vro c'hlas vras en ur gêr evit an holl.
-- `en:any:determiner (A1, definitions)`: Used in questions and negative sentences to mean one or more, or an amount of something.
-- `en:bedside-table:noun (A1, definitions)`: A small table placed next to a bed, used for holding a lamp, clock, or book.
-- `en:coffee-table:noun (A1, definitions)`: A low table designed to be placed in front of a sofa for serving beverages and displaying items.
-- `en:sharp:adjective (A2, definitions)`: Having a thin edge that is able to cut things or a fine point which is able to make a hole in things.
-- `en:pocket:noun (A2, definitions)`: A small bag that is sewn into or onto a piece of clothing so that you can carry things in it.
-- `en:itself:pronoun (A2, definitions)`: The form used when a thing or an animal is both the one that acts and the one that is affected.
-- `en:bungalow:noun (A2, definitions)`: A low-built house, typically with a single storey or a small upper room built into a sloping roof.
-- `en:eclipse:noun (B1, definitions)`: A noun referring to an obscuring of light from one celestial body by another, such as the moon passing in front of the sun.
-- `en:payroll:noun (B1, definitions)`: A noun referring to a list of a company's employees and the amount of money to be paid to each, such as monthly wages.
 - `es:irlanda:noun (A1, definitions)`: El país que ocupa la mayor parte de la isla al oeste de Gran Bretaña.
 - `fr:cacher:verb (A1, definitions)`: Mettre quelque chose ou quelqu'un dans un endroit où on ne peut pas le voir.
 - `fr:accent:noun (A1, definitions)`: les particularités de prononciation par lesquelles on reconnaît la langue ou la région de quelqu'un
