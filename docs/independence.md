@@ -89,7 +89,7 @@ and displays a fixed set of tables; it never derives a form from a rule.
 | Gender/declension, preposition, syntax and speaking tools | COSYtools | `COSYtools/tools/<lang>/…/index.html` |
 | Which tools exist for each language | COSYtools, snapshotted here | `shared/cosytools-catalog.json` (`source`, `commit`) |
 | Which verbs are drillable, and their preposition/case governance | COSYtools, snapshotted here | `shared/cosytools-verbs.json` (`source`, `commit`) |
-| Top-10 present-simple tables shown on this site | COSYdata | `shared/top10-verbs.json` |
+| Core present-simple tables (40 concepts) shown on this site | COSYdata | `shared/top10-verbs.json` |
 | Stable ids for those tables (`conj:<lang>:<verb-slug>:<form>`) | COSYdata, derived | `shared/conjugation-registry.json`, `shared/conjugation-index.json` |
 
 Rules:
@@ -107,7 +107,11 @@ Rules:
   `npm run sync:cosytools-catalog`, then `npm run build:daily` and
   `npm run build:conjugation`.
 - `npm run check:conjugation` (part of `validate`) keeps the id registry in step
-  with `shared/top10-verbs.json`. `npm run check:cosytools-catalog` (also part of
+  with `shared/top10-verbs.json`. `npm run test:top10` checks that every concept
+  has six full forms in each language, that each table uses only its own
+  language's script, that the two-lemma tables list both lemmas, and that the
+  page shell and cards switch to the selected language.
+  `npm run check:cosytools-catalog` (also part of
   `validate`) checks the catalog snapshot and that every language has a
   conjugation tool. The `generated` timestamp is ignored when comparing, so a
   fresh build does not dirty the tree.

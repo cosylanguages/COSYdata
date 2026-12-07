@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Fixed
+
+- Core verb tables (40 concepts × 14 languages) corrected: replaced Bashkir, Tatar and Chuvash suffix templates with full present forms; fixed Portuguese six-person rows (`vós` and `eles / elas / vocês`) and the `jogam / tocam` typo; completed both-lemma `get` and `get_part3` tables for French, Italian, German, Greek, Spanish, Portuguese and Russian; removed Greek and Georgian characters from Chuvash, Bashkir and Georgian cells; removed Latin transliterations from Armenian, Georgian and Chuvash infinitives and notes, replaced Latin Roman numerals in Russian notes, removed French glosses from Breton notes and corrected Breton `selaou / klevout`; stripped the English concept gloss and English table headers from the language cards, localized the page shell (heading, filters, part buttons, search placeholder, footer and theme control) for all 14 languages and removed the shared English-only ecosystem strip from this page; corrected Armenian `իմանալ` and `կարողանում`, Chuvash `килӗшмес`, `тӑватӑп` and `манатӑп`, Bashkir `эсәм`, `көтәм`, `тойобоҙ`, `ишетәм` and `килешәм`, Tatar `ашам` and `ишетәм`, Italian `ottenete` and Breton `a c'hoari`. Added `npm run test:top10` to lock coverage, script purity and these fixes.
+
 ### Added
 
 - COSYtools catalog interconnection (1 snapshot, 33 tools): added `shared/cosytools-catalog.json`, pinned to COSYtools `7ebd3c5`, listing every conjugation, gender/declension, preposition, syntax and speaking tool for the 14 dictionary languages. Dictionary pages now list the language's COSYtools tools, and expanded verb, noun and adjective cards link to the matching tool. `npm run check:cosytools-catalog` is part of `validate`; `npm run test:cosytools` covers the snapshot.

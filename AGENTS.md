@@ -41,7 +41,7 @@ Generated artifacts and the gate that keeps each one honest (all of these are pa
 
 `reports/unit-model-baseline.json` records the accepted structural debt for the gated unit-model rules (`posFormMismatch`, `singleWordPhrase`, `singleWordIdiom`, `senseLabelMissing`, `senseGroupMissing`). `npm run check:units` fails when a new ID appears; the high-volume backfill fields stay report-only in `reports/unit-model.md`.
 
-Tests: `test:quality`, `test:content`, `test:units`, `test:products`, `test:validator`, `test:pages`, `test:daily`, `test:cosytools`, `test:stats`, `test:relations`, `test:dictionary`, `test:independence`, `test:conjugation`, `test:integrity`, `test:derivatives`, `test:emoji`.
+Tests: `test:quality`, `test:content`, `test:units`, `test:products`, `test:validator`, `test:pages`, `test:daily`, `test:cosytools`, `test:top10`, `test:stats`, `test:relations`, `test:dictionary`, `test:independence`, `test:conjugation`, `test:integrity`, `test:derivatives`, `test:emoji`.
 
 Products live in `products/<name>/` as three files plus a README; `test:products` enforces the isolation contract in `docs/products.md`.
 

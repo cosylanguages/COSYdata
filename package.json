@@ -42,6 +42,7 @@
     "build:comparative": "node scripts/build-comparative.cjs",
     "build:conjugation": "node scripts/build-conjugation-registry.mjs",
     "test:conjugation": "node --test tests/conjugation-embed.test.mjs",
+    "test:top10": "node --test tests/top10-verbs.test.mjs tests/top10-ui.test.mjs",
     "sync:cosytools-catalog": "node scripts/sync-cosytools-catalog.cjs",
     "check:cosytools-catalog": "node scripts/sync-cosytools-catalog.cjs --check",
     "test:cosytools": "node --test tests/cosytools-catalog.test.mjs",

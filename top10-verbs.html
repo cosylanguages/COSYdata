@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Core Verbs Conjugation Engine — COSYdata</title>
-  <meta name="description" content="Interactive present simple conjugation tables for 40 core verbs across 14 languages (Part 1, Part 2, Part 3)." />
+  <title>Tableaux de conjugaison des verbes essentiels — COSYdata</title>
+  <meta name="description" id="page-description" content="Tableaux au présent simple pour 40 verbes essentiels dans 14 langues (parties 1 à 3)." />
   <link rel="canonical" href="https://cosylanguages.github.io/COSYdata/top10-verbs.html" />
   <link rel="icon" href="./images/cosylanguages-192.png" type="image/png" sizes="192x192" />
 
@@ -13,22 +13,18 @@
   <link rel="stylesheet" href="./shared/vendor/tokens.css" />
   <link rel="stylesheet" href="./shared/dictionary-ui.css" />
   <link rel="stylesheet" href="./shared/top10-verbs.css" />
-  <link rel="stylesheet" href="./shared/vendor/css/ecosystem-strip.css?v=20261202-3">
   <link rel="stylesheet" href="./shared/handmade.css" />
 </head>
 <body>
-  <button type="button" class="cosy-theme-fab" data-cosy-theme-toggle data-keep-label aria-label="Switch theme">Theme</button>
-  <!-- Top Ecosystem Strip Nav -->
-  <div data-ecosystem-strip data-self="data"></div>
-
+  <button type="button" class="cosy-theme-fab" id="theme-btn" data-cosy-theme-toggle data-keep-label aria-label="Changer de thème">Thème</button>
   <header class="hero">
-    <span class="hero-badge">COSYdata · Working Paper No. 03</span>
-    <h1 class="hero-title">Core Verbs Conjugation Engine</h1>
-    <p class="hero-subtitle">
-      Present simple conjugation tables for 40 core verbs across 14 languages (Part 1, Part 2 &amp; Part 3).
+    <span class="hero-badge" id="hero-badge">COSYdata · 03</span>
+    <h1 class="hero-title" id="hero-title">Tableaux de conjugaison des verbes essentiels</h1>
+    <p class="hero-subtitle" id="hero-subtitle">
+      Tableaux au présent simple pour 40 verbes essentiels dans 14 langues (parties 1 à 3).
     </p>
     <div class="hero-pills">
-      <a href="./index.html" class="pill-btn">← Back to the catalogue</a>
+      <a href="./index.html" class="pill-btn" id="back-link">← Retour au catalogue</a>
       <a href="https://cosylanguages.github.io/COSYlanguages/" target="_blank" class="pill-btn">COSYlanguages</a>
     </div>
   </header>
@@ -36,16 +32,16 @@
   <main class="container">
     <section class="filter-card">
       <div class="filter-group">
-        <span class="filter-label">Article Part:</span>
-        <button class="btn-toggle active" onclick="setPart(0)" id="part-btn-0">All Parts (40 Verbs)</button>
-        <button class="btn-toggle" onclick="setPart(1)" id="part-btn-1">Part 1 (Core Daily)</button>
-        <button class="btn-toggle" onclick="setPart(2)" id="part-btn-2">Part 2 (Actions &amp; Comm.)</button>
-        <button class="btn-toggle" onclick="setPart(3)" id="part-btn-3">Part 3 (Mind &amp; Exchange)</button>
+        <span class="filter-label" id="part-label">Partie de l’article :</span>
+        <button class="btn-toggle active" onclick="setPart(0)" id="part-btn-0">Toutes les parties (40 verbes)</button>
+        <button class="btn-toggle" onclick="setPart(1)" id="part-btn-1">Partie 1 (quotidien essentiel)</button>
+        <button class="btn-toggle" onclick="setPart(2)" id="part-btn-2">Partie 2 (actions et communication)</button>
+        <button class="btn-toggle" onclick="setPart(3)" id="part-btn-3">Partie 3 (esprit et échanges)</button>
       </div>
 
       <div class="filter-group">
-        <span class="filter-label">Target Language:</span>
-        <select id="lang-select" onchange="renderVerbs()">
+        <span class="filter-label" id="target-label">Langue cible :</span>
+        <select id="lang-select" onchange="applyLanguage(); renderVerbs()">
           <option value="en">English (en)</option>
           <option value="fr" selected>Français (fr)</option>
           <option value="it">Italiano (it)</option>
@@ -62,7 +58,7 @@
           <option value="tt">Татарча (tt)</option>
         </select>
 
-        <input type="text" id="search-input" placeholder="Search verbs..." oninput="renderVerbs()" />
+        <input type="text" id="search-input" placeholder="Rechercher des verbes…" oninput="renderVerbs()" />
       </div>
     </section>
 
@@ -72,21 +68,274 @@
   </main>
 
   <footer class="footer">
-    <p>Copyright (c) 2020–2026 COSY Languages. All rights reserved.</p>
+    <p id="footer-text">© 2020–2026 COSY Languages. Tous droits réservés.</p>
   </footer>
 
   <script>
+    const UI = {
+          "en": {
+                "title": "Core Verb Conjugation Tables",
+                "subtitle": "Present simple tables for 40 core verbs in 14 languages (Parts 1–3).",
+                "back": "← Back to the catalogue",
+                "partLabel": "Article part:",
+                "partAll": "All parts (40 verbs)",
+                "part1": "Part 1 (Core daily)",
+                "part2": "Part 2 (Actions and communication)",
+                "part3": "Part 3 (Mind and exchange)",
+                "target": "Target language:",
+                "search": "Search verbs…",
+                "footer": "© 2020–2026 COSY Languages. All rights reserved.",
+                "error": "Error loading conjugation data.",
+                "theme": "Theme",
+                "themeLabel": "Switch theme"
+          },
+          "fr": {
+                "title": "Tableaux de conjugaison des verbes essentiels",
+                "subtitle": "Tableaux au présent simple pour 40 verbes essentiels dans 14 langues (parties 1 à 3).",
+                "back": "← Retour au catalogue",
+                "partLabel": "Partie de l’article :",
+                "partAll": "Toutes les parties (40 verbes)",
+                "part1": "Partie 1 (quotidien essentiel)",
+                "part2": "Partie 2 (actions et communication)",
+                "part3": "Partie 3 (esprit et échanges)",
+                "target": "Langue cible :",
+                "search": "Rechercher des verbes…",
+                "footer": "© 2020–2026 COSY Languages. Tous droits réservés.",
+                "error": "Erreur lors du chargement des données de conjugaison.",
+                "theme": "Thème",
+                "themeLabel": "Changer de thème"
+          },
+          "it": {
+                "title": "Tabelle di coniugazione dei verbi essenziali",
+                "subtitle": "Tabelle al presente semplice per 40 verbi essenziali in 14 lingue (parti 1–3).",
+                "back": "← Torna al catalogo",
+                "partLabel": "Parte dell’articolo:",
+                "partAll": "Tutte le parti (40 verbi)",
+                "part1": "Parte 1 (vita quotidiana)",
+                "part2": "Parte 2 (azioni e comunicazione)",
+                "part3": "Parte 3 (mente e scambi)",
+                "target": "Lingua di destinazione:",
+                "search": "Cerca verbi…",
+                "footer": "© 2020–2026 COSY Languages. Tutti i diritti riservati.",
+                "error": "Errore nel caricamento dei dati di coniugazione.",
+                "theme": "Tema",
+                "themeLabel": "Cambia tema"
+          },
+          "de": {
+                "title": "Konjugationstabellen der Grundverben",
+                "subtitle": "Präsens-Tabellen für 40 Grundverben in 14 Sprachen (Teile 1–3).",
+                "back": "← Zurück zum Katalog",
+                "partLabel": "Artikelteil:",
+                "partAll": "Alle Teile (40 Verben)",
+                "part1": "Teil 1 (Alltag)",
+                "part2": "Teil 2 (Handlungen und Kommunikation)",
+                "part3": "Teil 3 (Geist und Austausch)",
+                "target": "Zielsprache:",
+                "search": "Verben suchen…",
+                "footer": "© 2020–2026 COSY Languages. Alle Rechte vorbehalten.",
+                "error": "Fehler beim Laden der Konjugationsdaten.",
+                "theme": "Thema",
+                "themeLabel": "Thema wechseln"
+          },
+          "ru": {
+                "title": "Таблицы спряжения основных глаголов",
+                "subtitle": "Таблицы настоящего простого времени для 40 основных глаголов на 14 языках (части 1–3).",
+                "back": "← Назад к каталогу",
+                "partLabel": "Часть статьи:",
+                "partAll": "Все части (40 глаголов)",
+                "part1": "Часть 1 (повседневное)",
+                "part2": "Часть 2 (действия и общение)",
+                "part3": "Часть 3 (разум и обмен)",
+                "target": "Целевой язык:",
+                "search": "Поиск глаголов…",
+                "footer": "© 2020–2026 COSY Languages. Все права защищены.",
+                "error": "Ошибка загрузки данных спряжения.",
+                "theme": "Тема",
+                "themeLabel": "Сменить тему"
+          },
+          "el": {
+                "title": "Πίνακες κλίσης βασικών ρημάτων",
+                "subtitle": "Πίνακες απλού ενεστώτα για 40 βασικά ρήματα σε 14 γλώσσες (μέρη 1–3).",
+                "back": "← Επιστροφή στον κατάλογο",
+                "partLabel": "Μέρος άρθρου:",
+                "partAll": "Όλα τα μέρη (40 ρήματα)",
+                "part1": "Μέρος 1 (καθημερινά)",
+                "part2": "Μέρος 2 (πράξεις και επικοινωνία)",
+                "part3": "Μέρος 3 (νους και ανταλλαγή)",
+                "target": "Γλώσσα-στόχος:",
+                "search": "Αναζήτηση ρημάτων…",
+                "footer": "© 2020–2026 COSY Languages. Με την επιφύλαξη παντός δικαιώματος.",
+                "error": "Σφάλμα φόρτωσης δεδομένων κλίσης.",
+                "theme": "Θέμα",
+                "themeLabel": "Αλλαγή θέματος"
+          },
+          "es": {
+                "title": "Tablas de conjugación de verbos esenciales",
+                "subtitle": "Tablas en presente simple para 40 verbos esenciales en 14 idiomas (partes 1–3).",
+                "back": "← Volver al catálogo",
+                "partLabel": "Parte del artículo:",
+                "partAll": "Todas las partes (40 verbos)",
+                "part1": "Parte 1 (vida diaria)",
+                "part2": "Parte 2 (acciones y comunicación)",
+                "part3": "Parte 3 (mente e intercambio)",
+                "target": "Idioma de destino:",
+                "search": "Buscar verbos…",
+                "footer": "© 2020–2026 COSY Languages. Todos los derechos reservados.",
+                "error": "Error al cargar los datos de conjugación.",
+                "theme": "Tema",
+                "themeLabel": "Cambiar tema"
+          },
+          "pt": {
+                "title": "Tabelas de conjugação de verbos essenciais",
+                "subtitle": "Tabelas no presente simples para 40 verbos essenciais em 14 idiomas (partes 1–3).",
+                "back": "← Voltar ao catálogo",
+                "partLabel": "Parte do artigo:",
+                "partAll": "Todas as partes (40 verbos)",
+                "part1": "Parte 1 (dia a dia)",
+                "part2": "Parte 2 (ações e comunicação)",
+                "part3": "Parte 3 (mente e troca)",
+                "target": "Idioma de destino:",
+                "search": "Pesquisar verbos…",
+                "footer": "© 2020–2026 COSY Languages. Todos os direitos reservados.",
+                "error": "Erro ao carregar os dados de conjugação.",
+                "theme": "Tema",
+                "themeLabel": "Mudar tema"
+          },
+          "hy": {
+                "title": "Հիմնական բայերի խոնարհման աղյուսակներ",
+                "subtitle": "Ներկա պարզ ժամանակի աղյուսակներ 40 հիմնական բայի համար 14 լեզուներով (մասեր 1–3)։",
+                "back": "← Վերադառնալ կատալոգ",
+                "partLabel": "Հոդվածի մասը՝",
+                "partAll": "Բոլոր մասերը (40 բայ)",
+                "part1": "Մաս 1 (առօրյա)",
+                "part2": "Մաս 2 (գործողություններ և հաղորդակցություն)",
+                "part3": "Մաս 3 (միտք և փոխանակում)",
+                "target": "Թիրախային լեզու՝",
+                "search": "Փնտրել բայեր…",
+                "footer": "© 2020–2026 COSY Languages։ Բոլոր իրավունքները պաշտպանված են։",
+                "error": "Խոնարհման տվյալների բեռնման սխալ։",
+                "theme": "Թեմա",
+                "themeLabel": "Փոխել թեման"
+          },
+          "ka": {
+                "title": "ძირითადი ზმნების უღლების ცხრილები",
+                "subtitle": "აწმყო მარტივი დროის ცხრილები 40 ძირითადი ზმნისთვის 14 ენაზე (ნაწილები 1–3).",
+                "back": "← კატალოგში დაბრუნება",
+                "partLabel": "სტატიის ნაწილი:",
+                "partAll": "ყველა ნაწილი (40 ზმნა)",
+                "part1": "ნაწილი 1 (ყოველდღიური)",
+                "part2": "ნაწილი 2 (მოქმედებები და კომუნიკაცია)",
+                "part3": "ნაწილი 3 (გონება და გაცვლა)",
+                "target": "სამიზნე ენა:",
+                "search": "ზმნების ძებნა…",
+                "footer": "© 2020–2026 COSY Languages. ყველა უფლება დაცულია.",
+                "error": "უღლების მონაცემების ჩატვირთვის შეცდომა.",
+                "theme": "თემა",
+                "themeLabel": "თემის შეცვლა"
+          },
+          "ba": {
+                "title": "Төп ҡылымдарҙың затланыш таблицалары",
+                "subtitle": "40 төп ҡылымдың 14 телдә хәҙерге ябай замандағы затланыш таблицалары (1–3-сө өлөштәр).",
+                "back": "← Каталогҡа ҡайтыу",
+                "partLabel": "Мәҡәлә өлөшө:",
+                "partAll": "Бөтә өлөштәр (40 ҡылым)",
+                "part1": "1-се өлөш (көндәлек)",
+                "part2": "2-се өлөш (эштәр һәм аралашыу)",
+                "part3": "3-сө өлөш (аҡыл һәм алмашыу)",
+                "target": "Маҡсатлы тел:",
+                "search": "Ҡылымдарҙы эҙләү…",
+                "footer": "© 2020–2026 COSY Languages. Бөтә хоҡуҡтар һаҡланған.",
+                "error": "Затланыш мәғлүмәттәрен йөкләү хатаһы.",
+                "theme": "Тема",
+                "themeLabel": "Теманы алмаштырыу"
+          },
+          "br": {
+                "title": "Taolennoù displegañ ar verboù pennañ",
+                "subtitle": "Taolennoù en amzer-vremañ simpl evit 40 verb pennañ e 14 yezh (lodennoù 1–3).",
+                "back": "← Distreiñ d’ar c’hatalog",
+                "partLabel": "Lodenn ar pennad:",
+                "partAll": "An holl lodennoù (40 verb)",
+                "part1": "Lodenn 1 (bemdez)",
+                "part2": "Lodenn 2 (oberoù ha kenwerzh)",
+                "part3": "Lodenn 3 (spered hag eskemm)",
+                "target": "Yezh:",
+                "search": "Klask verboù…",
+                "footer": "© 2020–2026 COSY Languages. An holl wirioù miret.",
+                "error": "Fazi e-pad kargañ roadennoù an displegadenn.",
+                "theme": "Tem",
+                "themeLabel": "Cheñch tem"
+          },
+          "cv": {
+                "title": "Тӗп глаголсен сӑпатлав таблицисем",
+                "subtitle": "40 тӗп глаголӑн 14 чӗлхепе хальхи ябай вӑхӑтри сӑпатлав таблицисем (1–3-мӗш пайсем).",
+                "back": "← Каталога таврӑн",
+                "partLabel": "Статья пайӗ:",
+                "partAll": "Пур пайсем (40 глагол)",
+                "part1": "1-мӗш пай (кӗнкӗҫ)",
+                "part2": "2-мӗш пай (ӗҫсем тата ҫыхӑну)",
+                "part3": "3-мӗш пай (ӑс тата улшӑну)",
+                "target": "Тӗллевлӗ чӗлхе:",
+                "search": "Глаголсене шыра…",
+                "footer": "© 2020–2026 COSY Languages. Пур прависем сыхланнӑ.",
+                "error": "Сӑпатлав даннӑйӗсене тиевӗнчи йӑнӑш.",
+                "theme": "Тема",
+                "themeLabel": "Темӑна улӑштар"
+          },
+          "tt": {
+                "title": "Төп фигыльләрнең затланыш таблицалары",
+                "subtitle": "40 төп фигыльнең 14 телдә хәзерге гади замандагы затланыш таблицалары (1–3-нче өлешләр).",
+                "back": "← Каталогка кире кайту",
+                "partLabel": "Мәкалә өлеше:",
+                "partAll": "Барлык өлешләр (40 фигыль)",
+                "part1": "1-нче өлеш (көндәлек)",
+                "part2": "2-нче өлеш (эшләр һәм аралашу)",
+                "part3": "3-нче өлеш (акыл һәм алмашу)",
+                "target": "Максатлы тел:",
+                "search": "Фигыльләрне эзләү…",
+                "footer": "© 2020–2026 COSY Languages. Барлык хокуклар сакланган.",
+                "error": "Затланыш мәгълүматларын йөкләү хатасы.",
+                "theme": "Тема",
+                "themeLabel": "Теманы алыштыру"
+          }
+    };
+
     let verbsData = [];
     let currentPart = 0;
 
 
+    function currentUI() {
+      return UI[document.getElementById('lang-select').value] || UI.en;
+    }
+
+    function applyLanguage() {
+      const lang = document.getElementById('lang-select').value;
+      const t = UI[lang] || UI.en;
+      document.documentElement.lang = lang;
+      document.title = `${t.title} — COSYdata`;
+      document.getElementById('page-description').setAttribute('content', t.subtitle);
+      document.getElementById('theme-btn').textContent = t.theme;
+      document.getElementById('theme-btn').setAttribute('aria-label', t.themeLabel);
+      document.getElementById('hero-title').textContent = t.title;
+      document.getElementById('hero-subtitle').textContent = t.subtitle;
+      document.getElementById('back-link').textContent = t.back;
+      document.getElementById('part-label').textContent = t.partLabel;
+      document.getElementById('part-btn-0').textContent = t.partAll;
+      document.getElementById('part-btn-1').textContent = t.part1;
+      document.getElementById('part-btn-2').textContent = t.part2;
+      document.getElementById('part-btn-3').textContent = t.part3;
+      document.getElementById('target-label').textContent = t.target;
+      document.getElementById('search-input').placeholder = t.search;
+      document.getElementById('footer-text').textContent = t.footer;
+    }
+
     async function init() {
+      applyLanguage();
       try {
         const res = await fetch('./shared/top10-verbs.json');
         verbsData = await res.json();
         renderVerbs();
       } catch (err) {
-        document.getElementById('verbs-grid').innerHTML = '<p style="color: red;">Error loading verb conjugations data.</p>';
+        document.getElementById('verbs-grid').innerHTML = `<p style="color: red;">${escapeHtml(currentUI().error)}</p>`;
       }
     }
 
@@ -122,12 +371,12 @@
       });
 
       if (filtered.length === 0) {
-        grid.innerHTML = `<div style="grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--cosy-muted);">No verbs found matching your filters.</div>`;
+        grid.innerHTML = `<div style="grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--cosy-muted);">—</div>`;
         return;
       }
 
       grid.innerHTML = filtered.map(v => {
-        const langInfo = v.languages[lang] || { infinitive: 'N/A', notes: 'No notes', conjugation: {} };
+        const langInfo = v.languages[lang] || { infinitive: '', notes: '', conjugation: {} };
         const conjRows = Object.entries(langInfo.conjugation || {}).map(([pronoun, form]) => `
           <tr>
             <td class="pronoun-col">${escapeHtml(pronoun)}</td>
@@ -139,19 +388,12 @@
           <div class="verb-card">
             <div>
               <div class="verb-header">
-                <h3 class="verb-title"><span>${escapeHtml(v.emoji)}</span> ${escapeHtml(v.english_title)}</h3>
-                <span class="part-badge">Part ${escapeHtml(v.part)}</span>
+                <h3 class="verb-title"><span>${escapeHtml(v.emoji)}</span> ${escapeHtml(langInfo.infinitive)}</h3>
+                <span class="part-badge">${escapeHtml(v.part)}</span>
               </div>
-              <div class="verb-infinitive">${escapeHtml(langInfo.infinitive)}</div>
-              <div class="verb-notes">${escapeHtml(langInfo.notes || 'Standard present simple conjugation.')}</div>
+              ${langInfo.notes ? `<div class="verb-notes">${escapeHtml(langInfo.notes)}</div>` : ''}
             </div>
             <table class="conjugation-table">
-              <thead>
-                <tr>
-                  <th>Pronoun</th>
-                  <th>Present Form</th>
-                </tr>
-              </thead>
               <tbody>
                 ${conjRows}
               </tbody>
@@ -163,7 +405,6 @@
 
     init();
   </script>
-  <script src="./shared/vendor/js/ecosystem-strip.js?v=20261202-3" defer></script>
   <script src="./shared/handmade.js" defer></script>
 </body>
 </html>

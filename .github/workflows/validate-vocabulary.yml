@@ -103,6 +103,9 @@ jobs:
       - name: Test COSYtools Catalog
         run: npm run test:cosytools
 
+      - name: Test Core Verb Tables
+        run: npm run test:top10
+
       - name: Test Repository Independence
         run: npm run test:independence
 
