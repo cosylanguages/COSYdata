@@ -54,3 +54,21 @@ test('lookupLevel finds exact forms and simple English inflections', () => {
   assert.equal(lookupLevel(map, 'building', 'en'), 1);
   assert.equal(lookupLevel(map, 'built', 'en'), null);
 });
+
+test('lookupLevel handles common English spelling changes', () => {
+  const map = new Map([
+    ['cause', { level: 2, id: 'en:cause:verb' }],
+    ['study', { level: 1, id: 'en:study:verb' }],
+    ['stop', { level: 1, id: 'en:stop:verb' }],
+    ['happy', { level: 1, id: 'en:happy:adjective' }],
+    ['leaf', { level: 2, id: 'en:leaf:noun' }],
+    ['gentle', { level: 2, id: 'en:gentle:adjective' }],
+    ['verify', { level: 3, id: 'en:verify:verb' }],
+  ]);
+  for (const token of [
+    'caused', 'causing', 'studies', 'studied', 'stopped', 'stopping',
+    'happier', 'happiest', 'leaves', 'gently', 'verified', 'verifying',
+  ]) {
+    assert.notEqual(lookupLevel(map, token, 'en'), null, token);
+  }
+});

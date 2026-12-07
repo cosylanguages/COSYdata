@@ -564,23 +564,18 @@
         "review": true
       },
       "B2": {
-        "id": "en:shout:verb",
-        "word": "shout",
-        "level": "A1",
-        "definition": "to speak in a very loud voice",
-        "example": "Don't shout at me; I made an honest mistake.",
-        "transcription": "/ʃaʊt/",
-        "emoji": "📢",
-        "preposition": "at",
+        "id": "en:differ:verb",
+        "word": "differ",
+        "level": "B1",
+        "definition": "to be unlike something else",
+        "example": "British English differs from American English in vocabulary.",
+        "transcription": "/ˈdɪfər/",
+        "preposition": "from",
         "prepositions": [
-          "at",
-          "to"
+          "from"
         ],
-        "pattern": "shout at [someone] (anger) / shout to [someone] (distance)",
-        "common_mistake": "❌ He shouted on me angrily. ➔ ✅ He shouted at me angrily.",
-        "antonyms": [
-          "whisper"
-        ],
+        "pattern": "differ from [someone / something]",
+        "common_mistake": "❌ This model differs to the old one. ➔ ✅ This model differs from the old one.",
         "slot_level": "B2",
         "review": true
       },
@@ -608,7 +603,7 @@
         "id": "en:die:verb",
         "word": "die",
         "level": "A1",
-        "definition": "to cease living or existing",
+        "definition": "to stop living",
         "example": "Plants die from lack of water.",
         "transcription": "/daɪ/",
         "emoji": "💀",
@@ -696,7 +691,7 @@
         "id": "en:request:verb",
         "word": "request",
         "level": "B1",
-        "definition": "An act of asking politely or formally for something needed.",
+        "definition": "to ask for something politely or formally",
         "example": "Passengers are requested to remain seated.",
         "transcription": "/rɪˈkwest/",
         "emoji": "🙏",
@@ -1113,7 +1108,7 @@
         "id": "en:smile:verb",
         "word": "smile",
         "level": "A1",
-        "definition": "to curve your mouth upwards when you are happy",
+        "definition": "to make a happy face with your mouth",
         "example": "The baby smiled at her mother.",
         "transcription": "/smaɪl/",
         "emoji": "😊",
@@ -1130,23 +1125,24 @@
         "review": true
       },
       "C2": {
-        "id": "en:arrive:verb",
-        "word": "arrive",
+        "id": "en:stay:verb",
+        "word": "stay",
         "level": "A1",
-        "definition": "to reach a destination place",
-        "example": "We arrived at the airport two hours early.",
-        "transcription": "/əˈraɪv/",
-        "emoji": "🛬",
+        "definition": "to remain in the same place and not leave",
+        "example": "We stayed at a cozy hotel near the beach.",
+        "transcription": "/steɪ/",
+        "emoji": "🏠",
         "preposition": "at",
         "prepositions": [
           "at",
-          "in"
+          "in",
+          "with"
         ],
-        "pattern": "arrive at [building / station] OR arrive in [city / country]",
-        "common_mistake": "❌ We arrived to London. ➔ ✅ We arrived in London.",
+        "pattern": "stay at [hotel] / stay in [city] / stay with [friends]",
+        "common_mistake": "❌ We stayed to a hotel. ➔ ✅ We stayed at a hotel.",
         "antonyms": [
           "leave",
-          "depart"
+          "go"
         ],
         "slot_level": "C2",
         "review": true
@@ -1157,7 +1153,7 @@
         "id": "en:die:verb",
         "word": "die",
         "level": "A1",
-        "definition": "to cease living or existing",
+        "definition": "to stop living",
         "example": "Plants die from lack of water.",
         "transcription": "/daɪ/",
         "emoji": "💀",
@@ -1356,29 +1352,24 @@
         "review": false
       },
       "B2": {
-        "id": "en:go-along-with:verb",
-        "word": "go along with",
-        "level": "B2",
-        "definition": "to consent, agree to, or cooperate with a rule, decision, or plan proposed",
-        "example": "I decided to go along with the team's proposal.",
-        "transcription": "/ɡəʊ əˈlɒŋ wɪð/",
-        "emoji": "⚙️",
-        "preposition": "with",
+        "id": "en:turn-down:verb",
+        "word": "turn down",
+        "level": "A2",
+        "definition": "To reduce volume or reject an offer.",
+        "example": "She turned down the job offer in Paris.",
+        "transcription": "/tɜːn daʊn/",
+        "emoji": "🔉",
+        "preposition": "down",
         "prepositions": [
-          "with"
+          "down"
         ],
-        "pattern": "go along with [decision / plan / proposal]",
-        "common_mistake": "❌ I go along to your plan. ➔ ✅ I go along with your plan.",
+        "pattern": "turn down [something] OR turn [something / pronoun] down",
+        "common_mistake": "❌ He turned down it. ➔ ✅ He turned it down.",
         "antonyms": [
-          "oppose",
-          "object to"
-        ],
-        "synonyms": [
-          "concur with",
-          "acquiesce"
+          "turn up"
         ],
         "slot_level": "B2",
-        "review": false
+        "review": true
       },
       "C1": {
         "id": "en:go-out:verb",
@@ -1484,21 +1475,29 @@
         "review": false
       },
       "B2": {
-        "id": "en:mean:verb",
-        "word": "mean",
-        "level": "A1",
-        "definition": "To have a particular meaning or to be a sign of something.",
-        "example": "What does this word mean?",
-        "transcription": "/miːn/",
-        "emoji": "💡",
-        "preposition": "none",
+        "id": "en:go-along-with:verb",
+        "word": "go along with",
+        "level": "B2",
+        "definition": "to consent, agree to, or cooperate with a rule, decision, or plan proposed",
+        "example": "I decided to go along with the team's proposal.",
+        "transcription": "/ɡəʊ əˈlɒŋ wɪð/",
+        "emoji": "⚙️",
+        "preposition": "with",
         "prepositions": [
-          "none"
+          "with"
         ],
-        "pattern": "mean [something]",
-        "common_mistake": "❌ What means this word? ➔ ✅ What does this word mean?",
+        "pattern": "go along with [decision / plan / proposal]",
+        "common_mistake": "❌ I go along to your plan. ➔ ✅ I go along with your plan.",
+        "antonyms": [
+          "oppose",
+          "object to"
+        ],
+        "synonyms": [
+          "concur with",
+          "acquiesce"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
         "id": "en:watch:verb",
@@ -1600,26 +1599,30 @@
         "review": true
       },
       "B2": {
-        "id": "en:account-for:verb",
-        "word": "account for",
-        "level": "B2",
-        "definition": "to provide an explanation or justification for something, or constitute a specified amount",
-        "example": "Housing costs account for 40% of her monthly budget.",
-        "transcription": "/əˈkaʊnt fɔːr/",
-        "emoji": "⚙️",
-        "preposition": "for",
+        "id": "en:put-up-with:verb",
+        "word": "put up with",
+        "level": "B1",
+        "definition": "To tolerate or endure an unpleasant situation or person without complaining.",
+        "example": "I don't know how she puts up with all that noise.",
+        "transcription": "/pʊt ʌp wɪð/",
+        "emoji": "🧘",
+        "preposition": "with",
         "prepositions": [
-          "for"
+          "with"
         ],
-        "pattern": "account for [percentage / reason / discrepancy]",
-        "common_mistake": "❌ Account about the discrepancy. ➔ ✅ Account for the discrepancy.",
+        "pattern": "put up with [someone / annoyance]",
+        "common_mistake": "❌ Put up the noise. ➔ ✅ Put up with the noise.",
+        "antonyms": [
+          "reject",
+          "object to"
+        ],
         "synonyms": [
-          "explain",
-          "justify",
-          "constitute"
+          "tolerate",
+          "endure",
+          "bear"
         ],
         "slot_level": "B2",
-        "review": false
+        "review": true
       },
       "C1": {
         "id": "en:rely-on:verb",
@@ -1735,26 +1738,23 @@
         "review": true
       },
       "B2": {
-        "id": "en:stem-from:verb",
-        "word": "stem from",
+        "id": "en:account-for:verb",
+        "word": "account for",
         "level": "B2",
-        "definition": "to originate, derive, or be caused by a specific origin, event, or condition",
-        "example": "His anxiety stems from past traumatic experiences.",
-        "transcription": "/stem frəm/",
+        "definition": "to provide an explanation or justification for something, or constitute a specified amount",
+        "example": "Housing costs account for 40% of her monthly budget.",
+        "transcription": "/əˈkaʊnt fɔːr/",
         "emoji": "⚙️",
-        "preposition": "from",
+        "preposition": "for",
         "prepositions": [
-          "from"
+          "for"
         ],
-        "pattern": "stem from [cause / root / origin]",
-        "common_mistake": "❌ The error stems out of ignorance. ➔ ✅ The error stems from ignorance.",
-        "antonyms": [
-          "lead to",
-          "result in"
-        ],
+        "pattern": "account for [percentage / reason / discrepancy]",
+        "common_mistake": "❌ Account about the discrepancy. ➔ ✅ Account for the discrepancy.",
         "synonyms": [
-          "originate from",
-          "arise from"
+          "explain",
+          "justify",
+          "constitute"
         ],
         "slot_level": "B2",
         "review": false
@@ -1862,28 +1862,26 @@
         "review": false
       },
       "B2": {
-        "id": "en:dwell-on:verb",
-        "word": "dwell on",
+        "id": "en:stem-from:verb",
+        "word": "stem from",
         "level": "B2",
-        "definition": "to think, speak, or worry about something unpleasant for an excessively long time",
-        "example": "There is no point in dwelling on past mistakes.",
-        "transcription": "/dwel ɒn/",
+        "definition": "to originate, derive, or be caused by a specific origin, event, or condition",
+        "example": "His anxiety stems from past traumatic experiences.",
+        "transcription": "/stem frəm/",
         "emoji": "⚙️",
-        "preposition": "on",
+        "preposition": "from",
         "prepositions": [
-          "on",
-          "upon"
+          "from"
         ],
-        "pattern": "dwell on [mistake / past / problem]",
-        "common_mistake": "❌ Don't dwell in your failures. ➔ ✅ Don't dwell on your failures.",
+        "pattern": "stem from [cause / root / origin]",
+        "common_mistake": "❌ The error stems out of ignorance. ➔ ✅ The error stems from ignorance.",
         "antonyms": [
-          "move past",
-          "forget"
+          "lead to",
+          "result in"
         ],
         "synonyms": [
-          "harp on",
-          "harbor",
-          "brood over"
+          "originate from",
+          "arise from"
         ],
         "slot_level": "B2",
         "review": false
@@ -1988,21 +1986,31 @@
         "review": true
       },
       "B2": {
-        "id": "en:search:verb",
-        "word": "search",
-        "level": "A2",
-        "definition": "To look for information or files on a computer system.",
-        "example": "I am searching for my lost wallet.",
-        "transcription": "/sɜːtʃ/",
-        "emoji": "🔍",
-        "preposition": "for",
+        "id": "en:dwell-on:verb",
+        "word": "dwell on",
+        "level": "B2",
+        "definition": "to think, speak, or worry about something unpleasant for an excessively long time",
+        "example": "There is no point in dwelling on past mistakes.",
+        "transcription": "/dwel ɒn/",
+        "emoji": "⚙️",
+        "preposition": "on",
         "prepositions": [
-          "for"
+          "on",
+          "upon"
         ],
-        "pattern": "search for [someone / something]",
-        "common_mistake": "❌ I am searching my keys. ➔ ✅ I am searching for my keys.",
+        "pattern": "dwell on [mistake / past / problem]",
+        "common_mistake": "❌ Don't dwell in your failures. ➔ ✅ Don't dwell on your failures.",
+        "antonyms": [
+          "move past",
+          "forget"
+        ],
+        "synonyms": [
+          "harp on",
+          "harbor",
+          "brood over"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
         "id": "en:ascribe-to:verb",
@@ -2164,7 +2172,7 @@
         "id": "en:pass-out:verb",
         "word": "pass out",
         "level": "B1",
-        "definition": "To lose consciousness temporarily; faint.",
+        "definition": "to become unable to see or think for a short time",
         "example": "The room was so hot that two attendees passed out.",
         "transcription": "/pɑːs aʊt/",
         "emoji": "😵",
@@ -2241,22 +2249,22 @@
         "review": true
       },
       "B2": {
-        "id": "en:go-out:verb",
-        "word": "go out",
-        "level": "A2",
-        "definition": "To leave home to enjoy social activities.",
-        "example": "She has been going out with Mark for six months.",
-        "transcription": "/ɡəʊ aʊt/",
-        "emoji": "🚶",
-        "preposition": "with",
+        "id": "en:shout:verb",
+        "word": "shout",
+        "level": "A1",
+        "definition": "to speak in a very loud voice",
+        "example": "Don't shout at me; I made an honest mistake.",
+        "transcription": "/ʃaʊt/",
+        "emoji": "📢",
+        "preposition": "at",
         "prepositions": [
-          "with",
-          "for"
+          "at",
+          "to"
         ],
-        "pattern": "go out with [someone] / go out for [activity]",
-        "common_mistake": "❌ We go out to dinner with. ➔ ✅ We are going out for dinner together.",
+        "pattern": "shout at [someone] (anger) / shout to [someone] (distance)",
+        "common_mistake": "❌ He shouted on me angrily. ➔ ✅ He shouted at me angrily.",
         "antonyms": [
-          "stay in"
+          "whisper"
         ],
         "slot_level": "B2",
         "review": true
@@ -2363,23 +2371,19 @@
         "review": true
       },
       "B2": {
-        "id": "en:check-out:verb",
-        "word": "check out",
+        "id": "en:search:verb",
+        "word": "search",
         "level": "A2",
-        "definition": "To leave a hotel after paying the bill.",
-        "example": "We need to check out of our room before eleven AM.",
-        "transcription": "/tʃɛk aʊt/",
-        "emoji": "🚪",
-        "preposition": "of",
+        "definition": "To look for information or files on a computer system.",
+        "example": "I am searching for my lost wallet.",
+        "transcription": "/sɜːtʃ/",
+        "emoji": "🔍",
+        "preposition": "for",
         "prepositions": [
-          "of",
-          "from"
+          "for"
         ],
-        "pattern": "check out of [hotel]",
-        "common_mistake": "❌ We checked out from the room at 10. ➔ ✅ We checked out of the room at 10.",
-        "synonyms": [
-          "register departure"
-        ],
+        "pattern": "search for [someone / something]",
+        "common_mistake": "❌ I am searching my keys. ➔ ✅ I am searching for my keys.",
         "slot_level": "B2",
         "review": true
       },
@@ -2609,7 +2613,7 @@
         "id": "en:make:verb",
         "word": "make",
         "level": "A1",
-        "definition": "to construct or produce something",
+        "definition": "to create or build something",
         "example": "She made a cake for her brother.",
         "transcription": "/meɪk/",
         "emoji": "🛠️",
@@ -3331,7 +3335,7 @@
         "id": "en:exist:verb",
         "word": "exist",
         "level": "A2",
-        "definition": "Have objective reality or active presence.",
+        "definition": "to be real or present",
         "example": "Hope exists in everyone's heart.",
         "transcription": "/ɪɡˈzɪst/",
         "emoji": "🌍",
@@ -3362,21 +3366,30 @@
         "review": true
       },
       "B2": {
-        "id": "en:turn-down:verb",
-        "word": "turn down",
-        "level": "A2",
-        "definition": "To reduce volume or reject an offer.",
-        "example": "She turned down the job offer in Paris.",
-        "transcription": "/tɜːn daʊn/",
-        "emoji": "🔉",
-        "preposition": "down",
+        "id": "en:invest:verb",
+        "word": "invest",
+        "level": "B1",
+        "definition": "To put money into stocks, property, or business to gain income or profit.",
+        "example": "The company is investing in renewable energy technology.",
+        "transcription": "/ɪnˈvest/",
+        "emoji": "📈",
+        "preposition": "in",
         "prepositions": [
-          "down"
+          "in"
         ],
-        "pattern": "turn down [something] OR turn [something / pronoun] down",
-        "common_mistake": "❌ He turned down it. ➔ ✅ He turned it down.",
+        "pattern": "invest in [business / assets / education]",
+        "common_mistake": "❌ They invested on real estate. ➔ ✅ They invested in real estate.",
         "antonyms": [
-          "turn up"
+          "divest",
+          "withdraw"
+        ],
+        "synonyms": [
+          "fund",
+          "put money into"
+        ],
+        "derivatives": [
+          "investment (noun)",
+          "investor (noun)"
         ],
         "slot_level": "B2",
         "review": true
@@ -3508,7 +3521,7 @@
         "id": "en:request:verb",
         "word": "request",
         "level": "B1",
-        "definition": "An act of asking politely or formally for something needed.",
+        "definition": "to ask for something politely or formally",
         "example": "Passengers are requested to remain seated.",
         "transcription": "/rɪˈkwest/",
         "emoji": "🙏",
@@ -3559,7 +3572,7 @@
         "id": "en:remember:verb",
         "word": "remember",
         "level": "A1",
-        "definition": "to retain in memory recall",
+        "definition": "to keep something in your mind",
         "example": "Remember about the meeting.",
         "transcription": "/rɪˈmem.bə/",
         "emoji": "💡",
@@ -3899,21 +3912,23 @@
         "review": true
       },
       "C2": {
-        "id": "en:smile:verb",
-        "word": "smile",
+        "id": "en:arrive:verb",
+        "word": "arrive",
         "level": "A1",
-        "definition": "to curve your mouth upwards when you are happy",
-        "example": "The baby smiled at her mother.",
-        "transcription": "/smaɪl/",
-        "emoji": "😊",
+        "definition": "to reach a destination place",
+        "example": "We arrived at the airport two hours early.",
+        "transcription": "/əˈraɪv/",
+        "emoji": "🛬",
         "preposition": "at",
         "prepositions": [
-          "at"
+          "at",
+          "in"
         ],
-        "pattern": "smile at [someone]",
-        "common_mistake": "❌ She smiled to me friendly. ➔ ✅ She smiled at me in a friendly way.",
+        "pattern": "arrive at [building / station] OR arrive in [city / country]",
+        "common_mistake": "❌ We arrived to London. ➔ ✅ We arrived in London.",
         "antonyms": [
-          "frown"
+          "leave",
+          "depart"
         ],
         "slot_level": "C2",
         "review": true

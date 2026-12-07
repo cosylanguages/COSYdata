@@ -44,19 +44,135 @@
         "review": false
       },
       "B1": {
-        "id": "en:brush:verb",
-        "word": "brush",
-        "level": "A1",
-        "definition": "to clean hair or teeth with tool",
-        "example": "Brush your teeth twice a day.",
-        "transcription": "/brʌʃ/",
-        "emoji": "🪥",
-        "preposition": "with",
+        "id": "en:depend:verb",
+        "word": "depend",
+        "level": "A2",
+        "definition": "Be controlled or determined by something else.",
+        "example": "Our weekend plans depend on the weather.",
+        "transcription": "/dɪˈpend/",
+        "emoji": "🔗",
+        "preposition": "on",
         "prepositions": [
-          "with"
+          "on",
+          "upon"
         ],
-        "pattern": "brush [teeth/hair] with [brush]",
-        "common_mistake": "❌ Brush teeth by a toothbrush. ➔ ✅ Brush teeth with a toothbrush.",
+        "pattern": "depend on [someone / something]",
+        "common_mistake": "❌ It depends of the situation. ➔ ✅ It depends on the situation.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "en:check-in:verb",
+        "word": "check in",
+        "level": "A2",
+        "definition": "To report your arrival at an airport or hotel.",
+        "example": "Guests can check in at the reception desk from 3 PM.",
+        "transcription": "/tʃɛk ɪn/",
+        "emoji": "🏢",
+        "preposition": "at",
+        "prepositions": [
+          "at",
+          "to"
+        ],
+        "pattern": "check in at [hotel / airport]",
+        "common_mistake": "❌ Check in into the hotel. ➔ ✅ Check in at the hotel.",
+        "synonyms": [
+          "register arrival"
+        ],
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "en:email:verb",
+        "word": "email",
+        "level": "A1",
+        "definition": "to send a message electronically using a computer or phone",
+        "example": "Please email the office if you have any questions.",
+        "transcription": "/ˈiː.meɪl/",
+        "emoji": "📧",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "email [someone] (direct object)",
+        "common_mistake": "❌ Please email to me the file. ➔ ✅ Please email me the file.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "en:look-after:verb",
+        "word": "look after",
+        "level": "A2",
+        "definition": "To take care of someone or something.",
+        "example": "Could you look after my cat while I am away?",
+        "transcription": "/lʊk ˈɑːf.tər/",
+        "emoji": "👶",
+        "preposition": "after",
+        "prepositions": [
+          "after"
+        ],
+        "pattern": "look after [child / pet / patient / house]",
+        "common_mistake": "❌ Look after of the baby. ➔ ✅ Look after the baby.",
+        "antonyms": [
+          "neglect"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-07-02": {
+      "A1": {
+        "id": "en:have:verb",
+        "word": "have",
+        "level": "A1",
+        "definition": "to possess or hold something",
+        "example": "I have a new book.",
+        "transcription": "/hæv/",
+        "emoji": "🤲",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "have [something]",
+        "common_mistake": "❌ I have to a car. ➔ ✅ I have a car.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "en:look:verb",
+        "word": "look",
+        "level": "A1",
+        "definition": "to direct your eyes at something",
+        "example": "Look at that big dog over there!",
+        "transcription": "/lʊk/",
+        "emoji": "👀",
+        "preposition": "at",
+        "prepositions": [
+          "at"
+        ],
+        "pattern": "look at [person / object]",
+        "common_mistake": "❌ Look to the board! ➔ ✅ Look at the board!",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "en:shout:verb",
+        "word": "shout",
+        "level": "A1",
+        "definition": "to speak in a very loud voice",
+        "example": "Don't shout at me; I made an honest mistake.",
+        "transcription": "/ʃaʊt/",
+        "emoji": "📢",
+        "preposition": "at",
+        "prepositions": [
+          "at",
+          "to"
+        ],
+        "pattern": "shout at [someone] (anger) / shout to [someone] (distance)",
+        "common_mistake": "❌ He shouted on me angrily. ➔ ✅ He shouted at me angrily.",
+        "antonyms": [
+          "whisper"
+        ],
         "slot_level": "B1",
         "review": true
       },
@@ -142,121 +258,6 @@
         "review": true
       }
     },
-    "2027-07-02": {
-      "A1": {
-        "id": "en:have:verb",
-        "word": "have",
-        "level": "A1",
-        "definition": "to possess or hold something",
-        "example": "I have a new book.",
-        "transcription": "/hæv/",
-        "emoji": "🤲",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "have [something]",
-        "common_mistake": "❌ I have to a car. ➔ ✅ I have a car.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "en:look:verb",
-        "word": "look",
-        "level": "A1",
-        "definition": "to direct your eyes at something",
-        "example": "Look at that big dog over there!",
-        "transcription": "/lʊk/",
-        "emoji": "👀",
-        "preposition": "at",
-        "prepositions": [
-          "at"
-        ],
-        "pattern": "look at [person / object]",
-        "common_mistake": "❌ Look to the board! ➔ ✅ Look at the board!",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "en:hate:verb",
-        "word": "hate",
-        "level": "A1",
-        "definition": "to dislike something very strongly",
-        "example": "I hate getting up early.",
-        "transcription": "/heɪt/",
-        "emoji": "💔",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "hate [someone / something]",
-        "common_mistake": "❌ I hate to early mornings. ➔ ✅ I hate early mornings.",
-        "antonyms": [
-          "love",
-          "like"
-        ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "en:say:verb",
-        "word": "say",
-        "level": "A1",
-        "definition": "to express words with voice",
-        "example": "He said hello to everyone.",
-        "transcription": "/seɪ/",
-        "emoji": "💬",
-        "preposition": "none",
-        "prepositions": [
-          "none",
-          "to"
-        ],
-        "pattern": "say [something] to [someone]",
-        "common_mistake": "❌ He said me the news. ➔ ✅ He said the news to me. (or: He told me the news.)",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "en:love:verb",
-        "word": "love",
-        "level": "A1",
-        "definition": "to feel strong deep affection",
-        "example": "I love my family.",
-        "transcription": "/lʌv/",
-        "emoji": "❤️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "love [someone / something]",
-        "common_mistake": "❌ I love to my family. ➔ ✅ I love my family.",
-        "antonyms": [
-          "hate"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "en:take-off:verb",
-        "word": "take off",
-        "level": "A1",
-        "definition": "to remove clothing from body",
-        "example": "The flight took off on schedule.",
-        "transcription": "/teɪk ɒf/",
-        "emoji": "🎽",
-        "preposition": "off",
-        "prepositions": [
-          "off"
-        ],
-        "pattern": "take off (plane/success - VI) / take off [clothing] (VT separable)",
-        "common_mistake": "❌ Take off to your shoes. ➔ ✅ Take off your shoes.",
-        "antonyms": [
-          "put on"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
     "2027-07-03": {
       "A1": {
         "id": "en:dress:verb",
@@ -299,26 +300,135 @@
         "review": true
       },
       "B1": {
-        "id": "en:survive:verb",
-        "word": "survive",
-        "level": "A2",
-        "definition": "to continue to live or exist despite hardship",
-        "example": "Few plants can survive extreme heat without water.",
-        "transcription": "/səˈvaɪv/",
-        "emoji": "🌱",
+        "id": "en:look:verb",
+        "word": "look",
+        "level": "A1",
+        "definition": "to direct your eyes at something",
+        "example": "Look at that big dog over there!",
+        "transcription": "/lʊk/",
+        "emoji": "👀",
+        "preposition": "at",
+        "prepositions": [
+          "at"
+        ],
+        "pattern": "look at [person / object]",
+        "common_mistake": "❌ Look to the board! ➔ ✅ Look at the board!",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "en:say:verb",
+        "word": "say",
+        "level": "A1",
+        "definition": "to express words with voice",
+        "example": "He said hello to everyone.",
+        "transcription": "/seɪ/",
+        "emoji": "💬",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "to"
         ],
-        "pattern": "survive [an accident / disaster / illness] (direct object)",
-        "common_mistake": "❌ He survived from the plane crash. ➔ ✅ He survived the plane crash.",
+        "pattern": "say [something] to [someone]",
+        "common_mistake": "❌ He said me the news. ➔ ✅ He said the news to me. (or: He told me the news.)",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "en:take:verb",
+        "word": "take",
+        "level": "A1",
+        "definition": "to reach for and hold something",
+        "example": "He took the money from the table.",
+        "transcription": "/teɪk/",
+        "emoji": "🤲",
+        "preposition": "from",
+        "prepositions": [
+          "from",
+          "to"
+        ],
+        "pattern": "take [something] from [place]",
+        "common_mistake": "❌ Take money at table. ➔ ✅ Take money from the table.",
         "antonyms": [
-          "perish"
+          "give"
         ],
-        "synonyms": [
-          "endure",
-          "live on"
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "en:take-off:verb",
+        "word": "take off",
+        "level": "A1",
+        "definition": "to remove clothing from body",
+        "example": "The flight took off on schedule.",
+        "transcription": "/teɪk ɒf/",
+        "emoji": "🎽",
+        "preposition": "off",
+        "prepositions": [
+          "off"
         ],
+        "pattern": "take off (plane/success - VI) / take off [clothing] (VT separable)",
+        "common_mistake": "❌ Take off to your shoes. ➔ ✅ Take off your shoes.",
+        "antonyms": [
+          "put on"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-07-04": {
+      "A1": {
+        "id": "en:eat:verb",
+        "word": "eat",
+        "level": "A1",
+        "definition": "to put food in mouth",
+        "example": "I eat lunch at 1 PM.",
+        "transcription": "/iːt/",
+        "emoji": "🍽️",
+        "preposition": "at",
+        "prepositions": [
+          "at",
+          "with"
+        ],
+        "pattern": "eat at [place] / eat with [someone]",
+        "common_mistake": "❌ Eat to a restaurant. ➔ ✅ Eat at a restaurant.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "en:smile:verb",
+        "word": "smile",
+        "level": "A1",
+        "definition": "to make a happy face with your mouth",
+        "example": "The baby smiled at her mother.",
+        "transcription": "/smaɪl/",
+        "emoji": "😊",
+        "preposition": "at",
+        "prepositions": [
+          "at"
+        ],
+        "pattern": "smile at [someone]",
+        "common_mistake": "❌ She smiled to me friendly. ➔ ✅ She smiled at me in a friendly way.",
+        "antonyms": [
+          "frown"
+        ],
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "en:brush:verb",
+        "word": "brush",
+        "level": "A1",
+        "definition": "to clean hair or teeth with tool",
+        "example": "Brush your teeth twice a day.",
+        "transcription": "/brʌʃ/",
+        "emoji": "🪥",
+        "preposition": "with",
+        "prepositions": [
+          "with"
+        ],
+        "pattern": "brush [teeth/hair] with [brush]",
+        "common_mistake": "❌ Brush teeth by a toothbrush. ➔ ✅ Brush teeth with a toothbrush.",
         "slot_level": "B1",
         "review": true
       },
@@ -348,22 +458,21 @@
         "review": true
       },
       "C1": {
-        "id": "en:take:verb",
-        "word": "take",
+        "id": "en:love:verb",
+        "word": "love",
         "level": "A1",
-        "definition": "to reach for and hold something",
-        "example": "He took the money from the table.",
-        "transcription": "/teɪk/",
-        "emoji": "🤲",
-        "preposition": "from",
+        "definition": "to feel strong deep affection",
+        "example": "I love my family.",
+        "transcription": "/lʌv/",
+        "emoji": "❤️",
+        "preposition": "none",
         "prepositions": [
-          "from",
-          "to"
+          "none"
         ],
-        "pattern": "take [something] from [place]",
-        "common_mistake": "❌ Take money at table. ➔ ✅ Take money from the table.",
+        "pattern": "love [someone / something]",
+        "common_mistake": "❌ I love to my family. ➔ ✅ I love my family.",
         "antonyms": [
-          "give"
+          "hate"
         ],
         "slot_level": "C1",
         "review": true
@@ -382,132 +491,6 @@
         ],
         "pattern": "look at [person / object]",
         "common_mistake": "❌ Look to the board! ➔ ✅ Look at the board!",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-07-04": {
-      "A1": {
-        "id": "en:eat:verb",
-        "word": "eat",
-        "level": "A1",
-        "definition": "to put food in mouth",
-        "example": "I eat lunch at 1 PM.",
-        "transcription": "/iːt/",
-        "emoji": "🍽️",
-        "preposition": "at",
-        "prepositions": [
-          "at",
-          "with"
-        ],
-        "pattern": "eat at [place] / eat with [someone]",
-        "common_mistake": "❌ Eat to a restaurant. ➔ ✅ Eat at a restaurant.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "en:smile:verb",
-        "word": "smile",
-        "level": "A1",
-        "definition": "to curve your mouth upwards when you are happy",
-        "example": "The baby smiled at her mother.",
-        "transcription": "/smaɪl/",
-        "emoji": "😊",
-        "preposition": "at",
-        "prepositions": [
-          "at"
-        ],
-        "pattern": "smile at [someone]",
-        "common_mistake": "❌ She smiled to me friendly. ➔ ✅ She smiled at me in a friendly way.",
-        "antonyms": [
-          "frown"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "en:greet:verb",
-        "word": "greet",
-        "level": "A2",
-        "definition": "To welcome someone with particular words or a particular action.",
-        "example": "The host warmly greeted all the guests at the door.",
-        "transcription": "/ɡriːt/",
-        "emoji": "👋",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "greet [someone] (direct object)",
-        "common_mistake": "❌ She greeted to everyone in the room. ➔ ✅ She greeted everyone in the room.",
-        "synonyms": [
-          "welcome",
-          "say hello"
-        ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "en:turn-down:verb",
-        "word": "turn down",
-        "level": "A2",
-        "definition": "To reduce volume or reject an offer.",
-        "example": "She turned down the job offer in Paris.",
-        "transcription": "/tɜːn daʊn/",
-        "emoji": "🔉",
-        "preposition": "down",
-        "prepositions": [
-          "down"
-        ],
-        "pattern": "turn down [something] OR turn [something / pronoun] down",
-        "common_mistake": "❌ He turned down it. ➔ ✅ He turned it down.",
-        "antonyms": [
-          "turn up"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "en:look-down-on:verb",
-        "word": "look down on",
-        "level": "B1",
-        "definition": "To regard someone as inferior or treat them with a lack of respect.",
-        "example": "She looks down on people who haven't been to university.",
-        "transcription": "/lʊk daʊn ɒn/",
-        "emoji": "😒",
-        "preposition": "on",
-        "prepositions": [
-          "on"
-        ],
-        "pattern": "look down on [someone / group]",
-        "common_mistake": "❌ She looks down at poor people. ➔ ✅ She looks down on poor people.",
-        "antonyms": [
-          "look up to",
-          "respect"
-        ],
-        "synonyms": [
-          "despise",
-          "scorn"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "en:turn-up:verb",
-        "word": "turn up",
-        "level": "A2",
-        "definition": "To increase volume or arrive unexpectedly.",
-        "example": "He turned up at the party without an invitation.",
-        "transcription": "/tɜːn ʌp/",
-        "emoji": "🔊",
-        "preposition": "up",
-        "prepositions": [
-          "up"
-        ],
-        "pattern": "turn up (arrive - VI) / turn up [volume/heat] (VT separable)",
-        "common_mistake": "❌ Turn up it. ➔ ✅ Turn it up.",
-        "antonyms": [
-          "turn down"
-        ],
         "slot_level": "C2",
         "review": true
       }
@@ -557,80 +540,96 @@
         "review": true
       },
       "B1": {
-        "id": "en:see:verb",
-        "word": "see",
+        "id": "en:hate:verb",
+        "word": "hate",
         "level": "A1",
-        "definition": "to notice things with eyes",
-        "example": "I see a rainbow in the sky.",
-        "transcription": "/siː/",
-        "emoji": "👀",
+        "definition": "to dislike something very strongly",
+        "example": "I hate getting up early.",
+        "transcription": "/heɪt/",
+        "emoji": "💔",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "see [someone / something]",
-        "common_mistake": "❌ I see to him at school. ➔ ✅ I see him at school.",
+        "pattern": "hate [someone / something]",
+        "common_mistake": "❌ I hate to early mornings. ➔ ✅ I hate early mornings.",
+        "antonyms": [
+          "love",
+          "like"
+        ],
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "en:apply:verb",
-        "word": "apply",
-        "level": "A2",
-        "definition": "To make a formal request for a job.",
-        "example": "She applied for a project manager position at Google.",
-        "transcription": "/əˈplaɪ/",
-        "emoji": "📝",
-        "preposition": "for",
+        "id": "en:invest:verb",
+        "word": "invest",
+        "level": "B1",
+        "definition": "To put money into stocks, property, or business to gain income or profit.",
+        "example": "The company is investing in renewable energy technology.",
+        "transcription": "/ɪnˈvest/",
+        "emoji": "📈",
+        "preposition": "in",
         "prepositions": [
-          "for",
-          "to"
+          "in"
         ],
-        "pattern": "apply for [job/visa/grant] / apply to [company/university]",
-        "common_mistake": "❌ Apply a job to the company. ➔ ✅ Apply for a job at/to the company.",
+        "pattern": "invest in [business / assets / education]",
+        "common_mistake": "❌ They invested on real estate. ➔ ✅ They invested in real estate.",
+        "antonyms": [
+          "divest",
+          "withdraw"
+        ],
         "synonyms": [
-          "request"
+          "fund",
+          "put money into"
+        ],
+        "derivatives": [
+          "investment (noun)",
+          "investor (noun)"
         ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "en:figure-out:verb",
-        "word": "figure out",
-        "level": "A2",
-        "definition": "To understand or solve something after thinking.",
-        "example": "It took me an hour to figure out how to assemble the desk.",
-        "transcription": "/ˈfɪɡ.ər aʊt/",
-        "emoji": "💡",
-        "preposition": "out",
+        "id": "en:look-down-on:verb",
+        "word": "look down on",
+        "level": "B1",
+        "definition": "To regard someone as inferior or treat them with a lack of respect.",
+        "example": "She looks down on people who haven't been to university.",
+        "transcription": "/lʊk daʊn ɒn/",
+        "emoji": "😒",
+        "preposition": "on",
         "prepositions": [
-          "out"
+          "on"
         ],
-        "pattern": "figure out [solution] / figure [it] out",
-        "common_mistake": "❌ We must figure out it. ➔ ✅ We must figure it out.",
+        "pattern": "look down on [someone / group]",
+        "common_mistake": "❌ She looks down at poor people. ➔ ✅ She looks down on poor people.",
+        "antonyms": [
+          "look up to",
+          "respect"
+        ],
+        "synonyms": [
+          "despise",
+          "scorn"
+        ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:contact:verb",
-        "word": "contact",
+        "id": "en:turn-up:verb",
+        "word": "turn up",
         "level": "A2",
-        "definition": "to communicate with someone by phone or email",
-        "example": "Please contact customer support for assistance.",
-        "transcription": "/ˈkɒn.tækt/",
-        "emoji": "📞",
-        "preposition": "none",
+        "definition": "To increase volume or arrive unexpectedly.",
+        "example": "He turned up at the party without an invitation.",
+        "transcription": "/tɜːn ʌp/",
+        "emoji": "🔊",
+        "preposition": "up",
         "prepositions": [
-          "none"
+          "up"
         ],
-        "pattern": "contact [someone] (direct object)",
-        "common_mistake": "❌ Contact with me later. ➔ ✅ Contact me later.",
+        "pattern": "turn up (arrive - VI) / turn up [volume/heat] (VT separable)",
+        "common_mistake": "❌ Turn up it. ➔ ✅ Turn it up.",
         "antonyms": [
-          "ignore"
-        ],
-        "synonyms": [
-          "call",
-          "message"
+          "turn down"
         ],
         "slot_level": "C2",
         "review": true
@@ -700,6 +699,135 @@
         "review": false
       },
       "B2": {
+        "id": "en:apply:verb",
+        "word": "apply",
+        "level": "A2",
+        "definition": "To make a formal request for a job.",
+        "example": "She applied for a project manager position at Google.",
+        "transcription": "/əˈplaɪ/",
+        "emoji": "📝",
+        "preposition": "for",
+        "prepositions": [
+          "for",
+          "to"
+        ],
+        "pattern": "apply for [job/visa/grant] / apply to [company/university]",
+        "common_mistake": "❌ Apply a job to the company. ➔ ✅ Apply for a job at/to the company.",
+        "synonyms": [
+          "request"
+        ],
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "en:figure-out:verb",
+        "word": "figure out",
+        "level": "A2",
+        "definition": "To understand or solve something after thinking.",
+        "example": "It took me an hour to figure out how to assemble the desk.",
+        "transcription": "/ˈfɪɡ.ər aʊt/",
+        "emoji": "💡",
+        "preposition": "out",
+        "prepositions": [
+          "out"
+        ],
+        "pattern": "figure out [solution] / figure [it] out",
+        "common_mistake": "❌ We must figure out it. ➔ ✅ We must figure it out.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "en:contact:verb",
+        "word": "contact",
+        "level": "A2",
+        "definition": "to communicate with someone by phone or email",
+        "example": "Please contact customer support for assistance.",
+        "transcription": "/ˈkɒn.tækt/",
+        "emoji": "📞",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "contact [someone] (direct object)",
+        "common_mistake": "❌ Contact with me later. ➔ ✅ Contact me later.",
+        "antonyms": [
+          "ignore"
+        ],
+        "synonyms": [
+          "call",
+          "message"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-07-07": {
+      "A1": {
+        "id": "en:work:verb",
+        "word": "work",
+        "level": "A1",
+        "definition": "to perform a job or physical effort",
+        "example": "She works for a multinational IT company.",
+        "transcription": "/wɜːk/",
+        "emoji": "💼",
+        "preposition": "for",
+        "prepositions": [
+          "for",
+          "at",
+          "in"
+        ],
+        "pattern": "work for [company] / work at [location] / work in [field]",
+        "common_mistake": "❌ I work to Google. ➔ ✅ I work for Google.",
+        "antonyms": [
+          "rest",
+          "play"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "en:be:verb",
+        "word": "be",
+        "level": "A1",
+        "definition": "to exist or have a state",
+        "example": "I am at home.",
+        "transcription": "/bi/",
+        "emoji": "👤",
+        "preposition": "at",
+        "prepositions": [
+          "at",
+          "in"
+        ],
+        "pattern": "be + at/in + place",
+        "common_mistake": "Incorrect usage ➔ Correct: I am at home.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "en:survive:verb",
+        "word": "survive",
+        "level": "A2",
+        "definition": "to continue to live or exist despite hardship",
+        "example": "Few plants can survive extreme heat without water.",
+        "transcription": "/səˈvaɪv/",
+        "emoji": "🌱",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "survive [an accident / disaster / illness] (direct object)",
+        "common_mistake": "❌ He survived from the plane crash. ➔ ✅ He survived the plane crash.",
+        "antonyms": [
+          "perish"
+        ],
+        "synonyms": [
+          "endure",
+          "live on"
+        ],
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
         "id": "en:carry-on:verb",
         "word": "carry on",
         "level": "A2",
@@ -758,64 +886,62 @@
         "review": true
       }
     },
-    "2027-07-07": {
+    "2027-07-08": {
       "A1": {
-        "id": "en:work:verb",
-        "word": "work",
+        "id": "en:love:verb",
+        "word": "love",
         "level": "A1",
-        "definition": "to perform a job or physical effort",
-        "example": "She works for a multinational IT company.",
-        "transcription": "/wɜːk/",
-        "emoji": "💼",
-        "preposition": "for",
+        "definition": "to feel strong deep affection",
+        "example": "I love my family.",
+        "transcription": "/lʌv/",
+        "emoji": "❤️",
+        "preposition": "none",
         "prepositions": [
-          "for",
-          "at",
-          "in"
+          "none"
         ],
-        "pattern": "work for [company] / work at [location] / work in [field]",
-        "common_mistake": "❌ I work to Google. ➔ ✅ I work for Google.",
+        "pattern": "love [someone / something]",
+        "common_mistake": "❌ I love to my family. ➔ ✅ I love my family.",
         "antonyms": [
-          "rest",
-          "play"
+          "hate"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:be:verb",
-        "word": "be",
-        "level": "A1",
-        "definition": "to exist or have a state",
-        "example": "I am at home.",
-        "transcription": "/bi/",
-        "emoji": "👤",
-        "preposition": "at",
+        "id": "en:depend:verb",
+        "word": "depend",
+        "level": "A2",
+        "definition": "Be controlled or determined by something else.",
+        "example": "Our weekend plans depend on the weather.",
+        "transcription": "/dɪˈpend/",
+        "emoji": "🔗",
+        "preposition": "on",
         "prepositions": [
-          "at",
-          "in"
+          "on",
+          "upon"
         ],
-        "pattern": "be + at/in + place",
-        "common_mistake": "Incorrect usage ➔ Correct: I am at home.",
+        "pattern": "depend on [someone / something]",
+        "common_mistake": "❌ It depends of the situation. ➔ ✅ It depends on the situation.",
         "slot_level": "A2",
-        "review": true
+        "review": false
       },
       "B1": {
-        "id": "en:get:verb",
-        "word": "get",
-        "level": "A1",
-        "definition": "to receive or obtain something",
-        "example": "How do you get to the train station?",
-        "transcription": "/ɡet/",
-        "emoji": "🤲",
-        "preposition": "to",
+        "id": "en:greet:verb",
+        "word": "greet",
+        "level": "A2",
+        "definition": "To welcome someone with particular words or a particular action.",
+        "example": "The host warmly greeted all the guests at the door.",
+        "transcription": "/ɡriːt/",
+        "emoji": "👋",
+        "preposition": "none",
         "prepositions": [
-          "to"
+          "none"
         ],
-        "pattern": "get to [place]",
-        "common_mistake": "❌ How do I get in the office? ➔ ✅ How do I get to the office?",
-        "antonyms": [
-          "give"
+        "pattern": "greet [someone] (direct object)",
+        "common_mistake": "❌ She greeted to everyone in the room. ➔ ✅ She greeted everyone in the room.",
+        "synonyms": [
+          "welcome",
+          "say hello"
         ],
         "slot_level": "B1",
         "review": true
@@ -883,123 +1009,6 @@
         "review": true
       }
     },
-    "2027-07-08": {
-      "A1": {
-        "id": "en:love:verb",
-        "word": "love",
-        "level": "A1",
-        "definition": "to feel strong deep affection",
-        "example": "I love my family.",
-        "transcription": "/lʌv/",
-        "emoji": "❤️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "love [someone / something]",
-        "common_mistake": "❌ I love to my family. ➔ ✅ I love my family.",
-        "antonyms": [
-          "hate"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "en:depend:verb",
-        "word": "depend",
-        "level": "A2",
-        "definition": "Be controlled or determined by something else.",
-        "example": "Our weekend plans depend on the weather.",
-        "transcription": "/dɪˈpend/",
-        "emoji": "🔗",
-        "preposition": "on",
-        "prepositions": [
-          "on",
-          "upon"
-        ],
-        "pattern": "depend on [someone / something]",
-        "common_mistake": "❌ It depends of the situation. ➔ ✅ It depends on the situation.",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "en:search:verb",
-        "word": "search",
-        "level": "A2",
-        "definition": "To look for information or files on a computer system.",
-        "example": "I am searching for my lost wallet.",
-        "transcription": "/sɜːtʃ/",
-        "emoji": "🔍",
-        "preposition": "for",
-        "prepositions": [
-          "for"
-        ],
-        "pattern": "search for [someone / something]",
-        "common_mistake": "❌ I am searching my keys. ➔ ✅ I am searching for my keys.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "en:borrow:verb",
-        "word": "borrow",
-        "level": "A1",
-        "definition": "to use something belonging to another person",
-        "example": "Can I borrow a pen from you?",
-        "transcription": "/ˈbɒr.əʊ/",
-        "emoji": "🤲",
-        "preposition": "from",
-        "prepositions": [
-          "from"
-        ],
-        "pattern": "borrow [something] from [someone]",
-        "common_mistake": "❌ Can I borrow money to you? ➔ ✅ Can I borrow money from you?",
-        "antonyms": [
-          "lend"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "en:know:verb",
-        "word": "know",
-        "level": "A1",
-        "definition": "to hold facts in mind",
-        "example": "Do you know about the new project?",
-        "transcription": "/nəʊ/",
-        "emoji": "💡",
-        "preposition": "about",
-        "prepositions": [
-          "about"
-        ],
-        "pattern": "know / know about [something]",
-        "common_mistake": "❌ I know about the answer. ➔ ✅ I know the answer.",
-        "antonyms": [
-          "ignore"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "en:smile:verb",
-        "word": "smile",
-        "level": "A1",
-        "definition": "to curve your mouth upwards when you are happy",
-        "example": "The baby smiled at her mother.",
-        "transcription": "/smaɪl/",
-        "emoji": "😊",
-        "preposition": "at",
-        "prepositions": [
-          "at"
-        ],
-        "pattern": "smile at [someone]",
-        "common_mistake": "❌ She smiled to me friendly. ➔ ✅ She smiled at me in a friendly way.",
-        "antonyms": [
-          "frown"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
     "2027-07-09": {
       "A1": {
         "id": "en:know:verb",
@@ -1042,40 +1051,38 @@
         "review": true
       },
       "B1": {
-        "id": "en:take-care-of:verb",
-        "word": "take care of",
+        "id": "en:see:verb",
+        "word": "see",
         "level": "A1",
-        "definition": "looking after family member",
-        "example": "She takes care of her elderly parents.",
-        "transcription": "/teɪk keə r əv/",
-        "emoji": "🤗",
-        "preposition": "of",
+        "definition": "to notice things with eyes",
+        "example": "I see a rainbow in the sky.",
+        "transcription": "/siː/",
+        "emoji": "👀",
+        "preposition": "none",
         "prepositions": [
-          "of"
+          "none"
         ],
-        "pattern": "take care of [someone / something]",
-        "common_mistake": "❌ Take care for him. ➔ ✅ Take care of him.",
+        "pattern": "see [someone / something]",
+        "common_mistake": "❌ I see to him at school. ➔ ✅ I see him at school.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "en:back-up:verb",
-        "word": "back up",
-        "level": "B1",
-        "definition": "To support someone or make a copy of computer data.",
-        "example": "Always back up your important documents to the cloud.",
-        "transcription": "/bæk ʌp/",
-        "emoji": "💾",
-        "preposition": "up",
+        "id": "en:borrow:verb",
+        "word": "borrow",
+        "level": "A1",
+        "definition": "to use something belonging to another person",
+        "example": "Can I borrow a pen from you?",
+        "transcription": "/ˈbɒr.əʊ/",
+        "emoji": "🤲",
+        "preposition": "from",
         "prepositions": [
-          "up"
+          "from"
         ],
-        "pattern": "back up [data/person] / back [it] up",
-        "common_mistake": "❌ Back up it. ➔ ✅ Back it up.",
-        "synonyms": [
-          "support",
-          "copy",
-          "substantiate"
+        "pattern": "borrow [something] from [someone]",
+        "common_mistake": "❌ Can I borrow money to you? ➔ ✅ Can I borrow money from you?",
+        "antonyms": [
+          "lend"
         ],
         "slot_level": "B2",
         "review": true
@@ -1103,25 +1110,23 @@
         "review": true
       },
       "C2": {
-        "id": "en:impact:verb",
-        "word": "impact",
-        "level": "B1",
-        "definition": "To have a direct effect or influence on a situation or person.",
-        "example": "The decision will impact on future generations.",
-        "transcription": "/ɪmˈpækt/",
-        "emoji": "💥",
-        "preposition": "on",
+        "id": "en:arrive:verb",
+        "word": "arrive",
+        "level": "A1",
+        "definition": "to reach a destination place",
+        "example": "We arrived at the airport two hours early.",
+        "transcription": "/əˈraɪv/",
+        "emoji": "🛬",
+        "preposition": "at",
         "prepositions": [
-          "on"
+          "at",
+          "in"
         ],
-        "pattern": "impact [something] (direct object) OR impact on [something]",
-        "common_mistake": "❌ A negative impact for society. ➔ ✅ A negative impact on society.",
-        "synonyms": [
-          "affect",
-          "influence"
-        ],
-        "derivatives": [
-          "impactful (adjective)"
+        "pattern": "arrive at [building / station] OR arrive in [city / country]",
+        "common_mistake": "❌ We arrived to London. ➔ ✅ We arrived in London.",
+        "antonyms": [
+          "leave",
+          "depart"
         ],
         "slot_level": "C2",
         "review": true
@@ -1163,23 +1168,142 @@
         "review": true
       },
       "B1": {
-        "id": "en:like:verb",
-        "word": "like",
+        "id": "en:get:verb",
+        "word": "get",
         "level": "A1",
-        "definition": "to find a person or thing pleasant",
-        "example": "I like chocolate ice cream.",
-        "transcription": "/laɪk/",
-        "emoji": "❤️",
+        "definition": "to receive or obtain something",
+        "example": "How do you get to the train station?",
+        "transcription": "/ɡet/",
+        "emoji": "🤲",
+        "preposition": "to",
+        "prepositions": [
+          "to"
+        ],
+        "pattern": "get to [place]",
+        "common_mistake": "❌ How do I get in the office? ➔ ✅ How do I get to the office?",
+        "antonyms": [
+          "give"
+        ],
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "en:back-up:verb",
+        "word": "back up",
+        "level": "B1",
+        "definition": "To support someone or make a copy of computer data.",
+        "example": "Always back up your important documents to the cloud.",
+        "transcription": "/bæk ʌp/",
+        "emoji": "💾",
+        "preposition": "up",
+        "prepositions": [
+          "up"
+        ],
+        "pattern": "back up [data/person] / back [it] up",
+        "common_mistake": "❌ Back up it. ➔ ✅ Back it up.",
+        "synonyms": [
+          "support",
+          "copy",
+          "substantiate"
+        ],
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "en:know:verb",
+        "word": "know",
+        "level": "A1",
+        "definition": "to hold facts in mind",
+        "example": "Do you know about the new project?",
+        "transcription": "/nəʊ/",
+        "emoji": "💡",
+        "preposition": "about",
+        "prepositions": [
+          "about"
+        ],
+        "pattern": "know / know about [something]",
+        "common_mistake": "❌ I know about the answer. ➔ ✅ I know the answer.",
+        "antonyms": [
+          "ignore"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "en:impact:verb",
+        "word": "impact",
+        "level": "B1",
+        "definition": "To have a direct effect or influence on a situation or person.",
+        "example": "The decision will impact on future generations.",
+        "transcription": "/ɪmˈpækt/",
+        "emoji": "💥",
+        "preposition": "on",
+        "prepositions": [
+          "on"
+        ],
+        "pattern": "impact [something] (direct object) OR impact on [something]",
+        "common_mistake": "❌ A negative impact for society. ➔ ✅ A negative impact on society.",
+        "synonyms": [
+          "affect",
+          "influence"
+        ],
+        "derivatives": [
+          "impactful (adjective)"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-07-11": {
+      "A1": {
+        "id": "en:choose:verb",
+        "word": "choose",
+        "level": "A1",
+        "definition": "to select from options",
+        "example": "Choose between option A and B.",
+        "transcription": "/tʃuːz/",
+        "emoji": "👉",
+        "preposition": "between",
+        "prepositions": [
+          "between",
+          "from"
+        ],
+        "pattern": "choose between / from [options]",
+        "common_mistake": "❌ Choose between many options. ➔ ✅ Choose from many options.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "en:see:verb",
+        "word": "see",
+        "level": "A1",
+        "definition": "to notice things with eyes",
+        "example": "I see a rainbow in the sky.",
+        "transcription": "/siː/",
+        "emoji": "👀",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "like [someone / something]",
-        "common_mistake": "❌ I like to chocolate ice cream. ➔ ✅ I like chocolate ice cream.",
-        "antonyms": [
-          "dislike",
-          "hate"
+        "pattern": "see [someone / something]",
+        "common_mistake": "❌ I see to him at school. ➔ ✅ I see him at school.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "en:search:verb",
+        "word": "search",
+        "level": "A2",
+        "definition": "To look for information or files on a computer system.",
+        "example": "I am searching for my lost wallet.",
+        "transcription": "/sɜːtʃ/",
+        "emoji": "🔍",
+        "preposition": "for",
+        "prepositions": [
+          "for"
         ],
+        "pattern": "search for [someone / something]",
+        "common_mistake": "❌ I am searching my keys. ➔ ✅ I am searching for my keys.",
         "slot_level": "B1",
         "review": true
       },
@@ -1204,7 +1328,7 @@
         "id": "en:request:verb",
         "word": "request",
         "level": "B1",
-        "definition": "An act of asking politely or formally for something needed.",
+        "definition": "to ask for something politely or formally",
         "example": "Passengers are requested to remain seated.",
         "transcription": "/rɪˈkwest/",
         "emoji": "🙏",
@@ -1252,60 +1376,8 @@
         "review": true
       }
     },
-    "2027-07-11": {
+    "2027-07-12": {
       "A1": {
-        "id": "en:choose:verb",
-        "word": "choose",
-        "level": "A1",
-        "definition": "to select from options",
-        "example": "Choose between option A and B.",
-        "transcription": "/tʃuːz/",
-        "emoji": "👉",
-        "preposition": "between",
-        "prepositions": [
-          "between",
-          "from"
-        ],
-        "pattern": "choose between / from [options]",
-        "common_mistake": "❌ Choose between many options. ➔ ✅ Choose from many options.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "en:see:verb",
-        "word": "see",
-        "level": "A1",
-        "definition": "to notice things with eyes",
-        "example": "I see a rainbow in the sky.",
-        "transcription": "/siː/",
-        "emoji": "👀",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "see [someone / something]",
-        "common_mistake": "❌ I see to him at school. ➔ ✅ I see him at school.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "en:discuss:verb",
-        "word": "discuss",
-        "level": "A2",
-        "definition": "Talk about something with another person or group.",
-        "example": "We need to discuss the new budget in tomorrow's meeting.",
-        "transcription": "/dɪˈskʌs/",
-        "emoji": "💬",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "discuss [something] (direct object)",
-        "common_mistake": "❌ We discussed about the project. ➔ ✅ We discussed the project.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
         "id": "en:need:verb",
         "word": "need",
         "level": "A1",
@@ -1319,6 +1391,58 @@
         ],
         "pattern": "need [something / to do]",
         "common_mistake": "❌ I need to a glass of water. ➔ ✅ I need a glass of water.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "en:say:verb",
+        "word": "say",
+        "level": "A1",
+        "definition": "to express words with voice",
+        "example": "He said hello to everyone.",
+        "transcription": "/seɪ/",
+        "emoji": "💬",
+        "preposition": "none",
+        "prepositions": [
+          "none",
+          "to"
+        ],
+        "pattern": "say [something] to [someone]",
+        "common_mistake": "❌ He said me the news. ➔ ✅ He said the news to me. (or: He told me the news.)",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "en:take-care-of:verb",
+        "word": "take care of",
+        "level": "A1",
+        "definition": "looking after family member",
+        "example": "She takes care of her elderly parents.",
+        "transcription": "/teɪk keə r əv/",
+        "emoji": "🤗",
+        "preposition": "of",
+        "prepositions": [
+          "of"
+        ],
+        "pattern": "take care of [someone / something]",
+        "common_mistake": "❌ Take care for him. ➔ ✅ Take care of him.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "en:break-down:verb",
+        "word": "break down",
+        "level": "A2",
+        "definition": "To stop working due to a mechanical fault.",
+        "example": "Our car broke down on the motorway.",
+        "transcription": "/breɪk daʊn/",
+        "emoji": "🛠️",
+        "preposition": "down",
+        "prepositions": [
+          "down"
+        ],
+        "pattern": "break down (machine / emotional collapse)",
+        "common_mistake": "❌ The engine broke down us. ➔ ✅ The engine broke down.",
         "slot_level": "B2",
         "review": true
       },
@@ -1362,121 +1486,6 @@
         "synonyms": [
           "save",
           "guard"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-07-12": {
-      "A1": {
-        "id": "en:need:verb",
-        "word": "need",
-        "level": "A1",
-        "definition": "to require something important",
-        "example": "I need a glass of water.",
-        "transcription": "/niːd/",
-        "emoji": "🆘",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "need [something / to do]",
-        "common_mistake": "❌ I need to a glass of water. ➔ ✅ I need a glass of water.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "en:say:verb",
-        "word": "say",
-        "level": "A1",
-        "definition": "to express words with voice",
-        "example": "He said hello to everyone.",
-        "transcription": "/seɪ/",
-        "emoji": "💬",
-        "preposition": "none",
-        "prepositions": [
-          "none",
-          "to"
-        ],
-        "pattern": "say [something] to [someone]",
-        "common_mistake": "❌ He said me the news. ➔ ✅ He said the news to me. (or: He told me the news.)",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "en:apologize:verb",
-        "word": "apologize",
-        "level": "A1",
-        "definition": "to say sorry for a mistake",
-        "example": "He apologized to his colleagues for being late.",
-        "transcription": "/əˈpɒl.ə.dʒaɪz/",
-        "emoji": "🙏",
-        "preposition": "to",
-        "prepositions": [
-          "to",
-          "for"
-        ],
-        "pattern": "apologize to [someone] for [doing something]",
-        "common_mistake": "❌ He apologized me. ➔ ✅ He apologized to me.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "en:break-down:verb",
-        "word": "break down",
-        "level": "A2",
-        "definition": "To stop working due to a mechanical fault.",
-        "example": "Our car broke down on the motorway.",
-        "transcription": "/breɪk daʊn/",
-        "emoji": "🛠️",
-        "preposition": "down",
-        "prepositions": [
-          "down"
-        ],
-        "pattern": "break down (machine / emotional collapse)",
-        "common_mistake": "❌ The engine broke down us. ➔ ✅ The engine broke down.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "en:keep-up-with:verb",
-        "word": "keep up with",
-        "level": "B1",
-        "definition": "To move or progress at the same rate as someone or something.",
-        "example": "Slow down! I can't keep up with you.",
-        "transcription": "/kiːp ʌp wɪð/",
-        "emoji": "🏃",
-        "preposition": "with",
-        "prepositions": [
-          "with"
-        ],
-        "pattern": "keep up with [someone / news / pace]",
-        "common_mistake": "❌ Keep up the technology trends. ➔ ✅ Keep up with technological trends.",
-        "antonyms": [
-          "fall behind"
-        ],
-        "synonyms": [
-          "stay abreast of"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "en:remember:verb",
-        "word": "remember",
-        "level": "A1",
-        "definition": "to retain in memory recall",
-        "example": "Remember about the meeting.",
-        "transcription": "/rɪˈmem.bə/",
-        "emoji": "💡",
-        "preposition": "about",
-        "prepositions": [
-          "about"
-        ],
-        "pattern": "remember [something / about something]",
-        "common_mistake": "❌ I remember about your name. ➔ ✅ I remember your name.",
-        "antonyms": [
-          "forget"
         ],
         "slot_level": "C2",
         "review": true
@@ -1527,22 +1536,144 @@
         "review": true
       },
       "B1": {
-        "id": "en:turn-up:verb",
-        "word": "turn up",
-        "level": "A2",
-        "definition": "To increase volume or arrive unexpectedly.",
-        "example": "He turned up at the party without an invitation.",
-        "transcription": "/tɜːn ʌp/",
-        "emoji": "🔊",
-        "preposition": "up",
+        "id": "en:like:verb",
+        "word": "like",
+        "level": "A1",
+        "definition": "to find a person or thing pleasant",
+        "example": "I like chocolate ice cream.",
+        "transcription": "/laɪk/",
+        "emoji": "❤️",
+        "preposition": "none",
         "prepositions": [
-          "up"
+          "none"
         ],
-        "pattern": "turn up (arrive - VI) / turn up [volume/heat] (VT separable)",
-        "common_mistake": "❌ Turn up it. ➔ ✅ Turn it up.",
+        "pattern": "like [someone / something]",
+        "common_mistake": "❌ I like to chocolate ice cream. ➔ ✅ I like chocolate ice cream.",
         "antonyms": [
-          "turn down"
+          "dislike",
+          "hate"
         ],
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "en:need:verb",
+        "word": "need",
+        "level": "A1",
+        "definition": "to require something important",
+        "example": "I need a glass of water.",
+        "transcription": "/niːd/",
+        "emoji": "🆘",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "need [something / to do]",
+        "common_mistake": "❌ I need to a glass of water. ➔ ✅ I need a glass of water.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "en:keep-up-with:verb",
+        "word": "keep up with",
+        "level": "B1",
+        "definition": "To move or progress at the same rate as someone or something.",
+        "example": "Slow down! I can't keep up with you.",
+        "transcription": "/kiːp ʌp wɪð/",
+        "emoji": "🏃",
+        "preposition": "with",
+        "prepositions": [
+          "with"
+        ],
+        "pattern": "keep up with [someone / news / pace]",
+        "common_mistake": "❌ Keep up the technology trends. ➔ ✅ Keep up with technological trends.",
+        "antonyms": [
+          "fall behind"
+        ],
+        "synonyms": [
+          "stay abreast of"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "en:remember:verb",
+        "word": "remember",
+        "level": "A1",
+        "definition": "to keep something in your mind",
+        "example": "Remember about the meeting.",
+        "transcription": "/rɪˈmem.bə/",
+        "emoji": "💡",
+        "preposition": "about",
+        "prepositions": [
+          "about"
+        ],
+        "pattern": "remember [something / about something]",
+        "common_mistake": "❌ I remember about your name. ➔ ✅ I remember your name.",
+        "antonyms": [
+          "forget"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-07-14": {
+      "A1": {
+        "id": "en:listen:verb",
+        "word": "listen",
+        "level": "A1",
+        "definition": "to pay attention to sounds",
+        "example": "I love listening to jazz music in the evening.",
+        "transcription": "/ˈlɪs.ən/",
+        "emoji": "👂",
+        "preposition": "to",
+        "prepositions": [
+          "to"
+        ],
+        "pattern": "listen to [someone / something]",
+        "common_mistake": "❌ Listen me! ➔ ✅ Listen to me!",
+        "antonyms": [
+          "speak"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "en:believe:verb",
+        "word": "believe",
+        "level": "A2",
+        "definition": "To accept that something is true.",
+        "example": "Do you believe in magic?",
+        "transcription": "/bɪˈliːv/",
+        "emoji": "🙏",
+        "preposition": "in",
+        "prepositions": [
+          "in"
+        ],
+        "pattern": "believe [someone / statement] (VT) / believe in [god / concept / oneself] (VI)",
+        "common_mistake": "❌ I believe in what you said. ➔ ✅ I believe what you said.",
+        "antonyms": [
+          "disbelieve",
+          "doubt"
+        ],
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "en:apologize:verb",
+        "word": "apologize",
+        "level": "A1",
+        "definition": "to say sorry for a mistake",
+        "example": "He apologized to his colleagues for being late.",
+        "transcription": "/əˈpɒl.ə.dʒaɪz/",
+        "emoji": "🙏",
+        "preposition": "to",
+        "prepositions": [
+          "to",
+          "for"
+        ],
+        "pattern": "apologize to [someone] for [doing something]",
+        "common_mistake": "❌ He apologized me. ➔ ✅ He apologized to me.",
         "slot_level": "B1",
         "review": true
       },
@@ -1598,65 +1729,61 @@
         "review": true
       }
     },
-    "2027-07-14": {
+    "2027-07-15": {
       "A1": {
-        "id": "en:listen:verb",
-        "word": "listen",
+        "id": "en:be:verb",
+        "word": "be",
         "level": "A1",
-        "definition": "to pay attention to sounds",
-        "example": "I love listening to jazz music in the evening.",
-        "transcription": "/ˈlɪs.ən/",
-        "emoji": "👂",
-        "preposition": "to",
+        "definition": "to exist or have a state",
+        "example": "I am at home.",
+        "transcription": "/bi/",
+        "emoji": "👤",
+        "preposition": "at",
         "prepositions": [
-          "to"
+          "at",
+          "in"
         ],
-        "pattern": "listen to [someone / something]",
-        "common_mistake": "❌ Listen me! ➔ ✅ Listen to me!",
-        "antonyms": [
-          "speak"
-        ],
+        "pattern": "be + at/in + place",
+        "common_mistake": "Incorrect usage ➔ Correct: I am at home.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:believe:verb",
-        "word": "believe",
-        "level": "A2",
-        "definition": "To accept that something is true.",
-        "example": "Do you believe in magic?",
-        "transcription": "/bɪˈliːv/",
-        "emoji": "🙏",
-        "preposition": "in",
-        "prepositions": [
-          "in"
-        ],
-        "pattern": "believe [someone / statement] (VT) / believe in [god / concept / oneself] (VI)",
-        "common_mistake": "❌ I believe in what you said. ➔ ✅ I believe what you said.",
-        "antonyms": [
-          "disbelieve",
-          "doubt"
-        ],
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "en:come:verb",
-        "word": "come",
+        "id": "en:prefer:verb",
+        "word": "prefer",
         "level": "A1",
-        "definition": "to move towards speaker",
-        "example": "She comes to work at eight o'clock.",
-        "transcription": "/kʌm/",
-        "emoji": "🚶➡️",
+        "definition": "To like one thing better than another.",
+        "example": "I prefer tea to coffee.",
+        "transcription": "/prɪˈfɜːr/",
+        "emoji": "❤️",
         "preposition": "to",
         "prepositions": [
-          "to",
-          "from"
+          "to"
         ],
-        "pattern": "come to [place] / come from [origin]",
-        "common_mistake": "❌ She comes in my house. ➔ ✅ She comes to my house.",
+        "pattern": "prefer [A] to [B]",
+        "common_mistake": "❌ I prefer tea than coffee. ➔ ✅ I prefer tea to coffee.",
         "antonyms": [
-          "go"
+          "dislike"
+        ],
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "en:turn-up:verb",
+        "word": "turn up",
+        "level": "A2",
+        "definition": "To increase volume or arrive unexpectedly.",
+        "example": "He turned up at the party without an invitation.",
+        "transcription": "/tɜːn ʌp/",
+        "emoji": "🔊",
+        "preposition": "up",
+        "prepositions": [
+          "up"
+        ],
+        "pattern": "turn up (arrive - VI) / turn up [volume/heat] (VT separable)",
+        "common_mistake": "❌ Turn up it. ➔ ✅ Turn it up.",
+        "antonyms": [
+          "turn down"
         ],
         "slot_level": "B1",
         "review": true
@@ -1717,60 +1844,64 @@
         "review": true
       }
     },
-    "2027-07-15": {
+    "2027-07-16": {
       "A1": {
-        "id": "en:be:verb",
-        "word": "be",
+        "id": "en:hear:verb",
+        "word": "hear",
         "level": "A1",
-        "definition": "to exist or have a state",
-        "example": "I am at home.",
-        "transcription": "/bi/",
-        "emoji": "👤",
-        "preposition": "at",
+        "definition": "to perceive sound with ears",
+        "example": "I hear music in the distance.",
+        "transcription": "/hɪə/",
+        "emoji": "👂",
+        "preposition": "none",
         "prepositions": [
-          "at",
-          "in"
+          "none",
+          "about",
+          "from"
         ],
-        "pattern": "be + at/in + place",
-        "common_mistake": "Incorrect usage ➔ Correct: I am at home.",
+        "pattern": "hear [something] / hear about/from [someone]",
+        "common_mistake": "❌ I hear to the noise. ➔ ✅ I hear the noise.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:prefer:verb",
-        "word": "prefer",
-        "level": "A1",
-        "definition": "To like one thing better than another.",
-        "example": "I prefer tea to coffee.",
-        "transcription": "/prɪˈfɜːr/",
-        "emoji": "❤️",
-        "preposition": "to",
-        "prepositions": [
-          "to"
-        ],
-        "pattern": "prefer [A] to [B]",
-        "common_mistake": "❌ I prefer tea than coffee. ➔ ✅ I prefer tea to coffee.",
-        "antonyms": [
-          "dislike"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "en:tell:verb",
-        "word": "tell",
-        "level": "A1",
-        "definition": "to speak information to person",
-        "example": "Tell me a story before bed.",
-        "transcription": "/tel/",
-        "emoji": "💬",
+        "id": "en:contact:verb",
+        "word": "contact",
+        "level": "A2",
+        "definition": "to communicate with someone by phone or email",
+        "example": "Please contact customer support for assistance.",
+        "transcription": "/ˈkɒn.tækt/",
+        "emoji": "📞",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "about"
+          "none"
         ],
-        "pattern": "tell [someone] [something] / tell [someone] about [something]",
-        "common_mistake": "❌ She told to me the truth. ➔ ✅ She told me the truth.",
+        "pattern": "contact [someone] (direct object)",
+        "common_mistake": "❌ Contact with me later. ➔ ✅ Contact me later.",
+        "antonyms": [
+          "ignore"
+        ],
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "en:come:verb",
+        "word": "come",
+        "level": "A1",
+        "definition": "to move towards speaker",
+        "example": "She comes to work at eight o'clock.",
+        "transcription": "/kʌm/",
+        "emoji": "🚶➡️",
+        "preposition": "to",
+        "prepositions": [
+          "to",
+          "from"
+        ],
+        "pattern": "come to [place] / come from [origin]",
+        "common_mistake": "❌ She comes in my house. ➔ ✅ She comes to my house.",
+        "antonyms": [
+          "go"
+        ],
         "slot_level": "B1",
         "review": true
       },
@@ -1841,62 +1972,56 @@
         "review": true
       }
     },
-    "2027-07-16": {
+    "2027-07-17": {
       "A1": {
-        "id": "en:hear:verb",
-        "word": "hear",
+        "id": "en:take-care-of:verb",
+        "word": "take care of",
         "level": "A1",
-        "definition": "to perceive sound with ears",
-        "example": "I hear music in the distance.",
-        "transcription": "/hɪə/",
-        "emoji": "👂",
-        "preposition": "none",
+        "definition": "looking after family member",
+        "example": "She takes care of her elderly parents.",
+        "transcription": "/teɪk keə r əv/",
+        "emoji": "🤗",
+        "preposition": "of",
         "prepositions": [
-          "none",
-          "about",
-          "from"
+          "of"
         ],
-        "pattern": "hear [something] / hear about/from [someone]",
-        "common_mistake": "❌ I hear to the noise. ➔ ✅ I hear the noise.",
+        "pattern": "take care of [someone / something]",
+        "common_mistake": "❌ Take care for him. ➔ ✅ Take care of him.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:contact:verb",
-        "word": "contact",
+        "id": "en:exist:verb",
+        "word": "exist",
         "level": "A2",
-        "definition": "to communicate with someone by phone or email",
-        "example": "Please contact customer support for assistance.",
-        "transcription": "/ˈkɒn.tækt/",
-        "emoji": "📞",
-        "preposition": "none",
+        "definition": "to be real or present",
+        "example": "Hope exists in everyone's heart.",
+        "transcription": "/ɪɡˈzɪst/",
+        "emoji": "🌍",
+        "preposition": "in",
         "prepositions": [
-          "none"
+          "in"
         ],
-        "pattern": "contact [someone] (direct object)",
-        "common_mistake": "❌ Contact with me later. ➔ ✅ Contact me later.",
-        "antonyms": [
-          "ignore"
-        ],
+        "pattern": "exist in [place/state]",
+        "common_mistake": "❌ Hope exists on everyone's heart. ➔ ✅ Hope exists in everyone's heart.",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "en:figure-out:verb",
-        "word": "figure out",
-        "level": "A2",
-        "definition": "To understand or solve something after thinking.",
-        "example": "It took me an hour to figure out how to assemble the desk.",
-        "transcription": "/ˈfɪɡ.ər aʊt/",
-        "emoji": "💡",
-        "preposition": "out",
+        "id": "en:differ:verb",
+        "word": "differ",
+        "level": "B1",
+        "definition": "to be unlike something else",
+        "example": "British English differs from American English in vocabulary.",
+        "transcription": "/ˈdɪfər/",
+        "preposition": "from",
         "prepositions": [
-          "out"
+          "from"
         ],
-        "pattern": "figure out [solution] / figure [it] out",
-        "common_mistake": "❌ We must figure out it. ➔ ✅ We must figure it out.",
+        "pattern": "differ from [someone / something]",
+        "common_mistake": "❌ This model differs to the old one. ➔ ✅ This model differs from the old one.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
         "id": "en:hold-on:verb",
@@ -1965,40 +2090,48 @@
         "review": true
       }
     },
-    "2027-07-17": {
+    "2027-07-18": {
       "A1": {
-        "id": "en:take-care-of:verb",
-        "word": "take care of",
+        "id": "en:start:verb",
+        "word": "start",
         "level": "A1",
-        "definition": "looking after family member",
-        "example": "She takes care of her elderly parents.",
-        "transcription": "/teɪk keə r əv/",
-        "emoji": "🤗",
-        "preposition": "of",
+        "definition": "to begin doing something or begin an activity",
+        "example": "We start with a warm-up.",
+        "transcription": "/stɑːt/",
+        "emoji": "▶️",
+        "preposition": "with",
         "prepositions": [
-          "of"
+          "with",
+          "by"
         ],
-        "pattern": "take care of [someone / something]",
-        "common_mistake": "❌ Take care for him. ➔ ✅ Take care of him.",
+        "pattern": "start [work] with/by [action]",
+        "common_mistake": "❌ Start for reading. ➔ ✅ Start reading.",
+        "antonyms": [
+          "stop",
+          "finish"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:exist:verb",
-        "word": "exist",
-        "level": "A2",
-        "definition": "Have objective reality or active presence.",
-        "example": "Hope exists in everyone's heart.",
-        "transcription": "/ɪɡˈzɪst/",
-        "emoji": "🌍",
-        "preposition": "in",
+        "id": "en:laugh:verb",
+        "word": "laugh",
+        "level": "A1",
+        "definition": "to make happy sounds with your voice when amused",
+        "example": "Everyone laughed at his hilarious joke.",
+        "transcription": "/lɑːf/",
+        "emoji": "😂",
+        "preposition": "at",
         "prepositions": [
-          "in"
+          "at"
         ],
-        "pattern": "exist in [place/state]",
-        "common_mistake": "❌ Hope exists on everyone's heart. ➔ ✅ Hope exists in everyone's heart.",
+        "pattern": "laugh at [someone / joke / situation]",
+        "common_mistake": "❌ Don't laugh on him. ➔ ✅ Don't laugh at him.",
+        "antonyms": [
+          "cry"
+        ],
         "slot_level": "A2",
-        "review": false
+        "review": true
       },
       "B1": {
         "id": "en:imagine:verb",
@@ -2084,121 +2217,6 @@
         "review": true
       }
     },
-    "2027-07-18": {
-      "A1": {
-        "id": "en:start:verb",
-        "word": "start",
-        "level": "A1",
-        "definition": "to begin doing something or begin an activity",
-        "example": "We start with a warm-up.",
-        "transcription": "/stɑːt/",
-        "emoji": "▶️",
-        "preposition": "with",
-        "prepositions": [
-          "with",
-          "by"
-        ],
-        "pattern": "start [work] with/by [action]",
-        "common_mistake": "❌ Start for reading. ➔ ✅ Start reading.",
-        "antonyms": [
-          "stop",
-          "finish"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "en:laugh:verb",
-        "word": "laugh",
-        "level": "A1",
-        "definition": "to make happy sounds with your voice when amused",
-        "example": "Everyone laughed at his hilarious joke.",
-        "transcription": "/lɑːf/",
-        "emoji": "😂",
-        "preposition": "at",
-        "prepositions": [
-          "at"
-        ],
-        "pattern": "laugh at [someone / joke / situation]",
-        "common_mistake": "❌ Don't laugh on him. ➔ ✅ Don't laugh at him.",
-        "antonyms": [
-          "cry"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "en:bring-about:verb",
-        "word": "bring about",
-        "level": "B1",
-        "definition": "To cause something to happen or initiate a significant change.",
-        "example": "New policy changes brought about significant improvement.",
-        "transcription": "/brɪŋ əˈbaʊt/",
-        "emoji": "⚡",
-        "preposition": "about",
-        "prepositions": [
-          "about"
-        ],
-        "pattern": "bring about [change] / bring [it] about",
-        "common_mistake": "❌ Bring about it. ➔ ✅ Bring it about.",
-        "synonyms": [
-          "cause",
-          "lead to"
-        ],
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "en:obey:verb",
-        "word": "obey",
-        "level": "B2",
-        "definition": "to do what a person or a law tells you to do",
-        "example": "Drivers must obey traffic regulations at all times.",
-        "transcription": "/əˈbeɪ/",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "obey [rules / parents / laws] (direct object)",
-        "common_mistake": "❌ You must obey to the rules. ➔ ✅ You must obey the rules.",
-        "slot_level": "B2",
-        "review": false
-      },
-      "C1": {
-        "id": "en:thank:verb",
-        "word": "thank",
-        "level": "A1",
-        "definition": "expressing gratitude to a person",
-        "example": "We thanked our host for the wonderful dinner.",
-        "transcription": "/θæŋk/",
-        "emoji": "🙏",
-        "preposition": "for",
-        "prepositions": [
-          "for"
-        ],
-        "pattern": "thank [someone] for [something]",
-        "common_mistake": "❌ Thank to you for coming. ➔ ✅ Thank you for coming.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "en:resemble:verb",
-        "word": "resemble",
-        "level": "A2",
-        "definition": "To look like or be similar to another person or thing.",
-        "example": "The twins strongly resemble each other in appearance.",
-        "transcription": "/rɪˈzem.bəl/",
-        "emoji": "🪞",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "resemble [someone / something] (direct object)",
-        "common_mistake": "❌ She resembles with her mother. ➔ ✅ She resembles her mother.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
     "2027-07-19": {
       "A1": {
         "id": "en:wash:verb",
@@ -2236,6 +2254,123 @@
         "review": true
       },
       "B1": {
+        "id": "en:bring-about:verb",
+        "word": "bring about",
+        "level": "B1",
+        "definition": "to cause something to happen or start a big change",
+        "example": "New policy changes brought about significant improvement.",
+        "transcription": "/brɪŋ əˈbaʊt/",
+        "emoji": "⚡",
+        "preposition": "about",
+        "prepositions": [
+          "about"
+        ],
+        "pattern": "bring about [change] / bring [it] about",
+        "common_mistake": "❌ Bring about it. ➔ ✅ Bring it about.",
+        "synonyms": [
+          "cause",
+          "lead to"
+        ],
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "en:turn-up:verb",
+        "word": "turn up",
+        "level": "A2",
+        "definition": "To increase volume or arrive unexpectedly.",
+        "example": "He turned up at the party without an invitation.",
+        "transcription": "/tɜːn ʌp/",
+        "emoji": "🔊",
+        "preposition": "up",
+        "prepositions": [
+          "up"
+        ],
+        "pattern": "turn up (arrive - VI) / turn up [volume/heat] (VT separable)",
+        "common_mistake": "❌ Turn up it. ➔ ✅ Turn it up.",
+        "antonyms": [
+          "turn down"
+        ],
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "en:thank:verb",
+        "word": "thank",
+        "level": "A1",
+        "definition": "expressing gratitude to a person",
+        "example": "We thanked our host for the wonderful dinner.",
+        "transcription": "/θæŋk/",
+        "emoji": "🙏",
+        "preposition": "for",
+        "prepositions": [
+          "for"
+        ],
+        "pattern": "thank [someone] for [something]",
+        "common_mistake": "❌ Thank to you for coming. ➔ ✅ Thank you for coming.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "en:resemble:verb",
+        "word": "resemble",
+        "level": "A2",
+        "definition": "To look like or be similar to another person or thing.",
+        "example": "The twins strongly resemble each other in appearance.",
+        "transcription": "/rɪˈzem.bəl/",
+        "emoji": "🪞",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "resemble [someone / something] (direct object)",
+        "common_mistake": "❌ She resembles with her mother. ➔ ✅ She resembles her mother.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-07-20": {
+      "A1": {
+        "id": "en:laugh:verb",
+        "word": "laugh",
+        "level": "A1",
+        "definition": "to make happy sounds with your voice when amused",
+        "example": "Everyone laughed at his hilarious joke.",
+        "transcription": "/lɑːf/",
+        "emoji": "😂",
+        "preposition": "at",
+        "prepositions": [
+          "at"
+        ],
+        "pattern": "laugh at [someone / joke / situation]",
+        "common_mistake": "❌ Don't laugh on him. ➔ ✅ Don't laugh at him.",
+        "antonyms": [
+          "cry"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "en:become:verb",
+        "word": "become",
+        "level": "A2",
+        "definition": "To start to be something.",
+        "example": "He wants to become a doctor.",
+        "transcription": "/bɪˈkəm/",
+        "emoji": "✨",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "become [something]",
+        "common_mistake": "❌ He wants to become to a doctor. ➔ ✅ He wants to become a doctor.",
+        "antonyms": [
+          "remain"
+        ],
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
         "id": "en:deal-with:verb",
         "word": "deal with",
         "level": "B1",
@@ -2262,22 +2397,21 @@
         "review": false
       },
       "B2": {
-        "id": "en:turn-up:verb",
-        "word": "turn up",
-        "level": "A2",
-        "definition": "To increase volume or arrive unexpectedly.",
-        "example": "He turned up at the party without an invitation.",
-        "transcription": "/tɜːn ʌp/",
-        "emoji": "🔊",
-        "preposition": "up",
+        "id": "en:hear:verb",
+        "word": "hear",
+        "level": "A1",
+        "definition": "to perceive sound with ears",
+        "example": "I hear music in the distance.",
+        "transcription": "/hɪə/",
+        "emoji": "👂",
+        "preposition": "none",
         "prepositions": [
-          "up"
+          "none",
+          "about",
+          "from"
         ],
-        "pattern": "turn up (arrive - VI) / turn up [volume/heat] (VT separable)",
-        "common_mistake": "❌ Turn up it. ➔ ✅ Turn it up.",
-        "antonyms": [
-          "turn down"
-        ],
+        "pattern": "hear [something] / hear about/from [someone]",
+        "common_mistake": "❌ I hear to the noise. ➔ ✅ I hear the noise.",
         "slot_level": "B2",
         "review": true
       },
@@ -2327,52 +2461,49 @@
         "review": true
       }
     },
-    "2027-07-20": {
+    "2027-07-21": {
       "A1": {
-        "id": "en:laugh:verb",
-        "word": "laugh",
+        "id": "en:borrow:verb",
+        "word": "borrow",
         "level": "A1",
-        "definition": "to make happy sounds with your voice when amused",
-        "example": "Everyone laughed at his hilarious joke.",
-        "transcription": "/lɑːf/",
-        "emoji": "😂",
-        "preposition": "at",
+        "definition": "to use something belonging to another person",
+        "example": "Can I borrow a pen from you?",
+        "transcription": "/ˈbɒr.əʊ/",
+        "emoji": "🤲",
+        "preposition": "from",
         "prepositions": [
-          "at"
+          "from"
         ],
-        "pattern": "laugh at [someone / joke / situation]",
-        "common_mistake": "❌ Don't laugh on him. ➔ ✅ Don't laugh at him.",
+        "pattern": "borrow [something] from [someone]",
+        "common_mistake": "❌ Can I borrow money to you? ➔ ✅ Can I borrow money from you?",
         "antonyms": [
-          "cry"
+          "lend"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:become:verb",
-        "word": "become",
-        "level": "A2",
-        "definition": "To start to be something.",
-        "example": "He wants to become a doctor.",
-        "transcription": "/bɪˈkəm/",
-        "emoji": "✨",
+        "id": "en:have:verb",
+        "word": "have",
+        "level": "A1",
+        "definition": "to possess or hold something",
+        "example": "I have a new book.",
+        "transcription": "/hæv/",
+        "emoji": "🤲",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "become [something]",
-        "common_mistake": "❌ He wants to become to a doctor. ➔ ✅ He wants to become a doctor.",
-        "antonyms": [
-          "remain"
-        ],
+        "pattern": "have [something]",
+        "common_mistake": "❌ I have to a car. ➔ ✅ I have a car.",
         "slot_level": "A2",
-        "review": false
+        "review": true
       },
       "B1": {
         "id": "en:pass-out:verb",
         "word": "pass out",
         "level": "B1",
-        "definition": "To lose consciousness temporarily; faint.",
+        "definition": "to become unable to see or think for a short time",
         "example": "The room was so hot that two attendees passed out.",
         "transcription": "/pɑːs aʊt/",
         "emoji": "😵",
@@ -2395,23 +2526,20 @@
         "review": false
       },
       "B2": {
-        "id": "en:hear:verb",
-        "word": "hear",
-        "level": "A1",
-        "definition": "to perceive sound with ears",
-        "example": "I hear music in the distance.",
-        "transcription": "/hɪə/",
-        "emoji": "👂",
+        "id": "en:obey:verb",
+        "word": "obey",
+        "level": "B2",
+        "definition": "to do what a person or a law tells you to do",
+        "example": "Drivers must obey traffic regulations at all times.",
+        "transcription": "/əˈbeɪ/",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "about",
-          "from"
+          "none"
         ],
-        "pattern": "hear [something] / hear about/from [someone]",
-        "common_mistake": "❌ I hear to the noise. ➔ ✅ I hear the noise.",
+        "pattern": "obey [rules / parents / laws] (direct object)",
+        "common_mistake": "❌ You must obey to the rules. ➔ ✅ You must obey the rules.",
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
         "id": "en:depend:verb",
@@ -2453,41 +2581,42 @@
         "review": true
       }
     },
-    "2027-07-21": {
+    "2027-07-22": {
       "A1": {
-        "id": "en:borrow:verb",
-        "word": "borrow",
+        "id": "en:answer:verb",
+        "word": "answer",
         "level": "A1",
-        "definition": "to use something belonging to another person",
-        "example": "Can I borrow a pen from you?",
-        "transcription": "/ˈbɒr.əʊ/",
-        "emoji": "🤲",
-        "preposition": "from",
+        "definition": "to reply to a question",
+        "example": "Please answer the phone.",
+        "transcription": "/ˈɑːn.sə/",
+        "emoji": "💬",
+        "preposition": "none",
         "prepositions": [
-          "from"
+          "none",
+          "to"
         ],
-        "pattern": "borrow [something] from [someone]",
-        "common_mistake": "❌ Can I borrow money to you? ➔ ✅ Can I borrow money from you?",
+        "pattern": "answer [a question / person / door] (direct object)",
+        "common_mistake": "❌ She answered to my email. ➔ ✅ She answered my email. (OR: She sent an answer to my email.)",
         "antonyms": [
-          "lend"
+          "ask"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:have:verb",
-        "word": "have",
+        "id": "en:need:verb",
+        "word": "need",
         "level": "A1",
-        "definition": "to possess or hold something",
-        "example": "I have a new book.",
-        "transcription": "/hæv/",
-        "emoji": "🤲",
+        "definition": "to require something important",
+        "example": "I need a glass of water.",
+        "transcription": "/niːd/",
+        "emoji": "🆘",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "have [something]",
-        "common_mistake": "❌ I have to a car. ➔ ✅ I have a car.",
+        "pattern": "need [something / to do]",
+        "common_mistake": "❌ I need to a glass of water. ➔ ✅ I need a glass of water.",
         "slot_level": "A2",
         "review": true
       },
@@ -2581,147 +2710,6 @@
         "review": true
       }
     },
-    "2027-07-22": {
-      "A1": {
-        "id": "en:answer:verb",
-        "word": "answer",
-        "level": "A1",
-        "definition": "to reply to a question",
-        "example": "Please answer the phone.",
-        "transcription": "/ˈɑːn.sə/",
-        "emoji": "💬",
-        "preposition": "none",
-        "prepositions": [
-          "none",
-          "to"
-        ],
-        "pattern": "answer [a question / person / door] (direct object)",
-        "common_mistake": "❌ She answered to my email. ➔ ✅ She answered my email. (OR: She sent an answer to my email.)",
-        "antonyms": [
-          "ask"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "en:need:verb",
-        "word": "need",
-        "level": "A1",
-        "definition": "to require something important",
-        "example": "I need a glass of water.",
-        "transcription": "/niːd/",
-        "emoji": "🆘",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "need [something / to do]",
-        "common_mistake": "❌ I need to a glass of water. ➔ ✅ I need a glass of water.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "en:look-up-to:verb",
-        "word": "look up to",
-        "level": "B1",
-        "definition": "To admire and respect someone as a role model or authority.",
-        "example": "Young athletes look up to professional players for inspiration.",
-        "transcription": "/lʊk ʌp tuː/",
-        "emoji": "⭐",
-        "preposition": "to",
-        "prepositions": [
-          "to"
-        ],
-        "pattern": "look up to [someone]",
-        "common_mistake": "❌ He looks up at his teacher for guidance. ➔ ✅ He looks up to his teacher for guidance.",
-        "antonyms": [
-          "look down on",
-          "despise"
-        ],
-        "synonyms": [
-          "admire",
-          "respect"
-        ],
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "en:put-up-with:verb",
-        "word": "put up with",
-        "level": "B1",
-        "definition": "To tolerate or endure an unpleasant situation or person without complaining.",
-        "example": "I don't know how she puts up with all that noise.",
-        "transcription": "/pʊt ʌp wɪð/",
-        "emoji": "🧘",
-        "preposition": "with",
-        "prepositions": [
-          "with"
-        ],
-        "pattern": "put up with [someone / annoyance]",
-        "common_mistake": "❌ Put up the noise. ➔ ✅ Put up with the noise.",
-        "antonyms": [
-          "reject",
-          "object to"
-        ],
-        "synonyms": [
-          "tolerate",
-          "endure",
-          "bear"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "en:stand-up-for:verb",
-        "word": "stand up for",
-        "level": "B1",
-        "definition": "To defend or support a person, belief, or right when challenged.",
-        "example": "Always stand up for your rights and principles.",
-        "transcription": "/stænd ʌp fɔː/",
-        "emoji": "🛡️",
-        "preposition": "for",
-        "prepositions": [
-          "for"
-        ],
-        "pattern": "stand up for [someone / rights / beliefs]",
-        "common_mistake": "❌ Stand up to your rights! ➔ ✅ Stand up for your rights!",
-        "antonyms": [
-          "abandon"
-        ],
-        "synonyms": [
-          "defend",
-          "support"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "en:agree-to:verb",
-        "word": "agree to",
-        "level": "B1",
-        "definition": "To consent to a proposal, condition, or course of action suggested.",
-        "example": "They agreed to the terms of the contract.",
-        "transcription": "/əˈɡriː tuː/",
-        "emoji": "🤝",
-        "preposition": "to",
-        "prepositions": [
-          "to"
-        ],
-        "pattern": "agree to [proposal / request / terms]",
-        "common_mistake": "❌ She agreed with the proposal. ➔ ✅ She agreed to the proposal.",
-        "antonyms": [
-          "refuse",
-          "reject"
-        ],
-        "synonyms": [
-          "consent to",
-          "accept",
-          "concede to"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
     "2027-07-23": {
       "A1": {
         "id": "en:turn-off:verb",
@@ -2757,6 +2745,145 @@
         ],
         "pattern": "resemble [someone / something] (direct object)",
         "common_mistake": "❌ She resembles with her mother. ➔ ✅ She resembles her mother.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "en:look-up-to:verb",
+        "word": "look up to",
+        "level": "B1",
+        "definition": "To admire and respect someone as a role model or authority.",
+        "example": "Young athletes look up to professional players for inspiration.",
+        "transcription": "/lʊk ʌp tuː/",
+        "emoji": "⭐",
+        "preposition": "to",
+        "prepositions": [
+          "to"
+        ],
+        "pattern": "look up to [someone]",
+        "common_mistake": "❌ He looks up at his teacher for guidance. ➔ ✅ He looks up to his teacher for guidance.",
+        "antonyms": [
+          "look down on",
+          "despise"
+        ],
+        "synonyms": [
+          "admire",
+          "respect"
+        ],
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "en:stand-up:verb",
+        "word": "stand up",
+        "level": "A1",
+        "definition": "to rise onto your feet",
+        "example": "He stood up from the sofa.",
+        "transcription": "/stænd ʌp/",
+        "emoji": "🧍",
+        "preposition": "from",
+        "prepositions": [
+          "from"
+        ],
+        "pattern": "stand up from [seat]",
+        "common_mistake": "❌ Stand up at the sofa. ➔ ✅ Stand up from the sofa.",
+        "antonyms": [
+          "sit down"
+        ],
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "en:stand-up-for:verb",
+        "word": "stand up for",
+        "level": "B1",
+        "definition": "To defend or support a person, belief, or right when challenged.",
+        "example": "Always stand up for your rights and principles.",
+        "transcription": "/stænd ʌp fɔː/",
+        "emoji": "🛡️",
+        "preposition": "for",
+        "prepositions": [
+          "for"
+        ],
+        "pattern": "stand up for [someone / rights / beliefs]",
+        "common_mistake": "❌ Stand up to your rights! ➔ ✅ Stand up for your rights!",
+        "antonyms": [
+          "abandon"
+        ],
+        "synonyms": [
+          "defend",
+          "support"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "en:put-up-with:verb",
+        "word": "put up with",
+        "level": "B1",
+        "definition": "To tolerate or endure an unpleasant situation or person without complaining.",
+        "example": "I don't know how she puts up with all that noise.",
+        "transcription": "/pʊt ʌp wɪð/",
+        "emoji": "🧘",
+        "preposition": "with",
+        "prepositions": [
+          "with"
+        ],
+        "pattern": "put up with [someone / annoyance]",
+        "common_mistake": "❌ Put up the noise. ➔ ✅ Put up with the noise.",
+        "antonyms": [
+          "reject",
+          "object to"
+        ],
+        "synonyms": [
+          "tolerate",
+          "endure",
+          "bear"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-07-24": {
+      "A1": {
+        "id": "en:make:verb",
+        "word": "make",
+        "level": "A1",
+        "definition": "to create or build something",
+        "example": "She made a cake for her brother.",
+        "transcription": "/meɪk/",
+        "emoji": "🛠️",
+        "preposition": "none",
+        "prepositions": [
+          "none",
+          "of",
+          "from",
+          "for"
+        ],
+        "pattern": "make [something] / make [something] of/from/for [someone]",
+        "common_mistake": "❌ She made to a cake. ➔ ✅ She made a cake.",
+        "antonyms": [
+          "destroy",
+          "unmake"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "en:check-in:verb",
+        "word": "check in",
+        "level": "A2",
+        "definition": "To report your arrival at an airport or hotel.",
+        "example": "Guests can check in at the reception desk from 3 PM.",
+        "transcription": "/tʃɛk ɪn/",
+        "emoji": "🏢",
+        "preposition": "at",
+        "prepositions": [
+          "at",
+          "to"
+        ],
+        "pattern": "check in at [hotel / airport]",
+        "common_mistake": "❌ Check in into the hotel. ➔ ✅ Check in at the hotel.",
         "slot_level": "A2",
         "review": false
       },
@@ -2834,72 +2961,59 @@
         "review": true
       },
       "C2": {
-        "id": "en:put-up-with:verb",
-        "word": "put up with",
-        "level": "B1",
-        "definition": "To tolerate or endure an unpleasant situation or person without complaining.",
-        "example": "I don't know how she puts up with all that noise.",
-        "transcription": "/pʊt ʌp wɪð/",
-        "emoji": "🧘",
-        "preposition": "with",
+        "id": "en:smile:verb",
+        "word": "smile",
+        "level": "A1",
+        "definition": "to make a happy face with your mouth",
+        "example": "The baby smiled at her mother.",
+        "transcription": "/smaɪl/",
+        "emoji": "😊",
+        "preposition": "at",
         "prepositions": [
-          "with"
+          "at"
         ],
-        "pattern": "put up with [someone / annoyance]",
-        "common_mistake": "❌ Put up the noise. ➔ ✅ Put up with the noise.",
+        "pattern": "smile at [someone]",
+        "common_mistake": "❌ She smiled to me friendly. ➔ ✅ She smiled at me in a friendly way.",
         "antonyms": [
-          "reject",
-          "object to"
-        ],
-        "synonyms": [
-          "tolerate",
-          "endure",
-          "bear"
+          "frown"
         ],
         "slot_level": "C2",
         "review": true
       }
     },
-    "2027-07-24": {
+    "2027-07-25": {
       "A1": {
-        "id": "en:make:verb",
-        "word": "make",
+        "id": "en:tell:verb",
+        "word": "tell",
         "level": "A1",
-        "definition": "to construct or produce something",
-        "example": "She made a cake for her brother.",
-        "transcription": "/meɪk/",
-        "emoji": "🛠️",
+        "definition": "to speak information to person",
+        "example": "Tell me a story before bed.",
+        "transcription": "/tel/",
+        "emoji": "💬",
         "preposition": "none",
         "prepositions": [
           "none",
-          "of",
-          "from",
-          "for"
+          "about"
         ],
-        "pattern": "make [something] / make [something] of/from/for [someone]",
-        "common_mistake": "❌ She made to a cake. ➔ ✅ She made a cake.",
-        "antonyms": [
-          "destroy",
-          "unmake"
-        ],
+        "pattern": "tell [someone] [something] / tell [someone] about [something]",
+        "common_mistake": "❌ She told to me the truth. ➔ ✅ She told me the truth.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:check-in:verb",
-        "word": "check in",
+        "id": "en:reach:verb",
+        "word": "reach",
         "level": "A2",
-        "definition": "To report your arrival at an airport or hotel.",
-        "example": "Guests can check in at the reception desk from 3 PM.",
-        "transcription": "/tʃɛk ɪn/",
-        "emoji": "🏢",
-        "preposition": "at",
+        "definition": "To arrive at a place or a level.",
+        "example": "We reached the hotel late in the evening.",
+        "transcription": "/riːtʃ/",
+        "emoji": "🏁",
+        "preposition": "none",
         "prepositions": [
-          "at",
-          "to"
+          "none"
         ],
-        "pattern": "check in at [hotel / airport]",
-        "common_mistake": "❌ Check in into the hotel. ➔ ✅ Check in at the hotel.",
+        "pattern": "reach [a destination / agreement / goal] (direct object)",
+        "common_mistake": "❌ We reached to London at 5 PM. ➔ ✅ We reached London at 5 PM.",
         "slot_level": "A2",
         "review": false
       },
@@ -2907,7 +3021,7 @@
         "id": "en:request:verb",
         "word": "request",
         "level": "B1",
-        "definition": "An act of asking politely or formally for something needed.",
+        "definition": "to ask for something politely or formally",
         "example": "Passengers are requested to remain seated.",
         "transcription": "/rɪˈkwest/",
         "emoji": "🙏",
@@ -2971,59 +3085,67 @@
         "review": true
       },
       "C2": {
-        "id": "en:listen:verb",
-        "word": "listen",
-        "level": "A1",
-        "definition": "to pay attention to sounds",
-        "example": "I love listening to jazz music in the evening.",
-        "transcription": "/ˈlɪs.ən/",
-        "emoji": "👂",
+        "id": "en:agree-to:verb",
+        "word": "agree to",
+        "level": "B1",
+        "definition": "To consent to a proposal, condition, or course of action suggested.",
+        "example": "They agreed to the terms of the contract.",
+        "transcription": "/əˈɡriː tuː/",
+        "emoji": "🤝",
         "preposition": "to",
         "prepositions": [
           "to"
         ],
-        "pattern": "listen to [someone / something]",
-        "common_mistake": "❌ Listen me! ➔ ✅ Listen to me!",
+        "pattern": "agree to [proposal / request / terms]",
+        "common_mistake": "❌ She agreed with the proposal. ➔ ✅ She agreed to the proposal.",
         "antonyms": [
-          "speak"
+          "refuse",
+          "reject"
+        ],
+        "synonyms": [
+          "consent to",
+          "accept",
+          "concede to"
         ],
         "slot_level": "C2",
         "review": true
       }
     },
-    "2027-07-25": {
+    "2027-07-26": {
       "A1": {
-        "id": "en:tell:verb",
-        "word": "tell",
+        "id": "en:smile:verb",
+        "word": "smile",
         "level": "A1",
-        "definition": "to speak information to person",
-        "example": "Tell me a story before bed.",
-        "transcription": "/tel/",
-        "emoji": "💬",
-        "preposition": "none",
+        "definition": "to make a happy face with your mouth",
+        "example": "The baby smiled at her mother.",
+        "transcription": "/smaɪl/",
+        "emoji": "😊",
+        "preposition": "at",
         "prepositions": [
-          "none",
-          "about"
+          "at"
         ],
-        "pattern": "tell [someone] [something] / tell [someone] about [something]",
-        "common_mistake": "❌ She told to me the truth. ➔ ✅ She told me the truth.",
+        "pattern": "smile at [someone]",
+        "common_mistake": "❌ She smiled to me friendly. ➔ ✅ She smiled at me in a friendly way.",
+        "antonyms": [
+          "frown"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:reach:verb",
-        "word": "reach",
+        "id": "en:set-up:verb",
+        "word": "set up",
         "level": "A2",
-        "definition": "To arrive at a place or a level.",
-        "example": "We reached the hotel late in the evening.",
-        "transcription": "/riːtʃ/",
-        "emoji": "🏁",
-        "preposition": "none",
+        "definition": "To organize or build a business or system.",
+        "example": "She set up her own graphic design agency in 2020.",
+        "transcription": "/set ʌp/",
+        "emoji": "🛠️",
+        "preposition": "up",
         "prepositions": [
-          "none"
+          "up"
         ],
-        "pattern": "reach [a destination / agreement / goal] (direct object)",
-        "common_mistake": "❌ We reached to London at 5 PM. ➔ ✅ We reached London at 5 PM.",
+        "pattern": "set up [business / system] / set [it] up",
+        "common_mistake": "❌ Set up it now. ➔ ✅ Set it up now.",
         "slot_level": "A2",
         "review": false
       },
@@ -3099,7 +3221,7 @@
         "id": "en:bring-about:verb",
         "word": "bring about",
         "level": "B1",
-        "definition": "To cause something to happen or initiate a significant change.",
+        "definition": "to cause something to happen or start a big change",
         "example": "New policy changes brought about significant improvement.",
         "transcription": "/brɪŋ əˈbaʊt/",
         "emoji": "⚡",
@@ -3113,130 +3235,6 @@
           "cause",
           "lead to"
         ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-07-26": {
-      "A1": {
-        "id": "en:smile:verb",
-        "word": "smile",
-        "level": "A1",
-        "definition": "to curve your mouth upwards when you are happy",
-        "example": "The baby smiled at her mother.",
-        "transcription": "/smaɪl/",
-        "emoji": "😊",
-        "preposition": "at",
-        "prepositions": [
-          "at"
-        ],
-        "pattern": "smile at [someone]",
-        "common_mistake": "❌ She smiled to me friendly. ➔ ✅ She smiled at me in a friendly way.",
-        "antonyms": [
-          "frown"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "en:set-up:verb",
-        "word": "set up",
-        "level": "A2",
-        "definition": "To organize or build a business or system.",
-        "example": "She set up her own graphic design agency in 2020.",
-        "transcription": "/set ʌp/",
-        "emoji": "🛠️",
-        "preposition": "up",
-        "prepositions": [
-          "up"
-        ],
-        "pattern": "set up [business / system] / set [it] up",
-        "common_mistake": "❌ Set up it now. ➔ ✅ Set it up now.",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "en:back-up:verb",
-        "word": "back up",
-        "level": "B1",
-        "definition": "To support someone or make a copy of computer data.",
-        "example": "Always back up your important documents to the cloud.",
-        "transcription": "/bæk ʌp/",
-        "emoji": "💾",
-        "preposition": "up",
-        "prepositions": [
-          "up"
-        ],
-        "pattern": "back up [data/person] / back [it] up",
-        "common_mistake": "❌ Back up it. ➔ ✅ Back it up.",
-        "synonyms": [
-          "support",
-          "copy",
-          "substantiate"
-        ],
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "en:pick-up:verb",
-        "word": "pick up",
-        "level": "A2",
-        "definition": "To collect someone or lift an object.",
-        "example": "He picked up the heavy box from the floor.",
-        "transcription": "/pɪk ʌp/",
-        "emoji": "📦",
-        "preposition": "up",
-        "prepositions": [
-          "up"
-        ],
-        "pattern": "pick up [object/person/language] / pick [it] up",
-        "common_mistake": "❌ Pick up it. ➔ ✅ Pick it up.",
-        "antonyms": [
-          "drop off",
-          "put down"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "en:cut-down-on:verb",
-        "word": "cut down on",
-        "level": "B1",
-        "definition": "To reduce the size, quantity, or consumption of something.",
-        "example": "The doctor advised him to cut down on sugar.",
-        "transcription": "/kʌt daʊn ɒn/",
-        "emoji": "✂️",
-        "preposition": "on",
-        "prepositions": [
-          "on"
-        ],
-        "pattern": "cut down on [sugar / spending / intake]",
-        "common_mistake": "❌ Cut down sugar. ➔ ✅ Cut down on sugar.",
-        "antonyms": [
-          "increase",
-          "step up"
-        ],
-        "synonyms": [
-          "reduce",
-          "decrease"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "en:prepare:verb",
-        "word": "prepare",
-        "level": "A2",
-        "definition": "Make something ready for use or consideration.",
-        "example": "Students are preparing for their final examinations.",
-        "transcription": "/prɪˈpeər/",
-        "emoji": "🍳",
-        "preposition": "for",
-        "prepositions": [
-          "for"
-        ],
-        "pattern": "prepare [something] / prepare for [event]",
-        "common_mistake": "❌ Prepare to the test. ➔ ✅ Prepare for the test.",
         "slot_level": "C2",
         "review": true
       }
@@ -3274,6 +3272,130 @@
         ],
         "pattern": "prepare [something] / prepare for [event]",
         "common_mistake": "❌ Prepare to the test. ➔ ✅ Prepare for the test.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "en:back-up:verb",
+        "word": "back up",
+        "level": "B1",
+        "definition": "To support someone or make a copy of computer data.",
+        "example": "Always back up your important documents to the cloud.",
+        "transcription": "/bæk ʌp/",
+        "emoji": "💾",
+        "preposition": "up",
+        "prepositions": [
+          "up"
+        ],
+        "pattern": "back up [data/person] / back [it] up",
+        "common_mistake": "❌ Back up it. ➔ ✅ Back it up.",
+        "synonyms": [
+          "support",
+          "copy",
+          "substantiate"
+        ],
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "en:go-out:verb",
+        "word": "go out",
+        "level": "A2",
+        "definition": "To leave home to enjoy social activities.",
+        "example": "She has been going out with Mark for six months.",
+        "transcription": "/ɡəʊ aʊt/",
+        "emoji": "🚶",
+        "preposition": "with",
+        "prepositions": [
+          "with",
+          "for"
+        ],
+        "pattern": "go out with [someone] / go out for [activity]",
+        "common_mistake": "❌ We go out to dinner with. ➔ ✅ We are going out for dinner together.",
+        "antonyms": [
+          "stay in"
+        ],
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "en:cut-down-on:verb",
+        "word": "cut down on",
+        "level": "B1",
+        "definition": "To reduce the size, quantity, or consumption of something.",
+        "example": "The doctor advised him to cut down on sugar.",
+        "transcription": "/kʌt daʊn ɒn/",
+        "emoji": "✂️",
+        "preposition": "on",
+        "prepositions": [
+          "on"
+        ],
+        "pattern": "cut down on [sugar / spending / intake]",
+        "common_mistake": "❌ Cut down sugar. ➔ ✅ Cut down on sugar.",
+        "antonyms": [
+          "increase",
+          "step up"
+        ],
+        "synonyms": [
+          "reduce",
+          "decrease"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "en:listen:verb",
+        "word": "listen",
+        "level": "A1",
+        "definition": "to pay attention to sounds",
+        "example": "I love listening to jazz music in the evening.",
+        "transcription": "/ˈlɪs.ən/",
+        "emoji": "👂",
+        "preposition": "to",
+        "prepositions": [
+          "to"
+        ],
+        "pattern": "listen to [someone / something]",
+        "common_mistake": "❌ Listen me! ➔ ✅ Listen to me!",
+        "antonyms": [
+          "speak"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-07-28": {
+      "A1": {
+        "id": "en:see:verb",
+        "word": "see",
+        "level": "A1",
+        "definition": "to notice things with eyes",
+        "example": "I see a rainbow in the sky.",
+        "transcription": "/siː/",
+        "emoji": "👀",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "see [someone / something]",
+        "common_mistake": "❌ I see to him at school. ➔ ✅ I see him at school.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "en:discuss:verb",
+        "word": "discuss",
+        "level": "A2",
+        "definition": "Talk about something with another person or group.",
+        "example": "We need to discuss the new budget in tomorrow's meeting.",
+        "transcription": "/dɪˈskʌs/",
+        "emoji": "💬",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "discuss [something] (direct object)",
+        "common_mistake": "❌ We discussed about the project. ➔ ✅ We discussed the project.",
         "slot_level": "A2",
         "review": false
       },
@@ -3346,86 +3468,74 @@
         "review": true
       },
       "C2": {
-        "id": "en:make:verb",
-        "word": "make",
-        "level": "A1",
-        "definition": "to construct or produce something",
-        "example": "She made a cake for her brother.",
-        "transcription": "/meɪk/",
-        "emoji": "🛠️",
-        "preposition": "none",
+        "id": "en:prepare:verb",
+        "word": "prepare",
+        "level": "A2",
+        "definition": "Make something ready for use or consideration.",
+        "example": "Students are preparing for their final examinations.",
+        "transcription": "/prɪˈpeər/",
+        "emoji": "🍳",
+        "preposition": "for",
         "prepositions": [
-          "none",
-          "of",
-          "from",
           "for"
         ],
-        "pattern": "make [something] / make [something] of/from/for [someone]",
-        "common_mistake": "❌ She made to a cake. ➔ ✅ She made a cake.",
-        "antonyms": [
-          "destroy",
-          "unmake"
-        ],
+        "pattern": "prepare [something] / prepare for [event]",
+        "common_mistake": "❌ Prepare to the test. ➔ ✅ Prepare for the test.",
         "slot_level": "C2",
         "review": true
       }
     },
-    "2027-07-28": {
+    "2027-07-29": {
       "A1": {
-        "id": "en:see:verb",
-        "word": "see",
+        "id": "en:watch:verb",
+        "word": "watch",
         "level": "A1",
-        "definition": "to notice things with eyes",
-        "example": "I see a rainbow in the sky.",
-        "transcription": "/siː/",
-        "emoji": "👀",
+        "definition": "to look at for time",
+        "example": "We watch movies on Friday nights.",
+        "transcription": "/wɒtʃ/",
+        "emoji": "📺",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "for"
         ],
-        "pattern": "see [someone / something]",
-        "common_mistake": "❌ I see to him at school. ➔ ✅ I see him at school.",
+        "pattern": "watch [someone / something]",
+        "common_mistake": "❌ I watch to TV every evening. ➔ ✅ I watch TV every evening.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:discuss:verb",
-        "word": "discuss",
+        "id": "en:figure-out:verb",
+        "word": "figure out",
         "level": "A2",
-        "definition": "Talk about something with another person or group.",
-        "example": "We need to discuss the new budget in tomorrow's meeting.",
-        "transcription": "/dɪˈskʌs/",
-        "emoji": "💬",
-        "preposition": "none",
+        "definition": "To understand or solve something after thinking.",
+        "example": "It took me an hour to figure out how to assemble the desk.",
+        "transcription": "/ˈfɪɡ.ər aʊt/",
+        "emoji": "💡",
+        "preposition": "out",
         "prepositions": [
-          "none"
+          "out"
         ],
-        "pattern": "discuss [something] (direct object)",
-        "common_mistake": "❌ We discussed about the project. ➔ ✅ We discussed the project.",
+        "pattern": "figure out [solution] / figure [it] out",
+        "common_mistake": "❌ We must figure out it. ➔ ✅ We must figure it out.",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "en:contact:verb",
-        "word": "contact",
-        "level": "A2",
-        "definition": "to communicate with someone by phone or email",
-        "example": "Please contact customer support for assistance.",
-        "transcription": "/ˈkɒn.tækt/",
-        "emoji": "📞",
+        "id": "en:tell:verb",
+        "word": "tell",
+        "level": "A1",
+        "definition": "to speak information to person",
+        "example": "Tell me a story before bed.",
+        "transcription": "/tel/",
+        "emoji": "💬",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "about"
         ],
-        "pattern": "contact [someone] (direct object)",
-        "common_mistake": "❌ Contact with me later. ➔ ✅ Contact me later.",
-        "antonyms": [
-          "ignore"
-        ],
-        "synonyms": [
-          "call",
-          "message"
-        ],
+        "pattern": "tell [someone] [something] / tell [someone] about [something]",
+        "common_mistake": "❌ She told to me the truth. ➔ ✅ She told me the truth.",
         "slot_level": "B1",
         "review": true
       },
@@ -3477,148 +3587,25 @@
         "review": true
       },
       "C2": {
-        "id": "en:rely-on:verb",
-        "word": "rely on",
-        "level": "B1",
-        "definition": "To depend on someone or something with full trust and confidence.",
-        "example": "You can always rely on her to deliver high-quality work on time.",
-        "transcription": "/rɪˈlaɪ ɒn/",
-        "emoji": "🤝",
-        "preposition": "on",
-        "prepositions": [
-          "on"
-        ],
-        "pattern": "rely on [someone / data / system]",
-        "common_mistake": "❌ Rely of public transport. ➔ ✅ Rely on public transport.",
-        "antonyms": [
-          "distrust"
-        ],
-        "synonyms": [
-          "depend",
-          "count on",
-          "bank on"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-07-29": {
-      "A1": {
-        "id": "en:watch:verb",
-        "word": "watch",
+        "id": "en:make:verb",
+        "word": "make",
         "level": "A1",
-        "definition": "to look at for time",
-        "example": "We watch movies on Friday nights.",
-        "transcription": "/wɒtʃ/",
-        "emoji": "📺",
+        "definition": "to create or build something",
+        "example": "She made a cake for her brother.",
+        "transcription": "/meɪk/",
+        "emoji": "🛠️",
         "preposition": "none",
         "prepositions": [
           "none",
+          "of",
+          "from",
           "for"
         ],
-        "pattern": "watch [someone / something]",
-        "common_mistake": "❌ I watch to TV every evening. ➔ ✅ I watch TV every evening.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "en:figure-out:verb",
-        "word": "figure out",
-        "level": "A2",
-        "definition": "To understand or solve something after thinking.",
-        "example": "It took me an hour to figure out how to assemble the desk.",
-        "transcription": "/ˈfɪɡ.ər aʊt/",
-        "emoji": "💡",
-        "preposition": "out",
-        "prepositions": [
-          "out"
-        ],
-        "pattern": "figure out [solution] / figure [it] out",
-        "common_mistake": "❌ We must figure out it. ➔ ✅ We must figure it out.",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "en:complain:verb",
-        "word": "complain",
-        "level": "A2",
-        "definition": "Express dissatisfaction or annoyance about something.",
-        "example": "Neighbors complained about the noise late at night.",
-        "transcription": "/kəmˈpleɪn/",
-        "emoji": "😤",
-        "preposition": "about",
-        "prepositions": [
-          "about",
-          "to",
-          "of"
-        ],
-        "pattern": "complain about [issue] / complain to [person]",
-        "common_mistake": "❌ She complained for the service. ➔ ✅ She complained about the service.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "en:work-out:verb",
-        "word": "work out",
-        "level": "A2",
-        "definition": "To do physical exercise at a gym.",
-        "example": "I work out at the gym three times a week.",
-        "transcription": "/wɜːk aʊt/",
-        "emoji": "🏋️",
-        "preposition": "out",
-        "prepositions": [
-          "out"
-        ],
-        "pattern": "work out (exercise - VI) / work out [a plan] (VT separable)",
-        "common_mistake": "❌ Work out it carefully. ➔ ✅ Work it out carefully.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "en:take-off:verb",
-        "word": "take off",
-        "level": "A1",
-        "definition": "to remove clothing from body",
-        "example": "The flight took off on schedule.",
-        "transcription": "/teɪk ɒf/",
-        "emoji": "🎽",
-        "preposition": "off",
-        "prepositions": [
-          "off"
-        ],
-        "pattern": "take off (plane/success - VI) / take off [clothing] (VT separable)",
-        "common_mistake": "❌ Take off to your shoes. ➔ ✅ Take off your shoes.",
+        "pattern": "make [something] / make [something] of/from/for [someone]",
+        "common_mistake": "❌ She made to a cake. ➔ ✅ She made a cake.",
         "antonyms": [
-          "put on"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "en:demand:verb",
-        "word": "demand",
-        "level": "B1",
-        "definition": "To ask for something urgently or authoritatively as a right or necessity.",
-        "example": "Workers demand fair compensation.",
-        "transcription": "/dɪˈmɑːnd/",
-        "emoji": "📢",
-        "preposition": "none",
-        "prepositions": [
-          "none",
-          "for"
-        ],
-        "pattern": "demand [something] (direct object)",
-        "common_mistake": "❌ They demanded for an answer. ➔ ✅ They demanded an answer.",
-        "antonyms": [
-          "offer"
-        ],
-        "synonyms": [
-          "insist on",
-          "require",
-          "claim"
-        ],
-        "derivatives": [
-          "demanding (adjective)"
+          "destroy",
+          "unmake"
         ],
         "slot_level": "C2",
         "review": true
@@ -3690,66 +3677,64 @@
         "review": false
       },
       "B2": {
-        "id": "en:bring-about:verb",
-        "word": "bring about",
-        "level": "B1",
-        "definition": "To cause something to happen or initiate a significant change.",
-        "example": "New policy changes brought about significant improvement.",
-        "transcription": "/brɪŋ əˈbaʊt/",
-        "emoji": "⚡",
-        "preposition": "about",
+        "id": "en:mean:verb",
+        "word": "mean",
+        "level": "A1",
+        "definition": "To have a particular meaning or to be a sign of something.",
+        "example": "What does this word mean?",
+        "transcription": "/miːn/",
+        "emoji": "💡",
+        "preposition": "none",
         "prepositions": [
-          "about"
+          "none"
         ],
-        "pattern": "bring about [change] / bring [it] about",
-        "common_mistake": "❌ Bring about it. ➔ ✅ Bring it about.",
-        "synonyms": [
-          "cause",
-          "lead to"
-        ],
+        "pattern": "mean [something]",
+        "common_mistake": "❌ What means this word? ➔ ✅ What does this word mean?",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "en:object-to:verb",
-        "word": "object to",
-        "level": "B1",
-        "definition": "To express disapproval or opposition to a plan, action, or idea.",
-        "example": "Several residents object to building a highway near the school.",
-        "transcription": "/əbˈdʒekt tuː/",
-        "emoji": "🚫",
-        "preposition": "to",
+        "id": "en:take-off:verb",
+        "word": "take off",
+        "level": "A1",
+        "definition": "to remove clothing from body",
+        "example": "The flight took off on schedule.",
+        "transcription": "/teɪk ɒf/",
+        "emoji": "🎽",
+        "preposition": "off",
         "prepositions": [
-          "to"
+          "off"
         ],
-        "pattern": "object to + [noun / gerund (-ing)]",
-        "common_mistake": "❌ I object to change the plan. ➔ ✅ I object to changing the plan.",
+        "pattern": "take off (plane/success - VI) / take off [clothing] (VT separable)",
+        "common_mistake": "❌ Take off to your shoes. ➔ ✅ Take off your shoes.",
         "antonyms": [
-          "agree to",
-          "approve of"
-        ],
-        "synonyms": [
-          "oppose",
-          "protest against",
-          "demur"
+          "put on"
         ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:brush:verb",
-        "word": "brush",
-        "level": "A1",
-        "definition": "to clean hair or teeth with tool",
-        "example": "Brush your teeth twice a day.",
-        "transcription": "/brʌʃ/",
-        "emoji": "🪥",
-        "preposition": "with",
+        "id": "en:rely-on:verb",
+        "word": "rely on",
+        "level": "B1",
+        "definition": "To depend on someone or something with full trust and confidence.",
+        "example": "You can always rely on her to deliver high-quality work on time.",
+        "transcription": "/rɪˈlaɪ ɒn/",
+        "emoji": "🤝",
+        "preposition": "on",
         "prepositions": [
-          "with"
+          "on"
         ],
-        "pattern": "brush [teeth/hair] with [brush]",
-        "common_mistake": "❌ Brush teeth by a toothbrush. ➔ ✅ Brush teeth with a toothbrush.",
+        "pattern": "rely on [someone / data / system]",
+        "common_mistake": "❌ Rely of public transport. ➔ ✅ Rely on public transport.",
+        "antonyms": [
+          "distrust"
+        ],
+        "synonyms": [
+          "depend",
+          "count on",
+          "bank on"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -3815,59 +3800,77 @@
         "review": false
       },
       "B2": {
-        "id": "en:answer:verb",
-        "word": "answer",
-        "level": "A1",
-        "definition": "to reply to a question",
-        "example": "Please answer the phone.",
-        "transcription": "/ˈɑːn.sə/",
-        "emoji": "💬",
-        "preposition": "none",
+        "id": "en:bring-about:verb",
+        "word": "bring about",
+        "level": "B1",
+        "definition": "to cause something to happen or start a big change",
+        "example": "New policy changes brought about significant improvement.",
+        "transcription": "/brɪŋ əˈbaʊt/",
+        "emoji": "⚡",
+        "preposition": "about",
         "prepositions": [
-          "none",
-          "to"
+          "about"
         ],
-        "pattern": "answer [a question / person / door] (direct object)",
-        "common_mistake": "❌ She answered to my email. ➔ ✅ She answered my email. (OR: She sent an answer to my email.)",
-        "antonyms": [
-          "ask"
+        "pattern": "bring about [change] / bring [it] about",
+        "common_mistake": "❌ Bring about it. ➔ ✅ Bring it about.",
+        "synonyms": [
+          "cause",
+          "lead to"
         ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "en:have:verb",
-        "word": "have",
-        "level": "A1",
-        "definition": "to possess or hold something",
-        "example": "I have a new book.",
-        "transcription": "/hæv/",
-        "emoji": "🤲",
-        "preposition": "none",
+        "id": "en:object-to:verb",
+        "word": "object to",
+        "level": "B1",
+        "definition": "To express disapproval or opposition to a plan, action, or idea.",
+        "example": "Several residents object to building a highway near the school.",
+        "transcription": "/əbˈdʒekt tuː/",
+        "emoji": "🚫",
+        "preposition": "to",
         "prepositions": [
-          "none"
+          "to"
         ],
-        "pattern": "have [something]",
-        "common_mistake": "❌ I have to a car. ➔ ✅ I have a car.",
+        "pattern": "object to + [noun / gerund (-ing)]",
+        "common_mistake": "❌ I object to change the plan. ➔ ✅ I object to changing the plan.",
+        "antonyms": [
+          "agree to",
+          "approve of"
+        ],
+        "synonyms": [
+          "oppose",
+          "protest against",
+          "demur"
+        ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "en:give-up:verb",
-        "word": "give up",
-        "level": "A2",
-        "definition": "To stop trying or quit a habit.",
-        "example": "He gave up smoking after ten years.",
-        "transcription": "/ɡɪv ʌp/",
-        "emoji": "🏳️",
-        "preposition": "up",
+        "id": "en:demand:verb",
+        "word": "demand",
+        "level": "B1",
+        "definition": "To ask for something urgently or authoritatively as a right or necessity.",
+        "example": "Workers demand fair compensation.",
+        "transcription": "/dɪˈmɑːnd/",
+        "emoji": "📢",
+        "preposition": "none",
         "prepositions": [
-          "up"
+          "none",
+          "for"
         ],
-        "pattern": "give up [habit/item] / give [it] up / give up (intransitive)",
-        "common_mistake": "❌ He gave up it last year. ➔ ✅ He gave it up last year.",
+        "pattern": "demand [something] (direct object)",
+        "common_mistake": "❌ They demanded for an answer. ➔ ✅ They demanded an answer.",
         "antonyms": [
-          "continue"
+          "offer"
+        ],
+        "synonyms": [
+          "insist on",
+          "require",
+          "claim"
+        ],
+        "derivatives": [
+          "demanding (adjective)"
         ],
         "slot_level": "C2",
         "review": true
