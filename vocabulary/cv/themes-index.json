@@ -661,7 +661,15 @@
     "cv:ruchka:noun",
     "cv:shkul:noun",
     "cv:tedrat:noun",
-    "cv:urok:noun"
+    "cv:uchenik:noun",
+    "cv:uchitel:noun",
+    "cv:urok:noun",
+    "cv:verentekce:noun"
+  ],
+  "education/academic_roles": [
+    "cv:uchenik:noun",
+    "cv:uchitel:noun",
+    "cv:verentekce:noun"
   ],
   "education/general": [
     "cv:bukva:noun",
@@ -682,6 +690,7 @@
     "cv:kamal:noun"
   ],
   "family": [
+    "cv:acha:noun",
     "cv:anne:noun",
     "cv:appa:noun",
     "cv:asanne:noun",
@@ -706,6 +715,9 @@
     "cv:pichche:noun",
     "cv:shalla:noun",
     "cv:yat:noun"
+  ],
+  "family/immediate_family": [
+    "cv:acha:noun"
   ],
   "food": [
     "cv:ash:noun",
@@ -772,76 +784,28 @@
     "cv:yura:noun"
   ],
   "geography": [
-    "cv:acha:noun",
-    "cv:arcyn:noun",
     "cv:bashkir:adjective",
-    "cv:caltar:noun",
-    "cv:cantalak:noun",
     "cv:chavash:adjective",
-    "cv:chechek:noun",
-    "cv:cyn:noun",
-    "cv:ecce:noun",
-    "cv:iyvac:noun",
-    "cv:kampa:noun",
-    "cv:kheraram:noun",
     "cv:kule:noun",
-    "cv:kurak:noun",
     "cv:mari:adjective",
     "cv:mordva:adjective",
-    "cv:pakhcha:noun",
-    "cv:par:noun",
-    "cv:pelet:noun",
-    "cv:syvlash:noun",
-    "cv:tukhtar:noun",
-    "cv:tus:noun",
     "cv:tutar:adjective",
-    "cv:uchenik:noun",
-    "cv:uchitel:noun",
-    "cv:uiakh:noun",
     "cv:varman:noun",
-    "cv:varmanlakh:noun",
-    "cv:verentekce:noun",
     "cv:vyras:adjective",
-    "cv:yaprakh:noun",
-    "cv:yukhanshyv:noun",
-    "cv:yultash:noun"
+    "cv:yukhanshyv:noun"
   ],
-  "geography/general": [
-    "cv:caltar:noun",
-    "cv:cantalak:noun",
-    "cv:chechek:noun",
-    "cv:iyvac:noun",
-    "cv:kampa:noun",
+  "geography/landscape_features": [
     "cv:kule:noun",
-    "cv:kurak:noun",
-    "cv:pakhcha:noun",
-    "cv:par:noun",
-    "cv:pelet:noun",
-    "cv:syvlash:noun",
-    "cv:uiakh:noun",
     "cv:varman:noun",
-    "cv:varmanlakh:noun",
-    "cv:yaprakh:noun",
     "cv:yukhanshyv:noun"
   ],
   "geography/nationalities_languages": [
-    "cv:acha:noun",
-    "cv:arcyn:noun",
     "cv:bashkir:adjective",
     "cv:chavash:adjective",
-    "cv:cyn:noun",
-    "cv:ecce:noun",
-    "cv:kheraram:noun",
     "cv:mari:adjective",
     "cv:mordva:adjective",
-    "cv:tukhtar:noun",
-    "cv:tus:noun",
     "cv:tutar:adjective",
-    "cv:uchenik:noun",
-    "cv:uchitel:noun",
-    "cv:verentekce:noun",
-    "cv:vyras:adjective",
-    "cv:yultash:noun"
+    "cv:vyras:adjective"
   ],
   "grammar": [
     "cv:anchakh:conjunction",
@@ -886,6 +850,7 @@
     "cv:puc:noun",
     "cv:shal:noun",
     "cv:syvlakh:noun",
+    "cv:tukhtar:noun",
     "cv:ura:noun"
   ],
   "health/general": [
@@ -899,6 +864,9 @@
     "cv:syvlakh:noun",
     "cv:ura:noun"
   ],
+  "health/medical_care": [
+    "cv:tukhtar:noun"
+  ],
   "housing": [
     "cv:alak:noun",
     "cv:chureche:noun",
@@ -906,6 +874,7 @@
     "cv:divan:noun",
     "cv:kamaka:noun",
     "cv:kashta:noun",
+    "cv:pakhcha:noun",
     "cv:pelem:noun",
     "cv:pokan:noun",
     "cv:pulem:noun",
@@ -914,6 +883,9 @@
   "housing/building_types": [
     "cv:curt:noun",
     "cv:pelem:noun"
+  ],
+  "housing/daily_life": [
+    "cv:pakhcha:noun"
   ],
   "housing/furniture": [
     "cv:alak:noun",
@@ -924,6 +896,30 @@
     "cv:pokan:noun",
     "cv:pulem:noun",
     "cv:setel:noun"
+  ],
+  "nature": [
+    "cv:caltar:noun",
+    "cv:chechek:noun",
+    "cv:iyvac:noun",
+    "cv:kampa:noun",
+    "cv:kurak:noun",
+    "cv:syvlash:noun",
+    "cv:uiakh:noun",
+    "cv:varmanlakh:noun",
+    "cv:yaprakh:noun"
+  ],
+  "nature/general": [
+    "cv:caltar:noun",
+    "cv:syvlash:noun",
+    "cv:uiakh:noun"
+  ],
+  "nature/plants_trees": [
+    "cv:chechek:noun",
+    "cv:iyvac:noun",
+    "cv:kampa:noun",
+    "cv:kurak:noun",
+    "cv:varmanlakh:noun",
+    "cv:yaprakh:noun"
   ],
   "numbers": [
     "cv:cer:number",
@@ -1155,6 +1151,22 @@
     "cv:viccemesh:number",
     "cv:vunnamesh:number"
   ],
+  "society": [
+    "cv:arcyn:noun",
+    "cv:cyn:noun",
+    "cv:kheraram:noun",
+    "cv:tus:noun",
+    "cv:yultash:noun"
+  ],
+  "society/community": [
+    "cv:tus:noun",
+    "cv:yultash:noun"
+  ],
+  "society/demographics": [
+    "cv:arcyn:noun",
+    "cv:cyn:noun",
+    "cv:kheraram:noun"
+  ],
   "time": [
     "cv:aka:noun",
     "cv:avan:noun",
@@ -1222,24 +1234,18 @@
   "travel": [
     "cv:avtobus:noun",
     "cv:bazar:noun",
-    "cv:cemerle:noun",
-    "cv:cene-shupashkar:noun",
     "cv:chavash-en:noun",
     "cv:cul:noun",
     "cv:frantsiya:noun",
     "cv:germaniya:noun",
-    "cv:kanash:noun",
     "cv:khula:noun",
     "cv:lavkka:noun",
     "cv:mashina:noun",
-    "cv:muskav:noun",
     "cv:park:noun",
     "cv:pasar:noun",
     "cv:poezd:noun",
     "cv:rossiya:noun",
-    "cv:shupashkar:noun",
     "cv:sumka:noun",
-    "cv:ulatar:noun",
     "cv:uram:noun",
     "cv:velosiped:noun",
     "cv:volga:noun",
@@ -1248,47 +1254,51 @@
   "travel/general": [
     "cv:avtobus:noun",
     "cv:bazar:noun",
-    "cv:cemerle:noun",
-    "cv:cene-shupashkar:noun",
     "cv:chavash-en:noun",
     "cv:cul:noun",
     "cv:frantsiya:noun",
     "cv:germaniya:noun",
-    "cv:kanash:noun",
     "cv:khula:noun",
     "cv:lavkka:noun",
     "cv:mashina:noun",
-    "cv:muskav:noun",
     "cv:park:noun",
     "cv:pasar:noun",
     "cv:poezd:noun",
     "cv:rossiya:noun",
-    "cv:shupashkar:noun",
     "cv:sumka:noun",
-    "cv:ulatar:noun",
     "cv:uram:noun",
     "cv:velosiped:noun",
     "cv:volga:noun",
     "cv:yal:noun"
   ],
   "weather": [
+    "cv:cantalak:noun",
     "cv:cil:noun",
     "cv:cumar:noun",
     "cv:khevel:noun",
+    "cv:par:noun",
+    "cv:pelet:noun",
     "cv:yur:noun"
   ],
   "weather/general": [
+    "cv:cantalak:noun",
     "cv:cil:noun",
     "cv:cumar:noun",
     "cv:khevel:noun",
+    "cv:par:noun",
+    "cv:pelet:noun",
     "cv:yur:noun"
   ],
   "work": [
     "cv:ec:noun",
+    "cv:ecce:noun",
     "cv:ukca:noun"
   ],
   "work/general": [
     "cv:ec:noun",
     "cv:ukca:noun"
+  ],
+  "work/professions_jobs": [
+    "cv:ecce:noun"
   ]
 }

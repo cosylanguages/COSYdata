@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "owner": "COSYdata",
+  "repository": "https://github.com/cosylanguages/COSYdata",
+  "site": "https://cosylanguages.github.io/COSYdata/",
+  "elements": [
+    {
+      "id": "word",
+      "title": "Word of the Day",
+      "icon": "📖",
+      "owner": "COSYdata",
+      "mode": "calendar",
+      "status": "live",
+      "url": "https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/word/{month}.json",
+      "languages": [
+        "en",
+        "fr",
+        "it",
+        "ru",
+        "el"
+      ],
+      "bands": [
+        "a1",
+        "a2",
+        "b1-b2",
+        "c1-c2"
+      ],
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "months": {
+        "from": "2026-09",
+        "to": "2028-04"
+      },
+      "task": {
+        "prep_seconds": 0,
+        "work_seconds": 60,
+        "output": "read"
+      },
+      "rules": {
+        "research_allowed": true,
+        "ai_allowed": false
+      },
+      "render": {
+        "host": "COSYdata",
+        "route": "/"
+      },
+      "notes": "nouns, adjectives, adverbs"
+    },
+    {
+      "id": "noun",
+      "title": "Noun of the Day",
+      "icon": "📖",
+      "owner": "COSYdata",
+      "mode": "calendar",
+      "status": "live",
+      "url": "https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/noun/{month}.json",
+      "languages": [
+        "en",
+        "fr",
+        "it",
+        "ru",
+        "el",
+        "de"
+      ],
+      "bands": [
+        "a1",
+        "a2",
+        "b1-b2",
+        "c1-c2"
+      ],
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "months": {
+        "from": "2026-09",
+        "to": "2028-04"
+      },
+      "task": {
+        "prep_seconds": 0,
+        "work_seconds": 60,
+        "output": "read"
+      },
+      "rules": {
+        "research_allowed": true,
+        "ai_allowed": false
+      },
+      "render": {
+        "host": "COSYdata",
+        "route": "/"
+      },
+      "notes": "nouns only; homepage tab"
+    },
+    {
+      "id": "adjective",
+      "title": "Adjective of the Day",
+      "icon": "🎨",
+      "owner": "COSYdata",
+      "mode": "calendar",
+      "status": "live",
+      "url": "https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/adjective/{month}.json",
+      "languages": [
+        "en",
+        "fr",
+        "it",
+        "ru",
+        "el",
+        "de"
+      ],
+      "bands": [
+        "a1",
+        "a2",
+        "b1-b2",
+        "c1-c2"
+      ],
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "months": {
+        "from": "2026-09",
+        "to": "2028-04"
+      },
+      "task": {
+        "prep_seconds": 0,
+        "work_seconds": 60,
+        "output": "read"
+      },
+      "rules": {
+        "research_allowed": true,
+        "ai_allowed": false
+      },
+      "render": {
+        "host": "COSYdata",
+        "route": "/"
+      },
+      "notes": "adjectives only; homepage tab"
+    },
+    {
+      "id": "verb",
+      "title": "Verb of the Day",
+      "icon": "🔤",
+      "owner": "COSYdata",
+      "mode": "calendar",
+      "status": "live",
+      "url": "https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/verb/{month}.json",
+      "languages": [
+        "en",
+        "fr",
+        "it",
+        "ru",
+        "el",
+        "de"
+      ],
+      "bands": [
+        "a1",
+        "a2",
+        "b1-b2",
+        "c1-c2"
+      ],
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "months": {
+        "from": "2026-09",
+        "to": "2028-04"
+      },
+      "task": {
+        "prep_seconds": 0,
+        "work_seconds": 60,
+        "output": "read"
+      },
+      "rules": {
+        "research_allowed": true,
+        "ai_allowed": false
+      },
+      "render": {
+        "host": "COSYtools",
+        "route": "/#daily"
+      },
+      "notes": "drilled in COSYtools"
+    },
+    {
+      "id": "verb-prep",
+      "title": "Verb + Preposition",
+      "icon": "🧩",
+      "owner": "COSYdata",
+      "mode": "calendar",
+      "status": "live",
+      "url": "https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/verb-prep/{month}.json",
+      "languages": [
+        "en",
+        "fr",
+        "it",
+        "el"
+      ],
+      "bands": [
+        "a1",
+        "a2",
+        "b1-b2",
+        "c1-c2"
+      ],
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "months": {
+        "from": "2026-09",
+        "to": "2028-04"
+      },
+      "task": {
+        "prep_seconds": 0,
+        "work_seconds": 60,
+        "output": "read"
+      },
+      "rules": {
+        "research_allowed": true,
+        "ai_allowed": false
+      },
+      "render": {
+        "host": "COSYtools",
+        "route": "/#daily"
+      },
+      "notes": "drilled in COSYtools"
+    },
+    {
+      "id": "phrasal-verb",
+      "title": "Phrasal Verb of the Day",
+      "icon": "🔗",
+      "owner": "COSYdata",
+      "mode": "calendar",
+      "status": "live",
+      "url": "https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/phrasal-verb/{month}.json",
+      "languages": [
+        "en"
+      ],
+      "bands": [
+        "a1",
+        "a2",
+        "b1-b2",
+        "c1-c2"
+      ],
+      "levels": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "months": {
+        "from": "2026-09",
+        "to": "2028-04"
+      },
+      "task": {
+        "prep_seconds": 0,
+        "work_seconds": 60,
+        "output": "read"
+      },
+      "rules": {
+        "research_allowed": true,
+        "ai_allowed": false
+      },
+      "render": {
+        "host": "COSYtools",
+        "route": "/#daily"
+      },
+      "notes": "English only; drilled in COSYtools"
+    },
+    {
+      "id": "idiom",
+      "title": "Idiom of the Day",
+      "icon": "💬",
+      "owner": "COSYdata",
+      "mode": "calendar",
+      "status": "live",
+      "url": "https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/idiom/{month}.json",
+      "languages": [
+        "en",
+        "fr",
+        "it",
+        "ru"
+      ],
+      "bands": [
+        "a1",
+        "a2",
+        "b1-b2",
+        "c1-c2"
+      ],
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "months": {
+        "from": "2026-09",
+        "to": "2028-04"
+      },
+      "task": {
+        "prep_seconds": 0,
+        "work_seconds": 60,
+        "output": "read"
+      },
+      "rules": {
+        "research_allowed": true,
+        "ai_allowed": false
+      },
+      "render": {
+        "host": "COSYdata",
+        "route": "/"
+      },
+      "notes": "en, fr, it, ru calendars; legacy lists for the other 10 languages"
+    }
+  ]
+}

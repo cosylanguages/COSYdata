@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 37918,
-  "findings": 4383,
-  "entries_with_findings": 4269,
-  "findings_share": 11.3,
+  "entries": 38188,
+  "findings": 4311,
+  "entries_with_findings": 4207,
+  "findings_share": 11,
   "baseline": {
-    "total": 4383,
+    "total": 4311,
     "generated": "2026-12-07"
   },
   "new": 0,
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 4052,
+      "findings": 3995,
       "new": 0
     },
     {
@@ -130,7 +130,7 @@
     {
       "code": "definition-contains-word",
       "description": "A definition contains the word it defines.",
-      "findings": 331,
+      "findings": 316,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 4052,
+      "findings": 3995,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -161,11 +161,11 @@
         "ba:ike:number"
       ],
       "new": 0,
-      "share": 92.4
+      "share": 92.7
     },
     {
       "code": "definition-contains-word",
-      "findings": 331,
+      "findings": 316,
       "examples": [
         "ba:bulyu:verb",
         "ba:asyu:verb",
@@ -177,113 +177,113 @@
         "ba:kureu:verb"
       ],
       "new": 0,
-      "share": 7.6
+      "share": 7.3
     }
   ],
   "by_language": [
     {
       "code": "ba",
       "findings": 288,
-      "entries": 681,
-      "share": 42.3
+      "entries": 683,
+      "share": 42.2
     },
     {
       "code": "br",
       "findings": 355,
-      "entries": 720,
-      "share": 49.3
+      "entries": 734,
+      "share": 48.4
     },
     {
       "code": "cv",
-      "findings": 582,
-      "entries": 604,
-      "share": 96.4
+      "findings": 555,
+      "entries": 598,
+      "share": 92.8
     },
     {
       "code": "de",
-      "findings": 436,
-      "entries": 1920,
-      "share": 22.7
+      "findings": 420,
+      "entries": 1994,
+      "share": 21.1
     },
     {
       "code": "el",
-      "findings": 280,
-      "entries": 2608,
-      "share": 10.7
+      "findings": 274,
+      "entries": 2651,
+      "share": 10.3
     },
     {
       "code": "en",
       "findings": 281,
-      "entries": 13903,
+      "entries": 13895,
       "share": 2
     },
     {
       "code": "es",
-      "findings": 286,
-      "entries": 1671,
-      "share": 17.1
+      "findings": 284,
+      "entries": 1693,
+      "share": 16.8
     },
     {
       "code": "fr",
-      "findings": 30,
-      "entries": 4199,
+      "findings": 29,
+      "entries": 4209,
       "share": 0.7
     },
     {
       "code": "hy",
       "findings": 284,
-      "entries": 925,
-      "share": 30.7
+      "entries": 938,
+      "share": 30.3
     },
     {
       "code": "it",
       "findings": 61,
-      "entries": 3984,
+      "entries": 4014,
       "share": 1.5
     },
     {
       "code": "ka",
-      "findings": 536,
-      "entries": 935,
-      "share": 57.3
+      "findings": 533,
+      "entries": 948,
+      "share": 56.2
     },
     {
       "code": "pt",
-      "findings": 163,
-      "entries": 1627,
-      "share": 10
+      "findings": 161,
+      "entries": 1645,
+      "share": 9.8
     },
     {
       "code": "ru",
-      "findings": 206,
-      "entries": 3467,
-      "share": 5.9
+      "findings": 200,
+      "entries": 3526,
+      "share": 5.7
     },
     {
       "code": "tt",
-      "findings": 595,
-      "entries": 674,
-      "share": 88.3
+      "findings": 586,
+      "entries": 660,
+      "share": 88.8
     }
   ],
   "by_level": [
     {
       "level": "A1",
-      "findings": 2192,
-      "entries": 12379,
-      "share": 17.7
+      "findings": 2139,
+      "entries": 12799,
+      "share": 16.7
     },
     {
       "level": "A2",
-      "findings": 181,
-      "entries": 8887,
+      "findings": 171,
+      "entries": 8762,
       "share": 2
     },
     {
       "level": "B1",
-      "findings": 170,
-      "entries": 5842,
-      "share": 2.9
+      "findings": 161,
+      "entries": 5817,
+      "share": 2.8
     },
     {
       "level": "B2",

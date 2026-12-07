@@ -172,7 +172,7 @@ Highest-impact problems:
 
 ### Q7 - Spanish legacy country/city batch was low quality (fixed in P9)
 - P9 replaced the generic `"Un país en el mundo."` / `"Un famosa ciudad en el mundo."` definitions with concise Spanish definitions and real examples, and replaced the pseudo-IPA with IPA checked against Spanish Wiktionary (`es.wiktionary.org`).
-- Four words already had A2 noun entries (`es:alemania:noun`, `es:berlin:noun`, `es:canada:noun`, `es:egipto:noun`); those duplicates were removed and aliased. Some of the same words still exist as separate `:phrase` entries, which is a valid homograph but should be reviewed for redundancy.
+- Four words already had A2 noun entries (`es:alemania:noun`, `es:berlin:noun`, `es:canada:noun`, `es:egipto:noun`); those duplicates were removed and aliased. Some of the same words still exist as separate `:phrase` entries, which is a valid homograph but should be reviewed for redundancy. `es:berlin:noun` was later removed with the other city names; the country entries remain.
 - Three manual IPA readings (`EE. UU.`, `San Francisco`, `Washington D.C.`) are recorded in `reports/needs-review/p9-es-places.md`.
 
 ### Q8 - Other language-specific clusters (Medium)

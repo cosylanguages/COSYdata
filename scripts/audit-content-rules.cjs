@@ -78,9 +78,8 @@ const ENGLISH_MARKERS = new Set([
 
 const ENGLISH_SUFFIXES = ['s', 'es', 'ed', 'ing', 'er', 'est', 'ly'];
 
-// Two deliberate Latin-script strings. Everything else must use the entry script.
+// One deliberate Latin-script string. Everything else must use the entry script.
 const SCRIPT_EXCEPTION_NOTES = new Map([
-  ['hy:toronto:noun', 'CN Tower is a proper noun.'],
   ['ru:stavit-tochki-nad-i:idiom', 'The Latin i is part of the idiom.'],
 ]);
 
@@ -426,7 +425,7 @@ function writeReport(results, languages) {
   lines.push('');
   lines.push(sampleList(results.wrongScript, 80) || 'None.');
   lines.push('');
-  lines.push('Accepted exceptions: `hy:toronto:noun` (the proper noun `CN Tower`) and `ru:stavit-tochki-nad-i:idiom` (the Latin `i` is part of the idiom).');
+  lines.push('Accepted exception: `ru:stavit-tochki-nad-i:idiom` (the Latin `i` is part of the idiom).');
   lines.push('');
   lines.push('### 2.2 Chuvash Latin substitutions');
   lines.push('');

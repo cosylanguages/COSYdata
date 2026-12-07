@@ -144,10 +144,16 @@ out to them.
 
 | Element | Owner |
 |---|---|
-| Noun, verb, adjective and idiom of the day | COSYdata (`daily/<lang>/calendar/<slot>/YYYY-MM.json`, `daily/<lang>/idioms.json`) |
+| Word, noun, adjective, verb, verb + preposition, phrasal verb and idiom of the day | [COSYdata](https://github.com/cosylanguages/COSYdata) (`daily/<lang>/calendar/<slot>/YYYY-MM.json`, `daily/<lang>/idioms.json`) |
+| Verb conjugation and preposition drills | [COSYtools](https://github.com/cosylanguages/COSYtools) |
 | Speaking and writing prompts, Daily Challenge | [COSYpractice](https://github.com/cosylanguages/COSYpractice) |
 | Fun fact and the hub daily strip | [COSYlanguages](https://github.com/cosylanguages/COSYlanguages) |
 | Cultural spotlights | [COSYevents](https://github.com/cosylanguages/COSYevents) |
+
+`daily/manifest.json` is the machine-readable version of this table: every calendar slot declares its
+owner, URL template, languages, levels, and the repository that renders it (COSYdata or COSYtools).
+The ecosystem registry that the daily directory reads lives in
+[`COSYtools/shared/js/daily-manifest.json`](https://github.com/cosylanguages/COSYtools/blob/main/shared/js/daily-manifest.json).
 
 The page loads the shared hub strip and directory from COSYlanguages
 (`https://cosylanguages.github.io/COSYlanguages/js/daily-strip.js`, `.../js/daily-directory.js`). The
@@ -155,7 +161,9 @@ strip mounts the directory itself (`data-directory="true"`, `data-directory-self
 `data-directory-exclude="platform"`), so the cross-site links sit inside the daily box. Each card
 carries the definition and example, plus antonyms at every level and synonyms/derivatives from B1.
 The calendars are prebuilt monthly by `scripts/build-daily-calendar.cjs`; the vocabulary of the day
-rotates by date.
+rotates by date. Proper names are limited to countries: city names are not dictionary entries
+(`scripts/validate.cjs` rejects them), and the German calendars exclude the 15 country names because
+German capitalises every noun and the picker cannot tell a place name from a common noun.
 
 Emoji graphics: OpenMoji 17.0.0, CC BY-SA 4.0. See `THIRD_PARTY_NOTICES.md`.
 

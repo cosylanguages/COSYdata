@@ -60,3 +60,8 @@ No example now names a real person or brand.
 - `npm run validate`
 - `npm run audit:units`
 - all 14 test suites pass
+
+## Later changes (2026-12-06)
+
+- City names were removed from the dictionary; countries, regions, continents, rivers and islands remain.
+- `fr:jeanne-d-arc:noun`, a real named person missed by P34, was removed and is now a null alias.

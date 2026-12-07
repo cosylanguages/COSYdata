@@ -25,36 +25,39 @@
         "review": false
       },
       "A2": {
-        "id": "it:odiare:verb",
-        "word": "odiare",
+        "id": "it:sedersi:verb",
+        "word": "sedersi",
         "level": "A1",
-        "definition": "Fortemente non gradire.",
-        "example": "Odio il freddo intenso.",
-        "transcription": "/ˈodiare/",
-        "emoji": "😡",
-        "preposition": "none",
+        "definition": "Mettersi a sedere su una sedia o poltrona.",
+        "example": "Siediti sulla sedia.",
+        "transcription": "/seˈder.si/",
+        "emoji": "🪑",
+        "preposition": "su",
         "prepositions": [
-          "none"
+          "su"
         ],
-        "pattern": "odiare + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
+        "pattern": "sedersi + su + [sedia]",
+        "common_mistake": "❌ Siediti a la sedia. ➜ ✅ Siediti sulla sedia.",
+        "antonyms": [
+          "stare in piedi"
+        ],
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "it:significare:verb",
-        "word": "significare",
+        "id": "it:ascoltare:verb",
+        "word": "ascoltare",
         "level": "A1",
-        "definition": "Avere un particolare significato; avere l intenzione.",
-        "example": "Che cosa significa questa parola?",
-        "transcription": "/ˈsignificare/",
-        "emoji": "❔",
+        "definition": "Sentire con attenzione suoni o parole.",
+        "example": "Ascolto la radio ogni mattina mentre faccio colazione.",
+        "transcription": "/as.kolˈtaː.re/",
+        "emoji": "🎧",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "significare + [qualcosa]",
-        "common_mistake": "❌ Che cosa significa di questa parola? ➜ ✅ Che cosa significa questa parola?",
+        "pattern": "ascoltare + [persona/suono]",
+        "common_mistake": "❌ Ascolto a la musica classica. ➜ ✅ Ascolto la musica classica.",
         "slot_level": "B1",
         "review": true
       },
@@ -76,345 +79,43 @@
         "review": true
       },
       "C1": {
-        "id": "it:amare:verb",
-        "word": "amare",
+        "id": "it:pagare:verb",
+        "word": "pagare",
         "level": "A1",
-        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
-        "example": "Amo la musica classica e la pittura.",
-        "transcription": "/aˈmaː.re/",
-        "emoji": "❤️",
+        "definition": "Dare denaro per un acquisto o un servizio.",
+        "example": "Pago io la cena di stasera per tutti.",
+        "transcription": "/paˈɡaː.re/",
+        "emoji": "💳",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "amare + [persona/cosa/infinito]",
-        "common_mistake": "❌ Amo di la mia famiglia. ➜ ✅ Amo la mia famiglia.",
-        "antonyms": [
-          "odiare"
-        ],
+        "pattern": "pagare + [conto/somma]",
+        "common_mistake": "❌ Pago per il caffè al bar. ➜ ✅ Pago il caffè al bar.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "it:volere:verb",
-        "word": "volere",
+        "id": "it:restare:verb",
+        "word": "restare",
         "level": "A1",
-        "definition": "Avere il desiderio di fare o ottenere qualcosa.",
-        "example": "Voglio imparare l'italiano fluente.",
-        "transcription": "/voˈleː.re/",
-        "emoji": "💭",
-        "preposition": "none",
+        "definition": "Continuare a essere in un posto.",
+        "example": "Resto a casa stasera.",
+        "transcription": "/ˈrestare/",
+        "emoji": "🏨",
+        "preposition": "a",
         "prepositions": [
-          "none"
+          "a",
+          "in"
         ],
-        "pattern": "volere + [cosa/infinito]",
-        "common_mistake": "❌ Voglio di una pizza. ➜ ✅ Voglio una pizza.",
+        "pattern": "restare + a/in + [luogo]",
+        "common_mistake": "❌ Resto in casa stasera. ➜ ✅ Resto a casa stasera.",
         "slot_level": "C2",
         "review": true
       }
     },
     "2027-03-02": {
       "A1": {
-        "id": "it:finire:verb",
-        "word": "finire",
-        "level": "A1",
-        "definition": "Giungere al termine o completare qualcosa.",
-        "example": "Ho finito di lavorare.",
-        "transcription": "/fiˈniː.re/",
-        "emoji": "⏹️",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "finire + di + [infinito]",
-        "common_mistake": "❌ Ho finito a lavorare. ➜ ✅ Ho finito di lavorare.",
-        "antonyms": [
-          "iniziare"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:smettere:verb",
-        "word": "smettere",
-        "level": "A1",
-        "definition": "Finire di fare qualcosa.",
-        "example": "Smettila di parlare.",
-        "transcription": "/ˈzmettere/",
-        "emoji": "🛑",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "smettere + di + [infinito]",
-        "common_mistake": "❌ Smettila a parlare. ➜ ✅ Smettila di parlare.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:smettere:verb",
-        "word": "smettere",
-        "level": "A1",
-        "definition": "Finire di fare qualcosa.",
-        "example": "Smettila di parlare.",
-        "transcription": "/ˈzmettere/",
-        "emoji": "🛑",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "smettere + di + [infinito]",
-        "common_mistake": "❌ Smettila a parlare. ➜ ✅ Smettila di parlare.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:ascoltare:verb",
-        "word": "ascoltare",
-        "level": "A1",
-        "definition": "Sentire con attenzione suoni o parole.",
-        "example": "Ascolto la radio ogni mattina mentre faccio colazione.",
-        "transcription": "/as.kolˈtaː.re/",
-        "emoji": "🎧",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "ascoltare + [persona/suono]",
-        "common_mistake": "❌ Ascolto a la musica classica. ➜ ✅ Ascolto la musica classica.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:guardare:verb",
-        "word": "guardare",
-        "level": "A1",
-        "definition": "Fissare lo sguardo su qualcuno o qualcosa.",
-        "example": "Stiamo guardando un film bellissimo alla televisione.",
-        "transcription": "/gwarˈdaː.re/",
-        "emoji": "👀",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "guardare + [persona/cosa]",
-        "common_mistake": "❌ Guarda a la TV tutto il giorno. ➜ ✅ Guarda la TV tutto il giorno.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:alzarsi:verb",
-        "word": "alzarsi",
-        "level": "A1",
-        "definition": "Uscire dal letto dopo essersi svegliati.",
-        "example": "Mi alzai dal letto.",
-        "transcription": "/alˈtsar.si/",
-        "emoji": "🌅",
-        "preposition": "da",
-        "prepositions": [
-          "da"
-        ],
-        "pattern": "alzarsi + da + [sedia/letto]",
-        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
-        "antonyms": [
-          "coricarsi"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-03": {
-      "A1": {
-        "id": "it:capire:verb",
-        "word": "capire",
-        "level": "A1",
-        "definition": "Comprendere il significato di qualcosa.",
-        "example": "Capisco la lezione.",
-        "transcription": "/kaˈpiː.re/",
-        "emoji": "💡",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "capire + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Capisco di la lezione. ➜ ✅ Capisco la lezione.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:svegliarsi:verb",
-        "word": "svegliarsi",
-        "level": "A1",
-        "definition": "Uscire dal sonno e riaprire gli occhi al mattino.",
-        "example": "Mi sveglio alle sette.",
-        "transcription": "/zveˈʎar.si/",
-        "emoji": "⏰",
-        "preposition": "a",
-        "prepositions": [
-          "a"
-        ],
-        "pattern": "svegliarsi + [a orario]",
-        "common_mistake": "❌ Mi sveglio in le sette. ➜ ✅ Mi sveglio alle sette.",
-        "antonyms": [
-          "addormentarsi"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:svegliarsi:verb",
-        "word": "svegliarsi",
-        "level": "A1",
-        "definition": "Uscire dal sonno e riaprire gli occhi al mattino.",
-        "example": "Mi sveglio alle sette.",
-        "transcription": "/zveˈʎar.si/",
-        "emoji": "⏰",
-        "preposition": "a",
-        "prepositions": [
-          "a"
-        ],
-        "pattern": "svegliarsi + [a orario]",
-        "common_mistake": "❌ Mi sveglio in le sette. ➜ ✅ Mi sveglio alle sette.",
-        "antonyms": [
-          "addormentarsi"
-        ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:mettere:verb",
-        "word": "mettere",
-        "level": "A1",
-        "definition": "Collocare qualcosa in un posto.",
-        "example": "Metti il cappotto.",
-        "transcription": "/ˈmet.te.re/",
-        "emoji": "📥",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "mettere + [un abito]",
-        "common_mistake": "❌ Metti a il cappotto. ➜ ✅ Metti il cappotto.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:avere:verb",
-        "word": "avere",
-        "level": "A1",
-        "definition": "Verbo ausiliare che indica possesso o sensazione.",
-        "example": "Ho un libro nuovo.",
-        "transcription": "/aˈveː.re/",
-        "emoji": "🤲",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "avere + [qualcosa]",
-        "common_mistake": "❌ Ho di un libro nuovo. ➜ ✅ Ho un libro nuovo.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:avere:verb",
-        "word": "avere",
-        "level": "A1",
-        "definition": "Verbo ausiliare che indica possesso o sensazione.",
-        "example": "Ho un libro nuovo.",
-        "transcription": "/aˈveː.re/",
-        "emoji": "🤲",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "avere + [qualcosa]",
-        "common_mistake": "❌ Ho di un libro nuovo. ➜ ✅ Ho un libro nuovo.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-04": {
-      "A1": {
-        "id": "it:amare:verb",
-        "word": "amare",
-        "level": "A1",
-        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
-        "example": "Amo la musica classica e la pittura.",
-        "transcription": "/aˈmaː.re/",
-        "emoji": "❤️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "amare + [persona/cosa/infinito]",
-        "common_mistake": "❌ Amo di la mia famiglia. ➜ ✅ Amo la mia famiglia.",
-        "antonyms": [
-          "odiare"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:sedersi:verb",
-        "word": "sedersi",
-        "level": "A1",
-        "definition": "Mettersi a sedere su una sedia o poltrona.",
-        "example": "Siediti sulla sedia.",
-        "transcription": "/seˈder.si/",
-        "emoji": "🪑",
-        "preposition": "su",
-        "prepositions": [
-          "su"
-        ],
-        "pattern": "sedersi + su + [sedia]",
-        "common_mistake": "❌ Siediti a la sedia. ➜ ✅ Siediti sulla sedia.",
-        "antonyms": [
-          "stare in piedi"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:vestirsi:verb",
-        "word": "vestirsi",
-        "level": "A2",
-        "definition": "Indossare i propri abiti e vestiti della giornata.",
-        "example": "Mi vesto per andare al lavoro.",
-        "transcription": "/vesˈtir.si/",
-        "emoji": "👔",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "vestirsi + di/con + [abiti]",
-        "common_mistake": "❌ Mi vesto di per andare al lavoro. ➜ ✅ Mi vesto per andare al lavoro.",
-        "antonyms": [
-          "spogliarsi"
-        ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:comprare:verb",
-        "word": "comprare",
-        "level": "A1",
-        "definition": "Acquistare beni pagando un prezzo in denaro.",
-        "example": "Ho comprato un regalo per il compleanno di mia madre.",
-        "transcription": "/komˈpraː.re/",
-        "emoji": "🛒",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "comprare + [oggetto] + a/da + [persona]",
-        "common_mistake": "❌ Compro per un vestito nuovo. ➜ ✅ Compro un vestito nuovo.",
-        "antonyms": [
-          "vendere"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
         "id": "it:dire:verb",
         "word": "dire",
         "level": "A1",
@@ -429,235 +130,47 @@
         ],
         "pattern": "dire + [qualcosa] + a + [persona] / dire di + [infinito]",
         "common_mistake": "❌ Ho detto per Marco. ➔ ✅ Ho detto a Marco.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:sentire:verb",
-        "word": "sentire",
-        "level": "A1",
-        "definition": "Percepire un suono con l'udito o una sensazione.",
-        "example": "Sento una bella musica in sottofondo.",
-        "transcription": "/senˈtiː.re/",
-        "emoji": "👂",
-        "preposition": "none",
-        "prepositions": [
-          "none",
-          "di"
-        ],
-        "pattern": "sentire + [rumore/persona]",
-        "common_mistake": "❌ Sento a te. ➔ ✅ Ti sento / Sento la tua voce.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-05": {
-      "A1": {
-        "id": "it:sentire:verb",
-        "word": "sentire",
-        "level": "A1",
-        "definition": "Percepire un suono con l'udito o una sensazione.",
-        "example": "Sento una bella musica in sottofondo.",
-        "transcription": "/senˈtiː.re/",
-        "emoji": "👂",
-        "preposition": "none",
-        "prepositions": [
-          "none",
-          "di"
-        ],
-        "pattern": "sentire + [rumore/persona]",
-        "common_mistake": "❌ Sento a te. ➔ ✅ Ti sento / Sento la tua voce.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "it:sapere:verb",
-        "word": "sapere",
-        "level": "A1",
-        "definition": "Avere la conoscenza o la nozione di una cosa.",
-        "example": "Sai nuotare molto bene?",
-        "transcription": "/saˈpeː.re/",
-        "emoji": "🧠",
+        "id": "it:riparare:verb",
+        "word": "riparare",
+        "level": "A2",
+        "definition": "Aggiustare e rimettere in funzione un oggetto guasto.",
+        "example": "Riparo la bicicletta.",
+        "transcription": "/ri.paˈraː.re/",
+        "emoji": "🛠️",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "sapere + [cosa/infinito]",
-        "common_mistake": "❌ So di la risposta. ➜ ✅ So la risposta.",
+        "pattern": "riparare + [oggetto]",
+        "common_mistake": "❌ Riparo a la bicicletta. ➜ ✅ Riparo la bicicletta.",
+        "antonyms": [
+          "rompere"
+        ],
         "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:volere:verb",
-        "word": "volere",
-        "level": "A1",
-        "definition": "Avere il desiderio di fare o ottenere qualcosa.",
-        "example": "Voglio imparare l'italiano fluente.",
-        "transcription": "/voˈleː.re/",
-        "emoji": "💭",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "volere + [cosa/infinito]",
-        "common_mistake": "❌ Voglio di una pizza. ➜ ✅ Voglio una pizza.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:chiudere:verb",
-        "word": "chiudere",
-        "level": "A1",
-        "definition": "Rendere chiuso uno spazio o un accesso.",
-        "example": "Chiudi la porta.",
-        "transcription": "/ˈkjuː.de.re/",
-        "emoji": "🔒",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "chiudere + [porta/libro]",
-        "common_mistake": "❌ Chiudi a la porta. ➜ ✅ Chiudi la porta.",
-        "antonyms": [
-          "aprire"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:dimenticare:verb",
-        "word": "dimenticare",
-        "level": "A1",
-        "definition": "Perdere il ricordo di un fatto o di una cosa.",
-        "example": "Ho dimenticato le chiavi.",
-        "transcription": "/di.men.tiˈkaː.re/",
-        "emoji": "🙈",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "dimenticare + [qualcosa / di + infinito]",
-        "common_mistake": "❌ Ho dimenticato di le chiavi. ➜ ✅ Ho dimenticato le chiavi.",
-        "antonyms": [
-          "ricordare"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:significare:verb",
-        "word": "significare",
-        "level": "A1",
-        "definition": "Avere un particolare significato; avere l intenzione.",
-        "example": "Che cosa significa questa parola?",
-        "transcription": "/ˈsignificare/",
-        "emoji": "❔",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "significare + [qualcosa]",
-        "common_mistake": "❌ Che cosa significa di questa parola? ➜ ✅ Che cosa significa questa parola?",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-06": {
-      "A1": {
-        "id": "it:odiare:verb",
-        "word": "odiare",
-        "level": "A1",
-        "definition": "Fortemente non gradire.",
-        "example": "Odio il freddo intenso.",
-        "transcription": "/ˈodiare/",
-        "emoji": "😡",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "odiare + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
-        "slot_level": "A1",
         "review": false
       },
-      "A2": {
-        "id": "it:odiare:verb",
-        "word": "odiare",
+      "B1": {
+        "id": "it:aspettare:verb",
+        "word": "aspettare",
         "level": "A1",
-        "definition": "Fortemente non gradire.",
-        "example": "Odio il freddo intenso.",
-        "transcription": "/ˈodiare/",
-        "emoji": "😡",
+        "definition": "Trattenersi in un luogo attendendo l'arrivo di qualcuno.",
+        "example": "Aspetto il treno sul binario tre.",
+        "transcription": "/as.petˈtaː.re/",
+        "emoji": "⏳",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "odiare + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:alzarsi:verb",
-        "word": "alzarsi",
-        "level": "A1",
-        "definition": "Uscire dal letto dopo essersi svegliati.",
-        "example": "Mi alzai dal letto.",
-        "transcription": "/alˈtsar.si/",
-        "emoji": "🌅",
-        "preposition": "da",
-        "prepositions": [
-          "da"
-        ],
-        "pattern": "alzarsi + da + [sedia/letto]",
-        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
-        "antonyms": [
-          "coricarsi"
-        ],
+        "pattern": "aspettare + [persona/evento]",
+        "common_mistake": "❌ Aspetto per l'autobus. ➜ ✅ Aspetto l'autobus.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "it:finire:verb",
-        "word": "finire",
-        "level": "A1",
-        "definition": "Giungere al termine o completare qualcosa.",
-        "example": "Ho finito di lavorare.",
-        "transcription": "/fiˈniː.re/",
-        "emoji": "⏹️",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "finire + di + [infinito]",
-        "common_mistake": "❌ Ho finito a lavorare. ➜ ✅ Ho finito di lavorare.",
-        "antonyms": [
-          "iniziare"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:finire:verb",
-        "word": "finire",
-        "level": "A1",
-        "definition": "Giungere al termine o completare qualcosa.",
-        "example": "Ho finito di lavorare.",
-        "transcription": "/fiˈniː.re/",
-        "emoji": "⏹️",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "finire + di + [infinito]",
-        "common_mistake": "❌ Ho finito a lavorare. ➜ ✅ Ho finito di lavorare.",
-        "antonyms": [
-          "iniziare"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
         "id": "it:smettere:verb",
         "word": "smettere",
         "level": "A1",
@@ -671,32 +184,27 @@
         ],
         "pattern": "smettere + di + [infinito]",
         "common_mistake": "❌ Smettila a parlare. ➜ ✅ Smettila di parlare.",
-        "slot_level": "C2",
+        "slot_level": "B2",
         "review": true
-      }
-    },
-    "2027-03-07": {
-      "A1": {
-        "id": "it:chiudere:verb",
-        "word": "chiudere",
-        "level": "A1",
-        "definition": "Rendere chiuso uno spazio o un accesso.",
-        "example": "Chiudi la porta.",
-        "transcription": "/ˈkjuː.de.re/",
-        "emoji": "🔒",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "chiudere + [porta/libro]",
-        "common_mistake": "❌ Chiudi a la porta. ➜ ✅ Chiudi la porta.",
-        "antonyms": [
-          "aprire"
-        ],
-        "slot_level": "A1",
-        "review": false
       },
-      "A2": {
+      "C1": {
+        "id": "it:piacere:verb",
+        "word": "piacere",
+        "level": "A1",
+        "definition": "Suscitare un'impressione gradita o gradimento.",
+        "example": "A Marco piace la musica.",
+        "transcription": "/pjaˈtʃeː.re/",
+        "emoji": "😊",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "piacere + a + [persona]",
+        "common_mistake": "❌ Mi piace di il gelato. ➜ ✅ Mi piace il gelato.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
         "id": "it:preferire:verb",
         "word": "preferire",
         "level": "A1",
@@ -710,67 +218,65 @@
         ],
         "pattern": "preferire + [cosa] + a + [altra cosa]",
         "common_mistake": "❌ Preferisco il tè che il caffè. ➜ ✅ Preferisco il tè al caffè.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-03": {
+      "A1": {
+        "id": "it:pagare:verb",
+        "word": "pagare",
+        "level": "A1",
+        "definition": "Dare denaro per un acquisto o un servizio.",
+        "example": "Pago io la cena di stasera per tutti.",
+        "transcription": "/paˈɡaː.re/",
+        "emoji": "💳",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "pagare + [conto/somma]",
+        "common_mistake": "❌ Pago per il caffè al bar. ➜ ✅ Pago il caffè al bar.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:mangiare:verb",
+        "word": "mangiare",
+        "level": "A1",
+        "definition": "Masticare e inghiottire cibo per nutrirsi.",
+        "example": "Mangiamo al ristorante.",
+        "transcription": "/manˈdʒaː.re/",
+        "emoji": "🍽️",
+        "preposition": "a",
+        "prepositions": [
+          "a",
+          "in"
+        ],
+        "pattern": "mangiare + [cibo] / al + [ristorante]",
+        "common_mistake": "❌ Mangiare in il ristorante. ➜ ✅ Mangiare al ristorante.",
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "it:aprire:verb",
-        "word": "aprire",
+        "id": "it:sentire:verb",
+        "word": "sentire",
         "level": "A1",
-        "definition": "Spostare un battente per permettere il passaggio.",
-        "example": "Apri la finestra.",
-        "transcription": "/aˈpriː.re/",
-        "emoji": "🔓",
+        "definition": "Percepire un suono con l'udito o una sensazione.",
+        "example": "Sento una bella musica in sottofondo.",
+        "transcription": "/senˈtiː.re/",
+        "emoji": "👂",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "di"
         ],
-        "pattern": "aprire + [porta/finestra]",
-        "common_mistake": "❌ Apri a la finestra. ➜ ✅ Apri la finestra.",
-        "antonyms": [
-          "chiudere"
-        ],
+        "pattern": "sentire + [rumore/persona]",
+        "common_mistake": "❌ Sento a te. ➔ ✅ Ti sento / Sento la tua voce.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "it:dimenticare:verb",
-        "word": "dimenticare",
-        "level": "A1",
-        "definition": "Perdere il ricordo di un fatto o di una cosa.",
-        "example": "Ho dimenticato le chiavi.",
-        "transcription": "/di.men.tiˈkaː.re/",
-        "emoji": "🙈",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "dimenticare + [qualcosa / di + infinito]",
-        "common_mistake": "❌ Ho dimenticato di le chiavi. ➜ ✅ Ho dimenticato le chiavi.",
-        "antonyms": [
-          "ricordare"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:fare:verb",
-        "word": "fare",
-        "level": "A1",
-        "definition": "Realizzare, produrre o compiere un'azione.",
-        "example": "Faccio i compiti.",
-        "transcription": "/ˈfaː.re/",
-        "emoji": "🛠️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "fare + [azione]",
-        "common_mistake": "❌ Faccio di i compiti. ➜ ✅ Faccio i compiti.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
         "id": "it:svegliarsi:verb",
         "word": "svegliarsi",
         "level": "A1",
@@ -787,80 +293,224 @@
         "antonyms": [
           "addormentarsi"
         ],
-        "slot_level": "C2",
+        "slot_level": "B2",
         "review": true
-      }
-    },
-    "2027-03-08": {
-      "A1": {
-        "id": "it:significare:verb",
-        "word": "significare",
+      },
+      "C1": {
+        "id": "it:sapere:verb",
+        "word": "sapere",
         "level": "A1",
-        "definition": "Avere un particolare significato; avere l intenzione.",
-        "example": "Che cosa significa questa parola?",
-        "transcription": "/ˈsignificare/",
-        "emoji": "❔",
+        "definition": "Avere la conoscenza o la nozione di una cosa.",
+        "example": "Sai nuotare molto bene?",
+        "transcription": "/saˈpeː.re/",
+        "emoji": "🧠",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "significare + [qualcosa]",
-        "common_mistake": "❌ Che cosa significa di questa parola? ➜ ✅ Che cosa significa questa parola?",
+        "pattern": "sapere + [cosa/infinito]",
+        "common_mistake": "❌ So di la risposta. ➜ ✅ So la risposta.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:odiare:verb",
+        "word": "odiare",
+        "level": "A1",
+        "definition": "Fortemente non gradire.",
+        "example": "Odio il freddo intenso.",
+        "transcription": "/ˈodiare/",
+        "emoji": "😡",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "odiare + [qualcuno/qualcosa]",
+        "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-04": {
+      "A1": {
+        "id": "it:guardare:verb",
+        "word": "guardare",
+        "level": "A1",
+        "definition": "Fissare lo sguardo su qualcuno o qualcosa.",
+        "example": "Stiamo guardando un film bellissimo alla televisione.",
+        "transcription": "/gwarˈdaː.re/",
+        "emoji": "👀",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "guardare + [persona/cosa]",
+        "common_mistake": "❌ Guarda a la TV tutto il giorno. ➜ ✅ Guarda la TV tutto il giorno.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "it:iniziare:verb",
-        "word": "iniziare",
+        "id": "it:comprare:verb",
+        "word": "comprare",
         "level": "A1",
-        "definition": "Dare avvio o principio a un'azione.",
-        "example": "Iniziamo a studiare.",
-        "transcription": "/i.nitˈtsjaː.re/",
-        "emoji": "▶️",
-        "preposition": "a",
+        "definition": "Acquistare beni pagando un prezzo in denaro.",
+        "example": "Ho comprato un regalo per il compleanno di mia madre.",
+        "transcription": "/komˈpraː.re/",
+        "emoji": "🛒",
+        "preposition": "none",
         "prepositions": [
-          "a",
-          "con"
+          "none"
         ],
-        "pattern": "iniziare + a + [infinito] / con + [cosa]",
-        "common_mistake": "❌ Iniziamo di studiare. ➜ ✅ Iniziamo a studiare.",
+        "pattern": "comprare + [oggetto] + a/da + [persona]",
+        "common_mistake": "❌ Compro per un vestito nuovo. ➜ ✅ Compro un vestito nuovo.",
         "antonyms": [
-          "finire"
+          "vendere"
         ],
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "it:aspettare:verb",
-        "word": "aspettare",
+        "id": "it:chiamare:verb",
+        "word": "chiamare",
         "level": "A1",
-        "definition": "Trattenersi in un luogo attendendo l'arrivo di qualcuno.",
-        "example": "Aspetto il treno sul binario tre.",
-        "transcription": "/as.petˈtaː.re/",
-        "emoji": "⏳",
+        "definition": "Telefonare a qualcuno al cellulare per parlare.",
+        "example": "Chiamo il taxi per andare in aeroporto.",
+        "transcription": "/kjaˈmaː.re/",
+        "emoji": "📞",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "aspettare + [persona/evento]",
-        "common_mistake": "❌ Aspetto per l'autobus. ➜ ✅ Aspetto l'autobus.",
+        "pattern": "chiamare + [persona]",
+        "common_mistake": "❌ Chiamo a Marco per la festa. ➜ ✅ Chiamo Marco per la festa.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "it:vedere:verb",
-        "word": "vedere",
+        "id": "it:chiudere:verb",
+        "word": "chiudere",
         "level": "A1",
-        "definition": "Percepire con gli occhi le cose circostanti.",
-        "example": "Vedo un bel panorama dalla finestra.",
-        "transcription": "/veˈdeː.re/",
-        "emoji": "👁️",
+        "definition": "Rendere chiuso uno spazio o un accesso.",
+        "example": "Chiudi la porta.",
+        "transcription": "/ˈkjuː.de.re/",
+        "emoji": "🔒",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "vedere + [persona/cosa]",
-        "common_mistake": "❌ Vedo a Maria. ➔ ✅ Vedo Maria.",
+        "pattern": "chiudere + [porta/libro]",
+        "common_mistake": "❌ Chiudi a la porta. ➜ ✅ Chiudi la porta.",
+        "antonyms": [
+          "aprire"
+        ],
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:smettere:verb",
+        "word": "smettere",
+        "level": "A1",
+        "definition": "Finire di fare qualcosa.",
+        "example": "Smettila di parlare.",
+        "transcription": "/ˈzmettere/",
+        "emoji": "🛑",
+        "preposition": "di",
+        "prepositions": [
+          "di"
+        ],
+        "pattern": "smettere + di + [infinito]",
+        "common_mistake": "❌ Smettila a parlare. ➜ ✅ Smettila di parlare.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:mangiare:verb",
+        "word": "mangiare",
+        "level": "A1",
+        "definition": "Masticare e inghiottire cibo per nutrirsi.",
+        "example": "Mangiamo al ristorante.",
+        "transcription": "/manˈdʒaː.re/",
+        "emoji": "🍽️",
+        "preposition": "a",
+        "prepositions": [
+          "a",
+          "in"
+        ],
+        "pattern": "mangiare + [cibo] / al + [ristorante]",
+        "common_mistake": "❌ Mangiare in il ristorante. ➜ ✅ Mangiare al ristorante.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-05": {
+      "A1": {
+        "id": "it:mettere:verb",
+        "word": "mettere",
+        "level": "A1",
+        "definition": "Collocare qualcosa in un posto.",
+        "example": "Metti il cappotto.",
+        "transcription": "/ˈmet.te.re/",
+        "emoji": "📥",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "mettere + [un abito]",
+        "common_mistake": "❌ Metti a il cappotto. ➜ ✅ Metti il cappotto.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:ricevere:verb",
+        "word": "ricevere",
+        "level": "A2",
+        "definition": "Ottenere qualcosa che viene dato o presentato.",
+        "example": "Ho ricevuto una bella lettera da mia madre.",
+        "transcription": "/riˈtʃɛvere/",
+        "emoji": "📩",
+        "preposition": "da",
+        "prepositions": [
+          "da"
+        ],
+        "pattern": "ricevere + [cosa] + da + [persona]",
+        "common_mistake": "❌ Ricevere per qualcuno. ➔ ✅ Ricevere da qualcuno.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "it:piacere:verb",
+        "word": "piacere",
+        "level": "A1",
+        "definition": "Suscitare un'impressione gradita o gradimento.",
+        "example": "A Marco piace la musica.",
+        "transcription": "/pjaˈtʃeː.re/",
+        "emoji": "😊",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "piacere + a + [persona]",
+        "common_mistake": "❌ Mi piace di il gelato. ➜ ✅ Mi piace il gelato.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:finire:verb",
+        "word": "finire",
+        "level": "A1",
+        "definition": "Giungere al termine o completare qualcosa.",
+        "example": "Ho finito di lavorare.",
+        "transcription": "/fiˈniː.re/",
+        "emoji": "⏹️",
+        "preposition": "di",
+        "prepositions": [
+          "di"
+        ],
+        "pattern": "finire + di + [infinito]",
+        "common_mistake": "❌ Ho finito a lavorare. ➜ ✅ Ho finito di lavorare.",
+        "antonyms": [
+          "iniziare"
+        ],
         "slot_level": "B2",
         "review": true
       },
@@ -885,83 +535,173 @@
         "review": true
       },
       "C2": {
-        "id": "it:chiudere:verb",
-        "word": "chiudere",
+        "id": "it:iniziare:verb",
+        "word": "iniziare",
         "level": "A1",
-        "definition": "Rendere chiuso uno spazio o un accesso.",
-        "example": "Chiudi la porta.",
-        "transcription": "/ˈkjuː.de.re/",
-        "emoji": "🔒",
-        "preposition": "none",
+        "definition": "Dare avvio o principio a un'azione.",
+        "example": "Iniziamo a studiare.",
+        "transcription": "/i.nitˈtsjaː.re/",
+        "emoji": "▶️",
+        "preposition": "a",
         "prepositions": [
-          "none"
+          "a",
+          "con"
         ],
-        "pattern": "chiudere + [porta/libro]",
-        "common_mistake": "❌ Chiudi a la porta. ➜ ✅ Chiudi la porta.",
+        "pattern": "iniziare + a + [infinito] / con + [cosa]",
+        "common_mistake": "❌ Iniziamo di studiare. ➜ ✅ Iniziamo a studiare.",
         "antonyms": [
-          "aprire"
+          "finire"
         ],
         "slot_level": "C2",
         "review": true
       }
     },
-    "2027-03-09": {
+    "2027-03-06": {
       "A1": {
-        "id": "it:potere:verb",
-        "word": "potere",
+        "id": "it:preferire:verb",
+        "word": "preferire",
         "level": "A1",
-        "definition": "Avere la possibilità o la capacità di compiere un'azione.",
-        "example": "Posso uscire stasera con i miei amici?",
-        "transcription": "/poˈteː.re/",
-        "emoji": "💪",
+        "definition": "Scegliere una cosa invece di un'altra.",
+        "example": "Preferisco la montagna al mare in estate.",
+        "transcription": "/ˈpreferire/",
+        "emoji": "👉",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "potere + [infinito]",
-        "common_mistake": "❌ Posso di parlare con lei? ➜ ✅ Posso parlare con lei?",
+        "pattern": "preferire + [cosa] + a + [altra cosa]",
+        "common_mistake": "❌ Preferisco il tè che il caffè. ➜ ✅ Preferisco il tè al caffè.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "it:mangiare:verb",
-        "word": "mangiare",
-        "level": "A1",
-        "definition": "Masticare e inghiottire cibo per nutrirsi.",
-        "example": "Mangio una mela.",
-        "transcription": "/manˈdʒaː.re/",
-        "emoji": "🍽️",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "in"
-        ],
-        "pattern": "mangiare + [cibo] / al + [ristorante]",
-        "common_mistake": "❌ Mangiare in il ristorante. ➜ ✅ Mangiare al ristorante.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:cercare:verb",
-        "word": "cercare",
-        "level": "A1",
-        "definition": "Sforzarsi di trovare qualcuno o qualcosa.",
-        "example": "Sto cercando le chiavi della macchina dappertutto.",
-        "transcription": "/tʃerˈkaː.re/",
-        "emoji": "🔍",
+        "id": "it:immaginare:verb",
+        "word": "immaginare",
+        "level": "A2",
+        "definition": "Formare con la mente l'immagine di un fatto.",
+        "example": "Immagina un posto bellissimo.",
+        "transcription": "/im.ma.dʒiˈnaː.re/",
+        "emoji": "🧠",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "cercare + [oggetto/persona]",
-        "common_mistake": "❌ Cerco per i miei occhiali. ➜ ✅ Cerco i miei occhiali.",
-        "antonyms": [
-          "trovare"
+        "pattern": "immaginare + [qualcosa]",
+        "common_mistake": "❌ Immagina di un posto bellissimo. ➜ ✅ Immagina un posto bellissimo.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "it:bere:verb",
+        "word": "bere",
+        "level": "A1",
+        "definition": "Inghiottire liquidi come acqua o succhi.",
+        "example": "Bevo un bicchiere d’acqua ogni mattina.",
+        "transcription": "/ˈbeː.re/",
+        "emoji": "🥤",
+        "preposition": "none",
+        "prepositions": [
+          "none"
         ],
+        "pattern": "bere + [bevanda]",
+        "common_mistake": "❌ Bevo a un caffè. ➔ ✅ Bevo un caffè.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
+        "id": "it:avere:verb",
+        "word": "avere",
+        "level": "A1",
+        "definition": "Verbo ausiliare che indica possesso o sensazione.",
+        "example": "Ho un libro nuovo.",
+        "transcription": "/aˈveː.re/",
+        "emoji": "🤲",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "avere + [qualcosa]",
+        "common_mistake": "❌ Ho di un libro nuovo. ➜ ✅ Ho un libro nuovo.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:dimenticare:verb",
+        "word": "dimenticare",
+        "level": "A1",
+        "definition": "Perdere il ricordo di un fatto o di una cosa.",
+        "example": "Ho dimenticato le chiavi.",
+        "transcription": "/di.men.tiˈkaː.re/",
+        "emoji": "🙈",
+        "preposition": "di",
+        "prepositions": [
+          "di"
+        ],
+        "pattern": "dimenticare + [qualcosa / di + infinito]",
+        "common_mistake": "❌ Ho dimenticato di le chiavi. ➜ ✅ Ho dimenticato le chiavi.",
+        "antonyms": [
+          "ricordare"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:guardare:verb",
+        "word": "guardare",
+        "level": "A1",
+        "definition": "Fissare lo sguardo su qualcuno o qualcosa.",
+        "example": "Stiamo guardando un film bellissimo alla televisione.",
+        "transcription": "/gwarˈdaː.re/",
+        "emoji": "👀",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "guardare + [persona/cosa]",
+        "common_mistake": "❌ Guarda a la TV tutto il giorno. ➜ ✅ Guarda la TV tutto il giorno.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-07": {
+      "A1": {
+        "id": "it:amare:verb",
+        "word": "amare",
+        "level": "A1",
+        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
+        "example": "Amo la musica classica e la pittura.",
+        "transcription": "/aˈmaː.re/",
+        "emoji": "❤️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "amare + [persona/cosa/infinito]",
+        "common_mistake": "❌ Amo di la mia famiglia. ➜ ✅ Amo la mia famiglia.",
+        "antonyms": [
+          "odiare"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:diventare:verb",
+        "word": "diventare",
+        "level": "A2",
+        "definition": "Cominciare a essere qualcosa.",
+        "example": "Vuole diventare un medico.",
+        "transcription": "/divenˈtare/",
+        "emoji": "🦋",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "diventare + [qualcosa]",
+        "common_mistake": "❌ Vuole diventare di un medico. ➜ ✅ Vuole diventare un medico.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
         "id": "it:smettere:verb",
         "word": "smettere",
         "level": "A1",
@@ -975,23 +715,40 @@
         ],
         "pattern": "smettere + di + [infinito]",
         "common_mistake": "❌ Smettila a parlare. ➜ ✅ Smettila di parlare.",
-        "slot_level": "B2",
+        "slot_level": "B1",
         "review": true
       },
-      "C1": {
-        "id": "it:piacere:verb",
-        "word": "piacere",
-        "level": "A1",
-        "definition": "Suscitare un'impressione gradita o gradimento.",
-        "example": "Mi piace il gelato.",
-        "transcription": "/pjaˈtʃeː.re/",
-        "emoji": "😊",
+      "B2": {
+        "id": "it:sembrare:verb",
+        "word": "sembrare",
+        "level": "A2",
+        "definition": "Dare l'impressione di essere qualcosa.",
+        "example": "Mi sembra una buona idea.",
+        "transcription": "/semˈbrare/",
+        "emoji": "🤔",
         "preposition": "a",
         "prepositions": [
           "a"
         ],
-        "pattern": "piacere + a + [persona]",
-        "common_mistake": "❌ Mi piace di il gelato. ➜ ✅ Mi piace il gelato.",
+        "pattern": "sembrare + a + [persona]",
+        "common_mistake": "Errore ➜ Mi sembra una buona idea.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:guardare:verb",
+        "word": "guardare",
+        "level": "A1",
+        "definition": "Fissare lo sguardo su qualcuno o qualcosa.",
+        "example": "Stiamo guardando un film bellissimo alla televisione.",
+        "transcription": "/gwarˈdaː.re/",
+        "emoji": "👀",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "guardare + [persona/cosa]",
+        "common_mistake": "❌ Guarda a la TV tutto il giorno. ➜ ✅ Guarda la TV tutto il giorno.",
         "slot_level": "C1",
         "review": true
       },
@@ -1016,8 +773,844 @@
         "review": true
       }
     },
+    "2027-03-08": {
+      "A1": {
+        "id": "it:dare:verb",
+        "word": "dare",
+        "level": "A1",
+        "definition": "Consegnare spontaneamente qualcosa a qualcuno.",
+        "example": "Dai questo libro a Giulia.",
+        "transcription": "/ˈdaː.re/",
+        "emoji": "🎁",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "dare + [cosa] + a + [persona]",
+        "common_mistake": "❌ Dare per qualcuno. ➔ ✅ Dare a qualcuno.",
+        "antonyms": [
+          "prendere"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:amare:verb",
+        "word": "amare",
+        "level": "A1",
+        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
+        "example": "Amo la musica classica e la pittura.",
+        "transcription": "/aˈmaː.re/",
+        "emoji": "❤️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "amare + [persona/cosa/infinito]",
+        "common_mistake": "❌ Amo di la mia famiglia. ➜ ✅ Amo la mia famiglia.",
+        "antonyms": [
+          "odiare"
+        ],
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:conoscere:verb",
+        "word": "conoscere",
+        "level": "A1",
+        "definition": "Avere familiarità con una persona, un luogo o una cosa.",
+        "example": "Conosco molto bene il centro storico di Napoli.",
+        "transcription": "/koˈnoʃʃere/",
+        "emoji": "🤝",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "conoscere + [persona/luogo]",
+        "common_mistake": "❌ Conosco con quella persona da anni. ➜ ✅ Conosco quella persona da anni.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:ascoltare:verb",
+        "word": "ascoltare",
+        "level": "A1",
+        "definition": "Sentire con attenzione suoni o parole.",
+        "example": "Ascolto la radio ogni mattina mentre faccio colazione.",
+        "transcription": "/as.kolˈtaː.re/",
+        "emoji": "🎧",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "ascoltare + [persona/suono]",
+        "common_mistake": "❌ Ascolto a la musica classica. ➜ ✅ Ascolto la musica classica.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:dovere:verb",
+        "word": "dovere",
+        "level": "A2",
+        "definition": "Essere obbligati a pagare denaro a qualcuno.",
+        "example": "Devo studiare per l'esame di grammatica.",
+        "transcription": "/doˈvere/",
+        "emoji": "💸",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "dovere + [infinito]",
+        "common_mistake": "❌ Devo di andare dal medico. ➜ ✅ Devo andare dal medico.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:fare:verb",
+        "word": "fare",
+        "level": "A1",
+        "definition": "Realizzare, produrre o compiere un'azione.",
+        "example": "Faccio i compiti.",
+        "transcription": "/ˈfaː.re/",
+        "emoji": "🛠️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "fare + [azione]",
+        "common_mistake": "❌ Faccio di i compiti. ➜ ✅ Faccio i compiti.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-09": {
+      "A1": {
+        "id": "it:sentire:verb",
+        "word": "sentire",
+        "level": "A1",
+        "definition": "Percepire un suono con l'udito o una sensazione.",
+        "example": "Sento una bella musica in sottofondo.",
+        "transcription": "/senˈtiː.re/",
+        "emoji": "👂",
+        "preposition": "none",
+        "prepositions": [
+          "none",
+          "di"
+        ],
+        "pattern": "sentire + [rumore/persona]",
+        "common_mistake": "❌ Sento a te. ➔ ✅ Ti sento / Sento la tua voce.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:dare:verb",
+        "word": "dare",
+        "level": "A1",
+        "definition": "Consegnare spontaneamente qualcosa a qualcuno.",
+        "example": "Dai questo libro a Giulia.",
+        "transcription": "/ˈdaː.re/",
+        "emoji": "🎁",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "dare + [cosa] + a + [persona]",
+        "common_mistake": "❌ Dare per qualcuno. ➔ ✅ Dare a qualcuno.",
+        "antonyms": [
+          "prendere"
+        ],
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:prendere:verb",
+        "word": "prendere",
+        "level": "A1",
+        "definition": "Afferrare con la mano o raccogliere un oggetto.",
+        "example": "Prendo l’autobus per andare al lavoro.",
+        "transcription": "/ˈprɛn.de.re/",
+        "emoji": "🤲",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "prendere + [cosa/mezzo di trasporto]",
+        "common_mistake": "❌ Prendo a il treno. ➔ ✅ Prendo il treno.",
+        "antonyms": [
+          "dare"
+        ],
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:mettere:verb",
+        "word": "mettere",
+        "level": "A1",
+        "definition": "Collocare qualcosa in un posto.",
+        "example": "Metti il cappotto.",
+        "transcription": "/ˈmet.te.re/",
+        "emoji": "📥",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "mettere + [un abito]",
+        "common_mistake": "❌ Metti a il cappotto. ➜ ✅ Metti il cappotto.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:amare:verb",
+        "word": "amare",
+        "level": "A1",
+        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
+        "example": "Amo la musica classica e la pittura.",
+        "transcription": "/aˈmaː.re/",
+        "emoji": "❤️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "amare + [persona/cosa/infinito]",
+        "common_mistake": "❌ Amo di la mia famiglia. ➜ ✅ Amo la mia famiglia.",
+        "antonyms": [
+          "odiare"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:alzarsi:verb",
+        "word": "alzarsi",
+        "level": "A1",
+        "definition": "Uscire dal letto dopo essersi svegliati.",
+        "example": "Mi alzai dal letto.",
+        "transcription": "/alˈtsar.si/",
+        "emoji": "🌅",
+        "preposition": "da",
+        "prepositions": [
+          "da"
+        ],
+        "pattern": "alzarsi + da + [sedia/letto]",
+        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
+        "antonyms": [
+          "coricarsi"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
     "2027-03-10": {
       "A1": {
+        "id": "it:finire:verb",
+        "word": "finire",
+        "level": "A1",
+        "definition": "Giungere al termine o completare qualcosa.",
+        "example": "Ho finito di lavorare.",
+        "transcription": "/fiˈniː.re/",
+        "emoji": "⏹️",
+        "preposition": "di",
+        "prepositions": [
+          "di"
+        ],
+        "pattern": "finire + di + [infinito]",
+        "common_mistake": "❌ Ho finito a lavorare. ➜ ✅ Ho finito di lavorare.",
+        "antonyms": [
+          "iniziare"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:smettere:verb",
+        "word": "smettere",
+        "level": "A1",
+        "definition": "Finire di fare qualcosa.",
+        "example": "Smettila di parlare.",
+        "transcription": "/ˈzmettere/",
+        "emoji": "🛑",
+        "preposition": "di",
+        "prepositions": [
+          "di"
+        ],
+        "pattern": "smettere + di + [infinito]",
+        "common_mistake": "❌ Smettila a parlare. ➜ ✅ Smettila di parlare.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:sembrare:verb",
+        "word": "sembrare",
+        "level": "A2",
+        "definition": "Dare l'impressione di essere qualcosa.",
+        "example": "Mi sembra una buona idea.",
+        "transcription": "/semˈbrare/",
+        "emoji": "🤔",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "sembrare + a + [persona]",
+        "common_mistake": "Errore ➜ Mi sembra una buona idea.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:dovere:verb",
+        "word": "dovere",
+        "level": "A2",
+        "definition": "Essere obbligati a pagare denaro a qualcuno.",
+        "example": "Devo studiare per l'esame di grammatica.",
+        "transcription": "/doˈvere/",
+        "emoji": "💸",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "dovere + [infinito]",
+        "common_mistake": "❌ Devo di andare dal medico. ➜ ✅ Devo andare dal medico.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:ricevere:verb",
+        "word": "ricevere",
+        "level": "A2",
+        "definition": "Ottenere qualcosa che viene dato o presentato.",
+        "example": "Ho ricevuto una bella lettera da mia madre.",
+        "transcription": "/riˈtʃɛvere/",
+        "emoji": "📩",
+        "preposition": "da",
+        "prepositions": [
+          "da"
+        ],
+        "pattern": "ricevere + [cosa] + da + [persona]",
+        "common_mistake": "❌ Ricevere per qualcuno. ➔ ✅ Ricevere da qualcuno.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:vedere:verb",
+        "word": "vedere",
+        "level": "A1",
+        "definition": "Percepire con gli occhi le cose circostanti.",
+        "example": "Vedo un bel panorama dalla finestra.",
+        "transcription": "/veˈdeː.re/",
+        "emoji": "👁️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "vedere + [persona/cosa]",
+        "common_mistake": "❌ Vedo a Maria. ➔ ✅ Vedo Maria.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-11": {
+      "A1": {
+        "id": "it:smettere:verb",
+        "word": "smettere",
+        "level": "A1",
+        "definition": "Finire di fare qualcosa.",
+        "example": "Smettila di parlare.",
+        "transcription": "/ˈzmettere/",
+        "emoji": "🛑",
+        "preposition": "di",
+        "prepositions": [
+          "di"
+        ],
+        "pattern": "smettere + di + [infinito]",
+        "common_mistake": "❌ Smettila a parlare. ➜ ✅ Smettila di parlare.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:dimenticare:verb",
+        "word": "dimenticare",
+        "level": "A1",
+        "definition": "Perdere il ricordo di un fatto o di una cosa.",
+        "example": "Ho dimenticato le chiavi.",
+        "transcription": "/di.men.tiˈkaː.re/",
+        "emoji": "🙈",
+        "preposition": "di",
+        "prepositions": [
+          "di"
+        ],
+        "pattern": "dimenticare + [qualcosa / di + infinito]",
+        "common_mistake": "❌ Ho dimenticato di le chiavi. ➜ ✅ Ho dimenticato le chiavi.",
+        "antonyms": [
+          "ricordare"
+        ],
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:finire:verb",
+        "word": "finire",
+        "level": "A1",
+        "definition": "Giungere al termine o completare qualcosa.",
+        "example": "Ho finito di lavorare.",
+        "transcription": "/fiˈniː.re/",
+        "emoji": "⏹️",
+        "preposition": "di",
+        "prepositions": [
+          "di"
+        ],
+        "pattern": "finire + di + [infinito]",
+        "common_mistake": "❌ Ho finito a lavorare. ➜ ✅ Ho finito di lavorare.",
+        "antonyms": [
+          "iniziare"
+        ],
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:odiare:verb",
+        "word": "odiare",
+        "level": "A1",
+        "definition": "Fortemente non gradire.",
+        "example": "Odio il freddo intenso.",
+        "transcription": "/ˈodiare/",
+        "emoji": "😡",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "odiare + [qualcuno/qualcosa]",
+        "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:sembrare:verb",
+        "word": "sembrare",
+        "level": "A2",
+        "definition": "Dare l'impressione di essere qualcosa.",
+        "example": "Mi sembra una buona idea.",
+        "transcription": "/semˈbrare/",
+        "emoji": "🤔",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "sembrare + a + [persona]",
+        "common_mistake": "Errore ➜ Mi sembra una buona idea.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:chiudere:verb",
+        "word": "chiudere",
+        "level": "A1",
+        "definition": "Rendere chiuso uno spazio o un accesso.",
+        "example": "Chiudi la porta.",
+        "transcription": "/ˈkjuː.de.re/",
+        "emoji": "🔒",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "chiudere + [porta/libro]",
+        "common_mistake": "❌ Chiudi a la porta. ➜ ✅ Chiudi la porta.",
+        "antonyms": [
+          "aprire"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-12": {
+      "A1": {
+        "id": "it:significare:verb",
+        "word": "significare",
+        "level": "A1",
+        "definition": "Avere un particolare significato; avere l intenzione.",
+        "example": "Che cosa significa questa parola?",
+        "transcription": "/ˈsignificare/",
+        "emoji": "❔",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "significare + [qualcosa]",
+        "common_mistake": "❌ Che cosa significa di questa parola? ➜ ✅ Che cosa significa questa parola?",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:piacere:verb",
+        "word": "piacere",
+        "level": "A1",
+        "definition": "Suscitare un'impressione gradita o gradimento.",
+        "example": "A Marco piace la musica.",
+        "transcription": "/pjaˈtʃeː.re/",
+        "emoji": "😊",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "piacere + a + [persona]",
+        "common_mistake": "❌ Mi piace di il gelato. ➜ ✅ Mi piace il gelato.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:dovere:verb",
+        "word": "dovere",
+        "level": "A2",
+        "definition": "Essere obbligati a pagare denaro a qualcuno.",
+        "example": "Devo studiare per l'esame di grammatica.",
+        "transcription": "/doˈvere/",
+        "emoji": "💸",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "dovere + [infinito]",
+        "common_mistake": "❌ Devo di andare dal medico. ➜ ✅ Devo andare dal medico.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:amare:verb",
+        "word": "amare",
+        "level": "A1",
+        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
+        "example": "Amo la musica classica e la pittura.",
+        "transcription": "/aˈmaː.re/",
+        "emoji": "❤️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "amare + [persona/cosa/infinito]",
+        "common_mistake": "❌ Amo di la mia famiglia. ➜ ✅ Amo la mia famiglia.",
+        "antonyms": [
+          "odiare"
+        ],
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:immaginare:verb",
+        "word": "immaginare",
+        "level": "A2",
+        "definition": "Formare con la mente l'immagine di un fatto.",
+        "example": "Immagina un posto bellissimo.",
+        "transcription": "/im.ma.dʒiˈnaː.re/",
+        "emoji": "🧠",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "immaginare + [qualcosa]",
+        "common_mistake": "❌ Immagina di un posto bellissimo. ➜ ✅ Immagina un posto bellissimo.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:volere:verb",
+        "word": "volere",
+        "level": "A1",
+        "definition": "Avere il desiderio di fare o ottenere qualcosa.",
+        "example": "Voglio imparare l'italiano fluente.",
+        "transcription": "/voˈleː.re/",
+        "emoji": "💭",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "volere + [cosa/infinito]",
+        "common_mistake": "❌ Voglio di una pizza. ➜ ✅ Voglio una pizza.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-13": {
+      "A1": {
+        "id": "it:capire:verb",
+        "word": "capire",
+        "level": "A1",
+        "definition": "Comprendere il significato di qualcosa.",
+        "example": "Capisco la lezione.",
+        "transcription": "/kaˈpiː.re/",
+        "emoji": "💡",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "capire + [qualcuno/qualcosa]",
+        "common_mistake": "❌ Capisco di la lezione. ➜ ✅ Capisco la lezione.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:bere:verb",
+        "word": "bere",
+        "level": "A1",
+        "definition": "Inghiottire liquidi come acqua o succhi.",
+        "example": "Bevo un bicchiere d’acqua ogni mattina.",
+        "transcription": "/ˈbeː.re/",
+        "emoji": "🥤",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "bere + [bevanda]",
+        "common_mistake": "❌ Bevo a un caffè. ➔ ✅ Bevo un caffè.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:significare:verb",
+        "word": "significare",
+        "level": "A1",
+        "definition": "Avere un particolare significato; avere l intenzione.",
+        "example": "Che cosa significa questa parola?",
+        "transcription": "/ˈsignificare/",
+        "emoji": "❔",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "significare + [qualcosa]",
+        "common_mistake": "❌ Che cosa significa di questa parola? ➜ ✅ Che cosa significa questa parola?",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:ricevere:verb",
+        "word": "ricevere",
+        "level": "A2",
+        "definition": "Ottenere qualcosa che viene dato o presentato.",
+        "example": "Ho ricevuto una bella lettera da mia madre.",
+        "transcription": "/riˈtʃɛvere/",
+        "emoji": "📩",
+        "preposition": "da",
+        "prepositions": [
+          "da"
+        ],
+        "pattern": "ricevere + [cosa] + da + [persona]",
+        "common_mistake": "❌ Ricevere per qualcuno. ➔ ✅ Ricevere da qualcuno.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:ascoltare:verb",
+        "word": "ascoltare",
+        "level": "A1",
+        "definition": "Sentire con attenzione suoni o parole.",
+        "example": "Ascolto la radio ogni mattina mentre faccio colazione.",
+        "transcription": "/as.kolˈtaː.re/",
+        "emoji": "🎧",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "ascoltare + [persona/suono]",
+        "common_mistake": "❌ Ascolto a la musica classica. ➜ ✅ Ascolto la musica classica.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:immaginare:verb",
+        "word": "immaginare",
+        "level": "A2",
+        "definition": "Formare con la mente l'immagine di un fatto.",
+        "example": "Immagina un posto bellissimo.",
+        "transcription": "/im.ma.dʒiˈnaː.re/",
+        "emoji": "🧠",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "immaginare + [qualcosa]",
+        "common_mistake": "❌ Immagina di un posto bellissimo. ➜ ✅ Immagina un posto bellissimo.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-14": {
+      "A1": {
+        "id": "it:dimenticare:verb",
+        "word": "dimenticare",
+        "level": "A1",
+        "definition": "Perdere il ricordo di un fatto o di una cosa.",
+        "example": "Ho dimenticato le chiavi.",
+        "transcription": "/di.men.tiˈkaː.re/",
+        "emoji": "🙈",
+        "preposition": "di",
+        "prepositions": [
+          "di"
+        ],
+        "pattern": "dimenticare + [qualcosa / di + infinito]",
+        "common_mistake": "❌ Ho dimenticato di le chiavi. ➜ ✅ Ho dimenticato le chiavi.",
+        "antonyms": [
+          "ricordare"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:capire:verb",
+        "word": "capire",
+        "level": "A1",
+        "definition": "Comprendere il significato di qualcosa.",
+        "example": "Capisco la lezione.",
+        "transcription": "/kaˈpiː.re/",
+        "emoji": "💡",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "capire + [qualcuno/qualcosa]",
+        "common_mistake": "❌ Capisco di la lezione. ➜ ✅ Capisco la lezione.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:potere:verb",
+        "word": "potere",
+        "level": "A1",
+        "definition": "Avere la possibilità o la capacità di compiere un'azione.",
+        "example": "Posso uscire stasera con i miei amici?",
+        "transcription": "/poˈteː.re/",
+        "emoji": "💪",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "potere + [infinito]",
+        "common_mistake": "❌ Posso di parlare con lei? ➜ ✅ Posso parlare con lei?",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:esistere:verb",
+        "word": "esistere",
+        "level": "A1",
+        "definition": "Avere realtà effettiva nella vita o nel mondo.",
+        "example": "L'amore esiste in ogni cultura.",
+        "transcription": "/eˈzis.te.re/",
+        "emoji": "✨",
+        "preposition": "in",
+        "prepositions": [
+          "in"
+        ],
+        "pattern": "esistere + in + [luogo]",
+        "common_mistake": "❌ Esistono in molte possibilità. ➜ ✅ Esistono molte possibilità.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:comprare:verb",
+        "word": "comprare",
+        "level": "A1",
+        "definition": "Acquistare beni pagando un prezzo in denaro.",
+        "example": "Ho comprato un regalo per il compleanno di mia madre.",
+        "transcription": "/komˈpraː.re/",
+        "emoji": "🛒",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "comprare + [oggetto] + a/da + [persona]",
+        "common_mistake": "❌ Compro per un vestito nuovo. ➜ ✅ Compro un vestito nuovo.",
+        "antonyms": [
+          "vendere"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:dovere:verb",
+        "word": "dovere",
+        "level": "A2",
+        "definition": "Essere obbligati a pagare denaro a qualcuno.",
+        "example": "Devo studiare per l'esame di grammatica.",
+        "transcription": "/doˈvere/",
+        "emoji": "💸",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "dovere + [infinito]",
+        "common_mistake": "❌ Devo di andare dal medico. ➜ ✅ Devo andare dal medico.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-15": {
+      "A1": {
+        "id": "it:aspettare:verb",
+        "word": "aspettare",
+        "level": "A1",
+        "definition": "Trattenersi in un luogo attendendo l'arrivo di qualcuno.",
+        "example": "Aspetto il treno sul binario tre.",
+        "transcription": "/as.petˈtaː.re/",
+        "emoji": "⏳",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "aspettare + [persona/evento]",
+        "common_mistake": "❌ Aspetto per l'autobus. ➜ ✅ Aspetto l'autobus.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:ascoltare:verb",
+        "word": "ascoltare",
+        "level": "A1",
+        "definition": "Sentire con attenzione suoni o parole.",
+        "example": "Ascolto la radio ogni mattina mentre faccio colazione.",
+        "transcription": "/as.kolˈtaː.re/",
+        "emoji": "🎧",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "ascoltare + [persona/suono]",
+        "common_mistake": "❌ Ascolto a la musica classica. ➜ ✅ Ascolto la musica classica.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:mettere:verb",
+        "word": "mettere",
+        "level": "A1",
+        "definition": "Collocare qualcosa in un posto.",
+        "example": "Metti il cappotto.",
+        "transcription": "/ˈmet.te.re/",
+        "emoji": "📥",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "mettere + [un abito]",
+        "common_mistake": "❌ Metti a il cappotto. ➜ ✅ Metti il cappotto.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:immaginare:verb",
+        "word": "immaginare",
+        "level": "A2",
+        "definition": "Formare con la mente l'immagine di un fatto.",
+        "example": "Immagina un posto bellissimo.",
+        "transcription": "/im.ma.dʒiˈnaː.re/",
+        "emoji": "🧠",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "immaginare + [qualcosa]",
+        "common_mistake": "❌ Immagina di un posto bellissimo. ➜ ✅ Immagina un posto bellissimo.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
         "id": "it:aprire:verb",
         "word": "aprire",
         "level": "A1",
@@ -1034,74 +1627,120 @@
         "antonyms": [
           "chiudere"
         ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:avere:verb",
+        "word": "avere",
+        "level": "A1",
+        "definition": "Verbo ausiliare che indica possesso o sensazione.",
+        "example": "Ho un libro nuovo.",
+        "transcription": "/aˈveː.re/",
+        "emoji": "🤲",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "avere + [qualcosa]",
+        "common_mistake": "❌ Ho di un libro nuovo. ➜ ✅ Ho un libro nuovo.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-16": {
+      "A1": {
+        "id": "it:odiare:verb",
+        "word": "odiare",
+        "level": "A1",
+        "definition": "Fortemente non gradire.",
+        "example": "Odio il freddo intenso.",
+        "transcription": "/ˈodiare/",
+        "emoji": "😡",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "odiare + [qualcuno/qualcosa]",
+        "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "it:piacere:verb",
-        "word": "piacere",
+        "id": "it:chiudere:verb",
+        "word": "chiudere",
         "level": "A1",
-        "definition": "Suscitare un'impressione gradita o gradimento.",
-        "example": "Mi piace il gelato.",
-        "transcription": "/pjaˈtʃeː.re/",
-        "emoji": "😊",
-        "preposition": "a",
+        "definition": "Rendere chiuso uno spazio o un accesso.",
+        "example": "Chiudi la porta.",
+        "transcription": "/ˈkjuː.de.re/",
+        "emoji": "🔒",
+        "preposition": "none",
         "prepositions": [
-          "a"
+          "none"
         ],
-        "pattern": "piacere + a + [persona]",
-        "common_mistake": "❌ Mi piace di il gelato. ➜ ✅ Mi piace il gelato.",
+        "pattern": "chiudere + [porta/libro]",
+        "common_mistake": "❌ Chiudi a la porta. ➜ ✅ Chiudi la porta.",
+        "antonyms": [
+          "aprire"
+        ],
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "it:vedere:verb",
-        "word": "vedere",
-        "level": "A1",
-        "definition": "Percepire con gli occhi le cose circostanti.",
-        "example": "Vedo un bel panorama dalla finestra.",
-        "transcription": "/veˈdeː.re/",
-        "emoji": "👁️",
+        "id": "it:riparare:verb",
+        "word": "riparare",
+        "level": "A2",
+        "definition": "Aggiustare e rimettere in funzione un oggetto guasto.",
+        "example": "Riparo la bicicletta.",
+        "transcription": "/ri.paˈraː.re/",
+        "emoji": "🛠️",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "vedere + [persona/cosa]",
-        "common_mistake": "❌ Vedo a Maria. ➔ ✅ Vedo Maria.",
+        "pattern": "riparare + [oggetto]",
+        "common_mistake": "❌ Riparo a la bicicletta. ➜ ✅ Riparo la bicicletta.",
+        "antonyms": [
+          "rompere"
+        ],
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "it:aspettare:verb",
-        "word": "aspettare",
+        "id": "it:iniziare:verb",
+        "word": "iniziare",
         "level": "A1",
-        "definition": "Trattenersi in un luogo attendendo l'arrivo di qualcuno.",
-        "example": "Aspetto il treno sul binario tre.",
-        "transcription": "/as.petˈtaː.re/",
-        "emoji": "⏳",
-        "preposition": "none",
+        "definition": "Dare avvio o principio a un'azione.",
+        "example": "Iniziamo a studiare.",
+        "transcription": "/i.nitˈtsjaː.re/",
+        "emoji": "▶️",
+        "preposition": "a",
         "prepositions": [
-          "none"
+          "a",
+          "con"
         ],
-        "pattern": "aspettare + [persona/evento]",
-        "common_mistake": "❌ Aspetto per l'autobus. ➜ ✅ Aspetto l'autobus.",
+        "pattern": "iniziare + a + [infinito] / con + [cosa]",
+        "common_mistake": "❌ Iniziamo di studiare. ➜ ✅ Iniziamo a studiare.",
+        "antonyms": [
+          "finire"
+        ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "it:pagare:verb",
-        "word": "pagare",
-        "level": "A1",
-        "definition": "Dare denaro per un acquisto o un servizio.",
-        "example": "Pago io la cena di stasera per tutti.",
-        "transcription": "/paˈɡaː.re/",
-        "emoji": "💳",
+        "id": "it:diventare:verb",
+        "word": "diventare",
+        "level": "A2",
+        "definition": "Cominciare a essere qualcosa.",
+        "example": "Vuole diventare un medico.",
+        "transcription": "/divenˈtare/",
+        "emoji": "🦋",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "pagare + [conto/somma]",
-        "common_mistake": "❌ Pago per il caffè al bar. ➜ ✅ Pago il caffè al bar.",
+        "pattern": "diventare + [qualcosa]",
+        "common_mistake": "❌ Vuole diventare di un medico. ➜ ✅ Vuole diventare un medico.",
         "slot_level": "C1",
         "review": true
       },
@@ -1110,7 +1749,7 @@
         "word": "vestirsi",
         "level": "A2",
         "definition": "Indossare i propri abiti e vestiti della giornata.",
-        "example": "Mi vesto per andare al lavoro.",
+        "example": "Si veste di nero.",
         "transcription": "/vesˈtir.si/",
         "emoji": "👔",
         "preposition": "di",
@@ -1126,385 +1765,8 @@
         "review": true
       }
     },
-    "2027-03-11": {
+    "2027-03-17": {
       "A1": {
-        "id": "it:comprare:verb",
-        "word": "comprare",
-        "level": "A1",
-        "definition": "Acquistare beni pagando un prezzo in denaro.",
-        "example": "Ho comprato un regalo per il compleanno di mia madre.",
-        "transcription": "/komˈpraː.re/",
-        "emoji": "🛒",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "comprare + [oggetto] + a/da + [persona]",
-        "common_mistake": "❌ Compro per un vestito nuovo. ➜ ✅ Compro un vestito nuovo.",
-        "antonyms": [
-          "vendere"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:finire:verb",
-        "word": "finire",
-        "level": "A1",
-        "definition": "Giungere al termine o completare qualcosa.",
-        "example": "Ho finito di lavorare.",
-        "transcription": "/fiˈniː.re/",
-        "emoji": "⏹️",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "finire + di + [infinito]",
-        "common_mistake": "❌ Ho finito a lavorare. ➜ ✅ Ho finito di lavorare.",
-        "antonyms": [
-          "iniziare"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:sedersi:verb",
-        "word": "sedersi",
-        "level": "A1",
-        "definition": "Mettersi a sedere su una sedia o poltrona.",
-        "example": "Siediti sulla sedia.",
-        "transcription": "/seˈder.si/",
-        "emoji": "🪑",
-        "preposition": "su",
-        "prepositions": [
-          "su"
-        ],
-        "pattern": "sedersi + su + [sedia]",
-        "common_mistake": "❌ Siediti a la sedia. ➜ ✅ Siediti sulla sedia.",
-        "antonyms": [
-          "stare in piedi"
-        ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:cercare:verb",
-        "word": "cercare",
-        "level": "A1",
-        "definition": "Sforzarsi di trovare qualcuno o qualcosa.",
-        "example": "Sto cercando le chiavi della macchina dappertutto.",
-        "transcription": "/tʃerˈkaː.re/",
-        "emoji": "🔍",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "cercare + [oggetto/persona]",
-        "common_mistake": "❌ Cerco per i miei occhiali. ➜ ✅ Cerco i miei occhiali.",
-        "antonyms": [
-          "trovare"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:potere:verb",
-        "word": "potere",
-        "level": "A1",
-        "definition": "Avere la possibilità o la capacità di compiere un'azione.",
-        "example": "Posso uscire stasera con i miei amici?",
-        "transcription": "/poˈteː.re/",
-        "emoji": "💪",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "potere + [infinito]",
-        "common_mistake": "❌ Posso di parlare con lei? ➜ ✅ Posso parlare con lei?",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:sedersi:verb",
-        "word": "sedersi",
-        "level": "A1",
-        "definition": "Mettersi a sedere su una sedia o poltrona.",
-        "example": "Siediti sulla sedia.",
-        "transcription": "/seˈder.si/",
-        "emoji": "🪑",
-        "preposition": "su",
-        "prepositions": [
-          "su"
-        ],
-        "pattern": "sedersi + su + [sedia]",
-        "common_mistake": "❌ Siediti a la sedia. ➜ ✅ Siediti sulla sedia.",
-        "antonyms": [
-          "stare in piedi"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-12": {
-      "A1": {
-        "id": "it:iniziare:verb",
-        "word": "iniziare",
-        "level": "A1",
-        "definition": "Dare avvio o principio a un'azione.",
-        "example": "Iniziamo a studiare.",
-        "transcription": "/i.nitˈtsjaː.re/",
-        "emoji": "▶️",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "con"
-        ],
-        "pattern": "iniziare + a + [infinito] / con + [cosa]",
-        "common_mistake": "❌ Iniziamo di studiare. ➜ ✅ Iniziamo a studiare.",
-        "antonyms": [
-          "finire"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:significare:verb",
-        "word": "significare",
-        "level": "A1",
-        "definition": "Avere un particolare significato; avere l intenzione.",
-        "example": "Che cosa significa questa parola?",
-        "transcription": "/ˈsignificare/",
-        "emoji": "❔",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "significare + [qualcosa]",
-        "common_mistake": "❌ Che cosa significa di questa parola? ➜ ✅ Che cosa significa questa parola?",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:restare:verb",
-        "word": "restare",
-        "level": "A1",
-        "definition": "Continuare a essere in un posto.",
-        "example": "Resto a casa stasera.",
-        "transcription": "/ˈrestare/",
-        "emoji": "🏨",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "in"
-        ],
-        "pattern": "restare + a/in + [luogo]",
-        "common_mistake": "❌ Resto in casa stasera. ➜ ✅ Resto a casa stasera.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:avere:verb",
-        "word": "avere",
-        "level": "A1",
-        "definition": "Verbo ausiliare che indica possesso o sensazione.",
-        "example": "Ho un libro nuovo.",
-        "transcription": "/aˈveː.re/",
-        "emoji": "🤲",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "avere + [qualcosa]",
-        "common_mistake": "❌ Ho di un libro nuovo. ➜ ✅ Ho un libro nuovo.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:mangiare:verb",
-        "word": "mangiare",
-        "level": "A1",
-        "definition": "Masticare e inghiottire cibo per nutrirsi.",
-        "example": "Mangio una mela.",
-        "transcription": "/manˈdʒaː.re/",
-        "emoji": "🍽️",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "in"
-        ],
-        "pattern": "mangiare + [cibo] / al + [ristorante]",
-        "common_mistake": "❌ Mangiare in il ristorante. ➜ ✅ Mangiare al ristorante.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:restare:verb",
-        "word": "restare",
-        "level": "A1",
-        "definition": "Continuare a essere in un posto.",
-        "example": "Resto a casa stasera.",
-        "transcription": "/ˈrestare/",
-        "emoji": "🏨",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "in"
-        ],
-        "pattern": "restare + a/in + [luogo]",
-        "common_mistake": "❌ Resto in casa stasera. ➜ ✅ Resto a casa stasera.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-13": {
-      "A1": {
-        "id": "it:dimenticare:verb",
-        "word": "dimenticare",
-        "level": "A1",
-        "definition": "Perdere il ricordo di un fatto o di una cosa.",
-        "example": "Ho dimenticato le chiavi.",
-        "transcription": "/di.men.tiˈkaː.re/",
-        "emoji": "🙈",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "dimenticare + [qualcosa / di + infinito]",
-        "common_mistake": "❌ Ho dimenticato di le chiavi. ➜ ✅ Ho dimenticato le chiavi.",
-        "antonyms": [
-          "ricordare"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:mettere:verb",
-        "word": "mettere",
-        "level": "A1",
-        "definition": "Collocare qualcosa in un posto.",
-        "example": "Metti il cappotto.",
-        "transcription": "/ˈmet.te.re/",
-        "emoji": "📥",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "mettere + [un abito]",
-        "common_mistake": "❌ Metti a il cappotto. ➜ ✅ Metti il cappotto.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:prendere:verb",
-        "word": "prendere",
-        "level": "A1",
-        "definition": "Afferrare con la mano o raccogliere un oggetto.",
-        "example": "Prendo l’autobus per andare al lavoro.",
-        "transcription": "/ˈprɛn.de.re/",
-        "emoji": "🤲",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "prendere + [cosa/mezzo di trasporto]",
-        "common_mistake": "❌ Prendo a il treno. ➔ ✅ Prendo il treno.",
-        "antonyms": [
-          "dare"
-        ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:capire:verb",
-        "word": "capire",
-        "level": "A1",
-        "definition": "Comprendere il significato di qualcosa.",
-        "example": "Capisco la lezione.",
-        "transcription": "/kaˈpiː.re/",
-        "emoji": "💡",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "capire + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Capisco di la lezione. ➜ ✅ Capisco la lezione.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:odiare:verb",
-        "word": "odiare",
-        "level": "A1",
-        "definition": "Fortemente non gradire.",
-        "example": "Odio il freddo intenso.",
-        "transcription": "/ˈodiare/",
-        "emoji": "😡",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "odiare + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:prendere:verb",
-        "word": "prendere",
-        "level": "A1",
-        "definition": "Afferrare con la mano o raccogliere un oggetto.",
-        "example": "Prendo l’autobus per andare al lavoro.",
-        "transcription": "/ˈprɛn.de.re/",
-        "emoji": "🤲",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "prendere + [cosa/mezzo di trasporto]",
-        "common_mistake": "❌ Prendo a il treno. ➔ ✅ Prendo il treno.",
-        "antonyms": [
-          "dare"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-14": {
-      "A1": {
-        "id": "it:aspettare:verb",
-        "word": "aspettare",
-        "level": "A1",
-        "definition": "Trattenersi in un luogo attendendo l'arrivo di qualcuno.",
-        "example": "Aspetto il treno sul binario tre.",
-        "transcription": "/as.petˈtaː.re/",
-        "emoji": "⏳",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "aspettare + [persona/evento]",
-        "common_mistake": "❌ Aspetto per l'autobus. ➜ ✅ Aspetto l'autobus.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:volere:verb",
-        "word": "volere",
-        "level": "A1",
-        "definition": "Avere il desiderio di fare o ottenere qualcosa.",
-        "example": "Voglio imparare l'italiano fluente.",
-        "transcription": "/voˈleː.re/",
-        "emoji": "💭",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "volere + [cosa/infinito]",
-        "common_mistake": "❌ Voglio di una pizza. ➜ ✅ Voglio una pizza.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
         "id": "it:chiudere:verb",
         "word": "chiudere",
         "level": "A1",
@@ -1521,177 +1783,44 @@
         "antonyms": [
           "aprire"
         ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:esistere:verb",
-        "word": "esistere",
-        "level": "A1",
-        "definition": "Avere realtà effettiva nella vita o nel mondo.",
-        "example": "L'amore esiste in ogni cultura.",
-        "transcription": "/eˈzis.te.re/",
-        "emoji": "✨",
-        "preposition": "in",
-        "prepositions": [
-          "in"
-        ],
-        "pattern": "esistere + in + [luogo]",
-        "common_mistake": "❌ Esistono in molte possibilità. ➜ ✅ Esistono molte possibilità.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:esistere:verb",
-        "word": "esistere",
-        "level": "A1",
-        "definition": "Avere realtà effettiva nella vita o nel mondo.",
-        "example": "L'amore esiste in ogni cultura.",
-        "transcription": "/eˈzis.te.re/",
-        "emoji": "✨",
-        "preposition": "in",
-        "prepositions": [
-          "in"
-        ],
-        "pattern": "esistere + in + [luogo]",
-        "common_mistake": "❌ Esistono in molte possibilità. ➜ ✅ Esistono molte possibilità.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:potere:verb",
-        "word": "potere",
-        "level": "A1",
-        "definition": "Avere la possibilità o la capacità di compiere un'azione.",
-        "example": "Posso uscire stasera con i miei amici?",
-        "transcription": "/poˈteː.re/",
-        "emoji": "💪",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "potere + [infinito]",
-        "common_mistake": "❌ Posso di parlare con lei? ➜ ✅ Posso parlare con lei?",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-15": {
-      "A1": {
-        "id": "it:dimenticare:verb",
-        "word": "dimenticare",
-        "level": "A1",
-        "definition": "Perdere il ricordo di un fatto o di una cosa.",
-        "example": "Ho dimenticato le chiavi.",
-        "transcription": "/di.men.tiˈkaː.re/",
-        "emoji": "🙈",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "dimenticare + [qualcosa / di + infinito]",
-        "common_mistake": "❌ Ho dimenticato di le chiavi. ➜ ✅ Ho dimenticato le chiavi.",
-        "antonyms": [
-          "ricordare"
-        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "it:sedersi:verb",
-        "word": "sedersi",
-        "level": "A1",
-        "definition": "Mettersi a sedere su una sedia o poltrona.",
-        "example": "Siediti sulla sedia.",
-        "transcription": "/seˈder.si/",
-        "emoji": "🪑",
-        "preposition": "su",
+        "id": "it:sembrare:verb",
+        "word": "sembrare",
+        "level": "A2",
+        "definition": "Dare l'impressione di essere qualcosa.",
+        "example": "Mi sembra una buona idea.",
+        "transcription": "/semˈbrare/",
+        "emoji": "🤔",
+        "preposition": "a",
         "prepositions": [
-          "su"
+          "a"
         ],
-        "pattern": "sedersi + su + [sedia]",
-        "common_mistake": "❌ Siediti a la sedia. ➜ ✅ Siediti sulla sedia.",
-        "antonyms": [
-          "stare in piedi"
-        ],
+        "pattern": "sembrare + a + [persona]",
+        "common_mistake": "Errore ➜ Mi sembra una buona idea.",
         "slot_level": "A2",
-        "review": true
+        "review": false
       },
       "B1": {
-        "id": "it:avere:verb",
-        "word": "avere",
-        "level": "A1",
-        "definition": "Verbo ausiliare che indica possesso o sensazione.",
-        "example": "Ho un libro nuovo.",
-        "transcription": "/aˈveː.re/",
-        "emoji": "🤲",
+        "id": "it:immaginare:verb",
+        "word": "immaginare",
+        "level": "A2",
+        "definition": "Formare con la mente l'immagine di un fatto.",
+        "example": "Immagina un posto bellissimo.",
+        "transcription": "/im.ma.dʒiˈnaː.re/",
+        "emoji": "🧠",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "avere + [qualcosa]",
-        "common_mistake": "❌ Ho di un libro nuovo. ➜ ✅ Ho un libro nuovo.",
+        "pattern": "immaginare + [qualcosa]",
+        "common_mistake": "❌ Immagina di un posto bellissimo. ➜ ✅ Immagina un posto bellissimo.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "it:iniziare:verb",
-        "word": "iniziare",
-        "level": "A1",
-        "definition": "Dare avvio o principio a un'azione.",
-        "example": "Iniziamo a studiare.",
-        "transcription": "/i.nitˈtsjaː.re/",
-        "emoji": "▶️",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "con"
-        ],
-        "pattern": "iniziare + a + [infinito] / con + [cosa]",
-        "common_mistake": "❌ Iniziamo di studiare. ➜ ✅ Iniziamo a studiare.",
-        "antonyms": [
-          "finire"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:guardare:verb",
-        "word": "guardare",
-        "level": "A1",
-        "definition": "Fissare lo sguardo su qualcuno o qualcosa.",
-        "example": "Stiamo guardando un film bellissimo alla televisione.",
-        "transcription": "/gwarˈdaː.re/",
-        "emoji": "👀",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "guardare + [persona/cosa]",
-        "common_mistake": "❌ Guarda a la TV tutto il giorno. ➜ ✅ Guarda la TV tutto il giorno.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:odiare:verb",
-        "word": "odiare",
-        "level": "A1",
-        "definition": "Fortemente non gradire.",
-        "example": "Odio il freddo intenso.",
-        "transcription": "/ˈodiare/",
-        "emoji": "😡",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "odiare + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-16": {
-      "A1": {
         "id": "it:pagare:verb",
         "word": "pagare",
         "level": "A1",
@@ -1705,286 +1834,66 @@
         ],
         "pattern": "pagare + [conto/somma]",
         "common_mistake": "❌ Pago per il caffè al bar. ➜ ✅ Pago il caffè al bar.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:amare:verb",
-        "word": "amare",
-        "level": "A1",
-        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
-        "example": "Amo la musica classica e la pittura.",
-        "transcription": "/aˈmaː.re/",
-        "emoji": "❤️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "amare + [persona/cosa/infinito]",
-        "common_mistake": "❌ Amo di la mia famiglia. ➜ ✅ Amo la mia famiglia.",
-        "antonyms": [
-          "odiare"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:ascoltare:verb",
-        "word": "ascoltare",
-        "level": "A1",
-        "definition": "Sentire con attenzione suoni o parole.",
-        "example": "Ascolto la radio ogni mattina mentre faccio colazione.",
-        "transcription": "/as.kolˈtaː.re/",
-        "emoji": "🎧",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "ascoltare + [persona/suono]",
-        "common_mistake": "❌ Ascolto a la musica classica. ➜ ✅ Ascolto la musica classica.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:dire:verb",
-        "word": "dire",
-        "level": "A1",
-        "definition": "Esprimere con parole un pensiero o una frase.",
-        "example": "Ho detto la verità a Luca.",
-        "transcription": "/ˈdiː.re/",
-        "emoji": "🗣️",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "di"
-        ],
-        "pattern": "dire + [qualcosa] + a + [persona] / dire di + [infinito]",
-        "common_mistake": "❌ Ho detto per Marco. ➔ ✅ Ho detto a Marco.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "it:comprare:verb",
-        "word": "comprare",
+        "id": "it:volere:verb",
+        "word": "volere",
         "level": "A1",
-        "definition": "Acquistare beni pagando un prezzo in denaro.",
-        "example": "Ho comprato un regalo per il compleanno di mia madre.",
-        "transcription": "/komˈpraː.re/",
-        "emoji": "🛒",
+        "definition": "Avere il desiderio di fare o ottenere qualcosa.",
+        "example": "Voglio imparare l'italiano fluente.",
+        "transcription": "/voˈleː.re/",
+        "emoji": "💭",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "comprare + [oggetto] + a/da + [persona]",
-        "common_mistake": "❌ Compro per un vestito nuovo. ➜ ✅ Compro un vestito nuovo.",
-        "antonyms": [
-          "vendere"
-        ],
+        "pattern": "volere + [cosa/infinito]",
+        "common_mistake": "❌ Voglio di una pizza. ➜ ✅ Voglio una pizza.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "it:iniziare:verb",
-        "word": "iniziare",
-        "level": "A1",
-        "definition": "Dare avvio o principio a un'azione.",
-        "example": "Iniziamo a studiare.",
-        "transcription": "/i.nitˈtsjaː.re/",
-        "emoji": "▶️",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "con"
-        ],
-        "pattern": "iniziare + a + [infinito] / con + [cosa]",
-        "common_mistake": "❌ Iniziamo di studiare. ➜ ✅ Iniziamo a studiare.",
-        "antonyms": [
-          "finire"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-17": {
-      "A1": {
-        "id": "it:significare:verb",
-        "word": "significare",
-        "level": "A1",
-        "definition": "Avere un particolare significato; avere l intenzione.",
-        "example": "Che cosa significa questa parola?",
-        "transcription": "/ˈsignificare/",
-        "emoji": "❔",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "significare + [qualcosa]",
-        "common_mistake": "❌ Che cosa significa di questa parola? ➜ ✅ Che cosa significa questa parola?",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:alzarsi:verb",
-        "word": "alzarsi",
-        "level": "A1",
-        "definition": "Uscire dal letto dopo essersi svegliati.",
-        "example": "Mi alzai dal letto.",
-        "transcription": "/alˈtsar.si/",
-        "emoji": "🌅",
+        "id": "it:ricevere:verb",
+        "word": "ricevere",
+        "level": "A2",
+        "definition": "Ottenere qualcosa che viene dato o presentato.",
+        "example": "Ho ricevuto una bella lettera da mia madre.",
+        "transcription": "/riˈtʃɛvere/",
+        "emoji": "📩",
         "preposition": "da",
         "prepositions": [
           "da"
         ],
-        "pattern": "alzarsi + da + [sedia/letto]",
-        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
-        "antonyms": [
-          "coricarsi"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:amare:verb",
-        "word": "amare",
-        "level": "A1",
-        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
-        "example": "Amo la musica classica e la pittura.",
-        "transcription": "/aˈmaː.re/",
-        "emoji": "❤️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "amare + [persona/cosa/infinito]",
-        "common_mistake": "❌ Amo di la mia famiglia. ➜ ✅ Amo la mia famiglia.",
-        "antonyms": [
-          "odiare"
-        ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:guardare:verb",
-        "word": "guardare",
-        "level": "A1",
-        "definition": "Fissare lo sguardo su qualcuno o qualcosa.",
-        "example": "Stiamo guardando un film bellissimo alla televisione.",
-        "transcription": "/gwarˈdaː.re/",
-        "emoji": "👀",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "guardare + [persona/cosa]",
-        "common_mistake": "❌ Guarda a la TV tutto il giorno. ➜ ✅ Guarda la TV tutto il giorno.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:conoscere:verb",
-        "word": "conoscere",
-        "level": "A1",
-        "definition": "Avere familiarità con una persona, un luogo o una cosa.",
-        "example": "Conosco molto bene il centro storico di Napoli.",
-        "transcription": "/koˈnoʃʃere/",
-        "emoji": "🤝",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "conoscere + [persona/luogo]",
-        "common_mistake": "❌ Conosco con quella persona da anni. ➜ ✅ Conosco quella persona da anni.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:fare:verb",
-        "word": "fare",
-        "level": "A1",
-        "definition": "Realizzare, produrre o compiere un'azione.",
-        "example": "Faccio i compiti.",
-        "transcription": "/ˈfaː.re/",
-        "emoji": "🛠️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "fare + [azione]",
-        "common_mistake": "❌ Faccio di i compiti. ➜ ✅ Faccio i compiti.",
+        "pattern": "ricevere + [cosa] + da + [persona]",
+        "common_mistake": "❌ Ricevere per qualcuno. ➔ ✅ Ricevere da qualcuno.",
         "slot_level": "C2",
         "review": true
       }
     },
     "2027-03-18": {
       "A1": {
-        "id": "it:vedere:verb",
-        "word": "vedere",
+        "id": "it:aprire:verb",
+        "word": "aprire",
         "level": "A1",
-        "definition": "Percepire con gli occhi le cose circostanti.",
-        "example": "Vedo un bel panorama dalla finestra.",
-        "transcription": "/veˈdeː.re/",
-        "emoji": "👁️",
+        "definition": "Spostare un battente per permettere il passaggio.",
+        "example": "Apri la finestra.",
+        "transcription": "/aˈpriː.re/",
+        "emoji": "🔓",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "vedere + [persona/cosa]",
-        "common_mistake": "❌ Vedo a Maria. ➔ ✅ Vedo Maria.",
+        "pattern": "aprire + [porta/finestra]",
+        "common_mistake": "❌ Apri a la finestra. ➜ ✅ Apri la finestra.",
+        "antonyms": [
+          "chiudere"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "it:avere:verb",
-        "word": "avere",
-        "level": "A1",
-        "definition": "Verbo ausiliare che indica possesso o sensazione.",
-        "example": "Ho un libro nuovo.",
-        "transcription": "/aˈveː.re/",
-        "emoji": "🤲",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "avere + [qualcosa]",
-        "common_mistake": "❌ Ho di un libro nuovo. ➜ ✅ Ho un libro nuovo.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:esistere:verb",
-        "word": "esistere",
-        "level": "A1",
-        "definition": "Avere realtà effettiva nella vita o nel mondo.",
-        "example": "L'amore esiste in ogni cultura.",
-        "transcription": "/eˈzis.te.re/",
-        "emoji": "✨",
-        "preposition": "in",
-        "prepositions": [
-          "in"
-        ],
-        "pattern": "esistere + in + [luogo]",
-        "common_mistake": "❌ Esistono in molte possibilità. ➜ ✅ Esistono molte possibilità.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:sapere:verb",
-        "word": "sapere",
-        "level": "A1",
-        "definition": "Avere la conoscenza o la nozione di una cosa.",
-        "example": "Sai nuotare molto bene?",
-        "transcription": "/saˈpeː.re/",
-        "emoji": "🧠",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "sapere + [cosa/infinito]",
-        "common_mistake": "❌ So di la risposta. ➜ ✅ So la risposta.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
         "id": "it:alzarsi:verb",
         "word": "alzarsi",
         "level": "A1",
@@ -2000,510 +1909,6 @@
         "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
         "antonyms": [
           "coricarsi"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:cercare:verb",
-        "word": "cercare",
-        "level": "A1",
-        "definition": "Sforzarsi di trovare qualcuno o qualcosa.",
-        "example": "Sto cercando le chiavi della macchina dappertutto.",
-        "transcription": "/tʃerˈkaː.re/",
-        "emoji": "🔍",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "cercare + [oggetto/persona]",
-        "common_mistake": "❌ Cerco per i miei occhiali. ➜ ✅ Cerco i miei occhiali.",
-        "antonyms": [
-          "trovare"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-19": {
-      "A1": {
-        "id": "it:finire:verb",
-        "word": "finire",
-        "level": "A1",
-        "definition": "Giungere al termine o completare qualcosa.",
-        "example": "Ho finito di lavorare.",
-        "transcription": "/fiˈniː.re/",
-        "emoji": "⏹️",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "finire + di + [infinito]",
-        "common_mistake": "❌ Ho finito a lavorare. ➜ ✅ Ho finito di lavorare.",
-        "antonyms": [
-          "iniziare"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:aspettare:verb",
-        "word": "aspettare",
-        "level": "A1",
-        "definition": "Trattenersi in un luogo attendendo l'arrivo di qualcuno.",
-        "example": "Aspetto il treno sul binario tre.",
-        "transcription": "/as.petˈtaː.re/",
-        "emoji": "⏳",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "aspettare + [persona/evento]",
-        "common_mistake": "❌ Aspetto per l'autobus. ➜ ✅ Aspetto l'autobus.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:dire:verb",
-        "word": "dire",
-        "level": "A1",
-        "definition": "Esprimere con parole un pensiero o una frase.",
-        "example": "Ho detto la verità a Luca.",
-        "transcription": "/ˈdiː.re/",
-        "emoji": "🗣️",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "di"
-        ],
-        "pattern": "dire + [qualcosa] + a + [persona] / dire di + [infinito]",
-        "common_mistake": "❌ Ho detto per Marco. ➔ ✅ Ho detto a Marco.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:sedersi:verb",
-        "word": "sedersi",
-        "level": "A1",
-        "definition": "Mettersi a sedere su una sedia o poltrona.",
-        "example": "Siediti sulla sedia.",
-        "transcription": "/seˈder.si/",
-        "emoji": "🪑",
-        "preposition": "su",
-        "prepositions": [
-          "su"
-        ],
-        "pattern": "sedersi + su + [sedia]",
-        "common_mistake": "❌ Siediti a la sedia. ➜ ✅ Siediti sulla sedia.",
-        "antonyms": [
-          "stare in piedi"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:ascoltare:verb",
-        "word": "ascoltare",
-        "level": "A1",
-        "definition": "Sentire con attenzione suoni o parole.",
-        "example": "Ascolto la radio ogni mattina mentre faccio colazione.",
-        "transcription": "/as.kolˈtaː.re/",
-        "emoji": "🎧",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "ascoltare + [persona/suono]",
-        "common_mistake": "❌ Ascolto a la musica classica. ➜ ✅ Ascolto la musica classica.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:capire:verb",
-        "word": "capire",
-        "level": "A1",
-        "definition": "Comprendere il significato di qualcosa.",
-        "example": "Capisco la lezione.",
-        "transcription": "/kaˈpiː.re/",
-        "emoji": "💡",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "capire + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Capisco di la lezione. ➜ ✅ Capisco la lezione.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-20": {
-      "A1": {
-        "id": "it:bere:verb",
-        "word": "bere",
-        "level": "A1",
-        "definition": "Inghiottire liquidi come acqua o succhi.",
-        "example": "Bevo un bicchiere d’acqua ogni mattina.",
-        "transcription": "/ˈbeː.re/",
-        "emoji": "🥤",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "bere + [bevanda]",
-        "common_mistake": "❌ Bevo a un caffè. ➔ ✅ Bevo un caffè.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:cercare:verb",
-        "word": "cercare",
-        "level": "A1",
-        "definition": "Sforzarsi di trovare qualcuno o qualcosa.",
-        "example": "Sto cercando le chiavi della macchina dappertutto.",
-        "transcription": "/tʃerˈkaː.re/",
-        "emoji": "🔍",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "cercare + [oggetto/persona]",
-        "common_mistake": "❌ Cerco per i miei occhiali. ➜ ✅ Cerco i miei occhiali.",
-        "antonyms": [
-          "trovare"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:fare:verb",
-        "word": "fare",
-        "level": "A1",
-        "definition": "Realizzare, produrre o compiere un'azione.",
-        "example": "Faccio i compiti.",
-        "transcription": "/ˈfaː.re/",
-        "emoji": "🛠️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "fare + [azione]",
-        "common_mistake": "❌ Faccio di i compiti. ➜ ✅ Faccio i compiti.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:dare:verb",
-        "word": "dare",
-        "level": "A1",
-        "definition": "Consegnare spontaneamente qualcosa a qualcuno.",
-        "example": "Dai questo libro a Giulia.",
-        "transcription": "/ˈdaː.re/",
-        "emoji": "🎁",
-        "preposition": "a",
-        "prepositions": [
-          "a"
-        ],
-        "pattern": "dare + [cosa] + a + [persona]",
-        "common_mistake": "❌ Dare per qualcuno. ➔ ✅ Dare a qualcuno.",
-        "antonyms": [
-          "prendere"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:chiamare:verb",
-        "word": "chiamare",
-        "level": "A1",
-        "definition": "Telefonare a qualcuno al cellulare per parlare.",
-        "example": "Chiamo il taxi per andare in aeroporto.",
-        "transcription": "/kjaˈmaː.re/",
-        "emoji": "📞",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "chiamare + [persona]",
-        "common_mistake": "❌ Chiamo a Marco per la festa. ➜ ✅ Chiamo Marco per la festa.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:conoscere:verb",
-        "word": "conoscere",
-        "level": "A1",
-        "definition": "Avere familiarità con una persona, un luogo o una cosa.",
-        "example": "Conosco molto bene il centro storico di Napoli.",
-        "transcription": "/koˈnoʃʃere/",
-        "emoji": "🤝",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "conoscere + [persona/luogo]",
-        "common_mistake": "❌ Conosco con quella persona da anni. ➜ ✅ Conosco quella persona da anni.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-21": {
-      "A1": {
-        "id": "it:svegliarsi:verb",
-        "word": "svegliarsi",
-        "level": "A1",
-        "definition": "Uscire dal sonno e riaprire gli occhi al mattino.",
-        "example": "Mi sveglio alle sette.",
-        "transcription": "/zveˈʎar.si/",
-        "emoji": "⏰",
-        "preposition": "a",
-        "prepositions": [
-          "a"
-        ],
-        "pattern": "svegliarsi + [a orario]",
-        "common_mistake": "❌ Mi sveglio in le sette. ➜ ✅ Mi sveglio alle sette.",
-        "antonyms": [
-          "addormentarsi"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:chiudere:verb",
-        "word": "chiudere",
-        "level": "A1",
-        "definition": "Rendere chiuso uno spazio o un accesso.",
-        "example": "Chiudi la porta.",
-        "transcription": "/ˈkjuː.de.re/",
-        "emoji": "🔒",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "chiudere + [porta/libro]",
-        "common_mistake": "❌ Chiudi a la porta. ➜ ✅ Chiudi la porta.",
-        "antonyms": [
-          "aprire"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:finire:verb",
-        "word": "finire",
-        "level": "A1",
-        "definition": "Giungere al termine o completare qualcosa.",
-        "example": "Ho finito di lavorare.",
-        "transcription": "/fiˈniː.re/",
-        "emoji": "⏹️",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "finire + di + [infinito]",
-        "common_mistake": "❌ Ho finito a lavorare. ➜ ✅ Ho finito di lavorare.",
-        "antonyms": [
-          "iniziare"
-        ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:conoscere:verb",
-        "word": "conoscere",
-        "level": "A1",
-        "definition": "Avere familiarità con una persona, un luogo o una cosa.",
-        "example": "Conosco molto bene il centro storico di Napoli.",
-        "transcription": "/koˈnoʃʃere/",
-        "emoji": "🤝",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "conoscere + [persona/luogo]",
-        "common_mistake": "❌ Conosco con quella persona da anni. ➜ ✅ Conosco quella persona da anni.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:cercare:verb",
-        "word": "cercare",
-        "level": "A1",
-        "definition": "Sforzarsi di trovare qualcuno o qualcosa.",
-        "example": "Sto cercando le chiavi della macchina dappertutto.",
-        "transcription": "/tʃerˈkaː.re/",
-        "emoji": "🔍",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "cercare + [oggetto/persona]",
-        "common_mistake": "❌ Cerco per i miei occhiali. ➜ ✅ Cerco i miei occhiali.",
-        "antonyms": [
-          "trovare"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:dire:verb",
-        "word": "dire",
-        "level": "A1",
-        "definition": "Esprimere con parole un pensiero o una frase.",
-        "example": "Ho detto la verità a Luca.",
-        "transcription": "/ˈdiː.re/",
-        "emoji": "🗣️",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "di"
-        ],
-        "pattern": "dire + [qualcosa] + a + [persona] / dire di + [infinito]",
-        "common_mistake": "❌ Ho detto per Marco. ➔ ✅ Ho detto a Marco.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-22": {
-      "A1": {
-        "id": "it:piacere:verb",
-        "word": "piacere",
-        "level": "A1",
-        "definition": "Suscitare un'impressione gradita o gradimento.",
-        "example": "Mi piace il gelato.",
-        "transcription": "/pjaˈtʃeː.re/",
-        "emoji": "😊",
-        "preposition": "a",
-        "prepositions": [
-          "a"
-        ],
-        "pattern": "piacere + a + [persona]",
-        "common_mistake": "❌ Mi piace di il gelato. ➜ ✅ Mi piace il gelato.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:conoscere:verb",
-        "word": "conoscere",
-        "level": "A1",
-        "definition": "Avere familiarità con una persona, un luogo o una cosa.",
-        "example": "Conosco molto bene il centro storico di Napoli.",
-        "transcription": "/koˈnoʃʃere/",
-        "emoji": "🤝",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "conoscere + [persona/luogo]",
-        "common_mistake": "❌ Conosco con quella persona da anni. ➜ ✅ Conosco quella persona da anni.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:dare:verb",
-        "word": "dare",
-        "level": "A1",
-        "definition": "Consegnare spontaneamente qualcosa a qualcuno.",
-        "example": "Dai questo libro a Giulia.",
-        "transcription": "/ˈdaː.re/",
-        "emoji": "🎁",
-        "preposition": "a",
-        "prepositions": [
-          "a"
-        ],
-        "pattern": "dare + [cosa] + a + [persona]",
-        "common_mistake": "❌ Dare per qualcuno. ➔ ✅ Dare a qualcuno.",
-        "antonyms": [
-          "prendere"
-        ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:bere:verb",
-        "word": "bere",
-        "level": "A1",
-        "definition": "Inghiottire liquidi come acqua o succhi.",
-        "example": "Bevo un bicchiere d’acqua ogni mattina.",
-        "transcription": "/ˈbeː.re/",
-        "emoji": "🥤",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "bere + [bevanda]",
-        "common_mistake": "❌ Bevo a un caffè. ➔ ✅ Bevo un caffè.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:capire:verb",
-        "word": "capire",
-        "level": "A1",
-        "definition": "Comprendere il significato di qualcosa.",
-        "example": "Capisco la lezione.",
-        "transcription": "/kaˈpiː.re/",
-        "emoji": "💡",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "capire + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Capisco di la lezione. ➜ ✅ Capisco la lezione.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:chiamare:verb",
-        "word": "chiamare",
-        "level": "A1",
-        "definition": "Telefonare a qualcuno al cellulare per parlare.",
-        "example": "Chiamo il taxi per andare in aeroporto.",
-        "transcription": "/kjaˈmaː.re/",
-        "emoji": "📞",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "chiamare + [persona]",
-        "common_mistake": "❌ Chiamo a Marco per la festa. ➜ ✅ Chiamo Marco per la festa.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-23": {
-      "A1": {
-        "id": "it:esistere:verb",
-        "word": "esistere",
-        "level": "A1",
-        "definition": "Avere realtà effettiva nella vita o nel mondo.",
-        "example": "L'amore esiste in ogni cultura.",
-        "transcription": "/eˈzis.te.re/",
-        "emoji": "✨",
-        "preposition": "in",
-        "prepositions": [
-          "in"
-        ],
-        "pattern": "esistere + in + [luogo]",
-        "common_mistake": "❌ Esistono in molte possibilità. ➜ ✅ Esistono molte possibilità.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:dare:verb",
-        "word": "dare",
-        "level": "A1",
-        "definition": "Consegnare spontaneamente qualcosa a qualcuno.",
-        "example": "Dai questo libro a Giulia.",
-        "transcription": "/ˈdaː.re/",
-        "emoji": "🎁",
-        "preposition": "a",
-        "prepositions": [
-          "a"
-        ],
-        "pattern": "dare + [cosa] + a + [persona]",
-        "common_mistake": "❌ Dare per qualcuno. ➔ ✅ Dare a qualcuno.",
-        "antonyms": [
-          "prendere"
         ],
         "slot_level": "A2",
         "review": true
@@ -2526,19 +1931,795 @@
         "review": true
       },
       "B2": {
-        "id": "it:aspettare:verb",
-        "word": "aspettare",
-        "level": "A1",
-        "definition": "Trattenersi in un luogo attendendo l'arrivo di qualcuno.",
-        "example": "Aspetto il treno sul binario tre.",
-        "transcription": "/as.petˈtaː.re/",
-        "emoji": "⏳",
+        "id": "it:riparare:verb",
+        "word": "riparare",
+        "level": "A2",
+        "definition": "Aggiustare e rimettere in funzione un oggetto guasto.",
+        "example": "Riparo la bicicletta.",
+        "transcription": "/ri.paˈraː.re/",
+        "emoji": "🛠️",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "aspettare + [persona/evento]",
-        "common_mistake": "❌ Aspetto per l'autobus. ➜ ✅ Aspetto l'autobus.",
+        "pattern": "riparare + [oggetto]",
+        "common_mistake": "❌ Riparo a la bicicletta. ➜ ✅ Riparo la bicicletta.",
+        "antonyms": [
+          "rompere"
+        ],
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:esistere:verb",
+        "word": "esistere",
+        "level": "A1",
+        "definition": "Avere realtà effettiva nella vita o nel mondo.",
+        "example": "L'amore esiste in ogni cultura.",
+        "transcription": "/eˈzis.te.re/",
+        "emoji": "✨",
+        "preposition": "in",
+        "prepositions": [
+          "in"
+        ],
+        "pattern": "esistere + in + [luogo]",
+        "common_mistake": "❌ Esistono in molte possibilità. ➜ ✅ Esistono molte possibilità.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:amare:verb",
+        "word": "amare",
+        "level": "A1",
+        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
+        "example": "Amo la musica classica e la pittura.",
+        "transcription": "/aˈmaː.re/",
+        "emoji": "❤️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "amare + [persona/cosa/infinito]",
+        "common_mistake": "❌ Amo di la mia famiglia. ➜ ✅ Amo la mia famiglia.",
+        "antonyms": [
+          "odiare"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-19": {
+      "A1": {
+        "id": "it:sedersi:verb",
+        "word": "sedersi",
+        "level": "A1",
+        "definition": "Mettersi a sedere su una sedia o poltrona.",
+        "example": "Siediti sulla sedia.",
+        "transcription": "/seˈder.si/",
+        "emoji": "🪑",
+        "preposition": "su",
+        "prepositions": [
+          "su"
+        ],
+        "pattern": "sedersi + su + [sedia]",
+        "common_mistake": "❌ Siediti a la sedia. ➜ ✅ Siediti sulla sedia.",
+        "antonyms": [
+          "stare in piedi"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:vestirsi:verb",
+        "word": "vestirsi",
+        "level": "A2",
+        "definition": "Indossare i propri abiti e vestiti della giornata.",
+        "example": "Si veste di nero.",
+        "transcription": "/vesˈtir.si/",
+        "emoji": "👔",
+        "preposition": "di",
+        "prepositions": [
+          "di"
+        ],
+        "pattern": "vestirsi + di/con + [abiti]",
+        "common_mistake": "❌ Mi vesto di per andare al lavoro. ➜ ✅ Mi vesto per andare al lavoro.",
+        "antonyms": [
+          "spogliarsi"
+        ],
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "it:sapere:verb",
+        "word": "sapere",
+        "level": "A1",
+        "definition": "Avere la conoscenza o la nozione di una cosa.",
+        "example": "Sai nuotare molto bene?",
+        "transcription": "/saˈpeː.re/",
+        "emoji": "🧠",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "sapere + [cosa/infinito]",
+        "common_mistake": "❌ So di la risposta. ➜ ✅ So la risposta.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:prendere:verb",
+        "word": "prendere",
+        "level": "A1",
+        "definition": "Afferrare con la mano o raccogliere un oggetto.",
+        "example": "Prendo l’autobus per andare al lavoro.",
+        "transcription": "/ˈprɛn.de.re/",
+        "emoji": "🤲",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "prendere + [cosa/mezzo di trasporto]",
+        "common_mistake": "❌ Prendo a il treno. ➔ ✅ Prendo il treno.",
+        "antonyms": [
+          "dare"
+        ],
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:alzarsi:verb",
+        "word": "alzarsi",
+        "level": "A1",
+        "definition": "Uscire dal letto dopo essersi svegliati.",
+        "example": "Mi alzai dal letto.",
+        "transcription": "/alˈtsar.si/",
+        "emoji": "🌅",
+        "preposition": "da",
+        "prepositions": [
+          "da"
+        ],
+        "pattern": "alzarsi + da + [sedia/letto]",
+        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
+        "antonyms": [
+          "coricarsi"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:riparare:verb",
+        "word": "riparare",
+        "level": "A2",
+        "definition": "Aggiustare e rimettere in funzione un oggetto guasto.",
+        "example": "Riparo la bicicletta.",
+        "transcription": "/ri.paˈraː.re/",
+        "emoji": "🛠️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "riparare + [oggetto]",
+        "common_mistake": "❌ Riparo a la bicicletta. ➜ ✅ Riparo la bicicletta.",
+        "antonyms": [
+          "rompere"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-20": {
+      "A1": {
+        "id": "it:piacere:verb",
+        "word": "piacere",
+        "level": "A1",
+        "definition": "Suscitare un'impressione gradita o gradimento.",
+        "example": "A Marco piace la musica.",
+        "transcription": "/pjaˈtʃeː.re/",
+        "emoji": "😊",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "piacere + a + [persona]",
+        "common_mistake": "❌ Mi piace di il gelato. ➜ ✅ Mi piace il gelato.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:vedere:verb",
+        "word": "vedere",
+        "level": "A1",
+        "definition": "Percepire con gli occhi le cose circostanti.",
+        "example": "Vedo un bel panorama dalla finestra.",
+        "transcription": "/veˈdeː.re/",
+        "emoji": "👁️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "vedere + [persona/cosa]",
+        "common_mistake": "❌ Vedo a Maria. ➔ ✅ Vedo Maria.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:volere:verb",
+        "word": "volere",
+        "level": "A1",
+        "definition": "Avere il desiderio di fare o ottenere qualcosa.",
+        "example": "Voglio imparare l'italiano fluente.",
+        "transcription": "/voˈleː.re/",
+        "emoji": "💭",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "volere + [cosa/infinito]",
+        "common_mistake": "❌ Voglio di una pizza. ➜ ✅ Voglio una pizza.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:sapere:verb",
+        "word": "sapere",
+        "level": "A1",
+        "definition": "Avere la conoscenza o la nozione di una cosa.",
+        "example": "Sai nuotare molto bene?",
+        "transcription": "/saˈpeː.re/",
+        "emoji": "🧠",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "sapere + [cosa/infinito]",
+        "common_mistake": "❌ So di la risposta. ➜ ✅ So la risposta.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:conoscere:verb",
+        "word": "conoscere",
+        "level": "A1",
+        "definition": "Avere familiarità con una persona, un luogo o una cosa.",
+        "example": "Conosco molto bene il centro storico di Napoli.",
+        "transcription": "/koˈnoʃʃere/",
+        "emoji": "🤝",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "conoscere + [persona/luogo]",
+        "common_mistake": "❌ Conosco con quella persona da anni. ➜ ✅ Conosco quella persona da anni.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:sentire:verb",
+        "word": "sentire",
+        "level": "A1",
+        "definition": "Percepire un suono con l'udito o una sensazione.",
+        "example": "Sento una bella musica in sottofondo.",
+        "transcription": "/senˈtiː.re/",
+        "emoji": "👂",
+        "preposition": "none",
+        "prepositions": [
+          "none",
+          "di"
+        ],
+        "pattern": "sentire + [rumore/persona]",
+        "common_mistake": "❌ Sento a te. ➔ ✅ Ti sento / Sento la tua voce.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-21": {
+      "A1": {
+        "id": "it:conoscere:verb",
+        "word": "conoscere",
+        "level": "A1",
+        "definition": "Avere familiarità con una persona, un luogo o una cosa.",
+        "example": "Conosco molto bene il centro storico di Napoli.",
+        "transcription": "/koˈnoʃʃere/",
+        "emoji": "🤝",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "conoscere + [persona/luogo]",
+        "common_mistake": "❌ Conosco con quella persona da anni. ➜ ✅ Conosco quella persona da anni.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:dovere:verb",
+        "word": "dovere",
+        "level": "A2",
+        "definition": "Essere obbligati a pagare denaro a qualcuno.",
+        "example": "Devo studiare per l'esame di grammatica.",
+        "transcription": "/doˈvere/",
+        "emoji": "💸",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "dovere + [infinito]",
+        "common_mistake": "❌ Devo di andare dal medico. ➜ ✅ Devo andare dal medico.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "it:ricevere:verb",
+        "word": "ricevere",
+        "level": "A2",
+        "definition": "Ottenere qualcosa che viene dato o presentato.",
+        "example": "Ho ricevuto una bella lettera da mia madre.",
+        "transcription": "/riˈtʃɛvere/",
+        "emoji": "📩",
+        "preposition": "da",
+        "prepositions": [
+          "da"
+        ],
+        "pattern": "ricevere + [cosa] + da + [persona]",
+        "common_mistake": "❌ Ricevere per qualcuno. ➔ ✅ Ricevere da qualcuno.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:piacere:verb",
+        "word": "piacere",
+        "level": "A1",
+        "definition": "Suscitare un'impressione gradita o gradimento.",
+        "example": "A Marco piace la musica.",
+        "transcription": "/pjaˈtʃeː.re/",
+        "emoji": "😊",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "piacere + a + [persona]",
+        "common_mistake": "❌ Mi piace di il gelato. ➜ ✅ Mi piace il gelato.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:mangiare:verb",
+        "word": "mangiare",
+        "level": "A1",
+        "definition": "Masticare e inghiottire cibo per nutrirsi.",
+        "example": "Mangiamo al ristorante.",
+        "transcription": "/manˈdʒaː.re/",
+        "emoji": "🍽️",
+        "preposition": "a",
+        "prepositions": [
+          "a",
+          "in"
+        ],
+        "pattern": "mangiare + [cibo] / al + [ristorante]",
+        "common_mistake": "❌ Mangiare in il ristorante. ➜ ✅ Mangiare al ristorante.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:pagare:verb",
+        "word": "pagare",
+        "level": "A1",
+        "definition": "Dare denaro per un acquisto o un servizio.",
+        "example": "Pago io la cena di stasera per tutti.",
+        "transcription": "/paˈɡaː.re/",
+        "emoji": "💳",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "pagare + [conto/somma]",
+        "common_mistake": "❌ Pago per il caffè al bar. ➜ ✅ Pago il caffè al bar.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-22": {
+      "A1": {
+        "id": "it:avere:verb",
+        "word": "avere",
+        "level": "A1",
+        "definition": "Verbo ausiliare che indica possesso o sensazione.",
+        "example": "Ho un libro nuovo.",
+        "transcription": "/aˈveː.re/",
+        "emoji": "🤲",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "avere + [qualcosa]",
+        "common_mistake": "❌ Ho di un libro nuovo. ➜ ✅ Ho un libro nuovo.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:conoscere:verb",
+        "word": "conoscere",
+        "level": "A1",
+        "definition": "Avere familiarità con una persona, un luogo o una cosa.",
+        "example": "Conosco molto bene il centro storico di Napoli.",
+        "transcription": "/koˈnoʃʃere/",
+        "emoji": "🤝",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "conoscere + [persona/luogo]",
+        "common_mistake": "❌ Conosco con quella persona da anni. ➜ ✅ Conosco quella persona da anni.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:capire:verb",
+        "word": "capire",
+        "level": "A1",
+        "definition": "Comprendere il significato di qualcosa.",
+        "example": "Capisco la lezione.",
+        "transcription": "/kaˈpiː.re/",
+        "emoji": "💡",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "capire + [qualcuno/qualcosa]",
+        "common_mistake": "❌ Capisco di la lezione. ➜ ✅ Capisco la lezione.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:significare:verb",
+        "word": "significare",
+        "level": "A1",
+        "definition": "Avere un particolare significato; avere l intenzione.",
+        "example": "Che cosa significa questa parola?",
+        "transcription": "/ˈsignificare/",
+        "emoji": "❔",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "significare + [qualcosa]",
+        "common_mistake": "❌ Che cosa significa di questa parola? ➜ ✅ Che cosa significa questa parola?",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:vedere:verb",
+        "word": "vedere",
+        "level": "A1",
+        "definition": "Percepire con gli occhi le cose circostanti.",
+        "example": "Vedo un bel panorama dalla finestra.",
+        "transcription": "/veˈdeː.re/",
+        "emoji": "👁️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "vedere + [persona/cosa]",
+        "common_mistake": "❌ Vedo a Maria. ➔ ✅ Vedo Maria.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:diventare:verb",
+        "word": "diventare",
+        "level": "A2",
+        "definition": "Cominciare a essere qualcosa.",
+        "example": "Vuole diventare un medico.",
+        "transcription": "/divenˈtare/",
+        "emoji": "🦋",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "diventare + [qualcosa]",
+        "common_mistake": "❌ Vuole diventare di un medico. ➜ ✅ Vuole diventare un medico.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-23": {
+      "A1": {
+        "id": "it:svegliarsi:verb",
+        "word": "svegliarsi",
+        "level": "A1",
+        "definition": "Uscire dal sonno e riaprire gli occhi al mattino.",
+        "example": "Mi sveglio alle sette.",
+        "transcription": "/zveˈʎar.si/",
+        "emoji": "⏰",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "svegliarsi + [a orario]",
+        "common_mistake": "❌ Mi sveglio in le sette. ➜ ✅ Mi sveglio alle sette.",
+        "antonyms": [
+          "addormentarsi"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:esistere:verb",
+        "word": "esistere",
+        "level": "A1",
+        "definition": "Avere realtà effettiva nella vita o nel mondo.",
+        "example": "L'amore esiste in ogni cultura.",
+        "transcription": "/eˈzis.te.re/",
+        "emoji": "✨",
+        "preposition": "in",
+        "prepositions": [
+          "in"
+        ],
+        "pattern": "esistere + in + [luogo]",
+        "common_mistake": "❌ Esistono in molte possibilità. ➜ ✅ Esistono molte possibilità.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:preferire:verb",
+        "word": "preferire",
+        "level": "A1",
+        "definition": "Scegliere una cosa invece di un'altra.",
+        "example": "Preferisco la montagna al mare in estate.",
+        "transcription": "/ˈpreferire/",
+        "emoji": "👉",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "preferire + [cosa] + a + [altra cosa]",
+        "common_mistake": "❌ Preferisco il tè che il caffè. ➜ ✅ Preferisco il tè al caffè.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:mangiare:verb",
+        "word": "mangiare",
+        "level": "A1",
+        "definition": "Masticare e inghiottire cibo per nutrirsi.",
+        "example": "Mangiamo al ristorante.",
+        "transcription": "/manˈdʒaː.re/",
+        "emoji": "🍽️",
+        "preposition": "a",
+        "prepositions": [
+          "a",
+          "in"
+        ],
+        "pattern": "mangiare + [cibo] / al + [ristorante]",
+        "common_mistake": "❌ Mangiare in il ristorante. ➜ ✅ Mangiare al ristorante.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:chiudere:verb",
+        "word": "chiudere",
+        "level": "A1",
+        "definition": "Rendere chiuso uno spazio o un accesso.",
+        "example": "Chiudi la porta.",
+        "transcription": "/ˈkjuː.de.re/",
+        "emoji": "🔒",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "chiudere + [porta/libro]",
+        "common_mistake": "❌ Chiudi a la porta. ➜ ✅ Chiudi la porta.",
+        "antonyms": [
+          "aprire"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:potere:verb",
+        "word": "potere",
+        "level": "A1",
+        "definition": "Avere la possibilità o la capacità di compiere un'azione.",
+        "example": "Posso uscire stasera con i miei amici?",
+        "transcription": "/poˈteː.re/",
+        "emoji": "💪",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "potere + [infinito]",
+        "common_mistake": "❌ Posso di parlare con lei? ➜ ✅ Posso parlare con lei?",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-24": {
+      "A1": {
+        "id": "it:potere:verb",
+        "word": "potere",
+        "level": "A1",
+        "definition": "Avere la possibilità o la capacità di compiere un'azione.",
+        "example": "Posso uscire stasera con i miei amici?",
+        "transcription": "/poˈteː.re/",
+        "emoji": "💪",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "potere + [infinito]",
+        "common_mistake": "❌ Posso di parlare con lei? ➜ ✅ Posso parlare con lei?",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:riparare:verb",
+        "word": "riparare",
+        "level": "A2",
+        "definition": "Aggiustare e rimettere in funzione un oggetto guasto.",
+        "example": "Riparo la bicicletta.",
+        "transcription": "/ri.paˈraː.re/",
+        "emoji": "🛠️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "riparare + [oggetto]",
+        "common_mistake": "❌ Riparo a la bicicletta. ➜ ✅ Riparo la bicicletta.",
+        "antonyms": [
+          "rompere"
+        ],
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "it:restare:verb",
+        "word": "restare",
+        "level": "A1",
+        "definition": "Continuare a essere in un posto.",
+        "example": "Resto a casa stasera.",
+        "transcription": "/ˈrestare/",
+        "emoji": "🏨",
+        "preposition": "a",
+        "prepositions": [
+          "a",
+          "in"
+        ],
+        "pattern": "restare + a/in + [luogo]",
+        "common_mistake": "❌ Resto in casa stasera. ➜ ✅ Resto a casa stasera.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:sentire:verb",
+        "word": "sentire",
+        "level": "A1",
+        "definition": "Percepire un suono con l'udito o una sensazione.",
+        "example": "Sento una bella musica in sottofondo.",
+        "transcription": "/senˈtiː.re/",
+        "emoji": "👂",
+        "preposition": "none",
+        "prepositions": [
+          "none",
+          "di"
+        ],
+        "pattern": "sentire + [rumore/persona]",
+        "common_mistake": "❌ Sento a te. ➔ ✅ Ti sento / Sento la tua voce.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:dare:verb",
+        "word": "dare",
+        "level": "A1",
+        "definition": "Consegnare spontaneamente qualcosa a qualcuno.",
+        "example": "Dai questo libro a Giulia.",
+        "transcription": "/ˈdaː.re/",
+        "emoji": "🎁",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "dare + [cosa] + a + [persona]",
+        "common_mistake": "❌ Dare per qualcuno. ➔ ✅ Dare a qualcuno.",
+        "antonyms": [
+          "prendere"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:aprire:verb",
+        "word": "aprire",
+        "level": "A1",
+        "definition": "Spostare un battente per permettere il passaggio.",
+        "example": "Apri la finestra.",
+        "transcription": "/aˈpriː.re/",
+        "emoji": "🔓",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "aprire + [porta/finestra]",
+        "common_mistake": "❌ Apri a la finestra. ➜ ✅ Apri la finestra.",
+        "antonyms": [
+          "chiudere"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-25": {
+      "A1": {
+        "id": "it:esistere:verb",
+        "word": "esistere",
+        "level": "A1",
+        "definition": "Avere realtà effettiva nella vita o nel mondo.",
+        "example": "L'amore esiste in ogni cultura.",
+        "transcription": "/eˈzis.te.re/",
+        "emoji": "✨",
+        "preposition": "in",
+        "prepositions": [
+          "in"
+        ],
+        "pattern": "esistere + in + [luogo]",
+        "common_mistake": "❌ Esistono in molte possibilità. ➜ ✅ Esistono molte possibilità.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:dire:verb",
+        "word": "dire",
+        "level": "A1",
+        "definition": "Esprimere con parole un pensiero o una frase.",
+        "example": "Ho detto la verità a Luca.",
+        "transcription": "/ˈdiː.re/",
+        "emoji": "🗣️",
+        "preposition": "a",
+        "prepositions": [
+          "a",
+          "di"
+        ],
+        "pattern": "dire + [qualcosa] + a + [persona] / dire di + [infinito]",
+        "common_mistake": "❌ Ho detto per Marco. ➔ ✅ Ho detto a Marco.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:vestirsi:verb",
+        "word": "vestirsi",
+        "level": "A2",
+        "definition": "Indossare i propri abiti e vestiti della giornata.",
+        "example": "Si veste di nero.",
+        "transcription": "/vesˈtir.si/",
+        "emoji": "👔",
+        "preposition": "di",
+        "prepositions": [
+          "di"
+        ],
+        "pattern": "vestirsi + di/con + [abiti]",
+        "common_mistake": "❌ Mi vesto di per andare al lavoro. ➜ ✅ Mi vesto per andare al lavoro.",
+        "antonyms": [
+          "spogliarsi"
+        ],
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:sedersi:verb",
+        "word": "sedersi",
+        "level": "A1",
+        "definition": "Mettersi a sedere su una sedia o poltrona.",
+        "example": "Siediti sulla sedia.",
+        "transcription": "/seˈder.si/",
+        "emoji": "🪑",
+        "preposition": "su",
+        "prepositions": [
+          "su"
+        ],
+        "pattern": "sedersi + su + [sedia]",
+        "common_mistake": "❌ Siediti a la sedia. ➜ ✅ Siediti sulla sedia.",
+        "antonyms": [
+          "stare in piedi"
+        ],
         "slot_level": "B2",
         "review": true
       },
@@ -2560,62 +2741,55 @@
         "review": true
       },
       "C2": {
-        "id": "it:dimenticare:verb",
-        "word": "dimenticare",
+        "id": "it:ascoltare:verb",
+        "word": "ascoltare",
         "level": "A1",
-        "definition": "Perdere il ricordo di un fatto o di una cosa.",
-        "example": "Ho dimenticato le chiavi.",
-        "transcription": "/di.men.tiˈkaː.re/",
-        "emoji": "🙈",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "dimenticare + [qualcosa / di + infinito]",
-        "common_mistake": "❌ Ho dimenticato di le chiavi. ➜ ✅ Ho dimenticato le chiavi.",
-        "antonyms": [
-          "ricordare"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-24": {
-      "A1": {
-        "id": "it:cercare:verb",
-        "word": "cercare",
-        "level": "A1",
-        "definition": "Sforzarsi di trovare qualcuno o qualcosa.",
-        "example": "Sto cercando le chiavi della macchina dappertutto.",
-        "transcription": "/tʃerˈkaː.re/",
-        "emoji": "🔍",
+        "definition": "Sentire con attenzione suoni o parole.",
+        "example": "Ascolto la radio ogni mattina mentre faccio colazione.",
+        "transcription": "/as.kolˈtaː.re/",
+        "emoji": "🎧",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "cercare + [oggetto/persona]",
-        "common_mistake": "❌ Cerco per i miei occhiali. ➜ ✅ Cerco i miei occhiali.",
-        "antonyms": [
-          "trovare"
+        "pattern": "ascoltare + [persona/suono]",
+        "common_mistake": "❌ Ascolto a la musica classica. ➜ ✅ Ascolto la musica classica.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-26": {
+      "A1": {
+        "id": "it:volere:verb",
+        "word": "volere",
+        "level": "A1",
+        "definition": "Avere il desiderio di fare o ottenere qualcosa.",
+        "example": "Voglio imparare l'italiano fluente.",
+        "transcription": "/voˈleː.re/",
+        "emoji": "💭",
+        "preposition": "none",
+        "prepositions": [
+          "none"
         ],
+        "pattern": "volere + [cosa/infinito]",
+        "common_mistake": "❌ Voglio di una pizza. ➜ ✅ Voglio una pizza.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "it:dire:verb",
-        "word": "dire",
+        "id": "it:guardare:verb",
+        "word": "guardare",
         "level": "A1",
-        "definition": "Esprimere con parole un pensiero o una frase.",
-        "example": "Ho detto la verità a Luca.",
-        "transcription": "/ˈdiː.re/",
-        "emoji": "🗣️",
-        "preposition": "a",
+        "definition": "Fissare lo sguardo su qualcuno o qualcosa.",
+        "example": "Stiamo guardando un film bellissimo alla televisione.",
+        "transcription": "/gwarˈdaː.re/",
+        "emoji": "👀",
+        "preposition": "none",
         "prepositions": [
-          "a",
-          "di"
+          "none"
         ],
-        "pattern": "dire + [qualcosa] + a + [persona] / dire di + [infinito]",
-        "common_mistake": "❌ Ho detto per Marco. ➔ ✅ Ho detto a Marco.",
+        "pattern": "guardare + [persona/cosa]",
+        "common_mistake": "❌ Guarda a la TV tutto il giorno. ➜ ✅ Guarda la TV tutto il giorno.",
         "slot_level": "A2",
         "review": true
       },
@@ -2640,259 +2814,39 @@
         "review": true
       },
       "B2": {
-        "id": "it:ascoltare:verb",
-        "word": "ascoltare",
+        "id": "it:potere:verb",
+        "word": "potere",
         "level": "A1",
-        "definition": "Sentire con attenzione suoni o parole.",
-        "example": "Ascolto la radio ogni mattina mentre faccio colazione.",
-        "transcription": "/as.kolˈtaː.re/",
-        "emoji": "🎧",
+        "definition": "Avere la possibilità o la capacità di compiere un'azione.",
+        "example": "Posso uscire stasera con i miei amici?",
+        "transcription": "/poˈteː.re/",
+        "emoji": "💪",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "ascoltare + [persona/suono]",
-        "common_mistake": "❌ Ascolto a la musica classica. ➜ ✅ Ascolto la musica classica.",
+        "pattern": "potere + [infinito]",
+        "common_mistake": "❌ Posso di parlare con lei? ➜ ✅ Posso parlare con lei?",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "it:preferire:verb",
-        "word": "preferire",
+        "id": "it:cercare:verb",
+        "word": "cercare",
         "level": "A1",
-        "definition": "Scegliere una cosa invece di un'altra.",
-        "example": "Preferisco la montagna al mare in estate.",
-        "transcription": "/ˈpreferire/",
-        "emoji": "👉",
+        "definition": "Sforzarsi di trovare qualcuno o qualcosa.",
+        "example": "Sto cercando le chiavi della macchina dappertutto.",
+        "transcription": "/tʃerˈkaː.re/",
+        "emoji": "🔍",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "preferire + [cosa] + a + [altra cosa]",
-        "common_mistake": "❌ Preferisco il tè che il caffè. ➜ ✅ Preferisco il tè al caffè.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:mangiare:verb",
-        "word": "mangiare",
-        "level": "A1",
-        "definition": "Masticare e inghiottire cibo per nutrirsi.",
-        "example": "Mangio una mela.",
-        "transcription": "/manˈdʒaː.re/",
-        "emoji": "🍽️",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "in"
-        ],
-        "pattern": "mangiare + [cibo] / al + [ristorante]",
-        "common_mistake": "❌ Mangiare in il ristorante. ➜ ✅ Mangiare al ristorante.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-25": {
-      "A1": {
-        "id": "it:volere:verb",
-        "word": "volere",
-        "level": "A1",
-        "definition": "Avere il desiderio di fare o ottenere qualcosa.",
-        "example": "Voglio imparare l'italiano fluente.",
-        "transcription": "/voˈleː.re/",
-        "emoji": "💭",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "volere + [cosa/infinito]",
-        "common_mistake": "❌ Voglio di una pizza. ➜ ✅ Voglio una pizza.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:esistere:verb",
-        "word": "esistere",
-        "level": "A1",
-        "definition": "Avere realtà effettiva nella vita o nel mondo.",
-        "example": "L'amore esiste in ogni cultura.",
-        "transcription": "/eˈzis.te.re/",
-        "emoji": "✨",
-        "preposition": "in",
-        "prepositions": [
-          "in"
-        ],
-        "pattern": "esistere + in + [luogo]",
-        "common_mistake": "❌ Esistono in molte possibilità. ➜ ✅ Esistono molte possibilità.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:dimenticare:verb",
-        "word": "dimenticare",
-        "level": "A1",
-        "definition": "Perdere il ricordo di un fatto o di una cosa.",
-        "example": "Ho dimenticato le chiavi.",
-        "transcription": "/di.men.tiˈkaː.re/",
-        "emoji": "🙈",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "dimenticare + [qualcosa / di + infinito]",
-        "common_mistake": "❌ Ho dimenticato di le chiavi. ➜ ✅ Ho dimenticato le chiavi.",
+        "pattern": "cercare + [oggetto/persona]",
+        "common_mistake": "❌ Cerco per i miei occhiali. ➜ ✅ Cerco i miei occhiali.",
         "antonyms": [
-          "ricordare"
+          "trovare"
         ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:aprire:verb",
-        "word": "aprire",
-        "level": "A1",
-        "definition": "Spostare un battente per permettere il passaggio.",
-        "example": "Apri la finestra.",
-        "transcription": "/aˈpriː.re/",
-        "emoji": "🔓",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "aprire + [porta/finestra]",
-        "common_mistake": "❌ Apri a la finestra. ➜ ✅ Apri la finestra.",
-        "antonyms": [
-          "chiudere"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:iniziare:verb",
-        "word": "iniziare",
-        "level": "A1",
-        "definition": "Dare avvio o principio a un'azione.",
-        "example": "Iniziamo a studiare.",
-        "transcription": "/i.nitˈtsjaː.re/",
-        "emoji": "▶️",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "con"
-        ],
-        "pattern": "iniziare + a + [infinito] / con + [cosa]",
-        "common_mistake": "❌ Iniziamo di studiare. ➜ ✅ Iniziamo a studiare.",
-        "antonyms": [
-          "finire"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:mettere:verb",
-        "word": "mettere",
-        "level": "A1",
-        "definition": "Collocare qualcosa in un posto.",
-        "example": "Metti il cappotto.",
-        "transcription": "/ˈmet.te.re/",
-        "emoji": "📥",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "mettere + [un abito]",
-        "common_mistake": "❌ Metti a il cappotto. ➜ ✅ Metti il cappotto.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-26": {
-      "A1": {
-        "id": "it:preferire:verb",
-        "word": "preferire",
-        "level": "A1",
-        "definition": "Scegliere una cosa invece di un'altra.",
-        "example": "Preferisco la montagna al mare in estate.",
-        "transcription": "/ˈpreferire/",
-        "emoji": "👉",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "preferire + [cosa] + a + [altra cosa]",
-        "common_mistake": "❌ Preferisco il tè che il caffè. ➜ ✅ Preferisco il tè al caffè.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:guardare:verb",
-        "word": "guardare",
-        "level": "A1",
-        "definition": "Fissare lo sguardo su qualcuno o qualcosa.",
-        "example": "Stiamo guardando un film bellissimo alla televisione.",
-        "transcription": "/gwarˈdaː.re/",
-        "emoji": "👀",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "guardare + [persona/cosa]",
-        "common_mistake": "❌ Guarda a la TV tutto il giorno. ➜ ✅ Guarda la TV tutto il giorno.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:capire:verb",
-        "word": "capire",
-        "level": "A1",
-        "definition": "Comprendere il significato di qualcosa.",
-        "example": "Capisco la lezione.",
-        "transcription": "/kaˈpiː.re/",
-        "emoji": "💡",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "capire + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Capisco di la lezione. ➜ ✅ Capisco la lezione.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:amare:verb",
-        "word": "amare",
-        "level": "A1",
-        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
-        "example": "Amo la musica classica e la pittura.",
-        "transcription": "/aˈmaː.re/",
-        "emoji": "❤️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "amare + [persona/cosa/infinito]",
-        "common_mistake": "❌ Amo di la mia famiglia. ➜ ✅ Amo la mia famiglia.",
-        "antonyms": [
-          "odiare"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:dire:verb",
-        "word": "dire",
-        "level": "A1",
-        "definition": "Esprimere con parole un pensiero o una frase.",
-        "example": "Ho detto la verità a Luca.",
-        "transcription": "/ˈdiː.re/",
-        "emoji": "🗣️",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "di"
-        ],
-        "pattern": "dire + [qualcosa] + a + [persona] / dire di + [infinito]",
-        "common_mistake": "❌ Ho detto per Marco. ➔ ✅ Ho detto a Marco.",
         "slot_level": "C1",
         "review": true
       },
@@ -2916,97 +2870,63 @@
     },
     "2027-03-27": {
       "A1": {
-        "id": "it:fare:verb",
-        "word": "fare",
+        "id": "it:cercare:verb",
+        "word": "cercare",
         "level": "A1",
-        "definition": "Realizzare, produrre o compiere un'azione.",
-        "example": "Faccio i compiti.",
-        "transcription": "/ˈfaː.re/",
-        "emoji": "🛠️",
+        "definition": "Sforzarsi di trovare qualcuno o qualcosa.",
+        "example": "Sto cercando le chiavi della macchina dappertutto.",
+        "transcription": "/tʃerˈkaː.re/",
+        "emoji": "🔍",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "fare + [azione]",
-        "common_mistake": "❌ Faccio di i compiti. ➜ ✅ Faccio i compiti.",
+        "pattern": "cercare + [oggetto/persona]",
+        "common_mistake": "❌ Cerco per i miei occhiali. ➜ ✅ Cerco i miei occhiali.",
+        "antonyms": [
+          "trovare"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "it:potere:verb",
-        "word": "potere",
-        "level": "A1",
-        "definition": "Avere la possibilità o la capacità di compiere un'azione.",
-        "example": "Posso uscire stasera con i miei amici?",
-        "transcription": "/poˈteː.re/",
-        "emoji": "💪",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "potere + [infinito]",
-        "common_mistake": "❌ Posso di parlare con lei? ➜ ✅ Posso parlare con lei?",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:conoscere:verb",
-        "word": "conoscere",
-        "level": "A1",
-        "definition": "Avere familiarità con una persona, un luogo o una cosa.",
-        "example": "Conosco molto bene il centro storico di Napoli.",
-        "transcription": "/koˈnoʃʃere/",
-        "emoji": "🤝",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "conoscere + [persona/luogo]",
-        "common_mistake": "❌ Conosco con quella persona da anni. ➜ ✅ Conosco quella persona da anni.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:alzarsi:verb",
-        "word": "alzarsi",
-        "level": "A1",
-        "definition": "Uscire dal letto dopo essersi svegliati.",
-        "example": "Mi alzai dal letto.",
-        "transcription": "/alˈtsar.si/",
-        "emoji": "🌅",
+        "id": "it:ricevere:verb",
+        "word": "ricevere",
+        "level": "A2",
+        "definition": "Ottenere qualcosa che viene dato o presentato.",
+        "example": "Ho ricevuto una bella lettera da mia madre.",
+        "transcription": "/riˈtʃɛvere/",
+        "emoji": "📩",
         "preposition": "da",
         "prepositions": [
           "da"
         ],
-        "pattern": "alzarsi + da + [sedia/letto]",
-        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
-        "antonyms": [
-          "coricarsi"
-        ],
-        "slot_level": "B2",
-        "review": true
+        "pattern": "ricevere + [cosa] + da + [persona]",
+        "common_mistake": "❌ Ricevere per qualcuno. ➔ ✅ Ricevere da qualcuno.",
+        "slot_level": "A2",
+        "review": false
       },
-      "C1": {
-        "id": "it:dare:verb",
-        "word": "dare",
+      "B1": {
+        "id": "it:amare:verb",
+        "word": "amare",
         "level": "A1",
-        "definition": "Consegnare spontaneamente qualcosa a qualcuno.",
-        "example": "Dai questo libro a Giulia.",
-        "transcription": "/ˈdaː.re/",
-        "emoji": "🎁",
-        "preposition": "a",
+        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
+        "example": "Amo la musica classica e la pittura.",
+        "transcription": "/aˈmaː.re/",
+        "emoji": "❤️",
+        "preposition": "none",
         "prepositions": [
-          "a"
+          "none"
         ],
-        "pattern": "dare + [cosa] + a + [persona]",
-        "common_mistake": "❌ Dare per qualcuno. ➔ ✅ Dare a qualcuno.",
+        "pattern": "amare + [persona/cosa/infinito]",
+        "common_mistake": "❌ Amo di la mia famiglia. ➜ ✅ Amo la mia famiglia.",
         "antonyms": [
-          "prendere"
+          "odiare"
         ],
-        "slot_level": "C1",
+        "slot_level": "B1",
         "review": true
       },
-      "C2": {
+      "B2": {
         "id": "it:guardare:verb",
         "word": "guardare",
         "level": "A1",
@@ -3020,273 +2940,10 @@
         ],
         "pattern": "guardare + [persona/cosa]",
         "common_mistake": "❌ Guarda a la TV tutto il giorno. ➜ ✅ Guarda la TV tutto il giorno.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-28": {
-      "A1": {
-        "id": "it:chiamare:verb",
-        "word": "chiamare",
-        "level": "A1",
-        "definition": "Telefonare a qualcuno al cellulare per parlare.",
-        "example": "Chiamo il taxi per andare in aeroporto.",
-        "transcription": "/kjaˈmaː.re/",
-        "emoji": "📞",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "chiamare + [persona]",
-        "common_mistake": "❌ Chiamo a Marco per la festa. ➜ ✅ Chiamo Marco per la festa.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:chiamare:verb",
-        "word": "chiamare",
-        "level": "A1",
-        "definition": "Telefonare a qualcuno al cellulare per parlare.",
-        "example": "Chiamo il taxi per andare in aeroporto.",
-        "transcription": "/kjaˈmaː.re/",
-        "emoji": "📞",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "chiamare + [persona]",
-        "common_mistake": "❌ Chiamo a Marco per la festa. ➜ ✅ Chiamo Marco per la festa.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:significare:verb",
-        "word": "significare",
-        "level": "A1",
-        "definition": "Avere un particolare significato; avere l intenzione.",
-        "example": "Che cosa significa questa parola?",
-        "transcription": "/ˈsignificare/",
-        "emoji": "❔",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "significare + [qualcosa]",
-        "common_mistake": "❌ Che cosa significa di questa parola? ➜ ✅ Che cosa significa questa parola?",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:volere:verb",
-        "word": "volere",
-        "level": "A1",
-        "definition": "Avere il desiderio di fare o ottenere qualcosa.",
-        "example": "Voglio imparare l'italiano fluente.",
-        "transcription": "/voˈleː.re/",
-        "emoji": "💭",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "volere + [cosa/infinito]",
-        "common_mistake": "❌ Voglio di una pizza. ➜ ✅ Voglio una pizza.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "it:sedersi:verb",
-        "word": "sedersi",
-        "level": "A1",
-        "definition": "Mettersi a sedere su una sedia o poltrona.",
-        "example": "Siediti sulla sedia.",
-        "transcription": "/seˈder.si/",
-        "emoji": "🪑",
-        "preposition": "su",
-        "prepositions": [
-          "su"
-        ],
-        "pattern": "sedersi + su + [sedia]",
-        "common_mistake": "❌ Siediti a la sedia. ➜ ✅ Siediti sulla sedia.",
-        "antonyms": [
-          "stare in piedi"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:alzarsi:verb",
-        "word": "alzarsi",
-        "level": "A1",
-        "definition": "Uscire dal letto dopo essersi svegliati.",
-        "example": "Mi alzai dal letto.",
-        "transcription": "/alˈtsar.si/",
-        "emoji": "🌅",
-        "preposition": "da",
-        "prepositions": [
-          "da"
-        ],
-        "pattern": "alzarsi + da + [sedia/letto]",
-        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
-        "antonyms": [
-          "coricarsi"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-29": {
-      "A1": {
-        "id": "it:alzarsi:verb",
-        "word": "alzarsi",
-        "level": "A1",
-        "definition": "Uscire dal letto dopo essersi svegliati.",
-        "example": "Mi alzai dal letto.",
-        "transcription": "/alˈtsar.si/",
-        "emoji": "🌅",
-        "preposition": "da",
-        "prepositions": [
-          "da"
-        ],
-        "pattern": "alzarsi + da + [sedia/letto]",
-        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
-        "antonyms": [
-          "coricarsi"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:svegliarsi:verb",
-        "word": "svegliarsi",
-        "level": "A1",
-        "definition": "Uscire dal sonno e riaprire gli occhi al mattino.",
-        "example": "Mi sveglio alle sette.",
-        "transcription": "/zveˈʎar.si/",
-        "emoji": "⏰",
-        "preposition": "a",
-        "prepositions": [
-          "a"
-        ],
-        "pattern": "svegliarsi + [a orario]",
-        "common_mistake": "❌ Mi sveglio in le sette. ➜ ✅ Mi sveglio alle sette.",
-        "antonyms": [
-          "addormentarsi"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "it:smettere:verb",
-        "word": "smettere",
-        "level": "A1",
-        "definition": "Finire di fare qualcosa.",
-        "example": "Smettila di parlare.",
-        "transcription": "/ˈzmettere/",
-        "emoji": "🛑",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "smettere + di + [infinito]",
-        "common_mistake": "❌ Smettila a parlare. ➜ ✅ Smettila di parlare.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "it:svegliarsi:verb",
-        "word": "svegliarsi",
-        "level": "A1",
-        "definition": "Uscire dal sonno e riaprire gli occhi al mattino.",
-        "example": "Mi sveglio alle sette.",
-        "transcription": "/zveˈʎar.si/",
-        "emoji": "⏰",
-        "preposition": "a",
-        "prepositions": [
-          "a"
-        ],
-        "pattern": "svegliarsi + [a orario]",
-        "common_mistake": "❌ Mi sveglio in le sette. ➜ ✅ Mi sveglio alle sette.",
-        "antonyms": [
-          "addormentarsi"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:restare:verb",
-        "word": "restare",
-        "level": "A1",
-        "definition": "Continuare a essere in un posto.",
-        "example": "Resto a casa stasera.",
-        "transcription": "/ˈrestare/",
-        "emoji": "🏨",
-        "preposition": "a",
-        "prepositions": [
-          "a",
-          "in"
-        ],
-        "pattern": "restare + a/in + [luogo]",
-        "common_mistake": "❌ Resto in casa stasera. ➜ ✅ Resto a casa stasera.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:aprire:verb",
-        "word": "aprire",
-        "level": "A1",
-        "definition": "Spostare un battente per permettere il passaggio.",
-        "example": "Apri la finestra.",
-        "transcription": "/aˈpriː.re/",
-        "emoji": "🔓",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "aprire + [porta/finestra]",
-        "common_mistake": "❌ Apri a la finestra. ➜ ✅ Apri la finestra.",
-        "antonyms": [
-          "chiudere"
-        ],
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-30": {
-      "A1": {
-        "id": "it:smettere:verb",
-        "word": "smettere",
-        "level": "A1",
-        "definition": "Finire di fare qualcosa.",
-        "example": "Smettila di parlare.",
-        "transcription": "/ˈzmettere/",
-        "emoji": "🛑",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "smettere + di + [infinito]",
-        "common_mistake": "❌ Smettila a parlare. ➜ ✅ Smettila di parlare.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:preferire:verb",
-        "word": "preferire",
-        "level": "A1",
-        "definition": "Scegliere una cosa invece di un'altra.",
-        "example": "Preferisco la montagna al mare in estate.",
-        "transcription": "/ˈpreferire/",
-        "emoji": "👉",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "preferire + [cosa] + a + [altra cosa]",
-        "common_mistake": "❌ Preferisco il tè che il caffè. ➜ ✅ Preferisco il tè al caffè.",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
         "id": "it:sentire:verb",
         "word": "sentire",
         "level": "A1",
@@ -3301,6 +2958,83 @@
         ],
         "pattern": "sentire + [rumore/persona]",
         "common_mistake": "❌ Sento a te. ➔ ✅ Ti sento / Sento la tua voce.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:smettere:verb",
+        "word": "smettere",
+        "level": "A1",
+        "definition": "Finire di fare qualcosa.",
+        "example": "Smettila di parlare.",
+        "transcription": "/ˈzmettere/",
+        "emoji": "🛑",
+        "preposition": "di",
+        "prepositions": [
+          "di"
+        ],
+        "pattern": "smettere + di + [infinito]",
+        "common_mistake": "❌ Smettila a parlare. ➜ ✅ Smettila di parlare.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-28": {
+      "A1": {
+        "id": "it:iniziare:verb",
+        "word": "iniziare",
+        "level": "A1",
+        "definition": "Dare avvio o principio a un'azione.",
+        "example": "Iniziamo a studiare.",
+        "transcription": "/i.nitˈtsjaː.re/",
+        "emoji": "▶️",
+        "preposition": "a",
+        "prepositions": [
+          "a",
+          "con"
+        ],
+        "pattern": "iniziare + a + [infinito] / con + [cosa]",
+        "common_mistake": "❌ Iniziamo di studiare. ➜ ✅ Iniziamo a studiare.",
+        "antonyms": [
+          "finire"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:immaginare:verb",
+        "word": "immaginare",
+        "level": "A2",
+        "definition": "Formare con la mente l'immagine di un fatto.",
+        "example": "Immagina un posto bellissimo.",
+        "transcription": "/im.ma.dʒiˈnaː.re/",
+        "emoji": "🧠",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "immaginare + [qualcosa]",
+        "common_mistake": "❌ Immagina di un posto bellissimo. ➜ ✅ Immagina un posto bellissimo.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "it:alzarsi:verb",
+        "word": "alzarsi",
+        "level": "A1",
+        "definition": "Uscire dal letto dopo essersi svegliati.",
+        "example": "Mi alzai dal letto.",
+        "transcription": "/alˈtsar.si/",
+        "emoji": "🌅",
+        "preposition": "da",
+        "prepositions": [
+          "da"
+        ],
+        "pattern": "alzarsi + da + [sedia/letto]",
+        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
+        "antonyms": [
+          "coricarsi"
+        ],
         "slot_level": "B1",
         "review": true
       },
@@ -3322,45 +3056,6 @@
         "review": true
       },
       "C1": {
-        "id": "it:amare:verb",
-        "word": "amare",
-        "level": "A1",
-        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
-        "example": "Amo la musica classica e la pittura.",
-        "transcription": "/aˈmaː.re/",
-        "emoji": "❤️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "amare + [persona/cosa/infinito]",
-        "common_mistake": "❌ Amo di la mia famiglia. ➜ ✅ Amo la mia famiglia.",
-        "antonyms": [
-          "odiare"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:smettere:verb",
-        "word": "smettere",
-        "level": "A1",
-        "definition": "Finire di fare qualcosa.",
-        "example": "Smettila di parlare.",
-        "transcription": "/ˈzmettere/",
-        "emoji": "🛑",
-        "preposition": "di",
-        "prepositions": [
-          "di"
-        ],
-        "pattern": "smettere + di + [infinito]",
-        "common_mistake": "❌ Smettila a parlare. ➜ ✅ Smettila di parlare.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-31": {
-      "A1": {
         "id": "it:avere:verb",
         "word": "avere",
         "level": "A1",
@@ -3374,27 +3069,85 @@
         ],
         "pattern": "avere + [qualcosa]",
         "common_mistake": "❌ Ho di un libro nuovo. ➜ ✅ Ho un libro nuovo.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:dire:verb",
+        "word": "dire",
+        "level": "A1",
+        "definition": "Esprimere con parole un pensiero o una frase.",
+        "example": "Ho detto la verità a Luca.",
+        "transcription": "/ˈdiː.re/",
+        "emoji": "🗣️",
+        "preposition": "a",
+        "prepositions": [
+          "a",
+          "di"
+        ],
+        "pattern": "dire + [qualcosa] + a + [persona] / dire di + [infinito]",
+        "common_mistake": "❌ Ho detto per Marco. ➔ ✅ Ho detto a Marco.",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-29": {
+      "A1": {
+        "id": "it:restare:verb",
+        "word": "restare",
+        "level": "A1",
+        "definition": "Continuare a essere in un posto.",
+        "example": "Resto a casa stasera.",
+        "transcription": "/ˈrestare/",
+        "emoji": "🏨",
+        "preposition": "a",
+        "prepositions": [
+          "a",
+          "in"
+        ],
+        "pattern": "restare + a/in + [luogo]",
+        "common_mistake": "❌ Resto in casa stasera. ➜ ✅ Resto a casa stasera.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "it:odiare:verb",
-        "word": "odiare",
-        "level": "A1",
-        "definition": "Fortemente non gradire.",
-        "example": "Odio il freddo intenso.",
-        "transcription": "/ˈodiare/",
-        "emoji": "😡",
+        "id": "it:diventare:verb",
+        "word": "diventare",
+        "level": "A2",
+        "definition": "Cominciare a essere qualcosa.",
+        "example": "Vuole diventare un medico.",
+        "transcription": "/divenˈtare/",
+        "emoji": "🦋",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "odiare + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
+        "pattern": "diventare + [qualcosa]",
+        "common_mistake": "❌ Vuole diventare di un medico. ➜ ✅ Vuole diventare un medico.",
         "slot_level": "A2",
-        "review": true
+        "review": false
       },
       "B1": {
+        "id": "it:sedersi:verb",
+        "word": "sedersi",
+        "level": "A1",
+        "definition": "Mettersi a sedere su una sedia o poltrona.",
+        "example": "Siediti sulla sedia.",
+        "transcription": "/seˈder.si/",
+        "emoji": "🪑",
+        "preposition": "su",
+        "prepositions": [
+          "su"
+        ],
+        "pattern": "sedersi + su + [sedia]",
+        "common_mistake": "❌ Siediti a la sedia. ➜ ✅ Siediti sulla sedia.",
+        "antonyms": [
+          "stare in piedi"
+        ],
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
         "id": "it:alzarsi:verb",
         "word": "alzarsi",
         "level": "A1",
@@ -3411,15 +3164,15 @@
         "antonyms": [
           "coricarsi"
         ],
-        "slot_level": "B1",
+        "slot_level": "B2",
         "review": true
       },
-      "B2": {
+      "C1": {
         "id": "it:vestirsi:verb",
         "word": "vestirsi",
         "level": "A2",
         "definition": "Indossare i propri abiti e vestiti della giornata.",
-        "example": "Mi vesto per andare al lavoro.",
+        "example": "Si veste di nero.",
         "transcription": "/vesˈtir.si/",
         "emoji": "👔",
         "preposition": "di",
@@ -3431,10 +3184,233 @@
         "antonyms": [
           "spogliarsi"
         ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:significare:verb",
+        "word": "significare",
+        "level": "A1",
+        "definition": "Avere un particolare significato; avere l intenzione.",
+        "example": "Che cosa significa questa parola?",
+        "transcription": "/ˈsignificare/",
+        "emoji": "❔",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "significare + [qualcosa]",
+        "common_mistake": "❌ Che cosa significa di questa parola? ➜ ✅ Che cosa significa questa parola?",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-30": {
+      "A1": {
+        "id": "it:alzarsi:verb",
+        "word": "alzarsi",
+        "level": "A1",
+        "definition": "Uscire dal letto dopo essersi svegliati.",
+        "example": "Mi alzai dal letto.",
+        "transcription": "/alˈtsar.si/",
+        "emoji": "🌅",
+        "preposition": "da",
+        "prepositions": [
+          "da"
+        ],
+        "pattern": "alzarsi + da + [sedia/letto]",
+        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
+        "antonyms": [
+          "coricarsi"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:pagare:verb",
+        "word": "pagare",
+        "level": "A1",
+        "definition": "Dare denaro per un acquisto o un servizio.",
+        "example": "Pago io la cena di stasera per tutti.",
+        "transcription": "/paˈɡaː.re/",
+        "emoji": "💳",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "pagare + [conto/somma]",
+        "common_mistake": "❌ Pago per il caffè al bar. ➜ ✅ Pago il caffè al bar.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:dire:verb",
+        "word": "dire",
+        "level": "A1",
+        "definition": "Esprimere con parole un pensiero o una frase.",
+        "example": "Ho detto la verità a Luca.",
+        "transcription": "/ˈdiː.re/",
+        "emoji": "🗣️",
+        "preposition": "a",
+        "prepositions": [
+          "a",
+          "di"
+        ],
+        "pattern": "dire + [qualcosa] + a + [persona] / dire di + [infinito]",
+        "common_mistake": "❌ Ho detto per Marco. ➔ ✅ Ho detto a Marco.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:restare:verb",
+        "word": "restare",
+        "level": "A1",
+        "definition": "Continuare a essere in un posto.",
+        "example": "Resto a casa stasera.",
+        "transcription": "/ˈrestare/",
+        "emoji": "🏨",
+        "preposition": "a",
+        "prepositions": [
+          "a",
+          "in"
+        ],
+        "pattern": "restare + a/in + [luogo]",
+        "common_mistake": "❌ Resto in casa stasera. ➜ ✅ Resto a casa stasera.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
+        "id": "it:bere:verb",
+        "word": "bere",
+        "level": "A1",
+        "definition": "Inghiottire liquidi come acqua o succhi.",
+        "example": "Bevo un bicchiere d’acqua ogni mattina.",
+        "transcription": "/ˈbeː.re/",
+        "emoji": "🥤",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "bere + [bevanda]",
+        "common_mistake": "❌ Bevo a un caffè. ➔ ✅ Bevo un caffè.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "it:sedersi:verb",
+        "word": "sedersi",
+        "level": "A1",
+        "definition": "Mettersi a sedere su una sedia o poltrona.",
+        "example": "Siediti sulla sedia.",
+        "transcription": "/seˈder.si/",
+        "emoji": "🪑",
+        "preposition": "su",
+        "prepositions": [
+          "su"
+        ],
+        "pattern": "sedersi + su + [sedia]",
+        "common_mistake": "❌ Siediti a la sedia. ➜ ✅ Siediti sulla sedia.",
+        "antonyms": [
+          "stare in piedi"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-31": {
+      "A1": {
+        "id": "it:bere:verb",
+        "word": "bere",
+        "level": "A1",
+        "definition": "Inghiottire liquidi come acqua o succhi.",
+        "example": "Bevo un bicchiere d’acqua ogni mattina.",
+        "transcription": "/ˈbeː.re/",
+        "emoji": "🥤",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "bere + [bevanda]",
+        "common_mistake": "❌ Bevo a un caffè. ➔ ✅ Bevo un caffè.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:sentire:verb",
+        "word": "sentire",
+        "level": "A1",
+        "definition": "Percepire un suono con l'udito o una sensazione.",
+        "example": "Sento una bella musica in sottofondo.",
+        "transcription": "/senˈtiː.re/",
+        "emoji": "👂",
+        "preposition": "none",
+        "prepositions": [
+          "none",
+          "di"
+        ],
+        "pattern": "sentire + [rumore/persona]",
+        "common_mistake": "❌ Sento a te. ➔ ✅ Ti sento / Sento la tua voce.",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "it:svegliarsi:verb",
+        "word": "svegliarsi",
+        "level": "A1",
+        "definition": "Uscire dal sonno e riaprire gli occhi al mattino.",
+        "example": "Mi sveglio alle sette.",
+        "transcription": "/zveˈʎar.si/",
+        "emoji": "⏰",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "svegliarsi + [a orario]",
+        "common_mistake": "❌ Mi sveglio in le sette. ➜ ✅ Mi sveglio alle sette.",
+        "antonyms": [
+          "addormentarsi"
+        ],
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "it:comprare:verb",
+        "word": "comprare",
+        "level": "A1",
+        "definition": "Acquistare beni pagando un prezzo in denaro.",
+        "example": "Ho comprato un regalo per il compleanno di mia madre.",
+        "transcription": "/komˈpraː.re/",
+        "emoji": "🛒",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "comprare + [oggetto] + a/da + [persona]",
+        "common_mistake": "❌ Compro per un vestito nuovo. ➜ ✅ Compro un vestito nuovo.",
+        "antonyms": [
+          "vendere"
+        ],
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "it:odiare:verb",
+        "word": "odiare",
+        "level": "A1",
+        "definition": "Fortemente non gradire.",
+        "example": "Odio il freddo intenso.",
+        "transcription": "/ˈodiare/",
+        "emoji": "😡",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "odiare + [qualcuno/qualcosa]",
+        "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
         "id": "it:dimenticare:verb",
         "word": "dimenticare",
         "level": "A1",
@@ -3451,24 +3427,6 @@
         "antonyms": [
           "ricordare"
         ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "it:sentire:verb",
-        "word": "sentire",
-        "level": "A1",
-        "definition": "Percepire un suono con l'udito o una sensazione.",
-        "example": "Sento una bella musica in sottofondo.",
-        "transcription": "/senˈtiː.re/",
-        "emoji": "👂",
-        "preposition": "none",
-        "prepositions": [
-          "none",
-          "di"
-        ],
-        "pattern": "sentire + [rumore/persona]",
-        "common_mistake": "❌ Sento a te. ➔ ✅ Ti sento / Sento la tua voce.",
         "slot_level": "C2",
         "review": true
       }

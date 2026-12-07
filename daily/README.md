@@ -6,9 +6,12 @@ This directory contains standardized, static daily content strips for language l
 
 COSYdata holds **vocabulary only**, so what lives here is what the dictionary generates or still backs:
 
-- `calendar/<slot>/YYYY-MM.json`: the dictionary-backed noun, verb, adjective and idiom of the day (see below). This is the current source.
+- `calendar/<slot>/YYYY-MM.json`: the dictionary-backed word, noun, adjective, verb, verb + preposition,
+  phrasal verb and idiom of the day (see below). This is the current source.
 - `idioms.json` (legacy): the original hand-written idiom lists. The strip uses them only for languages that have no idiom
   calendar yet; they will go once those languages have reviewed calendars.
+- `manifest.json`: the generated link from every calendar slot to its owner, URL template, languages, levels
+  and render host (see [Repository links](#repository-links)).
 
 Moved out in 2026-11 (the strip reads the new locations first):
 
@@ -17,7 +20,26 @@ Moved out in 2026-11 (the strip reads the new locations first):
 | Speaking and writing prompts | COSYpractice: `data/daily/<lang>/speaking.json`, `writing.json` |
 | Fun facts | COSYlanguages: `data/daily/<lang>/facts.json` |
 
-`/daily/index.json` lists the languages and the legacy idiom counts.
+`/daily/index.json` lists the languages and the legacy idiom counts, and points at `manifest.json` and the
+owning repository.
+
+## Repository links
+
+Every calendar slot stays in the repository that owns its data and is rendered by the repository that
+owns its surface. `daily/manifest.json` (written by `npm run build:daily`) is the machine-readable link:
+
+| Slot | Data owner | Rendered in |
+|---|---|---|
+| `word`, `noun`, `adjective`, `idiom` | [COSYdata](https://github.com/cosylanguages/COSYdata) | COSYdata homepage (`https://cosylanguages.github.io/COSYdata/`) |
+| `verb`, `verb-prep`, `phrasal-verb` | [COSYdata](https://github.com/cosylanguages/COSYdata) | [COSYtools](https://github.com/cosylanguages/COSYtools) daily drills (`https://cosylanguages.github.io/COSYtools/#daily`) |
+
+Each element carries `owner: "COSYdata"`, the URL template
+`https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/<slot>/{month}.json`, the published
+`languages` and `levels`, the `months` range, and `render.host` (`COSYdata` or `COSYtools`). The
+ecosystem-wide registry that the daily directory and board read is
+[`COSYtools/shared/js/daily-manifest.json`](https://github.com/cosylanguages/COSYtools/blob/main/shared/js/daily-manifest.json);
+adding a slot or language here also needs the matching element and directory slot there. Consumers fetch
+the calendars by URL; no repository copies another one's data.
 
 ---
 
@@ -27,13 +49,13 @@ To present a consistent "Card of the Day" to users without requiring a backend s
 
 ```javascript
 /**
- * Computes the 0-indexed day of the year for a given date.
+ * Computes the 1-based day of the year for a given date. The timezone offset is part of the
+ * calculation so a daylight-saving change does not shift the result by a day.
  */
 function getDayOfYear(date = new Date()) {
   const start = new Date(date.getFullYear(), 0, 0);
-  const diff = date - start;
-  const oneDay = 1000 * 60 * 60 * 24;
-  return Math.floor(diff / oneDay);
+  const diff = date - start + (start.getTimezoneOffset() - date.getTimezoneOffset()) * 60 * 1000;
+  return Math.floor(diff / 86400000);
 }
 
 /**
@@ -76,14 +98,24 @@ Each day carries a ready-to-show card, so a client needs one small request (abou
   e.g. `immune (adjective)`; placeholders such as `no_antonym` are dropped.
 
 - **Build:** `npm run build:daily` (also part of `npm run build`). Defaults to the current month plus 13.
-  Existing month files are not re-picked, so published days stay stable; their cards are refreshed from the
-  dictionary on every run, a retired ID is re-pointed through `shared/id-aliases.json`, and a pick that is no
-  longer eligible (entry removed, newly excluded, failing a quality rule) is replaced.
-- **Picking:** deterministic (slot, language, level, date); no repeat within min(90, pool/2) days at a level.
+  Every existing month file is refreshed, not only the generated horizon, so a dictionary change reaches the
+  older files too. Published days (before today) keep their picks; an ineligible pick (entry removed, newly
+  excluded, failing a quality rule) is replaced, a retired ID is re-pointed through `shared/id-aliases.json`,
+  and a card shown at two levels on the same day is repaired. Future days are recomputed on every run, so an
+  entry the old schedule never reached is not starved; because the picker is deterministic, that sequence is
+  stable from one day to the next. `--repair-from YYYY-MM-DD` moves the boundary (default: today).
+- **Picking:** deterministic. A pick is the least recently used eligible entry at its level, with a hash of
+  (slot, language, level, date, id) breaking ties, so no entry returns inside min(90, pool/2) days. A day
+  never shows the same entry at two levels. Verb slots prefer a verb at the slot's own level but fall back
+  to the cumulative pool rather than repeat a handful of advanced verbs every few days.
 - **Quality rules (`scripts/lib/daily-calendar.cjs`, shared by the build and the validator).** For `word`, `noun` and `adjective`:
-  a single lexeme; a real definition (12+ characters, not the word or the example); an example that uses the word and
-  is not a quotation of it; an emoji at A1-A2; not a template stub (a definition or example identical across 3+ headwords
-  once the headword is masked, e.g. "Terme désignant X."); not a fragment of a longer phrase ("as in caveat emptor").
+  a single lexeme; a real definition (12+ characters, not the word or the example); an example that uses the word as a
+  word (a simple inflection is fine, a compound is not: "bound" is not satisfied by "northbound") and is not a quotation
+  of it; an emoji at A1-A2; not a template stub (a definition or example identical across 3+ headwords once the headword
+  is masked, e.g. "Terme désignant X."); not a fragment of a longer phrase ("as in caveat emptor"); not an inflected form
+  described as one ("the past tense of drink"); not a proper name (a capitalised headword outside German; German
+  capitalises every noun, so its country names are listed in `exclude.json`). City names are not dictionary
+  entries at all; countries are kept.
   Register labels such as "Formal / Literary noun:" are removed from the card definition.
 - **Phrasal-verb rules:** `phrasal_verbs.json` also holds modals ("Can I"), polite formulas, bare particles ("out") and
   trend phrases ("upward trend"). A pick is verb + particle(s) (2-4 words, last word a particle or preposition, no leading
@@ -98,7 +130,8 @@ Each day carries a ready-to-show card, so a client needs one small request (abou
   presenting an A2 verb as C1 material.
 - **Verb-prep rules:** a `verb-prep` card must carry a governed `preposition` and a `pattern`; the pattern must contain the
   preposition. Entries whose own pattern does not demonstrate the preposition (for example an instrumental "con" in Italian)
-  are skipped rather than shown as a misleading drill.
+  are skipped rather than shown as a misleading drill. When the governance record has several examples, the card uses the
+  first one that shows the preposition, so the drill demonstrates what it asks the learner to guess.
 - **Editorial filter:** `daily/<lang>/calendar/exclude.json` lists entries that are never featured
   (`{"<slot>": {"<id>": "<word>"}}`). `idioms.json` also holds collocations and phrasal verbs, so `idiom` needs it.
   The `idiom` slot also rejects meta examples that only quote the expression ("He uses the phrase … in conversation")
@@ -120,12 +153,16 @@ Each day carries a ready-to-show card, so a client needs one small request (abou
 - **Advanced verb slots:** the C1/C2 verb pools are empty or nearly empty in most languages, so those slots show
   cumulative review cards with `review: true` and `slot_level: "C1"`/`"C2"` instead of pretending an A2 verb is C1
   material. Expanding the advanced verb dictionaries is the durable fix; the picker deliberately does not re-label them.
-- **Validation:** `npm run validate` fails if a pick no longer exists, is excluded or ineligible, or its card is out of date.
+- **Validation:** `npm run validate` fails if a pick no longer exists, is excluded or ineligible, its card is out of date,
+  a month is missing a day, the same entry appears at two levels on one day, a future pick returns inside the spacing
+  window, or `daily/manifest.json` is missing or stale. `npm run test:daily` covers the same rules, the manifest links
+  and the committed calendars.
 
 ## CORS & Hosting
 
-All JSON files in this directory are hosted statically via GitHub Pages at:
-`https://cosylanguages.github.io/COSYdata/daily/<lang>/<type>.json`
+All JSON files in this directory are hosted statically via GitHub Pages at
+`https://cosylanguages.github.io/COSYdata/daily/<lang>/<type>.json` (legacy files) and
+`https://cosylanguages.github.io/COSYdata/daily/<lang>/calendar/<slot>/<month>.json` (calendars).
 
 GitHub Pages automatically serves static assets with `Access-Control-Allow-Origin: *` headers, ensuring seamless client-side `fetch()` capabilities across all COSY web applications without proxy requirements.
 

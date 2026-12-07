@@ -13,6 +13,60 @@ function readJson(p, dflt) { return fs.existsSync(p) ? JSON.parse(fs.readFileSyn
 const norm = (s) => String(s || '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 const first = (arr) => (Array.isArray(arr) && arr.length ? String(arr[0] || '').trim() : '');
 
+// An entry whose definition only names an inflected form ("the past tense of drink") is not a headword.
+const INFLECTED_FORM = /\b(?:past tense|past participle|present participle|plural of|comparative of|superlative of|third[- ]person singular|gerund of|inflected form)\b/i;
+// The headword must appear as a word (a simple inflection is fine) and not inside a compound:
+// "bound" must not be satisfied by "northbound".
+function usesHeadword(text, word) {
+  const w = String(word || '').toLowerCase();
+  if (!w) return false;
+  const stem = w.length < 4 ? w : w.slice(0, Math.max(4, w.length - 2));
+  return new RegExp('(?:^|[^\\p{L}])' + stem.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'iu').test(String(text || ''));
+}
+// Proper names (capitalised headwords outside German) are not word-of-the-day material. German
+// capitalises every noun, so its country names are listed in daily/de/calendar/exclude.json.
+function isProperNoun(entry) {
+  const w = String(entry.word || '').trim();
+  return Boolean(w) && /^\p{Lu}/u.test(w) && String(entry.language || '').toLowerCase() !== 'de';
+}
+
+// City names are not dictionary entries (countries are). Used by the validator to keep them out.
+const CITY_WORDS = /(?:capital(?:\s+city)?|city|town|village|municipality|metropolis|metropole|métropole|commune|ville|capitale|città|comune|metropoli|ciudad|capital|cidade|município|metrópole|Hauptstadt|Bundeshauptstadt|Landeshauptstadt|Stadt|Großstadt|Kleinstadt|Metropole|город|столица|мегаполис|πόλη|πρωτεύουσα|δήμος|քաղաք|մայրաքաղաք|ქალაქი|დედაქალაქი|ҡала|баш ҡала|хула|тӗп хули|шәһәр|башкала|kêr|kêrbenn|penngêr)/i;
+const COUNTRY_WORDS = /(?:country|state|nation|sovereign|republic|land|staat|bundesstaat|bundesrepublik|binnenland|landesteil|pays|état|république|paese|stato|nazione|repubblica|país|estado|nación|república|государство|страна|держава|республика|χώρα|κράτος|δημοκρατία|երկիր|պետություն|հանրապետություն|ქვეყანა|სახელმწიფო|რესპუბლიკა|ил|дәүләт|республика|патшалӑх|ҫӗршыв|bro|vro|stad|republik)/i;
+const OTHER_PLACE_WORDS = /(?:region|région|regione|región|регион|область|bundesland|province|provincia|província|περιφέρεια|մարզ|მხარე|өлкә|rannvro|river|fleuve|rivière|fiume|río|река|continent|partie du monde|часть света|материк|island|île|isla|isola|insel|νησί|կղզի|კუნძული|утрау|арал|enez)/i;
+function firstIndex(rx, text) {
+  const m = rx.exec(text);
+  return m ? m.index : Infinity;
+}
+function isCityName(entry) {
+  if (!entry || !['noun', 'phrase'].includes(entry.form)) return false;
+  const w = String(entry.word || '').trim();
+  if (!w) return false;
+  const lang = String(entry.language || '').toLowerCase();
+  const defs = (entry.definitions || []).join(' ');
+  if (lang === 'de') {
+    if (CITY_WORDS.test(w)) return false; // the common nouns Stadt, Metropole, Hauptstadt are not names
+    const head = String((entry.definitions || [''])[0] || '').trim();
+    return /^(?:Die|Der|Das|Ein|Eine)\s+(?:\S+\s+){0,2}(?:Hauptstadt|Bundeshauptstadt|Landeshauptstadt|Stadt|Großstadt|Kleinstadt|Metropole)\b/i.test(head);
+  }
+  if (lang === 'ka') {
+    if (/^(დედაქალაქი|ქალაქი|მეტროპოლია|პორტი|დასახლება)$/u.test(w)) return false;
+    const head = String((entry.definitions || [''])[0] || '').split(/[.;,]/)[0];
+    if (/(?<![\p{L}])ქვეყანა(?![\p{L}])/u.test(head)) return false; // a country whose definition names its capital
+    return /(?<![\p{L}])(?:დედაქალაქი|ქალაქი|მეტროპოლია|პორტი)(?![\p{L}])/u.test(head);
+  }
+  if (!/^\p{Lu}/u.test(w)) return false;
+  const clause = defs.split(/[.;:,]/)[0].trim();
+  const tokens = clause.split(/\s+/).filter(Boolean);
+  if (!tokens.length) return false;
+  // English phrases are capitalised too ("I live in"), so only a definition that opens like a place
+  // description counts; a gerund fragment ("stating the city ...") does not.
+  if (lang === 'en' && !/^(?:a|an|the)$/i.test(tokens[0]) && !CITY_WORDS.test(tokens[0])) return false;
+  const city = firstIndex(CITY_WORDS, clause);
+  if (city === Infinity) return false;
+  return city < firstIndex(COUNTRY_WORDS, clause) && city < firstIndex(OTHER_PLACE_WORDS, clause);
+}
+
 function vocabFiles(lang) {
   const base = path.join(root, 'vocabulary', lang);
   if (!fs.existsSync(base)) return [];
@@ -174,10 +228,10 @@ const SLOTS = {
       if (/\bas in\b/i.test(d)) return false;                    // fragment of a longer phrase ("as in caveat emptor")
       if (norm(d) === norm(w) || norm(d) === norm(x)) return false; // circular, or the example pasted in
       if (x.length < 15) return false;
-      const wl = w.toLowerCase();
-      const stem = wl.length < 4 ? wl : wl.slice(0, Math.max(4, wl.length - 2));
-      if (!x.toLowerCase().includes(stem)) return false;          // example must actually use the word
-      if (new RegExp('["«“„]\\s*' + wl.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(x.toLowerCase())) return false; // meta example
+      if (INFLECTED_FORM.test(d)) return false;                   // "the past tense of drink" is not a headword
+      if (isProperNoun(e)) return false;                          // countries, cities and other names
+      if (!usesHeadword(x, w)) return false;                      // example must use the word, not a compound
+      if (new RegExp('["«“„]\\s*' + w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(x.toLowerCase())) return false; // meta example
       if (['A1', 'A2'].includes(level) && !e.emoji) return false; // beginners need the visual anchor
       return true;
     },
@@ -324,9 +378,17 @@ function verbSlot(kind) {
           if (g.case) c.case = g.case;
           if (g.pattern) c.pattern = g.pattern;
           if (g.common_mistake) c.common_mistake = g.common_mistake;
-          const governedExample = Array.isArray(g.examples)
-            ? g.examples.find((e) => typeof e === 'string' && e.trim())
-            : null;
+          const governedExamples = Array.isArray(g.examples)
+            ? g.examples.filter((x) => typeof x === 'string' && x.trim())
+            : [];
+          // Prefer an example that actually shows the governed preposition; the first one often does not.
+          const preposition = String(g.preposition || '').trim();
+          const showsPreposition = (text) => {
+            if (!preposition || preposition === 'none') return true;
+            const p = preposition.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            return new RegExp('(?:^|[^\\p{L}])' + p, 'iu').test(text);
+          };
+          const governedExample = governedExamples.find(showsPreposition) || governedExamples[0] || null;
           if (governedExample) c.example = governedExample;
         }
       }
@@ -401,4 +463,69 @@ function buildPools(slotName, lang, minPool) {
   return { pools, byId, levels, skipped };
 }
 
-module.exports = { root, SLOTS, loadExclude, readJson, buildPools, cardFor, governanceFor };
+// ---- daily manifest ----------------------------------------------------------------------------------------
+// Machine-readable link between each calendar and the repository that owns and renders it. The ecosystem
+// registry (COSYtools/shared/js/daily-manifest.json) is hand-maintained; this file is the COSYdata fragment
+// it should carry, generated from the calendars so the URL, languages and levels can never drift.
+const ELEMENT_META = {
+  word: { title: 'Word of the Day', icon: '📖', render: { host: 'COSYdata', route: '/' }, notes: 'nouns, adjectives, adverbs' },
+  noun: { title: 'Noun of the Day', icon: '📖', render: { host: 'COSYdata', route: '/' }, notes: 'nouns only; homepage tab' },
+  adjective: { title: 'Adjective of the Day', icon: '🎨', render: { host: 'COSYdata', route: '/' }, notes: 'adjectives only; homepage tab' },
+  verb: { title: 'Verb of the Day', icon: '🔤', render: { host: 'COSYtools', route: '/#daily' }, notes: 'drilled in COSYtools' },
+  'verb-prep': { title: 'Verb + Preposition', icon: '🧩', render: { host: 'COSYtools', route: '/#daily' }, notes: 'drilled in COSYtools' },
+  'phrasal-verb': { title: 'Phrasal Verb of the Day', icon: '🔗', render: { host: 'COSYtools', route: '/#daily' }, notes: 'English only; drilled in COSYtools' },
+  idiom: { title: 'Idiom of the Day', icon: '💬', render: { host: 'COSYdata', route: '/' }, notes: 'en, fr, it, ru calendars; legacy lists for the other 10 languages' }
+};
+const ELEMENT_ORDER = ['word', 'noun', 'adjective', 'verb', 'verb-prep', 'phrasal-verb', 'idiom'];
+
+function buildManifest(config) {
+  const elements = [];
+  for (const slot of ELEMENT_ORDER) {
+    const cfg = config[slot];
+    const meta = ELEMENT_META[slot];
+    if (!cfg || !meta) continue;
+    const languages = [];
+    const levels = new Set();
+    let from = null;
+    let to = null;
+    for (const lang of cfg.languages || []) {
+      const dir = path.join(root, 'daily', lang, 'calendar', slot);
+      const months = fs.existsSync(dir)
+        ? fs.readdirSync(dir).filter((f) => /^\d{4}-\d{2}\.json$/.test(f)).map((f) => f.slice(0, 7)).sort()
+        : [];
+      if (!months.length) continue;
+      languages.push(lang);
+      if (!from || months[0] < from) from = months[0];
+      if (!to || months[months.length - 1] > to) to = months[months.length - 1];
+      const latest = readJson(path.join(dir, `${months[months.length - 1]}.json`), null);
+      for (const day of Object.values((latest && latest.days) || {})) for (const level of Object.keys(day)) levels.add(level);
+    }
+    if (!languages.length) continue;
+    elements.push({
+      id: slot,
+      title: meta.title,
+      icon: meta.icon,
+      owner: 'COSYdata',
+      mode: 'calendar',
+      status: 'live',
+      url: `https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/${slot}/{month}.json`,
+      languages,
+      bands: ['a1', 'a2', 'b1-b2', 'c1-c2'],
+      levels: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].filter((l) => levels.has(l)),
+      months: { from, to },
+      task: { prep_seconds: 0, work_seconds: 60, output: 'read' },
+      rules: { research_allowed: true, ai_allowed: false },
+      render: meta.render,
+      notes: meta.notes
+    });
+  }
+  return {
+    version: 1,
+    owner: 'COSYdata',
+    repository: 'https://github.com/cosylanguages/COSYdata',
+    site: 'https://cosylanguages.github.io/COSYdata/',
+    elements
+  };
+}
+
+module.exports = { root, SLOTS, loadExclude, readJson, buildPools, cardFor, governanceFor, buildManifest, isCityName };

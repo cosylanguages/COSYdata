@@ -247,6 +247,21 @@ function main() {
     }
   }
 
+  // Alias targets must exist; null records a removed entry rather than a rename.
+  console.log(`Checking id-aliases targets...`);
+  for (const [retiredId, targetId] of Object.entries(idAliases)) {
+    if (targetId === null) continue;
+    if (typeof targetId !== 'string' || !targetId) {
+      hasError = true;
+      console.error(`\n[ALIAS ERROR] ID '${retiredId}' has an invalid alias target: ${JSON.stringify(targetId)}`);
+      continue;
+    }
+    if (!idToFilesMap[targetId]) {
+      hasError = true;
+      console.error(`\n[ALIAS ERROR] ID '${retiredId}' points at '${targetId}', which does not exist. Point it at the current ID or use null if the entry was removed.`);
+    }
+  }
+
   // Placeholder content check: every entry needs a real definition and a real example
   console.log(`Checking for placeholder definitions and examples...`);
   for (const { entry, relPath } of vocabEntriesList) {
@@ -805,12 +820,28 @@ function main() {
     }
   }
 
-  // Daily calendar freshness: every pick must be eligible today and its card must match the dictionary
+  // Dictionary policy: city names are not entries; country names are kept.
   const dailyLib = require('./lib/daily-calendar.cjs');
+  console.log('Checking for city-name entries...');
+  for (const { entry, relPath } of vocabEntriesList) {
+    if (dailyLib.isCityName(entry)) {
+      hasError = true;
+      console.error(`\n[CITY NAME ERROR] ${relPath} (ID: ${entry.id}): city names are not dictionary entries; keep country names only`);
+    }
+  }
+
+  // Daily calendar freshness: every pick must be eligible today and its card must match the dictionary
   const calendarFiles = findFiles(path.join(rootDir, 'daily')).filter((f) => /[\\/]calendar[\\/][a-z-]+[\\/]\d{4}-\d{2}\.json$/.test(f));
   console.log(`Checking ${calendarFiles.length} daily calendar file(s)...`);
   const calendarConfig = dailyLib.readJson(path.join(rootDir, 'daily', 'calendar-config.json'), {});
   const poolCache = {};
+  const spacing = {};
+  const today = new Date().toISOString().slice(0, 10);
+  const daysOfMonth = (month) => {
+    const [y, m] = month.split('-').map(Number);
+    const n = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    return Array.from({ length: n }, (_, i) => `${month}-${String(i + 1).padStart(2, '0')}`);
+  };
   for (const file of calendarFiles) {
     const rel = path.relative(rootDir, file).replace(/\\/g, '/');
     const m = rel.match(/^daily\/([^/]+)\/calendar\/([^/]+)\/(\d{4}-\d{2})\.json$/);
@@ -831,10 +862,25 @@ function main() {
     if (cal.month !== month || cal.slot !== slot || cal.lang !== lang) {
       hasError = true; console.error(`\n[CALENDAR ERROR] ${rel}: lang/slot/month header does not match the file path`);
     }
-    for (const [date, day] of Object.entries(cal.days || {})) {
+    const days = cal.days || {};
+    const missing = daysOfMonth(month).filter((d) => !days[d]);
+    if (missing.length) {
+      hasError = true;
+      console.error(`\n[CALENDAR ERROR] ${rel}: ${missing.length} day(s) missing, e.g. ${missing.slice(0, 3).join(', ')} - run npm run build:daily`);
+    }
+    for (const [date, day] of Object.entries(days)) {
       if (!date.startsWith(month + '-')) { hasError = true; console.error(`\n[CALENDAR ERROR] ${rel}: date ${date} is outside ${month}`); }
+      const seenToday = new Set();
       for (const [level, c] of Object.entries(day)) {
         const where = `${rel} ${date} ${level} (${c.id})`;
+        for (const field of ['id', 'word', 'definition', 'example']) {
+          if (!c[field]) { hasError = true; console.error(`\n[CALENDAR ERROR] ${where}: card has no '${field}'`); }
+        }
+        if (c.id && seenToday.has(c.id)) {
+          hasError = true;
+          console.error(`\n[CALENDAR ERROR] ${where}: the same entry is already shown at another level on ${date} - run npm run build:daily`);
+        }
+        if (c.id) seenToday.add(c.id);
         const e = byId[c.id];
         if (!e) { hasError = true; console.error(`\n[CALENDAR ERROR] ${where}: entry no longer exists - run npm run build:daily`); continue; }
         if (JSON.stringify(c) !== JSON.stringify(dailyLib.cardFor(spec, e, level, lang))) {
@@ -859,6 +905,60 @@ function main() {
         if (!overridden && !(pools[level] || []).some((p) => p.id === c.id)) {
           hasError = true; console.error(`\n[CALENDAR ERROR] ${where}: entry is excluded or no longer eligible for this slot - run npm run build:daily`);
         }
+        const spacingKey = `${slot}/${lang}/${level}`;
+        (spacing[spacingKey] = spacing[spacingKey] || []).push({ date, id: c.id, overridden });
+      }
+    }
+  }
+  // Spacing promise: no repeat inside min(90, pool/2) days at a level. Published days are left as they
+  // are, so the check starts today; overrides are exempt.
+  for (const [key, picks] of Object.entries(spacing)) {
+    const [slot, lang, level] = key.split('/');
+    const { pools } = poolCache[`${slot}/${lang}`];
+    const pool = pools[level];
+    if (!pool) continue;
+    const window = Math.min(90, Math.floor(pool.length / 2));
+    const last = {};
+    picks.sort((a, b) => (a.date < b.date ? -1 : 1));
+    for (const { date, id, overridden } of picks) {
+      if (date >= today && !overridden && last[id] && (Date.parse(date) - Date.parse(last[id])) / 86400000 < window) {
+        hasError = true;
+        console.error(`\n[CALENDAR ERROR] ${key} ${date} (${id}): repeats within ${window} days - run npm run build:daily`);
+      }
+      last[id] = date;
+    }
+  }
+
+  // Daily manifest: the machine-readable link from each calendar to the repository that owns and renders it.
+  const manifestPath = path.join(rootDir, 'daily', 'manifest.json');
+  const expectedManifest = dailyLib.buildManifest(calendarConfig);
+  const actualManifest = dailyLib.readJson(manifestPath, null);
+  if (!actualManifest) {
+    hasError = true;
+    console.error('\n[CALENDAR ERROR] daily/manifest.json is missing - run npm run build:daily');
+  } else if (JSON.stringify(actualManifest) !== JSON.stringify(expectedManifest)) {
+    hasError = true;
+    console.error('\n[CALENDAR ERROR] daily/manifest.json is out of date with the calendars - run npm run build:daily');
+  } else {
+    const listed = new Set(actualManifest.elements.map((e) => e.id));
+    for (const slot of Object.keys(calendarConfig)) {
+      if (!listed.has(slot)) {
+        hasError = true;
+        console.error(`\n[CALENDAR ERROR] daily/manifest.json: no element for configured slot '${slot}' - run npm run build:daily`);
+      }
+    }
+    for (const e of actualManifest.elements) {
+      if (e.owner !== 'COSYdata' || e.mode !== 'calendar') {
+        hasError = true;
+        console.error(`\n[CALENDAR ERROR] daily/manifest.json ${e.id}: owner must be COSYdata and mode must be calendar`);
+      }
+      if (!String(e.url || '').includes(`/calendar/${e.id}/{month}.json`)) {
+        hasError = true;
+        console.error(`\n[CALENDAR ERROR] daily/manifest.json ${e.id}: url does not point at its calendar`);
+      }
+      if (!['COSYdata', 'COSYtools'].includes(e.render && e.render.host)) {
+        hasError = true;
+        console.error(`\n[CALENDAR ERROR] daily/manifest.json ${e.id}: render host must be COSYdata or COSYtools`);
       }
     }
   }

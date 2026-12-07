@@ -5,6 +5,7 @@ on:
     branches: [ main ]
     paths:
       - 'vocabulary/**'
+      - 'daily/**'
       - 'functional-phrases/**'
       - 'curriculum/**'
       - 'taxonomy/**'
@@ -23,6 +24,7 @@ on:
     branches: [ main ]
     paths:
       - 'vocabulary/**'
+      - 'daily/**'
       - 'functional-phrases/**'
       - 'curriculum/**'
       - 'taxonomy/**'
@@ -121,6 +123,9 @@ jobs:
 
       - name: Test Generated Pages
         run: npm run test:pages
+
+      - name: Test Daily Calendars
+        run: npm run test:daily
 
       - name: Check Index Freshness
         run: |
