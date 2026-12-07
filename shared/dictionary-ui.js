@@ -1188,6 +1188,71 @@ async function loadOpenMojiMap(baseUrl) {
 }
 
 /**
+ * Loads the COSYtools catalog snapshot. The full conjugation, gender/declension
+ * and preposition engines live in COSYtools; this file only records where they are.
+ */
+async function loadCosytoolsCatalog(baseUrl) {
+  const normalizedBaseUrl = (baseUrl || DEFAULT_BASE_URL).replace(/\/?$/, '/');
+  try {
+    const res = await fetch(`${normalizedBaseUrl}shared/cosytools-catalog.json`);
+    if (!res.ok) {
+      console.warn(`[COSYdata UI] Failed to load cosytools-catalog.json (${res.status})`);
+      return null;
+    }
+    return await res.json();
+  } catch (err) {
+    console.warn('[COSYdata UI] Error loading cosytools-catalog.json:', err);
+    return null;
+  }
+}
+
+const COSYTOOLS_TYPE_LABELS = {
+  conjugation: 'Verb conjugation',
+  'gender-case': 'Gender & declension',
+  prepositions: 'Prepositions',
+  syntax: 'Syntax',
+  speaking: 'Speaking practice'
+};
+const COSYTOOLS_TYPE_ORDER = ['conjugation', 'gender-case', 'prepositions', 'syntax', 'speaking'];
+
+function cosytoolsUrl(catalog, tool) {
+  const base = String(catalog.base_url || 'https://cosylanguages.github.io/COSYtools/').replace(/\/?$/, '/');
+  return base + String(tool.entry_url || '').replace(/^\/+/, '');
+}
+
+function cosytoolsToolsForLanguage(catalog, lang) {
+  if (!catalog || !Array.isArray(catalog.tools)) return [];
+  return catalog.tools
+    .filter((tool) => tool.language === lang)
+    .sort((a, b) => COSYTOOLS_TYPE_ORDER.indexOf(a.type) - COSYTOOLS_TYPE_ORDER.indexOf(b.type) || a.id.localeCompare(b.id));
+}
+
+function cosytoolsToolsForEntry(catalog, lang, form) {
+  const tools = cosytoolsToolsForLanguage(catalog, lang);
+  if (form === 'verb' || form === 'phrasal_verb') {
+    return tools.filter((tool) => tool.type === 'conjugation' || tool.type === 'prepositions');
+  }
+  if (form === 'noun') return tools.filter((tool) => tool.type === 'gender-case');
+  if (form === 'adjective') return tools.filter((tool) => tool.type === 'prepositions');
+  return [];
+}
+
+function renderCosytoolsLinks(catalog, tools, title) {
+  if (!catalog || !tools.length) return '';
+  const links = tools.map((tool) => {
+    const count = tool.entry_counts && Number.isFinite(tool.entry_counts.total) ? ` · ${tool.entry_counts.total} entries` : '';
+    return `<a class="cosy-dict-tool-link" href="${escapeHtml(cosytoolsUrl(catalog, tool))}" target="_blank" rel="noopener noreferrer">
+      <span class="cosy-dict-tool-name">${escapeHtml(COSYTOOLS_TYPE_LABELS[tool.type] || tool.title || tool.type)}</span>
+      <span class="cosy-dict-tool-meta">${escapeHtml(tool.status || '')}${count}</span>
+    </a>`;
+  }).join('');
+  return `<div class="cosy-dict-tools">
+    <div class="cosy-dict-tools-title">${escapeHtml(title)}</div>
+    <div class="cosy-dict-tools-list">${links}</div>
+  </div>`;
+}
+
+/**
  * Initializes the Dictionary UI Engine on a target container.
  */
 export async function initDictionaryUI(container, options = {}) {
@@ -1224,6 +1289,8 @@ export async function initDictionaryUI(container, options = {}) {
   }
 
   const baseUrl = options.baseUrl || targetEl.getAttribute('data-base-url') || defaultRelativeBase;
+  const cosytoolsCatalog = await loadCosytoolsCatalog(baseUrl);
+  const languageName = (SUPPORTED_LANGUAGES.find((item) => item.code === lang) || {}).name || lang.toUpperCase();
 
   // Render initial loading state
   targetEl.classList.add('cosy-dict-container');
@@ -1743,6 +1810,7 @@ export async function initDictionaryUI(container, options = {}) {
         `
         ).join('')}
       </div>
+      ${renderCosytoolsLinks(cosytoolsCatalog, cosytoolsToolsForLanguage(cosytoolsCatalog, lang), `COSYtools for ${languageName}`)}
       <p style="margin-top: 24px; font-size: 13px; color: var(--cosy-dict-text-muted, #666);">Copyright (c) 2025-2026 COSY Languages. All rights reserved.</p>
     </div>
   `;
@@ -2726,6 +2794,11 @@ export async function initDictionaryUI(container, options = {}) {
             }
           }
           html += `</div></div>`;
+        }
+
+        const entryTools = cosytoolsToolsForEntry(cosytoolsCatalog, lang, fullEntry.form);
+        if (entryTools.length) {
+          html += renderCosytoolsLinks(cosytoolsCatalog, entryTools, 'Practise in COSYtools');
         }
 
         detailsBox.innerHTML = html;

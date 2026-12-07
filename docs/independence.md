@@ -86,6 +86,8 @@ and displays a fixed set of tables; it never derives a form from a rule.
 | Thing | Owner | Where |
 | --- | --- | --- |
 | Conjugation engine and per-verb tables (`en`, `fr`, `it`, `de`, `ru`, `el`) | COSYtools | `COSYtools/tools/<lang>/…/data/verbs.json` |
+| Gender/declension, preposition, syntax and speaking tools | COSYtools | `COSYtools/tools/<lang>/…/index.html` |
+| Which tools exist for each language | COSYtools, snapshotted here | `shared/cosytools-catalog.json` (`source`, `commit`) |
 | Which verbs are drillable, and their preposition/case governance | COSYtools, snapshotted here | `shared/cosytools-verbs.json` (`source`, `commit`) |
 | Top-10 present-simple tables shown on this site | COSYdata | `shared/top10-verbs.json` |
 | Stable ids for those tables (`conj:<lang>:<verb-slug>:<form>`) | COSYdata, derived | `shared/conjugation-registry.json`, `shared/conjugation-index.json` |
@@ -94,14 +96,20 @@ Rules:
 
 - No script in this repository conjugates a verb. Every form comes from a table
   someone wrote, here or in COSYtools.
+- Every dictionary page lists the COSYtools tools for its language, and verb,
+  noun and adjective cards link to the matching COSYtools tool. The full
+  paradigms stay in COSYtools; this repository only records where they are.
 - The verb-of-the-day slots may only feature a verb listed in the snapshot;
   `scripts/lib/daily-calendar.cjs` builds its pools from it. A verb COSYtools
   cannot drill is never offered.
-- The snapshot records the COSYtools commit it came from. Refresh it with
-  `node scripts/sync-cosytools-verbs.cjs ../COSYtools`, then `npm run build:daily`
-  and `npm run build:conjugation`.
+- The snapshots record the COSYtools commit they came from. Refresh them with
+  `node scripts/sync-cosytools-verbs.cjs ../COSYtools` and
+  `npm run sync:cosytools-catalog`, then `npm run build:daily` and
+  `npm run build:conjugation`.
 - `npm run check:conjugation` (part of `validate`) keeps the id registry in step
-  with `shared/top10-verbs.json`. The `generated` timestamp is ignored when
-  comparing, so a fresh build does not dirty the tree.
+  with `shared/top10-verbs.json`. `npm run check:cosytools-catalog` (also part of
+  `validate`) checks the catalog snapshot and that every language has a
+  conjugation tool. The `generated` timestamp is ignored when comparing, so a
+  fresh build does not dirty the tree.
 - When a table is missing, the page shows the entry without a conjugation link.
   It never invents one.

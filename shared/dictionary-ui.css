@@ -1142,6 +1142,56 @@ html[data-theme="dark"] .cosy-dict-tag-domain {
   }
 }
 
+.cosy-dict-tools {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--cosy-dict-border);
+}
+
+.cosy-dict-tools-title {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--cosy-dict-text-muted);
+  margin-bottom: 8px;
+}
+
+.cosy-dict-tools-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cosy-dict-tool-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 7px 10px;
+  border: 1px solid var(--cosy-dict-border);
+  border-radius: 999px;
+  background-color: var(--cosy-dict-bg);
+  color: var(--cosy-dict-text);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+
+  &:hover {
+    border-color: var(--cosy-dict-accent);
+    transform: translateY(-1px);
+  }
+}
+
+.cosy-dict-tool-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--cosy-dict-accent);
+}
+
+.cosy-dict-tool-meta {
+  font-size: 11px;
+  color: var(--cosy-dict-text-muted);
+}
+
 /* Placeholder text must clear 4.5:1 in both themes */
 input::placeholder, textarea::placeholder {
   color: color-mix(in srgb, currentColor 70%, transparent);

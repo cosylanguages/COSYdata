@@ -1123,3 +1123,34 @@ test('regional usage notes are visible without a sibling entry', async () => {
   }
 });
 
+
+test('dictionary pages link to the language COSYtools tools and to the matching entry tool', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-footer .cosy-dict-tool-link', { timeout: 20000 });
+
+    const footerLinks = await page.locator('.cosy-dict-footer .cosy-dict-tool-link').allInnerTexts();
+    assert.ok(footerLinks.some((text) => /Verb conjugation/.test(text)), 'the footer lists the conjugation tool');
+    assert.ok(footerLinks.some((text) => /Prepositions/.test(text)), 'the footer lists the preposition tool');
+    const href = await page.locator('.cosy-dict-footer .cosy-dict-tool-link').first().getAttribute('href');
+    assert.match(href, /^https:\/\/cosylanguages\.github\.io\/COSYtools\/tools\/en\//);
+
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-search-input', { timeout: 20000 });
+    await page.fill('.cosy-dict-search-input', 'develop');
+    await page.keyboard.press('Enter');
+    const card = page.locator('.cosy-dict-card[data-entry-id="en:develop:verb"]');
+    await card.locator('.cosy-dict-expand-btn').click();
+    await card.locator('.cosy-dict-tools').waitFor({ state: 'visible', timeout: 20000 });
+    const entryText = await card.locator('.cosy-dict-tools').innerText();
+    assert.match(entryText, /Practise in COSYtools/i);
+    assert.match(entryText, /Verb conjugation/);
+  } finally {
+    await browser.close();
+    await close();
+  }
+});

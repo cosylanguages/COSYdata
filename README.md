@@ -155,6 +155,13 @@ owner, URL template, languages, levels, and the repository that renders it (COSY
 The ecosystem registry that the daily directory reads lives in
 [`COSYtools/shared/js/daily-manifest.json`](https://github.com/cosylanguages/COSYtools/blob/main/shared/js/daily-manifest.json).
 
+COSYdata and COSYtools are linked in both directions. COSYtools reads the vocabulary calendars above;
+COSYdata keeps a pinned snapshot of the COSYtools tool catalog in `shared/cosytools-catalog.json`.
+Every dictionary page lists the COSYtools conjugation, gender/declension, preposition, syntax and
+speaking tools for its language, and verb, noun and adjective cards link to the matching tool. The
+full paradigms stay in COSYtools; COSYdata records where they are. Refresh the snapshot with
+`npm run sync:cosytools-catalog` after a COSYtools catalog change.
+
 The page loads the shared hub strip and directory from COSYlanguages
 (`https://cosylanguages.github.io/COSYlanguages/js/daily-strip.js`, `.../js/daily-directory.js`). The
 strip mounts the directory itself (`data-directory="true"`, `data-directory-self="data"`,

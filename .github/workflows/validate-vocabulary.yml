@@ -100,6 +100,9 @@ jobs:
       - name: Test Conjugation Embed
         run: npm run test:conjugation
 
+      - name: Test COSYtools Catalog
+        run: npm run test:cosytools
+
       - name: Test Repository Independence
         run: npm run test:independence
 
