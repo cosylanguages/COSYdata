@@ -31,7 +31,7 @@ function isProperNoun(entry) {
 }
 
 // City names are not dictionary entries (countries are). Used by the validator to keep them out.
-const CITY_WORDS = /(?:capital(?:\s+city)?|city|town|village|municipality|metropolis|metropole|métropole|commune|ville|capitale|città|comune|metropoli|ciudad|capital|cidade|município|metrópole|Hauptstadt|Bundeshauptstadt|Landeshauptstadt|Stadt|Großstadt|Kleinstadt|Metropole|город|столица|мегаполис|πόλη|πρωτεύουσα|δήμος|քաղաք|մայրաքաղաք|ქალაქი|დედაქალაქი|ҡала|баш ҡала|хула|тӗп хули|шәһәр|башкала|kêr|kêrbenn|penngêr)/i;
+const CITY_WORDS = /(?:capital(?:\s+city)?|city|town|village|municipality|metropolis|metropole|métropole|commune|ville|capitale|città|comune|metropoli|ciudad|capital|cidade|município|metrópole|Hauptstadt|Bundeshauptstadt|Landeshauptstadt|Stadt|Großstadt|Kleinstadt|Metropole|город|столица|мегаполис|πόλη|πρωτεύουσα|δήμος|քաղաք|մայրաքաղաք|ქალაქი|დედაქალაქი|ҡала|баш ҡала|хула|тӗп хули|шәһәр|башкала|kêr|gêr|kêrbenn|gêrbenn|penngêr|benngêr)/i;
 const COUNTRY_WORDS = /(?:country|state|nation|sovereign|republic|land|staat|bundesstaat|bundesrepublik|binnenland|landesteil|pays|état|république|paese|stato|nazione|repubblica|país|estado|nación|república|государство|страна|держава|республика|χώρα|κράτος|δημοκρατία|երկիր|պետություն|հանրապետություն|ქვეყანა|სახელმწიფო|რესპუბლიკა|ил|дәүләт|республика|патшалӑх|ҫӗршыв|bro|vro|stad|republik)/i;
 const OTHER_PLACE_WORDS = /(?:region|région|regione|región|регион|область|bundesland|province|provincia|província|περιφέρεια|մարզ|მხარე|өлкә|rannvro|river|fleuve|rivière|fiume|río|река|continent|partie du monde|часть света|материк|island|île|isla|isola|insel|νησί|կղզի|კუნძული|утрау|арал|enez)/i;
 function firstIndex(rx, text) {
