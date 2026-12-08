@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 38893,
-  "findings": 3478,
-  "entries_with_findings": 3379,
-  "findings_share": 8.7,
+  "entries": 38892,
+  "findings": 3239,
+  "entries_with_findings": 3140,
+  "findings_share": 8.1,
   "baseline": {
-    "total": 3478,
+    "total": 3239,
     "generated": "2026-12-08"
   },
   "new": 0,
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 3207,
+      "findings": 2968,
       "new": 0
     },
     {
@@ -149,19 +149,19 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 3207,
+      "findings": 2968,
       "examples": [
-        "ba:et:noun",
-        "ba:at:noun",
-        "ba:al:adjective",
-        "ba:as:adjective",
-        "ba:ir:noun",
-        "ba:nol:number",
-        "ba:ber:number",
-        "ba:ike:number"
+        "br:ezhomm-kaout-1:phrase",
+        "br:rankout-beazn-1:phrase",
+        "br:e-barzh:preposition",
+        "br:gouest-bezan-1:phrase",
+        "br:noz-vat:phrase",
+        "br:taol:noun",
+        "br:boul:number",
+        "br:unan:number"
       ],
       "new": 0,
-      "share": 92.2
+      "share": 91.6
     },
     {
       "code": "definition-contains-word",
@@ -177,16 +177,10 @@
         "br:serrin-1:verb"
       ],
       "new": 0,
-      "share": 7.8
+      "share": 8.4
     }
   ],
   "by_language": [
-    {
-      "code": "ba",
-      "findings": 239,
-      "entries": 673,
-      "share": 35.5
-    },
     {
       "code": "br",
       "findings": 355,
@@ -245,9 +239,9 @@
   "by_level": [
     {
       "level": "A1",
-      "findings": 2098,
+      "findings": 1980,
       "entries": 12830,
-      "share": 16.4
+      "share": 15.4
     },
     {
       "level": "A2",
@@ -263,9 +257,9 @@
     },
     {
       "level": "B2",
-      "findings": 559,
-      "entries": 5010,
-      "share": 11.2
+      "findings": 438,
+      "entries": 5009,
+      "share": 8.7
     },
     {
       "level": "C1",
@@ -281,11 +275,6 @@
     }
   ],
   "sample": [
-    {
-      "code": "missing-transcription",
-      "subject": "ba:et:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
     {
       "code": "missing-transcription",
       "subject": "br:ezhomm-kaout-1:phrase",
@@ -333,153 +322,158 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "ba:at:noun",
+      "subject": "br:rankout-beazn-1:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:al:adjective",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:bezan-1:verb",
+      "detail": "definition contains 'bezañ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:as:adjective",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:kaout-1:verb",
+      "detail": "definition contains 'kaout'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:ir:noun",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:ober-1:verb",
+      "detail": "definition contains 'ober'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:nol:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:monet-1:verb",
+      "detail": "definition contains 'monet'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:ber:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:rein-1:verb",
+      "detail": "definition contains 'reiñ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:ike:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:kemer-1:verb",
+      "detail": "definition contains 'kemer'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:os:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:digerin-1:verb",
+      "detail": "definition contains 'digeriñ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:durt:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:serrin-1:verb",
+      "detail": "definition contains 'serriñ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:bish:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:kregin-1:verb",
+      "detail": "definition contains 'kregiñ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:alty:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:echuin-1:verb",
+      "detail": "definition contains 'echuiñ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:ete:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:kavout-1:verb",
+      "detail": "definition contains 'kavout'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:higez:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:derc-hel-1:verb",
+      "detail": "definition contains 'derc'hel'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:tuyz:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:koll-1:verb",
+      "detail": "definition contains 'koll'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:un:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:lavarout-1:verb",
+      "detail": "definition contains 'lavarout'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:un-ber:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:goulenn-1:verb",
+      "detail": "definition contains 'goulenn'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:un-ike:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:komz-1:verb",
+      "detail": "definition contains 'komz'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:un-os:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:kaozeal-1:verb",
+      "detail": "definition contains 'kaozeal'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:un-durt:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:gervel-1:verb",
+      "detail": "definition contains 'gervel'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:un-bish:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:respont-1:verb",
+      "detail": "definition contains 'respont'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:un-alty:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:mont-1:verb",
+      "detail": "definition contains 'mont'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:un-ete:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:dont-1:verb",
+      "detail": "definition contains 'dont'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:un-higez:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:blenian-1:verb",
+      "detail": "definition contains 'bleniañ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:un-tuyz:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:degouezhout-1:verb",
+      "detail": "definition contains 'degouezhout'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:egerme:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:kuitaat-1:verb",
+      "detail": "definition contains 'kuitaat'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:egerme-ber:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:distrein-1:verb",
+      "detail": "definition contains 'distreiñ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:egerme-ike:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:ezhomm-1:verb",
+      "detail": "definition contains 'ezhomm'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:egerme-os:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:kompren-1:verb",
+      "detail": "definition contains 'kompren'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:egerme-durt:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:sellet-1:verb",
+      "detail": "definition contains 'sellet'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "ba:egerme-bish:number",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "br:sellout-1:verb",
+      "detail": "definition contains 'sellout'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "br:c-hoari-1:verb",
+      "detail": "definition contains 'c'hoari'"
     }
   ]
 }

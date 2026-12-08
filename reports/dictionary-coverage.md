@@ -6,10 +6,10 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,893**
+- Entries audited: **38,892**
 - Entries inside declared scope: **34,191**
 - Missing against in-scope floors: **21,807** entries
-- Missing pronunciation (IPA or transliteration): **3,960**
+- Missing pronunciation (IPA or transliteration): **3,721**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **2**
@@ -23,7 +23,7 @@ Missing themes are measured against the English theme set at the same level: the
 
 | Language | A1 | A2 | B1 | B2 | C1 | C2 | Total | In-scope deficit |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `ba` | **534** ! | **11** ! | - (1) | - (127) | - (0) | - (0) | 673 | 1555 |
+| `ba` | **534** ! | **11** ! | - (1) | - (126) | - (0) | - (0) | 672 | 1555 |
 | `br` | **576** ! | **9** ! | - (1) | - (144) | - (3) | - (0) | 733 | 1515 |
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
