@@ -14,22 +14,22 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 38975 |
-| Definitions containing the headword | 316 |
+| Entries scanned | 38968 |
+| Definitions containing the headword | 213 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1667 |
-| Strings with many unknown words | 18351 |
-| Sentences above the level length limit | 8 |
+| Strings with above-level content words | 1666 |
+| Strings with many unknown words | 18394 |
+| Sentences above the level length limit | 7 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 683 | 45 | 0 | 0 | 0 | 0 | 595 | 0 |
-| br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
+| br | 726 | 0 | 0 | 0 | 0 | 0 | 629 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
 | el | 2750 | 0 | 3 | 0 | 0 | 8 | 2283 | 0 |
@@ -94,41 +94,41 @@ These are exact token-sequence matches after accent folding. They are the cleare
 - `ba:torlo:adjective (B2, definitions)`: Төрлө һыйфаттарға ийә булған.
 - `ba:yayusy:noun (B2, definitions)`: Әҙәби китаптар яҙыусы.
 - `ba:togal:adjective (B2, definitions)`: Хатаһыҙ һәм төгәл күрһәтелгән.
-- `br:bezan-1:verb (A1, definitions)`: Bezañ ez-oberiat hag en amzerioù disheñvel.
-- `br:kaout-1:verb (A1, definitions)`: Kaout amzer bremañ, amzer dremenet hag amzer da zont.
-- `br:ober-1:verb (A1, definitions)`: Ober en holl furmoù pennañ.
-- `br:monet-1:verb (A1, definitions)`: Monet / Mont amzer bremañ hag amzer dremenet.
-- `br:rein-1:verb (A1, definitions)`: Reiñ un dra bennak da unan bennak.
-- `br:kemer-1:verb (A1, definitions)`: Kemer un dra bennak gant e zaouarn.
-- `br:digerin-1:verb (A1, definitions)`: Digeriñ un dra bennak serr.
-- `br:serrin-1:verb (A1, definitions)`: Serriñ un dra bennak digor.
-- `br:kregin-1:verb (A1, definitions)`: Kregiñ gant un ober bennak.
-- `br:echuin-1:verb (A1, definitions)`: Echuiñ gant un dra bennak.
-- `br:kavout-1:verb (A1, definitions)`: Kavout un dra bennak a glasker.
-- `br:derc-hel-1:verb (A1, definitions)`: Derc'hel un dra bennak gantañ.
-- `br:koll-1:verb (A1, definitions)`: Koll un dra bennak.
-- `br:lavarout-1:verb (A1, definitions)`: Lavarout un dra bennak gant ar genou.
-- `br:goulenn-1:verb (A1, definitions)`: Goulenn un dra bennak digant unan bennak.
-- `br:komz-1:verb (A1, definitions)`: Komz gant unan bennak.
-- `br:kaozeal-1:verb (A1, definitions)`: Kaozeal gant unan bennak.
-- `br:gervel-1:verb (A1, definitions)`: Gervel unan bennak dre bellgomz.
-- `br:respont-1:verb (A1, definitions)`: Respont d'ur goulenn.
-- `br:mont-1:verb (A1, definitions)`: Mont d'ul lec'h bennak.
-- `br:dont-1:verb (A1, definitions)`: Dont d'ul lec'h bennak.
-- `br:blenian-1:verb (A1, definitions)`: Bleniañ ur c'harr.
-- `br:degouezhout-1:verb (A1, definitions)`: Degouezhout en ul lec'h bennak.
-- `br:kuitaat-1:verb (A1, definitions)`: Kuitaat ul lec'h bennak.
-- `br:distrein-1:verb (A1, definitions)`: Distreiñ d'al lec'h ma oad.
-- `br:ezhomm-1:verb (A1, definitions)`: Kaout ezhomm eus un dra bennak.
-- `br:kompren-1:verb (A1, definitions)`: Kompren ster un dra bennak.
-- `br:sellet-1:verb (A1, definitions)`: Sellet ouzh un dra bennak e-pad un tamm amzer.
-- `br:sellout-1:verb (A1, definitions)`: Sellout ouzh un dra bennak.
-- `br:c-hoari-1:verb (A1, definitions)`: C'hoari ur c'hoari pe ur sport.
-- `br:redek-1:verb (A1, definitions)`: Redek buan gant e dreid.
-- `br:azezan-1:verb (A1, definitions)`: Azezañ war ur gador.
-- `br:kejan-1:verb (A1, definitions)`: Kejañ gant unan bennak.
-- `br:paouez-1:verb (A1, definitions)`: Paouez gant un ober bennak.
-- `br:gounit-1:verb (A1, definitions)`: Gounit ur c'hoari pe ur genstrivadeg.
+- `cv:kurma:verb (A1, definitions)`: Куҫпа курма.
+- `cv:puranma:verb (A1, definitions)`: Пӗр-пӗр вырӑнта пурӑнма.
+- `cv:ishetme:verb (A1, definitions)`: Хӑлхапа ишӗтме.
+- `cv:kushak:noun (A1, definitions)`: Килти пӗчӗк килти кушак.
+- `cv:iyta:noun (A1, definitions)`: Ҫурт сыхлакан йытӑ.
+- `cv:lasha:noun (A1, definitions)`: Утмалли тата ӗҫлемелли лаша.
+- `cv:surakh:noun (A1, definitions)`: Ҫӑм паракан сурӑх.
+- `cv:kaiak:noun (A1, definitions)`: Пӗлӗтре вӗҫекен кайӑк.
+- `cv:pula:noun (A1, definitions)`: Шывра ишекен пулӑ.
+- `cv:iem:noun (A1, definitions)`: Ура тумтирӗ, йӗм-шалавар.
+- `cv:ata:noun (A1, definitions)`: Ҫиелти ура тумтирӗ, атӑ.
+- `cv:alshalli:noun (A1, definitions)`: Мӑйра тӑхӑнмалли алшалли.
+- `cv:cam:noun (A1, definitions)`: Сурӑхран тухнӑ ӑшӑ ҫӑм.
+- `cv:uyav:noun (A1, definitions)`: Савӑнӑҫлӑ уяв кунӗ.
+- `cv:samakh:noun (A1, definitions)`: Калаҫмалли сӑмах.
+- `cv:yumakh:noun (A1, definitions)`: Ачасемшӑн калакан юмах.
+- `cv:khypar:noun (A1, definitions)`: Ҫӗнӗтен уҫӑлнӑ хыпар.
+- `cv:ucalav:noun (A1, definitions)`: Сывлӑшри уҫӑлав.
+- `cv:asha:adjective (A1, definitions)`: Ҫемҫе, ӑшӑ температураллӑ.
+- `cv:yra:adjective (A1, definitions)`: Кам-ха бӗр ҫынна пулӑшакан, ырӑ кӑмӑллӑ.
+- `cv:usal:adjective (A1, definitions)`: Ҫынсене усал тӑвакан.
+- `cv:khavart:adjective (A1, definitions)`: Вӑхӑта перекетлесе хӑвӑрт куҫакан.
+- `cv:tutla:adjective (A1, definitions)`: Ҫиме питӗ юрӑхлӑ, тутлӑ апат.
+- `cv:y-ce:adjective (A1, definitions)`: Лимон пек яки йӳҫӗ тӗслӗ.
+- `cv:camal:adjective (A1, definitions)`: Йӑтма ҫӑмӑл, йивӗр мар.
+- `cv:tasa:adjective (A1, definitions)`: Вараланман, тап-таса япала.
+- `cv:tirpeyle:adjective (A1, definitions)`: Йӗркеллӗ, таса та тирпейлӗ.
+- `cv:kasakla:adjective (A1, definitions)`: Интереслӗ, ӑслама кӑсӑклӑ.
+- `cv:shap:adjective (A1, definitions)`: Сас-хус ҫук, шӑп вырӑн.
+- `cv:cemce:adjective (A1, definitions)`: Хытӑ мар, ҫемҫе сӗтел-пукан.
+- `cv:teres:adjective (A1, definitions)`: Йӑнӑшсӑр, тӗрӗс каланӑ.
+- `cv:yanash:adjective (A1, definitions)`: Тӗрӗс мар, йӑнӑш тунӑ.
+- `cv:kashna:adjective (A1, definitions)`: Ӗҫлесе ывӑннӑ, кашнӑ.
+- `cv:pattar:adjective (A1, definitions)`: Хӑраман, паттӑр кӑмӑллӑ.
+- `cv:kharakan:adjective (A1, definitions)`: Мӗнрен те пулин хӑракан.
 
 ## 2. Monolingual check
 
@@ -166,7 +166,6 @@ None.
 
 A string is listed when it has at least two content words above the entry level and those words are at least 15% of its content words. The bracketed words are `token:level`.
 
-- `br:gounit-arc-hant-1:verb (A1, examples)`: Gounit a ra ur gopr mat evel rener raktresoù. [gopr:B2, rener:B2]
 - `de:machen:verb (A1, definitions)`: Etwas erschaffen oder produzieren; etwas verursachen. [produzieren:B2, verursachen:B2]
 - `de:bringen:verb (A1, examples)`: Bringen Sie Ihren Ausweis zum Vorstellungsgespräch mit. [ausweis:A2, vorstellungsgesprach:A2]
 - `de:antworten:verb (A1, definitions)`: Auf eine Frage oder Mitteilung reagieren. [mitteilung:A2, reagieren:B1]
@@ -266,6 +265,7 @@ A string is listed when it has at least two content words above the entry level 
 - `en:fish:noun (A1, definitions)`: a creature that lives and swims in water [creature:A2, lives:A2]
 - `en:pig:noun (A1, examples)`: The pig plays in wet mud. [plays:A2, mud:B1]
 - `en:tiger:noun (A1, definitions)`: a large wild cat with stripes [wild:A2, stripes:B1]
+- `en:farm:noun (A1, definitions)`: land used for growing food crops [land:A2, crops:B1]
 
 ### 3.2 Strings with many unknown words
 
@@ -337,9 +337,8 @@ A string is listed when at least three content words are not in the dictionary a
 Limits: A1 14, A2 18, B1 22, B2 28, C1 34, C2 40 words.
 
 - `br:en-em-zistendan-1:verb (A1, examples)`: En em zistendañ a ran e-pad an dibenn-sizhun ha ne wirian ket ma fosteloù morse.
-- `br:disantet-1:adjective (A1, definitions)`: Bezañ trist abalamour d'un dra bennak n'eo ket bet ken mat ha ma oa rakwelet.
+- `br:dipitet-1:adjective (A1, definitions)`: Bezañ trist abalamour d'un dra bennak n'eo ket bet ken mat ha ma oa rakwelet.
 - `br:kenderc-hel-1:verb (A1, examples)`: Kendalc'het en deus da labourat goude c'hwec'h eur daoust ma ne oa ket e-tailh.
-- `br:liorzh:noun (A1, definitions)`: Ul liorzh foran pe ur bastell-vro c'hlas vras en ur gêr evit an holl.
 - `es:irlanda:noun (A1, definitions)`: El país que ocupa la mayor parte de la isla al oeste de Gran Bretaña.
 - `it:fare-il-pendolare:verb (A1, definitions)`: Viaggiare per una certa distanza tra la propria casa e il posto di lavoro regolarmente.
 - `it:cereali:noun (A1, definitions)`: Cibo fatto di chicchi di grano che le persone mangiano spesso a colazione con il latte.

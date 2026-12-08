@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 38975,
-  "findings": 3466,
-  "entries_with_findings": 3362,
-  "findings_share": 8.6,
+  "entries": 38968,
+  "findings": 3241,
+  "entries_with_findings": 3139,
+  "findings_share": 8.1,
   "baseline": {
-    "total": 3466,
+    "total": 3241,
     "generated": "2026-12-08"
   },
   "new": 0,
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 3150,
+      "findings": 3028,
       "new": 0
     },
     {
@@ -130,7 +130,7 @@
     {
       "code": "definition-contains-word",
       "description": "A definition contains the word it defines.",
-      "findings": 316,
+      "findings": 213,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 3150,
+      "findings": 3028,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -161,11 +161,11 @@
         "ba:ike:number"
       ],
       "new": 0,
-      "share": 90.9
+      "share": 93.4
     },
     {
       "code": "definition-contains-word",
-      "findings": 316,
+      "findings": 213,
       "examples": [
         "ba:bulyu:verb",
         "ba:asyu:verb",
@@ -177,7 +177,7 @@
         "ba:kureu:verb"
       ],
       "new": 0,
-      "share": 9.1
+      "share": 6.6
     }
   ],
   "by_language": [
@@ -189,9 +189,9 @@
     },
     {
       "code": "br",
-      "findings": 355,
-      "entries": 733,
-      "share": 48.4
+      "findings": 130,
+      "entries": 726,
+      "share": 17.9
     },
     {
       "code": "cv",
@@ -239,9 +239,9 @@
   "by_level": [
     {
       "level": "A1",
-      "findings": 2139,
-      "entries": 12836,
-      "share": 16.7
+      "findings": 2035,
+      "entries": 12829,
+      "share": 15.9
     },
     {
       "level": "A2",
@@ -251,9 +251,9 @@
     },
     {
       "level": "B2",
-      "findings": 555,
+      "findings": 434,
       "entries": 5031,
-      "share": 11
+      "share": 8.6
     },
     {
       "level": "C1",
