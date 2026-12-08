@@ -2,6 +2,10 @@
 
 Follow-up to the merged Breton dictionary pass and structural cleanup.
 
+## Scope change (2026-12-08)
+
+The Breton B1, B2, C1 and C2 levels were removed because they are not yet part of the Breton programme. 169 entries were deleted, every removed ID is aliased to `null` in `shared/id-aliases.json`, and all generated artifacts were rebuilt. The remaining dictionary is A1 (572) and A2 (12): 584 entries.
+
 ## Resolved
 
 - Cleared `status: needs_review` from 103 entries whose IPA was verified from English, French or Breton Wiktionary but had kept an older review flag.
@@ -14,12 +18,11 @@ Follow-up to the merged Breton dictionary pass and structural cleanup.
 
 ## Remaining
 
-- 172 entries carry `status: needs_review`: 131 best-effort IPA, 2 single-letter entries (`a`, `o`), and 39 new or newly transcribed entries (27 component entries and 12 B2 phrases).
-- A native-review checklist for all 172 entries is in `breton-native-review-2026-12-08.md`.
-- All 20 B2 phrases now carry a transcription.
+- 88 entries carry `status: needs_review`: 80 best-effort IPA, 2 single-letter entries (`a`, `o`), and 6 new component entries (`amzer`, `glan`, `yezh`, `hin`, `micher`, `pobl`).
+- A native-review checklist for all 88 entries is in `breton-native-review-2026-12-08.md`.
 
 ## Sources
 
 - Breton Wiktionary `{{dist|…}}` for `sammet`, `amzer`, `spered`, `yezh`, `mad`, `glan`, `skiant`, `pobl`, `hin`, `kemm`, `rannañ`, `treuzdougen`, `surentez`, `deskadurezh`, `micher`, `urzhiataer`, `madoù`, `yezhoù`, `micherioù`, `pobloù`, `gopr`, `kelc'hiek` and `hañv`.
 - French Wiktionary for `lec'hel`, `frankiz`, `baourentez`, `Polonia`, `roched`, `aergelc'h`, `nac'hañ`, `walc'hiñ` and `ingalded`; English and French Wiktionary for the verified IPA cleared from the stale flags.
-- Best-effort IPA, flagged `needs_review`: `energietlezh`, `teknologiezh`, `ekonomiezh`, `reizhidigezh`, `kenstaget`, `urzhiataerel` and `iaouankiz`.
+- Best-effort IPA for the remaining 80 A1/A2 entries is listed in `breton-native-review-2026-12-08.md`; no source was found. The B1/B2/C1 entries and their sources were removed with the level scope change.
