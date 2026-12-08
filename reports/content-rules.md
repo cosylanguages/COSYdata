@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 39471 |
+| Entries scanned | 39487 |
 | Definitions containing the headword | 316 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1671 |
-| Strings with many unknown words | 18266 |
+| Strings with above-level content words | 1673 |
+| Strings with many unknown words | 18268 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -32,7 +32,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 2950 | 0 | 3 | 0 | 0 | 12 | 2347 | 0 |
+| el | 2966 | 0 | 3 | 0 | 0 | 14 | 2349 | 0 |
 | en | 13854 | 0 | 0 | 0 | 0 | 1263 | 77 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
 | fr | 5480 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -214,8 +214,10 @@ A string is listed when it has at least two content words above the entry level 
 - `el:kolympi:noun (A1, definitions)`: η αθλητική δραστηριότητα μέσα στο νερό [δραστηριοτητα:A2, μεσα:B2]
 - `el:tsanta-agoron:noun (A1, definitions)`: σακούλα για τα ψώνια [σακουλα:A2, ψωνια:A2]
 - `el:fortistis:noun (A1, definitions)`: εργαλείο για τη φόρτιση μπαταρίας [εργαλειο:A2, φορτιση:B1]
+- `el:eisitirio:noun (A1, definitions)`: Έγγραφο που επιτρέπει τη μετακίνηση με μεταφορικό μέσο. [εγγραφο:A2, μεσο:B2]
 - `el:odontiatros:noun (A1, definitions)`: γιατρός ειδικός στη φροντίδα και θεραπεία των δοντιών [φροντιδα:A2, θεραπεια:B1]
 - `el:katharistis:noun (A1, definitions)`: εργαζόμενος που αναλαμβάνει τον καθαρισμό και τη φροντίδα χώρων [εργαζομενος:B1, φροντιδα:A2]
+- `el:grammateas:noun (A1, definitions)`: υπάλληλος γραφείου που απαντά σε κλήσεις και διαχειρίζεται έγγραφα [υπαλληλος:A2, εγγραφα:A2]
 - `el:fortizo:verb (A2, definitions)`: Δίνω ενέργεια σε μια συσκευή με ένα καλώδιο. [ενεργεια:B1, συσκευη:B1]
 - `el:syndesi:noun (A2, definitions)`: Η επαφή με το διαδίκτυο ή με ένα δίκτυο. [διαδικτυο:B1, δικτυο:B1]
 - `en:lie-down:phrase (A1, definitions)`: to rest in a flat position [rest:A2, position:B1]
@@ -264,8 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:shave:verb (A1, definitions)`: to remove beard hair with razor [remove:B1, beard:A2]
 - `en:plug:verb (A1, definitions)`: to connect a machine to power [connect:A2, power:A2]
 - `en:mix:verb (A1, definitions)`: to combine ingredients together [combine:A2, ingredients:A2]
-- `en:kiss:verb (A1, definitions)`: to touch someone with your lips to show love or greeting [lips:A2, greeting:B1]
-- `en:world:noun (A1, definitions)`: the earth with all its land [earth:A2, all:A2, land:A2]
 
 ### 3.2 Strings with many unknown words
 
