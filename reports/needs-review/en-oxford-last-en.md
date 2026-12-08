@@ -26,3 +26,12 @@ Final pass over the Oxford 3000 gaps: 38 entries added and four existing entries
 - **Other senses** still to add: `cast` (throw, actors in a cast), `pitch` (throw, sales pitch, sound), `mount` (a mountain, a frame), `pose` (pose a question), `seal` (the animal, a stamp), `stroke` (medical, a swimming stroke), `strip` (take clothes off), `trace` (a small sign), `self` (the `self-` compounds), `sack` (dismiss), `curl` (noun), `engage` (arrange, employ).
 - **Levels** are editorial estimates (`cefrpy` and my judgement); no EVP lookup was available.
 - **Pronunciation:** `ms` is `/mɪz/` only; a weak form `/məz/` exists. `drugstore`, `millimeter` give only one transcription.
+
+## Status 2026-12-08
+
+- `ok` is recorded as a spelling variant of `okay`.
+- `cannot` is not added: the schema has no `modal` form; treat it as `can not`.
+- `ad` remains retired; `rid`, `spite` and `behalf` remain covered by phrases.
+- Added secondary senses: `cast` (actors), `pitch` (sales talk), `stroke` (medical), `sack` (dismiss), `strip` (undress), `trace` (sign), `curl` (hair), `engage` (employ), `pose` (ask/cause) and `seal` (animal).
+- `farther` and `farthest` stay as the comparative and superlative of `far`.
+- Remaining: `cast` throw, `pitch` sound, `mount` noun, `seal` stamp, `stroke` swimming, `self` compounds and `engage` take part.

@@ -2,7 +2,7 @@
 
 Generated: 2026-12-08
 
-Entries with `valency`: **4887**
+Entries with `valency`: **4891**
 Entries with a complement-taking transitivity but no `valency`: **0** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
@@ -15,7 +15,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv` | 92 |
 | `de` | 381 |
 | `el` | 247 |
-| `en` | 1764 |
+| `en` | 1768 |
 | `es` | 295 |
 | `fr` | 350 |
 | `hy` | 191 |
@@ -32,7 +32,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 268 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4566 |
+| `verb` | 4570 |
 
 ## Coverage by level
 
@@ -41,7 +41,7 @@ Invalid patterns or transitivity conflicts: **0**
 | A1 | 1479 |
 | A2 | 1206 |
 | B1 | 631 |
-| B2 | 551 |
+| B2 | 555 |
 | C1 | 364 |
 | C2 | 656 |
 
@@ -49,9 +49,9 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3150 |
+| `sth` | 3152 |
 | `sb/sth` | 422 |
-| `sb` | 417 |
+| `sb` | 419 |
 | `to-infinitive` | 159 |
 | `sth to sb` | 157 |
 | `that-clause` | 153 |

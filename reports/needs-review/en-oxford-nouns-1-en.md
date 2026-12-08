@@ -13,3 +13,11 @@ Levels, definitions and IPA for these 43 nouns were written from general lexicog
 | `acid` | Countability marked countable (also uncountable in chemistry). |
 | Emoji | Only `tool`, `diamond`, `prince`, `princess`, `crown` were given emoji; others set to no_emoji. |
 | Fix | Corrected `ever` IPA from /ˈev.ər/ to house style /ˈev.ə/ (US /ˈev.ɚ/); introduced by the earlier pilot commit. |
+
+## Status 2026-12-08
+
+- Levels aligned with Oxford 3000: `prince`, `princess`, `diamond`, `nail` and `pipe` are B1; `king`, `queen`, `tool`, `owner`, `thief` and `wheel` are A2; `sailor` B1 was confirmed.
+- Added senses: `web` spider's web, `nail` fingernail, `pipe` smoking pipe and `pole` geographic pole.
+- `priest` wording is already limited to “some Christian churches”; left unchanged.
+- `acid` now carries a usage note for the uncountable chemistry sense.
+- `jelly` US fruit-spread sense and `shell` bullet sense remain open.
