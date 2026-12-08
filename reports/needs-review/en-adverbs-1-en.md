@@ -18,3 +18,9 @@
 - `privately` was added, so `publicly` now carries its antonym.
 - `sadly`, `surely`, `awfully`, `practically` and `rightly` already combine their second senses in the definition.
 - Derivatives links were left off: the adverbs are standalone entries.
+
+## Status 2026-12-08 (thirtieth pass)
+
+- `comfortably` now uses Cambridge's reduced form `/ˈkʌmf.tə.bli/` for both UK and US; the full form `/ˈkʌm.fə.tə.bli/` is recorded in `usage_note`.
+- `desperately`, `generously`, `traditionally` and `naturally` match Cambridge's current headword transcriptions; Cambridge does not list a separate reduced form for them.
+- Derivatives links remain intentionally omitted: the adverbs are standalone entries.

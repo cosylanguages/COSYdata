@@ -21,3 +21,9 @@ Levels, definitions and IPA for these 43 nouns were written from general lexicog
 - `priest` wording is already limited to “some Christian churches”; left unchanged.
 - `acid` now carries a usage note for the uncountable chemistry sense.
 - Twenty-fifth pass added the `jelly` US fruit-spread sense with UK/US usage notes, and the `shell` artillery-projectile sense tagged `sensitive-topic`. No secondary noun sense from this report remains open.
+
+## Status 2026-12-08 (thirtieth pass)
+
+- `priest` moved from `work/professions_jobs` to `religion/general`.
+- The definition is now religion-neutral: “a person who performs religious ceremonies and duties”.
+- The example is neutral: “The priest led the ceremony.”
