@@ -21,7 +21,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
-| Idioms/proverbs/interjections/formulas missing `register` | 4 |
+| Idioms/proverbs/interjections/formulas missing `register` | 3 |
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
 | Interjections | 202 |
@@ -44,7 +44,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
 | ru | 3265 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
-| tt | 656 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 6 | 0 |
+| tt | 656 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 
 ## Form counts
 
@@ -121,7 +121,6 @@ None.
 - `en:no-smoke-without-fire:proverb` (proverb, C1)
 - `en:necessity-is-the-mother-of-invention:proverb` (proverb, C1)
 - `en:you-can-t-have-your-cake-and-eat-it-too:proverb` (proverb, C2)
-- `tt:sau-bulygyz:phrase` (phrase, A1)
 
 ### 11. Invalid `gender` values
 
@@ -137,7 +136,7 @@ None.
 
 ## Recommended order
 
-1. Fill `register` for the 4 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
+1. Fill `register` for the 3 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 
