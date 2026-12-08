@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 41876,
-  "findings": 2367,
-  "entries_with_findings": 2313,
+  "entries": 41903,
+  "findings": 2347,
+  "entries_with_findings": 2293,
   "findings_share": 5.5,
   "baseline": {
-    "total": 2367,
+    "total": 2347,
     "generated": "2026-12-08"
   },
   "new": 0,
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 2243,
+      "findings": 2223,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 2243,
+      "findings": 2223,
       "examples": [
         "br:ezhomm-kaout-1:phrase",
         "br:rankout-beazn-1:phrase",
@@ -161,7 +161,7 @@
         "br:tri:number"
       ],
       "new": 0,
-      "share": 94.8
+      "share": 94.7
     },
     {
       "code": "definition-contains-word",
@@ -177,15 +177,15 @@
         "cv:kaiak:noun"
       ],
       "new": 0,
-      "share": 5.2
+      "share": 5.3
     }
   ],
   "by_language": [
     {
       "code": "br",
-      "findings": 130,
-      "entries": 726,
-      "share": 17.9
+      "findings": 110,
+      "entries": 753,
+      "share": 14.6
     },
     {
       "code": "cv",
@@ -228,20 +228,20 @@
     {
       "level": "A1",
       "findings": 1415,
-      "entries": 13595,
+      "entries": 13598,
       "share": 10.4
     },
     {
       "level": "A2",
       "findings": 1,
-      "entries": 11043,
+      "entries": 11046,
       "share": 0
     },
     {
       "level": "B2",
-      "findings": 180,
-      "entries": 4934,
-      "share": 3.6
+      "findings": 160,
+      "entries": 4942,
+      "share": 3.2
     },
     {
       "level": "C1",

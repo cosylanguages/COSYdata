@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 41876 |
+| Entries scanned | 41903 |
 | Definitions containing the headword | 124 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1682 |
-| Strings with many unknown words | 18041 |
+| Strings with above-level content words | 1683 |
+| Strings with many unknown words | 18044 |
 | Sentences above the level length limit | 7 |
 
 ## By language
@@ -29,7 +29,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 1146 | 0 | 0 | 0 | 0 | 3 | 810 | 0 |
-| br | 726 | 0 | 0 | 0 | 0 | 0 | 629 | 3 |
+| br | 753 | 0 | 0 | 0 | 0 | 1 | 632 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
 | el | 3130 | 0 | 3 | 0 | 0 | 22 | 2349 | 0 |
@@ -169,6 +169,7 @@ A string is listed when it has at least two content words above the entry level 
 - `ba:kunegeuzhar-eshlau:verb (A1, definitions)`: Тән үҫтереү өсөн эшләү. [тән:A2, үҫтереү:B2]
 - `ba:elmak:noun (A1, definitions)`: Кейем элә торған әйбер. [кейем:A2, әйбер:A2]
 - `ba:baksa:noun (A1, definitions)`: Йорт янында үҫемлектәр үҫтерелгән ер. [йорт:A2, үҫемлектәр:A2]
+- `br:kentel-1:noun (A1, definitions)`: Deskadurezh roet gant ar kelennour. [deskadurezh:B1, kelennour:B2]
 - `de:machen:verb (A1, definitions)`: Etwas erschaffen oder produzieren; etwas verursachen. [produzieren:B2, verursachen:B2]
 - `de:bringen:verb (A1, examples)`: Bringen Sie Ihren Ausweis zum Vorstellungsgespräch mit. [ausweis:A2, vorstellungsgesprach:A2]
 - `de:antworten:verb (A1, definitions)`: Auf eine Frage oder Mitteilung reagieren. [mitteilung:A2, reagieren:B1]
@@ -265,7 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:smell:verb (A1, definitions)`: to perceive or notice a scent using your nose [perceive:B1, notice:A2]
 - `en:help:noun (A1, definitions)`: assistance or support given to someone [assistance:A2, support:A2]
 - `en:look:noun (A1, definitions)`: an act of directing your eyes toward something [act:A2, directing:A2]
-- `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
 
 ### 3.2 Strings with many unknown words
 
