@@ -311,6 +311,16 @@
   "actions/mental_cognition": [
     "tt:bash-vatu:idiom"
   ],
+  "activities": [
+    "tt:kontsert:noun",
+    "tt:uen:noun"
+  ],
+  "activities/events": [
+    "tt:kontsert:noun"
+  ],
+  "activities/hobbies": [
+    "tt:uen:noun"
+  ],
   "animals": [
     "tt:at:noun",
     "tt:balyk:noun",
@@ -330,6 +340,14 @@
     "tt:kuyan:noun",
     "tt:mache:noun",
     "tt:syer:noun"
+  ],
+  "arts": [
+    "tt:muzyka:noun",
+    "tt:sangat:noun"
+  ],
+  "arts/general": [
+    "tt:muzyka:noun",
+    "tt:sangat:noun"
   ],
   "clothing": [
     "tt:akcha:noun",
@@ -689,7 +707,6 @@
     "tt:daftar:noun",
     "tt:dares:noun",
     "tt:kitap:noun",
-    "tt:kompyuter:noun",
     "tt:maktap:noun",
     "tt:ruchka:noun",
     "tt:telefon:noun"
@@ -698,7 +715,6 @@
     "tt:daftar:noun",
     "tt:dares:noun",
     "tt:kitap:noun",
-    "tt:kompyuter:noun",
     "tt:ruchka:noun",
     "tt:telefon:noun"
   ],
@@ -801,6 +817,7 @@
     "tt:aktivist:noun",
     "tt:atmosfera:noun",
     "tt:dalil:noun",
+    "tt:donya:noun",
     "tt:elemta:noun",
     "tt:fiker:noun",
     "tt:istalek:noun",
@@ -811,16 +828,25 @@
     "tt:khokuk:noun",
     "tt:kvartal:noun",
     "tt:kyymmat:noun",
+    "tt:narsa:pronoun",
     "tt:okhshatu:noun",
     "tt:ozemta:noun",
     "tt:sayyakh:noun",
     "tt:struktura:noun",
     "tt:tamashachy:noun",
+    "tt:tormysh:noun",
     "tt:totkarlyk:noun",
     "tt:usesh:noun",
     "tt:vakil:noun",
     "tt:vakyyga:noun",
     "tt:zhamgyyat:noun"
+  ],
+  "general/abstract_concepts": [
+    "tt:donya:noun",
+    "tt:tormysh:noun"
+  ],
+  "general/common_things": [
+    "tt:narsa:pronoun"
   ],
   "general/miscellaneous": [
     "tt:aktivist:noun",
@@ -957,7 +983,6 @@
     "tt:oi:noun",
     "tt:ostal:noun",
     "tt:shkaf:noun",
-    "tt:sumka:noun",
     "tt:uryndyk:noun"
   ],
   "housing/building_types": [
@@ -968,7 +993,6 @@
     "tt:karavat:noun",
     "tt:ostal:noun",
     "tt:shkaf:noun",
-    "tt:sumka:noun",
     "tt:uryndyk:noun"
   ],
   "leisure": [
@@ -978,6 +1002,14 @@
   "leisure/general": [
     "tt:bakcha:noun",
     "tt:uinau:verb"
+  ],
+  "measurement": [
+    "tt:kilogramm:noun",
+    "tt:metr:noun"
+  ],
+  "measurement/units_scales": [
+    "tt:kilogramm:noun",
+    "tt:metr:noun"
   ],
   "media": [
     "tt:bastyru:verb",
@@ -994,12 +1026,34 @@
     "tt:yazma:noun"
   ],
   "nature": [
+    "tt:dinggez:noun",
+    "tt:elga:noun",
+    "tt:tabigat:noun",
+    "tt:tira-yak-mokhit:noun",
+    "tt:totrykly:adjective",
+    "tt:urman:noun"
+  ],
+  "nature/general": [
+    "tt:dinggez:noun",
+    "tt:elga:noun",
+    "tt:tabigat:noun",
     "tt:tira-yak-mokhit:noun",
     "tt:totrykly:adjective"
   ],
-  "nature/general": [
-    "tt:tira-yak-mokhit:noun",
-    "tt:totrykly:adjective"
+  "nature/plants_trees": [
+    "tt:urman:noun"
+  ],
+  "navigation": [
+    "tt:konbatysh:noun",
+    "tt:konchygysh:noun",
+    "tt:konyak:noun",
+    "tt:tonyak:noun"
+  ],
+  "navigation/cardinal_directions": [
+    "tt:konbatysh:noun",
+    "tt:konchygysh:noun",
+    "tt:konyak:noun",
+    "tt:tonyak:noun"
   ],
   "numbers": [
     "tt:altmysh-alty:number",
@@ -1231,6 +1285,32 @@
     "tt:unynchy:number",
     "tt:zhidenche:number"
   ],
+  "objects": [
+    "tt:kagaz:noun",
+    "tt:karandash:noun",
+    "tt:sumka:noun"
+  ],
+  "objects/personal_items": [
+    "tt:kagaz:noun",
+    "tt:karandash:noun",
+    "tt:sumka:noun"
+  ],
+  "personality": [
+    "tt:batyr:adjective",
+    "tt:kurkak:adjective"
+  ],
+  "personality/personality_traits": [
+    "tt:batyr:adjective",
+    "tt:kurkak:adjective"
+  ],
+  "shapes": [
+    "tt:kvadrat:noun",
+    "tt:tugarak:noun"
+  ],
+  "shapes/geometric_shapes": [
+    "tt:kvadrat:noun",
+    "tt:tugarak:noun"
+  ],
   "shopping": [
     "tt:burychka-alu:verb",
     "tt:kibet:noun",
@@ -1247,9 +1327,28 @@
   "shopping/transactions_pricing": [
     "tt:tulau:verb"
   ],
+  "society": [
+    "tt:duslyk:noun",
+    "tt:khalyk:noun"
+  ],
+  "society/community": [
+    "tt:duslyk:noun",
+    "tt:khalyk:noun"
+  ],
+  "sports": [
+    "tt:futbol:noun",
+    "tt:sport:noun"
+  ],
+  "sports/sports": [
+    "tt:futbol:noun",
+    "tt:sport:noun"
+  ],
   "technology": [
     "tt:anonim:adjective",
     "tt:cheltar:noun",
+    "tt:kompyuter:noun",
+    "tt:programma:noun",
+    "tt:sait:noun",
     "tt:sistema:noun",
     "tt:synalgan:adjective",
     "tt:synau:verb",
@@ -1257,9 +1356,16 @@
     "tt:taratu:verb",
     "tt:togal:adjective"
   ],
+  "technology/communication_tech": [
+    "tt:sait:noun"
+  ],
+  "technology/devices_hardware": [
+    "tt:kompyuter:noun"
+  ],
   "technology/general": [
     "tt:anonim:adjective",
     "tt:cheltar:noun",
+    "tt:programma:noun",
     "tt:sistema:noun",
     "tt:synalgan:adjective",
     "tt:synau:verb",
@@ -1274,7 +1380,6 @@
     "tt:charshambe:noun",
     "tt:daimi:adjective",
     "tt:dekabr:noun",
-    "tt:donya:noun",
     "tt:dushambe:noun",
     "tt:fevral:noun",
     "tt:gyynvar:noun",
@@ -1330,7 +1435,6 @@
   "time/general": [
     "tt:atna:noun",
     "tt:daimi:adjective",
-    "tt:donya:noun",
     "tt:irta:noun",
     "tt:kich:noun",
     "tt:kilachak:noun",
@@ -1358,16 +1462,12 @@
   "weather": [
     "tt:agach:noun",
     "tt:ai:noun",
-    "tt:dinggez:noun",
-    "tt:elga:noun",
     "tt:koyash:noun",
     "tt:yanggyr:noun"
   ],
   "weather/general": [
     "tt:agach:noun",
     "tt:ai:noun",
-    "tt:dinggez:noun",
-    "tt:elga:noun",
     "tt:koyash:noun",
     "tt:yanggyr:noun"
   ],
