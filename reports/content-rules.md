@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 39852 |
+| Entries scanned | 39926 |
 | Definitions containing the headword | 213 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1679 |
-| Strings with many unknown words | 18299 |
+| Strings with above-level content words | 1680 |
+| Strings with many unknown words | 18309 |
 | Sentences above the level length limit | 7 |
 
 ## By language
@@ -32,10 +32,10 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 726 | 0 | 0 | 0 | 0 | 0 | 629 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 3089 | 0 | 3 | 0 | 0 | 21 | 2337 | 0 |
+| el | 3112 | 0 | 3 | 0 | 0 | 22 | 2347 | 0 |
 | en | 13854 | 0 | 0 | 0 | 0 | 1263 | 77 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
-| fr | 5729 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| fr | 5780 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
 | it | 4030 | 0 | 0 | 0 | 0 | 204 | 2854 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
@@ -214,6 +214,7 @@ A string is listed when it has at least two content words above the entry level 
 - `el:chrosto:verb (A1, examples)`: Χρωστάω δέκα ευρώ στον φίλο μου. [χρωσταω:A2, ευρω:A2]
 - `el:aristera:adverb (A1, definitions)`: προς την πλευρά που βρίσκεται αντίθετα από τη δεξιά [πλευρα:A2, αντιθετα:B2]
 - `el:provlima:noun (A1, definitions)`: δύσκολη κατάσταση που ζητά λύση [κατασταση:A2, λυση:B1]
+- `el:fotia:noun (A1, definitions)`: φως και θερμότητα από καύση [φως:A2, θερμοτητα:A2]
 - `el:episis:adverb (A1, definitions)`: ακόμη, επιπλέον [ακομη:A2, επιπλεον:A2]
 - `el:akoma:adverb (A1, definitions)`: ως αυτή τη στιγμή, επιπλέον [στιγμη:A2, επιπλεον:A2]
 - `el:syrtariera:noun (A1, definitions)`: Έπιπλο με συρτάρια. [επιπλο:A2, συρταρια:A2]
@@ -265,7 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:let:verb (A1, examples)`: Please let me check your identity card at the gate. [identity:A2, gate:A2]
 - `en:clean-the-house:noun (A1, definitions)`: removing dirt from home [removing:B1, dirt:B1]
 - `en:cook-dinner:noun (A1, definitions)`: the activity of preparing an evening meal [activity:A2, preparing:A2]
-- `en:take-out-the-trash:phrase (A1, definitions)`: the act of carrying garbage outside the house [act:A2, garbage:A2]
 
 ### 3.2 Strings with many unknown words
 

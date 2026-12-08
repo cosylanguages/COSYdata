@@ -9,10 +9,10 @@ The slot list holds 84 beginner meanings. A slot counts as covered when any acce
 | Language | Entries | Missing slots |
 | --- | ---: | --- |
 | `de` | 1994 | none |
-| `el` | 3101 | none |
+| `el` | 3112 | none |
 | `en` | 13854 | none |
 | `es` | 1693 | none |
-| `fr` | 5729 | none |
+| `fr` | 5780 | none |
 | `it` | 4030 | none |
 | `pt` | 1645 | none |
 | `ru` | 3265 | none |
