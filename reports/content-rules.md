@@ -20,9 +20,9 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1679 |
+| Strings with above-level content words | 1637 |
 | Strings with many unknown words | 18281 |
-| Sentences above the level length limit | 7 |
+| Sentences above the level length limit | 8 |
 
 ## By language
 
@@ -33,14 +33,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
 | el | 3130 | 0 | 3 | 0 | 0 | 22 | 2349 | 0 |
-| en | 13854 | 0 | 0 | 0 | 0 | 1263 | 77 | 0 |
+| en | 13854 | 0 | 0 | 0 | 0 | 1235 | 77 | 1 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
 | fr | 5779 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
-| it | 4030 | 0 | 0 | 0 | 0 | 204 | 2854 | 3 |
+| it | 4030 | 0 | 0 | 0 | 0 | 191 | 2854 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 37 | 1292 | 0 |
-| ru | 3265 | 0 | 3 | 0 | 0 | 30 | 4162 | 0 |
+| ru | 3265 | 0 | 3 | 0 | 0 | 29 | 4162 | 0 |
 | tt | 2129 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
@@ -339,6 +339,7 @@ Limits: A1 14, A2 18, B1 22, B2 28, C1 34, C2 40 words.
 - `br:en-em-zistendan-1:verb (A1, examples)`: En em zistendañ a ran e-pad an dibenn-sizhun ha ne wirian ket ma fosteloù morse.
 - `br:dipitet-1:adjective (A1, definitions)`: Bezañ trist abalamour d'un dra bennak n'eo ket bet ken mat ha ma oa rakwelet.
 - `br:kenderc-hel-1:verb (A1, examples)`: Kendalc'het en deus da labourat goude c'hwec'h eur daoust ma ne oa ket e-tailh.
+- `en:come-full-circle:idiom (B1, examples)`: Her career came full circle when she returned as university dean to the very department where she began her academic journey thirty years ago.
 - `es:irlanda:noun (A1, definitions)`: El país que ocupa la mayor parte de la isla al oeste de Gran Bretaña.
 - `it:fare-il-pendolare:verb (A1, definitions)`: Viaggiare per una certa distanza tra la propria casa e il posto di lavoro regolarmente.
 - `it:cereali:noun (A1, definitions)`: Cibo fatto di chicchi di grano che le persone mangiano spesso a colazione con il latte.

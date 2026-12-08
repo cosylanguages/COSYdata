@@ -7,8 +7,8 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 ## Headline
 
 - Entries audited: **42,240**
-- Entries inside declared scope: **37,801**
-- Missing against in-scope floors: **18,200** entries
+- Entries inside declared scope: **37,990**
+- Missing against in-scope floors: **18,074** entries
 - Missing pronunciation (IPA or transliteration): **2,787**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -28,14 +28,14 @@ Missing themes are measured against the English theme set at the same level: the
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
 | `el` | 1196 | 1213 | **266** ! | **228** ! | - (84) | - (143) | 3130 | 2506 |
-| `en` | 1776 | 3161 | 3230 | 2717 | 1874 | - (1096) | 13854 | 0 |
+| `en` | 1776 | 3049 | 3262 | 2823 | 1974 | - (970) | 13854 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
 | `fr` | 1782 | 1309 | **1051** ! | **636** ! | **554** ! | - (447) | 5779 | 1759 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
-| `it` | 1325 | **909** ! | **961** ! | **365** ! | - (165) | - (305) | 4030 | 1965 |
+| `it` | 1325 | **805** ! | **892** ! | **462** ! | - (355) | - (191) | 4030 | 2041 |
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
 | `pt` | **710** ! | **566** ! | - (72) | - (80) | - (77) | - (140) | 1645 | 824 |
-| `ru` | 993 | 1263 | **366** ! | **269** ! | **86** ! | - (288) | 3265 | 3279 |
+| `ru` | 993 | **1115** ! | **371** ! | **390** ! | **247** ! | - (149) | 3265 | 3077 |
 | `tt` | 929 | 1200 | - (0) | - (0) | - (0) | - (0) | 2129 | 0 |
 
 ## Priority ranking
@@ -44,9 +44,9 @@ Languages sorted by the number of entries missing inside their declared scope. S
 
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | `ru` | 2977 | 3279 | 48 |
+| 1 | `ru` | 3116 | 3077 | 46 |
 | 2 | `el` | 2903 | 2506 | 46 |
-| 3 | `it` | 3560 | 1965 | 1 |
+| 3 | `it` | 3484 | 2041 | 1 |
 | 4 | `fr` | 5332 | 1759 | 2 |
 | 5 | `br` | 584 | 1516 | 49 |
 | 6 | `hy` | 586 | 1514 | 53 |
@@ -56,7 +56,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 10 | `es` | 1287 | 813 | 28 |
 | 11 | `de` | 1561 | 572 | 20 |
 | 12 | `ba` | 1653 | 447 | 0 |
-| 13 | `en` | 12758 | 0 | 0 |
+| 13 | `en` | 12884 | 0 | 0 |
 | 14 | `tt` | 2129 | 0 | 0 |
 
 ## Per-language detail
@@ -110,15 +110,15 @@ Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2903. Missing against
 
 ### `en`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12758. Missing against floors: **0**. Missing core themes: **0**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12884. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1776 | 900 | 0 | — |
-| A2 | 3161 | 1200 | 0 | — |
-| B1 | 3230 | 1500 | 0 | — |
-| B2 | 2717 | 1500 | 0 | — |
-| C1 | 1874 | 1000 | 0 | — |
+| A2 | 3049 | 1200 | 0 | — |
+| B1 | 3262 | 1500 | 0 | — |
+| B2 | 2823 | 1500 | 0 | — |
+| C1 | 1974 | 1000 | 0 | — |
 
 ### `es`
 
@@ -152,14 +152,14 @@ Declared scope: A1 → A2. In-scope entries: 586. Missing against floors: **1514
 
 ### `it`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3560. Missing against floors: **1965**. Missing core themes: **1**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3484. Missing against floors: **2041**. Missing core themes: **1**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1325 | 900 | 0 | — |
-| A2 | 909 | 1200 | 291 | — |
-| B1 | 961 | 1500 | 539 | — |
-| B2 | 365 | 1500 | 1135 | sports |
+| A2 | 805 | 1200 | 395 | — |
+| B1 | 892 | 1500 | 608 | — |
+| B2 | 462 | 1500 | 1038 | sports |
 
 ### `ka`
 
@@ -181,15 +181,15 @@ Declared scope: A1 → A2. In-scope entries: 1276. Missing against floors: **824
 
 ### `ru`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 2977. Missing against floors: **3279**. Missing core themes: **48**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 3116. Missing against floors: **3077**. Missing core themes: **46**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 993 | 900 | 0 | arts, measurement, media, personality, shapes, transport |
-| A2 | 1263 | 1200 | 0 | body, clothing, colors, personality, science, transport |
-| B1 | 366 | 1500 | 1134 | activities, animals, body, clothing, crime, internet, law, measurement, navigation, numbers, shapes, shopping, sports |
-| B2 | 269 | 1500 | 1231 | activities, animals, business, crime, geography, internet, measurement, navigation, numbers, religion, transport, weather |
-| C1 | 86 | 1000 | 914 | arts, body, business, crime, environment, family, general, grammar, media, time, transport |
+| A2 | 1115 | 1200 | 85 | body, clothing, colors, personality, science, transport |
+| B1 | 371 | 1500 | 1129 | activities, animals, body, clothing, crime, internet, law, measurement, navigation, numbers, shapes, shopping, sports |
+| B2 | 390 | 1500 | 1110 | activities, animals, business, crime, food, geography, internet, navigation, numbers, religion, transport, weather |
+| C1 | 247 | 1000 | 753 | arts, body, business, crime, environment, general, grammar, media, transport |
 
 ### `tt`
 

@@ -144,11 +144,18 @@ These are the same lemma and the same part of speech entered twice at different 
 
 The `-arrive`, `-causa`, `-budget` suffixes show what happened: a sense was split off and given its own level, then the original was never removed or re-levelled. A learner sees the same word listed twice at two difficulties, with two ids, two examples and two sets of relations. These need merging into one entry per lemma, or a `sense` field on a single entry. This audit did not merge them: choosing the surviving id and rewriting the references is a separate, careful pass. They are listed so the next task can start from a known set.
 
-### Uniform idiom levels
+### Idiom levels
 
-The idiom sets for `en`, `fr`, `it`, `ru` are split almost exactly into fifths (A2 ≈ 150, B1 ≈ 160–300, B2 ≈ 160, C1 ≈ 160, C2 ≈ 155). That is a sign of generation by quota. Real distribution should be: a handful at A2, a growing block at B1–B2, the majority at C1, and the rare literary ones at C2. Re-levelling 3,400 idiom entries is a substantial linguistic task and was not attempted here; it is the single largest level-accuracy problem in the corpus.
+The idiom sets for `en`, `fr`, `it`, `ru` were split almost exactly into fifths (A2 ≈ 150, B1 ≈ 160–300, B2 ≈ 160, C1 ≈ 160, C2 ≈ 155). That was a generation quota, not a CEFR judgement. All four sets have now been re-levelled individually.
 
-French decision, 2026-12-08: the 791 French idioms were re-levelled individually. The new distribution is A2 89, B1 114, B2 225, C1 274, C2 89. The method combines Google Books Ngram frequency, French word frequency, definition/headword overlap, component CEFR level, register and length, followed by a manual review of every idiom. Bonin et al. (2013) familiarity norms were used as a sanity check for the 57 overlapping idioms; PolylexFLE was not used to override the review because it is partial and internally inconsistent. See `reports/needs-review/fr-idiom-levels-2026-12-08.md` and `reports/needs-review/fr-final-closure-2026-12-08.md`.
+| Language | Entries | A2 | B1 | B2 | C1 | C2 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| English | 749 | 13 | 224 | 258 | 243 | 11 |
+| French | 791 | 89 | 114 | 225 | 274 | 89 |
+| Italian | 882 | 49 | 210 | 253 | 328 | 42 |
+| Russian | 511 | 4 | 118 | 165 | 216 | 8 |
+
+The method combines Google Books Ngram frequency, `wordfreq` phrase and component frequency, component CEFR level, register and length, followed by a manual review of the A2 and C2 extremes. Bonin et al. (2013) familiarity norms were used as a sanity check for the 57 overlapping French idioms. PolylexFLE was not used to override the reviews because it is partial and internally inconsistent. Reports: `fr-idiom-levels-2026-12-08.md`, `en-idiom-levels-2026-12-08.md`, `it-idiom-levels-2026-12-08.md`, `ru-idiom-levels-2026-12-08.md`.
 
 ## 5. Entries that are not vocabulary — found and fixed
 
