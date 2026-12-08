@@ -33,6 +33,12 @@ Scope: all 2,651 Greek entries across A1–C2.
 - Greek display text now matches English, French and Russian. The only Latin strings left are the three C2 legal-maxim headwords (`in dubio pro reo`, `nulla poena sine lege`, `ne bis in idem`), which are the headwords themselves.
 - The same English `usage_note`/`sense_label` pattern still exists in Armenian, Georgian, Bashkir, Chuvash and Tatar; it is out of scope for this Greek task.
 
+## A2 vocabulary batch 2 (same day, 13 entries added)
+
+- Added thirteen A2 lemmas from the Lingolifto A2 list: `απέναντι`, `δράση`, `δραστηριότητα`, `είσοδος`, `επίρρημα`, `θαυμάζω`, `ομολογώ`, `πλεονέκτημα`, `πράγματι`, `προχωρημένος`, `πρόσθεση`, `συμβουλεύω`, `διαφημίζω`.
+- Greek A2 is now 750 entries (floor 1,200; deficit 450).
+- Level discrepancies against the source, left unchanged pending a second source: `κατάλυμα` (dictionary B1, source A2), `διαφήμιση` (B1), `ηθοποιός` (B1), `περιπέτεια` (B1), `πρόοδος` (B2).
+
 ## A2 vocabulary batch 1 (same day, 10 entries added)
 
 - Added ten A2 lemmas from the Lingolifto A2 English–Greek list: `ακριβής`, `απολύτως`, `απών`, `ατύχημα`, `ικανός`, `ικανότητα`, `λογιστής`, `προφορά`, `πρόσβαση`, `συνοδεύω`.

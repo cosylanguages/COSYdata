@@ -32,7 +32,7 @@
 /* Dark mode: every --cosy-dict-* value above is built from the shared tokens, which switch with
    <html data-theme="dark"> (set by cosy-theme.js from the system setting or the visitor's saved choice).
    Only the few values that need a different shade on dark are listed here. */
-html[data-theme="dark"] {
+html[data-theme="cosy-dark-disabled"] {
   --cosy-dict-accent: #9cc9a5;
   --cosy-dict-on-accent: #10231a;
   --cosy-dict-badge-text: #d6e8d9;
@@ -871,12 +871,12 @@ body { background-color: var(--cosy-dict-bg); }
   color: #0369a1;
 }
 
-html[data-theme="dark"] .cosy-dict-level-a1,
-html[data-theme="dark"] .cosy-dict-level-a2,
-html[data-theme="dark"] .cosy-dict-level-b1,
-html[data-theme="dark"] .cosy-dict-level-b2,
-html[data-theme="dark"] .cosy-dict-level-c1,
-html[data-theme="dark"] .cosy-dict-tag-domain {
+html[data-theme="cosy-dark-disabled"] .cosy-dict-level-a1,
+html[data-theme="cosy-dark-disabled"] .cosy-dict-level-a2,
+html[data-theme="cosy-dark-disabled"] .cosy-dict-level-b1,
+html[data-theme="cosy-dark-disabled"] .cosy-dict-level-b2,
+html[data-theme="cosy-dark-disabled"] .cosy-dict-level-c1,
+html[data-theme="cosy-dark-disabled"] .cosy-dict-tag-domain {
   background-color: rgba(255, 255, 255, 0.10);
   color: var(--cosy-color-ink, #E8F0E9);
 }
@@ -1233,7 +1233,7 @@ input::placeholder, textarea::placeholder {
   height: 1em;
 }
 
-[data-theme="dark"] .cosy-emoji {
+[data-theme="cosy-dark-disabled"] .cosy-emoji {
   background: rgba(255, 255, 255, 0.08);
   border-radius: 50%;
 }

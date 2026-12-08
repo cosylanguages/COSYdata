@@ -39,7 +39,7 @@ Invalid patterns or transitivity conflicts: **0**
 | Level | Entries with valency |
 | --- | ---: |
 | A1 | 1481 |
-| A2 | 1223 |
+| A2 | 1227 |
 | B1 | 680 |
 | B2 | 569 |
 | C1 | 364 |
