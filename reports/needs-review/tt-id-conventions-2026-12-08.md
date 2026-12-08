@@ -1,8 +1,9 @@
-# Tatar ID-slug conventions
+# Tatar ID-slug conventions (final)
 
-Generated: 2026-12-08.
+Generated: 2026-12-08. Status: final; no open ID changes.
 
-The Tatar IDs use a project transliteration, not a one-letter-to-one-Latin-letter map. This report records the 15 IDs fixed on 2026-12-08 and the 37 differences that were deliberate spelling conventions at the time. The B1/B2 entries in this report were removed on 2026-12-08; the surviving A1/A2 IDs keep the conventions described below.
+The Tatar IDs use a project transliteration, not a one-letter-to-one-Latin-letter map. This report records the 15 IDs fixed on 2026-12-08 and the 36 surviving individually reviewed differences. The B1/B2 entries, including the former `tt:chebennen-fil-yasau:idiom`, were removed on 2026-12-08; the surviving A1/A2 IDs keep the conventions described below. No ID renames are pending.
+
 
 ## Fixed IDs
 
@@ -24,9 +25,11 @@ The Tatar IDs use a project transliteration, not a one-letter-to-one-Latin-lette
 | `tt:tekhnologiya-ham-an:phrase` | `tt:tekhnologiya-ham-ang:phrase` | ң was dropped |
 | `tt:sau-bulygyz:noun` | `tt:sau-bulygyz:phrase` | form changed from noun to phrase |
 
-## Remaining differences
+Some fixed targets belonged to B1/B2 and were removed later; their old IDs are now `null` aliases. The fixes remain as history.
 
-These IDs are correct under the project conventions below. The “naive map” column is what a literal Cyrillic-to-Latin map would produce; it is not the project rule.
+## Reviewed differences (36 surviving IDs)
+
+These IDs are correct under the project conventions below. The “naive map” column is what a literal Cyrillic-to-Latin map would produce; it is not the project rule. The table keeps the individually reviewed cases that still exist after the B1/B2 removal.
 
 | ID | Word | Current slug | Naive map | Why it is left |
 | --- | --- | --- | --- | --- |
@@ -37,7 +40,6 @@ These IDs are correct under the project conventions below. The “naive map” c
 | `tt:bairam-itu:verb` | бәйрәм итү | `bairam-itu` | `bayram-itu` | әй/ай is written `ai` |
 | `tt:bairam:noun` | бәйрәм | `bairam` | `bayram` | әй/ай is written `ai` |
 | `tt:chai:noun` | чәй | `chai` | `chay` | әй/ай is written `ai` |
-| `tt:chebennen-fil-yasau:idiom` | чебеннән фил ясау | `chebennen-fil-yasau` | `chebennan-fil-yasau` | ә is written `e` in this established ID |
 | `tt:eshka-ioru:verb` | эшкә йөрү | `eshka-ioru` | `eshka-yoru` | й is written `i` at the start of a word or after a vowel |
 | `tt:ey:interjection` | әй | `ey` | `ay` | әй is written `ey` in this established interjection ID |
 | `tt:faidaly:adjective` | файдалы | `faidaly` | `faydaly` | әй/ай is written `ai` |
@@ -68,7 +70,7 @@ These IDs are correct under the project conventions below. The “naive map” c
 | `tt:xis-itu:verb` | хис итү | `xis-itu` | `khis-itu` | х is written `x` in this established ID |
 | `tt:zhayau-ioru:verb` | җәяү йөрү | `zhayau-ioru` | `zhayau-yoru` | й is written `i` at the start of a word or after a vowel |
 
-## Rules used
+## Accepted conventions
 
 - `й` at the start of a word or after a vowel is written `i`: `йоклау` → `ioklau`, `кайту` → `kaitu`.
 - `әй` and `ай` are written `ai`: `бәйрәм` → `bairam`, `май` → `mai`.
@@ -76,11 +78,15 @@ These IDs are correct under the project conventions below. The “naive map” c
 - `ый` is written `yi`: `абый` → `abyi`, `кыйммәт` → `kyimmat`.
 - `өй` is written `oi`: `өй` → `oi`, `сөйләү` → `soilau`.
 - `әү` is written `au` or `aw`: `сөйләү` → `soilau`, `килешмәү` → `kileshmaw`.
+- `ңг` is written `ng`, not `ngg`: `әңгәмә` → `angama`, `диңгезче` → `dingezche`.
 - `җ` is normally `zh`; the established weekday ID `tt:panjeshambe:noun` keeps `j`.
 - `х` is normally `kh`; the established ID `tt:xis-itu:verb` keeps `x`.
-- `ә` is normally `a`; the established ID `tt:chebennen-fil-yasau:idiom` keeps `e`.
+- `ә` is normally `a`, but established IDs may use `e` (`әдәбият` → `adebiyat`, `бәрән` → `baren`).
+- `ы` in established suffixes may be `y` (`бәхетсезлек` → `bakhetsyzlek`) and `е` may be `e` (`беренчедән` → `berencheden`). These are spelling conventions, not missing letters.
+- Russian loanwords keep established ID spellings: `ё` → `e`, `дж` → `j`, `щ` → `sch`, final `-ый` → `y` (`актёр` → `akter`, `колледж` → `kollej`, `плащ` → `plasch`, `пожарный` → `pozharny`).
+- Multiword IDs use hyphens; a few established IDs also insert one inside a single word (`каршылау` → `karshy-lau`, `кура җиләге` → `kura-zhilege`).
 
-Do not rename the remaining IDs without a project-wide transliteration decision and a new alias batch.
+No renames are pending. Any future rename needs a project-wide transliteration decision, an alias batch and reference repair.
 
 ## Relationship to the transliteration field
 

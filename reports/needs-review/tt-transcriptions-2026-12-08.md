@@ -1,8 +1,8 @@
-# Tatar transliteration coverage
+# Tatar transliteration coverage (final)
 
-Generated: 2026-12-08. Scope: all Tatar entries.
+Generated: 2026-12-08. Scope: all Tatar entries. Final status: complete, 2,129 / 2,129 entries (100%).
 
-All 2129 Tatar entries carry an ASCII Latin `transliteration` and none carries an IPA `transcription`. Tatar now has only A1 (929) and A2 (1,200) entries; B1, B2, C1 and C2 are intentionally empty. The 2129 entries below are readable through the transliteration.
+All 2,129 Tatar entries carry an ASCII Latin `transliteration` and none carries an IPA `transcription`. Tatar has only A1 (929) and A2 (1,200) entries; B1, B2, C1 and C2 are intentionally empty. Every entry below has a learner-facing transliteration; no pronunciation field is missing.
 
 ## Decision
 
@@ -10,7 +10,7 @@ Tatar uses no IPA. Every entry carries an ASCII Latin transliteration, which is 
 
 ## Transliteration scheme
 
-The scheme is ASCII so that it matches the project IDs and the Tatar verb inventory. It is a readable rendering, not a phonological transcription.
+The scheme is ASCII and fully regular. It is a readable rendering, not a phonological transcription, and it is not the same as the ID slug; IDs use the separate conventions in `tt-id-conventions-2026-12-08.md`.
 
 | Cyrillic | Latin | Cyrillic | Latin |
 | --- | --- | --- | --- |
@@ -39,26 +39,28 @@ Examples: `җитәкче` → `zhitakche`, `сөйләү` → `soylau`, `кәң
 
 The only collision in the current data is `ай` (moon/month) and `әй` (interjection), both `ay`. The `sense` field keeps them apart.
 
-## Why no IPA was added
+## Why Tatar does not use IPA
 
-The available sources did not provide Tatar IPA for these words:
+Tatar uses transliteration as its learner-facing pronunciation. The available sources did not provide reliable Tatar IPA for these words:
 
 - English Wiktionary Tatar entries usually give only the Cyrillic form and the Latin transliteration; the entries checked for `зур`, `дус`, `ир`, `эшче`, `язучы` and `кыйммәт` had no Tatar IPA. The IPA shown on those pages belongs to Bashkir, Tuvan, Klingon or other languages.
-- The archived `scripts/archive/migrations/migrate_tt_a1_gap.cjs` IPA map is an internal, unverified list. It covers 95 words, but only 6 current entries lack IPA. Those 6 are listed under “Candidates” below and were deliberately not applied without external confirmation.
+- The archived `scripts/archive/migrations/migrate_tt_a1_gap.cjs` IPA map is an internal, unverified list. It covers 95 words, but only 6 current entries had no IPA. Tatar does not use IPA, so these values are not applied; the six words are kept below only as a closed record.
 - Tatar stress is not marked in the orthography. A rule-based transcription would guess the stress position and would create more false data than it removes.
 
-## Candidates from the archived map (not applied as IPA)
+## Archived IPA candidates (closed, not used)
 
 | Entry | Word | Archived IPA | Status |
 | --- | --- | --- | --- |
-| `tt:kyymmat:noun` | кыйммәт | `/qɯjˈmæt/` | Needs external confirmation |
-| `tt:zur:adjective` | зур | `/zur/` | Needs external confirmation |
-| `tt:dus:noun` | дус | `/dus/` | Needs external confirmation |
-| `tt:ir:noun` | ир | `/ir/` | Needs external confirmation |
-| `tt:eshche:noun` | эшче | `/eʃˈtʃe/` | Needs external confirmation |
-| `tt:yazuchy:noun` | язучы | `/jazuˈtʃɯ/` | Needs external confirmation |
+| `tt:kyymmat:noun` | кыйммәт | `/qɯjˈmæt/` | Not used; transliteration is final |
+| `tt:zur:adjective` | зур | `/zur/` | Not used; transliteration is final |
+| `tt:dus:noun` | дус | `/dus/` | Not used; transliteration is final |
+| `tt:ir:noun` | ир | `/ir/` | Not used; transliteration is final |
+| `tt:eshche:noun` | эшче | `/eʃˈtʃe/` | Not used; transliteration is final |
+| `tt:yazuchy:noun` | язучы | `/jazuˈtʃɯ/` | Not used; transliteration is final |
 
-## Entries without IPA
+No IPA follow-up remains. The archived values are recorded for history only.
+
+## Transliteration coverage by entry
 
 | Level | ID | Word | Transliteration | Form | File |
 | --- | --- | --- | --- | --- | --- |
