@@ -24,7 +24,7 @@ The detailed findings below describe the state at audit start. The cleanup progr
 
 ## Cleanup progress (2026-12-07)
 
-Forty batches have been applied after the audit. `npm run build` and `npm run validate` pass.
+Forty-one batches have been applied after the audit. `npm run build` and `npm run validate` pass.
 
 | Batch | Entries changed | What changed |
 | --- | ---: | --- |
@@ -68,8 +68,9 @@ Forty batches have been applied after the audit. `npm run build` and `npm run va
 | Nature and geography themes | 14 | Moved stars, sky, fire, air, stone, sea, river, mountain, forest, tree, flower, grass, land and America from `general/miscellaneous` or `geography/general` to `nature/*`, `weather/precipitation_sky` or `geography/landscape_features` / `countries_regions`. |
 | Education, society and philosophy themes | 51 | Moved A2 university terms to `education/*`; B2 social, political, legal and health terms to `society/*`, `politics/*`, `law/*`, `health/*` or `work/general`; C2 theory terms to `philosophy/*` or `society/culture`. |
 | Abstract and emotional vocabulary distribution | 131 | Distributed every remaining `general/miscellaneous` entry into its real topic: time, religion, animals, weather, grammar, numbers, emotions, personality, family, society, health, food, objects, geography, science, philosophy, communication, education, work, leisure, sports, politics, business, law, housing, arts, nature, travel and shapes. No Russian entry remains in `general/miscellaneous`. |
+| Adjective forms and comparison | 313 | Populated `feminine`, `neuter` and `plural_form` for every Russian adjective; added `short_forms` for 261; filled analytic `comparative` and `superlative` for 307; documented the 52 adjectives that have no short form by grammar in `reports/needs-review/russian-adjective-forms-2026-12-07.md`. |
 
-Net result: 3,265 Russian entries, 0 review flags, 0 entries in `general/miscellaneous`, consistent definition/example punctuation, and no A2 action file dominated by a single misapplied sub-theme (18 duplicate or malformed entries removed, 261 artificial idiom prefix extensions removed, 16 IDs renamed, 21 coverage entries added), with aliases added for every removed or renamed ID. `npm run validate` passes, including `check:units`, `check:valency`, `check:relations`, `check:conjugation`, `check:definition-index` and `check:pages`.
+Net result: 3,265 Russian entries, 0 review flags, 0 entries in `general/miscellaneous`, complete adjective long forms for all 313 adjectives, 261 short-form sets and 307 analytic comparative/superlative pairs, consistent definition/example punctuation, and no A2 action file dominated by a single misapplied sub-theme (18 duplicate or malformed entries removed, 261 artificial idiom prefix extensions removed, 16 IDs renamed, 21 coverage entries added), with aliases added for every removed or renamed ID. `npm run validate` passes, including `check:units`, `check:valency`, `check:relations`, `check:conjugation`, `check:definition-index` and `check:pages`.
 
 ## 1. Inventory
 
@@ -395,4 +396,4 @@ All ten steps below were completed in the cleanup batches; the list is retained 
 - The prefix-extension count in 8.3 is an exact token-prefix scan, but some pairs may be legitimate aspect or object variants; each pair still needs a linguistic decision.
 - The IPA corrections in 6.2–6.4 are based on standard Russian orthoepy; regional or colloquial variants are not treated as errors.
 - The audit itself was analysis-only. The cleanup batches listed above were applied afterwards; this report now records both the findings and the progress.
-- Residual non-blocking work: adjective `forms`, `comparative` and `short_forms` are optional and only partly populated; native-speaker stylistic review of the most specialised C2 legal and philosophical terms is still advisable.
+- Residual non-blocking work: native-speaker stylistic review of the most specialised C2 legal and philosophical terms is still advisable. Russian adjective forms are complete; the 52 adjectives without `short_forms` are relational adjectives, participles, the superlative `наименьший`, the indeclinable `онлайн` or the invariant phrase `без мебели`, and must not be given invented forms.
