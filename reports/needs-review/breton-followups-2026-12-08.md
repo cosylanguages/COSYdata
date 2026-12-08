@@ -15,6 +15,7 @@ Follow-up to the merged Breton dictionary pass and structural cleanup.
 ## Remaining
 
 - 172 entries carry `status: needs_review`: 131 best-effort IPA, 2 single-letter entries (`a`, `o`), and 39 new or newly transcribed entries (27 component entries and 12 B2 phrases).
+- A native-review checklist for all 172 entries is in `breton-native-review-2026-12-08.md`.
 - All 20 B2 phrases now carry a transcription.
 
 ## Sources
