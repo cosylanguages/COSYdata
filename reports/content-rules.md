@@ -21,7 +21,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
 | Strings with above-level content words | 1663 |
-| Strings with many unknown words | 20021 |
+| Strings with many unknown words | 20024 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -40,7 +40,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | it | 4014 | 0 | 0 | 0 | 0 | 194 | 2873 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 37 | 1292 | 0 |
-| ru | 3265 | 0 | 3 | 0 | 0 | 31 | 4138 | 0 |
+| ru | 3265 | 0 | 3 | 0 | 0 | 31 | 4141 | 0 |
 | tt | 660 | 44 | 0 | 0 | 0 | 0 | 509 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
@@ -138,7 +138,7 @@ These are exact token-sequence matches after accent folding. They are the cleare
 - `el:in-dubio-pro-reo:noun (C2, examples)`: Το δικαστήριο αθώωσε τον κατηγορούμενο in dubio pro reo.
 - `el:nulla-poena-sine-lege:noun (C2, examples)`: Η καταδίκη ακυρώθηκε για παραβίαση της αρχής nulla poena sine lege.
 - `el:ne-bis-in-idem:noun (C2, examples)`: Η νέα δίκη παραβίασε την αρχή ne bis in idem.
-- `ru:in-dubio-pro-reo:noun (C2, examples)`: Суд оправдал подсудимого in dubio pro reo.
+- `ru:in-dubio-pro-reo:noun (C2, examples)`: Суд оправдал подсудимого, руководствуясь принципом in dubio pro reo.
 - `ru:nulla-poena-sine-lege:noun (C2, examples)`: Приговор был отменён из-за нарушения принципа nulla poena sine lege.
 - `ru:ne-bis-in-idem:noun (C2, examples)`: Новый процесс нарушил принцип ne bis in idem.
 
