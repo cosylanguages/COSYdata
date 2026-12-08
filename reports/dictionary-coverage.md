@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **39,892**
-- Entries inside declared scope: **35,163**
-- Missing against in-scope floors: **20,601** entries
+- Entries audited: **39,906**
+- Entries inside declared scope: **35,177**
+- Missing against in-scope floors: **20,587** entries
 - Missing pronunciation (IPA or transliteration): **3,696**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -36,7 +36,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
 | `pt` | **710** ! | **566** ! | - (72) | - (80) | - (77) | - (140) | 1645 | 824 |
 | `ru` | 993 | 1263 | **366** ! | **269** ! | **86** ! | - (288) | 3265 | 3279 |
-| `tt` | 929 | **1186** ! | - (24) | - (126) | - (0) | - (0) | 2265 | 14 |
+| `tt` | 929 | 1200 | - (24) | - (126) | - (0) | - (0) | 2279 | 0 |
 
 ## Priority ranking
 
@@ -56,8 +56,8 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 10 | `pt` | 1276 | 824 | 28 |
 | 11 | `es` | 1287 | 813 | 28 |
 | 12 | `de` | 1561 | 572 | 20 |
-| 13 | `tt` | 2115 | 14 | 0 |
-| 14 | `en` | 12681 | 0 | 0 |
+| 13 | `en` | 12681 | 0 | 0 |
+| 14 | `tt` | 2129 | 0 | 0 |
 
 ## Per-language detail
 
@@ -193,12 +193,12 @@ Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 2977. Missing 
 
 ### `tt`
 
-Declared scope: A1 → A2. In-scope entries: 2115. Missing against floors: **14**. Missing core themes: **0**.
+Declared scope: A1 → A2. In-scope entries: 2129. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 929 | 900 | 0 | — |
-| A2 | 1186 | 1200 | 14 | — |
+| A2 | 1200 | 1200 | 0 | — |
 
 ## Objective defects
 
