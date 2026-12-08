@@ -86,16 +86,16 @@
   },
   "totals": {
     "languages": 14,
-    "entries": 38975,
-    "inScopeEntries": 34272,
-    "inScopeDeficit": 21728
+    "entries": 39597,
+    "inScopeEntries": 34842,
+    "inScopeDeficit": 21185
   },
   "defects": {
     "duplicateIds": 0,
     "duplicateWordFormSense": 0,
     "missingTranscription": 3903,
     "foreignScript": 0,
-    "levelFolderMismatch": 0,
+    "levelFolderMismatch": 100,
     "invalidJson": 0
   },
   "languages": [
@@ -571,15 +571,15 @@
       ],
       "counts": {
         "A1": 1196,
-        "A2": 825,
+        "A2": 1101,
         "B1": 272,
         "B2": 230,
         "C1": 84,
         "C2": 143
       },
-      "total": 2750,
-      "totalInScope": 2523,
-      "totalDeficit": 2873,
+      "total": 3026,
+      "totalInScope": 2799,
+      "totalDeficit": 2597,
       "missingThemeCount": 45,
       "levels": [
         {
@@ -601,9 +601,9 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 825,
+          "count": 1101,
           "floor": 1200,
-          "deficit": 375,
+          "deficit": 99,
           "missingThemes": []
         },
         {
@@ -861,22 +861,22 @@
         "C1"
       ],
       "counts": {
-        "A1": 1779,
-        "A2": 1353,
-        "B1": 1011,
-        "B2": 520,
-        "C1": 214,
-        "C2": 307
+        "A1": 1782,
+        "A2": 1377,
+        "B1": 1101,
+        "B2": 572,
+        "C1": 339,
+        "C2": 359
       },
-      "total": 5184,
-      "totalInScope": 4877,
-      "totalDeficit": 2255,
-      "missingThemeCount": 2,
+      "total": 5530,
+      "totalInScope": 5171,
+      "totalDeficit": 1988,
+      "missingThemeCount": 1,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 1779,
+          "count": 1782,
           "floor": 900,
           "deficit": 0,
           "missingThemes": []
@@ -884,7 +884,7 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 1353,
+          "count": 1377,
           "floor": 1200,
           "deficit": 0,
           "missingThemes": []
@@ -892,27 +892,25 @@
         {
           "level": "B1",
           "inScope": true,
-          "count": 1011,
+          "count": 1101,
           "floor": 1500,
-          "deficit": 489,
+          "deficit": 399,
           "missingThemes": []
         },
         {
           "level": "B2",
           "inScope": true,
-          "count": 520,
+          "count": 572,
           "floor": 1500,
-          "deficit": 980,
-          "missingThemes": [
-            "geography"
-          ]
+          "deficit": 928,
+          "missingThemes": []
         },
         {
           "level": "C1",
           "inScope": true,
-          "count": 214,
+          "count": 339,
           "floor": 1000,
-          "deficit": 786,
+          "deficit": 661,
           "missingThemes": [
             "transport"
           ]
@@ -920,7 +918,7 @@
         {
           "level": "C2",
           "inScope": false,
-          "count": 307,
+          "count": 359,
           "floor": 800,
           "deficit": 0,
           "missingThemes": []
