@@ -632,7 +632,7 @@
     "transcription": "",
     "emoji": "🗣️",
     "definitions": [
-      "Берәр кешегә мәғлүмәт бирү."
+      "Берәр кешегә мәгълүмат бирү."
     ],
     "examples": [
       "Ул үзе турында сөйли."
@@ -640,7 +640,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "no_antonym": true,
     "transitivity": "prepositional",
     "valency": [
@@ -707,7 +707,7 @@
     "transcription": "",
     "emoji": "✍️",
     "definitions": [
-      "Кагазьгә яки экранга сүзләр төшерү."
+      "Кәгазьгә яки экранга сүзләр төшерү."
     ],
     "examples": [
       "Мин хат язам."
@@ -715,7 +715,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "antonyms": [
       "уку"
     ],
@@ -901,7 +901,7 @@
     "transcription": "",
     "emoji": "🚗",
     "definitions": [
-      "Транспорт сарасын идарә итү."
+      "Транспорт чарасын идарә итү."
     ],
     "examples": [
       "Ул машина йөртә."
@@ -909,7 +909,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -1229,31 +1229,6 @@
     "governs_case": "accusative"
   },
   {
-    "id": "tt:tulau:verb",
-    "word": "түләү",
-    "language": "tt",
-    "form": "verb",
-    "level": "A1",
-    "transcription": "",
-    "emoji": "💳",
-    "definitions": [
-      "Берәр нәрсә өчен акча бирү."
-    ],
-    "examples": [
-      "Мин хакын түлим."
-    ],
-    "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
-    "no_antonym": true,
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative"
-  },
-  {
     "id": "tt:totonu:verb",
     "word": "тотону",
     "language": "tt",
@@ -1290,12 +1265,12 @@
       "Берәр җирдә тору."
     ],
     "examples": [
-      "Мин Казанла яшим."
+      "Мин Казанда яшим."
     ],
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "antonyms": [
       "үлү"
     ],
@@ -1331,7 +1306,7 @@
     "transcription": "",
     "emoji": "🧠",
     "definitions": [
-      "Мәғлүмәткә ия булу."
+      "Мәгълүматкә ия булу."
     ],
     "examples": [
       "Мин аның исемен беләм."
@@ -1339,7 +1314,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -1389,7 +1364,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -1397,7 +1372,8 @@
     "valency": [
       "to sb"
     ],
-    "governs_case": "dative"
+    "governs_case": "dative",
+    "concept": "en:need:verb"
   },
   {
     "id": "tt:oshatu:verb",
@@ -1723,27 +1699,6 @@
     "governs_case": "accusative"
   },
   {
-    "id": "tt:uinau:verb",
-    "word": "уйнау",
-    "language": "tt",
-    "form": "verb",
-    "level": "A1",
-    "transcription": "",
-    "emoji": "🎮",
-    "definitions": [
-      "Уйын уйнау."
-    ],
-    "examples": [
-      "Балалар уйный."
-    ],
-    "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
-    "no_antonym": true,
-    "transitivity": "ambitransitive"
-  },
-  {
     "id": "tt:iogeru:verb",
     "word": "йөгерү",
     "language": "tt",
@@ -1804,11 +1759,15 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "antonyms": [
       "утыру"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "sense": "stand",
+    "sense_group": "tt:toru",
+    "sense_index": 1,
+    "sense_label": "аяк өстендә тору"
   },
   {
     "id": "tt:ochrashu:verb",
@@ -2535,8 +2494,8 @@
     "governs_case": "accusative"
   },
   {
-    "id": "tt:tora:verb",
-    "word": "тора",
+    "id": "tt:toru-1:verb",
+    "word": "тору",
     "language": "tt",
     "form": "verb",
     "level": "A1",
@@ -2551,9 +2510,13 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "no_antonym": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "sense": "cost",
+    "sense_label": "бәя тору",
+    "sense_group": "tt:toru",
+    "sense_index": 2
   },
   {
     "id": "tt:chakyru:verb",
@@ -3061,7 +3024,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "no_antonym": true,
     "levels": [
       "A1",
@@ -3071,7 +3034,11 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "sense": "explain",
+    "sense_group": "tt:anglatu",
+    "sense_index": 1,
+    "sense_label": "аңлату"
   },
   {
     "id": "tt:rakhmat-aitu:verb",
@@ -3108,12 +3075,12 @@
       "Яңа кеше белән таныштыру."
     ],
     "examples": [
-      "Ул дуслы таныштырды."
+      "Ул мине дусты белән таныштырды."
     ],
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "no_antonym": true,
     "transitivity": "complex_transitive",
     "valency": [
@@ -3154,29 +3121,29 @@
     "governs_case": "accusative"
   },
   {
-    "id": "tt:toyala:verb",
-    "word": "тояла",
+    "id": "tt:toelu:verb",
+    "word": "тоелу",
     "language": "tt",
     "form": "verb",
     "level": "A1",
     "transcription": "",
     "emoji": "🎭",
     "definitions": [
-      "Күренү."
+      "Билгеле бер тәэсир калдыру."
     ],
     "examples": [
-      "Бу яхшы тояла."
+      "Бу яхшы тоела."
     ],
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "no_antonym": true,
     "transitivity": "intransitive"
   },
   {
-    "id": "tt:anglata:verb",
-    "word": "аңлата",
+    "id": "tt:anglatu-1:verb",
+    "word": "аңлату",
     "language": "tt",
     "form": "verb",
     "level": "A1",
@@ -3191,9 +3158,13 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "no_antonym": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "sense": "mean",
+    "sense_label": "мәгънә белдерү",
+    "sense_group": "tt:anglatu",
+    "sense_index": 2
   },
   {
     "id": "tt:iyaru:verb",
@@ -3419,33 +3390,6 @@
     ]
   },
   {
-    "id": "tt:tieshlek:phrase",
-    "word": "тийеш булу",
-    "language": "tt",
-    "form": "phrase",
-    "level": "A1",
-    "levels": [
-      "A1"
-    ],
-    "transcription": "/tiyeʃˈlek/",
-    "definitions": [
-      "Зарурилык сәбәпле эшләү."
-    ],
-    "examples": [
-      "Миңа барасы бар."
-    ],
-    "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "translation_of": "en:have-to:verb",
-    "concept": "actions.daily_life.have_to",
-    "updated": "2026-12-05",
-    "no_antonym": true,
-    "no_emoji": true,
-    "pos": "verb",
-    "unit_type": "collocation"
-  },
-  {
     "id": "tt:buldyru:verb",
     "word": "булдыру",
     "language": "tt",
@@ -3501,34 +3445,5 @@
       "sth"
     ],
     "governs_case": "accusative"
-  },
-  {
-    "id": "tt:kiraku:verb",
-    "word": "кирәкү",
-    "language": "tt",
-    "form": "verb",
-    "level": "A1",
-    "transcription": "/kiˈræky/",
-    "emoji": "🙏",
-    "antonyms": [
-      "no_antonym"
-    ],
-    "definitions": [
-      "Зарурият яки ихтыяҗ булу."
-    ],
-    "examples": [
-      "Маңа яңа китап кирәк."
-    ],
-    "domain": "general, spoken",
-    "theme": "actions",
-    "sub_theme": "general",
-    "updated": "2026-12-06",
-    "concept": "en:need:verb",
-    "harmony": "front",
-    "transitivity": "prepositional",
-    "valency": [
-      "to sb"
-    ],
-    "governs_case": "dative"
   }
 ]

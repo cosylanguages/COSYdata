@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 38287,
-  "findings": 3801,
+  "entries": 38283,
+  "findings": 3800,
   "entries_with_findings": 3697,
   "findings_share": 9.7,
   "baseline": {
-    "total": 3801,
+    "total": 3800,
     "generated": "2026-12-08"
   },
   "new": 0,
@@ -130,7 +130,7 @@
     {
       "code": "definition-contains-word",
       "description": "A definition contains the word it defines.",
-      "findings": 316,
+      "findings": 315,
       "new": 0
     },
     {
@@ -165,7 +165,7 @@
     },
     {
       "code": "definition-contains-word",
-      "findings": 316,
+      "findings": 315,
       "examples": [
         "ba:bulyu:verb",
         "ba:asyu:verb",
@@ -243,16 +243,16 @@
     },
     {
       "code": "tt",
-      "findings": 586,
-      "entries": 660,
-      "share": 88.8
+      "findings": 585,
+      "entries": 656,
+      "share": 89.2
     }
   ],
   "by_level": [
     {
       "level": "A1",
-      "findings": 2139,
-      "entries": 12801,
+      "findings": 2138,
+      "entries": 12797,
       "share": 16.7
     },
     {

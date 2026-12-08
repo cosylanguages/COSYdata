@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,287**
-- Entries inside declared scope: **33,582**
-- Missing against in-scope floors: **22,153** entries
+- Entries audited: **38,283**
+- Entries inside declared scope: **33,578**
+- Missing against in-scope floors: **22,157** entries
 - Missing pronunciation (IPA or transliteration): **4,238**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -36,7 +36,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
 | `pt` | **710** ! | **566** ! | - (72) | - (80) | - (77) | - (140) | 1645 | 824 |
 | `ru` | 993 | 1263 | **366** ! | **269** ! | **86** ! | - (288) | 3265 | 3279 |
-| `tt` | **524** ! | **10** ! | - (0) | - (126) | - (0) | - (0) | 660 | 1566 |
+| `tt` | **520** ! | **10** ! | - (0) | - (126) | - (0) | - (0) | 656 | 1570 |
 
 ## Priority ranking
 
@@ -48,7 +48,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 2 | `el` | 2424 | 2972 | 46 |
 | 3 | `fr` | 4380 | 2561 | 2 |
 | 4 | `it` | 3543 | 1985 | 58 |
-| 5 | `tt` | 534 | 1566 | 50 |
+| 5 | `tt` | 530 | 1570 | 50 |
 | 6 | `ba` | 553 | 1547 | 51 |
 | 7 | `br` | 585 | 1515 | 53 |
 | 8 | `hy` | 586 | 1514 | 53 |
@@ -193,11 +193,11 @@ Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 2977. Missing 
 
 ### `tt`
 
-Declared scope: A1 → A2. In-scope entries: 534. Missing against floors: **1566**. Missing core themes: **50**.
+Declared scope: A1 → A2. In-scope entries: 530. Missing against floors: **1570**. Missing core themes: **50**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 524 | 900 | 376 | activities, arts, general, measurement, nature, navigation, objects, personality, shapes, society, sports, technology |
+| A1 | 520 | 900 | 380 | activities, arts, general, measurement, nature, navigation, objects, personality, shapes, society, sports, technology |
 | A2 | 10 | 1200 | 1190 | activities, animals, arts, body, business, clothing, colors, crime, descriptors, education, emotions, family, food, general, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, travel, weather, work |
 
 ## Objective defects
