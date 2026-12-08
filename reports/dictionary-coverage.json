@@ -86,9 +86,9 @@
   },
   "totals": {
     "languages": 14,
-    "entries": 42255,
-    "inScopeEntries": 37648,
-    "inScopeDeficit": 18421
+    "entries": 42358,
+    "inScopeEntries": 37812,
+    "inScopeDeficit": 18189
   },
   "defects": {
     "duplicateIds": 0,
@@ -107,15 +107,15 @@
       ],
       "counts": {
         "A1": 900,
-        "A2": 661,
+        "A2": 764,
         "B1": 1,
         "B2": 106,
         "C1": 0,
         "C2": 0
       },
-      "total": 1668,
-      "totalInScope": 1561,
-      "totalDeficit": 539,
+      "total": 1771,
+      "totalInScope": 1664,
+      "totalDeficit": 436,
       "missingThemeCount": 0,
       "levels": [
         {
@@ -129,9 +129,9 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 661,
+          "count": 764,
           "floor": 1200,
-          "deficit": 539,
+          "deficit": 436,
           "missingThemes": []
         },
         {
@@ -806,16 +806,16 @@
       ],
       "counts": {
         "A1": 1782,
-        "A2": 1377,
-        "B1": 1101,
-        "B2": 572,
-        "C1": 439,
-        "C2": 508
+        "A2": 1309,
+        "B1": 1051,
+        "B2": 636,
+        "C1": 554,
+        "C2": 447
       },
       "total": 5779,
-      "totalInScope": 5271,
-      "totalDeficit": 1888,
-      "missingThemeCount": 1,
+      "totalInScope": 5332,
+      "totalDeficit": 1759,
+      "missingThemeCount": 2,
       "levels": [
         {
           "level": "A1",
@@ -828,7 +828,7 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 1377,
+          "count": 1309,
           "floor": 1200,
           "deficit": 0,
           "missingThemes": []
@@ -836,25 +836,27 @@
         {
           "level": "B1",
           "inScope": true,
-          "count": 1101,
+          "count": 1051,
           "floor": 1500,
-          "deficit": 399,
-          "missingThemes": []
+          "deficit": 449,
+          "missingThemes": [
+            "navigation"
+          ]
         },
         {
           "level": "B2",
           "inScope": true,
-          "count": 572,
+          "count": 636,
           "floor": 1500,
-          "deficit": 928,
+          "deficit": 864,
           "missingThemes": []
         },
         {
           "level": "C1",
           "inScope": true,
-          "count": 439,
+          "count": 554,
           "floor": 1000,
-          "deficit": 561,
+          "deficit": 446,
           "missingThemes": [
             "transport"
           ]
@@ -862,7 +864,7 @@
         {
           "level": "C2",
           "inScope": false,
-          "count": 508,
+          "count": 447,
           "floor": 800,
           "deficit": 0,
           "missingThemes": []
