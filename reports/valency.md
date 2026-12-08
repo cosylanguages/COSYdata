@@ -3,7 +3,7 @@
 Generated: 2026-12-08
 
 Entries with `valency`: **4946**
-Entries with a complement-taking transitivity but no `valency`: **0** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **1** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -134,4 +134,10 @@ Invalid patterns or transitivity conflicts: **0**
 | `sth towards sth` | 1 |
 | `to gerund` | 1 |
 | `towards sb/sth` | 1 |
+
+## Missing valency (report-only)
+
+| ID | Level | Form | Transitivity |
+| --- | --- | --- | --- |
+| `tt:atu:verb` | A2 | `verb` | `transitive` |
 
