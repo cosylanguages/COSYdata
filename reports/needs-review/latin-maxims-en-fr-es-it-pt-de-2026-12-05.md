@@ -26,7 +26,6 @@ Result: 20 entries added, 0 changed, 0 removed.
 
 ### French
 
-- `fr:in-dubio-pro-reo:noun` — `in dubio pro reo`
 - `fr:nulla-poena-sine-lege:noun` — `nulla poena sine lege`
 - `fr:non-bis-in-idem:noun` — `non bis in idem`
 
@@ -81,8 +80,8 @@ The transcriptions follow the usual legal register in each language. French
 `/nɔn bi.s‿i.n‿i.dɛm/`; it no longer carries `status: needs_review`. French
 `nulla poena sine lege` was verified against the French section of Wiktionary, which
 gives `/ny.la pe.na si.ne le.ʒe/`, and no longer carries the flag. French
-`in dubio pro reo` still carries the flag because no French pronunciation source was
-found. The remaining entries still need a native legal reviewer. Portuguese `ne bis in idem` records a
+`in dubio pro reo` was removed from the dictionary at the user's request; its old ID
+is a `null` alias. The remaining entries still need a native legal reviewer. Portuguese `ne bis in idem` records a
 Brazilian variant.
 
 ## Sources
