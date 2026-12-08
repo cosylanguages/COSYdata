@@ -503,6 +503,26 @@ The `set` verb example was also changed from the phrasal `set off` to `set to wo
 - English proverbs: **30**.
 - `npm run validate` exits **0**.
 
+## Nineteenth pass: form and label corrections (2026-12-08)
+
+Nineteen entries were changed and three duplicate or mislabelled entries were removed:
+
+- `en:as:noun` → `en:as-1:conjunction` (reason sense); `en:as:conjunction` now carries the time sense, and the `as` adverb and preposition definitions were tightened.
+- `en:of:noun` → `en:of-1:preposition` (possession sense); `en:of:preposition` now carries the origin/relationship sense.
+- `en:deadpan:noun` → `en:deadpan:adjective`; `en:groundbreaking:noun` → `en:groundbreaking:adjective`.
+- Removed `en:albeit:adjective` (duplicate of `en:albeit:conjunction`), `en:here:pronoun` (duplicate of `en:here:adverb`) and `en:as-as:adverb` (malformed duplicate of `en:as-as:phrase`); all old IDs are aliased.
+- Uppercased the acronym/title headwords `GP`, `Mr`, `Ms` and `PE`.
+- Fixed the `fall short of` example (`fell-short-of` → `fell short of`) and the `hang up` example (`hung up phone` → `hung up the phone`).
+- Lowercased the phrase headword `on TV` and capitalised the three reclassified proverbs.
+
+### Final state (nineteenth pass)
+
+- Total vocabulary: **38,279** (English **13,779**).
+- English levels: A1 **1,776**; A2 **3,164**; B1 **3,212**; B2 **2,654**; C1 **1,876**; C2 **1,097**.
+- English proverbs: **30**.
+- `npm run validate` exits **0**; all **22** `test:*` targets pass.
+- The A1 parity fixture now expects **1,776** English entries.
+
 ## Remaining report-only findings
 
 These are not validation failures and were left unchanged because they are backfill gaps or heuristic false positives.
