@@ -33,6 +33,15 @@ Scope: all 2,651 Greek entries across A1–C2.
 - Greek display text now matches English, French and Russian. The only Latin strings left are the three C2 legal-maxim headwords (`in dubio pro reo`, `nulla poena sine lege`, `ne bis in idem`), which are the headwords themselves.
 - The same English `usage_note`/`sense_label` pattern still exists in Armenian, Georgian, Bashkir, Chuvash and Tatar; it is out of scope for this Greek task.
 
+## A2 level alignment (same day, 8 entries moved from B1/B2)
+
+- Moved eight lemmas the source lists at A2 from B1/B2 to A2: `ευτυχία`, `φόβος` (B1 emotions), `κυβέρνηση`, `εκλογή` (B1 society), `καριέρα` (B1 work), `κανάλι` (B1 media), `επιχείρηση` (B2 business), `πλημμύρα` (B2 environment). Definition and sense matched the source item; `updated` set to 2026-12-08.
+- Greek A2: **1,213** entries; B1: 266; B2: 228. `vocabulary/el/b2/business.json` became empty and was removed; `vocabulary/el/a2/environment.json` was created.
+- Retained at their current level, with reasons:
+  - `πλαίσιο` (B2) — the source A2 item is "frame"; the existing entry is the "framework/context" sense, so moving it would change the meaning.
+  - `γενιά` (B1) — the source gloss is `παραγωγή` (production), a mistranslation of "generation"; the lemma is not the item the source intended.
+  - `μυθιστόρημα` (B2) — the source item is "fiction"; `μυθιστόρημα` is specifically "novel", a looser mapping and a B2-level concept.
+
 ## A2 vocabulary batch 35 (same day, 18 entries added) — A2 floor reached
 
 - Added eighteen A2 lemmas from the Lingolifto A2 list: `αγκαλιάζω`, `ανθρώπινος`, `απελπισμένος`, `αυτοκινητόδρομος`, `ελπιδοφόρος`, `ιστορικός`, `κρυμμένος`, `κυνηγώ`, `λόφος`, `νοικοκυρά`, `οικιακός`, `πείνα`, `πεζοπορία`, `τίμια`, `τίμιος`, `υγρός`, `φρικτός`, `ψηλά`.
