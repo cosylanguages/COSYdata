@@ -1,3 +1,5 @@
+> Note: the 15 Russian loanwords in this report were replaced with Bashkir words in the native-vocabulary pass. See `reports/needs-review/ba-native-2026-12-08.md`.
+
 # Bashkir A1/A2 coverage pass — items to review
 
 Date: 2026-12-08  
