@@ -14,13 +14,13 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 39552 |
+| Entries scanned | 39569 |
 | Definitions containing the headword | 316 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1674 |
+| Strings with above-level content words | 1675 |
 | Strings with many unknown words | 18256 |
 | Sentences above the level length limit | 8 |
 
@@ -32,7 +32,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 2981 | 0 | 3 | 0 | 0 | 15 | 2337 | 0 |
+| el | 2998 | 0 | 3 | 0 | 0 | 16 | 2337 | 0 |
 | en | 13854 | 0 | 0 | 0 | 0 | 1263 | 77 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
 | fr | 5530 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -210,6 +210,7 @@ A string is listed when it has at least two content words above the entry level 
 - `el:akyrono:verb (A1, definitions)`: ματαιώνω μια προγραμματισμένη ενέργεια [ματαιωνω:A2, ενεργεια:B1]
 - `el:xekino:verb (A1, definitions)`: αρχίζω μια δραστηριότητα ή διαδρομή [δραστηριοτητα:A2, διαδρομη:C1]
 - `el:chamogelo:verb (A1, definitions)`: σηκώνω τις άκρες του στόματος σε έκφραση ευχαρίστησης [σηκωνω:A2, ακρες:A2]
+- `el:chrosto:verb (A1, examples)`: Χρωστάω δέκα ευρώ στον φίλο μου. [χρωσταω:A2, ευρω:A2]
 - `el:provlima:noun (A1, definitions)`: δύσκολη κατάσταση που ζητά λύση [κατασταση:A2, λυση:B1]
 - `el:syrtariera:noun (A1, definitions)`: Έπιπλο με συρτάρια. [επιπλο:A2, συρταρια:A2]
 - `el:kolympi:noun (A1, definitions)`: η αθλητική δραστηριότητα μέσα στο νερό [δραστηριοτητα:A2, μεσα:B2]
@@ -265,7 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:touch:verb (A1, definitions)`: to put hand on a surface or item [surface:B1, item:A2]
 - `en:fly:verb (A1, definitions)`: to move through air using wings [air:A2, wings:A2]
 - `en:shave:verb (A1, definitions)`: to remove beard hair with razor [remove:B1, beard:A2]
-- `en:plug:verb (A1, definitions)`: to connect a machine to power [connect:A2, power:A2]
 
 ### 3.2 Strings with many unknown words
 
