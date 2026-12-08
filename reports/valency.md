@@ -2,8 +2,8 @@
 
 Generated: 2026-12-08
 
-Entries with `valency`: **5144**
-Entries with a complement-taking transitivity but no `valency`: **3** (report-only)
+Entries with `valency`: **5184**
+Entries with a complement-taking transitivity but no `valency`: **13** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -23,25 +23,25 @@ Invalid patterns or transitivity conflicts: **0**
 | `ka` | 194 |
 | `pt` | 276 |
 | `ru` | 355 |
-| `tt` | 118 |
+| `tt` | 158 |
 
 ## Coverage by form
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 268 |
+| `idiom` | 267 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4823 |
+| `verb` | 4864 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1475 |
-| A2 | 1274 |
+| A1 | 1477 |
+| A2 | 1333 |
 | B1 | 699 |
-| B2 | 583 |
+| B2 | 562 |
 | C1 | 425 |
 | C2 | 688 |
 
@@ -49,18 +49,18 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3331 |
-| `sb/sth` | 457 |
-| `sb` | 449 |
+| `sth` | 3364 |
+| `sb` | 458 |
+| `sb/sth` | 458 |
 | `to-infinitive` | 158 |
-| `sth to sb` | 157 |
+| `sth to sb` | 155 |
 | `that-clause` | 155 |
-| `sb sth` | 78 |
+| `sb sth` | 79 |
 | `adj` | 72 |
 | `to sth` | 68 |
 | `in sth` | 58 |
-| `to sb` | 46 |
 | `on sth` | 45 |
+| `to sb` | 45 |
 | `with sb` | 42 |
 | `on sb/sth` | 36 |
 | `gerund` | 33 |
@@ -72,9 +72,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `to sb/sth` | 25 |
 | `for sth` | 22 |
 | `from sth` | 21 |
-| `for sb/sth` | 17 |
 | `into sth` | 17 |
 | `with sb/sth` | 17 |
+| `for sb/sth` | 16 |
 | `about sth` | 14 |
 | `at sth` | 14 |
 | `at sb/sth` | 13 |
@@ -142,4 +142,14 @@ Invalid patterns or transitivity conflicts: **0**
 | `ba:heperteu:verb` | A1 | `verb` | `transitive` |
 | `ba:hoyou:verb` | A1 | `verb` | `transitive` |
 | `ba:oyrateu:verb` | A1 | `verb` | `transitive` |
+| `tt:atu:verb` | A2 | `verb` | `transitive` |
+| `tt:vatu:verb` | A2 | `verb` | `transitive` |
+| `tt:yandyru:verb` | A2 | `verb` | `transitive` |
+| `tt:uru:verb` | A2 | `verb` | `transitive` |
+| `tt:chachu:verb` | A2 | `verb` | `transitive` |
+| `tt:tosheru:verb` | A2 | `verb` | `transitive` |
+| `tt:tegu:verb` | A2 | `verb` | `transitive` |
+| `tt:bizau:verb` | A2 | `verb` | `transitive` |
+| `tt:isaplau:verb` | A2 | `verb` | `transitive` |
+| `tt:chagyshtyru:verb` | A2 | `verb` | `transitive` |
 
