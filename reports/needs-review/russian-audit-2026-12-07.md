@@ -24,7 +24,7 @@ The detailed findings below describe the state at audit start. The cleanup progr
 
 ## Cleanup progress (2026-12-07)
 
-Thirty-nine batches have been applied after the audit. `npm run build` and `npm run validate` pass.
+Forty batches have been applied after the audit. `npm run build` and `npm run validate` pass.
 
 | Batch | Entries changed | What changed |
 | --- | ---: | --- |
@@ -67,8 +67,9 @@ Thirty-nine batches have been applied after the audit. `npm run build` and `npm 
 | ID and emoji hygiene | 8 IDs, 2 entries, 4 examples | Renamed eight malformed IDs (`opisypat`, `uvol-nyat-sya`, `umen-shat`, `osushchestvit-v`, `ehat-na-avtobuse`, `temperatura-w`, `professional-nyi`, `obshchitel-nyi`) and aliased the old IDs; removed contradictory `emoji` values from two `no_emoji` entries; fixed four examples that did not contain the headword. |
 | Nature and geography themes | 14 | Moved stars, sky, fire, air, stone, sea, river, mountain, forest, tree, flower, grass, land and America from `general/miscellaneous` or `geography/general` to `nature/*`, `weather/precipitation_sky` or `geography/landscape_features` / `countries_regions`. |
 | Education, society and philosophy themes | 51 | Moved A2 university terms to `education/*`; B2 social, political, legal and health terms to `society/*`, `politics/*`, `law/*`, `health/*` or `work/general`; C2 theory terms to `philosophy/*` or `society/culture`. |
+| Abstract and emotional vocabulary distribution | 131 | Distributed every remaining `general/miscellaneous` entry into its real topic: time, religion, animals, weather, grammar, numbers, emotions, personality, family, society, health, food, objects, geography, science, philosophy, communication, education, work, leisure, sports, politics, business, law, housing, arts, nature, travel and shapes. No Russian entry remains in `general/miscellaneous`. |
 
-Net result: 3,265 Russian entries, 0 review flags, consistent definition/example punctuation, and no A2 action file dominated by a single misapplied sub-theme (18 duplicate or malformed entries removed, 261 artificial idiom prefix extensions removed, 16 IDs renamed, 21 coverage entries added), with aliases added for every removed or renamed ID. `npm run validate` passes, including `check:units`, `check:valency`, `check:relations`, `check:conjugation`, `check:definition-index` and `check:pages`.
+Net result: 3,265 Russian entries, 0 review flags, 0 entries in `general/miscellaneous`, consistent definition/example punctuation, and no A2 action file dominated by a single misapplied sub-theme (18 duplicate or malformed entries removed, 261 artificial idiom prefix extensions removed, 16 IDs renamed, 21 coverage entries added), with aliases added for every removed or renamed ID. `npm run validate` passes, including `check:units`, `check:valency`, `check:relations`, `check:conjugation`, `check:definition-index` and `check:pages`.
 
 ## 1. Inventory
 
@@ -352,12 +353,12 @@ Some shared definitions are acceptable (masculine/feminine nationality pairs; co
 
 Batch 11 fixed the confirmed typos: `плотной плотной` → `плотной` (`джинсы`), `вкусно пищи` → `вкусной пищи` (`повар`), `легкий переноской` → `Лёгкий переносной` (`ноутбук для работы`), `вицировать` (`искажать`) and `виндицировать` (`подтверждать правоту`) were removed, `светлость` → `ясность` (`вдохновение`), and `присущий` now has an example containing the headword. Four ` : ` / ` ?` punctuation cases were corrected.
 
-The named near-circular definitions (`справедливость`, `освобождение`), country template definitions and shared definition/example groups have since been rewritten. Batch 28 also removed the last real duplicate-definition pair and the only duplicate example; the remaining identical definitions are the acceptable masculine/feminine nationality pairs. No item from section 9 remains open.
+The named near-circular definitions (`справедливость`, `освобождение`), country template definitions and shared definition/example groups have since been rewritten. Batch 28 removed the last real duplicate-definition pair and the only duplicate example. The later nationality-definition batch also split the shared masculine/feminine definitions, so no duplicate definition or example remains. No item from section 9 remains open.
 
 ## 10. References, aliases and reports
 
 - No dangling references were found; `npm run validate` passes.
-- 275 Russian aliases exist. Several previously removed people are correctly aliased to `null` (`Александр Пушкин`, `Анна Ахматова`, `Фёдор Достоевский`).
+- 584 Russian aliases exist (553 non-null, 31 null). Several previously removed people are correctly aliased to `null` (`Александр Пушкин`, `Анна Ахматова`, `Фёдор Достоевский`).
 - The current duplicate families from section 8 are **not** in `shared/id-aliases.json`.
 - `reports/needs-review/p65-ru-transcription.md` is obsolete: Russian no longer uses `transcription`. Keep it only as history.
 - `reports/needs-review/ru-idiom-duplicates-2026-12-06.md` is analysis-only and covers 7 families; the full prefix scan finds 142 families.
@@ -371,9 +372,11 @@ The named near-circular definitions (`справедливость`, `освоб
 - `npm run audit:valency` / `check:valency` — 0 invalid patterns, 0 conflicts.
 - `npm run audit:core -- --check` — 0 missing slots for Russian, but the slot list is intentionally narrow.
 
-The following suites were reported as failing or timing out in the current environment, and should be re-run after the data cleanup: `test:independence` (Error), `test:dictionary` (timeout), `test:conjugation` (1 shadow-DOM failure). These look environmental/tooling-related, not necessarily data failures, but they should not be ignored.
+All suites now pass after the cleanup, including the three that previously failed or timed out: `test:independence`, `test:dictionary` and `test:conjugation`. The full suite (`test:quality`, `test:content`, `test:units`, `test:valency`, `test:integrity`, `test:validator`, `test:pages`, `test:daily`, `test:stats`, `test:top10`, `test:core`, `test:exporter`, `test:relations`, `test:conjugation`, `test:parity`, `test:independence`, `test:products`, `test:emoji`, `test:verb-inventory`, `test:derivatives`, `test:cosytools`) exits 0.
 
 ## 12. Recommended fix order
+
+All ten steps below were completed in the cleanup batches; the list is retained as the original plan.
 
 1. **Fix the 22 semantic definition errors in section 3** and the malformed headwords in 8.4. These are the most damaging for learners.
 2. **Fix POS/form errors** in 5.5 (`но`, `и`, `или`, `если`, `хотя`, `пока`, `должен`, `поздравляю`, `блондин`, `стоит`, `в форме`, `на мели`, `с лишним весом`). Add aliases for any renamed IDs.
@@ -392,3 +395,4 @@ The following suites were reported as failing or timing out in the current envir
 - The prefix-extension count in 8.3 is an exact token-prefix scan, but some pairs may be legitimate aspect or object variants; each pair still needs a linguistic decision.
 - The IPA corrections in 6.2–6.4 are based on standard Russian orthoepy; regional or colloquial variants are not treated as errors.
 - The audit itself was analysis-only. The cleanup batches listed above were applied afterwards; this report now records both the findings and the progress.
+- Residual non-blocking work: adjective `forms`, `comparative` and `short_forms` are optional and only partly populated; native-speaker stylistic review of the most specialised C2 legal and philosophical terms is still advisable.
