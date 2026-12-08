@@ -29,3 +29,12 @@
 ## Status 2026-12-08 — confirmed
 
 The `sensitive-topic` tag is intentional metadata, not a validation rule. Twenty-six English entries now carry it: the original 24, the smoking-pipe sense of `pipe` and the artillery-projectile sense of `shell`. `enemy`, `god`, `military` and `navy` remain untagged because they are institutional or neutral. The policy is in `docs/sensitive-topics.md`.
+
+## Status 2026-12-08 (thirty-first pass)
+
+Thirty English entries now carry `sensitive-topic`.
+
+- `shot` noun “act of firing a gun” added with `sensitive-topic`.
+- `sexual` adjective added with `sensitive-topic`.
+- `mad` “mentally ill” added with a dated/offensive usage note and `sensitive-topic`; the neutral “very foolish” sense is untagged.
+- `draft` US “conscription” added with `sensitive-topic`.

@@ -689,3 +689,17 @@ Also in this pass:
 - `sticky`, `shiny` and `untidy` now carry comparatives and superlatives.
 
 English entries: 13,831. Total vocabulary: 38,743. `npm run validate` exits 0 and all 22 test targets pass.
+
+## Thirty-first pass: closing the English review backlog (2026-12-08)
+
+Added 23 entries:
+
+- Religious/physics: `lord` “the Lord”, `mass` physics, `mass` “Mass”.
+- Descriptors/actions: `mad` “mentally ill”, `mad` “very foolish”, `reverse` adjective, `level` verb, `upper` noun, `pop` noun “a sudden sound”, `steep` verb, `damp` verb, `hollow` verb, `exact` verb.
+- Society/media: `draft` US “conscription”, `ad` short form.
+- Communication/grammar: `dear` letter greeting, `cannot`.
+- General: `rid`, `spite`, `behalf`, `bacteria`, `shot` “gunfire”, `sexual`.
+
+Also added explicit sense groups and labels to 14 existing secondary-sense entries that still lacked them: `lord`, `mad`, `mass`, `upper`, `steep`, `stiff`, `damp`, `hollow`, `keen`, `exact`, `sack` (dismiss), `curl` (hair), `trace` (sign) and `strip` (undress).
+
+English entries: 13,854. Total vocabulary: 38,889. Levels: A1 1,776; A2 3,161; B1 3,230; B2 2,717; C1 1,874; C2 1,096. `npm run validate` exits 0 and all 22 test targets pass.
