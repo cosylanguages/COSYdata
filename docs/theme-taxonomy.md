@@ -2,6 +2,10 @@
 
 This document presents a proposed canonical theme and `sub_theme` taxonomy for vocabulary datasets (specifically targeting A1 core vocabulary, such as `vocabulary/en/a1/*.json`).
 
+## Localized labels
+
+`schemas/themes.json` and `shared/themes.json` keep the canonical English keys. French entries store the French display labels (`Logement & Maison`, `Professions et métiers`, …); `shared/metadata-aliases.json` maps them back to the canonical keys for validation, A1 parity, coverage and stats. Every other language uses the canonical keys. `shared/dictionary-ui.js` holds the display map for the dictionary pages.
+
 ---
 
 ## 1. Executive Summary & Mapping Table

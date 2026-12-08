@@ -67,7 +67,7 @@
         "word": "obtenir",
         "level": "A1",
         "definition": "Recevoir ou parvenir à avoir ce que l'on cherche.",
-        "example": "J obtiens un bon salaire.",
+        "example": "J'obtiens un bon salaire.",
         "transcription": "/ɔb.tə.niʁ/",
         "emoji": "📥",
         "slot_level": "C2",
@@ -229,7 +229,7 @@
         "review": false
       },
       "A2": {
-        "id": "fr:rparer:verb",
+        "id": "fr:reparer:verb",
         "word": "réparer",
         "level": "A2",
         "definition": "Fixer quelque chose qui est cassé ou ne fonctionne pas.",
@@ -244,7 +244,7 @@
         "word": "entendre",
         "level": "A1",
         "definition": "Percevoir les sons par les oreilles.",
-        "example": "J entends l alarme chaque matin.",
+        "example": "J'entends l'alarme chaque matin.",
         "transcription": "/ɑ̃.tɑ̃dʁ/",
         "emoji": "👂",
         "slot_level": "B1",
@@ -308,13 +308,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:ajouter:verb",
-        "word": "ajouter",
-        "level": "A1",
-        "definition": "Rassembler des éléments pour former un groupe plus vaste.",
-        "example": "Ajoute du sucre au thé.",
-        "transcription": "/a.ʒu.te/",
-        "emoji": "➕",
+        "id": "fr:preparer:verb",
+        "word": "préparer",
+        "level": "A2",
+        "definition": "Rendre quelque chose prêt ; se mettre en état.",
+        "example": "Il prépare un ordre du jour détaillé avant chaque réunion.",
+        "transcription": "/pʁepaʁe/",
+        "emoji": "📝",
         "slot_level": "B1",
         "review": true
       },
@@ -393,7 +393,7 @@
         "id": "fr:douter:verb",
         "word": "douter",
         "level": "A2",
-        "definition": "Hesiter à croire une chose.",
+        "definition": "Hésiter à croire une chose.",
         "example": "Elle doute de la véracité de cette histoire.",
         "transcription": "/du.te/",
         "emoji": "🤔",
@@ -576,7 +576,7 @@
         "id": "fr:dejeuner:verb",
         "word": "déjeuner",
         "level": "A1",
-        "definition": "prendre le repas de midi",
+        "definition": "Prendre le repas de midi.",
         "example": "Nous déjeunons ensemble à midi.",
         "transcription": "/de.ʒœ.ne/",
         "emoji": "🍽️",
@@ -595,16 +595,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:guerir:verb",
-        "word": "guérir",
-        "level": "A2",
-        "definition": "Retrouver sa santé après une maladie.",
-        "example": "Le patient a rapidement guéri grâce aux soins.",
-        "transcription": "/ɡe.ʁiʁ/",
-        "emoji": "🩺",
-        "antonyms": [
-          "tomber malade"
-        ],
+        "id": "fr:courir:verb",
+        "word": "courir",
+        "level": "A1",
+        "definition": "Se déplacer très rapidement à pied.",
+        "example": "Le garçon court pour attraper le bus.",
+        "transcription": "/ku.ʁiʁ/",
+        "emoji": "🏃",
         "slot_level": "B1",
         "review": true
       },
@@ -626,7 +623,7 @@
         "id": "fr:manquer:verb",
         "word": "manquer",
         "level": "A1",
-        "definition": "Rater un moyen de transport ; ou se sentir triste de l absence.",
+        "definition": "Rater un moyen de transport ; ou se sentir triste de l'absence.",
         "example": "Il a manqué son train et a dû attendre une heure.",
         "transcription": "/mɑ̃.ke/",
         "emoji": "🏃‍♂️",
@@ -672,17 +669,6 @@
         "review": false
       },
       "B1": {
-        "id": "fr:courir:verb",
-        "word": "courir",
-        "level": "A1",
-        "definition": "Se déplacer très rapidement à pied.",
-        "example": "Le garçon court pour attraper le bus.",
-        "transcription": "/ku.ʁiʁ/",
-        "emoji": "🏃",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
         "id": "fr:couter:verb",
         "word": "coûter",
         "level": "A2",
@@ -690,6 +676,20 @@
         "example": "Ce beau livre coûte vingt euros.",
         "transcription": "/ku.te/",
         "emoji": "💰",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "fr:mourir:verb",
+        "word": "mourir",
+        "level": "A1",
+        "definition": "Cesser de vivre.",
+        "example": "Les plantes meurent sans eau.",
+        "transcription": "/mu.ʁiʁ/",
+        "emoji": "⚰️",
+        "antonyms": [
+          "vivre"
+        ],
         "slot_level": "B2",
         "review": true
       },
@@ -697,7 +697,7 @@
         "id": "fr:diner:verb",
         "word": "dîner",
         "level": "A1",
-        "definition": "prendre le repas du soir",
+        "definition": "Prendre le repas du soir.",
         "example": "Nous dînons à huit heures ce soir.",
         "transcription": "/di.ne/",
         "emoji": "🍽️",
@@ -757,21 +757,18 @@
         "review": true
       },
       "B2": {
-        "id": "fr:mourir:verb",
-        "word": "mourir",
-        "level": "A1",
-        "definition": "Cesser de vivre.",
-        "example": "Les plantes meurent sans eau.",
-        "transcription": "/mu.ʁiʁ/",
-        "emoji": "⚰️",
-        "antonyms": [
-          "vivre"
-        ],
+        "id": "fr:couter:verb",
+        "word": "coûter",
+        "level": "A2",
+        "definition": "Avoir un certain prix en argent.",
+        "example": "Ce beau livre coûte vingt euros.",
+        "transcription": "/ku.te/",
+        "emoji": "💰",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "fr:rparer:verb",
+        "id": "fr:reparer:verb",
         "word": "réparer",
         "level": "A2",
         "definition": "Fixer quelque chose qui est cassé ou ne fonctionne pas.",
@@ -1094,7 +1091,7 @@
         "word": "obtenir",
         "level": "A1",
         "definition": "Recevoir ou parvenir à avoir ce que l'on cherche.",
-        "example": "J obtiens un bon salaire.",
+        "example": "J'obtiens un bon salaire.",
         "transcription": "/ɔb.tə.niʁ/",
         "emoji": "📥",
         "slot_level": "A1",
@@ -1186,13 +1183,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:rparer:verb",
-        "word": "réparer",
+        "id": "fr:emprunter:verb",
+        "word": "emprunter",
         "level": "A2",
-        "definition": "Fixer quelque chose qui est cassé ou ne fonctionne pas.",
-        "example": "Le propriétaire est lent à réparer les choses dans l'appartement.",
-        "transcription": "/ʁepaʁe/",
-        "emoji": "🔧",
+        "definition": "Prendre quelque chose avec l'intention de le rendre.",
+        "example": "Elle a emprunté de l'argent à ses parents pour le dépôt.",
+        "transcription": "/ɑ̃pʁœ̃te/",
+        "emoji": "💸",
         "slot_level": "B1",
         "review": true
       },
@@ -1201,7 +1198,7 @@
         "word": "tirer",
         "level": "A1",
         "definition": "Déplacer quelque chose vers vous.",
-        "example": "Tire la porte pour l ouvrir.",
+        "example": "Tire la porte pour l'ouvrir.",
         "transcription": "/ti.ʁe/",
         "emoji": "🚜",
         "antonyms": [
@@ -1266,13 +1263,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:considerer:verb",
-        "word": "considérer",
-        "level": "A2",
-        "definition": "Examiner attentivement quelque chose.",
-        "example": "Nous devons considérer toutes les options.",
-        "transcription": "/kɔ̃sideʁe/",
-        "emoji": "🤔",
+        "id": "fr:ajouter:verb",
+        "word": "ajouter",
+        "level": "A1",
+        "definition": "Rassembler des éléments pour former un groupe plus vaste.",
+        "example": "Ajoute du sucre au thé.",
+        "transcription": "/a.ʒu.te/",
+        "emoji": "➕",
         "slot_level": "B1",
         "review": true
       },
@@ -1280,7 +1277,7 @@
         "id": "fr:manquer:verb",
         "word": "manquer",
         "level": "A1",
-        "definition": "Rater un moyen de transport ; ou se sentir triste de l absence.",
+        "definition": "Rater un moyen de transport ; ou se sentir triste de l'absence.",
         "example": "Il a manqué son train et a dû attendre une heure.",
         "transcription": "/mɑ̃.ke/",
         "emoji": "🏃‍♂️",
@@ -1403,7 +1400,7 @@
         "review": false
       },
       "A2": {
-        "id": "fr:prter:verb",
+        "id": "fr:preter:verb",
         "word": "prêter",
         "level": "A2",
         "definition": "Donner temporairement quelque chose à quelqu'un.",
@@ -1414,16 +1411,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:continuer:verb",
-        "word": "continuer",
+        "id": "fr:considerer:verb",
+        "word": "considérer",
         "level": "A2",
-        "definition": "Poursuivre ce qu'on a commencé.",
-        "example": "Continuez tout droit jusqu'au feu de circulation.",
-        "transcription": "/kɔ̃.ti.nɥe/",
-        "emoji": "▶️",
-        "antonyms": [
-          "s'arrêter"
-        ],
+        "definition": "Examiner attentivement quelque chose.",
+        "example": "Nous devons considérer toutes les options.",
+        "transcription": "/kɔ̃sideʁe/",
+        "emoji": "🤔",
         "slot_level": "B1",
         "review": true
       },
@@ -1525,7 +1519,7 @@
         "word": "entendre",
         "level": "A1",
         "definition": "Percevoir les sons par les oreilles.",
-        "example": "J entends l alarme chaque matin.",
+        "example": "J'entends l'alarme chaque matin.",
         "transcription": "/ɑ̃.tɑ̃dʁ/",
         "emoji": "👂",
         "slot_level": "C2",
@@ -1631,7 +1625,7 @@
         "word": "obtenir",
         "level": "A1",
         "definition": "Recevoir ou parvenir à avoir ce que l'on cherche.",
-        "example": "J obtiens un bon salaire.",
+        "example": "J'obtiens un bon salaire.",
         "transcription": "/ɔb.tə.niʁ/",
         "emoji": "📥",
         "slot_level": "B1",
@@ -1766,13 +1760,16 @@
         "review": false
       },
       "B1": {
-        "id": "fr:se-plaindre:verb",
-        "word": "se plaindre",
+        "id": "fr:continuer:verb",
+        "word": "continuer",
         "level": "A2",
-        "definition": "Exprimer son mécontentement.",
-        "example": "Le client se plaint du bruit de la rue.",
-        "transcription": "/sə.plɛ̃dʁ/",
-        "emoji": "🗣️",
+        "definition": "Poursuivre ce qu'on a commencé.",
+        "example": "Continuez tout droit jusqu'au feu de circulation.",
+        "transcription": "/kɔ̃.ti.nɥe/",
+        "emoji": "▶️",
+        "antonyms": [
+          "s'arrêter"
+        ],
         "slot_level": "B1",
         "review": true
       },
@@ -1866,7 +1863,7 @@
         "word": "entendre",
         "level": "A1",
         "definition": "Percevoir les sons par les oreilles.",
-        "example": "J entends l alarme chaque matin.",
+        "example": "J'entends l'alarme chaque matin.",
         "transcription": "/ɑ̃.tɑ̃dʁ/",
         "emoji": "👂",
         "slot_level": "C1",
@@ -1914,13 +1911,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:couter:verb",
-        "word": "coûter",
+        "id": "fr:se-plaindre:verb",
+        "word": "se plaindre",
         "level": "A2",
-        "definition": "Avoir un certain prix en argent.",
-        "example": "Ce beau livre coûte vingt euros.",
-        "transcription": "/ku.te/",
-        "emoji": "💰",
+        "definition": "Exprimer son mécontentement.",
+        "example": "Le client se plaint du bruit de la rue.",
+        "transcription": "/sə.plɛ̃dʁ/",
+        "emoji": "🗣️",
         "slot_level": "B1",
         "review": true
       },
@@ -1953,7 +1950,7 @@
         "id": "fr:douter:verb",
         "word": "douter",
         "level": "A2",
-        "definition": "Hesiter à croire une chose.",
+        "definition": "Hésiter à croire une chose.",
         "example": "Elle doute de la véracité de cette histoire.",
         "transcription": "/du.te/",
         "emoji": "🤔",
@@ -1991,13 +1988,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:montrer:verb",
-        "word": "montrer",
+        "id": "fr:chanter:verb",
+        "word": "chanter",
         "level": "A1",
-        "definition": "Laisser quelqu un voir quelque chose ; expliquer.",
-        "example": "Elle me montre la carte.",
-        "transcription": "/mɔ̃.tʁe/",
-        "emoji": "📽️",
+        "definition": "Produire des sons musicaux avec la voix.",
+        "example": "Elle chante une très jolie chanson.",
+        "transcription": "/ʃɑ̃.te/",
+        "emoji": "🎤",
         "slot_level": "B1",
         "review": true
       },

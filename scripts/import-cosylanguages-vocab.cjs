@@ -283,8 +283,21 @@ function toTargetEntry(item, usedIds, knownThemes) {
     'general', 'travelling', 'travel', 'relocation', 'spoken',
     'exam_preparation', 'exam', 'professional', 'general_adjectives'
   ]);
+  const FRENCH_DOMAIN_LABELS = {
+    general: 'Général',
+    travelling: 'Voyage',
+    travel: 'Voyage',
+    relocation: 'Installation',
+    spoken: 'Oral',
+    exam_preparation: "Préparation d'examen",
+    exam: 'Examen',
+    professional: 'Professionnel',
+    general_adjectives: 'Adjectifs généraux'
+  };
   const domain = String(src.domain || '').toLowerCase().trim();
-  if (DOMAINS.has(domain)) out.domain = domain;
+  if (DOMAINS.has(domain)) {
+    out.domain = item.language === 'fr' ? FRENCH_DOMAIN_LABELS[domain] : domain;
+  }
 
   // The schema requires countability for every noun, with no needs_review waiver, and
   // a plural_form for countable nouns at A1-B1. Use the source values when valid;

@@ -16,6 +16,7 @@
 const fs = require('fs');
 const path = require('path');
 
+const { canonicalTheme } = require('./lib/metadata-aliases.cjs');
 const rootDir = path.join(__dirname, '..');
 const vocabDir = path.join(rootDir, 'vocabulary');
 
@@ -160,7 +161,7 @@ function main() {
     const level = String(entry.level || '').toUpperCase();
     if (LEVELS.includes(level)) {
       matrix[lang][level] += 1;
-      if (entry.theme) themes[lang][level].add(entry.theme);
+      if (entry.theme) themes[lang][level].add(canonicalTheme(entry.theme, lang));
     }
 
     idCount.set(entry.id, (idCount.get(entry.id) || 0) + 1);
