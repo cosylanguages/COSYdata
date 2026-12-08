@@ -3,15 +3,15 @@
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
   "entries": 42155,
-  "findings": 2347,
-  "entries_with_findings": 2293,
-  "findings_share": 5.4,
+  "findings": 2237,
+  "entries_with_findings": 2183,
+  "findings_share": 5.2,
   "baseline": {
     "total": 2347,
     "generated": "2026-12-08"
   },
   "new": 0,
-  "resolved": 0,
+  "resolved": 110,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 2223,
+      "findings": 2113,
       "new": 0
     },
     {
@@ -149,19 +149,19 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 2223,
+      "findings": 2113,
       "examples": [
-        "br:ezhomm-kaout-1:phrase",
-        "br:rankout-beazn-1:phrase",
-        "br:gouest-bezan-1:phrase",
-        "br:noz-vat:phrase",
-        "br:boul:number",
-        "br:unan:number",
-        "br:daou:number",
-        "br:tri:number"
+        "cv:pulma:verb",
+        "cv:vulama:verb",
+        "cv:cyrma:verb",
+        "cv:ecleme:verb",
+        "cv:verenme:verb",
+        "cv:kayma:verb",
+        "cv:kilme:verb",
+        "cv:pakhma:verb"
       ],
       "new": 0,
-      "share": 94.7
+      "share": 94.5
     },
     {
       "code": "definition-contains-word",
@@ -177,16 +177,10 @@
         "cv:kaiak:noun"
       ],
       "new": 0,
-      "share": 5.3
+      "share": 5.5
     }
   ],
   "by_language": [
-    {
-      "code": "br",
-      "findings": 110,
-      "entries": 584,
-      "share": 18.8
-    },
     {
       "code": "cv",
       "findings": 555,
@@ -227,9 +221,9 @@
   "by_level": [
     {
       "level": "A1",
-      "findings": 1415,
+      "findings": 1305,
       "entries": 13598,
-      "share": 10.4
+      "share": 9.6
     },
     {
       "level": "A2",
@@ -257,11 +251,6 @@
     }
   ],
   "sample": [
-    {
-      "code": "missing-transcription",
-      "subject": "br:ezhomm-kaout-1:phrase",
-      "detail": "transcription and transliteration are absent or empty"
-    },
     {
       "code": "missing-transcription",
       "subject": "cv:pulma:verb",
@@ -294,167 +283,172 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "br:rankout-beazn-1:phrase",
+      "subject": "cv:vulama:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:gouest-bezan-1:phrase",
+      "subject": "cv:cyrma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:noz-vat:phrase",
+      "subject": "cv:ecleme:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:boul:number",
+      "subject": "cv:verenme:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:unan:number",
+      "subject": "cv:kayma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:daou:number",
+      "subject": "cv:kilme:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:tri:number",
+      "subject": "cv:pakhma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:pevar:number",
+      "subject": "cv:chupma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:pemp:number",
+      "subject": "cv:utma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:seizh:number",
+      "subject": "cv:cime:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:eizh:number",
+      "subject": "cv:ecme:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:nav:number",
+      "subject": "cv:pecerme:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:dek:number",
+      "subject": "cv:yuratma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:unnek:number",
+      "subject": "cv:pelme:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:douzek:number",
+      "subject": "cv:ilme:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:trizek:number",
+      "subject": "cv:parma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:pevarzek:number",
+      "subject": "cv:tuma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:pempzek:number",
+      "subject": "cv:ucma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:naontek:number",
+      "subject": "cv:khupma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:ugent:number",
+      "subject": "cv:larma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:unan-warn-ugent:number",
+      "subject": "cv:tama:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:daou-warn-ugent:number",
+      "subject": "cv:iltme:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:tri-warn-ugent:number",
+      "subject": "cv:kalama:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:pevar-warn-ugent:number",
+      "subject": "cv:yytma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:pemp-warn-ugent:number",
+      "subject": "cv:khuravlama:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:chwech-warn-ugent:number",
+      "subject": "cv:vylyama:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:seizh-warn-ugent:number",
+      "subject": "cv:yerme:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:eizh-warn-ugent:number",
+      "subject": "cv:kulma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:nav-warn-ugent:number",
+      "subject": "cv:varanma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:tregont:number",
+      "subject": "cv:cuyma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:unan-ha-tregont:number",
+      "subject": "cv:takhanma:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:daou-ha-tregont:number",
+      "subject": "cv:citekhme:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "br:tri-ha-tregont:number",
+      "subject": "cv:sutma:verb",
+      "detail": "transcription and transliteration are absent or empty"
+    },
+    {
+      "code": "missing-transcription",
+      "subject": "cv:tuyanma:verb",
       "detail": "transcription and transliteration are absent or empty"
     }
   ]

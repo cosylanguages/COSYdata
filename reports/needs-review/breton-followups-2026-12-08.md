@@ -16,13 +16,23 @@ The Breton B1, B2, C1 and C2 levels were removed because they are not yet part o
 - Corrected two phrase headwords: `reizhidigezh an havoù` → `reizhidigezh an hañvoù` and `iaouankiz ha dazed` → `iaouankiz ha dazont`, with aliases for the old IDs.
 - Verified IPA for `Polonia` (`/po.lɔ.ˈnja/`), `roched` (`/ˈroʃːɛt/`), `aergelc'h` (`/ˈɛr.ɡɛlx/`), `nac'hañ` (`/ˈnɑːɣã/`) and `walc'hiñ` (`/ˈwalɣĩ/`) from French Wiktionary and cleared their `needs_review` flags. Also replaced the best-effort `ingalded` IPA with `/ĩŋˈɡal.det/`; that entry remains flagged for definition review.
 
+## Numeral and phrase IPA pass (2026-12-08)
+
+- Added IPA to all 112 A1 numerals and the 4 A1 phrases that had no transcription.
+- 80 numerals use exact IPA from Breton or French Wiktionary.
+- 32 compound numerals and 4 phrases are derived from attested components and marked `status: needs_review`.
+- Replaced six placeholder transcriptions with sourced IPA: `c'hwec'h` `/ˈxweːx/`, `c'hwezek` `/ˈxweːzek/`, `seitek` `/ˈsɛj.tɛk/`, `triwec'h` `/ˈtriɥːex/`, `kentañ` `/ˈkẽn.tã/`, `c'hwec'hvet` `/ˈxweɣvet/`.
+- Corrected 16 stale numeral IDs and added aliases: `boul`→`mann`, `douzek`→`daouzek`, `pempzek`→`pemzek`, `daouugent`→`daou-ugent` (ten IDs), `mille`→`mil`, `sechteiz`→`seitek`, `degvet`→`dekvet` (headword corrected to `dekvet`).
+- `reports/quality.json` now has 0 Breton findings; the dictionary-wide missing-transcription count fell by 110.
+
 ## Remaining
 
-- 88 entries carry `status: needs_review`: 80 best-effort IPA, 2 single-letter entries (`a`, `o`), and 6 new component entries (`amzer`, `glan`, `yezh`, `hin`, `micher`, `pobl`).
-- A native-review checklist for all 88 entries is in `breton-native-review-2026-12-08.md`.
+- 124 entries carry `status: needs_review`: 80 best-effort IPA, 2 single-letter entries (`a`, `o`), 6 new component entries, and 36 derived numeral/phrase transcriptions.
+- A native-review checklist for all 124 entries is in `breton-native-review-2026-12-08.md`.
 
 ## Sources
 
 - Breton Wiktionary `{{dist|…}}` for `sammet`, `amzer`, `spered`, `yezh`, `mad`, `glan`, `skiant`, `pobl`, `hin`, `kemm`, `rannañ`, `treuzdougen`, `surentez`, `deskadurezh`, `micher`, `urzhiataer`, `madoù`, `yezhoù`, `micherioù`, `pobloù`, `gopr`, `kelc'hiek` and `hañv`.
 - French Wiktionary for `lec'hel`, `frankiz`, `baourentez`, `Polonia`, `roched`, `aergelc'h`, `nac'hañ`, `walc'hiñ` and `ingalded`; English and French Wiktionary for the verified IPA cleared from the stale flags.
+- Numeral and phrase IPA: Breton Wiktionary (`mann`, `unan`, `daou`, `tri`, `pevar`, `pemp`, `c'hwec'h`, `seizh`, `eizh`, `nav`, `dek`, `ugent`, `tregont`, `kant`, `mil`, `bezañ`, `kaout`, `noz`, `mat`, `ezhomm`, `rankout`, `gouest`) and French Wiktionary Breton sections for the other base numerals and compound patterns.
 - Best-effort IPA for the remaining 80 A1/A2 entries is listed in `breton-native-review-2026-12-08.md`; no source was found. The B1/B2/C1 entries and their sources were removed with the level scope change.
