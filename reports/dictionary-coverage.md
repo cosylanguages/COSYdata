@@ -30,7 +30,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `el` | 1196 | **726** ! | **272** ! | **230** ! | - (84) | - (143) | 2651 | 2972 |
 | `en` | 1775 | 3160 | 3224 | 2680 | 1874 | - (1096) | 13809 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
-| `fr` | 1759 | 1271 | **790** ! | **454** ! | **214** ! | - (307) | 4795 | 2542 |
+| `fr` | 1764 | 1297 | **851** ! | **463** ! | **214** ! | - (307) | 4896 | 2472 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
 | `it` | 1328 | **905** ! | **958** ! | **352** ! | - (166) | - (305) | 4014 | 1985 |
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
@@ -46,7 +46,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
 | 2 | `el` | 2424 | 2972 | 47 |
-| 3 | `fr` | 4488 | 2542 | 3 |
+| 3 | `fr` | 4589 | 2472 | 3 |
 | 4 | `it` | 3543 | 1985 | 59 |
 | 5 | `tt` | 534 | 1566 | 50 |
 | 6 | `ba` | 553 | 1547 | 51 |
@@ -131,14 +131,14 @@ Declared scope: A1 → A2. In-scope entries: 1287. Missing against floors: **813
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4488. Missing against floors: **2542**. Missing core themes: **3**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4589. Missing against floors: **2472**. Missing core themes: **3**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1759 | 900 | 0 | — |
-| A2 | 1271 | 1200 | 0 | — |
-| B1 | 790 | 1500 | 710 | — |
-| B2 | 454 | 1500 | 1046 | geography, sports |
+| A1 | 1764 | 900 | 0 | — |
+| A2 | 1297 | 1200 | 0 | — |
+| B1 | 851 | 1500 | 649 | — |
+| B2 | 463 | 1500 | 1037 | geography, sports |
 | C1 | 214 | 1000 | 786 | transport |
 
 ### `hy`

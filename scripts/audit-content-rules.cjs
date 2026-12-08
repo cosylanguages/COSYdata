@@ -148,6 +148,11 @@ const FRENCH_IRREGULAR_LEMMAS = new Map([
   ['recouvre', 'recouvrir'], ['recouvrent', 'recouvrir'],
   ['recouvrons', 'recouvrir'], ['recouvrez', 'recouvrir'],
   ['cuit', 'cuire'], ['cuisent', 'cuire'], ['cuisons', 'cuire'], ['cuisez', 'cuire'],
+  ['obtenu', 'obtenir'], ['obtenue', 'obtenir'], ['obtenus', 'obtenir'], ['obtenues', 'obtenir'],
+  ['bat', 'battre'], ['battent', 'battre'], ['battons', 'battre'], ['battez', 'battre'],
+  ['apparait', 'apparaitre'], ['apparaissent', 'apparaitre'],
+  ['agissait', 'agir'], ['agissent', 'agir'], ['agissons', 'agir'], ['agissez', 'agir'],
+  ['assis', 'asseoir'], ['assoit', 'asseoir'], ['assoient', 'asseoir'], ['asseyons', 'asseoir'],
 ]);
 
 const FRENCH_VERB_SUFFIXES = [
@@ -293,7 +298,8 @@ function buildLanguageIndex(entries) {
     }
     for (const field of [
       'plural_form', 'past_tense', 'past_participle', 'present_participle',
-      'feminine', 'neuter', 'comparative', 'superlative', 'spelling_variants',
+      'feminine', 'masculine_plural', 'feminine_plural', 'neuter', 'comparative',
+      'superlative', 'spelling_variants',
     ]) {
       addFormValues(map, entry[field], level, entry.id, entry.form);
     }

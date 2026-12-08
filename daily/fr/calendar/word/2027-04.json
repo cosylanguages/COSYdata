@@ -243,13 +243,14 @@
         "emoji": "➡️"
       },
       "B1": {
-        "id": "fr:toutefois:adverb",
-        "word": "toutefois",
-        "pos": "adverb",
-        "definition": "Introduit une opposition ou une réserve.",
-        "example": "Le projet est bon ; toutefois, il coûte cher.",
-        "transcription": "/tut.fwa/",
-        "emoji": "↔️"
+        "id": "fr:ouvrage:noun",
+        "word": "ouvrage",
+        "pos": "noun",
+        "definition": "Un travail ou un livre.",
+        "example": "Cet ouvrage est long.",
+        "transcription": "/u.vʁaʒ/",
+        "article": "un",
+        "gender": "masculine"
       },
       "B2": {
         "id": "fr:sejour:noun",
@@ -316,14 +317,12 @@
         "emoji": "🎸"
       },
       "B1": {
-        "id": "fr:col:noun",
-        "word": "col",
-        "pos": "noun",
-        "definition": "Partie du vêtement autour du cou.",
-        "example": "Le col de la chemise est blanc.",
-        "transcription": "/kɔl/",
-        "article": "le",
-        "gender": "masculine"
+        "id": "fr:philosophique:adjective",
+        "word": "philosophique",
+        "pos": "adjective",
+        "definition": "Qui concerne la philosophie.",
+        "example": "C’est une question philosophique.",
+        "transcription": "/fi.lɔ.zɔ.fik/"
       },
       "B2": {
         "id": "fr:malentendu:noun",
@@ -690,7 +689,7 @@
         "id": "fr:hauteur:noun",
         "word": "hauteur",
         "pos": "noun",
-        "definition": "Dimension verticale de la base au sommet.",
+        "definition": "La distance du bas au haut.",
         "example": "La hauteur de la pièce est de trois mètres.",
         "transcription": "/o.tœʁ/",
         "article": "la",
@@ -717,18 +716,18 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:epidemie:noun",
-        "word": "épidémie",
+        "id": "fr:cablage:noun",
+        "word": "câblage",
         "pos": "noun",
-        "definition": "La propagation rapide d'une maladie.",
-        "example": "L'épidémie de grippe a touché la région.",
-        "transcription": "/e.pi.de.mi/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🦠",
+        "definition": "L'ensemble des câbles d'une installation.",
+        "example": "Le câblage électrique de la maison est neuf.",
+        "transcription": "/kɑ.blaʒ/",
+        "article": "le",
+        "gender": "masculine",
         "derivatives": [
-          "épidémique (adjective)",
-          "épidémiologie (noun)"
+          "câbler (verb)",
+          "câble (noun)",
+          "câbleur (noun)"
         ]
       },
       "C1": {
@@ -942,7 +941,7 @@
         "id": "fr:impot:noun",
         "word": "impôt",
         "pos": "noun",
-        "definition": "Contribution financière obligatoire versée à l'État.",
+        "definition": "De l'argent donné à l'État.",
         "example": "Chaque foyer paye ses impôts à l'État.",
         "transcription": "/ɛ̃.po/",
         "article": "l'",
@@ -1042,17 +1041,18 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:surveillance:noun",
-        "word": "surveillance",
+        "id": "fr:milliard:noun",
+        "word": "milliard",
         "pos": "noun",
-        "definition": "Le contrôle continu d'un lieu ou d'une communication par une autorité.",
-        "example": "La loi encadre la surveillance des messageries au travail.",
-        "transcription": "/syʁ.vɛ.jɑ̃s/",
-        "article": "la",
-        "gender": "feminine",
+        "definition": "Nombre égal à mille millions.",
+        "example": "Le pays compte plus d'un milliard d'habitants.",
+        "transcription": "/mi.ljaʁ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🔢",
         "derivatives": [
-          "surveiller (verb)",
-          "surveillant (noun)"
+          "milliardaire (noun)",
+          "milliardième (adjective)"
         ]
       },
       "C1": {
@@ -1692,14 +1692,17 @@
         "emoji": "🤝"
       },
       "B2": {
-        "id": "fr:mirage:noun",
-        "word": "mirage",
+        "id": "fr:recours:noun",
+        "word": "recours",
         "pos": "noun",
-        "definition": "Illusion séduisante et trompeuse.",
-        "example": "Espérer une visite nocturne est souvent un simple mirage.",
-        "transcription": "/mi.ʁaʒ/",
+        "definition": "L'action de demander à une autorité de revoir une décision.",
+        "example": "Il a déposé un recours contre la décision du tribunal.",
+        "transcription": "/ʁə.kuʁ/",
         "article": "le",
-        "gender": "masculine"
+        "gender": "masculine",
+        "derivatives": [
+          "recourir (verb)"
+        ]
       },
       "C1": {
         "id": "fr:chiffrement:noun",
@@ -1743,7 +1746,7 @@
         "id": "fr:livre:noun",
         "word": "livre",
         "pos": "noun",
-        "definition": "Ouvrage imprimé composé de pages reliées.",
+        "definition": "Un ensemble de pages avec du texte.",
         "example": "Je lis un livre passionnant le soir.",
         "transcription": "/livʁ/",
         "article": "le",
@@ -1912,15 +1915,12 @@
         ]
       },
       "B1": {
-        "id": "fr:reference:noun",
-        "word": "référence",
-        "pos": "noun",
-        "definition": "Ce à quoi on renvoie pour appuyer une idée.",
-        "example": "Donne une référence pour chaque citation.",
-        "transcription": "/ʁe.fe.ʁɑ̃s/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🔖"
+        "id": "fr:collectif:adjective",
+        "word": "collectif",
+        "pos": "adjective",
+        "definition": "Qui concerne un groupe.",
+        "example": "C’est un projet collectif.",
+        "transcription": "/kɔ.lɛk.tif/"
       },
       "B2": {
         "id": "fr:desabonne:noun",
@@ -2064,15 +2064,14 @@
         "emoji": "➖"
       },
       "B2": {
-        "id": "fr:chef-d-oeuvre:noun",
-        "word": "chef-d'œuvre",
+        "id": "fr:mirage:noun",
+        "word": "mirage",
         "pos": "noun",
-        "definition": "Une œuvre exceptionnelle.",
-        "example": "Ce roman est un chef-d'œuvre.",
-        "transcription": "/ʃɛ.dœvʁ/",
+        "definition": "Illusion séduisante et trompeuse.",
+        "example": "Espérer une visite nocturne est souvent un simple mirage.",
+        "transcription": "/mi.ʁaʒ/",
         "article": "le",
-        "gender": "masculine",
-        "emoji": "🏆"
+        "gender": "masculine"
       },
       "C1": {
         "id": "fr:menopause:noun",
