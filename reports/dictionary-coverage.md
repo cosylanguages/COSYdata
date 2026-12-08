@@ -44,7 +44,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | `ru` | 2977 | 3279 | 62 |
+| 1 | `ru` | 2977 | 3279 | 60 |
 | 2 | `el` | 2424 | 2972 | 46 |
 | 3 | `fr` | 4374 | 2561 | 2 |
 | 4 | `it` | 3543 | 1985 | 58 |
@@ -181,12 +181,12 @@ Declared scope: A1 → A2. In-scope entries: 1276. Missing against floors: **824
 
 ### `ru`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 2977. Missing against floors: **3279**. Missing core themes: **62**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 2977. Missing against floors: **3279**. Missing core themes: **60**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 993 | 900 | 0 | arts, measurement, media, personality, shapes, transport |
-| A2 | 1263 | 1200 | 0 | body, clothing, colors, crime, numbers, personality, science, sports, transport |
+| A2 | 1263 | 1200 | 0 | body, clothing, colors, numbers, personality, science, transport |
 | B1 | 366 | 1500 | 1134 | activities, animals, body, clothing, crime, internet, law, leisure, measurement, navigation, numbers, objects, personality, politics, religion, shapes, shopping, sports, weather |
 | B2 | 269 | 1500 | 1231 | activities, animals, business, crime, geography, internet, measurement, navigation, numbers, objects, personality, religion, transport, weather |
 | C1 | 86 | 1000 | 914 | arts, body, business, crime, descriptors, environment, family, grammar, health, media, personality, science, time, transport |

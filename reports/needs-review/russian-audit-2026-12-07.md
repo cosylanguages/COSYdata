@@ -24,7 +24,7 @@ The detailed findings below describe the state at audit start. The cleanup progr
 
 ## Cleanup progress (2026-12-07)
 
-Thirty-two batches have been applied after the audit. `npm run build` and `npm run validate` pass.
+Thirty-four batches have been applied after the audit. `npm run build` and `npm run validate` pass.
 
 | Batch | Entries changed | What changed |
 | --- | ---: | --- |
@@ -60,8 +60,10 @@ Thirty-two batches have been applied after the audit. `npm run build` and `npm r
 | A2 non-idiom review | 268 | Reviewed every A2 noun, verb, adjective, adverb and phrase flagged `needs_review`; fixed 24 awkward or circular definitions/examples; added `no_emoji`/`no_antonym` where the status had bypassed required fields; removed the review status. |
 | B1–C2 non-idiom review | 276 | Reviewed every B1, B2, C1 and C2 noun, verb, adjective, adverb and phrase flagged `needs_review`; fixed 26 awkward or circular definitions/examples; corrected countability and plural forms for 27 abstract or countable nouns; added required `no_emoji`/`no_antonym` metadata; removed the review status. |
 | Idiom review | 506 | Reviewed every remaining idiom; verified every example contains the headword, no duplicate definitions or examples remain, and all definitions/examples pass formatting checks; added required `no_emoji`/`no_antonym` metadata; removed the review status. |
+| A2 actions taxonomy | 147 | Re-themed the A2 action file by meaning instead of leaving 124 entries in `actions/daily_routines`: mental cognition, communication, money, health, education, travel, housing, food, leisure, work, family and society. Fixed 23 definitions/examples in the same file. |
+| Definition and example punctuation | 434 definitions, 3 examples | Capitalised the first letter and added terminal punctuation where missing, and collapsed repeated spaces, so every Russian definition and example now reads as a complete sentence. |
 
-Net result: 3,265 Russian entries, 0 review flags (18 duplicate or malformed entries removed, 261 artificial idiom prefix extensions removed, 8 IDs renamed, 21 coverage entries added), with aliases added for every removed or renamed ID. `npm run validate` passes, including `check:units`, `check:valency`, `check:relations`, `check:conjugation`, `check:definition-index` and `check:pages`.
+Net result: 3,265 Russian entries, 0 review flags, consistent definition/example punctuation, and no A2 action file dominated by a single misapplied sub-theme (18 duplicate or malformed entries removed, 261 artificial idiom prefix extensions removed, 8 IDs renamed, 21 coverage entries added), with aliases added for every removed or renamed ID. `npm run validate` passes, including `check:units`, `check:valency`, `check:relations`, `check:conjugation`, `check:definition-index` and `check:pages`.
 
 ## 1. Inventory
 
