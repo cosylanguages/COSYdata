@@ -14,7 +14,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 38528 |
+| Entries scanned | 38605 |
 | Definitions containing the headword | 316 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
@@ -32,7 +32,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 2651 | 0 | 4 | 0 | 0 | 22 | 2226 | 0 |
+| el | 2651 | 0 | 3 | 0 | 0 | 23 | 2233 | 0 |
 | en | 13810 | 0 | 0 | 0 | 0 | 1258 | 79 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
 | fr | 4973 | 0 | 0 | 0 | 0 | 0 | 335 | 0 |

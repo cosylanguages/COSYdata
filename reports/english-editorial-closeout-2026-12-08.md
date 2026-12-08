@@ -98,4 +98,4 @@ The twenty-sixth pass corrected several definition/example mismatches and remove
 
 ## Later correction (twenty-eighth pass)
 
-Added `forwards` and the `forward`/`forwards` and `backward`/`backwards` regional pairs, plus the `twentieth` US IPA variant. Current counts: English 13,810; total 38,528.
+Added `forwards` and the `forward`/`forwards` and `backward`/`backwards` regional pairs, plus the `twentieth` US IPA variant. Current counts: English 13,810; total 38,605.
