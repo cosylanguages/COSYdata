@@ -10,14 +10,15 @@ Follow-up to the merged Breton dictionary pass and structural cleanup.
 - Added transcriptions to 8 of the 20 B2 multiword phrases from verified component IPA: `morañ ar skiant`, `deskadurezh digor`, `bevañ e surentez`, `micherioù an dazont`, `rannañ ar madoù`, `gwareziñ ar yezhoù`, `treuzdougen glan`, `amzer-labour kempouez`.
 - Added the 27 missing component entries and completed the remaining 12 phrases: `amzer`, `spered`, `yezh`, `mad`, `glan`, `skiant`, `pobl`, `hin`, `lec'hel`, `kelc'hiek`, `urzhiataer`, `frankiz`, `baourentez`, `energietlezh`, `teknologiezh`, `ekonomiezh`, `reizhidigezh`, `kenstaget`, `surentez`, `deskadurezh`, `treuzdougen`, `rannañ`, `micher`, `kemm`, `urzhiataerel`, `iaouankiz`, `ingalded`.
 - Corrected two phrase headwords: `reizhidigezh an havoù` → `reizhidigezh an hañvoù` and `iaouankiz ha dazed` → `iaouankiz ha dazont`, with aliases for the old IDs.
+- Verified IPA for `Polonia` (`/po.lɔ.ˈnja/`), `roched` (`/ˈroʃːɛt/`), `aergelc'h` (`/ˈɛr.ɡɛlx/`), `nac'hañ` (`/ˈnɑːɣã/`) and `walc'hiñ` (`/ˈwalɣĩ/`) from French Wiktionary and cleared their `needs_review` flags. Also replaced the best-effort `ingalded` IPA with `/ĩŋˈɡal.det/`; that entry remains flagged for definition review.
 
 ## Remaining
 
-- 177 entries carry `status: needs_review`: 136 best-effort IPA (80 A1, 4 A2, 49 B2, 3 C1), 2 single-letter entries (`a`, `o`), and 39 new or newly transcribed entries (27 component entries and 12 B2 phrases).
+- 172 entries carry `status: needs_review`: 131 best-effort IPA, 2 single-letter entries (`a`, `o`), and 39 new or newly transcribed entries (27 component entries and 12 B2 phrases).
 - All 20 B2 phrases now carry a transcription.
 
 ## Sources
 
 - Breton Wiktionary `{{dist|…}}` for `sammet`, `amzer`, `spered`, `yezh`, `mad`, `glan`, `skiant`, `pobl`, `hin`, `kemm`, `rannañ`, `treuzdougen`, `surentez`, `deskadurezh`, `micher`, `urzhiataer`, `madoù`, `yezhoù`, `micherioù`, `pobloù`, `gopr`, `kelc'hiek` and `hañv`.
-- French Wiktionary for `lec'hel`, `frankiz` and `baourentez`; English and French Wiktionary for the verified IPA cleared from the stale flags.
-- Best-effort IPA, flagged `needs_review`: `energietlezh`, `teknologiezh`, `ekonomiezh`, `reizhidigezh`, `kenstaget`, `urzhiataerel`, `iaouankiz`, `ingalded`.
+- French Wiktionary for `lec'hel`, `frankiz`, `baourentez`, `Polonia`, `roched`, `aergelc'h`, `nac'hañ`, `walc'hiñ` and `ingalded`; English and French Wiktionary for the verified IPA cleared from the stale flags.
+- Best-effort IPA, flagged `needs_review`: `energietlezh`, `teknologiezh`, `ekonomiezh`, `reizhidigezh`, `kenstaget`, `urzhiataerel` and `iaouankiz`.
