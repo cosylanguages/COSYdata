@@ -676,3 +676,16 @@ Added `en:forwards:adverb` as the UK spelling variant of `forward`, and made `fo
 ## Twenty-ninth pass: o'clock definition (2026-12-08)
 
 Corrected `en:o-clock:noun` from the circular, ungrammatical "the hour specified on clock" to "the hour of the day stated after a number". This was the only single-word English headword still appearing in its own definition under the validator's token rule. English entries: 13,810. Total vocabulary: 38,658. `npm run validate` exits 0 and all 22 test targets pass.
+
+## Thirtieth pass: secondary senses and small fixes (2026-12-08)
+
+Added 21 secondary senses for Oxford 3000 multi-POS words: `associate` noun, `chief` noun, `crack` verb, `dear` British “expensive”, `draft` verb, `equivalent` noun, `final` noun, `flash` verb, `lean` adjective, `level` adjective, `master` noun, `rear` noun, `reverse` noun, `rush` noun, `surface` verb, `material` adjective, `motor` adjective, `polish` noun, `pop` verb, `rank` verb and `faint` verb. Each new entry carries a form-specific sense group, a sense label, a definition that does not contain the headword, and an example that does.
+
+Also in this pass:
+
+- `priest` moved to `religion/general` and broadened to “a person who performs religious ceremonies and duties”.
+- `comfortably` now uses Cambridge's reduced form `/ˈkʌmf.tə.bli/` for UK and US; the full form is noted.
+- `ms` records the weak form `/məz/` in `usage_note`.
+- `sticky`, `shiny` and `untidy` now carry comparatives and superlatives.
+
+English entries: 13,831. Total vocabulary: 38,743. `npm run validate` exits 0 and all 22 test targets pass.
