@@ -6,13 +6,13 @@ Follow-ups after the A1 time (32) and geography (42) pass.
 
 These entries carry a Breton-phonology transcription and `status: needs_review`:
 
-`hizio`, `meurzh` (Tuesday), `merc'her`, `yaou`, `gwener`, `sadorn`, `sul`, `genver`, `c'hwevrer`, `meurzh` (March), `ebrel`, `mae`, `mehefin`, `gouere`, `gwengolo`, `kerzu`, `Stadoù-Unanet`, `Polonia`, `polonat`, `ukrainat`, `Polonad`, `Ukrainad`, `Belgiat` (noun).
+`meurzh` (Tuesday), `merc'her`, `yaou`, `gwener`, `sadorn`, `sul`, `genver`, `c'hwevrer`, `meurzh` (March), `ebrel`, `mae`, `mehefin`, `gouere`, `gwengolo`, `kerzu`, `Stadoù-Unanet`, `Polonia`, `polonat`, `ukrainat`, `Polonad`, `Ukrainad`, `Belgiat` (noun).
 
 All other transcriptions come from English Wiktionary (`kaikki.org` Breton extract), French Wiktionary, or Breton Wiktionary `{{dist|…}}`.
 
 ## Variant
 
-- `br:hizio-1:noun` (`hizio`) is a variant of `br:hiziv:adverb` (`hiziv`). It should be merged or aliased in a later pass.
+- `br:hizio-1:noun` was merged into `br:hiziv:adverb`; `hiziv` now carries `usage_note: "Variant spelling: hizio."` and the old ID remains an alias.
 
 ## Homographs
 
