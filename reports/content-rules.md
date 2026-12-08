@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 39231 |
+| Entries scanned | 39293 |
 | Definitions containing the headword | 271 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1670 |
-| Strings with many unknown words | 18329 |
+| Strings with above-level content words | 1671 |
+| Strings with many unknown words | 18289 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -32,10 +32,10 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 2874 | 0 | 3 | 0 | 0 | 11 | 2339 | 0 |
+| el | 2883 | 0 | 3 | 0 | 0 | 12 | 2331 | 0 |
 | en | 13854 | 0 | 0 | 0 | 0 | 1263 | 77 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
-| fr | 5327 | 0 | 0 | 0 | 0 | 0 | 55 | 0 |
+| fr | 5380 | 0 | 0 | 0 | 0 | 0 | 23 | 0 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
 | it | 4030 | 0 | 0 | 0 | 0 | 204 | 2854 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
@@ -209,6 +209,7 @@ A string is listed when it has at least two content words above the entry level 
 - `el:didasko:verb (A1, definitions)`: μεταδίδω γνώσεις σε άλλους [μεταδιδω:A2, γνωσεις:B1]
 - `el:akyrono:verb (A1, definitions)`: ματαιώνω μια προγραμματισμένη ενέργεια [ματαιωνω:A2, ενεργεια:B1]
 - `el:xekino:verb (A1, definitions)`: αρχίζω μια δραστηριότητα ή διαδρομή [δραστηριοτητα:A2, διαδρομη:C1]
+- `el:provlima:noun (A1, definitions)`: δύσκολη κατάσταση που ζητά λύση [κατασταση:A2, λυση:B1]
 - `el:syrtariera:noun (A1, definitions)`: Έπιπλο με συρτάρια. [επιπλο:A2, συρταρια:A2]
 - `el:kolympi:noun (A1, definitions)`: η αθλητική δραστηριότητα μέσα στο νερό [δραστηριοτητα:A2, μεσα:B2]
 - `el:tsanta-agoron:noun (A1, definitions)`: σακούλα για τα ψώνια [σακουλα:A2, ψωνια:A2]
@@ -265,7 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:mix:verb (A1, definitions)`: to combine ingredients together [combine:A2, ingredients:A2]
 - `en:kiss:verb (A1, definitions)`: to touch someone with your lips to show love or greeting [lips:A2, greeting:B1]
 - `en:world:noun (A1, definitions)`: the earth with all its land [earth:A2, all:A2, land:A2]
-- `en:dog:noun (A1, definitions)`: a loyal pet animal that barks [loyal:A2, pet:A2, barks:A2]
 
 ### 3.2 Strings with many unknown words
 
