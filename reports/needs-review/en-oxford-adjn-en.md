@@ -49,3 +49,16 @@
 - Added `minor` noun “person below legal age” and the `web` spider's-web sense.
 - The other secondary senses in the table remain the primary-sense policy; they are not validation errors.
 - `evil`, `holy`, `desperate` and `deaf` keep neutral wording; levels were checked against Oxford 3000 where listed.
+
+## Status 2026-12-08 (thirtieth pass)
+
+Added 21 secondary senses:
+
+`associate` noun; `chief` noun; `crack` verb; `dear` British “expensive”; `draft` verb; `equivalent` noun; `final` noun; `flash` verb; `lean` adjective; `level` adjective; `master` noun; `rear` noun; `reverse` noun; `rush` noun; `surface` verb; `material` adjective; `motor` adjective; `polish` noun; `pop` verb; `rank` verb; `faint` verb.
+
+Remaining alternatives are deliberate omissions rather than defects:
+
+- `lord` religious “the Lord”; `mass` physics and religious “Mass”; `mad` “mentally ill”, “foolish” and the UK/US regional note; `pop` noun “a sudden sound”; `reverse` adjective; `level` verb “to make flat”; `upper` noun (rare).
+- Verb senses of `steep`, `stiff`, `damp`, `hollow`, `keen` and `exact`; these are uncommon or technical and were not added.
+- `draft` US “conscription” and `dear` letter greeting; both need a separate register/region decision.
+- `polish` proper noun `Polish` is covered by the existing `en:polish:adjective` nationality entry; no duplicate was created.
