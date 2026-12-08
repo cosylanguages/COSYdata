@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Fixed
 
+- English dictionary twentieth pass (25 entries changed): removed `no_antonym: true` from 24 entries that have real antonym lists, and removed the invalid `unexpected`/`undue` antonyms from `due to` while keeping it marked as having no antonym. English entries: 13,779. All generated artifacts rebuilt.
 - English dictionary nineteenth pass (19 entries changed, 3 removed, 4 reclassified): `as` and `of` noun mislabels are now conjunction/preposition senses, `deadpan` and `groundbreaking` are adjectives, duplicate `albeit:adjective`, `here:pronoun` and `as-as:adverb` entries are removed with aliases, `GP`/`Mr`/`Ms`/`PE` are uppercased, and the `fall short of`, `hang up`, `on TV` and proverb examples/headwords are corrected. English entries: 13,779; A1: 1,776. All generated artifacts rebuilt.
 - English dictionary seventeenth and eighteenth passes (11 headwords normalised, 3 definitions expanded): common-word headwords such as `exactly`, `provided that` and `total physical response` are lowercase, and `well`, `altogether` and `wealthy` have full definitions. All generated artifacts rebuilt.
 - English dictionary sixteenth pass (4 IDs reclassified): three adages are now `proverb` entries and `the map is not the territory` is a sentence-level `phrase`; the `set` example no longer uses the phrasal `set off`. English proverbs: 30. All generated artifacts rebuilt.
