@@ -684,6 +684,19 @@ test('Tatar learner-facing text is monolingual', () => {
   assert.deepEqual(bad, []);
 });
 
+test('Tatar entries carry an ASCII Latin transliteration', () => {
+  const bad = [];
+  for (const { entry } of entries) {
+    if (entry.language !== 'tt') continue;
+    if (!entry.transliteration) {
+      bad.push(`${entry.id}: missing transliteration`);
+    } else if (!/^[A-Za-z -]+$/.test(entry.transliteration)) {
+      bad.push(`${entry.id}: transliteration is not ASCII Latin: ${entry.transliteration}`);
+    }
+  }
+  assert.deepEqual(bad, []);
+});
+
 test('Chuvash nature nouns use the right themes and nationality adjectives have transcriptions', () => {
   const moved = {
     'cv:pakhcha:noun': ['housing', 'daily_life'],

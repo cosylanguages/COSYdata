@@ -81,3 +81,7 @@ These IDs are correct under the project conventions below. The “naive map” c
 - `ә` is normally `a`; the established ID `tt:chebennen-fil-yasau:idiom` keeps `e`.
 
 Do not rename the remaining IDs without a project-wide transliteration decision and a new alias batch.
+
+## Relationship to the transliteration field
+
+The `transliteration` field uses a separate, fully regular ASCII scheme: `й` is always `y`, `уй` is `uy`, `ә` is `a`, `ө` is `o`, `ү` is `u`. It is therefore not identical to the ID slug (`tt:uilau:verb` has the transliteration `uylau`). The scheme and examples are in `tt-transcriptions-2026-12-08.md`.
