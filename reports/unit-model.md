@@ -8,24 +8,24 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 38286 |
-| Entries with `pos` | 12193 |
+| Entries scanned | 38285 |
+| Entries with `pos` | 12198 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 11036 |
+| Entries with `unit_type` | 11041 |
 | Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) missing `transitivity` | 0 |
+| Verbs (and verb idioms) missing `transitivity` | 2 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
-| Idioms/proverbs/interjections/formulas missing `register` | 0 |
+| Idioms/proverbs/interjections/formulas missing `register` | 3 |
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
 | Interjections | 202 |
-| Proverbs | 67 |
+| Proverbs | 70 |
 
 ## By language
 
@@ -36,7 +36,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | cv | 598 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | el | 2651 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
-| en | 13783 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 27 |
+| en | 13782 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
 | es | 1693 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
 | fr | 4681 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
@@ -50,19 +50,19 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Form | Count |
 | --- | ---: |
-| noun | 18005 |
-| verb | 5976 |
+| noun | 18002 |
+| verb | 5978 |
 | adjective | 5420 |
 | idiom | 3133 |
-| phrase | 2241 |
+| phrase | 2239 |
 | number | 1588 |
-| adverb | 901 |
-| pronoun | 275 |
+| adverb | 903 |
+| pronoun | 272 |
 | preposition | 237 |
 | interjection | 202 |
 | conjunction | 107 |
+| proverb | 70 |
 | determiner | 68 |
-| proverb | 67 |
 | phrasal_verb | 45 |
 | particle | 12 |
 | postposition | 8 |
@@ -98,7 +98,8 @@ None.
 
 ### 5. `transitivity` missing on verbs and verb idioms
 
-None.
+- `en:drank:verb` (A1)
+- `en:eaten:verb` (A1)
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
@@ -118,7 +119,9 @@ None.
 
 ### 10. `register` missing on idioms/proverbs/interjections/formulas
 
-None.
+- `en:no-smoke-without-fire:proverb` (proverb, C1)
+- `en:necessity-is-the-mother-of-invention:proverb` (proverb, C1)
+- `en:you-can-t-have-your-cake-and-eat-it-too:proverb` (proverb, C2)
 
 ### 11. Invalid `gender` values
 
@@ -134,7 +137,8 @@ None.
 
 ## Recommended order
 
-1. No gated unit-model gaps remain. Continue the report-only valency backfill with `npm run audit:valency`.
+1. Fill `transitivity` for the 2 verb(s) listed above.
+2. Fill `register` for the 3 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 
