@@ -702,4 +702,4 @@ Added 23 entries:
 
 Also added explicit sense groups and labels to 14 existing secondary-sense entries that still lacked them: `lord`, `mad`, `mass`, `upper`, `steep`, `stiff`, `damp`, `hollow`, `keen`, `exact`, `sack` (dismiss), `curl` (hair), `trace` (sign) and `strip` (undress).
 
-English entries: 13,854. Total vocabulary: 38,791. Levels: A1 1,776; A2 3,161; B1 3,230; B2 2,717; C1 1,874; C2 1,096. `npm run validate` exits 0 and all 22 test targets pass.
+English entries: 13,854. Total vocabulary: 38,889. Levels: A1 1,776; A2 3,161; B1 3,230; B2 2,717; C1 1,874; C2 1,096. `npm run validate` exits 0 and all 22 test targets pass.
