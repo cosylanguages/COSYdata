@@ -6,10 +6,10 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **39,669**
-- Entries inside declared scope: **34,865**
-- Missing against in-scope floors: **21,162** entries
-- Missing pronunciation (IPA or transliteration): **3,903**
+- Entries audited: **39,662**
+- Entries inside declared scope: **34,858**
+- Missing against in-scope floors: **21,169** entries
+- Missing pronunciation (IPA or transliteration): **3,781**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **0**
@@ -24,7 +24,7 @@ Missing themes are measured against the English theme set at the same level: the
 | Language | A1 | A2 | B1 | B2 | C1 | C2 | Total | In-scope deficit |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `ba` | **542** ! | **11** ! | - (1) | - (129) | - (0) | - (0) | 683 | 1547 |
-| `br` | **576** ! | **9** ! | - (1) | - (144) | - (3) | - (0) | 733 | 1515 |
+| `br` | **569** ! | **9** ! | - (1) | - (144) | - (3) | - (0) | 726 | 1522 |
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
 | `el` | 1196 | **1124** ! | **272** ! | **230** ! | - (84) | - (143) | 3049 | 2574 |
@@ -50,7 +50,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 4 | `it` | 3560 | 1965 | 1 |
 | 5 | `tt` | 534 | 1566 | 50 |
 | 6 | `ba` | 553 | 1547 | 51 |
-| 7 | `br` | 585 | 1515 | 53 |
+| 7 | `br` | 578 | 1522 | 52 |
 | 8 | `hy` | 586 | 1514 | 53 |
 | 9 | `ka` | 597 | 1503 | 52 |
 | 10 | `cv` | 598 | 1502 | 54 |
@@ -72,11 +72,11 @@ Declared scope: A1 → A2. In-scope entries: 553. Missing against floors: **1547
 
 ### `br`
 
-Declared scope: A1 → A2. In-scope entries: 585. Missing against floors: **1515**. Missing core themes: **53**.
+Declared scope: A1 → A2. In-scope entries: 578. Missing against floors: **1522**. Missing core themes: **52**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 576 | 900 | 324 | activities, arts, leisure, measurement, nature, navigation, objects, personality, shapes, shopping, society, sports, technology, transport |
+| A1 | 569 | 900 | 331 | activities, arts, leisure, measurement, nature, navigation, objects, personality, shapes, society, sports, technology, transport |
 | A2 | 9 | 1200 | 1191 | activities, animals, arts, body, business, clothing, colors, communication, crime, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, weather, work |
 
 ### `cv`
