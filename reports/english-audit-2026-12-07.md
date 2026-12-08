@@ -627,3 +627,15 @@ Result: `npm run validate` exits 0; every test target exits 0 after the final re
 - Project conventions: `AGENTS.md`, `docs/a1-policy.md`, `schemas/vocabulary.schema.json`, `shared/themes.json`.
 
 No entries were added to `reports/needs-review/`; every fixed form is standard and verifiable.
+
+## Twenty-fourth pass: editorial closeout (2026-12-08)
+
+Closed the three editorial questions in the older `reports/needs-review/en-*.md` files.
+
+- Confirmed `sensitive-topic` as intentional metadata. 25 English entries carry it; `enemy`, `god`, `military` and `navy` stay untagged. Policy: `docs/sensitive-topics.md`.
+- Corrected 11 levels against the official Oxford 3000 CEFR list: `electric` and `electronic` A2; `simply` B1; `truly` and `fully` B2; `prince`, `princess`, `diamond`, `nail`, `pipe` and `apart` B1.
+- Added 17 entries: `invisible`, `privately`, and secondary senses for `web`, `nail`, `pipe`, `pole`, `minor`, `cast`, `pitch`, `stroke`, `sack`, `strip`, `trace`, `curl`, `engage`, `pose` and `seal`.
+- Added reciprocal antonyms `visible`/`invisible` and `publicly`/`privately`, linked `backwards` to `forward`, recorded `ok` as a spelling variant of `okay`, and added the chemistry usage note to `acid`.
+- Decided against adding `cannot` (no modal form), `ad` (retired ID), `bacteria` (plural of `bacterium`), `farther`/`farthest` (forms of `far`), `rid`/`spite`/`behalf` (covered by phrases), `sexual` (not in Oxford 3000) and `shot` (sensitive firearm sense).
+
+English entries: 13,795. Total vocabulary: 38,325. `npm run validate` exits 0 and all 22 test targets pass. Details: `reports/english-editorial-closeout-2026-12-08.md`.

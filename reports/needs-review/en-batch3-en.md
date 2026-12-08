@@ -12,3 +12,10 @@
 | `proper`, `pure`, `minor`, `ideal`, `absolute`, `regional` | Several have more than one sense (e.g. `minor` as a noun for a young person); only the main adjective sense is defined. |
 | Comparatives | Not added to adjectives (`sticky`, `shiny`, `untidy`), matching most existing adjective entries; decide whether to add `comparative`/`superlative`. |
 | Still held back | Sensitive-topic words (`death`, `weapon`, `cancer`, ...) pending a policy decision, and the multi-sense nouns/verbs (`range`, `step`, `pitch`, `fashion`, ...). |
+
+## Status 2026-12-08
+
+- `electric` C2→A2 and `electronic` B1→A2 now follow Oxford 3000.
+- `backwards` now points to the existing `forward`; `invisible` was added and linked reciprocally to `visible`.
+- Directions remain `descriptors/general`; Oxford lists them as adjectives, not a separate geography part of speech.
+- `minor` noun “person below legal age” was added in the closeout. The other secondary senses remain the primary-sense policy.
