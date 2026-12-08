@@ -6,14 +6,14 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **39,266**
-- Entries inside declared scope: **34,561**
-- Missing against in-scope floors: **21,462** entries
+- Entries audited: **39,319**
+- Entries inside declared scope: **34,614**
+- Missing against in-scope floors: **21,413** entries
 - Missing pronunciation (IPA or transliteration): **3,903**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **0**
-- Level/folder mismatches: **76**
+- Level/folder mismatches: **106**
 
 ## Coverage matrix
 
@@ -30,7 +30,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `el` | 1196 | **973** ! | **272** ! | **230** ! | - (84) | - (143) | 2898 | 2725 |
 | `en` | 1776 | 3161 | 3230 | 2717 | 1874 | - (1096) | 13854 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
-| `fr` | 1782 | 1373 | **1078** ! | **552** ! | **233** ! | - (309) | 5327 | 2137 |
+| `fr` | 1782 | 1377 | **1101** ! | **572** ! | **239** ! | - (309) | 5380 | 2088 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
 | `it` | 1325 | **909** ! | **961** ! | **365** ! | - (165) | - (305) | 4030 | 1965 |
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
@@ -46,7 +46,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
 | 2 | `el` | 2671 | 2725 | 45 |
-| 3 | `fr` | 5018 | 2137 | 1 |
+| 3 | `fr` | 5071 | 2088 | 1 |
 | 4 | `it` | 3560 | 1965 | 1 |
 | 5 | `tt` | 534 | 1566 | 50 |
 | 6 | `ba` | 553 | 1547 | 51 |
@@ -131,15 +131,15 @@ Declared scope: A1 → A2. In-scope entries: 1287. Missing against floors: **813
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 5018. Missing against floors: **2137**. Missing core themes: **1**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 5071. Missing against floors: **2088**. Missing core themes: **1**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1782 | 900 | 0 | — |
-| A2 | 1373 | 1200 | 0 | — |
-| B1 | 1078 | 1500 | 422 | — |
-| B2 | 552 | 1500 | 948 | — |
-| C1 | 233 | 1000 | 767 | transport |
+| A2 | 1377 | 1200 | 0 | — |
+| B1 | 1101 | 1500 | 399 | — |
+| B2 | 572 | 1500 | 928 | — |
+| C1 | 239 | 1000 | 761 | transport |
 
 ### `hy`
 
@@ -208,7 +208,7 @@ These are not editorial judgements; each one is checkable against the data.
 
 None.
 
-### Level/folder mismatches (76)
+### Level/folder mismatches (106)
 
 - `fr:retrouver:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
 - `fr:reflechir:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
@@ -219,6 +219,36 @@ None.
 - `fr:humoristique:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
 - `fr:identique:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
 - `fr:complet:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
+- `fr:analytique:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:attrayant:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:classique:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
+- `fr:colonial:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:divin:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:existentiel:adjective` is in `b1/` but carries level C1 (fr/b1/descriptors.json).
+- `fr:expert:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
+- `fr:frenetique:adjective` is in `b1/` but carries level C1 (fr/b1/descriptors.json).
+- `fr:hante:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:imminent:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:ineluctable:adjective` is in `b1/` but carries level C1 (fr/b1/descriptors.json).
+- `fr:inextricable:adjective` is in `b1/` but carries level C1 (fr/b1/descriptors.json).
+- `fr:lucide:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:monetaire:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:obscur:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:occidental:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:pertinent:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:poignant:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:prompt:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:recurrent:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:secondaire:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
+- `fr:sensible:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
+- `fr:souverain:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:textuel:adjective` is in `b1/` but carries level C1 (fr/b1/descriptors.json).
+- `fr:theatral:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:trepidant:adjective` is in `b1/` but carries level C1 (fr/b1/descriptors.json).
+- `fr:trivial:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:trompeur:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:troublant:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:vif:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
 - `fr:rejet:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
 - `fr:chant:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
 - `fr:tarte:noun` is in `b1/` but carries level A1 (fr/b1/general.json).
@@ -280,12 +310,7 @@ None.
 - `fr:minutie:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
 - `fr:offense:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
 - `fr:partenaire:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:prejudice:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:ralentissement:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:restructuration:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:severite:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:vestige:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:pourparlers:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- …and 6 more.
 
 ### Duplicate word+form+sense groups (0)
 
