@@ -73,13 +73,16 @@ country and register:
 
 - `en:de-lege-ferenda:noun`
 - `en:de-lege-lata:noun`
-- all 15 French, Spanish, Italian, Portuguese and German entries
+- all French, Spanish, Italian, Portuguese and German entries except
+  `fr:non-bis-in-idem:noun` and `fr:nulla-poena-sine-lege:noun`
 
 The transcriptions follow the usual legal register in each language. French
 `non bis in idem` was verified against the French Wiktionary entry and corrected to
 `/nɔn bi.s‿i.n‿i.dɛm/`; it no longer carries `status: needs_review`. French
-`in dubio pro reo` and `nulla poena sine lege` still carry the flag. The remaining
-entries still need a native legal reviewer. Portuguese `ne bis in idem` records a
+`nulla poena sine lege` was verified against the French section of Wiktionary, which
+gives `/ny.la pe.na si.ne le.ʒe/`, and no longer carries the flag. French
+`in dubio pro reo` still carries the flag because no French pronunciation source was
+found. The remaining entries still need a native legal reviewer. Portuguese `ne bis in idem` records a
 Brazilian variant.
 
 ## Sources

@@ -37,17 +37,21 @@ The French `needs_review` backlog fell from 793 entries to 15.
 - `fr:roder-autour-du-pot-de-miel:idiom` — `/ʁo.de o.tuʁ dy po də mjɛl/`
 - `fr:avoir-maille-partir-avec:idiom` — `/a.vwaʁ ma.j‿a paʁ.tiʁ a.vɛk/`
 
-## Remaining 15
+## Remaining 13
 
 Twelve short forms keep `status: needs_review` because their genuine IPA is identical
 to the spelling and the quality gate treats that as a pseudo-transcription:
 
 `à`, `il`, `sa`, `là`, `mal`, `la`, `ta`, `film`, `ma`, `fil`, `vif`, `bal`.
 
-Three legal Latin phrases keep `status: needs_review` because French legal Latin
-pronunciation varies by court and register:
+One legal Latin phrase keeps `status: needs_review` because no French pronunciation
+source was found for it:
 
-`prima facie`, `in dubio pro reo`, `nulla poena sine lege`.
+`in dubio pro reo`.
+
+`prima facie` was verified against the Dictionnaire juridique, which gives
+“prima facié”, and `nulla poena sine lege` against the French section of Wiktionary,
+which gives `/ny.la pe.na si.ne le.ʒe/`. Both flags were removed.
 
 ## Source
 

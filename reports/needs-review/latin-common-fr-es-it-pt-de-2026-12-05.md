@@ -73,15 +73,16 @@ Result: 25 entries added, 0 changed, 0 removed.
 These entries carry `status: needs_review` because the established classroom
 pronunciation is not fully settled:
 
-- `fr:prima-facie:adjective`
 - `es:prima-facie:adjective`
 - `it:prima-facie:adjective`
 - `pt:prima-facie:adjective`
 - `de:prima-facie:adjective`
 - `de:quidproquo:noun`
 
-The transcriptions follow the usual legal register in each language. A native legal
-reviewer should confirm them before the entries are treated as final.
+The transcriptions follow the usual legal register in each language. French
+`prima facie` was verified against the Dictionnaire juridique, which gives
+“prima facié” (`/pʁi.ma fa.sje/`), and no longer carries the flag. A native legal
+reviewer should confirm the remaining entries before they are treated as final.
 
 ## Sources
 
