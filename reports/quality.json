@@ -3,11 +3,11 @@
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
   "entries": 38283,
-  "findings": 3800,
-  "entries_with_findings": 3697,
+  "findings": 3757,
+  "entries_with_findings": 3696,
   "findings_share": 9.7,
   "baseline": {
-    "total": 3800,
+    "total": 3757,
     "generated": "2026-12-08"
   },
   "new": 0,
@@ -130,7 +130,7 @@
     {
       "code": "definition-contains-word",
       "description": "A definition contains the word it defines.",
-      "findings": 315,
+      "findings": 272,
       "new": 0
     },
     {
@@ -161,11 +161,11 @@
         "ba:ike:number"
       ],
       "new": 0,
-      "share": 91.7
+      "share": 92.8
     },
     {
       "code": "definition-contains-word",
-      "findings": 315,
+      "findings": 272,
       "examples": [
         "ba:bulyu:verb",
         "ba:asyu:verb",
@@ -177,7 +177,7 @@
         "ba:kureu:verb"
       ],
       "new": 0,
-      "share": 8.3
+      "share": 7.2
     }
   ],
   "by_language": [
@@ -243,17 +243,17 @@
     },
     {
       "code": "tt",
-      "findings": 585,
+      "findings": 542,
       "entries": 656,
-      "share": 89.2
+      "share": 82.6
     }
   ],
   "by_level": [
     {
       "level": "A1",
-      "findings": 2138,
+      "findings": 2099,
       "entries": 12797,
-      "share": 16.7
+      "share": 16.4
     },
     {
       "level": "A2",
@@ -269,9 +269,9 @@
     },
     {
       "level": "B2",
-      "findings": 609,
+      "findings": 605,
       "entries": 4887,
-      "share": 12.5
+      "share": 12.4
     },
     {
       "level": "C1",

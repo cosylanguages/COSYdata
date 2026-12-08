@@ -651,6 +651,39 @@ test('Tatar country entries use the nationalities theme and non-country nouns ar
   }
 });
 
+test('Tatar learner-facing text is monolingual', () => {
+  const latin = /[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]/;
+  const russianMarkers = new Set(`
+    близкий тот эта этот эти что чтобы который которая которое которые его её их
+    она они оно был была было были будет будут быть является состоит имеет
+    находится называется обозначает означает действие состояние качество человек
+    место время очень только тоже также там тут здесь сейчас потом всегда никогда
+    можно нужно надо есть нет для или но как так это не на по за из от до при
+    про через между над под перед около после если уже ещё наш ваша ваше ваши мой
+    моя моё мои твой твоя твоё твои свой своя своё свои где когда почему потому
+  `.trim().split(/\s+/));
+  const bad = [];
+  for (const { entry } of entries) {
+    if (entry.language !== 'tt') continue;
+    for (const field of ['definitions', 'examples', 'sense_label', 'usage_note', 'regional_notes']) {
+      const value = entry[field];
+      if (value === undefined) continue;
+      const values = Array.isArray(value) ? value : typeof value === 'object' ? Object.values(value) : [value];
+      for (const text of values) {
+        if (typeof text !== 'string') continue;
+        if (latin.test(text)) bad.push(`${entry.id} ${field}: Latin text: ${text}`);
+        const tokens = text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+        const hits = tokens.filter((token) => russianMarkers.has(token));
+        if (hits.length) bad.push(`${entry.id} ${field}: Russian ${hits.join(', ')}: ${text}`);
+      }
+    }
+    if (Array.isArray(entry.antonyms) && entry.antonyms.includes('no_antonym')) {
+      bad.push(`${entry.id}: antonyms must not contain the no_antonym sentinel`);
+    }
+  }
+  assert.deepEqual(bad, []);
+});
+
 test('Chuvash nature nouns use the right themes and nationality adjectives have transcriptions', () => {
   const moved = {
     'cv:pakhcha:noun': ['housing', 'daily_life'],
