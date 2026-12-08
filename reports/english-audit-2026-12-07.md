@@ -651,3 +651,20 @@ Added the remaining secondary senses identified by the older Oxford review repor
 - `self` compounds are separate lexical items, not a sense of `self`, and remain a separate compound batch. `regional` has only the “relating to a region” sense, so no second entry was created.
 
 English entries: 13,810. Total vocabulary: 38,427. `npm run validate` exits 0 and all 22 test targets pass. Details: `reports/english-editorial-closeout-2026-12-08.md`.
+
+## Twenty-sixth pass: definition and example corrections (2026-12-08)
+
+Corrected English entries whose definition or example did not match the headword.
+
+- `by far`: replaced the `far` distance definition and example with the correct degree-phrase meaning and an example containing `by far`; removed the wrong `distant`/`remote` synonyms and map emoji; moved to `b1/grammar.json` with `grammar/adverbs`.
+- `deal` (verb): changed the `deal with` definition to `to buy and sell a particular type of goods`, set `in sth` valency and added a usage note; `deal with` keeps the manage/resolve sense.
+- `cut` (verb): changed the reduce definition to the knife/tool sense, matching `She cut the cake into eight pieces.`; `cut back` keeps the reduce sense and now has an example containing `cut back`.
+- `far` (adverb): covered both distance and degree, added a distance example and moved to `a2/grammar.json` with `grammar/adverbs`.
+- Removed `en:far:preposition` because `far` is not a preposition; its meaning is covered by `en:far-from:preposition`, and the old ID is aliased to it.
+- `you are welcome`: changed the reply-to-thanks definition to the permission sense, matching `You are welcome to ask questions.`, and added the full-phrase IPA.
+- `where do you live`: replaced the duplicate `where` example with a distinct sentence.
+- `Mrs`: corrected the lowercase headword to `Mrs`; `Mr` and `Mrs` examples now use British title style without full stops.
+- `maths`: replaced the fragment definition with `the school subject about numbers and shapes`.
+- `rely`, `rely on`, `deal with` and `cut back`: recorded the correct `unit_type` and added a usage note where the lemma normally takes a particle.
+
+English entries: 13,809. Total vocabulary: 38,426. `npm run validate` exits 0 and all 22 test targets pass.
