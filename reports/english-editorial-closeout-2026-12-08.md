@@ -94,4 +94,4 @@ English entries: 13,810. Total vocabulary: 38,427.
 
 ## Later correction (twenty-sixth pass)
 
-The twenty-sixth pass corrected several definition/example mismatches and removed the invalid `en:far:preposition` entry, aliasing it to `en:far-from:preposition`. Current counts after that pass: English entries 13,809; total vocabulary 38,426. See `reports/english-audit-2026-12-07.md` for the correction list.
+The twenty-sixth pass corrected several definition/example mismatches and removed the invalid `en:far:preposition` entry, aliasing it to `en:far-from:preposition`. Current counts after that pass: English entries 13,809; total vocabulary 38,527. See `reports/english-audit-2026-12-07.md` for the correction list.

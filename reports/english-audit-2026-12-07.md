@@ -667,4 +667,4 @@ Corrected English entries whose definition or example did not match the headword
 - `maths`: replaced the fragment definition with `the school subject about numbers and shapes`.
 - `rely`, `rely on`, `deal with` and `cut back`: recorded the correct `unit_type` and added a usage note where the lemma normally takes a particle.
 
-English entries: 13,809. Total vocabulary: 38,426. `npm run validate` exits 0 and all 22 test targets pass.
+English entries: 13,809. Total vocabulary: 38,527. `npm run validate` exits 0 and all 22 test targets pass.
