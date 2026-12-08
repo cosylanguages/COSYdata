@@ -72,3 +72,26 @@ test('lookupLevel handles common English spelling changes', () => {
     assert.notEqual(lookupLevel(map, token, 'en'), null, token);
   }
 });
+
+test('lookupLevel resolves French regular verb forms', () => {
+  const map = new Map([
+    ['utiliser', { level: 1, id: 'fr:utiliser:verb', form: 'verb' }],
+    ['parler', { level: 1, id: 'fr:parler:verb', form: 'verb' }],
+    ['jeter', { level: 2, id: 'fr:jeter:verb', form: 'verb' }],
+  ]);
+  for (const token of ['utilise', 'utilisee', 'utilisees', 'parle', 'parles', 'jette']) {
+    assert.notEqual(lookupLevel(map, token, 'fr'), null, token);
+  }
+});
+
+test('lookupLevel resolves French irregular verb forms only through verb entries', () => {
+  const map = new Map([
+    ['avoir', { level: 1, id: 'fr:avoir:verb', form: 'verb' }],
+    ['etre', { level: 1, id: 'fr:etre:verb', form: 'verb' }],
+    ['prendre', { level: 1, id: 'fr:prendre:verb', form: 'verb' }],
+    ['avait', { level: 2, id: 'fr:avait:noun', form: 'noun' }],
+  ]);
+  assert.equal(lookupLevel(map, 'avait', 'fr'), 2);
+  assert.equal(lookupLevel(map, 'etait', 'fr'), 1);
+  assert.equal(lookupLevel(map, 'pris', 'fr'), 1);
+});

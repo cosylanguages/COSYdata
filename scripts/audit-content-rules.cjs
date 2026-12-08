@@ -20,6 +20,7 @@ const { readEntries, LEVELS } = require('./lib/vocabulary-scan.cjs');
 const rootDir = path.resolve(__dirname, '..');
 const reportPath = path.join(rootDir, 'reports', 'content-rules.md');
 const jsonPath = path.join(rootDir, 'reports', 'content-rules.json');
+const conjugationPath = path.join(rootDir, 'shared', 'conjugation-registry.json');
 
 const LEVEL_VALUE = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6 };
 const LEVEL_NAME = { 1: 'A1', 2: 'A2', 3: 'B1', 4: 'B2', 5: 'C1', 6: 'C2' };
@@ -108,6 +109,53 @@ function englishCandidates(token) {
   return candidates;
 }
 
+// French verb forms that a suffix strip cannot reach. Only used when the
+// candidate is a known verb entry, so a noun with the same spelling is unaffected.
+const FRENCH_IRREGULAR_LEMMAS = new Map([
+  ['avait', 'avoir'], ['avais', 'avoir'], ['avaient', 'avoir'],
+  ['eu', 'avoir'], ['eue', 'avoir'], ['eus', 'avoir'], ['eues', 'avoir'],
+  ['etait', 'etre'], ['etaient', 'etre'], ['ete', 'etre'],
+  ['faut', 'falloir'], ['fallait', 'falloir'],
+  ['pris', 'prendre'], ['prise', 'prendre'], ['prises', 'prendre'],
+  ['mis', 'mettre'], ['mise', 'mettre'], ['mises', 'mettre'],
+  ['sert', 'servir'], ['sers', 'servir'], ['servent', 'servir'],
+  ['permet', 'permettre'], ['permets', 'permettre'], ['permettent', 'permettre'],
+  ['peut', 'pouvoir'], ['peuvent', 'pouvoir'], ['peux', 'pouvoir'],
+  ['pouvons', 'pouvoir'], ['pouvez', 'pouvoir'], ['pu', 'pouvoir'],
+  ['veut', 'vouloir'], ['veulent', 'vouloir'], ['veux', 'vouloir'],
+  ['voulons', 'vouloir'], ['voulez', 'vouloir'], ['voulu', 'vouloir'],
+  ['doit', 'devoir'], ['doivent', 'devoir'], ['dois', 'devoir'],
+  ['devons', 'devoir'], ['devez', 'devoir'], ['du', 'devoir'],
+]);
+
+const FRENCH_VERB_SUFFIXES = [
+  'e', 'es', 'ent', 'ons', 'ez', 'ais', 'ait', 'aient',
+  'ee', 'ees', 'i', 'is', 'it', 'u', 'us', 'ut',
+];
+
+function frenchVerbCandidates(token) {
+  const candidates = new Set([token]);
+  const add = (candidate) => {
+    if (candidate && candidate.length >= 3) candidates.add(candidate);
+  };
+
+  const irregular = FRENCH_IRREGULAR_LEMMAS.get(token);
+  if (irregular) add(irregular);
+
+  for (const suffix of FRENCH_VERB_SUFFIXES) {
+    if (!token.endsWith(suffix) || token.length - suffix.length < 3) continue;
+    const base = token.slice(0, -suffix.length);
+    add(`${base}er`);
+    add(`${base}ir`);
+    add(`${base}re`);
+    if (base.length > 3 && base[base.length - 1] === base[base.length - 2]) {
+      add(`${base.slice(0, -1)}er`);
+    }
+  }
+
+  return candidates;
+}
+
 // One deliberate Latin-script string. Everything else must use the entry script.
 const SCRIPT_EXCEPTION_NOTES = new Map([
   ['ru:stavit-tochki-nad-i:idiom', 'The Latin i is part of the idiom.'],
@@ -148,44 +196,89 @@ function containsSequence(haystack, needle) {
   return false;
 }
 
-function addToIndex(map, key, level, id) {
+function addToIndex(map, key, level, id, form) {
   const normalized = normalize(key).trim();
   if (!normalized || normalized.includes(' ')) return;
-  if (!map.has(normalized)) map.set(normalized, { level, id });
+  if (!map.has(normalized)) map.set(normalized, { level, id, form });
 }
 
-function addFormValues(map, value, level, id) {
+function addFormValues(map, value, level, id, form) {
   if (typeof value === 'string') {
-    addToIndex(map, value, level, id);
+    addToIndex(map, value, level, id, form);
     return;
   }
   if (Array.isArray(value)) {
-    for (const item of value) addFormValues(map, item, level, id);
+    for (const item of value) addFormValues(map, item, level, id, form);
     return;
   }
   if (value && typeof value === 'object') {
-    for (const item of Object.values(value)) addFormValues(map, item, level, id);
+    for (const item of Object.values(value)) addFormValues(map, item, level, id, form);
+  }
+}
+
+function loadConjugationRegistry() {
+  if (!fs.existsSync(conjugationPath)) return null;
+  return JSON.parse(fs.readFileSync(conjugationPath, 'utf8'));
+}
+
+function addConjugationForms(byLanguage, verbIndex) {
+  const registry = loadConjugationRegistry();
+  if (!registry || !Array.isArray(registry.tables)) return;
+
+  for (const table of registry.tables) {
+    const language = table.lang;
+    if (language !== 'fr') continue;
+    const map = byLanguage.get(language);
+    const verbs = verbIndex.get(language);
+    if (!map || !verbs) continue;
+
+    const infinitives = String(table.infinitive || '')
+      .split('/')
+      .map((value) => normalize(value).trim())
+      .filter(Boolean);
+    const rows = Object.values(table.table || {});
+    if (!infinitives.length || !rows.length) continue;
+
+    for (const [index, infinitive] of infinitives.entries()) {
+      const target = verbs.get(infinitive);
+      if (!target) continue;
+      for (const row of rows) {
+        const parts = String(row).split('/').map((value) => value.trim());
+        const forms = parts.length === infinitives.length ? [parts[index]] : parts;
+        for (const form of forms) {
+          addToIndex(map, form, target.level, target.id, 'verb');
+        }
+      }
+    }
   }
 }
 
 function buildLanguageIndex(entries) {
   const byLanguage = new Map();
+  const verbIndex = new Map();
   for (const { entry } of entries) {
     const language = entry.language;
     const level = LEVEL_VALUE[entry.level];
     if (!language || !level) continue;
     if (!byLanguage.has(language)) byLanguage.set(language, new Map());
     const map = byLanguage.get(language);
-    addToIndex(map, entry.word, level, entry.id);
+    addToIndex(map, entry.word, level, entry.id, entry.form);
+    if (entry.form === 'verb') {
+      if (!verbIndex.has(language)) verbIndex.set(language, new Map());
+      const verbs = verbIndex.get(language);
+      const lemma = normalize(entry.word).trim();
+      if (lemma && !lemma.includes(' ')) verbs.set(lemma, { level, id: entry.id });
+    }
     for (const field of [
       'plural_form', 'past_tense', 'past_participle', 'present_participle',
       'feminine', 'neuter', 'comparative', 'superlative', 'spelling_variants',
     ]) {
-      addFormValues(map, entry[field], level, entry.id);
+      addFormValues(map, entry[field], level, entry.id, entry.form);
     }
-    addFormValues(map, entry.person_forms, level, entry.id);
-    addFormValues(map, entry.present_forms, level, entry.id);
+    addFormValues(map, entry.person_forms, level, entry.id, entry.form);
+    addFormValues(map, entry.present_forms, level, entry.id, entry.form);
   }
+  addConjugationForms(byLanguage, verbIndex);
   return byLanguage;
 }
 
@@ -205,6 +298,12 @@ function lookupLevel(map, token, language) {
   if (language === 'en') {
     for (const candidate of englishCandidates(token)) {
       if (map.has(candidate)) return map.get(candidate).level;
+    }
+  }
+  if (language === 'fr') {
+    for (const candidate of frenchVerbCandidates(token)) {
+      const hit = map.get(candidate);
+      if (hit && hit.form === 'verb') return hit.level;
     }
   }
   return null;
