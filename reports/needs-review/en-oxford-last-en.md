@@ -41,3 +41,8 @@ Final pass over the Oxford 3000 gaps: 38 entries added and four existing entries
 - Added `cast` throw, `pitch` sound and throw, `mount` mountain and frame, `seal` stamp, `stroke` swimming and `engage` take part.
 - Normalised sense groups for `cast`, `pitch`, `mount`, `seal`, `stroke` and `minor`; entries with more than one `form` now use form-specific groups such as `en:cast-noun` and `en:cast-verb`.
 - `self` compounds remain a separate compound batch; they are not a secondary sense of the noun `self`.
+
+## Status 2026-12-08 (thirtieth pass)
+
+- `ms` now records the weak form `/məz/` in `usage_note`.
+- `self` compounds remain a separate compound batch, not a secondary sense of the noun `self`.
