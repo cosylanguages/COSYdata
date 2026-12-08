@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 38948,
-  "findings": 3527,
-  "entries_with_findings": 3423,
-  "findings_share": 8.8,
+  "entries": 38964,
+  "findings": 3466,
+  "entries_with_findings": 3362,
+  "findings_share": 8.6,
   "baseline": {
-    "total": 3527,
+    "total": 3466,
     "generated": "2026-12-08"
   },
   "new": 0,
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 3211,
+      "findings": 3150,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 3211,
+      "findings": 3150,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -161,7 +161,7 @@
         "ba:ike:number"
       ],
       "new": 0,
-      "share": 91
+      "share": 90.9
     },
     {
       "code": "definition-contains-word",
@@ -177,7 +177,7 @@
         "ba:kureu:verb"
       ],
       "new": 0,
-      "share": 9
+      "share": 9.1
     }
   ],
   "by_language": [
@@ -218,12 +218,6 @@
       "share": 30.3
     },
     {
-      "code": "it",
-      "findings": 61,
-      "entries": 4014,
-      "share": 1.5
-    },
-    {
       "code": "ka",
       "findings": 533,
       "entries": 948,
@@ -246,38 +240,32 @@
     {
       "level": "A1",
       "findings": 2139,
-      "entries": 12839,
+      "entries": 12836,
       "share": 16.7
     },
     {
       "level": "A2",
-      "findings": 20,
-      "entries": 9306,
-      "share": 0.2
-    },
-    {
-      "level": "B1",
-      "findings": 24,
-      "entries": 6151,
-      "share": 0.4
+      "findings": 1,
+      "entries": 9310,
+      "share": 0
     },
     {
       "level": "B2",
-      "findings": 567,
-      "entries": 5018,
-      "share": 11.3
+      "findings": 555,
+      "entries": 5031,
+      "share": 11
     },
     {
       "level": "C1",
       "findings": 157,
-      "entries": 2818,
+      "entries": 2817,
       "share": 5.6
     },
     {
       "level": "C2",
-      "findings": 620,
+      "findings": 614,
       "entries": 2816,
-      "share": 22
+      "share": 21.8
     }
   ],
   "sample": [
@@ -309,11 +297,6 @@
     {
       "code": "missing-transcription",
       "subject": "hy:teghapokhvel:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "it:valere-la-pena:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
@@ -479,6 +462,11 @@
     {
       "code": "missing-transcription",
       "subject": "ba:al:adjective",
+      "detail": "transcription and transliteration are absent or empty"
+    },
+    {
+      "code": "missing-transcription",
+      "subject": "ba:as:adjective",
       "detail": "transcription and transliteration are absent or empty"
     }
   ]

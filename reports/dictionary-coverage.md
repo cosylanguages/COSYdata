@@ -6,14 +6,14 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,948**
-- Entries inside declared scope: **34,244**
-- Missing against in-scope floors: **21,759** entries
-- Missing pronunciation (IPA or transliteration): **3,964**
+- Entries audited: **38,964**
+- Entries inside declared scope: **34,261**
+- Missing against in-scope floors: **21,739** entries
+- Missing pronunciation (IPA or transliteration): **3,903**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
-- Duplicate word+form+sense groups: **2**
-- Level/folder mismatches: **8**
+- Duplicate word+form+sense groups: **0**
+- Level/folder mismatches: **0**
 
 ## Coverage matrix
 
@@ -32,7 +32,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
 | `fr` | 1779 | 1353 | **1011** ! | **520** ! | **214** ! | - (307) | 5184 | 2255 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
-| `it` | 1328 | **905** ! | **958** ! | **352** ! | - (166) | - (305) | 4014 | 1985 |
+| `it` | 1325 | **909** ! | **961** ! | **365** ! | - (165) | - (305) | 4030 | 1965 |
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
 | `pt` | **710** ! | **566** ! | - (72) | - (80) | - (77) | - (140) | 1645 | 824 |
 | `ru` | 993 | 1263 | **366** ! | **269** ! | **86** ! | - (288) | 3265 | 3279 |
@@ -47,7 +47,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 1 | `ru` | 2977 | 3279 | 48 |
 | 2 | `el` | 2512 | 2884 | 45 |
 | 3 | `fr` | 4877 | 2255 | 2 |
-| 4 | `it` | 3543 | 1985 | 59 |
+| 4 | `it` | 3560 | 1965 | 1 |
 | 5 | `tt` | 534 | 1566 | 50 |
 | 6 | `ba` | 553 | 1547 | 51 |
 | 7 | `br` | 585 | 1515 | 53 |
@@ -152,14 +152,14 @@ Declared scope: A1 → A2. In-scope entries: 586. Missing against floors: **1514
 
 ### `it`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3543. Missing against floors: **1985**. Missing core themes: **59**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3560. Missing against floors: **1965**. Missing core themes: **1**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1328 | 900 | 0 | arts, nature, society, sports, transport |
-| A2 | 905 | 1200 | 295 | animals, colors, crime, money, navigation, objects, philosophy, science, shapes, society, transport |
-| B1 | 958 | 1500 | 542 | activities, animals, arts, clothing, crime, food, internet, law, leisure, measurement, money, navigation, numbers, objects, philosophy, religion, shapes, shopping, sports, transport, travel, weather |
-| B2 | 352 | 1500 | 1148 | actions, activities, animals, business, crime, family, food, geography, internet, measurement, nature, navigation, numbers, objects, personality, politics, religion, sports, transport, travel, weather |
+| A1 | 1325 | 900 | 0 | — |
+| A2 | 909 | 1200 | 291 | — |
+| B1 | 961 | 1500 | 539 | — |
+| B2 | 365 | 1500 | 1135 | sports |
 
 ### `ka`
 
@@ -208,21 +208,13 @@ These are not editorial judgements; each one is checkable against the data.
 
 None.
 
-### Level/folder mismatches (8)
+### Level/folder mismatches (0)
 
-- `en:ad-short:noun` is in `b2/` but carries level B1 (en/b2/media.json).
-- `fr:pizza:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
-- `fr:bord:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
-- `fr:sable:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
-- `fr:image:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
-- `fr:houblon:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:interrogatif:adjective` is in `b2/` but carries level B1 (fr/b2/descriptors.json).
-- `it:sostenere-che:verb` is in `b2/` but carries level B1 (it/b2/actions.json).
+None.
 
-### Duplicate word+form+sense groups (2)
+### Duplicate word+form+sense groups (0)
 
-- `es:noruega-1:noun`, `es:noruega:noun`
-- `it:ucraina:noun`, `it:ucraina-1:noun`
+None.
 
 ## How to use this report
 
