@@ -170,6 +170,16 @@ const FRENCH_IRREGULAR_LEMMAS = new Map([
   ['emballe', 'emballer'], ['transporte', 'transporter'], ['offert', 'offrir'],
   ['conservee', 'conserver'], ['illuminent', 'illuminer'], ['compose', 'composer'],
   ['affine', 'affiner'], ['formalise', 'formaliser'], ['situe', 'situer'],
+  ['garnies', 'garnir'], ['sechees', 'secher'], ['formee', 'former'],
+  ['represente', 'representer'], ['borde', 'border'], ['interrogee', 'interroger'],
+  ['habilite', 'habiliter'], ['prescrits', 'prescrire'], ['soigne', 'soigner'],
+  ['vaccine', 'vacciner'], ['vendant', 'vendre'], ['dispose', 'disposer'],
+  ['attire', 'attirer'], ['uns', 'un'],
+]);
+
+const FRENCH_ELISIONS = new Map([
+  ['lorsqu', 'lorsque'], ['puisqu', 'puisque'], ['quoiqu', 'quoique'],
+  ['jusqu', 'jusque'], ['qu', 'que'],
 ]);
 
 const FRENCH_VERB_SUFFIXES = [
@@ -346,6 +356,8 @@ function lookupLevel(map, token, language) {
     }
   }
   if (language === 'fr') {
+    const elided = FRENCH_ELISIONS.get(token);
+    if (elided && map.has(elided)) return map.get(elided).level;
     for (const candidate of frenchVerbCandidates(token)) {
       const hit = map.get(candidate);
       if (hit && hit.form === 'verb') return hit.level;
