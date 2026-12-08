@@ -140,6 +140,14 @@ const FRENCH_IRREGULAR_LEMMAS = new Map([
   ['ressentons', 'ressentir'], ['ressentez', 'ressentir'],
   ['reduit', 'reduire'], ['reduisent', 'reduire'],
   ['reduisons', 'reduire'], ['reduisez', 'reduire'],
+  ['rend', 'rendre'], ['rendent', 'rendre'], ['rendons', 'rendre'], ['rendez', 'rendre'],
+  ['vend', 'vendre'], ['vendent', 'vendre'], ['vendons', 'vendre'], ['vendez', 'vendre'],
+  ['tient', 'tenir'], ['tiennent', 'tenir'], ['tenons', 'tenir'], ['tenez', 'tenir'],
+  ['appartient', 'appartenir'], ['appartiennent', 'appartenir'],
+  ['appartenons', 'appartenir'], ['appartenez', 'appartenir'],
+  ['recouvre', 'recouvrir'], ['recouvrent', 'recouvrir'],
+  ['recouvrons', 'recouvrir'], ['recouvrez', 'recouvrir'],
+  ['cuit', 'cuire'], ['cuisent', 'cuire'], ['cuisons', 'cuire'], ['cuisez', 'cuire'],
 ]);
 
 const FRENCH_VERB_SUFFIXES = [
