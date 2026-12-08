@@ -14,21 +14,21 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 41903 |
+| Entries scanned | 41973 |
 | Definitions containing the headword | 124 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1683 |
-| Strings with many unknown words | 18044 |
+| Strings with above-level content words | 1684 |
+| Strings with many unknown words | 18076 |
 | Sentences above the level length limit | 7 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1146 | 0 | 0 | 0 | 0 | 3 | 810 | 0 |
+| ba | 1216 | 0 | 0 | 0 | 0 | 4 | 842 | 0 |
 | br | 753 | 0 | 0 | 0 | 0 | 1 | 632 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
@@ -167,6 +167,7 @@ None.
 A string is listed when it has at least two content words above the entry level and those words are at least 15% of its content words. The bracketed words are `token:level`.
 
 - `ba:kunegeuzhar-eshlau:verb (A1, definitions)`: Тән үҫтереү өсөн эшләү. [тән:A2, үҫтереү:B2]
+- `ba:tozhou:verb (A1, definitions)`: Йорт йәки бина һалыу. [йорт:A2, бина:A2]
 - `ba:elmak:noun (A1, definitions)`: Кейем элә торған әйбер. [кейем:A2, әйбер:A2]
 - `ba:baksa:noun (A1, definitions)`: Йорт янында үҫемлектәр үҫтерелгән ер. [йорт:A2, үҫемлектәр:A2]
 - `br:kentel-1:noun (A1, definitions)`: Deskadurezh roet gant ar kelennour. [deskadurezh:B1, kelennour:B2]
@@ -265,7 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:show:verb (A1, definitions)`: to allow something to be seen; display [allow:A2, display:A2]
 - `en:smell:verb (A1, definitions)`: to perceive or notice a scent using your nose [perceive:B1, notice:A2]
 - `en:help:noun (A1, definitions)`: assistance or support given to someone [assistance:A2, support:A2]
-- `en:look:noun (A1, definitions)`: an act of directing your eyes toward something [act:A2, directing:A2]
 
 ### 3.2 Strings with many unknown words
 

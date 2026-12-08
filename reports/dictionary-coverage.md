@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **41,903**
-- Entries inside declared scope: **37,126**
-- Missing against in-scope floors: **18,935** entries
+- Entries audited: **41,973**
+- Entries inside declared scope: **37,196**
+- Missing against in-scope floors: **18,873** entries
 - Missing pronunciation (IPA or transliteration): **2,897**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -23,11 +23,11 @@ Missing themes are measured against the English theme set at the same level: the
 
 | Language | A1 | A2 | B1 | B2 | C1 | C2 | Total | In-scope deficit |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `ba` | 900 | **139** ! | - (1) | - (106) | - (0) | - (0) | 1146 | 1061 |
+| `ba` | 900 | **209** ! | - (1) | - (106) | - (0) | - (0) | 1216 | 991 |
 | `br` | **572** ! | **12** ! | - (14) | - (152) | - (3) | - (0) | 753 | 1516 |
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
-| `el` | 1196 | 1205 | **272** ! | **230** ! | - (84) | - (143) | 3130 | 2498 |
+| `el` | 1196 | 1213 | **266** ! | **228** ! | - (84) | - (143) | 3130 | 2506 |
 | `en` | 1776 | 3161 | 3230 | 2717 | 1874 | - (1096) | 13854 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
 | `fr` | 1782 | 1377 | **1101** ! | **572** ! | **439** ! | - (509) | 5780 | 1888 |
@@ -45,14 +45,14 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
-| 2 | `el` | 2903 | 2498 | 45 |
+| 2 | `el` | 2903 | 2506 | 46 |
 | 3 | `it` | 3560 | 1965 | 1 |
 | 4 | `fr` | 5271 | 1888 | 1 |
 | 5 | `br` | 584 | 1516 | 49 |
 | 6 | `hy` | 586 | 1514 | 53 |
 | 7 | `ka` | 597 | 1503 | 52 |
 | 8 | `cv` | 598 | 1502 | 54 |
-| 9 | `ba` | 1039 | 1061 | 0 |
+| 9 | `ba` | 1109 | 991 | 0 |
 | 10 | `pt` | 1276 | 824 | 28 |
 | 11 | `es` | 1287 | 813 | 28 |
 | 12 | `de` | 1561 | 572 | 20 |
@@ -63,12 +63,12 @@ Languages sorted by the number of entries missing inside their declared scope. S
 
 ### `ba`
 
-Declared scope: A1 → A2. In-scope entries: 1039. Missing against floors: **1061**. Missing core themes: **0**.
+Declared scope: A1 → A2. In-scope entries: 1109. Missing against floors: **991**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 900 | 900 | 0 | — |
-| A2 | 139 | 1200 | 1061 | — |
+| A2 | 209 | 1200 | 991 | — |
 
 ### `br`
 
@@ -99,14 +99,14 @@ Declared scope: A1 → A2. In-scope entries: 1561. Missing against floors: **572
 
 ### `el`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2903. Missing against floors: **2498**. Missing core themes: **45**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2903. Missing against floors: **2506**. Missing core themes: **46**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1196 | 900 | 0 | activities, arts, media, navigation, personality, sports, transport |
-| A2 | 1205 | 1200 | 0 | — |
-| B1 | 272 | 1500 | 1228 | activities, animals, business, clothing, crime, descriptors, internet, leisure, measurement, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, time, transport, weather |
-| B2 | 230 | 1500 | 1270 | activities, animals, crime, family, geography, internet, measurement, navigation, numbers, objects, personality, religion, sports, time, transport, travel, weather |
+| A2 | 1213 | 1200 | 0 | — |
+| B1 | 266 | 1500 | 1234 | activities, animals, business, clothing, crime, descriptors, internet, leisure, measurement, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, time, transport, weather |
+| B2 | 228 | 1500 | 1272 | activities, animals, business, crime, family, geography, internet, measurement, navigation, numbers, objects, personality, religion, sports, time, transport, travel, weather |
 
 ### `en`
 
