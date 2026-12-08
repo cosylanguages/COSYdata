@@ -6,14 +6,14 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,886**
-- Entries inside declared scope: **34,182**
-- Missing against in-scope floors: **21,798** entries
+- Entries audited: **38,938**
+- Entries inside declared scope: **34,234**
+- Missing against in-scope floors: **21,769** entries
 - Missing pronunciation (IPA or transliteration): **3,964**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **2**
-- Level/folder mismatches: **7**
+- Level/folder mismatches: **8**
 
 ## Coverage matrix
 
@@ -27,8 +27,8 @@ Missing themes are measured against the English theme set at the same level: the
 | `br` | **576** ! | **9** ! | - (1) | - (144) | - (3) | - (0) | 733 | 1515 |
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
-| `el` | 1196 | **775** ! | **272** ! | **230** ! | - (84) | - (143) | 2700 | 2923 |
-| `en` | 1775 | 3160 | 3229 | 2697 | 1874 | - (1096) | 13831 | 0 |
+| `el` | 1196 | **804** ! | **272** ! | **230** ! | - (84) | - (143) | 2729 | 2894 |
+| `en` | 1776 | 3161 | 3230 | 2717 | 1874 | - (1096) | 13854 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
 | `fr` | 1779 | 1353 | **1011** ! | **520** ! | **214** ! | - (307) | 5184 | 2255 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
@@ -45,7 +45,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
-| 2 | `el` | 2473 | 2923 | 45 |
+| 2 | `el` | 2502 | 2894 | 45 |
 | 3 | `fr` | 4877 | 2255 | 2 |
 | 4 | `it` | 3543 | 1985 | 59 |
 | 5 | `tt` | 534 | 1566 | 50 |
@@ -57,7 +57,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 11 | `pt` | 1276 | 824 | 28 |
 | 12 | `es` | 1287 | 813 | 28 |
 | 13 | `de` | 1561 | 572 | 20 |
-| 14 | `en` | 12735 | 0 | 0 |
+| 14 | `en` | 12758 | 0 | 0 |
 
 ## Per-language detail
 
@@ -99,25 +99,25 @@ Declared scope: A1 → A2. In-scope entries: 1561. Missing against floors: **572
 
 ### `el`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2473. Missing against floors: **2923**. Missing core themes: **45**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2502. Missing against floors: **2894**. Missing core themes: **45**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1196 | 900 | 0 | activities, arts, media, navigation, personality, sports, transport |
-| A2 | 775 | 1200 | 425 | — |
+| A2 | 804 | 1200 | 396 | — |
 | B1 | 272 | 1500 | 1228 | activities, animals, business, clothing, crime, descriptors, internet, leisure, measurement, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, time, transport, weather |
 | B2 | 230 | 1500 | 1270 | activities, animals, crime, family, geography, internet, measurement, navigation, numbers, objects, personality, religion, sports, time, transport, travel, weather |
 
 ### `en`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12735. Missing against floors: **0**. Missing core themes: **0**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12758. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1775 | 900 | 0 | — |
-| A2 | 3160 | 1200 | 0 | — |
-| B1 | 3229 | 1500 | 0 | — |
-| B2 | 2697 | 1500 | 0 | — |
+| A1 | 1776 | 900 | 0 | — |
+| A2 | 3161 | 1200 | 0 | — |
+| B1 | 3230 | 1500 | 0 | — |
+| B2 | 2717 | 1500 | 0 | — |
 | C1 | 1874 | 1000 | 0 | — |
 
 ### `es`
@@ -208,8 +208,9 @@ These are not editorial judgements; each one is checkable against the data.
 
 None.
 
-### Level/folder mismatches (7)
+### Level/folder mismatches (8)
 
+- `en:ad-short:noun` is in `b2/` but carries level B1 (en/b2/media.json).
 - `fr:pizza:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
 - `fr:bord:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
 - `fr:sable:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
