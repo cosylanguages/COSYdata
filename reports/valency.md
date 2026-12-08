@@ -39,11 +39,11 @@ Invalid patterns or transitivity conflicts: **0**
 | Level | Entries with valency |
 | --- | ---: |
 | A1 | 1477 |
-| A2 | 1348 |
-| B1 | 698 |
-| B2 | 533 |
-| C1 | 425 |
-| C2 | 688 |
+| A2 | 1342 |
+| B1 | 700 |
+| B2 | 527 |
+| C1 | 439 |
+| C2 | 684 |
 
 ## Pattern frequency
 
