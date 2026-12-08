@@ -439,6 +439,39 @@ The existing aliases `en:all-roads-lead-to-rome:idiom` and `en:all-roads-lead-to
 
 Country entries such as `France`, `Italy`, `England`, `Britain` and `United Kingdom` remain, because the dictionary keeps country names and nationality terms under the geography policy. No incidental city, person, site or organisation names remain in English definitions or examples.
 
+## Fifteenth pass: entry-model cleanup
+
+This pass fixed structural defects rather than readability:
+
+- `en:drank:noun` and `en:eaten:noun` were reclassified as verbs (`en:drank:verb`, `en:eaten:verb`) with `verb_form`, `related_forms` links to `drink`/`eat`, and no `countability`.
+- `en:how:pronoun`, `en:why:pronoun` and `en:where:pronoun` were reclassified as adverbs (`en:how:adverb`, `en:why:adverb`, `en:where:adverb`).
+- The duplicate `en:if:adverb` was removed and aliased to `en:if:conjunction`.
+- 67 examples that used a hyphenated ID slug instead of the natural spaced word were rewritten (`police-station` → “police station”, `live-up-to-expectations` → “live up to expectations”, and similar).
+- Sense-specific example and theme errors were fixed for `account`, `bug`, `change`, `wave`, `support`, `set`, `fine` and `orbit`.
+- Five heuristic examples (`total physical response`, `anchoring bias`, `availability heuristic`, `negativity bias`, `sunk-cost fallacy`) now contain their headwords naturally.
+- The headword `Okay` was normalised to `okay`.
+
+| Measure | Before pass 9 | After pass 15 |
+| --- | ---: | ---: |
+| English strings with above-level content words | 1,362 | 1,264 |
+| A1/A2/B1 definitions with a B2+ word | 252 | 0 |
+| A1/A2/B1 definitions with a C1+ word | 104 | 0 |
+| English definitions above the sentence limit | 9 | 0 |
+| English strings with many unknown words | 654 | 78 |
+| English entries | 13,663 | 13,782 |
+| Total vocabulary | 37,955 | 38,074 |
+
+### Final state (fifteenth pass)
+
+- Total vocabulary: **38,074** (English **13,782**).
+- English levels: A1 **1,777**; A2 **3,165**; B1 **3,212**; B2 **2,655**; C1 **1,876**; C2 **1,097**.
+- English entries without `transcription` (non-idiom): **0**.
+- English entries without `domain`: **0**.
+- `npm run validate` exits **0**.
+- `reports/quality.json`: **4,030** findings across 3,926 entries, **0 new** since the baseline.
+- `exports/`: **38,074** rows, 16 files, 14 languages.
+- All **22** `test:*` targets pass after installing the Playwright Chromium headless shell.
+
 ## Remaining report-only findings
 
 These are not validation failures and were left unchanged because they are backfill gaps or heuristic false positives.

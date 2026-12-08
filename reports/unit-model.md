@@ -8,15 +8,15 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 37962 |
-| Entries with `pos` | 11854 |
+| Entries scanned | 38074 |
+| Entries with `pos` | 11972 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 11173 |
+| Entries with `unit_type` | 11291 |
 | Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) missing `transitivity` | 0 |
+| Verbs (and verb idioms) missing `transitivity` | 2 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
@@ -25,7 +25,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
 | Interjections | 202 |
-| Proverbs | 69 |
+| Proverbs | 67 |
 
 ## By language
 
@@ -36,7 +36,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | cv | 598 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | el | 2651 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
-| en | 13670 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 29 |
+| en | 13782 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 27 |
 | es | 1693 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
 | fr | 4209 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
@@ -50,19 +50,19 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Form | Count |
 | --- | ---: |
-| noun | 17496 |
-| verb | 5954 |
-| adjective | 5351 |
+| noun | 17542 |
+| verb | 5980 |
+| adjective | 5400 |
 | idiom | 3406 |
-| phrase | 2247 |
+| phrase | 2239 |
 | number | 1588 |
-| adverb | 896 |
-| pronoun | 274 |
+| adverb | 899 |
+| pronoun | 272 |
 | preposition | 243 |
 | interjection | 202 |
 | conjunction | 102 |
-| proverb | 69 |
 | determiner | 68 |
+| proverb | 67 |
 | phrasal_verb | 45 |
 | particle | 12 |
 | postposition | 8 |
@@ -98,7 +98,8 @@ None.
 
 ### 5. `transitivity` missing on verbs and verb idioms
 
-None.
+- `en:drank:verb` (A1)
+- `en:eaten:verb` (A1)
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
@@ -134,7 +135,7 @@ None.
 
 ## Recommended order
 
-1. No gated unit-model gaps remain. Continue the report-only valency backfill with `npm run audit:valency`.
+1. Fill `transitivity` for the 2 verb(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 
