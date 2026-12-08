@@ -24,7 +24,7 @@ The detailed findings below describe the state at audit start. The cleanup progr
 
 ## Cleanup progress (2026-12-07)
 
-Thirty-four batches have been applied after the audit. `npm run build` and `npm run validate` pass.
+Thirty-nine batches have been applied after the audit. `npm run build` and `npm run validate` pass.
 
 | Batch | Entries changed | What changed |
 | --- | ---: | --- |
@@ -62,8 +62,13 @@ Thirty-four batches have been applied after the audit. `npm run build` and `npm 
 | Idiom review | 506 | Reviewed every remaining idiom; verified every example contains the headword, no duplicate definitions or examples remain, and all definitions/examples pass formatting checks; added required `no_emoji`/`no_antonym` metadata; removed the review status. |
 | A2 actions taxonomy | 147 | Re-themed the A2 action file by meaning instead of leaving 124 entries in `actions/daily_routines`: mental cognition, communication, money, health, education, travel, housing, food, leisure, work, family and society. Fixed 23 definitions/examples in the same file. |
 | Definition and example punctuation | 434 definitions, 3 examples | Capitalised the first letter and added terminal punctuation where missing, and collapsed repeated spaces, so every Russian definition and example now reads as a complete sentence. |
+| Nationality definitions | 54 | Replaced the shared `Человек из ...` definition used by masculine and feminine demonyms with gender-specific `Мужчина из ...` / `Женщина из ...` definitions. |
+| Countable plurals | 5 | Added the missing plural forms `судьи`, `дипломаты`, `экономисты`, `аудиторы`, `консультанты`. |
+| ID and emoji hygiene | 8 IDs, 2 entries, 4 examples | Renamed eight malformed IDs (`opisypat`, `uvol-nyat-sya`, `umen-shat`, `osushchestvit-v`, `ehat-na-avtobuse`, `temperatura-w`, `professional-nyi`, `obshchitel-nyi`) and aliased the old IDs; removed contradictory `emoji` values from two `no_emoji` entries; fixed four examples that did not contain the headword. |
+| Nature and geography themes | 14 | Moved stars, sky, fire, air, stone, sea, river, mountain, forest, tree, flower, grass, land and America from `general/miscellaneous` or `geography/general` to `nature/*`, `weather/precipitation_sky` or `geography/landscape_features` / `countries_regions`. |
+| Education, society and philosophy themes | 51 | Moved A2 university terms to `education/*`; B2 social, political, legal and health terms to `society/*`, `politics/*`, `law/*`, `health/*` or `work/general`; C2 theory terms to `philosophy/*` or `society/culture`. |
 
-Net result: 3,265 Russian entries, 0 review flags, consistent definition/example punctuation, and no A2 action file dominated by a single misapplied sub-theme (18 duplicate or malformed entries removed, 261 artificial idiom prefix extensions removed, 8 IDs renamed, 21 coverage entries added), with aliases added for every removed or renamed ID. `npm run validate` passes, including `check:units`, `check:valency`, `check:relations`, `check:conjugation`, `check:definition-index` and `check:pages`.
+Net result: 3,265 Russian entries, 0 review flags, consistent definition/example punctuation, and no A2 action file dominated by a single misapplied sub-theme (18 duplicate or malformed entries removed, 261 artificial idiom prefix extensions removed, 16 IDs renamed, 21 coverage entries added), with aliases added for every removed or renamed ID. `npm run validate` passes, including `check:units`, `check:valency`, `check:relations`, `check:conjugation`, `check:definition-index` and `check:pages`.
 
 ## 1. Inventory
 
