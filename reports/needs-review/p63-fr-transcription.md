@@ -1,8 +1,8 @@
 # P63 French transcription gaps
 
-Resolved on 2026-12-08. All 5,780 French entries now have a transcription.
+Resolved on 2026-12-08. All 5,779 French entries now have a transcription (5,780 before the later removal of `fr:in-dubio-pro-reo:noun`).
 
-The last 79 entries were C1 and C2 idioms. Their IPA was composed from the French Wiktionary pronunciations of the component words, with elision and liaison applied. Each entry is marked `status: needs_review` because idiom-level prosody still needs a native-speaker check.
+The last 79 entries were C1 and C2 idioms. Their IPA was composed from the French Wiktionary pronunciations of the component words, with elision and liaison applied. Each entry was marked `status: needs_review` at the time because idiom-level prosody still needed a native-speaker check. The later Wiktionary verification pass cleared those flags; see `fr-ipa-verification-2026-12-08.md`.
 
 ## C1 (56)
 
