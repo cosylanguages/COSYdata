@@ -160,6 +160,16 @@ const FRENCH_IRREGULAR_LEMMAS = new Map([
   ['detruit', 'detruire'], ['detruite', 'detruire'], ['detruisent', 'detruire'],
   ['voyant', 'voir'], ['faisant', 'faire'], ['ayant', 'avoir'],
   ['existant', 'exister'], ['permettant', 'permettre'],
+  ['fournissant', 'fournir'], ['finissent', 'finir'], ['definit', 'definir'],
+  ['encadre', 'encadrer'], ['marquant', 'marquer'], ['cesse', 'cesser'],
+  ['repandu', 'repandre'], ['exerce', 'exercer'], ['depasse', 'depasser'],
+  ['anime', 'animer'], ['ignorant', 'ignorer'], ['lorsqu', 'lorsque'],
+  ['servie', 'servir'], ['servi', 'servir'], ['cuite', 'cuire'], ['cuits', 'cuire'],
+  ['quittant', 'quitter'], ['revoit', 'revoir'], ['viendra', 'venir'],
+  ['designant', 'designer'], ['apprends', 'apprendre'], ['dominee', 'dominer'],
+  ['emballe', 'emballer'], ['transporte', 'transporter'], ['offert', 'offrir'],
+  ['conservee', 'conserver'], ['illuminent', 'illuminer'], ['compose', 'composer'],
+  ['affine', 'affiner'], ['formalise', 'formaliser'], ['situe', 'situer'],
 ]);
 
 const FRENCH_VERB_SUFFIXES = [

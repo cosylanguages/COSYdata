@@ -94,6 +94,16 @@ function cleanTranscription(e) {
   return t;
 }
 
+function cleanPronunciation(e) {
+  const ipa = cleanTranscription(e);
+  if (ipa) return ipa;
+  if (e.language === 'el') {
+    const tl = String(e.transliteration || '').trim();
+    if (tl && !/[\u0370-\u03FF\u1F00-\u1FFF]/.test(tl)) return tl;
+  }
+  return null;
+}
+
 const WORD_POS = ['noun', 'adjective', 'adverb'];
 
 // Template stubs ("Terme désignant X." / "Nous utilisons X tous les jours.") are identical across many words once
@@ -237,8 +247,8 @@ const SLOTS = {
     },
     card(e, level) {
       const c = { id: e.id, word: e.word, pos: e.form, definition: wordDefinition(e), example: first(e.examples) };
-      const ipa = cleanTranscription(e);
-      if (ipa) c.transcription = ipa;
+      const pron = cleanPronunciation(e);
+      if (pron) c.transcription = pron;
       if (e.article) c.article = e.article;
       if (e.gender) c.gender = e.gender;
       if (e.emoji) c.emoji = e.emoji;
@@ -304,8 +314,8 @@ SLOTS['phrasal-verb'] = {
     const word = stripTo(e.word);
     const c = { id: e.id, word, definition: first(e.definitions), example: first(e.examples) };
     // "to stand out" has an IPA that may include the infinitive marker; only keep IPA that matches the cleaned headword
-    const ipa = word === String(e.word).trim() ? cleanTranscription(e) : null;
-    if (ipa) c.transcription = ipa;
+    const pron = word === String(e.word).trim() ? cleanPronunciation(e) : null;
+    if (pron) c.transcription = pron;
     if (e.emoji) c.emoji = e.emoji;
     Object.assign(c, relatedCardFields(e, level, 2));
     const tool = (Array.isArray(e.related_forms) ? e.related_forms : []).find((r) => typeof r === 'string' && r.startsWith('COSYtools:'));
@@ -367,8 +377,8 @@ function verbSlot(kind) {
     },
     card(e, slotLevel, lang) {
       const c = { id: e.id, word: e.word.trim().replace(/^to\s+/i, ''), level: String(e.level).toUpperCase(), definition: first(e.definitions), example: first(e.examples) };
-      const ipa = cleanTranscription(e);
-      if (ipa) c.transcription = ipa;
+      const pron = cleanPronunciation(e);
+      if (pron) c.transcription = pron;
       if (e.emoji) c.emoji = e.emoji;
       if (kind === 'governance') {
         const g = governanceFor(lang, e.word);
