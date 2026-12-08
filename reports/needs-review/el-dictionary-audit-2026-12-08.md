@@ -33,6 +33,12 @@ Scope: all 2,651 Greek entries across A1–C2.
 - Greek display text now matches English, French and Russian. The only Latin strings left are the three C2 legal-maxim headwords (`in dubio pro reo`, `nulla poena sine lege`, `ne bis in idem`), which are the headwords themselves.
 - The same English `usage_note`/`sense_label` pattern still exists in Armenian, Georgian, Bashkir, Chuvash and Tatar; it is out of scope for this Greek task.
 
+## A2 vocabulary batch 1 (same day, 10 entries added)
+
+- Added ten A2 lemmas from the Lingolifto A2 English–Greek list: `ακριβής`, `απολύτως`, `απών`, `ατύχημα`, `ικανός`, `ικανότητα`, `λογιστής`, `προφορά`, `πρόσβαση`, `συνοδεύω`.
+- Each carries a Greek definition, a Greek example containing the headword, ISO 843 transliteration, and the required noun/adjective/verb grammar.
+- Greek A2 is now 737 entries (floor 1,200; deficit 463). No missing A2 themes.
+
 ## Theme coverage pass (same day, 7 entries rethemed, 1 added)
 
 - Closed the two missing A2 themes. Moved the seven A2 `work/office_business` entries (`εταιρεία`, `μισθός`, `σύμβαση`, `συνάντηση`, `υπάλληλος`, `διευθυντής`, `σύσκεψη`) to `theme: business`, `sub_theme: general`, with `secondary_themes: ["work"]`.
