@@ -8,8 +8,8 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 38308 |
-| Entries with `pos` | 12223 |
+| Entries scanned | 38355 |
+| Entries with `pos` | 12269 |
 | Entries missing `pos` where required | 0 |
 | Entries with `unit_type` | 11039 |
 | Multiword entries missing `unit_type` | 0 |
@@ -38,7 +38,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | el | 2651 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
 | en | 13778 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
 | es | 1693 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 4708 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
+| fr | 4755 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
 | it | 4014 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
@@ -50,19 +50,19 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Form | Count |
 | --- | ---: |
-| noun | 18023 |
-| verb | 5978 |
-| adjective | 5420 |
+| noun | 18037 |
+| verb | 5985 |
+| adjective | 5428 |
 | idiom | 3133 |
 | phrase | 2239 |
-| number | 1588 |
-| adverb | 903 |
-| pronoun | 268 |
-| preposition | 240 |
+| number | 1589 |
+| adverb | 907 |
+| pronoun | 270 |
+| preposition | 244 |
 | interjection | 202 |
 | conjunction | 109 |
+| determiner | 76 |
 | proverb | 70 |
-| determiner | 69 |
 | phrasal_verb | 45 |
 | particle | 12 |
 | postposition | 8 |

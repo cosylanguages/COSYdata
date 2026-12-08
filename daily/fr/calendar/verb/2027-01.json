@@ -30,7 +30,7 @@
         "id": "fr:partir:verb",
         "word": "partir",
         "level": "A1",
-        "definition": "Quitter un lieu pour aller ailleurs.",
+        "definition": "Quitter un endroit pour aller ailleurs.",
         "example": "Nous partons en vacances demain matin.",
         "transcription": "/paʁ.tiʁ/",
         "emoji": "🛫",
@@ -79,7 +79,7 @@
         "id": "fr:partir:verb",
         "word": "partir",
         "level": "A1",
-        "definition": "Quitter un lieu pour aller ailleurs.",
+        "definition": "Quitter un endroit pour aller ailleurs.",
         "example": "Nous partons en vacances demain matin.",
         "transcription": "/paʁ.tiʁ/",
         "emoji": "🛫",
@@ -447,7 +447,7 @@
         "id": "fr:gagner:verb",
         "word": "gagner",
         "level": "A2",
-        "definition": "Obtenir la victoire lors d'une compétition.",
+        "definition": "Être le premier dans un jeu.",
         "example": "Notre équipe de football a gagné le match.",
         "transcription": "/ɡa.ɲe/",
         "emoji": "🏆",
@@ -532,18 +532,15 @@
         "review": false
       },
       "B1": {
-        "id": "fr:trouver:verb",
-        "word": "trouver",
-        "level": "A1",
-        "definition": "Découvrir ce qu'on cherchait.",
-        "example": "J'ai enfin trouvé mon livre préféré.",
-        "transcription": "/tʁu.ve/",
-        "emoji": "🎯",
-        "antonyms": [
-          "chercher"
-        ],
+        "id": "fr:souhaiter:verb",
+        "word": "souhaiter",
+        "level": "B1",
+        "definition": "Vouloir quelque chose pour soi ou pour un autre.",
+        "example": "Je souhaite que tout se passe bien.",
+        "transcription": "/su.e.te/",
+        "emoji": "🙏",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
         "id": "fr:faire:verb",
@@ -609,13 +606,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:souhaiter:verb",
-        "word": "souhaiter",
+        "id": "fr:separer:verb",
+        "word": "séparer",
         "level": "B1",
-        "definition": "Vouloir quelque chose pour soi ou pour un autre.",
-        "example": "Je souhaite que tout se passe bien.",
-        "transcription": "/su.e.te/",
-        "emoji": "🙏",
+        "definition": "Mettre des choses ou des personnes à distance l'une de l'autre.",
+        "example": "Il faut séparer le blanc du jaune.",
+        "transcription": "/se.pa.ʁe/",
         "slot_level": "B1",
         "review": false
       },
@@ -648,7 +644,7 @@
         "id": "fr:voler:verb",
         "word": "voler",
         "level": "A1",
-        "definition": "Se déplacer dans l'air.",
+        "definition": "Se bouger dans l'air.",
         "example": "Les oiseaux volent haut dans le ciel.",
         "transcription": "/vɔ.le/",
         "emoji": "✈️",
@@ -680,12 +676,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:separer:verb",
-        "word": "séparer",
+        "id": "fr:ecraser:verb",
+        "word": "écraser",
         "level": "B1",
-        "definition": "Mettre des choses ou des personnes à distance l'une de l'autre.",
-        "example": "Il faut séparer le blanc du jaune.",
-        "transcription": "/se.pa.ʁe/",
+        "definition": "Aplatir ou détruire en pressant fort.",
+        "example": "Elle a écrasé une tomate pour faire la sauce.",
+        "transcription": "/e.kʁa.ze/",
         "slot_level": "B1",
         "review": false
       },
@@ -750,12 +746,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:ecraser:verb",
-        "word": "écraser",
+        "id": "fr:rouler:verb",
+        "word": "rouler",
         "level": "B1",
-        "definition": "Aplatir ou détruire en pressant fort.",
-        "example": "Elle a écrasé une tomate pour faire la sauce.",
-        "transcription": "/e.kʁa.ze/",
+        "definition": "Se déplacer sur des roues.",
+        "example": "La voiture roule trop vite dans cette rue.",
+        "transcription": "/ʁu.le/",
         "slot_level": "B1",
         "review": false
       },
@@ -774,7 +770,7 @@
         "id": "fr:apporter:verb",
         "word": "apporter",
         "level": "A1",
-        "definition": "Porter un objet vers un lieu ou une personne.",
+        "definition": "Porter un objet vers un endroit ou une personne.",
         "example": "Apportez-moi un verre d'eau s'il vous plaît.",
         "transcription": "/a.pɔʁ.te/",
         "emoji": "🎁",
@@ -820,14 +816,15 @@
         "review": false
       },
       "B1": {
-        "id": "fr:rouler:verb",
-        "word": "rouler",
-        "level": "B1",
-        "definition": "Se déplacer sur des roues.",
-        "example": "La voiture roule trop vite dans cette rue.",
-        "transcription": "/ʁu.le/",
+        "id": "fr:ecrire:verb",
+        "word": "écrire",
+        "level": "A1",
+        "definition": "Tracer des mots sur un papier ou un écran.",
+        "example": "Il écrit une lettre à son ami.",
+        "transcription": "/e.kʁiʁ/",
+        "emoji": "✍️",
         "slot_level": "B1",
-        "review": false
+        "review": true
       },
       "B2": {
         "id": "fr:allumer:verb",
@@ -893,18 +890,15 @@
         "review": false
       },
       "B1": {
-        "id": "fr:depenser:verb",
-        "word": "dépenser",
-        "level": "A1",
-        "definition": "Employer de l'argent pour acheter des choses.",
-        "example": "Il a dépensé vingt euros pour son repas.",
-        "transcription": "/de.pɑ̃.se/",
-        "emoji": "💸",
-        "antonyms": [
-          "économiser"
-        ],
+        "id": "fr:convaincre:verb",
+        "word": "convaincre",
+        "level": "B1",
+        "definition": "Faire accepter une idée par la parole.",
+        "example": "Il a convaincu le jury en cinq minutes.",
+        "transcription": "/kɔ̃.vɛ̃kʁ/",
+        "emoji": "🗣️",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
         "id": "fr:ecraser:verb",
@@ -969,13 +963,16 @@
         "review": false
       },
       "B1": {
-        "id": "fr:convaincre:verb",
-        "word": "convaincre",
+        "id": "fr:bruler:verb",
+        "word": "brûler",
         "level": "B1",
-        "definition": "Faire accepter une idée par la parole.",
-        "example": "Il a convaincu le jury en cinq minutes.",
-        "transcription": "/kɔ̃.vɛ̃kʁ/",
-        "emoji": "🗣️",
+        "definition": "Consommer par le feu, détruire ou réchauffer.",
+        "example": "Le feu commence à brûler dans la cheminée du salon.",
+        "transcription": "/bʀyləʀ/",
+        "derivatives": [
+          "brûlure (noun)",
+          "brûlant (adjective)"
+        ],
         "slot_level": "B1",
         "review": false
       },
@@ -1018,7 +1015,7 @@
         "id": "fr:voler:verb",
         "word": "voler",
         "level": "A1",
-        "definition": "Se déplacer dans l'air.",
+        "definition": "Se bouger dans l'air.",
         "example": "Les oiseaux volent haut dans le ciel.",
         "transcription": "/vɔ.le/",
         "emoji": "✈️",
@@ -1037,15 +1034,15 @@
         "review": false
       },
       "B1": {
-        "id": "fr:bruler:verb",
-        "word": "brûler",
+        "id": "fr:hesiter:verb",
+        "word": "hésiter",
         "level": "B1",
-        "definition": "Consommer par le feu, détruire ou réchauffer.",
-        "example": "Le feu commence à brûler dans la cheminée du salon.",
-        "transcription": "/bʀyləʀ/",
+        "definition": "Balancer entre deux décisions sans réussir à choisir.",
+        "example": "Elle continue d'hésiter au lieu d'avancer vers lui.",
+        "transcription": "/ezitəʀ/",
         "derivatives": [
-          "brûlure (noun)",
-          "brûlant (adjective)"
+          "hésitation (noun)",
+          "hésitant (adjective)"
         ],
         "slot_level": "B1",
         "review": false
@@ -1108,16 +1105,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:hesiter:verb",
-        "word": "hésiter",
+        "id": "fr:declarer:verb",
+        "word": "déclarer",
         "level": "B1",
-        "definition": "Balancer entre deux décisions sans réussir à choisir.",
-        "example": "Elle continue d'hésiter au lieu d'avancer vers lui.",
-        "transcription": "/ezitəʀ/",
-        "derivatives": [
-          "hésitation (noun)",
-          "hésitant (adjective)"
-        ],
+        "definition": "Faire savoir quelque chose de façon officielle.",
+        "example": "Le maire a déclaré la fête ouverte.",
+        "transcription": "/de.kla.ʁe/",
         "slot_level": "B1",
         "review": false
       },
@@ -1182,12 +1175,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:declarer:verb",
-        "word": "déclarer",
+        "id": "fr:tromper:verb",
+        "word": "tromper",
         "level": "B1",
-        "definition": "Faire savoir quelque chose de façon officielle.",
-        "example": "Le maire a déclaré la fête ouverte.",
-        "transcription": "/de.kla.ʁe/",
+        "definition": "Mentir à quelqu'un ou le faire se méprendre.",
+        "example": "Il a trompé tout le monde avec son histoire.",
+        "transcription": "/tʁɔ̃.pe/",
         "slot_level": "B1",
         "review": false
       },
@@ -1258,12 +1251,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:tromper:verb",
-        "word": "tromper",
+        "id": "fr:admettre:verb",
+        "word": "admettre",
         "level": "B1",
-        "definition": "Mentir à quelqu'un ou le faire se méprendre.",
-        "example": "Il a trompé tout le monde avec son histoire.",
-        "transcription": "/tʁɔ̃.pe/",
+        "definition": "Reconnaître qu'une chose est vraie.",
+        "example": "J'admets que j'ai eu tort.",
+        "transcription": "/ad.mɛtʁ/",
+        "emoji": "✅",
         "slot_level": "B1",
         "review": false
       },
@@ -1271,7 +1265,7 @@
         "id": "fr:parler:verb",
         "word": "parler",
         "level": "A1",
-        "definition": "S'exprimer au moyen de la parole.",
+        "definition": "S'montrer au moyen de la parole.",
         "example": "Elle parle français très bien.",
         "transcription": "/paʁ.le/",
         "emoji": "🗣️",
@@ -1331,15 +1325,15 @@
         "review": false
       },
       "B1": {
-        "id": "fr:admettre:verb",
-        "word": "admettre",
-        "level": "B1",
-        "definition": "Reconnaître qu'une chose est vraie.",
-        "example": "J'admets que j'ai eu tort.",
-        "transcription": "/ad.mɛtʁ/",
-        "emoji": "✅",
+        "id": "fr:raconter:verb",
+        "word": "raconter",
+        "level": "A1",
+        "definition": "Dire une histoire ou des faits à quelqu'un.",
+        "example": "Grand-père aime raconter une histoire aux enfants.",
+        "transcription": "/ʁa.kɔ̃.te/",
+        "emoji": "📖",
         "slot_level": "B1",
-        "review": false
+        "review": true
       },
       "B2": {
         "id": "fr:commander:verb",
@@ -1479,7 +1473,7 @@
         "id": "fr:venir:verb",
         "word": "venir",
         "level": "A1",
-        "definition": "Se déplacer pour arriver à l'endroit où l'on est.",
+        "definition": "Se bouger pour arriver à l'endroit où l'on est.",
         "example": "Mon ami vient chez moi ce soir.",
         "transcription": "/və.niʁ/",
         "emoji": "🏃",
@@ -1799,13 +1793,13 @@
         "review": true
       },
       "C2": {
-        "id": "fr:discuter:verb",
-        "word": "discuter",
-        "level": "A2",
-        "definition": "Parler de quelque chose en détail.",
-        "example": "Nous devons discuter du projet ensemble.",
-        "transcription": "/diskyte/",
-        "emoji": "🗣️",
+        "id": "fr:pouvoir:verb",
+        "word": "pouvoir",
+        "level": "A1",
+        "definition": "Avoir la capacité ou la possibilité de faire quelque chose.",
+        "example": "Pouvez-vous m'aider s'il vous plaît ?",
+        "transcription": "/pu.vwaʁ/",
+        "emoji": "💪",
         "slot_level": "C2",
         "review": true
       }
@@ -1889,7 +1883,7 @@
         "id": "fr:refuser:verb",
         "word": "refuser",
         "level": "A1",
-        "definition": "Exprimer son désaccord ou rejet.",
+        "definition": "Exprimer son non ou rejet.",
         "example": "Il a refusé de signer le document.",
         "transcription": "/ʁə.fy.ze/",
         "emoji": "❌",
@@ -2027,7 +2021,7 @@
         "id": "fr:refuser:verb",
         "word": "refuser",
         "level": "A1",
-        "definition": "Exprimer son désaccord ou rejet.",
+        "definition": "Exprimer son non ou rejet.",
         "example": "Il a refusé de signer le document.",
         "transcription": "/ʁə.fy.ze/",
         "emoji": "❌",
@@ -2065,7 +2059,7 @@
         "id": "fr:gagner:verb",
         "word": "gagner",
         "level": "A2",
-        "definition": "Obtenir la victoire lors d'une compétition.",
+        "definition": "Être le premier dans un jeu.",
         "example": "Notre équipe de football a gagné le match.",
         "transcription": "/ɡa.ɲe/",
         "emoji": "🏆",
@@ -2131,7 +2125,7 @@
         "id": "fr:voler:verb",
         "word": "voler",
         "level": "A1",
-        "definition": "Se déplacer dans l'air.",
+        "definition": "Se bouger dans l'air.",
         "example": "Les oiseaux volent haut dans le ciel.",
         "transcription": "/vɔ.le/",
         "emoji": "✈️",
@@ -2164,7 +2158,7 @@
         "id": "fr:courir:verb",
         "word": "courir",
         "level": "A1",
-        "definition": "Se déplacer très rapidement à pied.",
+        "definition": "Bouger très vite à pied.",
         "example": "Le garçon court pour attraper le bus.",
         "transcription": "/ku.ʁiʁ/",
         "emoji": "🏃",
@@ -2175,7 +2169,7 @@
         "id": "fr:nager:verb",
         "word": "nager",
         "level": "A1",
-        "definition": "Se déplacer dans l'eau par des mouvements du corps.",
+        "definition": "Bouger dans l'eau avec le corps.",
         "example": "Nous nageons dans la mer en été.",
         "transcription": "/na.ʒe/",
         "emoji": "🏊",
@@ -2243,7 +2237,7 @@
         "id": "fr:marcher:verb",
         "word": "marcher",
         "level": "A1",
-        "definition": "Se déplacer à pied en faisant des pas.",
+        "definition": "Se bouger à pied en faisant des pas.",
         "example": "Nous marchons dans le parc au soleil.",
         "transcription": "/maʁ.ʃe/",
         "emoji": "🚶",

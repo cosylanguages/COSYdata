@@ -126,6 +126,20 @@ const FRENCH_IRREGULAR_LEMMAS = new Map([
   ['voulons', 'vouloir'], ['voulez', 'vouloir'], ['voulu', 'vouloir'],
   ['doit', 'devoir'], ['doivent', 'devoir'], ['dois', 'devoir'],
   ['devons', 'devoir'], ['devez', 'devoir'], ['du', 'devoir'],
+  ['met', 'mettre'], ['mets', 'mettre'], ['mettent', 'mettre'],
+  ['mettons', 'mettre'], ['mettez', 'mettre'],
+  ['vient', 'venir'], ['viens', 'venir'], ['viennent', 'venir'],
+  ['venons', 'venir'], ['venez', 'venir'],
+  ['dort', 'dormir'], ['dors', 'dormir'], ['dorment', 'dormir'],
+  ['dormons', 'dormir'], ['dormez', 'dormir'],
+  ['plait', 'plaire'], ['plais', 'plaire'], ['plaisent', 'plaire'],
+  ['plaisons', 'plaire'], ['plaisez', 'plaire'],
+  ['servant', 'servir'],
+  ['faite', 'faire'], ['faites', 'faire'], ['faits', 'faire'],
+  ['ressent', 'ressentir'], ['ressentent', 'ressentir'],
+  ['ressentons', 'ressentir'], ['ressentez', 'ressentir'],
+  ['reduit', 'reduire'], ['reduisent', 'reduire'],
+  ['reduisons', 'reduire'], ['reduisez', 'reduire'],
 ]);
 
 const FRENCH_VERB_SUFFIXES = [
@@ -351,7 +365,11 @@ function collect(entries) {
     const language = entry.language;
     const level = LEVEL_VALUE[entry.level];
     const headwordTokens = tokenize(entry.word || '');
-    const closed = closedClass.get(language) || new Set();
+    const closed = new Set(closedClass.get(language) || []);
+    if (language === 'fr') {
+      // Contraction and tokenizer fragments of aujourd'hui.
+      for (const token of ['aux', 'aujourd', 'hui']) closed.add(token);
+    }
     const languageIndex = index.get(language);
     const record = {
       id: entry.id,
