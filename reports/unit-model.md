@@ -8,10 +8,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 38791 |
-| Entries with `pos` | 12657 |
+| Entries scanned | 38893 |
+| Entries with `pos` | 12739 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 11117 |
+| Entries with `unit_type` | 11116 |
 | Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
@@ -31,11 +31,11 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 683 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| ba | 673 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | br | 733 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | cv | 598 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
-| el | 2700 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
+| el | 2729 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
 | en | 13854 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
 | es | 1693 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
 | fr | 5149 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
@@ -50,22 +50,22 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Form | Count |
 | --- | ---: |
-| noun | 18241 |
-| verb | 6094 |
-| adjective | 5511 |
+| noun | 18292 |
+| verb | 6114 |
+| adjective | 5535 |
 | idiom | 3133 |
 | phrase | 2240 |
 | number | 1591 |
 | adverb | 937 |
 | pronoun | 273 |
-| preposition | 246 |
+| preposition | 242 |
 | interjection | 202 |
-| conjunction | 110 |
+| conjunction | 114 |
 | determiner | 79 |
 | proverb | 70 |
 | phrasal_verb | 45 |
-| particle | 12 |
-| postposition | 8 |
+| particle | 13 |
+| postposition | 12 |
 | expression | 1 |
 
 ## Findings
