@@ -1,8 +1,15 @@
-# P67 Greek transcription gaps
+# P67 Greek transcription gaps — resolved
 
-323 Greek entries still have no transcription.
+Status: **resolved on 2026-12-08**. Kept as a record of the P67 phase.
 
-Source checked for every entry: the Greek section of English Wiktionary (`https://en.wiktionary.org/wiki/<word>`), using `{{IPA|el|...}}`.
+P67 filled IPA `transcription` for 202 Greek entries and left 323 without one. Greek
+has since moved from IPA `transcription` to ISO 843 `transliteration`: all 3,130
+Greek entries now carry `transliteration` and none carries `transcription`, so the
+323 gaps no longer exist.
+
+The open item now is human verification of the automated transliterations flagged
+`status: needs_review` (569 entries), listed in
+`reports/needs-review/el-transliteration-review-2026-12-08.md`.
 
 ## Skipped because the IPA equals the slug
 
