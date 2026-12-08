@@ -21,7 +21,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
 | Strings with above-level content words | 1686 |
-| Strings with many unknown words | 18148 |
+| Strings with many unknown words | 18147 |
 | Sentences above the level length limit | 7 |
 
 ## By language
@@ -29,7 +29,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 1476 | 0 | 0 | 0 | 0 | 7 | 1058 | 0 |
-| br | 584 | 0 | 0 | 0 | 0 | 0 | 488 | 3 |
+| br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
 | el | 3130 | 0 | 3 | 0 | 0 | 22 | 2349 | 0 |
