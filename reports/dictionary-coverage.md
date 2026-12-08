@@ -6,10 +6,10 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,547**
-- Entries inside declared scope: **33,838**
-- Missing against in-scope floors: **21,890** entries
-- Missing IPA transcriptions: **4,458**
+- Entries audited: **38,286**
+- Entries inside declared scope: **33,581**
+- Missing against in-scope floors: **22,153** entries
+- Missing pronunciation (IPA or transliteration): **4,258**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **2**
@@ -35,7 +35,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `it` | 1328 | **905** ! | **958** ! | **352** ! | - (166) | - (305) | 4014 | 1985 |
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
 | `pt` | **710** ! | **566** ! | - (72) | - (80) | - (77) | - (140) | 1645 | 824 |
-| `ru` | 987 | 1263 | **411** ! | **383** ! | **190** ! | - (292) | 3526 | 3016 |
+| `ru` | 993 | 1263 | **366** ! | **269** ! | **86** ! | - (288) | 3265 | 3279 |
 | `tt` | **524** ! | **10** ! | - (0) | - (126) | - (0) | - (0) | 660 | 1566 |
 
 ## Priority ranking
@@ -44,7 +44,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | `ru` | 3234 | 3016 | 82 |
+| 1 | `ru` | 2977 | 3279 | 62 |
 | 2 | `el` | 2424 | 2972 | 46 |
 | 3 | `fr` | 4374 | 2561 | 2 |
 | 4 | `it` | 3543 | 1985 | 58 |
@@ -181,15 +181,15 @@ Declared scope: A1 → A2. In-scope entries: 1276. Missing against floors: **824
 
 ### `ru`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 3234. Missing against floors: **3016**. Missing core themes: **82**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 2977. Missing against floors: **3279**. Missing core themes: **62**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 987 | 900 | 0 | arts, measurement, media, objects, personality, shapes, sports, transport |
-| A2 | 1263 | 1200 | 0 | animals, body, business, clothing, colors, crime, education, media, money, numbers, personality, science, shapes, sports, transport |
-| B1 | 411 | 1500 | 1089 | activities, animals, body, clothing, crime, descriptors, internet, law, leisure, measurement, navigation, numbers, objects, personality, politics, religion, shapes, shopping, sports, transport, travel, weather |
-| B2 | 383 | 1500 | 1117 | activities, animals, business, crime, family, food, geography, internet, measurement, navigation, numbers, objects, personality, religion, transport, travel, weather |
-| C1 | 190 | 1000 | 810 | actions, arts, body, business, crime, descriptors, education, environment, family, grammar, health, law, media, money, personality, politics, science, society, time, transport |
+| A1 | 993 | 900 | 0 | arts, measurement, media, personality, shapes, transport |
+| A2 | 1263 | 1200 | 0 | body, clothing, colors, crime, numbers, personality, science, sports, transport |
+| B1 | 366 | 1500 | 1134 | activities, animals, body, clothing, crime, internet, law, leisure, measurement, navigation, numbers, objects, personality, politics, religion, shapes, shopping, sports, weather |
+| B2 | 269 | 1500 | 1231 | activities, animals, business, crime, geography, internet, measurement, navigation, numbers, objects, personality, religion, transport, weather |
+| C1 | 86 | 1000 | 914 | arts, body, business, crime, descriptors, environment, family, grammar, health, media, personality, science, time, transport |
 
 ### `tt`
 

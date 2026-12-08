@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 38547 |
+| Entries scanned | 38286 |
 | Definitions containing the headword | 316 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 7 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1909 |
-| Strings with many unknown words | 21200 |
+| Strings with above-level content words | 1910 |
+| Strings with many unknown words | 20854 |
 | Sentences above the level length limit | 20 |
 
 ## By language
@@ -40,7 +40,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | it | 4014 | 0 | 0 | 0 | 0 | 194 | 2873 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 37 | 1292 | 0 |
-| ru | 3526 | 0 | 3 | 0 | 0 | 22 | 4622 | 0 |
+| ru | 3265 | 0 | 3 | 0 | 0 | 23 | 4276 | 0 |
 | tt | 660 | 44 | 0 | 0 | 0 | 0 | 509 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
