@@ -551,6 +551,26 @@ Twenty-five English entries carried both a non-empty `antonyms` array and `no_an
 - English proverbs: **30**.
 - `npm run validate` exits **0**; all **22** `test:*` targets pass.
 
+## Twenty-second pass: truncated-headword backlog (2026-12-08)
+
+- Repaired every entry still listed in `reports/needs-review/en-truncated-headwords-en.md`.
+- Reclassified `regime` from adjective to noun and renamed `non` to `sine qua non`.
+- Replaced narrow definitions with the core sense for `scale` (noun and verb), `testing`, `trading`, `resistance`, `standing`, `response`, `error`, `planning`, `regulation`, `working`, `production`, `convention`, `efficiency` and `chamber`.
+- Corrected countability and plural forms: `raising` and `standing` are uncountable; `trading`, `testing`, `planning`, `working`, `production` and `efficiency` are uncountable; `response`, `error`, `premium`, `regime`, `regulation`, `convention` and `chamber` carry their plurals.
+- Retired the duplicate plural entries `goals`, `principles` and `circumstances` with aliases to the singular entries; replaced `practices` with a B1 `practice` noun.
+- Added the UK/US pair `licence` / `license` and a separate `artistic license` entry.
+- Moved `specialized` from `b1/work.json` to `b2/work.json` to match its B2 level.
+- English entries: **13,778**. Total vocabulary: **38,281**.
+
+### Final state (twenty-second pass)
+
+- English levels: A1 **1,776**; A2 **3,164**; B1 **3,213**; B2 **2,654**; C1 **1,874**; C2 **1,097**.
+- English proverbs: **30**.
+- English entries with `sense` but no `sense_group`: **0**.
+- English verbs/phrasal verbs without `transitivity`: **0**.
+- English level/folder mismatches: **0**.
+- `npm run validate` exits **0**; all **22** `test:*` targets pass.
+
 ## Remaining report-only findings
 
 These are not validation failures and were left unchanged because they are backfill gaps or heuristic false positives.

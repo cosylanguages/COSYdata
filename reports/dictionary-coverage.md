@@ -6,14 +6,14 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,282**
-- Entries inside declared scope: **33,577**
+- Entries audited: **38,281**
+- Entries inside declared scope: **33,576**
 - Missing against in-scope floors: **22,153** entries
 - Missing pronunciation (IPA or transliteration): **4,258**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **2**
-- Level/folder mismatches: **2**
+- Level/folder mismatches: **1**
 
 ## Coverage matrix
 
@@ -28,7 +28,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
 | `el` | 1196 | **726** ! | **272** ! | **230** ! | - (84) | - (143) | 2651 | 2972 |
-| `en` | 1776 | 3164 | 3212 | 2654 | 1876 | - (1097) | 13779 | 0 |
+| `en` | 1776 | 3164 | 3213 | 2654 | 1874 | - (1097) | 13778 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
 | `fr` | 1735 | 1200 | **774** ! | **452** ! | **213** ! | - (307) | 4681 | 2561 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
@@ -57,7 +57,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 11 | `pt` | 1276 | 824 | 28 |
 | 12 | `es` | 1287 | 813 | 28 |
 | 13 | `de` | 1561 | 572 | 20 |
-| 14 | `en` | 12682 | 0 | 0 |
+| 14 | `en` | 12681 | 0 | 0 |
 
 ## Per-language detail
 
@@ -110,15 +110,15 @@ Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2424. Missing against
 
 ### `en`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12682. Missing against floors: **0**. Missing core themes: **0**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12681. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1776 | 900 | 0 | — |
 | A2 | 3164 | 1200 | 0 | — |
-| B1 | 3212 | 1500 | 0 | — |
+| B1 | 3213 | 1500 | 0 | — |
 | B2 | 2654 | 1500 | 0 | — |
-| C1 | 1876 | 1000 | 0 | — |
+| C1 | 1874 | 1000 | 0 | — |
 
 ### `es`
 
@@ -208,9 +208,8 @@ These are not editorial judgements; each one is checkable against the data.
 
 None.
 
-### Level/folder mismatches (2)
+### Level/folder mismatches (1)
 
-- `en:specialized:adjective` is in `b1/` but carries level B2 (en/b1/work.json).
 - `it:sostenere-che:verb` is in `b2/` but carries level B1 (it/b2/actions.json).
 
 ### Duplicate word+form+sense groups (2)
