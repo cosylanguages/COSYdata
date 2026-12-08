@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 39662 |
+| Entries scanned | 39727 |
 | Definitions containing the headword | 213 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1676 |
-| Strings with many unknown words | 18300 |
+| Strings with above-level content words | 1679 |
+| Strings with many unknown words | 18292 |
 | Sentences above the level length limit | 7 |
 
 ## By language
@@ -32,10 +32,10 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 726 | 0 | 0 | 0 | 0 | 0 | 629 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 3049 | 0 | 3 | 0 | 0 | 18 | 2338 | 0 |
+| el | 3064 | 0 | 3 | 0 | 0 | 21 | 2330 | 0 |
 | en | 13854 | 0 | 0 | 0 | 0 | 1263 | 77 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
-| fr | 5579 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| fr | 5629 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
 | it | 4030 | 0 | 0 | 0 | 0 | 204 | 2854 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
@@ -205,11 +205,14 @@ A string is listed when it has at least two content words above the entry level 
 - `de:berg:noun (A1, definitions)`: Hohe Erhebung der Landschaft. [hohe:A2, landschaft:A2]
 - `de:ziel:noun (A2, definitions)`: Das Ergebnis, das man erreichen will. [ergebnis:B1, erreichen:B1]
 - `de:erziehung:noun (B1, definitions)`: Die Förderung der Entwicklung eines Kindes. [forderung:B2, entwicklung:B2]
+- `el:mathaino:verb (A1, definitions)`: αποκτώ γνώσεις [αποκτω:A2, γνωσεις:B1]
 - `el:didasko:verb (A1, definitions)`: μεταδίδω γνώσεις σε άλλους [μεταδιδω:A2, γνωσεις:B1]
 - `el:akyrono:verb (A1, definitions)`: ματαιώνω μια προγραμματισμένη ενέργεια [ματαιωνω:A2, ενεργεια:B1]
+- `el:kerdizo:verb (A1, definitions)`: βγαίνω πρώτος ή αποκτώ όφελος [αποκτω:A2, οφελος:B2]
 - `el:xekino:verb (A1, definitions)`: αρχίζω μια δραστηριότητα ή διαδρομή [δραστηριοτητα:A2, διαδρομη:C1]
 - `el:chamogelo:verb (A1, definitions)`: σηκώνω τις άκρες του στόματος σε έκφραση ευχαρίστησης [σηκωνω:A2, ακρες:A2]
 - `el:chrosto:verb (A1, examples)`: Χρωστάω δέκα ευρώ στον φίλο μου. [χρωσταω:A2, ευρω:A2]
+- `el:aristera:adverb (A1, definitions)`: προς την πλευρά που βρίσκεται αντίθετα από τη δεξιά [πλευρα:A2, αντιθετα:B2]
 - `el:provlima:noun (A1, definitions)`: δύσκολη κατάσταση που ζητά λύση [κατασταση:A2, λυση:B1]
 - `el:episis:adverb (A1, definitions)`: ακόμη, επιπλέον [ακομη:A2, επιπλεον:A2]
 - `el:akoma:adverb (A1, definitions)`: ως αυτή τη στιγμή, επιπλέον [στιγμη:A2, επιπλεον:A2]
@@ -263,9 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:clean-the-house:noun (A1, definitions)`: removing dirt from home [removing:B1, dirt:B1]
 - `en:cook-dinner:noun (A1, definitions)`: the activity of preparing an evening meal [activity:A2, preparing:A2]
 - `en:take-out-the-trash:phrase (A1, definitions)`: the act of carrying garbage outside the house [act:A2, garbage:A2]
-- `en:walk:verb (A1, definitions)`: to move on foot at a regular speed [regular:A2, speed:A2]
-- `en:touch:verb (A1, definitions)`: to put hand on a surface or item [surface:B1, item:A2]
-- `en:fly:verb (A1, definitions)`: to move through air using wings [air:A2, wings:A2]
 
 ### 3.2 Strings with many unknown words
 
