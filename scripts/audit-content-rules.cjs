@@ -119,7 +119,14 @@ function normalize(value) {
   return String(value)
     .normalize('NFD')
     .toLowerCase()
-    .replace(/[\u0300-\u036f]/g, '');
+    .replace(/[\u0300-\u036f]/g, (mark, offset, text) => {
+      // Cyrillic й, ӑ, ӗ and ӳ decompose into a base letter plus a combining
+      // mark. Keep that mark so NFC restores the distinct Cyrillic letter;
+      // stripping it would merge й with и and break every y-initial word.
+      const base = text[offset - 1] || '';
+      return /[\u0400-\u04FF]/.test(base) ? mark : '';
+    })
+    .normalize('NFC');
 }
 
 function tokenize(value) {

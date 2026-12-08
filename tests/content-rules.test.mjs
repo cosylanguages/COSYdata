@@ -4,6 +4,7 @@ import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 const {
+  normalize,
   tokenize,
   containsSequence,
   isEnglishContamination,
@@ -126,4 +127,17 @@ test('Tatar fallback does not apply to other languages', () => {
   const map = new Map([['тору', { level: 1, id: 'tt:toru:verb' }]]);
   assert.equal(lookupLevel(map, 'торган', 'en'), null);
   assert.equal(tatarCandidates('торган').has('тору'), true);
+});
+
+test('normalize keeps Cyrillic й distinct from и', () => {
+  assert.equal(normalize('хайван'), 'хайван');
+  assert.equal(normalize('йөри'), 'йөри');
+  assert.equal(normalize('буйлап'), 'буйлап');
+  assert.notEqual(normalize('хайван'), normalize('хаиван'));
+});
+
+test('normalize still folds Latin accents and preserves Chuvash Cyrillic breves', () => {
+  assert.equal(normalize('café'), 'cafe');
+  assert.equal(normalize('ӑ'), 'ӑ');
+  assert.equal(normalize('ӗ'), 'ӗ');
 });

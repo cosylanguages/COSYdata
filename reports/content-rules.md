@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 38882 |
+| Entries scanned | 38907 |
 | Definitions containing the headword | 272 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 7 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1663 |
-| Strings with many unknown words | 19946 |
+| Strings with above-level content words | 1662 |
+| Strings with many unknown words | 19914 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -30,7 +30,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 683 | 45 | 0 | 0 | 0 | 0 | 595 | 0 |
 | br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
-| cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
+| cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
 | el | 2651 | 0 | 4 | 0 | 0 | 22 | 2226 | 0 |
 | en | 13778 | 0 | 0 | 0 | 0 | 1255 | 79 | 0 |
@@ -40,8 +40,8 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | it | 4014 | 0 | 0 | 0 | 0 | 194 | 2873 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 37 | 1292 | 0 |
-| ru | 3265 | 0 | 3 | 0 | 0 | 31 | 4141 | 0 |
-| tt | 1255 | 0 | 0 | 0 | 0 | 0 | 168 | 0 |
+| ru | 3265 | 0 | 3 | 0 | 0 | 30 | 4162 | 0 |
+| tt | 1280 | 0 | 0 | 0 | 0 | 0 | 112 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
 
@@ -272,66 +272,66 @@ A string is listed when it has at least two content words above the entry level 
 
 A string is listed when at least three content words are not in the dictionary and they are at least 40% of its content words. This is usually a coverage signal, not a defect.
 
-- `ba:bulyu:verb (A1, definitions)`: Бар булыу, ниндәйҙер хәлдә булыу. [бар, ниндәиҙер, хәлдә]
-- `ba:eya-bulyu:verb (A1, definitions)`: Ниндәйҙер нәмәгә хужа булыу. [ниндәиҙер, нәмәгә, хужа]
+- `ba:bulyu:verb (A1, definitions)`: Бар булыу, ниндәйҙер хәлдә булыу. [бар, ниндәйҙер, хәлдә]
+- `ba:eya-bulyu:verb (A1, definitions)`: Ниндәйҙер нәмәгә хужа булыу. [ниндәйҙер, нәмәгә, хужа]
 - `ba:eya-bulyu:verb (A1, examples)`: Минең машинам бар. [минең, машинам, бар]
-- `ba:toyou:verb (A1, definitions)`: Ниндәйҙер хәлде йәки хис-тойғоно кисереү. [ниндәиҙер, хәлде, иәки, хис, тоиғоно, кисереү]
+- `ba:toyou:verb (A1, definitions)`: Ниндәйҙер хәлде йәки хис-тойғоно кисереү. [ниндәйҙер, хәлде, йәки, хис, тойғоно, кисереү]
 - `ba:toyou:verb (A1, examples)`: Ул үҙен арыған итеп тоя. [үҙен, итеп, тоя]
-- `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәи, нәмәне, кешегә]
+- `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәй, нәмәне, кешегә]
 - `ba:bireu:verb (A1, examples)`: Ул миңә күп эш бирә. [миңә, күп, бирә]
-- `ba:alyu:verb (A1, definitions)`: Берәй нәмәне тотоу йәки ҡулланыу. [берәи, нәмәне, тотоу, иәки]
+- `ba:alyu:verb (A1, definitions)`: Берәй нәмәне тотоу йәки ҡулланыу. [берәй, нәмәне, тотоу, йәки]
 - `ba:alyu:verb (A1, examples)`: Мин кибеттән икмәк алам. [мин, кибеттән, алам]
-- `ba:halyu:verb (A1, definitions)`: Берәй нәмәне билдәле бер урынға ҡуйыу. [берәи, нәмәне, билдәле, урынға, ҡуиыу]
+- `ba:halyu:verb (A1, definitions)`: Берәй нәмәне билдәле бер урынға ҡуйыу. [берәй, нәмәне, билдәле, урынға, ҡуйыу]
 - `ba:halyu:verb (A1, examples)`: Сумкаңды бында һал. [сумкаңды, бында, һал]
-- `ba:eshlau:verb (A1, definitions)`: Берәй нәмәне булдырыу йәки сығарыу. [берәи, нәмәне, иәки, сығарыу]
-- `ba:eshlau:verb (A1, examples)`: Мин иртән эшләйем. [мин, иртән, эшләием]
-- `ba:kullanyu:verb (A1, definitions)`: Берәй нәмәне ниндәйҙер маҡсатта файҙаланыу. [берәи, нәмәне, ниндәиҙер, маҡсатта, фаиҙаланыу]
+- `ba:eshlau:verb (A1, definitions)`: Берәй нәмәне булдырыу йәки сығарыу. [берәй, нәмәне, йәки, сығарыу]
+- `ba:eshlau:verb (A1, examples)`: Мин иртән эшләйем. [мин, иртән, эшләйем]
+- `ba:kullanyu:verb (A1, definitions)`: Берәй нәмәне ниндәйҙер маҡсатта файҙаланыу. [берәй, нәмәне, ниндәйҙер, маҡсатта, файҙаланыу]
 - `ba:kullanyu:verb (A1, examples)`: Мин телефонымды бөтә нәмә өсөн дә ҡулланам. [мин, телефонымды, бөтә, нәмә, ҡулланам]
 - `ba:asyu:verb (A1, examples)`: Ул офисты иртәнге һағат һигеҙҙә аса. [офисты, иртәнге, һағат, һигеҙҙә, аса]
 - `ba:yabyu:verb (A1, examples)`: Ул офисты алтыла яба. [офисты, алтыла, яба]
-- `ba:bashlau:verb (A1, definitions)`: Берәй эште башлап ебәреү. [берәи, эште, башлап]
-- `ba:bashlau:verb (A1, examples)`: Мин эшкә һигеҙ тулыуҙа башлайым. [мин, эшкә, тулыуҙа, башлаиым]
-- `ba:tamamlau:verb (A1, examples)`: Ул эшен биштә тамамлай. [эшен, биштә, тамамлаи]
-- `ba:yarzham-iteu:verb (A1, definitions)`: Берәй кешегә икенсе нәмәне эшләргә булышыу. [берәи, кешегә, нәмәне, эшләргә, булышыу]
-- `ba:tyryshyu:verb (A1, definitions)`: Берәй нәмәне эшләргә маташыу. [берәи, нәмәне, эшләргә, маташыу]
+- `ba:bashlau:verb (A1, definitions)`: Берәй эште башлап ебәреү. [берәй, эште, башлап]
+- `ba:bashlau:verb (A1, examples)`: Мин эшкә һигеҙ тулыуҙа башлайым. [мин, эшкә, тулыуҙа, башлайым]
+- `ba:tamamlau:verb (A1, examples)`: Ул эшен биштә тамамлай. [эшен, биштә, тамамлай]
+- `ba:yarzham-iteu:verb (A1, definitions)`: Берәй кешегә икенсе нәмәне эшләргә булышыу. [берәй, кешегә, нәмәне, эшләргә, булышыу]
+- `ba:tyryshyu:verb (A1, definitions)`: Берәй нәмәне эшләргә маташыу. [берәй, нәмәне, эшләргә, маташыу]
 - `ba:tyryshyu:verb (A1, examples)`: Мин һәр ваҡыт яуап бирергә тырышам. [мин, һәр, ваҡыт, яуап, бирергә, тырышам]
-- `ba:kurhateu:verb (A1, definitions)`: Берәй нәмәне башҡаларға күрергә мөмкинлек биреү. [берәи, нәмәне, башҡаларға, күрергә, мөмкинлек]
+- `ba:kurhateu:verb (A1, definitions)`: Берәй нәмәне башҡаларға күрергә мөмкинлек биреү. [берәй, нәмәне, башҡаларға, күрергә, мөмкинлек]
 - `ba:kurhateu:verb (A1, examples)`: Һеҙ миңә системаның нисек эшләгәнен күрһәтә алаһығыҙмы? [һеҙ, миңә, системаның, нисек, эшләгәнен, күрһәтә, алаһығыҙмы]
-- `ba:tabyu:verb (A1, definitions)`: Берәй нәмәне эҙләп табыу. [берәи, нәмәне, эҙләп]
-- `ba:haklau:verb (A1, definitions)`: Берәй нәмәне үҙеңдә ҡалдырыу. [берәи, нәмәне, үҙеңдә, ҡалдырыу]
-- `ba:yugaltyu:verb (A1, definitions)`: Берәй нәмәгә хужа булыуҙан туҡтау. [берәи, нәмәгә, хужа, булыуҙан]
+- `ba:tabyu:verb (A1, definitions)`: Берәй нәмәне эҙләп табыу. [берәй, нәмәне, эҙләп]
+- `ba:haklau:verb (A1, definitions)`: Берәй нәмәне үҙеңдә ҡалдырыу. [берәй, нәмәне, үҙеңдә, ҡалдырыу]
+- `ba:yugaltyu:verb (A1, definitions)`: Берәй нәмәгә хужа булыуҙан туҡтау. [берәй, нәмәгә, хужа, булыуҙан]
 - `ba:yugaltyu:verb (A1, examples)`: Мин асҡыстарымды юғалттым. [мин, асҡыстарымды, юғалттым]
-- `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [берәи, нәмәне, үткер, нәмә, менән, бүлеү]
-- `ba:borou:verb (A1, definitions)`: Берәй йүнәлешкә боролоу. [берәи, иүнәлешкә, боролоу]
+- `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [берәй, нәмәне, үткер, нәмә, менән, бүлеү]
+- `ba:borou:verb (A1, definitions)`: Берәй йүнәлешкә боролоу. [берәй, йүнәлешкә, боролоу]
 - `ba:borou:verb (A1, examples)`: Офис янында һулға боролоғоҙ. [офис, янында, һулға, боролоғоҙ]
-- `ba:kiltereu:verb (A1, definitions)`: Берәй нәмәне үҙең менән алып килеү. [берәи, нәмәне, үҙең, менән, алып]
+- `ba:kiltereu:verb (A1, definitions)`: Берәй нәмәне үҙең менән алып килеү. [берәй, нәмәне, үҙең, менән, алып]
 - `ba:kiltereu:verb (A1, examples)`: Эшкә үҙең менән төшкө аш килтер. [эшкә, үҙең, менән, төшкө, килтер]
-- `ba:ayteu:verb (A1, definitions)`: Берәй нәмәне һүҙ менән белдереү. [берәи, нәмәне, һүҙ, менән, белдереү]
-- `ba:ayteu:verb (A1, examples)`: Ул һәр иртә һаумы тип әйтә. [һәр, һаумы, тип, әитә]
-- `ba:hoylau:verb (A1, definitions)`: Берәй кешегә мәғлүмәт биреү. [берәи, кешегә, мәғлүмәт]
-- `ba:hoylau:verb (A1, examples)`: Ул үҙенең тарихын һөйләй. [үҙенең, тарихын, һөиләи]
-- `ba:horau:verb (A1, definitions)`: Берәй һорау биреү йәки үтенес белдереү. [берәи, иәки, үтенес, белдереү]
-- `ba:shynggyrtyu:verb (A1, definitions)`: Телефон аша бәйләнешкә инеү. [аша, бәиләнешкә, инеү]
+- `ba:ayteu:verb (A1, definitions)`: Берәй нәмәне һүҙ менән белдереү. [берәй, нәмәне, һүҙ, менән, белдереү]
+- `ba:ayteu:verb (A1, examples)`: Ул һәр иртә һаумы тип әйтә. [һәр, һаумы, тип, әйтә]
+- `ba:hoylau:verb (A1, definitions)`: Берәй кешегә мәғлүмәт биреү. [берәй, кешегә, мәғлүмәт]
+- `ba:hoylau:verb (A1, examples)`: Ул үҙенең тарихын һөйләй. [үҙенең, тарихын, һөйләй]
+- `ba:horau:verb (A1, definitions)`: Берәй һорау биреү йәки үтенес белдереү. [берәй, йәки, үтенес, белдереү]
+- `ba:shynggyrtyu:verb (A1, definitions)`: Телефон аша бәйләнешкә инеү. [аша, бәйләнешкә, инеү]
 - `ba:shynggyrtyu:verb (A1, examples)`: Мин һәр иртә дуҫтарыма шыңғыртам. [мин, һәр, дуҫтарыма, шыңғыртам]
-- `ba:yazhyu:verb (A1, definitions)`: Ҡағыҙға йәки экранға һүҙҙәр төшөрөү. [ҡағыҙға, иәки, экранға, һүҙҙәр, төшөрөү]
+- `ba:yazhyu:verb (A1, definitions)`: Ҡағыҙға йәки экранға һүҙҙәр төшөрөү. [ҡағыҙға, йәки, экранға, һүҙҙәр, төшөрөү]
 - `ba:yazhyu:verb (A1, examples)`: Мин хат яҙам. [мин, хат, яҙам]
 - `ba:tynglau:verb (A1, definitions)`: Тауыштарға иғтибар итеү. [тауыштарға, иғтибар, итеү]
-- `ba:tynglau:verb (A1, examples)`: Мин музыка тыңлайым. [мин, музыка, тыңлаиым]
+- `ba:tynglau:verb (A1, examples)`: Мин музыка тыңлайым. [мин, музыка, тыңлайым]
 - `ba:baryu:verb (A1, examples)`: Мин эшкә барам. [мин, эшкә, барам]
-- `ba:kileu:verb (A1, definitions)`: Берәй урынға йәки кешегә яҡынлашыу. [берәи, урынға, иәки, кешегә, яҡынлашыу]
+- `ba:kileu:verb (A1, definitions)`: Берәй урынға йәки кешегә яҡынлашыу. [берәй, урынға, йәки, кешегә, яҡынлашыу]
 - `ba:mashina-yorotou:verb (A1, definitions)`: Транспорт сараһын идара итеү. [транспорт, сараһын, идара, итеү]
 - `ba:osou:verb (A1, definitions)`: Һауа аша хәрәкәт итеү. [һауа, аша, хәрәкәт, итеү]
-- `ba:kiteu:verb (A1, definitions)`: Берәй урындан китеп барыу. [берәи, урындан, китеп]
+- `ba:kiteu:verb (A1, definitions)`: Берәй урындан китеп барыу. [берәй, урындан, китеп]
 - `ba:kuseu:verb (A1, examples)`: Улар яңы фатирға күсте. [улар, фатирға, күсте]
-- `ba:kaytyu:verb (A1, examples)`: Мин өйгә ҡайтам. [мин, өигә, ҡаитам]
+- `ba:kaytyu:verb (A1, examples)`: Мин өйгә ҡайтам. [мин, өйгә, ҡайтам]
 - `ba:sayakhat-iteu:verb (A1, definitions)`: Бер урындан икенсе урынға сәфәр ҡылыу. [урындан, урынға, сәфәр, ҡылыу]
 - `ba:sayakhat-iteu:verb (A1, examples)`: Мин сәйәхәт итергә яратам. [мин, итергә, яратам]
-- `ba:ashau:verb (A1, definitions)`: Ризыҡты ауыҙға алып йотоу. [ризыҡты, ауыҙға, алып, иотоу]
-- `ba:eseu:verb (A1, definitions)`: Шыйыҡлыҡты ауыҙға алып йотоу. [шыиыҡлыҡты, ауыҙға, алып, иотоу]
-- `ba:yoklau:verb (A1, definitions)`: Күҙҙәрҙе йомоп ял итеү. [күҙҙәрҙе, иомоп, итеү]
-- `ba:ash-beshereu:verb (A1, definitions)`: Ризыҡты йылытып әҙерләү. [ризыҡты, иылытып, әҙерләү]
-- `ba:tazhartyu:verb (A1, definitions)`: Керҙе йәки бысраҡты бөтөрөү. [керҙе, иәки, бысраҡты]
-- `ba:tulau:verb (A1, examples)`: Мин хаҡын түләйем. [мин, хаҡын, түләием]
+- `ba:ashau:verb (A1, definitions)`: Ризыҡты ауыҙға алып йотоу. [ризыҡты, ауыҙға, алып, йотоу]
+- `ba:eseu:verb (A1, definitions)`: Шыйыҡлыҡты ауыҙға алып йотоу. [шыйыҡлыҡты, ауыҙға, алып, йотоу]
+- `ba:yoklau:verb (A1, definitions)`: Күҙҙәрҙе йомоп ял итеү. [күҙҙәрҙе, йомоп, итеү]
+- `ba:ash-beshereu:verb (A1, definitions)`: Ризыҡты йылытып әҙерләү. [ризыҡты, йылытып, әҙерләү]
+- `ba:tazhartyu:verb (A1, definitions)`: Керҙе йәки бысраҡты бөтөрөү. [керҙе, йәки, бысраҡты]
+- `ba:tulau:verb (A1, examples)`: Мин хаҡын түләйем. [мин, хаҡын, түләйем]
 
 ### 3.3 Sentences above the level length limit
 
