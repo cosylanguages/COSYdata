@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,851**
-- Entries inside declared scope: **34,147**
-- Missing against in-scope floors: **21,828** entries
+- Entries audited: **38,886**
+- Entries inside declared scope: **34,182**
+- Missing against in-scope floors: **21,798** entries
 - Missing pronunciation (IPA or transliteration): **3,964**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -30,7 +30,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `el` | 1196 | **775** ! | **272** ! | **230** ! | - (84) | - (143) | 2700 | 2923 |
 | `en` | 1775 | 3160 | 3229 | 2697 | 1874 | - (1096) | 13831 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
-| `fr` | 1778 | 1349 | **987** ! | **514** ! | **214** ! | - (307) | 5149 | 2285 |
+| `fr` | 1779 | 1353 | **1011** ! | **520** ! | **214** ! | - (307) | 5184 | 2255 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
 | `it` | 1328 | **905** ! | **958** ! | **352** ! | - (166) | - (305) | 4014 | 1985 |
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
@@ -46,7 +46,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
 | 2 | `el` | 2473 | 2923 | 45 |
-| 3 | `fr` | 4842 | 2285 | 2 |
+| 3 | `fr` | 4877 | 2255 | 2 |
 | 4 | `it` | 3543 | 1985 | 59 |
 | 5 | `tt` | 534 | 1566 | 50 |
 | 6 | `ba` | 553 | 1547 | 51 |
@@ -131,14 +131,14 @@ Declared scope: A1 → A2. In-scope entries: 1287. Missing against floors: **813
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4842. Missing against floors: **2285**. Missing core themes: **2**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4877. Missing against floors: **2255**. Missing core themes: **2**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1778 | 900 | 0 | — |
-| A2 | 1349 | 1200 | 0 | — |
-| B1 | 987 | 1500 | 513 | — |
-| B2 | 514 | 1500 | 986 | geography |
+| A1 | 1779 | 900 | 0 | — |
+| A2 | 1353 | 1200 | 0 | — |
+| B1 | 1011 | 1500 | 489 | — |
+| B2 | 520 | 1500 | 980 | geography |
 | C1 | 214 | 1000 | 786 | transport |
 
 ### `hy`
