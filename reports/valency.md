@@ -17,7 +17,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `el` | 247 |
 | `en` | 1771 |
 | `es` | 295 |
-| `fr` | 346 |
+| `fr` | 357 |
 | `hy` | 191 |
 | `it` | 355 |
 | `ka` | 194 |
@@ -69,7 +69,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `sb to do sth` | 29 |
 | `in a place` | 26 |
 | `about sb/sth` | 25 |
-| `to sb/sth` | 24 |
+| `to sb/sth` | 25 |
 | `for sth` | 22 |
 | `from sth` | 21 |
 | `with sb/sth` | 18 |

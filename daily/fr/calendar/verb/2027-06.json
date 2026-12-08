@@ -5,13 +5,13 @@
   "days": {
     "2027-06-01": {
       "A1": {
-        "id": "fr:dejeuner:verb",
-        "word": "déjeuner",
+        "id": "fr:courir:verb",
+        "word": "courir",
         "level": "A1",
-        "definition": "Prendre le repas de midi.",
-        "example": "Nous déjeunons ensemble à midi.",
-        "transcription": "/de.ʒœ.ne/",
-        "emoji": "🍽️",
+        "definition": "Bouger très vite à pied.",
+        "example": "Le garçon court pour attraper le bus.",
+        "transcription": "/ku.ʁiʁ/",
+        "emoji": "🏃",
         "slot_level": "A1",
         "review": false
       },
@@ -27,77 +27,6 @@
         "review": false
       },
       "B1": {
-        "id": "fr:danser:verb",
-        "word": "danser",
-        "level": "A1",
-        "definition": "Bouger le corps avec de la musique.",
-        "example": "Nous dansons sur une musique joyeuse.",
-        "transcription": "/dɑ̃.se/",
-        "emoji": "💃",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "fr:regarder:verb",
-        "word": "regarder",
-        "level": "A1",
-        "definition": "Porter ses yeux sur quelque chose.",
-        "example": "Nous regardons un film à la télévision.",
-        "transcription": "/ʁə.ɡaʁ.de/",
-        "emoji": "📺",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:comparer:verb",
-        "word": "comparer",
-        "level": "A2",
-        "definition": "Examiner les ressemblances entre deux choses.",
-        "example": "Nous comparons les prix des deux ordinateurs.",
-        "transcription": "/kɔ̃.pa.ʁe/",
-        "emoji": "⚖️",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:preferer:verb",
-        "word": "préférer",
-        "level": "A1",
-        "definition": "Aimer une chose plus qu'une autre.",
-        "example": "Je préfère le thé au café.",
-        "transcription": "/pʁe.fe.ʁe/",
-        "emoji": "👉",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-06-02": {
-      "A1": {
-        "id": "fr:ouvrir:verb",
-        "word": "ouvrir",
-        "level": "A1",
-        "definition": "Rendre accessible un passage ou un objet.",
-        "example": "J'ouvre la fenêtre pour aérer la pièce.",
-        "transcription": "/u.vʁiʁ/",
-        "emoji": "🔓",
-        "antonyms": [
-          "fermer"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:louer:verb",
-        "word": "louer",
-        "level": "A2",
-        "definition": "Payer régulièrement pour utiliser un bien appartenant à quelqu'un d'autre.",
-        "example": "Ils préfèrent louer un appartement meublé.",
-        "transcription": "/lwe/",
-        "emoji": "🏠",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
         "id": "fr:partager:verb",
         "word": "partager",
         "level": "A2",
@@ -109,13 +38,16 @@
         "review": true
       },
       "B2": {
-        "id": "fr:etre:verb",
-        "word": "être",
+        "id": "fr:accepter:verb",
+        "word": "accepter",
         "level": "A1",
-        "definition": "Exister, avoir une réalité ou une qualité.",
-        "example": "Je suis très heureux de vous rencontrer.",
-        "transcription": "/ɛtʁ/",
-        "emoji": "🧍",
+        "definition": "Donner son accord à une demande.",
+        "example": "J'accepte volontiers votre gentille invitation.",
+        "transcription": "/ak.sɛp.te/",
+        "emoji": "✅",
+        "antonyms": [
+          "refuser"
+        ],
         "slot_level": "B2",
         "review": true
       },
@@ -141,26 +73,29 @@
         "review": true
       }
     },
-    "2027-06-03": {
+    "2027-06-02": {
       "A1": {
-        "id": "fr:courir:verb",
-        "word": "courir",
+        "id": "fr:enseigner:verb",
+        "word": "enseigner",
         "level": "A1",
-        "definition": "Se déplacer très rapidement à pied.",
-        "example": "Le garçon court pour attraper le bus.",
-        "transcription": "/ku.ʁiʁ/",
-        "emoji": "🏃",
+        "definition": "Transmettre des connaissances à un élève.",
+        "example": "Le professeur enseigne la grammaire française.",
+        "transcription": "/ɑ̃.sɛ.ɲe/",
+        "emoji": "👨‍🏫",
+        "antonyms": [
+          "apprendre"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:s-excuser:verb",
-        "word": "s'excuser",
+        "id": "fr:louer:verb",
+        "word": "louer",
         "level": "A2",
-        "definition": "Demander pardon pour une erreur.",
-        "example": "Il s'excuse pour son léger retard ce matin.",
-        "transcription": "/sɛks.ky.ze/",
-        "emoji": "🙏",
+        "definition": "Payer régulièrement pour utiliser un bien appartenant à quelqu'un d'autre.",
+        "example": "Ils préfèrent louer un appartement meublé.",
+        "transcription": "/lwe/",
+        "emoji": "🏠",
         "slot_level": "A2",
         "review": false
       },
@@ -214,32 +149,26 @@
         "review": true
       }
     },
-    "2027-06-04": {
+    "2027-06-03": {
       "A1": {
-        "id": "fr:enseigner:verb",
-        "word": "enseigner",
+        "id": "fr:dire:verb",
+        "word": "dire",
         "level": "A1",
-        "definition": "Transmettre des connaissances à un élève.",
-        "example": "Le professeur enseigne la grammaire française.",
-        "transcription": "/ɑ̃.sɛ.ɲe/",
-        "emoji": "👨‍🏫",
-        "antonyms": [
-          "apprendre"
-        ],
+        "definition": "Exprimer quelque chose par la parole.",
+        "example": "Il dit toujours la vérité à ses amis.",
+        "transcription": "/diʁ/",
+        "emoji": "🗣️",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:gagner:verb",
-        "word": "gagner",
+        "id": "fr:s-excuser:verb",
+        "word": "s'excuser",
         "level": "A2",
-        "definition": "Obtenir la victoire lors d'une compétition.",
-        "example": "Notre équipe de football a gagné le match.",
-        "transcription": "/ɡa.ɲe/",
-        "emoji": "🏆",
-        "antonyms": [
-          "perdre"
-        ],
+        "definition": "Demander pardon pour une erreur.",
+        "example": "Il s'excuse pour son léger retard ce matin.",
+        "transcription": "/sɛks.ky.ze/",
+        "emoji": "🙏",
         "slot_level": "A2",
         "review": false
       },
@@ -247,7 +176,7 @@
         "id": "fr:apporter:verb",
         "word": "apporter",
         "level": "A1",
-        "definition": "Porter un objet vers un lieu ou une personne.",
+        "definition": "Porter un objet vers un endroit ou une personne.",
         "example": "Apportez-moi un verre d'eau s'il vous plaît.",
         "transcription": "/a.pɔʁ.te/",
         "emoji": "🎁",
@@ -291,28 +220,28 @@
         "review": true
       }
     },
-    "2027-06-05": {
+    "2027-06-04": {
       "A1": {
-        "id": "fr:dire:verb",
-        "word": "dire",
+        "id": "fr:boire:verb",
+        "word": "boire",
         "level": "A1",
-        "definition": "Exprimer quelque chose par la parole.",
-        "example": "Il dit toujours la vérité à ses amis.",
-        "transcription": "/diʁ/",
-        "emoji": "🗣️",
+        "definition": "Avaler un liquide.",
+        "example": "Il faut boire beaucoup d'eau en été.",
+        "transcription": "/bwaʁ/",
+        "emoji": "🥛",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:reussir:verb",
-        "word": "réussir",
+        "id": "fr:gagner:verb",
+        "word": "gagner",
         "level": "A2",
-        "definition": "Obtenir un bon résultat dans une action.",
-        "example": "Elle a réussi son examen avec brio.",
-        "transcription": "/ʁe.y.siʁ/",
-        "emoji": "🎉",
+        "definition": "Être le premier dans un jeu.",
+        "example": "Notre équipe de football a gagné le match.",
+        "transcription": "/ɡa.ɲe/",
+        "emoji": "🏆",
         "antonyms": [
-          "échouer"
+          "perdre"
         ],
         "slot_level": "A2",
         "review": false
@@ -332,7 +261,7 @@
         "id": "fr:dormir:verb",
         "word": "dormir",
         "level": "A1",
-        "definition": "Être dans un état de repos physique et mental.",
+        "definition": "Être calme et sans effort.",
         "example": "Le bébé dort huit heures par nuit.",
         "transcription": "/dɔʁ.miʁ/",
         "emoji": "😴",
@@ -368,26 +297,32 @@
         "review": true
       }
     },
-    "2027-06-06": {
+    "2027-06-05": {
       "A1": {
-        "id": "fr:boire:verb",
-        "word": "boire",
+        "id": "fr:acheter:verb",
+        "word": "acheter",
         "level": "A1",
-        "definition": "Avaler un liquide.",
-        "example": "Il faut boire beaucoup d'eau en été.",
-        "transcription": "/bwaʁ/",
-        "emoji": "🥛",
+        "definition": "Obtenir un bien en échange d'argent.",
+        "example": "J'achète du pain frais chaque matin.",
+        "transcription": "/aʃ.te/",
+        "emoji": "🛒",
+        "antonyms": [
+          "vendre"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:comparer:verb",
-        "word": "comparer",
+        "id": "fr:reussir:verb",
+        "word": "réussir",
         "level": "A2",
-        "definition": "Examiner les ressemblances entre deux choses.",
-        "example": "Nous comparons les prix des deux ordinateurs.",
-        "transcription": "/kɔ̃.pa.ʁe/",
-        "emoji": "⚖️",
+        "definition": "Obtenir un bon résultat dans une action.",
+        "example": "Elle a réussi son examen avec brio.",
+        "transcription": "/ʁe.y.siʁ/",
+        "emoji": "🎉",
+        "antonyms": [
+          "échouer"
+        ],
         "slot_level": "A2",
         "review": false
       },
@@ -439,29 +374,26 @@
         "review": true
       }
     },
-    "2027-06-07": {
+    "2027-06-06": {
       "A1": {
-        "id": "fr:acheter:verb",
-        "word": "acheter",
+        "id": "fr:obtenir:verb",
+        "word": "obtenir",
         "level": "A1",
-        "definition": "Obtenir un bien en échange d'argent.",
-        "example": "J'achète du pain frais chaque matin.",
-        "transcription": "/aʃ.te/",
-        "emoji": "🛒",
-        "antonyms": [
-          "vendre"
-        ],
+        "definition": "Recevoir ou parvenir à avoir ce que l'on cherche.",
+        "example": "J'obtiens un bon salaire.",
+        "transcription": "/ɔb.tə.niʁ/",
+        "emoji": "📥",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:expliquer:verb",
-        "word": "expliquer",
+        "id": "fr:comparer:verb",
+        "word": "comparer",
         "level": "A2",
-        "definition": "Faire comprendre une chose clairement.",
-        "example": "Le professeur explique la règle de grammaire.",
-        "transcription": "/ɛks.pli.ke/",
-        "emoji": "🗣️",
+        "definition": "Examiner les ressemblances entre deux choses.",
+        "example": "Nous comparons les prix des deux ordinateurs.",
+        "transcription": "/kɔ̃.pa.ʁe/",
+        "emoji": "⚖️",
         "slot_level": "A2",
         "review": false
       },
@@ -512,26 +444,29 @@
         "review": true
       }
     },
-    "2027-06-08": {
+    "2027-06-07": {
       "A1": {
-        "id": "fr:obtenir:verb",
-        "word": "obtenir",
+        "id": "fr:adorer:verb",
+        "word": "adorer",
         "level": "A1",
-        "definition": "Recevoir ou parvenir à avoir ce que l'on cherche.",
-        "example": "J'obtiens un bon salaire.",
-        "transcription": "/ɔb.tə.niʁ/",
-        "emoji": "📥",
+        "definition": "Aimer très fort quelque chose.",
+        "example": "Elle adore manger du chocolat chaud.",
+        "transcription": "/a.dɔ.ʁe/",
+        "emoji": "❤️",
+        "antonyms": [
+          "détester"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:resoudre:verb",
-        "word": "résoudre",
+        "id": "fr:expliquer:verb",
+        "word": "expliquer",
         "level": "A2",
-        "definition": "Trouver une solution à un problème ou s'occuper de quelque chose.",
-        "example": "Pouvez-vous résoudre le problème avec le contrat ?",
-        "transcription": "/ʁezudʁ/",
-        "emoji": "🔧",
+        "definition": "Faire comprendre une chose clairement.",
+        "example": "Le professeur explique la règle de grammaire.",
+        "transcription": "/ɛks.pli.ke/",
+        "emoji": "🗣️",
         "slot_level": "A2",
         "review": false
       },
@@ -550,7 +485,7 @@
         "id": "fr:finir:verb",
         "word": "finir",
         "level": "A1",
-        "definition": "Arriver au terme d'une action.",
+        "definition": "Arriver à la fin.",
         "example": "Je finis mes devoirs avant de sortir.",
         "transcription": "/fi.niʁ/",
         "emoji": "🏁",
@@ -572,40 +507,37 @@
         "review": true
       },
       "C2": {
-        "id": "fr:construire:verb",
-        "word": "construire",
+        "id": "fr:discuter:verb",
+        "word": "discuter",
         "level": "A2",
-        "definition": "Faire quelque chose en assemblant des parties.",
-        "example": "Ils veulent construire une nouvelle école.",
-        "transcription": "/kɔ̃stʁɥiʁ/",
-        "emoji": "🏗️",
+        "definition": "Parler de quelque chose en détail.",
+        "example": "Nous devons discuter du projet ensemble.",
+        "transcription": "/diskyte/",
+        "emoji": "🗣️",
         "slot_level": "C2",
         "review": true
       }
     },
-    "2027-06-09": {
+    "2027-06-08": {
       "A1": {
-        "id": "fr:adorer:verb",
-        "word": "adorer",
+        "id": "fr:apporter:verb",
+        "word": "apporter",
         "level": "A1",
-        "definition": "Aimer très fort quelque chose.",
-        "example": "Elle adore manger du chocolat chaud.",
-        "transcription": "/a.dɔ.ʁe/",
-        "emoji": "❤️",
-        "antonyms": [
-          "détester"
-        ],
+        "definition": "Porter un objet vers un endroit ou une personne.",
+        "example": "Apportez-moi un verre d'eau s'il vous plaît.",
+        "transcription": "/a.pɔʁ.te/",
+        "emoji": "🎁",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:essayer:verb",
-        "word": "essayer",
+        "id": "fr:resoudre:verb",
+        "word": "résoudre",
         "level": "A2",
-        "definition": "Mettre un vêtement pour vérifier sa taille.",
-        "example": "Je vais essayer cette robe en cabine.",
-        "transcription": "/e.sɛ.je/",
-        "emoji": "👗",
+        "definition": "Trouver une solution à un problème ou s'occuper de quelque chose.",
+        "example": "Pouvez-vous résoudre le problème avec le contrat ?",
+        "transcription": "/ʁezudʁ/",
+        "emoji": "🔧",
         "slot_level": "A2",
         "review": false
       },
@@ -652,7 +584,7 @@
         "id": "fr:dormir:verb",
         "word": "dormir",
         "level": "A1",
-        "definition": "Être dans un état de repos physique et mental.",
+        "definition": "Être calme et sans effort.",
         "example": "Le bébé dort huit heures par nuit.",
         "transcription": "/dɔʁ.miʁ/",
         "emoji": "😴",
@@ -663,26 +595,29 @@
         "review": true
       }
     },
-    "2027-06-10": {
+    "2027-06-09": {
       "A1": {
-        "id": "fr:apporter:verb",
-        "word": "apporter",
+        "id": "fr:finir:verb",
+        "word": "finir",
         "level": "A1",
-        "definition": "Porter un objet vers un lieu ou une personne.",
-        "example": "Apportez-moi un verre d'eau s'il vous plaît.",
-        "transcription": "/a.pɔʁ.te/",
-        "emoji": "🎁",
+        "definition": "Arriver à la fin.",
+        "example": "Je finis mes devoirs avant de sortir.",
+        "transcription": "/fi.niʁ/",
+        "emoji": "🏁",
+        "antonyms": [
+          "commencer"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:decider:verb",
-        "word": "décider",
+        "id": "fr:essayer:verb",
+        "word": "essayer",
         "level": "A2",
-        "definition": "Prendre une décision claire.",
-        "example": "Nous avons décidé de partir en vacances à la mer.",
-        "transcription": "/de.si.de/",
-        "emoji": "🎯",
+        "definition": "Mettre un vêtement pour vérifier sa taille.",
+        "example": "Je vais essayer cette robe en cabine.",
+        "transcription": "/e.sɛ.je/",
+        "emoji": "👗",
         "slot_level": "A2",
         "review": false
       },
@@ -712,13 +647,13 @@
         "review": true
       },
       "C1": {
-        "id": "fr:couter:verb",
-        "word": "coûter",
+        "id": "fr:decider:verb",
+        "word": "décider",
         "level": "A2",
-        "definition": "Avoir un certain prix en argent.",
-        "example": "Ce beau livre coûte vingt euros.",
-        "transcription": "/ku.te/",
-        "emoji": "💰",
+        "definition": "Prendre une décision claire.",
+        "example": "Nous avons décidé de partir en vacances à la mer.",
+        "transcription": "/de.si.de/",
+        "emoji": "🎯",
         "slot_level": "C1",
         "review": true
       },
@@ -734,29 +669,29 @@
         "review": true
       }
     },
-    "2027-06-11": {
+    "2027-06-10": {
       "A1": {
-        "id": "fr:finir:verb",
-        "word": "finir",
+        "id": "fr:prendre:verb",
+        "word": "prendre",
         "level": "A1",
-        "definition": "Arriver au terme d'une action.",
-        "example": "Je finis mes devoirs avant de sortir.",
-        "transcription": "/fi.niʁ/",
-        "emoji": "🏁",
+        "definition": "Saisir quelque chose avec les mains.",
+        "example": "Je prends le bus tous les matins.",
+        "transcription": "/pʁɑ̃dʁ/",
+        "emoji": "✊",
         "antonyms": [
-          "commencer"
+          "donner"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:sembler:verb",
-        "word": "sembler",
+        "id": "fr:decider:verb",
+        "word": "décider",
         "level": "A2",
-        "definition": "Donner l'impression d'être quelque chose.",
-        "example": "Ce projet peut sembler difficile au début.",
-        "transcription": "/sɑ̃ble/",
-        "emoji": "🤔",
+        "definition": "Prendre une décision claire.",
+        "example": "Nous avons décidé de partir en vacances à la mer.",
+        "transcription": "/de.si.de/",
+        "emoji": "🎯",
         "slot_level": "A2",
         "review": false
       },
@@ -783,13 +718,13 @@
         "review": true
       },
       "C1": {
-        "id": "fr:decider:verb",
-        "word": "décider",
+        "id": "fr:couter:verb",
+        "word": "coûter",
         "level": "A2",
-        "definition": "Prendre une décision claire.",
-        "example": "Nous avons décidé de partir en vacances à la mer.",
-        "transcription": "/de.si.de/",
-        "emoji": "🎯",
+        "definition": "Avoir un certain prix en argent.",
+        "example": "Ce beau livre coûte vingt euros.",
+        "transcription": "/ku.te/",
+        "emoji": "💰",
         "slot_level": "C1",
         "review": true
       },
@@ -808,29 +743,26 @@
         "review": true
       }
     },
-    "2027-06-12": {
+    "2027-06-11": {
       "A1": {
-        "id": "fr:prendre:verb",
-        "word": "prendre",
+        "id": "fr:avoir:verb",
+        "word": "avoir",
         "level": "A1",
-        "definition": "Saisir quelque chose avec les mains.",
-        "example": "Je prends le bus tous les matins.",
-        "transcription": "/pʁɑ̃dʁ/",
-        "emoji": "✊",
-        "antonyms": [
-          "donner"
-        ],
+        "definition": "Tenir quelque chose ou sentir une chose.",
+        "example": "J'ai deux frères et une sœur.",
+        "transcription": "/a.vwaʁ/",
+        "emoji": "🤲",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:limiter:verb",
-        "word": "limiter",
+        "id": "fr:sembler:verb",
+        "word": "sembler",
         "level": "A2",
-        "definition": "Réduire la quantité de quelque chose que vous faites ou consommez.",
-        "example": "Il faut limiter la consommation de sucre.",
-        "transcription": "/limite/",
-        "emoji": "📉",
+        "definition": "Donner l'impression d'être quelque chose.",
+        "example": "Ce projet peut sembler difficile au début.",
+        "transcription": "/sɑ̃ble/",
+        "emoji": "🤔",
         "slot_level": "A2",
         "review": false
       },
@@ -882,26 +814,26 @@
         "review": true
       }
     },
-    "2027-06-13": {
+    "2027-06-12": {
       "A1": {
-        "id": "fr:avoir:verb",
-        "word": "avoir",
+        "id": "fr:parler:verb",
+        "word": "parler",
         "level": "A1",
-        "definition": "Tenir quelque chose ou sentir une chose.",
-        "example": "J'ai deux frères et une sœur.",
-        "transcription": "/a.vwaʁ/",
-        "emoji": "🤲",
+        "definition": "S'montrer au moyen de la parole.",
+        "example": "Elle parle français très bien.",
+        "transcription": "/paʁ.le/",
+        "emoji": "🗣️",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:suivre:verb",
-        "word": "suivre",
+        "id": "fr:limiter:verb",
+        "word": "limiter",
         "level": "A2",
-        "definition": "Aller derrière quelqu'un ou obéir à quelque chose.",
-        "example": "Veuillez me suivre à la salle de réunion.",
-        "transcription": "/sɥivʁ/",
-        "emoji": "👣",
+        "definition": "Réduire la quantité de quelque chose que vous faites ou consommez.",
+        "example": "Il faut limiter la consommation de sucre.",
+        "transcription": "/limite/",
+        "emoji": "📉",
         "slot_level": "A2",
         "review": false
       },
@@ -953,26 +885,29 @@
         "review": true
       }
     },
-    "2027-06-14": {
+    "2027-06-13": {
       "A1": {
-        "id": "fr:parler:verb",
-        "word": "parler",
+        "id": "fr:venir:verb",
+        "word": "venir",
         "level": "A1",
-        "definition": "S'exprimer au moyen de la parole.",
-        "example": "Elle parle français très bien.",
-        "transcription": "/paʁ.le/",
-        "emoji": "🗣️",
+        "definition": "Se bouger pour arriver à l'endroit où l'on est.",
+        "example": "Mon ami vient chez moi ce soir.",
+        "transcription": "/və.niʁ/",
+        "emoji": "🏃",
+        "antonyms": [
+          "partir"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:mener:verb",
-        "word": "mener",
+        "id": "fr:suivre:verb",
+        "word": "suivre",
         "level": "A2",
-        "definition": "Diriger un groupe ou montrer le chemin.",
-        "example": "Elle veut mener son équipe vers le succès.",
-        "transcription": "/mne/",
-        "emoji": "👑",
+        "definition": "Aller derrière quelqu'un ou obéir à quelque chose.",
+        "example": "Veuillez me suivre à la salle de réunion.",
+        "transcription": "/sɥivʁ/",
+        "emoji": "👣",
         "slot_level": "A2",
         "review": false
       },
@@ -1026,29 +961,26 @@
         "review": true
       }
     },
-    "2027-06-15": {
+    "2027-06-14": {
       "A1": {
-        "id": "fr:venir:verb",
-        "word": "venir",
+        "id": "fr:sentir:verb",
+        "word": "sentir",
         "level": "A1",
-        "definition": "Se déplacer pour arriver à l'endroit où l'on est.",
-        "example": "Mon ami vient chez moi ce soir.",
-        "transcription": "/və.niʁ/",
-        "emoji": "🏃",
-        "antonyms": [
-          "partir"
-        ],
+        "definition": "Remarquer ou reconnaître quelque chose avec le nez.",
+        "example": "Je sens l'odeur du café.",
+        "transcription": "/sɑ̃.tiʁ/",
+        "emoji": "👃",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:lever:verb",
-        "word": "lever",
+        "id": "fr:mener:verb",
+        "word": "mener",
         "level": "A2",
-        "definition": "Soulever quelque chose ou s'occuper d'un enfant.",
-        "example": "Il faut lever la main pour parler.",
-        "transcription": "/ləve/",
-        "emoji": "🙋",
+        "definition": "Diriger un groupe ou montrer le chemin.",
+        "example": "Elle veut mener son équipe vers le succès.",
+        "transcription": "/mne/",
+        "emoji": "👑",
         "slot_level": "A2",
         "review": false
       },
@@ -1103,39 +1035,39 @@
         "review": true
       }
     },
-    "2027-06-16": {
+    "2027-06-15": {
       "A1": {
-        "id": "fr:sentir:verb",
-        "word": "sentir",
+        "id": "fr:changer:verb",
+        "word": "changer",
         "level": "A1",
-        "definition": "Remarquer ou reconnaître quelque chose avec le nez.",
-        "example": "Je sens l'odeur du café.",
-        "transcription": "/sɑ̃.tiʁ/",
-        "emoji": "👃",
+        "definition": "Prendre une autre forme ou mettre autre chose.",
+        "example": "Le temps change vite en montagne.",
+        "transcription": "/ʃɑ̃.ʒe/",
+        "emoji": "🔄",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:decouvrir:verb",
-        "word": "découvrir",
+        "id": "fr:lever:verb",
+        "word": "lever",
         "level": "A2",
-        "definition": "Trouver ou apprendre une information.",
-        "example": "Il espère découvrir une nouvelle culture.",
-        "transcription": "/dekuvʁiʁ/",
-        "emoji": "🔎",
+        "definition": "Soulever quelque chose ou s'occuper d'un enfant.",
+        "example": "Il faut lever la main pour parler.",
+        "transcription": "/ləve/",
+        "emoji": "🙋",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:s-excuser:verb",
-        "word": "s'excuser",
-        "level": "A2",
-        "definition": "Demander pardon pour une erreur.",
-        "example": "Il s'excuse pour son léger retard ce matin.",
-        "transcription": "/sɛks.ky.ze/",
+        "id": "fr:souhaiter:verb",
+        "word": "souhaiter",
+        "level": "B1",
+        "definition": "Vouloir quelque chose pour soi ou pour un autre.",
+        "example": "Je souhaite que tout se passe bien.",
+        "transcription": "/su.e.te/",
         "emoji": "🙏",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
         "id": "fr:mener:verb",
@@ -1163,7 +1095,7 @@
         "id": "fr:finir:verb",
         "word": "finir",
         "level": "A1",
-        "definition": "Arriver au terme d'une action.",
+        "definition": "Arriver à la fin.",
         "example": "Je finis mes devoirs avant de sortir.",
         "transcription": "/fi.niʁ/",
         "emoji": "🏁",
@@ -1174,39 +1106,38 @@
         "review": true
       }
     },
-    "2027-06-17": {
+    "2027-06-16": {
       "A1": {
-        "id": "fr:changer:verb",
-        "word": "changer",
+        "id": "fr:tenir:verb",
+        "word": "tenir",
         "level": "A1",
-        "definition": "Prendre une autre forme ou mettre autre chose.",
-        "example": "Le temps change rapidement en montagne.",
-        "transcription": "/ʃɑ̃.ʒe/",
-        "emoji": "🔄",
+        "definition": "Avoir ou garder quelque chose dans ses mains ou ses bras.",
+        "example": "Tiens le bébé avec précaution.",
+        "transcription": "/tə.niʁ/",
+        "emoji": "🤲",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:negocier:verb",
-        "word": "négocier",
+        "id": "fr:decouvrir:verb",
+        "word": "découvrir",
         "level": "A2",
-        "definition": "Discuter de quelque chose pour parvenir à un accord.",
-        "example": "Les deux parties doivent négocier un accord.",
-        "transcription": "/neɡɔsje/",
-        "emoji": "🤝",
+        "definition": "Trouver ou apprendre une information.",
+        "example": "Il espère découvrir une nouvelle culture.",
+        "transcription": "/dekuvʁiʁ/",
+        "emoji": "🔎",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:visiter:verb",
-        "word": "visiter",
-        "level": "A1",
-        "definition": "Aller voir un endroit nouveau.",
-        "example": "Nous allons visiter le grand musée ce matin.",
-        "transcription": "/vi.zi.te/",
-        "emoji": "🏛️",
+        "id": "fr:separer:verb",
+        "word": "séparer",
+        "level": "B1",
+        "definition": "Mettre des choses ou des personnes à distance l'une de l'autre.",
+        "example": "Il faut séparer le blanc du jaune.",
+        "transcription": "/se.pa.ʁe/",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
         "id": "fr:faire:verb",
@@ -1245,40 +1176,36 @@
         "review": true
       }
     },
-    "2027-06-18": {
+    "2027-06-17": {
       "A1": {
-        "id": "fr:tenir:verb",
-        "word": "tenir",
+        "id": "fr:faire:verb",
+        "word": "faire",
         "level": "A1",
-        "definition": "Avoir ou garder quelque chose dans ses mains ou ses bras.",
-        "example": "Tiens le bébé avec précaution.",
-        "transcription": "/tə.niʁ/",
-        "emoji": "🤲",
+        "definition": "Réaliser une action ou fabriquer quelque chose.",
+        "example": "Je fais mes devoirs de français le soir.",
+        "transcription": "/fɛʁ/",
+        "emoji": "🛠️",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:douter:verb",
-        "word": "douter",
+        "id": "fr:negocier:verb",
+        "word": "négocier",
         "level": "A2",
-        "definition": "Hésiter à croire une chose.",
-        "example": "Elle doute de la véracité de cette histoire.",
-        "transcription": "/du.te/",
-        "emoji": "🤔",
-        "antonyms": [
-          "croire"
-        ],
+        "definition": "Discuter de quelque chose pour parvenir à un accord.",
+        "example": "Les deux parties doivent négocier un accord.",
+        "transcription": "/neɡɔsje/",
+        "emoji": "🤝",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:souhaiter:verb",
-        "word": "souhaiter",
+        "id": "fr:ecraser:verb",
+        "word": "écraser",
         "level": "B1",
-        "definition": "Vouloir quelque chose pour soi ou pour un autre.",
-        "example": "Je souhaite que tout se passe bien.",
-        "transcription": "/su.e.te/",
-        "emoji": "🙏",
+        "definition": "Aplatir ou détruire en pressant fort.",
+        "example": "Elle a écrasé une tomate pour faire la sauce.",
+        "transcription": "/e.kʁa.ze/",
         "slot_level": "B1",
         "review": false
       },
@@ -1311,7 +1238,7 @@
         "id": "fr:voler:verb",
         "word": "voler",
         "level": "A1",
-        "definition": "Se déplacer dans l'air.",
+        "definition": "Se bouger dans l'air.",
         "example": "Les oiseaux volent haut dans le ciel.",
         "transcription": "/vɔ.le/",
         "emoji": "✈️",
@@ -1319,36 +1246,42 @@
         "review": true
       }
     },
-    "2027-06-19": {
+    "2027-06-18": {
       "A1": {
-        "id": "fr:faire:verb",
-        "word": "faire",
+        "id": "fr:pleurer:verb",
+        "word": "pleurer",
         "level": "A1",
-        "definition": "Réaliser une action ou fabriquer quelque chose.",
-        "example": "Je fais mes devoirs de français le soir.",
-        "transcription": "/fɛʁ/",
-        "emoji": "🛠️",
+        "definition": "Avoir de l'eau aux yeux.",
+        "example": "Le bébé pleure quand il a faim.",
+        "transcription": "/plœ.ʁe/",
+        "emoji": "😭",
+        "antonyms": [
+          "rire"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:frapper:verb",
-        "word": "frapper",
+        "id": "fr:douter:verb",
+        "word": "douter",
         "level": "A2",
-        "definition": "Toucher quelque chose avec une force soudaine.",
-        "example": "Il ne faut pas frapper à la porte si fort.",
-        "transcription": "/fʁape/",
-        "emoji": "🥊",
+        "definition": "Hésiter à croire une chose.",
+        "example": "Elle doute de la véracité de cette histoire.",
+        "transcription": "/du.te/",
+        "emoji": "🤔",
+        "antonyms": [
+          "croire"
+        ],
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:separer:verb",
-        "word": "séparer",
+        "id": "fr:rouler:verb",
+        "word": "rouler",
         "level": "B1",
-        "definition": "Mettre des choses ou des personnes à distance l'une de l'autre.",
-        "example": "Il faut séparer le blanc du jaune.",
-        "transcription": "/se.pa.ʁe/",
+        "definition": "Se déplacer sur des roues.",
+        "example": "La voiture roule trop vite dans cette rue.",
+        "transcription": "/ʁu.le/",
         "slot_level": "B1",
         "review": false
       },
@@ -1386,41 +1319,42 @@
         "review": true
       }
     },
-    "2027-06-20": {
+    "2027-06-19": {
       "A1": {
-        "id": "fr:pleurer:verb",
-        "word": "pleurer",
+        "id": "fr:savoir:verb",
+        "word": "savoir",
         "level": "A1",
-        "definition": "Avoir de l'eau aux yeux.",
-        "example": "Le bébé pleure quand il a faim.",
-        "transcription": "/plœ.ʁe/",
-        "emoji": "😭",
+        "definition": "Avoir la connaissance de quelque chose.",
+        "example": "Je sais lire et écrire en français.",
+        "transcription": "/sa.vwaʁ/",
+        "emoji": "🧠",
         "antonyms": [
-          "rire"
+          "ignorer"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:preparer:verb",
-        "word": "préparer",
+        "id": "fr:frapper:verb",
+        "word": "frapper",
         "level": "A2",
-        "definition": "Rendre quelque chose prêt ; se mettre en état.",
-        "example": "Il prépare un ordre du jour détaillé avant chaque réunion.",
-        "transcription": "/pʁepaʁe/",
-        "emoji": "📝",
+        "definition": "Toucher quelque chose avec une force soudaine.",
+        "example": "Il ne faut pas frapper à la porte si fort.",
+        "transcription": "/fʁape/",
+        "emoji": "🥊",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:ecraser:verb",
-        "word": "écraser",
-        "level": "B1",
-        "definition": "Aplatir ou détruire en pressant fort.",
-        "example": "Elle a écrasé une tomate pour faire la sauce.",
-        "transcription": "/e.kʁa.ze/",
+        "id": "fr:s-excuser:verb",
+        "word": "s'excuser",
+        "level": "A2",
+        "definition": "Demander pardon pour une erreur.",
+        "example": "Il s'excuse pour son léger retard ce matin.",
+        "transcription": "/sɛks.ky.ze/",
+        "emoji": "🙏",
         "slot_level": "B1",
-        "review": false
+        "review": true
       },
       "B2": {
         "id": "fr:dejeuner:verb",
@@ -1437,7 +1371,7 @@
         "id": "fr:apporter:verb",
         "word": "apporter",
         "level": "A1",
-        "definition": "Porter un objet vers un lieu ou une personne.",
+        "definition": "Porter un objet vers un endroit ou une personne.",
         "example": "Apportez-moi un verre d'eau s'il vous plaît.",
         "transcription": "/a.pɔʁ.te/",
         "emoji": "🎁",
@@ -1456,39 +1390,40 @@
         "review": true
       }
     },
-    "2027-06-21": {
+    "2027-06-20": {
       "A1": {
-        "id": "fr:savoir:verb",
-        "word": "savoir",
+        "id": "fr:oublier:verb",
+        "word": "oublier",
         "level": "A1",
-        "definition": "Avoir la connaissance de quelque chose.",
-        "example": "Je sais lire et écrire en français.",
-        "transcription": "/sa.vwaʁ/",
-        "emoji": "🧠",
+        "definition": "Ne plus avoir en mémoire quelque chose.",
+        "example": "N'oubliez pas vos clés sur la table !",
+        "transcription": "/u.bli.je/",
+        "emoji": "🤷",
         "antonyms": [
-          "ignorer"
+          "se souvenir"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:charger:verb",
-        "word": "charger",
+        "id": "fr:preparer:verb",
+        "word": "préparer",
         "level": "A2",
-        "definition": "Alimenter un appareil en électricité.",
-        "example": "Je dois charger mon téléphone ce soir.",
-        "transcription": "/ʃaʁ.ʒe/",
-        "emoji": "🔌",
+        "definition": "Rendre quelque chose prêt ; se mettre en état.",
+        "example": "Il prépare un ordre du jour détaillé avant chaque réunion.",
+        "transcription": "/pʁepaʁe/",
+        "emoji": "📝",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:rouler:verb",
-        "word": "rouler",
+        "id": "fr:convaincre:verb",
+        "word": "convaincre",
         "level": "B1",
-        "definition": "Se déplacer sur des roues.",
-        "example": "La voiture roule trop vite dans cette rue.",
-        "transcription": "/ʁu.le/",
+        "definition": "Faire accepter une idée par la parole.",
+        "example": "Il a convaincu le jury en cinq minutes.",
+        "transcription": "/kɔ̃.vɛ̃kʁ/",
+        "emoji": "🗣️",
         "slot_level": "B1",
         "review": false
       },
@@ -1532,42 +1467,42 @@
         "review": true
       }
     },
-    "2027-06-22": {
+    "2027-06-21": {
       "A1": {
-        "id": "fr:oublier:verb",
-        "word": "oublier",
+        "id": "fr:arreter:verb",
+        "word": "arrêter",
         "level": "A1",
-        "definition": "Ne plus avoir en mémoire quelque chose.",
-        "example": "N'oubliez pas vos clés sur la table !",
-        "transcription": "/u.bli.je/",
-        "emoji": "🤷",
-        "antonyms": [
-          "se souvenir"
-        ],
+        "definition": "Finir de faire quelque chose ou ne plus bouger.",
+        "example": "Arrête la voiture.",
+        "transcription": "/a.ʁɛ.te/",
+        "emoji": "🛑",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:presenter:verb",
-        "word": "présenter",
+        "id": "fr:charger:verb",
+        "word": "charger",
         "level": "A2",
-        "definition": "Faire connaître une personne à une autre.",
-        "example": "Je vous présente mon collègue de travail.",
-        "transcription": "/pʁe.zɑ̃.te/",
-        "emoji": "🗣️",
+        "definition": "Alimenter un appareil en électricité.",
+        "example": "Je dois charger mon téléphone ce soir.",
+        "transcription": "/ʃaʁ.ʒe/",
+        "emoji": "🔌",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:sauter:verb",
-        "word": "sauter",
-        "level": "A1",
-        "definition": "Se propulser du sol avec ses jambes.",
-        "example": "Peux-tu sauter haut ?",
-        "transcription": "/so.te/",
-        "emoji": "🦘",
+        "id": "fr:bruler:verb",
+        "word": "brûler",
+        "level": "B1",
+        "definition": "Consommer par le feu, détruire ou réchauffer.",
+        "example": "Le feu commence à brûler dans la cheminée du salon.",
+        "transcription": "/bʀyləʀ/",
+        "derivatives": [
+          "brûlure (noun)",
+          "brûlant (adjective)"
+        ],
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
         "id": "fr:ecraser:verb",
@@ -1608,37 +1543,43 @@
         "review": true
       }
     },
-    "2027-06-23": {
+    "2027-06-22": {
       "A1": {
-        "id": "fr:arreter:verb",
-        "word": "arrêter",
+        "id": "fr:repondre:verb",
+        "word": "répondre",
         "level": "A1",
-        "definition": "Finir de faire quelque chose ou ne plus bouger.",
-        "example": "Arrête la voiture.",
-        "transcription": "/a.ʁɛ.te/",
-        "emoji": "🛑",
+        "definition": "Donner une réponse à une question.",
+        "example": "Le professeur répond gentiment à l'élève.",
+        "transcription": "/ʁe.pɔ̃dʁ/",
+        "emoji": "💬",
+        "antonyms": [
+          "demander"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:cacher:verb",
-        "word": "cacher",
-        "level": "A1",
-        "definition": "Mettre quelque chose ou quelqu'un hors de la vue.",
-        "example": "Il se cache derrière la porte.",
-        "transcription": "/ka.ʃe/",
-        "emoji": "🙈",
+        "id": "fr:presenter:verb",
+        "word": "présenter",
+        "level": "A2",
+        "definition": "Faire connaître une personne à une autre.",
+        "example": "Je vous présente mon collègue de travail.",
+        "transcription": "/pʁe.zɑ̃.te/",
+        "emoji": "🗣️",
         "slot_level": "A2",
-        "review": true
+        "review": false
       },
       "B1": {
-        "id": "fr:convaincre:verb",
-        "word": "convaincre",
+        "id": "fr:hesiter:verb",
+        "word": "hésiter",
         "level": "B1",
-        "definition": "Faire accepter une idée par la parole.",
-        "example": "Il a convaincu le jury en cinq minutes.",
-        "transcription": "/kɔ̃.vɛ̃kʁ/",
-        "emoji": "🗣️",
+        "definition": "Balancer entre deux décisions sans réussir à choisir.",
+        "example": "Elle continue d'hésiter au lieu d'avancer vers lui.",
+        "transcription": "/ezitəʀ/",
+        "derivatives": [
+          "hésitation (noun)",
+          "hésitant (adjective)"
+        ],
         "slot_level": "B1",
         "review": false
       },
@@ -1676,43 +1617,36 @@
         "review": true
       }
     },
-    "2027-06-24": {
+    "2027-06-23": {
       "A1": {
-        "id": "fr:repondre:verb",
-        "word": "répondre",
+        "id": "fr:jouer:verb",
+        "word": "jouer",
         "level": "A1",
-        "definition": "Donner une réponse à une question.",
-        "example": "Le professeur répond gentiment à l'élève.",
-        "transcription": "/ʁe.pɔ̃dʁ/",
-        "emoji": "💬",
-        "antonyms": [
-          "demander"
-        ],
+        "definition": "Se divertir avec un jeu ou faire du sport.",
+        "example": "Les enfants jouent au ballon dans la cour.",
+        "transcription": "/ʒwe/",
+        "emoji": "🎮",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:cuisiner:verb",
-        "word": "cuisiner",
+        "id": "fr:cacher:verb",
+        "word": "cacher",
         "level": "A1",
-        "definition": "Préparer des repas ou des plats.",
-        "example": "Mon père aime cuisiner pour toute la famille.",
-        "transcription": "/kɥi.zi.ne/",
-        "emoji": "🍳",
+        "definition": "Mettre quelque chose ou quelqu'un hors de la vue.",
+        "example": "Il se cache derrière la porte.",
+        "transcription": "/ka.ʃe/",
+        "emoji": "🙈",
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "fr:bruler:verb",
-        "word": "brûler",
+        "id": "fr:declarer:verb",
+        "word": "déclarer",
         "level": "B1",
-        "definition": "Consommer par le feu, détruire ou réchauffer.",
-        "example": "Le feu commence à brûler dans la cheminée du salon.",
-        "transcription": "/bʀyləʀ/",
-        "derivatives": [
-          "brûlure (noun)",
-          "brûlant (adjective)"
-        ],
+        "definition": "Faire savoir quelque chose de façon officielle.",
+        "example": "Le maire a déclaré la fête ouverte.",
+        "transcription": "/de.kla.ʁe/",
         "slot_level": "B1",
         "review": false
       },
@@ -1750,43 +1684,39 @@
         "review": true
       }
     },
-    "2027-06-25": {
+    "2027-06-24": {
       "A1": {
-        "id": "fr:jouer:verb",
-        "word": "jouer",
+        "id": "fr:pousser:verb",
+        "word": "pousser",
         "level": "A1",
-        "definition": "Se divertir avec un jeu ou faire du sport.",
-        "example": "Les enfants jouent au ballon dans la cour.",
-        "transcription": "/ʒwe/",
-        "emoji": "🎮",
+        "definition": "Éloigner quelque chose de vous.",
+        "example": "Appuie sur le bouton.",
+        "transcription": "/pu.se/",
+        "emoji": "🛒",
+        "antonyms": [
+          "tirer"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:vivre:verb",
-        "word": "vivre",
+        "id": "fr:boire:verb",
+        "word": "boire",
         "level": "A1",
-        "definition": "Être en vie ou habiter quelque part.",
-        "example": "Nous vivons dans une belle grande ville.",
-        "transcription": "/vivʁ/",
-        "emoji": "🌱",
-        "antonyms": [
-          "mourir"
-        ],
+        "definition": "Avaler un liquide.",
+        "example": "Il faut boire beaucoup d'eau en été.",
+        "transcription": "/bwaʁ/",
+        "emoji": "🥛",
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "fr:hesiter:verb",
-        "word": "hésiter",
+        "id": "fr:tromper:verb",
+        "word": "tromper",
         "level": "B1",
-        "definition": "Balancer entre deux décisions sans réussir à choisir.",
-        "example": "Elle continue d'hésiter au lieu d'avancer vers lui.",
-        "transcription": "/ezitəʀ/",
-        "derivatives": [
-          "hésitation (noun)",
-          "hésitant (adjective)"
-        ],
+        "definition": "Mentir à quelqu'un ou le faire se méprendre.",
+        "example": "Il a trompé tout le monde avec son histoire.",
+        "transcription": "/tʁɔ̃.pe/",
         "slot_level": "B1",
         "review": false
       },
@@ -1827,42 +1757,40 @@
         "review": true
       }
     },
-    "2027-06-26": {
+    "2027-06-25": {
       "A1": {
-        "id": "fr:pousser:verb",
-        "word": "pousser",
+        "id": "fr:tousser:verb",
+        "word": "tousser",
         "level": "A1",
-        "definition": "Éloigner quelque chose de vous.",
-        "example": "Appuie sur le bouton.",
-        "transcription": "/pu.se/",
-        "emoji": "🛒",
-        "antonyms": [
-          "tirer"
-        ],
+        "definition": "Faire sortir de l'air de la bouche avec un bruit.",
+        "example": "Il tousse parce qu'il a un rhume.",
+        "transcription": "/tu.se/",
+        "emoji": "😷",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:travailler:verb",
-        "word": "travailler",
+        "id": "fr:vivre:verb",
+        "word": "vivre",
         "level": "A1",
-        "definition": "Faire un métier pour gagner de l'argent.",
-        "example": "Mon père travaille dans un grand bureau.",
-        "transcription": "/tʁa.va.je/",
-        "emoji": "💼",
+        "definition": "Être en vie ou habiter quelque part.",
+        "example": "Nous vivons dans une belle grande ville.",
+        "transcription": "/vivʁ/",
+        "emoji": "🌱",
         "antonyms": [
-          "se reposer"
+          "mourir"
         ],
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "fr:declarer:verb",
-        "word": "déclarer",
+        "id": "fr:admettre:verb",
+        "word": "admettre",
         "level": "B1",
-        "definition": "Faire savoir quelque chose de façon officielle.",
-        "example": "Le maire a déclaré la fête ouverte.",
-        "transcription": "/de.kla.ʁe/",
+        "definition": "Reconnaître qu'une chose est vraie.",
+        "example": "J'admets que j'ai eu tort.",
+        "transcription": "/ad.mɛtʁ/",
+        "emoji": "✅",
         "slot_level": "B1",
         "review": false
       },
@@ -1906,47 +1834,51 @@
         "review": true
       }
     },
-    "2027-06-27": {
+    "2027-06-26": {
       "A1": {
-        "id": "fr:tousser:verb",
-        "word": "tousser",
+        "id": "fr:vendre:verb",
+        "word": "vendre",
         "level": "A1",
-        "definition": "Faire sortir de l'air de la bouche avec un bruit.",
-        "example": "Il tousse parce qu'il a un rhume.",
-        "transcription": "/tu.se/",
-        "emoji": "😷",
+        "definition": "Céder un bien contre une somme d'argent.",
+        "example": "Le boulanger vend de délicieux croissants.",
+        "transcription": "/vɑ̃dʁ/",
+        "emoji": "🏷️",
+        "antonyms": [
+          "acheter"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:dormir:verb",
-        "word": "dormir",
+        "id": "fr:travailler:verb",
+        "word": "travailler",
         "level": "A1",
-        "definition": "Être dans un état de repos physique et mental.",
-        "example": "Le bébé dort huit heures par nuit.",
-        "transcription": "/dɔʁ.miʁ/",
-        "emoji": "😴",
+        "definition": "Faire un métier pour gagner de l'argent.",
+        "example": "Mon père travaille dans un grand bureau.",
+        "transcription": "/tʁa.va.je/",
+        "emoji": "💼",
         "antonyms": [
-          "veiller"
+          "se reposer"
         ],
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "fr:tromper:verb",
-        "word": "tromper",
-        "level": "B1",
-        "definition": "Mentir à quelqu'un ou le faire se méprendre.",
-        "example": "Il a trompé tout le monde avec son histoire.",
-        "transcription": "/tʁɔ̃.pe/",
+        "id": "fr:visiter:verb",
+        "word": "visiter",
+        "level": "A1",
+        "definition": "Aller voir un endroit nouveau.",
+        "example": "Nous allons visiter le grand musée ce matin.",
+        "transcription": "/vi.zi.te/",
+        "emoji": "🏛️",
         "slot_level": "B1",
-        "review": false
+        "review": true
       },
       "B2": {
         "id": "fr:parler:verb",
         "word": "parler",
         "level": "A1",
-        "definition": "S'exprimer au moyen de la parole.",
+        "definition": "S'montrer au moyen de la parole.",
         "example": "Elle parle français très bien.",
         "transcription": "/paʁ.le/",
         "emoji": "🗣️",
@@ -1982,45 +1914,42 @@
         "review": true
       }
     },
-    "2027-06-28": {
+    "2027-06-27": {
       "A1": {
-        "id": "fr:vendre:verb",
-        "word": "vendre",
+        "id": "fr:aller:verb",
+        "word": "aller",
         "level": "A1",
-        "definition": "Céder un bien contre une somme d'argent.",
-        "example": "Le boulanger vend de délicieux croissants.",
-        "transcription": "/vɑ̃dʁ/",
-        "emoji": "🏷️",
-        "antonyms": [
-          "acheter"
-        ],
+        "definition": "Bouger d'un endroit à un autre.",
+        "example": "Nous allons à la boulangerie le matin.",
+        "transcription": "/a.le/",
+        "emoji": "🚶",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:acheter:verb",
-        "word": "acheter",
+        "id": "fr:dormir:verb",
+        "word": "dormir",
         "level": "A1",
-        "definition": "Obtenir un bien en échange d'argent.",
-        "example": "J'achète du pain frais chaque matin.",
-        "transcription": "/aʃ.te/",
-        "emoji": "🛒",
+        "definition": "Être calme et sans effort.",
+        "example": "Le bébé dort huit heures par nuit.",
+        "transcription": "/dɔʁ.miʁ/",
+        "emoji": "😴",
         "antonyms": [
-          "vendre"
+          "veiller"
         ],
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "fr:admettre:verb",
-        "word": "admettre",
-        "level": "B1",
-        "definition": "Reconnaître qu'une chose est vraie.",
-        "example": "J'admets que j'ai eu tort.",
-        "transcription": "/ad.mɛtʁ/",
-        "emoji": "✅",
+        "id": "fr:sauter:verb",
+        "word": "sauter",
+        "level": "A1",
+        "definition": "Se propulser du sol avec ses jambes.",
+        "example": "Peux-tu sauter haut ?",
+        "transcription": "/so.te/",
+        "emoji": "🦘",
         "slot_level": "B1",
-        "review": false
+        "review": true
       },
       "B2": {
         "id": "fr:commander:verb",
@@ -2056,26 +1985,29 @@
         "review": true
       }
     },
-    "2027-06-29": {
+    "2027-06-28": {
       "A1": {
-        "id": "fr:aller:verb",
-        "word": "aller",
+        "id": "fr:nager:verb",
+        "word": "nager",
         "level": "A1",
-        "definition": "Se déplacer d'un lieu à un autre.",
-        "example": "Nous allons à la boulangerie le matin.",
-        "transcription": "/a.le/",
-        "emoji": "🚶",
+        "definition": "Bouger dans l'eau avec le corps.",
+        "example": "Nous nageons dans la mer en été.",
+        "transcription": "/na.ʒe/",
+        "emoji": "🏊",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:ajouter:verb",
-        "word": "ajouter",
+        "id": "fr:acheter:verb",
+        "word": "acheter",
         "level": "A1",
-        "definition": "Rassembler des éléments pour former un groupe plus vaste.",
-        "example": "Ajoute du sucre au thé.",
-        "transcription": "/a.ʒu.te/",
-        "emoji": "➕",
+        "definition": "Obtenir un bien en échange d'argent.",
+        "example": "J'achète du pain frais chaque matin.",
+        "transcription": "/aʃ.te/",
+        "emoji": "🛒",
+        "antonyms": [
+          "vendre"
+        ],
         "slot_level": "A2",
         "review": true
       },
@@ -2127,31 +2059,31 @@
         "review": true
       }
     },
-    "2027-06-30": {
+    "2027-06-29": {
       "A1": {
-        "id": "fr:nager:verb",
-        "word": "nager",
+        "id": "fr:dormir:verb",
+        "word": "dormir",
         "level": "A1",
-        "definition": "Se déplacer dans l'eau par des mouvements du corps.",
-        "example": "Nous nageons dans la mer en été.",
-        "transcription": "/na.ʒe/",
-        "emoji": "🏊",
+        "definition": "Être calme et sans effort.",
+        "example": "Le bébé dort huit heures par nuit.",
+        "transcription": "/dɔʁ.miʁ/",
+        "emoji": "😴",
+        "antonyms": [
+          "veiller"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:licencier:verb",
-        "word": "licencier",
-        "level": "A2",
-        "definition": "Mettre fin au contrat de travail d'un employé.",
-        "example": "La société a dû licencier du personnel.",
-        "transcription": "/li.sɑ̃.sje/",
-        "emoji": "🚪",
-        "antonyms": [
-          "embaucher"
-        ],
+        "id": "fr:ajouter:verb",
+        "word": "ajouter",
+        "level": "A1",
+        "definition": "Rassembler des éléments pour former un groupe plus vaste.",
+        "example": "Ajoute du sucre au thé.",
+        "transcription": "/a.ʒu.te/",
+        "emoji": "➕",
         "slot_level": "A2",
-        "review": false
+        "review": true
       },
       "B1": {
         "id": "fr:travailler:verb",
@@ -2203,6 +2135,80 @@
         "example": "J'espère qu'il fera très beau demain.",
         "transcription": "/ɛs.pe.ʁe/",
         "emoji": "🤞",
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-06-30": {
+      "A1": {
+        "id": "fr:passer:verb",
+        "word": "passer",
+        "level": "A1",
+        "definition": "Aller devant quelque chose ou réussir un examen.",
+        "example": "Je passe devant le parc en rentrant chez moi.",
+        "transcription": "/pa.se/",
+        "emoji": "🏔️",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:licencier:verb",
+        "word": "licencier",
+        "level": "A2",
+        "definition": "Mettre fin au contrat de travail d'un employé.",
+        "example": "La société a dû licencier du personnel.",
+        "transcription": "/li.sɑ̃.sje/",
+        "emoji": "🚪",
+        "antonyms": [
+          "embaucher"
+        ],
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:partir:verb",
+        "word": "partir",
+        "level": "A1",
+        "definition": "Quitter un endroit pour aller ailleurs.",
+        "example": "Nous partons en vacances demain matin.",
+        "transcription": "/paʁ.tiʁ/",
+        "emoji": "🛫",
+        "antonyms": [
+          "arriver"
+        ],
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "fr:tomber:verb",
+        "word": "tomber",
+        "level": "A1",
+        "definition": "Être entraîné vers le bas par son poids.",
+        "example": "Les feuilles mortes tombent des arbres.",
+        "transcription": "/tɔ̃.be/",
+        "emoji": "🍂",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "fr:voyager:verb",
+        "word": "voyager",
+        "level": "A2",
+        "definition": "Faire des déplacements dans des pays éloignés.",
+        "example": "J'adore voyager et découvrir de nouvelles cultures.",
+        "transcription": "/vwa.ja.ʒe/",
+        "emoji": "✈️",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "fr:cuisiner:verb",
+        "word": "cuisiner",
+        "level": "A1",
+        "definition": "Préparer des repas ou des plats.",
+        "example": "Mon père aime cuisiner pour toute la famille.",
+        "transcription": "/kɥi.zi.ne/",
+        "emoji": "🍳",
         "slot_level": "C2",
         "review": true
       }

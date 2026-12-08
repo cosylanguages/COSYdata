@@ -38,7 +38,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | el | 2651 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
 | en | 13810 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
 | es | 1693 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 4708 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
+| fr | 4795 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
 | it | 4014 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
@@ -55,14 +55,14 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | adjective | 5425 |
 | idiom | 3133 |
 | phrase | 2239 |
-| number | 1588 |
-| adverb | 904 |
-| pronoun | 268 |
-| preposition | 240 |
+| number | 1589 |
+| adverb | 910 |
+| pronoun | 270 |
+| preposition | 244 |
 | interjection | 202 |
 | conjunction | 109 |
+| determiner | 77 |
 | proverb | 70 |
-| determiner | 69 |
 | phrasal_verb | 45 |
 | particle | 12 |
 | postposition | 8 |
