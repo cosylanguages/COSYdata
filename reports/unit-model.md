@@ -9,7 +9,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Check | Count |
 | --- | ---: |
 | Entries scanned | 39332 |
-| Entries with `pos` | 12998 |
+| Entries with `pos` | 12999 |
 | Entries missing `pos` where required | 0 |
 | Entries with `unit_type` | 11119 |
 | Multiword entries missing `unit_type` | 0 |
