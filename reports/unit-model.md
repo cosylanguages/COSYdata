@@ -8,10 +8,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 38287 |
-| Entries with `pos` | 12202 |
+| Entries scanned | 38283 |
+| Entries with `pos` | 12201 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 11039 |
+| Entries with `unit_type` | 11038 |
 | Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
@@ -21,7 +21,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
-| Idioms/proverbs/interjections/formulas missing `register` | 3 |
+| Idioms/proverbs/interjections/formulas missing `register` | 4 |
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
 | Interjections | 202 |
@@ -44,14 +44,14 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
 | ru | 3265 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
-| tt | 660 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| tt | 656 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 6 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 18002 |
-| verb | 5978 |
+| noun | 18001 |
+| verb | 5975 |
 | adjective | 5420 |
 | idiom | 3133 |
 | phrase | 2239 |
@@ -121,6 +121,7 @@ None.
 - `en:no-smoke-without-fire:proverb` (proverb, C1)
 - `en:necessity-is-the-mother-of-invention:proverb` (proverb, C1)
 - `en:you-can-t-have-your-cake-and-eat-it-too:proverb` (proverb, C2)
+- `tt:sau-bulygyz:phrase` (phrase, A1)
 
 ### 11. Invalid `gender` values
 
@@ -136,7 +137,7 @@ None.
 
 ## Recommended order
 
-1. Fill `register` for the 3 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
+1. Fill `register` for the 4 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 
