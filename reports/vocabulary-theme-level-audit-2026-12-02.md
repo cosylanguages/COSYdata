@@ -148,6 +148,8 @@ The `-arrive`, `-causa`, `-budget` suffixes show what happened: a sense was spli
 
 The idiom sets for `en`, `fr`, `it`, `ru` are split almost exactly into fifths (A2 ≈ 150, B1 ≈ 160–300, B2 ≈ 160, C1 ≈ 160, C2 ≈ 155). That is a sign of generation by quota. Real distribution should be: a handful at A2, a growing block at B1–B2, the majority at C1, and the rare literary ones at C2. Re-levelling 3,400 idiom entries is a substantial linguistic task and was not attempted here; it is the single largest level-accuracy problem in the corpus.
 
+French decision, 2026-12-08: the 791 French idioms were reviewed as a set. No authoritative CEFR list of French idioms exists (the Beacco reference vocabularies cover words, and PolylexFLE is partial and internally inconsistent: it labels `mener par le bout du nez` A1 and `donner le change` A1). Re-levelling from those sources would replace one guess with another. The uniform split is therefore retained as a documented provisional convention, not presented as a CEFR judgement. See `reports/needs-review/fr-final-closure-2026-12-08.md`.
+
 ## 5. Entries that are not vocabulary — found and fixed
 
 ### Duplicate place names stored as "phrases"
