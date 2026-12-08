@@ -43,3 +43,9 @@
 - `mad` is flagged informal; check whether the project wants a regional note (US "angry" vs. UK "crazy").
 - `web` uses `/wɛb/` so the quality audit does not mistake `/web/` for a copied slug.
 - `antonyms` added only where the target already exists: `awake`-`asleep`, `damp`-`dry`, `final`-`first`, `rear`-`front`.
+
+## Status 2026-12-08
+
+- Added `minor` noun “person below legal age” and the `web` spider's-web sense.
+- The other secondary senses in the table remain the primary-sense policy; they are not validation errors.
+- `evil`, `holy`, `desperate` and `deaf` keep neutral wording; levels were checked against Oxford 3000 where listed.

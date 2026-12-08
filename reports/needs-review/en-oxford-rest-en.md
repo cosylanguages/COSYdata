@@ -22,3 +22,8 @@
 - `melt`, `step` use `/mɛlt/`, `/stɛp/` so the quality audit does not mistake `/melt/`, `/step/` for a copied slug.
 - `sew`, `arise`, `dig`, `hit`, `shake`, `shine`, `sting`, `burst` carry irregular forms; `burn` (burned/burnt) and `bury` are recorded as regular.
 - `aircraft` has plural `aircraft`; `surroundings` is a plural-only noun.
+
+## Status 2026-12-08
+
+Most listed gaps are now entries. This closeout added `invisible`, `privately`, `minor` noun and the secondary senses listed in `reports/english-editorial-closeout-2026-12-08.md`.
+Still open: `ad`, `cannot`, `rid`/`spite`/`behalf` (covered by phrases), `bacteria` (plural of `bacterium`), `shot`/`sexual`, and the remaining secondary senses.
