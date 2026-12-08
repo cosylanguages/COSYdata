@@ -23,6 +23,7 @@
     "tt:biru:verb",
     "tt:biyu:verb",
     "tt:boru:verb",
+    "tt:borylu:verb",
     "tt:buldyra-alu:verb",
     "tt:buldyru:verb",
     "tt:buleshu:verb",
@@ -38,6 +39,7 @@
     "tt:eshlap-alu:verb",
     "tt:eshlau:verb",
     "tt:etaru:verb",
+    "tt:ezlau:verb",
     "tt:idara-itu:verb",
     "tt:ike-kuyan-artynnan-kuu:idiom",
     "tt:iogeru:verb",
@@ -84,6 +86,7 @@
     "tt:onytu:verb",
     "tt:oshatu:verb",
     "tt:ostau:verb",
+    "tt:oyratu:verb",
     "tt:ozata-baru:verb",
     "tt:pesheru:verb",
     "tt:rakhmat-aitu:verb",
@@ -107,6 +110,7 @@
     "tt:takdim-itu:verb",
     "tt:tamamlau:verb",
     "tt:tanyshtyru:verb",
+    "tt:tanyshu:verb",
     "tt:tartu:verb",
     "tt:tashu:verb",
     "tt:tazartu:verb",
@@ -147,6 +151,7 @@
     "tt:yardam-itu:verb",
     "tt:yasau:verb",
     "tt:yashau:verb",
+    "tt:yatu:verb",
     "tt:yazyu:verb",
     "tt:yugaltu:verb",
     "tt:yuklau:verb",
@@ -318,14 +323,21 @@
     "tt:yuklau:verb"
   ],
   "actions/mental_cognition": [
-    "tt:bash-vatu:idiom"
+    "tt:bash-vatu:idiom",
+    "tt:oyratu:verb"
   ],
   "actions/physical_actions": [
-    "tt:totu:verb"
+    "tt:ezlau:verb",
+    "tt:totu:verb",
+    "tt:yatu:verb"
   ],
   "actions/physical_movement": [
+    "tt:borylu:verb",
     "tt:menu:verb",
     "tt:toshu:verb"
+  ],
+  "actions/social_interaction": [
+    "tt:tanyshu:verb"
   ],
   "activities": [
     "tt:ekskursiya:noun",
@@ -463,6 +475,7 @@
   ],
   "communication": [
     "tt:achyk-belem:phrase",
+    "tt:achyklau:verb",
     "tt:akh:interjection",
     "tt:ay:interjection",
     "tt:bairam:noun",
@@ -478,7 +491,9 @@
     "tt:isanmesez:interjection",
     "tt:khaerle-irta:phrase",
     "tt:khalyklar-duslygy:phrase",
+    "tt:khat:noun",
     "tt:khezmat-khaky-tigezlege:phrase",
+    "tt:khikaya:noun",
     "tt:kiberkurkynychsyzlyk:noun",
     "tt:kilachak-honarlare:phrase",
     "tt:kileshmaw:verb",
@@ -498,10 +513,12 @@
     "tt:yarlylykka-karshy-korash:phrase",
     "tt:yashlar-ham-kilachak:phrase",
     "tt:yazu:verb",
+    "tt:zhavap:noun",
     "tt:zhirlek-useshe:phrase"
   ],
   "communication/general": [
     "tt:achyk-belem:phrase",
+    "tt:achyklau:verb",
     "tt:akh:interjection",
     "tt:ay:interjection",
     "tt:bairam:noun",
@@ -516,7 +533,9 @@
     "tt:isanmesez:interjection",
     "tt:khaerle-irta:phrase",
     "tt:khalyklar-duslygy:phrase",
+    "tt:khat:noun",
     "tt:khezmat-khaky-tigezlege:phrase",
+    "tt:khikaya:noun",
     "tt:kiberkurkynychsyzlyk:noun",
     "tt:kilachak-honarlare:phrase",
     "tt:klimat-uzgarue:phrase",
@@ -532,6 +551,7 @@
     "tt:uf:interjection",
     "tt:yarlylykka-karshy-korash:phrase",
     "tt:yashlar-ham-kilachak:phrase",
+    "tt:zhavap:noun",
     "tt:zhirlek-useshe:phrase"
   ],
   "communication/social_expressions": [
@@ -647,11 +667,13 @@
     "tt:tanysh:adjective",
     "tt:tapash:adjective",
     "tt:tar:adjective",
+    "tt:tatly:adjective",
     "tt:taza:adjective",
     "tt:tigezlaneshle:adjective",
     "tt:tiran:adjective",
     "tt:tiz:adjective",
     "tt:torle:adjective",
+    "tt:tozly:adjective",
     "tt:tuban:adjective",
     "tt:tuly-bulmagan-kon:adjective",
     "tt:tuly-kon:adjective",
@@ -811,6 +833,8 @@
     "tt:salkyn:adjective",
     "tt:tamle:adjective",
     "tt:tanysh:adjective",
+    "tt:tatly:adjective",
+    "tt:tozly:adjective",
     "tt:yarly:adjective",
     "tt:yat:adjective",
     "tt:yuesh:adjective",
@@ -855,6 +879,7 @@
   ],
   "emotions": [
     "tt:achu:noun",
+    "tt:achulanu:verb",
     "tt:kaltyrancha:adjective",
     "tt:kelu:verb",
     "tt:kungelle:adjective",
@@ -874,6 +899,7 @@
     "tt:sagyshly:adjective"
   ],
   "emotions/negative_feelings": [
+    "tt:achulanu:verb",
     "tt:kurku:verb"
   ],
   "emotions/positive_feelings": [
@@ -1100,59 +1126,93 @@
     "tt:urys:noun"
   ],
   "grammar": [
+    "tt:agar:conjunction",
     "tt:alar:pronoun",
     "tt:amma:conjunction",
+    "tt:anda:adverb",
     "tt:belan:postposition",
+    "tt:berge:adverb",
+    "tt:berkaychan:adverb",
     "tt:bez:pronoun",
+    "tt:bik:adverb",
     "tt:bu:determiner",
     "tt:bugen:adverb",
     "tt:chonki:conjunction",
+    "tt:esh-1:adverb",
     "tt:figyl:noun",
     "tt:ham:conjunction",
     "tt:harvakyt:adverb",
     "tt:irtaga:adverb",
     "tt:kaychan:adverb",
     "tt:kayda:adverb",
+    "tt:kayvakyt:adverb",
     "tt:kem:pronoun",
+    "tt:kharef:noun",
     "tt:khazer:adverb",
     "tt:kicha:adverb",
+    "tt:lekin:conjunction",
     "tt:min:pronoun",
+    "tt:monda:adverb",
     "tt:ni-ochen:phrase",
     "tt:nicek:adverb",
     "tt:nicha:adverb",
     "tt:ochen:postposition",
+    "tt:san:noun",
     "tt:sez:pronoun",
     "tt:shul:determiner",
     "tt:sin:pronoun",
+    "tt:sirak:adverb",
     "tt:song:postposition",
+    "tt:suz:noun",
+    "tt:tagyn:adverb",
+    "tt:tizdan:adverb",
     "tt:tugel:particle",
     "tt:turynda:postposition",
     "tt:ul:pronoun",
-    "tt:yaki:conjunction"
+    "tt:yaki:conjunction",
+    "tt:yalgysh:adverb",
+    "tt:zhomla:noun"
   ],
   "grammar/adverbs": [
+    "tt:anda:adverb",
+    "tt:berge:adverb",
+    "tt:berkaychan:adverb",
+    "tt:bik:adverb",
     "tt:bugen:adverb",
+    "tt:esh-1:adverb",
     "tt:harvakyt:adverb",
     "tt:irtaga:adverb",
     "tt:kaychan:adverb",
     "tt:kayda:adverb",
+    "tt:kayvakyt:adverb",
     "tt:khazer:adverb",
     "tt:kicha:adverb",
+    "tt:monda:adverb",
     "tt:ni-ochen:phrase",
     "tt:nicek:adverb",
-    "tt:nicha:adverb"
+    "tt:nicha:adverb",
+    "tt:sirak:adverb",
+    "tt:tagyn:adverb",
+    "tt:tizdan:adverb",
+    "tt:yalgysh:adverb"
   ],
   "grammar/conjunctions_connectors": [
+    "tt:agar:conjunction",
     "tt:amma:conjunction",
     "tt:chonki:conjunction",
     "tt:ham:conjunction",
+    "tt:lekin:conjunction",
     "tt:yaki:conjunction"
   ],
   "grammar/general": [
     "tt:bu:determiner",
     "tt:figyl:noun",
+    "tt:kharef:noun",
+    "tt:san:noun",
     "tt:shul:determiner",
-    "tt:tugel:particle"
+    "tt:suz:noun",
+    "tt:tugel:particle",
+    "tt:zhomla:noun"
   ],
   "grammar/prepositions_spatial": [
     "tt:belan:postposition",
@@ -1273,10 +1333,20 @@
   ],
   "leisure": [
     "tt:bakcha:noun",
+    "tt:kino:noun",
     "tt:kitapkhana:noun",
     "tt:muzey:noun",
     "tt:park:noun",
-    "tt:uinau:verb"
+    "tt:rasem:noun",
+    "tt:shigyr:noun",
+    "tt:uinau:verb",
+    "tt:zhyr:noun"
+  ],
+  "leisure/entertainment_arts": [
+    "tt:kino:noun",
+    "tt:rasem:noun",
+    "tt:shigyr:noun",
+    "tt:zhyr:noun"
   ],
   "leisure/general": [
     "tt:bakcha:noun",
@@ -1305,7 +1375,9 @@
     "tt:karap-toru:verb",
     "tt:khabar-itu:verb",
     "tt:makala:noun",
-    "tt:yazma:noun"
+    "tt:televizor:noun",
+    "tt:yazma:noun",
+    "tt:zhurnal:noun"
   ],
   "media/general": [
     "tt:bastyru:verb",
@@ -1313,7 +1385,9 @@
     "tt:karap-toru:verb",
     "tt:khabar-itu:verb",
     "tt:makala:noun",
-    "tt:yazma:noun"
+    "tt:televizor:noun",
+    "tt:yazma:noun",
+    "tt:zhurnal:noun"
   ],
   "money": [
     "tt:bank:noun"
@@ -1364,6 +1438,8 @@
     "tt:konyak:noun",
     "tt:kuper:noun",
     "tt:tonyak:noun",
+    "tt:yakyn:adjective",
+    "tt:yerak:adjective",
     "tt:yul:noun"
   ],
   "navigation/cardinal_directions": [
@@ -1375,6 +1451,8 @@
   "navigation/general": [
     "tt:karta:noun",
     "tt:kuper:noun",
+    "tt:yakyn:adjective",
+    "tt:yerak:adjective",
     "tt:yul:noun"
   ],
   "numbers": [
