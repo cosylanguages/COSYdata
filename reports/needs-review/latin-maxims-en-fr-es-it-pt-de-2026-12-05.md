@@ -75,9 +75,12 @@ country and register:
 - `en:de-lege-lata:noun`
 - all 15 French, Spanish, Italian, Portuguese and German entries
 
-The transcriptions follow the usual legal register in each language. A native legal
-reviewer should confirm them before the entries are treated as final. Portuguese
-`ne bis in idem` records a Brazilian variant.
+The transcriptions follow the usual legal register in each language. French
+`non bis in idem` was verified against the French Wiktionary entry and corrected to
+`/nɔn bi.s‿i.n‿i.dɛm/`; it no longer carries `status: needs_review`. French
+`in dubio pro reo` and `nulla poena sine lege` still carry the flag. The remaining
+entries still need a native legal reviewer. Portuguese `ne bis in idem` records a
+Brazilian variant.
 
 ## Sources
 
