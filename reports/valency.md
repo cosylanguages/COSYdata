@@ -3,7 +3,7 @@
 Generated: 2026-12-08
 
 Entries with `valency`: **4946**
-Entries with a complement-taking transitivity but no `valency`: **1** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **10** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -140,4 +140,13 @@ Invalid patterns or transitivity conflicts: **0**
 | ID | Level | Form | Transitivity |
 | --- | --- | --- | --- |
 | `tt:atu:verb` | A2 | `verb` | `transitive` |
+| `tt:vatu:verb` | A2 | `verb` | `transitive` |
+| `tt:yandyru:verb` | A2 | `verb` | `transitive` |
+| `tt:uru:verb` | A2 | `verb` | `transitive` |
+| `tt:chachu:verb` | A2 | `verb` | `transitive` |
+| `tt:tosheru:verb` | A2 | `verb` | `transitive` |
+| `tt:tegu:verb` | A2 | `verb` | `transitive` |
+| `tt:bizau:verb` | A2 | `verb` | `transitive` |
+| `tt:isaplau:verb` | A2 | `verb` | `transitive` |
+| `tt:chagyshtyru:verb` | A2 | `verb` | `transitive` |
 
