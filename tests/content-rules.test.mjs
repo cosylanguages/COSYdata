@@ -112,6 +112,20 @@ test('lookupLevel resolves common Tatar verb forms from their infinitives', () =
   }
 });
 
+test('lookupLevel resolves Tatar possessive, case and participle chains', () => {
+  const map = new Map([
+    ['күләм', { level: 2, id: 'tt:kulam:noun' }],
+    ['өлеш', { level: 2, id: 'tt:olesh:noun' }],
+    ['булу', { level: 1, id: 'tt:bulu:verb' }],
+    ['бирү', { level: 1, id: 'tt:biru:verb' }],
+    ['якын', { level: 1, id: 'tt:yakyn:adjective' }],
+    ['бәйләнү', { level: 2, id: 'tt:baylanu:verb' }],
+  ]);
+  for (const token of ['күләме', 'өлешен', 'булмаган', 'бирүче', 'якындагы', 'бәйләнгән']) {
+    assert.notEqual(lookupLevel(map, token, 'tt'), null, token);
+  }
+});
+
 test('Tatar fallback does not turn unrelated nouns into known words', () => {
   const map = new Map([
     ['бал', { level: 1, id: 'tt:bal:noun' }],

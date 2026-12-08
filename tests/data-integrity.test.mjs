@@ -647,7 +647,7 @@ test('Tatar country entries use the nationalities theme and non-country nouns ar
     assert.ok(entry, `${id} must exist`);
     assert.equal(entry.theme, theme, `${id} theme`);
     assert.equal(entry.sub_theme, subTheme, `${id} sub-theme`);
-    assert.ok(entry.transcription, `${id} transcription must be filled`);
+    assert.ok(entry.transliteration, `${id} transliteration must be filled`);
   }
 });
 
