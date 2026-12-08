@@ -40,8 +40,8 @@ Invalid patterns or transitivity conflicts: **0**
 | --- | ---: |
 | A1 | 1482 |
 | A2 | 1234 |
-| B1 | 691 |
-| B2 | 581 |
+| B1 | 690 |
+| B2 | 582 |
 | C1 | 364 |
 | C2 | 656 |
 
@@ -52,8 +52,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `sth` | 3224 |
 | `sb/sth` | 448 |
 | `sb` | 432 |
-| `to-infinitive` | 159 |
-| `sth to sb` | 157 |
+| `to-infinitive` | 160 |
+| `sth to sb` | 156 |
 | `that-clause` | 154 |
 | `sb sth` | 78 |
 | `adj` | 72 |

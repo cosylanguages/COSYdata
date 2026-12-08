@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 38791 |
+| Entries scanned | 38290 |
 | Definitions containing the headword | 316 |
 | Definitions equal to the headword | 0 |
-| Wrong-script strings | 6 |
+| Wrong-script strings | 7 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1659 |
-| Strings with many unknown words | 18398 |
+| Strings with above-level content words | 1850 |
+| Strings with many unknown words | 20826 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -32,15 +32,15 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 2700 | 0 | 3 | 0 | 0 | 8 | 2258 | 0 |
-| en | 13854 | 0 | 0 | 0 | 0 | 1263 | 77 | 0 |
+| el | 2651 | 0 | 4 | 0 | 0 | 22 | 2226 | 0 |
+| en | 13779 | 0 | 0 | 0 | 0 | 1264 | 77 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
-| fr | 5149 | 0 | 0 | 0 | 0 | 0 | 174 | 0 |
+| fr | 4673 | 0 | 0 | 0 | 0 | 179 | 2536 | 0 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
-| it | 4014 | 0 | 0 | 0 | 0 | 196 | 2864 | 3 |
+| it | 4030 | 0 | 0 | 0 | 0 | 201 | 2864 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 37 | 1292 | 0 |
-| ru | 3265 | 0 | 3 | 0 | 0 | 31 | 4141 | 0 |
+| ru | 3265 | 0 | 3 | 0 | 0 | 23 | 4276 | 0 |
 | tt | 660 | 44 | 0 | 0 | 0 | 0 | 509 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
@@ -134,10 +134,11 @@ These are exact token-sequence matches after accent folding. They are the cleare
 
 ### 2.1 Wrong script
 
+- `el:kano-analipsi:verb (A2, examples)`: Κάνω ανάληψη μετρητών από το ATM.
 - `el:in-dubio-pro-reo:noun (C2, examples)`: Το δικαστήριο αθώωσε τον κατηγορούμενο in dubio pro reo.
 - `el:nulla-poena-sine-lege:noun (C2, examples)`: Η καταδίκη ακυρώθηκε για παραβίαση της αρχής nulla poena sine lege.
 - `el:ne-bis-in-idem:noun (C2, examples)`: Η νέα δίκη παραβίασε την αρχή ne bis in idem.
-- `ru:in-dubio-pro-reo:noun (C2, examples)`: Суд оправдал подсудимого, руководствуясь принципом in dubio pro reo.
+- `ru:in-dubio-pro-reo:noun (C2, examples)`: Суд оправдал подсудимого in dubio pro reo.
 - `ru:nulla-poena-sine-lege:noun (C2, examples)`: Приговор был отменён из-за нарушения принципа nulla poena sine lege.
 - `ru:ne-bis-in-idem:noun (C2, examples)`: Новый процесс нарушил принцип ne bis in idem.
 
@@ -206,14 +207,28 @@ A string is listed when it has at least two content words above the entry level 
 - `de:berg:noun (A1, definitions)`: Hohe Erhebung der Landschaft. [hohe:A2, landschaft:A2]
 - `de:ziel:noun (A2, definitions)`: Das Ergebnis, das man erreichen will. [ergebnis:B1, erreichen:B1]
 - `de:erziehung:noun (B1, definitions)`: Die Förderung der Entwicklung eines Kindes. [forderung:B2, entwicklung:B2]
-- `el:didasko:verb (A1, definitions)`: μεταδίδω γνώσεις σε άλλους [μεταδιδω:A2, γνωσεις:B1]
-- `el:xekino:verb (A1, definitions)`: αρχίζω μια δραστηριότητα ή διαδρομή [δραστηριοτητα:A2, διαδρομη:C1]
+- `el:sikose-to-cheri:phrase (A1, definitions)`: σηκώνω το χέρι για να μιλήσω στην τάξη [σηκωνω:A2, ταξη:A2]
+- `el:charoymenos:adjective (A1, definitions)`: που νιώθει χαρά και ευτυχία [χαρα:A2, ευτυχια:B1]
+- `el:pagoto:noun (A1, definitions)`: παγωμένο γλυκό επιδόρπιο [γλυκο:A2, επιδορπιο:B1]
+- `el:athlismos:noun (A1, definitions)`: σωματική άσκηση και αγώνες [ασκηση:B1, αγωνες:A2]
+- `el:ilektriki-koyzina:noun (A1, definitions)`: Συσκευή για μαγείρεμα με ρεύμα. [συσκευη:B1, μαγειρεμα:A2, ρευμα:A2]
+- `el:koyzina-mageirematos:noun (A1, definitions)`: Συσκευή για μαγείρεμα. [συσκευη:B1, μαγειρεμα:A2]
 - `el:syrtariera:noun (A1, definitions)`: Έπιπλο με συρτάρια. [επιπλο:A2, συρταρια:A2]
-- `el:kolympi:noun (A1, definitions)`: η αθλητική δραστηριότητα μέσα στο νερό [δραστηριοτητα:A2, μεσα:B2]
+- `el:vourtsa:noun (A1, definitions)`: εργαλείο με τρίχες για καθάρισμα [εργαλειο:A2, καθαρισμα:A2]
 - `el:tsanta-agoron:noun (A1, definitions)`: σακούλα για τα ψώνια [σακουλα:A2, ψωνια:A2]
 - `el:fortistis:noun (A1, definitions)`: εργαλείο για τη φόρτιση μπαταρίας [εργαλειο:A2, φορτιση:B1]
+- `el:kinito-tilefono:noun (A1, definitions)`: συσκευή για κλήσεις παντού [συσκευη:B1, παντου:A2]
+- `el:servitoros:noun (A1, definitions)`: εργαζόμενος που σερβίρει φαγητά και ποτά σε πελάτες εστιατορίου [εργαζομενος:B1, πελατες:A2]
+- `el:pilotos:noun (A1, examples)`: Ο έμπειρος πιλότος πετάει το αεροπλάνο με απόλυτη ασφάλεια. [εμπειρος:A2, ασφαλεια:B1]
+- `el:axiologo:verb (A2, definitions)`: Κρίνω την ποιότητα ή την αξία κάποιου πράγματος. [ποιοτητα:B2, αξια:B1]
+- `el:diethnis:adjective (A2, examples)`: Ο διεθνής οργανισμός βοηθάει πρόσφυγες. [οργανισμος:B1, προσφυγες:B1]
+- `el:elpida:noun (A2, definitions)`: Προσδοκία και αισιόδοξη πίστη για ένα καλύτερο μέλλον. [προσδοκια:B1, πιστη:B2]
+- `el:rypansi:noun (A2, definitions)`: Ζημιά στο περιβάλλον που προκαλείται από επιβλαβείς ουσίες. [ζημια:B2, περιβαλλον:B1]
 - `el:fortizo:verb (A2, definitions)`: Δίνω ενέργεια σε μια συσκευή με ένα καλώδιο. [ενεργεια:B1, συσκευη:B1]
 - `el:syndesi:noun (A2, definitions)`: Η επαφή με το διαδίκτυο ή με ένα δίκτυο. [διαδικτυο:B1, δικτυο:B1]
+- `el:glypto:noun (B1, definitions)`: Έργο τέχνης σε τρεις διαστάσεις. [εργο:B2, διαστασεις:C1]
+- `el:omorfia:noun (B1, definitions)`: Η ποιότητα που προκαλεί αισθητική και συναισθηματική συγκίνηση. [ποιοτητα:B2, αισθητικη:C1]
+- `el:epitheorisi:noun (B1, definitions)`: Λεπτομερής έλεγχος ενός χώρου. [λεπτομερης:C2, ελεγχος:B2]
 - `en:lie-down:phrase (A1, definitions)`: to rest in a flat position [rest:A2, position:B1]
 - `en:break:verb (A1, definitions)`: to separate into pieces by force [separate:A2, force:A2]
 - `en:learn:verb (A1, definitions)`: to gain knowledge skill study [gain:B1, knowledge:A2, skill:A2]
@@ -252,20 +267,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
 - `en:let:verb (A1, examples)`: Please let me check your identity card at the gate. [identity:A2, gate:A2]
 - `en:clean-the-house:noun (A1, definitions)`: removing dirt from home [removing:B1, dirt:B1]
-- `en:cook-dinner:noun (A1, definitions)`: the activity of preparing an evening meal [activity:A2, preparing:A2]
-- `en:take-out-the-trash:phrase (A1, definitions)`: the act of carrying garbage outside the house [act:A2, garbage:A2]
-- `en:walk:verb (A1, definitions)`: to move on foot at a regular speed [regular:A2, speed:A2]
-- `en:touch:verb (A1, definitions)`: to put hand on a surface or item [surface:B1, item:A2]
-- `en:fly:verb (A1, definitions)`: to move through air using wings [air:A2, wings:A2]
-- `en:shave:verb (A1, definitions)`: to remove beard hair with razor [remove:B1, beard:A2]
-- `en:plug:verb (A1, definitions)`: to connect a machine to power [connect:A2, power:A2]
-- `en:mix:verb (A1, definitions)`: to combine ingredients together [combine:A2, ingredients:A2]
-- `en:kiss:verb (A1, definitions)`: to touch someone with your lips to show love or greeting [lips:A2, greeting:B1]
-- `en:world:noun (A1, definitions)`: the earth with all its land [earth:A2, all:A2, land:A2]
-- `en:dog:noun (A1, definitions)`: a loyal pet animal that barks [loyal:A2, pet:A2, barks:A2]
-- `en:fish:noun (A1, definitions)`: a creature that lives and swims in water [creature:A2, lives:A2]
-- `en:pig:noun (A1, examples)`: The pig plays in wet mud. [plays:A2, mud:B1]
-- `en:tiger:noun (A1, definitions)`: a large wild cat with stripes [wild:A2, stripes:B1]
 
 ### 3.2 Strings with many unknown words
 
