@@ -8,7 +8,7 @@ Branch: `jules/ba-review-native-audit-2026-12-08`
 - Review backlog: **21** entries carried `status: needs_review`; all **21** were reviewed and cleared. The earlier estimate of 125 was stale.
 - Monolingual audit: **0** definitions contain the headword, **0** wrong-script strings, **0** English-looking strings, **0** long sentences, and **0** above-level A1 definitions in Bashkir.
 - Native-word audit: **11** duplicate A2 loanwords were merged into existing A1 native entries; **18** A2 loanwords were renamed to native Bashkir words.
-- Remaining: **426** entries still use IPA `transcription` instead of `transliteration`. They are listed in `ba-transcription-backlog-2026-12-08.txt` for a dedicated transliteration pass.
+- Transliteration: **all 1,653** Bashkir entries now use `transliteration`; **0** use IPA `transcription`. The remaining **426** entries were converted in the follow-up transliteration pass.
 - Bashkir totals: **1,653** entries — A1 **900**, A2 **753**. A2 floor remains 1,200 (deficit **447**).
 
 ## 1. Review backlog cleared
@@ -169,29 +169,46 @@ These are transparent borrowings that remain in the dictionary. They were not re
 | `ba:rul:noun` | руль | (no native term confirmed) |
 | `ba:puls:noun` | пульс | (established internationalism) |
 
-## 7. Transliteration backlog
+## 7. Transliteration pass
 
-**426** Bashkir entries still carry IPA `transcription` and no `transliteration`. The full list is in `ba-transcription-backlog-2026-12-08.txt`. Examples:
+**426** entries that still carried IPA `transcription` were converted to `transliteration`. Bashkir is now **1,653 / 1,653 (100%)** transliterated; **0** entries use `transcription`.
 
-| ID | Word | Current IPA |
-| --- | --- | --- |
-| `ba:telar-ine:phrase` | теләр инем | `/telær idem/` |
-| `ba:hatyp-alyu:verb` | һатып алыу | `/hatɯp alɯu/` |
-| `ba:bulyu:verb` | булыу | `/bulɯˈu/` |
-| `ba:eya-bulyu:verb` | эйә булыу | `/ejæ bulɯu/` |
-| `ba:toyou:verb` | тойоу | `/tojoˈu/` |
-| `ba:bireu:verb` | биреү | `/bireˈy/` |
-| `ba:alyu:verb` | алыу | `/alɯˈu/` |
-| `ba:halyu:verb` | һалыу | `/halɯˈu/` |
-| `ba:eshlau:verb` | эшләү | `/eʃlæˈy/` |
-| `ba:kullanyu:verb` | ҡулланыу | `/qullanɯˈu/` |
-| `ba:asyu:verb` | асыу | `/asɯˈu/` |
-| `ba:yabyu:verb` | ябыу | `/jabɯˈu/` |
+The pass used the dominant older Bashkir transliteration style already present in the dictionary:
 
-A dedicated pass should generate one consistent Bashkir transliteration style for these entries. The existing corpus uses mixed conventions (`ş`/`š`, `ź`/`ð`, `θ`/`s`), so the pass should also normalise the older transliterations rather than add a third style.
+| Cyrillic | Latin | Cyrillic | Latin |
+| --- | --- | --- | --- |
+| ә | ä | ө | ö |
+| ү | ü | ы | ı |
+| ғ | ğ | ң | ñ |
+| ҡ | q | ҙ | ź |
+| ҫ | θ | һ | h |
+| х | x | ш | ş |
+| ж | ž | ч | č |
+| щ | şč | ц | ts |
+| ю | yu | я | ya |
+| ё | yo | у | w after a vowel, otherwise u |
+
+Examples:
+
+| ID | Word | Old IPA | New transliteration |
+| --- | --- | --- | --- |
+| `ba:hatyp-alyu:verb` | һатып алыу | `/hatɯp alɯu/` | `hatıp alıw` |
+| `ba:bulyu:verb` | булыу | `/bulɯˈu/` | `bulıw` |
+| `ba:bireu:verb` | биреү | `/bireˈy/` | `bireü` |
+| `ba:eshlau:verb` | эшләү | `/eʃlæˈy/` | `eşläü` |
+| `ba:kullanyu:verb` | ҡулланыу | `/qullanɯˈu/` | `qullanıw` |
+| `ba:bashlau:verb` | башлау | `/baʃlaˈu/` | `başlaw` |
+| `ba:yarzham-iteu:verb` | ярҙам итеү | `/jarðam itey/` | `yarźam iteü` |
+| `ba:kurhateu:verb` | күрһәтеү | `/kyrhæteˈy/` | `kürhäteü` |
+| `ba:haklau:verb` | һаҡлау | `/haqlaˈu/` | `haqlaw` |
+| `ba:yugaltyu:verb` | юғалтыу | `/juʁaltɯˈu/` | `yuğaltıw` |
+| `ba:kiseu:verb` | киҫеү | `/kiθeˈy/` | `kiθeü` |
+| `ba:yazhyu:verb` | яҙыу | `/jaðɯˈu/` | `yaźıw` |
+
+The existing 1,227 transliterations still use mixed conventions (`ş`/`š`, `ź`/`ð`, `θ`/`s`). This pass used the majority style and did not rewrite the older entries. A future normalisation pass can unify the remaining variants.
 
 ## 8. Remaining work
 
 - A2 is **753 / 1,200**; **447** entries remain to reach the floor.
-- The 426 transcription entries need the transliteration pass described above.
+- Optional: normalise the mixed transliteration conventions across the older 1,227 entries.
 - The loanword candidates in section 6 need native-speaker confirmation before renaming.

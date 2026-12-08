@@ -750,7 +750,7 @@ test('Bashkir countries and nationality adjectives use the nationalities theme',
     assert.ok(entry, `${id} must exist`);
     assert.equal(entry.theme, 'geography', `${id} theme`);
     assert.equal(entry.sub_theme, 'nationalities_languages', `${id} sub-theme`);
-    assert.ok(entry.transcription, `${id} transcription must be filled`);
+    assert.ok(entry.transcription || entry.transliteration, `${id} pronunciation must be filled`);
   }
   for (const id of countries) {
     assert.notEqual(byId.get(id).emoji, '✨', `${id} must use a country flag`);
