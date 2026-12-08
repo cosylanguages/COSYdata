@@ -1,60 +1,62 @@
 {
   "generatedAt": "2026-12-08",
-  "entries": 40407,
+  "entries": 41903,
   "summary": {
     "posMissing": 0,
     "unitTypeMissing": 0,
     "posFormMismatch": 0,
     "singleWordPhrase": 0,
     "singleWordIdiom": 0,
-    "transitivityMissing": 0,
+    "transitivityMissing": 4,
     "animacyMissing": 0,
     "senseLabelMissing": 0,
     "senseGroupMissing": 0,
-    "numberTypeMissing": 0,
+    "numberTypeMissing": 2,
     "registerMissing": 4,
     "genderInvalid": 0,
     "pluralFormArticle": 0
   },
   "formCounts": {
-    "phrase": 2240,
-    "verb": 6295,
-    "noun": 19219,
-    "adjective": 5854,
+    "phrase": 2224,
+    "verb": 6393,
+    "noun": 20474,
+    "adjective": 5965,
     "interjection": 203,
-    "pronoun": 280,
-    "postposition": 12,
-    "conjunction": 115,
-    "adverb": 1014,
-    "particle": 13,
-    "number": 1591,
-    "idiom": 3132,
+    "pronoun": 288,
+    "postposition": 13,
+    "conjunction": 117,
+    "adverb": 1047,
+    "particle": 14,
+    "number": 1594,
+    "idiom": 3129,
     "preposition": 242,
-    "determiner": 81,
+    "determiner": 84,
     "proverb": 70,
     "phrasal_verb": 45,
     "expression": 1
   },
   "posCounts": {
-    "sentence": 602,
-    "verb": 4337,
-    "noun": 5430,
-    "interjection": 353,
-    "adjective": 976,
-    "numeral": 668,
-    "conjunction": 125,
-    "adverb": 769,
+    "sentence": 601,
+    "verb": 4449,
+    "noun": 6699,
+    "interjection": 354,
+    "adjective": 1110,
+    "numeral": 669,
+    "conjunction": 127,
+    "adverb": 803,
     "preposition": 104,
-    "determiner": 25,
-    "pronoun": 18
+    "determiner": 28,
+    "pronoun": 26,
+    "particle": 1,
+    "postposition": 1
   },
   "unitTypeCounts": {
     "sentence": 419,
-    "collocation": 2415,
-    "compound": 4294,
-    "word": 500,
-    "formula": 156,
-    "idiom": 3126,
+    "collocation": 2406,
+    "compound": 4299,
+    "word": 2073,
+    "formula": 157,
+    "idiom": 3123,
     "connector": 51,
     "proverb": 67,
     "phrasal_verb": 42,
@@ -63,12 +65,12 @@
     "simile": 10
   },
   "transitivityCounts": {
-    "transitive": 3819,
+    "transitive": 3874,
     "copular": 96,
-    "prepositional": 421,
-    "ambitransitive": 680,
-    "ditransitive": 217,
-    "intransitive": 3489,
+    "prepositional": 419,
+    "ambitransitive": 679,
+    "ditransitive": 215,
+    "intransitive": 3531,
     "complex_transitive": 136,
     "impersonal": 12
   },
@@ -77,7 +79,7 @@
     "inanimate": 1552
   },
   "registerCounts": {
-    "neutral": 3444,
+    "neutral": 3442,
     "informal": 124,
     "literary": 6,
     "formal": 84,
@@ -100,7 +102,7 @@
       "proverbs": 0
     },
     "br": {
-      "entries": 726,
+      "entries": 753,
       "posMissing": 0,
       "unitTypeMissing": 0,
       "transitivityMissing": 0,
@@ -280,14 +282,14 @@
       "proverbs": 10
     },
     "tt": {
-      "entries": 660,
+      "entries": 2129,
       "posMissing": 0,
       "unitTypeMissing": 0,
-      "transitivityMissing": 0,
+      "transitivityMissing": 4,
       "animacyMissing": 0,
       "senseLabelMissing": 0,
       "senseGroupMissing": 0,
-      "numberTypeMissing": 0,
+      "numberTypeMissing": 2,
       "registerMissing": 0,
       "genderInvalid": 0,
       "pluralFormArticle": 0,
@@ -301,11 +303,61 @@
     "posFormMismatch": [],
     "singleWordPhrase": [],
     "singleWordIdiom": [],
-    "transitivityMissing": [],
+    "transitivityMissing": [
+      {
+        "id": "tt:kaitaru:verb",
+        "word": "кайтару",
+        "language": "tt",
+        "form": "verb",
+        "level": "A2",
+        "file": "vocabulary/tt/a2/actions.json"
+      },
+      {
+        "id": "tt:alyshtyru:verb",
+        "word": "алыштыру",
+        "language": "tt",
+        "form": "verb",
+        "level": "A2",
+        "file": "vocabulary/tt/a2/actions.json"
+      },
+      {
+        "id": "tt:iste-kaldyru:verb",
+        "word": "истә калдыру",
+        "language": "tt",
+        "form": "verb",
+        "level": "A2",
+        "file": "vocabulary/tt/a2/actions.json"
+      },
+      {
+        "id": "tt:utuklau:verb",
+        "word": "үтүкләү",
+        "language": "tt",
+        "form": "verb",
+        "level": "A2",
+        "file": "vocabulary/tt/a2/actions.json"
+      }
+    ],
     "animacyMissing": [],
     "senseLabelMissing": [],
     "senseGroupMissing": [],
-    "numberTypeMissing": [],
+    "numberTypeMissing": [
+      {
+        "id": "tt:ikau:number",
+        "word": "икәү",
+        "language": "tt",
+        "form": "number",
+        "level": "A1",
+        "file": "vocabulary/tt/a1/numbers.json"
+      },
+      {
+        "id": "tt:dista:number",
+        "word": "дистә",
+        "language": "tt",
+        "form": "number",
+        "level": "A2",
+        "file": "vocabulary/tt/a2/numbers.json"
+      }
+    ],
     "registerMissing": [
       {
         "id": "el:eviva:interjection",
