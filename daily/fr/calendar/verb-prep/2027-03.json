@@ -5,63 +5,40 @@
   "days": {
     "2027-03-01": {
       "A1": {
-        "id": "fr:apprendre:verb",
-        "word": "apprendre",
+        "id": "fr:attendre:verb",
+        "word": "attendre",
         "level": "A1",
-        "definition": "Acquérir des connaissances nouvelles.",
-        "example": "Mon fils apprend à nager à la piscine.",
-        "transcription": "/a.pʁɑ̃dʁ/",
-        "emoji": "🎓",
-        "preposition": "à",
-        "prepositions": [
-          "à"
-        ],
-        "pattern": "apprendre à [faire quelque chose]",
-        "common_mistake": "❌ Il apprend de conduire sa voiture. ➜ ✅ Il apprend à conduire sa voiture.",
-        "antonyms": [
-          "enseigner"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:souffrir:verb",
-        "word": "souffrir",
-        "level": "A2",
-        "definition": "Éprouver de la douleur ou de la détresse.",
-        "example": "Ce patient souffre de migraines chroniques.",
-        "transcription": "/sufʁiʁ/",
-        "emoji": "🤕",
-        "preposition": "de",
-        "prepositions": [
-          "de"
-        ],
-        "pattern": "souffrir de [maladie / douleur]",
-        "common_mistake": "❌ Il souffre avec une maladie grave. ➜ ✅ Il souffre d'une maladie grave.",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:prendre:verb",
-        "word": "prendre",
-        "level": "A1",
-        "definition": "Saisir quelque chose avec les mains.",
-        "example": "Je prends le bus tous les matins.",
-        "transcription": "/pʁɑ̃dʁ/",
-        "emoji": "✊",
+        "definition": "Rester à un endroit sans partir.",
+        "example": "J'attends le bus depuis dix minutes.",
+        "transcription": "/a.tɑ̃dʁ/",
+        "emoji": "⏳",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "prendre [quelque chose / quelqu’un]",
-        "common_mistake": "❌ Je prends à l’autobus. ➔ ✅ Je prends l’autobus.",
-        "antonyms": [
-          "donner"
-        ],
-        "slot_level": "B1",
-        "review": true
+        "pattern": "attendre [quelqu'un / quelque chose]",
+        "common_mistake": "❌ J'attends pour le bus. ➜ ✅ J'attends le bus.",
+        "slot_level": "A1",
+        "review": false
       },
-      "B2": {
+      "A2": {
+        "id": "fr:s-excuser:verb",
+        "word": "s'excuser",
+        "level": "A2",
+        "definition": "Demander pardon pour une erreur.",
+        "example": "Je m'excuse de mon retard ce matin.",
+        "transcription": "/sɛks.ky.ze/",
+        "emoji": "🙏",
+        "preposition": "de",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "s'excuser de / pour [quelque chose]",
+        "common_mistake": "❌ Je m'excuse à le bruit. ➜ ✅ Je m'excuse du bruit.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
         "id": "fr:chercher:verb",
         "word": "chercher",
         "level": "A1",
@@ -77,6 +54,26 @@
         "common_mistake": "❌ Je cherche pour mes clés. ➜ ✅ Je cherche mes clés.",
         "antonyms": [
           "trouver"
+        ],
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "fr:se-souvenir:verb",
+        "word": "se souvenir",
+        "level": "A1",
+        "definition": "Garder en mémoire un événement passé.",
+        "example": "Je me souviens très bien du jour de notre rencontre.",
+        "transcription": "/sə.su.və.niʁ/",
+        "emoji": "🧠",
+        "preposition": "de",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "se souvenir de [quelque chose / quelqu'un]",
+        "common_mistake": "❌ Je me souviens ce moment. ➜ ✅ Je me souviens de ce moment.",
+        "antonyms": [
+          "oublier"
         ],
         "slot_level": "B2",
         "review": true
@@ -121,75 +118,75 @@
     },
     "2027-03-02": {
       "A1": {
-        "id": "fr:venir:verb",
-        "word": "venir",
+        "id": "fr:ecouter:verb",
+        "word": "écouter",
         "level": "A1",
-        "definition": "Se bouger pour arriver à l'endroit où l'on est.",
-        "example": "Je viens de terminer mon travail.",
-        "transcription": "/və.niʁ/",
-        "emoji": "🏃",
-        "preposition": "de",
+        "definition": "Prêter l'oreille pour entendre un son.",
+        "example": "J'écoute de la musique classique pour réviser.",
+        "transcription": "/e.ku.te/",
+        "emoji": "🎧",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "venir de [lieu / verbe]",
-        "common_mistake": "❌ Il vient à Paris (pour dire sa provenance). ➜ ✅ Il vient de Paris.",
-        "antonyms": [
-          "partir"
-        ],
+        "pattern": "écouter [quelqu'un / quelque chose]",
+        "common_mistake": "❌ J'écoute à la musique. ➜ ✅ J'écoute la musique.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:esperer:verb",
-        "word": "espérer",
+        "id": "fr:feliciter:verb",
+        "word": "féliciter",
         "level": "A2",
-        "definition": "Attendre avec confiance une bonne chose.",
-        "example": "J'espère réussir mon examen avec mention.",
-        "transcription": "/ɛs.pe.ʁe/",
-        "emoji": "🤞",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "espérer [quelque chose / verbe]",
-        "common_mistake": "❌ J'espère de réussir. ➜ ✅ J'espère réussir.",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:regarder:verb",
-        "word": "regarder",
-        "level": "A1",
-        "definition": "Porter ses yeux sur quelque chose.",
-        "example": "Nous regardons un film intéressant ce soir.",
-        "transcription": "/ʁə.ɡaʁ.de/",
-        "emoji": "📺",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "regarder [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Regarde à cette image ! ➜ ✅ Regarde cette image !",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "fr:refuser:verb",
-        "word": "refuser",
-        "level": "A1",
-        "definition": "Exprimer son non ou rejet.",
-        "example": "Le client refuse de signer ce contrat abusif.",
-        "transcription": "/ʁə.fy.ze/",
-        "emoji": "❌",
+        "definition": "Complimenter quelqu'un pour un succès.",
+        "example": "Le directeur félicite l'équipe de son excellent travail.",
+        "transcription": "/fe.li.si.te/",
+        "emoji": "🎉",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "refuser [quelque chose] / de [verbe]",
-        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
+        "pattern": "féliciter [quelqu'un] de / pour [réussite]",
+        "common_mistake": "❌ Je félicite à mon ami pour son succès. ➜ ✅ Je félicite mon ami pour son succès.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:prendre:verb",
+        "word": "prendre",
+        "level": "A1",
+        "definition": "Saisir quelque chose avec les mains.",
+        "example": "Je prends le bus tous les matins.",
+        "transcription": "/pʁɑ̃dʁ/",
+        "emoji": "✊",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "prendre [quelque chose / quelqu’un]",
+        "common_mistake": "❌ Je prends à l’autobus. ➔ ✅ Je prends l’autobus.",
         "antonyms": [
-          "accepter"
+          "donner"
+        ],
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "fr:chercher:verb",
+        "word": "chercher",
+        "level": "A1",
+        "definition": "Faire des efforts pour trouver quelqu'un ou quelque chose.",
+        "example": "Je cherche mes clés de voiture partout.",
+        "transcription": "/ʃɛʁ.ʃe/",
+        "emoji": "🔍",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "chercher [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je cherche pour mes clés. ➜ ✅ Je cherche mes clés.",
+        "antonyms": [
+          "trouver"
         ],
         "slot_level": "B2",
         "review": true
@@ -231,70 +228,76 @@
     },
     "2027-03-03": {
       "A1": {
-        "id": "fr:attendre:verb",
-        "word": "attendre",
+        "id": "fr:aimer-bien:verb",
+        "word": "aimer bien",
         "level": "A1",
-        "definition": "Rester à un endroit sans partir.",
-        "example": "J'attends le bus depuis dix minutes.",
-        "transcription": "/a.tɑ̃dʁ/",
-        "emoji": "⏳",
+        "definition": "Apprécier quelque chose ou quelqu'un de façon modérée.",
+        "example": "J'aime bien ce film.",
+        "transcription": "/ɛ.me bjɛ̃/",
+        "emoji": "👍",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "attendre [quelqu'un / quelque chose]",
-        "common_mistake": "❌ J'attends pour le bus. ➜ ✅ J'attends le bus.",
+        "pattern": "aimer bien [quelqu'un / quelque chose]",
+        "common_mistake": "❌ J'aime bien de ce film. ➜ ✅ J'aime bien ce film.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:s-excuser:verb",
-        "word": "s'excuser",
+        "id": "fr:reussir:verb",
+        "word": "réussir",
         "level": "A2",
-        "definition": "Demander pardon pour une erreur.",
-        "example": "Je m'excuse de mon retard ce matin.",
-        "transcription": "/sɛks.ky.ze/",
-        "emoji": "🙏",
-        "preposition": "de",
+        "definition": "Obtenir un bon résultat dans une action.",
+        "example": "Elle a réussi à obtenir son permis de conduire.",
+        "transcription": "/ʁe.y.siʁ/",
+        "emoji": "🎉",
+        "preposition": "à",
         "prepositions": [
-          "de"
+          "à"
         ],
-        "pattern": "s'excuser de / pour [quelque chose]",
-        "common_mistake": "❌ Je m'excuse à le bruit. ➜ ✅ Je m'excuse du bruit.",
+        "pattern": "réussir [examen] / réussir à [verbe]",
+        "common_mistake": "❌ Il a réussi de trouver une solution. ➜ ✅ Il a réussi à trouver une solution.",
+        "antonyms": [
+          "échouer"
+        ],
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:comprendre:verb",
-        "word": "comprendre",
+        "id": "fr:regarder:verb",
+        "word": "regarder",
         "level": "A1",
-        "definition": "Saisir le sens de quelque chose.",
-        "example": "Je comprends la question.",
-        "transcription": "/kɔ̃.pʁɑ̃dʁ/",
-        "emoji": "💡",
+        "definition": "Porter ses yeux sur quelque chose.",
+        "example": "Nous regardons un film intéressant ce soir.",
+        "transcription": "/ʁə.ɡaʁ.de/",
+        "emoji": "📺",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "comprendre [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Je comprends à la question. ➜ ✅ Je comprends la question.",
+        "pattern": "regarder [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Regarde à cette image ! ➜ ✅ Regarde cette image !",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "fr:faire:verb",
-        "word": "faire",
+        "id": "fr:refuser:verb",
+        "word": "refuser",
         "level": "A1",
-        "definition": "Réaliser une action ou fabriquer quelque chose.",
-        "example": "Je fais mes devoirs.",
-        "transcription": "/fɛʁ/",
-        "emoji": "🛠️",
-        "preposition": "none",
+        "definition": "Exprimer son non ou rejet.",
+        "example": "Le client refuse de signer ce contrat abusif.",
+        "transcription": "/ʁə.fy.ze/",
+        "emoji": "❌",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "faire [action]",
-        "common_mistake": "❌ Je fais de mes devoirs. ➜ ✅ Je fais mes devoirs.",
+        "pattern": "refuser [quelque chose] / de [verbe]",
+        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
+        "antonyms": [
+          "accepter"
+        ],
         "slot_level": "B2",
         "review": true
       },
@@ -335,36 +338,36 @@
     },
     "2027-03-04": {
       "A1": {
-        "id": "fr:ecouter:verb",
-        "word": "écouter",
+        "id": "fr:detester:verb",
+        "word": "détester",
         "level": "A1",
-        "definition": "Prêter l'oreille pour entendre un son.",
-        "example": "J'écoute de la musique classique pour réviser.",
-        "transcription": "/e.ku.te/",
-        "emoji": "🎧",
+        "definition": "Fortement ne pas aimer.",
+        "example": "Je déteste attendre sous la pluie.",
+        "transcription": "/de.tɛs.te/",
+        "emoji": "😡",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "écouter [quelqu'un / quelque chose]",
-        "common_mistake": "❌ J'écoute à la musique. ➜ ✅ J'écoute la musique.",
+        "pattern": "détester [quelqu'un / quelque chose / verbe]",
+        "common_mistake": "❌ Je déteste de le froid. ➜ ✅ Je déteste le froid.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:feliciter:verb",
-        "word": "féliciter",
+        "id": "fr:epouser:verb",
+        "word": "épouser",
         "level": "A2",
-        "definition": "Complimenter quelqu'un pour un succès.",
-        "example": "Le directeur félicite l'équipe de son excellent travail.",
-        "transcription": "/fe.li.si.te/",
-        "emoji": "🎉",
-        "preposition": "de",
+        "definition": "S'unir par le mariage avec une personne.",
+        "example": "Il va épouser sa fiancée en été.",
+        "transcription": "/e.pu.ze/",
+        "emoji": "💍",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "féliciter [quelqu'un] de / pour [réussite]",
-        "common_mistake": "❌ Je félicite à mon ami pour son succès. ➜ ✅ Je félicite mon ami pour son succès.",
+        "pattern": "épouser [quelqu'un]",
+        "common_mistake": "❌ Il a épousé avec son amie. ➜ ✅ Il a épousé son amie. (OU : Il s'est marié avec son amie.)",
         "slot_level": "A2",
         "review": false
       },
@@ -402,19 +405,19 @@
         "review": true
       },
       "C1": {
-        "id": "fr:parler:verb",
-        "word": "parler",
-        "level": "A1",
-        "definition": "S'montrer au moyen de la parole.",
-        "example": "Elle parle de ses vacances à ses collègues.",
-        "transcription": "/paʁ.le/",
-        "emoji": "🗣️",
-        "preposition": "à",
+        "id": "fr:feliciter:verb",
+        "word": "féliciter",
+        "level": "A2",
+        "definition": "Complimenter quelqu'un pour un succès.",
+        "example": "Le directeur félicite l'équipe de son excellent travail.",
+        "transcription": "/fe.li.si.te/",
+        "emoji": "🎉",
+        "preposition": "de",
         "prepositions": [
-          "à"
+          "de"
         ],
-        "pattern": "parler à [quelqu'un] / parler de [sujet]",
-        "common_mistake": "❌ Je parle de mon ami au téléphone. ➜ ✅ Je parle à mon ami au téléphone.",
+        "pattern": "féliciter [quelqu'un] de / pour [réussite]",
+        "common_mistake": "❌ Je félicite à mon ami pour son succès. ➜ ✅ Je félicite mon ami pour son succès.",
         "slot_level": "C1",
         "review": true
       },
@@ -438,39 +441,38 @@
     },
     "2027-03-05": {
       "A1": {
-        "id": "fr:aimer-bien:verb",
-        "word": "aimer bien",
+        "id": "fr:dire:verb",
+        "word": "dire",
         "level": "A1",
-        "definition": "Apprécier quelque chose ou quelqu'un de façon modérée.",
-        "example": "J'aime bien ce film.",
-        "transcription": "/ɛ.me bjɛ̃/",
-        "emoji": "👍",
+        "definition": "Exprimer quelque chose par la parole.",
+        "example": "Il dit la vérité à ses parents.",
+        "transcription": "/diʁ/",
+        "emoji": "🗣️",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "à",
+          "de"
         ],
-        "pattern": "aimer bien [quelqu'un / quelque chose]",
-        "common_mistake": "❌ J'aime bien de ce film. ➜ ✅ J'aime bien ce film.",
+        "pattern": "dire [quelque chose] à [quelqu’un] / dire de [faire quelque chose]",
+        "common_mistake": "❌ Il a dit moi. ➔ ✅ Il m’a dit / Il a dit à Pierre.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:reussir:verb",
-        "word": "réussir",
+        "id": "fr:sembler:verb",
+        "word": "sembler",
         "level": "A2",
-        "definition": "Obtenir un bon résultat dans une action.",
-        "example": "Elle a réussi à obtenir son permis de conduire.",
-        "transcription": "/ʁe.y.siʁ/",
-        "emoji": "🎉",
-        "preposition": "à",
+        "definition": "Donner l'impression d'être quelque chose.",
+        "example": "Il semble fatigué.",
+        "transcription": "/sɑ̃ble/",
+        "emoji": "🤔",
+        "preposition": "none",
         "prepositions": [
-          "à"
+          "none"
         ],
-        "pattern": "réussir [examen] / réussir à [verbe]",
-        "common_mistake": "❌ Il a réussi de trouver une solution. ➜ ✅ Il a réussi à trouver une solution.",
-        "antonyms": [
-          "échouer"
-        ],
+        "pattern": "sembler [adjectif / infinitif]",
+        "common_mistake": "Usage incorrect ➜ Il semble fatigué.",
         "slot_level": "A2",
         "review": false
       },
@@ -494,7 +496,7 @@
         "id": "fr:promettre:verb",
         "word": "promettre",
         "level": "A2",
-        "definition": "S'engager formellement à faire une chose.",
+        "definition": "Dire que l'on va faire quelque chose.",
         "example": "Le candidat promet une baisse des impôts.",
         "transcription": "/pʁɔ.mɛtʁ/",
         "emoji": "🤝",
@@ -508,19 +510,19 @@
         "review": true
       },
       "C1": {
-        "id": "fr:feliciter:verb",
-        "word": "féliciter",
-        "level": "A2",
-        "definition": "Complimenter quelqu'un pour un succès.",
-        "example": "Le directeur félicite l'équipe de son excellent travail.",
-        "transcription": "/fe.li.si.te/",
-        "emoji": "🎉",
-        "preposition": "de",
+        "id": "fr:parler:verb",
+        "word": "parler",
+        "level": "A1",
+        "definition": "S'montrer au moyen de la parole.",
+        "example": "Elle parle de ses vacances à ses collègues.",
+        "transcription": "/paʁ.le/",
+        "emoji": "🗣️",
+        "preposition": "à",
         "prepositions": [
-          "de"
+          "à"
         ],
-        "pattern": "féliciter [quelqu'un] de / pour [réussite]",
-        "common_mistake": "❌ Je félicite à mon ami pour son succès. ➜ ✅ Je félicite mon ami pour son succès.",
+        "pattern": "parler à [quelqu'un] / parler de [sujet]",
+        "common_mistake": "❌ Je parle de mon ami au téléphone. ➜ ✅ Je parle à mon ami au téléphone.",
         "slot_level": "C1",
         "review": true
       },
@@ -544,36 +546,36 @@
     },
     "2027-03-06": {
       "A1": {
-        "id": "fr:detester:verb",
-        "word": "détester",
+        "id": "fr:manquer:verb",
+        "word": "manquer",
         "level": "A1",
-        "definition": "Fortement ne pas aimer.",
-        "example": "Je déteste attendre sous la pluie.",
-        "transcription": "/de.tɛs.te/",
-        "emoji": "😡",
-        "preposition": "none",
+        "definition": "Ne pas avoir quelque chose.",
+        "example": "Cette ville manque de transports en commun modernes.",
+        "transcription": "/mɑ̃.ke/",
+        "emoji": "🏃‍♂️",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "détester [quelqu'un / quelque chose / verbe]",
-        "common_mistake": "❌ Je déteste de le froid. ➜ ✅ Je déteste le froid.",
+        "pattern": "manquer de [quelque chose]",
+        "common_mistake": "❌ Il manque à courage pour réussir. ➜ ✅ Il manque de courage pour réussir.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:epouser:verb",
-        "word": "épouser",
+        "id": "fr:se-plaindre:verb",
+        "word": "se plaindre",
         "level": "A2",
-        "definition": "S'unir par le mariage avec une personne.",
-        "example": "Il va épouser sa fiancée en été.",
-        "transcription": "/e.pu.ze/",
-        "emoji": "💍",
-        "preposition": "none",
+        "definition": "Exprimer son mécontentement.",
+        "example": "Il se plaint de douleurs au dos.",
+        "transcription": "/sə.plɛ̃dʁ/",
+        "emoji": "🗣️",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "épouser [quelqu'un]",
-        "common_mistake": "❌ Il a épousé avec son amie. ➜ ✅ Il a épousé son amie. (OU : Il s'est marié avec son amie.)",
+        "pattern": "se plaindre de [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Elle se plaint à la chaleur. ➜ ✅ Elle se plaint de la chaleur.",
         "slot_level": "A2",
         "review": false
       },
@@ -649,38 +651,40 @@
     },
     "2027-03-07": {
       "A1": {
-        "id": "fr:dire:verb",
-        "word": "dire",
+        "id": "fr:prendre:verb",
+        "word": "prendre",
         "level": "A1",
-        "definition": "Exprimer quelque chose par la parole.",
-        "example": "Il dit la vérité à ses parents.",
-        "transcription": "/diʁ/",
-        "emoji": "🗣️",
-        "preposition": "none",
-        "prepositions": [
-          "none",
-          "à",
-          "de"
-        ],
-        "pattern": "dire [quelque chose] à [quelqu’un] / dire de [faire quelque chose]",
-        "common_mistake": "❌ Il a dit moi. ➔ ✅ Il m’a dit / Il a dit à Pierre.",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:sembler:verb",
-        "word": "sembler",
-        "level": "A2",
-        "definition": "Donner l'impression d'être quelque chose.",
-        "example": "Il semble fatigué.",
-        "transcription": "/sɑ̃ble/",
-        "emoji": "🤔",
+        "definition": "Saisir quelque chose avec les mains.",
+        "example": "Je prends le bus tous les matins.",
+        "transcription": "/pʁɑ̃dʁ/",
+        "emoji": "✊",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "sembler [adjectif / infinitif]",
-        "common_mistake": "Usage incorrect ➜ Il semble fatigué.",
+        "pattern": "prendre [quelque chose / quelqu’un]",
+        "common_mistake": "❌ Je prends à l’autobus. ➔ ✅ Je prends l’autobus.",
+        "antonyms": [
+          "donner"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:devoir:verb",
+        "word": "devoir",
+        "level": "A2",
+        "definition": "Être tenu de payer de l'argent à quelqu'un.",
+        "example": "Je dois partir maintenant.",
+        "transcription": "/doˈvwaʁ/",
+        "emoji": "💸",
+        "preposition": "none",
+        "prepositions": [
+          "none",
+          "à"
+        ],
+        "pattern": "devoir [verbe à l’infinitif] / devoir [somme/chose] à [quelqu’un]",
+        "common_mistake": "❌ Je dois de partir. ➔ ✅ Je dois partir.",
         "slot_level": "A2",
         "review": false
       },
@@ -735,54 +739,57 @@
         "review": true
       },
       "C2": {
-        "id": "fr:reconnaitre:verb",
-        "word": "reconnaître",
+        "id": "fr:imposer:verb",
+        "word": "imposer",
         "level": "B1",
-        "definition": "Identifier une personne ou une chose.",
-        "example": "Je l'ai reconnu tout de suite.",
-        "transcription": "/ʁə.kɔ.nɛtʁ/",
-        "preposition": "none",
+        "definition": "Forcer quelqu’un à faire quelque chose.",
+        "example": "Le gouvernement impose une nouvelle taxe aux entreprises.",
+        "transcription": "/ɛ̃.po.ze/",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à"
         ],
-        "pattern": "reconnaître [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Je l'ai reconnu à tout de suite. ➜ ✅ Je l'ai reconnu tout de suite.",
+        "pattern": "imposer [quelque chose] à [quelqu'un]",
+        "common_mistake": "❌ Il impose sur les salariés de travailler plus. ➜ ✅ Il impose aux salariés de travailler plus.",
         "slot_level": "C2",
         "review": true
       }
     },
     "2027-03-08": {
       "A1": {
-        "id": "fr:manquer:verb",
-        "word": "manquer",
+        "id": "fr:aimer:verb",
+        "word": "aimer",
         "level": "A1",
-        "definition": "Ne pas avoir quelque chose.",
-        "example": "Cette ville manque de transports en commun modernes.",
-        "transcription": "/mɑ̃.ke/",
-        "emoji": "🏃‍♂️",
-        "preposition": "de",
+        "definition": "Ressentir de l'affection ou du plaisir pour quelque chose.",
+        "example": "J'aime le chocolat chaud en hiver.",
+        "transcription": "/e.me/",
+        "emoji": "❤️",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "manquer de [quelque chose]",
-        "common_mistake": "❌ Il manque à courage pour réussir. ➜ ✅ Il manque de courage pour réussir.",
+        "pattern": "aimer [quelqu'un / quelque chose / verbe]",
+        "common_mistake": "❌ J'aime de ma famille. ➜ ✅ J'aime ma famille.",
+        "antonyms": [
+          "détester"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:se-plaindre:verb",
-        "word": "se plaindre",
+        "id": "fr:rencontrer:verb",
+        "word": "rencontrer",
         "level": "A2",
-        "definition": "Exprimer son mécontentement.",
-        "example": "Il se plaint de douleurs au dos.",
-        "transcription": "/sə.plɛ̃dʁ/",
-        "emoji": "🗣️",
-        "preposition": "de",
+        "definition": "Se trouver en présence de quelqu'un.",
+        "example": "J'ai rencontré mon ami par hasard au centre-ville.",
+        "transcription": "/ʁɑ̃.kɔ̃.tʁe/",
+        "emoji": "🤝",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "se plaindre de [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Elle se plaint à la chaleur. ➜ ✅ Elle se plaint de la chaleur.",
+        "pattern": "rencontrer [quelqu'un]",
+        "common_mistake": "❌ J'ai rencontré avec mon ami. ➜ ✅ J'ai rencontré mon ami.",
         "slot_level": "A2",
         "review": false
       },
@@ -859,40 +866,37 @@
     },
     "2027-03-09": {
       "A1": {
-        "id": "fr:prendre:verb",
-        "word": "prendre",
+        "id": "fr:compter:verb",
+        "word": "compter",
         "level": "A1",
-        "definition": "Saisir quelque chose avec les mains.",
-        "example": "Je prends le bus tous les matins.",
-        "transcription": "/pʁɑ̃dʁ/",
-        "emoji": "✊",
-        "preposition": "none",
+        "definition": "Dire les nombres dans l'ordre.",
+        "example": "Je compte sur toi pour m'aider à déménager.",
+        "transcription": "/kɔ̃.te/",
+        "emoji": "🔢",
+        "preposition": "sur",
         "prepositions": [
-          "none"
+          "sur"
         ],
-        "pattern": "prendre [quelque chose / quelqu’un]",
-        "common_mistake": "❌ Je prends à l’autobus. ➔ ✅ Je prends l’autobus.",
-        "antonyms": [
-          "donner"
-        ],
+        "pattern": "compter sur [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je compte à toi pour ce travail. ➜ ✅ Je compte sur toi pour ce travail.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:devoir:verb",
-        "word": "devoir",
+        "id": "fr:recevoir:verb",
+        "word": "recevoir",
         "level": "A2",
-        "definition": "Être tenu de payer de l'argent à quelqu'un.",
-        "example": "Je dois partir maintenant.",
-        "transcription": "/doˈvwaʁ/",
-        "emoji": "💸",
+        "definition": "Obtenir quelque chose qui vous est donné ou présenté.",
+        "example": "J’ai reçu une lettre de ma sœur.",
+        "transcription": "/ʁəsəvwaʁ/",
+        "emoji": "📩",
         "preposition": "none",
         "prepositions": [
           "none",
-          "à"
+          "de"
         ],
-        "pattern": "devoir [verbe à l’infinitif] / devoir [somme/chose] à [quelqu’un]",
-        "common_mistake": "❌ Je dois de partir. ➔ ✅ Je dois partir.",
+        "pattern": "recevoir [quelque chose] de [quelqu’un]",
+        "common_mistake": "❌ Recevoir par mon ami. ➔ ✅ Recevoir de mon ami.",
         "slot_level": "A2",
         "review": false
       },
@@ -969,43 +973,6 @@
     },
     "2027-03-10": {
       "A1": {
-        "id": "fr:aimer:verb",
-        "word": "aimer",
-        "level": "A1",
-        "definition": "Ressentir de l'affection ou du plaisir pour quelque chose.",
-        "example": "J'aime le chocolat chaud en hiver.",
-        "transcription": "/e.me/",
-        "emoji": "❤️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "aimer [quelqu'un / quelque chose / verbe]",
-        "common_mistake": "❌ J'aime de ma famille. ➜ ✅ J'aime ma famille.",
-        "antonyms": [
-          "détester"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:rencontrer:verb",
-        "word": "rencontrer",
-        "level": "A2",
-        "definition": "Se trouver en présence de quelqu'un.",
-        "example": "J'ai rencontré mon ami par hasard au centre-ville.",
-        "transcription": "/ʁɑ̃.kɔ̃.tʁe/",
-        "emoji": "🤝",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "rencontrer [quelqu'un]",
-        "common_mistake": "❌ J'ai rencontré avec mon ami. ➜ ✅ J'ai rencontré mon ami.",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
         "id": "fr:acheter:verb",
         "word": "acheter",
         "level": "A1",
@@ -1022,6 +989,40 @@
         "antonyms": [
           "vendre"
         ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:se-passer:verb",
+        "word": "se passer",
+        "level": "A2",
+        "definition": "Arriver, avoir lieu.",
+        "example": "Elle ne peut plus se passer de son ordinateur.",
+        "transcription": "/sə pɑse/",
+        "emoji": "⚡",
+        "preposition": "de",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "se passer de [quelque chose / quelqu'un]",
+        "common_mistake": "❌ Je ne peux pas me passer à mon café. ➜ ✅ Je ne peux pas me passer de mon café.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:comprendre:verb",
+        "word": "comprendre",
+        "level": "A1",
+        "definition": "Saisir le sens de quelque chose.",
+        "example": "Je comprends la question.",
+        "transcription": "/kɔ̃.pʁɑ̃dʁ/",
+        "emoji": "💡",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "comprendre [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je comprends à la question. ➜ ✅ Je comprends la question.",
         "slot_level": "B1",
         "review": true
       },
@@ -1081,56 +1082,55 @@
     },
     "2027-03-11": {
       "A1": {
-        "id": "fr:compter:verb",
-        "word": "compter",
+        "id": "fr:avoir:verb",
+        "word": "avoir",
         "level": "A1",
-        "definition": "Dire les nombres dans l'ordre.",
-        "example": "Je compte sur toi pour m'aider à déménager.",
-        "transcription": "/kɔ̃.te/",
-        "emoji": "🔢",
-        "preposition": "sur",
+        "definition": "Tenir quelque chose ou sentir une chose.",
+        "example": "J'ai une voiture.",
+        "transcription": "/a.vwaʁ/",
+        "emoji": "🤲",
+        "preposition": "none",
         "prepositions": [
-          "sur"
+          "none"
         ],
-        "pattern": "compter sur [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Je compte à toi pour ce travail. ➜ ✅ Je compte sur toi pour ce travail.",
+        "pattern": "avoir [quelqu'un / quelque chose]",
+        "common_mistake": "❌ J'ai de une voiture. ➜ ✅ J'ai une voiture.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:recevoir:verb",
-        "word": "recevoir",
+        "id": "fr:devenir:verb",
+        "word": "devenir",
         "level": "A2",
-        "definition": "Obtenir quelque chose qui vous est donné ou présenté.",
-        "example": "J’ai reçu une lettre de ma sœur.",
-        "transcription": "/ʁəsəvwaʁ/",
-        "emoji": "📩",
+        "definition": "Commencer à être quelque chose.",
+        "example": "Il est devenu médecin.",
+        "transcription": "/dəvniʁ/",
+        "emoji": "🦋",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "de"
+          "none"
         ],
-        "pattern": "recevoir [quelque chose] de [quelqu’un]",
-        "common_mistake": "❌ Recevoir par mon ami. ➔ ✅ Recevoir de mon ami.",
+        "pattern": "devenir [quelque chose]",
+        "common_mistake": "❌ Il est devenu à médecin. ➜ ✅ Il est devenu médecin.",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:reussir:verb",
-        "word": "réussir",
-        "level": "A2",
-        "definition": "Obtenir un bon résultat dans une action.",
-        "example": "Elle a réussi à obtenir son permis de conduire.",
-        "transcription": "/ʁe.y.siʁ/",
-        "emoji": "🎉",
-        "preposition": "à",
+        "id": "fr:acheter:verb",
+        "word": "acheter",
+        "level": "A1",
+        "definition": "Obtenir un bien en échange d'argent.",
+        "example": "J'achète des légumes au marché.",
+        "transcription": "/aʃ.te/",
+        "emoji": "🛒",
+        "preposition": "none",
         "prepositions": [
-          "à"
+          "none"
         ],
-        "pattern": "réussir [examen] / réussir à [verbe]",
-        "common_mistake": "❌ Il a réussi de trouver une solution. ➜ ✅ Il a réussi à trouver une solution.",
+        "pattern": "acheter [quelque chose] à [quelqu'un]",
+        "common_mistake": "❌ J'achète pour des fruits de le marchand. ➜ ✅ J'achète des fruits au marchand.",
         "antonyms": [
-          "échouer"
+          "vendre"
         ],
         "slot_level": "B1",
         "review": true
@@ -1192,56 +1192,56 @@
     },
     "2027-03-12": {
       "A1": {
-        "id": "fr:acheter:verb",
-        "word": "acheter",
+        "id": "fr:payer:verb",
+        "word": "payer",
         "level": "A1",
-        "definition": "Obtenir un bien en échange d'argent.",
-        "example": "J'achète des légumes au marché.",
-        "transcription": "/aʃ.te/",
-        "emoji": "🛒",
+        "definition": "Donner de l'argent pour un achat.",
+        "example": "Je paye l'addition par carte bancaire.",
+        "transcription": "/pɛ.je/",
+        "emoji": "💳",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "acheter [quelque chose] à [quelqu'un]",
-        "common_mistake": "❌ J'achète pour des fruits de le marchand. ➜ ✅ J'achète des fruits au marchand.",
-        "antonyms": [
-          "vendre"
-        ],
+        "pattern": "payer [quelque chose / quelqu'un]",
+        "common_mistake": "❌ Je paye pour le café. ➜ ✅ Je paye le café.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:se-passer:verb",
-        "word": "se passer",
+        "id": "fr:permettre:verb",
+        "word": "permettre",
         "level": "A2",
-        "definition": "Arriver, avoir lieu.",
-        "example": "Elle ne peut plus se passer de son ordinateur.",
-        "transcription": "/sə pɑse/",
-        "emoji": "⚡",
+        "definition": "Donner l'autorisation ou rendre possible.",
+        "example": "Ce passeport permet de voyager dans le monde entier.",
+        "transcription": "/pɛʁmɛtʁ/",
+        "emoji": "✅",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "se passer de [quelque chose / quelqu'un]",
-        "common_mistake": "❌ Je ne peux pas me passer à mon café. ➜ ✅ Je ne peux pas me passer de mon café.",
+        "pattern": "permettre [qqch] à [qqn] / de [verbe]",
+        "common_mistake": "❌ Cet outil permet à travailler vite. ➜ ✅ Cet outil permet de travailler vite.",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:choisir:verb",
-        "word": "choisir",
-        "level": "A1",
-        "definition": "Prendre une possibilité parmi d'autres.",
-        "example": "Choisir entre deux options.",
-        "transcription": "/ʃwa.ziʁ/",
-        "emoji": "👉",
-        "preposition": "entre",
+        "id": "fr:reussir:verb",
+        "word": "réussir",
+        "level": "A2",
+        "definition": "Obtenir un bon résultat dans une action.",
+        "example": "Elle a réussi à obtenir son permis de conduire.",
+        "transcription": "/ʁe.y.siʁ/",
+        "emoji": "🎉",
+        "preposition": "à",
         "prepositions": [
-          "entre"
+          "à"
         ],
-        "pattern": "choisir entre [options]",
-        "common_mistake": "❌ Choisir entre de deux options. ➜ ✅ Choisir entre deux options.",
+        "pattern": "réussir [examen] / réussir à [verbe]",
+        "common_mistake": "❌ Il a réussi de trouver une solution. ➜ ✅ Il a réussi à trouver une solution.",
+        "antonyms": [
+          "échouer"
+        ],
         "slot_level": "B1",
         "review": true
       },
@@ -1283,71 +1283,74 @@
         "review": true
       },
       "C2": {
-        "id": "fr:accorder:verb",
-        "word": "accorder",
+        "id": "fr:reconnaitre:verb",
+        "word": "reconnaître",
         "level": "B1",
-        "definition": "Donner quelque chose à quelqu’un.",
-        "example": "La banque a accordé un prêt immobilier au jeune couple.",
-        "transcription": "/a.kɔʁ.de/",
+        "definition": "Identifier une personne ou une chose.",
+        "example": "Je l'ai reconnu tout de suite.",
+        "transcription": "/ʁə.kɔ.nɛtʁ/",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "accorder [quelque chose] à [quelqu'un]",
-        "common_mistake": "❌ La banque accorde pour un prêt à le client. ➜ ✅ La banque accorde un prêt au client.",
+        "pattern": "reconnaître [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je l'ai reconnu à tout de suite. ➜ ✅ Je l'ai reconnu tout de suite.",
         "slot_level": "C2",
         "review": true
       }
     },
     "2027-03-13": {
       "A1": {
-        "id": "fr:avoir:verb",
-        "word": "avoir",
+        "id": "fr:arreter:verb",
+        "word": "arrêter",
         "level": "A1",
-        "definition": "Tenir quelque chose ou sentir une chose.",
-        "example": "J'ai une voiture.",
-        "transcription": "/a.vwaʁ/",
-        "emoji": "🤲",
-        "preposition": "none",
+        "definition": "Finir de faire quelque chose ou ne plus bouger.",
+        "example": "Il a décidé d'arrêter de fumer le mois dernier.",
+        "transcription": "/a.ʁɛ.te/",
+        "emoji": "🛑",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "avoir [quelqu'un / quelque chose]",
-        "common_mistake": "❌ J'ai de une voiture. ➜ ✅ J'ai une voiture.",
+        "pattern": "arrêter de [faire quelque chose]",
+        "common_mistake": "❌ Arrête pour crier ! ➜ ✅ Arrête de crier !",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:devenir:verb",
-        "word": "devenir",
+        "id": "fr:s-habiller:verb",
+        "word": "s'habiller",
         "level": "A2",
-        "definition": "Commencer à être quelque chose.",
-        "example": "Il est devenu médecin.",
-        "transcription": "/dəvniʁ/",
-        "emoji": "🦋",
-        "preposition": "none",
+        "definition": "Mettre ses vêtements du jour.",
+        "example": "Je m'habille pour sortir.",
+        "transcription": "/sa.bi.je/",
+        "emoji": "👔",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "devenir [quelque chose]",
-        "common_mistake": "❌ Il est devenu à médecin. ➜ ✅ Il est devenu médecin.",
+        "pattern": "s'habiller [de/en vêtements]",
+        "common_mistake": "❌ Je m'habille de pour sortir. ➜ ✅ Je m'habille pour sortir.",
+        "antonyms": [
+          "se déshabiller"
+        ],
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:ecouter:verb",
-        "word": "écouter",
+        "id": "fr:choisir:verb",
+        "word": "choisir",
         "level": "A1",
-        "definition": "Prêter l'oreille pour entendre un son.",
-        "example": "J'écoute de la musique classique pour réviser.",
-        "transcription": "/e.ku.te/",
-        "emoji": "🎧",
-        "preposition": "none",
+        "definition": "Prendre une possibilité parmi d'autres.",
+        "example": "Choisir entre deux options.",
+        "transcription": "/ʃwa.ziʁ/",
+        "emoji": "👉",
+        "preposition": "entre",
         "prepositions": [
-          "none"
+          "entre"
         ],
-        "pattern": "écouter [quelqu'un / quelque chose]",
-        "common_mistake": "❌ J'écoute à la musique. ➜ ✅ J'écoute la musique.",
+        "pattern": "choisir entre [options]",
+        "common_mistake": "❌ Choisir entre de deux options. ➜ ✅ Choisir entre deux options.",
         "slot_level": "B1",
         "review": true
       },
@@ -1415,55 +1418,60 @@
     },
     "2027-03-14": {
       "A1": {
-        "id": "fr:payer:verb",
-        "word": "payer",
+        "id": "fr:finir:verb",
+        "word": "finir",
         "level": "A1",
-        "definition": "Donner de l'argent pour un achat.",
-        "example": "Je paye l'addition par carte bancaire.",
-        "transcription": "/pɛ.je/",
-        "emoji": "💳",
-        "preposition": "none",
+        "definition": "Arriver à la fin.",
+        "example": "J'ai fini de lire ce roman passionnant.",
+        "transcription": "/fi.niʁ/",
+        "emoji": "🏁",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "payer [quelque chose / quelqu'un]",
-        "common_mistake": "❌ Je paye pour le café. ➜ ✅ Je paye le café.",
+        "pattern": "finir de [faire quelque chose]",
+        "common_mistake": "❌ J'ai fini pour manger. ➜ ✅ J'ai fini de manger.",
+        "antonyms": [
+          "commencer"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:permettre:verb",
-        "word": "permettre",
+        "id": "fr:douter:verb",
+        "word": "douter",
         "level": "A2",
-        "definition": "Donner l'autorisation ou rendre possible.",
-        "example": "Ce passeport permet de voyager dans le monde entier.",
-        "transcription": "/pɛʁmɛtʁ/",
-        "emoji": "✅",
+        "definition": "Hésiter à croire une chose.",
+        "example": "Le juge doute de la sincérité du témoin.",
+        "transcription": "/du.te/",
+        "emoji": "🤔",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "permettre [qqch] à [qqn] / de [verbe]",
-        "common_mistake": "❌ Cet outil permet à travailler vite. ➜ ✅ Cet outil permet de travailler vite.",
+        "pattern": "douter de [quelque chose / quelqu'un]",
+        "common_mistake": "❌ Je doute sur ses intentions. ➜ ✅ Je doute de ses intentions.",
+        "antonyms": [
+          "croire"
+        ],
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:decider:verb",
-        "word": "décider",
-        "level": "A2",
-        "definition": "Prendre une décision claire.",
-        "example": "Nous avons décidé de partir en vacances en Italie.",
-        "transcription": "/de.si.de/",
-        "emoji": "🎯",
-        "preposition": "de",
+        "id": "fr:imposer:verb",
+        "word": "imposer",
+        "level": "B1",
+        "definition": "Forcer quelqu’un à faire quelque chose.",
+        "example": "Le gouvernement impose une nouvelle taxe aux entreprises.",
+        "transcription": "/ɛ̃.po.ze/",
+        "preposition": "à",
         "prepositions": [
-          "de"
+          "à"
         ],
-        "pattern": "décider de [faire quelque chose]",
-        "common_mistake": "❌ J'ai décidé à partir en voyage. ➜ ✅ J'ai décidé de partir en voyage.",
+        "pattern": "imposer [quelque chose] à [quelqu'un]",
+        "common_mistake": "❌ Il impose sur les salariés de travailler plus. ➜ ✅ Il impose aux salariés de travailler plus.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
         "id": "fr:devoir:verb",
@@ -1523,41 +1531,41 @@
     },
     "2027-03-15": {
       "A1": {
-        "id": "fr:arreter:verb",
-        "word": "arrêter",
+        "id": "fr:changer:verb",
+        "word": "changer",
         "level": "A1",
-        "definition": "Finir de faire quelque chose ou ne plus bouger.",
-        "example": "Il a décidé d'arrêter de fumer le mois dernier.",
-        "transcription": "/a.ʁɛ.te/",
-        "emoji": "🛑",
+        "definition": "Prendre une autre forme ou mettre autre chose.",
+        "example": "Nous devons changer de train à la prochaine gare.",
+        "transcription": "/ʃɑ̃.ʒe/",
+        "emoji": "🔄",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "arrêter de [faire quelque chose]",
-        "common_mistake": "❌ Arrête pour crier ! ➜ ✅ Arrête de crier !",
+        "pattern": "changer de [quelque chose]",
+        "common_mistake": "❌ J'ai changé ma voiture pour une neuve (quand on veut dire modifier sa voiture). ➜ ✅ J'ai changé de voiture.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:s-habiller:verb",
-        "word": "s'habiller",
-        "level": "A2",
-        "definition": "Mettre ses vêtements du jour.",
-        "example": "Je m'habille pour sortir.",
-        "transcription": "/sa.bi.je/",
-        "emoji": "👔",
-        "preposition": "de",
+        "id": "fr:chercher:verb",
+        "word": "chercher",
+        "level": "A1",
+        "definition": "Faire des efforts pour trouver quelqu'un ou quelque chose.",
+        "example": "Je cherche mes clés de voiture partout.",
+        "transcription": "/ʃɛʁ.ʃe/",
+        "emoji": "🔍",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "s'habiller [de/en vêtements]",
-        "common_mistake": "❌ Je m'habille de pour sortir. ➜ ✅ Je m'habille pour sortir.",
+        "pattern": "chercher [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je cherche pour mes clés. ➜ ✅ Je cherche mes clés.",
         "antonyms": [
-          "se déshabiller"
+          "trouver"
         ],
         "slot_level": "A2",
-        "review": false
+        "review": true
       },
       "B1": {
         "id": "fr:souhaiter:verb",
@@ -1614,81 +1622,74 @@
         "review": true
       },
       "C2": {
-        "id": "fr:continuer:verb",
-        "word": "continuer",
-        "level": "A2",
-        "definition": "Poursuivre ce qu'on a commencé.",
-        "example": "Le vent continue à souffler fort sur la côte.",
-        "transcription": "/kɔ̃.ti.nɥe/",
-        "emoji": "▶️",
-        "preposition": "à",
+        "id": "fr:accorder:verb",
+        "word": "accorder",
+        "level": "B1",
+        "definition": "Donner quelque chose à quelqu’un.",
+        "example": "La banque a accordé un prêt immobilier au jeune couple.",
+        "transcription": "/a.kɔʁ.de/",
+        "preposition": "none",
         "prepositions": [
-          "à"
+          "none"
         ],
-        "pattern": "continuer à / de [faire quelque chose]",
-        "common_mistake": "❌ Continuez pour lire. ➜ ✅ Continuez à lire.",
-        "antonyms": [
-          "s'arrêter"
-        ],
+        "pattern": "accorder [quelque chose] à [quelqu'un]",
+        "common_mistake": "❌ La banque accorde pour un prêt à le client. ➜ ✅ La banque accorde un prêt au client.",
         "slot_level": "C2",
         "review": true
       }
     },
     "2027-03-16": {
       "A1": {
-        "id": "fr:finir:verb",
-        "word": "finir",
+        "id": "fr:commencer:verb",
+        "word": "commencer",
         "level": "A1",
-        "definition": "Arriver à la fin.",
-        "example": "J'ai fini de lire ce roman passionnant.",
-        "transcription": "/fi.niʁ/",
-        "emoji": "🏁",
-        "preposition": "de",
+        "definition": "Faire le premier pas d'une action.",
+        "example": "Il commence à pleuvoir sur la ville.",
+        "transcription": "/kɔ.mɑ̃.se/",
+        "emoji": "▶️",
+        "preposition": "à",
         "prepositions": [
-          "de"
+          "à"
         ],
-        "pattern": "finir de [faire quelque chose]",
-        "common_mistake": "❌ J'ai fini pour manger. ➜ ✅ J'ai fini de manger.",
+        "pattern": "commencer à [faire quelque chose]",
+        "common_mistake": "❌ Nous commençons de lire. ➜ ✅ Nous commençons à lire.",
         "antonyms": [
-          "commencer"
+          "finir"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:douter:verb",
-        "word": "douter",
-        "level": "A2",
-        "definition": "Hésiter à croire une chose.",
-        "example": "Le juge doute de la sincérité du témoin.",
-        "transcription": "/du.te/",
-        "emoji": "🤔",
-        "preposition": "de",
+        "id": "fr:compter:verb",
+        "word": "compter",
+        "level": "A1",
+        "definition": "Dire les nombres dans l'ordre.",
+        "example": "Je compte sur toi pour m'aider à déménager.",
+        "transcription": "/kɔ̃.te/",
+        "emoji": "🔢",
+        "preposition": "sur",
         "prepositions": [
-          "de"
+          "sur"
         ],
-        "pattern": "douter de [quelque chose / quelqu'un]",
-        "common_mistake": "❌ Je doute sur ses intentions. ➜ ✅ Je doute de ses intentions.",
-        "antonyms": [
-          "croire"
-        ],
+        "pattern": "compter sur [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je compte à toi pour ce travail. ➜ ✅ Je compte sur toi pour ce travail.",
         "slot_level": "A2",
-        "review": false
+        "review": true
       },
       "B1": {
-        "id": "fr:payer:verb",
-        "word": "payer",
+        "id": "fr:ecouter:verb",
+        "word": "écouter",
         "level": "A1",
-        "definition": "Donner de l'argent pour un achat.",
-        "example": "Je paye l'addition par carte bancaire.",
-        "transcription": "/pɛ.je/",
-        "emoji": "💳",
+        "definition": "Prêter l'oreille pour entendre un son.",
+        "example": "J'écoute de la musique classique pour réviser.",
+        "transcription": "/e.ku.te/",
+        "emoji": "🎧",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "payer [quelque chose / quelqu'un]",
-        "common_mistake": "❌ Je paye pour le café. ➜ ✅ Je paye le café.",
+        "pattern": "écouter [quelqu'un / quelque chose]",
+        "common_mistake": "❌ J'écoute à la musique. ➜ ✅ J'écoute la musique.",
         "slot_level": "B1",
         "review": true
       },
@@ -1713,18 +1714,19 @@
         "review": true
       },
       "C1": {
-        "id": "fr:reconnaitre:verb",
-        "word": "reconnaître",
-        "level": "B1",
-        "definition": "Identifier une personne ou une chose.",
-        "example": "Je l'ai reconnu tout de suite.",
-        "transcription": "/ʁə.kɔ.nɛtʁ/",
+        "id": "fr:payer:verb",
+        "word": "payer",
+        "level": "A1",
+        "definition": "Donner de l'argent pour un achat.",
+        "example": "Je paye l'addition par carte bancaire.",
+        "transcription": "/pɛ.je/",
+        "emoji": "💳",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "reconnaître [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Je l'ai reconnu à tout de suite. ➜ ✅ Je l'ai reconnu tout de suite.",
+        "pattern": "payer [quelque chose / quelqu'un]",
+        "common_mistake": "❌ Je paye pour le café. ➜ ✅ Je paye le café.",
         "slot_level": "C1",
         "review": true
       },
@@ -1751,19 +1753,22 @@
     },
     "2027-03-17": {
       "A1": {
-        "id": "fr:changer:verb",
-        "word": "changer",
+        "id": "fr:s-asseoir:verb",
+        "word": "s'asseoir",
         "level": "A1",
-        "definition": "Prendre une autre forme ou mettre autre chose.",
-        "example": "Nous devons changer de train à la prochaine gare.",
-        "transcription": "/ʃɑ̃.ʒe/",
-        "emoji": "🔄",
-        "preposition": "de",
+        "definition": "Se placer sur une chaise ou un siège.",
+        "example": "Asseyez-vous sur cette chaise.",
+        "transcription": "/sa.swaʁ/",
+        "emoji": "🪑",
+        "preposition": "sur",
         "prepositions": [
-          "de"
+          "sur"
         ],
-        "pattern": "changer de [quelque chose]",
-        "common_mistake": "❌ J'ai changé ma voiture pour une neuve (quand on veut dire modifier sa voiture). ➜ ✅ J'ai changé de voiture.",
+        "pattern": "s'asseoir [sur une chaise]",
+        "common_mistake": "❌ Asseyez-vous à cette chaise. ➜ ✅ Asseyez-vous sur cette chaise.",
+        "antonyms": [
+          "se lever"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1785,19 +1790,19 @@
         "review": true
       },
       "B1": {
-        "id": "fr:s-excuser:verb",
-        "word": "s'excuser",
-        "level": "A2",
-        "definition": "Demander pardon pour une erreur.",
-        "example": "Je m'excuse de mon retard ce matin.",
-        "transcription": "/sɛks.ky.ze/",
-        "emoji": "🙏",
-        "preposition": "de",
+        "id": "fr:payer:verb",
+        "word": "payer",
+        "level": "A1",
+        "definition": "Donner de l'argent pour un achat.",
+        "example": "Je paye l'addition par carte bancaire.",
+        "transcription": "/pɛ.je/",
+        "emoji": "💳",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "s'excuser de / pour [quelque chose]",
-        "common_mistake": "❌ Je m'excuse à le bruit. ➜ ✅ Je m'excuse du bruit.",
+        "pattern": "payer [quelque chose / quelqu'un]",
+        "common_mistake": "❌ Je paye pour le café. ➜ ✅ Je paye le café.",
         "slot_level": "B1",
         "review": true
       },
@@ -1819,19 +1824,18 @@
         "review": true
       },
       "C1": {
-        "id": "fr:payer:verb",
-        "word": "payer",
-        "level": "A1",
-        "definition": "Donner de l'argent pour un achat.",
-        "example": "Je paye l'addition par carte bancaire.",
-        "transcription": "/pɛ.je/",
-        "emoji": "💳",
-        "preposition": "none",
+        "id": "fr:imposer:verb",
+        "word": "imposer",
+        "level": "B1",
+        "definition": "Forcer quelqu’un à faire quelque chose.",
+        "example": "Le gouvernement impose une nouvelle taxe aux entreprises.",
+        "transcription": "/ɛ̃.po.ze/",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à"
         ],
-        "pattern": "payer [quelque chose / quelqu'un]",
-        "common_mistake": "❌ Je paye pour le café. ➜ ✅ Je paye le café.",
+        "pattern": "imposer [quelque chose] à [quelqu'un]",
+        "common_mistake": "❌ Il impose sur les salariés de travailler plus. ➜ ✅ Il impose aux salariés de travailler plus.",
         "slot_level": "C1",
         "review": true
       },
@@ -1856,62 +1860,54 @@
     },
     "2027-03-18": {
       "A1": {
-        "id": "fr:commencer:verb",
-        "word": "commencer",
+        "id": "fr:boire:verb",
+        "word": "boire",
         "level": "A1",
-        "definition": "Faire le premier pas d'une action.",
-        "example": "Il commence à pleuvoir sur la ville.",
-        "transcription": "/kɔ.mɑ̃.se/",
-        "emoji": "▶️",
-        "preposition": "à",
+        "definition": "Avaler un liquide.",
+        "example": "Elle boit un verre d’eau fraîche.",
+        "transcription": "/bwaʁ/",
+        "emoji": "🥛",
+        "preposition": "none",
         "prepositions": [
-          "à"
+          "none"
         ],
-        "pattern": "commencer à [faire quelque chose]",
-        "common_mistake": "❌ Nous commençons de lire. ➜ ✅ Nous commençons à lire.",
-        "antonyms": [
-          "finir"
-        ],
+        "pattern": "boire [un liquide]",
+        "common_mistake": "❌ Boire à du thé. ➔ ✅ Boire du thé.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:mourir:verb",
-        "word": "mourir",
-        "level": "A1",
-        "definition": "Cesser de vivre.",
-        "example": "Il est mort de vieillesse.",
-        "transcription": "/mu.ʁiʁ/",
-        "emoji": "⚰️",
+        "id": "fr:rester:verb",
+        "word": "rester",
+        "level": "A2",
+        "definition": "Demeurer au même endroit ou dans le même état.",
+        "example": "Je reste à la maison.",
+        "transcription": "/ʁɛste/",
+        "emoji": "⏳",
+        "preposition": "à",
+        "prepositions": [
+          "à",
+          "dans"
+        ],
+        "pattern": "rester à / dans [lieu]",
+        "common_mistake": "❌ Je reste sur la maison. ➜ ✅ Je reste à la maison.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:decider:verb",
+        "word": "décider",
+        "level": "A2",
+        "definition": "Prendre une décision claire.",
+        "example": "Nous avons décidé de partir en vacances en Italie.",
+        "transcription": "/de.si.de/",
+        "emoji": "🎯",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "mourir de [cause]",
-        "common_mistake": "❌ Il est mort par vieillesse. ➜ ✅ Il est mort de vieillesse.",
-        "antonyms": [
-          "vivre"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "fr:travailler:verb",
-        "word": "travailler",
-        "level": "A1",
-        "definition": "Faire un métier pour gagner de l'argent.",
-        "example": "Elle travaille dans une grande banque.",
-        "transcription": "/tʁa.va.je/",
-        "emoji": "💼",
-        "preposition": "à",
-        "prepositions": [
-          "à"
-        ],
-        "pattern": "travailler à / dans / pour [lieu / entreprise]",
-        "common_mistake": "❌ Il travaille pour le hôpital. ➜ ✅ Il travaille à l'hôpital.",
-        "antonyms": [
-          "se reposer"
-        ],
+        "pattern": "décider de [faire quelque chose]",
+        "common_mistake": "❌ J'ai décidé à partir en voyage. ➜ ✅ J'ai décidé de partir en voyage.",
         "slot_level": "B1",
         "review": true
       },
@@ -1952,6 +1948,114 @@
         "review": true
       },
       "C2": {
+        "id": "fr:continuer:verb",
+        "word": "continuer",
+        "level": "A2",
+        "definition": "Poursuivre ce qu'on a commencé.",
+        "example": "Le vent continue à souffler fort sur la côte.",
+        "transcription": "/kɔ̃.ti.nɥe/",
+        "emoji": "▶️",
+        "preposition": "à",
+        "prepositions": [
+          "à"
+        ],
+        "pattern": "continuer à / de [faire quelque chose]",
+        "common_mistake": "❌ Continuez pour lire. ➜ ✅ Continuez à lire.",
+        "antonyms": [
+          "s'arrêter"
+        ],
+        "slot_level": "C2",
+        "review": true
+      }
+    },
+    "2027-03-19": {
+      "A1": {
+        "id": "fr:manger:verb",
+        "word": "manger",
+        "level": "A1",
+        "definition": "Mâcher et avaler un aliment.",
+        "example": "Nous mangeons de la soupe chaude à midi.",
+        "transcription": "/mɑ̃.ʒe/",
+        "emoji": "🍽️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "manger [quelque chose]",
+        "common_mistake": "❌ Je mange de la pomme à le matin. ➜ ✅ Je mange une pomme le matin.",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:mourir:verb",
+        "word": "mourir",
+        "level": "A1",
+        "definition": "Cesser de vivre.",
+        "example": "Il est mort de vieillesse.",
+        "transcription": "/mu.ʁiʁ/",
+        "emoji": "⚰️",
+        "preposition": "de",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "mourir de [cause]",
+        "common_mistake": "❌ Il est mort par vieillesse. ➜ ✅ Il est mort de vieillesse.",
+        "antonyms": [
+          "vivre"
+        ],
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "fr:s-excuser:verb",
+        "word": "s'excuser",
+        "level": "A2",
+        "definition": "Demander pardon pour une erreur.",
+        "example": "Je m'excuse de mon retard ce matin.",
+        "transcription": "/sɛks.ky.ze/",
+        "emoji": "🙏",
+        "preposition": "de",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "s'excuser de / pour [quelque chose]",
+        "common_mistake": "❌ Je m'excuse à le bruit. ➜ ✅ Je m'excuse du bruit.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "fr:imposer:verb",
+        "word": "imposer",
+        "level": "B1",
+        "definition": "Forcer quelqu’un à faire quelque chose.",
+        "example": "Le gouvernement impose une nouvelle taxe aux entreprises.",
+        "transcription": "/ɛ̃.po.ze/",
+        "preposition": "à",
+        "prepositions": [
+          "à"
+        ],
+        "pattern": "imposer [quelque chose] à [quelqu'un]",
+        "common_mistake": "❌ Il impose sur les salariés de travailler plus. ➜ ✅ Il impose aux salariés de travailler plus.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "fr:reconnaitre:verb",
+        "word": "reconnaître",
+        "level": "B1",
+        "definition": "Identifier une personne ou une chose.",
+        "example": "Je l'ai reconnu tout de suite.",
+        "transcription": "/ʁə.kɔ.nɛtʁ/",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "reconnaître [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je l'ai reconnu à tout de suite. ➜ ✅ Je l'ai reconnu tout de suite.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
         "id": "fr:fermer:verb",
         "word": "fermer",
         "level": "A1",
@@ -1972,60 +2076,60 @@
         "review": true
       }
     },
-    "2027-03-19": {
+    "2027-03-20": {
       "A1": {
-        "id": "fr:s-asseoir:verb",
-        "word": "s'asseoir",
+        "id": "fr:se-lever:verb",
+        "word": "se lever",
         "level": "A1",
-        "definition": "Se placer sur une chaise ou un siège.",
-        "example": "Asseyez-vous sur cette chaise.",
-        "transcription": "/sa.swaʁ/",
-        "emoji": "🪑",
-        "preposition": "sur",
+        "definition": "Se mettre sur ses pieds.",
+        "example": "Je me lève à six heures du matin en semaine.",
+        "transcription": "/sə.lə.ve/",
+        "emoji": "🧍",
+        "preposition": "none",
         "prepositions": [
-          "sur"
+          "none"
         ],
-        "pattern": "s'asseoir [sur une chaise]",
-        "common_mistake": "❌ Asseyez-vous à cette chaise. ➜ ✅ Asseyez-vous sur cette chaise.",
+        "pattern": "se lever (à [heure])",
+        "common_mistake": "❌ Je me lève à tôt. ➜ ✅ Je me lève tôt.",
         "antonyms": [
-          "se lever"
+          "s'asseoir"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:penser:verb",
-        "word": "penser",
+        "id": "fr:promettre:verb",
+        "word": "promettre",
+        "level": "A2",
+        "definition": "Dire que l'on va faire quelque chose.",
+        "example": "Le candidat promet une baisse des impôts.",
+        "transcription": "/pʁɔ.mɛtʁ/",
+        "emoji": "🤝",
+        "preposition": "de",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "promettre [quelque chose] à [qqn] / de [verbe]",
+        "common_mistake": "❌ Il promet à venir demain. ➜ ✅ Il promet de venir demain.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:travailler:verb",
+        "word": "travailler",
         "level": "A1",
-        "definition": "Former des idées dans son esprit.",
-        "example": "Je pense souvent à mes amis d'enfance.",
-        "transcription": "/pɑ̃.se/",
-        "emoji": "🤔",
+        "definition": "Faire un métier pour gagner de l'argent.",
+        "example": "Elle travaille dans une grande banque.",
+        "transcription": "/tʁa.va.je/",
+        "emoji": "💼",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "penser à [quelqu'un / verbe] vs penser de [avis]",
-        "common_mistake": "❌ Que pensez-vous à ce livre ? ➜ ✅ Que pensez-vous de ce livre ?",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "fr:fermer:verb",
-        "word": "fermer",
-        "level": "A1",
-        "definition": "Rendre inaccessible un passage ou un objet.",
-        "example": "Ferme la porte.",
-        "transcription": "/fɛʁ.me/",
-        "emoji": "🔒",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "fermer [porte/livre]",
-        "common_mistake": "❌ Ferme à la porte. ➜ ✅ Ferme la porte.",
+        "pattern": "travailler à / dans / pour [lieu / entreprise]",
+        "common_mistake": "❌ Il travaille pour le hôpital. ➜ ✅ Il travaille à l'hôpital.",
         "antonyms": [
-          "ouvrir"
+          "se reposer"
         ],
         "slot_level": "B1",
         "review": true
@@ -2086,55 +2190,58 @@
         "review": true
       }
     },
-    "2027-03-20": {
+    "2027-03-21": {
       "A1": {
-        "id": "fr:boire:verb",
-        "word": "boire",
+        "id": "fr:aller:verb",
+        "word": "aller",
         "level": "A1",
-        "definition": "Avaler un liquide.",
-        "example": "Elle boit un verre d’eau fraîche.",
-        "transcription": "/bwaʁ/",
-        "emoji": "🥛",
-        "preposition": "none",
+        "definition": "Bouger d'un endroit à un autre.",
+        "example": "Nous allons à la plage tous les étés.",
+        "transcription": "/a.le/",
+        "emoji": "🚶",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à"
         ],
-        "pattern": "boire [un liquide]",
-        "common_mistake": "❌ Boire à du thé. ➔ ✅ Boire du thé.",
+        "pattern": "aller à [lieu / événement]",
+        "common_mistake": "❌ Je vais en le cinéma. ➜ ✅ Je vais au cinéma.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:choisir:verb",
-        "word": "choisir",
+        "id": "fr:penser:verb",
+        "word": "penser",
         "level": "A1",
-        "definition": "Prendre une possibilité parmi d'autres.",
-        "example": "Choisir entre deux options.",
-        "transcription": "/ʃwa.ziʁ/",
-        "emoji": "👉",
-        "preposition": "entre",
+        "definition": "Former des idées dans son esprit.",
+        "example": "Je pense souvent à mes amis d'enfance.",
+        "transcription": "/pɑ̃.se/",
+        "emoji": "🤔",
+        "preposition": "à",
         "prepositions": [
-          "entre"
+          "à"
         ],
-        "pattern": "choisir entre [options]",
-        "common_mistake": "❌ Choisir entre de deux options. ➜ ✅ Choisir entre deux options.",
+        "pattern": "penser à [quelqu'un / verbe] vs penser de [avis]",
+        "common_mistake": "❌ Que pensez-vous à ce livre ? ➜ ✅ Que pensez-vous de ce livre ?",
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "fr:arreter:verb",
-        "word": "arrêter",
+        "id": "fr:fermer:verb",
+        "word": "fermer",
         "level": "A1",
-        "definition": "Finir de faire quelque chose ou ne plus bouger.",
-        "example": "Il a décidé d'arrêter de fumer le mois dernier.",
-        "transcription": "/a.ʁɛ.te/",
-        "emoji": "🛑",
-        "preposition": "de",
+        "definition": "Rendre inaccessible un passage ou un objet.",
+        "example": "Ferme la porte.",
+        "transcription": "/fɛʁ.me/",
+        "emoji": "🔒",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "arrêter de [faire quelque chose]",
-        "common_mistake": "❌ Arrête pour crier ! ➜ ✅ Arrête de crier !",
+        "pattern": "fermer [porte/livre]",
+        "common_mistake": "❌ Ferme à la porte. ➜ ✅ Ferme la porte.",
+        "antonyms": [
+          "ouvrir"
+        ],
         "slot_level": "B1",
         "review": true
       },
@@ -2176,73 +2283,72 @@
         "review": true
       },
       "C2": {
-        "id": "fr:permettre:verb",
-        "word": "permettre",
+        "id": "fr:souffrir:verb",
+        "word": "souffrir",
         "level": "A2",
-        "definition": "Donner l'autorisation ou rendre possible.",
-        "example": "Ce passeport permet de voyager dans le monde entier.",
-        "transcription": "/pɛʁmɛtʁ/",
-        "emoji": "✅",
+        "definition": "Éprouver de la douleur ou de la détresse.",
+        "example": "Ce patient souffre de migraines chroniques.",
+        "transcription": "/sufʁiʁ/",
+        "emoji": "🤕",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "permettre [qqch] à [qqn] / de [verbe]",
-        "common_mistake": "❌ Cet outil permet à travailler vite. ➜ ✅ Cet outil permet de travailler vite.",
+        "pattern": "souffrir de [maladie / douleur]",
+        "common_mistake": "❌ Il souffre avec une maladie grave. ➜ ✅ Il souffre d'une maladie grave.",
         "slot_level": "C2",
         "review": true
       }
     },
-    "2027-03-21": {
+    "2027-03-22": {
       "A1": {
-        "id": "fr:manger:verb",
-        "word": "manger",
+        "id": "fr:jouer:verb",
+        "word": "jouer",
         "level": "A1",
-        "definition": "Mâcher et avaler un aliment.",
-        "example": "Nous mangeons de la soupe chaude à midi.",
-        "transcription": "/mɑ̃.ʒe/",
-        "emoji": "🍽️",
-        "preposition": "none",
+        "definition": "Se divertir avec un jeu ou faire du sport.",
+        "example": "Mon frère joue au basket le samedi.",
+        "transcription": "/ʒwe/",
+        "emoji": "🎮",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à"
         ],
-        "pattern": "manger [quelque chose]",
-        "common_mistake": "❌ Je mange de la pomme à le matin. ➜ ✅ Je mange une pomme le matin.",
+        "pattern": "jouer à [jeu / sport] vs jouer de [instrument]",
+        "common_mistake": "❌ Il joue de le football et à la guitare. ➜ ✅ Il joue au football et de la guitare.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:rester:verb",
-        "word": "rester",
-        "level": "A2",
-        "definition": "Demeurer au même endroit ou dans le même état.",
-        "example": "Je reste à la maison.",
-        "transcription": "/ʁɛste/",
-        "emoji": "⏳",
-        "preposition": "à",
+        "id": "fr:choisir:verb",
+        "word": "choisir",
+        "level": "A1",
+        "definition": "Prendre une possibilité parmi d'autres.",
+        "example": "Choisir entre deux options.",
+        "transcription": "/ʃwa.ziʁ/",
+        "emoji": "👉",
+        "preposition": "entre",
         "prepositions": [
-          "à",
-          "dans"
+          "entre"
         ],
-        "pattern": "rester à / dans [lieu]",
-        "common_mistake": "❌ Je reste sur la maison. ➜ ✅ Je reste à la maison.",
+        "pattern": "choisir entre [options]",
+        "common_mistake": "❌ Choisir entre de deux options. ➜ ✅ Choisir entre deux options.",
         "slot_level": "A2",
-        "review": false
+        "review": true
       },
       "B1": {
-        "id": "fr:reparer:verb",
-        "word": "réparer",
-        "level": "A2",
-        "definition": "Fixer quelque chose qui est cassé ou ne fonctionne pas.",
-        "example": "Il répare sa voiture.",
-        "transcription": "/ʁepaʁe/",
-        "emoji": "🔧",
-        "preposition": "none",
+        "id": "fr:arreter:verb",
+        "word": "arrêter",
+        "level": "A1",
+        "definition": "Finir de faire quelque chose ou ne plus bouger.",
+        "example": "Il a décidé d'arrêter de fumer le mois dernier.",
+        "transcription": "/a.ʁɛ.te/",
+        "emoji": "🛑",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "réparer [objet]",
-        "common_mistake": "❌ Il répare de sa voiture. ➜ ✅ Il répare sa voiture.",
+        "pattern": "arrêter de [faire quelque chose]",
+        "common_mistake": "❌ Arrête pour crier ! ➜ ✅ Arrête de crier !",
         "slot_level": "B1",
         "review": true
       },
@@ -2283,45 +2389,25 @@
         "review": true
       },
       "C2": {
-        "id": "fr:souffrir:verb",
-        "word": "souffrir",
+        "id": "fr:permettre:verb",
+        "word": "permettre",
         "level": "A2",
-        "definition": "Éprouver de la douleur ou de la détresse.",
-        "example": "Ce patient souffre de migraines chroniques.",
-        "transcription": "/sufʁiʁ/",
-        "emoji": "🤕",
+        "definition": "Donner l'autorisation ou rendre possible.",
+        "example": "Ce passeport permet de voyager dans le monde entier.",
+        "transcription": "/pɛʁmɛtʁ/",
+        "emoji": "✅",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "souffrir de [maladie / douleur]",
-        "common_mistake": "❌ Il souffre avec une maladie grave. ➜ ✅ Il souffre d'une maladie grave.",
+        "pattern": "permettre [qqch] à [qqn] / de [verbe]",
+        "common_mistake": "❌ Cet outil permet à travailler vite. ➜ ✅ Cet outil permet de travailler vite.",
         "slot_level": "C2",
         "review": true
       }
     },
-    "2027-03-22": {
+    "2027-03-23": {
       "A1": {
-        "id": "fr:se-lever:verb",
-        "word": "se lever",
-        "level": "A1",
-        "definition": "Se mettre sur ses pieds.",
-        "example": "Je me lève à six heures du matin en semaine.",
-        "transcription": "/sə.lə.ve/",
-        "emoji": "🧍",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "se lever (à [heure])",
-        "common_mistake": "❌ Je me lève à tôt. ➜ ✅ Je me lève tôt.",
-        "antonyms": [
-          "s'asseoir"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
         "id": "fr:s-arreter:verb",
         "word": "s'arrêter",
         "level": "A1",
@@ -2338,23 +2424,40 @@
         "antonyms": [
           "commencer"
         ],
-        "slot_level": "A2",
-        "review": true
+        "slot_level": "A1",
+        "review": false
       },
-      "B1": {
-        "id": "fr:remercier:verb",
-        "word": "remercier",
+      "A2": {
+        "id": "fr:decider:verb",
+        "word": "décider",
         "level": "A2",
-        "definition": "Exprimer sa gratitude envers quelqu'un.",
-        "example": "Je vous remercie de votre aide si précieuse.",
-        "transcription": "/ʁə.mɛʁ.sje/",
-        "emoji": "🙏",
+        "definition": "Prendre une décision claire.",
+        "example": "Nous avons décidé de partir en vacances en Italie.",
+        "transcription": "/de.si.de/",
+        "emoji": "🎯",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "remercier [quelqu'un] de / pour [quelque chose]",
-        "common_mistake": "❌ Je remercie à vous pour l'invitation. ➜ ✅ Je vous remercie pour l'invitation.",
+        "pattern": "décider de [faire quelque chose]",
+        "common_mistake": "❌ J'ai décidé à partir en voyage. ➜ ✅ J'ai décidé de partir en voyage.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:reparer:verb",
+        "word": "réparer",
+        "level": "A2",
+        "definition": "Fixer quelque chose qui est cassé ou ne fonctionne pas.",
+        "example": "Il répare sa voiture.",
+        "transcription": "/ʁepaʁe/",
+        "emoji": "🔧",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "réparer [objet]",
+        "common_mistake": "❌ Il répare de sa voiture. ➜ ✅ Il répare sa voiture.",
         "slot_level": "B1",
         "review": true
       },
@@ -2410,58 +2513,58 @@
         "review": true
       }
     },
-    "2027-03-23": {
+    "2027-03-24": {
       "A1": {
-        "id": "fr:aller:verb",
-        "word": "aller",
+        "id": "fr:adorer:verb",
+        "word": "adorer",
         "level": "A1",
-        "definition": "Bouger d'un endroit à un autre.",
-        "example": "Nous allons à la plage tous les étés.",
-        "transcription": "/a.le/",
-        "emoji": "🚶",
-        "preposition": "à",
+        "definition": "Aimer très fort quelque chose.",
+        "example": "J'adore voyager dans des pays étrangers.",
+        "transcription": "/a.dɔ.ʁe/",
+        "emoji": "❤️",
+        "preposition": "none",
         "prepositions": [
-          "à"
+          "none"
         ],
-        "pattern": "aller à [lieu / événement]",
-        "common_mistake": "❌ Je vais en le cinéma. ➜ ✅ Je vais au cinéma.",
+        "pattern": "adorer [quelqu'un / quelque chose / verbe]",
+        "common_mistake": "❌ J'adore de voyager en France. ➜ ✅ J'adore voyager en France.",
+        "antonyms": [
+          "détester"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:promettre:verb",
-        "word": "promettre",
+        "id": "fr:remercier:verb",
+        "word": "remercier",
         "level": "A2",
-        "definition": "S'engager formellement à faire une chose.",
-        "example": "Le candidat promet une baisse des impôts.",
-        "transcription": "/pʁɔ.mɛtʁ/",
-        "emoji": "🤝",
+        "definition": "Exprimer sa gratitude envers quelqu'un.",
+        "example": "Je vous remercie de votre aide si précieuse.",
+        "transcription": "/ʁə.mɛʁ.sje/",
+        "emoji": "🙏",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "promettre [quelque chose] à [qqn] / de [verbe]",
-        "common_mistake": "❌ Il promet à venir demain. ➜ ✅ Il promet de venir demain.",
+        "pattern": "remercier [quelqu'un] de / pour [quelque chose]",
+        "common_mistake": "❌ Je remercie à vous pour l'invitation. ➜ ✅ Je vous remercie pour l'invitation.",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:oublier:verb",
-        "word": "oublier",
-        "level": "A1",
-        "definition": "Ne plus avoir en mémoire quelque chose.",
-        "example": "N'oublie pas de fermer la porte à clé.",
-        "transcription": "/u.bli.je/",
-        "emoji": "🤷",
-        "preposition": "de",
+        "id": "fr:devenir:verb",
+        "word": "devenir",
+        "level": "A2",
+        "definition": "Commencer à être quelque chose.",
+        "example": "Il est devenu médecin.",
+        "transcription": "/dəvniʁ/",
+        "emoji": "🦋",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "oublier de [faire quelque chose]",
-        "common_mistake": "❌ J'ai oublié de mes clés. ➜ ✅ J'ai oublié mes clés.",
-        "antonyms": [
-          "se souvenir"
-        ],
+        "pattern": "devenir [quelque chose]",
+        "common_mistake": "❌ Il est devenu à médecin. ➜ ✅ Il est devenu médecin.",
         "slot_level": "B1",
         "review": true
       },
@@ -2520,62 +2623,45 @@
         "review": true
       }
     },
-    "2027-03-24": {
+    "2027-03-25": {
       "A1": {
-        "id": "fr:jouer:verb",
-        "word": "jouer",
+        "id": "fr:chercher:verb",
+        "word": "chercher",
         "level": "A1",
-        "definition": "Se divertir avec un jeu ou faire du sport.",
-        "example": "Mon frère joue au basket le samedi.",
-        "transcription": "/ʒwe/",
-        "emoji": "🎮",
-        "preposition": "à",
+        "definition": "Faire des efforts pour trouver quelqu'un ou quelque chose.",
+        "example": "Je cherche mes clés de voiture partout.",
+        "transcription": "/ʃɛʁ.ʃe/",
+        "emoji": "🔍",
+        "preposition": "none",
         "prepositions": [
-          "à"
+          "none"
         ],
-        "pattern": "jouer à [jeu / sport] vs jouer de [instrument]",
-        "common_mistake": "❌ Il joue de le football et à la guitare. ➜ ✅ Il joue au football et de la guitare.",
+        "pattern": "chercher [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je cherche pour mes clés. ➜ ✅ Je cherche mes clés.",
+        "antonyms": [
+          "trouver"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:se-lever:verb",
-        "word": "se lever",
-        "level": "A1",
-        "definition": "Se mettre sur ses pieds.",
-        "example": "Je me lève à six heures du matin en semaine.",
-        "transcription": "/sə.lə.ve/",
-        "emoji": "🧍",
+        "id": "fr:contacter:verb",
+        "word": "contacter",
+        "level": "A2",
+        "definition": "Entrer en contact avec quelqu'un.",
+        "example": "Veuillez contacter le support client par courriel.",
+        "transcription": "/kɔ̃takte/",
+        "emoji": "📞",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "se lever (à [heure])",
-        "common_mistake": "❌ Je me lève à tôt. ➜ ✅ Je me lève tôt.",
-        "antonyms": [
-          "s'asseoir"
-        ],
+        "pattern": "contacter [quelqu'un]",
+        "common_mistake": "❌ Je vais contacter avec le directeur. ➜ ✅ Je vais contacter le directeur.",
         "slot_level": "A2",
-        "review": true
+        "review": false
       },
       "B1": {
-        "id": "fr:devenir:verb",
-        "word": "devenir",
-        "level": "A2",
-        "definition": "Commencer à être quelque chose.",
-        "example": "Il est devenu médecin.",
-        "transcription": "/dəvniʁ/",
-        "emoji": "🦋",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "devenir [quelque chose]",
-        "common_mistake": "❌ Il est devenu à médecin. ➜ ✅ Il est devenu médecin.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
         "id": "fr:remercier:verb",
         "word": "remercier",
         "level": "A2",
@@ -2589,6 +2675,23 @@
         ],
         "pattern": "remercier [quelqu'un] de / pour [quelque chose]",
         "common_mistake": "❌ Je remercie à vous pour l'invitation. ➜ ✅ Je vous remercie pour l'invitation.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "fr:souhaiter:verb",
+        "word": "souhaiter",
+        "level": "B1",
+        "definition": "Vouloir quelque chose pour soi ou pour un autre.",
+        "example": "Je souhaite réserver une chambre pour deux nuits.",
+        "transcription": "/su.e.te/",
+        "emoji": "🙏",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "souhaiter [quelque chose / verbe]",
+        "common_mistake": "❌ Je souhaite de partir en vacances. ➜ ✅ Je souhaite partir en vacances.",
         "slot_level": "B2",
         "review": true
       },
@@ -2630,8 +2733,28 @@
         "review": true
       }
     },
-    "2027-03-25": {
+    "2027-03-26": {
       "A1": {
+        "id": "fr:ouvrir:verb",
+        "word": "ouvrir",
+        "level": "A1",
+        "definition": "Rendre accessible un passage ou un objet.",
+        "example": "J'ouvre la porte.",
+        "transcription": "/u.vʁiʁ/",
+        "emoji": "🔓",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "ouvrir [porte/fenêtre]",
+        "common_mistake": "❌ J'ouvre à la porte. ➜ ✅ J'ouvre la porte.",
+        "antonyms": [
+          "fermer"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
         "id": "fr:s-arreter:verb",
         "word": "s'arrêter",
         "level": "A1",
@@ -2647,26 +2770,6 @@
         "common_mistake": "❌ Il s'arrête à travailler à cinq heures. ➜ ✅ Il s'arrête de travailler à cinq heures.",
         "antonyms": [
           "commencer"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:aimer:verb",
-        "word": "aimer",
-        "level": "A1",
-        "definition": "Ressentir de l'affection ou du plaisir pour quelque chose.",
-        "example": "J'aime le chocolat chaud en hiver.",
-        "transcription": "/e.me/",
-        "emoji": "❤️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "aimer [quelqu'un / quelque chose / verbe]",
-        "common_mistake": "❌ J'aime de ma famille. ➜ ✅ J'aime ma famille.",
-        "antonyms": [
-          "détester"
         ],
         "slot_level": "A2",
         "review": true
@@ -2689,19 +2792,19 @@
         "review": true
       },
       "B2": {
-        "id": "fr:souhaiter:verb",
-        "word": "souhaiter",
-        "level": "B1",
-        "definition": "Vouloir quelque chose pour soi ou pour un autre.",
-        "example": "Je souhaite réserver une chambre pour deux nuits.",
-        "transcription": "/su.e.te/",
+        "id": "fr:remercier:verb",
+        "word": "remercier",
+        "level": "A2",
+        "definition": "Exprimer sa gratitude envers quelqu'un.",
+        "example": "Je vous remercie de votre aide si précieuse.",
+        "transcription": "/ʁə.mɛʁ.sje/",
         "emoji": "🙏",
-        "preposition": "none",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "souhaiter [quelque chose / verbe]",
-        "common_mistake": "❌ Je souhaite de partir en vacances. ➜ ✅ Je souhaite partir en vacances.",
+        "pattern": "remercier [quelqu'un] de / pour [quelque chose]",
+        "common_mistake": "❌ Je remercie à vous pour l'invitation. ➜ ✅ Je vous remercie pour l'invitation.",
         "slot_level": "B2",
         "review": true
       },
@@ -2739,43 +2842,47 @@
         "review": true
       }
     },
-    "2027-03-26": {
+    "2027-03-27": {
       "A1": {
-        "id": "fr:adorer:verb",
-        "word": "adorer",
+        "id": "fr:donner:verb",
+        "word": "donner",
         "level": "A1",
-        "definition": "Aimer très fort quelque chose.",
-        "example": "J'adore voyager dans des pays étrangers.",
-        "transcription": "/a.dɔ.ʁe/",
-        "emoji": "❤️",
+        "definition": "Mettre quelque chose dans la main d'une personne.",
+        "example": "Elle donne un cadeau à son ami.",
+        "transcription": "/dɔ.ne/",
+        "emoji": "🎁",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "à"
         ],
-        "pattern": "adorer [quelqu'un / quelque chose / verbe]",
-        "common_mistake": "❌ J'adore de voyager en France. ➜ ✅ J'adore voyager en France.",
+        "pattern": "donner [quelque chose] à [quelqu’un]",
+        "common_mistake": "❌ Donner pour quelqu’un. ➔ ✅ Donner à quelqu’un.",
         "antonyms": [
-          "détester"
+          "prendre"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:decider:verb",
-        "word": "décider",
-        "level": "A2",
-        "definition": "Prendre une décision claire.",
-        "example": "Nous avons décidé de partir en vacances en Italie.",
-        "transcription": "/de.si.de/",
-        "emoji": "🎯",
-        "preposition": "de",
+        "id": "fr:se-lever:verb",
+        "word": "se lever",
+        "level": "A1",
+        "definition": "Se mettre sur ses pieds.",
+        "example": "Je me lève à six heures du matin en semaine.",
+        "transcription": "/sə.lə.ve/",
+        "emoji": "🧍",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "décider de [faire quelque chose]",
-        "common_mistake": "❌ J'ai décidé à partir en voyage. ➜ ✅ J'ai décidé de partir en voyage.",
+        "pattern": "se lever (à [heure])",
+        "common_mistake": "❌ Je me lève à tôt. ➜ ✅ Je me lève tôt.",
+        "antonyms": [
+          "s'asseoir"
+        ],
         "slot_level": "A2",
-        "review": false
+        "review": true
       },
       "B1": {
         "id": "fr:s-arreter:verb",
@@ -2798,20 +2905,19 @@
         "review": true
       },
       "B2": {
-        "id": "fr:recevoir:verb",
-        "word": "recevoir",
-        "level": "A2",
-        "definition": "Obtenir quelque chose qui vous est donné ou présenté.",
-        "example": "J’ai reçu une lettre de ma sœur.",
-        "transcription": "/ʁəsəvwaʁ/",
-        "emoji": "📩",
+        "id": "fr:boire:verb",
+        "word": "boire",
+        "level": "A1",
+        "definition": "Avaler un liquide.",
+        "example": "Elle boit un verre d’eau fraîche.",
+        "transcription": "/bwaʁ/",
+        "emoji": "🥛",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "de"
+          "none"
         ],
-        "pattern": "recevoir [quelque chose] de [quelqu’un]",
-        "common_mistake": "❌ Recevoir par mon ami. ➔ ✅ Recevoir de mon ami.",
+        "pattern": "boire [un liquide]",
+        "common_mistake": "❌ Boire à du thé. ➔ ✅ Boire du thé.",
         "slot_level": "B2",
         "review": true
       },
@@ -2849,43 +2955,43 @@
         "review": true
       }
     },
-    "2027-03-27": {
+    "2027-03-28": {
       "A1": {
-        "id": "fr:chercher:verb",
-        "word": "chercher",
+        "id": "fr:tenir:verb",
+        "word": "tenir",
         "level": "A1",
-        "definition": "Faire des efforts pour trouver quelqu'un ou quelque chose.",
-        "example": "Je cherche mes clés de voiture partout.",
-        "transcription": "/ʃɛʁ.ʃe/",
-        "emoji": "🔍",
-        "preposition": "none",
+        "definition": "Avoir ou garder quelque chose dans ses mains ou ses bras.",
+        "example": "Je tiens énormément à cette montre ancienne.",
+        "transcription": "/tə.niʁ/",
+        "emoji": "🤲",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à"
         ],
-        "pattern": "chercher [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Je cherche pour mes clés. ➜ ✅ Je cherche mes clés.",
-        "antonyms": [
-          "trouver"
-        ],
+        "pattern": "tenir à [quelqu'un / qqch / verbe]",
+        "common_mistake": "❌ Je tiens de réussir cet examen. ➜ ✅ Je tiens à réussir cet examen.",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:remercier:verb",
-        "word": "remercier",
-        "level": "A2",
-        "definition": "Exprimer sa gratitude envers quelqu'un.",
-        "example": "Je vous remercie de votre aide si précieuse.",
-        "transcription": "/ʁə.mɛʁ.sje/",
-        "emoji": "🙏",
-        "preposition": "de",
+        "id": "fr:aimer:verb",
+        "word": "aimer",
+        "level": "A1",
+        "definition": "Ressentir de l'affection ou du plaisir pour quelque chose.",
+        "example": "J'aime le chocolat chaud en hiver.",
+        "transcription": "/e.me/",
+        "emoji": "❤️",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "remercier [quelqu'un] de / pour [quelque chose]",
-        "common_mistake": "❌ Je remercie à vous pour l'invitation. ➜ ✅ Je vous remercie pour l'invitation.",
+        "pattern": "aimer [quelqu'un / quelque chose / verbe]",
+        "common_mistake": "❌ J'aime de ma famille. ➜ ✅ J'aime ma famille.",
+        "antonyms": [
+          "détester"
+        ],
         "slot_level": "A2",
-        "review": false
+        "review": true
       },
       "B1": {
         "id": "fr:souffrir:verb",
@@ -2905,19 +3011,20 @@
         "review": true
       },
       "B2": {
-        "id": "fr:essayer:verb",
-        "word": "essayer",
+        "id": "fr:recevoir:verb",
+        "word": "recevoir",
         "level": "A2",
-        "definition": "Mettre un vêtement pour vérifier sa taille.",
-        "example": "J'essaie de comprendre cette règle complexe.",
-        "transcription": "/e.sɛ.je/",
-        "emoji": "👗",
-        "preposition": "de",
+        "definition": "Obtenir quelque chose qui vous est donné ou présenté.",
+        "example": "J’ai reçu une lettre de ma sœur.",
+        "transcription": "/ʁəsəvwaʁ/",
+        "emoji": "📩",
+        "preposition": "none",
         "prepositions": [
+          "none",
           "de"
         ],
-        "pattern": "essayer de [faire quelque chose]",
-        "common_mistake": "❌ J'essaie à parler français. ➜ ✅ J'essaie de parler français.",
+        "pattern": "recevoir [quelque chose] de [quelqu’un]",
+        "common_mistake": "❌ Recevoir par mon ami. ➔ ✅ Recevoir de mon ami.",
         "slot_level": "B2",
         "review": true
       },
@@ -2962,43 +3069,46 @@
         "review": true
       }
     },
-    "2027-03-28": {
+    "2027-03-29": {
       "A1": {
-        "id": "fr:ouvrir:verb",
-        "word": "ouvrir",
+        "id": "fr:mourir:verb",
+        "word": "mourir",
         "level": "A1",
-        "definition": "Rendre accessible un passage ou un objet.",
-        "example": "J'ouvre la porte.",
-        "transcription": "/u.vʁiʁ/",
-        "emoji": "🔓",
-        "preposition": "none",
+        "definition": "Cesser de vivre.",
+        "example": "Il est mort de vieillesse.",
+        "transcription": "/mu.ʁiʁ/",
+        "emoji": "⚰️",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "ouvrir [porte/fenêtre]",
-        "common_mistake": "❌ J'ouvre à la porte. ➜ ✅ J'ouvre la porte.",
+        "pattern": "mourir de [cause]",
+        "common_mistake": "❌ Il est mort par vieillesse. ➜ ✅ Il est mort de vieillesse.",
         "antonyms": [
-          "fermer"
+          "vivre"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:contacter:verb",
-        "word": "contacter",
-        "level": "A2",
-        "definition": "Entrer en contact avec quelqu'un.",
-        "example": "Veuillez contacter le support client par courriel.",
-        "transcription": "/kɔ̃takte/",
-        "emoji": "📞",
-        "preposition": "none",
+        "id": "fr:repondre:verb",
+        "word": "répondre",
+        "level": "A1",
+        "definition": "Donner une réponse à une question.",
+        "example": "Le candidat répond aux questions du jury.",
+        "transcription": "/ʁe.pɔ̃dʁ/",
+        "emoji": "💬",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à"
         ],
-        "pattern": "contacter [quelqu'un]",
-        "common_mistake": "❌ Je vais contacter avec le directeur. ➜ ✅ Je vais contacter le directeur.",
+        "pattern": "répondre à [quelqu'un / une question]",
+        "common_mistake": "❌ J'ai répondu la lettre hier. ➜ ✅ J'ai répondu à la lettre hier.",
+        "antonyms": [
+          "demander"
+        ],
         "slot_level": "A2",
-        "review": false
+        "review": true
       },
       "B1": {
         "id": "fr:se-sentir:verb",
@@ -3018,19 +3128,19 @@
         "review": true
       },
       "B2": {
-        "id": "fr:boire:verb",
-        "word": "boire",
-        "level": "A1",
-        "definition": "Avaler un liquide.",
-        "example": "Elle boit un verre d’eau fraîche.",
-        "transcription": "/bwaʁ/",
-        "emoji": "🥛",
-        "preposition": "none",
+        "id": "fr:essayer:verb",
+        "word": "essayer",
+        "level": "A2",
+        "definition": "Mettre un vêtement pour vérifier sa taille.",
+        "example": "J'essaie de comprendre cette règle complexe.",
+        "transcription": "/e.sɛ.je/",
+        "emoji": "👗",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "boire [un liquide]",
-        "common_mistake": "❌ Boire à du thé. ➔ ✅ Boire du thé.",
+        "pattern": "essayer de [faire quelque chose]",
+        "common_mistake": "❌ J'essaie à parler français. ➜ ✅ J'essaie de parler français.",
         "slot_level": "B2",
         "review": true
       },
@@ -3073,45 +3183,38 @@
         "review": true
       }
     },
-    "2027-03-29": {
+    "2027-03-30": {
       "A1": {
-        "id": "fr:donner:verb",
-        "word": "donner",
+        "id": "fr:regarder:verb",
+        "word": "regarder",
         "level": "A1",
-        "definition": "Mettre quelque chose dans la main d'une personne.",
-        "example": "Elle donne un cadeau à son ami.",
-        "transcription": "/dɔ.ne/",
-        "emoji": "🎁",
+        "definition": "Porter ses yeux sur quelque chose.",
+        "example": "Nous regardons un film intéressant ce soir.",
+        "transcription": "/ʁə.ɡaʁ.de/",
+        "emoji": "📺",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "à"
+          "none"
         ],
-        "pattern": "donner [quelque chose] à [quelqu’un]",
-        "common_mistake": "❌ Donner pour quelqu’un. ➔ ✅ Donner à quelqu’un.",
-        "antonyms": [
-          "prendre"
-        ],
+        "pattern": "regarder [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Regarde à cette image ! ➜ ✅ Regarde cette image !",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:repondre:verb",
-        "word": "répondre",
+        "id": "fr:aller:verb",
+        "word": "aller",
         "level": "A1",
-        "definition": "Donner une réponse à une question.",
-        "example": "Le candidat répond aux questions du jury.",
-        "transcription": "/ʁe.pɔ̃dʁ/",
-        "emoji": "💬",
+        "definition": "Bouger d'un endroit à un autre.",
+        "example": "Nous allons à la plage tous les étés.",
+        "transcription": "/a.le/",
+        "emoji": "🚶",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "répondre à [quelqu'un / une question]",
-        "common_mistake": "❌ J'ai répondu la lettre hier. ➜ ✅ J'ai répondu à la lettre hier.",
-        "antonyms": [
-          "demander"
-        ],
+        "pattern": "aller à [lieu / événement]",
+        "common_mistake": "❌ Je vais en le cinéma. ➜ ✅ Je vais au cinéma.",
         "slot_level": "A2",
         "review": true
       },
@@ -3153,7 +3256,7 @@
         "id": "fr:promettre:verb",
         "word": "promettre",
         "level": "A2",
-        "definition": "S'engager formellement à faire une chose.",
+        "definition": "Dire que l'on va faire quelque chose.",
         "example": "Le candidat promet une baisse des impôts.",
         "transcription": "/pʁɔ.mɛtʁ/",
         "emoji": "🤝",
@@ -3167,57 +3270,60 @@
         "review": true
       },
       "C2": {
-        "id": "fr:faire:verb",
-        "word": "faire",
-        "level": "A1",
-        "definition": "Réaliser une action ou fabriquer quelque chose.",
-        "example": "Je fais mes devoirs.",
-        "transcription": "/fɛʁ/",
-        "emoji": "🛠️",
-        "preposition": "none",
+        "id": "fr:feliciter:verb",
+        "word": "féliciter",
+        "level": "A2",
+        "definition": "Complimenter quelqu'un pour un succès.",
+        "example": "Le directeur félicite l'équipe de son excellent travail.",
+        "transcription": "/fe.li.si.te/",
+        "emoji": "🎉",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "faire [action]",
-        "common_mistake": "❌ Je fais de mes devoirs. ➜ ✅ Je fais mes devoirs.",
+        "pattern": "féliciter [quelqu'un] de / pour [réussite]",
+        "common_mistake": "❌ Je félicite à mon ami pour son succès. ➜ ✅ Je félicite mon ami pour son succès.",
         "slot_level": "C2",
         "review": true
       }
     },
-    "2027-03-30": {
+    "2027-03-31": {
       "A1": {
-        "id": "fr:tenir:verb",
-        "word": "tenir",
+        "id": "fr:vouloir-dire:verb",
+        "word": "vouloir dire",
         "level": "A1",
-        "definition": "Avoir ou garder quelque chose dans ses mains ou ses bras.",
-        "example": "Je tiens énormément à cette montre ancienne.",
-        "transcription": "/tə.niʁ/",
-        "emoji": "🤲",
-        "preposition": "à",
+        "definition": "Avoir un sens.",
+        "example": "Que veut dire ce mot ?",
+        "transcription": "/vu.lwaʁ diʁ/",
+        "emoji": "❔",
+        "preposition": "none",
         "prepositions": [
-          "à"
+          "none"
         ],
-        "pattern": "tenir à [quelqu'un / qqch / verbe]",
-        "common_mistake": "❌ Je tiens de réussir cet examen. ➜ ✅ Je tiens à réussir cet examen.",
+        "pattern": "vouloir dire [quelque chose]",
+        "common_mistake": "❌ Que veut dire de ce mot ? ➜ ✅ Que veut dire ce mot ?",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "fr:aller:verb",
-        "word": "aller",
-        "level": "A1",
-        "definition": "Bouger d'un endroit à un autre.",
-        "example": "Nous allons à la plage tous les étés.",
-        "transcription": "/a.le/",
-        "emoji": "🚶",
+        "id": "fr:continuer:verb",
+        "word": "continuer",
+        "level": "A2",
+        "definition": "Poursuivre ce qu'on a commencé.",
+        "example": "Le vent continue à souffler fort sur la côte.",
+        "transcription": "/kɔ̃.ti.nɥe/",
+        "emoji": "▶️",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "aller à [lieu / événement]",
-        "common_mistake": "❌ Je vais en le cinéma. ➜ ✅ Je vais au cinéma.",
+        "pattern": "continuer à / de [faire quelque chose]",
+        "common_mistake": "❌ Continuez pour lire. ➜ ✅ Continuez à lire.",
+        "antonyms": [
+          "s'arrêter"
+        ],
         "slot_level": "A2",
-        "review": true
+        "review": false
       },
       "B1": {
         "id": "fr:donner:verb",
@@ -3274,116 +3380,6 @@
         ],
         "pattern": "préférer [quelque chose] à [autre chose]",
         "common_mistake": "❌ Je préfère le thé que le café. ➜ ✅ Je préfère le thé au café.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:feliciter:verb",
-        "word": "féliciter",
-        "level": "A2",
-        "definition": "Complimenter quelqu'un pour un succès.",
-        "example": "Le directeur félicite l'équipe de son excellent travail.",
-        "transcription": "/fe.li.si.te/",
-        "emoji": "🎉",
-        "preposition": "de",
-        "prepositions": [
-          "de"
-        ],
-        "pattern": "féliciter [quelqu'un] de / pour [réussite]",
-        "common_mistake": "❌ Je félicite à mon ami pour son succès. ➜ ✅ Je félicite mon ami pour son succès.",
-        "slot_level": "C2",
-        "review": true
-      }
-    },
-    "2027-03-31": {
-      "A1": {
-        "id": "fr:mourir:verb",
-        "word": "mourir",
-        "level": "A1",
-        "definition": "Cesser de vivre.",
-        "example": "Il est mort de vieillesse.",
-        "transcription": "/mu.ʁiʁ/",
-        "emoji": "⚰️",
-        "preposition": "de",
-        "prepositions": [
-          "de"
-        ],
-        "pattern": "mourir de [cause]",
-        "common_mistake": "❌ Il est mort par vieillesse. ➜ ✅ Il est mort de vieillesse.",
-        "antonyms": [
-          "vivre"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:acheter:verb",
-        "word": "acheter",
-        "level": "A1",
-        "definition": "Obtenir un bien en échange d'argent.",
-        "example": "J'achète des légumes au marché.",
-        "transcription": "/aʃ.te/",
-        "emoji": "🛒",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "acheter [quelque chose] à [quelqu'un]",
-        "common_mistake": "❌ J'achète pour des fruits de le marchand. ➜ ✅ J'achète des fruits au marchand.",
-        "antonyms": [
-          "vendre"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
-        "id": "fr:aller:verb",
-        "word": "aller",
-        "level": "A1",
-        "definition": "Bouger d'un endroit à un autre.",
-        "example": "Nous allons à la plage tous les étés.",
-        "transcription": "/a.le/",
-        "emoji": "🚶",
-        "preposition": "à",
-        "prepositions": [
-          "à"
-        ],
-        "pattern": "aller à [lieu / événement]",
-        "common_mistake": "❌ Je vais en le cinéma. ➜ ✅ Je vais au cinéma.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "fr:inviter:verb",
-        "word": "inviter",
-        "level": "A1",
-        "definition": "Prier quelqu'un de venir à une fête.",
-        "example": "Elle invite son amie à célébrer son anniversaire.",
-        "transcription": "/ɛ̃.vi.te/",
-        "emoji": "💌",
-        "preposition": "à",
-        "prepositions": [
-          "à"
-        ],
-        "pattern": "inviter [quelqu'un] à [événement / verbe]",
-        "common_mistake": "❌ Je t'invite de venir à ma fête. ➜ ✅ Je t'invite à venir à ma fête.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:sembler:verb",
-        "word": "sembler",
-        "level": "A2",
-        "definition": "Donner l'impression d'être quelque chose.",
-        "example": "Il semble fatigué.",
-        "transcription": "/sɑ̃ble/",
-        "emoji": "🤔",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "sembler [adjectif / infinitif]",
-        "common_mistake": "Usage incorrect ➜ Il semble fatigué.",
         "slot_level": "C1",
         "review": true
       },
