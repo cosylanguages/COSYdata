@@ -148,6 +148,11 @@ const FRENCH_IRREGULAR_LEMMAS = new Map([
   ['recouvre', 'recouvrir'], ['recouvrent', 'recouvrir'],
   ['recouvrons', 'recouvrir'], ['recouvrez', 'recouvrir'],
   ['cuit', 'cuire'], ['cuisent', 'cuire'], ['cuisons', 'cuire'], ['cuisez', 'cuire'],
+  ['obtenu', 'obtenir'], ['obtenue', 'obtenir'], ['obtenus', 'obtenir'], ['obtenues', 'obtenir'],
+  ['bat', 'battre'], ['battent', 'battre'], ['battons', 'battre'], ['battez', 'battre'],
+  ['apparait', 'apparaitre'], ['apparaissent', 'apparaitre'],
+  ['agissait', 'agir'], ['agissent', 'agir'], ['agissons', 'agir'], ['agissez', 'agir'],
+  ['assis', 'asseoir'], ['assoit', 'asseoir'], ['assoient', 'asseoir'], ['asseyons', 'asseoir'],
 ]);
 
 const FRENCH_VERB_SUFFIXES = [
