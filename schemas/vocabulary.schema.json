@@ -687,6 +687,25 @@
       "type": "string",
       "description": "Neuter plural form of adjective"
     },
+    "short_forms": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "masculine": {
+          "type": "string"
+        },
+        "feminine": {
+          "type": "string"
+        },
+        "neuter": {
+          "type": "string"
+        },
+        "plural": {
+          "type": "string"
+        }
+      },
+      "description": "Short (predicative) forms of an adjective"
+    },
     "position": {
       "type": "string",
       "enum": [
@@ -1539,6 +1558,9 @@
           "plural_form": {
             "type": "string"
           },
+          "short_forms": {
+            "type": "object"
+          },
           "position": {
             "type": "string",
             "enum": [
@@ -1566,7 +1588,8 @@
             "masculine_plural": false,
             "feminine_plural": false,
             "position": false,
-            "plural_form": false
+            "plural_form": false,
+            "short_forms": false
           }
         }
       }
