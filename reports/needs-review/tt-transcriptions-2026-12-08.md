@@ -2,7 +2,7 @@
 
 Generated: 2026-12-08. Scope: all Tatar entries.
 
-All 682 Tatar entries now carry a Latin `transliteration`. 114 entries also keep a real IPA `transcription`. The 568 entries below have no IPA (A1 447, B2 121); they are readable through the transliteration and no longer count as missing pronunciation.
+All 720 Tatar entries now carry a Latin `transliteration`. 114 entries also keep a real IPA `transcription`. The 606 entries below have no IPA (A1 447, A2 38, B2 121); they are readable through the transliteration and no longer count as missing pronunciation.
 
 ## Decision
 
@@ -509,6 +509,44 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:zhyrlau:verb` | җырлау | `zhyrlau` | verb | `tt/a1/actions.json` |
 | A1 | `tt:zhyyu:verb` | җыю | `zhyyu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:zur:adjective` | зур | `zur` | adjective | `tt/a1/descriptors.json` |
+| A2 | `tt:avyrlyk:noun` | авырлык | `avyrlyk` | noun | `tt/a2/measurement.json` |
+| A2 | `tt:bank:noun` | банк | `bank` | noun | `tt/a2/money.json` |
+| A2 | `tt:bilet:noun` | билет | `bilet` | noun | `tt/a2/travel.json` |
+| A2 | `tt:davalau:noun` | дәвалау | `davalau` | noun | `tt/a2/health.json` |
+| A2 | `tt:ekskursiya:noun` | экскурсия | `ekskursiya` | noun | `tt/a2/activities.json` |
+| A2 | `tt:falsafa:noun` | фәлсәфә | `falsafa` | noun | `tt/a2/philosophy.json` |
+| A2 | `tt:fan:noun` | фән | `fan` | noun | `tt/a2/science.json` |
+| A2 | `tt:fatir:noun` | фатир | `fatir` | noun | `tt/a2/housing.json` |
+| A2 | `tt:figyl:noun` | фигыль | `figyl` | noun | `tt/a2/grammar.json` |
+| A2 | `tt:gasyr:noun` | гасыр | `gasyr` | noun | `tt/a2/time.json` |
+| A2 | `tt:gazeta:noun` | газета | `gazeta` | noun | `tt/a2/media.json` |
+| A2 | `tt:internet:noun` | интернет | `internet` | noun | `tt/a2/technology.json` |
+| A2 | `tt:it:noun` | ит | `it` | noun | `tt/a2/food.json` |
+| A2 | `tt:karta:noun` | карта | `karta` | noun | `tt/a2/navigation.json` |
+| A2 | `tt:kitapkhana:noun` | китапханә | `kitapkhana` | noun | `tt/a2/leisure.json` |
+| A2 | `tt:koran:adjective` | көрән | `koran` | adjective | `tt/a2/colors.json` |
+| A2 | `tt:kyyu:adjective` | кыю | `kyyu` | adjective | `tt/a2/descriptors.json` |
+| A2 | `tt:maglumat:noun` | мәгълүмат | `maglumat` | noun | `tt/a2/general.json` |
+| A2 | `tt:millat:noun` | милләт | `millat` | noun | `tt/a2/society.json` |
+| A2 | `tt:million:number` | миллион | `million` | number | `tt/a2/numbers.json` |
+| A2 | `tt:ofis:noun` | офис | `ofis` | noun | `tt/a2/work.json` |
+| A2 | `tt:palto:noun` | пальто | `palto` | noun | `tt/a2/clothing.json` |
+| A2 | `tt:pochmak:noun` | почмак | `pochmak` | noun | `tt/a2/shapes.json` |
+| A2 | `tt:sabyr:adjective` | сабыр | `sabyr` | adjective | `tt/a2/personality.json` |
+| A2 | `tt:samolyot:noun` | самолёт | `samolyot` | noun | `tt/a2/transport.json` |
+| A2 | `tt:savyt:noun` | савыт | `savyt` | noun | `tt/a2/objects.json` |
+| A2 | `tt:shatlyk:noun` | шатлык | `shatlyk` | noun | `tt/a2/emotions.json` |
+| A2 | `tt:shirkat:noun` | ширкәт | `shirkat` | noun | `tt/a2/business.json` |
+| A2 | `tt:supermarket:noun` | супермаркет | `supermarket` | noun | `tt/a2/shopping.json` |
+| A2 | `tt:teatr:noun` | театр | `teatr` | noun | `tt/a2/arts.json` |
+| A2 | `tt:tolke:noun` | төлке | `tolke` | noun | `tt/a2/animals.json` |
+| A2 | `tt:tugan:noun` | туган | `tugan` | noun | `tt/a2/family.json` |
+| A2 | `tt:universitet:noun` | университет | `universitet` | noun | `tt/a2/education.json` |
+| A2 | `tt:yafrak:noun` | яфрак | `yafrak` | noun | `tt/a2/nature.json` |
+| A2 | `tt:yarysh:noun` | ярыш | `yarysh` | noun | `tt/a2/sports.json` |
+| A2 | `tt:yorek:noun` | йөрәк | `yorek` | noun | `tt/a2/body.json` |
+| A2 | `tt:zhil:noun` | җил | `zhil` | noun | `tt/a2/weather.json` |
+| A2 | `tt:zhinayat:noun` | җинаять | `zhinayat` | noun | `tt/a2/crime.json` |
 | B2 | `tt:achu:noun` | ачу | `achu` | noun | `tt/b2/emotions.json` |
 | B2 | `tt:achyk-belem:phrase` | ачык белем | `achyk belem` | phrase | `tt/b2/communication.json` |
 | B2 | `tt:achyklykly:adjective` | ачыклыклы | `achyklykly` | adjective | `tt/b2/descriptors.json` |

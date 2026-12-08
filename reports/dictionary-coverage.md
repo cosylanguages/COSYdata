@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,309**
-- Entries inside declared scope: **33,604**
-- Missing against in-scope floors: **22,131** entries
+- Entries audited: **38,347**
+- Entries inside declared scope: **33,642**
+- Missing against in-scope floors: **22,093** entries
 - Missing pronunciation (IPA or transliteration): **3,696**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -36,7 +36,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
 | `pt` | **710** ! | **566** ! | - (72) | - (80) | - (77) | - (140) | 1645 | 824 |
 | `ru` | 993 | 1263 | **366** ! | **269** ! | **86** ! | - (288) | 3265 | 3279 |
-| `tt` | **546** ! | **10** ! | - (0) | - (126) | - (0) | - (0) | 682 | 1544 |
+| `tt` | **546** ! | **48** ! | - (0) | - (126) | - (0) | - (0) | 720 | 1506 |
 
 ## Priority ranking
 
@@ -49,9 +49,9 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 3 | `fr` | 4380 | 2561 | 2 |
 | 4 | `it` | 3543 | 1985 | 58 |
 | 5 | `ba` | 553 | 1547 | 51 |
-| 6 | `tt` | 556 | 1544 | 38 |
-| 7 | `br` | 585 | 1515 | 53 |
-| 8 | `hy` | 586 | 1514 | 53 |
+| 6 | `br` | 585 | 1515 | 53 |
+| 7 | `hy` | 586 | 1514 | 53 |
+| 8 | `tt` | 594 | 1506 | 0 |
 | 9 | `ka` | 597 | 1503 | 52 |
 | 10 | `cv` | 598 | 1502 | 54 |
 | 11 | `pt` | 1276 | 824 | 28 |
@@ -193,12 +193,12 @@ Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 2977. Missing 
 
 ### `tt`
 
-Declared scope: A1 → A2. In-scope entries: 556. Missing against floors: **1544**. Missing core themes: **38**.
+Declared scope: A1 → A2. In-scope entries: 594. Missing against floors: **1506**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 546 | 900 | 354 | — |
-| A2 | 10 | 1200 | 1190 | activities, animals, arts, body, business, clothing, colors, crime, descriptors, education, emotions, family, food, general, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, travel, weather, work |
+| A2 | 48 | 1200 | 1152 | — |
 
 ## Objective defects
 
