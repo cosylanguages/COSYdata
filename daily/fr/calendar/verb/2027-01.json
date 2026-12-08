@@ -134,16 +134,13 @@
         "review": true
       },
       "C2": {
-        "id": "fr:vendre:verb",
-        "word": "vendre",
+        "id": "fr:ecouter:verb",
+        "word": "écouter",
         "level": "A1",
-        "definition": "Céder un bien contre une somme d'argent.",
-        "example": "Le boulanger vend de délicieux croissants.",
-        "transcription": "/vɑ̃dʁ/",
-        "emoji": "🏷️",
-        "antonyms": [
-          "acheter"
-        ],
+        "definition": "Prêter l'oreille pour entendre un son.",
+        "example": "J'écoute de la musique douce le soir.",
+        "transcription": "/e.ku.te/",
+        "emoji": "🎧",
         "slot_level": "C2",
         "review": true
       }
@@ -292,7 +289,7 @@
         "id": "fr:montrer:verb",
         "word": "montrer",
         "level": "A1",
-        "definition": "Laisser quelqu un voir quelque chose ; expliquer.",
+        "definition": "Faire voir quelque chose à quelqu'un.",
         "example": "Elle me montre la carte.",
         "transcription": "/mɔ̃.tʁe/",
         "emoji": "📽️",
@@ -532,15 +529,18 @@
         "review": false
       },
       "B1": {
-        "id": "fr:souhaiter:verb",
-        "word": "souhaiter",
-        "level": "B1",
-        "definition": "Vouloir quelque chose pour soi ou pour un autre.",
-        "example": "Je souhaite que tout se passe bien.",
-        "transcription": "/su.e.te/",
-        "emoji": "🙏",
+        "id": "fr:trouver:verb",
+        "word": "trouver",
+        "level": "A1",
+        "definition": "Découvrir ce qu'on cherchait.",
+        "example": "J'ai enfin trouvé mon livre préféré.",
+        "transcription": "/tʁu.ve/",
+        "emoji": "🎯",
+        "antonyms": [
+          "chercher"
+        ],
         "slot_level": "B1",
-        "review": false
+        "review": true
       },
       "B2": {
         "id": "fr:faire:verb",
@@ -554,13 +554,15 @@
         "review": true
       },
       "C1": {
-        "id": "fr:aider:verb",
-        "word": "aider",
-        "level": "A1",
-        "definition": "Apporter son assistance à quelqu'un.",
-        "example": "Je peux vous aider à porter votre sac.",
-        "transcription": "/e.de/",
-        "emoji": "🤝",
+        "id": "fr:susciter:verb",
+        "word": "susciter",
+        "level": "B2",
+        "definition": "Faire naître un sentiment ou une réaction.",
+        "example": "Son discours suscite l’intérêt.",
+        "transcription": "/sy.si.te/",
+        "derivatives": [
+          "suscité (adjective)"
+        ],
         "slot_level": "C1",
         "review": true
       },
@@ -606,12 +608,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:separer:verb",
-        "word": "séparer",
+        "id": "fr:souhaiter:verb",
+        "word": "souhaiter",
         "level": "B1",
-        "definition": "Mettre des choses ou des personnes à distance l'une de l'autre.",
-        "example": "Il faut séparer le blanc du jaune.",
-        "transcription": "/se.pa.ʁe/",
+        "definition": "Vouloir quelque chose pour soi ou pour un autre.",
+        "example": "Je souhaite que tout se passe bien.",
+        "transcription": "/su.e.te/",
+        "emoji": "🙏",
         "slot_level": "B1",
         "review": false
       },
@@ -676,12 +679,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:ecraser:verb",
-        "word": "écraser",
+        "id": "fr:separer:verb",
+        "word": "séparer",
         "level": "B1",
-        "definition": "Aplatir ou détruire en pressant fort.",
-        "example": "Elle a écrasé une tomate pour faire la sauce.",
-        "transcription": "/e.kʁa.ze/",
+        "definition": "Mettre des choses ou des personnes à distance l'une de l'autre.",
+        "example": "Il faut séparer le blanc du jaune.",
+        "transcription": "/se.pa.ʁe/",
         "slot_level": "B1",
         "review": false
       },
@@ -746,12 +749,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:rouler:verb",
-        "word": "rouler",
+        "id": "fr:ecraser:verb",
+        "word": "écraser",
         "level": "B1",
-        "definition": "Se déplacer sur des roues.",
-        "example": "La voiture roule trop vite dans cette rue.",
-        "transcription": "/ʁu.le/",
+        "definition": "Aplatir ou détruire en pressant fort.",
+        "example": "Elle a écrasé une tomate pour faire la sauce.",
+        "transcription": "/e.kʁa.ze/",
         "slot_level": "B1",
         "review": false
       },
@@ -816,15 +819,14 @@
         "review": false
       },
       "B1": {
-        "id": "fr:ecrire:verb",
-        "word": "écrire",
-        "level": "A1",
-        "definition": "Tracer des mots sur un papier ou un écran.",
-        "example": "Il écrit une lettre à son ami.",
-        "transcription": "/e.kʁiʁ/",
-        "emoji": "✍️",
+        "id": "fr:rouler:verb",
+        "word": "rouler",
+        "level": "B1",
+        "definition": "Se déplacer sur des roues.",
+        "example": "La voiture roule trop vite dans cette rue.",
+        "transcription": "/ʁu.le/",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
         "id": "fr:allumer:verb",
@@ -890,15 +892,18 @@
         "review": false
       },
       "B1": {
-        "id": "fr:convaincre:verb",
-        "word": "convaincre",
-        "level": "B1",
-        "definition": "Faire accepter une idée par la parole.",
-        "example": "Il a convaincu le jury en cinq minutes.",
-        "transcription": "/kɔ̃.vɛ̃kʁ/",
-        "emoji": "🗣️",
+        "id": "fr:depenser:verb",
+        "word": "dépenser",
+        "level": "A1",
+        "definition": "Employer de l'argent pour acheter des choses.",
+        "example": "Il a dépensé vingt euros pour son repas.",
+        "transcription": "/de.pɑ̃.se/",
+        "emoji": "💸",
+        "antonyms": [
+          "économiser"
+        ],
         "slot_level": "B1",
-        "review": false
+        "review": true
       },
       "B2": {
         "id": "fr:ecraser:verb",
@@ -963,16 +968,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:bruler:verb",
-        "word": "brûler",
+        "id": "fr:convaincre:verb",
+        "word": "convaincre",
         "level": "B1",
-        "definition": "Consommer par le feu, détruire ou réchauffer.",
-        "example": "Le feu commence à brûler dans la cheminée du salon.",
-        "transcription": "/bʀyləʀ/",
-        "derivatives": [
-          "brûlure (noun)",
-          "brûlant (adjective)"
-        ],
+        "definition": "Faire accepter une idée par la parole.",
+        "example": "Il a convaincu le jury en cinq minutes.",
+        "transcription": "/kɔ̃.vɛ̃kʁ/",
+        "emoji": "🗣️",
         "slot_level": "B1",
         "review": false
       },
@@ -988,13 +990,13 @@
         "review": true
       },
       "C1": {
-        "id": "fr:repeter:verb",
-        "word": "répéter",
+        "id": "fr:aider:verb",
+        "word": "aider",
         "level": "A1",
-        "definition": "Dire une seconde fois ce qui a été dit.",
-        "example": "Pouvez-vous répéter votre phrase s'il vous plaît ?",
-        "transcription": "/ʁe.pe.te/",
-        "emoji": "🔁",
+        "definition": "Apporter son assistance à quelqu'un.",
+        "example": "Je peux vous aider à porter votre sac.",
+        "transcription": "/e.de/",
+        "emoji": "🤝",
         "slot_level": "C1",
         "review": true
       },
@@ -1034,15 +1036,15 @@
         "review": false
       },
       "B1": {
-        "id": "fr:hesiter:verb",
-        "word": "hésiter",
+        "id": "fr:bruler:verb",
+        "word": "brûler",
         "level": "B1",
-        "definition": "Balancer entre deux décisions sans réussir à choisir.",
-        "example": "Elle continue d'hésiter au lieu d'avancer vers lui.",
-        "transcription": "/ezitəʀ/",
+        "definition": "Consommer par le feu, détruire ou réchauffer.",
+        "example": "Le feu commence à brûler dans la cheminée du salon.",
+        "transcription": "/bʀyləʀ/",
         "derivatives": [
-          "hésitation (noun)",
-          "hésitant (adjective)"
+          "brûlure (noun)",
+          "brûlant (adjective)"
         ],
         "slot_level": "B1",
         "review": false
@@ -1105,12 +1107,16 @@
         "review": false
       },
       "B1": {
-        "id": "fr:declarer:verb",
-        "word": "déclarer",
+        "id": "fr:hesiter:verb",
+        "word": "hésiter",
         "level": "B1",
-        "definition": "Faire savoir quelque chose de façon officielle.",
-        "example": "Le maire a déclaré la fête ouverte.",
-        "transcription": "/de.kla.ʁe/",
+        "definition": "Balancer entre deux décisions sans réussir à choisir.",
+        "example": "Elle continue d'hésiter au lieu d'avancer vers lui.",
+        "transcription": "/ezitəʀ/",
+        "derivatives": [
+          "hésitation (noun)",
+          "hésitant (adjective)"
+        ],
         "slot_level": "B1",
         "review": false
       },
@@ -1126,13 +1132,13 @@
         "review": true
       },
       "C1": {
-        "id": "fr:louer:verb",
-        "word": "louer",
-        "level": "A2",
-        "definition": "Payer régulièrement pour utiliser un bien appartenant à quelqu'un d'autre.",
-        "example": "Ils préfèrent louer un appartement meublé.",
-        "transcription": "/lwe/",
-        "emoji": "🏠",
+        "id": "fr:repeter:verb",
+        "word": "répéter",
+        "level": "A1",
+        "definition": "Dire une seconde fois ce qui a été dit.",
+        "example": "Pouvez-vous répéter votre phrase s'il vous plaît ?",
+        "transcription": "/ʁe.pe.te/",
+        "emoji": "🔁",
         "slot_level": "C1",
         "review": true
       },
@@ -1156,7 +1162,7 @@
         "id": "fr:ajouter:verb",
         "word": "ajouter",
         "level": "A1",
-        "definition": "Rassembler des éléments pour former un groupe plus vaste.",
+        "definition": "Mettre une chose avec une autre.",
         "example": "Ajoute du sucre au thé.",
         "transcription": "/a.ʒu.te/",
         "emoji": "➕",
@@ -1175,12 +1181,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:tromper:verb",
-        "word": "tromper",
+        "id": "fr:declarer:verb",
+        "word": "déclarer",
         "level": "B1",
-        "definition": "Mentir à quelqu'un ou le faire se méprendre.",
-        "example": "Il a trompé tout le monde avec son histoire.",
-        "transcription": "/tʁɔ̃.pe/",
+        "definition": "Faire savoir quelque chose de façon officielle.",
+        "example": "Le maire a déclaré la fête ouverte.",
+        "transcription": "/de.kla.ʁe/",
         "slot_level": "B1",
         "review": false
       },
@@ -1251,13 +1257,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:admettre:verb",
-        "word": "admettre",
+        "id": "fr:tromper:verb",
+        "word": "tromper",
         "level": "B1",
-        "definition": "Reconnaître qu'une chose est vraie.",
-        "example": "J'admets que j'ai eu tort.",
-        "transcription": "/ad.mɛtʁ/",
-        "emoji": "✅",
+        "definition": "Mentir à quelqu'un ou le faire se méprendre.",
+        "example": "Il a trompé tout le monde avec son histoire.",
+        "transcription": "/tʁɔ̃.pe/",
         "slot_level": "B1",
         "review": false
       },
@@ -1325,15 +1330,15 @@
         "review": false
       },
       "B1": {
-        "id": "fr:raconter:verb",
-        "word": "raconter",
-        "level": "A1",
-        "definition": "Dire une histoire ou des faits à quelqu'un.",
-        "example": "Grand-père aime raconter une histoire aux enfants.",
-        "transcription": "/ʁa.kɔ̃.te/",
-        "emoji": "📖",
+        "id": "fr:admettre:verb",
+        "word": "admettre",
+        "level": "B1",
+        "definition": "Reconnaître qu'une chose est vraie.",
+        "example": "J'admets que j'ai eu tort.",
+        "transcription": "/ad.mɛtʁ/",
+        "emoji": "✅",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
         "id": "fr:commander:verb",
@@ -1418,16 +1423,13 @@
         "review": true
       },
       "C1": {
-        "id": "fr:gaspiller:verb",
-        "word": "gaspiller",
+        "id": "fr:louer:verb",
+        "word": "louer",
         "level": "A2",
-        "definition": "Dépenser inutilement du temps ou de l'argent.",
-        "example": "Il ne faut pas gaspiller la nourriture.",
-        "transcription": "/ɡas.pi.je/",
-        "emoji": "🗑️",
-        "antonyms": [
-          "économiser"
-        ],
+        "definition": "Payer régulièrement pour utiliser un bien appartenant à quelqu'un d'autre.",
+        "example": "Ils préfèrent louer un appartement meublé.",
+        "transcription": "/lwe/",
+        "emoji": "🏠",
         "slot_level": "C1",
         "review": true
       },
@@ -1553,7 +1555,7 @@
         "id": "fr:montrer:verb",
         "word": "montrer",
         "level": "A1",
-        "definition": "Laisser quelqu un voir quelque chose ; expliquer.",
+        "definition": "Faire voir quelque chose à quelqu'un.",
         "example": "Elle me montre la carte.",
         "transcription": "/mɔ̃.tʁe/",
         "emoji": "📽️",
@@ -1572,13 +1574,16 @@
         "review": true
       },
       "C1": {
-        "id": "fr:voyager:verb",
-        "word": "voyager",
+        "id": "fr:gaspiller:verb",
+        "word": "gaspiller",
         "level": "A2",
-        "definition": "Faire des déplacements dans des pays éloignés.",
-        "example": "J'adore voyager et découvrir de nouvelles cultures.",
-        "transcription": "/vwa.ja.ʒe/",
-        "emoji": "✈️",
+        "definition": "Dépenser inutilement du temps ou de l'argent.",
+        "example": "Il ne faut pas gaspiller la nourriture.",
+        "transcription": "/ɡas.pi.je/",
+        "emoji": "🗑️",
+        "antonyms": [
+          "économiser"
+        ],
         "slot_level": "C1",
         "review": true
       },
@@ -1640,13 +1645,12 @@
         "review": true
       },
       "C1": {
-        "id": "fr:sembler:verb",
-        "word": "sembler",
-        "level": "A2",
-        "definition": "Donner l'impression d'être quelque chose.",
-        "example": "Ce projet peut sembler difficile au début.",
-        "transcription": "/sɑ̃ble/",
-        "emoji": "🤔",
+        "id": "fr:accorder:verb",
+        "word": "accorder",
+        "level": "B1",
+        "definition": "Donner quelque chose à quelqu’un.",
+        "example": "Le professeur accorde une pause.",
+        "transcription": "/a.kɔʁ.de/",
         "slot_level": "C1",
         "review": true
       },
@@ -1922,7 +1926,7 @@
         "id": "fr:ajouter:verb",
         "word": "ajouter",
         "level": "A1",
-        "definition": "Rassembler des éléments pour former un groupe plus vaste.",
+        "definition": "Mettre une chose avec une autre.",
         "example": "Ajoute du sucre au thé.",
         "transcription": "/a.ʒu.te/",
         "emoji": "➕",
@@ -2201,13 +2205,16 @@
         "review": true
       },
       "B1": {
-        "id": "fr:esperer:verb",
-        "word": "espérer",
-        "level": "A2",
-        "definition": "Attendre avec confiance une bonne chose.",
-        "example": "J'espère qu'il fera très beau demain.",
-        "transcription": "/ɛs.pe.ʁe/",
-        "emoji": "🤞",
+        "id": "fr:refuser:verb",
+        "word": "refuser",
+        "level": "A1",
+        "definition": "Exprimer son non ou rejet.",
+        "example": "Il a refusé de signer le document.",
+        "transcription": "/ʁə.fy.ze/",
+        "emoji": "❌",
+        "antonyms": [
+          "accepter"
+        ],
         "slot_level": "B1",
         "review": true
       },

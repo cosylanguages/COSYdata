@@ -293,7 +293,8 @@ function buildLanguageIndex(entries) {
     }
     for (const field of [
       'plural_form', 'past_tense', 'past_participle', 'present_participle',
-      'feminine', 'neuter', 'comparative', 'superlative', 'spelling_variants',
+      'feminine', 'masculine_plural', 'feminine_plural', 'neuter', 'comparative',
+      'superlative', 'spelling_variants',
     ]) {
       addFormValues(map, entry[field], level, entry.id, entry.form);
     }
