@@ -14,21 +14,21 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 42054 |
+| Entries scanned | 42153 |
 | Definitions containing the headword | 124 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1685 |
-| Strings with many unknown words | 18146 |
+| Strings with above-level content words | 1686 |
+| Strings with many unknown words | 18229 |
 | Sentences above the level length limit | 7 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1298 | 0 | 0 | 0 | 0 | 5 | 910 | 0 |
+| ba | 1397 | 0 | 0 | 0 | 0 | 6 | 993 | 0 |
 | br | 753 | 0 | 0 | 0 | 0 | 1 | 634 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
@@ -170,6 +170,7 @@ A string is listed when it has at least two content words above the entry level 
 - `ba:tozhou:verb (A1, definitions)`: Йорт йәки бина һалыу. [йорт:A2, бина:A2]
 - `ba:oyrateu:verb (A1, definitions)`: Берәй кешегә белем йәки күнекмә биреү. [белем:A2, күнекмә:A2]
 - `ba:elmak:noun (A1, definitions)`: Кейем элә торған әйбер. [кейем:A2, әйбер:A2]
+- `ba:hughan:noun (A1, definitions)`: Ашҡа тәм биреүсе үҫемлек. [тәм:A2, үҫемлек:A2]
 - `ba:baksa:noun (A1, definitions)`: Йорт янында үҫемлектәр үҫтерелгән ер. [йорт:A2, үҫемлектәр:A2]
 - `br:kentel-1:noun (A1, definitions)`: Deskadurezh roet gant ar kelennour. [deskadurezh:B1, kelennour:B2]
 - `de:machen:verb (A1, definitions)`: Etwas erschaffen oder produzieren; etwas verursachen. [produzieren:B2, verursachen:B2]
@@ -265,7 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:fit:verb (A1, examples)`: These new shoes fit me perfectly. [shoes:A2, perfectly:A2]
 - `en:raise:verb (A1, examples)`: The campaign raised awareness of workplace mental health. [campaign:A2, awareness:B1, workplace:B1, mental:B1, health:B1]
 - `en:show:verb (A1, definitions)`: to allow something to be seen; display [allow:A2, display:A2]
-- `en:smell:verb (A1, definitions)`: to perceive or notice a scent using your nose [perceive:B1, notice:A2]
 
 ### 3.2 Strings with many unknown words
 
