@@ -523,6 +523,20 @@ Nineteen entries were changed and three duplicate or mislabelled entries were re
 - `npm run validate` exits **0**; all **22** `test:*` targets pass.
 - The A1 parity fixture now expects **1,776** English entries.
 
+## Twentieth pass: antonym flag consistency (2026-12-08)
+
+Twenty-five English entries carried both a non-empty `antonyms` array and `no_antonym: true`.
+
+- Removed `no_antonym` from 24 entries whose antonym list is real (`mental health`, `pay attention`, `deposit`, `withdraw`, `global`, `creativity`, …).
+- Removed the invalid antonym list from `en:due-to:preposition` (`unexpected`, `undue` are not opposites) and kept `no_antonym: true`.
+
+### Final state (twentieth pass)
+
+- Total vocabulary: **38,279** (English **13,779**).
+- English levels: A1 **1,776**; A2 **3,164**; B1 **3,212**; B2 **2,654**; C1 **1,876**; C2 **1,097**.
+- English proverbs: **30**.
+- `npm run validate` exits **0**; all **22** `test:*` targets pass.
+
 ## Remaining report-only findings
 
 These are not validation failures and were left unchanged because they are backfill gaps or heuristic false positives.
