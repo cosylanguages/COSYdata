@@ -44,6 +44,17 @@
         "review": true
       },
       "B2": {
+        "id": "it:scoprire-apprendere:verb",
+        "word": "scoprire",
+        "level": "A2",
+        "definition": "Venire a conoscenza o apprendere informazioni.",
+        "example": "Voglio scoprire come funziona il sistema.",
+        "transcription": "/skoˈprire/",
+        "emoji": "🔎",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
         "id": "it:spegnere:verb",
         "word": "spegnere",
         "level": "A2",
@@ -54,17 +65,6 @@
         "antonyms": [
           "accendere"
         ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "it:aspettare:verb",
-        "word": "aspettare",
-        "level": "A1",
-        "definition": "Trattenersi in un luogo attendendo l'arrivo di qualcuno.",
-        "example": "Aspetto l'autobus alla fermata in centro.",
-        "transcription": "/as.petˈtaː.re/",
-        "emoji": "⏳",
         "slot_level": "C1",
         "review": true
       },
@@ -85,7 +85,7 @@
         "id": "it:lavare:verb",
         "word": "lavare",
         "level": "A1",
-        "definition": "Nettare con acqua e sapone.",
+        "definition": "Pulire con acqua e sapone.",
         "example": "Lavo le mani accuratamente prima di mangiare.",
         "transcription": "/laˈvaː.re/",
         "emoji": "🧼",
@@ -164,7 +164,7 @@
         "level": "A1",
         "definition": "Suggerire qualcosa come buono o adatto.",
         "example": "Puoi consigliare un buon ristorante vicino all'ufficio?",
-        "transcription": "/ˈconsigliare/",
+        "transcription": "/kon.siʎˈʎa.re/",
         "emoji": "👍",
         "slot_level": "A1",
         "review": false
@@ -226,7 +226,7 @@
         "level": "A1",
         "definition": "Smettere di vivere.",
         "example": "Le piante muoiono senza acqua.",
-        "transcription": "/ˈmorire/",
+        "transcription": "/moˈri.re/",
         "emoji": "⚰️",
         "antonyms": [
           "vivere"
@@ -289,7 +289,7 @@
         "level": "A1",
         "definition": "Scegliere una cosa invece di un'altra.",
         "example": "Preferisco il tè al caffè.",
-        "transcription": "/ˈpreferire/",
+        "transcription": "/pre.feˈri.re/",
         "emoji": "👉",
         "slot_level": "C1",
         "review": true
@@ -322,10 +322,10 @@
         "id": "it:dovere:verb",
         "word": "dovere",
         "level": "A2",
-        "definition": "Essere obbligati a pagare denaro a qualcuno.",
-        "example": "Dopo il prestito, può dovere soldi alla banca.",
+        "definition": "Avere l'obbligo di fare qualcosa.",
+        "example": "Devo studiare per l'esame di domani.",
         "transcription": "/doˈvere/",
-        "emoji": "💸",
+        "emoji": "📋",
         "slot_level": "A2",
         "review": false
       },
@@ -355,9 +355,9 @@
         "id": "it:muovere:verb",
         "word": "muovere",
         "level": "A1",
-        "definition": "Cambiare posizione o luogo di vita.",
-        "example": "Si sono trasferiti in un nuovo appartamento.",
-        "transcription": "/ˈmuovere/",
+        "definition": "Spostare qualcosa o qualcuno da un luogo a un altro.",
+        "example": "Muovo la sedia vicino alla finestra.",
+        "transcription": "/ˈmwɔ.ve.re/",
         "emoji": "📦",
         "slot_level": "C1",
         "review": true
@@ -409,13 +409,13 @@
         "review": true
       },
       "B2": {
-        "id": "it:coprire:verb",
-        "word": "coprire",
-        "level": "A2",
-        "definition": "Mettere qualcosa sopra qualcos'altro.",
-        "example": "Bisogna coprire la torta con la panna.",
-        "transcription": "/koˈprire/",
-        "emoji": "🧥",
+        "id": "it:riposare:verb",
+        "word": "riposare",
+        "level": "A1",
+        "definition": "Smettere di lavorare e rilassarsi per recuperare energia.",
+        "example": "Riposa per un'ora dopo pranzo ogni giorno.",
+        "transcription": "/ri.poˈza.re/",
+        "emoji": "🛋️",
         "slot_level": "B2",
         "review": true
       },
@@ -425,7 +425,7 @@
         "level": "A1",
         "definition": "Suggerire qualcosa come buono o adatto.",
         "example": "Puoi consigliare un buon ristorante vicino all'ufficio?",
-        "transcription": "/ˈconsigliare/",
+        "transcription": "/kon.siʎˈʎa.re/",
         "emoji": "👍",
         "slot_level": "C1",
         "review": true
@@ -452,7 +452,7 @@
         "level": "A1",
         "definition": "Iniziare a fare qualcosa.",
         "example": "Cominciamo la riunione alle nove.",
-        "transcription": "/ˈcominciare/",
+        "transcription": "/ko.minˈtʃa.re/",
         "emoji": "▶️",
         "slot_level": "A1",
         "review": false
@@ -605,7 +605,7 @@
         "level": "A1",
         "definition": "Scegliere una cosa invece di un'altra.",
         "example": "Preferisco il tè al caffè.",
-        "transcription": "/ˈpreferire/",
+        "transcription": "/pre.feˈri.re/",
         "emoji": "👉",
         "slot_level": "A1",
         "review": false
@@ -625,13 +625,13 @@
         "review": false
       },
       "B1": {
-        "id": "it:correre:verb",
-        "word": "correre",
-        "level": "A1",
-        "definition": "Muoversi a piedi a ritmo molto veloce.",
-        "example": "Mio fratello corre veloce per prendere il treno.",
-        "transcription": "/ˈkor.re.re/",
-        "emoji": "🏃",
+        "id": "it:scoprire-apprendere:verb",
+        "word": "scoprire",
+        "level": "A2",
+        "definition": "Venire a conoscenza o apprendere informazioni.",
+        "example": "Voglio scoprire come funziona il sistema.",
+        "transcription": "/skoˈprire/",
+        "emoji": "🔎",
         "slot_level": "B1",
         "review": true
       },
@@ -854,7 +854,7 @@
         "level": "A1",
         "definition": "Suggerire qualcosa come buono o adatto.",
         "example": "Puoi consigliare un buon ristorante vicino all'ufficio?",
-        "transcription": "/ˈconsigliare/",
+        "transcription": "/kon.siʎˈʎa.re/",
         "emoji": "👍",
         "slot_level": "B2",
         "review": true
@@ -1144,24 +1144,13 @@
         "review": true
       },
       "B2": {
-        "id": "it:ammettere:verb",
-        "word": "ammettere",
-        "level": "B1",
-        "definition": "Riconoscere la verità d'un proprio errore o responsabilità.",
-        "example": "Ha ammesso l'errore ed ha chiesto scusa a tutti.",
-        "transcription": "/amˈmet.te.re/",
-        "emoji": "🗣️",
-        "antonyms": [
-          "negare"
-        ],
-        "synonyms": [
-          "riconoscere",
-          "confessare"
-        ],
-        "derivatives": [
-          "ammissione (noun)",
-          "ammesso (adjective)"
-        ],
+        "id": "it:coprire:verb",
+        "word": "coprire",
+        "level": "A2",
+        "definition": "Mettere qualcosa sopra qualcos'altro.",
+        "example": "Bisogna coprire la torta con la panna.",
+        "transcription": "/koˈprire/",
+        "emoji": "🧥",
         "slot_level": "B2",
         "review": true
       },
@@ -1506,13 +1495,13 @@
         "review": true
       },
       "C2": {
-        "id": "it:mangiare:verb",
-        "word": "mangiare",
-        "level": "A1",
-        "definition": "Masticare e inghiottire cibo per nutrirsi.",
-        "example": "Mangiamo la pasta al pomodoro a pranzo.",
-        "transcription": "/manˈdʒaː.re/",
-        "emoji": "🍽️",
+        "id": "it:scoprire-apprendere:verb",
+        "word": "scoprire",
+        "level": "A2",
+        "definition": "Venire a conoscenza o apprendere informazioni.",
+        "example": "Voglio scoprire come funziona il sistema.",
+        "transcription": "/skoˈprire/",
+        "emoji": "🔎",
         "slot_level": "C2",
         "review": true
       }
@@ -1592,7 +1581,7 @@
         "level": "A1",
         "definition": "Smettere di lavorare e rilassarsi per recuperare energia.",
         "example": "Riposa per un'ora dopo pranzo ogni giorno.",
-        "transcription": "/ˈriposare/",
+        "transcription": "/ri.poˈza.re/",
         "emoji": "🛋️",
         "slot_level": "A1",
         "review": false
@@ -1883,7 +1872,7 @@
         "level": "A1",
         "definition": "Lasciare che qualcuno veda qualcosa; spiegare.",
         "example": "Lei mi mostra la mappa.",
-        "transcription": "/ˈmostrare/",
+        "transcription": "/moˈstra.re/",
         "emoji": "📽️",
         "slot_level": "C1",
         "review": true
@@ -1962,7 +1951,7 @@
         "level": "A1",
         "definition": "Andare oltre qualcosa o superare un esame.",
         "example": "Passo davanti al parco mentre vado a casa.",
-        "transcription": "/ˈpassare/",
+        "transcription": "/pasˈsa.re/",
         "emoji": "🏔️",
         "slot_level": "C1",
         "review": true
@@ -2133,13 +2122,16 @@
         "review": true
       },
       "C2": {
-        "id": "it:costruire:verb",
-        "word": "costruire",
+        "id": "it:credere:verb",
+        "word": "credere",
         "level": "A2",
-        "definition": "Fare qualcosa mettendo insieme delle parti.",
-        "example": "Vogliono costruire una nuova scuola.",
-        "transcription": "/kostruˈire/",
-        "emoji": "🏗️",
+        "definition": "Ritenere vera e reale una cosa.",
+        "example": "Credo che questa sia la strada giusta per la stazione.",
+        "transcription": "/ˈkreː.de.re/",
+        "emoji": "💡",
+        "antonyms": [
+          "dubitare"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -2226,10 +2218,10 @@
         "id": "it:suonare:verb",
         "word": "suonare",
         "level": "A1",
-        "definition": "Sembrare qualcosa da quello che hai sentito o letto.",
-        "example": "Sembra una buona idea.",
-        "transcription": "/ˈsuonare/",
-        "emoji": "👂",
+        "definition": "Produrre un suono con uno strumento musicale o con la voce.",
+        "example": "Mio fratello suona il pianoforte.",
+        "transcription": "/swoˈna.re/",
+        "emoji": "🎵",
         "slot_level": "A1",
         "review": false
       },

@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 38892,
-  "findings": 3239,
-  "entries_with_findings": 3140,
-  "findings_share": 8.1,
+  "entries": 39231,
+  "findings": 3178,
+  "entries_with_findings": 3079,
+  "findings_share": 7.8,
   "baseline": {
-    "total": 3239,
+    "total": 3466,
     "generated": "2026-12-08"
   },
   "new": 0,
-  "resolved": 0,
+  "resolved": 288,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 2968,
+      "findings": 2907,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 2968,
+      "findings": 2907,
       "examples": [
         "br:ezhomm-kaout-1:phrase",
         "br:rankout-beazn-1:phrase",
@@ -161,7 +161,7 @@
         "br:unan:number"
       ],
       "new": 0,
-      "share": 91.6
+      "share": 91.5
     },
     {
       "code": "definition-contains-word",
@@ -177,7 +177,7 @@
         "br:serrin-1:verb"
       ],
       "new": 0,
-      "share": 8.4
+      "share": 8.5
     }
   ],
   "by_language": [
@@ -212,12 +212,6 @@
       "share": 30.3
     },
     {
-      "code": "it",
-      "findings": 61,
-      "entries": 4014,
-      "share": 1.5
-    },
-    {
       "code": "ka",
       "findings": 533,
       "entries": 948,
@@ -240,38 +234,32 @@
     {
       "level": "A1",
       "findings": 1980,
-      "entries": 12830,
+      "entries": 12831,
       "share": 15.4
     },
     {
       "level": "A2",
-      "findings": 20,
-      "entries": 9292,
-      "share": 0.2
-    },
-    {
-      "level": "B1",
-      "findings": 24,
-      "entries": 6127,
-      "share": 0.4
+      "findings": 1,
+      "entries": 9465,
+      "share": 0
     },
     {
       "level": "B2",
-      "findings": 438,
-      "entries": 5009,
-      "share": 8.7
+      "findings": 426,
+      "entries": 5060,
+      "share": 8.4
     },
     {
       "level": "C1",
       "findings": 157,
-      "entries": 2818,
-      "share": 5.6
+      "entries": 2836,
+      "share": 5.5
     },
     {
       "level": "C2",
-      "findings": 620,
-      "entries": 2816,
-      "share": 22
+      "findings": 614,
+      "entries": 2818,
+      "share": 21.8
     }
   ],
   "sample": [
@@ -298,11 +286,6 @@
     {
       "code": "missing-transcription",
       "subject": "hy:teghapokhvel:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "it:valere-la-pena:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
@@ -474,6 +457,11 @@
       "code": "definition-contains-word",
       "subject": "br:c-hoari-1:verb",
       "detail": "definition contains 'c'hoari'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "br:redek-1:verb",
+      "detail": "definition contains 'redek'"
     }
   ]
 }

@@ -6,14 +6,14 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,892**
-- Entries inside declared scope: **34,191**
-- Missing against in-scope floors: **21,807** entries
-- Missing pronunciation (IPA or transliteration): **3,721**
+- Entries audited: **39,231**
+- Entries inside declared scope: **34,529**
+- Missing against in-scope floors: **21,494** entries
+- Missing pronunciation (IPA or transliteration): **3,660**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
-- Duplicate word+form+sense groups: **2**
-- Level/folder mismatches: **8**
+- Duplicate word+form+sense groups: **0**
+- Level/folder mismatches: **76**
 
 ## Coverage matrix
 
@@ -27,12 +27,12 @@ Missing themes are measured against the English theme set at the same level: the
 | `br` | **576** ! | **9** ! | - (1) | - (144) | - (3) | - (0) | 733 | 1515 |
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
-| `el` | 1196 | **804** ! | **272** ! | **230** ! | - (84) | - (143) | 2729 | 2894 |
+| `el` | 1196 | **949** ! | **272** ! | **230** ! | - (84) | - (143) | 2874 | 2749 |
 | `en` | 1776 | 3161 | 3230 | 2717 | 1874 | - (1096) | 13854 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
-| `fr` | 1778 | 1349 | **987** ! | **514** ! | **214** ! | - (307) | 5149 | 2285 |
+| `fr` | 1782 | 1373 | **1078** ! | **552** ! | **233** ! | - (309) | 5327 | 2137 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
-| `it` | 1328 | **905** ! | **958** ! | **352** ! | - (166) | - (305) | 4014 | 1985 |
+| `it` | 1325 | **909** ! | **961** ! | **365** ! | - (165) | - (305) | 4030 | 1965 |
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
 | `pt` | **710** ! | **566** ! | - (72) | - (80) | - (77) | - (140) | 1645 | 824 |
 | `ru` | 993 | 1263 | **366** ! | **269** ! | **86** ! | - (288) | 3265 | 3279 |
@@ -45,9 +45,9 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
-| 2 | `el` | 2502 | 2894 | 45 |
-| 3 | `fr` | 4842 | 2285 | 2 |
-| 4 | `it` | 3543 | 1985 | 59 |
+| 2 | `el` | 2647 | 2749 | 45 |
+| 3 | `fr` | 5018 | 2137 | 1 |
+| 4 | `it` | 3560 | 1965 | 1 |
 | 5 | `tt` | 534 | 1566 | 50 |
 | 6 | `ba` | 545 | 1555 | 50 |
 | 7 | `br` | 585 | 1515 | 53 |
@@ -99,12 +99,12 @@ Declared scope: A1 → A2. In-scope entries: 1561. Missing against floors: **572
 
 ### `el`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2502. Missing against floors: **2894**. Missing core themes: **45**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2647. Missing against floors: **2749**. Missing core themes: **45**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1196 | 900 | 0 | activities, arts, media, navigation, personality, sports, transport |
-| A2 | 804 | 1200 | 396 | — |
+| A2 | 949 | 1200 | 251 | — |
 | B1 | 272 | 1500 | 1228 | activities, animals, business, clothing, crime, descriptors, internet, leisure, measurement, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, time, transport, weather |
 | B2 | 230 | 1500 | 1270 | activities, animals, crime, family, geography, internet, measurement, navigation, numbers, objects, personality, religion, sports, time, transport, travel, weather |
 
@@ -131,15 +131,15 @@ Declared scope: A1 → A2. In-scope entries: 1287. Missing against floors: **813
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4842. Missing against floors: **2285**. Missing core themes: **2**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 5018. Missing against floors: **2137**. Missing core themes: **1**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1778 | 900 | 0 | — |
-| A2 | 1349 | 1200 | 0 | — |
-| B1 | 987 | 1500 | 513 | — |
-| B2 | 514 | 1500 | 986 | geography |
-| C1 | 214 | 1000 | 786 | transport |
+| A1 | 1782 | 900 | 0 | — |
+| A2 | 1373 | 1200 | 0 | — |
+| B1 | 1078 | 1500 | 422 | — |
+| B2 | 552 | 1500 | 948 | — |
+| C1 | 233 | 1000 | 767 | transport |
 
 ### `hy`
 
@@ -152,14 +152,14 @@ Declared scope: A1 → A2. In-scope entries: 586. Missing against floors: **1514
 
 ### `it`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3543. Missing against floors: **1985**. Missing core themes: **59**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3560. Missing against floors: **1965**. Missing core themes: **1**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1328 | 900 | 0 | arts, nature, society, sports, transport |
-| A2 | 905 | 1200 | 295 | animals, colors, crime, money, navigation, objects, philosophy, science, shapes, society, transport |
-| B1 | 958 | 1500 | 542 | activities, animals, arts, clothing, crime, food, internet, law, leisure, measurement, money, navigation, numbers, objects, philosophy, religion, shapes, shopping, sports, transport, travel, weather |
-| B2 | 352 | 1500 | 1148 | actions, activities, animals, business, crime, family, food, geography, internet, measurement, nature, navigation, numbers, objects, personality, politics, religion, sports, transport, travel, weather |
+| A1 | 1325 | 900 | 0 | — |
+| A2 | 909 | 1200 | 291 | — |
+| B1 | 961 | 1500 | 539 | — |
+| B2 | 365 | 1500 | 1135 | sports |
 
 ### `ka`
 
@@ -208,21 +208,88 @@ These are not editorial judgements; each one is checkable against the data.
 
 None.
 
-### Level/folder mismatches (8)
+### Level/folder mismatches (76)
 
-- `en:ad-short:noun` is in `b2/` but carries level B1 (en/b2/media.json).
-- `fr:pizza:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
-- `fr:bord:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
-- `fr:sable:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
-- `fr:image:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
-- `fr:houblon:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:interrogatif:adjective` is in `b2/` but carries level B1 (fr/b2/descriptors.json).
-- `it:sostenere-che:verb` is in `b2/` but carries level B1 (it/b2/actions.json).
+- `fr:retrouver:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
+- `fr:reflechir:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
+- `fr:assister:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
+- `fr:participer:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
+- `fr:magnifique:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
+- `fr:divers:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
+- `fr:humoristique:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
+- `fr:identique:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
+- `fr:complet:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
+- `fr:rejet:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:chant:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:tarte:noun` is in `b1/` but carries level A1 (fr/b1/general.json).
+- `fr:creme:noun` is in `b1/` but carries level A1 (fr/b1/general.json).
+- `fr:profession:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:peuple:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:membre:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:hote:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:categorie:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:liste:noun` is in `b1/` but carries level A1 (fr/b1/general.json).
+- `fr:foule:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:secteur:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:procedure:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:recommandation:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:avertissement:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:prediction:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:admission:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:affrontement:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:indignation:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:orateur:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:casier:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:bal:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:ardeur:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:nationalisme:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:discretion:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:adepte:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:argumentation:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:speculateur:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:vehemence:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:execution:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:intrusion:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:composant:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:implication:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:cylindre:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:blizzard:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:escroquerie:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:formulation:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:niaiserie:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:velleite:noun` is in `b1/` but carries level C2 (fr/b1/general.json).
+- `fr:artifice:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:email:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:convenance:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:guise:noun` is in `b1/` but carries level C2 (fr/b1/general.json).
+- `fr:creancier:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:decence:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:procede:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:pulsion:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:surmenage:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:couturier:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:capitaine:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:defaut:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:deterioration:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:divulgation:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:egard:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:enchainement:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:hostilite:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:maladresse:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:metropole:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:minutie:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:offense:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:partenaire:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:prejudice:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:ralentissement:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:restructuration:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:severite:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:vestige:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:pourparlers:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
 
-### Duplicate word+form+sense groups (2)
+### Duplicate word+form+sense groups (0)
 
-- `es:noruega-1:noun`, `es:noruega:noun`
-- `it:ucraina:noun`, `it:ucraina-1:noun`
+None.
 
 ## How to use this report
 
