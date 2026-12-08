@@ -86,16 +86,16 @@
   },
   "totals": {
     "languages": 14,
-    "entries": 38274,
-    "inScopeEntries": 33569,
+    "entries": 38281,
+    "inScopeEntries": 33576,
     "inScopeDeficit": 22153
   },
   "defects": {
     "duplicateIds": 0,
     "duplicateWordFormSense": 2,
-    "missingTranscription": 4238,
+    "missingTranscription": 4258,
     "foreignScript": 0,
-    "levelFolderMismatch": 2,
+    "levelFolderMismatch": 1,
     "invalidJson": 0
   },
   "languages": [
@@ -694,13 +694,13 @@
       "counts": {
         "A1": 1776,
         "A2": 3164,
-        "B1": 3212,
+        "B1": 3213,
         "B2": 2654,
-        "C1": 1876,
+        "C1": 1874,
         "C2": 1097
       },
-      "total": 13779,
-      "totalInScope": 12682,
+      "total": 13778,
+      "totalInScope": 12681,
       "totalDeficit": 0,
       "missingThemeCount": 0,
       "levels": [
@@ -723,7 +723,7 @@
         {
           "level": "B1",
           "inScope": true,
-          "count": 3212,
+          "count": 3213,
           "floor": 1500,
           "deficit": 0,
           "missingThemes": []
@@ -739,7 +739,7 @@
         {
           "level": "C1",
           "inScope": true,
-          "count": 1876,
+          "count": 1874,
           "floor": 1000,
           "deficit": 0,
           "missingThemes": []
@@ -863,22 +863,22 @@
         "C1"
       ],
       "counts": {
-        "A1": 1727,
+        "A1": 1735,
         "A2": 1200,
         "B1": 774,
         "B2": 452,
         "C1": 213,
         "C2": 307
       },
-      "total": 4673,
-      "totalInScope": 4366,
+      "total": 4681,
+      "totalInScope": 4374,
       "totalDeficit": 2561,
       "missingThemeCount": 2,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 1727,
+          "count": 1735,
           "floor": 900,
           "deficit": 0,
           "missingThemes": []
@@ -1428,7 +1428,7 @@
       "total": 3265,
       "totalInScope": 2977,
       "totalDeficit": 3279,
-      "missingThemeCount": 48,
+      "missingThemeCount": 60,
       "levels": [
         {
           "level": "A1",
@@ -1455,6 +1455,7 @@
             "body",
             "clothing",
             "colors",
+            "numbers",
             "personality",
             "science",
             "transport"
@@ -1474,12 +1475,18 @@
             "crime",
             "internet",
             "law",
+            "leisure",
             "measurement",
             "navigation",
             "numbers",
+            "objects",
+            "personality",
+            "politics",
+            "religion",
             "shapes",
             "shopping",
-            "sports"
+            "sports",
+            "weather"
           ]
         },
         {
@@ -1498,6 +1505,8 @@
             "measurement",
             "navigation",
             "numbers",
+            "objects",
+            "personality",
             "religion",
             "transport",
             "weather"
@@ -1514,11 +1523,14 @@
             "body",
             "business",
             "crime",
+            "descriptors",
             "environment",
             "family",
-            "general",
             "grammar",
+            "health",
             "media",
+            "personality",
+            "science",
             "time",
             "transport"
           ]

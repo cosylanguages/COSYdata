@@ -6,14 +6,14 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,274**
-- Entries inside declared scope: **33,569**
+- Entries audited: **38,281**
+- Entries inside declared scope: **33,576**
 - Missing against in-scope floors: **22,153** entries
-- Missing pronunciation (IPA or transliteration): **4,238**
+- Missing pronunciation (IPA or transliteration): **4,258**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **2**
-- Level/folder mismatches: **2**
+- Level/folder mismatches: **1**
 
 ## Coverage matrix
 
@@ -28,9 +28,9 @@ Missing themes are measured against the English theme set at the same level: the
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
 | `el` | 1196 | **726** ! | **272** ! | **230** ! | - (84) | - (143) | 2651 | 2972 |
-| `en` | 1776 | 3164 | 3212 | 2654 | 1876 | - (1097) | 13779 | 0 |
+| `en` | 1776 | 3164 | 3213 | 2654 | 1874 | - (1097) | 13778 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
-| `fr` | 1727 | 1200 | **774** ! | **452** ! | **213** ! | - (307) | 4673 | 2561 |
+| `fr` | 1735 | 1200 | **774** ! | **452** ! | **213** ! | - (307) | 4681 | 2561 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
 | `it` | 1328 | **905** ! | **958** ! | **352** ! | - (166) | - (305) | 4014 | 1985 |
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
@@ -44,9 +44,9 @@ Languages sorted by the number of entries missing inside their declared scope. S
 
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | `ru` | 2977 | 3279 | 48 |
+| 1 | `ru` | 2977 | 3279 | 60 |
 | 2 | `el` | 2424 | 2972 | 46 |
-| 3 | `fr` | 4366 | 2561 | 2 |
+| 3 | `fr` | 4374 | 2561 | 2 |
 | 4 | `it` | 3543 | 1985 | 58 |
 | 5 | `tt` | 534 | 1566 | 50 |
 | 6 | `ba` | 553 | 1547 | 51 |
@@ -57,7 +57,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 11 | `pt` | 1276 | 824 | 28 |
 | 12 | `es` | 1287 | 813 | 28 |
 | 13 | `de` | 1561 | 572 | 20 |
-| 14 | `en` | 12682 | 0 | 0 |
+| 14 | `en` | 12681 | 0 | 0 |
 
 ## Per-language detail
 
@@ -110,15 +110,15 @@ Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2424. Missing against
 
 ### `en`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12682. Missing against floors: **0**. Missing core themes: **0**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12681. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1776 | 900 | 0 | — |
 | A2 | 3164 | 1200 | 0 | — |
-| B1 | 3212 | 1500 | 0 | — |
+| B1 | 3213 | 1500 | 0 | — |
 | B2 | 2654 | 1500 | 0 | — |
-| C1 | 1876 | 1000 | 0 | — |
+| C1 | 1874 | 1000 | 0 | — |
 
 ### `es`
 
@@ -131,11 +131,11 @@ Declared scope: A1 → A2. In-scope entries: 1287. Missing against floors: **813
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4366. Missing against floors: **2561**. Missing core themes: **2**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4374. Missing against floors: **2561**. Missing core themes: **2**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1727 | 900 | 0 | — |
+| A1 | 1735 | 900 | 0 | — |
 | A2 | 1200 | 1200 | 0 | — |
 | B1 | 774 | 1500 | 726 | — |
 | B2 | 452 | 1500 | 1048 | geography |
@@ -181,15 +181,15 @@ Declared scope: A1 → A2. In-scope entries: 1276. Missing against floors: **824
 
 ### `ru`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 2977. Missing against floors: **3279**. Missing core themes: **48**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 2977. Missing against floors: **3279**. Missing core themes: **60**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 993 | 900 | 0 | arts, measurement, media, personality, shapes, transport |
-| A2 | 1263 | 1200 | 0 | body, clothing, colors, personality, science, transport |
-| B1 | 366 | 1500 | 1134 | activities, animals, body, clothing, crime, internet, law, measurement, navigation, numbers, shapes, shopping, sports |
-| B2 | 269 | 1500 | 1231 | activities, animals, business, crime, geography, internet, measurement, navigation, numbers, religion, transport, weather |
-| C1 | 86 | 1000 | 914 | arts, body, business, crime, environment, family, general, grammar, media, time, transport |
+| A2 | 1263 | 1200 | 0 | body, clothing, colors, numbers, personality, science, transport |
+| B1 | 366 | 1500 | 1134 | activities, animals, body, clothing, crime, internet, law, leisure, measurement, navigation, numbers, objects, personality, politics, religion, shapes, shopping, sports, weather |
+| B2 | 269 | 1500 | 1231 | activities, animals, business, crime, geography, internet, measurement, navigation, numbers, objects, personality, religion, transport, weather |
+| C1 | 86 | 1000 | 914 | arts, body, business, crime, descriptors, environment, family, grammar, health, media, personality, science, time, transport |
 
 ### `tt`
 
@@ -208,9 +208,8 @@ These are not editorial judgements; each one is checkable against the data.
 
 None.
 
-### Level/folder mismatches (2)
+### Level/folder mismatches (1)
 
-- `en:specialized:adjective` is in `b1/` but carries level B2 (en/b1/work.json).
 - `it:sostenere-che:verb` is in `b2/` but carries level B1 (it/b2/actions.json).
 
 ### Duplicate word+form+sense groups (2)
