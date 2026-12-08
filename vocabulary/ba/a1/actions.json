@@ -61,7 +61,7 @@
     "level": "A1",
     "transcription": "/bulɯˈu/",
     "definitions": [
-      "Бар булыу, ниндәйҙер хәлдә булыу."
+      "Барлыҡта тороу, ниндәйҙер хәлдә тороу."
     ],
     "examples": [
       "Мин уҡытыусы булам."
@@ -69,7 +69,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "👤",
     "no_antonym": true,
     "transitivity": "copular",
@@ -266,7 +266,7 @@
     "level": "A1",
     "transcription": "/asɯˈu/",
     "definitions": [
-      "Ябыҡ нәмәне асыу."
+      "Ябыҡ нәмәне асып ҡуйыу."
     ],
     "examples": [
       "Ул офисты иртәнге һағат һигеҙҙә аса."
@@ -274,7 +274,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "📖",
     "antonyms": [
       "ябыу"
@@ -297,7 +297,7 @@
     "level": "A1",
     "transcription": "/jabɯˈu/",
     "definitions": [
-      "Асыҡ нәмәне ябыу."
+      "Асыҡ нәмәне ябып ҡуйыу."
     ],
     "examples": [
       "Ул офисты алтыла яба."
@@ -305,7 +305,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "🔒",
     "antonyms": [
       "асыу"
@@ -430,7 +430,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "📽️",
     "no_antonym": true,
     "transitivity": "ditransitive",
@@ -450,7 +450,7 @@
     "level": "A1",
     "transcription": "/tabɯˈu/",
     "definitions": [
-      "Берәй нәмәне эҙләп табыу."
+      "Эҙләү һөҙөмтәһендә осратыу."
     ],
     "examples": [
       "Мин яңы эш таптым."
@@ -458,7 +458,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "🔍",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -652,7 +652,7 @@
     "level": "A1",
     "transcription": "/horaˈu/",
     "definitions": [
-      "Берәй һорау биреү йәки үтенес белдереү."
+      "Яуап алыу өсөн һүҙ менән мөрәжәғәт итеү."
     ],
     "examples": [
       "Ул ярҙам һорай."
@@ -660,7 +660,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -708,9 +708,9 @@
       "Мин хат яҙам."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "theme": "activities",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
     "emoji": "✍️",
     "antonyms": [
       "уҡыу"
@@ -719,7 +719,10 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:ukyu:verb",
@@ -735,9 +738,9 @@
       "Ул китап уҡый."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "theme": "activities",
+    "sub_theme": "hobbies",
+    "updated": "2026-12-08",
     "emoji": "📖",
     "antonyms": [
       "яҙыу"
@@ -746,7 +749,10 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:tynglau:verb",
@@ -879,14 +885,17 @@
       "Ул паркта йәйәү йөрөй."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "theme": "transport",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
     "emoji": "🚶",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:mashina-yorotou:verb",
@@ -902,9 +911,9 @@
       "Ул машина йөрөтә."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "theme": "transport",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
     "emoji": "🚗",
     "no_antonym": true,
     "pos": "verb",
@@ -913,7 +922,10 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:osou:verb",
@@ -929,12 +941,15 @@
       "Ҡоштар оса."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "theme": "transport",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
     "emoji": "✈️",
     "no_antonym": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:kilep-eteu:verb",
@@ -1036,14 +1051,17 @@
       "Мин сәйәхәт итергә яратам."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "theme": "travel",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
     "emoji": "✈️",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:ashau:verb",
@@ -1136,9 +1154,9 @@
       "Ул киске аш бешерә."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "theme": "activities",
+    "sub_theme": "daily_life",
+    "updated": "2026-12-08",
     "emoji": "🍳",
     "no_antonym": true,
     "pos": "verb",
@@ -1147,7 +1165,10 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:tazhartyu:verb",
@@ -1351,7 +1372,7 @@
     "level": "A1",
     "transcription": "/telæˈy/",
     "definitions": [
-      "Берәй нәмәне теләү."
+      "Күңел һөйгән нәмәгә ынтылыу."
     ],
     "examples": [
       "Мин һыу теләйем."
@@ -1359,7 +1380,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "🙏",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1403,20 +1424,20 @@
     "level": "A1",
     "transcription": "/oʃatɯˈu/",
     "definitions": [
-      "Берәй нәмәне оҡшатыу."
+      "Берәй нәмәне яратыу."
     ],
     "examples": [
-      "Миңә был китап ошай."
+      "Ул был китапты ошата."
     ],
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "👍",
     "no_antonym": true,
-    "transitivity": "prepositional",
+    "transitivity": "transitive",
     "valency": [
-      "to sb"
+      "sth"
     ],
     "governs_case": "dative"
   },
@@ -1428,7 +1449,7 @@
     "level": "A1",
     "transcription": "/jaratɯˈu/",
     "definitions": [
-      "Берәй кешене йәки нәмәне ныҡ яратыу."
+      "Берәй кешегә йәки нәмәгә ныҡ һөйөү хисе тотоу."
     ],
     "examples": [
       "Мин һине яратам."
@@ -1436,7 +1457,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "❤️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1601,7 +1622,7 @@
     "level": "A1",
     "transcription": "/læzzæt alɯu/",
     "definitions": [
-      "Берәй нәмәнән кифоланыу."
+      "Берәй нәмәнән кәнәғәтләнеү."
     ],
     "examples": [
       "Мин тәбиғәттән ләззәт алам."
@@ -1609,7 +1630,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "😊",
     "no_antonym": true,
     "pos": "verb",
@@ -1628,7 +1649,7 @@
     "level": "A1",
     "transcription": "/kyreˈy/",
     "definitions": [
-      "Күҙ менән күреү."
+      "Күҙ аша тойоу."
     ],
     "examples": [
       "Мин һине күрәм."
@@ -1636,7 +1657,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "👁️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1653,7 +1674,7 @@
     "level": "A1",
     "transcription": "/iʃeteˈy/",
     "definitions": [
-      "Ҡолаҡ менән ишетеү."
+      "Ҡолаҡ аша тауыш тойоу."
     ],
     "examples": [
       "Мин тауыш ишетәм."
@@ -1661,7 +1682,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "👂",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1678,7 +1699,7 @@
     "level": "A1",
     "transcription": "/ujanɯˈu/",
     "definitions": [
-      "Йоҡонан уяныу."
+      "Йоҡонан һуң аңға килеү."
     ],
     "examples": [
       "Мин иртән уяндым."
@@ -1686,7 +1707,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "emoji": "⏰",
     "antonyms": [
       "йоҡлау"
@@ -1726,18 +1747,21 @@
     "level": "A1",
     "transcription": "/ujnaˈu/",
     "definitions": [
-      "Уйын уйнау."
+      "Күңел асыу өсөн шөғөлләнеү."
     ],
     "examples": [
       "Балалар уйнай."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "theme": "leisure",
+    "sub_theme": "games_hobbies",
+    "updated": "2026-12-08",
     "emoji": "🎮",
     "no_antonym": true,
-    "transitivity": "ambitransitive"
+    "transitivity": "ambitransitive",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:yugereu:verb",
@@ -1747,28 +1771,31 @@
     "level": "A1",
     "transcription": "/jyɡereˈy/",
     "definitions": [
-      "Тез хәрәкәт итеү."
+      "Тиҙ хәрәкәт итеү."
     ],
     "examples": [
       "Ул йүгерә."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "theme": "sports",
+    "sub_theme": "sports",
+    "updated": "2026-12-08",
     "emoji": "🏃",
     "no_antonym": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
-    "id": "ba:oltorou:verb",
-    "word": "олтороу",
+    "id": "ba:ultyryu:verb",
+    "word": "ултырыу",
     "language": "ba",
     "form": "verb",
     "level": "A1",
-    "transcription": "/oltoroˈu/",
+    "transcription": "/uɫtɯrˈɯu/",
     "definitions": [
-      "Урындыҡта йәки ерҙә ултырыу."
+      "Кәүҙәне урындыҡта йәки ерҙә вертикаль булмаған хәлдә тотоу."
     ],
     "examples": [
       "Ул ултыра."
@@ -1776,7 +1803,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "emoji": "🪑",
     "antonyms": [
       "тороу"
@@ -1791,7 +1818,7 @@
     "level": "A1",
     "transcription": "/toroˈu/",
     "definitions": [
-      "Аяҡ өҫтөндә тороу."
+      "Аяҡ өҫтөндә вертикаль хәлдә булыу."
     ],
     "examples": [
       "Ул баҫып тора."
@@ -1799,10 +1826,10 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "emoji": "🧍",
     "antonyms": [
-      "олтороу"
+      "ултырыу"
     ],
     "transitivity": "intransitive"
   },
@@ -2006,7 +2033,7 @@
     "level": "A1",
     "transcription": "/ebæreˈy/",
     "definitions": [
-      "Берәй нәмәне ебәреү."
+      "Берәй нәмәне адресатҡа юллау."
     ],
     "examples": [
       "Мин хат ебәрҙем."
@@ -2014,7 +2041,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "✉️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2031,7 +2058,7 @@
     "level": "A1",
     "transcription": "/qalɯˈu/",
     "definitions": [
-      "Берәй ерҙә ҡалыу."
+      "Берәй ерҙә булып, китеүҙән туҡтау."
     ],
     "examples": [
       "Мин өйҙә ҡалдым."
@@ -2039,7 +2066,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "emoji": "🏨",
     "no_antonym": true,
     "transitivity": "intransitive"
@@ -2121,7 +2148,7 @@
     "level": "A1",
     "transcription": "/tartɯˈu/",
     "definitions": [
-      "Үҙеңә табан тартыу."
+      "Нәмәне үҙеңә табан көс менән йүнәлтеү."
     ],
     "examples": [
       "Ул ишекте тартты."
@@ -2129,7 +2156,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "🚜",
     "antonyms": [
       "этәреү"
@@ -2148,7 +2175,7 @@
     "level": "A1",
     "transcription": "/etæreˈy/",
     "definitions": [
-      "Берәй нәмәне үҙеңдән этәреү."
+      "Нәмәне үҙеңдән ситкә көс менән йүнәлтеү."
     ],
     "examples": [
       "Ул төймәгә этәрҙе."
@@ -2156,7 +2183,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "🛒",
     "antonyms": [
       "тартыу"
@@ -2200,7 +2227,7 @@
     "level": "A1",
     "transcription": "/hɯnɯˈu/",
     "definitions": [
-      "Берәй нәмәне ватыу."
+      "Берәй нәмәнең ватылыуы."
     ],
     "examples": [
       "Стакан һынды."
@@ -2208,7 +2235,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "emoji": "💔",
     "no_antonym": true,
     "transitivity": "ambitransitive"
@@ -2250,9 +2277,9 @@
       "Ул һүрәт төшөрә."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "theme": "arts",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
     "emoji": "🎨",
     "no_antonym": true,
     "pos": "verb",
@@ -2261,7 +2288,10 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:bulesheu:verb",
@@ -2293,12 +2323,12 @@
     ]
   },
   {
-    "id": "ba:elmayeu:verb",
-    "word": "елмәйеү",
+    "id": "ba:yylmayyu:verb",
+    "word": "йылмайыу",
     "language": "ba",
     "form": "verb",
     "level": "A1",
-    "transcription": "/elmæjeˈy/",
+    "transcription": "/jɯɫmɑjˈɯu/",
     "definitions": [
       "Йөҙҙә шатлыҡ белдереү."
     ],
@@ -2308,7 +2338,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "emoji": "😊",
     "antonyms": [
       "илау"
@@ -2352,12 +2382,15 @@
       "Улар бейей."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "theme": "arts",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
     "emoji": "💃",
     "no_antonym": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:yyrlau:verb",
@@ -2367,18 +2400,21 @@
     "level": "A1",
     "transcription": "/jɯrlaˈu/",
     "definitions": [
-      "Йыр йырлау."
+      "Музыкаль тауыш менән көйләп башҡарыу."
     ],
     "examples": [
       "Ул йырлай."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "theme": "arts",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
     "emoji": "🎤",
     "no_antonym": true,
-    "transitivity": "ambitransitive"
+    "transitivity": "ambitransitive",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:hikereu:verb",
@@ -2388,18 +2424,21 @@
     "level": "A1",
     "transcription": "/hikereˈy/",
     "definitions": [
-      "Ерҙән юғарыға һикереү."
+      "Аяҡ менән ерҙән күтәрелеп кире төшөү."
     ],
     "examples": [
       "Ул һикерҙе."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "theme": "sports",
+    "sub_theme": "sports",
+    "updated": "2026-12-08",
     "emoji": "🦘",
     "no_antonym": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:yozhou:verb",
@@ -2409,22 +2448,25 @@
     "level": "A1",
     "transcription": "/jøðøˈy/",
     "definitions": [
-      "Һыуҙа йөҙөү."
+      "Һыу өҫтөндә хәрәкәт итеү."
     ],
     "examples": [
       "Мин йөҙөргә яратам."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "theme": "sports",
+    "sub_theme": "sports",
+    "updated": "2026-12-08",
     "emoji": "🏊",
     "no_antonym": true,
     "levels": [
       "A1",
       "B2"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:ukytyu:verb",
@@ -2515,9 +2557,9 @@
       "Ул күнегеүҙәр эшләй."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "theme": "sports",
+    "sub_theme": "sports",
+    "updated": "2026-12-08",
     "emoji": "🏋️",
     "no_antonym": true,
     "pos": "verb",
@@ -2526,7 +2568,10 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:tora:verb",
@@ -2582,7 +2627,7 @@
     "level": "A1",
     "transcription": "/tøʃøˈy/",
     "definitions": [
-      "Өҫтән аҫҡа табан хәрәкәт итеү йәки аҫҡа төшөү."
+      "Өҫтән аҫҡа табан хәрәкәт итеү."
     ],
     "examples": [
       "Ул автобустан төшә."
@@ -2590,7 +2635,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "emoji": "🛌",
     "no_antonym": true,
     "transitivity": "intransitive"
@@ -2653,7 +2698,7 @@
     "level": "A1",
     "transcription": "/tikʃereˈy/",
     "definitions": [
-      "Берәй нәмәне тикшереү."
+      "Нәмәнең хәлен, сифатын ҡарап сығыу."
     ],
     "examples": [
       "Ул почтаһын тикшерә."
@@ -2661,7 +2706,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "✅",
     "no_antonym": true,
     "levels": [
@@ -2713,7 +2758,7 @@
     "level": "A1",
     "transcription": "/qatnaʃɯˈu/",
     "definitions": [
-      "Йыйылышта ҡатнашыу."
+      "Йыйылышта, сарала бергә булыу."
     ],
     "examples": [
       "Мин кәңәшмәлә ҡатнаштым."
@@ -2721,7 +2766,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "emoji": "📅",
     "no_antonym": true,
     "levels": [
@@ -2879,9 +2924,9 @@
       "Беҙ тыуған көндө байрам иттек."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "theme": "activities",
+    "sub_theme": "events",
+    "updated": "2026-12-08",
     "emoji": "🎉",
     "no_antonym": true,
     "pos": "verb",
@@ -2890,7 +2935,10 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:yal-iteu:verb",
@@ -2900,20 +2948,23 @@
     "level": "A1",
     "transcription": "/jal itey/",
     "definitions": [
-      "Эштән һуң ял итеү."
+      "Эштән һуң тыныслыҡ алыу."
     ],
     "examples": [
       "Ул ял итә."
     ],
     "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "updated": "2026-12-05",
+    "theme": "leisure",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
     "emoji": "🛋️",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "secondary_themes": [
+      "actions"
+    ]
   },
   {
     "id": "ba:hauygyu:verb",
@@ -2947,12 +2998,12 @@
       "Алдан һаҡлап ҡалдырыу."
     ],
     "examples": [
-      "Ул номер заказ бирҙе."
+      "Ул номерға заказ бирҙе."
     ],
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "📖",
     "no_antonym": true,
     "pos": "verb",
@@ -2971,7 +3022,7 @@
     "level": "A1",
     "transcription": "/jɯjɯˈu/",
     "definitions": [
-      "Сумкаға нәмәләр йыйыу."
+      "Нәмәләрҙе бер урынға туплау."
     ],
     "examples": [
       "Ул сумкахын йыйҙы."
@@ -2979,14 +3030,16 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "🎒",
-    "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "antonyms": [
+      "таратыу"
+    ]
   },
   {
     "id": "ba:botorou:verb",
@@ -2996,7 +3049,7 @@
     "level": "A1",
     "transcription": "/bøtørøˈy/",
     "definitions": [
-      "Заказды юҡҡа сығарыу."
+      "Берәй эште ахырына еткереү."
     ],
     "examples": [
       "Ул барыуҙы бөтөрҙө."
@@ -3004,7 +3057,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "❌",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3021,7 +3074,7 @@
     "level": "A1",
     "transcription": "/haʁɯnɯˈu/",
     "definitions": [
-      "Берәй кешене һағыныу йәки ваҡытты юғалтыу."
+      "Берәй кешене йәки нәмәне юҡһыныу."
     ],
     "examples": [
       "Мин һине һағынам."
@@ -3029,7 +3082,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "🏃‍♂️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3098,7 +3151,7 @@
     "level": "A1",
     "transcription": "/tanɯʃtɯrɯˈu/",
     "definitions": [
-      "Яңы кеше менән таныштырыу."
+      "Яңы кешене икенсе кеше менән таныш итеү."
     ],
     "examples": [
       "Ул дуҫын миңә таныштырҙы."
@@ -3106,7 +3159,7 @@
     "domain": "general",
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "emoji": "🤝",
     "no_antonym": true,
     "transitivity": "complex_transitive",
@@ -3526,32 +3579,6 @@
     "countability": "invariable"
   },
   {
-    "id": "ba:yashau-1:verb",
-    "word": "яшайыу",
-    "language": "ba",
-    "form": "verb",
-    "level": "A1",
-    "levels": [
-      "A1"
-    ],
-    "transcription": "/jɑˈʃɑjɯw/",
-    "definitions": [
-      "Берәй ерҙә ғүмәр итеү."
-    ],
-    "examples": [
-      "Мин Өфөлә яшайым."
-    ],
-    "domain": "general",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "translation_of": "en:live:verb",
-    "concept": "actions.daily_life.live",
-    "updated": "2026-12-05",
-    "no_antonym": true,
-    "no_emoji": true,
-    "transitivity": "intransitive"
-  },
-  {
     "id": "ba:buldyryu:verb",
     "word": "булдырыу",
     "language": "ba",
@@ -3566,47 +3593,18 @@
       "Эшне эшләргә сәләтле булыу."
     ],
     "examples": [
-      "Ул башҡортса сөйләшә булдыра."
+      "Ул башҡортса һөйләшә булдыра."
     ],
     "domain": "general, spoken",
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-06",
+    "updated": "2026-12-08",
     "concept": "en:can:verb",
     "harmony": "back",
     "transitivity": "complex_transitive",
     "valency": [
       "to-infinitive"
     ]
-  },
-  {
-    "id": "ba:onytyu:verb",
-    "word": "онытыу",
-    "language": "ba",
-    "form": "verb",
-    "level": "A1",
-    "transcription": "/onəˈtəw/",
-    "emoji": "🧠",
-    "antonyms": [
-      "хәтерләү"
-    ],
-    "definitions": [
-      "Хәтерҙән сығарыу."
-    ],
-    "examples": [
-      "Үҙ асҡысымды өйҙә оныттым."
-    ],
-    "domain": "general",
-    "theme": "actions",
-    "sub_theme": "mental_cognition",
-    "updated": "2026-12-06",
-    "concept": "en:forget:verb",
-    "harmony": "back",
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative"
   },
   {
     "id": "ba:sarf-iteu:verb",
@@ -3638,5 +3636,344 @@
       "sth"
     ],
     "governs_case": "accusative"
+  },
+  {
+    "id": "ba:kolou:verb",
+    "word": "көлөү",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "kölöw",
+    "definitions": [
+      "Ҡыуаныстан йәки көлкөлө хәлдән тауыш сығарыу."
+    ],
+    "examples": [
+      "Балалар көлә."
+    ],
+    "domain": "general",
+    "theme": "actions",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive",
+    "secondary_themes": [
+      "emotions"
+    ]
+  },
+  {
+    "id": "ba:yyuynyu:verb",
+    "word": "йыуыныу",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "yıwınıw",
+    "definitions": [
+      "Үҙеңде һыу менән таҙартыу."
+    ],
+    "examples": [
+      "Иртән йыуынам."
+    ],
+    "domain": "general",
+    "theme": "actions",
+    "sub_theme": "daily_routines",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive"
+  },
+  {
+    "id": "ba:keyeneu:verb",
+    "word": "кейенеү",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "keyenew",
+    "definitions": [
+      "Кейем кейеү."
+    ],
+    "examples": [
+      "Мин тиҙ кейендем."
+    ],
+    "domain": "general",
+    "theme": "actions",
+    "sub_theme": "daily_routines",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive"
+  },
+  {
+    "id": "ba:siseneu:verb",
+    "word": "сисенеү",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "sisenew",
+    "definitions": [
+      "Кейемде һалыу."
+    ],
+    "examples": [
+      "Ул кейемен систе."
+    ],
+    "domain": "general",
+    "theme": "actions",
+    "sub_theme": "daily_routines",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive"
+  },
+  {
+    "id": "ba:heperteu:verb",
+    "word": "һепертеү",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "hepertew",
+    "definitions": [
+      "Ерҙе һәм өҫтәлде таҙартыу."
+    ],
+    "examples": [
+      "Мин иҙәнде һеперттем."
+    ],
+    "domain": "general",
+    "theme": "actions",
+    "sub_theme": "daily_routines",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "transitive"
+  },
+  {
+    "id": "ba:hoyou:verb",
+    "word": "һөйөү",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "höyöw",
+    "definitions": [
+      "Берәй кешене йәки нәмәне яҡын күреү."
+    ],
+    "examples": [
+      "Мин әсәйемде һөйәм."
+    ],
+    "domain": "general",
+    "theme": "emotions",
+    "sub_theme": "positive_feelings",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "transitive"
+  },
+  {
+    "id": "ba:oyrateu:verb",
+    "word": "өйрәтеү",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "öyrätew",
+    "definitions": [
+      "Берәй кешегә белем йәки күнекмә биреү."
+    ],
+    "examples": [
+      "Уҡытыусы балаларҙы уҡырға өйрәтә."
+    ],
+    "domain": "general",
+    "theme": "actions",
+    "sub_theme": "mental_cognition",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "transitive"
+  },
+  {
+    "id": "ba:qywanu:verb",
+    "word": "ҡыуаныу",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "qıwanıw",
+    "definitions": [
+      "Яҡшы хәбәргә шатланыу."
+    ],
+    "examples": [
+      "Ул бүләккә ҡыуанды."
+    ],
+    "domain": "general",
+    "theme": "emotions",
+    "sub_theme": "positive_feelings",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive"
+  },
+  {
+    "id": "ba:borsolou:verb",
+    "word": "борсолоу",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "borsolow",
+    "definitions": [
+      "Ниҙер өсөн тынысһыҙ булыу."
+    ],
+    "examples": [
+      "Әсәйем минең өсөн борсола."
+    ],
+    "domain": "general",
+    "theme": "emotions",
+    "sub_theme": "negative_feelings",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive"
+  },
+  {
+    "id": "ba:ashygyu:verb",
+    "word": "ашығыу",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "aşığıw",
+    "definitions": [
+      "Тиҙерәк эшләргә тырышыу."
+    ],
+    "examples": [
+      "Беҙ ашығып өлгөрҙөк."
+    ],
+    "domain": "general",
+    "theme": "actions",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive"
+  },
+  {
+    "id": "ba:tunyu:verb",
+    "word": "туңыу",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "tuñıw",
+    "definitions": [
+      "Һыуыҡтан ҡатыу."
+    ],
+    "examples": [
+      "Һыу туңды."
+    ],
+    "domain": "general",
+    "theme": "actions",
+    "sub_theme": "physical_actions",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive"
+  },
+  {
+    "id": "ba:yalqyu:verb",
+    "word": "ялҡыу",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "yalqıw",
+    "definitions": [
+      "Эштән хәлһеҙләнеү."
+    ],
+    "examples": [
+      "Мин бик ялҡтым."
+    ],
+    "domain": "general",
+    "theme": "actions",
+    "sub_theme": "physical_actions",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive"
+  },
+  {
+    "id": "ba:asyghyu:verb",
+    "word": "асығыу",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "asığıw",
+    "definitions": [
+      "Ашарға теләү."
+    ],
+    "examples": [
+      "Бала асыҡты."
+    ],
+    "domain": "general",
+    "theme": "actions",
+    "sub_theme": "physical_actions",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive"
+  },
+  {
+    "id": "ba:hyuhyu:verb",
+    "word": "һыуһыу",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "hıwhıw",
+    "definitions": [
+      "Эсергә теләү."
+    ],
+    "examples": [
+      "Мин һыуһаным."
+    ],
+    "domain": "general",
+    "theme": "actions",
+    "sub_theme": "physical_actions",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive"
+  },
+  {
+    "id": "ba:ghazhaplaneu:verb",
+    "word": "ғәжәпләнеү",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "ğäžäplänew",
+    "definitions": [
+      "Көтмәгән хәлгә аптырау."
+    ],
+    "examples": [
+      "Ул бүләккә ғәжәпләнде."
+    ],
+    "domain": "general",
+    "theme": "emotions",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive"
+  },
+  {
+    "id": "ba:qyzyqshynyu:verb",
+    "word": "ҡыҙыҡһыныу",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "transliteration": "qızıqshınıw",
+    "definitions": [
+      "Берәй нәмәгә иғтибар итеү."
+    ],
+    "examples": [
+      "Ул китапҡа ҡыҙыҡһынды."
+    ],
+    "domain": "general",
+    "theme": "emotions",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "no_emoji": true,
+    "transitivity": "intransitive"
   }
 ]
