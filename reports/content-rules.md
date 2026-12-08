@@ -14,33 +14,33 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 42063 |
+| Entries scanned | 42255 |
 | Definitions containing the headword | 124 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1686 |
-| Strings with many unknown words | 18147 |
-| Sentences above the level length limit | 7 |
+| Strings with above-level content words | 1645 |
+| Strings with many unknown words | 18280 |
+| Sentences above the level length limit | 8 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1476 | 0 | 0 | 0 | 0 | 7 | 1058 | 0 |
+| ba | 1668 | 0 | 0 | 0 | 0 | 8 | 1191 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
 | el | 3130 | 0 | 3 | 0 | 0 | 22 | 2349 | 0 |
-| en | 13854 | 0 | 0 | 0 | 0 | 1263 | 77 | 0 |
+| en | 13854 | 0 | 0 | 0 | 0 | 1235 | 77 | 1 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
 | fr | 5779 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
-| it | 4030 | 0 | 0 | 0 | 0 | 204 | 2854 | 3 |
+| it | 4030 | 0 | 0 | 0 | 0 | 191 | 2854 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 37 | 1292 | 0 |
-| ru | 3265 | 0 | 3 | 0 | 0 | 30 | 4162 | 0 |
+| ru | 3265 | 0 | 3 | 0 | 0 | 29 | 4162 | 0 |
 | tt | 2129 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
@@ -172,6 +172,7 @@ A string is listed when it has at least two content words above the entry level 
 - `ba:elmak:noun (A1, definitions)`: Кейем элә торған әйбер. [кейем:A2, әйбер:A2]
 - `ba:hughan:noun (A1, definitions)`: Ашҡа тәм биреүсе үҫемлек. [тәм:A2, үҫемлек:A2]
 - `ba:nama:noun (A1, definitions)`: Аныҡ булмаған предмет йәки хәл. [предмет:A2, хәл:A2]
+- `ba:kashta:noun (A1, definitions)`: Әйбер ҡуя торған полка. [әйбер:A2, полка:A2]
 - `ba:baksa:noun (A1, definitions)`: Йорт янында үҫемлектәр үҫтерелгән ер. [йорт:A2, үҫемлектәр:A2]
 - `de:machen:verb (A1, definitions)`: Etwas erschaffen oder produzieren; etwas verursachen. [produzieren:B2, verursachen:B2]
 - `de:bringen:verb (A1, examples)`: Bringen Sie Ihren Ausweis zum Vorstellungsgespräch mit. [ausweis:A2, vorstellungsgesprach:A2]
@@ -265,7 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:fit:verb (A1, examples)`: These shoes fit my feet perfectly. [shoes:A2, perfectly:A2]
 - `en:fit:verb (A1, examples)`: These new shoes fit me perfectly. [shoes:A2, perfectly:A2]
 - `en:raise:verb (A1, examples)`: The campaign raised awareness of workplace mental health. [campaign:A2, awareness:B1, workplace:B1, mental:B1, health:B1]
-- `en:show:verb (A1, definitions)`: to allow something to be seen; display [allow:A2, display:A2]
 
 ### 3.2 Strings with many unknown words
 
@@ -339,6 +339,7 @@ Limits: A1 14, A2 18, B1 22, B2 28, C1 34, C2 40 words.
 - `br:en-em-zistendan-1:verb (A1, examples)`: En em zistendañ a ran e-pad an dibenn-sizhun ha ne wirian ket ma fosteloù morse.
 - `br:dipitet-1:adjective (A1, definitions)`: Bezañ trist abalamour d'un dra bennak n'eo ket bet ken mat ha ma oa rakwelet.
 - `br:kenderc-hel-1:verb (A1, examples)`: Kendalc'het en deus da labourat goude c'hwec'h eur daoust ma ne oa ket e-tailh.
+- `en:come-full-circle:idiom (B1, examples)`: Her career came full circle when she returned as university dean to the very department where she began her academic journey thirty years ago.
 - `es:irlanda:noun (A1, definitions)`: El país que ocupa la mayor parte de la isla al oeste de Gran Bretaña.
 - `it:fare-il-pendolare:verb (A1, definitions)`: Viaggiare per una certa distanza tra la propria casa e il posto di lavoro regolarmente.
 - `it:cereali:noun (A1, definitions)`: Cibo fatto di chicchi di grano che le persone mangiano spesso a colazione con il latte.
