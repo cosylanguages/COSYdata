@@ -111,21 +111,22 @@
     },
     "2026-09-02": {
       "A1": {
-        "id": "fr:refuser:verb",
-        "word": "refuser",
+        "id": "fr:donner:verb",
+        "word": "donner",
         "level": "A1",
-        "definition": "Exprimer son désaccord ou rejet.",
-        "example": "Le client refuse de signer ce contrat abusif.",
-        "transcription": "/ʁə.fy.ze/",
-        "emoji": "❌",
-        "preposition": "de",
+        "definition": "Mettre quelque chose dans la main d'une personne.",
+        "example": "Elle donne un cadeau à son ami.",
+        "transcription": "/dɔ.ne/",
+        "emoji": "🎁",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none",
+          "à"
         ],
-        "pattern": "refuser [quelque chose] / de [verbe]",
-        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
+        "pattern": "donner [quelque chose] à [quelqu’un]",
+        "common_mistake": "❌ Donner pour quelqu’un. ➔ ✅ Donner à quelqu’un.",
         "antonyms": [
-          "accepter"
+          "prendre"
         ],
         "slot_level": "A1",
         "review": false
@@ -191,7 +192,7 @@
         "id": "fr:venir:verb",
         "word": "venir",
         "level": "A1",
-        "definition": "Se déplacer pour arriver à l'endroit où l'on est.",
+        "definition": "Se bouger pour arriver à l'endroit où l'on est.",
         "example": "Je viens de terminer mon travail.",
         "transcription": "/və.niʁ/",
         "emoji": "🏃",
@@ -392,7 +393,7 @@
         "id": "fr:se-souvenir:verb",
         "word": "se souvenir",
         "level": "A1",
-        "definition": "Garder en mémoire un événement passé.",
+        "definition": "Avoir une chose dans la tête.",
         "example": "Je me souviens très bien du jour de notre rencontre.",
         "transcription": "/sə.su.və.niʁ/",
         "emoji": "🧠",
@@ -558,21 +559,21 @@
     },
     "2026-09-06": {
       "A1": {
-        "id": "fr:refuser:verb",
-        "word": "refuser",
+        "id": "fr:prendre:verb",
+        "word": "prendre",
         "level": "A1",
-        "definition": "Exprimer son désaccord ou rejet.",
-        "example": "Le client refuse de signer ce contrat abusif.",
-        "transcription": "/ʁə.fy.ze/",
-        "emoji": "❌",
-        "preposition": "de",
+        "definition": "Saisir quelque chose avec les mains.",
+        "example": "Je prends le bus tous les matins.",
+        "transcription": "/pʁɑ̃dʁ/",
+        "emoji": "✊",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "refuser [quelque chose] / de [verbe]",
-        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
+        "pattern": "prendre [quelque chose / quelqu’un]",
+        "common_mistake": "❌ Je prends à l’autobus. ➔ ✅ Je prends l’autobus.",
         "antonyms": [
-          "accepter"
+          "donner"
         ],
         "slot_level": "A1",
         "review": false
@@ -738,7 +739,7 @@
         "id": "fr:avoir:verb",
         "word": "avoir",
         "level": "A1",
-        "definition": "Posséder quelque chose ou ressentir un état.",
+        "definition": "Tenir quelque chose ou sentir une chose.",
         "example": "J'ai une voiture.",
         "transcription": "/a.vwaʁ/",
         "emoji": "🤲",
@@ -841,7 +842,7 @@
         "id": "fr:se-sentir:verb",
         "word": "se sentir",
         "level": "A1",
-        "definition": "Éprouver une émotion ou une sensation physique.",
+        "definition": "Avoir une sensation.",
         "example": "Je me sens bien.",
         "transcription": "/sə sɑ̃.tiʁ/",
         "emoji": "🌡️",
@@ -855,19 +856,19 @@
         "review": true
       },
       "C2": {
-        "id": "fr:exister:verb",
-        "word": "exister",
-        "level": "A1",
-        "definition": "Avoir une réalité physique ou réelle.",
-        "example": "Ce problème existe dans tous les pays.",
-        "transcription": "/ɛɡ.zis.te/",
-        "emoji": "✨",
-        "preposition": "dans",
+        "id": "fr:epouser:verb",
+        "word": "épouser",
+        "level": "A2",
+        "definition": "S'unir par le mariage avec une personne.",
+        "example": "Il va épouser sa fiancée en été.",
+        "transcription": "/e.pu.ze/",
+        "emoji": "💍",
+        "preposition": "none",
         "prepositions": [
-          "dans"
+          "none"
         ],
-        "pattern": "exister [dans un lieu]",
-        "common_mistake": "❌ Ce problème existe sur tous les pays. ➜ ✅ Ce problème existe dans tous les pays.",
+        "pattern": "épouser [quelqu'un]",
+        "common_mistake": "❌ Il a épousé avec son amie. ➜ ✅ Il a épousé son amie. (OU : Il s'est marié avec son amie.)",
         "slot_level": "C2",
         "review": true
       }
@@ -1059,22 +1060,19 @@
         "review": true
       },
       "C1": {
-        "id": "fr:refuser:verb",
-        "word": "refuser",
+        "id": "fr:habiter:verb",
+        "word": "habiter",
         "level": "A1",
-        "definition": "Exprimer son désaccord ou rejet.",
-        "example": "Le client refuse de signer ce contrat abusif.",
-        "transcription": "/ʁə.fy.ze/",
-        "emoji": "❌",
-        "preposition": "de",
+        "definition": "Avoir sa maison dans un endroit.",
+        "example": "J'habite à Lyon depuis deux ans.",
+        "transcription": "/a.bi.te/",
+        "emoji": "🏠",
+        "preposition": "à",
         "prepositions": [
-          "de"
+          "à"
         ],
-        "pattern": "refuser [quelque chose] / de [verbe]",
-        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
-        "antonyms": [
-          "accepter"
-        ],
+        "pattern": "habiter à / en / dans [lieu]",
+        "common_mistake": "❌ J'habite en Paris. ➜ ✅ J'habite à Paris.",
         "slot_level": "C1",
         "review": true
       },
@@ -1098,22 +1096,20 @@
     },
     "2026-09-11": {
       "A1": {
-        "id": "fr:refuser:verb",
-        "word": "refuser",
+        "id": "fr:entendre:verb",
+        "word": "entendre",
         "level": "A1",
-        "definition": "Exprimer son désaccord ou rejet.",
-        "example": "Le client refuse de signer ce contrat abusif.",
-        "transcription": "/ʁə.fy.ze/",
-        "emoji": "❌",
-        "preposition": "de",
+        "definition": "Percevoir les sons par les oreilles.",
+        "example": "J’entends des oiseaux chanter.",
+        "transcription": "/ɑ̃.tɑ̃dʁ/",
+        "emoji": "👂",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none",
+          "parler de"
         ],
-        "pattern": "refuser [quelque chose] / de [verbe]",
-        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
-        "antonyms": [
-          "accepter"
-        ],
+        "pattern": "entendre [un bruit/quelqu’un] / entendre parler de [quelque chose]",
+        "common_mistake": "❌ J’entends à la musique. ➔ ✅ J’entends la musique.",
         "slot_level": "A1",
         "review": false
       },
@@ -1152,19 +1148,20 @@
         "review": false
       },
       "B2": {
-        "id": "fr:exister:verb",
-        "word": "exister",
-        "level": "A1",
-        "definition": "Avoir une réalité physique ou réelle.",
-        "example": "Ce problème existe dans tous les pays.",
-        "transcription": "/ɛɡ.zis.te/",
-        "emoji": "✨",
-        "preposition": "dans",
+        "id": "fr:rester:verb",
+        "word": "rester",
+        "level": "A2",
+        "definition": "Demeurer au même endroit ou dans le même état.",
+        "example": "Je reste à la maison.",
+        "transcription": "/ʁɛste/",
+        "emoji": "⏳",
+        "preposition": "à",
         "prepositions": [
+          "à",
           "dans"
         ],
-        "pattern": "exister [dans un lieu]",
-        "common_mistake": "❌ Ce problème existe sur tous les pays. ➜ ✅ Ce problème existe dans tous les pays.",
+        "pattern": "rester à / dans [lieu]",
+        "common_mistake": "❌ Je reste sur la maison. ➜ ✅ Je reste à la maison.",
         "slot_level": "B2",
         "review": true
       },
@@ -1172,7 +1169,7 @@
         "id": "fr:attendre:verb",
         "word": "attendre",
         "level": "A1",
-        "definition": "Rester dans un lieu jusqu'à l'arrivée de quelqu'un.",
+        "definition": "Rester à un endroit sans partir.",
         "example": "J'attends le bus depuis dix minutes.",
         "transcription": "/a.tɑ̃dʁ/",
         "emoji": "⏳",
@@ -1307,7 +1304,7 @@
         "id": "fr:venir:verb",
         "word": "venir",
         "level": "A1",
-        "definition": "Se déplacer pour arriver à l'endroit où l'on est.",
+        "definition": "Se bouger pour arriver à l'endroit où l'on est.",
         "example": "Je viens de terminer mon travail.",
         "transcription": "/və.niʁ/",
         "emoji": "🏃",
@@ -1452,7 +1449,7 @@
         "id": "fr:promettre:verb",
         "word": "promettre",
         "level": "A2",
-        "definition": "S'engager formellement à faire une chose.",
+        "definition": "Dire que l'on va faire quelque chose.",
         "example": "Le candidat promet une baisse des impôts.",
         "transcription": "/pʁɔ.mɛtʁ/",
         "emoji": "🤝",
@@ -1540,21 +1537,21 @@
     },
     "2026-09-15": {
       "A1": {
-        "id": "fr:refuser:verb",
-        "word": "refuser",
+        "id": "fr:finir:verb",
+        "word": "finir",
         "level": "A1",
-        "definition": "Exprimer son désaccord ou rejet.",
-        "example": "Le client refuse de signer ce contrat abusif.",
-        "transcription": "/ʁə.fy.ze/",
-        "emoji": "❌",
+        "definition": "Arriver à la fin.",
+        "example": "J'ai fini de lire ce roman passionnant.",
+        "transcription": "/fi.niʁ/",
+        "emoji": "🏁",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "refuser [quelque chose] / de [verbe]",
-        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
+        "pattern": "finir de [faire quelque chose]",
+        "common_mistake": "❌ J'ai fini pour manger. ➜ ✅ J'ai fini de manger.",
         "antonyms": [
-          "accepter"
+          "commencer"
         ],
         "slot_level": "A1",
         "review": false
@@ -1745,7 +1742,7 @@
         "id": "fr:s-arreter:verb",
         "word": "s'arrêter",
         "level": "A1",
-        "definition": "Cesser de se déplacer ou de faire une action.",
+        "definition": "Arrêter de bouger ou de faire une chose.",
         "example": "Le train s'arrête en gare de Lyon.",
         "transcription": "/sa.ʁɛ.te/",
         "emoji": "🛑",
@@ -1814,20 +1811,20 @@
         "review": false
       },
       "B2": {
-        "id": "fr:etre:verb",
-        "word": "être",
-        "level": "A1",
-        "definition": "Exister, avoir une réalité ou une qualité.",
-        "example": "Je suis à la maison.",
-        "transcription": "/ɛtʁ/",
-        "emoji": "🧍",
-        "preposition": "à",
+        "id": "fr:recevoir:verb",
+        "word": "recevoir",
+        "level": "A2",
+        "definition": "Obtenir quelque chose qui vous est donné ou présenté.",
+        "example": "J’ai reçu une lettre de ma sœur.",
+        "transcription": "/ʁəsəvwaʁ/",
+        "emoji": "📩",
+        "preposition": "none",
         "prepositions": [
-          "à",
-          "dans"
+          "none",
+          "de"
         ],
-        "pattern": "être + à/dans + lieu",
-        "common_mistake": "❌ Je suis en la maison. ➜ ✅ Je suis à la maison.",
+        "pattern": "recevoir [quelque chose] de [quelqu’un]",
+        "common_mistake": "❌ Recevoir par mon ami. ➔ ✅ Recevoir de mon ami.",
         "slot_level": "B2",
         "review": true
       },
@@ -1849,22 +1846,20 @@
         "review": true
       },
       "C2": {
-        "id": "fr:refuser:verb",
-        "word": "refuser",
-        "level": "A1",
-        "definition": "Exprimer son désaccord ou rejet.",
-        "example": "Le client refuse de signer ce contrat abusif.",
-        "transcription": "/ʁə.fy.ze/",
-        "emoji": "❌",
-        "preposition": "de",
+        "id": "fr:devoir:verb",
+        "word": "devoir",
+        "level": "A2",
+        "definition": "Être tenu de payer de l'argent à quelqu'un.",
+        "example": "Je dois partir maintenant.",
+        "transcription": "/doˈvwaʁ/",
+        "emoji": "💸",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none",
+          "à"
         ],
-        "pattern": "refuser [quelque chose] / de [verbe]",
-        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
-        "antonyms": [
-          "accepter"
-        ],
+        "pattern": "devoir [verbe à l’infinitif] / devoir [somme/chose] à [quelqu’un]",
+        "common_mistake": "❌ Je dois de partir. ➔ ✅ Je dois partir.",
         "slot_level": "C2",
         "review": true
       }
@@ -1891,7 +1886,7 @@
         "id": "fr:visiter:verb",
         "word": "visiter",
         "level": "A1",
-        "definition": "Parcourir un lieu pour le découvrir.",
+        "definition": "Aller voir un endroit nouveau.",
         "example": "Nous visitons le musée du Louvre ce matin.",
         "transcription": "/vi.zi.te/",
         "emoji": "🏛️",
@@ -1958,40 +1953,40 @@
         "review": true
       },
       "C2": {
-        "id": "fr:faire:verb",
-        "word": "faire",
+        "id": "fr:aimer-bien:verb",
+        "word": "aimer bien",
         "level": "A1",
-        "definition": "Réaliser une action ou fabriquer quelque chose.",
-        "example": "Je fais mes devoirs.",
-        "transcription": "/fɛʁ/",
-        "emoji": "🛠️",
+        "definition": "Apprécier quelque chose ou quelqu'un de façon modérée.",
+        "example": "J'aime bien ce film.",
+        "transcription": "/ɛ.me bjɛ̃/",
+        "emoji": "👍",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "faire [action]",
-        "common_mistake": "❌ Je fais de mes devoirs. ➜ ✅ Je fais mes devoirs.",
+        "pattern": "aimer bien [quelqu'un / quelque chose]",
+        "common_mistake": "❌ J'aime bien de ce film. ➜ ✅ J'aime bien ce film.",
         "slot_level": "C2",
         "review": true
       }
     },
     "2026-09-19": {
       "A1": {
-        "id": "fr:refuser:verb",
-        "word": "refuser",
+        "id": "fr:acheter:verb",
+        "word": "acheter",
         "level": "A1",
-        "definition": "Exprimer son désaccord ou rejet.",
-        "example": "Le client refuse de signer ce contrat abusif.",
-        "transcription": "/ʁə.fy.ze/",
-        "emoji": "❌",
-        "preposition": "de",
+        "definition": "Obtenir un bien en échange d'argent.",
+        "example": "J'achète des légumes au marché.",
+        "transcription": "/aʃ.te/",
+        "emoji": "🛒",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "refuser [quelque chose] / de [verbe]",
-        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
+        "pattern": "acheter [quelque chose] à [quelqu'un]",
+        "common_mistake": "❌ J'achète pour des fruits de le marchand. ➜ ✅ J'achète des fruits au marchand.",
         "antonyms": [
-          "accepter"
+          "vendre"
         ],
         "slot_level": "A1",
         "review": false
@@ -2171,7 +2166,7 @@
         "id": "fr:se-lever:verb",
         "word": "se lever",
         "level": "A1",
-        "definition": "Passer de la position assise ou couchée à la position debout.",
+        "definition": "Se mettre sur ses pieds.",
         "example": "Je me lève à six heures du matin en semaine.",
         "transcription": "/sə.lə.ve/",
         "emoji": "🧍",
@@ -2243,7 +2238,7 @@
         "id": "fr:attendre:verb",
         "word": "attendre",
         "level": "A1",
-        "definition": "Rester dans un lieu jusqu'à l'arrivée de quelqu'un.",
+        "definition": "Rester à un endroit sans partir.",
         "example": "J'attends le bus depuis dix minutes.",
         "transcription": "/a.tɑ̃dʁ/",
         "emoji": "⏳",
@@ -2277,7 +2272,7 @@
         "id": "fr:se-sentir:verb",
         "word": "se sentir",
         "level": "A1",
-        "definition": "Éprouver une émotion ou une sensation physique.",
+        "definition": "Avoir une sensation.",
         "example": "Je me sens bien.",
         "transcription": "/sə sɑ̃.tiʁ/",
         "emoji": "🌡️",
@@ -2293,21 +2288,21 @@
     },
     "2026-09-22": {
       "A1": {
-        "id": "fr:refuser:verb",
-        "word": "refuser",
+        "id": "fr:apprendre:verb",
+        "word": "apprendre",
         "level": "A1",
-        "definition": "Exprimer son désaccord ou rejet.",
-        "example": "Le client refuse de signer ce contrat abusif.",
-        "transcription": "/ʁə.fy.ze/",
-        "emoji": "❌",
-        "preposition": "de",
+        "definition": "Acquérir des connaissances nouvelles.",
+        "example": "Mon fils apprend à nager à la piscine.",
+        "transcription": "/a.pʁɑ̃dʁ/",
+        "emoji": "🎓",
+        "preposition": "à",
         "prepositions": [
-          "de"
+          "à"
         ],
-        "pattern": "refuser [quelque chose] / de [verbe]",
-        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
+        "pattern": "apprendre à [faire quelque chose]",
+        "common_mistake": "❌ Il apprend de conduire sa voiture. ➜ ✅ Il apprend à conduire sa voiture.",
         "antonyms": [
-          "accepter"
+          "enseigner"
         ],
         "slot_level": "A1",
         "review": false
@@ -2352,7 +2347,7 @@
         "id": "fr:venir:verb",
         "word": "venir",
         "level": "A1",
-        "definition": "Se déplacer pour arriver à l'endroit où l'on est.",
+        "definition": "Se bouger pour arriver à l'endroit où l'on est.",
         "example": "Je viens de terminer mon travail.",
         "transcription": "/və.niʁ/",
         "emoji": "🏃",
@@ -2372,7 +2367,7 @@
         "id": "fr:se-lever:verb",
         "word": "se lever",
         "level": "A1",
-        "definition": "Passer de la position assise ou couchée à la position debout.",
+        "definition": "Se mettre sur ses pieds.",
         "example": "Je me lève à six heures du matin en semaine.",
         "transcription": "/sə.lə.ve/",
         "emoji": "🧍",
@@ -2484,7 +2479,7 @@
         "id": "fr:promettre:verb",
         "word": "promettre",
         "level": "A2",
-        "definition": "S'engager formellement à faire une chose.",
+        "definition": "Dire que l'on va faire quelque chose.",
         "example": "Le candidat promet une baisse des impôts.",
         "transcription": "/pʁɔ.mɛtʁ/",
         "emoji": "🤝",
@@ -2698,7 +2693,7 @@
         "id": "fr:vouloir-dire:verb",
         "word": "vouloir dire",
         "level": "A1",
-        "definition": "Avoir une signification particulière ; avoir l'intention de.",
+        "definition": "Avoir un sens.",
         "example": "Que veut dire ce mot ?",
         "transcription": "/vu.lwaʁ diʁ/",
         "emoji": "❔",
@@ -2732,22 +2727,19 @@
     },
     "2026-09-26": {
       "A1": {
-        "id": "fr:refuser:verb",
-        "word": "refuser",
+        "id": "fr:preferer:verb",
+        "word": "préférer",
         "level": "A1",
-        "definition": "Exprimer son désaccord ou rejet.",
-        "example": "Le client refuse de signer ce contrat abusif.",
-        "transcription": "/ʁə.fy.ze/",
-        "emoji": "❌",
-        "preposition": "de",
+        "definition": "Aimer une chose plus qu'une autre.",
+        "example": "Je préfère le thé chaud au café amertume.",
+        "transcription": "/pʁe.fe.ʁe/",
+        "emoji": "👉",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "refuser [quelque chose] / de [verbe]",
-        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
-        "antonyms": [
-          "accepter"
-        ],
+        "pattern": "préférer [quelque chose] à [autre chose]",
+        "common_mistake": "❌ Je préfère le thé que le café. ➜ ✅ Je préfère le thé au café.",
         "slot_level": "A1",
         "review": false
       },
@@ -2814,7 +2806,7 @@
         "id": "fr:s-arreter:verb",
         "word": "s'arrêter",
         "level": "A1",
-        "definition": "Cesser de se déplacer ou de faire une action.",
+        "definition": "Arrêter de bouger ou de faire une chose.",
         "example": "Le train s'arrête en gare de Lyon.",
         "transcription": "/sa.ʁɛ.te/",
         "emoji": "🛑",
@@ -2912,7 +2904,7 @@
         "id": "fr:finir:verb",
         "word": "finir",
         "level": "A1",
-        "definition": "Arriver au terme d'une action.",
+        "definition": "Arriver à la fin.",
         "example": "J'ai fini de lire ce roman passionnant.",
         "transcription": "/fi.niʁ/",
         "emoji": "🏁",

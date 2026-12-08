@@ -140,7 +140,7 @@ test('a pick does not return inside min(90, pool/2) days at a level', () => {
   }
 });
 
-test('beginner word cards carry an emoji and every transcription is real IPA', () => {
+test('beginner word cards carry an emoji and every pronunciation is IPA or a Latin transliteration', () => {
   for (const { lang, slot, month, file } of calendarFiles) {
     if (!['word', 'noun', 'adjective', 'phrasal-verb', 'verb'].includes(slot)) continue;
     const cal = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -150,7 +150,9 @@ test('beginner word cards carry an emoji and every transcription is real IPA', (
           assert.ok(card.emoji, `${lang}/${slot}/${month} ${date} ${level} (${card.word}): emoji`);
         }
         if (card.transcription) {
-          assert.match(card.transcription, /^\/.+\/$/, `${lang}/${slot} ${card.word}: transcription is slashed`);
+          if (/^\/.+\/$/.test(card.transcription)) continue;
+          assert.equal(lang, 'el', `${lang}/${slot} ${card.word}: only Greek may use a transliteration here`);
+          assert.doesNotMatch(card.transcription, /[\u0370-\u03FF\u1F00-\u1FFF]/, `${lang}/${slot} ${card.word}: transliteration must be Latin script`);
         }
       }
     }

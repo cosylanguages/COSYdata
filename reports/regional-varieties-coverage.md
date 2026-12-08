@@ -1,6 +1,6 @@
 # Regional varieties: coverage and candidates
 
-Updated 2026-12-03.
+Updated 2026-12-08.
 
 The dictionary teaches a named standard variety for each language and lets a
 learner switch to another variety. A regional difference is recorded only when
@@ -13,13 +13,15 @@ Counts are linked pairs, not entries, after the 2026-12-03 batch.
 
 | Language | Standard | Linked varieties | Pairs |
 | --- | --- | --- | --- |
-| English | UK | US, CA, AU, NZ | 127 UK/US pairs, including spelling pairs |
+| English | UK | US, CA, AU, NZ | 129 UK/US pairs, including spelling pairs |
 | French | FR | QC, BE, CH | 15 FR/QC pairs, plus 1 notes-only entry |
 | Portuguese | PT | BR | 24 PT/BR pairs |
 | Spanish | ES | LATAM | 23 ES/LATAM pairs |
 | German | DE | AT, CH | 19 DE/AT/CH pairs |
 | Italian | IT | CH | 2 IT/CH pairs |
 | Armenian | EA | WA | 4 EA/WA month pairs |
+
+The 2026-12-08 batch adds `forward`/`forwards` and `backward`/`backwards` as reciprocal UK/US spelling pairs.
 
 The first 2026-12-03 batch adds these verified pairs:
 

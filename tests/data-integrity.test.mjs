@@ -756,5 +756,5 @@ test('Bashkir countries and nationality adjectives use the nationalities theme',
     assert.notEqual(byId.get(id).emoji, '✨', `${id} must use a country flag`);
   }
   assert.equal(byId.get('ba:koyash:noun').theme, 'nature');
-  assert.equal(byId.get('ba:yanggyr:noun').theme, 'weather');
+  assert.equal(byId.get('ba:yamgyr:noun').theme, 'weather');
 });

@@ -2,22 +2,22 @@
 
 Generated: 2026-12-08
 
-Entries with `valency`: **4923**
-Entries with a complement-taking transitivity but no `valency`: **10** (report-only)
+Entries with `valency`: **5183**
+Entries with a complement-taking transitivity but no `valency`: **13** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
 
 | Language | Entries with valency |
 | --- | ---: |
-| `ba` | 123 |
-| `br` | 146 |
+| `ba` | 117 |
+| `br` | 143 |
 | `cv` | 92 |
 | `de` | 381 |
-| `el` | 247 |
-| `en` | 1764 |
+| `el` | 298 |
+| `en` | 1782 |
 | `es` | 295 |
-| `fr` | 346 |
+| `fr` | 546 |
 | `hy` | 191 |
 | `it` | 355 |
 | `ka` | 194 |
@@ -32,35 +32,35 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 267 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4603 |
+| `verb` | 4863 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1481 |
-| A2 | 1261 |
-| B1 | 631 |
-| B2 | 530 |
-| C1 | 364 |
-| C2 | 656 |
+| A1 | 1477 |
+| A2 | 1333 |
+| B1 | 698 |
+| B2 | 562 |
+| C1 | 425 |
+| C2 | 688 |
 
 ## Pattern frequency
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3180 |
-| `sb` | 426 |
-| `sb/sth` | 422 |
-| `to-infinitive` | 159 |
+| `sth` | 3363 |
+| `sb` | 458 |
+| `sb/sth` | 458 |
+| `to-infinitive` | 158 |
 | `sth to sb` | 155 |
-| `that-clause` | 153 |
+| `that-clause` | 155 |
 | `sb sth` | 79 |
 | `adj` | 72 |
-| `to sth` | 62 |
-| `in sth` | 56 |
+| `to sth` | 68 |
+| `in sth` | 58 |
+| `on sth` | 45 |
 | `to sb` | 45 |
-| `on sth` | 44 |
 | `with sb` | 42 |
 | `on sb/sth` | 36 |
 | `gerund` | 33 |
@@ -69,33 +69,33 @@ Invalid patterns or transitivity conflicts: **0**
 | `sb to do sth` | 29 |
 | `in a place` | 26 |
 | `about sb/sth` | 25 |
-| `to sb/sth` | 24 |
+| `to sb/sth` | 25 |
 | `for sth` | 22 |
 | `from sth` | 21 |
-| `with sb/sth` | 18 |
 | `into sth` | 17 |
+| `with sb/sth` | 17 |
 | `for sb/sth` | 16 |
 | `about sth` | 14 |
 | `at sth` | 14 |
 | `at sb/sth` | 13 |
 | `through sth` | 13 |
 | `wh-clause` | 13 |
-| `bare infinitive` | 11 |
+| `bare infinitive` | 12 |
 | `of sth` | 10 |
 | `against sth` | 8 |
+| `from sb/sth` | 8 |
 | `of sb/sth` | 8 |
 | `sth with sth` | 8 |
 | `at sb` | 7 |
-| `from sb/sth` | 7 |
 | `out of sth` | 6 |
 | `sb do sth` | 6 |
+| `sth from sb` | 6 |
 | `sth into sth` | 6 |
 | `sth to sth` | 6 |
 | `like sb/sth` | 5 |
 | `sb about sth` | 5 |
 | `sb sb` | 5 |
 | `sb to sb` | 5 |
-| `sth from sb` | 5 |
 | `at a place` | 4 |
 | `from a place` | 4 |
 | `sb adj` | 4 |
@@ -139,6 +139,9 @@ Invalid patterns or transitivity conflicts: **0**
 
 | ID | Level | Form | Transitivity |
 | --- | --- | --- | --- |
+| `ba:heperteu:verb` | A1 | `verb` | `transitive` |
+| `ba:hoyou:verb` | A1 | `verb` | `transitive` |
+| `ba:oyrateu:verb` | A1 | `verb` | `transitive` |
 | `tt:atu:verb` | A2 | `verb` | `transitive` |
 | `tt:vatu:verb` | A2 | `verb` | `transitive` |
 | `tt:yandyru:verb` | A2 | `verb` | `transitive` |

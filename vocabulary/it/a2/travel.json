@@ -110,14 +110,14 @@
     "form": "noun",
     "level": "A2",
     "definitions": [
-      "Segnale stradale luminoso con luci rossa, gialla e verde."
+      "Segnale stradale luminoso con luce rossa, gialla e verde."
     ],
     "examples": [
       "Ci fermiamo in auto quando il semaforo diventa rosso."
     ],
     "domain": "general, relocation, travel",
     "theme": "travel",
-    "updated": "2025-01-15",
+    "updated": "2026-12-08",
     "transcription": "/seˈmaː.fo.ro/",
     "emoji": "🚦",
     "no_antonym": true,
@@ -164,8 +164,8 @@
       "Presta molta attenzione all'incrocio stradale con il semaforo."
     ],
     "domain": "general, relocation, travel",
-    "theme": "travel",
-    "updated": "2025-01-15",
+    "theme": "navigation",
+    "updated": "2026-12-08",
     "transcription": "/inˈkroː.tʃo/",
     "emoji": "🔀",
     "no_antonym": true,
@@ -173,7 +173,10 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "incroci",
-    "sub_theme": "vehicles_transportation"
+    "sub_theme": "general",
+    "secondary_themes": [
+      "travel"
+    ]
   },
   {
     "id": "it:parcheggio:noun",
@@ -188,8 +191,8 @@
       "Lasciamo l'auto nel parcheggio sotterraneo in centro."
     ],
     "domain": "general, relocation, travel",
-    "theme": "travel",
-    "updated": "2026-12-03",
+    "theme": "transport",
+    "updated": "2026-12-08",
     "transcription": "/parˈked.dʒo/",
     "emoji": "🅿️",
     "no_antonym": true,
@@ -197,7 +200,7 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "parcheggi",
-    "sub_theme": "vehicles_transportation",
+    "sub_theme": "general",
     "region": [
       "IT"
     ],
@@ -207,7 +210,10 @@
     ],
     "regional_notes": {
       "CH": "In Svizzera italiana si usa spesso « posteggio »."
-    }
+    },
+    "secondary_themes": [
+      "travel"
+    ]
   },
   {
     "id": "it:posteggio:noun",
@@ -222,8 +228,8 @@
       "Ho trovato un posteggio libero vicino alla stazione."
     ],
     "domain": "general, relocation, travel",
-    "theme": "travel",
-    "updated": "2026-12-03",
+    "theme": "transport",
+    "updated": "2026-12-08",
     "transcription": "/poˈsted.dʒo/",
     "emoji": "🅿️",
     "no_antonym": true,
@@ -234,14 +240,17 @@
     "region": [
       "CH"
     ],
-    "sub_theme": "vehicles_transportation",
+    "sub_theme": "general",
     "variant_type": "lexical",
     "regional_equivalents": [
       "it:parcheggio:noun"
     ],
     "regional_notes": {
       "IT": "In Italia si usa più spesso « parcheggio »."
-    }
+    },
+    "secondary_themes": [
+      "travel"
+    ]
   },
   {
     "id": "it:benzinaio:noun",
@@ -855,13 +864,13 @@
     ],
     "sub_theme": "places_destinations",
     "sense": "arrive",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "examples": [
       "Riusciamo a raggiungere la città prima di notte."
     ],
     "sense_group": "it:raggiungere",
     "sense_index": 1,
-    "sense_label": "arrive at",
+    "sense_label": "arrivare",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -889,7 +898,8 @@
     "domain": "general",
     "theme": "travel",
     "sub_theme": "vehicles_transportation",
-    "updated": "2026-11-29"
+    "updated": "2026-12-08",
+    "gender": "feminine"
   },
   {
     "id": "it:allestero:adverb",
@@ -935,14 +945,16 @@
     "examples": [
       "Qual è il vostro itinerario?"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-08",
     "derivatives": [
       {
         "term": "itinerante",
         "form": "adjective"
       }
     ],
-    "plural_form": "itinerari"
+    "plural_form": "itinerari",
+    "gender": "masculine",
+    "article": "l'"
   },
   {
     "id": "it:camera:noun",

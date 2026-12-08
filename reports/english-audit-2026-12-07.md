@@ -571,6 +571,13 @@ Twenty-five English entries carried both a non-empty `antonyms` array and `no_an
 - English level/folder mismatches: **0**.
 - `npm run validate` exits **0**; all **22** `test:*` targets pass.
 
+## Twenty-third pass: homograph metadata check (2026-12-08)
+
+- Reviewed all **28** same word/form/level groups. **27** are genuine homograph sense splits. `space` is one countability split: `en:space:noun` is the countable "physical area" sense and `en:space-room:noun` is the uncountable "available area" sense; they are not duplicates.
+- Fixed the `tip` advice sense, which carried money-tip metadata: theme is now `general`/`abstract_concepts`, synonyms are `hint` and `suggestion`, the emoji is 💡, and the domain is `general, spoken, exam`.
+- Clarified both `space` definitions so the countability distinction is explicit.
+- English entries: **13,778**.
+
 ## Remaining report-only findings
 
 These are not validation failures and were left unchanged because they are backfill gaps or heuristic false positives.
@@ -620,3 +627,79 @@ Result: `npm run validate` exits 0; every test target exits 0 after the final re
 - Project conventions: `AGENTS.md`, `docs/a1-policy.md`, `schemas/vocabulary.schema.json`, `shared/themes.json`.
 
 No entries were added to `reports/needs-review/`; every fixed form is standard and verifiable.
+
+## Twenty-fourth pass: editorial closeout (2026-12-08)
+
+Closed the three editorial questions in the older `reports/needs-review/en-*.md` files.
+
+- Confirmed `sensitive-topic` as intentional metadata. 25 English entries carry it; `enemy`, `god`, `military` and `navy` stay untagged. Policy: `docs/sensitive-topics.md`.
+- Corrected 11 levels against the official Oxford 3000 CEFR list: `electric` and `electronic` A2; `simply` B1; `truly` and `fully` B2; `prince`, `princess`, `diamond`, `nail`, `pipe` and `apart` B1.
+- Added 17 entries: `invisible`, `privately`, and secondary senses for `web`, `nail`, `pipe`, `pole`, `minor`, `cast`, `pitch`, `stroke`, `sack`, `strip`, `trace`, `curl`, `engage`, `pose` and `seal`.
+- Added reciprocal antonyms `visible`/`invisible` and `publicly`/`privately`, linked `backwards` to `forward`, recorded `ok` as a spelling variant of `okay`, and added the chemistry usage note to `acid`.
+- Decided against adding `cannot` (no modal form), `ad` (retired ID), `bacteria` (plural of `bacterium`), `farther`/`farthest` (forms of `far`), `rid`/`spite`/`behalf` (covered by phrases), `sexual` (not in Oxford 3000) and `shot` (sensitive firearm sense).
+
+English entries: 13,795. Total vocabulary: 38,325. `npm run validate` exits 0 and all 22 test targets pass. Details: `reports/english-editorial-closeout-2026-12-08.md`.
+
+## Twenty-fifth pass: remaining secondary senses (2026-12-08)
+
+Added the remaining secondary senses identified by the older Oxford review reports.
+
+- 15 new entries: `cast` throw, `pitch` sound and throw, `mount` mountain and frame, `seal` stamp, `stroke` swimming, `engage` take part, `jelly` US fruit spread, `shell` artillery projectile, `proper` socially acceptable, `pure` morally good and complete, `ideal` noun and `absolute` not limited.
+- 17 existing entries edited to add sense labels and form-specific sense groups for `cast`, `pitch`, `mount`, `seal`, `stroke`, `ideal` and `minor`.
+- `jelly` now carries a UK/US semantic split: the gelatin-dessert sense is tagged UK and the clear fruit-spread sense is tagged US, with usage notes.
+- `shell` artillery projectile carries `sensitive-topic`; coverage is now 26 entries.
+- `self` compounds are separate lexical items, not a sense of `self`, and remain a separate compound batch. `regional` has only the “relating to a region” sense, so no second entry was created.
+
+English entries: 13,810. Total vocabulary: 38,427. `npm run validate` exits 0 and all 22 test targets pass. Details: `reports/english-editorial-closeout-2026-12-08.md`.
+
+## Twenty-sixth pass: definition and example corrections (2026-12-08)
+
+Corrected English entries whose definition or example did not match the headword.
+
+- `by far`: replaced the `far` distance definition and example with the correct degree-phrase meaning and an example containing `by far`; removed the wrong `distant`/`remote` synonyms and map emoji; moved to `b1/grammar.json` with `grammar/adverbs`.
+- `deal` (verb): changed the `deal with` definition to `to buy and sell a particular type of goods`, set `in sth` valency and added a usage note; `deal with` keeps the manage/resolve sense.
+- `cut` (verb): changed the reduce definition to the knife/tool sense, matching `She cut the cake into eight pieces.`; `cut back` keeps the reduce sense and now has an example containing `cut back`.
+- `far` (adverb): covered both distance and degree, added a distance example and moved to `a2/grammar.json` with `grammar/adverbs`.
+- Removed `en:far:preposition` because `far` is not a preposition; its meaning is covered by `en:far-from:preposition`, and the old ID is aliased to it.
+- `you are welcome`: changed the reply-to-thanks definition to the permission sense, matching `You are welcome to ask questions.`, and added the full-phrase IPA.
+- `where do you live`: replaced the duplicate `where` example with a distinct sentence.
+- `Mrs`: corrected the lowercase headword to `Mrs`; `Mr` and `Mrs` examples now use British title style without full stops.
+- `maths`: replaced the fragment definition with `the school subject about numbers and shapes`.
+- `rely`, `rely on`, `deal with` and `cut back`: recorded the correct `unit_type` and added a usage note where the lemma normally takes a particle.
+
+English entries: 13,809. Total vocabulary: 38,527. `npm run validate` exits 0 and all 22 test targets pass.
+
+## Twenty-eighth pass: regional pair and ordinal IPA (2026-12-08)
+
+Added `en:forwards:adverb` as the UK spelling variant of `forward`, and made `forward`/`forwards` and `backward`/`backwards` reciprocal regional pairs. Added the US IPA variant `/ˈtwen.t̬i.əθ/` to `twentieth`. English entries: 13,810. Total vocabulary: 38,605. `npm run validate` exits 0 and all 22 test targets pass.
+
+## Twenty-ninth pass: o'clock definition (2026-12-08)
+
+Corrected `en:o-clock:noun` from the circular, ungrammatical "the hour specified on clock" to "the hour of the day stated after a number". This was the only single-word English headword still appearing in its own definition under the validator's token rule. English entries: 13,810. Total vocabulary: 38,658. `npm run validate` exits 0 and all 22 test targets pass.
+
+## Thirtieth pass: secondary senses and small fixes (2026-12-08)
+
+Added 21 secondary senses for Oxford 3000 multi-POS words: `associate` noun, `chief` noun, `crack` verb, `dear` British “expensive”, `draft` verb, `equivalent` noun, `final` noun, `flash` verb, `lean` adjective, `level` adjective, `master` noun, `rear` noun, `reverse` noun, `rush` noun, `surface` verb, `material` adjective, `motor` adjective, `polish` noun, `pop` verb, `rank` verb and `faint` verb. Each new entry carries a form-specific sense group, a sense label, a definition that does not contain the headword, and an example that does.
+
+Also in this pass:
+
+- `priest` moved to `religion/general` and broadened to “a person who performs religious ceremonies and duties”.
+- `comfortably` now uses Cambridge's reduced form `/ˈkʌmf.tə.bli/` for UK and US; the full form is noted.
+- `ms` records the weak form `/məz/` in `usage_note`.
+- `sticky`, `shiny` and `untidy` now carry comparatives and superlatives.
+
+English entries: 13,831. Total vocabulary: 38,743. `npm run validate` exits 0 and all 22 test targets pass.
+
+## Thirty-first pass: closing the English review backlog (2026-12-08)
+
+Added 23 entries:
+
+- Religious/physics: `lord` “the Lord”, `mass` physics, `mass` “Mass”.
+- Descriptors/actions: `mad` “mentally ill”, `mad` “very foolish”, `reverse` adjective, `level` verb, `upper` noun, `pop` noun “a sudden sound”, `steep` verb, `damp` verb, `hollow` verb, `exact` verb.
+- Society/media: `draft` US “conscription”, `ad` short form.
+- Communication/grammar: `dear` letter greeting, `cannot`.
+- General: `rid`, `spite`, `behalf`, `bacteria`, `shot` “gunfire”, `sexual`.
+
+Also added explicit sense groups and labels to 14 existing secondary-sense entries that still lacked them: `lord`, `mad`, `mass`, `upper`, `steep`, `stiff`, `damp`, `hollow`, `keen`, `exact`, `sack` (dismiss), `curl` (hair), `trace` (sign) and `strip` (undress).
+
+English entries: 13,854. Total vocabulary: 38,889. Levels: A1 1,776; A2 3,161; B1 3,230; B2 2,717; C1 1,874; C2 1,096. `npm run validate` exits 0 and all 22 test targets pass.
