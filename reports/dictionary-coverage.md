@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **39,170**
-- Entries inside declared scope: **34,467**
-- Missing against in-scope floors: **21,553** entries
+- Entries audited: **39,186**
+- Entries inside declared scope: **34,483**
+- Missing against in-scope floors: **21,537** entries
 - Missing pronunciation (IPA or transliteration): **3,903**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -27,7 +27,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `br` | **576** ! | **9** ! | - (1) | - (144) | - (3) | - (0) | 733 | 1515 |
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
-| `el` | 1196 | **920** ! | **272** ! | **230** ! | - (84) | - (143) | 2845 | 2778 |
+| `el` | 1196 | **936** ! | **272** ! | **230** ! | - (84) | - (143) | 2861 | 2762 |
 | `en` | 1776 | 3161 | 3230 | 2717 | 1874 | - (1096) | 13854 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
 | `fr` | 1782 | 1370 | **1069** ! | **537** ! | **219** ! | - (307) | 5284 | 2175 |
@@ -45,7 +45,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
-| 2 | `el` | 2618 | 2778 | 45 |
+| 2 | `el` | 2634 | 2762 | 45 |
 | 3 | `fr` | 4977 | 2175 | 2 |
 | 4 | `it` | 3560 | 1965 | 1 |
 | 5 | `tt` | 534 | 1566 | 50 |
@@ -99,12 +99,12 @@ Declared scope: A1 → A2. In-scope entries: 1561. Missing against floors: **572
 
 ### `el`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2618. Missing against floors: **2778**. Missing core themes: **45**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2634. Missing against floors: **2762**. Missing core themes: **45**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1196 | 900 | 0 | activities, arts, media, navigation, personality, sports, transport |
-| A2 | 920 | 1200 | 280 | — |
+| A2 | 936 | 1200 | 264 | — |
 | B1 | 272 | 1500 | 1228 | activities, animals, business, clothing, crime, descriptors, internet, leisure, measurement, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, time, transport, weather |
 | B2 | 230 | 1500 | 1270 | activities, animals, crime, family, geography, internet, measurement, navigation, numbers, objects, personality, religion, sports, time, transport, travel, weather |
 

@@ -33,6 +33,12 @@ Scope: all 2,651 Greek entries across A1–C2.
 - Greek display text now matches English, French and Russian. The only Latin strings left are the three C2 legal-maxim headwords (`in dubio pro reo`, `nulla poena sine lege`, `ne bis in idem`), which are the headwords themselves.
 - The same English `usage_note`/`sense_label` pattern still exists in Armenian, Georgian, Bashkir, Chuvash and Tatar; it is out of scope for this Greek task.
 
+## A2 vocabulary batch 15 (same day, 16 entries added)
+
+- Added sixteen A2 lemmas from the Lingolifto A2 list: `αναρρίχηση`, `γκρεμός`, `εβίβα`, `κλικ`, `κυκλώνω`, `ξεκάθαρα`, `ξυλάκια`, `ορειβασία`, `πατατάκι`, `σαφής`, `σαφώς`, `σιφονιέρα`, `σκάκι`, `τσίλι`, `τσιγάρο`, `χημεία`.
+- Greek A2 is now 936 entries (floor 1,200; deficit 264).
+- New level discrepancies against the source: `επιλογή` (dictionary B1 vs A2), `κλίμα` (B1).
+
 ## A2 vocabulary batch 14 (same day, 15 entries added)
 
 - Added fifteen A2 lemmas from the Lingolifto A2 list: `αποδυτήριο`, `γοητευτικός`, `εξαπατώ`, `επιταγή`, `κασέρι`, `κεφάλαιο`, `κουβέντα`, `μετεπιβιβάζομαι`, `πρωταθλητής`, `συνομιλία`, `τσατ`, `τσατάρω`, `τσεκ-ιν`, `φιλανθρωπία`, `ψιλά`.
