@@ -6,8 +6,8 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,307**
-- Entries inside declared scope: **33,602**
+- Entries audited: **38,308**
+- Entries inside declared scope: **33,603**
 - Missing against in-scope floors: **22,153** entries
 - Missing pronunciation (IPA or transliteration): **4,238**
 - Foreign-script contamination: **0** field(s)
@@ -30,7 +30,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `el` | 1196 | **726** ! | **272** ! | **230** ! | - (84) | - (143) | 2651 | 2972 |
 | `en` | 1776 | 3164 | 3213 | 2654 | 1874 | - (1097) | 13778 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
-| `fr` | 1741 | 1220 | **774** ! | **452** ! | **213** ! | - (307) | 4707 | 2561 |
+| `fr` | 1742 | 1220 | **774** ! | **452** ! | **213** ! | - (307) | 4708 | 2561 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
 | `it` | 1328 | **905** ! | **958** ! | **352** ! | - (166) | - (305) | 4014 | 1985 |
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
@@ -46,7 +46,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
 | 2 | `el` | 2424 | 2972 | 46 |
-| 3 | `fr` | 4400 | 2561 | 2 |
+| 3 | `fr` | 4401 | 2561 | 2 |
 | 4 | `it` | 3543 | 1985 | 58 |
 | 5 | `tt` | 534 | 1566 | 50 |
 | 6 | `ba` | 553 | 1547 | 51 |
@@ -131,11 +131,11 @@ Declared scope: A1 → A2. In-scope entries: 1287. Missing against floors: **813
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4400. Missing against floors: **2561**. Missing core themes: **2**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4401. Missing against floors: **2561**. Missing core themes: **2**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1741 | 900 | 0 | — |
+| A1 | 1742 | 900 | 0 | — |
 | A2 | 1220 | 1200 | 0 | — |
 | B1 | 774 | 1500 | 726 | — |
 | B2 | 452 | 1500 | 1048 | geography |
