@@ -102,4 +102,4 @@ Added `forwards` and the `forward`/`forwards` and `backward`/`backwards` regiona
 
 ## Later correction (thirtieth pass)
 
-Added 21 secondary senses for Oxford 3000 multi-POS words, moved `priest` to `religion/general` with a religion-neutral definition, recorded the reduced pronunciation of `comfortably` and the weak form of `ms`, and added comparatives/superlatives for `sticky`, `shiny` and `untidy`. Current counts: English 13,831; total 38,679. See `reports/english-audit-2026-12-07.md` for the full list.
+Added 21 secondary senses for Oxford 3000 multi-POS words, moved `priest` to `religion/general` with a religion-neutral definition, recorded the reduced pronunciation of `comfortably` and the weak form of `ms`, and added comparatives/superlatives for `sticky`, `shiny` and `untidy`. Current counts: English 13,831; total 38,730. See `reports/english-audit-2026-12-07.md` for the full list.
