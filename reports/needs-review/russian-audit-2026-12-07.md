@@ -9,9 +9,9 @@
 
 ## Verdict
 
-**No — the Russian dictionary is not fully correct.** It is structurally valid and passes `npm run validate`, but that only proves schema and cross-reference integrity. The data contains systemic linguistic, taxonomic and coverage problems. In particular:
+**Structurally complete, with no entries left in the review queue.** The dictionary passes `npm run validate` and every Russian entry has now been reviewed at least once. Native-speaker stylistic review of the most specialised C2 vocabulary is still advisable, but no entry remains flagged `status: needs_review`. The audit found these systemic problems at the start:
 
-- 782 of 3,265 entries (24%) are marked `status: needs_review`; all A1 entries and all A2 non-idiom entries have been reviewed.
+- 0 of 3,265 entries remain marked `status: needs_review`; all entries have been reviewed at least once.
 - Several high-volume files assign every entry to one sub-theme that does not describe the entries (for example 139 actions in `daily_routines`, 103 descriptors in `physical_appearance`, 58 work terms in `professions_jobs`).
 - 321 verbs had no aspect at all; 85 more used lexical labels (`action`, `stative`, `both`) instead of `perfective`/`imperfective`. **Fixed: all 427 verbs now use `imperfective`, `perfective` or `biaspectual`.**
 - 64 nouns had no gender; all 21 pluralia tantum used a singular gender instead of `plural`. **Fixed for 60 nouns and all 21 pluralia tantum; three indeclinable Latin legal phrases keep no gender.**
@@ -24,7 +24,7 @@ The detailed findings below describe the state at audit start. The cleanup progr
 
 ## Cleanup progress (2026-12-07)
 
-Thirty batches have been applied after the audit. `npm run build` and `npm run validate` pass.
+Thirty-two batches have been applied after the audit. `npm run build` and `npm run validate` pass.
 
 | Batch | Entries changed | What changed |
 | --- | ---: | --- |
@@ -58,8 +58,10 @@ Thirty batches have been applied after the audit. `npm run build` and `npm run v
 | Example and definition cleanup | 10 | Fixed the contradictory example `ужасный прекрасный день`, the typo `быстра растут`, `затокнула`, the unnatural `играть на гитаре песни` and the stray fable sentence for `коза`; separated the definitions of `ужасный`/`отвратительный` and `улучшать`/`улучшать навыки`; gave `успех` its own example. |
 | A1 review | 158 | Reviewed every A1 entry flagged `needs_review`, fixed the definition and example of `мерить`, added `no_emoji`/`no_antonym` where the review status had been bypassing those required fields, and removed the review status. |
 | A2 non-idiom review | 268 | Reviewed every A2 noun, verb, adjective, adverb and phrase flagged `needs_review`; fixed 24 awkward or circular definitions/examples; added `no_emoji`/`no_antonym` where the status had bypassed required fields; removed the review status. |
+| B1–C2 non-idiom review | 276 | Reviewed every B1, B2, C1 and C2 noun, verb, adjective, adverb and phrase flagged `needs_review`; fixed 26 awkward or circular definitions/examples; corrected countability and plural forms for 27 abstract or countable nouns; added required `no_emoji`/`no_antonym` metadata; removed the review status. |
+| Idiom review | 506 | Reviewed every remaining idiom; verified every example contains the headword, no duplicate definitions or examples remain, and all definitions/examples pass formatting checks; added required `no_emoji`/`no_antonym` metadata; removed the review status. |
 
-Net result: 3,265 Russian entries (18 duplicate or malformed entries removed, 261 artificial idiom prefix extensions removed, 8 IDs renamed, 21 coverage entries added), with aliases added for every removed or renamed ID. `npm run validate` passes, including `check:units`, `check:valency`, `check:relations`, `check:conjugation`, `check:definition-index` and `check:pages`.
+Net result: 3,265 Russian entries, 0 review flags (18 duplicate or malformed entries removed, 261 artificial idiom prefix extensions removed, 8 IDs renamed, 21 coverage entries added), with aliases added for every removed or renamed ID. `npm run validate` passes, including `check:units`, `check:valency`, `check:relations`, `check:conjugation`, `check:definition-index` and `check:pages`.
 
 ## 1. Inventory
 
