@@ -14,21 +14,21 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 41984 |
+| Entries scanned | 42063 |
 | Definitions containing the headword | 124 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1685 |
-| Strings with many unknown words | 18082 |
+| Strings with above-level content words | 1686 |
+| Strings with many unknown words | 18147 |
 | Sentences above the level length limit | 7 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1397 | 0 | 0 | 0 | 0 | 6 | 993 | 0 |
+| ba | 1476 | 0 | 0 | 0 | 0 | 7 | 1058 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
@@ -171,6 +171,7 @@ A string is listed when it has at least two content words above the entry level 
 - `ba:oyrateu:verb (A1, definitions)`: Берәй кешегә белем йәки күнекмә биреү. [белем:A2, күнекмә:A2]
 - `ba:elmak:noun (A1, definitions)`: Кейем элә торған әйбер. [кейем:A2, әйбер:A2]
 - `ba:hughan:noun (A1, definitions)`: Ашҡа тәм биреүсе үҫемлек. [тәм:A2, үҫемлек:A2]
+- `ba:nama:noun (A1, definitions)`: Аныҡ булмаған предмет йәки хәл. [предмет:A2, хәл:A2]
 - `ba:baksa:noun (A1, definitions)`: Йорт янында үҫемлектәр үҫтерелгән ер. [йорт:A2, үҫемлектәр:A2]
 - `de:machen:verb (A1, definitions)`: Etwas erschaffen oder produzieren; etwas verursachen. [produzieren:B2, verursachen:B2]
 - `de:bringen:verb (A1, examples)`: Bringen Sie Ihren Ausweis zum Vorstellungsgespräch mit. [ausweis:A2, vorstellungsgesprach:A2]
@@ -265,7 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:fit:verb (A1, examples)`: These new shoes fit me perfectly. [shoes:A2, perfectly:A2]
 - `en:raise:verb (A1, examples)`: The campaign raised awareness of workplace mental health. [campaign:A2, awareness:B1, workplace:B1, mental:B1, health:B1]
 - `en:show:verb (A1, definitions)`: to allow something to be seen; display [allow:A2, display:A2]
-- `en:smell:verb (A1, definitions)`: to perceive or notice a scent using your nose [perceive:B1, notice:A2]
 
 ### 3.2 Strings with many unknown words
 
@@ -300,7 +300,7 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:yugaltyu:verb (A1, definitions)`: Берәй нәмәгә хужа булыуҙан туҡтау. [берәй, нәмәгә, булыуҙан]
 - `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [берәй, нәмәне, үткер, менән, бүлеү]
 - `ba:borou:verb (A1, definitions)`: Берәй йүнәлешкә боролоу. [берәй, йүнәлешкә, боролоу]
-- `ba:borou:verb (A1, examples)`: Офис янында һулға боролоғоҙ. [офис, янында, һулға, боролоғоҙ]
+- `ba:borou:verb (A1, examples)`: Офис янында һулға боролоғоҙ. [янында, һулға, боролоғоҙ]
 - `ba:kiltereu:verb (A1, definitions)`: Берәй нәмәне үҙең менән алып килеү. [берәй, нәмәне, үҙең, менән, алып]
 - `ba:kiltereu:verb (A1, examples)`: Эшкә үҙең менән төшкө аш килтер. [эшкә, үҙең, менән, төшкө, килтер]
 - `ba:ayteu:verb (A1, definitions)`: Берәй нәмәне һүҙ менән белдереү. [берәй, нәмәне, менән, белдереү]
