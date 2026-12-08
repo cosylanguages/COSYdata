@@ -21,14 +21,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
 | Strings with above-level content words | 1659 |
-| Strings with many unknown words | 18378 |
+| Strings with many unknown words | 18383 |
 | Sentences above the level length limit | 8 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 673 | 0 | 0 | 0 | 0 | 0 | 599 | 0 |
+| ba | 673 | 0 | 0 | 0 | 0 | 0 | 604 | 0 |
 | br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |

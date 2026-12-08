@@ -8,6 +8,7 @@
 - Corrected Bashkir orthography: `торган` → `торған`, `вакыт` → `ваҡыт`, `үзгәр` → `үҙгәр`, `тееш` → `тиеш`, `өлешө` → `өлөшө`, `җиһаз` → `йыһаз`, `дәрәҗә` → `дәрәжә`, `һыйыҡлыҡ` → `шыйыҡлыҡ`, `зур` → `ҙур`, `тиз` → `тиҙ`, `Канун` → `Ҡанун`, and related forms.
 - Rewrote 45 definitions that contained their own headword (the content audit now reports 0 for Bashkir).
 - Corrected wrong definitions for `bush`, `saf`, `yyly`, `salamat`, `esh`, `baksa`, `hagynyu`, `hynyu`, `botorou`, `baylau`, `kompyuter`, `tuly`, and others.
+- Corrected 21 additional B2 definitions and examples: accompaniment (`оҙата барыу`), tying (`бәйләү`), struggle (`көрәшеү`), wistful (`һағышлы`), youth leader (`йәшлек башлығы`), imitation (`оҡшатыу`), network (`селтәр`), hand over (`тапшырыу`), constant (`даими`), youth/future (`йәштәр һәм киләсәк`), press freedom (`матбуғат иреге`), sustainable energy (`тотороҡло энергетика`), anti-poverty work (`ярлылыҡҡа ҡаршы көрәш`), clean transport (`таҙа транспорт`), justice (`ғәҙеллек`), article (`мәҡәлә`), shaped (`шекләнгән`), grow (`үҫтереү`), widen (`киңәйтеү`), anger (`асыу`) and thought (`фекер`).
 - Renamed 51 headwords/IDs (42 lexical headwords plus 9 function-word parts of speech) and aliased the old IDs in `shared/id-aliases.json`.
 - Removed 10 duplicate entries and aliased their IDs to the surviving entries.
 - Reclassified `һәм`, `ләкин`, `йәки`, `сөнки` as conjunctions, `түгел` as a particle, and `өсөн`, `белән`, `тураһында`, `һуң` as postpositions.
@@ -17,8 +18,8 @@
 
 ## Remaining work
 
-- 129 B2 entries still carry `status: needs_review`; 125 have no `domain`, 125 have neither `antonyms` nor `no_antonym`, and 239 have no usable transcription (118 empty strings, mostly numerals).
-- 50 core A1/A2 themes are still missing; A1 has 542 entries against a floor of 900, A2 has 11 against 1,200.
+- 129 entries still carry `status: needs_review` (125 B2, 2 A2, 2 A1); 125 have no `domain`, 125 have neither `antonyms` nor `no_antonym`, and 239 have no usable transcription (118 empty strings, mostly numerals).
+- 50 core A1/A2 themes are still missing; A1 has 534 entries against a floor of 900, A2 has 11 against 1,200.
 - `ba:zhek-kureu` (жек күреү) is a Tatar-influenced expression kept for review; verify it against a Bashkir dictionary before promoting it.
 - `ba:oshatyu` is now `transitive` with valency `["sth"]` because the definition is “to like”; verify the Bashkir verb’s argument structure.
 - The weekday IPA in `seasons.months.days.json` uses bracket notation and final `-e`; the other weekdays still use `-ɪ`. Normalise the style in a later pass.
