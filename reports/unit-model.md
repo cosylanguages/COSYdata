@@ -8,19 +8,19 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 40407 |
-| Entries with `pos` | 13407 |
+| Entries scanned | 41903 |
+| Entries with `pos` | 14972 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 11118 |
+| Entries with `unit_type` | 12685 |
 | Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) missing `transitivity` | 0 |
+| Verbs (and verb idioms) missing `transitivity` | 4 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
-| Numbers missing `number_type` | 0 |
+| Numbers missing `number_type` | 2 |
 | Idioms/proverbs/interjections/formulas missing `register` | 4 |
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
@@ -32,7 +32,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 1146 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| br | 726 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| br | 753 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | cv | 598 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | el | 3130 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
@@ -44,28 +44,28 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
 | ru | 3265 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
-| tt | 660 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| tt | 2129 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 6 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 19219 |
-| verb | 6295 |
-| adjective | 5854 |
-| idiom | 3132 |
-| phrase | 2240 |
-| number | 1591 |
-| adverb | 1014 |
-| pronoun | 280 |
+| noun | 20474 |
+| verb | 6393 |
+| adjective | 5965 |
+| idiom | 3129 |
+| phrase | 2224 |
+| number | 1594 |
+| adverb | 1047 |
+| pronoun | 288 |
 | preposition | 242 |
 | interjection | 203 |
-| conjunction | 115 |
-| determiner | 81 |
+| conjunction | 117 |
+| determiner | 84 |
 | proverb | 70 |
 | phrasal_verb | 45 |
-| particle | 13 |
-| postposition | 12 |
+| particle | 14 |
+| postposition | 13 |
 | expression | 1 |
 
 ## Findings
@@ -98,7 +98,10 @@ None.
 
 ### 5. `transitivity` missing on verbs and verb idioms
 
-None.
+- `tt:kaitaru:verb` (A2)
+- `tt:alyshtyru:verb` (A2)
+- `tt:iste-kaldyru:verb` (A2)
+- `tt:utuklau:verb` (A2)
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
@@ -114,7 +117,8 @@ None.
 
 ### 9. `number_type` missing on numbers
 
-None.
+- `tt:ikau:number` (A1)
+- `tt:dista:number` (A2)
 
 ### 10. `register` missing on idioms/proverbs/interjections/formulas
 
@@ -137,7 +141,9 @@ None.
 
 ## Recommended order
 
-1. Fill `register` for the 4 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
+1. Fill `transitivity` for the 4 verb(s) listed above.
+2. Fill `number_type` for the 2 number(s) listed above.
+3. Fill `register` for the 4 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 

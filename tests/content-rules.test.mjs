@@ -4,12 +4,14 @@ import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 const {
+  normalize,
   tokenize,
   containsSequence,
   isEnglishContamination,
   stripRomanNumerals,
   scriptOf,
   lookupLevel,
+  tatarCandidates,
 } = require('../scripts/audit-content-rules.cjs');
 
 test('containsSequence catches the headword as a token sequence', () => {
@@ -71,6 +73,87 @@ test('lookupLevel handles common English spelling changes', () => {
   ]) {
     assert.notEqual(lookupLevel(map, token, 'en'), null, token);
   }
+});
+
+test('lookupLevel resolves common Tatar noun inflections', () => {
+  const map = new Map([
+    ['нәрсә', { level: 1, id: 'tt:narsa:pronoun' }],
+    ['кеше', { level: 1, id: 'tt:keshe:noun' }],
+    ['сан', { level: 1, id: 'tt:san:noun' }],
+    ['өлеш', { level: 2, id: 'tt:olesh:noun' }],
+  ]);
+  assert.equal(lookupLevel(map, 'нәрсәне', 'tt'), 1);
+  assert.equal(lookupLevel(map, 'нәрсәнең', 'tt'), 1);
+  assert.equal(lookupLevel(map, 'кешегә', 'tt'), 1);
+  assert.equal(lookupLevel(map, 'кешенең', 'tt'), 1);
+  assert.equal(lookupLevel(map, 'санына', 'tt'), 1);
+  assert.equal(lookupLevel(map, 'өлеше', 'tt'), 2);
+});
+
+test('lookupLevel resolves common Tatar verb forms from their infinitives', () => {
+  const map = new Map([
+    ['тору', { level: 1, id: 'tt:toru:verb' }],
+    ['булу', { level: 1, id: 'tt:bulu:verb' }],
+    ['куллану', { level: 2, id: 'tt:kullanu:verb' }],
+    ['ясау', { level: 1, id: 'tt:yasau:verb' }],
+    ['урнашу', { level: 2, id: 'tt:urnashu:verb' }],
+    ['кию', { level: 1, id: 'tt:kiyu:verb' }],
+    ['бирү', { level: 1, id: 'tt:biru:verb' }],
+    ['яшәү', { level: 1, id: 'tt:yashau:verb' }],
+    ['үсү', { level: 1, id: 'tt:usu:verb' }],
+    ['килү', { level: 1, id: 'tt:kilu:verb' }],
+    ['күрсәтү', { level: 1, id: 'tt:kursatu:verb' }],
+  ]);
+  for (const token of [
+    'торган', 'булган', 'кулланыла', 'ясала', 'урнашкан',
+    'кия', 'бирә', 'яши', 'үсә', 'килә', 'күрсәтә',
+  ]) {
+    assert.notEqual(lookupLevel(map, token, 'tt'), null, token);
+  }
+});
+
+test('lookupLevel resolves Tatar possessive, case and participle chains', () => {
+  const map = new Map([
+    ['күләм', { level: 2, id: 'tt:kulam:noun' }],
+    ['өлеш', { level: 2, id: 'tt:olesh:noun' }],
+    ['булу', { level: 1, id: 'tt:bulu:verb' }],
+    ['бирү', { level: 1, id: 'tt:biru:verb' }],
+    ['якын', { level: 1, id: 'tt:yakyn:adjective' }],
+    ['бәйләнү', { level: 2, id: 'tt:baylanu:verb' }],
+  ]);
+  for (const token of ['күләме', 'өлешен', 'булмаган', 'бирүче', 'якындагы', 'бәйләнгән']) {
+    assert.notEqual(lookupLevel(map, token, 'tt'), null, token);
+  }
+});
+
+test('Tatar fallback does not turn unrelated nouns into known words', () => {
+  const map = new Map([
+    ['бал', { level: 1, id: 'tt:bal:noun' }],
+    ['төн', { level: 1, id: 'tt:ton:noun' }],
+    ['китап', { level: 1, id: 'tt:kitap:noun' }],
+  ]);
+  assert.equal(lookupLevel(map, 'бала', 'tt'), null);
+  assert.equal(lookupLevel(map, 'төнлә', 'tt'), null);
+  assert.equal(lookupLevel(map, 'китап', 'tt'), 1);
+});
+
+test('Tatar fallback does not apply to other languages', () => {
+  const map = new Map([['тору', { level: 1, id: 'tt:toru:verb' }]]);
+  assert.equal(lookupLevel(map, 'торган', 'en'), null);
+  assert.equal(tatarCandidates('торган').has('тору'), true);
+});
+
+test('normalize keeps Cyrillic й distinct from и', () => {
+  assert.equal(normalize('хайван'), 'хайван');
+  assert.equal(normalize('йөри'), 'йөри');
+  assert.equal(normalize('буйлап'), 'буйлап');
+  assert.notEqual(normalize('хайван'), normalize('хаиван'));
+});
+
+test('normalize still folds Latin accents and preserves Chuvash Cyrillic breves', () => {
+  assert.equal(normalize('café'), 'cafe');
+  assert.equal(normalize('ӑ'), 'ӑ');
+  assert.equal(normalize('ӗ'), 'ӗ');
 });
 
 test('lookupLevel resolves French regular verb forms', () => {
