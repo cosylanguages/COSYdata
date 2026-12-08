@@ -675,4 +675,4 @@ Added `en:forwards:adverb` as the UK spelling variant of `forward`, and made `fo
 
 ## Twenty-ninth pass: o'clock definition (2026-12-08)
 
-Corrected `en:o-clock:noun` from the circular, ungrammatical "the hour specified on clock" to "the hour of the day stated after a number". This was the only single-word English headword still appearing in its own definition under the validator's token rule. English entries: 13,810. Total vocabulary: 38,605. `npm run validate` exits 0 and all 22 test targets pass.
+Corrected `en:o-clock:noun` from the circular, ungrammatical "the hour specified on clock" to "the hour of the day stated after a number". This was the only single-word English headword still appearing in its own definition under the validator's token rule. English entries: 13,810. Total vocabulary: 38,658. `npm run validate` exits 0 and all 22 test targets pass.
