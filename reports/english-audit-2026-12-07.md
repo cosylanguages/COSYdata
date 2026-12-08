@@ -537,6 +537,20 @@ Twenty-five English entries carried both a non-empty `antonyms` array and `no_an
 - English proverbs: **30**.
 - `npm run validate` exits **0**; all **22** `test:*` targets pass.
 
+## Twenty-first pass: sense groups and verb-form valency (2026-12-08)
+
+- Added `sense_group` and `sense_index` to all **72** English sense entries that had a `sense` but no group. Groups are scoped by word and form (`en:book`, `en:book-verb`, `en:right-adjective`, `en:right-adverb`, `en:pole`, …), so the group never mixes unrelated headwords.
+- `drank` and `eaten` now inherit `transitivity: ambitransitive` and `valency: ["sth"]` from `drink` and `eat`.
+- English entries with `sense` but no `sense_group`: **72 → 0**.
+- English entries with `sense_group` but no `sense_index`: **0**.
+
+### Final state (twenty-first pass)
+
+- Total vocabulary: **38,279** (English **13,779**).
+- English levels: A1 **1,776**; A2 **3,164**; B1 **3,212**; B2 **2,654**; C1 **1,876**; C2 **1,097**.
+- English proverbs: **30**.
+- `npm run validate` exits **0**; all **22** `test:*` targets pass.
+
 ## Remaining report-only findings
 
 These are not validation failures and were left unchanged because they are backfill gaps or heuristic false positives.
