@@ -20,4 +20,4 @@ Levels, definitions and IPA for these 43 nouns were written from general lexicog
 - Added senses: `web` spider's web, `nail` fingernail, `pipe` smoking pipe and `pole` geographic pole.
 - `priest` wording is already limited to “some Christian churches”; left unchanged.
 - `acid` now carries a usage note for the uncountable chemistry sense.
-- `jelly` US fruit-spread sense and `shell` bullet sense remain open.
+- Twenty-fifth pass added the `jelly` US fruit-spread sense with UK/US usage notes, and the `shell` artillery-projectile sense tagged `sensitive-topic`. No secondary noun sense from this report remains open.

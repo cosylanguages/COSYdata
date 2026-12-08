@@ -4,7 +4,7 @@ This report closes the three editorial questions left open by the older `reports
 
 ## Sensitive-topic tag
 
-Confirmed as intentional metadata. Twenty-five English entries carry `tags: ["sensitive-topic"]`; `enemy`, `god`, `military` and `navy` remain untagged as institutional or neutral terms. The policy is in `docs/sensitive-topics.md`.
+Confirmed as intentional metadata. Twenty-six English entries carry `tags: ["sensitive-topic"]`, including the smoking-pipe sense of `pipe` and the artillery-projectile sense of `shell`; `enemy`, `god`, `military` and `navy` remain untagged as institutional or neutral terms. The policy is in `docs/sensitive-topics.md`.
 
 ## Level corrections
 
@@ -30,7 +30,7 @@ Confirmed as already correct against Oxford 3000: `sailor` B1, `king` A2, `queen
 
 A full alignment of all 3,198 English entries that appear in Oxford 3000 would change 1,595 levels. That is a separate curriculum decision, not a typo fix; this pass corrects only the entries raised in the needs-review reports.
 
-## Secondary senses added
+## Secondary senses added in the twenty-fourth pass
 
 - `web` — spider's web
 - `nail` — fingernail
@@ -61,16 +61,33 @@ Also added: `invisible` (adjective) and `privately` (adverb). `invisible` is the
 - `shot`: sensitive firearm sense; left out.
 - `forwards`: `backwards` points to the existing `forward` instead.
 
+## Secondary senses added in the twenty-fifth pass
+
+- `cast` — throw something somewhere
+- `pitch` — highness or lowness of sound; throw something with force
+- `mount` — mountain, especially in names; frame or support
+- `seal` — official stamp
+- `stroke` — swimming stroke
+- `engage` — take part in an activity
+- `jelly` — US clear fruit spread, with UK/US usage notes and `region` tags
+- `shell` — artillery projectile, tagged `sensitive-topic`
+- `proper` — socially acceptable
+- `pure` — morally good; complete or absolute
+- `ideal` — noun, principle or standard
+- `absolute` — not limited by law or authority
+
+Sense groups were normalised for `cast`, `pitch`, `mount`, `seal`, `stroke`, `ideal` and `minor`, so words with more than one `form` use form-specific groups such as `en:cast-noun` and `en:cast-verb`.
+
 ## Remaining secondary senses
 
-These are still primary-sense entries. They are content expansion, not validation errors:
+- `self` compounds are separate lexical items, not a sense of the noun `self`; they remain a separate compound batch.
+- `regional` has only the “relating to a region” sense, so no second entry was created.
+- No other secondary sense from the older reports remains open.
 
-- `cast` (throw), `pitch` (sound, throw), `mount` (mountain, frame), `seal` (stamp, animal verb), `stroke` (swimming stroke), `self` compounds, `engage` (take part), `curl` (verb noun pair covered), `sack` (bag sense already covered).
-- `jelly` US fruit-spread sense and `shell` bullet sense.
-- `proper`, `pure`, `ideal`, `absolute`, `regional` and the other adjectives listed in `en-batch3-en.md`.
+English entries: 13,810. Total vocabulary: 38,427.
 
 ## Sources
 
 - Oxford University Press, `The Oxford 3000 by CEFR level` (official PDF).
-- Wiktionary entries for the new secondary senses and IPA.
+- Wiktionary entries for `cast`, `pitch`, `mount`, `seal`, `stroke`, `engage`, `jelly`, `shell`, `proper`, `pure`, `ideal` and `absolute`, plus IPA.
 - `schemas/themes.json`, `schemas/vocabulary.schema.json` and `docs/domain-and-tagging-conventions.md`.

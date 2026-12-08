@@ -26,4 +26,5 @@
 ## Status 2026-12-08
 
 Most listed gaps are now entries. This closeout added `invisible`, `privately`, `minor` noun and the secondary senses listed in `reports/english-editorial-closeout-2026-12-08.md`.
-Still open: `ad`, `cannot`, `rid`/`spite`/`behalf` (covered by phrases), `bacteria` (plural of `bacterium`), `shot`/`sexual`, and the remaining secondary senses.
+Still open: `ad`, `cannot`, `rid`/`spite`/`behalf` (covered by phrases), `bacteria` (plural of `bacterium`) and `shot`/`sexual`.
+- Twenty-fifth pass added the remaining secondary senses from this report. `self` compounds remain a separate compound batch, not a secondary sense of `self`.

@@ -18,4 +18,5 @@
 - `electric` C2→A2 and `electronic` B1→A2 now follow Oxford 3000.
 - `backwards` now points to the existing `forward`; `invisible` was added and linked reciprocally to `visible`.
 - Directions remain `descriptors/general`; Oxford lists them as adjectives, not a separate geography part of speech.
-- `minor` noun “person below legal age” was added in the closeout. The other secondary senses remain the primary-sense policy.
+- `minor` noun “person below legal age” was added in the closeout; the adjective and noun now use form-specific sense groups.
+- Twenty-fifth pass added `proper` “socially acceptable”, `pure` “morally good” and “complete”, `ideal` noun “principle or standard”, and `absolute` “not limited”. `regional` has only the “relating to a region” sense, so no second entry was created.
