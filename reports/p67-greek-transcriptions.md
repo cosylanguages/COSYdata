@@ -2,7 +2,7 @@
 P67 filled Greek IPA from English Wiktionary.
 ## Coverage
 - 202 Greek entries received a transcription.
-- 323 Greek entries remain without one and are listed in `reports/needs-review/p67-el-transcription.md`.
+- 323 Greek entries remained without one. **Superseded 2026-12-08:** Greek now uses ISO 843 `transliteration` for every entry, so the gaps are closed; see `reports/needs-review/p67-el-transcription.md`.
 ## Method
 For each entry the script requested the English Wiktionary page, selected the `==Greek==` section, and read the first `{{IPA|el|...}}` template. Values in slashes or square brackets were accepted; the brackets were normalised to slashes.
 ## Short forms left empty
