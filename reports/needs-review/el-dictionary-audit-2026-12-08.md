@@ -33,6 +33,12 @@ Scope: all 2,651 Greek entries across A1–C2.
 - Greek display text now matches English, French and Russian. The only Latin strings left are the three C2 legal-maxim headwords (`in dubio pro reo`, `nulla poena sine lege`, `ne bis in idem`), which are the headwords themselves.
 - The same English `usage_note`/`sense_label` pattern still exists in Armenian, Georgian, Bashkir, Chuvash and Tatar; it is out of scope for this Greek task.
 
+## A2 vocabulary batch 10 (same day, 19 entries added)
+
+- Added nineteen A2 lemmas from the Lingolifto A2 list: `αεράκι`, `αναπνέω`, `αναπνοή`, `βιβλιοπωλείο`, `βομβαρδίζω`, `βραχιόλι`, `βόμβα`, `γεννημένος`, `εγκέφαλος`, `ενοχλώ`, `ευφυής`, `θίγω`, `μπρόκολο`, `οστό`, `προσπέκτους`, `σύνορο`, `σύντομος`, `τολμηρός`, `χαλάω`.
+- Greek A2 is now 858 entries (floor 1,200; deficit 342).
+- Created `vocabulary/el/a2/politics.json` for `βόμβα`/`βομβαρδίζω`; there is no `war` theme in the schema.
+
 ## A2 vocabulary batch 9 (same day, 14 entries added)
 
 - Added fourteen A2 lemmas from the Lingolifto A2 list: `αιμορραγώ`, `βιογραφία`, `βιολογία`, `βρασμένος`, `γέννηση`, `δαγκώνω`, `ιστολόγιο`, `κομμάτι`, `μαυροπίνακας`, `μπλούζα`, `μπλόγκερ`, `ξανθιά`, `πέρα`, `φυσώ`.
