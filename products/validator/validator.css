@@ -11,7 +11,7 @@
   --vd-measure: 1080px;
 }
 
-html[data-theme="dark"] {
+html[data-theme="cosy-dark-disabled"] {
   --vd-link: var(--cosy-signal);
   --vd-tint: color-mix(in srgb, var(--cosy-signal) 20%, var(--cosy-color-surface));
   --vd-debt: #f0c274;
@@ -293,7 +293,7 @@ code {
   white-space: nowrap;
 }
 
-html[data-theme="dark"] .vd-rule-code {
+html[data-theme="cosy-dark-disabled"] .vd-rule-code {
   color: var(--cosy-signal);
 }
 

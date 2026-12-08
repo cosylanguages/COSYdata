@@ -168,9 +168,7 @@
         var isSelf = dest.key === selfKey;
         var copy = cardCopy(lang, dest);
         var slotsHTML = dest.slots.map(function (s) {
-            return '<li class="daily-directory-slot">' +
-                (s.icon ? '<span class="daily-directory-slot-icon" aria-hidden="true">' + escapeHTML(s.icon) + '</span> ' : '') +
-                escapeHTML(s.label) + '</li>';
+            return '<li class="daily-directory-slot">' + escapeHTML(s.label) + '</li>';
         }).join('');
 
         var actionHTML = isSelf
@@ -179,10 +177,7 @@
                 escapeHTML(t.open) + ' ' + escapeHTML(dest.repo) + ' <span class="daily-directory-ext" aria-hidden="true">↗</span></a>';
 
         return '<article class="daily-directory-card' + (isSelf ? ' is-self' : '') + '">' +
-            '<h3 class="daily-directory-card-title">' +
-                '<span class="daily-directory-icon" aria-hidden="true">' + escapeHTML(dest.icon) + '</span> ' +
-                escapeHTML(copy.title || dest.title) +
-            '</h3>' +
+            '<h3 class="daily-directory-card-title">' + escapeHTML(copy.title || dest.title) + '</h3>' +
             '<p class="daily-directory-repo">' + escapeHTML(dest.repo) + '</p>' +
             '<p class="daily-directory-desc">' + escapeHTML(copy.description || dest.description) + '</p>' +
             '<ul class="daily-directory-slots">' + slotsHTML + '</ul>' +
@@ -200,11 +195,11 @@
             var tip = d.slots.map(function (s) { return s.label; }).join(' · ');
             var copy = cardCopy(lang, d);
             return '<a class="daily-directory-chip" href="' + escapeHTML(d.url) + '" target="_blank" rel="noopener" title="' + escapeHTML(tip) + '">' +
-                '<span aria-hidden="true">' + escapeHTML(d.icon) + '</span> ' + escapeHTML(copy.title || d.title) +
+                escapeHTML(copy.title || d.title) +
                 ' <span class="daily-directory-ext" aria-hidden="true">↗</span></a>';
         }).join('');
         return '<nav class="daily-directory daily-directory--compact" aria-label="' + escapeHTML(t.more) + '">' +
-            '<span class="daily-directory-more">🌐 ' + escapeHTML(t.more) + '</span>' + chips + '</nav>';
+            '<span class="daily-directory-more">' + escapeHTML(t.more) + '</span>' + chips + '</nav>';
     }
 
     var rendered = [];
@@ -226,7 +221,7 @@
         host.innerHTML =
             '<section class="daily-directory" aria-labelledby="' + titleId + '">' +
                 '<header class="daily-directory-header">' +
-                    '<h2 class="daily-directory-title" id="' + titleId + '">🌐 ' + escapeHTML(t.heading) + '</h2>' +
+                    '<h2 class="daily-directory-title" id="' + titleId + '">' + escapeHTML(t.heading) + '</h2>' +
                     '<p class="daily-directory-sub">' + escapeHTML(t.sub) + '</p>' +
                 '</header>' +
                 '<div class="daily-directory-grid">' +

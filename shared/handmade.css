@@ -111,7 +111,7 @@
   --cosy-semantic-focus: var(--red);
 }
 
-html[data-theme="dark"] {
+html[data-theme="cosy-dark-disabled"] {
   --paper: #14120f;
   --paper-2: #1c1813;
   --paper-3: #241f18;
@@ -172,7 +172,7 @@ html[data-theme="dark"] {
 }
 
 html { color-scheme: light; }
-html[data-theme="dark"] { color-scheme: dark; }
+html[data-theme="cosy-dark-disabled"] { color-scheme: dark; }
 
 body {
   margin: 0;
@@ -188,7 +188,7 @@ body {
   background-attachment: fixed;
 }
 
-html[data-theme="dark"] body {
+html[data-theme="cosy-dark-disabled"] body {
   background-image:
     radial-gradient(ellipse at 12% 0%, rgba(255, 255, 255, 0.04), transparent 48%),
     radial-gradient(ellipse at 88% 8%, rgba(225, 122, 98, 0.06), transparent 42%);
@@ -205,7 +205,7 @@ body::before {
   background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIj48ZmlsdGVyIGlkPSJuIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iLjgyIiBudW1PY3RhdmVzPSIzIiBzdGl0Y2hUaWxlcz0ic3RpdGNoIi8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsdGVyPSJ1cmwoI24pIiBvcGFjaXR5PSIuMzIiLz48L3N2Zz4=");
 }
 
-html[data-theme="dark"] body::before {
+html[data-theme="cosy-dark-disabled"] body::before {
   opacity: 0.16;
   mix-blend-mode: screen;
 }
@@ -488,7 +488,7 @@ h1, h2, h3, h4,
   box-shadow: 8px 8px 0 rgba(33, 27, 20, 0.14);
 }
 
-html[data-theme="dark"] .dh-today {
+html[data-theme="cosy-dark-disabled"] .dh-today {
   box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.4);
 }
 
@@ -992,7 +992,7 @@ html[data-theme="dark"] .dh-today {
   box-shadow: 7px 7px 0 rgba(33, 27, 20, 0.13);
 }
 
-html[data-theme="dark"] .cosy-dict-wotd {
+html[data-theme="cosy-dark-disabled"] .cosy-dict-wotd {
   box-shadow: 7px 7px 0 rgba(0, 0, 0, 0.42);
 }
 
@@ -1336,13 +1336,13 @@ html[data-theme="dark"] .cosy-dict-wotd {
 .cosy-dict-level-c1 { color: var(--ochre); border-color: var(--ochre); }
 .cosy-dict-level-c2 { color: var(--red); border-color: var(--red); }
 
-html[data-theme="dark"] .cosy-dict-level-a1,
-html[data-theme="dark"] .cosy-dict-level-a2,
-html[data-theme="dark"] .cosy-dict-level-b1,
-html[data-theme="dark"] .cosy-dict-level-b2,
-html[data-theme="dark"] .cosy-dict-level-c1,
-html[data-theme="dark"] .cosy-dict-level-c2,
-html[data-theme="dark"] .cosy-dict-tag-domain {
+html[data-theme="cosy-dark-disabled"] .cosy-dict-level-a1,
+html[data-theme="cosy-dark-disabled"] .cosy-dict-level-a2,
+html[data-theme="cosy-dark-disabled"] .cosy-dict-level-b1,
+html[data-theme="cosy-dark-disabled"] .cosy-dict-level-b2,
+html[data-theme="cosy-dark-disabled"] .cosy-dict-level-c1,
+html[data-theme="cosy-dark-disabled"] .cosy-dict-level-c2,
+html[data-theme="cosy-dark-disabled"] .cosy-dict-tag-domain {
   background: transparent;
   color: inherit;
 }
@@ -2149,55 +2149,55 @@ html[data-theme="dark"] .cosy-dict-tag-domain {
   color: var(--red);
 }
 
-html[data-theme="dark"] .dh-today .daily-strip-panel {
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-panel {
   border-color: var(--rule);
   background: var(--paper-3);
   color: var(--ink);
 }
 
-html[data-theme="dark"] .dh-today .daily-strip-tabs {
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-tabs {
   border-bottom-color: var(--rule);
   background: transparent;
 }
 
-html[data-theme="dark"] .dh-today .daily-strip-tab[aria-selected="true"] {
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-tab[aria-selected="true"] {
   border-bottom-color: var(--red);
   background: transparent;
   color: var(--red);
 }
 
-html[data-theme="dark"] .dh-today .daily-strip-level-btn.active {
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-level-btn.active {
   border-bottom-color: var(--red);
   background: transparent;
   color: var(--red);
 }
 
-html[data-theme="dark"] .dh-today .daily-directory-chip {
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-directory-chip {
   border-bottom-color: var(--rule);
   background: transparent;
   color: var(--ink-soft);
 }
 
-html[data-theme="dark"] .dh-today .daily-directory-chip:hover,
-html[data-theme="dark"] .dh-today .daily-directory-chip:focus-visible {
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-directory-chip:hover,
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-directory-chip:focus-visible {
   border-bottom-color: var(--red);
   color: var(--red);
 }
 
-html[data-theme="dark"] .dh-today .daily-strip-definition,
-html[data-theme="dark"] .dh-today .daily-strip-translation,
-html[data-theme="dark"] .dh-today .daily-strip-example,
-html[data-theme="dark"] .dh-today .daily-strip-followups,
-html[data-theme="dark"] .dh-today .daily-strip-fact,
-html[data-theme="dark"] .dh-today .daily-strip-chip {
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-definition,
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-translation,
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-example,
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-followups,
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-fact,
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-chip {
   border-color: var(--rule);
   background: transparent;
   color: var(--ink-soft);
 }
 
-html[data-theme="dark"] .dh-today .daily-strip-meta,
-html[data-theme="dark"] .dh-today .daily-strip-meta-value,
-html[data-theme="dark"] .dh-today .daily-strip-example-text {
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-meta,
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-meta-value,
+html[data-theme="cosy-dark-disabled"] .dh-today .daily-strip-example-text {
   color: var(--ink-soft);
 }
 

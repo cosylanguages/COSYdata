@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 38782 |
+| Entries scanned | 38805 |
 | Definitions containing the headword | 316 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1651 |
-| Strings with many unknown words | 18340 |
+| Strings with above-level content words | 1653 |
+| Strings with many unknown words | 18351 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -32,7 +32,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 2652 | 0 | 3 | 0 | 0 | 5 | 2235 | 0 |
+| el | 2675 | 0 | 3 | 0 | 0 | 7 | 2246 | 0 |
 | en | 13810 | 0 | 0 | 0 | 0 | 1258 | 79 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
 | fr | 5149 | 0 | 0 | 0 | 0 | 0 | 174 | 0 |
@@ -206,7 +206,9 @@ A string is listed when it has at least two content words above the entry level 
 - `de:berg:noun (A1, definitions)`: Hohe Erhebung der Landschaft. [hohe:A2, landschaft:A2]
 - `de:ziel:noun (A2, definitions)`: Das Ergebnis, das man erreichen will. [ergebnis:B1, erreichen:B1]
 - `de:erziehung:noun (B1, definitions)`: Die Förderung der Entwicklung eines Kindes. [forderung:B2, entwicklung:B2]
+- `el:xekino:verb (A1, definitions)`: αρχίζω μια δραστηριότητα ή διαδρομή [δραστηριοτητα:A2, διαδρομη:C1]
 - `el:syrtariera:noun (A1, definitions)`: Έπιπλο με συρτάρια. [επιπλο:A2, συρταρια:A2]
+- `el:kolympi:noun (A1, definitions)`: η αθλητική δραστηριότητα μέσα στο νερό [δραστηριοτητα:A2, μεσα:B2]
 - `el:tsanta-agoron:noun (A1, definitions)`: σακούλα για τα ψώνια [σακουλα:A2, ψωνια:A2]
 - `el:fortistis:noun (A1, definitions)`: εργαλείο για τη φόρτιση μπαταρίας [εργαλειο:A2, φορτιση:B1]
 - `el:fortizo:verb (A2, definitions)`: Δίνω ενέργεια σε μια συσκευή με ένα καλώδιο. [ενεργεια:B1, συσκευη:B1]
@@ -264,8 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:pig:noun (A1, examples)`: The pig plays in wet mud. [plays:A2, mud:B1]
 - `en:tiger:noun (A1, definitions)`: a large wild cat with stripes [wild:A2, stripes:B1]
 - `en:farm:noun (A1, definitions)`: land used for growing food crops [land:A2, crops:B1]
-- `en:insect:noun (A1, examples)`: Protect your skin against insect bites. [protect:A2, bites:A2]
-- `en:on:preposition (A1, definitions)`: touching upper surface of something [upper:B1, surface:B1]
 
 ### 3.2 Strings with many unknown words
 
