@@ -34,3 +34,17 @@ Still open: `ad`, `cannot`, `rid`/`spite`/`behalf` (covered by phrases), `bacter
 - Added 21 secondary senses; the full list is in `reports/needs-review/en-oxford-adjn-en.md`.
 - Still open: `ad` (retired ID), `cannot` (no modal form), `rid`/`spite`/`behalf` (covered by phrases), `bacteria` (plural of `bacterium`) and `shot`/`sexual` (sensitive-topic or out-of-list decisions).
 - `self` compounds remain a separate compound batch.
+
+## Status 2026-12-08 (thirty-first pass)
+
+The word-level gaps in this report are closed:
+
+- `ad` added as `en:ad-short:noun` (the retired `en:ad:noun` alias is left untouched).
+- `cannot` added as `en:cannot:verb` with `verb_form: modal`.
+- `rid`, `spite` and `behalf` added as standalone words alongside the existing phrases.
+- `bacteria` added as a plural-only noun with `singular_workaround: a bacterium`.
+- `shot` noun “act of firing a gun” and `sexual` adjective added with `sensitive-topic`.
+- `ok` remains a spelling variant recorded on `okay`; no duplicate entry was created.
+- `self` compounds remain a separate compound batch, not a sense of `self`.
+
+Levels remain editorial estimates from Oxford/cefrpy; no EVP lookup was available.

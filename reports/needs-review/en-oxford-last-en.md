@@ -46,3 +46,15 @@ Final pass over the Oxford 3000 gaps: 38 entries added and four existing entries
 
 - `ms` now records the weak form `/məz/` in `usage_note`.
 - `self` compounds remain a separate compound batch, not a secondary sense of the noun `self`.
+
+## Status 2026-12-08 (thirty-first pass)
+
+Open decisions closed:
+
+- `ad` added as `en:ad-short:noun`; the retired `en:ad:noun` alias is unchanged.
+- `cannot` added as `en:cannot:verb` with `verb_form: modal`.
+- `ok` is already recorded in `spelling_variants` on `okay`.
+- `rid`, `spite` and `behalf` added as standalone words; their phrases remain.
+- `bacteria` added as a plural-only noun.
+- `shot` noun and `sexual` adjective added with `sensitive-topic`.
+- `self` compounds remain a separate compound batch.
