@@ -17,7 +17,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `el` | 253 |
 | `en` | 1782 |
 | `es` | 295 |
-| `fr` | 424 |
+| `fr` | 441 |
 | `hy` | 191 |
 | `it` | 355 |
 | `ka` | 194 |

@@ -30,7 +30,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `el` | 1196 | **775** ! | **272** ! | **230** ! | - (84) | - (143) | 2700 | 2923 |
 | `en` | 1776 | 3161 | 3230 | 2717 | 1874 | - (1096) | 13854 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
-| `fr` | 1772 | 1338 | **947** ! | **488** ! | **214** ! | - (307) | 5066 | 2351 |
+| `fr` | 1778 | 1349 | **987** ! | **514** ! | **214** ! | - (307) | 5149 | 2285 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
 | `it` | 1328 | **905** ! | **958** ! | **352** ! | - (166) | - (305) | 4014 | 1985 |
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
@@ -45,8 +45,8 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
-| 2 | `el` | 2473 | 2923 | 45 |
-| 3 | `fr` | 4759 | 2351 | 2 |
+| 2 | `el` | 2488 | 2908 | 45 |
+| 3 | `fr` | 4842 | 2285 | 2 |
 | 4 | `it` | 3543 | 1985 | 59 |
 | 5 | `tt` | 534 | 1566 | 50 |
 | 6 | `ba` | 553 | 1547 | 51 |
@@ -99,12 +99,12 @@ Declared scope: A1 → A2. In-scope entries: 1561. Missing against floors: **572
 
 ### `el`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2473. Missing against floors: **2923**. Missing core themes: **45**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2488. Missing against floors: **2908**. Missing core themes: **45**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1196 | 900 | 0 | activities, arts, media, navigation, personality, sports, transport |
-| A2 | 775 | 1200 | 425 | — |
+| A2 | 790 | 1200 | 410 | — |
 | B1 | 272 | 1500 | 1228 | activities, animals, business, clothing, crime, descriptors, internet, leisure, measurement, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, time, transport, weather |
 | B2 | 230 | 1500 | 1270 | activities, animals, crime, family, geography, internet, measurement, navigation, numbers, objects, personality, religion, sports, time, transport, travel, weather |
 
@@ -131,14 +131,14 @@ Declared scope: A1 → A2. In-scope entries: 1287. Missing against floors: **813
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4759. Missing against floors: **2351**. Missing core themes: **2**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4842. Missing against floors: **2285**. Missing core themes: **2**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1772 | 900 | 0 | — |
-| A2 | 1338 | 1200 | 0 | — |
-| B1 | 947 | 1500 | 553 | — |
-| B2 | 488 | 1500 | 1012 | geography |
+| A1 | 1778 | 900 | 0 | — |
+| A2 | 1349 | 1200 | 0 | — |
+| B1 | 987 | 1500 | 513 | — |
+| B2 | 514 | 1500 | 986 | geography |
 | C1 | 214 | 1000 | 786 | transport |
 
 ### `hy`
@@ -212,7 +212,11 @@ None.
 
 - `en:ad-short:noun` is in `b2/` but carries level B1 (en/b2/media.json).
 - `fr:pizza:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
+- `fr:bord:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
+- `fr:sable:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
+- `fr:image:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
 - `fr:houblon:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:interrogatif:adjective` is in `b2/` but carries level B1 (fr/b2/descriptors.json).
 - `it:sostenere-che:verb` is in `b2/` but carries level B1 (it/b2/actions.json).
 
 ### Duplicate word+form+sense groups (2)
