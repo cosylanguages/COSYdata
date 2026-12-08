@@ -33,6 +33,12 @@ Scope: all 2,651 Greek entries across A1–C2.
 - Greek display text now matches English, French and Russian. The only Latin strings left are the three C2 legal-maxim headwords (`in dubio pro reo`, `nulla poena sine lege`, `ne bis in idem`), which are the headwords themselves.
 - The same English `usage_note`/`sense_label` pattern still exists in Armenian, Georgian, Bashkir, Chuvash and Tatar; it is out of scope for this Greek task.
 
+## Remaining-items pass (same day, 7 entries)
+
+- Rewrote the related-lemma definitions of `αγρότης` (`προϊόντα`), `άλφα` (`ελληνικής γραφής`) and `μπροστά` (`πρώτη πλευρά`).
+- Added a Greek `usage_note` to `πωλητής` distinguishing it from `πολίτης`, and to the three C2 Latin maxims confirming they are fixed Latin formulas.
+- The 31 nationality nouns and `μέλι` were reviewed and kept: their definitions use a different lemma and are the natural ones.
+
 ## Circular-definition pass (same day, 72 entries)
 
 - Rewrote 72 definitions that reused the headword's own lemma (e.g. `αγαπάω` → "νιώθω έντονο συναίσθημα στοργής", `απαντάω` → "λέω κάτι ως αντίδραση σε ερώτηση", `χαμογελώ` → "σηκώνω τις άκρες του στόματος σε έκφραση ευχαρίστησης").
@@ -53,15 +59,15 @@ Scope: all 2,651 Greek entries across A1–C2.
 
 ## Remaining: noun grammar
 
-- **Complete** except for the three C2 Latin maxims (`in dubio pro reo`, `nulla poena sine lege`, `ne bis in idem`), which keep `gender`/`article` null exactly as their Russian counterparts do.
+- **Complete** except for the three C2 Latin maxims (`in dubio pro reo`, `nulla poena sine lege`, `ne bis in idem`), which keep `gender`/`article` null exactly as their Russian counterparts do. They now carry a Greek `usage_note` confirming they are fixed Latin formulas.
 
 ## Remaining: circular definitions (candidates)
 
 **72 definitions rewritten** — the cases where the definition reused the headword's own lemma inflected. The remaining candidates are legitimate derivations, not circularity:
 
 - 31 nationality nouns defined as "Άτομο/Άνθρωπος από τη χώρα" (`Άγγλος`/`Αγγλία`, `Γάλλος`/`Γαλλία`, …). The country is a different lemma and the definition is the natural one.
-- A few noun/adjective derivations where the definition uses a related but different lemma: `αγρότης` → `αγροτικά προϊόντα`, `άλφα` → `αλφαβήτου`, `μπροστά` → `μπροστινό`, `μέλι` → `μέλισσες`.
-- `el:politis:noun` (word `πωλητής`, seller) is correct; the slug `politis` also matches `πολίτης` (citizen), but no duplicate entry exists.
+- `αγρότης`, `άλφα` and `μπροστά` were rewritten to remove the shared stem (`προϊόντα`, `ελληνικής γραφής`, `πρώτη πλευρά`). `μέλι` → `μέλισσες` remains: bee is a different lemma and the definition is the natural one.
+- `el:politis:noun` (word `πωλητής`, seller) is correct; the slug `politis` also matches `πολίτης` (citizen), but no duplicate entry exists. A Greek `usage_note` now states the meaning and warns against the confusion.
 - `el:pleno-ta-dontia:phrase` is correct; its definition does not repeat the headword.
 
 `npm run audit:content` now reports **0 Greek definitions containing the headword**.
