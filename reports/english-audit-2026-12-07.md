@@ -571,6 +571,13 @@ Twenty-five English entries carried both a non-empty `antonyms` array and `no_an
 - English level/folder mismatches: **0**.
 - `npm run validate` exits **0**; all **22** `test:*` targets pass.
 
+## Twenty-third pass: homograph metadata check (2026-12-08)
+
+- Reviewed all **28** same word/form/level groups. **27** are genuine homograph sense splits. `space` is one countability split: `en:space:noun` is the countable "physical area" sense and `en:space-room:noun` is the uncountable "available area" sense; they are not duplicates.
+- Fixed the `tip` advice sense, which carried money-tip metadata: theme is now `general`/`abstract_concepts`, synonyms are `hint` and `suggestion`, the emoji is 💡, and the domain is `general, spoken, exam`.
+- Clarified both `space` definitions so the countability distinction is explicit.
+- English entries: **13,778**.
+
 ## Remaining report-only findings
 
 These are not validation failures and were left unchanged because they are backfill gaps or heuristic false positives.
