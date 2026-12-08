@@ -259,7 +259,7 @@ The table below presents the exact word / entry ID found for each of the 39 conc
 | **Greek (el)** | ✅ Present | `el:tha-ithela:phrase` | **θα ήθελα** | `phrase` | `vocabulary/el/a1/expressions.json` |
 | **English (en)** | ✅ Present | `en:would-like:phrase` | **would like** | `phrase` | `vocabulary/en/a1/expressions.json` |
 | **Spanish (es)** | ✅ Present | `es:gustaria:verb` | **gustaría** | `verb` | `vocabulary/es/a1/verbs.json` |
-| **French (fr)** | ✅ Present | `fr:aimerait:verb` | **aimerait** | `verb` | `vocabulary/fr/a1/daily_verbs.json` |
+| **French (fr)** | ✅ Present | `fr:je-voudrais:phrase` | **je voudrais** | `phrase` | `vocabulary/fr/a1/communication.json` |
 | **Armenian (hy)** | ✅ Present | `hy:kozenayi:phrase` | **կուզենայի** | `phrase` | `vocabulary/hy/a1/expressions.json` |
 | **Italian (it)** | ✅ Present | `it:vorrebbe:verb` | **vorrebbe** | `verb` | `vocabulary/it/a1/daily_verbs.json` |
 | **Georgian (ka)** | ✅ Present | `ka:isurvebda:phrase` | **ისურვებდა** | `phrase` | `vocabulary/ka/a1/daily_verbs.json` |

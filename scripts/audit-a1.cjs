@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { canonicalTheme, canonicalSubTheme, canonicalSecondaryTheme } = require('./lib/metadata-aliases.cjs');
 
 const ALL_LANGS = [
   'ba', 'br', 'cv', 'de', 'el', 'en', 'es', 'fr', 'hy', 'it', 'ka', 'pt', 'ru', 'tt'
@@ -376,14 +377,15 @@ function auditLanguage(rootDir, lang, knownThemes, englishIds) {
   // Check 11: theme / sub_theme / secondary_themes not in schemas/themes.json
   entries.forEach((e) => {
     if (Object.keys(knownThemes).length > 0) {
-      if (e.theme && !knownThemes[e.theme]) {
+      const theme = e.theme ? canonicalTheme(e.theme, lang) : e.theme;
+      if (e.theme && !knownThemes[theme]) {
         results.counts['11_invalid_theme_or_subtheme']++;
         results.examples['11_invalid_theme_or_subtheme'].push(
           `Entry '${e.id}' theme '${e.theme}' not in schemas/themes.json`
         );
       } else if (e.theme && e.sub_theme) {
-        const allowedSubs = knownThemes[e.theme] || [];
-        if (!allowedSubs.includes(e.sub_theme)) {
+        const allowedSubs = knownThemes[theme] || [];
+        if (!allowedSubs.includes(canonicalSubTheme(e.sub_theme, lang))) {
           results.counts['11_invalid_theme_or_subtheme']++;
           results.examples['11_invalid_theme_or_subtheme'].push(
             `Entry '${e.id}' sub_theme '${e.sub_theme}' not valid for theme '${e.theme}' in schemas/themes.json`
@@ -392,8 +394,9 @@ function auditLanguage(rootDir, lang, knownThemes, englishIds) {
       }
 
       if (e.secondary_themes && Array.isArray(e.secondary_themes)) {
-        e.secondary_themes.forEach((st) => {
-          if (typeof st !== 'string') return;
+        e.secondary_themes.forEach((rawSt) => {
+          if (typeof rawSt !== 'string') return;
+          const st = canonicalSecondaryTheme(rawSt, lang);
           if (st.includes('/')) {
             const [theme, subTheme] = st.split('/', 2);
             if (!knownThemes[theme] || !knownThemes[theme].includes(subTheme)) {

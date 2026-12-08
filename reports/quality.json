@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 37814,
-  "findings": 3830,
-  "entries_with_findings": 3726,
-  "findings_share": 9.9,
+  "entries": 38286,
+  "findings": 3801,
+  "entries_with_findings": 3697,
+  "findings_share": 9.7,
   "baseline": {
-    "total": 4298,
-    "generated": "2026-12-07"
+    "total": 3801,
+    "generated": "2026-12-08"
   },
   "new": 0,
-  "resolved": 468,
+  "resolved": 0,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 3514,
+      "findings": 3485,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 3514,
+      "findings": 3485,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -218,12 +218,6 @@
       "share": 16.8
     },
     {
-      "code": "fr",
-      "findings": 29,
-      "entries": 4209,
-      "share": 0.7
-    },
-    {
       "code": "hy",
       "findings": 284,
       "entries": 938,
@@ -258,38 +252,38 @@
     {
       "level": "A1",
       "findings": 2139,
-      "entries": 12798,
+      "entries": 12797,
       "share": 16.7
     },
     {
       "level": "A2",
-      "findings": 100,
-      "entries": 8717,
-      "share": 1.1
+      "findings": 91,
+      "entries": 9069,
+      "share": 1
     },
     {
       "level": "B1",
-      "findings": 107,
-      "entries": 5790,
-      "share": 1.8
+      "findings": 97,
+      "entries": 5896,
+      "share": 1.6
     },
     {
       "level": "B2",
-      "findings": 613,
-      "entries": 4881,
-      "share": 12.6
+      "findings": 609,
+      "entries": 4888,
+      "share": 12.5
     },
     {
       "level": "C1",
       "findings": 157,
-      "entries": 2811,
+      "entries": 2819,
       "share": 5.6
     },
     {
       "level": "C2",
-      "findings": 714,
+      "findings": 708,
       "entries": 2817,
-      "share": 25.3
+      "share": 25.1
     }
   ],
   "sample": [
@@ -321,11 +315,6 @@
     {
       "code": "missing-transcription",
       "subject": "es:abrir:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "fr:en-surpoids:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
@@ -492,6 +481,11 @@
       "code": "definition-contains-word",
       "subject": "ba:zhur:adjective",
       "detail": "definition contains 'ҙур'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:balakay:adjective",
+      "detail": "definition contains 'бәләкәй'"
     }
   ]
 }

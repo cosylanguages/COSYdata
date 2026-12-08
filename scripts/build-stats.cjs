@@ -14,6 +14,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { readEntries, LEVELS } = require('./lib/vocabulary-scan.cjs');
+const { canonicalTheme } = require('./lib/metadata-aliases.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const VOCABULARY_DIR = path.join(ROOT, 'vocabulary');
@@ -125,12 +126,13 @@ function build() {
   const themesSchema = JSON.parse(fs.readFileSync(THEMES_SCHEMA, 'utf8')).themes;
   const subThemeCount = Object.values(themesSchema).reduce((total, list) => total + list.length, 0);
 
-  const themeEntries = tally(entries, (entry) => entry.theme);
+  const themeEntries = tally(entries, (entry) => entry.theme ? canonicalTheme(entry.theme, entry.language) : entry.theme);
   const themeLanguages = new Map();
   for (const entry of entries) {
     if (!entry.theme) continue;
-    if (!themeLanguages.has(entry.theme)) themeLanguages.set(entry.theme, new Set());
-    themeLanguages.get(entry.theme).add(entry.language);
+    const theme = canonicalTheme(entry.theme, entry.language);
+    if (!themeLanguages.has(theme)) themeLanguages.set(theme, new Set());
+    themeLanguages.get(theme).add(entry.language);
   }
 
   const phrases = readPhrases();

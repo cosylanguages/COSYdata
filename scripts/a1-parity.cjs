@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { canonicalDomain, canonicalTheme } = require('./lib/metadata-aliases.cjs');
 
 const TARGET_LANGS = ['en', 'fr', 'it', 'ru', 'el'];
 
@@ -184,7 +185,7 @@ function main() {
     entries.forEach((e) => {
       if (e.level === 'A1') a1Count++;
 
-      const theme = e.theme || 'unassigned';
+      const theme = e.theme ? canonicalTheme(e.theme, lang) : 'unassigned';
       themeCounts[theme] = (themeCounts[theme] || 0) + 1;
     });
 
@@ -264,7 +265,7 @@ function main() {
         totalViolations++;
         return;
       }
-      const tags = e.domain.split(',').map((s) => s.trim()).filter(Boolean);
+      const tags = e.domain.split(',').map((s) => s.trim()).filter(Boolean).map((tag) => canonicalDomain(tag, lang));
       if (tags.length === 0 || tags[0] !== 'general') {
         violations[lang].domainViolations.push(
           `Entry '${e.id}' domain '${e.domain}' must have 'general' as first tag`
