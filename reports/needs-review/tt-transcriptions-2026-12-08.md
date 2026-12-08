@@ -2,7 +2,7 @@
 
 Generated: 2026-12-08. Scope: all Tatar entries.
 
-All 720 Tatar entries now carry a Latin `transliteration`. 114 entries also keep a real IPA `transcription`. The 606 entries below have no IPA (A1 447, A2 38, B2 121); they are readable through the transliteration and no longer count as missing pronunciation.
+All 758 Tatar entries now carry a Latin `transliteration`. 114 entries also keep a real IPA `transcription`. The 644 entries below have no IPA (A1 483, A2 40, B2 121); they are readable through the transliteration and no longer count as missing pronunciation.
 
 ## Decision
 
@@ -75,6 +75,7 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:akcha:noun` | акча | `akcha` | noun | `tt/a1/clothing.json` |
 | A1 | `tt:al:adjective` | ал | `al` | adjective | `tt/a1/colors.json` |
 | A1 | `tt:alma:noun` | алма | `alma` | noun | `tt/a1/food.json` |
+| A1 | `tt:alsu:adjective` | алсу | `alsu` | adjective | `tt/a1/colors.json` |
 | A1 | `tt:altmysh-alty:number` | алтмыш алты | `altmysh alty` | number | `tt/a1/numbers.json` |
 | A1 | `tt:altmysh-ber:number` | алтмыш бер | `altmysh ber` | number | `tt/a1/numbers.json` |
 | A1 | `tt:altmysh-bish:number` | алтмыш биш | `altmysh bish` | number | `tt/a1/numbers.json` |
@@ -94,6 +95,7 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:anglau:verb` | аңлау | `anglau` | verb | `tt/a1/actions.json` |
 | A1 | `tt:arygan:adjective` | арыган | `arygan` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:ash-pesheru:verb` | аш пешерү | `ash pesheru` | verb | `tt/a1/actions.json` |
+| A1 | `tt:ash:noun` | аш | `ash` | noun | `tt/a1/food.json` |
 | A1 | `tt:ashau:verb` | ашау | `ashau` | verb | `tt/a1/actions.json` |
 | A1 | `tt:ashchy:noun` | ашчы | `ashchy` | noun | `tt/a1/work.json` |
 | A1 | `tt:at:noun` | ат | `at` | noun | `tt/a1/animals.json` |
@@ -102,6 +104,7 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:avyz:noun` | авыз | `avyz` | noun | `tt/a1/health.json` |
 | A1 | `tt:ayak-kieme:noun` | аяк киеме | `ayak kieme` | noun | `tt/a1/clothing.json` |
 | A1 | `tt:ayak:noun` | аяк | `ayak` | noun | `tt/a1/health.json` |
+| A1 | `tt:ayu:noun` | аю | `ayu` | noun | `tt/a1/animals.json` |
 | A1 | `tt:babai:noun` | бабай | `babay` | noun | `tt/a1/family.json` |
 | A1 | `tt:bairam-itu:verb` | бәйрәм итү | `bayram itu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:bairam:noun` | бәйрәм | `bayram` | noun | `tt/a1/communication.json` |
@@ -109,6 +112,8 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:bakhetsez:adjective` | бәхетсез | `bakhetsez` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:balyk:noun` | балык | `balyk` | noun | `tt/a1/animals.json` |
 | A1 | `tt:banan:noun` | банан | `banan` | noun | `tt/a1/food.json` |
+| A1 | `tt:barange:noun` | бәрәңге | `barange` | noun | `tt/a1/food.json` |
+| A1 | `tt:barmak:noun` | бармак | `barmak` | noun | `tt/a1/health.json` |
 | A1 | `tt:baru:verb` | бару | `baru` | verb | `tt/a1/actions.json` |
 | A1 | `tt:bash-kieme:noun` | баш киеме | `bash kieme` | noun | `tt/a1/clothing.json` |
 | A1 | `tt:bash:noun` | баш | `bash` | noun | `tt/a1/health.json` |
@@ -128,8 +133,10 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:biru:verb` | бирү | `biru` | verb | `tt/a1/actions.json` |
 | A1 | `tt:bish:number` | биш | `bish` | number | `tt/a1/numbers.json` |
 | A1 | `tt:bishenche:number` | бишенче | `bishenche` | number | `tt/a1/numbers.json` |
+| A1 | `tt:biyalay:noun` | бияләй | `biyalay` | noun | `tt/a1/clothing.json` |
 | A1 | `tt:biyu:verb` | бию | `biyu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:boek:adjective` | бөек | `boek` | adjective | `tt/a1/descriptors.json` |
+| A1 | `tt:bolyt:noun` | болыт | `bolyt` | noun | `tt/a1/weather.json` |
 | A1 | `tt:borchuly:adjective` | борчулы | `borchuly` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:boru:verb` | бору | `boru` | verb | `tt/a1/actions.json` |
 | A1 | `tt:boryn:noun` | борын | `boryn` | noun | `tt/a1/health.json` |
@@ -137,10 +144,13 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:bugen:adverb` | бүген | `bugen` | adverb | `tt/a1/grammar.json` |
 | A1 | `tt:buldyra-alu:verb` | булдыра алу | `buldyra alu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:buleshu:verb` | бүлешү | `buleshu` | verb | `tt/a1/actions.json` |
+| A1 | `tt:bulma:noun` | бүлмә | `bulma` | noun | `tt/a1/housing/rooms.json` |
 | A1 | `tt:bulu:verb` | булу | `bulu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:bure:noun` | бүре | `bure` | noun | `tt/a1/animals.json` |
+| A1 | `tt:burek:noun` | бүрек | `burek` | noun | `tt/a1/clothing.json` |
 | A1 | `tt:burychly-bulu:verb` | бурычлы булу | `burychly bulu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:bush:adjective` | буш | `bush` | adjective | `tt/a1/descriptors.json` |
+| A1 | `tt:chach:noun` | чәч | `chach` | noun | `tt/a1/health.json` |
 | A1 | `tt:chai:noun` | чәй | `chay` | noun | `tt/a1/food.json` |
 | A1 | `tt:chak-chak:noun` | чәк-чәк | `chak-chak` | noun | `tt/a1/food.json` |
 | A1 | `tt:chakyru:verb` | чакыру | `chakyru` | verb | `tt/a1/actions.json` |
@@ -169,9 +179,11 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:egerme-zhide:number` | егерме җиде | `egerme zhide` | number | `tt/a1/numbers.json` |
 | A1 | `tt:egerme:number` | егерме | `egerme` | number | `tt/a1/numbers.json` |
 | A1 | `tt:egylu:verb` | егылу | `egylu` | verb | `tt/a1/actions.json` |
+| A1 | `tt:el:noun` | ел | `el` | noun | `tt/a1/time.json` |
 | A1 | `tt:elau:verb` | елау | `elau` | verb | `tt/a1/actions.json` |
 | A1 | `tt:elga:noun` | елга | `elga` | noun | `tt/a1/weather.json` |
 | A1 | `tt:elmayu:verb` | елмаю | `elmayu` | verb | `tt/a1/actions.json` |
+| A1 | `tt:ene:noun` | эне | `ene` | noun | `tt/a1/family.json` |
 | A1 | `tt:eshka-ioru:verb` | эшкә йөрү | `eshka yoru` | verb | `tt/a1/actions.json` |
 | A1 | `tt:eshlap-alu:verb` | эшләп алу | `eshlap alu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:eshlau:verb` | эшләү | `eshlau` | verb | `tt/a1/actions.json` |
@@ -206,14 +218,17 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:iomshak:adjective` | йомшак | `yomshak` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:iomyrka:noun` | йомырка | `yomyrka` | noun | `tt/a1/food.json` |
 | A1 | `tt:iozu:verb` | йөзү | `yozu` | verb | `tt/a1/actions.json` |
+| A1 | `tt:ipi:noun` | ипи | `ipi` | noun | `tt/a1/food.json` |
 | A1 | `tt:ir-at:noun` | ир-ат | `ir-at` | noun | `tt/a1/family.json` |
 | A1 | `tt:ir:noun` | ир | `ir` | noun | `tt/a1/family.json` |
 | A1 | `tt:irta:noun` | иртә | `irta` | noun | `tt/a1/time.json` |
 | A1 | `tt:irtaga:adverb` | иртәгә | `irtaga` | adverb | `tt/a1/grammar.json` |
 | A1 | `tt:irtange-ash:noun` | иртәнге аш | `irtange ash` | noun | `tt/a1/food.json` |
 | A1 | `tt:irtange-ashny-ashau:verb` | иртәнге ашны ашау | `irtange ashny ashau` | verb | `tt/a1/actions.json` |
+| A1 | `tt:ishek:noun` | ишек | `ishek` | noun | `tt/a1/housing/rooms.json` |
 | A1 | `tt:ishetu:verb` | ишетү | `ishetu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:iskitkech-yakhshy:adjective` | искиткеч яхшы | `iskitkech yakhshy` | adjective | `tt/a1/descriptors.json` |
+| A1 | `tt:itek:noun` | итек | `itek` | noun | `tt/a1/clothing.json` |
 | A1 | `tt:iya-bulu:verb` | ия булу | `iya bulu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:iyaru:verb` | иярү | `iyaru` | verb | `tt/a1/actions.json` |
 | A1 | `tt:kabatlau:verb` | кабатлау | `kabatlau` | verb | `tt/a1/actions.json` |
@@ -221,6 +236,7 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:kaitu:verb` | кайту | `kaytu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:kalu:verb` | калу | `kalu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:kamil:adjective` | камил | `kamil` | adjective | `tt/a1/descriptors.json` |
+| A1 | `tt:kar:noun` | кар | `kar` | noun | `tt/a1/weather.json` |
 | A1 | `tt:kara:adjective` | кара | `kara` | adjective | `tt/a1/colors.json` |
 | A1 | `tt:karandash:noun` | карандаш | `karandash` | noun | `tt/a1/objects.json` |
 | A1 | `tt:karar-itu:verb` | карар итү | `karar itu` | verb | `tt/a1/actions.json` |
@@ -291,6 +307,7 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:kyryk-zhide:number` | кырык җиде | `kyryk zhide` | number | `tt/a1/numbers.json` |
 | A1 | `tt:kyryk:number` | кырык | `kyryk` | number | `tt/a1/numbers.json` |
 | A1 | `tt:kystybyi:noun` | кыстыбый | `kystybyy` | noun | `tt/a1/food.json` |
+| A1 | `tt:kyz:noun` | кыз | `kyz` | noun | `tt/a1/family.json` |
 | A1 | `tt:kyzgylt-sary:adjective` | кызгылт сары | `kyzgylt sary` | adjective | `tt/a1/colors.json` |
 | A1 | `tt:kyzykly:adjective` | кызыклы | `kyzykly` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:kyzyksyz:adjective` | кызыксыз | `kyzyksyz` | adjective | `tt/a1/descriptors.json` |
@@ -303,6 +320,7 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:mashina-iortu:verb` | машина йөртү | `mashina yortu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:meng:number` | мең | `meng` | number | `tt/a1/numbers.json` |
 | A1 | `tt:metr:noun` | метр | `metr` | noun | `tt/a1/measurement.json` |
+| A1 | `tt:minut:noun` | минут | `minut` | noun | `tt/a1/time.json` |
 | A1 | `tt:mohim:adjective` | мөһим | `mohim` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:momkin-tugel:adjective` | мөмкин түгел | `momkin tugel` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:momkin:adjective` | мөмкин | `momkin` | adjective | `tt/a1/descriptors.json` |
@@ -329,6 +347,7 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:ostau:verb` | өстәү | `ostau` | verb | `tt/a1/actions.json` |
 | A1 | `tt:pasta:noun` | паста | `pasta` | noun | `tt/a1/food.json` |
 | A1 | `tt:pitstsa:noun` | пицца | `pitstsa` | noun | `tt/a1/food.json` |
+| A1 | `tt:plita:noun` | плита | `plita` | noun | `tt/a1/housing/appliances.json` |
 | A1 | `tt:populyar:adjective` | популяр | `populyar` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:programma:noun` | программа | `programma` | noun | `tt/a1/technology.json` |
 | A1 | `tt:pychrak:adjective` | пычрак | `pychrak` | adjective | `tt/a1/descriptors.json` |
@@ -339,20 +358,27 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:rizyk:noun` | ризык | `rizyk` | noun | `tt/a1/food.json` |
 | A1 | `tt:ruchka:noun` | ручка | `ruchka` | noun | `tt/a1/education.json` |
 | A1 | `tt:saf:adjective` | саф | `saf` | adjective | `tt/a1/descriptors.json` |
+| A1 | `tt:sagat:noun` | сәгать | `sagat` | noun | `tt/a1/time.json` |
 | A1 | `tt:sagynu:verb` | сагыну | `sagynu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:sailau:verb` | сайлау | `saylau` | verb | `tt/a1/actions.json` |
 | A1 | `tt:sait:noun` | сайт | `sait` | noun | `tt/a1/technology.json` |
 | A1 | `tt:saklau:verb` | саклау | `saklau` | verb | `tt/a1/actions.json` |
+| A1 | `tt:salkyn:adjective` | салкын | `salkyn` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:salu:verb` | салу | `salu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:sangat:noun` | сәнгать | `sangat` | noun | `tt/a1/arts.json` |
 | A1 | `tt:sary:adjective` | сары | `sary` | adjective | `tt/a1/colors.json` |
+| A1 | `tt:saryk:noun` | сарык | `saryk` | noun | `tt/a1/animals.json` |
 | A1 | `tt:satu:verb` | сату | `satu` | verb | `tt/a1/actions.json` |
+| A1 | `tt:satuchy:noun` | сатучы | `satuchy` | noun | `tt/a1/work.json` |
 | A1 | `tt:satyp-alu:verb` | сатып алу | `satyp alu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:sau-bulygyz:phrase` | сау булыгыз | `sau bulygyz` | phrase | `tt/a1/communication.json` |
 | A1 | `tt:savygu:verb` | савыгу | `savygu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:sayakhat-itu:verb` | сәяхәт итү | `sayakhat itu` | verb | `tt/a1/actions.json` |
+| A1 | `tt:sengel:noun` | сеңел | `sengel` | noun | `tt/a1/family.json` |
 | A1 | `tt:shaltyratu:verb` | шалтырату | `shaltyratu` | verb | `tt/a1/actions.json` |
+| A1 | `tt:sharf:noun` | шарф | `sharf` | noun | `tt/a1/clothing.json` |
 | A1 | `tt:shau-shuly:adjective` | шау-шулы | `shau-shuly` | adjective | `tt/a1/descriptors.json` |
+| A1 | `tt:shikar:noun` | шикәр | `shikar` | noun | `tt/a1/food.json` |
 | A1 | `tt:shkaf:noun` | шкаф | `shkaf` | noun | `tt/a1/housing/furniture/general.json` |
 | A1 | `tt:shul:determiner` | шул | `shul` | determiner | `tt/a1/grammar.json` |
 | A1 | `tt:sigez:number` | сигез | `sigez` | number | `tt/a1/numbers.json` |
@@ -378,19 +404,24 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:stressly:adjective` | стресслы | `stressly` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:su:noun` | су | `su` | noun | `tt/a1/food.json` |
 | A1 | `tt:sumka:noun` | сумка | `sumka` | noun | `tt/a1/housing/furniture/general.json` |
+| A1 | `tt:suytkych:noun` | суыткыч | `suytkych` | noun | `tt/a1/housing/appliances.json` |
 | A1 | `tt:syer:noun` | сыер | `syer` | noun | `tt/a1/animals.json` |
 | A1 | `tt:synu:verb` | сыну | `synu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:tabigat:noun` | табигать | `tabigat` | noun | `tt/a1/nature.json` |
 | A1 | `tt:tabu:verb` | табу | `tabu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:takdim-itu:verb` | тәкъдим итү | `takdim itu` | verb | `tt/a1/actions.json` |
+| A1 | `tt:takta:noun` | такта | `takta` | noun | `tt/a1/education.json` |
 | A1 | `tt:tamamlau:verb` | тәмамлау | `tamamlau` | verb | `tt/a1/actions.json` |
 | A1 | `tt:tanyshtyru:verb` | таныштыру | `tanyshtyru` | verb | `tt/a1/actions.json` |
+| A1 | `tt:taraza:noun` | тәрәзә | `taraza` | noun | `tt/a1/housing/rooms.json` |
 | A1 | `tt:tartu:verb` | тарту | `tartu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:tashu:verb` | ташу | `tashu` | verb | `tt/a1/actions.json` |
+| A1 | `tt:tavyk:noun` | тавык | `tavyk` | noun | `tt/a1/animals.json` |
 | A1 | `tt:taza:adjective` | таза | `taza` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:tazartu:verb` | тазарту | `tazartu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:telau:verb` | теләү | `telau` | verb | `tt/a1/actions.json` |
 | A1 | `tt:telefon:noun` | телефон | `telefon` | noun | `tt/a1/education.json` |
+| A1 | `tt:tesh:noun` | теш | `tesh` | noun | `tt/a1/health.json` |
 | A1 | `tt:tiksheru:verb` | тикшерү | `tiksheru` | verb | `tt/a1/actions.json` |
 | A1 | `tt:tiz:adjective` | тиз | `tiz` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:toelu:verb` | тоелу | `toelu` | verb | `tt/a1/actions.json` |
@@ -402,9 +433,11 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:toshke-ash:noun` | төшке аш | `toshke ash` | noun | `tt/a1/food.json` |
 | A1 | `tt:totonu:verb` | тотону | `totonu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:toyu:verb` | тою | `toyu` | verb | `tt/a1/actions.json` |
+| A1 | `tt:toz:noun` | тоз | `toz` | noun | `tt/a1/food.json` |
 | A1 | `tt:tozatu:verb` | төзәтү | `tozatu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:tozu:verb` | төзү | `tozu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:tuban:adjective` | түбән | `tuban` | adjective | `tt/a1/descriptors.json` |
+| A1 | `tt:tufli:noun` | туфли | `tufli` | noun | `tt/a1/clothing.json` |
 | A1 | `tt:tugarak:noun` | түгәрәк | `tugarak` | noun | `tt/a1/shapes.json` |
 | A1 | `tt:tugel:particle` | түгел | `tugel` | particle | `tt/a1/grammar.json` |
 | A1 | `tt:tugyz:number` | тугыз | `tugyz` | number | `tt/a1/numbers.json` |
@@ -434,6 +467,7 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:uinau:verb` | уйнау | `uynau` | verb | `tt/a1/leisure.json` |
 | A1 | `tt:ukenechle:adjective` | үкенечле | `ukenechle` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:uku:verb` | уку | `uku` | verb | `tt/a1/actions.json` |
+| A1 | `tt:ukuchy:noun` | укучы | `ukuchy` | noun | `tt/a1/education.json` |
 | A1 | `tt:ukytu:verb` | укыту | `ukytu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:ulu:verb` | үлү | `ulu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:un-alty:number` | ун алты | `un alty` | number | `tt/a1/numbers.json` |
@@ -482,6 +516,7 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:yardam-itu:verb` | ярдәм итү | `yardam itu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:yashau:verb` | яшәү | `yashau` | verb | `tt/a1/actions.json` |
 | A1 | `tt:yashel:adjective` | яшел | `yashel` | adjective | `tt/a1/colors.json` |
+| A1 | `tt:yashelcha:noun` | яшелчә | `yashelcha` | noun | `tt/a1/food.json` |
 | A1 | `tt:yazyu:verb` | языу | `yazyu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:yoz:number` | йөз | `yoz` | number | `tt/a1/numbers.json` |
 | A1 | `tt:yshtan:noun` | ыштан | `yshtan` | noun | `tt/a1/clothing.json` |
@@ -494,6 +529,7 @@ The available sources did not provide Tatar IPA for these words:
 | A1 | `tt:zhibaru:verb` | җибәрү | `zhibaru` | verb | `tt/a1/actions.json` |
 | A1 | `tt:zhide:number` | җиде | `zhide` | number | `tt/a1/numbers.json` |
 | A1 | `tt:zhidenche:number` | җиденче | `zhidenche` | number | `tt/a1/numbers.json` |
+| A1 | `tt:zhimesh:noun` | җимеш | `zhimesh` | noun | `tt/a1/food.json` |
 | A1 | `tt:zhingel:adjective` | җиңел | `zhingel` | adjective | `tt/a1/descriptors.json` |
 | A1 | `tt:zhingu:verb` | җиңү | `zhingu` | verb | `tt/a1/actions.json` |
 | A1 | `tt:zhitmesh-alty:number` | җитмеш алты | `zhitmesh alty` | number | `tt/a1/numbers.json` |
@@ -520,7 +556,9 @@ The available sources did not provide Tatar IPA for these words:
 | A2 | `tt:figyl:noun` | фигыль | `figyl` | noun | `tt/a2/grammar.json` |
 | A2 | `tt:gasyr:noun` | гасыр | `gasyr` | noun | `tt/a2/time.json` |
 | A2 | `tt:gazeta:noun` | газета | `gazeta` | noun | `tt/a2/media.json` |
+| A2 | `tt:imtikhan:noun` | имтихан | `imtikhan` | noun | `tt/a2/education.json` |
 | A2 | `tt:internet:noun` | интернет | `internet` | noun | `tt/a2/technology.json` |
+| A2 | `tt:inzhener:noun` | инженер | `inzhener` | noun | `tt/a2/work.json` |
 | A2 | `tt:it:noun` | ит | `it` | noun | `tt/a2/food.json` |
 | A2 | `tt:karta:noun` | карта | `karta` | noun | `tt/a2/navigation.json` |
 | A2 | `tt:kitapkhana:noun` | китапханә | `kitapkhana` | noun | `tt/a2/leisure.json` |

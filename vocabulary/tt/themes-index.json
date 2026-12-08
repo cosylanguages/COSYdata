@@ -325,24 +325,30 @@
   ],
   "animals": [
     "tt:at:noun",
+    "tt:ayu:noun",
     "tt:balyk:noun",
     "tt:bure:noun",
     "tt:et:noun",
     "tt:kosh:noun",
     "tt:kuyan:noun",
     "tt:mache:noun",
+    "tt:saryk:noun",
     "tt:syer:noun",
+    "tt:tavyk:noun",
     "tt:tolke:noun"
   ],
   "animals/general": [
     "tt:at:noun",
+    "tt:ayu:noun",
     "tt:balyk:noun",
     "tt:bure:noun",
     "tt:et:noun",
     "tt:kosh:noun",
     "tt:kuyan:noun",
     "tt:mache:noun",
+    "tt:saryk:noun",
     "tt:syer:noun",
+    "tt:tavyk:noun",
     "tt:tolke:noun"
   ],
   "arts": [
@@ -373,15 +379,25 @@
     "tt:bash-kieme:noun",
     "tt:bashlyk:noun",
     "tt:baya:noun",
+    "tt:biyalay:noun",
+    "tt:burek:noun",
     "tt:chalbar:noun",
     "tt:futbolka:noun",
+    "tt:itek:noun",
     "tt:kulmak:noun",
     "tt:kurtka:noun",
     "tt:palto:noun",
+    "tt:sharf:noun",
+    "tt:tufli:noun",
     "tt:yshtan:noun"
   ],
   "clothing/everyday_wear": [
-    "tt:palto:noun"
+    "tt:biyalay:noun",
+    "tt:burek:noun",
+    "tt:itek:noun",
+    "tt:palto:noun",
+    "tt:sharf:noun",
+    "tt:tufli:noun"
   ],
   "clothing/general": [
     "tt:akcha:noun",
@@ -398,6 +414,7 @@
   "colors": [
     "tt:ak:adjective",
     "tt:al:adjective",
+    "tt:alsu:adjective",
     "tt:kara:adjective",
     "tt:konggyrt:adjective",
     "tt:koran:adjective",
@@ -411,6 +428,7 @@
   "colors/general": [
     "tt:ak:adjective",
     "tt:al:adjective",
+    "tt:alsu:adjective",
     "tt:kara:adjective",
     "tt:konggyrt:adjective",
     "tt:koran:adjective",
@@ -586,6 +604,7 @@
     "tt:pychrak:adjective",
     "tt:saf:adjective",
     "tt:salamat:adjective",
+    "tt:salkyn:adjective",
     "tt:shaharle:adjective",
     "tt:shau-shuly:adjective",
     "tt:stressly:adjective",
@@ -737,23 +756,34 @@
   "descriptors/personality_traits": [
     "tt:kyyu:adjective"
   ],
+  "descriptors/quality_condition": [
+    "tt:salkyn:adjective"
+  ],
   "education": [
     "tt:daftar:noun",
     "tt:dares:noun",
+    "tt:imtikhan:noun",
     "tt:kitap:noun",
     "tt:maktap:noun",
     "tt:ruchka:noun",
+    "tt:takta:noun",
     "tt:telefon:noun",
+    "tt:ukuchy:noun",
     "tt:universitet:noun"
+  ],
+  "education/academic_roles": [
+    "tt:ukuchy:noun"
   ],
   "education/classroom_objects": [
     "tt:daftar:noun",
     "tt:dares:noun",
     "tt:kitap:noun",
     "tt:ruchka:noun",
+    "tt:takta:noun",
     "tt:telefon:noun"
   ],
   "education/general": [
+    "tt:imtikhan:noun",
     "tt:maktap:noun",
     "tt:universitet:noun"
   ],
@@ -789,12 +819,15 @@
     "tt:ati:noun",
     "tt:babai:noun",
     "tt:bala:noun",
+    "tt:ene:noun",
     "tt:gaila:noun",
     "tt:ir-at:noun",
     "tt:ir:noun",
     "tt:keshe:noun",
     "tt:khatyn-kyz:noun",
     "tt:khatyn:noun",
+    "tt:kyz:noun",
+    "tt:sengel:noun",
     "tt:tugan:noun"
   ],
   "family/extended_family": [
@@ -815,13 +848,21 @@
     "tt:khatyn-kyz:noun",
     "tt:khatyn:noun"
   ],
+  "family/immediate_family": [
+    "tt:ene:noun",
+    "tt:kyz:noun",
+    "tt:sengel:noun"
+  ],
   "food": [
     "tt:alma:noun",
+    "tt:ash:noun",
     "tt:banan:noun",
+    "tt:barange:noun",
     "tt:chai:noun",
     "tt:chak-chak:noun",
     "tt:ikmak:noun",
     "tt:iomyrka:noun",
+    "tt:ipi:noun",
     "tt:irtange-ash:noun",
     "tt:it:noun",
     "tt:kichke-ash:noun",
@@ -832,17 +873,24 @@
     "tt:pasta:noun",
     "tt:pitstsa:noun",
     "tt:rizyk:noun",
+    "tt:shikar:noun",
     "tt:sot:noun",
     "tt:su:noun",
-    "tt:toshke-ash:noun"
+    "tt:toshke-ash:noun",
+    "tt:toz:noun",
+    "tt:yashelcha:noun",
+    "tt:zhimesh:noun"
   ],
   "food/general": [
     "tt:alma:noun",
+    "tt:ash:noun",
     "tt:banan:noun",
+    "tt:barange:noun",
     "tt:chai:noun",
     "tt:chak-chak:noun",
     "tt:ikmak:noun",
     "tt:iomyrka:noun",
+    "tt:ipi:noun",
     "tt:irtange-ash:noun",
     "tt:it:noun",
     "tt:kichke-ash:noun",
@@ -853,9 +901,13 @@
     "tt:pasta:noun",
     "tt:pitstsa:noun",
     "tt:rizyk:noun",
+    "tt:shikar:noun",
     "tt:sot:noun",
     "tt:su:noun",
-    "tt:toshke-ash:noun"
+    "tt:toshke-ash:noun",
+    "tt:toz:noun",
+    "tt:yashelcha:noun",
+    "tt:zhimesh:noun"
   ],
   "general": [
     "tt:aktivist:noun",
@@ -1010,33 +1062,48 @@
   "health": [
     "tt:avyz:noun",
     "tt:ayak:noun",
+    "tt:barmak:noun",
     "tt:bash:noun",
     "tt:boryn:noun",
+    "tt:chach:noun",
     "tt:davalau:noun",
     "tt:kolak:noun",
     "tt:kul:noun",
-    "tt:kuz:noun"
+    "tt:kuz:noun",
+    "tt:tesh:noun"
   ],
   "health/body_parts": [
     "tt:avyz:noun",
     "tt:ayak:noun",
+    "tt:barmak:noun",
     "tt:bash:noun",
     "tt:boryn:noun",
+    "tt:chach:noun",
     "tt:kolak:noun",
     "tt:kul:noun",
-    "tt:kuz:noun"
+    "tt:kuz:noun",
+    "tt:tesh:noun"
   ],
   "health/medical_care": [
     "tt:davalau:noun"
   ],
   "housing": [
     "tt:achkych:noun",
+    "tt:bulma:noun",
     "tt:fatir:noun",
+    "tt:ishek:noun",
     "tt:karavat:noun",
     "tt:oi:noun",
     "tt:ostal:noun",
+    "tt:plita:noun",
     "tt:shkaf:noun",
+    "tt:suytkych:noun",
+    "tt:taraza:noun",
     "tt:uryndyk:noun"
+  ],
+  "housing/appliances": [
+    "tt:plita:noun",
+    "tt:suytkych:noun"
   ],
   "housing/building_types": [
     "tt:fatir:noun",
@@ -1048,6 +1115,13 @@
     "tt:ostal:noun",
     "tt:shkaf:noun",
     "tt:uryndyk:noun"
+  ],
+  "housing/home_fixtures": [
+    "tt:ishek:noun",
+    "tt:taraza:noun"
+  ],
+  "housing/rooms_spaces": [
+    "tt:bulma:noun"
   ],
   "leisure": [
     "tt:bakcha:noun",
@@ -1491,6 +1565,7 @@
     "tt:daimi:adjective",
     "tt:dekabr:noun",
     "tt:dushambe:noun",
+    "tt:el:noun",
     "tt:fevral:noun",
     "tt:gasyr:noun",
     "tt:gyynvar:noun",
@@ -1504,9 +1579,11 @@
     "tt:kysh:noun",
     "tt:mart:noun",
     "tt:may:noun",
+    "tt:minut:noun",
     "tt:noyabr:noun",
     "tt:oktyabr:noun",
     "tt:panjeshambe:noun",
+    "tt:sagat:noun",
     "tt:sentyabr:noun",
     "tt:shimba:noun",
     "tt:sishambe:noun",
@@ -1555,7 +1632,10 @@
     "tt:vakytly:adjective"
   ],
   "time/time_periods": [
-    "tt:gasyr:noun"
+    "tt:el:noun",
+    "tt:gasyr:noun",
+    "tt:minut:noun",
+    "tt:sagat:noun"
   ],
   "transport": [
     "tt:avtobus:noun",
@@ -1582,6 +1662,8 @@
   "weather": [
     "tt:agach:noun",
     "tt:ai:noun",
+    "tt:bolyt:noun",
+    "tt:kar:noun",
     "tt:koyash:noun",
     "tt:yanggyr:noun",
     "tt:zhil:noun"
@@ -1589,6 +1671,8 @@
   "weather/general": [
     "tt:agach:noun",
     "tt:ai:noun",
+    "tt:bolyt:noun",
+    "tt:kar:noun",
     "tt:koyash:noun",
     "tt:yanggyr:noun",
     "tt:zhil:noun"
@@ -1602,6 +1686,7 @@
     "tt:esh:noun",
     "tt:eshche:noun",
     "tt:falsafache:noun",
+    "tt:inzhener:noun",
     "tt:kangashche:noun",
     "tt:khezmat-khaky:noun",
     "tt:kingaytu:verb",
@@ -1613,6 +1698,7 @@
     "tt:ostalyk:noun",
     "tt:protsent:noun",
     "tt:rassam:noun",
+    "tt:satuchy:noun",
     "tt:shartnama:noun",
     "tt:shofer:noun",
     "tt:strukturaly:adjective",
@@ -1656,9 +1742,11 @@
     "tt:esh:noun",
     "tt:eshche:noun",
     "tt:falsafache:noun",
+    "tt:inzhener:noun",
     "tt:kangashche:noun",
     "tt:master:noun",
     "tt:rassam:noun",
+    "tt:satuchy:noun",
     "tt:shofer:noun",
     "tt:tabib:noun",
     "tt:tiksherenuche:noun",

@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,347**
-- Entries inside declared scope: **33,642**
-- Missing against in-scope floors: **22,093** entries
+- Entries audited: **38,385**
+- Entries inside declared scope: **33,680**
+- Missing against in-scope floors: **22,055** entries
 - Missing pronunciation (IPA or transliteration): **3,696**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -36,7 +36,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
 | `pt` | **710** ! | **566** ! | - (72) | - (80) | - (77) | - (140) | 1645 | 824 |
 | `ru` | 993 | 1263 | **366** ! | **269** ! | **86** ! | - (288) | 3265 | 3279 |
-| `tt` | **546** ! | **48** ! | - (0) | - (126) | - (0) | - (0) | 720 | 1506 |
+| `tt` | **582** ! | **50** ! | - (0) | - (126) | - (0) | - (0) | 758 | 1468 |
 
 ## Priority ranking
 
@@ -51,9 +51,9 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 5 | `ba` | 553 | 1547 | 51 |
 | 6 | `br` | 585 | 1515 | 53 |
 | 7 | `hy` | 586 | 1514 | 53 |
-| 8 | `tt` | 594 | 1506 | 0 |
-| 9 | `ka` | 597 | 1503 | 52 |
-| 10 | `cv` | 598 | 1502 | 54 |
+| 8 | `ka` | 597 | 1503 | 52 |
+| 9 | `cv` | 598 | 1502 | 54 |
+| 10 | `tt` | 632 | 1468 | 0 |
 | 11 | `pt` | 1276 | 824 | 28 |
 | 12 | `es` | 1287 | 813 | 28 |
 | 13 | `de` | 1561 | 572 | 20 |
@@ -193,12 +193,12 @@ Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 2977. Missing 
 
 ### `tt`
 
-Declared scope: A1 → A2. In-scope entries: 594. Missing against floors: **1506**. Missing core themes: **0**.
+Declared scope: A1 → A2. In-scope entries: 632. Missing against floors: **1468**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 546 | 900 | 354 | — |
-| A2 | 48 | 1200 | 1152 | — |
+| A1 | 582 | 900 | 318 | — |
+| A2 | 50 | 1200 | 1150 | — |
 
 ## Objective defects
 
