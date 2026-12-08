@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 39058 |
+| Entries scanned | 39155 |
 | Definitions containing the headword | 316 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1667 |
-| Strings with many unknown words | 18334 |
+| Strings with above-level content words | 1670 |
+| Strings with many unknown words | 18329 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -32,10 +32,10 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 2783 | 0 | 3 | 0 | 0 | 8 | 2296 | 0 |
+| el | 2830 | 0 | 3 | 0 | 0 | 11 | 2317 | 0 |
 | en | 13854 | 0 | 0 | 0 | 0 | 1263 | 77 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
-| fr | 5234 | 0 | 0 | 0 | 0 | 0 | 119 | 0 |
+| fr | 5284 | 0 | 0 | 0 | 0 | 0 | 93 | 0 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
 | it | 4030 | 0 | 0 | 0 | 0 | 204 | 2854 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
@@ -207,11 +207,14 @@ A string is listed when it has at least two content words above the entry level 
 - `de:ziel:noun (A2, definitions)`: Das Ergebnis, das man erreichen will. [ergebnis:B1, erreichen:B1]
 - `de:erziehung:noun (B1, definitions)`: Die Förderung der Entwicklung eines Kindes. [forderung:B2, entwicklung:B2]
 - `el:didasko:verb (A1, definitions)`: μεταδίδω γνώσεις σε άλλους [μεταδιδω:A2, γνωσεις:B1]
+- `el:akyrono:verb (A1, definitions)`: ματαιώνω μια προγραμματισμένη ενέργεια [ματαιωνω:A2, ενεργεια:B1]
 - `el:xekino:verb (A1, definitions)`: αρχίζω μια δραστηριότητα ή διαδρομή [δραστηριοτητα:A2, διαδρομη:C1]
 - `el:syrtariera:noun (A1, definitions)`: Έπιπλο με συρτάρια. [επιπλο:A2, συρταρια:A2]
 - `el:kolympi:noun (A1, definitions)`: η αθλητική δραστηριότητα μέσα στο νερό [δραστηριοτητα:A2, μεσα:B2]
 - `el:tsanta-agoron:noun (A1, definitions)`: σακούλα για τα ψώνια [σακουλα:A2, ψωνια:A2]
 - `el:fortistis:noun (A1, definitions)`: εργαλείο για τη φόρτιση μπαταρίας [εργαλειο:A2, φορτιση:B1]
+- `el:odontiatros:noun (A1, definitions)`: γιατρός ειδικός στη φροντίδα και θεραπεία των δοντιών [φροντιδα:A2, θεραπεια:B1]
+- `el:katharistis:noun (A1, definitions)`: εργαζόμενος που αναλαμβάνει τον καθαρισμό και τη φροντίδα χώρων [εργαζομενος:B1, φροντιδα:A2]
 - `el:fortizo:verb (A2, definitions)`: Δίνω ενέργεια σε μια συσκευή με ένα καλώδιο. [ενεργεια:B1, συσκευη:B1]
 - `el:syndesi:noun (A2, definitions)`: Η επαφή με το διαδίκτυο ή με ένα δίκτυο. [διαδικτυο:B1, δικτυο:B1]
 - `en:lie-down:phrase (A1, definitions)`: to rest in a flat position [rest:A2, position:B1]
@@ -263,9 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:kiss:verb (A1, definitions)`: to touch someone with your lips to show love or greeting [lips:A2, greeting:B1]
 - `en:world:noun (A1, definitions)`: the earth with all its land [earth:A2, all:A2, land:A2]
 - `en:dog:noun (A1, definitions)`: a loyal pet animal that barks [loyal:A2, pet:A2, barks:A2]
-- `en:fish:noun (A1, definitions)`: a creature that lives and swims in water [creature:A2, lives:A2]
-- `en:pig:noun (A1, examples)`: The pig plays in wet mud. [plays:A2, mud:B1]
-- `en:tiger:noun (A1, definitions)`: a large wild cat with stripes [wild:A2, stripes:B1]
 
 ### 3.2 Strings with many unknown words
 
