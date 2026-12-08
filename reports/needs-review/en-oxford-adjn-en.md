@@ -62,3 +62,20 @@ Remaining alternatives are deliberate omissions rather than defects:
 - Verb senses of `steep`, `stiff`, `damp`, `hollow`, `keen` and `exact`; these are uncommon or technical and were not added.
 - `draft` US “conscription” and `dear` letter greeting; both need a separate register/region decision.
 - `polish` proper noun `Polish` is covered by the existing `en:polish:adjective` nationality entry; no duplicate was created.
+
+## Status 2026-12-08 (thirty-first pass)
+
+Added the remaining learner-relevant senses:
+
+- `lord` religious “the Lord”; `mass` physics and religious “Mass”
+- `mad` “mentally ill” (with a dated/offensive usage note and `sensitive-topic`) and “very foolish”; the existing angry sense now records the British “crazy/silly” usage note
+- `reverse` adjective; `level` verb; `upper` noun “top part of a shoe”; `pop` noun “a sudden sound”
+- `draft` US “conscription” with `region: US` and `sensitive-topic`
+- `dear` letter greeting
+- verb senses of `steep` (soak tea), `damp` (make slightly wet), `hollow` (make a hole) and `exact` (demand and get)
+
+Deliberate omissions remaining:
+
+- `stiff` verb “to cheat” is informal and rare.
+- `keen` verb “to wail” is literary and archaic.
+- `polish` proper noun `Polish` is covered by the existing `en:polish:adjective`.
