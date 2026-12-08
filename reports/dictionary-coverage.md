@@ -6,8 +6,8 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,412**
-- Entries inside declared scope: **33,708**
+- Entries audited: **38,427**
+- Entries inside declared scope: **33,723**
 - Missing against in-scope floors: **22,134** entries
 - Missing pronunciation (IPA or transliteration): **4,238**
 - Foreign-script contamination: **0** field(s)
@@ -28,7 +28,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
 | `el` | 1196 | **726** ! | **272** ! | **230** ! | - (84) | - (143) | 2651 | 2972 |
-| `en` | 1776 | 3159 | 3223 | 2667 | 1874 | - (1096) | 13795 | 0 |
+| `en` | 1776 | 3160 | 3224 | 2680 | 1874 | - (1096) | 13810 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
 | `fr` | 1759 | 1271 | **790** ! | **454** ! | **214** ! | - (307) | 4795 | 2542 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
@@ -45,9 +45,9 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
-| 2 | `el` | 2424 | 2972 | 46 |
-| 3 | `fr` | 4488 | 2542 | 2 |
-| 4 | `it` | 3543 | 1985 | 58 |
+| 2 | `el` | 2424 | 2972 | 47 |
+| 3 | `fr` | 4488 | 2542 | 3 |
+| 4 | `it` | 3543 | 1985 | 59 |
 | 5 | `tt` | 534 | 1566 | 50 |
 | 6 | `ba` | 553 | 1547 | 51 |
 | 7 | `br` | 585 | 1515 | 53 |
@@ -57,7 +57,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 11 | `pt` | 1276 | 824 | 28 |
 | 12 | `es` | 1287 | 813 | 28 |
 | 13 | `de` | 1561 | 572 | 20 |
-| 14 | `en` | 12699 | 0 | 0 |
+| 14 | `en` | 12714 | 0 | 0 |
 
 ## Per-language detail
 
@@ -99,25 +99,25 @@ Declared scope: A1 → A2. In-scope entries: 1561. Missing against floors: **572
 
 ### `el`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2424. Missing against floors: **2972**. Missing core themes: **46**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2424. Missing against floors: **2972**. Missing core themes: **47**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1196 | 900 | 0 | activities, arts, media, navigation, personality, sports, transport |
 | A2 | 726 | 1200 | 474 | business, numbers |
 | B1 | 272 | 1500 | 1228 | activities, animals, business, clothing, crime, descriptors, internet, leisure, measurement, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, time, transport, weather |
-| B2 | 230 | 1500 | 1270 | activities, animals, crime, family, geography, internet, measurement, navigation, numbers, objects, personality, religion, time, transport, travel, weather |
+| B2 | 230 | 1500 | 1270 | activities, animals, crime, family, geography, internet, measurement, navigation, numbers, objects, personality, religion, sports, time, transport, travel, weather |
 
 ### `en`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12699. Missing against floors: **0**. Missing core themes: **0**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12714. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1776 | 900 | 0 | — |
-| A2 | 3159 | 1200 | 0 | — |
-| B1 | 3223 | 1500 | 0 | — |
-| B2 | 2667 | 1500 | 0 | — |
+| A2 | 3160 | 1200 | 0 | — |
+| B1 | 3224 | 1500 | 0 | — |
+| B2 | 2680 | 1500 | 0 | — |
 | C1 | 1874 | 1000 | 0 | — |
 
 ### `es`
@@ -131,14 +131,14 @@ Declared scope: A1 → A2. In-scope entries: 1287. Missing against floors: **813
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4488. Missing against floors: **2542**. Missing core themes: **2**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4488. Missing against floors: **2542**. Missing core themes: **3**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1759 | 900 | 0 | — |
 | A2 | 1271 | 1200 | 0 | — |
 | B1 | 790 | 1500 | 710 | — |
-| B2 | 454 | 1500 | 1046 | geography |
+| B2 | 454 | 1500 | 1046 | geography, sports |
 | C1 | 214 | 1000 | 786 | transport |
 
 ### `hy`
@@ -152,14 +152,14 @@ Declared scope: A1 → A2. In-scope entries: 586. Missing against floors: **1514
 
 ### `it`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3543. Missing against floors: **1985**. Missing core themes: **58**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3543. Missing against floors: **1985**. Missing core themes: **59**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1328 | 900 | 0 | arts, nature, society, sports, transport |
 | A2 | 905 | 1200 | 295 | animals, colors, crime, money, navigation, objects, philosophy, science, shapes, society, transport |
 | B1 | 958 | 1500 | 542 | activities, animals, arts, clothing, crime, food, internet, law, leisure, measurement, money, navigation, numbers, objects, philosophy, religion, shapes, shopping, sports, transport, travel, weather |
-| B2 | 352 | 1500 | 1148 | actions, activities, animals, business, crime, family, food, geography, internet, measurement, nature, navigation, numbers, objects, personality, politics, religion, transport, travel, weather |
+| B2 | 352 | 1500 | 1148 | actions, activities, animals, business, crime, family, food, geography, internet, measurement, nature, navigation, numbers, objects, personality, politics, religion, sports, transport, travel, weather |
 
 ### `ka`
 

@@ -639,3 +639,15 @@ Closed the three editorial questions in the older `reports/needs-review/en-*.md`
 - Decided against adding `cannot` (no modal form), `ad` (retired ID), `bacteria` (plural of `bacterium`), `farther`/`farthest` (forms of `far`), `rid`/`spite`/`behalf` (covered by phrases), `sexual` (not in Oxford 3000) and `shot` (sensitive firearm sense).
 
 English entries: 13,795. Total vocabulary: 38,325. `npm run validate` exits 0 and all 22 test targets pass. Details: `reports/english-editorial-closeout-2026-12-08.md`.
+
+## Twenty-fifth pass: remaining secondary senses (2026-12-08)
+
+Added the remaining secondary senses identified by the older Oxford review reports.
+
+- 15 new entries: `cast` throw, `pitch` sound and throw, `mount` mountain and frame, `seal` stamp, `stroke` swimming, `engage` take part, `jelly` US fruit spread, `shell` artillery projectile, `proper` socially acceptable, `pure` morally good and complete, `ideal` noun and `absolute` not limited.
+- 17 existing entries edited to add sense labels and form-specific sense groups for `cast`, `pitch`, `mount`, `seal`, `stroke`, `ideal` and `minor`.
+- `jelly` now carries a UK/US semantic split: the gelatin-dessert sense is tagged UK and the clear fruit-spread sense is tagged US, with usage notes.
+- `shell` artillery projectile carries `sensitive-topic`; coverage is now 26 entries.
+- `self` compounds are separate lexical items, not a sense of `self`, and remain a separate compound batch. `regional` has only the “relating to a region” sense, so no second entry was created.
+
+English entries: 13,810. Total vocabulary: 38,427. `npm run validate` exits 0 and all 22 test targets pass. Details: `reports/english-editorial-closeout-2026-12-08.md`.

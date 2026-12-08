@@ -28,4 +28,4 @@
 
 ## Status 2026-12-08 — confirmed
 
-The `sensitive-topic` tag is intentional metadata, not a validation rule. Twenty-five English entries now carry it: the original 24 plus the smoking-pipe sense of `pipe`. `enemy`, `god`, `military` and `navy` remain untagged because they are institutional or neutral. The policy is in `docs/sensitive-topics.md`.
+The `sensitive-topic` tag is intentional metadata, not a validation rule. Twenty-six English entries now carry it: the original 24, the smoking-pipe sense of `pipe` and the artillery-projectile sense of `shell`. `enemy`, `god`, `military` and `navy` remain untagged because they are institutional or neutral. The policy is in `docs/sensitive-topics.md`.
