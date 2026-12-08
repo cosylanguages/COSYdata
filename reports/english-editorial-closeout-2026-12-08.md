@@ -103,3 +103,7 @@ Added `forwards` and the `forward`/`forwards` and `backward`/`backwards` regiona
 ## Later correction (thirtieth pass)
 
 Added 21 secondary senses for Oxford 3000 multi-POS words, moved `priest` to `religion/general` with a religion-neutral definition, recorded the reduced pronunciation of `comfortably` and the weak form of `ms`, and added comparatives/superlatives for `sticky`, `shiny` and `untidy`. Current counts: English 13,831; total 38,743. See `reports/english-audit-2026-12-07.md` for the full list.
+
+## Later correction (thirty-first pass)
+
+Closed the remaining English review backlog with 23 entries: `lord` “the Lord”, `mass` physics and “Mass”, `mad` “mentally ill” and “very foolish”, `reverse` adjective, `level` verb, `upper` noun, `pop` noun “a sudden sound”, `draft` US “conscription”, `dear` letter greeting, `steep`/`damp`/`hollow`/`exact` verbs, `ad`, `cannot`, `rid`, `spite`, `behalf`, `bacteria`, `shot` and `sexual`. Current counts: English 13,854; total 38,766. Remaining deliberate omissions are only `stiff` verb “to cheat” and `keen` verb “to wail”, both rare/archaic, plus the separate `self` compound batch.
