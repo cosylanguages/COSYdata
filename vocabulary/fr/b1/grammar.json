@@ -6,8 +6,8 @@
       "B1"
     ],
     "status": "needs_review",
-    "updated": "2026-11-29",
-    "domain": "general",
+    "updated": "2026-12-07",
+    "domain": "Général",
     "no_antonym": true,
     "id": "fr:toutefois:adverb",
     "word": "toutefois",
@@ -20,8 +20,8 @@
     "examples": [
       "Le projet est bon ; toutefois, il coûte cher."
     ],
-    "theme": "grammar",
-    "sub_theme": "adverbs"
+    "theme": "Grammaire",
+    "sub_theme": "Adverbes"
   },
   {
     "language": "fr",
@@ -30,8 +30,8 @@
       "B1"
     ],
     "status": "needs_review",
-    "updated": "2026-11-29",
-    "domain": "general",
+    "updated": "2026-12-07",
+    "domain": "Général",
     "no_antonym": true,
     "id": "fr:prealablement:adverb",
     "word": "préalablement",
@@ -44,8 +44,8 @@
     "examples": [
       "Préalablement, il faut remplir le dossier."
     ],
-    "theme": "grammar",
-    "sub_theme": "adverbs"
+    "theme": "Grammaire",
+    "sub_theme": "Adverbes"
   },
   {
     "language": "fr",
@@ -54,8 +54,8 @@
       "B1"
     ],
     "status": "needs_review",
-    "updated": "2026-11-29",
-    "domain": "general",
+    "updated": "2026-12-07",
+    "domain": "Général",
     "no_antonym": true,
     "id": "fr:anterieurement:adverb",
     "word": "antérieurement",
@@ -68,11 +68,11 @@
     "examples": [
       "Il a travaillé antérieurement dans une banque."
     ],
-    "theme": "grammar",
-    "sub_theme": "adverbs"
+    "theme": "Grammaire",
+    "sub_theme": "Adverbes"
   },
   {
-    "id": "fr:dun-autre-ct:adverb",
+    "id": "fr:d-un-autre-cote:adverb",
     "word": "d'un autre côté",
     "level": "B1",
     "transcription": "/d‿œ̃.n‿o.tʁə ko.te/",
@@ -86,11 +86,13 @@
     "examples": [
       "La vie en ville est excitante. D'un autre côté, c'est stressant."
     ],
-    "theme": "grammar",
-    "sub_theme": "adverbs",
-    "updated": "2026-12-05",
+    "theme": "Grammaire",
+    "sub_theme": "Adverbes",
+    "updated": "2026-12-07",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "domain": "Général, Examen",
+    "no_antonym": true
   },
   {
     "id": "fr:mon-avis:adverb",
@@ -107,17 +109,16 @@
     "examples": [
       "À mon avis, le travail à distance est plus productif."
     ],
-    "theme": "grammar",
-    "sub_theme": "adverbs",
-    "updated": "2026-12-05",
-    "domain": "general",
-    "no_emoji": true,
+    "theme": "Grammaire",
+    "sub_theme": "Adverbes",
+    "updated": "2026-12-07",
+    "domain": "Général",
     "no_antonym": true,
     "pos": "adverb",
     "unit_type": "collocation"
   },
   {
-    "id": "fr:par-consquent:adverb",
+    "id": "fr:par-consequent:adverb",
     "word": "par conséquent",
     "level": "B1",
     "transcription": "/paʁ kɔ̃.se.kɑ̃/",
@@ -131,11 +132,13 @@
     "examples": [
       "Il a travaillé dur. Par conséquent, il a obtenu une promotion."
     ],
-    "theme": "grammar",
-    "sub_theme": "adverbs",
-    "updated": "2026-12-05",
+    "theme": "Grammaire",
+    "sub_theme": "Adverbes",
+    "updated": "2026-12-07",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "domain": "Général, Examen",
+    "no_antonym": true
   },
   {
     "id": "fr:bien-que:conjunction",
@@ -152,12 +155,62 @@
     "examples": [
       "Bien qu'elle soit fatiguée, elle va à la gym."
     ],
-    "theme": "grammar",
-    "sub_theme": "conjunctions_connectors",
-    "updated": "2026-12-05",
-    "domain": "general",
+    "theme": "Grammaire",
+    "sub_theme": "Conjonctions et connecteurs",
+    "updated": "2026-12-07",
+    "domain": "Général",
     "no_antonym": true,
     "pos": "conjunction",
     "unit_type": "connector"
+  },
+  {
+    "id": "fr:conjugaison:noun",
+    "word": "conjugaison",
+    "language": "fr",
+    "form": "noun",
+    "level": "B1",
+    "pos": "noun",
+    "transcription": "/kɔ̃.ʒy.ɡɛ.zɔ̃/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "definitions": [
+      "Ensemble des formes d'un verbe."
+    ],
+    "examples": [
+      "La conjugaison du verbe est irrégulière."
+    ],
+    "domain": "Général",
+    "theme": "Grammaire",
+    "sub_theme": "Général",
+    "updated": "2026-12-07",
+    "gender": "feminine",
+    "article": "la",
+    "countability": "countable",
+    "plural_form": "conjugaisons"
+  },
+  {
+    "id": "fr:infinitif:noun",
+    "word": "infinitif",
+    "language": "fr",
+    "form": "noun",
+    "level": "B1",
+    "pos": "noun",
+    "transcription": "/ɛ̃.fi.ni.tif/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "definitions": [
+      "Forme non conjuguée du verbe."
+    ],
+    "examples": [
+      "L'infinitif se termine souvent par -er."
+    ],
+    "domain": "Général",
+    "theme": "Grammaire",
+    "sub_theme": "Général",
+    "updated": "2026-12-07",
+    "gender": "masculine",
+    "article": "l'",
+    "countability": "countable",
+    "plural_form": "infinitifs"
   }
 ]

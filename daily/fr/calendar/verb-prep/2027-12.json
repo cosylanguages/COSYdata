@@ -191,23 +191,6 @@
         "review": true
       },
       "C1": {
-        "id": "fr:rparer:verb",
-        "word": "réparer",
-        "level": "A2",
-        "definition": "Fixer quelque chose qui est cassé ou ne fonctionne pas.",
-        "example": "Il répare sa voiture.",
-        "transcription": "/ʁepaʁe/",
-        "emoji": "🔧",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "réparer [objet]",
-        "common_mistake": "❌ Il répare de sa voiture. ➜ ✅ Il répare sa voiture.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
         "id": "fr:chercher:verb",
         "word": "chercher",
         "level": "A1",
@@ -223,6 +206,26 @@
         "common_mistake": "❌ Je cherche pour mes clés. ➜ ✅ Je cherche mes clés.",
         "antonyms": [
           "trouver"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "fr:fermer:verb",
+        "word": "fermer",
+        "level": "A1",
+        "definition": "Rendre inaccessible un passage ou un objet.",
+        "example": "Ferme la porte.",
+        "transcription": "/fɛʁ.me/",
+        "emoji": "🔒",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "fermer [porte/livre]",
+        "common_mistake": "❌ Ferme à la porte. ➜ ✅ Ferme la porte.",
+        "antonyms": [
+          "ouvrir"
         ],
         "slot_level": "C2",
         "review": true
@@ -319,21 +322,21 @@
         "review": true
       },
       "C2": {
-        "id": "fr:fermer:verb",
-        "word": "fermer",
+        "id": "fr:chercher:verb",
+        "word": "chercher",
         "level": "A1",
-        "definition": "Rendre inaccessible un passage ou un objet.",
-        "example": "Ferme la porte.",
-        "transcription": "/fɛʁ.me/",
-        "emoji": "🔒",
+        "definition": "Faire des efforts pour trouver quelqu'un ou quelque chose.",
+        "example": "Je cherche mes clés de voiture partout.",
+        "transcription": "/ʃɛʁ.ʃe/",
+        "emoji": "🔍",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "fermer [porte/livre]",
-        "common_mistake": "❌ Ferme à la porte. ➜ ✅ Ferme la porte.",
+        "pattern": "chercher [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je cherche pour mes clés. ➜ ✅ Je cherche mes clés.",
         "antonyms": [
-          "ouvrir"
+          "trouver"
         ],
         "slot_level": "C2",
         "review": true
@@ -697,7 +700,7 @@
         "id": "fr:vouloir-dire:verb",
         "word": "vouloir dire",
         "level": "A1",
-        "definition": "Avoir une signification particulière ; avoir l intention de.",
+        "definition": "Avoir une signification particulière ; avoir l'intention de.",
         "example": "Que veut dire ce mot ?",
         "transcription": "/vu.lwaʁ diʁ/",
         "emoji": "❔",
@@ -1136,7 +1139,7 @@
         "review": false
       },
       "A2": {
-        "id": "fr:rparer:verb",
+        "id": "fr:reparer:verb",
         "word": "réparer",
         "level": "A2",
         "definition": "Fixer quelque chose qui est cassé ou ne fonctionne pas.",
@@ -1207,7 +1210,7 @@
         "id": "fr:se-promener:verb",
         "word": "se promener",
         "level": "B1",
-        "definition": "faire une promenade pour le plaisir.",
+        "definition": "Faire une promenade pour le plaisir.",
         "example": "Nous nous promenons dans le parc tous les dimanches.",
         "transcription": "/sə pʀɔmɛnəʀ/",
         "preposition": "dans",
@@ -1767,7 +1770,7 @@
         "id": "fr:manquer:verb",
         "word": "manquer",
         "level": "A1",
-        "definition": "Rater un moyen de transport ; ou se sentir triste de l absence.",
+        "definition": "Rater un moyen de transport ; ou se sentir triste de l'absence.",
         "example": "Cette ville manque de transports en commun modernes.",
         "transcription": "/mɑ̃.ke/",
         "emoji": "🏃‍♂️",
@@ -2078,7 +2081,7 @@
         "review": true
       },
       "C2": {
-        "id": "fr:rparer:verb",
+        "id": "fr:reparer:verb",
         "word": "réparer",
         "level": "A2",
         "definition": "Fixer quelque chose qui est cassé ou ne fonctionne pas.",
@@ -2131,19 +2134,19 @@
         "review": false
       },
       "B1": {
-        "id": "fr:detester:verb",
-        "word": "détester",
-        "level": "A1",
-        "definition": "Fortement ne pas aimer.",
-        "example": "Je déteste attendre sous la pluie.",
-        "transcription": "/de.tɛs.te/",
-        "emoji": "😡",
+        "id": "fr:reparer:verb",
+        "word": "réparer",
+        "level": "A2",
+        "definition": "Fixer quelque chose qui est cassé ou ne fonctionne pas.",
+        "example": "Il répare sa voiture.",
+        "transcription": "/ʁepaʁe/",
+        "emoji": "🔧",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "détester [quelqu'un / quelque chose / verbe]",
-        "common_mistake": "❌ Je déteste de le froid. ➜ ✅ Je déteste le froid.",
+        "pattern": "réparer [objet]",
+        "common_mistake": "❌ Il répare de sa voiture. ➜ ✅ Il répare sa voiture.",
         "slot_level": "B1",
         "review": true
       },
@@ -2589,7 +2592,7 @@
         "id": "fr:manquer:verb",
         "word": "manquer",
         "level": "A1",
-        "definition": "Rater un moyen de transport ; ou se sentir triste de l absence.",
+        "definition": "Rater un moyen de transport ; ou se sentir triste de l'absence.",
         "example": "Cette ville manque de transports en commun modernes.",
         "transcription": "/mɑ̃.ke/",
         "emoji": "🏃‍♂️",
@@ -3017,7 +3020,7 @@
         "id": "fr:manquer:verb",
         "word": "manquer",
         "level": "A1",
-        "definition": "Rater un moyen de transport ; ou se sentir triste de l absence.",
+        "definition": "Rater un moyen de transport ; ou se sentir triste de l'absence.",
         "example": "Cette ville manque de transports en commun modernes.",
         "transcription": "/mɑ̃.ke/",
         "emoji": "🏃‍♂️",
@@ -3145,7 +3148,7 @@
         "id": "fr:douter:verb",
         "word": "douter",
         "level": "A2",
-        "definition": "Hesiter à croire une chose.",
+        "definition": "Hésiter à croire une chose.",
         "example": "Le juge doute de la sincérité du témoin.",
         "transcription": "/du.te/",
         "emoji": "🤔",
@@ -3218,7 +3221,7 @@
         "id": "fr:douter:verb",
         "word": "douter",
         "level": "A2",
-        "definition": "Hesiter à croire une chose.",
+        "definition": "Hésiter à croire une chose.",
         "example": "Le juge doute de la sincérité du témoin.",
         "transcription": "/du.te/",
         "emoji": "🤔",
@@ -3272,7 +3275,7 @@
         "id": "fr:manquer:verb",
         "word": "manquer",
         "level": "A1",
-        "definition": "Rater un moyen de transport ; ou se sentir triste de l absence.",
+        "definition": "Rater un moyen de transport ; ou se sentir triste de l'absence.",
         "example": "Cette ville manque de transports en commun modernes.",
         "transcription": "/mɑ̃.ke/",
         "emoji": "🏃‍♂️",
@@ -3347,7 +3350,7 @@
         "id": "fr:se-promener:verb",
         "word": "se promener",
         "level": "B1",
-        "definition": "faire une promenade pour le plaisir.",
+        "definition": "Faire une promenade pour le plaisir.",
         "example": "Nous nous promenons dans le parc tous les dimanches.",
         "transcription": "/sə pʀɔmɛnəʀ/",
         "preposition": "dans",

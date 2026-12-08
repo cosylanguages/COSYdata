@@ -3,6 +3,7 @@ const path = require('path');
 const Ajv2020 = require('ajv/dist/2020');
 const addFormats = require('ajv-formats');
 const { checkDerivativeLinks } = require('./lib/derivative-links.cjs');
+const { aliases, CANONICAL_DOMAINS, canonicalDomain, canonicalTheme, canonicalSubTheme, canonicalSecondaryTheme } = require('./lib/metadata-aliases.cjs');
 
 function main() {
   let hasError = false;
@@ -277,6 +278,30 @@ function main() {
     }
   }
 
+  // Domain values are localized per language. The schema accepts both the
+  // canonical English tokens and the French labels; this check enforces the
+  // right set for the entry's language and keeps `general` first when present.
+  console.log(`Checking domain vocabulary...`);
+  const englishDomains = new Set(CANONICAL_DOMAINS);
+  const frenchDomains = new Set(Object.keys((aliases.fr && aliases.fr.domain) || {}));
+  for (const { entry, relPath } of vocabEntriesList) {
+    if (!entry || !entry.domain) continue;
+    const tags = String(entry.domain).split(',').map((tag) => tag.trim()).filter(Boolean);
+    const allowed = entry.language === 'fr' ? frenchDomains : englishDomains;
+    const canonicalTags = tags.map((tag) => canonicalDomain(tag, entry.language));
+    for (const tag of tags) {
+      if (!allowed.has(tag)) {
+        hasError = true;
+        console.error(`\n[DOMAIN ERROR] File ${relPath} (ID: ${entry.id}): domain tag '${tag}' is not valid for language '${entry.language}'`);
+      }
+    }
+    const generalIndex = canonicalTags.indexOf('general');
+    if (generalIndex > 0) {
+      hasError = true;
+      console.error(`\n[DOMAIN ERROR] File ${relPath} (ID: ${entry.id}): 'general' must be the first domain tag`);
+    }
+  }
+
   // Index all vocabulary entries by ID and by language+word+form for relational checks
   const vocabIdMap = new Map();
   const langWordFormMap = new Map(); // "lang:word:form" -> array of entries
@@ -409,30 +434,32 @@ function main() {
   console.log(`Checking theme taxonomy and concept resolution...`);
   for (const { entry, relPath } of vocabEntriesList) {
     if (entry.theme && Object.keys(knownThemes).length > 0) {
-      if (!knownThemes[entry.theme]) {
+      const theme = canonicalTheme(entry.theme, entry.language);
+      if (!knownThemes[theme]) {
         console.warn(`[WARNING] File ${relPath} (ID: ${entry.id}): primary theme '${entry.theme}' is not in schemas/themes.json`);
       } else if (entry.sub_theme) {
-        const allowedSubThemes = knownThemes[entry.theme] || [];
-        if (!allowedSubThemes.includes(entry.sub_theme)) {
+        const allowedSubThemes = knownThemes[theme] || [];
+        if (!allowedSubThemes.includes(canonicalSubTheme(entry.sub_theme, entry.language))) {
           console.warn(`[WARNING] File ${relPath} (ID: ${entry.id}): sub_theme '${entry.sub_theme}' is not in schemas/themes.json for theme '${entry.theme}'`);
         }
       }
     }
 
     if (entry.secondary_themes && Object.keys(knownThemes).length > 0) {
-      for (const st of entry.secondary_themes) {
+      for (const rawSt of entry.secondary_themes) {
+        const st = canonicalSecondaryTheme(rawSt, entry.language);
         if (st.includes('/')) {
           const [secTheme, secSubTheme] = st.split('/');
           if (!knownThemes[secTheme]) {
-            console.warn(`[WARNING] File ${relPath} (ID: ${entry.id}): secondary_theme theme '${secTheme}' in '${st}' is not in schemas/themes.json`);
+            console.warn(`[WARNING] File ${relPath} (ID: ${entry.id}): secondary_theme theme '${secTheme}' in '${rawSt}' is not in schemas/themes.json`);
           } else if (secSubTheme) {
             const allowedSubThemes = knownThemes[secTheme] || [];
             if (!allowedSubThemes.includes(secSubTheme)) {
-              console.warn(`[WARNING] File ${relPath} (ID: ${entry.id}): secondary_theme sub_theme '${secSubTheme}' in '${st}' is not in schemas/themes.json for theme '${secTheme}'`);
+              console.warn(`[WARNING] File ${relPath} (ID: ${entry.id}): secondary_theme sub_theme '${secSubTheme}' in '${rawSt}' is not in schemas/themes.json for theme '${secTheme}'`);
             }
           }
         } else if (!knownThemes[st]) {
-          console.warn(`[WARNING] File ${relPath} (ID: ${entry.id}): secondary_theme '${st}' is not in schemas/themes.json`);
+          console.warn(`[WARNING] File ${relPath} (ID: ${entry.id}): secondary_theme '${rawSt}' is not in schemas/themes.json`);
         }
       }
     }

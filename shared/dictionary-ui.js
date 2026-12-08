@@ -24,8 +24,35 @@ const TAXONOMY_LOCALIZATIONS = {
   en: {
     titleSuffix: "Dictionary",
     words: "words",
+    wordSingular: "word",
+    subThemeSingular: "sub-theme",
+    showingResults: "Showing {shown} of {total} {word}",
+    searchDefinitionsLabel: "Search definitions & related words",
+    ecosystemTitle: "COSYlanguages Ecosystem",
+    ecosystemDesc: "Explore connected tools, learning modules, and manuals in the COSY ecosystem:",
+    definitionUnavailable: "Definition unavailable.",
+    savedWords: "{count} saved word(s)",
+    recentWords: "{count} word(s)",
+    showFewerCategories: "Show fewer categories",
+    showAllCategories: "Show all {count} categories",
     searchPlaceholder: "Search words...",
     language: "Language",
+    variety: "Variety",
+    switchLanguage: "Switch dictionary language",
+    chooseVariety: "Choose the regional variety",
+    searchWords: "Search words",
+    clearSearch: "Clear search",
+    searchSuggestions: "Search suggestions",
+    languageName: "English",
+    titleTemplate: "{language} Dictionary",
+    catalogue: "← The catalogue",
+    theme: "Theme",
+    switchTheme: "Switch theme",
+    exportList: "Export my list (CSV)",
+    addFavorite: "Add to favorites",
+    removeFavorite: "Remove from favorites",
+    loadingIndex: "Loading {lang} dictionary index...",
+    emojiAttribution: "Emojis designed by <a href=\"https://openmoji.org\" target=\"_blank\" rel=\"noopener\">OpenMoji</a> – <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>.",
     primaryCategoryTitle: "🎯 Primary Category: CEFR Proficiency Level",
     primaryCategorySubtitle: "Select a level to practice all vocabulary curated specifically for your proficiency stage:",
     secondaryCategoryTitle: "📚 Secondary Category: Lexical Themes & Sub-Themes",
@@ -51,14 +78,118 @@ const TAXONOMY_LOCALIZATIONS = {
     allForms: "All Parts of Speech",
     noMatchingWords: "No matching words found for this selection.",
     showMore: "Show More",
+    remaining: "remaining",
     subThemesCount: "sub-themes",
-    levelPrefix: "Level"
+    levelPrefix: "Level",
+    subTheme: "Sub-theme",
+    domain: "Domain",
+    formsLabel: "Forms",
+    viewDetails: "View Details",
+    hideDetails: "Hide Details",
+    fetchingDetails: "Fetching full definition & examples...",
+    playAudio: "Play audio",
+    listen: "Listen",
+    regionalUsage: "Regional usage",
+    regionalVariants: "Regional variants",
+    current: "Current",
+    addToList: "Add to My List",
+    preferredVariety: "Preferred variety",
+    myFavorites: "My Saved Favorites",
+    recentlyViewedWords: "Recently Viewed Words",
+    showingVarietyForms: "Showing {variety} forms where available.",
+    formFilters: {
+      ALL: "All Parts of Speech",
+      noun: "Nouns",
+      verb: "Verbs",
+      adjective: "Adjectives",
+      adverb: "Adverbs",
+      phrase: "Phrases",
+      idiom: "Idioms",
+      pronoun: "Pronouns",
+      determiner: "Determiners",
+      preposition: "Prepositions",
+      conjunction: "Conjunctions",
+      interjection: "Interjections",
+      number: "Numbers",
+      proverb: "Proverbs"
+    },
+    formFieldLabels: {
+      feminine: "Feminine",
+      feminine_plural: "Feminine plural",
+      masculine_plural: "Masculine plural",
+      neuter: "Neuter",
+      neuter_plural: "Neuter plural",
+      plural: "Plural"
+    },
+    searchDefinitionsSuffix: " (definitions & related words included)",
+    synonyms: "Synonyms",
+    antonyms: "Antonyms",
+    wordFamily: "Word family",
+    practiseInCosytools: "Practise in COSYtools",
+    cosytoolsFor: "COSYtools for",
+    entries: "entries",
+    open: "Open",
+    cosytoolsTypes: {
+      conjugation: "Verb conjugation",
+      'gender-case': "Gender & declension",
+      prepositions: "Prepositions",
+      syntax: "Syntax",
+      speaking: "Speaking practice"
+    },
+    toolStatuses: {
+      stable: "stable",
+      beta: "beta",
+      experimental: "experimental"
+    }
   },
   fr: {
     titleSuffix: "Dictionnaire",
     words: "mots",
+    wordSingular: "mot",
+    subThemeSingular: "sous-thème",
+    showingResults: "Affichage de {shown} sur {total} {word}",
+    searchDefinitionsLabel: "Rechercher dans les définitions et mots associés",
+    ecosystemTitle: "Écosystème COSYlanguages",
+    ecosystemDesc: "Explorez les outils, modules d'apprentissage et manuels connectés de l'écosystème COSY :",
+    definitionUnavailable: "Définition indisponible.",
+    savedWords: "{count} mot(s) enregistré(s)",
+    recentWords: "{count} mot(s)",
+    showFewerCategories: "Afficher moins de catégories",
+    showAllCategories: "Afficher les {count} catégories",
     searchPlaceholder: "Rechercher des mots...",
     language: "Langue",
+    variety: "Variété",
+    switchLanguage: "Changer la langue du dictionnaire",
+    chooseVariety: "Choisir la variété régionale",
+    searchWords: "Rechercher des mots",
+    clearSearch: "Effacer la recherche",
+    searchSuggestions: "Suggestions de recherche",
+    languageName: "français",
+    titleTemplate: "Dictionnaire français",
+    catalogue: "← Le catalogue",
+    theme: "Thème",
+    switchTheme: "Changer de thème",
+    exportList: "Exporter ma liste (CSV)",
+    addFavorite: "Ajouter aux favoris",
+    removeFavorite: "Retirer des favoris",
+    loadingIndex: "Chargement de l'index du dictionnaire {lang}...",
+    emojiAttribution: "Emojis conçus par <a href=\"https://openmoji.org\" target=\"_blank\" rel=\"noopener\">OpenMoji</a> – <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>.",
+    languageNames: {
+      en: "Anglais",
+      fr: "Français",
+      it: "Italien",
+      de: "Allemand",
+      ru: "Russe",
+      el: "Grec",
+      es: "Espagnol",
+      pt: "Portugais",
+      br: "Breton",
+      cv: "Tchouvache",
+      hy: "Arménien",
+      ka: "Géorgien",
+      ba: "Bachkir",
+      tt: "Tatar"
+    },
     primaryCategoryTitle: "🎯 Catégorie principale: Niveau CECRL",
     primaryCategorySubtitle: "Sélectionnez un niveau pour pratiquer le vocabulaire adapté à votre étape d apprentissage:",
     secondaryCategoryTitle: "📚 Catégorie secondaire: Thèmes lexicaux & Sous-thèmes",
@@ -84,8 +215,271 @@ const TAXONOMY_LOCALIZATIONS = {
     allForms: "Toutes les catégories grammaticales",
     noMatchingWords: "Aucun mot correspondant trouvé pour cette sélection.",
     showMore: "Afficher plus",
+    remaining: "restants",
     subThemesCount: "sous-thèmes",
     levelPrefix: "Niveau",
+    subTheme: "Sous-thème",
+    domain: "Domaine",
+    formsLabel: "Formes",
+    viewDetails: "Voir les détails",
+    hideDetails: "Masquer les détails",
+    fetchingDetails: "Chargement de la définition complète et des exemples...",
+    playAudio: "Écouter",
+    listen: "Écouter",
+    regionalUsage: "Usage régional",
+    regionalVariants: "Variantes régionales",
+    current: "Actuelle",
+    addToList: "Ajouter à ma liste",
+    preferredVariety: "Variété préférée",
+    myFavorites: "Mes favoris enregistrés",
+    recentlyViewedWords: "Mots récemment consultés",
+    showingVarietyForms: "Affichage des formes de {variety} lorsqu'elles existent.",
+    formFilters: {
+      ALL: "Toutes les catégories grammaticales",
+      noun: "Noms",
+      verb: "Verbes",
+      adjective: "Adjectifs",
+      adverb: "Adverbes",
+      phrase: "Locutions",
+      idiom: "Expressions",
+      pronoun: "Pronoms",
+      determiner: "Déterminants",
+      preposition: "Prépositions",
+      conjunction: "Conjonctions",
+      interjection: "Interjections",
+      number: "Nombres",
+      proverb: "Proverbes"
+    },
+    formFieldLabels: {
+      feminine: "Féminin",
+      feminine_plural: "Féminin pluriel",
+      masculine_plural: "Masculin pluriel",
+      neuter: "Neutre",
+      neuter_plural: "Neutre pluriel",
+      plural: "Pluriel"
+    },
+    searchDefinitionsSuffix: " (définitions et mots associés inclus)",
+    synonyms: "Synonymes",
+    antonyms: "Antonymes",
+    wordFamily: "Famille de mots",
+    practiseInCosytools: "Pratiquer dans COSYtools",
+    cosytoolsFor: "COSYtools pour",
+    entries: "entrées",
+    open: "Ouvrir",
+    cosytoolsTypes: {
+      conjugation: "Conjugaison",
+      'gender-case': "Genre et déclinaison",
+      prepositions: "Prépositions",
+      syntax: "Syntaxe",
+      speaking: "Expression orale"
+    },
+    toolStatuses: {
+      stable: "stable",
+      beta: "bêta",
+      experimental: "expérimental"
+    },
+    subThemes: {
+      abstract_concepts: "Concepts abstraits",
+      adverbs: "Adverbes",
+      appliances: "Appareils électroménagers",
+      artificial_intelligence: "Intelligence artificielle",
+      asking_giving_directions: "Demander et donner des directions",
+      auxiliaries_modals: "Auxiliaires et modaux",
+      banking: "Banque",
+      body_parts: "Parties du corps",
+      body_substances: "Substances corporelles",
+      building_types: "Types de bâtiments",
+      cardinal_directions: "Points cardinaux",
+      cardinal_numbers: "Nombres cardinaux",
+      character: "Caractère",
+      chores: "Tâches ménagères",
+      commerce: "Commerce",
+      common_things: "Objets courants",
+      communication_tech: "Technologies de communication",
+      community: "Communauté",
+      conditions: "Conditions",
+      conjunctions_connectors: "Conjonctions et connecteurs",
+      countries_regions: "Pays et régions",
+      court_procedures: "Procédures judiciaires",
+      culture: "Culture",
+      cybersecurity: "Cybersécurité",
+      daily_routines: "Routines quotidiennes",
+      days_months_seasons: "Jours, mois et saisons",
+      epistemology: "Épistémologie",
+      ethics_morality: "Éthique et morale",
+      everyday_wear: "Vêtements du quotidien",
+      existentialism: "Existentialisme",
+      extended_family: "Famille élargie",
+      finance: "Finance",
+      fitness_hygiene: "Forme et hygiène",
+      frequency_duration: "Fréquence et durée",
+      furniture: "Meubles",
+      general: "Général",
+      games_hobbies: "Jeux et loisirs",
+      government: "Gouvernement",
+      greetings: "Salutations",
+      home_fixtures: "Équipements de la maison",
+      immediate_family: "Famille proche",
+      legal_system: "Système juridique",
+      logic: "Logique",
+      meals: "Repas",
+      medical_care: "Soins médicaux",
+      mental_cognition: "Cognition mentale",
+      miscellaneous: "Divers",
+      money_currency: "Monnaie et devises",
+      nationalities_languages: "Nationalités et langues",
+      negative_feelings: "Sentiments négatifs",
+      office_business: "Bureau et affaires",
+      "official-documents": "Documents officiels",
+      ontology: "Ontologie",
+      ordinal_numbers: "Nombres ordinaux",
+      personal_items: "Objets personnels",
+      personality_traits: "Traits de personnalité",
+      physical_actions: "Actions physiques",
+      physical_appearance: "Apparence physique",
+      physical_movement: "Mouvements physiques",
+      places_destinations: "Lieux et destinations",
+      plants_trees: "Plantes et arbres",
+      pollution: "Pollution",
+      positive_feelings: "Sentiments positifs",
+      precipitation_sky: "Précipitations et ciel",
+      prepositions_spatial: "Prépositions spatiales",
+      professions_jobs: "Professions et métiers",
+      pronouns: "Pronoms",
+      quality_condition: "Qualité et état",
+      relationships: "Relations",
+      rights: "Droits",
+      rooms_spaces: "Pièces et espaces",
+      snacks_sweets: "En-cas et sucreries",
+      social_expressions: "Expressions sociales",
+      social_interaction: "Interaction sociale",
+      social_structures: "Structures sociales",
+      sports: "Sports",
+      stores_shops: "Magasins",
+      time_periods: "Périodes",
+      transactions_pricing: "Transactions et prix",
+      vacation_lodging: "Hébergement de vacances",
+      vehicles_transportation: "Véhicules et transport",
+      'greetings-and-politeness': "Salutations et politesse",
+      'language-attitudes': "Attitudes linguistiques",
+      'minority-languages': "Langues minoritaires",
+      'national-holidays': "Fêtes nationales",
+      'regional-varieties': "Variétés régionales",
+      web_social_media: "Web et réseaux sociaux"
+    },
+    domains: {
+      general: "Général",
+      exam: "Examen",
+      exam_preparation: "Préparation d'examen",
+      professional: "Professionnel",
+      spoken: "Oral",
+      travel: "Voyage",
+      travelling: "Voyage",
+      relocation: "Installation",
+      general_adjectives: "Adjectifs généraux",
+      "Général": "Général",
+      "Examen": "Examen",
+      "Préparation d'examen": "Préparation d'examen",
+      "Professionnel": "Professionnel",
+      "Oral": "Oral",
+      "Voyage": "Voyage",
+      "Installation": "Installation",
+      "Adjectifs généraux": "Adjectifs généraux"
+    },
+    forms: {
+      noun: "Nom",
+      verb: "Verbe",
+      adjective: "Adjectif",
+      adverb: "Adverbe",
+      pronoun: "Pronom",
+      determiner: "Déterminant",
+      article: "Article",
+      preposition: "Préposition",
+      postposition: "Postposition",
+      conjunction: "Conjonction",
+      particle: "Particule",
+      interjection: "Interjection",
+      numeral: "Adjectif numéral",
+      number: "Nombre",
+      phrase: "Locution",
+      idiom: "Expression",
+      proverb: "Proverbe",
+      sentence: "Phrase",
+      phrasal_verb: "Verbe à particule",
+      prepositional_verb: "Verbe prépositionnel"
+    },
+    pos: {
+      noun: "Nom",
+      verb: "Verbe",
+      adjective: "Adjectif",
+      adverb: "Adverbe",
+      pronoun: "Pronom",
+      determiner: "Déterminant",
+      article: "Article",
+      preposition: "Préposition",
+      postposition: "Postposition",
+      conjunction: "Conjonction",
+      particle: "Particule",
+      interjection: "Interjection",
+      numeral: "Adjectif numéral",
+      sentence: "Phrase"
+    },
+    unitTypes: {
+      word: "Mot",
+      compound: "Composé",
+      collocation: "Collocation",
+      phrasal_verb: "Verbe à particule",
+      prepositional_verb: "Verbe prépositionnel",
+      idiom: "Expression",
+      proverb: "Proverbe",
+      saying: "Dicton",
+      formula: "Formule",
+      connector: "Connecteur",
+      binomial: "Binôme",
+      simile: "Comparaison",
+      sentence: "Phrase",
+      expression: "Expression"
+    },
+    genders: {
+      masculine: "Masculin",
+      feminine: "Féminin",
+      neuter: "Neutre",
+      common: "Commun",
+      plural: "Pluriel"
+    },
+    countabilities: {
+      countable: "Dénombrable",
+      uncountable: "Indénombrable",
+      pluralia_tantum: "Pluralia tantum",
+      invariable: "Invariable",
+      false_plural: "Faux pluriel"
+    },
+    transitivities: {
+      intransitive: "Intransitif",
+      transitive: "Transitif",
+      ditransitive: "Ditransitif",
+      ambitransitive: "Ambitransitif",
+      impersonal: "Impersonnel",
+      copular: "Copulatif",
+      complex_transitive: "Transitif complexe",
+      prepositional: "Prépositionnel"
+    },
+    registers: {
+      formal: "Formel",
+      neutral: "Neutre",
+      informal: "Informel",
+      slang: "Argot",
+      vulgar: "Vulgaire",
+      dated: "Vieilli",
+      literary: "Littéraire"
+    },
+    numberTypes: {
+      cardinal: "Cardinal",
+      ordinal: "Ordinal",
+      multiplicative: "Multiplicatif",
+      fractional: "Fractionnaire",
+      collective: "Collectif"
+    },
     themes: {
       housing: "Logement & Maison",
       family: "Famille & Proches",
@@ -110,10 +504,31 @@ const TAXONOMY_LOCALIZATIONS = {
       law: "Droit & Justice",
       business: "Affaires & Commerce",
       science: "Science",
-      city: "Ville & Lieux",
+      customs: "Coutumes & Traditions",
+      internet: "Internet & Réseaux sociaux",
       objects: "Objets du quotidien",
       numbers: "Nombres & Mesures",
-      general: "Vocabulaire général"
+      general: "Vocabulaire général",
+      activities: "Activités",
+      administration: "Administration",
+      animals: "Animaux",
+      body: "Corps",
+      clothing: "Vêtements",
+      colors: "Couleurs",
+      crime: "Criminalité",
+      environment: "Environnement",
+      geography: "Géographie",
+      grammar: "Grammaire",
+      leisure: "Loisirs",
+      measurement: "Mesures",
+      media: "Médias",
+      navigation: "Navigation",
+      personality: "Personnalité",
+      philosophy: "Philosophie",
+      politics: "Politique",
+      religion: "Religion",
+      shapes: "Formes",
+      transport: "Transport"
     }
   },
   ru: {
@@ -156,6 +571,7 @@ const TAXONOMY_LOCALIZATIONS = {
       education: "Образование и учеба",
       health: "Здоровье и медицина",
       travel: "Путешествия и туризм",
+      transport: "Транспорт",
       shopping: "Покупки и магазины",
       money: "Деньги и финансы",
       time: "Время и календарь",
@@ -175,8 +591,168 @@ const TAXONOMY_LOCALIZATIONS = {
       city: "Город и места",
       objects: "Предметы и вещи",
       numbers: "Числа и счет",
+      activities: "Занятия и хобби",
+      animals: "Животные",
+      body: "Тело",
+      clothing: "Одежда и обувь",
+      colors: "Цвета",
+      environment: "Окружающая среда",
+      geography: "География и страны",
+      grammar: "Грамматика",
+      leisure: "Досуг",
+      measurement: "Меры и измерения",
+      media: "СМИ и медиа",
+      navigation: "Навигация",
+      philosophy: "Философия",
+      politics: "Политика",
+      internet: "Интернет и соцсети",
+      shapes: "Формы и фигуры",
       general: "Общие слова"
-    }
+    },
+    subThemes: {
+      daily_routines: "Повседневные дела",
+      general: "Общее",
+      daily_life: "Повседневная жизнь",
+      body_parts: "Части тела",
+      courtesy: "Вежливость",
+      greetings: "Приветствия",
+      social_expressions: "Социальные выражения",
+      physical_appearance: "Внешность",
+      quality_condition: "Качество и состояние",
+      classroom_language: "Язык класса",
+      negative_feelings: "Негативные чувства",
+      positive_feelings: "Позитивные чувства",
+      extended_family: "Расширенная семья",
+      immediate_family: "Ближайшая семья",
+      relationships: "Отношения",
+      meals: "Приёмы пищи",
+      abstract_concepts: "Абстрактные понятия",
+      common_things: "Обычные вещи",
+      miscellaneous: "Разное",
+      nationalities_languages: "Национальности и языки",
+      adverbs: "Наречия",
+      auxiliaries_modals: "Вспомогательные и модальные слова",
+      conjunctions_connectors: "Союзы и связки",
+      prepositions_spatial: "Пространственные предлоги",
+      pronouns: "Местоимения",
+      conditions: "Состояния",
+      fitness_hygiene: "Фитнес и гигиена",
+      medical_care: "Медицинская помощь",
+      appliances: "Бытовая техника",
+      building_types: "Типы зданий",
+      chores: "Домашние дела",
+      furniture: "Мебель",
+      home_fixtures: "Домашние приспособления",
+      rooms_spaces: "Комнаты и пространства",
+      court_procedures: "Судебные процедуры",
+      legal_system: "Правовая система",
+      rights: "Права",
+      sports: "Спорт",
+      finance: "Финансы",
+      plants_trees: "Растения и деревья",
+      asking_giving_directions: "Как спросить и указать дорогу",
+      cardinal_directions: "Стороны света",
+      cardinal_numbers: "Количественные числительные",
+      ordinal_numbers: "Порядковые числительные",
+      personal_items: "Личные вещи",
+      epistemology: "Эпистемология",
+      ethics_morality: "Этика и мораль",
+      existentialism: "Экзистенциализм",
+      logic: "Логика",
+      ontology: "Онтология",
+      government: "Правительство",
+      money_currency: "Деньги и валюта",
+      community: "Сообщество",
+      culture: "Культура",
+      artificial_intelligence: "Искусственный интеллект",
+      cybersecurity: "Кибербезопасность",
+      days_months_seasons: "Дни, месяцы и времена года",
+      vehicles_transportation: "Транспортные средства",
+      precipitation_sky: "Осадки и небо",
+      professions_jobs: "Профессии и работа",
+      banking: "Банковское дело",
+      body_substances: "Вещества в организме",
+      communication_tech: "Связь и коммуникации",
+      devices_hardware: "Устройства и техника",
+      drinks: "Напитки",
+      frequency_duration: "Частота и длительность",
+      geometric_shapes: "Геометрические фигуры",
+      illness_symptoms: "Болезни и симптомы",
+      mental_cognition: "Мышление и восприятие",
+      office_business: "Офис и бизнес",
+      payments: "Платежи",
+      personality_traits: "Черты характера",
+      physical_actions: "Физические действия",
+      physical_movement: "Движение",
+      places_destinations: "Места и направления",
+      social_interaction: "Социальное взаимодействие",
+      time_periods: "Периоды времени",
+      web_social_media: "Социальные сети",
+      landscape_features: "Ландшафт и рельеф",
+      pollution: "Загрязнение",
+      temperature_climate: "Температура и климат",
+      transit_booking: "Поездки и бронирование",
+      entertainment_arts: "Искусство и развлечения",
+      games_hobbies: "Игры и хобби"
+    },
+    domains: {
+      general: "Общее",
+      travelling: "Путешествия",
+      relocation: "Переезд",
+      spoken: "Разговорная речь",
+      exam_preparation: "Подготовка к экзамену",
+      professional: "Профессиональная речь"
+    },
+    forms: {
+      noun: "Существительное",
+      verb: "Глагол",
+      adjective: "Прилагательное",
+      adverb: "Наречие",
+      phrase: "Фраза",
+      idiom: "Идиома",
+      preposition: "Предлог",
+      conjunction: "Союз",
+      interjection: "Междометие",
+      pronoun: "Местоимение",
+      number: "Числительное",
+      numeral: "Числительное",
+      particle: "Частица",
+      predicative: "Предикатив",
+      phrasal_verb: "Фразовый глагол",
+      prepositional_verb: "Предложный глагол",
+      proverb: "Пословица",
+      collocation: "Словосочетание",
+      expression: "Выражение",
+      modal: "Модальное слово",
+      auxiliary: "Вспомогательный глагол"
+    },
+    playAudio: "Прослушать",
+    listen: "Слушать",
+    regionalUsage: "Региональное употребление",
+    regionalVariants: "Региональные варианты",
+    current: "Текущий",
+    addToList: "Добавить в мой список",
+    formsLabel: "Формы",
+    feminine: "Женский род",
+    femininePlural: "Женский род, мн. ч.",
+    masculinePlural: "Мужской род, мн. ч.",
+    neuter: "Средний род",
+    neuterPlural: "Средний род, мн. ч.",
+    plural: "Множественное число",
+    synonyms: "Синонимы",
+    antonyms: "Антонимы",
+    allPartsOfSpeech: "Все части речи",
+    nouns: "Существительные",
+    verbs: "Глаголы",
+    adjectives: "Прилагательные",
+    adverbs: "Наречия",
+    phrases: "Фразы",
+    idioms: "Идиомы",
+    viewDetails: "Показать подробности",
+    hideDetails: "Скрыть подробности",
+    preferredVariety: "Предпочитаемый вариант",
+    showingForms: "Показаны формы: {variety}, где они доступны.",
+    transliteration: "Транслитерация"
   },
 
   es: {
@@ -889,16 +1465,75 @@ function getI18n(lang) {
   return TAXONOMY_LOCALIZATIONS[lang] || TAXONOMY_LOCALIZATIONS["en"];
 }
 
-function formatSlugLabelLocalized(str, lang) {
+function formatSlugLabelLocalized(str, lang, kind) {
   if (!str) return "";
   const i18n = getI18n(lang);
-  if (i18n.themes && i18n.themes[str]) {
-    return i18n.themes[str];
+  const maps = {
+    theme: i18n.themes,
+    subTheme: i18n.subThemes,
+    domain: i18n.domains,
+    form: i18n.forms
+  };
+  const map = maps[kind];
+  if (map && map[str]) return map[str];
+  for (const candidate of [i18n.themes, i18n.subThemes, i18n.domains, i18n.forms]) {
+    if (candidate && candidate[str]) return candidate[str];
   }
   return str
     .replace(/_/g, " ")
     .replace(/-/g, " ")
     .replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
+function pluralLabel(count, singular, plural) {
+  return count > 1 ? plural : singular;
+}
+
+function localizedSlug(map, str) {
+  if (!str) return "";
+  if (map && map[str]) return map[str];
+  if (str.includes(" ") || str !== str.toLowerCase()) return str;
+  return formatSlugLabel(str);
+}
+
+function formatThemeLabel(str, lang) {
+  return localizedSlug(getI18n(lang).themes, str);
+}
+
+function formatSubThemeLabel(str, lang) {
+  return localizedSlug(getI18n(lang).subThemes, str);
+}
+
+function formatDomainLabel(str, lang) {
+  return localizedSlug(getI18n(lang).domains, str);
+}
+
+function formatFormLabel(str, lang) {
+  return localizedSlug(getI18n(lang).forms, str);
+}
+
+function formatUnitTypeLabel(str, lang) {
+  return localizedSlug(getI18n(lang).unitTypes, str);
+}
+
+function formatGenderLabel(str, lang) {
+  return localizedSlug(getI18n(lang).genders, str);
+}
+
+function formatCountabilityLabel(str, lang) {
+  return localizedSlug(getI18n(lang).countabilities, str);
+}
+
+function formatTransitivityLabel(str, lang) {
+  return localizedSlug(getI18n(lang).transitivities, str);
+}
+
+function formatRegisterLabel(str, lang) {
+  return localizedSlug(getI18n(lang).registers, str);
+}
+
+function formatNumberTypeLabel(str, lang) {
+  return localizedSlug(getI18n(lang).numberTypes, str);
 }
 
 const DEFAULT_BASE_URL = 'https://cosylanguages.github.io/COSYdata/';
@@ -909,7 +1544,15 @@ const KNOWN_DOMAINS = [
   'relocation',
   'spoken',
   'exam_preparation',
-  'professional'
+  'professional',
+  'Général',
+  'Examen',
+  "Préparation d'examen",
+  'Professionnel',
+  'Oral',
+  'Voyage',
+  'Installation',
+  'Adjectifs généraux'
 ];
 const PAGE_SIZE = 60;
 
@@ -931,10 +1574,10 @@ const SUPPORTED_LANGUAGES = [
 ];
 
 const ECOSYSTEM_REPOS = [
-  { name: 'COSYlanguages', desc: 'Learning Platform', pagesUrl: 'https://cosylanguages.github.io/COSYlanguages/' },
-  { name: 'COSYmanuals', desc: 'Grammar Manuals', pagesUrl: 'https://cosylanguages.github.io/COSYmanuals/' },
-  { name: 'COSYgames', desc: 'Language Games', pagesUrl: 'https://cosylanguages.github.io/COSYgames/' },
-  { name: 'COSYtools', desc: 'Language Tools', pagesUrl: 'https://cosylanguages.github.io/COSYtools/' }
+  { name: 'COSYlanguages', desc: 'Learning Platform', descFr: "Plateforme d'apprentissage", pagesUrl: 'https://cosylanguages.github.io/COSYlanguages/' },
+  { name: 'COSYmanuals', desc: 'Grammar Manuals', descFr: 'Manuels de grammaire', pagesUrl: 'https://cosylanguages.github.io/COSYmanuals/' },
+  { name: 'COSYgames', desc: 'Language Games', descFr: 'Jeux de langue', pagesUrl: 'https://cosylanguages.github.io/COSYgames/' },
+  { name: 'COSYtools', desc: 'Language Tools', descFr: 'Outils linguistiques', pagesUrl: 'https://cosylanguages.github.io/COSYtools/' }
 ];
 
 // Helper: Favorites in localStorage
@@ -1237,13 +1880,16 @@ function cosytoolsToolsForEntry(catalog, lang, form) {
   return [];
 }
 
-function renderCosytoolsLinks(catalog, tools, title) {
+function renderCosytoolsLinks(catalog, tools, title, lang) {
   if (!catalog || !tools.length) return '';
+  const i18n = getI18n(lang);
+  const typeLabels = i18n.cosytoolsTypes || COSYTOOLS_TYPE_LABELS;
+  const statusLabels = i18n.toolStatuses || {};
   const links = tools.map((tool) => {
-    const count = tool.entry_counts && Number.isFinite(tool.entry_counts.total) ? ` · ${tool.entry_counts.total} entries` : '';
+    const count = tool.entry_counts && Number.isFinite(tool.entry_counts.total) ? ` · ${tool.entry_counts.total} ${i18n.entries || 'entries'}` : '';
     return `<a class="cosy-dict-tool-link" href="${escapeHtml(cosytoolsUrl(catalog, tool))}" target="_blank" rel="noopener noreferrer">
-      <span class="cosy-dict-tool-name">${escapeHtml(COSYTOOLS_TYPE_LABELS[tool.type] || tool.title || tool.type)}</span>
-      <span class="cosy-dict-tool-meta">${escapeHtml(tool.status || '')}${count}</span>
+      <span class="cosy-dict-tool-name">${escapeHtml(typeLabels[tool.type] || tool.title || tool.type)}</span>
+      <span class="cosy-dict-tool-meta">${escapeHtml(statusLabels[tool.status] || tool.status || '')}${count}</span>
     </a>`;
   }).join('');
   return `<div class="cosy-dict-tools">
@@ -1290,14 +1936,25 @@ export async function initDictionaryUI(container, options = {}) {
 
   const baseUrl = options.baseUrl || targetEl.getAttribute('data-base-url') || defaultRelativeBase;
   const cosytoolsCatalog = await loadCosytoolsCatalog(baseUrl);
-  const languageName = (SUPPORTED_LANGUAGES.find((item) => item.code === lang) || {}).name || lang.toUpperCase();
+  const i18n = getI18n(lang);
+  const languageName = i18n.languageName || (SUPPORTED_LANGUAGES.find((item) => item.code === lang) || {}).name || lang.toUpperCase();
+
+  const homeLink = document.querySelector('.cosy-dict-home-link');
+  if (homeLink) homeLink.textContent = i18n.catalogue || '← The catalogue';
+  const themeFab = document.querySelector('[data-cosy-theme-toggle]');
+  if (themeFab) {
+    themeFab.textContent = i18n.theme || 'Theme';
+    themeFab.setAttribute('aria-label', i18n.switchTheme || 'Switch theme');
+  }
+  const attributionEl = document.querySelector('.cosy-dict-attribution');
+  if (attributionEl && i18n.emojiAttribution) attributionEl.innerHTML = i18n.emojiAttribution;
 
   // Render initial loading state
   targetEl.classList.add('cosy-dict-container');
   targetEl.innerHTML = `
     <div class="cosy-dict-loading" role="status" aria-live="polite">
       <div class="cosy-dict-spinner" aria-hidden="true"></div>
-      <p>Loading ${lang.toUpperCase()} dictionary index...</p>
+      <p>${(i18n.loadingIndex || 'Loading {lang} dictionary index...').replace('{lang}', lang.toUpperCase())}</p>
     </div>
   `;
 
@@ -1538,12 +2195,35 @@ export async function initDictionaryUI(container, options = {}) {
   const titleEl = document.createElement('h1');
   titleEl.className = 'cosy-dict-title';
   const langObj = SUPPORTED_LANGUAGES.find((l) => l.code === lang) || { name: lang.toUpperCase() };
-  const i18n = getI18n(lang);
-  titleEl.textContent = `${langObj.name} ${i18n.titleSuffix || "Dictionary"}`;
+  const formFilters = i18n.formFilters || {
+    ALL: i18n.allForms,
+    noun: 'Nouns',
+    verb: 'Verbs',
+    adjective: 'Adjectives',
+    adverb: 'Adverbs',
+    phrase: 'Phrases',
+    idiom: 'Idioms',
+    pronoun: 'Pronouns',
+    determiner: 'Determiners',
+    preposition: 'Prepositions',
+    conjunction: 'Conjunctions',
+    interjection: 'Interjections',
+    number: 'Numbers',
+    proverb: 'Proverbs'
+  };
+  const formFieldLabels = i18n.formFieldLabels || {
+    feminine: 'Feminine',
+    feminine_plural: 'Feminine plural',
+    masculine_plural: 'Masculine plural',
+    neuter: 'Neuter',
+    neuter_plural: 'Neuter plural',
+    plural: 'Plural'
+  };
+  titleEl.textContent = (i18n.titleTemplate || '{language} Dictionary').replace('{language}', i18n.languageName || langObj.name);
 
   const wordCountBadge = document.createElement('span');
   wordCountBadge.className = 'cosy-dict-word-count';
-  wordCountBadge.textContent = `${entries.length.toLocaleString()} ${i18n.words || "words"}`;
+  wordCountBadge.textContent = `${entries.length.toLocaleString()} ${pluralLabel(entries.length, i18n.wordSingular || "word", i18n.words || "words")}`;
   titleEl.appendChild(wordCountBadge);
 
   titleRow.appendChild(titleEl);
@@ -1552,10 +2232,10 @@ export async function initDictionaryUI(container, options = {}) {
   const langSelectWrapper = document.createElement('div');
   langSelectWrapper.className = 'cosy-dict-lang-switcher';
   langSelectWrapper.innerHTML = `
-    <label for="cosy-lang-select" class="cosy-dict-lang-label">Language:</label>
-    <select id="cosy-lang-select" class="cosy-dict-lang-select" aria-label="Switch dictionary language">
+    <label for="cosy-lang-select" class="cosy-dict-lang-label">${i18n.language || 'Language'}:</label>
+    <select id="cosy-lang-select" class="cosy-dict-lang-select" aria-label="${i18n.switchLanguage || 'Switch dictionary language'}">
       ${SUPPORTED_LANGUAGES.map(
-        (l) => `<option value="${l.code}" ${l.code === lang ? 'selected' : ''}>${l.name} (${l.code.toUpperCase()})</option>`
+        (l) => `<option value="${l.code}" ${l.code === lang ? 'selected' : ''}>${(i18n.languageNames && i18n.languageNames[l.code]) || l.name} (${l.code.toUpperCase()})</option>`
       ).join('')}
     </select>
   `;
@@ -1574,8 +2254,8 @@ export async function initDictionaryUI(container, options = {}) {
     const varietySelectWrapper = document.createElement('div');
     varietySelectWrapper.className = 'cosy-dict-lang-switcher cosy-dict-variety-switcher';
     varietySelectWrapper.innerHTML = `
-      <label for="cosy-variety-select" class="cosy-dict-lang-label">Variety:</label>
-      <select id="cosy-variety-select" class="cosy-dict-lang-select" aria-label="Choose the regional variety">
+      <label for="cosy-variety-select" class="cosy-dict-lang-label">${i18n.variety || 'Variety'}:</label>
+      <select id="cosy-variety-select" class="cosy-dict-lang-select" aria-label="${i18n.chooseVariety || 'Choose the regional variety'}">
         ${varietyOptions.map(
           (v) => `<option value="${escapeHtml(v.code)}" ${v.code === preferredVariety ? 'selected' : ''}>${escapeHtml(v.label)}</option>`
         ).join('')}
@@ -1601,13 +2281,13 @@ export async function initDictionaryUI(container, options = {}) {
   searchHeroSection.innerHTML = `
     <div class="cosy-dict-search-box">
       <span class="cosy-dict-search-icon" aria-hidden="true"></span>
-      <input type="text" class="cosy-dict-search-input" id="cosy-hero-search-input" placeholder="${i18n.searchPlaceholder || "Search words..."}" aria-label="Search words" role="combobox" aria-autocomplete="list" aria-controls="cosy-autocomplete-list" aria-expanded="false" autofocus autocomplete="off" />
-      <button type="button" class="cosy-dict-search-clear-btn" aria-label="Clear search" style="display: none;">×</button>
-      <div class="cosy-dict-autocomplete" id="cosy-autocomplete-list" style="display: none;" role="listbox" aria-label="Search suggestions"></div>
+      <input type="text" class="cosy-dict-search-input" id="cosy-hero-search-input" placeholder="${i18n.searchPlaceholder || "Search words..."}" aria-label="${i18n.searchWords || 'Search words'}" role="combobox" aria-autocomplete="list" aria-controls="cosy-autocomplete-list" aria-expanded="false" autofocus autocomplete="off" />
+      <button type="button" class="cosy-dict-search-clear-btn" aria-label="${i18n.clearSearch || 'Clear search'}" style="display: none;">×</button>
+      <div class="cosy-dict-autocomplete" id="cosy-autocomplete-list" style="display: none;" role="listbox" aria-label="${i18n.searchSuggestions || 'Search suggestions'}"></div>
     </div>
     <label class="cosy-dict-definition-search">
       <input type="checkbox" id="cosy-search-definitions" ${activeState.searchDefinitions ? 'checked' : ''} />
-      <span>Search definitions & related words</span>
+      <span>${i18n.searchDefinitionsLabel || "Search definitions & related words"}</span>
     </label>
   `;
 
@@ -1674,7 +2354,7 @@ export async function initDictionaryUI(container, options = {}) {
             <span class="cosy-dict-autocomplete-word">${escapeHtml(displayWord(m))}</span>
           </div>
           <div class="cosy-dict-autocomplete-badges">
-            ${m.form ? `<span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(m.form)}</span>` : ''}
+            ${m.form ? `<span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(m.form, lang, 'form'))}</span>` : ''}
             ${m.level ? `<span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml(m.level.toLowerCase())}">${escapeHtml(m.level)}</span>` : ''}
           </div>
         </div>
@@ -1798,19 +2478,19 @@ export async function initDictionaryUI(container, options = {}) {
   footerEl.setAttribute('role', 'contentinfo');
   footerEl.innerHTML = `
     <div class="cosy-dict-footer-content">
-      <h3 class="cosy-dict-footer-title">COSYlanguages Ecosystem</h3>
-      <p class="cosy-dict-footer-desc">Explore connected tools, learning modules, and manuals in the COSY ecosystem:</p>
+      <h3 class="cosy-dict-footer-title">${i18n.ecosystemTitle || "COSYlanguages Ecosystem"}</h3>
+      <p class="cosy-dict-footer-desc">${i18n.ecosystemDesc || "Explore connected tools, learning modules, and manuals in the COSY ecosystem:"}</p>
       <div class="cosy-dict-ecosystem-links">
         ${ECOSYSTEM_REPOS.map(
           (repo) => `
           <a href="${repo.pagesUrl}" class="cosy-dict-eco-link" target="_blank" rel="noopener noreferrer">
             <strong>${repo.name}</strong>
-            <span>${repo.desc}</span>
+            <span>${lang === "fr" && repo.descFr ? repo.descFr : repo.desc}</span>
           </a>
         `
         ).join('')}
       </div>
-      ${renderCosytoolsLinks(cosytoolsCatalog, cosytoolsToolsForLanguage(cosytoolsCatalog, lang), `COSYtools for ${languageName}`)}
+      ${renderCosytoolsLinks(cosytoolsCatalog, cosytoolsToolsForLanguage(cosytoolsCatalog, lang), `${i18n.cosytoolsFor || 'COSYtools for'} ${languageName}`, lang)}
       <p style="margin-top: 24px; font-size: 13px; color: var(--cosy-dict-text-muted, #666);">Copyright (c) 2025-2026 COSY Languages. All rights reserved.</p>
     </div>
   `;
@@ -1866,15 +2546,15 @@ export async function initDictionaryUI(container, options = {}) {
     if (wotdLightweight) {
       const wotdSection = document.createElement('section');
       wotdSection.className = 'cosy-dict-wotd';
-      wotdSection.setAttribute('aria-label', 'Word of the Day');
+      wotdSection.setAttribute('aria-label', i18n.wordOfTheDay || 'Word of the Day');
 
       wotdSection.innerHTML = `
-        <div class="cosy-dict-wotd-badge">Word of the Day</div>
+        <div class="cosy-dict-wotd-badge">${escapeHtml(i18n.wordOfTheDay || "Word of the Day")}</div>
         <div class="cosy-dict-wotd-card" id="cosy-wotd-card-body">
           <div class="cosy-dict-wotd-header">
             ${wotdLightweight.emoji ? emojiHtml(wotdLightweight.emoji, { className: 'cosy-dict-wotd-emoji' }) : ''}
             <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(wotdLightweight))}</strong>
-            <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(wotdLightweight.form || '')}</span>
+            <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(wotdLightweight.form || '', lang, 'form'))}</span>
             <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((wotdLightweight.level || 'a1').toLowerCase())}">${escapeHtml(wotdLightweight.level || '')}</span>
           </div>
           <p class="cosy-dict-wotd-loading">Fetching definition...</p>
@@ -1895,8 +2575,8 @@ export async function initDictionaryUI(container, options = {}) {
               <div class="cosy-dict-wotd-header">
                 ${fullWotd.emoji ? emojiHtml(fullWotd.emoji, { className: 'cosy-dict-wotd-emoji' }) : ''}
                 <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(fullWotd))}</strong>
-                ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.transcription)}</span>` : ''}
-                <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(fullWotd.form || '')}</span>
+${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.transcription)}</span>` : (fullWotd.transliteration ? `<span class="cosy-dict-ipa cosy-dict-translit" title="${escapeHtml(i18n.transliteration || 'Transliteration')}">${escapeHtml(fullWotd.transliteration)}</span>` : '')}
+                <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(fullWotd.form, lang, 'form'))}</span>
                 <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((fullWotd.level || 'a1').toLowerCase())}">${escapeHtml(fullWotd.level || '')}</span>
               </div>
               ${def ? `<p class="cosy-dict-wotd-def">${escapeHtml(def)}</p>` : ''}
@@ -1910,7 +2590,7 @@ export async function initDictionaryUI(container, options = {}) {
           if (wotdCardBody) {
             const loadingEl = wotdCardBody.querySelector('.cosy-dict-wotd-loading');
             if (loadingEl) {
-              loadingEl.textContent = 'Definition unavailable.';
+              loadingEl.textContent = i18n.definitionUnavailable || 'Definition unavailable.';
             }
           }
         });
@@ -1930,7 +2610,7 @@ export async function initDictionaryUI(container, options = {}) {
               return `
                 <button type="button" class="cosy-dict-level-card cosy-dict-level-${lvl.toLowerCase()}" data-level="${lvl}">
                   <strong>Level ${lvl}</strong>
-                  <span>${count.toLocaleString()} words</span>
+                  <span>${count.toLocaleString()} ${pluralLabel(count, i18n.wordSingular || "word", i18n.words || "words")}</span>
                 </button>
               `;
             })
@@ -1972,14 +2652,14 @@ export async function initDictionaryUI(container, options = {}) {
               const subCount = subSet ? subSet.size : 0;
               return `
                 <button type="button" class="cosy-dict-tile-card" data-category="${cat}">
-                  <span class="cosy-dict-tile-name">${escapeHtml(formatSlugLabelLocalized(cat, lang))}</span>
-                  <span class="cosy-dict-tile-count">${count.toLocaleString()} words ${subCount > 0 ? `(${subCount} sub-themes)` : ''}</span>
+                  <span class="cosy-dict-tile-name">${escapeHtml(formatSlugLabelLocalized(cat, lang, 'theme'))}</span>
+                  <span class="cosy-dict-tile-count">${count.toLocaleString()} ${pluralLabel(count, i18n.wordSingular || "word", i18n.words || "words")} ${subCount > 0 ? `(${subCount} ${pluralLabel(subCount, i18n.subThemeSingular || "sub-theme", i18n.subThemesCount || "sub-themes")})` : ''}</span>
                 </button>
               `;
             })
             .join('')}
         </div>
-        ${isNarrow && categories.length > 12 ? `<button type="button" class="cosy-dict-show-all-btn" id="cosy-show-all-categories">${activeState.showAllCategories ? 'Show fewer categories' : `Show all ${categories.length} categories`}</button>` : ''}
+        ${isNarrow && categories.length > 12 ? `<button type="button" class="cosy-dict-show-all-btn" id="cosy-show-all-categories">${activeState.showAllCategories ? (i18n.showFewerCategories || 'Show fewer categories') : (i18n.showAllCategories || 'Show all {count} categories').replace('{count}', categories.length)}</button>` : ''}
       `;
 
       const showAllBtn = catSection.querySelector('#cosy-show-all-categories');
@@ -2047,15 +2727,15 @@ export async function initDictionaryUI(container, options = {}) {
           <button type="button" class="cosy-dict-user-card" id="cosy-favorites-btn">
             <span class="cosy-dict-user-icon">★</span>
             <div class="cosy-dict-user-info">
-              <strong>My List</strong>
-              <span>${favorites.size} saved word(s)</span>
+              <strong>${escapeHtml(i18n.myList || "My List")}</strong>
+              <span>${(i18n.savedWords || "{count} saved word(s)").replace("{count}", favorites.size)}</span>
             </div>
           </button>
           <button type="button" class="cosy-dict-user-card" id="cosy-recents-btn">
             <span class="cosy-dict-user-icon">↺</span>
             <div class="cosy-dict-user-info">
-              <strong>Recently Viewed</strong>
-              <span>${recents.length} word(s)</span>
+              <strong>${escapeHtml(i18n.recentlyViewed || "Recently Viewed")}</strong>
+              <span>${(i18n.recentWords || "{count} word(s)").replace("{count}", recents.length)}</span>
             </div>
           </button>
         </div>
@@ -2093,15 +2773,15 @@ export async function initDictionaryUI(container, options = {}) {
       const domSection = document.createElement('section');
       domSection.className = 'cosy-dict-browse-section';
       domSection.innerHTML = `
-        <h2 class="cosy-dict-section-title">Browse by Course Track</h2>
+        <h2 class="cosy-dict-section-title">${escapeHtml(i18n.browseTrackTitle || "Browse by Course Track")}</h2>
         <div class="cosy-dict-domain-grid">
           ${domains
             .map((dom) => {
               const count = entries.filter((e) => (e.domain || '').includes(dom)).length;
               return `
                 <button type="button" class="cosy-dict-domain-card" data-domain="${dom}">
-                  <strong>${escapeHtml(formatSlugLabelLocalized(dom, lang))}</strong>
-                  <span>${count.toLocaleString()} words</span>
+                  <strong>${escapeHtml(formatSlugLabelLocalized(dom, lang, 'domain'))}</strong>
+                  <span>${count.toLocaleString()} ${pluralLabel(count, i18n.wordSingular || "word", i18n.words || "words")}</span>
                 </button>
               `;
             })
@@ -2133,7 +2813,7 @@ export async function initDictionaryUI(container, options = {}) {
 
     if (activeState.mode === 'search') {
       const normQuery = normalizeText(activeState.searchQuery);
-      titleText = `Search Results for "${escapeHtml(activeState.searchQuery)}"${activeState.searchDefinitions ? ' (definitions & related words included)' : ''}`;
+      titleText = `${i18n.searchResultsFor} "${escapeHtml(activeState.searchQuery)}"${activeState.searchDefinitions ? (i18n.searchDefinitionsSuffix || ' (definitions & related words included)') : ''}`;
       filtered = entries.filter((e) => {
         if (!normQuery) return false;
         if (normalizeText(e.word).includes(normQuery) || normalizeText(displayWord(e)).includes(normQuery)) return true;
@@ -2153,7 +2833,7 @@ export async function initDictionaryUI(container, options = {}) {
       });
     } else if (activeState.mode === 'letter') {
       const targetLtr = activeState.value;
-      titleText = `Words starting with "${targetLtr}"`;
+      titleText = `${i18n.wordsStartingWith} "${targetLtr}"`;
       filtered = entries.filter((e) => {
         if (!e.word) return false;
         const norm = normalizeText(e.word);
@@ -2164,28 +2844,28 @@ export async function initDictionaryUI(container, options = {}) {
         return first === targetLtr;
       });
     } else if (activeState.mode === 'category') {
-      titleText = `Category: ${formatSlugLabel(activeState.value)}${activeState.subValue ? ` → ${formatSlugLabel(activeState.subValue)}` : ''}`;
+      titleText = `${i18n.category}: ${formatThemeLabel(activeState.value, lang)}${activeState.subValue ? ` → ${formatSubThemeLabel(activeState.subValue, lang)}` : ''}`;
       filtered = entries.filter((e) => {
         if (e.theme !== activeState.value) return false;
         if (activeState.subValue && e.sub_theme !== activeState.subValue) return false;
         return true;
       });
     } else if (activeState.mode === 'level') {
-      titleText = `CEFR Level: ${activeState.value}${activeState.subValue ? ` → Category: ${formatSlugLabel(activeState.subValue)}` : ''}`;
+      titleText = `${i18n.level}: ${activeState.value}${activeState.subValue ? ` → ${i18n.category}: ${formatThemeLabel(activeState.subValue, lang)}` : ''}`;
       filtered = entries.filter((e) => {
         if (!entryLevels(e).includes(activeState.value)) return false;
         if (activeState.subValue && e.theme !== activeState.subValue) return false;
         return true;
       });
     } else if (activeState.mode === 'domain') {
-      titleText = `Course Track: ${formatSlugLabel(activeState.value)}`;
+      titleText = `${i18n.track}: ${formatDomainLabel(activeState.value, lang)}`;
       filtered = entries.filter((e) => (e.domain || '').includes(activeState.value));
     } else if (activeState.mode === 'favorites') {
-      titleText = `My Saved Favorites (${favorites.size})`;
+      titleText = `${i18n.myFavorites || 'My Saved Favorites'} (${favorites.size})`;
       filtered = entries.filter((e) => favorites.has(e.id));
     } else if (activeState.mode === 'recent') {
       const recents = getRecentlyViewed(lang);
-      titleText = `Recently Viewed Words (${recents.length})`;
+      titleText = `${i18n.recentlyViewedWords || 'Recently Viewed Words'} (${recents.length})`;
       filtered = recents.map((id) => entryMap.get(id)).filter(Boolean);
     }
 
@@ -2239,7 +2919,7 @@ export async function initDictionaryUI(container, options = {}) {
     headerBar.innerHTML = `
       <button type="button" class="cosy-dict-back-btn" id="cosy-back-to-home">← Back to Dictionary Home</button>
       <h2 class="cosy-dict-results-title">${titleText}</h2>
-      <div class="cosy-dict-results-status" role="status" aria-live="polite">Showing ${Math.min(activeState.visibleCount, filtered.length).toLocaleString()} of ${filtered.length.toLocaleString()} words</div>
+      <div class="cosy-dict-results-status" role="status" aria-live="polite">${(i18n.showingResults || "Showing {shown} of {total} words").replace("{shown}", Math.min(activeState.visibleCount, filtered.length).toLocaleString()).replace("{total}", filtered.length.toLocaleString()).replace("{word}", pluralLabel(filtered.length, i18n.wordSingular || "word", i18n.words || "words"))}</div>
     `;
 
     headerBar.querySelector('#cosy-back-to-home').addEventListener('click', () => {
@@ -2263,7 +2943,7 @@ export async function initDictionaryUI(container, options = {}) {
       const variety = varietyByCode.get(preferredVariety);
       const banner = document.createElement('div');
       banner.className = 'cosy-dict-variety-banner';
-      banner.textContent = `Showing ${variety ? variety.label : preferredVariety} forms where available.`;
+      banner.textContent = (i18n.showingVarietyForms || 'Showing {variety} forms where available.').replace('{variety}', variety ? variety.label : preferredVariety);
       mainEl.appendChild(banner);
     }
 
@@ -2274,14 +2954,14 @@ export async function initDictionaryUI(container, options = {}) {
         const subNavSection = document.createElement('div');
         subNavSection.className = 'cosy-dict-subnav';
 
-        let subNavHtml = `<div class="cosy-dict-subnav-label">Sub-Themes in ${escapeHtml(formatSlugLabel(activeState.value))}:</div>`;
+        let subNavHtml = `<div class="cosy-dict-subnav-label">${i18n.subThemesIn} ${escapeHtml(formatThemeLabel(activeState.value, lang))}:</div>`;
         subNavHtml += `<div class="cosy-dict-subnav-chips">`;
-        subNavHtml += `<button type="button" class="cosy-dict-chip ${!activeState.subValue ? 'is-active' : ''}" data-subnav="ALL">All Sub-Themes</button>`;
+        subNavHtml += `<button type="button" class="cosy-dict-chip ${!activeState.subValue ? 'is-active' : ''}" data-subnav="ALL">${escapeHtml(i18n.allSubThemes || "All Sub-Themes")}</button>`;
 
         for (const st of Array.from(subThemesSet).sort()) {
           const stCount = entries.filter((e) => e.theme === activeState.value && e.sub_theme === st).length;
           const isActive = activeState.subValue === st;
-          subNavHtml += `<button type="button" class="cosy-dict-chip ${isActive ? 'is-active' : ''}" data-subnav="${st}">${escapeHtml(formatSlugLabelLocalized(st, lang))} (${stCount})</button>`;
+          subNavHtml += `<button type="button" class="cosy-dict-chip ${isActive ? 'is-active' : ''}" data-subnav="${st}">${escapeHtml(formatSlugLabelLocalized(st, lang, 'subTheme'))} (${stCount})</button>`;
         }
         subNavHtml += `</div>`;
         subNavSection.innerHTML = subNavHtml;
@@ -2303,14 +2983,14 @@ export async function initDictionaryUI(container, options = {}) {
         const subNavSection = document.createElement('div');
         subNavSection.className = 'cosy-dict-subnav';
 
-        let subNavHtml = `<div class="cosy-dict-subnav-label">Themes in Level ${activeState.value}:</div>`;
+        let subNavHtml = `<div class="cosy-dict-subnav-label">${i18n.themesInLevel} ${activeState.value}:</div>`;
         subNavHtml += `<div class="cosy-dict-subnav-chips">`;
-        subNavHtml += `<button type="button" class="cosy-dict-chip ${!activeState.subValue ? 'is-active' : ''}" data-subnav-theme="ALL">All Themes</button>`;
+        subNavHtml += `<button type="button" class="cosy-dict-chip ${!activeState.subValue ? 'is-active' : ''}" data-subnav-theme="ALL">${escapeHtml(i18n.allThemes || "All Themes")}</button>`;
 
         for (const th of Array.from(themesSet).sort()) {
           const thCount = entries.filter((e) => e.level === activeState.value && e.theme === th).length;
           const isActive = activeState.subValue === th;
-          subNavHtml += `<button type="button" class="cosy-dict-chip ${isActive ? 'is-active' : ''}" data-subnav-theme="${th}">${escapeHtml(formatSlugLabelLocalized(th, lang))} (${thCount})</button>`;
+          subNavHtml += `<button type="button" class="cosy-dict-chip ${isActive ? 'is-active' : ''}" data-subnav-theme="${th}">${escapeHtml(formatSlugLabelLocalized(th, lang, 'theme'))} (${thCount})</button>`;
         }
         subNavHtml += `</div>`;
         subNavSection.innerHTML = subNavHtml;
@@ -2335,26 +3015,33 @@ export async function initDictionaryUI(container, options = {}) {
     const filterToolbar = document.createElement('div');
     filterToolbar.className = 'cosy-dict-filter-toolbar';
     filterToolbar.innerHTML = `
-      <span class="cosy-dict-filter-label">Filter Results:</span>
-      <select class="cosy-dict-filter-select" id="cosy-filter-level-select" aria-label="Filter by CEFR Level">
-        <option value="ALL" ${activeState.filterLevel === 'ALL' ? 'selected' : ''}>All CEFR Levels</option>
-        ${ALL_CEFR_LEVELS.map((lvl) => `<option value="${lvl}" ${activeState.filterLevel === lvl ? 'selected' : ''}>Level ${lvl}</option>`).join('')}
+      <span class="cosy-dict-filter-label">${i18n.filterResults}</span>
+      <select class="cosy-dict-filter-select" id="cosy-filter-level-select" aria-label="${i18n.level}">
+        <option value="ALL" ${activeState.filterLevel === 'ALL' ? 'selected' : ''}>${i18n.allLevels}</option>
+        ${ALL_CEFR_LEVELS.map((lvl) => `<option value="${lvl}" ${activeState.filterLevel === lvl ? 'selected' : ''}>${i18n.levelPrefix} ${lvl}</option>`).join('')}
       </select>
-      <select class="cosy-dict-filter-select" id="cosy-filter-form-select" aria-label="Filter by Part of Speech">
-        <option value="ALL" ${activeState.filterForm === 'ALL' ? 'selected' : ''}>All Parts of Speech</option>
-        <option value="noun" ${activeState.filterForm === 'noun' ? 'selected' : ''}>Nouns</option>
-        <option value="verb" ${activeState.filterForm === 'verb' ? 'selected' : ''}>Verbs</option>
-        <option value="adjective" ${activeState.filterForm === 'adjective' ? 'selected' : ''}>Adjectives</option>
-        <option value="adverb" ${activeState.filterForm === 'adverb' ? 'selected' : ''}>Adverbs</option>
-        <option value="phrase" ${activeState.filterForm === 'phrase' ? 'selected' : ''}>Phrases</option>
-        <option value="idiom" ${activeState.filterForm === 'idiom' ? 'selected' : ''}>Idioms</option>
+      <select class="cosy-dict-filter-select" id="cosy-filter-form-select" aria-label="${i18n.allForms}">
+        <option value="ALL" ${activeState.filterForm === 'ALL' ? 'selected' : ''}>${formFilters.ALL}</option>
+        <option value="noun" ${activeState.filterForm === 'noun' ? 'selected' : ''}>${formFilters.noun}</option>
+        <option value="verb" ${activeState.filterForm === 'verb' ? 'selected' : ''}>${formFilters.verb}</option>
+        <option value="adjective" ${activeState.filterForm === 'adjective' ? 'selected' : ''}>${formFilters.adjective}</option>
+        <option value="adverb" ${activeState.filterForm === 'adverb' ? 'selected' : ''}>${formFilters.adverb}</option>
+        <option value="phrase" ${activeState.filterForm === 'phrase' ? 'selected' : ''}>${formFilters.phrase}</option>
+        <option value="idiom" ${activeState.filterForm === 'idiom' ? 'selected' : ''}>${formFilters.idiom}</option>
+        <option value="pronoun" ${activeState.filterForm === 'pronoun' ? 'selected' : ''}>${formFilters.pronoun}</option>
+        <option value="determiner" ${activeState.filterForm === 'determiner' ? 'selected' : ''}>${formFilters.determiner}</option>
+        <option value="preposition" ${activeState.filterForm === 'preposition' ? 'selected' : ''}>${formFilters.preposition}</option>
+        <option value="conjunction" ${activeState.filterForm === 'conjunction' ? 'selected' : ''}>${formFilters.conjunction}</option>
+        <option value="interjection" ${activeState.filterForm === 'interjection' ? 'selected' : ''}>${formFilters.interjection}</option>
+        <option value="number" ${activeState.filterForm === 'number' ? 'selected' : ''}>${formFilters.number}</option>
+        <option value="proverb" ${activeState.filterForm === 'proverb' ? 'selected' : ''}>${formFilters.proverb}</option>
       </select>
       ${
         availableSubThemes.length > 0
           ? `
-        <select class="cosy-dict-filter-select" id="cosy-filter-subtheme-select" aria-label="Filter by Sub-Theme">
-          <option value="ALL" ${activeState.filterSubTheme === 'ALL' ? 'selected' : ''}>All Sub-Themes</option>
-          ${availableSubThemes.map((st) => `<option value="${st}" ${activeState.filterSubTheme === st ? 'selected' : ''}>${escapeHtml(formatSlugLabelLocalized(st, lang))}</option>`).join('')}
+        <select class="cosy-dict-filter-select" id="cosy-filter-subtheme-select" aria-label="${i18n.subTheme}">
+          <option value="ALL" ${activeState.filterSubTheme === 'ALL' ? 'selected' : ''}>${i18n.allSubThemes}</option>
+          ${availableSubThemes.map((st) => `<option value="${st}" ${activeState.filterSubTheme === st ? 'selected' : ''}>${escapeHtml(formatSubThemeLabel(st, lang))}</option>`).join('')}
         </select>
       `
           : ''
@@ -2387,7 +3074,7 @@ export async function initDictionaryUI(container, options = {}) {
       const exportBtn = document.createElement('button');
       exportBtn.type = 'button';
       exportBtn.className = 'cosy-dict-export-btn';
-      exportBtn.innerHTML = 'Export my list (CSV)';
+      exportBtn.innerHTML = i18n.exportList || 'Export my list (CSV)';
       exportBtn.addEventListener('click', () => {
         const favEntries = Array.from(favorites).map((id) => entryMap.get(id)).filter(Boolean);
         if (favEntries.length === 0) return;
@@ -2422,7 +3109,7 @@ export async function initDictionaryUI(container, options = {}) {
     if (filtered.length === 0) {
       const emptyEl = document.createElement('div');
       emptyEl.className = 'cosy-dict-empty';
-      emptyEl.textContent = 'No matching words found for this selection.';
+      emptyEl.textContent = i18n.noMatchingWords || 'No matching words found for this selection.';
       mainEl.appendChild(emptyEl);
       return;
     }
@@ -2481,7 +3168,7 @@ export async function initDictionaryUI(container, options = {}) {
       const loadMoreBtn = document.createElement('button');
       loadMoreBtn.type = 'button';
       loadMoreBtn.className = 'cosy-dict-load-more-btn';
-      loadMoreBtn.textContent = `Show More (${filtered.length - activeState.visibleCount} remaining)`;
+      loadMoreBtn.textContent = `${i18n.showMore || 'Show More'} (${filtered.length - activeState.visibleCount} ${i18n.remaining || 'remaining'})`;
 
       loadMoreBtn.addEventListener('click', () => {
         activeState.visibleCount += PAGE_SIZE;
@@ -2503,6 +3190,7 @@ export async function initDictionaryUI(container, options = {}) {
     const { isExpanded, favorites, onToggleFavorite, onExpand } = context;
     const isFav = favorites.has(lightweightEntry.id);
     const fullEntry = resolvedFullEntries.get(lightweightEntry.id);
+    const i18n = getI18n(lang);
 
     const card = document.createElement('article');
     card.className = `cosy-dict-card ${isExpanded ? 'is-expanded' : ''}`;
@@ -2534,7 +3222,7 @@ export async function initDictionaryUI(container, options = {}) {
     if (lightweightEntry.form) {
       const formBadge = document.createElement('span');
       formBadge.className = 'cosy-dict-badge cosy-dict-badge-form';
-      formBadge.textContent = lightweightEntry.form;
+      formBadge.textContent = formatSlugLabelLocalized(lightweightEntry.form, lang, 'form');
       titleGroup.appendChild(formBadge);
     }
 
@@ -2564,7 +3252,7 @@ export async function initDictionaryUI(container, options = {}) {
     const favBtn = document.createElement('button');
     favBtn.type = 'button';
     favBtn.className = `cosy-dict-star-btn ${isFav ? 'is-favorite' : ''}`;
-    favBtn.setAttribute('aria-label', isFav ? 'Remove from favorites' : 'Add to favorites');
+    favBtn.setAttribute('aria-label', isFav ? (i18n.removeFavorite || 'Remove from favorites') : (i18n.addFavorite || 'Add to favorites'));
     favBtn.setAttribute('aria-pressed', isFav ? 'true' : 'false');
     favBtn.textContent = isFav ? '★' : '☆';
     favBtn.addEventListener('click', (e) => {
@@ -2577,7 +3265,7 @@ export async function initDictionaryUI(container, options = {}) {
     expandBtn.className = 'cosy-dict-expand-btn';
     expandBtn.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
     expandBtn.setAttribute('aria-controls', `cosy-entry-details-${String(lightweightEntry.id).replace(/[^a-zA-Z0-9_-]/g, '-')}`);
-    expandBtn.textContent = isExpanded ? 'Hide Details ▲' : 'View Details ▼';
+    expandBtn.textContent = isExpanded ? `${i18n.hideDetails || 'Hide Details'} ▲` : `${i18n.viewDetails || 'View Details'} ▼`;
     expandBtn.addEventListener('click', () => {
       onExpand(lightweightEntry.id);
     });
@@ -2592,7 +3280,7 @@ export async function initDictionaryUI(container, options = {}) {
       const varietyNote = document.createElement('div');
       varietyNote.className = 'cosy-dict-variety-note';
       const label = varietyByCode.get(preferredVariety)?.label || preferredVariety;
-      varietyNote.textContent = `Preferred variety: ${label}`;
+      varietyNote.textContent = `${i18n.preferredVariety || 'Preferred variety'}: ${label}`;
       card.appendChild(varietyNote);
     }
 
@@ -2601,16 +3289,16 @@ export async function initDictionaryUI(container, options = {}) {
       const tagsRow = document.createElement('div');
       tagsRow.className = 'cosy-dict-tags-row';
       if (lightweightEntry.theme) {
-        tagsRow.innerHTML += `<span class="cosy-dict-tag-chip">Category: ${escapeHtml(formatSlugLabel(lightweightEntry.theme))}</span>`;
+        tagsRow.innerHTML += `<span class="cosy-dict-tag-chip">${i18n.category}: ${escapeHtml(formatThemeLabel(lightweightEntry.theme, lang))}</span>`;
       }
       if (lightweightEntry.sub_theme) {
-        tagsRow.innerHTML += `<span class="cosy-dict-tag-chip cosy-dict-tag-subtheme" style="background: rgba(65, 107, 73, 0.1); color: var(--cosy-dict-accent, #416b49);">Sub-theme: ${escapeHtml(formatSlugLabel(lightweightEntry.sub_theme))}</span>`;
+        tagsRow.innerHTML += `<span class="cosy-dict-tag-chip cosy-dict-tag-subtheme" style="background: rgba(65, 107, 73, 0.1); color: var(--cosy-dict-accent, #416b49);">${i18n.subTheme}: ${escapeHtml(formatSubThemeLabel(lightweightEntry.sub_theme, lang))}</span>`;
       }
       if (lightweightEntry.domain) {
         const doms = lightweightEntry.domain.split(',').map((d) => d.trim());
         for (const d of doms) {
           if (d) {
-            tagsRow.innerHTML += `<span class="cosy-dict-tag-chip cosy-dict-tag-domain">${escapeHtml(formatSlugLabel(d))}</span>`;
+            tagsRow.innerHTML += `<span class="cosy-dict-tag-chip cosy-dict-tag-domain">${i18n.domain}: ${escapeHtml(formatDomainLabel(d, lang))}</span>`;
           }
         }
       }
@@ -2627,7 +3315,7 @@ export async function initDictionaryUI(container, options = {}) {
         detailsBox.innerHTML = `
           <div class="cosy-dict-loading-details">
             <div class="cosy-dict-spinner" aria-hidden="true"></div>
-            <span>Fetching full definition & examples...</span>
+            <span>${i18n.fetchingDetails || 'Fetching full definition & examples...'}</span>
           </div>
         `;
       } else {
@@ -2640,18 +3328,21 @@ export async function initDictionaryUI(container, options = {}) {
           ? fullEntry.transcription_variants[preferredKey]
           : null;
         const displayIpa = variantIpa || fullEntry.transcription;
-        if (displayIpa || fullEntry.audio) {
+        const displayTranslit = fullEntry.transliteration;
+        if (displayIpa || displayTranslit || fullEntry.audio) {
           html += `<div class="cosy-dict-meta-row">`;
           if (displayIpa) {
             const ipaText = displayIpa.startsWith('/') && displayIpa.endsWith('/')
               ? displayIpa
               : `/ ${displayIpa} /`;
             html += `<span class="cosy-dict-ipa">${escapeHtml(ipaText)}</span>`;
+          } else if (displayTranslit) {
+            html += `<span class="cosy-dict-ipa cosy-dict-translit" title="${escapeHtml(i18n.transliteration || 'Transliteration')}">${escapeHtml(displayTranslit)}</span>`;
           }
           if (fullEntry.audio) {
-            html += `<button type="button" class="cosy-dict-audio-btn" data-audio-url="${escapeHtml(fullEntry.audio)}">Play audio</button>`;
+            html += `<button type="button" class="cosy-dict-audio-btn" data-audio-url="${escapeHtml(fullEntry.audio)}">${escapeHtml(i18n.playAudio || "Play audio")}</button>`;
           } else if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-            html += `<button type="button" class="cosy-dict-audio-btn" data-speech-text="${escapeHtml(displayWord(fullEntry))}">Listen</button>`;
+            html += `<button type="button" class="cosy-dict-audio-btn" data-speech-text="${escapeHtml(displayWord(fullEntry))}">${escapeHtml(i18n.listen || "Listen")}</button>`;
           }
           html += `</div>`;
         }
@@ -2671,7 +3362,7 @@ export async function initDictionaryUI(container, options = {}) {
           const notes = Object.entries(fullEntry.regional_notes);
           if (notes.length) {
             html += `<div class="cosy-dict-regional-notes">`;
-            html += `<div class="cosy-dict-regional-notes-title">Regional usage</div>`;
+            html += `<div class="cosy-dict-regional-notes-title">${escapeHtml(i18n.regionalUsage || "Regional usage")}</div>`;
             for (const [code, note] of notes) {
               const label = varietyByCode.get(code)?.label || code;
               html += `<div class="cosy-dict-regional-note"><span class="cosy-dict-regional-note-region">${escapeHtml(label)}:</span> ${escapeHtml(note)}</div>`;
@@ -2700,7 +3391,7 @@ export async function initDictionaryUI(container, options = {}) {
         }
         if (uniqueVariants.length > 1) {
           html += `<div class="cosy-dict-variants">`;
-          html += `<div class="cosy-dict-variants-title">Regional variants</div>`;
+          html += `<div class="cosy-dict-variants-title">${escapeHtml(i18n.regionalVariants || "Regional variants")}</div>`;
           for (const variant of uniqueVariants) {
             const codes = Array.isArray(variant.region) ? variant.region : [];
             const labels = codes.map((code) => (varietyByCode.get(code)?.label || code)).join(' / ') || 'Regional';
@@ -2710,13 +3401,14 @@ export async function initDictionaryUI(container, options = {}) {
             html += `<div class="cosy-dict-variant-row${isPreferred ? ' is-preferred' : ''}">`;
             html += `<span class="cosy-dict-variant-region">${escapeHtml(labels)}</span>`;
             html += `<span class="cosy-dict-variant-word">${escapeHtml(displayWord(variant))}</span>`;
-            if (variant.transcription) {
-              html += `<span class="cosy-dict-variant-ipa">${escapeHtml(variant.transcription)}</span>`;
+            const variantPron = variant.transcription || variant.transliteration;
+            if (variantPron) {
+              html += `<span class="cosy-dict-variant-ipa">${escapeHtml(variantPron)}</span>`;
             }
             if (isCurrent) {
-              html += `<span class="cosy-dict-variant-current">Current</span>`;
+              html += `<span class="cosy-dict-variant-current">${escapeHtml(i18n.current || "Current")}</span>`;
             } else {
-              html += `<button type="button" class="cosy-dict-variant-add" data-variant-add="${escapeHtml(variant.id)}">Add to My List</button>`;
+              html += `<button type="button" class="cosy-dict-variant-add" data-variant-add="${escapeHtml(variant.id)}">${escapeHtml(i18n.addToList || "Add to My List")}</button>`;
             }
             if (note) {
               html += `<div class="cosy-dict-variant-note">${escapeHtml(note)}</div>`;
@@ -2727,15 +3419,15 @@ export async function initDictionaryUI(container, options = {}) {
         }
 
         const formFields = [
-          ['Feminine', fullEntry.feminine],
-          ['Feminine plural', fullEntry.feminine_plural],
-          ['Masculine plural', fullEntry.masculine_plural],
-          ['Neuter', fullEntry.neuter],
-          ['Neuter plural', fullEntry.neuter_plural],
-          ['Plural', fullEntry.plural_form]
+          [formFieldLabels.feminine, fullEntry.feminine],
+          [formFieldLabels.feminine_plural, fullEntry.feminine_plural],
+          [formFieldLabels.masculine_plural, fullEntry.masculine_plural],
+          [formFieldLabels.neuter, fullEntry.neuter],
+          [formFieldLabels.neuter_plural, fullEntry.neuter_plural],
+          [formFieldLabels.plural, fullEntry.plural_form]
         ].filter(([, value]) => typeof value === 'string' && value.trim().length > 0);
         if (formFields.length > 0) {
-          html += `<div class="cosy-dict-chips-row"><div class="cosy-dict-chip-group"><span class="cosy-dict-chip-label">Forms:</span>`;
+          html += `<div class="cosy-dict-chips-row"><div class="cosy-dict-chip-group"><span class="cosy-dict-chip-label">${i18n.formsLabel || 'Forms'}:</span>`;
           for (const [label, value] of formFields) {
             html += `<span class="cosy-dict-chip cosy-dict-chip-form">${escapeHtml(label)}: ${escapeHtml(value)}</span>`;
           }
@@ -2747,14 +3439,14 @@ export async function initDictionaryUI(container, options = {}) {
         if (synonyms.length > 0 || antonyms.length > 0) {
           html += `<div class="cosy-dict-chips-row">`;
           if (synonyms.length > 0) {
-            html += `<div class="cosy-dict-chip-group"><span class="cosy-dict-chip-label">Synonyms:</span>`;
+            html += `<div class="cosy-dict-chip-group"><span class="cosy-dict-chip-label">${escapeHtml(i18n.synonyms || "Synonyms")}:</span>`;
             for (const syn of synonyms) {
               html += `<span class="cosy-dict-chip cosy-dict-chip-synonym">${escapeHtml(syn)}</span>`;
             }
             html += `</div>`;
           }
           if (antonyms.length > 0) {
-            html += `<div class="cosy-dict-chip-group"><span class="cosy-dict-chip-label">Antonyms:</span>`;
+            html += `<div class="cosy-dict-chip-group"><span class="cosy-dict-chip-label">${escapeHtml(i18n.antonyms || "Antonyms")}:</span>`;
             for (const ant of antonyms) {
               html += `<span class="cosy-dict-chip cosy-dict-chip-antonym">${escapeHtml(ant)}</span>`;
             }
@@ -2780,13 +3472,13 @@ export async function initDictionaryUI(container, options = {}) {
             if (aForm !== bForm) return aForm - bForm;
             return a.term.localeCompare(b.term);
           });
-          html += `<div class="cosy-dict-chips-row"><div class="cosy-dict-chip-group"><span class="cosy-dict-chip-label">Word family:</span>`;
+          html += `<div class="cosy-dict-chips-row"><div class="cosy-dict-chip-group"><span class="cosy-dict-chip-label">${i18n.wordFamily || 'Word family'}:</span>`;
           for (const item of orderedDerivatives) {
-            const suffix = item.form ? ` (${escapeHtml(item.form)})` : '';
+            const suffix = item.form ? ` (${escapeHtml(formatFormLabel(item.form, lang))})` : '';
             const label = `${escapeHtml(item.term)}${suffix}`;
             const note = item.meaning_shift ? escapeHtml(item.meaning_shift) : '';
             if (item.entry) {
-              const title = note ? `${note} — open ${escapeHtml(item.term)}` : `Open ${escapeHtml(item.term)}`;
+              const title = note ? `${note} — ${i18n.open || 'Open'} ${escapeHtml(item.term)}` : `${i18n.open || 'Open'} ${escapeHtml(item.term)}`;
               html += `<button type="button" class="cosy-dict-chip cosy-dict-chip-derivative cosy-dict-chip-link" data-derivative-entry="${escapeHtml(item.entry)}" data-derivative-term="${escapeHtml(item.term)}" title="${title}">${label}</button>`;
             } else {
               const title = note ? ` title="${note}"` : '';
@@ -2798,7 +3490,7 @@ export async function initDictionaryUI(container, options = {}) {
 
         const entryTools = cosytoolsToolsForEntry(cosytoolsCatalog, lang, fullEntry.form);
         if (entryTools.length) {
-          html += renderCosytoolsLinks(cosytoolsCatalog, entryTools, 'Practise in COSYtools');
+          html += renderCosytoolsLinks(cosytoolsCatalog, entryTools, i18n.practiseInCosytools || 'Practise in COSYtools', lang);
         }
 
         detailsBox.innerHTML = html;

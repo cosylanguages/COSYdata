@@ -164,7 +164,7 @@ P29 removed 628 template examples across French, Italian and Russian. These exam
 | `fr:transferer:verb` | Il utilise l'expression "transférer" dans sa conversation. |
 | `fr:travailler-dur:phrase` | Il utilise l'expression "travailler dur" dans sa conversation. |
 | `fr:tuer:verb` | Il utilise l'expression "tuer" dans sa conversation. |
-| `fr:valoir-la-peine:adjective` | Il utilise l'expression "valoir la peine" dans sa conversation. |
+| `fr:valoir-la-peine:phrase` | Il utilise l'expression "valoir la peine" dans sa conversation. |
 | `fr:venteux:adjective` | Il utilise l'expression "venteux" dans sa conversation. |
 | `it:accessibile:adjective` | Usa l'espressione "accessibile" nella sua conversazione. |
 | `it:addebitare:verb` | Usa l'espressione "addebitare" nella sua conversazione. |

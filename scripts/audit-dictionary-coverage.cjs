@@ -16,6 +16,7 @@
 const fs = require('fs');
 const path = require('path');
 
+const { canonicalTheme } = require('./lib/metadata-aliases.cjs');
 const rootDir = path.join(__dirname, '..');
 const vocabDir = path.join(rootDir, 'vocabulary');
 
@@ -160,7 +161,7 @@ function main() {
     const level = String(entry.level || '').toUpperCase();
     if (LEVELS.includes(level)) {
       matrix[lang][level] += 1;
-      if (entry.theme) themes[lang][level].add(entry.theme);
+      if (entry.theme) themes[lang][level].add(canonicalTheme(entry.theme, lang));
     }
 
     idCount.set(entry.id, (idCount.get(entry.id) || 0) + 1);
@@ -170,7 +171,8 @@ function main() {
     wordFormSense.get(key).push(entry.id);
 
     const transcription = String(entry.transcription || '').trim();
-    if (!transcription) defects.missingTranscription.push(entry.id);
+    const transliteration = String(entry.transliteration || '').trim();
+    if (!transcription && !transliteration) defects.missingTranscription.push(entry.id);
 
     for (const field of ['word', 'definitions', 'examples']) {
       const value = entry[field];
@@ -260,7 +262,7 @@ function main() {
   lines.push(`- Entries audited: **${report.totals.entries.toLocaleString('en-US')}**`);
   lines.push(`- Entries inside declared scope: **${report.totals.inScopeEntries.toLocaleString('en-US')}**`);
   lines.push(`- Missing against in-scope floors: **${report.totals.inScopeDeficit.toLocaleString('en-US')}** entries`);
-  lines.push(`- Missing IPA transcriptions: **${defectSummary.missingTranscription.toLocaleString('en-US')}**`);
+  lines.push(`- Missing pronunciation (IPA or transliteration): **${defectSummary.missingTranscription.toLocaleString('en-US')}**`);
   lines.push(`- Foreign-script contamination: **${defectSummary.foreignScript}** field(s)`);
   lines.push(`- Duplicate IDs: **${defectSummary.duplicateIds}**`);
   lines.push(`- Duplicate word+form+sense groups: **${defectSummary.duplicateWordFormSense}**`);

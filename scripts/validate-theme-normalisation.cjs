@@ -7,6 +7,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const INCLUDE_STAGING = process.argv.includes('--include-staging');
 const ALLOW_MISSING_THEME = process.argv.includes('--allow-missing-theme') || INCLUDE_STAGING;
+const { canonicalTheme, canonicalSubTheme, canonicalSecondaryTheme } = require('./lib/metadata-aliases.cjs');
 const schema = JSON.parse(fs.readFileSync(path.join(ROOT, 'schemas/themes.json'), 'utf8'));
 const THEMES = schema.themes;
 const THEME_KEYS = new Set(Object.keys(THEMES));
@@ -37,20 +38,21 @@ function validPair(theme, subTheme) {
   return Boolean(theme) && THEME_KEYS.has(theme) && Array.isArray(THEMES[theme]) && THEMES[theme].includes(subTheme);
 }
 
-function validateSecondaryThemes(entry, relPath, errors) {
+function validateSecondaryThemes(entry, relPath, errors, lang) {
   if (!Array.isArray(entry.secondary_themes)) return;
-  for (const value of entry.secondary_themes) {
-    if (typeof value !== 'string') {
+  for (const rawValue of entry.secondary_themes) {
+    if (typeof rawValue !== 'string') {
       errors.push(`${relPath} (${entry.id}): secondary_themes contains a non-string value`);
       continue;
     }
+    const value = canonicalSecondaryTheme(rawValue, lang);
     if (value.includes('/')) {
       const [theme, subTheme] = value.split('/', 2);
       if (!validPair(theme, subTheme)) {
-        errors.push(`${relPath} (${entry.id}): secondary_theme '${value}' is not valid`);
+        errors.push(`${relPath} (${entry.id}): secondary_theme '${rawValue}' is not valid`);
       }
     } else if (!THEME_KEYS.has(value)) {
-      errors.push(`${relPath} (${entry.id}): secondary_theme '${value}' is not valid`);
+      errors.push(`${relPath} (${entry.id}): secondary_theme '${rawValue}' is not valid`);
     }
   }
 }
@@ -75,16 +77,17 @@ function main() {
           }
           continue;
         }
-        if (!THEME_KEYS.has(entry.theme)) {
+        const theme = canonicalTheme(entry.theme, lang);
+        if (!THEME_KEYS.has(theme)) {
           errors.push(`${relPath} (${entry.id}): theme '${entry.theme}' is not in schemas/themes.json`);
           continue;
         }
         if (!entry.sub_theme) {
           errors.push(`${relPath} (${entry.id}): theme '${entry.theme}' has no sub_theme`);
-        } else if (!validPair(entry.theme, entry.sub_theme)) {
+        } else if (!validPair(theme, canonicalSubTheme(entry.sub_theme, lang))) {
           errors.push(`${relPath} (${entry.id}): sub_theme '${entry.sub_theme}' is not valid for theme '${entry.theme}'`);
         }
-        validateSecondaryThemes(entry, relPath, errors);
+        validateSecondaryThemes(entry, relPath, errors, lang);
       }
     }
   }
@@ -94,12 +97,13 @@ function main() {
     if (!fs.existsSync(themesIndexPath)) continue;
     const themesIndex = JSON.parse(fs.readFileSync(themesIndexPath, 'utf8'));
     for (const key of Object.keys(themesIndex)) {
-      if (key.includes('/')) {
-        const [theme, subTheme] = key.split('/', 2);
+      const canonicalKey = canonicalSecondaryTheme(key, lang);
+      if (canonicalKey.includes('/')) {
+        const [theme, subTheme] = canonicalKey.split('/', 2);
         if (!validPair(theme, subTheme)) {
           errors.push(`vocabulary/${lang}/themes-index.json: key '${key}' is not valid`);
         }
-      } else if (!THEME_KEYS.has(key)) {
+      } else if (!THEME_KEYS.has(canonicalKey)) {
         errors.push(`vocabulary/${lang}/themes-index.json: key '${key}' is not valid`);
       }
     }

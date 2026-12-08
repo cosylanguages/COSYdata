@@ -35,6 +35,7 @@ const CSV_COLUMNS = [
   ['word', 'The headword as displayed.'],
   ['form', 'Grammatical form: noun, verb, adjective, phrase and so on.'],
   ['transcription', 'IPA transcription, empty when the entry has none.'],
+  ['transliteration', 'Latin transliteration, empty when the entry has none.'],
   ['definitions', 'Definitions in the entry\'s own language, joined with " | ".'],
   ['examples', 'Example sentences, joined with " | ".'],
   ['domain', 'Comma-separated domains, general first when present.'],

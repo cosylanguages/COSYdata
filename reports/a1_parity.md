@@ -1,6 +1,6 @@
 # A1 Parity Report
 
-*Generated automatically on 2026-12-06*
+*Generated automatically on 2026-12-07*
 
 ## Target Metrics
 
@@ -11,11 +11,11 @@
 
 | Language | Total | A1 | Deficit/Surplus (Total) | Deficit (A1) | Violations | Missing Essentials |
 | --- | --- | --- | --- | --- | --- | --- |
-| EN | 1765 | 1765 | +96 | +570 | 24 | 5 |
-| FR | 1716 | 1716 | +47 | +521 | 67 | 19 |
-| IT | 1287 | 1287 | -382 | +92 | 66 | 7 |
-| RU | 908 | 908 | -761 | -287 | 64 | 40 |
-| EL | 1138 | 1138 | -531 | -57 | 224 | 35 |
+| EN | 1785 | 1785 | +116 | +590 | 24 | 5 |
+| FR | 1735 | 1735 | +66 | +540 | 18 | 19 |
+| IT | 1328 | 1328 | -341 | +133 | 67 | 7 |
+| RU | 987 | 987 | -682 | -208 | 64 | 40 |
+| EL | 1196 | 1196 | -473 | +1 | 224 | 35 |
 
 ### Details: EN
 
@@ -54,25 +54,13 @@
 
 ### Details: FR
 
-#### Structural & Policy Violations (55)
+#### Structural & Policy Violations (6)
 
-##### Domain Violations (53)
+##### Domain Violations (4)
 - Entry 'fr:accent:noun' domain tag 'exam' not allowed at A1
-- Entry 'fr:cuisiniere:noun' has missing domain
-- Entry 'fr:refrigerateur:noun' has missing domain
-- Entry 'fr:micro-ondes:noun' has missing domain
-- Entry 'fr:four:noun' has missing domain
-- Entry 'fr:placard:noun' has missing domain
-- Entry 'fr:penderie:noun' has missing domain
-- Entry 'fr:couverture:noun' has missing domain
-- Entry 'fr:chevet:noun' has missing domain
-- Entry 'fr:commode:noun' has missing domain
-- Entry 'fr:tapis:noun' has missing domain
-- Entry 'fr:nettoyage:noun' has missing domain
-- Entry 'fr:detecteur-de-fumee:noun' has missing domain
-- Entry 'fr:congelateur:noun' has missing domain
-- Entry 'fr:vie-quotidienne:noun' has missing domain
-- *...and 38 more*
+- Entry 'fr:tradition:noun' domain tag 'exam' not allowed at A1
+- Entry 'fr:ambition:noun' domain tag 'professional' not allowed at A1
+- Entry 'fr:taper:verb' domain tag 'professional' not allowed at A1
 
 ##### Duplicate Word+Form+Sense (2)
 - Word+form+sense 'ce soir::phrase::' duplicated across IDs: fr:a-ce-soir:phrase, fr:ce-soir:phrase
@@ -99,6 +87,7 @@
 - **good luck** (expected: `bonne chance`)
 - **to wake up** (expected: `se réveiller`)
 - **to travel** (expected: `voyager`)
+- **to need** (expected: `avoir besoin`)
 - **to stay** (expected: `rester`)
 - **to wait for/meet** (expected: `rencontrer`)
 - **supermarket** (expected: `supermarché`)
@@ -110,7 +99,6 @@
 - **television** (expected: `télévision/télé`)
 - **umbrella** (expected: `parapluie`)
 - **straight on** (expected: `tout droit`)
-- **many** (expected: `beaucoup`)
 - **turn** (expected: `tourner`)
 - **north** (expected: `nord`)
 - **south** (expected: `sud`)
@@ -118,7 +106,7 @@
 
 ### Details: IT
 
-#### Structural & Policy Violations (61)
+#### Structural & Policy Violations (62)
 
 ##### Domain Violations (60)
 - Entry 'it:fornello:noun' has missing domain
@@ -138,7 +126,8 @@
 - Entry 'it:tappeto:noun' has missing domain
 - *...and 45 more*
 
-##### Duplicate Word+Form+Sense (1)
+##### Duplicate Word+Form+Sense (2)
+- Word+form+sense 'ucraina::noun::' duplicated across IDs: it:ucraina:noun, it:ucraina-1:noun
 - Word+form+sense 'chi::pronoun::' duplicated across IDs: it:chi:pronoun, it:a-chi:pronoun
 
 ##### Missing Partitives (5)
