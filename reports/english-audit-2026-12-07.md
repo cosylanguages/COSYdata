@@ -668,3 +668,7 @@ Corrected English entries whose definition or example did not match the headword
 - `rely`, `rely on`, `deal with` and `cut back`: recorded the correct `unit_type` and added a usage note where the lemma normally takes a particle.
 
 English entries: 13,809. Total vocabulary: 38,527. `npm run validate` exits 0 and all 22 test targets pass.
+
+## Twenty-eighth pass: regional pair and ordinal IPA (2026-12-08)
+
+Added `en:forwards:adverb` as the UK spelling variant of `forward`, and made `forward`/`forwards` and `backward`/`backwards` reciprocal regional pairs. Added the US IPA variant `/ˈtwen.t̬i.əθ/` to `twentieth`. English entries: 13,810. Total vocabulary: 38,528. `npm run validate` exits 0 and all 22 test targets pass.

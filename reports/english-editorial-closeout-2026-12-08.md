@@ -95,3 +95,7 @@ English entries: 13,810. Total vocabulary: 38,427.
 ## Later correction (twenty-sixth pass)
 
 The twenty-sixth pass corrected several definition/example mismatches and removed the invalid `en:far:preposition` entry, aliasing it to `en:far-from:preposition`. Current counts after that pass: English entries 13,809; total vocabulary 38,527. See `reports/english-audit-2026-12-07.md` for the correction list.
+
+## Later correction (twenty-eighth pass)
+
+Added `forwards` and the `forward`/`forwards` and `backward`/`backwards` regional pairs, plus the `twentieth` US IPA variant. Current counts: English 13,810; total 38,528.
