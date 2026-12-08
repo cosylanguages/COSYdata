@@ -560,7 +560,7 @@ Twenty-five English entries carried both a non-empty `antonyms` array and `no_an
 - Retired the duplicate plural entries `goals`, `principles` and `circumstances` with aliases to the singular entries; replaced `practices` with a B1 `practice` noun.
 - Added the UK/US pair `licence` / `license` and a separate `artistic license` entry.
 - Moved `specialized` from `b1/work.json` to `b2/work.json` to match its B2 level.
-- English entries: **13,778**. Total vocabulary: **38,281**.
+- English entries: **13,778**. Total vocabulary: **38,273**.
 
 ### Final state (twenty-second pass)
 
