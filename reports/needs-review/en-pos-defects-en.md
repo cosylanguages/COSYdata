@@ -6,9 +6,11 @@ Part-of-speech audit of existing English entries whose definition starts with an
 
 **Not defects (excluded):** adverbs and phrases whose definition starts with the preposition "to" (e.g. `very`, `quite`, `highly`, `much`, `most`, `a lot`, `upstairs`).
 
+**Status update (2026-12-08):** all entries in sections 1 and 2 are now fixed; their old IDs are aliases in `shared/id-aliases.json`. The section 3 verb forms are also recorded. The tables below are kept as a record of the review.
+
 ## 1. Collisions: a verb entry with the same id already exists (32)
 
-These are extra *senses* (or duplicates) of existing verbs. Per `docs/polysemy.md` they need a `sense` slug, `sense_label` and a distinct id (e.g. `en:get-friends:verb`), or deletion with an alias if they duplicate the existing sense. Not changed.
+These were extra *senses* (or duplicates) of existing verbs. They were fixed in a later pass; the old IDs are aliases in `shared/id-aliases.json`.
 
 | Current id | Level | Definition |
 | --- | --- | --- |
@@ -47,7 +49,7 @@ These are extra *senses* (or duplicates) of existing verbs. Per `docs/polysemy.m
 
 ## 2. Multi-word entries whose correct form is unclear (25)
 
-Verb + particle/preposition (phrasal_verb), collocation (phrase) or idiom? Needs a maintainer decision on the project convention. Not changed.
+Verb + particle/preposition (phrasal_verb), collocation (phrase) or idiom? They were fixed in a later pass; the old IDs are aliases in `shared/id-aliases.json`.
 
 | Current id | Level | Definition |
 | --- | --- | --- |
@@ -77,6 +79,6 @@ Verb + particle/preposition (phrasal_verb), collocation (phrase) or idiom? Needs
 | `en:save-money:noun` | A2 | To keep money for future use or pay less. |
 | `en:spend-money:noun` | A2 | To pay out money to buy items. |
 
-## 3. Verb forms not recorded
+## 3. Verb forms added (2026-12-08)
 
-Entries newly typed as verbs carry no `past_tense`/`past_participle`/`present_participle`. Irregular ones to add after checking a dictionary: `breed` (bred), `oversleep` (overslept), `spoil` (spoiled/spoilt, regional).
+Added `past_tense`, `past_participle` and `present_participle` for `breed` (bred), `oversleep` (overslept) and `spoil` (spoiled / spoilt).
