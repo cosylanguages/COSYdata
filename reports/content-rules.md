@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 38657 |
+| Entries scanned | 38658 |
 | Definitions containing the headword | 316 |
 | Definitions equal to the headword | 0 |
-| Wrong-script strings | 7 |
+| Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1668 |
-| Strings with many unknown words | 18401 |
+| Strings with above-level content words | 1669 |
+| Strings with many unknown words | 18409 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -32,8 +32,8 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 2651 | 0 | 4 | 0 | 0 | 22 | 2226 | 0 |
-| en | 13809 | 0 | 0 | 0 | 0 | 1258 | 79 | 0 |
+| el | 2651 | 0 | 3 | 0 | 0 | 23 | 2234 | 0 |
+| en | 13810 | 0 | 0 | 0 | 0 | 1258 | 79 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
 | fr | 5026 | 0 | 0 | 0 | 0 | 0 | 244 | 0 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
@@ -134,7 +134,6 @@ These are exact token-sequence matches after accent folding. They are the cleare
 
 ### 2.1 Wrong script
 
-- `el:kano-analipsi:verb (A2, examples)`: Κάνω ανάληψη μετρητών από το ATM.
 - `el:in-dubio-pro-reo:noun (C2, examples)`: Το δικαστήριο αθώωσε τον κατηγορούμενο in dubio pro reo.
 - `el:nulla-poena-sine-lege:noun (C2, examples)`: Η καταδίκη ακυρώθηκε για παραβίαση της αρχής nulla poena sine lege.
 - `el:ne-bis-in-idem:noun (C2, examples)`: Η νέα δίκη παραβίασε την αρχή ne bis in idem.
@@ -209,11 +208,12 @@ A string is listed when it has at least two content words above the entry level 
 - `de:erziehung:noun (B1, definitions)`: Die Förderung der Entwicklung eines Kindes. [forderung:B2, entwicklung:B2]
 - `el:sikose-to-cheri:phrase (A1, definitions)`: σηκώνω το χέρι για να μιλήσω στην τάξη [σηκωνω:A2, ταξη:A2]
 - `el:charoymenos:adjective (A1, definitions)`: που νιώθει χαρά και ευτυχία [χαρα:A2, ευτυχια:B1]
-- `el:pagoto:noun (A1, definitions)`: παγωμένο γλυκό επιδόρπιο [γλυκο:A2, επιδορπιο:B1]
+- `el:pagoto:noun (A1, definitions)`: γλυκό επιδόρπιο που σερβίρεται κρύο [γλυκο:A2, επιδορπιο:B1]
 - `el:athlismos:noun (A1, definitions)`: σωματική άσκηση και αγώνες [ασκηση:B1, αγωνες:A2]
 - `el:ilektriki-koyzina:noun (A1, definitions)`: Συσκευή για μαγείρεμα με ρεύμα. [συσκευη:B1, μαγειρεμα:A2, ρευμα:A2]
 - `el:koyzina-mageirematos:noun (A1, definitions)`: Συσκευή για μαγείρεμα. [συσκευη:B1, μαγειρεμα:A2]
 - `el:syrtariera:noun (A1, definitions)`: Έπιπλο με συρτάρια. [επιπλο:A2, συρταρια:A2]
+- `el:skoypa:noun (A1, definitions)`: Εργαλείο για καθάρισμα του δαπέδου. [εργαλειο:A2, καθαρισμα:A2]
 - `el:vourtsa:noun (A1, definitions)`: εργαλείο με τρίχες για καθάρισμα [εργαλειο:A2, καθαρισμα:A2]
 - `el:tsanta-agoron:noun (A1, definitions)`: σακούλα για τα ψώνια [σακουλα:A2, ψωνια:A2]
 - `el:fortistis:noun (A1, definitions)`: εργαλείο για τη φόρτιση μπαταρίας [εργαλειο:A2, φορτιση:B1]
@@ -266,7 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:look:noun (A1, definitions)`: an act of directing your eyes toward something [act:A2, directing:A2]
 - `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
 - `en:let:verb (A1, examples)`: Please let me check your identity card at the gate. [identity:A2, gate:A2]
-- `en:clean-the-house:noun (A1, definitions)`: removing dirt from home [removing:B1, dirt:B1]
 
 ### 3.2 Strings with many unknown words
 

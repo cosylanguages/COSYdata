@@ -97,7 +97,7 @@ For policies, sources, domain rules, allowed forms, counting rules, and parity t
 - Entries carry `region` (variety codes), `variant_type`, `regional_equivalents` (reciprocal IDs) and `regional_notes` (keyed by the other variety). The validator rejects dangling or self links and warns on non-reciprocal links.
 - A `regional_notes` entry without a sibling form is shown in the expanded card as "Regional usage". Use this for a verified regional word that is colloquial, a brand, or not yet a dictionary entry; never invent a headword just to make a pair.
 - Current coverage, the candidate backlog and the sources are in `reports/regional-varieties-coverage.md`. After adding a pair, rebuild indexes and daily calendars (`npm run build:daily` refreshes every existing month), then run `npm run validate` and all tests.
-- Current verified pairs: 127 en UK/US, 24 pt PT/BR, 23 es ES/LATAM, 19 de DE/AT/CH, 15 fr FR/QC, 4 hy EA/WA, 2 it IT/CH (214 total).
+- Current verified pairs: 129 en UK/US, 24 pt PT/BR, 23 es ES/LATAM, 19 de DE/AT/CH, 15 fr FR/QC, 4 hy EA/WA, 2 it IT/CH (216 total).
 - A `region` tag without a link is valid for a usage-restricted word; add `usage_note` when the counterpart is a different word (British `row` = American `argument`, British `to take away` = American `to go`).
 
 ## PR rules

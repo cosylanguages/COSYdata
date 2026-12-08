@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 38657,
-  "findings": 3801,
-  "entries_with_findings": 3697,
-  "findings_share": 9.6,
+  "entries": 38658,
+  "findings": 3527,
+  "entries_with_findings": 3423,
+  "findings_share": 8.9,
   "baseline": {
-    "total": 3801,
+    "total": 3527,
     "generated": "2026-12-08"
   },
   "new": 0,
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 3485,
+      "findings": 3211,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 3485,
+      "findings": 3211,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -161,7 +161,7 @@
         "ba:ike:number"
       ],
       "new": 0,
-      "share": 91.7
+      "share": 91
     },
     {
       "code": "definition-contains-word",
@@ -177,7 +177,7 @@
         "ba:kureu:verb"
       ],
       "new": 0,
-      "share": 8.3
+      "share": 9
     }
   ],
   "by_language": [
@@ -204,12 +204,6 @@
       "findings": 420,
       "entries": 1994,
       "share": 21.1
-    },
-    {
-      "code": "el",
-      "findings": 274,
-      "entries": 2651,
-      "share": 10.3
     },
     {
       "code": "es",
@@ -257,21 +251,21 @@
     },
     {
       "level": "A2",
-      "findings": 91,
+      "findings": 20,
       "entries": 9193,
-      "share": 1
+      "share": 0.2
     },
     {
       "level": "B1",
-      "findings": 97,
-      "entries": 6059,
-      "share": 1.6
+      "findings": 24,
+      "entries": 6060,
+      "share": 0.4
     },
     {
       "level": "B2",
-      "findings": 609,
+      "findings": 567,
       "entries": 4944,
-      "share": 12.3
+      "share": 11.5
     },
     {
       "level": "C1",
@@ -281,9 +275,9 @@
     },
     {
       "level": "C2",
-      "findings": 708,
+      "findings": 620,
       "entries": 2816,
-      "share": 25.1
+      "share": 22
     }
   ],
   "sample": [
@@ -305,11 +299,6 @@
     {
       "code": "missing-transcription",
       "subject": "de:fuehlen:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "el:sikono:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
@@ -486,6 +475,11 @@
       "code": "definition-contains-word",
       "subject": "ba:balakay:adjective",
       "detail": "definition contains 'бәләкәй'"
+    },
+    {
+      "code": "missing-transcription",
+      "subject": "ba:al:adjective",
+      "detail": "transcription and transliteration are absent or empty"
     }
   ]
 }

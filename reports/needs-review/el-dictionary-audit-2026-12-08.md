@@ -1,0 +1,77 @@
+# Greek dictionary audit — remaining items
+
+Task: full correctness review of `vocabulary/el` (2026-12-08).
+Scope: all 2,651 Greek entries across A1–C2.
+
+## Fixed in this pass
+
+51 entries corrected, 1 ID renamed (`el:pleno-ta-dontia:noun` → `el:pleno-ta-dontia:phrase`, alias recorded in `shared/id-aliases.json`):
+
+- 6 examples that were ungrammatical because a template was applied with the wrong gender (`χωριάτικη σαλάτα`, `γεμιστά`, `τοπική κουζίνα`, `πορτοφόλι`, `γυαλιά`, `σούπερ μάρκετ`).
+- 1 example that did not contain the headword (`κόλαση`) and 1 example with a nominative after `σε` (`συμβιβασμός`).
+- 18 broken plural forms: mechanical `-ήες`/`-ηες` appends (`διατροφήες`, `βιταμίνηες`, `πτήσηες`, `ρύπανσηες`, `προαγωγήες`, `υποστήριξηες`, `εμπιστοσύνηες`, `ζωγραφικήες`, `μαγειρικήες`), agreement errors (`χωριάτικη σαλάτες`, `τοπική κουζίνες`, `στεγαστικό δάνεια`), and invariable/plural-only words given a false plural (`σεφες`, `ραντεβούες`, `σούπερ μάρκετες`, `γεμιστές`, `γυαλιές`, `τίγρες`).
+- 1 noun→phrase reclassification (`πλένω τα δόντια`) and 1 gender correction (`γραμματέας` → common).
+- 22 IPA transcriptions that used the English digraphs `th`/`ch` instead of `θ`/`x`/`ç`, plus 4 transliteration typos (`scholfeío`, `kalódizio`, `tamfeío`, `chartkoúto`).
+
+## Noun-grammar first chunk (same day, 54 entries)
+
+- Derived `article` from the stored `gender` for 31 nouns (`οι`/`τα` for pluralia tantum, otherwise `ο`/`η`/`το`).
+- Added `gender: neuter` and `article: το` to the 23 Greek letter-name nouns (`άλφα`, `βήτα`, …), which are invariable neuters.
+- The remaining missing gender/article nouns were then filled in the completion pass below.
+
+## Noun-grammar completion (same day, 265 entries)
+
+- Filled `gender` + `article` for the remaining 245 nouns. Sources: English Wiktionary `{{el-noun}}`/`{{el-proper}}`/`{{el-noun-proper}}` and inflection templates (195), Greek Wiktionary inflection paradigms (e.g. `δύναμη`, `σοφία`, `σάλπιγγα`, `ψυχή`, `θάλασσα` = feminine; `όνομα` = neuter; `ναός` = masculine), the verified head noun of 22 multiword phrases, or the entry's own example (`σιμπολέθ` = neuter, `σπουδές` = feminine, `χιασμός` = masculine).
+- Result: **1,559 of 1,562 nouns now carry both `gender` and `article`**, with 0 article/gender mismatches. Only the three C2 Latin maxims remain null, as in Russian.
+- Corrected 33 plural forms that repeated or mismatched the singular, reclassified the plural-only `απόβλητα` and `ΗΠΑ`, and fixed the `ταφ` → `ταυ` headword typo.
+- Indeclinable loanwords (`πάρτι`, `σνακ`, `σινεμά`, `φεστιβάλ`, `κάμπινγκ`, `μπουφάν`, `ρεπορτάζ`, `ρεπόρτερ`, `στυλό`) correctly keep `plural_form` equal to the singular.
+
+## Monolingual pass (same day, 41 entries)
+
+- Translated the 25 `usage_note` values and the 16 `sense_label` values from English into Greek.
+- Rephrased the two `βιταμίνη C` examples and the `ATM` example into Greek script (`πολλές βιταμίνες`, `ΑΤΜ`).
+- Greek display text now matches English, French and Russian. The only Latin strings left are the three C2 legal-maxim headwords (`in dubio pro reo`, `nulla poena sine lege`, `ne bis in idem`), which are the headwords themselves.
+- The same English `usage_note`/`sense_label` pattern still exists in Armenian, Georgian, Bashkir, Chuvash and Tatar; it is out of scope for this Greek task.
+
+## Remaining-items pass (same day, 7 entries)
+
+- Rewrote the related-lemma definitions of `αγρότης` (`προϊόντα`), `άλφα` (`ελληνικής γραφής`) and `μπροστά` (`πρώτη πλευρά`).
+- Added a Greek `usage_note` to `πωλητής` distinguishing it from `πολίτης`, and to the three C2 Latin maxims confirming they are fixed Latin formulas.
+- The 31 nationality nouns and `μέλι` were reviewed and kept: their definitions use a different lemma and are the natural ones.
+
+## Circular-definition pass (same day, 72 entries)
+
+- Rewrote 72 definitions that reused the headword's own lemma (e.g. `αγαπάω` → "νιώθω έντονο συναίσθημα στοργής", `απαντάω` → "λέω κάτι ως αντίδραση σε ερώτηση", `χαμογελώ` → "σηκώνω τις άκρες του στόματος σε έκφραση ευχαρίστησης").
+- Replaced the two generic template examples (`τραπεζικός λογαριασμός`, `προϋπολογισμός`) with natural sentences.
+- `npm run audit:content` now reports 0 Greek definitions containing the headword; the remaining candidates are legitimate derivations (nationality nouns from country names).
+
+## Pronunciation switch (same day, 2,651 entries)
+
+- Replaced IPA `transcription` with ISO 843 `transliteration` across the whole dictionary, matching Russian.
+- 2,513 entries were transliterated with ISO 843; the 138 existing transliterations were kept.
+- Stress is encoded as an acute accent (`sikóno`, `chortári`, `Pelopónnisos`).
+- No Greek entry carries `transcription`; daily Greek cards carry the transliteration in the pronunciation slot.
+
+## Pronunciation
+
+- **Transliteration-only, complete.** All 2,651 Greek entries carry `transliteration` (2,513 generated with ISO 843, 138 existing phonetic values kept) and no Greek entry carries `transcription`. Stress is encoded as an acute accent (`sikóno`, `chortári`). Daily Greek cards carry the transliteration in the pronunciation slot.
+- The former IPA-only issues (missing stress marks, `oi`/`ei` transliterations) no longer apply because the IPA field has been removed.
+
+## Remaining: noun grammar
+
+- **Complete** except for the three C2 Latin maxims (`in dubio pro reo`, `nulla poena sine lege`, `ne bis in idem`), which keep `gender`/`article` null exactly as their Russian counterparts do. They now carry a Greek `usage_note` confirming they are fixed Latin formulas.
+
+## Remaining: circular definitions (candidates)
+
+**72 definitions rewritten** — the cases where the definition reused the headword's own lemma inflected. The remaining candidates are legitimate derivations, not circularity:
+
+- 31 nationality nouns defined as "Άτομο/Άνθρωπος από τη χώρα" (`Άγγλος`/`Αγγλία`, `Γάλλος`/`Γαλλία`, …). The country is a different lemma and the definition is the natural one.
+- `αγρότης`, `άλφα` and `μπροστά` were rewritten to remove the shared stem (`προϊόντα`, `ελληνικής γραφής`, `πρώτη πλευρά`). `μέλι` → `μέλισσες` remains: bee is a different lemma and the definition is the natural one.
+- `el:politis:noun` (word `πωλητής`, seller) is correct; the slug `politis` also matches `πολίτης` (citizen), but no duplicate entry exists. A Greek `usage_note` now states the meaning and warns against the confusion.
+- `el:pleno-ta-dontia:phrase` is correct; its definition does not repeat the headword.
+
+`npm run audit:content` now reports **0 Greek definitions containing the headword**.
+
+## Also noted (not changed)
+
+- `el:politis:noun` carries the headword `πωλητής` (seller). The slug is a valid transliteration but collides with `πολίτης` (citizen); no duplicate entry exists today.
