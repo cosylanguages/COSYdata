@@ -2,7 +2,7 @@
 
 Generated: 2026-12-08.
 
-The Tatar IDs use a project transliteration, not a one-letter-to-one-Latin-letter map. This report records the 15 IDs fixed on 2026-12-08 and the 37 remaining differences that are deliberate spelling conventions, not missing letters.
+The Tatar IDs use a project transliteration, not a one-letter-to-one-Latin-letter map. This report records the 15 IDs fixed on 2026-12-08 and the 37 differences that were deliberate spelling conventions at the time. The B1/B2 entries in this report were removed on 2026-12-08; the surviving A1/A2 IDs keep the conventions described below.
 
 ## Fixed IDs
 
