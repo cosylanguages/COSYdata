@@ -20,8 +20,8 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1669 |
-| Strings with many unknown words | 18409 |
+| Strings with above-level content words | 1651 |
+| Strings with many unknown words | 18410 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -32,7 +32,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 2651 | 0 | 3 | 0 | 0 | 23 | 2234 | 0 |
+| el | 2651 | 0 | 3 | 0 | 0 | 5 | 2235 | 0 |
 | en | 13810 | 0 | 0 | 0 | 0 | 1258 | 79 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
 | fr | 5026 | 0 | 0 | 0 | 0 | 0 | 244 | 0 |
@@ -206,29 +206,11 @@ A string is listed when it has at least two content words above the entry level 
 - `de:berg:noun (A1, definitions)`: Hohe Erhebung der Landschaft. [hohe:A2, landschaft:A2]
 - `de:ziel:noun (A2, definitions)`: Das Ergebnis, das man erreichen will. [ergebnis:B1, erreichen:B1]
 - `de:erziehung:noun (B1, definitions)`: Die Förderung der Entwicklung eines Kindes. [forderung:B2, entwicklung:B2]
-- `el:sikose-to-cheri:phrase (A1, definitions)`: σηκώνω το χέρι για να μιλήσω στην τάξη [σηκωνω:A2, ταξη:A2]
-- `el:charoymenos:adjective (A1, definitions)`: που νιώθει χαρά και ευτυχία [χαρα:A2, ευτυχια:B1]
-- `el:pagoto:noun (A1, definitions)`: γλυκό επιδόρπιο που σερβίρεται κρύο [γλυκο:A2, επιδορπιο:B1]
-- `el:athlismos:noun (A1, definitions)`: σωματική άσκηση και αγώνες [ασκηση:B1, αγωνες:A2]
-- `el:ilektriki-koyzina:noun (A1, definitions)`: Συσκευή για μαγείρεμα με ρεύμα. [συσκευη:B1, μαγειρεμα:A2, ρευμα:A2]
-- `el:koyzina-mageirematos:noun (A1, definitions)`: Συσκευή για μαγείρεμα. [συσκευη:B1, μαγειρεμα:A2]
 - `el:syrtariera:noun (A1, definitions)`: Έπιπλο με συρτάρια. [επιπλο:A2, συρταρια:A2]
-- `el:skoypa:noun (A1, definitions)`: Εργαλείο για καθάρισμα του δαπέδου. [εργαλειο:A2, καθαρισμα:A2]
-- `el:vourtsa:noun (A1, definitions)`: εργαλείο με τρίχες για καθάρισμα [εργαλειο:A2, καθαρισμα:A2]
 - `el:tsanta-agoron:noun (A1, definitions)`: σακούλα για τα ψώνια [σακουλα:A2, ψωνια:A2]
 - `el:fortistis:noun (A1, definitions)`: εργαλείο για τη φόρτιση μπαταρίας [εργαλειο:A2, φορτιση:B1]
-- `el:kinito-tilefono:noun (A1, definitions)`: συσκευή για κλήσεις παντού [συσκευη:B1, παντου:A2]
-- `el:servitoros:noun (A1, definitions)`: εργαζόμενος που σερβίρει φαγητά και ποτά σε πελάτες εστιατορίου [εργαζομενος:B1, πελατες:A2]
-- `el:pilotos:noun (A1, examples)`: Ο έμπειρος πιλότος πετάει το αεροπλάνο με απόλυτη ασφάλεια. [εμπειρος:A2, ασφαλεια:B1]
-- `el:axiologo:verb (A2, definitions)`: Κρίνω την ποιότητα ή την αξία κάποιου πράγματος. [ποιοτητα:B2, αξια:B1]
-- `el:diethnis:adjective (A2, examples)`: Ο διεθνής οργανισμός βοηθάει πρόσφυγες. [οργανισμος:B1, προσφυγες:B1]
-- `el:elpida:noun (A2, definitions)`: Προσδοκία και αισιόδοξη πίστη για ένα καλύτερο μέλλον. [προσδοκια:B1, πιστη:B2]
-- `el:rypansi:noun (A2, definitions)`: Ζημιά στο περιβάλλον που προκαλείται από επιβλαβείς ουσίες. [ζημια:B2, περιβαλλον:B1]
 - `el:fortizo:verb (A2, definitions)`: Δίνω ενέργεια σε μια συσκευή με ένα καλώδιο. [ενεργεια:B1, συσκευη:B1]
 - `el:syndesi:noun (A2, definitions)`: Η επαφή με το διαδίκτυο ή με ένα δίκτυο. [διαδικτυο:B1, δικτυο:B1]
-- `el:glypto:noun (B1, definitions)`: Έργο τέχνης σε τρεις διαστάσεις. [εργο:B2, διαστασεις:C1]
-- `el:omorfia:noun (B1, definitions)`: Η ποιότητα που προκαλεί αισθητική και συναισθηματική συγκίνηση. [ποιοτητα:B2, αισθητικη:C1]
-- `el:epitheorisi:noun (B1, definitions)`: Λεπτομερής έλεγχος ενός χώρου. [λεπτομερης:C2, ελεγχος:B2]
 - `en:lie-down:phrase (A1, definitions)`: to rest in a flat position [rest:A2, position:B1]
 - `en:break:verb (A1, definitions)`: to separate into pieces by force [separate:A2, force:A2]
 - `en:learn:verb (A1, definitions)`: to gain knowledge skill study [gain:B1, knowledge:A2, skill:A2]
@@ -266,6 +248,24 @@ A string is listed when it has at least two content words above the entry level 
 - `en:look:noun (A1, definitions)`: an act of directing your eyes toward something [act:A2, directing:A2]
 - `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
 - `en:let:verb (A1, examples)`: Please let me check your identity card at the gate. [identity:A2, gate:A2]
+- `en:clean-the-house:noun (A1, definitions)`: removing dirt from home [removing:B1, dirt:B1]
+- `en:cook-dinner:noun (A1, definitions)`: the activity of preparing an evening meal [activity:A2, preparing:A2]
+- `en:take-out-the-trash:phrase (A1, definitions)`: the act of carrying garbage outside the house [act:A2, garbage:A2]
+- `en:walk:verb (A1, definitions)`: to move on foot at a regular speed [regular:A2, speed:A2]
+- `en:touch:verb (A1, definitions)`: to put hand on a surface or item [surface:B1, item:A2]
+- `en:fly:verb (A1, definitions)`: to move through air using wings [air:A2, wings:A2]
+- `en:shave:verb (A1, definitions)`: to remove beard hair with razor [remove:B1, beard:A2]
+- `en:plug:verb (A1, definitions)`: to connect a machine to power [connect:A2, power:A2]
+- `en:mix:verb (A1, definitions)`: to combine ingredients together [combine:A2, ingredients:A2]
+- `en:kiss:verb (A1, definitions)`: to touch someone with your lips to show love or greeting [lips:A2, greeting:B1]
+- `en:world:noun (A1, definitions)`: the earth with all its land [earth:A2, all:A2, land:A2]
+- `en:dog:noun (A1, definitions)`: a loyal pet animal that barks [loyal:A2, pet:A2, barks:A2]
+- `en:fish:noun (A1, definitions)`: a creature that lives and swims in water [creature:A2, lives:A2]
+- `en:pig:noun (A1, examples)`: The pig plays in wet mud. [plays:A2, mud:B1]
+- `en:tiger:noun (A1, definitions)`: a large wild cat with stripes [wild:A2, stripes:B1]
+- `en:farm:noun (A1, definitions)`: land used for growing food crops [land:A2, crops:B1]
+- `en:insect:noun (A1, examples)`: Protect your skin against insect bites. [protect:A2, bites:A2]
+- `en:on:preposition (A1, definitions)`: touching upper surface of something [upper:B1, surface:B1]
 
 ### 3.2 Strings with many unknown words
 
