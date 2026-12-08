@@ -22,3 +22,7 @@
 - Directions remain `descriptors/general`; Oxford lists them as adjectives, not a separate geography part of speech.
 - `minor` noun “person below legal age” was added in the closeout; the adjective and noun now use form-specific sense groups.
 - Twenty-fifth pass added `proper` “socially acceptable”, `pure` “morally good” and “complete”, `ideal` noun “principle or standard”, and `absolute` “not limited”. `regional` has only the “relating to a region” sense, so no second entry was created.
+
+## Status 2026-12-08 (thirtieth pass)
+
+- Added comparatives and superlatives: `sticky` (stickier/stickiest), `shiny` (shinier/shiniest) and `untidy` (untidier/untidiest).
