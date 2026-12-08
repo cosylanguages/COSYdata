@@ -153,6 +153,13 @@ const FRENCH_IRREGULAR_LEMMAS = new Map([
   ['apparait', 'apparaitre'], ['apparaissent', 'apparaitre'],
   ['agissait', 'agir'], ['agissent', 'agir'], ['agissons', 'agir'], ['agissez', 'agir'],
   ['assis', 'asseoir'], ['assoit', 'asseoir'], ['assoient', 'asseoir'], ['asseyons', 'asseoir'],
+  ['exprimant', 'exprimer'], ['contenant', 'contenir'], ['contient', 'contenir'],
+  ['consomme', 'consommer'], ['consommee', 'consommer'], ['consomment', 'consommer'],
+  ['conduit', 'conduire'], ['conduisent', 'conduire'],
+  ['connu', 'connaitre'], ['connue', 'connaitre'], ['connait', 'connaitre'], ['connaissent', 'connaitre'],
+  ['detruit', 'detruire'], ['detruite', 'detruire'], ['detruisent', 'detruire'],
+  ['voyant', 'voir'], ['faisant', 'faire'], ['ayant', 'avoir'],
+  ['existant', 'exister'], ['permettant', 'permettre'],
 ]);
 
 const FRENCH_VERB_SUFFIXES = [
