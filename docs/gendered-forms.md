@@ -16,8 +16,9 @@ full form, not `content.e` or `italien.ne`:
 | `feminine_plural` | feminine plural | `contentes` | `italiane` |
 
 Russian adjectives add `feminine`, `neuter` and one `plural_form` (the plural is
-the same for all genders). Greek adjectives add `feminine`, `neuter`,
-`masculine_plural`, `feminine_plural` and `neuter_plural`.
+the same for all genders). They may also carry a `short_forms` object with
+`masculine`, `feminine`, `neuter` and `plural`. Greek adjectives add `feminine`,
+`neuter`, `masculine_plural`, `feminine_plural` and `neuter_plural`.
 
 ## Rules
 
@@ -39,3 +40,10 @@ the same for all genders). Greek adjectives add `feminine`, `neuter`,
 All B1 and B2 adjectives in French, Italian, Russian and Greek now carry the
 forms their language needs. A1–A2 adjectives are filled gradually; the largest
 existing block is Russian A2, which already had `feminine` and `neuter`.
+
+Russian now has all 313 adjective entries covered: every entry carries
+`feminine`, `neuter` and `plural_form`; 307 carry analytic `comparative` and
+`superlative` (`более …`, `самый …`); 261 carry `short_forms`. The remaining 52
+have no short form by grammar: they are relational adjectives, participles,
+the superlative `наименьший`, the indeclinable `онлайн`, or the invariant phrase
+`без мебели`. Do not fill those with invented forms.

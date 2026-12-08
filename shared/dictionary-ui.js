@@ -733,6 +733,21 @@ const TAXONOMY_LOCALIZATIONS = {
     current: "Текущий",
     addToList: "Добавить в мой список",
     formsLabel: "Формы",
+    formFieldLabels: {
+      feminine: "Женский род",
+      feminine_plural: "Женский род, мн. ч.",
+      masculine_plural: "Мужской род, мн. ч.",
+      neuter: "Средний род",
+      neuter_plural: "Средний род, мн. ч.",
+      plural: "Множественное число"
+    },
+    shortFormsLabel: "Краткие формы",
+    shortFormLabels: {
+      masculine: "Мужской род",
+      feminine: "Женский род",
+      neuter: "Средний род",
+      plural: "Множественное число"
+    },
     feminine: "Женский род",
     femininePlural: "Женский род, мн. ч.",
     masculinePlural: "Мужской род, мн. ч.",
@@ -3429,6 +3444,28 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
         if (formFields.length > 0) {
           html += `<div class="cosy-dict-chips-row"><div class="cosy-dict-chip-group"><span class="cosy-dict-chip-label">${i18n.formsLabel || 'Forms'}:</span>`;
           for (const [label, value] of formFields) {
+            html += `<span class="cosy-dict-chip cosy-dict-chip-form">${escapeHtml(label)}: ${escapeHtml(value)}</span>`;
+          }
+          html += `</div></div>`;
+        }
+
+        const shortFormLabels = i18n.shortFormLabels || {
+          masculine: 'Masculine',
+          feminine: 'Feminine',
+          neuter: 'Neuter',
+          plural: 'Plural'
+        };
+        const shortForms = fullEntry.short_forms && typeof fullEntry.short_forms === 'object'
+          ? [
+            [shortFormLabels.masculine, fullEntry.short_forms.masculine],
+            [shortFormLabels.feminine, fullEntry.short_forms.feminine],
+            [shortFormLabels.neuter, fullEntry.short_forms.neuter],
+            [shortFormLabels.plural, fullEntry.short_forms.plural]
+          ].filter(([, value]) => typeof value === 'string' && value.trim().length > 0)
+          : [];
+        if (shortForms.length > 0) {
+          html += `<div class="cosy-dict-chips-row"><div class="cosy-dict-chip-group"><span class="cosy-dict-chip-label">${i18n.shortFormsLabel || 'Short forms'}:</span>`;
+          for (const [label, value] of shortForms) {
             html += `<span class="cosy-dict-chip cosy-dict-chip-form">${escapeHtml(label)}: ${escapeHtml(value)}</span>`;
           }
           html += `</div></div>`;
