@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 39631 |
+| Entries scanned | 39646 |
 | Definitions containing the headword | 316 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1675 |
-| Strings with many unknown words | 18255 |
+| Strings with above-level content words | 1677 |
+| Strings with many unknown words | 18251 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -32,7 +32,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 733 | 103 | 0 | 0 | 0 | 1 | 586 | 4 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 315 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 3011 | 0 | 3 | 0 | 0 | 16 | 2336 | 0 |
+| el | 3026 | 0 | 3 | 0 | 0 | 18 | 2332 | 0 |
 | en | 13854 | 0 | 0 | 0 | 0 | 1263 | 77 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
 | fr | 5579 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -212,6 +212,8 @@ A string is listed when it has at least two content words above the entry level 
 - `el:chamogelo:verb (A1, definitions)`: σηκώνω τις άκρες του στόματος σε έκφραση ευχαρίστησης [σηκωνω:A2, ακρες:A2]
 - `el:chrosto:verb (A1, examples)`: Χρωστάω δέκα ευρώ στον φίλο μου. [χρωσταω:A2, ευρω:A2]
 - `el:provlima:noun (A1, definitions)`: δύσκολη κατάσταση που ζητά λύση [κατασταση:A2, λυση:B1]
+- `el:episis:adverb (A1, definitions)`: ακόμη, επιπλέον [ακομη:A2, επιπλεον:A2]
+- `el:akoma:adverb (A1, definitions)`: ως αυτή τη στιγμή, επιπλέον [στιγμη:A2, επιπλεον:A2]
 - `el:syrtariera:noun (A1, definitions)`: Έπιπλο με συρτάρια. [επιπλο:A2, συρταρια:A2]
 - `el:kolympi:noun (A1, definitions)`: η αθλητική δραστηριότητα μέσα στο νερό [δραστηριοτητα:A2, μεσα:B2]
 - `el:tsanta-agoron:noun (A1, definitions)`: σακούλα για τα ψώνια [σακουλα:A2, ψωνια:A2]
@@ -264,8 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:take-out-the-trash:phrase (A1, definitions)`: the act of carrying garbage outside the house [act:A2, garbage:A2]
 - `en:walk:verb (A1, definitions)`: to move on foot at a regular speed [regular:A2, speed:A2]
 - `en:touch:verb (A1, definitions)`: to put hand on a surface or item [surface:B1, item:A2]
-- `en:fly:verb (A1, definitions)`: to move through air using wings [air:A2, wings:A2]
-- `en:shave:verb (A1, definitions)`: to remove beard hair with razor [remove:B1, beard:A2]
 
 ### 3.2 Strings with many unknown words
 
