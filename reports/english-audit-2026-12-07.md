@@ -491,6 +491,18 @@ The `set` verb example was also changed from the phrasal `set off` to `set to wo
 - `npm run validate` exits **0**.
 - All **22** `test:*` targets pass.
 
+## Seventeenth and eighteenth passes: casing and short definitions
+
+- Normalised 11 common-word headwords that were stored in title case: `exactly`, `honestly`, `personally`, `declinism`, `provided that`, `as long as`, `even if`, `task-based learning`, `total physical response`, `illusion of explanatory depth`, `levels of processing effect`.
+- Expanded three one-word definitions: `well` → “in good health”, `altogether` → “completely or in total”, `wealthy` → “having a lot of money or valuable possessions”.
+
+### Final state (eighteenth pass)
+
+- Total vocabulary: **38,074** (English **13,782**).
+- English levels: A1 **1,777**; A2 **3,165**; B1 **3,212**; B2 **2,655**; C1 **1,876**; C2 **1,097**.
+- English proverbs: **30**.
+- `npm run validate` exits **0**.
+
 ## Remaining report-only findings
 
 These are not validation failures and were left unchanged because they are backfill gaps or heuristic false positives.
