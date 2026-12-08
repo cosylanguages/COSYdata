@@ -6,14 +6,14 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **40,203**
-- Entries inside declared scope: **35,422**
-- Missing against in-scope floors: **20,605** entries
-- Missing pronunciation (IPA or transliteration): **3,538**
+- Entries audited: **39,893**
+- Entries inside declared scope: **35,039**
+- Missing against in-scope floors: **20,993** entries
+- Missing pronunciation (IPA or transliteration): **3,781**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **0**
-- Level/folder mismatches: **120**
+- Level/folder mismatches: **100**
 
 ## Coverage matrix
 
@@ -23,14 +23,14 @@ Missing themes are measured against the English theme set at the same level: the
 
 | Language | A1 | A2 | B1 | B2 | C1 | C2 | Total | In-scope deficit |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `ba` | 900 | **139** ! | - (1) | - (106) | - (0) | - (0) | 1146 | 1061 |
+| `ba` | **542** ! | **11** ! | - (1) | - (129) | - (0) | - (0) | 683 | 1547 |
 | `br` | **569** ! | **9** ! | - (1) | - (144) | - (3) | - (0) | 726 | 1522 |
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
-| `el` | 1196 | **1152** ! | **272** ! | **230** ! | - (84) | - (143) | 3077 | 2546 |
+| `el` | 1196 | 1205 | **272** ! | **230** ! | - (84) | - (143) | 3130 | 2498 |
 | `en` | 1776 | 3161 | 3230 | 2717 | 1874 | - (1096) | 13854 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
-| `fr` | 1782 | 1377 | **1101** ! | **572** ! | **389** ! | - (408) | 5629 | 1938 |
+| `fr` | 1782 | 1377 | **1101** ! | **572** ! | **439** ! | - (458) | 5729 | 1888 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
 | `it` | 1325 | **909** ! | **961** ! | **365** ! | - (165) | - (305) | 4030 | 1965 |
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
@@ -45,15 +45,15 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
-| 2 | `el` | 2850 | 2546 | 45 |
+| 2 | `el` | 2903 | 2498 | 45 |
 | 3 | `it` | 3560 | 1965 | 1 |
-| 4 | `fr` | 5221 | 1938 | 1 |
+| 4 | `fr` | 5271 | 1888 | 1 |
 | 5 | `tt` | 534 | 1566 | 50 |
-| 6 | `br` | 578 | 1522 | 52 |
-| 7 | `hy` | 586 | 1514 | 53 |
-| 8 | `ka` | 597 | 1503 | 52 |
-| 9 | `cv` | 598 | 1502 | 54 |
-| 10 | `ba` | 1039 | 1061 | 0 |
+| 6 | `ba` | 553 | 1547 | 51 |
+| 7 | `br` | 578 | 1522 | 52 |
+| 8 | `hy` | 586 | 1514 | 53 |
+| 9 | `ka` | 597 | 1503 | 52 |
+| 10 | `cv` | 598 | 1502 | 54 |
 | 11 | `pt` | 1276 | 824 | 28 |
 | 12 | `es` | 1287 | 813 | 28 |
 | 13 | `de` | 1561 | 572 | 20 |
@@ -63,12 +63,12 @@ Languages sorted by the number of entries missing inside their declared scope. S
 
 ### `ba`
 
-Declared scope: A1 → A2. In-scope entries: 1039. Missing against floors: **1061**. Missing core themes: **0**.
+Declared scope: A1 → A2. In-scope entries: 553. Missing against floors: **1547**. Missing core themes: **51**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 900 | 900 | 0 | — |
-| A2 | 139 | 1200 | 1061 | — |
+| A1 | 542 | 900 | 358 | activities, arts, general, measurement, media, navigation, objects, personality, shapes, society, sports, technology, transport |
+| A2 | 11 | 1200 | 1189 | activities, animals, arts, body, business, clothing, colors, crime, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, weather, work |
 
 ### `br`
 
@@ -99,12 +99,12 @@ Declared scope: A1 → A2. In-scope entries: 1561. Missing against floors: **572
 
 ### `el`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2850. Missing against floors: **2546**. Missing core themes: **45**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2903. Missing against floors: **2498**. Missing core themes: **45**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1196 | 900 | 0 | activities, arts, media, navigation, personality, sports, transport |
-| A2 | 1152 | 1200 | 48 | — |
+| A2 | 1205 | 1200 | 0 | — |
 | B1 | 272 | 1500 | 1228 | activities, animals, business, clothing, crime, descriptors, internet, leisure, measurement, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, time, transport, weather |
 | B2 | 230 | 1500 | 1270 | activities, animals, crime, family, geography, internet, measurement, navigation, numbers, objects, personality, religion, sports, time, transport, travel, weather |
 
@@ -131,7 +131,7 @@ Declared scope: A1 → A2. In-scope entries: 1287. Missing against floors: **813
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 5221. Missing against floors: **1938**. Missing core themes: **1**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 5271. Missing against floors: **1888**. Missing core themes: **1**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
@@ -139,7 +139,7 @@ Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 5221. Missing 
 | A2 | 1377 | 1200 | 0 | — |
 | B1 | 1101 | 1500 | 399 | — |
 | B2 | 572 | 1500 | 928 | — |
-| C1 | 389 | 1000 | 611 | transport |
+| C1 | 439 | 1000 | 561 | transport |
 
 ### `hy`
 
@@ -208,28 +208,8 @@ These are not editorial judgements; each one is checkable against the data.
 
 None.
 
-### Level/folder mismatches (120)
+### Level/folder mismatches (100)
 
-- `ba:yaty:adjective` is in `b2/` but carries level A2 (ba/b2/descriptors.json).
-- `ba:yshanysly:adjective` is in `b2/` but carries level A2 (ba/b2/descriptors.json).
-- `ba:torlo:adjective` is in `b2/` but carries level A2 (ba/b2/descriptors.json).
-- `ba:tygy:adjective` is in `b2/` but carries level A2 (ba/b2/descriptors.json).
-- `ba:hagyshly:adjective` is in `b2/` but carries level A2 (ba/b2/emotions.json).
-- `ba:kunelle:adjective` is in `b2/` but carries level A2 (ba/b2/emotions.json).
-- `ba:rassam:noun` is in `b2/` but carries level A2 (ba/b2/general.json).
-- `ba:sayakhatse:noun` is in `b2/` but carries level A2 (ba/b2/general.json).
-- `ba:eshse:noun` is in `b2/` but carries level A2 (ba/b2/general.json).
-- `ba:yayusy:noun` is in `b2/` but carries level A2 (ba/b2/general.json).
-- `ba:khabar:noun` is in `b2/` but carries level A2 (ba/b2/general.json).
-- `ba:feker:noun` is in `b2/` but carries level A2 (ba/b2/general.json).
-- `ba:tamashasy:noun` is in `b2/` but carries level A2 (ba/b2/general.json).
-- `ba:immat:noun` is in `b2/` but carries level A2 (ba/b2/general.json).
-- `ba:seltar:noun` is in `b2/` but carries level A2 (ba/b2/technology.json).
-- `ba:kilasak:noun` is in `b2/` but carries level A2 (ba/b2/time.json).
-- `ba:donya:noun` is in `b2/` but carries level A2 (ba/b2/time.json).
-- `ba:ostaly:noun` is in `b2/` but carries level A2 (ba/b2/work.json).
-- `ba:natizha:noun` is in `b2/` but carries level A2 (ba/b2/work.json).
-- `ba:masat:noun` is in `b2/` but carries level A2 (ba/b2/work.json).
 - `fr:retrouver:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
 - `fr:reflechir:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
 - `fr:assister:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
@@ -310,7 +290,26 @@ None.
 - `fr:decence:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
 - `fr:procede:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
 - `fr:pulsion:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- …and 20 more.
+- `fr:surmenage:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:couturier:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:capitaine:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:defaut:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:deterioration:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:divulgation:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:egard:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:enchainement:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:hostilite:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:maladresse:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:metropole:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:minutie:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:offense:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:partenaire:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
+- `fr:prejudice:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:ralentissement:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:restructuration:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:severite:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:vestige:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+- `fr:pourparlers:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
 
 ### Duplicate word+form+sense groups (0)
 

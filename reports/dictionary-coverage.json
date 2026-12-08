@@ -86,16 +86,16 @@
   },
   "totals": {
     "languages": 14,
-    "entries": 40203,
-    "inScopeEntries": 35422,
-    "inScopeDeficit": 20605
+    "entries": 39893,
+    "inScopeEntries": 35039,
+    "inScopeDeficit": 20993
   },
   "defects": {
     "duplicateIds": 0,
     "duplicateWordFormSense": 0,
-    "missingTranscription": 3538,
+    "missingTranscription": 3781,
     "foreignScript": 0,
-    "levelFolderMismatch": 120,
+    "levelFolderMismatch": 100,
     "invalidJson": 0
   },
   "languages": [
@@ -106,33 +106,86 @@
         "A2"
       ],
       "counts": {
-        "A1": 900,
-        "A2": 139,
+        "A1": 542,
+        "A2": 11,
         "B1": 1,
-        "B2": 106,
+        "B2": 129,
         "C1": 0,
         "C2": 0
       },
-      "total": 1146,
-      "totalInScope": 1039,
-      "totalDeficit": 1061,
-      "missingThemeCount": 0,
+      "total": 683,
+      "totalInScope": 553,
+      "totalDeficit": 1547,
+      "missingThemeCount": 51,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 900,
+          "count": 542,
           "floor": 900,
-          "deficit": 0,
-          "missingThemes": []
+          "deficit": 358,
+          "missingThemes": [
+            "activities",
+            "arts",
+            "general",
+            "measurement",
+            "media",
+            "navigation",
+            "objects",
+            "personality",
+            "shapes",
+            "society",
+            "sports",
+            "technology",
+            "transport"
+          ]
         },
         {
           "level": "A2",
           "inScope": true,
-          "count": 139,
+          "count": 11,
           "floor": 1200,
-          "deficit": 1061,
-          "missingThemes": []
+          "deficit": 1189,
+          "missingThemes": [
+            "activities",
+            "animals",
+            "arts",
+            "body",
+            "business",
+            "clothing",
+            "colors",
+            "crime",
+            "descriptors",
+            "education",
+            "emotions",
+            "family",
+            "food",
+            "general",
+            "geography",
+            "grammar",
+            "health",
+            "housing",
+            "leisure",
+            "measurement",
+            "media",
+            "money",
+            "nature",
+            "navigation",
+            "numbers",
+            "objects",
+            "personality",
+            "philosophy",
+            "science",
+            "shapes",
+            "shopping",
+            "society",
+            "sports",
+            "technology",
+            "time",
+            "transport",
+            "weather",
+            "work"
+          ]
         },
         {
           "level": "B1",
@@ -145,7 +198,7 @@
         {
           "level": "B2",
           "inScope": false,
-          "count": 106,
+          "count": 129,
           "floor": 1500,
           "deficit": 0,
           "missingThemes": []
@@ -517,15 +570,15 @@
       ],
       "counts": {
         "A1": 1196,
-        "A2": 1152,
+        "A2": 1205,
         "B1": 272,
         "B2": 230,
         "C1": 84,
         "C2": 143
       },
-      "total": 3077,
-      "totalInScope": 2850,
-      "totalDeficit": 2546,
+      "total": 3130,
+      "totalInScope": 2903,
+      "totalDeficit": 2498,
       "missingThemeCount": 45,
       "levels": [
         {
@@ -547,9 +600,9 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 1152,
+          "count": 1205,
           "floor": 1200,
-          "deficit": 48,
+          "deficit": 0,
           "missingThemes": []
         },
         {
@@ -811,12 +864,12 @@
         "A2": 1377,
         "B1": 1101,
         "B2": 572,
-        "C1": 389,
-        "C2": 408
+        "C1": 439,
+        "C2": 458
       },
-      "total": 5629,
-      "totalInScope": 5221,
-      "totalDeficit": 1938,
+      "total": 5729,
+      "totalInScope": 5271,
+      "totalDeficit": 1888,
       "missingThemeCount": 1,
       "levels": [
         {
@@ -854,9 +907,9 @@
         {
           "level": "C1",
           "inScope": true,
-          "count": 389,
+          "count": 439,
           "floor": 1000,
-          "deficit": 611,
+          "deficit": 561,
           "missingThemes": [
             "transport"
           ]
@@ -864,7 +917,7 @@
         {
           "level": "C2",
           "inScope": false,
-          "count": 408,
+          "count": 458,
           "floor": 800,
           "deficit": 0,
           "missingThemes": []
