@@ -14,15 +14,15 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 38547 |
+| Entries scanned | 38278 |
 | Definitions containing the headword | 316 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 7 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
 | Strings with above-level content words | 1909 |
-| Strings with many unknown words | 21200 |
-| Sentences above the level length limit | 20 |
+| Strings with many unknown words | 20840 |
+| Sentences above the level length limit | 8 |
 
 ## By language
 
@@ -35,12 +35,12 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | el | 2651 | 0 | 4 | 0 | 0 | 22 | 2226 | 0 |
 | en | 13783 | 0 | 0 | 0 | 0 | 1264 | 78 | 0 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
-| fr | 4681 | 0 | 0 | 0 | 0 | 246 | 2554 | 12 |
+| fr | 4673 | 0 | 0 | 0 | 0 | 245 | 2540 | 0 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
 | it | 4014 | 0 | 0 | 0 | 0 | 194 | 2873 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 37 | 1292 | 0 |
-| ru | 3526 | 0 | 3 | 0 | 0 | 22 | 4622 | 0 |
+| ru | 3265 | 0 | 3 | 0 | 0 | 23 | 4276 | 0 |
 | tt | 660 | 44 | 0 | 0 | 0 | 0 | 509 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
@@ -342,18 +342,6 @@ Limits: A1 14, A2 18, B1 22, B2 28, C1 34, C2 40 words.
 - `br:kenderc-hel-1:verb (A1, examples)`: Kendalc'het en deus da labourat goude c'hwec'h eur daoust ma ne oa ket e-tailh.
 - `br:liorzh:noun (A1, definitions)`: Ul liorzh foran pe ur bastell-vro c'hlas vras en ur gêr evit an holl.
 - `es:irlanda:noun (A1, definitions)`: El país que ocupa la mayor parte de la isla al oeste de Gran Bretaña.
-- `fr:cacher:verb (A1, definitions)`: Mettre quelque chose ou quelqu'un dans un endroit où on ne peut pas le voir.
-- `fr:accent:noun (A1, definitions)`: Les particularités de prononciation par lesquelles on reconnaît la langue ou la région de quelqu'un.
-- `fr:cocher:verb (A1, definitions)`: Mettre une marque (v) à côté de quelque chose pour montrer que c'est correct.
-- `fr:barrer:verb (A1, definitions)`: Mettre une marque (X) à côté de quelque chose pour montrer que c'est faux.
-- `fr:decu:adjective (A1, definitions)`: Se sentir triste parce que quelque chose n'était pas à la hauteur des attentes.
-- `fr:se-battre:verb (A1, definitions)`: Utiliser la force physique pour essayer de blesser quelqu'un ou de gagner quelque chose.
-- `fr:ma:determiner (A1, definitions)`: Déterminant possessif utilisé par la personne qui parle pour désigner quelque chose qui lui appartient (féminin).
-- `fr:mes:determiner (A1, definitions)`: Déterminant possessif utilisé par la personne qui parle pour désigner plusieurs choses qui lui appartiennent.
-- `fr:urgence:noun (A1, definitions)`: La situation où il faut agir sans délai, notamment au service des urgences d'un hôpital.
-- `fr:ocean-pacifique:noun (A1, definitions)`: La plus vaste étendue d'eau salée du globe, située entre l'Asie et l'Amérique.
-- `fr:faire-le-trajet:verb (A1, definitions)`: Parcourir une certaine distance entre son domicile et son lieu de travail de façon régulière.
-- `fr:secretaire:noun (A1, definitions)`: Une personne qui travaille dans un bureau, écrit des lettres et organise des rendez-vous.
 - `it:fare-il-pendolare:verb (A1, definitions)`: Viaggiare per una certa distanza tra la propria casa e il posto di lavoro regolarmente.
 - `it:cereali:noun (A1, definitions)`: Cibo fatto di chicchi di grano che le persone mangiano spesso a colazione con il latte.
 - `it:gli:determiner (A1, definitions)`: Articolo determinativo maschile plurale usato prima di vocali o s+consonante, z, ps, gn, x.
