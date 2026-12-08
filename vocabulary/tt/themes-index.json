@@ -74,6 +74,7 @@
     "tt:kuru:verb",
     "tt:lazzat-alu:verb",
     "tt:mashina-iortu:verb",
+    "tt:menu:verb",
     "tt:nafrat-itu:verb",
     "tt:nygytu:verb",
     "tt:ochrashu:verb",
@@ -117,7 +118,9 @@
     "tt:toelu:verb",
     "tt:toru-1:verb",
     "tt:toru:verb",
+    "tt:toshu:verb",
     "tt:totonu:verb",
+    "tt:totu:verb",
     "tt:toyu:verb",
     "tt:tozatu:verb",
     "tt:tozu:verb",
@@ -146,6 +149,7 @@
     "tt:yashau:verb",
     "tt:yazyu:verb",
     "tt:yugaltu:verb",
+    "tt:yuklau:verb",
     "tt:yuu:verb",
     "tt:zakaz-biru:verb",
     "tt:zhavap-biru:verb",
@@ -310,10 +314,18 @@
     "tt:raslau:verb",
     "tt:tizlatu:verb",
     "tt:utkaru:verb",
-    "tt:yaklau:verb"
+    "tt:yaklau:verb",
+    "tt:yuklau:verb"
   ],
   "actions/mental_cognition": [
     "tt:bash-vatu:idiom"
+  ],
+  "actions/physical_actions": [
+    "tt:totu:verb"
+  ],
+  "actions/physical_movement": [
+    "tt:menu:verb",
+    "tt:toshu:verb"
   ],
   "activities": [
     "tt:ekskursiya:noun",
@@ -388,20 +400,26 @@
     "tt:chalbar:noun",
     "tt:futbolka:noun",
     "tt:itek:noun",
+    "tt:kostyum:noun",
     "tt:kulmak:noun",
     "tt:kurtka:noun",
+    "tt:noski:noun",
     "tt:palto:noun",
     "tt:sharf:noun",
     "tt:tufli:noun",
-    "tt:yshtan:noun"
+    "tt:yshtan:noun",
+    "tt:yubka:noun"
   ],
   "clothing/everyday_wear": [
     "tt:biyalay:noun",
     "tt:burek:noun",
     "tt:itek:noun",
+    "tt:kostyum:noun",
+    "tt:noski:noun",
     "tt:palto:noun",
     "tt:sharf:noun",
-    "tt:tufli:noun"
+    "tt:tufli:noun",
+    "tt:yubka:noun"
   ],
   "clothing/general": [
     "tt:akcha:noun",
@@ -570,6 +588,7 @@
     "tt:iomshak:adjective",
     "tt:iske:adjective",
     "tt:iskitkech-yakhshy:adjective",
+    "tt:kalyn:adjective",
     "tt:kamil:adjective",
     "tt:kamilsez:adjective",
     "tt:karangy:adjective",
@@ -578,6 +597,7 @@
     "tt:kaynar:adjective",
     "tt:kechkena:adjective",
     "tt:khata:adjective",
+    "tt:king:adjective",
     "tt:kirakle:adjective",
     "tt:kiraksez:adjective",
     "tt:kochle:adjective",
@@ -615,6 +635,7 @@
     "tt:populyar:adjective",
     "tt:pychrak:adjective",
     "tt:saf:adjective",
+    "tt:sai:adjective",
     "tt:salamat:adjective",
     "tt:salkyn:adjective",
     "tt:shaharle:adjective",
@@ -623,9 +644,12 @@
     "tt:suyk:adjective",
     "tt:sygylmaly:adjective",
     "tt:tamle:adjective",
+    "tt:tanysh:adjective",
     "tt:tapash:adjective",
+    "tt:tar:adjective",
     "tt:taza:adjective",
     "tt:tigezlaneshle:adjective",
+    "tt:tiran:adjective",
     "tt:tiz:adjective",
     "tt:torle:adjective",
     "tt:tuban:adjective",
@@ -643,14 +667,17 @@
     "tt:yakty:adjective",
     "tt:yalgyz:adjective",
     "tt:yalkau:adjective",
+    "tt:yalkynly:adjective",
     "tt:yalykkan:adjective",
     "tt:yanga:adjective",
     "tt:yanggyrly:adjective",
     "tt:yarly:adjective",
     "tt:yash:adjective",
     "tt:yashlekle:adjective",
+    "tt:yat:adjective",
     "tt:yshanychly:adjective",
     "tt:yuesh:adjective",
+    "tt:yuka:adjective",
     "tt:zagyif:adjective",
     "tt:zhingel:adjective",
     "tt:zhyly:adjective",
@@ -770,7 +797,8 @@
     "tt:zur:adjective"
   ],
   "descriptors/personality_traits": [
-    "tt:kyyu:adjective"
+    "tt:kyyu:adjective",
+    "tt:yalkynly:adjective"
   ],
   "descriptors/quality_condition": [
     "tt:achy:adjective",
@@ -782,12 +810,20 @@
     "tt:mongsu:adjective",
     "tt:salkyn:adjective",
     "tt:tamle:adjective",
+    "tt:tanysh:adjective",
     "tt:yarly:adjective",
+    "tt:yat:adjective",
     "tt:yuesh:adjective",
     "tt:zagyif:adjective"
   ],
   "descriptors/size_dimension": [
-    "tt:kyska:adjective"
+    "tt:kalyn:adjective",
+    "tt:king:adjective",
+    "tt:kyska:adjective",
+    "tt:sai:adjective",
+    "tt:tar:adjective",
+    "tt:tiran:adjective",
+    "tt:yuka:adjective"
   ],
   "education": [
     "tt:daftar:noun",
@@ -824,6 +860,7 @@
     "tt:kungelle:adjective",
     "tt:kurku:verb",
     "tt:sagyshly:adjective",
+    "tt:shat:adjective",
     "tt:shatlyk:noun",
     "tt:tabynu:verb",
     "tt:xis-itu:verb",
@@ -841,6 +878,7 @@
   ],
   "emotions/positive_feelings": [
     "tt:kelu:verb",
+    "tt:shat:adjective",
     "tt:shatlyk:noun",
     "tt:tabynu:verb",
     "tt:xis-itu:verb",
@@ -864,7 +902,8 @@
     "tt:khatyn:noun",
     "tt:kyz:noun",
     "tt:sengel:noun",
-    "tt:tugan:noun"
+    "tt:tugan:noun",
+    "tt:ul-1:noun"
   ],
   "family/extended_family": [
     "tt:tugan:noun"
@@ -887,7 +926,8 @@
   "family/immediate_family": [
     "tt:ene:noun",
     "tt:kyz:noun",
-    "tt:sengel:noun"
+    "tt:sengel:noun",
+    "tt:ul-1:noun"
   ],
   "food": [
     "tt:alma:noun",
@@ -1131,6 +1171,7 @@
   ],
   "health": [
     "tt:arka:noun",
+    "tt:ashkazany:noun",
     "tt:avyz:noun",
     "tt:ayak:noun",
     "tt:barmak:noun",
@@ -1154,6 +1195,7 @@
   ],
   "health/body_parts": [
     "tt:arka:noun",
+    "tt:ashkazany:noun",
     "tt:avyz:noun",
     "tt:ayak:noun",
     "tt:barmak:noun",
@@ -1184,8 +1226,10 @@
     "tt:bulma:noun",
     "tt:fatir:noun",
     "tt:idan:noun",
+    "tt:ishegaldy:noun",
     "tt:ishek:noun",
     "tt:karavat:noun",
+    "tt:karte:noun",
     "tt:kozge:noun",
     "tt:lampa:noun",
     "tt:oi:noun",
@@ -1216,6 +1260,7 @@
   ],
   "housing/home_fixtures": [
     "tt:ishek:noun",
+    "tt:karte:noun",
     "tt:kozge:noun",
     "tt:stena:noun",
     "tt:taraza:noun"
@@ -1223,6 +1268,7 @@
   "housing/rooms_spaces": [
     "tt:bulma:noun",
     "tt:idan:noun",
+    "tt:ishegaldy:noun",
     "tt:tusham:noun"
   ],
   "leisure": [
@@ -1712,6 +1758,7 @@
     "tt:dekabr:noun",
     "tt:dushambe:noun",
     "tt:el:noun",
+    "tt:fasyl:noun",
     "tt:fevral:noun",
     "tt:gasyr:noun",
     "tt:gyynvar:noun",
@@ -1747,6 +1794,7 @@
     "tt:charshambe:noun",
     "tt:dekabr:noun",
     "tt:dushambe:noun",
+    "tt:fasyl:noun",
     "tt:fevral:noun",
     "tt:gyynvar:noun",
     "tt:iyul:noun",

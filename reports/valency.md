@@ -2,7 +2,7 @@
 
 Generated: 2026-12-08
 
-Entries with `valency`: **4882**
+Entries with `valency`: **4884**
 Entries with a complement-taking transitivity but no `valency`: **0** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
@@ -23,7 +23,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `ka` | 194 |
 | `pt` | 276 |
 | `ru` | 355 |
-| `tt` | 117 |
+| `tt` | 119 |
 
 ## Coverage by form
 
@@ -32,14 +32,14 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 268 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4561 |
+| `verb` | 4563 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1478 |
-| A2 | 1202 |
+| A1 | 1479 |
+| A2 | 1203 |
 | B1 | 631 |
 | B2 | 551 |
 | C1 | 364 |
@@ -49,7 +49,7 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3148 |
+| `sth` | 3150 |
 | `sb/sth` | 421 |
 | `sb` | 417 |
 | `to-infinitive` | 159 |
