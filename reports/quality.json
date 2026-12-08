@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 38075,
-  "findings": 4030,
-  "entries_with_findings": 3926,
-  "findings_share": 10.3,
+  "entries": 37814,
+  "findings": 3830,
+  "entries_with_findings": 3726,
+  "findings_share": 9.9,
   "baseline": {
     "total": 4298,
     "generated": "2026-12-07"
   },
   "new": 0,
-  "resolved": 268,
+  "resolved": 468,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 3714,
+      "findings": 3514,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 3714,
+      "findings": 3514,
       "examples": [
         "ba:et:noun",
         "ba:at:noun",
@@ -161,7 +161,7 @@
         "ba:ike:number"
       ],
       "new": 0,
-      "share": 92.2
+      "share": 91.7
     },
     {
       "code": "definition-contains-word",
@@ -177,7 +177,7 @@
         "ba:kureu:verb"
       ],
       "new": 0,
-      "share": 7.8
+      "share": 8.3
     }
   ],
   "by_language": [
@@ -248,12 +248,6 @@
       "share": 9.8
     },
     {
-      "code": "ru",
-      "findings": 200,
-      "entries": 3526,
-      "share": 5.7
-    },
-    {
       "code": "tt",
       "findings": 586,
       "entries": 660,
@@ -264,38 +258,38 @@
     {
       "level": "A1",
       "findings": 2139,
-      "entries": 12792,
+      "entries": 12798,
       "share": 16.7
     },
     {
       "level": "A2",
-      "findings": 171,
+      "findings": 100,
       "entries": 8717,
-      "share": 2
+      "share": 1.1
     },
     {
       "level": "B1",
-      "findings": 158,
-      "entries": 5835,
-      "share": 2.7
+      "findings": 107,
+      "entries": 5790,
+      "share": 1.8
     },
     {
       "level": "B2",
-      "findings": 641,
-      "entries": 4995,
-      "share": 12.8
+      "findings": 613,
+      "entries": 4881,
+      "share": 12.6
     },
     {
       "level": "C1",
-      "findings": 158,
-      "entries": 2915,
-      "share": 5.4
+      "findings": 157,
+      "entries": 2811,
+      "share": 5.6
     },
     {
       "level": "C2",
-      "findings": 763,
-      "entries": 2821,
-      "share": 27
+      "findings": 714,
+      "entries": 2817,
+      "share": 25.3
     }
   ],
   "sample": [
@@ -307,62 +301,57 @@
     {
       "code": "missing-transcription",
       "subject": "br:ezhomm-kaout-1:phrase",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
       "subject": "cv:pulma:verb",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
       "subject": "de:fuehlen:verb",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
       "subject": "el:sikono:verb",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
       "subject": "es:abrir:verb",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
       "subject": "fr:en-surpoids:adjective",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
       "subject": "hy:teghapokhvel:verb",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
       "subject": "it:valere-la-pena:adjective",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
       "subject": "ka:dzili:verb",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
       "subject": "pt:gato:noun",
-      "detail": "transcription is absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "ru:ukhodit-na-pensiyu:verb",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
       "subject": "tt:satyp-alu:verb",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "definition-contains-word",
@@ -492,12 +481,17 @@
     {
       "code": "missing-transcription",
       "subject": "ba:et:noun",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
       "subject": "ba:at:noun",
-      "detail": "transcription is absent or empty"
+      "detail": "transcription and transliteration are absent or empty"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "ba:zhur:adjective",
+      "detail": "definition contains 'ҙур'"
     }
   ]
 }

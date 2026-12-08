@@ -8,10 +8,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 37962 |
-| Entries with `pos` | 11854 |
+| Entries scanned | 37814 |
+| Entries with `pos` | 11720 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 11173 |
+| Entries with `unit_type` | 11008 |
 | Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
@@ -25,7 +25,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
 | Interjections | 202 |
-| Proverbs | 69 |
+| Proverbs | 67 |
 
 ## By language
 
@@ -36,33 +36,33 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | cv | 598 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | el | 2651 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
-| en | 13670 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 29 |
+| en | 13783 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 27 |
 | es | 1693 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
 | fr | 4209 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
 | it | 4014 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| ru | 3526 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
+| ru | 3265 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
 | tt | 660 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 17496 |
-| verb | 5954 |
-| adjective | 5351 |
-| idiom | 3406 |
-| phrase | 2247 |
+| noun | 17557 |
+| verb | 5977 |
+| adjective | 5396 |
+| idiom | 3133 |
+| phrase | 2240 |
 | number | 1588 |
-| adverb | 896 |
-| pronoun | 274 |
-| preposition | 243 |
+| adverb | 901 |
+| pronoun | 275 |
+| preposition | 237 |
 | interjection | 202 |
-| conjunction | 102 |
-| proverb | 69 |
+| conjunction | 107 |
 | determiner | 68 |
+| proverb | 67 |
 | phrasal_verb | 45 |
 | particle | 12 |
 | postposition | 8 |

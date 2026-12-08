@@ -25,6 +25,7 @@ const COVERAGE_FIELDS = [
   'definitions',
   'examples',
   'transcription',
+  'transliteration',
   'emoji',
   'audio',
   'image',

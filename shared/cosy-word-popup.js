@@ -482,10 +482,11 @@ export function attachPopupHandler(root = typeof document !== 'undefined' ? docu
         wordRow.appendChild(emojiEl);
       }
 
-      if (entry.transcription) {
+      const pronunciation = entry.transcription || entry.transliteration;
+      if (pronunciation) {
         const transEl = doc.createElement('span');
         transEl.className = 'cosy-popup-transcription';
-        transEl.textContent = entry.transcription;
+        transEl.textContent = pronunciation;
         wordRow.appendChild(transEl);
       }
 

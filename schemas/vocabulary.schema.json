@@ -1164,8 +1164,30 @@
         }
       },
       "then": {
-        "required": [
-          "transcription"
+        "anyOf": [
+          {
+            "required": [
+              "transcription"
+            ]
+          },
+          {
+            "properties": {
+              "language": {
+                "enum": [
+                  "ru",
+                  "el",
+                  "ka",
+                  "hy",
+                  "ba",
+                  "cv",
+                  "tt"
+                ]
+              }
+            },
+            "required": [
+              "transliteration"
+            ]
+          }
         ]
       }
     },
