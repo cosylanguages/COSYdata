@@ -47,10 +47,10 @@ All 16 old IDs are aliased in `shared/id-aliases.json`.
 
 ## Remaining
 
-- `hizio` is now only an ID alias; the variant spelling is no longer a separate searchable entry.
-- `br:strollat-1:adjective` still has an unclear meaning and needs a native-speaker decision.
-- The 20 B2 multiword communication phrases still have no transcription (compositional, schema-optional).
-- 243 entries still carry `status: needs_review` for best-effort IPA (95 A1, 4 A2, 141 B2, 3 C1).
+- `hizio` is recorded as `usage_note: "Variant spelling: hizio."` on `br:hiziv:adverb`; the old ID remains an alias.
+- `br:strollat-1:adjective` was resolved as verified `br:sammet-1:adjective` (`/ˈsãmːet/`).
+- 8 of the 20 B2 multiword phrases now carry a transcription composed from verified component IPA; 12 remain without one because their component words are not yet dictionary entries.
+- 150 entries carry `status: needs_review` (136 best-effort IPA, 2 single-letter entries, 12 untranscribed phrases).
 
 ## Sources
 

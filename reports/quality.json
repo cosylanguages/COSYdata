@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 40407,
-  "findings": 2953,
-  "entries_with_findings": 2856,
-  "findings_share": 7.1,
+  "entries": 40434,
+  "findings": 2933,
+  "entries_with_findings": 2836,
+  "findings_share": 7,
   "baseline": {
-    "total": 3241,
+    "total": 3233,
     "generated": "2026-12-08"
   },
   "new": 0,
-  "resolved": 288,
+  "resolved": 300,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 2785,
+      "findings": 2765,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 2785,
+      "findings": 2765,
       "examples": [
         "br:ezhomm-kaout-1:phrase",
         "br:rankout-beazn-1:phrase",
@@ -183,9 +183,9 @@
   "by_language": [
     {
       "code": "br",
-      "findings": 130,
-      "entries": 726,
-      "share": 17.9
+      "findings": 110,
+      "entries": 753,
+      "share": 14.6
     },
     {
       "code": "cv",
@@ -234,20 +234,20 @@
     {
       "level": "A1",
       "findings": 1876,
-      "entries": 13190,
+      "entries": 13193,
       "share": 14.2
     },
     {
       "level": "A2",
       "findings": 1,
-      "entries": 9853,
+      "entries": 9856,
       "share": 0
     },
     {
       "level": "B2",
-      "findings": 305,
-      "entries": 5060,
-      "share": 6
+      "findings": 285,
+      "entries": 5068,
+      "share": 5.6
     },
     {
       "level": "C1",
