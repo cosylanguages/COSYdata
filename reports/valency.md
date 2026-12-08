@@ -58,7 +58,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `sb sth` | 78 |
 | `adj` | 72 |
 | `to sth` | 62 |
-| `in sth` | 57 |
+| `in sth` | 58 |
 | `to sb` | 47 |
 | `on sth` | 44 |
 | `with sb` | 42 |
@@ -72,9 +72,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `to sb/sth` | 25 |
 | `for sth` | 22 |
 | `from sth` | 21 |
-| `with sb/sth` | 18 |
 | `for sb/sth` | 17 |
 | `into sth` | 17 |
+| `with sb/sth` | 17 |
 | `about sth` | 14 |
 | `at sth` | 14 |
 | `at sb/sth` | 13 |

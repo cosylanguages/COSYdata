@@ -91,3 +91,7 @@ English entries: 13,810. Total vocabulary: 38,427.
 - Oxford University Press, `The Oxford 3000 by CEFR level` (official PDF).
 - Wiktionary entries for `cast`, `pitch`, `mount`, `seal`, `stroke`, `engage`, `jelly`, `shell`, `proper`, `pure`, `ideal` and `absolute`, plus IPA.
 - `schemas/themes.json`, `schemas/vocabulary.schema.json` and `docs/domain-and-tagging-conventions.md`.
+
+## Later correction (twenty-sixth pass)
+
+The twenty-sixth pass corrected several definition/example mismatches and removed the invalid `en:far:preposition` entry, aliasing it to `en:far-from:preposition`. Current counts after that pass: English entries 13,809; total vocabulary 38,527. See `reports/english-audit-2026-12-07.md` for the correction list.
