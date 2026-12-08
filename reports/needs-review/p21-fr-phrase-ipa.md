@@ -1,9 +1,9 @@
 # P21 French phrase IPA review
 
-## Fixed
+Resolved on 2026-12-08.
 
-Six French phrase transcriptions used an underscore as a word separator, which is
-not valid IPA:
+The six phrase transcriptions that used an underscore as a word separator were
+replaced with the standard liaison marker:
 
 | Entry | Old | New |
 |---|---|---|
@@ -14,23 +14,5 @@ not valid IPA:
 | `fr:gagner-argent:phrase` | `/ɡa.ɲe də l_aʁ.ʒɑ̃/` | `/ɡa.ɲe də l‿aʁ.ʒɑ̃/` |
 | `fr:boire-eau:phrase` | `/bwaʁ də l_o/` | `/bwaʁ də l‿o/` |
 
-## Still unresolved
-
-`vocabulary/fr/a1/common_nouns.json` contains **126 phrase entries whose
-transcription is only the ID slug**, for example `/avoir-faim/`, `/d-accord/`
-and `/en-ville/`. These are pseudo-transcriptions and are included in the
-quality baseline.
-
-Sources checked:
-
-- `fr.wiktionary.org` has pages for some phrases (`avoir faim`, `avoir soif`,
-  `avoir peur`, `avoir l'air`, `avoir envie de`, `avoir de la chance`,
-  `avoir le temps`) but not for many others (`avoir chaud`, `avoir froid`,
-  `avoir besoin`, `avoir mal à`, `avoir hâte de`, `être en avance`).
-- `en.wiktionary.org` has generated French IPA for some of those pages but not
-  every phrase.
-- Bulk `action=query&export=1` cannot return the generated `{{fr-IPA}}` output
-  as text, and the API rate-limited repeated page parses.
-
-They need one-by-one dictionary or native-speaker verification before being
-replaced. No guessed IPA was added.
+The 126 A1 phrase entries whose transcription was only the ID slug have since been
+replaced with real IPA. A fresh scan of `vocabulary/fr/` finds no pseudo-transcription.

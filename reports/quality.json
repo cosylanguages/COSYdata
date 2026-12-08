@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 40434,
-  "findings": 2933,
-  "entries_with_findings": 2836,
-  "findings_share": 7,
+  "entries": 41973,
+  "findings": 2347,
+  "entries_with_findings": 2293,
+  "findings_share": 5.5,
   "baseline": {
-    "total": 3233,
+    "total": 2347,
     "generated": "2026-12-08"
   },
   "new": 0,
-  "resolved": 300,
+  "resolved": 0,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 2765,
+      "findings": 2223,
       "new": 0
     },
     {
@@ -130,7 +130,7 @@
     {
       "code": "definition-contains-word",
       "description": "A definition contains the word it defines.",
-      "findings": 168,
+      "findings": 124,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 2765,
+      "findings": 2223,
       "examples": [
         "br:ezhomm-kaout-1:phrase",
         "br:rankout-beazn-1:phrase",
@@ -161,11 +161,11 @@
         "br:tri:number"
       ],
       "new": 0,
-      "share": 94.3
+      "share": 94.7
     },
     {
       "code": "definition-contains-word",
-      "findings": 168,
+      "findings": 124,
       "examples": [
         "cv:kurma:verb",
         "cv:puranma:verb",
@@ -177,7 +177,7 @@
         "cv:kaiak:noun"
       ],
       "new": 0,
-      "share": 5.7
+      "share": 5.3
     }
   ],
   "by_language": [
@@ -222,32 +222,26 @@
       "findings": 161,
       "entries": 1645,
       "share": 9.8
-    },
-    {
-      "code": "tt",
-      "findings": 586,
-      "entries": 660,
-      "share": 88.8
     }
   ],
   "by_level": [
     {
       "level": "A1",
-      "findings": 1876,
-      "entries": 13193,
-      "share": 14.2
+      "findings": 1415,
+      "entries": 13598,
+      "share": 10.4
     },
     {
       "level": "A2",
       "findings": 1,
-      "entries": 9856,
+      "entries": 11116,
       "share": 0
     },
     {
       "level": "B2",
-      "findings": 285,
-      "entries": 5068,
-      "share": 5.6
+      "findings": 160,
+      "entries": 4942,
+      "share": 3.2
     },
     {
       "level": "C1",
@@ -296,11 +290,6 @@
     {
       "code": "missing-transcription",
       "subject": "pt:gato:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "tt:satyp-alu:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
@@ -461,6 +450,11 @@
     {
       "code": "missing-transcription",
       "subject": "br:daou-ha-tregont:number",
+      "detail": "transcription and transliteration are absent or empty"
+    },
+    {
+      "code": "missing-transcription",
+      "subject": "br:tri-ha-tregont:number",
       "detail": "transcription and transliteration are absent or empty"
     }
   ]
