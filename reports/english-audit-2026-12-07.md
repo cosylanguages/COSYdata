@@ -472,6 +472,25 @@ This pass fixed structural defects rather than readability:
 - `exports/`: **38,074** rows, 16 files, 14 languages.
 - All **22** `test:*` targets pass after installing the Playwright Chromium headless shell.
 
+## Sixteenth pass: adage and proverb forms
+
+Four sentence-level sayings had the wrong entry model:
+
+- `en:you-can-t-have-your-cake-and-eat-it-too:phrase` → `:proverb`
+- `en:no-smoke-without-fire:phrase` → `:proverb`
+- `en:necessity-is-the-mother-of-invention:phrase` → `:proverb`
+- `en:the-map-is-not-the-territory:noun` → `:phrase`, `pos: sentence`, `unit_type: sentence`, no `countability`
+
+The `set` verb example was also changed from the phrasal `set off` to `set to work`, so the example illustrates the entry's own “begin an action” sense.
+
+### Final state (sixteenth pass)
+
+- Total vocabulary: **38,074** (English **13,782**).
+- English levels: A1 **1,777**; A2 **3,165**; B1 **3,212**; B2 **2,655**; C1 **1,876**; C2 **1,097**.
+- English proverbs: **30** (27 existing plus 3 reclassified adages).
+- `npm run validate` exits **0**.
+- All **22** `test:*` targets pass.
+
 ## Remaining report-only findings
 
 These are not validation failures and were left unchanged because they are backfill gaps or heuristic false positives.
