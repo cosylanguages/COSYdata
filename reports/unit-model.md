@@ -8,10 +8,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 38743 |
-| Entries with `pos` | 12634 |
+| Entries scanned | 39582 |
+| Entries with `pos` | 13152 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 11094 |
+| Entries with `unit_type` | 11119 |
 | Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
@@ -21,10 +21,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
-| Idioms/proverbs/interjections/formulas missing `register` | 3 |
+| Idioms/proverbs/interjections/formulas missing `register` | 4 |
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
-| Interjections | 202 |
+| Interjections | 203 |
 | Proverbs | 70 |
 
 ## By language
@@ -35,12 +35,12 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | br | 733 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | cv | 598 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
-| el | 2675 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 10 |
-| en | 13831 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
+| el | 3011 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
+| en | 13854 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
 | es | 1693 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 5066 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
+| fr | 5530 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| it | 4014 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
+| it | 4030 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
 | ru | 3265 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
@@ -50,18 +50,18 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Form | Count |
 | --- | ---: |
-| noun | 18219 |
-| verb | 6086 |
-| adjective | 5502 |
-| idiom | 3133 |
+| noun | 18668 |
+| verb | 6212 |
+| adjective | 5717 |
+| idiom | 3132 |
 | phrase | 2240 |
 | number | 1591 |
-| adverb | 932 |
-| pronoun | 270 |
-| preposition | 245 |
-| interjection | 202 |
-| conjunction | 110 |
-| determiner | 77 |
+| adverb | 972 |
+| pronoun | 274 |
+| preposition | 246 |
+| interjection | 203 |
+| conjunction | 111 |
+| determiner | 80 |
 | proverb | 70 |
 | phrasal_verb | 45 |
 | particle | 12 |
@@ -118,6 +118,7 @@ None.
 
 ### 10. `register` missing on idioms/proverbs/interjections/formulas
 
+- `el:eviva:interjection` (interjection, A2)
 - `en:no-smoke-without-fire:proverb` (proverb, C1)
 - `en:necessity-is-the-mother-of-invention:proverb` (proverb, C1)
 - `en:you-can-t-have-your-cake-and-eat-it-too:proverb` (proverb, C2)
@@ -136,7 +137,7 @@ None.
 
 ## Recommended order
 
-1. Fill `register` for the 3 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
+1. Fill `register` for the 4 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 

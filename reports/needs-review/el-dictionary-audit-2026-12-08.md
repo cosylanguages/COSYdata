@@ -33,6 +33,140 @@ Scope: all 2,651 Greek entries across A1–C2.
 - Greek display text now matches English, French and Russian. The only Latin strings left are the three C2 legal-maxim headwords (`in dubio pro reo`, `nulla poena sine lege`, `ne bis in idem`), which are the headwords themselves.
 - The same English `usage_note`/`sense_label` pattern still exists in Armenian, Georgian, Bashkir, Chuvash and Tatar; it is out of scope for this Greek task.
 
+## A2 vocabulary batch 26 (same day, 13 entries added)
+
+- Added thirteen A2 lemmas from the Lingolifto A2 list: `συμβάν`, `όλοι`, `έξοδος`, `έξοχος`, `αναμένω`, `ανταλλαγή`, `δικαιολογία`, `δικαιολογώ`, `εκστρατεία`, `εξήγηση`, `εξαντλημένος`, `εξερευνώ`, `εξερευνητής`.
+- Greek A2 is now 1,086 entries (floor 1,200; deficit 114).
+- New level discrepancies against the source: `άσκηση` (dictionary B1 vs A2), `πείραμα` (B2).
+
+## A2 vocabulary batch 25 (same day, 17 entries added)
+
+- Added seventeen A2 lemmas from the Lingolifto A2 list: `άκρο`, `ίσος`, `ακόμη`, `αρραβωνιασμένος`, `διασκεδάζω`, `δοκίμιο`, `δραπετεύω`, `ειδικά`, `εισάγω`, `ενθαρρύνω`, `εξοπλισμός`, `ευρώ`, `εχθρός`, `κινητήρας`, `μηχανική`, `ουσιώδης`, `τεράστιος`.
+- Greek A2 is now 1,073 entries (floor 1,200; deficit 127).
+- New level discrepancies against the source: `έρευνα` (dictionary B1 vs A2), `ενέργεια` (B1), `εργοδότης` (B1), `περιβάλλον` (B1).
+
+## A2 vocabulary batch 24 (same day, 15 entries added)
+
+- Added fifteen A2 lemmas from the Lingolifto A2 list: `άκρη`, `αλλιώς`, `αμήχανος`, `ανατολή`, `ανατολικός`, `αποτελεσματικός`, `ηλεκτρικός`, `ηλεκτρισμός`, `ηλεκτρονικός`, `κάθε`, `οικονομολογία`, `ούτε`, `σκουλαρίκι`, `στενόχωρος`, `στοιχειώδης`.
+- Greek A2 is now 1,056 entries (floor 1,200; deficit 144).
+- New level discrepancy against the source: `εκλογή` (dictionary B1 vs A2). `στενόχωρος` is stored with its real meaning (cramped), not the source's "embarrassing".
+
+## A2 vocabulary batch 23 (same day, 16 entries added)
+
+- Added sixteen A2 lemmas from the Lingolifto A2 list: `έγγραφο`, `αμβλύς`, `βουτάω`, `διαζευγμένος`, `δολάριο`, `εκθέτω`, `κατάδυση`, `λήψη`, `ντοκιμαντέρ`, `ντουζίνα`, `ντυμένος`, `οδήγηση`, `σκονισμένος`, `σκόνη`, `τελεία`, `τύμπανο`.
+- Greek A2 is now 1,041 entries (floor 1,200; deficit 159).
+- New level discrepancies against the source: `έκθεση` (dictionary B2 vs A2), `αμφιβολία` (B1).
+
+## A2 vocabulary batch 22 (same day, 13 entries added)
+
+- Added thirteen A2 lemmas from the Lingolifto A2 list: `αηδιαστικός`, `ανάπηρος`, `απογοητευτικός`, `απογοητεύω`, `βρωμιά`, `δεινόσαυρος`, `δισκοτζόκεϊ`, `δυσκολία`, `εξαφανίζομαι`, `κατευθείαν`, `μειονέκτημα`, `ντίσκο`, `ψηφιακός`.
+- Greek A2 is now 1,025 entries (floor 1,200; deficit 175).
+- New level discrepancies against the source: `ασθένεια` (dictionary B1 vs A2).
+
+## A2 vocabulary batch 21 (same day, 12 entries added)
+
+- Added twelve A2 lemmas from the Lingolifto A2 list: `αναχωρώ`, `αξίζω`, `διαγράφω`, `ευχαριστημένος`, `καταστρέφω`, `λεξικό`, `μελαγχολικός`, `ντετέκτιβ`, `περιγραφή`, `πολυκατάστημα`, `προκαταβολή`, `τμήμα`.
+- Greek A2 is now 1,012 entries (floor 1,200; deficit 188).
+- New level discrepancies against the source: `ανάπτυξη` (dictionary B2 vs A2), `επιδόρπιο` (B1), `ζήτηση` (B1).
+
+## A2 vocabulary batch 20 (same day, 14 entries added)
+
+- Added fourteen A2 lemmas from the Lingolifto A2 list: `άμυνα`, `αγαπητός`, `βαθιά`, `βαθύς`, `βλάπτω`, `καθημερινά`, `καθυστερώ`, `νεκρός`, `οπωσδήποτε`, `ποδηλάτης`, `σκάρτος`, `τράπουλα`, `υπερασπίζω`, `χορεύτρια`.
+- Greek A2 is now 1,000 entries (floor 1,200; deficit 200).
+- New level discrepancies against the source: `ζημιά` (dictionary B2 vs A2), `θάνατος` (C2), `κίνδυνος` (B1), `σκοτάδι` (B1).
+
+## A2 vocabulary batch 19 (same day, 13 entries added)
+
+- Added thirteen A2 lemmas from the Lingolifto A2 list: `αγγούρι`, `διάβαση`, `κάρι`, `κατσαρός`, `κρίκετ`, `κρουαζιέρα`, `πλήθος`, `πλήρωμα`, `σοδειά`, `στέμμα`, `σταυρός`, `συνωστισμένος`, `χαριτωμένος`.
+- Greek A2 is now 986 entries (floor 1,200; deficit 214).
+- New level discrepancies against the source: `έγκλημα` (dictionary B1 vs A2), `θεραπεία` (B1).
+
+## A2 vocabulary batch 18 (same day, 15 entries added)
+
+- Added fifteen A2 lemmas from the Lingolifto A2 list: `αντιγράφω`, `βαμβάκι`, `διόρθωση`, `δροσίζω`, `ενδυμασία`, `ζευγάρι`, `θάρρος`, `κάλυμμα`, `καλαμπόκι`, `κουλ`, `κουλουράκι`, `κρέμα`, `πλάσμα`, `συγκρούομαι`, `τρελός`.
+- Greek A2 is now 973 entries (floor 1,200; deficit 227).
+- New level discrepancies against the source: `δικαστήριο` (dictionary B2 vs A2), `κόστος` (B1), `σύγκρουση` (B1).
+
+## A2 vocabulary batch 17 (same day, 9 entries added)
+
+- Added nine A2 lemmas from the Lingolifto A2 list: `ήπειρος`, `ανταγωνιστής`, `γνωριμία`, `επαφή`, `κατάσταση`, `μπερδεμένος`, `πείθω`, `πλήρης`, `συγχαρητήρια`.
+- Greek A2 is now 958 entries (floor 1,200; deficit 242).
+- New level discrepancies against the source: `έλεγχος` (dictionary B2 vs A2), `ανταγωνισμός` (B2), `συμπέρασμα` (B2), `σύνθεση` (C1).
+
+## A2 vocabulary batch 16 (same day, 13 entries added)
+
+- Added thirteen A2 lemmas from the Lingolifto A2 list: `άνεση`, `γάδος`, `γραφικός`, `επικοινωνία`, `κολλέγιο`, `κοντινός`, `κωμικός`, `κωμωδία`, `κόλα`, `λέσχη`, `περιλαίμιο`, `συλλέγω`, `χρωματίζω`.
+- Greek A2 is now 949 entries (floor 1,200; deficit 251).
+- New level discrepancies against the source: `κόμμα` (dictionary B2 vs A2), `συνάδελφος` (B1).
+
+## A2 vocabulary batch 15 (same day, 16 entries added)
+
+- Added sixteen A2 lemmas from the Lingolifto A2 list: `αναρρίχηση`, `γκρεμός`, `εβίβα`, `κλικ`, `κυκλώνω`, `ξεκάθαρα`, `ξυλάκια`, `ορειβασία`, `πατατάκι`, `σαφής`, `σαφώς`, `σιφονιέρα`, `σκάκι`, `τσίλι`, `τσιγάρο`, `χημεία`.
+- Greek A2 is now 936 entries (floor 1,200; deficit 264).
+- New level discrepancies against the source: `επιλογή` (dictionary B1 vs A2), `κλίμα` (B1).
+
+## A2 vocabulary batch 14 (same day, 15 entries added)
+
+- Added fifteen A2 lemmas from the Lingolifto A2 list: `αποδυτήριο`, `γοητευτικός`, `εξαπατώ`, `επιταγή`, `κασέρι`, `κεφάλαιο`, `κουβέντα`, `μετεπιβιβάζομαι`, `πρωταθλητής`, `συνομιλία`, `τσατ`, `τσατάρω`, `τσεκ-ιν`, `φιλανθρωπία`, `ψιλά`.
+- Greek A2 is now 920 entries (floor 1,200; deficit 280).
+
+## A2 vocabulary batch 13 (same day, 20 entries added)
+
+- Added twenty A2 lemmas from the Lingolifto A2 list: `αιώνας`, `αλυσίδα`, `ανέμελος`, `απρόσεκτος`, `βέβαιος`, `βοοειδή`, `γελοιογραφία`, `δημητριακό`, `διασημότητα`, `εκατοστόμετρο`, `εορτασμός`, `κέντρο`, `οροφή`, `πιστοποιητικό`, `προκλητικός`, `σαμπάνια`, `σεντ`, `σπήλαιο`, `τελετή`, `φροντίδα`.
+- Greek A2 is now 905 entries (floor 1,200; deficit 295).
+- Created `vocabulary/el/a2/measurement.json` for `εκατοστόμετρο`.
+- New level discrepancy against the source: `καριέρα` (dictionary B1 vs A2).
+
+## A2 vocabulary batch 12 (same day, 15 entries added)
+
+- Added fifteen A2 lemmas from the Lingolifto A2 list: `αριθμομηχανή`, `καμήλα`, `καντίνα`, `καπετάνιος`, `κατασκήνωση`, `κατασκηνώνω`, `κερί`, `κεφαλαίο`, `κονσέρβα`, `ματαιώνω`, `μοσχάρι`, `νοιάζομαι`, `πρωτεύουσα`, `υποψήφιος`, `χαρτόνι`.
+- Greek A2 is now 885 entries (floor 1,200; deficit 315).
+- New level discrepancy against the source: `κανάλι` (dictionary B1 vs A2).
+
+## A2 vocabulary batch 11 (same day, 12 entries added)
+
+- Added twelve A2 lemmas from the Lingolifto A2 list: `έγκαυμα`, `αγοραστής`, `βολβός`, `βουρτσίζω`, `επιχειρηματίας`, `θάβω`, `καμπίνα`, `κουμπί`, `λάχανο`, `παρεμπιπτόντως`, `ταύρος`, `χασάπης`.
+- Greek A2 is now 870 entries (floor 1,200; deficit 330).
+- New level discrepancy against the source: `επιχείρηση` (dictionary B2 vs A2).
+
+## A2 vocabulary batch 10 (same day, 19 entries added)
+
+- Added nineteen A2 lemmas from the Lingolifto A2 list: `αεράκι`, `αναπνέω`, `αναπνοή`, `βιβλιοπωλείο`, `βομβαρδίζω`, `βραχιόλι`, `βόμβα`, `γεννημένος`, `εγκέφαλος`, `ενοχλώ`, `ευφυής`, `θίγω`, `μπρόκολο`, `οστό`, `προσπέκτους`, `σύνορο`, `σύντομος`, `τολμηρός`, `χαλάω`.
+- Greek A2 is now 858 entries (floor 1,200; deficit 342).
+- Created `vocabulary/el/a2/politics.json` for `βόμβα`/`βομβαρδίζω`; there is no `war` theme in the schema.
+
+## A2 vocabulary batch 9 (same day, 14 entries added)
+
+- Added fourteen A2 lemmas from the Lingolifto A2 list: `αιμορραγώ`, `βιογραφία`, `βιολογία`, `βρασμένος`, `γέννηση`, `δαγκώνω`, `ιστολόγιο`, `κομμάτι`, `μαυροπίνακας`, `μπλούζα`, `μπλόγκερ`, `ξανθιά`, `πέρα`, `φυσώ`.
+- Greek A2 is now 839 entries (floor 1,200; deficit 361).
+- New level discrepancies against the source: `κατηγορώ` (dictionary C2 vs A2), `όφελος` (B2).
+
+## A2 vocabulary batch 8 (same day, 11 entries added)
+
+- Added eleven A2 lemmas from the Lingolifto A2 list: `αρχάριος`, `βασικός`, `βοδινό`, `επίδεσμος`, `κόλπος`, `μαγιό`, `μπάρμπεκιου`, `μπαρ`, `σκαθάρι`, `συμπεριφέρομαι`, `ψησταριά`.
+- Greek A2 is now 825 entries (floor 1,200; deficit 375).
+- New level discrepancies against the source: `αρχή` (dictionary B2 vs A2), `μπαταρία` (B1), `ομορφιά` (B1), `συμπεριφορά` (B2).
+
+## A2 vocabulary batch 7 (same day, 10 entries added)
+
+- Added ten A2 lemmas from the Lingolifto A2 list: `αποφεύγω`, `αρτοποιός`, `μέσος`, `μπαλέτο`, `νταντά`, `ξύπνιος`, `σακίδιο`, `συγγραφέας`, `υπόβαθρο`, `φαλακρός`.
+- Greek A2 is now 814 entries (floor 1,200; deficit 386).
+
+## A2 vocabulary batch 6 (same day, 14 entries added)
+
+- Added fourteen A2 lemmas from the Lingolifto A2 list: `ακροατήριο`, `ασπιρίνη`, `αστροναύτης`, `ατμόσφαιρα`, `βοηθός`, `ελκυστικός`, `επιτέλους`, `κοιμισμένος`, `ντροπιασμένος`, `παραβρίσκομαι`, `προσελκύω`, `προσοχή`, `συνδέω`, `φθάνω`.
+- Greek A2 is now 804 entries (floor 1,200; deficit 396).
+
+## A2 vocabulary batch 5 (same day, 15 entries added)
+
+- Added fifteen A2 lemmas from the Lingolifto A2 list: `απολογία`, `απολογούμαι`, `αρχιτεκτονική`, `γύρω`, `διαφωνία`, `εγκρίνω`, `εμφάνιση`, `λογομαχώ`, `οπουδήποτε`, `περίπου`, `πλησιάζω`, `στρατός`, `συλλαμβάνω`, `τέλος`, `χώρια`.
+- Greek A2 is now 790 entries (floor 1,200; deficit 410).
+
+## A2 vocabulary batch 4 (same day, 14 entries added)
+
+- Added fourteen A2 lemmas from the Lingolifto A2 list: `έκθαμβος`, `αναμεταξύ`, `αντίκα`, `αστράγαλος`, `επέτειος`, `ετήσιος`, `καθένας`, `μυρμήγκι`, `οποιοσδήποτε`, `οτιδήποτε`, `πια`, `ποσό`, `συνολικά`, `φοβερός`.
+- Greek A2 is now 775 entries (floor 1,200; deficit 425).
+
 ## A2 vocabulary batch 3 (same day, 11 entries added)
 
 - Added eleven A2 lemmas from the Lingolifto A2 list: `άλμπουμ`, `αερογραμμή`, `αεροπορία`, `αλφάβητο`, `εμπρός`, `ηλικιωμένος`, `μεταδίδω`, `ξανά`, `πάλι`, `πρακτορείο`, `συναγερμός`.

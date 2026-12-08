@@ -45,7 +45,7 @@ All non-transparent expressions, idioms, proverbs, and multi-word metaphorical p
 | `it:affari:noun` | A1 | A2 | NVdB / Profilo A2 business term |
 | `it:impiego:noun` | A1 | A2 | NVdB / Profilo A2 work term |
 | `it:televisione-a-colori:noun` | A1 | A2 | Compound technical noun |
-| `it:schermo-computer:noun` | A1 | A2 | Compound technical noun |
+| `it:schermo-del-computer:noun` | A1 | A2 | Compound technical noun |
 | `it:rete-internet:noun` | A1 | A2 | Compound technical noun |
 
 ### Moved Entries Into A1 from A2/B1 (32)

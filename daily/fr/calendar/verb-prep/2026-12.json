@@ -279,7 +279,7 @@
         "id": "fr:se-souvenir:verb",
         "word": "se souvenir",
         "level": "A1",
-        "definition": "Garder en mémoire un événement passé.",
+        "definition": "Avoir une chose dans la tête.",
         "example": "Je me souviens très bien du jour de notre rencontre.",
         "transcription": "/sə.su.və.niʁ/",
         "emoji": "🧠",
@@ -418,7 +418,7 @@
         "id": "fr:penser:verb",
         "word": "penser",
         "level": "A1",
-        "definition": "Former des idées dans son esprit.",
+        "definition": "Avoir des idées dans la tête.",
         "example": "Je pense souvent à mes amis d'enfance.",
         "transcription": "/pɑ̃.se/",
         "emoji": "🤔",
@@ -508,21 +508,21 @@
         "review": true
       },
       "B2": {
-        "id": "fr:refuser:verb",
-        "word": "refuser",
+        "id": "fr:mourir:verb",
+        "word": "mourir",
         "level": "A1",
-        "definition": "Exprimer son non ou rejet.",
-        "example": "Le client refuse de signer ce contrat abusif.",
-        "transcription": "/ʁə.fy.ze/",
-        "emoji": "❌",
+        "definition": "Cesser de vivre.",
+        "example": "Il est mort de vieillesse.",
+        "transcription": "/mu.ʁiʁ/",
+        "emoji": "⚰️",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "refuser [quelque chose] / de [verbe]",
-        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
+        "pattern": "mourir de [cause]",
+        "common_mistake": "❌ Il est mort par vieillesse. ➜ ✅ Il est mort de vieillesse.",
         "antonyms": [
-          "accepter"
+          "vivre"
         ],
         "slot_level": "B2",
         "review": true
@@ -850,21 +850,23 @@
         "review": true
       },
       "C1": {
-        "id": "fr:parler:verb",
-        "word": "parler",
-        "level": "A1",
-        "definition": "S'montrer au moyen de la parole.",
-        "example": "Elle parle de ses vacances à ses collègues.",
-        "transcription": "/paʁ.le/",
-        "emoji": "🗣️",
+        "id": "fr:remedier:verb",
+        "word": "remédier",
+        "level": "C1",
+        "definition": "Apporter une solution à un problème.",
+        "example": "Il faut remédier d'urgence à ce manque de personnel.",
+        "transcription": "/ʁə.me.dje/",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "parler à [quelqu'un] / parler de [sujet]",
-        "common_mistake": "❌ Je parle de mon ami au téléphone. ➜ ✅ Je parle à mon ami au téléphone.",
+        "pattern": "remédier à [un problème / une situation]",
+        "common_mistake": "❌ Nous devons remédier ce problème. ➜ ✅ Nous devons remédier à ce problème.",
+        "derivatives": [
+          "remède (noun)"
+        ],
         "slot_level": "C1",
-        "review": true
+        "review": false
       },
       "C2": {
         "id": "fr:visiter:verb",
@@ -956,22 +958,21 @@
         "review": true
       },
       "C1": {
-        "id": "fr:oublier:verb",
-        "word": "oublier",
+        "id": "fr:dire:verb",
+        "word": "dire",
         "level": "A1",
-        "definition": "Ne plus avoir en mémoire quelque chose.",
-        "example": "N'oublie pas de fermer la porte à clé.",
-        "transcription": "/u.bli.je/",
-        "emoji": "🤷",
-        "preposition": "de",
+        "definition": "Exprimer quelque chose par la parole.",
+        "example": "Il dit la vérité à ses parents.",
+        "transcription": "/diʁ/",
+        "emoji": "🗣️",
+        "preposition": "none",
         "prepositions": [
+          "none",
+          "à",
           "de"
         ],
-        "pattern": "oublier de [faire quelque chose]",
-        "common_mistake": "❌ J'ai oublié de mes clés. ➜ ✅ J'ai oublié mes clés.",
-        "antonyms": [
-          "se souvenir"
-        ],
+        "pattern": "dire [quelque chose] à [quelqu’un] / dire de [faire quelque chose]",
+        "common_mistake": "❌ Il a dit moi. ➔ ✅ Il m’a dit / Il a dit à Pierre.",
         "slot_level": "C1",
         "review": true
       },
@@ -995,22 +996,19 @@
     },
     "2026-12-10": {
       "A1": {
-        "id": "fr:ouvrir:verb",
-        "word": "ouvrir",
+        "id": "fr:vouloir-dire:verb",
+        "word": "vouloir dire",
         "level": "A1",
-        "definition": "Rendre accessible un passage ou un objet.",
-        "example": "J'ouvre la porte.",
-        "transcription": "/u.vʁiʁ/",
-        "emoji": "🔓",
+        "definition": "Avoir un sens.",
+        "example": "Que veut dire ce mot ?",
+        "transcription": "/vu.lwaʁ diʁ/",
+        "emoji": "❔",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "ouvrir [porte/fenêtre]",
-        "common_mistake": "❌ J'ouvre à la porte. ➜ ✅ J'ouvre la porte.",
-        "antonyms": [
-          "fermer"
-        ],
+        "pattern": "vouloir dire [quelque chose]",
+        "common_mistake": "❌ Que veut dire de ce mot ? ➜ ✅ Que veut dire ce mot ?",
         "slot_level": "A1",
         "review": false
       },
@@ -1035,18 +1033,18 @@
         "review": false
       },
       "B1": {
-        "id": "fr:accorder:verb",
-        "word": "accorder",
+        "id": "fr:se-promener:verb",
+        "word": "se promener",
         "level": "B1",
-        "definition": "Donner quelque chose à quelqu’un.",
-        "example": "La banque a accordé un prêt immobilier au jeune couple.",
-        "transcription": "/a.kɔʁ.de/",
-        "preposition": "none",
+        "definition": "Faire une promenade pour le plaisir.",
+        "example": "Nous nous promenons dans le parc tous les dimanches.",
+        "transcription": "/sə pʀɔmɛnəʀ/",
+        "preposition": "dans",
         "prepositions": [
-          "none"
+          "dans"
         ],
-        "pattern": "accorder [quelque chose] à [quelqu'un]",
-        "common_mistake": "❌ La banque accorde pour un prêt à le client. ➜ ✅ La banque accorde un prêt au client.",
+        "pattern": "se promener dans / à [lieu]",
+        "common_mistake": "❌ Nous nous promenons à le parc. ➜ ✅ Nous nous promenons au parc (ou dans le parc).",
         "slot_level": "B1",
         "review": false
       },
@@ -1103,23 +1101,19 @@
     },
     "2026-12-11": {
       "A1": {
-        "id": "fr:donner:verb",
-        "word": "donner",
+        "id": "fr:comprendre:verb",
+        "word": "comprendre",
         "level": "A1",
-        "definition": "Mettre quelque chose dans la main d'une personne.",
-        "example": "Elle donne un cadeau à son ami.",
-        "transcription": "/dɔ.ne/",
-        "emoji": "🎁",
+        "definition": "Saisir le sens de quelque chose.",
+        "example": "Je comprends la question.",
+        "transcription": "/kɔ̃.pʁɑ̃dʁ/",
+        "emoji": "💡",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "à"
+          "none"
         ],
-        "pattern": "donner [quelque chose] à [quelqu’un]",
-        "common_mistake": "❌ Donner pour quelqu’un. ➔ ✅ Donner à quelqu’un.",
-        "antonyms": [
-          "prendre"
-        ],
+        "pattern": "comprendre [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je comprends à la question. ➜ ✅ Je comprends la question.",
         "slot_level": "A1",
         "review": false
       },
@@ -1141,18 +1135,18 @@
         "review": false
       },
       "B1": {
-        "id": "fr:se-promener:verb",
-        "word": "se promener",
+        "id": "fr:s-etonner:verb",
+        "word": "s'étonner",
         "level": "B1",
-        "definition": "Faire une promenade pour le plaisir.",
-        "example": "Nous nous promenons dans le parc tous les dimanches.",
-        "transcription": "/sə pʀɔmɛnəʀ/",
-        "preposition": "dans",
+        "definition": "Être surpris par quelque chose.",
+        "example": "Elle s'étonne de ne pas recevoir de réponse.",
+        "transcription": "/se.tɔ.ne/",
+        "preposition": "de",
         "prepositions": [
-          "dans"
+          "de"
         ],
-        "pattern": "se promener dans / à [lieu]",
-        "common_mistake": "❌ Nous nous promenons à le parc. ➜ ✅ Nous nous promenons au parc (ou dans le parc).",
+        "pattern": "s'étonner de [quelque chose / verbe]",
+        "common_mistake": "❌ Il s'étonne à la réponse du médecin. ➜ ✅ Il s'étonne de la réponse du médecin.",
         "slot_level": "B1",
         "review": false
       },
@@ -1160,7 +1154,7 @@
         "id": "fr:penser:verb",
         "word": "penser",
         "level": "A1",
-        "definition": "Former des idées dans son esprit.",
+        "definition": "Avoir des idées dans la tête.",
         "example": "Je pense souvent à mes amis d'enfance.",
         "transcription": "/pɑ̃.se/",
         "emoji": "🤔",
@@ -1210,19 +1204,19 @@
     },
     "2026-12-12": {
       "A1": {
-        "id": "fr:tenir:verb",
-        "word": "tenir",
+        "id": "fr:regarder:verb",
+        "word": "regarder",
         "level": "A1",
-        "definition": "Avoir ou garder quelque chose dans ses mains ou ses bras.",
-        "example": "Je tiens énormément à cette montre ancienne.",
-        "transcription": "/tə.niʁ/",
-        "emoji": "🤲",
-        "preposition": "à",
+        "definition": "Porter ses yeux sur quelque chose.",
+        "example": "Nous regardons un film intéressant ce soir.",
+        "transcription": "/ʁə.ɡaʁ.de/",
+        "emoji": "📺",
+        "preposition": "none",
         "prepositions": [
-          "à"
+          "none"
         ],
-        "pattern": "tenir à [quelqu'un / qqch / verbe]",
-        "common_mistake": "❌ Je tiens de réussir cet examen. ➜ ✅ Je tiens à réussir cet examen.",
+        "pattern": "regarder [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Regarde à cette image ! ➜ ✅ Regarde cette image !",
         "slot_level": "A1",
         "review": false
       },
@@ -1244,18 +1238,21 @@
         "review": false
       },
       "B1": {
-        "id": "fr:s-etonner:verb",
-        "word": "s'étonner",
+        "id": "fr:surmonter:verb",
+        "word": "surmonter",
         "level": "B1",
-        "definition": "Être surpris par quelque chose.",
-        "example": "Elle s'étonne de ne pas recevoir de réponse.",
-        "transcription": "/se.tɔ.ne/",
-        "preposition": "de",
+        "definition": "Triompher d'une difficulté ou d'un obstacle.",
+        "example": "Elle a su surmonter toutes les épreuves de la vie avec courage.",
+        "transcription": "/syʀmɔ̃təʀ/",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "s'étonner de [quelque chose / verbe]",
-        "common_mistake": "❌ Il s'étonne à la réponse du médecin. ➜ ✅ Il s'étonne de la réponse du médecin.",
+        "pattern": "surmonter [une épreuve / un obstacle]",
+        "common_mistake": "❌ Il a surmonté de sa peur. ➜ ✅ Il a surmonté sa peur.",
+        "derivatives": [
+          "insurmontable (adjective)"
+        ],
         "slot_level": "B1",
         "review": false
       },
@@ -1280,7 +1277,7 @@
         "id": "fr:se-souvenir:verb",
         "word": "se souvenir",
         "level": "A1",
-        "definition": "Garder en mémoire un événement passé.",
+        "definition": "Avoir une chose dans la tête.",
         "example": "Je me souviens très bien du jour de notre rencontre.",
         "transcription": "/sə.su.və.niʁ/",
         "emoji": "🧠",
@@ -1300,7 +1297,7 @@
         "id": "fr:penser:verb",
         "word": "penser",
         "level": "A1",
-        "definition": "Former des idées dans son esprit.",
+        "definition": "Avoir des idées dans la tête.",
         "example": "Je pense souvent à mes amis d'enfance.",
         "transcription": "/pɑ̃.se/",
         "emoji": "🤔",
@@ -1353,21 +1350,18 @@
         "review": false
       },
       "B1": {
-        "id": "fr:surmonter:verb",
-        "word": "surmonter",
+        "id": "fr:profiter:verb",
+        "word": "profiter",
         "level": "B1",
-        "definition": "Triompher d'une difficulté ou d'un obstacle.",
-        "example": "Elle a su surmonter toutes les épreuves de la vie avec courage.",
-        "transcription": "/syʀmɔ̃təʀ/",
-        "preposition": "none",
+        "definition": "Tirer avantage de quelque chose.",
+        "example": "Il a profité de l'occasion pour s'exprimer.",
+        "transcription": "/pʁɔ.fi.te/",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "surmonter [une épreuve / un obstacle]",
-        "common_mistake": "❌ Il a surmonté de sa peur. ➜ ✅ Il a surmonté sa peur.",
-        "derivatives": [
-          "insurmontable (adjective)"
-        ],
+        "pattern": "profiter de [quelque chose / quelqu'un]",
+        "common_mistake": "❌ Je profite à mes vacances à la montagne. ➜ ✅ Je profite de mes vacances à la montagne.",
         "slot_level": "B1",
         "review": false
       },
@@ -1427,19 +1421,19 @@
     },
     "2026-12-14": {
       "A1": {
-        "id": "fr:regarder:verb",
-        "word": "regarder",
+        "id": "fr:se-sentir:verb",
+        "word": "se sentir",
         "level": "A1",
-        "definition": "Porter ses yeux sur quelque chose.",
-        "example": "Nous regardons un film intéressant ce soir.",
-        "transcription": "/ʁə.ɡaʁ.de/",
-        "emoji": "📺",
+        "definition": "Avoir une sensation.",
+        "example": "Je me sens bien.",
+        "transcription": "/sə sɑ̃.tiʁ/",
+        "emoji": "🌡️",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "regarder [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Regarde à cette image ! ➜ ✅ Regarde cette image !",
+        "pattern": "se sentir [adjectif]",
+        "common_mistake": "❌ Je me sens de bien. ➜ ✅ Je me sens bien.",
         "slot_level": "A1",
         "review": false
       },
@@ -1461,37 +1455,41 @@
         "review": false
       },
       "B1": {
-        "id": "fr:profiter:verb",
-        "word": "profiter",
-        "level": "B1",
-        "definition": "Tirer avantage de quelque chose.",
-        "example": "Il a profité de l'occasion pour s'exprimer.",
-        "transcription": "/pʁɔ.fi.te/",
-        "preposition": "de",
+        "id": "fr:fermer:verb",
+        "word": "fermer",
+        "level": "A1",
+        "definition": "Rendre inaccessible un passage ou un objet.",
+        "example": "Ferme la porte.",
+        "transcription": "/fɛʁ.me/",
+        "emoji": "🔒",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "profiter de [quelque chose / quelqu'un]",
-        "common_mistake": "❌ Je profite à mes vacances à la montagne. ➜ ✅ Je profite de mes vacances à la montagne.",
+        "pattern": "fermer [porte/livre]",
+        "common_mistake": "❌ Ferme à la porte. ➜ ✅ Ferme la porte.",
+        "antonyms": [
+          "ouvrir"
+        ],
         "slot_level": "B1",
-        "review": false
+        "review": true
       },
       "B2": {
-        "id": "fr:mourir:verb",
-        "word": "mourir",
+        "id": "fr:se-lever:verb",
+        "word": "se lever",
         "level": "A1",
-        "definition": "Cesser de vivre.",
-        "example": "Il est mort de vieillesse.",
-        "transcription": "/mu.ʁiʁ/",
-        "emoji": "⚰️",
-        "preposition": "de",
+        "definition": "Se mettre sur ses pieds.",
+        "example": "Je me lève à six heures du matin en semaine.",
+        "transcription": "/sə.lə.ve/",
+        "emoji": "🧍",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "mourir de [cause]",
-        "common_mistake": "❌ Il est mort par vieillesse. ➜ ✅ Il est mort de vieillesse.",
+        "pattern": "se lever (à [heure])",
+        "common_mistake": "❌ Je me lève à tôt. ➜ ✅ Je me lève tôt.",
         "antonyms": [
-          "vivre"
+          "s'asseoir"
         ],
         "slot_level": "B2",
         "review": true
@@ -1533,19 +1531,19 @@
     },
     "2026-12-15": {
       "A1": {
-        "id": "fr:vouloir-dire:verb",
-        "word": "vouloir dire",
+        "id": "fr:penser:verb",
+        "word": "penser",
         "level": "A1",
-        "definition": "Avoir un sens.",
-        "example": "Que veut dire ce mot ?",
-        "transcription": "/vu.lwaʁ diʁ/",
-        "emoji": "❔",
-        "preposition": "none",
+        "definition": "Avoir des idées dans la tête.",
+        "example": "Je pense souvent à mes amis d'enfance.",
+        "transcription": "/pɑ̃.se/",
+        "emoji": "🤔",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à"
         ],
-        "pattern": "vouloir dire [quelque chose]",
-        "common_mistake": "❌ Que veut dire de ce mot ? ➜ ✅ Que veut dire ce mot ?",
+        "pattern": "penser à [quelqu'un / verbe] vs penser de [avis]",
+        "common_mistake": "❌ Que pensez-vous à ce livre ? ➜ ✅ Que pensez-vous de ce livre ?",
         "slot_level": "A1",
         "review": false
       },
@@ -1570,21 +1568,20 @@
         "review": false
       },
       "B1": {
-        "id": "fr:arreter:verb",
-        "word": "arrêter",
-        "level": "A1",
-        "definition": "Finir de faire quelque chose ou ne plus bouger.",
-        "example": "Il a décidé d'arrêter de fumer le mois dernier.",
-        "transcription": "/a.ʁɛ.te/",
-        "emoji": "🛑",
-        "preposition": "de",
+        "id": "fr:accorder:verb",
+        "word": "accorder",
+        "level": "B1",
+        "definition": "Donner quelque chose à quelqu’un.",
+        "example": "La banque a accordé un prêt immobilier au jeune couple.",
+        "transcription": "/a.kɔʁ.de/",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "arrêter de [faire quelque chose]",
-        "common_mistake": "❌ Arrête pour crier ! ➜ ✅ Arrête de crier !",
+        "pattern": "accorder [quelque chose] à [quelqu'un]",
+        "common_mistake": "❌ La banque accorde pour un prêt à le client. ➜ ✅ La banque accorde un prêt au client.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
         "id": "fr:devenir:verb",
@@ -1752,19 +1749,19 @@
     },
     "2026-12-17": {
       "A1": {
-        "id": "fr:penser:verb",
-        "word": "penser",
+        "id": "fr:parler:verb",
+        "word": "parler",
         "level": "A1",
-        "definition": "Former des idées dans son esprit.",
-        "example": "Je pense souvent à mes amis d'enfance.",
-        "transcription": "/pɑ̃.se/",
-        "emoji": "🤔",
+        "definition": "S'montrer au moyen de la parole.",
+        "example": "Elle parle de ses vacances à ses collègues.",
+        "transcription": "/paʁ.le/",
+        "emoji": "🗣️",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "penser à [quelqu'un / verbe] vs penser de [avis]",
-        "common_mistake": "❌ Que pensez-vous à ce livre ? ➜ ✅ Que pensez-vous de ce livre ?",
+        "pattern": "parler à [quelqu'un] / parler de [sujet]",
+        "common_mistake": "❌ Je parle de mon ami au téléphone. ➜ ✅ Je parle à mon ami au téléphone.",
         "slot_level": "A1",
         "review": false
       },
@@ -1819,58 +1816,59 @@
         "review": true
       },
       "C1": {
-        "id": "fr:dire:verb",
-        "word": "dire",
-        "level": "A1",
-        "definition": "Exprimer quelque chose par la parole.",
-        "example": "Il dit la vérité à ses parents.",
-        "transcription": "/diʁ/",
-        "emoji": "🗣️",
+        "id": "fr:reconnaitre:verb",
+        "word": "reconnaître",
+        "level": "B1",
+        "definition": "Identifier une personne ou une chose.",
+        "example": "Je l'ai reconnu tout de suite.",
+        "transcription": "/ʁə.kɔ.nɛtʁ/",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "à",
-          "de"
+          "none"
         ],
-        "pattern": "dire [quelque chose] à [quelqu’un] / dire de [faire quelque chose]",
-        "common_mistake": "❌ Il a dit moi. ➔ ✅ Il m’a dit / Il a dit à Pierre.",
+        "pattern": "reconnaître [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je l'ai reconnu à tout de suite. ➜ ✅ Je l'ai reconnu tout de suite.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "fr:devoir:verb",
-        "word": "devoir",
+        "id": "fr:recevoir:verb",
+        "word": "recevoir",
         "level": "A2",
-        "definition": "Être tenu de payer de l'argent à quelqu'un.",
-        "example": "Je dois partir maintenant.",
-        "transcription": "/doˈvwaʁ/",
-        "emoji": "💸",
+        "definition": "Obtenir quelque chose qui vous est donné ou présenté.",
+        "example": "J’ai reçu une lettre de ma sœur.",
+        "transcription": "/ʁəsəvwaʁ/",
+        "emoji": "📩",
         "preposition": "none",
         "prepositions": [
           "none",
-          "à"
+          "de"
         ],
-        "pattern": "devoir [verbe à l’infinitif] / devoir [somme/chose] à [quelqu’un]",
-        "common_mistake": "❌ Je dois de partir. ➔ ✅ Je dois partir.",
+        "pattern": "recevoir [quelque chose] de [quelqu’un]",
+        "common_mistake": "❌ Recevoir par mon ami. ➔ ✅ Recevoir de mon ami.",
         "slot_level": "C2",
         "review": true
       }
     },
     "2026-12-18": {
       "A1": {
-        "id": "fr:se-sentir:verb",
-        "word": "se sentir",
+        "id": "fr:donner:verb",
+        "word": "donner",
         "level": "A1",
-        "definition": "Avoir une sensation.",
-        "example": "Je me sens bien.",
-        "transcription": "/sə sɑ̃.tiʁ/",
-        "emoji": "🌡️",
+        "definition": "Mettre quelque chose dans la main d'une personne.",
+        "example": "Elle donne un cadeau à son ami.",
+        "transcription": "/dɔ.ne/",
+        "emoji": "🎁",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "à"
         ],
-        "pattern": "se sentir [adjectif]",
-        "common_mistake": "❌ Je me sens de bien. ➜ ✅ Je me sens bien.",
+        "pattern": "donner [quelque chose] à [quelqu’un]",
+        "common_mistake": "❌ Donner pour quelqu’un. ➔ ✅ Donner à quelqu’un.",
+        "antonyms": [
+          "prendre"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1892,42 +1890,36 @@
         "review": false
       },
       "B1": {
-        "id": "fr:oublier:verb",
-        "word": "oublier",
-        "level": "A1",
-        "definition": "Ne plus avoir en mémoire quelque chose.",
-        "example": "N'oublie pas de fermer la porte à clé.",
-        "transcription": "/u.bli.je/",
-        "emoji": "🤷",
-        "preposition": "de",
+        "id": "fr:imposer:verb",
+        "word": "imposer",
+        "level": "B1",
+        "definition": "Forcer quelqu’un à faire quelque chose.",
+        "example": "Le gouvernement impose une nouvelle taxe aux entreprises.",
+        "transcription": "/ɛ̃.po.ze/",
+        "preposition": "à",
         "prepositions": [
-          "de"
+          "à"
         ],
-        "pattern": "oublier de [faire quelque chose]",
-        "common_mistake": "❌ J'ai oublié de mes clés. ➜ ✅ J'ai oublié mes clés.",
-        "antonyms": [
-          "se souvenir"
-        ],
+        "pattern": "imposer [quelque chose] à [quelqu'un]",
+        "common_mistake": "❌ Il impose sur les salariés de travailler plus. ➜ ✅ Il impose aux salariés de travailler plus.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
-        "id": "fr:se-lever:verb",
-        "word": "se lever",
-        "level": "A1",
-        "definition": "Se mettre sur ses pieds.",
-        "example": "Je me lève à six heures du matin en semaine.",
-        "transcription": "/sə.lə.ve/",
-        "emoji": "🧍",
+        "id": "fr:devoir:verb",
+        "word": "devoir",
+        "level": "A2",
+        "definition": "Être tenu de payer de l'argent à quelqu'un.",
+        "example": "Je dois partir maintenant.",
+        "transcription": "/doˈvwaʁ/",
+        "emoji": "💸",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "à"
         ],
-        "pattern": "se lever (à [heure])",
-        "common_mistake": "❌ Je me lève à tôt. ➜ ✅ Je me lève tôt.",
-        "antonyms": [
-          "s'asseoir"
-        ],
+        "pattern": "devoir [verbe à l’infinitif] / devoir [somme/chose] à [quelqu’un]",
+        "common_mistake": "❌ Je dois de partir. ➔ ✅ Je dois partir.",
         "slot_level": "B2",
         "review": true
       },
@@ -1967,19 +1959,20 @@
     },
     "2026-12-19": {
       "A1": {
-        "id": "fr:comprendre:verb",
-        "word": "comprendre",
+        "id": "fr:entendre:verb",
+        "word": "entendre",
         "level": "A1",
-        "definition": "Saisir le sens de quelque chose.",
-        "example": "Je comprends la question.",
-        "transcription": "/kɔ̃.pʁɑ̃dʁ/",
-        "emoji": "💡",
+        "definition": "Percevoir les sons par les oreilles.",
+        "example": "J’entends des oiseaux chanter.",
+        "transcription": "/ɑ̃.tɑ̃dʁ/",
+        "emoji": "👂",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "parler de"
         ],
-        "pattern": "comprendre [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Je comprends à la question. ➜ ✅ Je comprends la question.",
+        "pattern": "entendre [un bruit/quelqu’un] / entendre parler de [quelque chose]",
+        "common_mistake": "❌ J’entends à la musique. ➔ ✅ J’entends la musique.",
         "slot_level": "A1",
         "review": false
       },
@@ -2002,18 +1995,19 @@
         "review": false
       },
       "B1": {
-        "id": "fr:imposer:verb",
-        "word": "imposer",
+        "id": "fr:souhaiter:verb",
+        "word": "souhaiter",
         "level": "B1",
-        "definition": "Forcer quelqu’un à faire quelque chose.",
-        "example": "Le gouvernement impose une nouvelle taxe aux entreprises.",
-        "transcription": "/ɛ̃.po.ze/",
-        "preposition": "à",
+        "definition": "Vouloir quelque chose pour soi ou pour un autre.",
+        "example": "Je souhaite réserver une chambre pour deux nuits.",
+        "transcription": "/su.e.te/",
+        "emoji": "🙏",
+        "preposition": "none",
         "prepositions": [
-          "à"
+          "none"
         ],
-        "pattern": "imposer [quelque chose] à [quelqu'un]",
-        "common_mistake": "❌ Il impose sur les salariés de travailler plus. ➜ ✅ Il impose aux salariés de travailler plus.",
+        "pattern": "souhaiter [quelque chose / verbe]",
+        "common_mistake": "❌ Je souhaite de partir en vacances. ➜ ✅ Je souhaite partir en vacances.",
         "slot_level": "B1",
         "review": false
       },
@@ -2055,40 +2049,44 @@
         "review": true
       },
       "C2": {
-        "id": "fr:recevoir:verb",
-        "word": "recevoir",
-        "level": "A2",
-        "definition": "Obtenir quelque chose qui vous est donné ou présenté.",
-        "example": "J’ai reçu une lettre de ma sœur.",
-        "transcription": "/ʁəsəvwaʁ/",
-        "emoji": "📩",
+        "id": "fr:chercher:verb",
+        "word": "chercher",
+        "level": "A1",
+        "definition": "Faire des efforts pour trouver quelqu'un ou quelque chose.",
+        "example": "Je cherche mes clés de voiture partout.",
+        "transcription": "/ʃɛʁ.ʃe/",
+        "emoji": "🔍",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "de"
+          "none"
         ],
-        "pattern": "recevoir [quelque chose] de [quelqu’un]",
-        "common_mistake": "❌ Recevoir par mon ami. ➔ ✅ Recevoir de mon ami.",
+        "pattern": "chercher [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je cherche pour mes clés. ➜ ✅ Je cherche mes clés.",
+        "antonyms": [
+          "trouver"
+        ],
         "slot_level": "C2",
         "review": true
       }
     },
     "2026-12-20": {
       "A1": {
-        "id": "fr:entendre:verb",
-        "word": "entendre",
+        "id": "fr:ouvrir:verb",
+        "word": "ouvrir",
         "level": "A1",
-        "definition": "Percevoir les sons par les oreilles.",
-        "example": "J’entends des oiseaux chanter.",
-        "transcription": "/ɑ̃.tɑ̃dʁ/",
-        "emoji": "👂",
+        "definition": "Rendre accessible un passage ou un objet.",
+        "example": "J'ouvre la porte.",
+        "transcription": "/u.vʁiʁ/",
+        "emoji": "🔓",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "parler de"
+          "none"
         ],
-        "pattern": "entendre [un bruit/quelqu’un] / entendre parler de [quelque chose]",
-        "common_mistake": "❌ J’entends à la musique. ➔ ✅ J’entends la musique.",
+        "pattern": "ouvrir [porte/fenêtre]",
+        "common_mistake": "❌ J'ouvre à la porte. ➜ ✅ J'ouvre la porte.",
+        "antonyms": [
+          "fermer"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -2110,21 +2108,21 @@
         "review": false
       },
       "B1": {
-        "id": "fr:souhaiter:verb",
-        "word": "souhaiter",
-        "level": "B1",
-        "definition": "Vouloir quelque chose pour soi ou pour un autre.",
-        "example": "Je souhaite réserver une chambre pour deux nuits.",
-        "transcription": "/su.e.te/",
-        "emoji": "🙏",
+        "id": "fr:devenir:verb",
+        "word": "devenir",
+        "level": "A2",
+        "definition": "Commencer à être quelque chose.",
+        "example": "Il est devenu médecin.",
+        "transcription": "/dəvniʁ/",
+        "emoji": "🦋",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "souhaiter [quelque chose / verbe]",
-        "common_mistake": "❌ Je souhaite de partir en vacances. ➜ ✅ Je souhaite partir en vacances.",
+        "pattern": "devenir [quelque chose]",
+        "common_mistake": "❌ Il est devenu à médecin. ➜ ✅ Il est devenu médecin.",
         "slot_level": "B1",
-        "review": false
+        "review": true
       },
       "B2": {
         "id": "fr:arreter:verb",
@@ -2182,19 +2180,19 @@
     },
     "2026-12-21": {
       "A1": {
-        "id": "fr:parler:verb",
-        "word": "parler",
+        "id": "fr:tenir:verb",
+        "word": "tenir",
         "level": "A1",
-        "definition": "S'montrer au moyen de la parole.",
-        "example": "Elle parle de ses vacances à ses collègues.",
-        "transcription": "/paʁ.le/",
-        "emoji": "🗣️",
+        "definition": "Avoir ou garder quelque chose dans ses mains ou ses bras.",
+        "example": "Je tiens énormément à cette montre ancienne.",
+        "transcription": "/tə.niʁ/",
+        "emoji": "🤲",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "parler à [quelqu'un] / parler de [sujet]",
-        "common_mistake": "❌ Je parle de mon ami au téléphone. ➜ ✅ Je parle à mon ami au téléphone.",
+        "pattern": "tenir à [quelqu'un / qqch / verbe]",
+        "common_mistake": "❌ Je tiens de réussir cet examen. ➜ ✅ Je tiens à réussir cet examen.",
         "slot_level": "A1",
         "review": false
       },
@@ -2234,20 +2232,22 @@
         "review": true
       },
       "B2": {
-        "id": "fr:devoir:verb",
-        "word": "devoir",
-        "level": "A2",
-        "definition": "Être tenu de payer de l'argent à quelqu'un.",
-        "example": "Je dois partir maintenant.",
-        "transcription": "/doˈvwaʁ/",
-        "emoji": "💸",
+        "id": "fr:aimer:verb",
+        "word": "aimer",
+        "level": "A1",
+        "definition": "Ressentir de l'affection ou du plaisir pour quelque chose.",
+        "example": "J'aime le chocolat chaud en hiver.",
+        "transcription": "/e.me/",
+        "emoji": "❤️",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "à"
+          "none"
         ],
-        "pattern": "devoir [verbe à l’infinitif] / devoir [somme/chose] à [quelqu’un]",
-        "common_mistake": "❌ Je dois de partir. ➔ ✅ Je dois partir.",
+        "pattern": "aimer [quelqu'un / quelque chose / verbe]",
+        "common_mistake": "❌ J'aime de ma famille. ➜ ✅ J'aime ma famille.",
+        "antonyms": [
+          "détester"
+        ],
         "slot_level": "B2",
         "review": true
       },
@@ -2268,21 +2268,20 @@
         "review": true
       },
       "C2": {
-        "id": "fr:chercher:verb",
-        "word": "chercher",
-        "level": "A1",
-        "definition": "Faire des efforts pour trouver quelqu'un ou quelque chose.",
-        "example": "Je cherche mes clés de voiture partout.",
-        "transcription": "/ʃɛʁ.ʃe/",
-        "emoji": "🔍",
-        "preposition": "none",
+        "id": "fr:remedier:verb",
+        "word": "remédier",
+        "level": "C1",
+        "definition": "Apporter une solution à un problème.",
+        "example": "Il faut remédier d'urgence à ce manque de personnel.",
+        "transcription": "/ʁə.me.dje/",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à"
         ],
-        "pattern": "chercher [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Je cherche pour mes clés. ➜ ✅ Je cherche mes clés.",
-        "antonyms": [
-          "trouver"
+        "pattern": "remédier à [un problème / une situation]",
+        "common_mistake": "❌ Nous devons remédier ce problème. ➜ ✅ Nous devons remédier à ce problème.",
+        "derivatives": [
+          "remède (noun)"
         ],
         "slot_level": "C2",
         "review": true
@@ -2360,18 +2359,19 @@
         "review": true
       },
       "C1": {
-        "id": "fr:reconnaitre:verb",
-        "word": "reconnaître",
-        "level": "B1",
-        "definition": "Identifier une personne ou une chose.",
-        "example": "Je l'ai reconnu tout de suite.",
-        "transcription": "/ʁə.kɔ.nɛtʁ/",
-        "preposition": "none",
+        "id": "fr:parler:verb",
+        "word": "parler",
+        "level": "A1",
+        "definition": "S'montrer au moyen de la parole.",
+        "example": "Elle parle de ses vacances à ses collègues.",
+        "transcription": "/paʁ.le/",
+        "emoji": "🗣️",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à"
         ],
-        "pattern": "reconnaître [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Je l'ai reconnu à tout de suite. ➜ ✅ Je l'ai reconnu tout de suite.",
+        "pattern": "parler à [quelqu'un] / parler de [sujet]",
+        "common_mistake": "❌ Je parle de mon ami au téléphone. ➜ ✅ Je parle à mon ami au téléphone.",
         "slot_level": "C1",
         "review": true
       },
@@ -2449,21 +2449,21 @@
         "review": true
       },
       "B2": {
-        "id": "fr:aimer:verb",
-        "word": "aimer",
+        "id": "fr:prendre:verb",
+        "word": "prendre",
         "level": "A1",
-        "definition": "Ressentir de l'affection ou du plaisir pour quelque chose.",
-        "example": "J'aime le chocolat chaud en hiver.",
-        "transcription": "/e.me/",
-        "emoji": "❤️",
+        "definition": "Saisir quelque chose avec les mains.",
+        "example": "Je prends le bus tous les matins.",
+        "transcription": "/pʁɑ̃dʁ/",
+        "emoji": "✊",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "aimer [quelqu'un / quelque chose / verbe]",
-        "common_mistake": "❌ J'aime de ma famille. ➜ ✅ J'aime ma famille.",
+        "pattern": "prendre [quelque chose / quelqu’un]",
+        "common_mistake": "❌ Je prends à l’autobus. ➔ ✅ Je prends l’autobus.",
         "antonyms": [
-          "détester"
+          "donner"
         ],
         "slot_level": "B2",
         "review": true
@@ -2562,22 +2562,19 @@
         "review": true
       },
       "B2": {
-        "id": "fr:prendre:verb",
-        "word": "prendre",
-        "level": "A1",
-        "definition": "Saisir quelque chose avec les mains.",
-        "example": "Je prends le bus tous les matins.",
-        "transcription": "/pʁɑ̃dʁ/",
-        "emoji": "✊",
-        "preposition": "none",
+        "id": "fr:se-passer:verb",
+        "word": "se passer",
+        "level": "A2",
+        "definition": "Arriver, avoir lieu.",
+        "example": "Elle ne peut plus se passer de son ordinateur.",
+        "transcription": "/sə pɑse/",
+        "emoji": "⚡",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "prendre [quelque chose / quelqu’un]",
-        "common_mistake": "❌ Je prends à l’autobus. ➔ ✅ Je prends l’autobus.",
-        "antonyms": [
-          "donner"
-        ],
+        "pattern": "se passer de [quelque chose / quelqu'un]",
+        "common_mistake": "❌ Je ne peux pas me passer à mon café. ➜ ✅ Je ne peux pas me passer de mon café.",
         "slot_level": "B2",
         "review": true
       },
@@ -2676,19 +2673,22 @@
         "review": true
       },
       "B2": {
-        "id": "fr:se-passer:verb",
-        "word": "se passer",
-        "level": "A2",
-        "definition": "Arriver, avoir lieu.",
-        "example": "Elle ne peut plus se passer de son ordinateur.",
-        "transcription": "/sə pɑse/",
-        "emoji": "⚡",
+        "id": "fr:oublier:verb",
+        "word": "oublier",
+        "level": "A1",
+        "definition": "Ne plus avoir en mémoire quelque chose.",
+        "example": "N'oublie pas de fermer la porte à clé.",
+        "transcription": "/u.bli.je/",
+        "emoji": "🤷",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "se passer de [quelque chose / quelqu'un]",
-        "common_mistake": "❌ Je ne peux pas me passer à mon café. ➜ ✅ Je ne peux pas me passer de mon café.",
+        "pattern": "oublier de [faire quelque chose]",
+        "common_mistake": "❌ J'ai oublié de mes clés. ➜ ✅ J'ai oublié mes clés.",
+        "antonyms": [
+          "se souvenir"
+        ],
         "slot_level": "B2",
         "review": true
       },
@@ -2728,21 +2728,21 @@
     },
     "2026-12-26": {
       "A1": {
-        "id": "fr:refuser:verb",
-        "word": "refuser",
+        "id": "fr:savoir:verb",
+        "word": "savoir",
         "level": "A1",
-        "definition": "Exprimer son non ou rejet.",
-        "example": "Le client refuse de signer ce contrat abusif.",
-        "transcription": "/ʁə.fy.ze/",
-        "emoji": "❌",
-        "preposition": "de",
+        "definition": "Avoir la connaissance de quelque chose.",
+        "example": "Il sait tout sur l'histoire.",
+        "transcription": "/sa.vwaʁ/",
+        "emoji": "🧠",
+        "preposition": "sur",
         "prepositions": [
-          "de"
+          "sur"
         ],
-        "pattern": "refuser [quelque chose] / de [verbe]",
-        "common_mistake": "❌ Il refuse à payer l'amende. ➜ ✅ Il refuse de payer l'amende.",
+        "pattern": "savoir / savoir sur [sujet]",
+        "common_mistake": "❌ Je sais de la vérité. ➜ ✅ Je sais la vérité.",
         "antonyms": [
-          "accepter"
+          "ignorer"
         ],
         "slot_level": "A1",
         "review": false
@@ -2789,22 +2789,19 @@
         "review": true
       },
       "B2": {
-        "id": "fr:oublier:verb",
-        "word": "oublier",
+        "id": "fr:manger:verb",
+        "word": "manger",
         "level": "A1",
-        "definition": "Ne plus avoir en mémoire quelque chose.",
-        "example": "N'oublie pas de fermer la porte à clé.",
-        "transcription": "/u.bli.je/",
-        "emoji": "🤷",
-        "preposition": "de",
+        "definition": "Mâcher et avaler un aliment.",
+        "example": "Nous mangeons de la soupe chaude à midi.",
+        "transcription": "/mɑ̃.ʒe/",
+        "emoji": "🍽️",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "oublier de [faire quelque chose]",
-        "common_mistake": "❌ J'ai oublié de mes clés. ➜ ✅ J'ai oublié mes clés.",
-        "antonyms": [
-          "se souvenir"
-        ],
+        "pattern": "manger [quelque chose]",
+        "common_mistake": "❌ Je mange de la pomme à le matin. ➜ ✅ Je mange une pomme le matin.",
         "slot_level": "B2",
         "review": true
       },
@@ -2844,21 +2841,21 @@
     },
     "2026-12-27": {
       "A1": {
-        "id": "fr:savoir:verb",
-        "word": "savoir",
+        "id": "fr:travailler:verb",
+        "word": "travailler",
         "level": "A1",
-        "definition": "Avoir la connaissance de quelque chose.",
-        "example": "Il sait tout sur l'histoire.",
-        "transcription": "/sa.vwaʁ/",
-        "emoji": "🧠",
-        "preposition": "sur",
+        "definition": "Faire un métier pour gagner de l'argent.",
+        "example": "Elle travaille dans une grande banque.",
+        "transcription": "/tʁa.va.je/",
+        "emoji": "💼",
+        "preposition": "à",
         "prepositions": [
-          "sur"
+          "à"
         ],
-        "pattern": "savoir / savoir sur [sujet]",
-        "common_mistake": "❌ Je sais de la vérité. ➜ ✅ Je sais la vérité.",
+        "pattern": "travailler à / dans / pour [lieu / entreprise]",
+        "common_mistake": "❌ Il travaille pour le hôpital. ➜ ✅ Il travaille à l'hôpital.",
         "antonyms": [
-          "ignorer"
+          "se reposer"
         ],
         "slot_level": "A1",
         "review": false
@@ -2899,19 +2896,19 @@
         "review": true
       },
       "B2": {
-        "id": "fr:manger:verb",
-        "word": "manger",
+        "id": "fr:habiter:verb",
+        "word": "habiter",
         "level": "A1",
-        "definition": "Mâcher et avaler un aliment.",
-        "example": "Nous mangeons de la soupe chaude à midi.",
-        "transcription": "/mɑ̃.ʒe/",
-        "emoji": "🍽️",
-        "preposition": "none",
+        "definition": "Avoir sa maison dans un endroit.",
+        "example": "J'habite à Lyon depuis deux ans.",
+        "transcription": "/a.bi.te/",
+        "emoji": "🏠",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à"
         ],
-        "pattern": "manger [quelque chose]",
-        "common_mistake": "❌ Je mange de la pomme à le matin. ➜ ✅ Je mange une pomme le matin.",
+        "pattern": "habiter à / en / dans [lieu]",
+        "common_mistake": "❌ J'habite en Paris. ➜ ✅ J'habite à Paris.",
         "slot_level": "B2",
         "review": true
       },
@@ -2952,21 +2949,21 @@
     },
     "2026-12-28": {
       "A1": {
-        "id": "fr:travailler:verb",
-        "word": "travailler",
+        "id": "fr:se-souvenir:verb",
+        "word": "se souvenir",
         "level": "A1",
-        "definition": "Faire un métier pour gagner de l'argent.",
-        "example": "Elle travaille dans une grande banque.",
-        "transcription": "/tʁa.va.je/",
-        "emoji": "💼",
-        "preposition": "à",
+        "definition": "Avoir une chose dans la tête.",
+        "example": "Je me souviens très bien du jour de notre rencontre.",
+        "transcription": "/sə.su.və.niʁ/",
+        "emoji": "🧠",
+        "preposition": "de",
         "prepositions": [
-          "à"
+          "de"
         ],
-        "pattern": "travailler à / dans / pour [lieu / entreprise]",
-        "common_mistake": "❌ Il travaille pour le hôpital. ➜ ✅ Il travaille à l'hôpital.",
+        "pattern": "se souvenir de [quelque chose / quelqu'un]",
+        "common_mistake": "❌ Je me souviens ce moment. ➜ ✅ Je me souviens de ce moment.",
         "antonyms": [
-          "se reposer"
+          "oublier"
         ],
         "slot_level": "A1",
         "review": false
@@ -2989,36 +2986,39 @@
         "review": true
       },
       "B1": {
-        "id": "fr:feliciter:verb",
-        "word": "féliciter",
-        "level": "A2",
-        "definition": "Complimenter quelqu'un pour un succès.",
-        "example": "Le directeur félicite l'équipe de son excellent travail.",
-        "transcription": "/fe.li.si.te/",
-        "emoji": "🎉",
+        "id": "fr:oublier:verb",
+        "word": "oublier",
+        "level": "A1",
+        "definition": "Ne plus avoir en mémoire quelque chose.",
+        "example": "N'oublie pas de fermer la porte à clé.",
+        "transcription": "/u.bli.je/",
+        "emoji": "🤷",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "féliciter [quelqu'un] de / pour [réussite]",
-        "common_mistake": "❌ Je félicite à mon ami pour son succès. ➜ ✅ Je félicite mon ami pour son succès.",
+        "pattern": "oublier de [faire quelque chose]",
+        "common_mistake": "❌ J'ai oublié de mes clés. ➜ ✅ J'ai oublié mes clés.",
+        "antonyms": [
+          "se souvenir"
+        ],
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "fr:habiter:verb",
-        "word": "habiter",
-        "level": "A1",
-        "definition": "Avoir sa maison dans un endroit.",
-        "example": "J'habite à Lyon depuis deux ans.",
-        "transcription": "/a.bi.te/",
-        "emoji": "🏠",
-        "preposition": "à",
+        "id": "fr:remercier:verb",
+        "word": "remercier",
+        "level": "A2",
+        "definition": "Exprimer sa gratitude envers quelqu'un.",
+        "example": "Je vous remercie de votre aide si précieuse.",
+        "transcription": "/ʁə.mɛʁ.sje/",
+        "emoji": "🙏",
+        "preposition": "de",
         "prepositions": [
-          "à"
+          "de"
         ],
-        "pattern": "habiter à / en / dans [lieu]",
-        "common_mistake": "❌ J'habite en Paris. ➜ ✅ J'habite à Paris.",
+        "pattern": "remercier [quelqu'un] de / pour [quelque chose]",
+        "common_mistake": "❌ Je remercie à vous pour l'invitation. ➜ ✅ Je vous remercie pour l'invitation.",
         "slot_level": "B2",
         "review": true
       },
@@ -3062,22 +3062,19 @@
     },
     "2026-12-29": {
       "A1": {
-        "id": "fr:se-souvenir:verb",
-        "word": "se souvenir",
+        "id": "fr:habiter:verb",
+        "word": "habiter",
         "level": "A1",
-        "definition": "Garder en mémoire un événement passé.",
-        "example": "Je me souviens très bien du jour de notre rencontre.",
-        "transcription": "/sə.su.və.niʁ/",
-        "emoji": "🧠",
-        "preposition": "de",
+        "definition": "Avoir sa maison dans un endroit.",
+        "example": "J'habite à Lyon depuis deux ans.",
+        "transcription": "/a.bi.te/",
+        "emoji": "🏠",
+        "preposition": "à",
         "prepositions": [
-          "de"
+          "à"
         ],
-        "pattern": "se souvenir de [quelque chose / quelqu'un]",
-        "common_mistake": "❌ Je me souviens ce moment. ➜ ✅ Je me souviens de ce moment.",
-        "antonyms": [
-          "oublier"
-        ],
+        "pattern": "habiter à / en / dans [lieu]",
+        "common_mistake": "❌ J'habite en Paris. ➜ ✅ J'habite à Paris.",
         "slot_level": "A1",
         "review": false
       },
@@ -3099,36 +3096,36 @@
         "review": true
       },
       "B1": {
-        "id": "fr:inviter:verb",
-        "word": "inviter",
-        "level": "A1",
-        "definition": "Prier quelqu'un de venir à une fête.",
-        "example": "Elle invite son amie à célébrer son anniversaire.",
-        "transcription": "/ɛ̃.vi.te/",
-        "emoji": "💌",
-        "preposition": "à",
-        "prepositions": [
-          "à"
-        ],
-        "pattern": "inviter [quelqu'un] à [événement / verbe]",
-        "common_mistake": "❌ Je t'invite de venir à ma fête. ➜ ✅ Je t'invite à venir à ma fête.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "fr:remercier:verb",
-        "word": "remercier",
+        "id": "fr:feliciter:verb",
+        "word": "féliciter",
         "level": "A2",
-        "definition": "Exprimer sa gratitude envers quelqu'un.",
-        "example": "Je vous remercie de votre aide si précieuse.",
-        "transcription": "/ʁə.mɛʁ.sje/",
-        "emoji": "🙏",
+        "definition": "Complimenter quelqu'un pour un succès.",
+        "example": "Le directeur félicite l'équipe de son excellent travail.",
+        "transcription": "/fe.li.si.te/",
+        "emoji": "🎉",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "remercier [quelqu'un] de / pour [quelque chose]",
-        "common_mistake": "❌ Je remercie à vous pour l'invitation. ➜ ✅ Je vous remercie pour l'invitation.",
+        "pattern": "féliciter [quelqu'un] de / pour [réussite]",
+        "common_mistake": "❌ Je félicite à mon ami pour son succès. ➜ ✅ Je félicite mon ami pour son succès.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "fr:souhaiter:verb",
+        "word": "souhaiter",
+        "level": "B1",
+        "definition": "Vouloir quelque chose pour soi ou pour un autre.",
+        "example": "Je souhaite réserver une chambre pour deux nuits.",
+        "transcription": "/su.e.te/",
+        "emoji": "🙏",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "souhaiter [quelque chose / verbe]",
+        "common_mistake": "❌ Je souhaite de partir en vacances. ➜ ✅ Je souhaite partir en vacances.",
         "slot_level": "B2",
         "review": true
       },
@@ -3172,19 +3169,22 @@
     },
     "2026-12-30": {
       "A1": {
-        "id": "fr:habiter:verb",
-        "word": "habiter",
+        "id": "fr:repondre:verb",
+        "word": "répondre",
         "level": "A1",
-        "definition": "Avoir sa maison dans un endroit.",
-        "example": "J'habite à Lyon depuis deux ans.",
-        "transcription": "/a.bi.te/",
-        "emoji": "🏠",
+        "definition": "Donner une réponse à une question.",
+        "example": "Le candidat répond aux questions du jury.",
+        "transcription": "/ʁe.pɔ̃dʁ/",
+        "emoji": "💬",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "habiter à / en / dans [lieu]",
-        "common_mistake": "❌ J'habite en Paris. ➜ ✅ J'habite à Paris.",
+        "pattern": "répondre à [quelqu'un / une question]",
+        "common_mistake": "❌ J'ai répondu la lettre hier. ➜ ✅ J'ai répondu à la lettre hier.",
+        "antonyms": [
+          "demander"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -3225,19 +3225,19 @@
         "review": true
       },
       "B2": {
-        "id": "fr:souhaiter:verb",
-        "word": "souhaiter",
-        "level": "B1",
-        "definition": "Vouloir quelque chose pour soi ou pour un autre.",
-        "example": "Je souhaite réserver une chambre pour deux nuits.",
-        "transcription": "/su.e.te/",
-        "emoji": "🙏",
+        "id": "fr:boire:verb",
+        "word": "boire",
+        "level": "A1",
+        "definition": "Avaler un liquide.",
+        "example": "Elle boit un verre d’eau fraîche.",
+        "transcription": "/bwaʁ/",
+        "emoji": "🥛",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "souhaiter [quelque chose / verbe]",
-        "common_mistake": "❌ Je souhaite de partir en vacances. ➜ ✅ Je souhaite partir en vacances.",
+        "pattern": "boire [un liquide]",
+        "common_mistake": "❌ Boire à du thé. ➔ ✅ Boire du thé.",
         "slot_level": "B2",
         "review": true
       },
@@ -3277,22 +3277,19 @@
     },
     "2026-12-31": {
       "A1": {
-        "id": "fr:repondre:verb",
-        "word": "répondre",
+        "id": "fr:vouloir:verb",
+        "word": "vouloir",
         "level": "A1",
-        "definition": "Donner une réponse à une question.",
-        "example": "Le candidat répond aux questions du jury.",
-        "transcription": "/ʁe.pɔ̃dʁ/",
-        "emoji": "💬",
-        "preposition": "à",
+        "definition": "Avoir le désir de faire ou d'obtenir quelque chose.",
+        "example": "Je veux apprendre le français rapidement.",
+        "transcription": "/vu.lwaʁ/",
+        "emoji": "💭",
+        "preposition": "none",
         "prepositions": [
-          "à"
+          "none"
         ],
-        "pattern": "répondre à [quelqu'un / une question]",
-        "common_mistake": "❌ J'ai répondu la lettre hier. ➜ ✅ J'ai répondu à la lettre hier.",
-        "antonyms": [
-          "demander"
-        ],
+        "pattern": "vouloir [quelque chose / verbe]",
+        "common_mistake": "❌ Je veux pour un café. ➜ ✅ Je veux un café.",
         "slot_level": "A1",
         "review": false
       },
