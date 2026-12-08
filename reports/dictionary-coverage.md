@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,340**
-- Entries inside declared scope: **33,636**
-- Missing against in-scope floors: **22,153** entries
+- Entries audited: **38,427**
+- Entries inside declared scope: **33,723**
+- Missing against in-scope floors: **22,134** entries
 - Missing pronunciation (IPA or transliteration): **4,238**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -46,7 +46,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
 | 2 | `el` | 2424 | 2972 | 47 |
-| 3 | `fr` | 4401 | 2561 | 3 |
+| 3 | `fr` | 4488 | 2542 | 3 |
 | 4 | `it` | 3543 | 1985 | 59 |
 | 5 | `tt` | 534 | 1566 | 50 |
 | 6 | `ba` | 553 | 1547 | 51 |
@@ -131,15 +131,15 @@ Declared scope: A1 → A2. In-scope entries: 1287. Missing against floors: **813
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4401. Missing against floors: **2561**. Missing core themes: **3**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4488. Missing against floors: **2542**. Missing core themes: **3**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1742 | 900 | 0 | — |
-| A2 | 1220 | 1200 | 0 | — |
-| B1 | 774 | 1500 | 726 | — |
-| B2 | 452 | 1500 | 1048 | geography, sports |
-| C1 | 213 | 1000 | 787 | transport |
+| A1 | 1759 | 900 | 0 | — |
+| A2 | 1271 | 1200 | 0 | — |
+| B1 | 790 | 1500 | 710 | — |
+| B2 | 454 | 1500 | 1046 | geography, sports |
+| C1 | 214 | 1000 | 786 | transport |
 
 ### `hy`
 

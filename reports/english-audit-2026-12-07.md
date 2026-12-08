@@ -650,4 +650,4 @@ Added the remaining secondary senses identified by the older Oxford review repor
 - `shell` artillery projectile carries `sensitive-topic`; coverage is now 26 entries.
 - `self` compounds are separate lexical items, not a sense of `self`, and remain a separate compound batch. `regional` has only the “relating to a region” sense, so no second entry was created.
 
-English entries: 13,810. Total vocabulary: 38,340. `npm run validate` exits 0 and all 22 test targets pass. Details: `reports/english-editorial-closeout-2026-12-08.md`.
+English entries: 13,810. Total vocabulary: 38,427. `npm run validate` exits 0 and all 22 test targets pass. Details: `reports/english-editorial-closeout-2026-12-08.md`.

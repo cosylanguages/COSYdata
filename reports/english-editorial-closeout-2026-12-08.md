@@ -84,7 +84,7 @@ Sense groups were normalised for `cast`, `pitch`, `mount`, `seal`, `stroke`, `id
 - `regional` has only the “relating to a region” sense, so no second entry was created.
 - No other secondary sense from the older reports remains open.
 
-English entries: 13,810. Total vocabulary: 38,340.
+English entries: 13,810. Total vocabulary: 38,427.
 
 ## Sources
 
