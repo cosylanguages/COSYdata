@@ -25,3 +25,7 @@
 - Function words: `alongside`, `apart`, `aside`, `cannot`, `else`, `per`, `whatever`, `whoever`, `downward`, `upward`.
 - Verbs with several senses: `cast`, `curb`, `curl`, `dare`, `engage`, `mount`, `pitch`, `pose`, `prospect`, `rid`, `seal`, `strip`, `stroke`, `trace`.
 - Others: `ad` (id `en:ad:noun` is retired and cannot be reused), `bacteria`, `behalf`, `sack`, `self`, `spite`.
+
+## Status 2026-12-08 — confirmed
+
+The `sensitive-topic` tag is intentional metadata, not a validation rule. Twenty-six English entries now carry it: the original 24, the smoking-pipe sense of `pipe` and the artillery-projectile sense of `shell`. `enemy`, `god`, `military` and `navy` remain untagged because they are institutional or neutral. The policy is in `docs/sensitive-topics.md`.
