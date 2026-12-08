@@ -6,14 +6,14 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,783**
-- Entries inside declared scope: **34,079**
-- Missing against in-scope floors: **21,879** entries
+- Entries audited: **38,866**
+- Entries inside declared scope: **34,162**
+- Missing against in-scope floors: **21,813** entries
 - Missing pronunciation (IPA or transliteration): **3,964**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **2**
-- Level/folder mismatches: **3**
+- Level/folder mismatches: **7**
 
 ## Coverage matrix
 
@@ -30,7 +30,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `el` | 1196 | **790** ! | **272** ! | **230** ! | - (84) | - (143) | 2715 | 2908 |
 | `en` | 1775 | 3160 | 3229 | 2697 | 1874 | - (1096) | 13831 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
-| `fr` | 1772 | 1338 | **947** ! | **488** ! | **214** ! | - (307) | 5066 | 2351 |
+| `fr` | 1778 | 1349 | **987** ! | **514** ! | **214** ! | - (307) | 5149 | 2285 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
 | `it` | 1328 | **905** ! | **958** ! | **352** ! | - (166) | - (305) | 4014 | 1985 |
 | `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
@@ -46,7 +46,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | ---: | --- | ---: | ---: | ---: |
 | 1 | `ru` | 2977 | 3279 | 48 |
 | 2 | `el` | 2488 | 2908 | 45 |
-| 3 | `fr` | 4759 | 2351 | 2 |
+| 3 | `fr` | 4842 | 2285 | 2 |
 | 4 | `it` | 3543 | 1985 | 59 |
 | 5 | `tt` | 534 | 1566 | 50 |
 | 6 | `ba` | 553 | 1547 | 51 |
@@ -131,14 +131,14 @@ Declared scope: A1 → A2. In-scope entries: 1287. Missing against floors: **813
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4759. Missing against floors: **2351**. Missing core themes: **2**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 4842. Missing against floors: **2285**. Missing core themes: **2**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1772 | 900 | 0 | — |
-| A2 | 1338 | 1200 | 0 | — |
-| B1 | 947 | 1500 | 553 | — |
-| B2 | 488 | 1500 | 1012 | geography |
+| A1 | 1778 | 900 | 0 | — |
+| A2 | 1349 | 1200 | 0 | — |
+| B1 | 987 | 1500 | 513 | — |
+| B2 | 514 | 1500 | 986 | geography |
 | C1 | 214 | 1000 | 786 | transport |
 
 ### `hy`
@@ -208,10 +208,14 @@ These are not editorial judgements; each one is checkable against the data.
 
 None.
 
-### Level/folder mismatches (3)
+### Level/folder mismatches (7)
 
 - `fr:pizza:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
+- `fr:bord:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
+- `fr:sable:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
+- `fr:image:noun` is in `a2/` but carries level A1 (fr/a2/general.json).
 - `fr:houblon:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
+- `fr:interrogatif:adjective` is in `b2/` but carries level B1 (fr/b2/descriptors.json).
 - `it:sostenere-che:verb` is in `b2/` but carries level B1 (it/b2/actions.json).
 
 ### Duplicate word+form+sense groups (2)

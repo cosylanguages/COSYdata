@@ -362,7 +362,7 @@
         "id": "fr:penser:verb",
         "word": "penser",
         "level": "A1",
-        "definition": "Former des idées dans son esprit.",
+        "definition": "Avoir des idées dans la tête.",
         "example": "Je pense que c'est une excellente idée.",
         "transcription": "/pɑ̃.se/",
         "emoji": "🤔",
@@ -466,13 +466,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:se-disputer:verb",
-        "word": "se disputer",
-        "level": "A2",
-        "definition": "Ne pas être d'accord avec quelqu'un de façon colérique ou énergique.",
-        "example": "Ils se disputent souvent à propos de l'argent et des horaires de travail.",
-        "transcription": "/sə dispyte/",
-        "emoji": "🗣️",
+        "id": "fr:inviter:verb",
+        "word": "inviter",
+        "level": "A1",
+        "definition": "Prier quelqu'un de venir à une fête.",
+        "example": "Elle invite ses amis pour son anniversaire.",
+        "transcription": "/ɛ̃.vi.te/",
+        "emoji": "💌",
         "slot_level": "B1",
         "review": true
       },
@@ -589,7 +589,7 @@
         "id": "fr:penser:verb",
         "word": "penser",
         "level": "A1",
-        "definition": "Former des idées dans son esprit.",
+        "definition": "Avoir des idées dans la tête.",
         "example": "Je pense que c'est une excellente idée.",
         "transcription": "/pɑ̃.se/",
         "emoji": "🤔",
@@ -839,26 +839,29 @@
         "review": true
       },
       "B2": {
-        "id": "fr:se-plaindre:verb",
-        "word": "se plaindre",
+        "id": "fr:allumer:verb",
+        "word": "allumer",
         "level": "A2",
-        "definition": "Exprimer son mécontentement.",
-        "example": "Le client se plaint du bruit de la rue.",
-        "transcription": "/sə.plɛ̃dʁ/",
-        "emoji": "🗣️",
+        "definition": "Faire marcher une lampe.",
+        "example": "J'allume la lampe de bureau pour lire.",
+        "transcription": "/a.ly.me/",
+        "emoji": "💡",
+        "antonyms": [
+          "éteindre"
+        ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "fr:finir:verb",
-        "word": "finir",
-        "level": "A1",
-        "definition": "Arriver à la fin.",
-        "example": "Je finis mes devoirs avant de sortir.",
-        "transcription": "/fi.niʁ/",
-        "emoji": "🏁",
+        "id": "fr:envoyer:verb",
+        "word": "envoyer",
+        "level": "A2",
+        "definition": "Faire parvenir un message ou un objet.",
+        "example": "J'envoie une lettre par la poste.",
+        "transcription": "/ɑ̃.vwa.je/",
+        "emoji": "📤",
         "antonyms": [
-          "commencer"
+          "recevoir"
         ],
         "slot_level": "C1",
         "review": true
@@ -1201,13 +1204,13 @@
         "review": true
       },
       "B2": {
-        "id": "fr:changer:verb",
-        "word": "changer",
-        "level": "A1",
-        "definition": "Prendre une autre forme ou mettre autre chose.",
-        "example": "Le temps change vite en montagne.",
-        "transcription": "/ʃɑ̃.ʒe/",
-        "emoji": "🔄",
+        "id": "fr:se-plaindre:verb",
+        "word": "se plaindre",
+        "level": "A2",
+        "definition": "Exprimer son mécontentement.",
+        "example": "Le client se plaint du bruit de la rue.",
+        "transcription": "/sə.plɛ̃dʁ/",
+        "emoji": "🗣️",
         "slot_level": "B2",
         "review": true
       },
@@ -1297,13 +1300,13 @@
         "review": true
       },
       "C2": {
-        "id": "fr:remarquer:verb",
-        "word": "remarquer",
+        "id": "fr:marcher:verb",
+        "word": "marcher",
         "level": "A1",
-        "definition": "Voir ou comprendre une chose.",
-        "example": "As-tu remarqué le nouveau bureau ?",
-        "transcription": "/ʁə.maʁ.ke/",
-        "emoji": "👀",
+        "definition": "Se bouger à pied en faisant des pas.",
+        "example": "Nous marchons dans le parc au soleil.",
+        "transcription": "/maʁ.ʃe/",
+        "emoji": "🚶",
         "slot_level": "C2",
         "review": true
       }
@@ -1505,15 +1508,15 @@
         "review": true
       },
       "C1": {
-        "id": "fr:gagner:verb",
-        "word": "gagner",
-        "level": "A2",
-        "definition": "Être le premier dans un jeu.",
-        "example": "Notre équipe de football a gagné le match.",
-        "transcription": "/ɡa.ɲe/",
-        "emoji": "🏆",
+        "id": "fr:finir:verb",
+        "word": "finir",
+        "level": "A1",
+        "definition": "Arriver à la fin.",
+        "example": "Je finis mes devoirs avant de sortir.",
+        "transcription": "/fi.niʁ/",
+        "emoji": "🏁",
         "antonyms": [
-          "perdre"
+          "commencer"
         ],
         "slot_level": "C1",
         "review": true
@@ -1565,13 +1568,13 @@
         "review": true
       },
       "B2": {
-        "id": "fr:voler:verb",
-        "word": "voler",
+        "id": "fr:changer:verb",
+        "word": "changer",
         "level": "A1",
-        "definition": "Se bouger dans l'air.",
-        "example": "Les oiseaux volent haut dans le ciel.",
-        "transcription": "/vɔ.le/",
-        "emoji": "✈️",
+        "definition": "Prendre une autre forme ou mettre autre chose.",
+        "example": "Le temps change vite en montagne.",
+        "transcription": "/ʃɑ̃.ʒe/",
+        "emoji": "🔄",
         "slot_level": "B2",
         "review": true
       },
@@ -1606,7 +1609,7 @@
         "id": "fr:tomber:verb",
         "word": "tomber",
         "level": "A1",
-        "definition": "Être entraîné vers le bas par son poids.",
+        "definition": "Aller vers le sol.",
         "example": "Les feuilles mortes tombent des arbres.",
         "transcription": "/tɔ̃.be/",
         "emoji": "🍂",
@@ -1636,12 +1639,13 @@
         "review": true
       },
       "B2": {
-        "id": "fr:accorder:verb",
-        "word": "accorder",
-        "level": "B1",
-        "definition": "Donner quelque chose à quelqu’un.",
-        "example": "Le professeur accorde une pause.",
-        "transcription": "/a.kɔʁ.de/",
+        "id": "fr:voler:verb",
+        "word": "voler",
+        "level": "A1",
+        "definition": "Se bouger dans l'air.",
+        "example": "Les oiseaux volent haut dans le ciel.",
+        "transcription": "/vɔ.le/",
+        "emoji": "✈️",
         "slot_level": "B2",
         "review": true
       },
@@ -1649,7 +1653,7 @@
         "id": "fr:voyager:verb",
         "word": "voyager",
         "level": "A2",
-        "definition": "Faire des déplacements dans des pays éloignés.",
+        "definition": "Aller dans un autre pays.",
         "example": "J'adore voyager et découvrir de nouvelles cultures.",
         "transcription": "/vwa.ja.ʒe/",
         "emoji": "✈️",
@@ -1705,13 +1709,12 @@
         "review": true
       },
       "B2": {
-        "id": "fr:preparer:verb",
-        "word": "préparer",
-        "level": "A2",
-        "definition": "Rendre quelque chose prêt ; se mettre en état.",
-        "example": "Il prépare un ordre du jour détaillé avant chaque réunion.",
-        "transcription": "/pʁepaʁe/",
-        "emoji": "📝",
+        "id": "fr:accorder:verb",
+        "word": "accorder",
+        "level": "B1",
+        "definition": "Donner quelque chose à quelqu’un.",
+        "example": "Le professeur accorde une pause.",
+        "transcription": "/a.kɔʁ.de/",
         "slot_level": "B2",
         "review": true
       },
@@ -1730,13 +1733,13 @@
         "review": true
       },
       "C2": {
-        "id": "fr:ajouter:verb",
-        "word": "ajouter",
+        "id": "fr:remarquer:verb",
+        "word": "remarquer",
         "level": "A1",
-        "definition": "Mettre une chose avec une autre.",
-        "example": "Ajoute du sucre au thé.",
-        "transcription": "/a.ʒu.te/",
-        "emoji": "➕",
+        "definition": "Voir ou comprendre une chose.",
+        "example": "As-tu remarqué le nouveau bureau ?",
+        "transcription": "/ʁə.maʁ.ke/",
+        "emoji": "👀",
         "slot_level": "C2",
         "review": true
       }
@@ -1776,13 +1779,13 @@
         "review": true
       },
       "B2": {
-        "id": "fr:louer:verb",
-        "word": "louer",
+        "id": "fr:preparer:verb",
+        "word": "préparer",
         "level": "A2",
-        "definition": "Payer régulièrement pour utiliser un bien appartenant à quelqu'un d'autre.",
-        "example": "Ils préfèrent louer un appartement meublé.",
-        "transcription": "/lwe/",
-        "emoji": "🏠",
+        "definition": "Rendre quelque chose prêt ; se mettre en état.",
+        "example": "Il prépare un ordre du jour détaillé avant chaque réunion.",
+        "transcription": "/pʁepaʁe/",
+        "emoji": "📝",
         "slot_level": "B2",
         "review": true
       },
@@ -1849,27 +1852,27 @@
         "review": true
       },
       "B2": {
-        "id": "fr:gaspiller:verb",
-        "word": "gaspiller",
+        "id": "fr:louer:verb",
+        "word": "louer",
         "level": "A2",
-        "definition": "Dépenser inutilement du temps ou de l'argent.",
-        "example": "Il ne faut pas gaspiller la nourriture.",
-        "transcription": "/ɡas.pi.je/",
-        "emoji": "🗑️",
-        "antonyms": [
-          "économiser"
-        ],
+        "definition": "Payer régulièrement pour utiliser un bien appartenant à quelqu'un d'autre.",
+        "example": "Ils préfèrent louer un appartement meublé.",
+        "transcription": "/lwe/",
+        "emoji": "🏠",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "fr:se-disputer:verb",
-        "word": "se disputer",
+        "id": "fr:gagner:verb",
+        "word": "gagner",
         "level": "A2",
-        "definition": "Ne pas être d'accord avec quelqu'un de façon colérique ou énergique.",
-        "example": "Ils se disputent souvent à propos de l'argent et des horaires de travail.",
-        "transcription": "/sə dispyte/",
-        "emoji": "🗣️",
+        "definition": "Être le premier dans un jeu.",
+        "example": "Notre équipe de football a gagné le match.",
+        "transcription": "/ɡa.ɲe/",
+        "emoji": "🏆",
+        "antonyms": [
+          "perdre"
+        ],
         "slot_level": "C1",
         "review": true
       },
@@ -1926,34 +1929,38 @@
         "review": true
       },
       "B2": {
-        "id": "fr:raconter:verb",
-        "word": "raconter",
-        "level": "A1",
-        "definition": "Dire une histoire ou des faits à quelqu'un.",
-        "example": "Grand-père aime raconter une histoire aux enfants.",
-        "transcription": "/ʁa.kɔ̃.te/",
-        "emoji": "📖",
+        "id": "fr:gaspiller:verb",
+        "word": "gaspiller",
+        "level": "A2",
+        "definition": "Dépenser inutilement du temps ou de l'argent.",
+        "example": "Il ne faut pas gaspiller la nourriture.",
+        "transcription": "/ɡas.pi.je/",
+        "emoji": "🗑️",
+        "antonyms": [
+          "économiser"
+        ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "fr:regarder:verb",
-        "word": "regarder",
-        "level": "A1",
-        "definition": "Porter ses yeux sur quelque chose.",
-        "example": "Nous regardons un film à la télévision.",
-        "transcription": "/ʁə.ɡaʁ.de/",
-        "emoji": "📺",
+        "id": "fr:se-disputer:verb",
+        "word": "se disputer",
+        "level": "A2",
+        "definition": "Ne pas être d'accord avec quelqu'un de façon colérique ou énergique.",
+        "example": "Ils se disputent souvent à propos de l'argent et des horaires de travail.",
+        "transcription": "/sə dispyte/",
+        "emoji": "🗣️",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "fr:eclairer:verb",
-        "word": "éclairer",
-        "level": "B1",
-        "definition": "Donner de la lumière.",
-        "example": "La lune éclaire le jardin.",
-        "transcription": "/e.klɛ.ʁe/",
+        "id": "fr:ajouter:verb",
+        "word": "ajouter",
+        "level": "A1",
+        "definition": "Mettre une chose avec une autre.",
+        "example": "Ajoute du sucre au thé.",
+        "transcription": "/a.ʒu.te/",
+        "emoji": "➕",
         "slot_level": "C2",
         "review": true
       }
@@ -1995,36 +2002,34 @@
         "review": false
       },
       "B2": {
-        "id": "fr:susciter:verb",
-        "word": "susciter",
-        "level": "B2",
-        "definition": "Faire naître un sentiment ou une réaction.",
-        "example": "Son discours suscite l’intérêt.",
-        "transcription": "/sy.si.te/",
-        "derivatives": [
-          "suscité (adjective)"
-        ],
+        "id": "fr:raconter:verb",
+        "word": "raconter",
+        "level": "A1",
+        "definition": "Dire une histoire ou des faits à quelqu'un.",
+        "example": "Grand-père aime raconter une histoire aux enfants.",
+        "transcription": "/ʁa.kɔ̃.te/",
+        "emoji": "📖",
         "slot_level": "B2",
-        "review": false
+        "review": true
       },
       "C1": {
-        "id": "fr:tromper:verb",
-        "word": "tromper",
-        "level": "B1",
-        "definition": "Mentir à quelqu'un ou le faire se méprendre.",
-        "example": "Il a trompé tout le monde avec son histoire.",
-        "transcription": "/tʁɔ̃.pe/",
+        "id": "fr:regarder:verb",
+        "word": "regarder",
+        "level": "A1",
+        "definition": "Porter ses yeux sur quelque chose.",
+        "example": "Nous regardons un film à la télévision.",
+        "transcription": "/ʁə.ɡaʁ.de/",
+        "emoji": "📺",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "fr:porter:verb",
-        "word": "porter",
-        "level": "A1",
-        "definition": "Prendre une chose et la bouger.",
-        "example": "Elle porte un manteau chaud en hiver.",
-        "transcription": "/pɔʁ.te/",
-        "emoji": "🎒",
+        "id": "fr:eclairer:verb",
+        "word": "éclairer",
+        "level": "B1",
+        "definition": "Donner de la lumière.",
+        "example": "La lune éclaire le jardin.",
+        "transcription": "/e.klɛ.ʁe/",
         "slot_level": "C2",
         "review": true
       }
