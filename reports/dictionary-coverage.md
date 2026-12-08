@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **38,730**
-- Entries inside declared scope: **34,026**
-- Missing against in-scope floors: **21,932** entries
+- Entries audited: **38,743**
+- Entries inside declared scope: **34,039**
+- Missing against in-scope floors: **21,919** entries
 - Missing pronunciation (IPA or transliteration): **3,964**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -27,7 +27,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `br` | **576** ! | **9** ! | - (1) | - (144) | - (3) | - (0) | 733 | 1515 |
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
-| `el` | 1196 | **737** ! | **272** ! | **230** ! | - (84) | - (143) | 2662 | 2961 |
+| `el` | 1196 | **750** ! | **272** ! | **230** ! | - (84) | - (143) | 2675 | 2948 |
 | `en` | 1775 | 3160 | 3229 | 2697 | 1874 | - (1096) | 13831 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
 | `fr` | 1772 | 1338 | **947** ! | **488** ! | **214** ! | - (307) | 5066 | 2351 |

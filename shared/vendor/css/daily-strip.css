@@ -245,14 +245,6 @@
     border-color: var(--cosy-color-sage-dark, #375742);
 }
 
-/* The age is chosen outside the strip; this note explains why a nearby card is shown. */
-.daily-strip-audience-note {
-    margin: 0.35rem 0 0;
-    font-size: 0.8rem;
-    font-style: italic;
-    color: var(--cosy-color-ink-soft, #4A4A4A);
-}
-
 /* The prompt filters wrap on narrow panels. */
 .daily-strip-filters {
     display: flex;
@@ -1001,3 +993,37 @@ body.cosy-dark-disabled .daily-strip-panel {
     .daily-strip-level-bar { border-radius: 18px; }
     .daily-strip-prompt { font-size: 1.15rem; }
 }
+
+/* Line-art icons: no emoji font dependency, no tofu boxes. */
+.daily-strip-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1em;
+    height: 1em;
+    flex: 0 0 auto;
+    vertical-align: -0.12em;
+}
+.daily-strip-icon svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.daily-strip-title-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--cosy-color-honey-dark, #7D4D03);
+}
+.daily-strip-title-icon .daily-strip-icon { width: 1.35rem; height: 1.35rem; }
+.daily-strip-tab .daily-strip-icon { width: 1.05rem; height: 1.05rem; }
+.daily-strip-streak .daily-strip-icon { width: 1rem; height: 1rem; color: var(--cosy-color-honey-dark, #7D4D03); }
+.daily-strip-chip .daily-strip-icon { width: .95rem; height: .95rem; margin-right: .15rem; }
+.daily-strip-listen-btn .daily-strip-icon,
+.daily-strip-toggle-translation-btn .daily-strip-icon,
+.daily-strip-reveal-btn .daily-strip-icon { width: .95rem; height: .95rem; margin-right: .1rem; }

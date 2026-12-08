@@ -688,4 +688,4 @@ Also in this pass:
 - `ms` records the weak form `/məz/` in `usage_note`.
 - `sticky`, `shiny` and `untidy` now carry comparatives and superlatives.
 
-English entries: 13,831. Total vocabulary: 38,730. `npm run validate` exits 0 and all 22 test targets pass.
+English entries: 13,831. Total vocabulary: 38,743. `npm run validate` exits 0 and all 22 test targets pass.
