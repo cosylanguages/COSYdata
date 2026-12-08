@@ -150,19 +150,6 @@ body.cosy-dark-disabled :is(.daily-directory-title, .daily-directory-desc) {
     color: var(--cosy-color-ink, #F5F5F4);
 }
 
-@media not all {
-    :root:not([data-theme="light"]) .daily-directory {
-        background: var(--cosy-color-surface, #1F2421);
-        border-color: var(--cosy-color-border, rgba(255, 255, 255, 0.12));
-    }
-    :root:not([data-theme="light"]) .daily-directory-card {
-        background: var(--cosy-color-surface-raised, #262C28);
-    }
-    :root:not([data-theme="light"]) :is(.daily-directory-title, .daily-directory-desc) {
-        color: var(--cosy-color-ink, #F5F5F4);
-    }
-}
-
 /* Compact one-line form, embedded under the hub daily strip */
 .daily-directory--compact {
     display: grid;
