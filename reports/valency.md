@@ -1,8 +1,8 @@
 # Valency audit
 
-Generated: 2026-12-08
+Generated: 2026-12-09
 
-Entries with `valency`: **5154**
+Entries with `valency`: **5088**
 Entries with a complement-taking transitivity but no `valency`: **13** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
@@ -13,7 +13,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `ba` | 117 |
 | `br` | 114 |
 | `cv` | 92 |
-| `de` | 381 |
+| `de` | 315 |
 | `el` | 298 |
 | `en` | 1782 |
 | `es` | 295 |
@@ -29,41 +29,41 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 267 |
+| `idiom` | 264 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4834 |
+| `verb` | 4771 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1477 |
-| A2 | 1333 |
+| A1 | 1476 |
+| A2 | 1344 |
 | B1 | 698 |
 | B2 | 533 |
-| C1 | 425 |
-| C2 | 688 |
+| C1 | 398 |
+| C2 | 639 |
 
 ## Pattern frequency
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3340 |
-| `sb` | 456 |
-| `sb/sth` | 456 |
-| `to-infinitive` | 158 |
+| `sth` | 3287 |
+| `sb/sth` | 454 |
+| `sb` | 452 |
+| `to-infinitive` | 157 |
 | `sth to sb` | 155 |
 | `that-clause` | 155 |
 | `sb sth` | 79 |
 | `adj` | 72 |
 | `to sth` | 68 |
-| `in sth` | 57 |
+| `in sth` | 56 |
 | `on sth` | 45 |
 | `to sb` | 45 |
 | `with sb` | 42 |
-| `on sb/sth` | 36 |
 | `gerund` | 33 |
+| `on sb/sth` | 33 |
 | `to a place` | 30 |
 | `with sth` | 30 |
 | `sb to do sth` | 29 |
@@ -73,7 +73,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `for sth` | 22 |
 | `from sth` | 21 |
 | `into sth` | 17 |
-| `with sb/sth` | 17 |
+| `with sb/sth` | 16 |
 | `for sb/sth` | 15 |
 | `about sth` | 14 |
 | `at sth` | 14 |
@@ -82,17 +82,17 @@ Invalid patterns or transitivity conflicts: **0**
 | `wh-clause` | 13 |
 | `bare infinitive` | 12 |
 | `of sth` | 10 |
-| `against sth` | 8 |
 | `from sb/sth` | 8 |
 | `of sb/sth` | 8 |
 | `sth with sth` | 8 |
+| `against sth` | 7 |
 | `at sb` | 7 |
-| `out of sth` | 6 |
 | `sb do sth` | 6 |
 | `sth from sb` | 6 |
 | `sth into sth` | 6 |
 | `sth to sth` | 6 |
 | `like sb/sth` | 5 |
+| `out of sth` | 5 |
 | `sb about sth` | 5 |
 | `sb sb` | 5 |
 | `sb to sb` | 5 |

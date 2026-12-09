@@ -19,7 +19,7 @@ patterns or transitivity conflicts and no German entry whose transitivity needs
 | Entry | Old | New | Reason |
 | --- | --- | --- | --- |
 | `de:auf-dem-holzweg-sein:idiom` | `copular` | `prepositional` | Fixed phrase `auf dem Holzweg sein` selects `auf` + dative. |
-| `de:aus-dem-h-uschen-sein:idiom` | `copular` | `prepositional` | Fixed phrase `aus dem Häuschen sein` selects `aus` + dative. |
+| `de:aus-dem-haeuschen-sein:idiom` | `copular` | `prepositional` | Fixed phrase `aus dem Häuschen sein` selects `aus` + dative. |
 
 ## Conventions
 
@@ -40,11 +40,11 @@ headword is correct:
 
 | ID | Headword |
 | --- | --- |
-| `de:beeintrchtigen:verb` | `beeinträchtigen` |
-| `de:ausschlieen:verb` | `ausschließen` |
-| `de:besttigen:verb` | `bestätigen` |
-| `de:abhngen-von:verb` | `abhängen von` |
-| `de:beschnigen:verb` | `beschönigen` |
+| `de:beeintraechtigen:verb` | `beeinträchtigen` |
+| `de:ausschliessen:verb` | `ausschließen` |
+| `de:bestaetigen:verb` | `bestätigen` |
+| `de:abhaengen-von:verb` | `abhängen von` |
+| `de:beschoenigen:verb` | `beschönigen` |
 
 They were left unchanged because the task did not authorise ID renames. A separate
 rename task should add aliases in `shared/id-aliases.json` and update every reference.

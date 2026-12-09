@@ -36,7 +36,7 @@ Added `transitivity` to 391 English C1/C2 lexical verbs and 33 verb idioms. The 
 | `en:sway:verb` | sway | `ambitransitive` | To swing rhythmically, or move someone to change their opinion or decision; influence; differs from move by emphasizing gentle, persuasive shifting. |
 | `en:theorise:verb` | theorise | `ambitransitive` | To develop or propose a theory about something. |
 | `en:deign:verb` | deign | `complex_transitive` | To do something that one considers beneath one's dignity or social position; condescend; differs from stoop by implying aristocratic haughtiness. |
-| `de:aus-dem-h-uschen-sein:idiom` | aus dem Häuschen sein | `copular` | Vor Freude ganz aufgeregt sein. |
+| `de:aus-dem-haeuschen-sein:idiom` | aus dem Häuschen sein | `copular` | Vor Freude ganz aufgeregt sein. |
 | `es:ser-u-a-y-carne:idiom` | ser uña y carne | `copular` | Ser dos personas inseparables. |
 | `pt:estar-com-a-corda-ao-pesco-o:idiom` | estar com a corda ao pescoço | `copular` | Estar sob grande pressão financeira. |
 | `pt:estar-com-a-faca-e-o-queijo-na-m-o:idiom` | estar com a faca e o queijo na mão | `copular` | Ter poder e condições para resolver uma situação. |
@@ -46,7 +46,7 @@ Added `transitivity` to 391 English C1/C2 lexical verbs and 33 verb idioms. The 
 | `br:mont-da-gerc-hat-dour-gant-ur-bouteg:idiom` | mont da gerc'hat dour gant ur bouteg | `intransitive` | Ober labour didalvoud, rak ne vez ket dour er paner. |
 | `br:mont-da-glask-avalo-er-dervenn:idiom` | mont da glask avaloù er dervenn | `intransitive` | Klask un dra en ul lec'h ma ne gaver ket anezhañ. |
 | `de:die-rechnung-ohne-den-wirt-machen:idiom` | die Rechnung ohne den Wirt machen | `intransitive` | Etwas planen, ohne die entscheidende Person zu berücksichtigen. |
-| `de:ins-fettn-pfchen-treten:idiom` | ins Fettnäpfchen treten | `intransitive` | Mit einer Äußerung Anstoß erregen. |
+| `de:ins-fettnaepfchen-treten:idiom` | ins Fettnäpfchen treten | `intransitive` | Mit einer Äußerung Anstoß erregen. |
 | `el:vazo-nero-sto-krasi-mou:idiom` | βάζω νερό στο κρασί μου | `intransitive` | Μετριάζω τις απαιτήσεις μου και γίνομαι πιο διαλλακτικός. |
 | `el:vazo-plati:idiom` | βάζω πλάτη | `intransitive` | Αναλαμβάνω το κύριο βάρος μιας δύσκολης δουλειάς. |
 | `el:vazo-tin-oura-sta-skelia:idiom` | βάζω την ουρά στα σκέλια | `intransitive` | Υποχωρώ από φόβο ή ντροπή. |

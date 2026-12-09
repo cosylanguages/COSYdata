@@ -6,10 +6,10 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **42,063**
-- Entries inside declared scope: **37,456**
-- Missing against in-scope floors: **18,613** entries
-- Missing pronunciation (IPA or transliteration): **2,787**
+- Entries audited: **42,541**
+- Entries inside declared scope: **38,124**
+- Missing against in-scope floors: **18,041** entries
+- Missing pronunciation (IPA or transliteration): **2,367**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **0**
@@ -26,7 +26,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `ba` | 900 | **469** ! | - (1) | - (106) | - (0) | - (0) | 1476 | 731 |
 | `br` | **572** ! | **12** ! | - (0) | - (0) | - (0) | - (0) | 584 | 1516 |
 | `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
-| `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
+| `de` | 999 | 1230 | - (153) | - (90) | - (0) | - (0) | 2472 | 0 |
 | `el` | 1196 | 1213 | **266** ! | **228** ! | - (84) | - (143) | 3130 | 2506 |
 | `en` | 1776 | 3161 | 3230 | 2717 | 1874 | - (1096) | 13854 | 0 |
 | `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
@@ -55,7 +55,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 9 | `pt` | 1276 | 824 | 28 |
 | 10 | `es` | 1287 | 813 | 28 |
 | 11 | `ba` | 1369 | 731 | 0 |
-| 12 | `de` | 1561 | 572 | 20 |
+| 12 | `de` | 2229 | 0 | 0 |
 | 13 | `en` | 12758 | 0 | 0 |
 | 14 | `tt` | 2129 | 0 | 0 |
 
@@ -90,12 +90,12 @@ Declared scope: A1 → A2. In-scope entries: 598. Missing against floors: **1502
 
 ### `de`
 
-Declared scope: A1 → A2. In-scope entries: 1561. Missing against floors: **572**. Missing core themes: **20**.
+Declared scope: A1 → A2. In-scope entries: 2229. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 933 | 900 | 0 | arts, measurement, nature, navigation, personality, shapes, society, sports, transport |
-| A2 | 628 | 1200 | 572 | activities, business, colors, crime, grammar, numbers, objects, personality, philosophy, science, shapes |
+| A1 | 999 | 900 | 0 | — |
+| A2 | 1230 | 1200 | 0 | — |
 
 ### `el`
 

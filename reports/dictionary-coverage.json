@@ -86,14 +86,14 @@
   },
   "totals": {
     "languages": 14,
-    "entries": 42063,
-    "inScopeEntries": 37456,
-    "inScopeDeficit": 18613
+    "entries": 42541,
+    "inScopeEntries": 38124,
+    "inScopeDeficit": 18041
   },
   "defects": {
     "duplicateIds": 0,
     "duplicateWordFormSense": 0,
-    "missingTranscription": 2787,
+    "missingTranscription": 2367,
     "foreignScript": 0,
     "levelFolderMismatch": 120,
     "invalidJson": 0
@@ -420,60 +420,38 @@
         "A2"
       ],
       "counts": {
-        "A1": 933,
-        "A2": 628,
-        "B1": 133,
+        "A1": 999,
+        "A2": 1230,
+        "B1": 153,
         "B2": 90,
-        "C1": 68,
-        "C2": 142
+        "C1": 0,
+        "C2": 0
       },
-      "total": 1994,
-      "totalInScope": 1561,
-      "totalDeficit": 572,
-      "missingThemeCount": 20,
+      "total": 2472,
+      "totalInScope": 2229,
+      "totalDeficit": 0,
+      "missingThemeCount": 0,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 933,
+          "count": 999,
           "floor": 900,
           "deficit": 0,
-          "missingThemes": [
-            "arts",
-            "measurement",
-            "nature",
-            "navigation",
-            "personality",
-            "shapes",
-            "society",
-            "sports",
-            "transport"
-          ]
+          "missingThemes": []
         },
         {
           "level": "A2",
           "inScope": true,
-          "count": 628,
+          "count": 1230,
           "floor": 1200,
-          "deficit": 572,
-          "missingThemes": [
-            "activities",
-            "business",
-            "colors",
-            "crime",
-            "grammar",
-            "numbers",
-            "objects",
-            "personality",
-            "philosophy",
-            "science",
-            "shapes"
-          ]
+          "deficit": 0,
+          "missingThemes": []
         },
         {
           "level": "B1",
           "inScope": false,
-          "count": 133,
+          "count": 153,
           "floor": 1500,
           "deficit": 0,
           "missingThemes": []
@@ -489,7 +467,7 @@
         {
           "level": "C1",
           "inScope": false,
-          "count": 68,
+          "count": 0,
           "floor": 1000,
           "deficit": 0,
           "missingThemes": []
@@ -497,7 +475,7 @@
         {
           "level": "C2",
           "inScope": false,
-          "count": 142,
+          "count": 0,
           "floor": 800,
           "deficit": 0,
           "missingThemes": []
