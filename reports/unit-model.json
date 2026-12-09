@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-12-09",
-  "entries": 42851,
+  "entries": 43650,
   "summary": {
-    "posMissing": 184,
-    "unitTypeMissing": 0,
+    "posMissing": 185,
+    "unitTypeMissing": 1,
     "posFormMismatch": 0,
     "singleWordPhrase": 0,
     "singleWordIdiom": 0,
@@ -17,47 +17,49 @@
     "pluralFormArticle": 0
   },
   "formCounts": {
-    "phrase": 2186,
-    "verb": 6279,
-    "noun": 21673,
-    "adjective": 5879,
+    "phrase": 2187,
+    "verb": 6220,
+    "noun": 22529,
+    "adjective": 5864,
     "interjection": 203,
-    "pronoun": 288,
+    "pronoun": 291,
     "postposition": 13,
-    "conjunction": 117,
-    "adverb": 1048,
+    "conjunction": 126,
+    "adverb": 1045,
     "particle": 14,
-    "number": 1594,
+    "number": 1596,
     "preposition": 242,
-    "determiner": 84,
-    "idiom": 3115,
+    "determiner": 96,
+    "idiom": 3100,
     "proverb": 70,
     "phrasal_verb": 45,
-    "expression": 1
+    "expression": 1,
+    "article": 8
   },
   "posCounts": {
     "sentence": 593,
-    "verb": 4449,
-    "noun": 6652,
+    "verb": 4454,
+    "noun": 6646,
     "interjection": 354,
-    "adjective": 1106,
-    "numeral": 669,
-    "conjunction": 127,
-    "adverb": 801,
+    "adjective": 1101,
+    "numeral": 670,
+    "conjunction": 136,
+    "adverb": 800,
     "preposition": 104,
-    "determiner": 28,
-    "pronoun": 26,
+    "determiner": 40,
+    "pronoun": 29,
+    "article": 8,
     "particle": 1,
     "postposition": 1
   },
   "unitTypeCounts": {
     "sentence": 419,
-    "collocation": 2361,
-    "compound": 4466,
-    "word": 2089,
+    "collocation": 2359,
+    "compound": 4457,
+    "word": 2141,
     "formula": 157,
     "connector": 51,
-    "idiom": 3109,
+    "idiom": 3094,
     "proverb": 67,
     "phrasal_verb": 42,
     "expression": 3,
@@ -65,13 +67,13 @@
     "simile": 10
   },
   "transitivityCounts": {
-    "transitive": 3774,
+    "transitive": 3712,
     "copular": 95,
-    "prepositional": 412,
-    "ambitransitive": 675,
+    "prepositional": 413,
+    "ambitransitive": 673,
     "ditransitive": 213,
-    "intransitive": 3527,
-    "complex_transitive": 135,
+    "intransitive": 3519,
+    "complex_transitive": 134,
     "impersonal": 12
   },
   "animacyCounts": {
@@ -79,15 +81,15 @@
     "inanimate": 1552
   },
   "registerCounts": {
-    "neutral": 3428,
+    "neutral": 3413,
     "informal": 124,
-    "formal": 75,
+    "formal": 67,
     "literary": 5,
     "vulgar": 1
   },
   "byLanguage": {
     "ba": {
-      "entries": 1653,
+      "entries": 1833,
       "posMissing": 0,
       "unitTypeMissing": 0,
       "transitivityMissing": 0,
@@ -252,9 +254,9 @@
       "proverbs": 0
     },
     "pt": {
-      "entries": 1645,
-      "posMissing": 0,
-      "unitTypeMissing": 0,
+      "entries": 2264,
+      "posMissing": 1,
+      "unitTypeMissing": 1,
       "transitivityMissing": 0,
       "animacyMissing": 0,
       "senseLabelMissing": 0,
@@ -1770,9 +1772,26 @@
         "form": "noun",
         "level": "A2",
         "file": "vocabulary/es/a2/work.json"
+      },
+      {
+        "id": "pt:centro-comercial:noun",
+        "word": "centro comercial",
+        "language": "pt",
+        "form": "noun",
+        "level": "A2",
+        "file": "vocabulary/pt/a2/shopping.json"
       }
     ],
-    "unitTypeMissing": [],
+    "unitTypeMissing": [
+      {
+        "id": "pt:centro-comercial:noun",
+        "word": "centro comercial",
+        "language": "pt",
+        "form": "noun",
+        "level": "A2",
+        "file": "vocabulary/pt/a2/shopping.json"
+      }
+    ],
     "posFormMismatch": [],
     "singleWordPhrase": [],
     "singleWordIdiom": [],
