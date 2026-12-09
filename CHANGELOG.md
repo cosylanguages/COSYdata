@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 ### Added
-- French noun/tool parity: added 51 French noun entries and 10 verb entries so every French noun and infinitive in COSYtools has a COSYdata vocabulary entry; linked all 396 nouns to `COSYtools:fr-genre` and all 684 verbs to `COSYtools:fr-conjugeur`. Refreshed the COSYtools catalog and verb snapshot to `532c95a` (684 conjugable verbs, 228 governance entries). French entries 5,823 → 5,884.
+- French noun/tool parity: added 51 French noun entries and 10 verb entries so every French noun and infinitive in COSYtools has a COSYdata vocabulary entry; linked all 396 nouns to `COSYtools:fr-genre` and all 684 verbs to `COSYtools:fr-conjugeur`. Refreshed the COSYtools catalog and verb snapshot to `532c95a` (684 conjugable verbs, 228 governance entries). French entries 5,823 → 5,884. Added derivatives for the new B2 entries so French B2 derivative coverage stays above 90%.
 - French verb coverage: added 44 French verb entries (A1-C2) so every unique single-word French verb in COSYdata has a conjugation table or is documented as defective. French entries 5,779 → 5,823; all new entries carry IPA, a French definition, an example, theme, emoji and a `COSYtools:fr-conjugeur` link. Linked 565 existing French verb entries to their tables; rebuilt indexes, search, themes, relations, definition index, daily calendars, stats, quality report and exports. `frire` and `forclore` remain untabulated because they are defective. `npm run validate`, `npm run test:conjugation` and `npm run test:integrity` pass.
 
 ### Fixed

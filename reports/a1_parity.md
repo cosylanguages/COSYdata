@@ -1,6 +1,6 @@
 # A1 Parity Report
 
-*Generated automatically on 2026-12-07*
+*Generated automatically on 2026-12-09*
 
 ## Target Metrics
 
@@ -11,17 +11,17 @@
 
 | Language | Total | A1 | Deficit/Surplus (Total) | Deficit (A1) | Violations | Missing Essentials |
 | --- | --- | --- | --- | --- | --- | --- |
-| EN | 1785 | 1785 | +116 | +590 | 24 | 5 |
-| FR | 1735 | 1735 | +66 | +540 | 18 | 19 |
-| IT | 1328 | 1328 | -341 | +133 | 67 | 7 |
-| RU | 987 | 987 | -682 | -208 | 64 | 40 |
+| EN | 1776 | 1776 | +107 | +581 | 23 | 5 |
+| FR | 1824 | 1822 | +155 | +627 | 30 | 19 |
+| IT | 1325 | 1325 | -344 | +130 | 72 | 7 |
+| RU | 993 | 993 | -676 | -202 | 63 | 40 |
 | EL | 1196 | 1196 | -473 | +1 | 224 | 35 |
 
 ### Details: EN
 
-#### Structural & Policy Violations (24)
+#### Structural & Policy Violations (23)
 
-##### Domain Violations (21)
+##### Domain Violations (20)
 - Entry 'en:prefer:verb' domain tag 'relocation' not allowed at A1
 - Entry 'en:prefer:verb' domain tag 'professional' not allowed at A1
 - Entry 'en:prefer:verb' domain tag 'exam' not allowed at A1
@@ -30,14 +30,14 @@
 - Entry 'en:repeat:verb' domain tag 'professional' not allowed at A1
 - Entry 'en:practice:verb' domain tag 'exam' not allowed at A1
 - Entry 'en:dessert:noun' domain tag 'exam' not allowed at A1
-- Entry 'en:best:adjective' has missing domain
 - Entry 'en:lifestyle:noun' domain tag 'exam' not allowed at A1
 - Entry 'en:preference:noun' domain tag 'professional' not allowed at A1
 - Entry 'en:diet:noun' domain tag 'professional' not allowed at A1
 - Entry 'en:diet:noun' domain tag 'exam' not allowed at A1
 - Entry 'en:emergency:noun' domain tag 'relocation' not allowed at A1
 - Entry 'en:emergency:noun' domain tag 'professional' not allowed at A1
-- *...and 6 more*
+- Entry 'en:emergency:noun' domain tag 'exam' not allowed at A1
+- *...and 5 more*
 
 ##### Form Violations (3)
 - Entry 'en:come-in:phrasal_verb' form 'phrasal_verb' is not an allowed form at A1
@@ -54,7 +54,7 @@
 
 ### Details: FR
 
-#### Structural & Policy Violations (6)
+#### Structural & Policy Violations (10)
 
 ##### Domain Violations (4)
 - Entry 'fr:accent:noun' domain tag 'exam' not allowed at A1
@@ -62,19 +62,33 @@
 - Entry 'fr:ambition:noun' domain tag 'professional' not allowed at A1
 - Entry 'fr:taper:verb' domain tag 'professional' not allowed at A1
 
-##### Duplicate Word+Form+Sense (2)
+##### Level Violations (2)
+- Entry 'fr:pou:noun' level 'A2' must be 'A1' or 'A1'
+- Entry 'fr:piscine:noun' level 'A2' must be 'A1' or 'A1'
+
+##### Duplicate Word+Form+Sense (4)
+- Word+form+sense 'vert::noun::' duplicated across IDs: fr:vert:noun, fr:the-vert:noun
+- Word+form+sense 'sale::adjective::' duplicated across IDs: fr:sale:adjective, fr:sale-1:adjective
 - Word+form+sense 'ce soir::phrase::' duplicated across IDs: fr:a-ce-soir:phrase, fr:ce-soir:phrase
 - Word+form+sense 'qui::pronoun::' duplicated across IDs: fr:qui:pronoun, fr:a-qui:pronoun
 
-##### Missing Partitives (8)
+##### Missing Partitives (16)
+- Noun 'courrier' (fr:courrier:noun, countability 'uncountable') missing required partitive
+- Noun 'calme' (fr:calme:noun, countability 'uncountable') missing required partitive
 - Noun 'faim' (fr:faim:noun, countability 'uncountable') missing required partitive
 - Noun 'identité' (fr:identite:noun, countability 'uncountable') missing required partitive
+- Noun 'affaires' (fr:affaires:noun, countability 'pluralia_tantum') missing required partitive
+- Noun 'Asie' (fr:asie:noun, countability 'uncountable') missing required partitive
+- Noun 'Afrique' (fr:afrique:noun, countability 'uncountable') missing required partitive
+- Noun 'sable' (fr:sable:noun, countability 'uncountable') missing required partitive
+- Noun 'mort' (fr:mort:noun, countability 'uncountable') missing required partitive
 - Noun 'nettoyage' (fr:nettoyage:noun, countability 'uncountable') missing required partitive
 - Noun 'vie quotidienne' (fr:vie-quotidienne:noun, countability 'uncountable') missing required partitive
 - Noun 'désordre' (fr:desordre:noun, countability 'uncountable') missing required partitive
 - Noun 'lessive' (fr:lessive:noun, countability 'uncountable') missing required partitive
+- Noun 'bois' (fr:bois:noun, countability 'uncountable') missing required partitive
 - Noun 'est' (fr:est:noun, countability 'uncountable') missing required partitive
-- Noun 'monnaie' (fr:monnaie:noun, countability 'uncountable') missing required partitive
+- *...and 1 more*
 
 ##### Missing Contractions (4)
 - Missing contracted preposition form 'au'
@@ -106,7 +120,7 @@
 
 ### Details: IT
 
-#### Structural & Policy Violations (62)
+#### Structural & Policy Violations (61)
 
 ##### Domain Violations (60)
 - Entry 'it:fornello:noun' has missing domain
@@ -126,11 +140,16 @@
 - Entry 'it:tappeto:noun' has missing domain
 - *...and 45 more*
 
-##### Duplicate Word+Form+Sense (2)
-- Word+form+sense 'ucraina::noun::' duplicated across IDs: it:ucraina:noun, it:ucraina-1:noun
+##### Duplicate Word+Form+Sense (1)
 - Word+form+sense 'chi::pronoun::' duplicated across IDs: it:chi:pronoun, it:a-chi:pronoun
 
-##### Missing Partitives (5)
+##### Missing Partitives (11)
+- Noun 'occhiali da sole' (it:occhiali-da-sole:noun, countability 'pluralia_tantum') missing required partitive
+- Noun 'pantaloncini' (it:pantaloncini:noun, countability 'pluralia_tantum') missing required partitive
+- Noun 'gioielli' (it:gioielli:noun, countability 'pluralia_tantum') missing required partitive
+- Noun 'cereali' (it:cereali:noun, countability 'pluralia_tantum') missing required partitive
+- Noun 'Stati Uniti' (it:stati-uniti:noun, countability 'pluralia_tantum') missing required partitive
+- Noun 'Paesi Bassi' (it:paesi-bassi:noun, countability 'pluralia_tantum') missing required partitive
 - Noun 'pulizia' (it:pulizia:noun, countability 'uncountable') missing required partitive
 - Noun 'vita quotidiana' (it:vita-quotidiana:noun, countability 'uncountable') missing required partitive
 - Noun 'disordine' (it:disordine:noun, countability 'uncountable') missing required partitive
@@ -149,7 +168,7 @@
 
 ### Details: RU
 
-#### Structural & Policy Violations (64)
+#### Structural & Policy Violations (63)
 
 ##### Domain Violations (62)
 - Entry 'ru:plita:noun' has missing domain
@@ -171,9 +190,6 @@
 
 ##### Form Violations (1)
 - Entry 'ru:net:particle' form 'particle' is not an allowed form at A1
-
-##### Duplicate Word+Form+Sense (1)
-- Word+form+sense 'дешевыи::adjective::' duplicated across IDs: ru:deshevyi:adjective, ru:deshyovyi:adjective
 
 #### Missing Essentials (40)
 
