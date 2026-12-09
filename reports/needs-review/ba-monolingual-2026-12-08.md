@@ -1,5 +1,7 @@
 # Bashkir monolingual and correctness pass (2026-12-08)
 
+> **Status update (2026-12-09):** this report is historical. Current Bashkir totals are **2,100** entries — A1 **900**, A2 **1,200** — with **100%** transliteration, **0** entries carrying `status: needs_review`, and **0** missing A1/A2 themes. The 125 / 534 / 11 numbers under “Remaining work” are from 2026-12-08 and are no longer current. See `reports/needs-review/ba-status-2026-12-09.md`.
+
 ## Fixed in this pass
 
 - Removed Russian glosses from Bashkir definitions: `ba:by` (близкий предмет), `ba:shul` (тот предмет), `ba:tugel` (не).
@@ -23,7 +25,7 @@
 - Cleared `needs_review` from `уй`, `һай` and `ай`; `аһ` stays because its IPA `/ah/` equals its slug and the audit requires `needs_review`.
 - Rebuilt all generated artifacts; `npm run validate` and all non-browser tests pass.
 
-## Remaining work
+## Remaining work at the time of this pass (2026-12-08)
 
 - 125 entries still carry `status: needs_review`: 124 B2 entries plus `ba:ah:interjection` (A1), whose IPA `/ah/` equals its slug. They have definitions, examples, domain, pronunciation and antonym metadata, but the B2 batch still needs a native-speaker check of nuance and register.
 - 3 entries still lack antonym metadata because the antonym is uncertain: `ba:tilateu:verb` (speed up), `ba:togal:adjective` (exact) and `ba:hygylmaly:adjective` (flexible). Do not add `no_antonym` to these without a source.

@@ -348,13 +348,13 @@ function auditLanguage(rootDir, lang, knownThemes, englishIds) {
 
   // Check 9: Transcription empty or equal to the spelling (after removing / [ ] and spaces)
   entries.forEach((e) => {
-    const cleanT = cleanTranscription(e.transcription);
+    const cleanT = cleanTranscription(e.transcription || e.transliteration);
     const cleanW = (e.word || '').replace(/\s/g, '').toLowerCase();
     if (!cleanT || cleanT === cleanW) {
       results.counts['9_transcription_empty_or_spelling']++;
       const detail = !cleanT ? 'empty' : `equal to spelling '${cleanW}'`;
       results.examples['9_transcription_empty_or_spelling'].push(
-        `Entry '${e.id}' transcription is ${detail}`
+        `Entry '${e.id}' pronunciation is ${detail}`
       );
     }
   });

@@ -37,7 +37,7 @@ Added `transitivity` to 391 English C1/C2 lexical verbs and 33 verb idioms. The 
 | `en:theorise:verb` | theorise | `ambitransitive` | To develop or propose a theory about something. |
 | `en:deign:verb` | deign | `complex_transitive` | To do something that one considers beneath one's dignity or social position; condescend; differs from stoop by implying aristocratic haughtiness. |
 | `de:aus-dem-haeuschen-sein:idiom` | aus dem Häuschen sein | `copular` | Vor Freude ganz aufgeregt sein. |
-| `es:ser-u-a-y-carne:idiom` | ser uña y carne | `copular` | Ser dos personas inseparables. |
+| `es:ser-una-y-carne:idiom` | ser uña y carne | `copular` | Ser dos personas inseparables. |
 | `pt:estar-com-a-corda-ao-pesco-o:idiom` | estar com a corda ao pescoço | `copular` | Estar sob grande pressão financeira. |
 | `pt:estar-com-a-faca-e-o-queijo-na-m-o:idiom` | estar com a faca e o queijo na mão | `copular` | Ter poder e condições para resolver uma situação. |
 | `pt:estar-entre-a-espada-e-a-parede:idiom` | estar entre a espada e a parede | `copular` | Estar numa situação difícil, sem boa saída. |
@@ -68,7 +68,7 @@ Added `transitivity` to 391 English C1/C2 lexical verbs and 33 verb idioms. The 
 | `en:subside:verb` | subside | `intransitive` | become less intense, violent, or severe; sink to a lower level |
 | `en:vacillate:verb` | vacillate | `intransitive` | To waver between different opinions or actions; be indecisive; dither; differs from hesitate by describing continuous, back-and-forth shifting. |
 | `es:irse-de-las-manos:idiom` | irse de las manos | `intransitive` | Perder el control de una situación. |
-| `es:tener-la-mosca-detr-s-de-la-oreja:idiom` | tener la mosca detrás de la oreja | `intransitive` | Sospechar algo sin tener pruebas claras. |
+| `es:tener-la-mosca-detras-de-la-oreja:idiom` | tener la mosca detrás de la oreja | `intransitive` | Sospechar algo sin tener pruebas claras. |
 | `pt:dar-o-bra-o-a-torcer:idiom` | dar o braço a torcer | `intransitive` | Reconhecer que se enganou ou admitir a derrota. |
 | `pt:engolir-sapos:idiom` | engolir sapos | `intransitive` | Aguentar contrariedades sem reagir. |
 | `pt:fazer-das-tripas-cora-o:idiom` | fazer das tripas coração | `intransitive` | Esforçar-se muito para superar uma dificuldade. |

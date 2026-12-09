@@ -15,7 +15,7 @@
 | de | `de:nehmen` | `Rücksicht nehmen` | Confirm the entry should list the bare chunk without `auf jemanden`. |
 | it | `it:tenere` | `tenere duro` | Confirm register (informal but widespread). |
 | pt | `pt:tomar` | `tomar banho` | European Portuguese; Brazilian data (`br`) would use `tomar banho` too but is stored separately. |
-| fr | `fr:nourriture` | `nourriture pour bébé` | Confirm this is preferred over `aliments pour bébé`. |
+| fr | `fr:nourriture` | `nourriture pour bébé` | Confirmed 2026-12-08: both are idiomatic; `nourriture pour bébé` is the general term and stays. |
 | ru | `ru:платить` | `платить картой` | Confirm instrumental case form is the one to show. |
 | en | `en:give` | `give a hand` | The full form is `give someone a hand`; confirm the shortened chunk is acceptable in a collocation list. |
 

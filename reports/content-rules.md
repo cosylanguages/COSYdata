@@ -14,33 +14,33 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 42592 |
+| Entries scanned | 44870 |
 | Definitions containing the headword | 124 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1647 |
-| Strings with many unknown words | 15816 |
-| Sentences above the level length limit | 7 |
+| Strings with above-level content words | 1710 |
+| Strings with many unknown words | 15825 |
+| Sentences above the level length limit | 8 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1476 | 0 | 0 | 0 | 0 | 7 | 1058 | 0 |
+| ba | 2100 | 0 | 0 | 0 | 0 | 14 | 1444 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 2523 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | el | 3130 | 0 | 3 | 0 | 0 | 22 | 2349 | 0 |
-| en | 13854 | 0 | 0 | 0 | 0 | 1263 | 77 | 0 |
-| es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
+| en | 13859 | 0 | 0 | 0 | 0 | 1242 | 77 | 1 |
+| es | 2299 | 0 | 0 | 0 | 0 | 127 | 752 | 1 |
 | fr | 5779 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
-| it | 4030 | 0 | 0 | 0 | 0 | 204 | 2854 | 3 |
+| hy | 1362 | 0 | 0 | 0 | 0 | 5 | 1630 | 0 |
+| it | 4030 | 0 | 0 | 0 | 0 | 191 | 2854 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
-| pt | 1645 | 0 | 0 | 0 | 0 | 37 | 1292 | 0 |
-| ru | 3265 | 0 | 3 | 0 | 0 | 30 | 4162 | 0 |
+| pt | 2264 | 0 | 0 | 0 | 0 | 80 | 819 | 0 |
+| ru | 3265 | 0 | 3 | 0 | 0 | 29 | 4162 | 0 |
 | tt | 2129 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
@@ -166,13 +166,20 @@ None.
 
 A string is listed when it has at least two content words above the entry level and those words are at least 15% of its content words. The bracketed words are `token:level`.
 
-- `ba:kunegeuzhar-eshlau:verb (A1, definitions)`: Тән үҫтереү өсөн эшләү. [тән:A2, үҫтереү:B2]
-- `ba:tozhou:verb (A1, definitions)`: Йорт йәки бина һалыу. [йорт:A2, бина:A2]
-- `ba:oyrateu:verb (A1, definitions)`: Берәй кешегә белем йәки күнекмә биреү. [белем:A2, күнекмә:A2]
-- `ba:elmak:noun (A1, definitions)`: Кейем элә торған әйбер. [кейем:A2, әйбер:A2]
-- `ba:hughan:noun (A1, definitions)`: Ашҡа тәм биреүсе үҫемлек. [тәм:A2, үҫемлек:A2]
-- `ba:nama:noun (A1, definitions)`: Аныҡ булмаған предмет йәки хәл. [предмет:A2, хәл:A2]
-- `ba:baksa:noun (A1, definitions)`: Йорт янында үҫемлектәр үҫтерелгән ер. [йорт:A2, үҫемлектәр:A2]
+- `ba:qondoz:noun (A1, definitions)`: Һыу буйында йәшәгән тешле йәнлек. [тешле:A2, йәнлек:A2]
+- `ba:selawsen:noun (A1, definitions)`: Оҙон ҡойроҡло төҫлө ҡош. [ҡойроҡло:A2, төҫлө:A2]
+- `ba:harymhaq:noun (A1, definitions)`: Үткер еҫле, тешле үҫемлек. [үткер:A2, еҫле:A2, тешле:A2, үҫемлек:A2]
+- `ba:qyyar:noun (A1, definitions)`: Йәшел төҫлө оҙонса йәшелсә. [төҫлө:A2, йәшелсә:A2]
+- `ba:qoymaq:noun (A1, definitions)`: Йоҡа итеп бешерелгән ҡамыр аҙығы. [йоҡа:A2, ҡамыр:A2]
+- `ba:konbaghysh:noun (A1, definitions)`: Һары сәскәле майлы үҫемлек. [майлы:A2, үҫемлек:A2]
+- `ba:norvegiya:noun (A1, definitions)`: Төньяҡ Европала урынлашҡан дәүләт, баш ҡалаһы — Осло. [дәүләт:A2, осло:A2]
+- `ba:saska:noun (A1, definitions)`: Хуш еҫле, төҫлө үҫемлек. [еҫле:A2, төҫлө:A2, үҫемлек:A2]
+- `ba:muk:noun (A1, definitions)`: Дымлы урында үҫкән йәшел үҫемлек. [дымлы:A2, үҫемлек:A2]
+- `ba:ena:noun (A1, definitions)`: Тегеү өсөн ҡулланылған осло ҡорал. [тегеү:A2, осло:A2]
+- `ba:es-1:noun (A1, definitions)`: Тегеү өсөн ҡулланылған йоҡа еп. [тегеү:A2, йоҡа:A2]
+- `ba:tungarak:adjective (A1, definitions)`: Тигеҙ йомро формалы. [тигеҙ:A2, йомро:A2, формалы:A2]
+- `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
+- `ba:timerse:noun (A1, definitions)`: Тимерҙән әйбер эшләүсе оҫта. [әйбер:A2, оҫта:A2]
 - `el:mathaino:verb (A1, definitions)`: αποκτώ γνώσεις [αποκτω:A2, γνωσεις:B1]
 - `el:didasko:verb (A1, definitions)`: μεταδίδω γνώσεις σε άλλους [μεταδιδω:A2, γνωσεις:B1]
 - `el:akyrono:verb (A1, definitions)`: ματαιώνω μια προγραμματισμένη ενέργεια [ματαιωνω:A2, ενεργεια:B1]
@@ -257,15 +264,8 @@ A string is listed when it has at least two content words above the entry level 
 - `en:coat:noun (A1, definitions)`: a heavy clothing item worn over clothes [heavy:A2, item:A2]
 - `en:sweater:noun (A1, definitions)`: a knitted clothing item upper body [knitted:B1, item:A2, upper:B1]
 - `en:hat:noun (A1, definitions)`: a covering item worn on head [covering:B1, item:A2]
+- `en:necklace:noun (A1, definitions)`: a decorative chain worn around neck [decorative:B2, chain:B1]
 - `en:clothing:noun (A1, definitions)`: items worn to cover the body [items:A2, cover:B1]
-- `en:suit:noun (A1, definitions)`: a set of formal clothes made from matching fabric [set:A2, formal:B1]
-- `en:suit:noun (A1, examples)`: He wore a formal dark suit to the visa interview. [formal:B1, visa:A2, interview:A2]
-- `en:uniform:noun (A1, examples)`: Students must wear the navy school uniform daily. [navy:B2, daily:A2]
-- `en:handbag:noun (A1, definitions)`: a small bag carried by hand or shoulder strap for personal items [personal:A2, items:A2]
-- `en:shorts:noun (A1, definitions)`: short trousers extending to the knees or upper thighs [extending:A2, upper:B1, thighs:A2]
-- `en:brown:adjective (A1, definitions)`: the color of earth and wood [earth:A2, wood:A2]
-- `en:profile:noun (A1, definitions)`: A page presenting personal details of user. [personal:A2, details:A2, user:A2]
-- `en:hi:interjection (A1, definitions)`: an informal friendly word used to greet someone [informal:B1, greet:A2]
 
 ### 3.2 Strings with many unknown words
 
@@ -277,10 +277,8 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:toyou:verb (A1, examples)`: Ул үҙен арыған итеп тоя. [үҙен, итеп, тоя]
 - `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәй, нәмәне, кешегә]
 - `ba:bireu:verb (A1, examples)`: Ул миңә күп эш бирә. [миңә, күп, бирә]
-- `ba:alyu:verb (A1, definitions)`: Берәй нәмәне тотоу йәки ҡулланыу. [берәй, нәмәне, тотоу]
 - `ba:halyu:verb (A1, definitions)`: Берәй нәмәне билдәле бер урынға ҡуйыу. [берәй, нәмәне, билдәле, урынға, ҡуйыу]
 - `ba:halyu:verb (A1, examples)`: Сумкаңды бында һал. [сумкаңды, бында, һал]
-- `ba:eshlau:verb (A1, definitions)`: Берәй нәмәне булдырыу йәки сығарыу. [берәй, нәмәне, сығарыу]
 - `ba:kullanyu:verb (A1, definitions)`: Берәй нәмәне ниндәйҙер маҡсатта файҙаланыу. [берәй, нәмәне, ниндәйҙер, маҡсатта, файҙаланыу]
 - `ba:kullanyu:verb (A1, examples)`: Мин телефонымды бөтә нәмә өсөн дә ҡулланам. [телефонымды, бөтә, ҡулланам]
 - `ba:asyu:verb (A1, definitions)`: Ябыҡ нәмәне асып ҡуйыу. [нәмәне, асып, ҡуйыу]
@@ -296,9 +294,9 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:kurhateu:verb (A1, definitions)`: Берәй нәмәне башҡаларға күрергә мөмкинлек биреү. [берәй, нәмәне, башҡаларға, күрергә]
 - `ba:kurhateu:verb (A1, examples)`: Һеҙ миңә системаның нисек эшләгәнен күрһәтә алаһығыҙмы? [миңә, системаның, нисек, эшләгәнен, күрһәтә, алаһығыҙмы]
 - `ba:tabyu:verb (A1, definitions)`: Эҙләү һөҙөмтәһендә осратыу. [эҙләү, һөҙөмтәһендә, осратыу]
-- `ba:haklau:verb (A1, definitions)`: Берәй нәмәне үҙеңдә ҡалдырыу. [берәй, нәмәне, үҙеңдә, ҡалдырыу]
+- `ba:haklau:verb (A1, definitions)`: Берәй нәмәне үҙеңдә ҡалдырыу. [берәй, нәмәне, үҙеңдә]
 - `ba:yugaltyu:verb (A1, definitions)`: Берәй нәмәгә хужа булыуҙан туҡтау. [берәй, нәмәгә, булыуҙан]
-- `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [берәй, нәмәне, үткер, менән, бүлеү]
+- `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [берәй, нәмәне, менән, бүлеү]
 - `ba:borou:verb (A1, definitions)`: Берәй йүнәлешкә боролоу. [берәй, йүнәлешкә, боролоу]
 - `ba:borou:verb (A1, examples)`: Офис янында һулға боролоғоҙ. [янында, һулға, боролоғоҙ]
 - `ba:kiltereu:verb (A1, definitions)`: Берәй нәмәне үҙең менән алып килеү. [берәй, нәмәне, үҙең, менән, алып]
@@ -309,7 +307,6 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:horau:verb (A1, definitions)`: Яуап алыу өсөн һүҙ менән мөрәжәғәт итеү. [менән, мөрәжәғәт, итеү]
 - `ba:shynggyrtyu:verb (A1, definitions)`: Телефон аша бәйләнешкә инеү. [аша, бәйләнешкә, инеү]
 - `ba:shynggyrtyu:verb (A1, examples)`: Мин һәр иртә дуҫтарыма шыңғыртам. [һәр, дуҫтарыма, шыңғыртам]
-- `ba:yazhyu:verb (A1, definitions)`: Ҡағыҙға йәки экранға һүҙҙәр төшөрөү. [ҡағыҙға, экранға, төшөрөү]
 - `ba:tynglau:verb (A1, definitions)`: Тауыштарға иғтибар итеү. [тауыштарға, иғтибар, итеү]
 - `ba:kileu:verb (A1, definitions)`: Берәй урынға йәки кешегә яҡынлашыу. [берәй, урынға, кешегә, яҡынлашыу]
 - `ba:mashina-yorotou:verb (A1, definitions)`: Транспорт сараһын идара итеү. [сараһын, идара, итеү]
@@ -327,10 +324,13 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:telau:verb (A1, definitions)`: Күңел һөйгән нәмәгә ынтылыу. [күңел, һөйгән, нәмәгә, ынтылыу]
 - `ba:karak-bulyu:verb (A1, definitions)`: Ниндәйҙер нәмәгә мохтажлыҡ кисереү. [ниндәйҙер, нәмәгә, мохтажлыҡ, кисереү]
 - `ba:oshatyu:verb (A1, examples)`: Ул был китапты ошата. [был, китапты, ошата]
-- `ba:yaratyu:verb (A1, definitions)`: Берәй кешегә йәки нәмәгә ныҡ һөйөү хисе тотоу. [берәй, кешегә, нәмәгә, ныҡ, хисе, тотоу]
+- `ba:yaratyu:verb (A1, definitions)`: Берәй кешегә йәки нәмәгә ныҡ һөйөү хисе тотоу. [берәй, кешегә, нәмәгә, ныҡ, хисе]
 - `ba:lazzat-alyu:verb (A1, definitions)`: Берәй нәмәнән кәнәғәтләнеү. [берәй, нәмәнән, кәнәғәтләнеү]
 - `ba:karau:verb (A1, definitions)`: Берәй нәмәгә күҙәтеп туҡтау. [берәй, нәмәгә, күҙәтеп]
-- `ba:ultyryu:verb (A1, definitions)`: Кәүҙәне урындыҡта йәки ерҙә вертикаль булмаған хәлдә тотоу. [кәүҙәне, урындыҡта, ерҙә, вертикаль, булмаған, хәлдә, тотоу]
+- `ba:ultyryu:verb (A1, definitions)`: Кәүҙәне урындыҡта йәки ерҙә вертикаль булмаған хәлдә тотоу. [кәүҙәне, урындыҡта, ерҙә, вертикаль, булмаған, хәлдә]
+- `ba:torou:verb (A1, definitions)`: Аяҡ өҫтөндә вертикаль хәлдә булыу. [өҫтөндә, вертикаль, хәлдә]
+- `ba:osrashyu:verb (A1, definitions)`: Берәй кеше менән күрешеү. [берәй, менән, күрешеү]
+- `ba:ostau:verb (A1, definitions)`: Берәй нәмәгә икенсе нәмәне ҡушыу. [берәй, нәмәгә, нәмәне, ҡушыу]
 
 ### 3.3 Sentences above the level length limit
 
@@ -339,7 +339,8 @@ Limits: A1 14, A2 18, B1 22, B2 28, C1 34, C2 40 words.
 - `br:en-em-zistendan-1:verb (A1, examples)`: En em zistendañ a ran e-pad an dibenn-sizhun ha ne wirian ket ma fosteloù morse.
 - `br:dipitet-1:adjective (A1, definitions)`: Bezañ trist abalamour d'un dra bennak n'eo ket bet ken mat ha ma oa rakwelet.
 - `br:kenderc-hel-1:verb (A1, examples)`: Kendalc'het en deus da labourat goude c'hwec'h eur daoust ma ne oa ket e-tailh.
-- `es:irlanda:noun (A1, definitions)`: El país que ocupa la mayor parte de la isla al oeste de Gran Bretaña.
+- `en:come-full-circle:idiom (B1, examples)`: Her career came full circle when she returned as university dean to the very department where she began her academic journey thirty years ago.
+- `es:vecino:noun (A1, definitions)`: Una persona que vive cerca, en el mismo edificio o en la casa de al lado.
 - `it:fare-il-pendolare:verb (A1, definitions)`: Viaggiare per una certa distanza tra la propria casa e il posto di lavoro regolarmente.
 - `it:cereali:noun (A1, definitions)`: Cibo fatto di chicchi di grano che le persone mangiano spesso a colazione con il latte.
 - `it:gli:determiner (A1, definitions)`: Articolo determinativo maschile plurale usato prima di vocali o s+consonante, z, ps, gn, x.

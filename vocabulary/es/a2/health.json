@@ -86,7 +86,7 @@
     ],
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-03",
+    "updated": "2026-12-08",
     "no_antonym": true,
     "countability": "countable",
     "article": "el",
@@ -101,7 +101,7 @@
       "es:resfrio:noun"
     ],
     "regional_notes": {
-      "LATAM": "In parts of Latin America, especially the Southern Cone, the usual word is « resfrío »."
+      "LATAM": "En partes de Latinoamérica, sobre todo en el Cono Sur, la palabra habitual es «resfrío»."
     }
   },
   {
@@ -205,7 +205,7 @@
     "language": "es",
     "form": "noun",
     "level": "A2",
-    "transcription": "/t̪os/",
+    "transcription": "/tos/",
     "emoji": "😷",
     "definitions": [
       "Una reacción del cuerpo para limpiar las vías respiratorias."
@@ -215,13 +215,14 @@
     ],
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-02",
+    "updated": "2026-12-08",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
     "plural_form": "toses",
-    "sub_theme": "illness_symptoms"
+    "sub_theme": "illness_symptoms",
+    "status": "needs_review"
   },
   {
     "id": "es:lesion:noun",
@@ -335,7 +336,7 @@
     ],
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-08",
     "no_antonym": true,
     "countability": "countable",
     "article": "el",
@@ -343,7 +344,7 @@
     "plural_form": "dolores de cabeza",
     "sub_theme": "illness_symptoms",
     "sense": "headache",
-    "sense_label": "Pain in the head",
+    "sense_label": "dolor en la cabeza",
     "pos": "noun",
     "unit_type": "compound"
   },
@@ -417,7 +418,7 @@
     "domain": "general",
     "theme": "health",
     "sub_theme": "illness_symptoms",
-    "updated": "2026-12-03",
+    "updated": "2026-12-08",
     "no_antonym": true,
     "countability": "countable",
     "article": "el",
@@ -431,8 +432,1151 @@
       "es:resfriado:noun"
     ],
     "regional_notes": {
-      "ES": "In Spain, the usual word is « resfriado »."
+      "ES": "En España, la palabra habitual es «resfriado»."
     },
-    "usage_note": "Common in parts of Latin America, especially the Southern Cone; resfriado is also used."
+    "usage_note": "Es común en partes de Latinoamérica, sobre todo en el Cono Sur; también se usa «resfriado»."
+  },
+  {
+    "id": "es:cirugia:noun",
+    "word": "cirugía",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/θiɾuˈxia/",
+    "emoji": "🏥",
+    "definitions": [
+      "Operación médica para tratar una enfermedad."
+    ],
+    "examples": [
+      "La cirugía fue un éxito."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "cirugías"
+  },
+  {
+    "id": "es:operacion:noun",
+    "word": "operación",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/opeɾaˈθjon/",
+    "emoji": "🏥",
+    "definitions": [
+      "Intervención médica o acción planificada."
+    ],
+    "examples": [
+      "La operación duró dos horas."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "operaciones"
+  },
+  {
+    "id": "es:tratamiento:noun",
+    "word": "tratamiento",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/tɾataˈmjento/",
+    "emoji": "💊",
+    "definitions": [
+      "Conjunto de cuidados para curar."
+    ],
+    "examples": [
+      "El tratamiento dura un mes."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "tratamientos"
+  },
+  {
+    "id": "es:radiografia:noun",
+    "word": "radiografía",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/raðjoɣɾaˈfia/",
+    "emoji": "🩻",
+    "definitions": [
+      "Imagen del interior del cuerpo."
+    ],
+    "examples": [
+      "El médico miró la radiografía."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "radiografías"
+  },
+  {
+    "id": "es:vacuna:noun",
+    "word": "vacuna",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/baˈkuna/",
+    "emoji": "💉",
+    "definitions": [
+      "Preparado que protege de una enfermedad."
+    ],
+    "examples": [
+      "La vacuna previene la gripe."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "vacunas"
+  },
+  {
+    "id": "es:virus:noun",
+    "word": "virus",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/ˈbiɾus/",
+    "emoji": "🦠",
+    "definitions": [
+      "Agente microscópico que causa enfermedades."
+    ],
+    "examples": [
+      "El virus se transmite por el aire."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "virus"
+  },
+  {
+    "id": "es:ambulancia:noun",
+    "word": "ambulancia",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/ambuˈlanθja/",
+    "emoji": "🚑",
+    "definitions": [
+      "Vehículo para trasladar enfermos."
+    ],
+    "examples": [
+      "La ambulancia llegó en cinco minutos."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "ambulancias"
+  },
+  {
+    "id": "es:sintoma:noun",
+    "word": "síntoma",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/ˈsintoma/",
+    "emoji": "🤒",
+    "definitions": [
+      "Señal de una enfermedad."
+    ],
+    "examples": [
+      "La fiebre es un síntoma."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "síntomas"
+  },
+  {
+    "id": "es:diagnostico:noun",
+    "word": "diagnóstico",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/djaɣˈnostiko/",
+    "emoji": "🩺",
+    "definitions": [
+      "Identificación de una enfermedad."
+    ],
+    "examples": [
+      "El diagnóstico fue rápido."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "diagnósticos"
+  },
+  {
+    "id": "es:consulta:noun",
+    "word": "consulta",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/konˈsulta/",
+    "emoji": "🏥",
+    "definitions": [
+      "Visita al médico."
+    ],
+    "examples": [
+      "Tengo una consulta mañana."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "consultas"
+  },
+  {
+    "id": "es:clinica:noun",
+    "word": "clínica",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/ˈklinika/",
+    "emoji": "🏥",
+    "definitions": [
+      "Centro médico."
+    ],
+    "examples": [
+      "La clínica abre a las ocho."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "clínicas"
+  },
+  {
+    "id": "es:herida:noun",
+    "word": "herida",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/eˈɾiða/",
+    "emoji": "🩹",
+    "definitions": [
+      "Lesión en la piel."
+    ],
+    "examples": [
+      "La herida ya está curada."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "heridas"
+  },
+  {
+    "id": "es:venda:noun",
+    "word": "venda",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/ˈbenda/",
+    "emoji": "🩹",
+    "definitions": [
+      "Tira de tela para cubrir una herida."
+    ],
+    "examples": [
+      "El enfermero puso una venda."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "vendas"
+  },
+  {
+    "id": "es:cirujano:noun",
+    "word": "cirujano",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/θiɾuˈxano/",
+    "emoji": "🩺",
+    "definitions": [
+      "Médico que realiza operaciones."
+    ],
+    "examples": [
+      "El cirujano llegó al quirófano."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "cirujanos"
+  },
+  {
+    "id": "es:inyeccion:noun",
+    "word": "inyección",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/inʝekˈθjon/",
+    "emoji": "💉",
+    "definitions": [
+      "Introducción de un líquido en el cuerpo."
+    ],
+    "examples": [
+      "La inyección no duele."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "inyecciones"
+  },
+  {
+    "id": "es:dieta:noun",
+    "word": "dieta",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/ˈdjeta/",
+    "emoji": "🥗",
+    "definitions": [
+      "Conjunto de alimentos que se consumen."
+    ],
+    "examples": [
+      "Sigo una dieta equilibrada."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "dietas"
+  },
+  {
+    "id": "es:rehabilitacion:noun",
+    "word": "rehabilitación",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/reaβilitaˈθjon/",
+    "emoji": "🏥",
+    "definitions": [
+      "Conjunto de ejercicios para recuperar la salud."
+    ],
+    "examples": [
+      "La rehabilitación dura meses."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "rehabilitaciones"
+  },
+  {
+    "id": "es:gravedad:noun",
+    "word": "gravedad",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/ɡɾaβeˈðað/",
+    "emoji": "⚠️",
+    "definitions": [
+      "Importancia o seriedad de una situación."
+    ],
+    "examples": [
+      "La gravedad de la herida era menor."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "uncountable",
+    "article": "la",
+    "gender": "feminine"
+  },
+  {
+    "id": "es:fractura:noun",
+    "word": "fractura",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/fɾakˈtuɾa/",
+    "emoji": "🦴",
+    "definitions": [
+      "Rotura de un hueso."
+    ],
+    "examples": [
+      "La fractura requiere reposo."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "fracturas"
+  },
+  {
+    "id": "es:esguince:noun",
+    "word": "esguince",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/esˈɣinθe/",
+    "emoji": "🦶",
+    "definitions": [
+      "Lesión de un ligamento."
+    ],
+    "examples": [
+      "El esguince tarda en curar."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "esguinces"
+  },
+  {
+    "id": "es:cicatriz:noun",
+    "word": "cicatriz",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/θikaˈtɾiθ/",
+    "emoji": "🩹",
+    "definitions": [
+      "Marca que queda tras una herida."
+    ],
+    "examples": [
+      "La cicatriz es pequeña."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "cicatrices"
+  },
+  {
+    "id": "es:pulso:noun",
+    "word": "pulso",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/ˈpulso/",
+    "emoji": "❤️",
+    "definitions": [
+      "Latido que se nota en las arterias."
+    ],
+    "examples": [
+      "El médico me tomó el pulso."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "pulsos"
+  },
+  {
+    "id": "es:farmaceutico:noun",
+    "word": "farmacéutico",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/faɾmaˈθewtiko/",
+    "emoji": "💊",
+    "definitions": [
+      "Persona que prepara y vende medicamentos."
+    ],
+    "examples": [
+      "El farmacéutico me explicó la dosis."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "farmacéuticos"
+  },
+  {
+    "id": "es:sanitario:noun",
+    "word": "sanitario",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/saniˈtaɾjo/",
+    "emoji": "🩺",
+    "definitions": [
+      "Persona que trabaja en atención médica."
+    ],
+    "examples": [
+      "El sanitario atendió al herido."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "sanitarios"
+  },
+  {
+    "id": "es:ambulatorio:noun",
+    "word": "ambulatorio",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/ambulaˈtoɾjo/",
+    "emoji": "🏥",
+    "definitions": [
+      "Centro médico sin hospitalización."
+    ],
+    "examples": [
+      "El ambulatorio abre temprano."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "ambulatorios"
+  },
+  {
+    "id": "es:historial-medico:noun",
+    "word": "historial médico",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/istoˈɾjal ˈmeðiko/",
+    "emoji": "📋",
+    "definitions": [
+      "Conjunto de datos médicos de un paciente."
+    ],
+    "examples": [
+      "El historial médico está actualizado."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "historiales médicos",
+    "unit_type": "compound"
+  },
+  {
+    "id": "es:sala-de-espera:noun",
+    "word": "sala de espera",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/ˈsala ðe esˈpeɾa/",
+    "emoji": "🪑",
+    "definitions": [
+      "Lugar donde se espera una consulta."
+    ],
+    "examples": [
+      "La sala de espera estaba llena."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "salas de espera",
+    "unit_type": "compound"
+  },
+  {
+    "id": "es:seguro-medico:noun",
+    "word": "seguro médico",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/seˈɣuɾo ˈmeðiko/",
+    "emoji": "🛡️",
+    "definitions": [
+      "Protección para gastos de salud."
+    ],
+    "examples": [
+      "El seguro médico cubre la consulta."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "seguros médicos",
+    "unit_type": "compound"
+  },
+  {
+    "id": "es:centro-de-salud:noun",
+    "word": "centro de salud",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/ˈθentɾo ðe saˈluð/",
+    "emoji": "🏥",
+    "definitions": [
+      "Lugar de atención médica primaria."
+    ],
+    "examples": [
+      "El centro de salud abre a las ocho."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "centros de salud"
+  },
+  {
+    "id": "es:receta-medica:noun",
+    "word": "receta médica",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/reˈθeta ˈmeðika/",
+    "emoji": "📝",
+    "definitions": [
+      "Documento para comprar un medicamento."
+    ],
+    "examples": [
+      "El médico me dio una receta médica."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "recetas médicas"
+  },
+  {
+    "id": "es:analisis-de-sangre:noun",
+    "word": "análisis de sangre",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/aˈnalisis ðe ˈsaŋɡɾe/",
+    "emoji": "🩸",
+    "definitions": [
+      "Prueba clínica que examina el organismo."
+    ],
+    "examples": [
+      "El análisis de sangre salió bien."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "análisis de sangre"
+  },
+  {
+    "id": "es:presion-arterial:noun",
+    "word": "presión arterial",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/pɾeˈsjon aɾteˈɾjal/",
+    "emoji": "🩺",
+    "definitions": [
+      "Medida de la fuerza con que circula la sangre."
+    ],
+    "examples": [
+      "El enfermero midió la presión arterial."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "presiones arteriales"
+  },
+  {
+    "id": "es:dolor-de-garganta:noun",
+    "word": "dolor de garganta",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/doˈloɾ ðe ɡaɾˈɡanta/",
+    "emoji": "🤒",
+    "definitions": [
+      "Molestia en la zona de la faringe."
+    ],
+    "examples": [
+      "Tengo dolor de garganta."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "illness_symptoms",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "dolores de garganta"
+  },
+  {
+    "id": "es:dolor-de-espalda:noun",
+    "word": "dolor de espalda",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/doˈloɾ ðe esˈpalda/",
+    "emoji": "🤕",
+    "definitions": [
+      "Molestia en la parte posterior del cuerpo."
+    ],
+    "examples": [
+      "El dolor de espalda mejora con reposo."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "illness_symptoms",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "dolores de espalda"
+  },
+  {
+    "id": "es:salud-mental:noun",
+    "word": "salud mental",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/saˈluð menˈtal/",
+    "emoji": "🧠",
+    "definitions": [
+      "Estado emocional y psicológico de una persona."
+    ],
+    "examples": [
+      "La salud mental es importante."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "general",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "uncountable",
+    "article": "la",
+    "gender": "feminine"
+  },
+  {
+    "id": "es:primeros-auxilios:noun",
+    "word": "primeros auxilios",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/pɾiˈmeɾos awˈsiljos/",
+    "emoji": "🚑",
+    "definitions": [
+      "Atención inmediata ante una emergencia."
+    ],
+    "examples": [
+      "Aprendimos primeros auxilios."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "los",
+    "gender": "masculine",
+    "plural_form": "primeros auxilios"
+  },
+  {
+    "id": "es:consulta-medica:noun",
+    "word": "consulta médica",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/konˈsulta ˈmeðika/",
+    "emoji": "🩺",
+    "definitions": [
+      "Visita a un profesional de la salud."
+    ],
+    "examples": [
+      "La consulta médica duró poco."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "consultas médicas"
+  },
+  {
+    "id": "es:prueba-medica:noun",
+    "word": "prueba médica",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/ˈpɾweβa ˈmeðika/",
+    "emoji": "🧪",
+    "definitions": [
+      "Examen para detectar una enfermedad."
+    ],
+    "examples": [
+      "La prueba médica salió normal."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "pruebas médicas"
+  },
+  {
+    "id": "es:tratamiento-medico:noun",
+    "word": "tratamiento médico",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/tɾataˈmjento ˈmeðiko/",
+    "emoji": "💊",
+    "definitions": [
+      "Conjunto de cuidados para curar."
+    ],
+    "examples": [
+      "El tratamiento médico fue eficaz."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "tratamientos médicos"
+  },
+  {
+    "id": "es:efecto-secundario:noun",
+    "word": "efecto secundario",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/eˈfekto sekuŋˈdaɾjo/",
+    "emoji": "⚠️",
+    "definitions": [
+      "Consecuencia no deseada de un medicamento."
+    ],
+    "examples": [
+      "El efecto secundario fue leve."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "efectos secundarios"
+  },
+  {
+    "id": "es:dosis-diaria:noun",
+    "word": "dosis diaria",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/ˈdosis ˈdjaɾja/",
+    "emoji": "💊",
+    "definitions": [
+      "Cantidad de medicamento por día."
+    ],
+    "examples": [
+      "La dosis diaria es una pastilla."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "dosis diarias"
+  },
+  {
+    "id": "es:sala-de-urgencias:noun",
+    "word": "sala de urgencias",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/ˈsala ðe uɾˈxenθjas/",
+    "emoji": "🚑",
+    "definitions": [
+      "Zona hospitalaria para casos graves."
+    ],
+    "examples": [
+      "La sala de urgencias estaba llena."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "la",
+    "gender": "feminine",
+    "plural_form": "salas de urgencias"
+  },
+  {
+    "id": "es:atencion-primaria:noun",
+    "word": "atención primaria",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/atenˈθjon pɾiˈmaɾja/",
+    "emoji": "🩺",
+    "definitions": [
+      "Primer nivel de asistencia médica."
+    ],
+    "examples": [
+      "La atención primaria resuelve casos leves."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "uncountable",
+    "article": "la",
+    "gender": "feminine"
+  },
+  {
+    "id": "es:salud-publica:noun",
+    "word": "salud pública",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/saˈluð ˈpuβlika/",
+    "emoji": "🏥",
+    "definitions": [
+      "Conjunto de medidas sanitarias de una comunidad."
+    ],
+    "examples": [
+      "La salud pública es prioritaria."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "uncountable",
+    "article": "la",
+    "gender": "feminine"
+  },
+  {
+    "id": "es:personal-sanitario:noun",
+    "word": "personal sanitario",
+    "language": "es",
+    "form": "noun",
+    "unit_type": "compound",
+    "level": "A2",
+    "transcription": "/peɾsoˈnal saniˈtaɾjo/",
+    "emoji": "👩‍⚕️",
+    "definitions": [
+      "Conjunto de trabajadores de la salud."
+    ],
+    "examples": [
+      "El personal sanitario trabaja por turnos."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "uncountable",
+    "article": "el",
+    "gender": "masculine"
+  },
+  {
+    "id": "es:botiquin:noun",
+    "word": "botiquín",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/botiˈkin/",
+    "emoji": "🩹",
+    "definitions": [
+      "Caja con medicamentos para primeros auxilios."
+    ],
+    "examples": [
+      "El botiquín está en el baño."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "botiquines"
+  },
+  {
+    "id": "es:termometro:noun",
+    "word": "termómetro",
+    "language": "es",
+    "form": "noun",
+    "level": "A2",
+    "transcription": "/teɾˈmometɾo/",
+    "emoji": "🌡️",
+    "definitions": [
+      "Instrumento que mide la temperatura."
+    ],
+    "examples": [
+      "El termómetro marca fiebre."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-08",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "el",
+    "gender": "masculine",
+    "plural_form": "termómetros"
   }
 ]
