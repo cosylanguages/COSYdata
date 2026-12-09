@@ -647,8 +647,54 @@ test('Tatar country entries use the nationalities theme and non-country nouns ar
     assert.ok(entry, `${id} must exist`);
     assert.equal(entry.theme, theme, `${id} theme`);
     assert.equal(entry.sub_theme, subTheme, `${id} sub-theme`);
-    assert.ok(entry.transcription, `${id} transcription must be filled`);
+    assert.ok(entry.transliteration, `${id} transliteration must be filled`);
   }
+});
+
+test('Tatar learner-facing text is monolingual', () => {
+  const latin = /[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]/;
+  const russianMarkers = new Set(`
+    близкий тот эта этот эти что чтобы который которая которое которые его её их
+    она они оно был была было были будет будут быть является состоит имеет
+    находится называется обозначает означает действие состояние качество человек
+    место время очень только тоже также там тут здесь сейчас потом всегда никогда
+    можно нужно надо есть нет для или но как так это не на по за из от до при
+    про через между над под перед около после если уже ещё наш ваша ваше ваши мой
+    моя моё мои твой твоя твоё твои свой своя своё свои где когда почему потому
+  `.trim().split(/\s+/));
+  const bad = [];
+  for (const { entry } of entries) {
+    if (entry.language !== 'tt') continue;
+    for (const field of ['definitions', 'examples', 'sense_label', 'usage_note', 'regional_notes']) {
+      const value = entry[field];
+      if (value === undefined) continue;
+      const values = Array.isArray(value) ? value : typeof value === 'object' ? Object.values(value) : [value];
+      for (const text of values) {
+        if (typeof text !== 'string') continue;
+        if (latin.test(text)) bad.push(`${entry.id} ${field}: Latin text: ${text}`);
+        const tokens = text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+        const hits = tokens.filter((token) => russianMarkers.has(token));
+        if (hits.length) bad.push(`${entry.id} ${field}: Russian ${hits.join(', ')}: ${text}`);
+      }
+    }
+    if (Array.isArray(entry.antonyms) && entry.antonyms.includes('no_antonym')) {
+      bad.push(`${entry.id}: antonyms must not contain the no_antonym sentinel`);
+    }
+  }
+  assert.deepEqual(bad, []);
+});
+
+test('Tatar entries carry an ASCII Latin transliteration', () => {
+  const bad = [];
+  for (const { entry } of entries) {
+    if (entry.language !== 'tt') continue;
+    if (!entry.transliteration) {
+      bad.push(`${entry.id}: missing transliteration`);
+    } else if (!/^[A-Za-z -]+$/.test(entry.transliteration)) {
+      bad.push(`${entry.id}: transliteration is not ASCII Latin: ${entry.transliteration}`);
+    }
+  }
+  assert.deepEqual(bad, []);
 });
 
 test('Chuvash nature nouns use the right themes and nationality adjectives have transcriptions', () => {
@@ -704,11 +750,27 @@ test('Bashkir countries and nationality adjectives use the nationalities theme',
     assert.ok(entry, `${id} must exist`);
     assert.equal(entry.theme, 'geography', `${id} theme`);
     assert.equal(entry.sub_theme, 'nationalities_languages', `${id} sub-theme`);
-    assert.ok(entry.transcription, `${id} transcription must be filled`);
+    assert.ok(entry.transcription || entry.transliteration, `${id} pronunciation must be filled`);
   }
   for (const id of countries) {
     assert.notEqual(byId.get(id).emoji, '✨', `${id} must use a country flag`);
   }
   assert.equal(byId.get('ba:koyash:noun').theme, 'nature');
-  assert.equal(byId.get('ba:yanggyr:noun').theme, 'weather');
+  assert.equal(byId.get('ba:yamgyr:noun').theme, 'weather');
+});
+
+test('Bashkir transliteration uses one Latin convention', () => {
+  const bad = [];
+  for (const { entry } of entries) {
+    if (entry.language !== 'ba' || !entry.transliteration) continue;
+    const value = entry.transliteration;
+    const word = entry.word.toLowerCase();
+    if (/[ðś]/.test(value) || /š(?!č)/.test(value)) bad.push(`${entry.id}: legacy variant in ${value}`);
+    if (value.includes('ch')) bad.push(`${entry.id}: ch in ${value}`);
+    if (value.includes('zh')) bad.push(`${entry.id}: zh in ${value}`);
+    if (value.includes('kh')) bad.push(`${entry.id}: kh in ${value}`);
+    if (value.includes('sh')) bad.push(`${entry.id}: sh in ${value}`);
+    if (/[aeiouäöüı]u/.test(value)) bad.push(`${entry.id}: u after a vowel in ${value}`);
+  }
+  assert.deepEqual(bad, []);
 });

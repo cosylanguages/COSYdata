@@ -3,6 +3,13 @@
 Task: full correctness review of `vocabulary/el` (2026-12-08).
 Scope: all 2,651 Greek entries across A1–C2.
 
+## Open: transliteration review backlog (569 entries)
+
+- 569 Greek entries carry `status: needs_review` from the ISO 843 conversion. Every entry has a transliteration; the flag marks values not yet checked against a source.
+- Counts: A1 235, A2 105, B1 96, B2 57, C1 5, C2 71.
+- Full list: `reports/needs-review/el-transliteration-review-2026-12-08.md`.
+- The old P67 IPA note (`p67-el-transcription.md`) is marked resolved: Greek no longer uses `transcription`.
+
 ## Fixed in this pass
 
 51 entries corrected, 1 ID renamed (`el:pleno-ta-dontia:noun` → `el:pleno-ta-dontia:phrase`, alias recorded in `shared/id-aliases.json`):
@@ -32,6 +39,69 @@ Scope: all 2,651 Greek entries across A1–C2.
 - Rephrased the two `βιταμίνη C` examples and the `ATM` example into Greek script (`πολλές βιταμίνες`, `ΑΤΜ`).
 - Greek display text now matches English, French and Russian. The only Latin strings left are the three C2 legal-maxim headwords (`in dubio pro reo`, `nulla poena sine lege`, `ne bis in idem`), which are the headwords themselves.
 - The same English `usage_note`/`sense_label` pattern still exists in Armenian, Georgian, Bashkir, Chuvash and Tatar; it is out of scope for this Greek task.
+
+## A2 level alignment (same day, 8 entries moved from B1/B2)
+
+- Moved eight lemmas the source lists at A2 from B1/B2 to A2: `ευτυχία`, `φόβος` (B1 emotions), `κυβέρνηση`, `εκλογή` (B1 society), `καριέρα` (B1 work), `κανάλι` (B1 media), `επιχείρηση` (B2 business), `πλημμύρα` (B2 environment). Definition and sense matched the source item; `updated` set to 2026-12-08.
+- Greek A2: **1,213** entries; B1: 266; B2: 228. `vocabulary/el/b2/business.json` became empty and was removed; `vocabulary/el/a2/environment.json` was created.
+- Retained at their current level, with reasons:
+  - `πλαίσιο` (B2) — the source A2 item is "frame"; the existing entry is the "framework/context" sense, so moving it would change the meaning.
+  - `γενιά` (B1) — the source gloss is `παραγωγή` (production), a mistranslation of "generation"; the lemma is not the item the source intended.
+  - `μυθιστόρημα` (B2) — the source item is "fiction"; `μυθιστόρημα` is specifically "novel", a looser mapping and a B2-level concept.
+
+## A2 vocabulary batch 35 (same day, 18 entries added) — A2 floor reached
+
+- Added eighteen A2 lemmas from the Lingolifto A2 list: `αγκαλιάζω`, `ανθρώπινος`, `απελπισμένος`, `αυτοκινητόδρομος`, `ελπιδοφόρος`, `ιστορικός`, `κρυμμένος`, `κυνηγώ`, `λόφος`, `νοικοκυρά`, `οικιακός`, `πείνα`, `πεζοπορία`, `τίμια`, `τίμιος`, `υγρός`, `φρικτός`, `ψηλά`.
+- Greek A2 is now **1,205 entries**, clearing the 1,200 floor (5 above).
+- No new level discrepancy in this batch.
+
+## A2 vocabulary batch 34 (same day, 11 entries added)
+
+- Added eleven A2 lemmas from the Lingolifto A2 list: `ήρωας`, `βότανο`, `επικεφαλίδα`, `ζεσταίνω`, `ηρωίδα`, `θερμάστρα`, `θερμότητα`, `μαντήλι`, `υγιεινός`, `φτέρνα`, `χειρίζομαι`.
+- Greek A2 is now 1,187 entries (floor 1,200; deficit 13).
+- New level discrepancy against the source: `ευτυχία` (dictionary B1 vs A2).
+
+## A2 vocabulary batch 33 (same day, 12 entries added)
+
+- Added twelve A2 lemmas from the Lingolifto A2 list: `επισκέπτης`, `κιθαρίστας`, `κούρεμα`, `μαντεύω`, `μισός`, `ξεναγώ`, `ξενώνας`, `πιστολάκι`, `τύπος` (guy sense), `φρουρός`, `ψητός`, `όπλο`.
+- Greek A2 is now 1,176 entries (floor 1,200; deficit 24).
+- `τύπος` already existed at B2 in the media sense, so the A2 "guy" sense is stored as `el:typos-1:noun` with `sense: guy` and `sense_label: άνθρωπος`.
+
+## A2 vocabulary batch 32 (same day, 12 entries added)
+
+- Added twelve A2 lemmas from the Lingolifto A2 list: `Θεός`, `αποφοίτηση`, `απόφοιτος`, `αρπάζω`, `γκολ`, `γκολφ`, `γραμματική`, `εμφανίσιμος`, `κολλάω`, `τέρμα`, `τερματοφύλακας`, `χρυσαφένιος`.
+- Greek A2 is now 1,164 entries (floor 1,200; deficit 36).
+- New level discrepancy against the source: `κυβέρνηση` (dictionary B1 vs A2).
+
+## A2 vocabulary batch 31 (same day, 13 entries added)
+
+- Added thirteen A2 lemmas from the Lingolifto A2 list: `αέριο`, `βενζινάδικο`, `γενικός`, `γενναιόδωρος`, `γεωγραφία`, `γιγαντιαίος`, `γκαλερί`, `ευχαρίστως`, `κόλλα`, `κύριος`, `παντρεύομαι`, `φιλενάδα`, `χάσμα`.
+- Greek A2 is now 1,152 entries (floor 1,200; deficit 48).
+- New level discrepancy against the source: `γενιά` (dictionary B1 vs A2).
+
+## A2 vocabulary batch 30 (same day, 15 entries added)
+
+- Added fifteen A2 lemmas from the Lingolifto A2 list: `έπιπλα`, `αποκτώ`, `γούνα`, `γούνινος`, `μέλλον`, `μπροστινός`, `παγωμένος`, `παγώνω`, `πλευρά`, `συχνός`, `τηγανίζω`, `τηγανητός`, `τρομάζω`, `τρομακτικός`, `φιλία`.
+- Greek A2 is now 1,139 entries (floor 1,200; deficit 61).
+- New level discrepancy against the source: `πλαίσιο` (dictionary B2 vs A2).
+
+## A2 vocabulary batch 29 (same day, 13 entries added)
+
+- Added thirteen A2 lemmas from the Lingolifto A2 list: `απαγορευμένος`, `γρίπη`, `δεκαπενθήμερο`, `επιπλέω`, `επόμενος`, `ευτυχώς`, `ιπτάμενος`, `κρήνη`, `ντοσιέ`, `ομιχλώδης`, `ποδοσφαιριστής`, `φόρμα`, `όροφος`.
+- Greek A2 is now 1,124 entries (floor 1,200; deficit 76).
+- New level discrepancy against the source: `πλημμύρα` (dictionary B2 vs A2).
+
+## A2 vocabulary batch 28 (same day, 10 entries added)
+
+- Added ten A2 lemmas from the Lingolifto A2 list: `μάχομαι`, `πυροσβεστική`, `πυροτέχνημα`, `σημαία`, `συμπληρώνω`, `ταιριάζω`, `τελικά`, `τελικός`, `φακός`, `χρηματοοικονομικός`.
+- Greek A2 is now 1,111 entries (floor 1,200; deficit 89).
+- New level discrepancy against the source: `μυθιστόρημα` (dictionary B2 vs A2).
+
+## A2 vocabulary batch 27 (same day, 15 entries added)
+
+- Added fifteen A2 lemmas from the Lingolifto A2 list: `έκτακτος`, `δίκαιος`, `εξαιρετικά`, `εξαφανισμένος`, `επιπλέον`, `εργοστάσιο`, `καλλιέργεια`, `καλλιεργώ`, `λίγοι`, `μοδάτος`, `μόδα`, `οικείος`, `πορθμείο`, `συναίσθημα`, `φαν`.
+- Greek A2 is now 1,101 entries (floor 1,200; deficit 99).
+- New level discrepancy against the source: `φόβος` (dictionary B1 vs A2). `φαν` is stored as an invariable loan noun; `μοδάτος` is the adjective of `μόδα`.
 
 ## A2 vocabulary batch 26 (same day, 13 entries added)
 

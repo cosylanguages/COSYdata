@@ -15,13 +15,15 @@ Counts are linked pairs, not entries, after the 2026-12-03 batch.
 | --- | --- | --- | --- |
 | English | UK | US, CA, AU, NZ | 129 UK/US pairs, including spelling pairs |
 | French | FR | QC, BE, CH | 15 FR/QC pairs, plus 1 notes-only entry |
-| Portuguese | PT | BR | 24 PT/BR pairs |
+| Portuguese | PT | BR | 27 PT/BR pairs |
 | Spanish | ES | LATAM | 23 ES/LATAM pairs |
 | German | DE | AT, CH | 19 DE/AT/CH pairs |
 | Italian | IT | CH | 2 IT/CH pairs |
 | Armenian | EA | WA | 4 EA/WA month pairs |
 
 The 2026-12-08 batch adds `forward`/`forwards` and `backward`/`backwards` as reciprocal UK/US spelling pairs.
+
+The same day adds three Portuguese spelling pairs: `dezenove`/`dezanove`, `Armênia`/`Arménia`, and `estressado`/`stressado` (BR/PT).
 
 The first 2026-12-03 batch adds these verified pairs:
 

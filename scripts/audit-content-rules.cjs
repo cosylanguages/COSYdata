@@ -221,7 +221,14 @@ function normalize(value) {
   return String(value)
     .normalize('NFD')
     .toLowerCase()
-    .replace(/[\u0300-\u036f]/g, '');
+    .replace(/[\u0300-\u036f]/g, (mark, offset, text) => {
+      // Cyrillic й, ӑ, ӗ and ӳ decompose into a base letter plus a combining
+      // mark. Keep that mark so NFC restores the distinct Cyrillic letter;
+      // stripping it would merge й with и and break every y-initial word.
+      const base = text[offset - 1] || '';
+      return /[\u0400-\u04FF]/.test(base) ? mark : '';
+    })
+    .normalize('NFC');
 }
 
 function tokenize(value) {
@@ -330,6 +337,7 @@ function buildLanguageIndex(entries) {
     ]) {
       addFormValues(map, entry[field], level, entry.id, entry.form);
     }
+    addFormValues(map, entry.case_forms, level, entry.id, entry.form);
     addFormValues(map, entry.person_forms, level, entry.id, entry.form);
     addFormValues(map, entry.present_forms, level, entry.id, entry.form);
   }
@@ -347,11 +355,78 @@ function buildClosedClass(entries) {
   return byLanguage;
 }
 
+// Tatar is agglutinative, so the audit's exact-token lookup treats ordinary
+// inflected forms as unknown. These are conservative suffix lists: they only
+// propose stems, and a candidate still has to exist in the dictionary index.
+const TATAR_INFLECTION_SUFFIXES = [
+  ['лары', 2], ['ләре', 2], ['нары', 2], ['нәре', 2],
+  ['ыннан', 2], ['еннән', 2], ['ннан', 2], ['ннән', 2],
+  ['ның', 2], ['нең', 2], ['нан', 2], ['нән', 2],
+  ['дан', 2], ['дән', 2], ['тан', 2], ['тән', 2],
+  ['ында', 2], ['ендә', 2], ['нда', 2], ['ндә', 2],
+  ['ндагы', 2], ['ндәге', 2], ['дагы', 2], ['дәге', 2], ['тагы', 2], ['тәге', 2],
+  ['лар', 2], ['ләр', 2], ['нар', 2], ['нәр', 2],
+  ['ына', 2], ['енә', 2], ['ын', 2], ['ен', 2],
+  ['ны', 2], ['не', 2], ['ды', 2], ['де', 2], ['ты', 2], ['те', 2],
+  ['га', 2], ['гә', 2], ['ка', 2], ['кә', 2], ['да', 2], ['дә', 2], ['та', 2], ['тә', 2],
+  ['ым', 2], ['ем', 2], ['ың', 2], ['ең', 2], ['сы', 2], ['се', 2],
+  ['чы', 3], ['че', 3], ['рак', 3], ['рәк', 3],
+  ['быз', 2], ['без', 2], ['гыз', 2], ['гез', 2],
+  ['е', 4], ['ы', 4],
+];
+
+// Verb endings are only used to propose an infinitive (stem + у/ү/ю/ау/әү).
+// They deliberately do not add the bare stem, so a noun such as бала cannot
+// be mistaken for the unrelated stem бал.
+const TATAR_VERB_SUFFIXES = [
+  ['маган', 2], ['мәгән', 2], ['мады', 2], ['мәде', 2],
+  ['ырга', 2], ['ергә', 2], ['рга', 2], ['ргә', 2],
+  ['учы', 2], ['үче', 2], ['асы', 2], ['әсе', 2],
+  ['ган', 2], ['гән', 2], ['кан', 2], ['кән', 2],
+  ['ыла', 2], ['елә', 2], ['ла', 3], ['лә', 3],
+  ['мый', 2], ['ми', 2], ['ып', 2], ['еп', 2], ['п', 2],
+  ['сың', 2], ['сең', 2], ['быз', 2], ['без', 2], ['сыз', 2], ['сез', 2],
+  ['ый', 2], ['а', 2], ['ә', 2], ['я', 2], ['и', 2], ['м', 1],
+];
+
+const TATAR_VERB_ENDINGS = ['у', 'ү', 'ю', 'ау', 'әү'];
+
+function tatarCandidates(token) {
+  const candidates = new Set();
+  const addVerbStems = (stem) => {
+    for (const ending of TATAR_VERB_ENDINGS) candidates.add(`${stem}${ending}`);
+  };
+  const visit = (word, depth) => {
+    if (depth >= 2) return;
+    for (const [suffix, minStem] of TATAR_INFLECTION_SUFFIXES) {
+      if (!word.endsWith(suffix)) continue;
+      const stem = word.slice(0, -suffix.length);
+      if (stem.length < minStem) continue;
+      candidates.add(stem);
+      visit(stem, depth + 1);
+    }
+    for (const [suffix, minStem] of TATAR_VERB_SUFFIXES) {
+      if (!word.endsWith(suffix)) continue;
+      const stem = word.slice(0, -suffix.length);
+      if (stem.length < minStem) continue;
+      addVerbStems(stem);
+      visit(stem, depth + 1);
+    }
+  };
+  visit(token, 0);
+  return candidates;
+}
+
 function lookupLevel(map, token, language) {
   if (!map) return null;
   if (map.has(token)) return map.get(token).level;
   if (language === 'en') {
     for (const candidate of englishCandidates(token)) {
+      if (map.has(candidate)) return map.get(candidate).level;
+    }
+  }
+  if (language === 'tt') {
+    for (const candidate of tatarCandidates(token)) {
       if (map.has(candidate)) return map.get(candidate).level;
     }
   }
@@ -701,6 +776,7 @@ module.exports = {
   stripRomanNumerals,
   scriptOf,
   lookupLevel,
+  tatarCandidates,
   buildLanguageIndex,
   buildClosedClass,
   collect,
