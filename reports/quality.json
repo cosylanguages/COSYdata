@@ -3,11 +3,11 @@
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
   "entries": 43917,
-  "findings": 1792,
-  "entries_with_findings": 1738,
-  "findings_share": 4,
+  "findings": 983,
+  "entries_with_findings": 983,
+  "findings_share": 2.2,
   "baseline": {
-    "total": 1792,
+    "total": 983,
     "generated": "2026-12-09"
   },
   "new": 0,
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 1668,
+      "findings": 859,
       "new": 0
     },
     {
@@ -149,19 +149,19 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 1668,
+      "findings": 859,
       "examples": [
-        "cv:pulma:verb",
-        "cv:vulama:verb",
-        "cv:cyrma:verb",
-        "cv:ecleme:verb",
-        "cv:verenme:verb",
-        "cv:kayma:verb",
-        "cv:kilme:verb",
-        "cv:pakhma:verb"
+        "de:fuehlen:verb",
+        "de:geben:verb",
+        "de:nehmen:verb",
+        "de:bekommen:verb",
+        "de:stellen:verb",
+        "de:machen:verb",
+        "de:tun:verb",
+        "de:benutzen:verb"
       ],
       "new": 0,
-      "share": 93.1
+      "share": 87.4
     },
     {
       "code": "definition-contains-word",
@@ -177,15 +177,15 @@
         "cv:kaiak:noun"
       ],
       "new": 0,
-      "share": 6.9
+      "share": 12.6
     }
   ],
   "by_language": [
     {
       "code": "cv",
-      "findings": 555,
+      "findings": 124,
       "entries": 598,
-      "share": 92.8
+      "share": 20.7
     },
     {
       "code": "de",
@@ -195,29 +195,23 @@
     },
     {
       "code": "hy",
-      "findings": 284,
+      "findings": 156,
       "entries": 938,
-      "share": 30.3
+      "share": 16.6
     },
     {
       "code": "ka",
-      "findings": 533,
+      "findings": 283,
       "entries": 948,
-      "share": 56.2
+      "share": 29.9
     }
   ],
   "by_level": [
     {
       "level": "A1",
-      "findings": 1121,
+      "findings": 412,
       "entries": 13965,
-      "share": 8
-    },
-    {
-      "level": "A2",
-      "findings": 1,
-      "entries": 12953,
-      "share": 0
+      "share": 3
     },
     {
       "level": "B2",
@@ -233,16 +227,16 @@
     },
     {
       "level": "C2",
-      "findings": 353,
+      "findings": 254,
       "entries": 2296,
-      "share": 15.4
+      "share": 11.1
     }
   ],
   "sample": [
     {
-      "code": "missing-transcription",
-      "subject": "cv:pulma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:kurma:verb",
+      "detail": "definition contains 'курма'"
     },
     {
       "code": "missing-transcription",
@@ -251,193 +245,193 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "hy:teghapokhvel:verb",
+      "subject": "hy:twin3v:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "ka:dzili:verb",
+      "subject": "ka:1bfbauq:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:vulama:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:puranma:verb",
+      "detail": "definition contains 'пурӑнма'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:cyrma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:ishetme:verb",
+      "detail": "definition contains 'ишӗтме'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:ecleme:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:kushak:noun",
+      "detail": "definition contains 'кушак'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:verenme:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:iyta:noun",
+      "detail": "definition contains 'йытӑ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:kayma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:lasha:noun",
+      "detail": "definition contains 'лаша'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:kilme:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:surakh:noun",
+      "detail": "definition contains 'сурӑх'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:pakhma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:kaiak:noun",
+      "detail": "definition contains 'кайӑк'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:chupma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:pula:noun",
+      "detail": "definition contains 'пулӑ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:utma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:iem:noun",
+      "detail": "definition contains 'йӗм'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:cime:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:ata:noun",
+      "detail": "definition contains 'атӑ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:ecme:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:alshalli:noun",
+      "detail": "definition contains 'алшалли'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:pecerme:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:cam:noun",
+      "detail": "definition contains 'ҫӑм'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:yuratma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:uyav:noun",
+      "detail": "definition contains 'уяв'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:pelme:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:samakh:noun",
+      "detail": "definition contains 'сӑмах'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:ilme:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:yumakh:noun",
+      "detail": "definition contains 'юмах'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:parma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:khypar:noun",
+      "detail": "definition contains 'хыпар'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:tuma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:ucalav:noun",
+      "detail": "definition contains 'уҫӑлав'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:ucma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:asha:adjective",
+      "detail": "definition contains 'ӑшӑ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:khupma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:yra:adjective",
+      "detail": "definition contains 'ырӑ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:larma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:usal:adjective",
+      "detail": "definition contains 'усал'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:tama:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:khavart:adjective",
+      "detail": "definition contains 'хӑвӑрт'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:iltme:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:tutla:adjective",
+      "detail": "definition contains 'тутлӑ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:kalama:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:y-ce:adjective",
+      "detail": "definition contains 'йӳҫӗ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:yytma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:camal:adjective",
+      "detail": "definition contains 'ҫӑмӑл'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:khuravlama:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:tasa:adjective",
+      "detail": "definition contains 'таса'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:vylyama:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:tirpeyle:adjective",
+      "detail": "definition contains 'тирпейлӗ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:yerme:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:kasakla:adjective",
+      "detail": "definition contains 'кӑсӑклӑ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:kulma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:shap:adjective",
+      "detail": "definition contains 'шӑп'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:varanma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:cemce:adjective",
+      "detail": "definition contains 'ҫемҫе'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:cuyma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:teres:adjective",
+      "detail": "definition contains 'тӗрӗс'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:takhanma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:yanash:adjective",
+      "detail": "definition contains 'йӑнӑш'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:citekhme:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:kashna:adjective",
+      "detail": "definition contains 'кашнӑ'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:sutma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:pattar:adjective",
+      "detail": "definition contains 'паттӑр'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:tuyanma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:kharakan:adjective",
+      "detail": "definition contains 'хӑракан'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:usa-kurma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:kackhi:adjective",
+      "detail": "definition contains 'каҫхи'"
     },
     {
-      "code": "missing-transcription",
-      "subject": "cv:pulashma:verb",
-      "detail": "transcription and transliteration are absent or empty"
+      "code": "definition-contains-word",
+      "subject": "cv:irkhi:adjective",
+      "detail": "definition contains 'ирхи'"
     }
   ]
 }
