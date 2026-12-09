@@ -27,12 +27,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:representer:verb",
-        "word": "représenter",
+        "id": "fr:chasser:verb",
+        "word": "chasser",
         "level": "B1",
-        "definition": "Montrer ou être le symbole de.",
-        "example": "Ce dessin représente un chat.",
-        "transcription": "/ʁə.pʁe.zɑ̃.te/",
+        "definition": "Poursuivre des animaux, ou faire partir quelqu'un.",
+        "example": "Il a chassé les oiseaux du jardin.",
+        "transcription": "/ʃa.se/",
         "slot_level": "B1",
         "review": false
       },
@@ -103,12 +103,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:designer:verb",
-        "word": "désigner",
+        "id": "fr:illuminer:verb",
+        "word": "illuminer",
         "level": "B1",
-        "definition": "Montrer ou nommer une personne.",
-        "example": "Elle désigne le coupable.",
-        "transcription": "/de.zi.ɲe/",
+        "definition": "Éclairer une chose.",
+        "example": "Les lampes illuminent la rue.",
+        "transcription": "/i.ly.mi.ne/",
         "slot_level": "B1",
         "review": false
       },
@@ -178,12 +178,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:achever:verb",
-        "word": "achever",
+        "id": "fr:representer:verb",
+        "word": "représenter",
         "level": "B1",
-        "definition": "Finir une action.",
-        "example": "Ils achèvent le travail.",
-        "transcription": "/aʃ.ve/",
+        "definition": "Montrer ou être le symbole de.",
+        "example": "Ce dessin représente un chat.",
+        "transcription": "/ʁə.pʁe.zɑ̃.te/",
         "slot_level": "B1",
         "review": false
       },
@@ -253,12 +253,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:critiquer:verb",
-        "word": "critiquer",
+        "id": "fr:designer:verb",
+        "word": "désigner",
         "level": "B1",
-        "definition": "Dire ce qui ne va pas.",
-        "example": "Il critique le film.",
-        "transcription": "/kʁi.ti.ke/",
+        "definition": "Montrer ou nommer une personne.",
+        "example": "Elle désigne le coupable.",
+        "transcription": "/de.zi.ɲe/",
         "slot_level": "B1",
         "review": false
       },
@@ -332,13 +332,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:reutiliser:verb",
-        "word": "réutiliser",
+        "id": "fr:achever:verb",
+        "word": "achever",
         "level": "B1",
-        "definition": "Utiliser de nouveau au lieu de jeter.",
-        "example": "On peut réutiliser ce bocal.",
-        "transcription": "/ʁe.y.ti.li.ze/",
-        "emoji": "♻️",
+        "definition": "Finir une action.",
+        "example": "Ils achèvent le travail.",
+        "transcription": "/aʃ.ve/",
         "slot_level": "B1",
         "review": false
       },
@@ -406,12 +405,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:prononcer:verb",
-        "word": "prononcer",
+        "id": "fr:critiquer:verb",
+        "word": "critiquer",
         "level": "B1",
-        "definition": "Dire un mot à voix haute.",
-        "example": "Il prononce son nom.",
-        "transcription": "/pʁɔ.nɔ̃.se/",
+        "definition": "Dire ce qui ne va pas.",
+        "example": "Il critique le film.",
+        "transcription": "/kʁi.ti.ke/",
         "slot_level": "B1",
         "review": false
       },
@@ -482,12 +481,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:retarder:verb",
-        "word": "retarder",
+        "id": "fr:reutiliser:verb",
+        "word": "réutiliser",
         "level": "B1",
-        "definition": "Rendre plus lent ou plus tard.",
-        "example": "La pluie retarde le train.",
-        "transcription": "/ʁə.taʁ.de/",
+        "definition": "Utiliser de nouveau au lieu de jeter.",
+        "example": "On peut réutiliser ce bocal.",
+        "transcription": "/ʁe.y.ti.li.ze/",
+        "emoji": "♻️",
         "slot_level": "B1",
         "review": false
       },
@@ -555,23 +555,26 @@
         "review": false
       },
       "B1": {
-        "id": "fr:fondre:verb",
-        "word": "fondre",
+        "id": "fr:prononcer:verb",
+        "word": "prononcer",
         "level": "B1",
-        "definition": "Devenir liquide sous l'effet de la chaleur.",
-        "example": "Le beurre fond dans la poêle.",
-        "transcription": "/fɔ̃dʁ/",
+        "definition": "Dire un mot à voix haute.",
+        "example": "Il prononce son nom.",
+        "transcription": "/pʁɔ.nɔ̃.se/",
         "slot_level": "B1",
         "review": false
       },
       "B2": {
-        "id": "fr:suggerer:verb",
-        "word": "suggérer",
+        "id": "fr:juger:verb",
+        "word": "juger",
         "level": "A2",
-        "definition": "Mentionner une idée ou un plan.",
-        "example": "Je peux suggérer une autre solution.",
-        "transcription": "/syʒeʁe/",
-        "emoji": "💡",
+        "definition": "Porter un jugement.",
+        "example": "Le tribunal juge l'affaire demain.",
+        "transcription": "/ʒy.ʒe/",
+        "emoji": "⚖️",
+        "antonyms": [
+          "absoudre"
+        ],
         "slot_level": "B2",
         "review": true
       },
@@ -626,16 +629,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:s-epanouir:verb",
-        "word": "s'épanouir",
+        "id": "fr:retarder:verb",
+        "word": "retarder",
         "level": "B1",
-        "definition": "Atteindre un plein développement heureux.",
-        "example": "Elle voit son cœur s'épanouir au contact de l'autre.",
-        "transcription": "/s'epanwiʀ/",
-        "derivatives": [
-          "épanouissement (noun)",
-          "épanoui (adjective)"
-        ],
+        "definition": "Rendre plus lent ou plus tard.",
+        "example": "La pluie retarde le train.",
+        "transcription": "/ʁə.taʁ.de/",
         "slot_level": "B1",
         "review": false
       },
@@ -702,12 +701,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:valoir:verb",
-        "word": "valoir",
+        "id": "fr:fondre:verb",
+        "word": "fondre",
         "level": "B1",
-        "definition": "Avoir un certain prix ou mériter quelque chose.",
-        "example": "Ce livre vaut vingt euros.",
-        "transcription": "/va.lwaʁ/",
+        "definition": "Devenir liquide sous l'effet de la chaleur.",
+        "example": "Le beurre fond dans la poêle.",
+        "transcription": "/fɔ̃dʁ/",
         "slot_level": "B1",
         "review": false
       },
@@ -780,12 +779,16 @@
         "review": false
       },
       "B1": {
-        "id": "fr:encadrer:verb",
-        "word": "encadrer",
+        "id": "fr:s-epanouir:verb",
+        "word": "s'épanouir",
         "level": "B1",
-        "definition": "Entourer ou diriger un groupe.",
-        "example": "Elle encadre les enfants.",
-        "transcription": "/ɑ̃.ka.dʁe/",
+        "definition": "Atteindre un plein développement heureux.",
+        "example": "Elle voit son cœur s'épanouir au contact de l'autre.",
+        "transcription": "/s'epanwiʀ/",
+        "derivatives": [
+          "épanouissement (noun)",
+          "épanoui (adjective)"
+        ],
         "slot_level": "B1",
         "review": false
       },
@@ -853,12 +856,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:exagerer:verb",
-        "word": "exagérer",
+        "id": "fr:valoir:verb",
+        "word": "valoir",
         "level": "B1",
-        "definition": "Donner à une chose une importance trop grande.",
-        "example": "Il exagère toujours.",
-        "transcription": "/ɛɡ.za.ʒe.ʁe/",
+        "definition": "Avoir un certain prix ou mériter quelque chose.",
+        "example": "Ce livre vaut vingt euros.",
+        "transcription": "/va.lwaʁ/",
         "slot_level": "B1",
         "review": false
       },
@@ -928,12 +931,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:conserver:verb",
-        "word": "conserver",
+        "id": "fr:encadrer:verb",
+        "word": "encadrer",
         "level": "B1",
-        "definition": "Garder une chose.",
-        "example": "Elle conserve les photos.",
-        "transcription": "/kɔ̃.sɛʁ.ve/",
+        "definition": "Entourer ou diriger un groupe.",
+        "example": "Elle encadre les enfants.",
+        "transcription": "/ɑ̃.ka.dʁe/",
         "slot_level": "B1",
         "review": false
       },
@@ -1002,12 +1005,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:diminuer:verb",
-        "word": "diminuer",
+        "id": "fr:exagerer:verb",
+        "word": "exagérer",
         "level": "B1",
-        "definition": "Rendre plus petit.",
-        "example": "Le bruit diminue.",
-        "transcription": "/di.mi.nɥe/",
+        "definition": "Donner à une chose une importance trop grande.",
+        "example": "Il exagère toujours.",
+        "transcription": "/ɛɡ.za.ʒe.ʁe/",
         "slot_level": "B1",
         "review": false
       },
@@ -1074,22 +1077,23 @@
         "review": false
       },
       "B1": {
-        "id": "fr:renvoyer:verb",
-        "word": "renvoyer",
+        "id": "fr:conserver:verb",
+        "word": "conserver",
         "level": "B1",
-        "definition": "Faire retourner quelque chose ou quelqu'un.",
-        "example": "J'ai renvoyé le colis au vendeur.",
-        "transcription": "/ʁɑ̃.vwa.je/",
+        "definition": "Garder une chose.",
+        "example": "Elle conserve les photos.",
+        "transcription": "/kɔ̃.sɛʁ.ve/",
         "slot_level": "B1",
         "review": false
       },
       "B2": {
-        "id": "fr:attaquer:verb",
-        "word": "attaquer",
-        "level": "B1",
-        "definition": "Faire du mal à quelqu’un.",
-        "example": "Il attaque son adversaire.",
-        "transcription": "/a.ta.ke/",
+        "id": "fr:facturer:verb",
+        "word": "facturer",
+        "level": "A2",
+        "definition": "Demander une somme d'argent pour un service.",
+        "example": "L'entreprise doit facturer la prestation.",
+        "transcription": "/faktyʁe/",
+        "emoji": "💳",
         "slot_level": "B2",
         "review": true
       },
@@ -1143,15 +1147,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:ronger:verb",
-        "word": "ronger",
+        "id": "fr:diminuer:verb",
+        "word": "diminuer",
         "level": "B1",
-        "definition": "Tourmenter l'esprit de façon continue et obsessionnelle.",
-        "example": "Les doutes et les questions finissent par ronger son esprit.",
-        "transcription": "/ʀɔ̃ʒəʀ/",
-        "derivatives": [
-          "rongeur (noun)"
-        ],
+        "definition": "Rendre plus petit.",
+        "example": "Le bruit diminue.",
+        "transcription": "/di.mi.nɥe/",
         "slot_level": "B1",
         "review": false
       },
@@ -1220,12 +1221,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:appartenir:verb",
-        "word": "appartenir",
+        "id": "fr:renvoyer:verb",
+        "word": "renvoyer",
         "level": "B1",
-        "definition": "Être la propriété de quelqu'un.",
-        "example": "Ce livre appartient à mon ami.",
-        "transcription": "/a.paʁ.tə.niʁ/",
+        "definition": "Faire retourner quelque chose ou quelqu'un.",
+        "example": "J'ai renvoyé le colis au vendeur.",
+        "transcription": "/ʁɑ̃.vwa.je/",
         "slot_level": "B1",
         "review": false
       },
@@ -1293,12 +1294,15 @@
         "review": false
       },
       "B1": {
-        "id": "fr:tailler:verb",
-        "word": "tailler",
+        "id": "fr:ronger:verb",
+        "word": "ronger",
         "level": "B1",
-        "definition": "Couper ou donner une forme à quelque chose.",
-        "example": "Le jardinier taille les rosiers.",
-        "transcription": "/ta.je/",
+        "definition": "Tourmenter l'esprit de façon continue et obsessionnelle.",
+        "example": "Les doutes et les questions finissent par ronger son esprit.",
+        "transcription": "/ʀɔ̃ʒəʀ/",
+        "derivatives": [
+          "rongeur (noun)"
+        ],
         "slot_level": "B1",
         "review": false
       },
@@ -1361,12 +1365,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:preciser:verb",
-        "word": "préciser",
+        "id": "fr:appartenir:verb",
+        "word": "appartenir",
         "level": "B1",
-        "definition": "Dire une chose avec plus de détails.",
-        "example": "Il précise son idée.",
-        "transcription": "/pʁe.si.ze/",
+        "definition": "Être la propriété de quelqu'un.",
+        "example": "Ce livre appartient à mon ami.",
+        "transcription": "/a.paʁ.tə.niʁ/",
         "slot_level": "B1",
         "review": false
       },
@@ -1438,12 +1442,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:depasser:verb",
-        "word": "dépasser",
+        "id": "fr:tailler:verb",
+        "word": "tailler",
         "level": "B1",
-        "definition": "Aller plus loin ou plus haut.",
-        "example": "Il dépasse la limite.",
-        "transcription": "/de.pa.se/",
+        "definition": "Couper ou donner une forme à quelque chose.",
+        "example": "Le jardinier taille les rosiers.",
+        "transcription": "/ta.je/",
         "slot_level": "B1",
         "review": false
       },
@@ -1507,16 +1511,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:naviguer:verb",
-        "word": "naviguer",
+        "id": "fr:preciser:verb",
+        "word": "préciser",
         "level": "B1",
-        "definition": "Voyager sur l'eau ou parcourir le monde.",
-        "example": "Après avoir beaucoup navigué, il a besoin de repos.",
-        "transcription": "/naviɡʀ/",
-        "derivatives": [
-          "navigation (noun)",
-          "navigateur (noun)"
-        ],
+        "definition": "Dire une chose avec plus de détails.",
+        "example": "Il précise son idée.",
+        "transcription": "/pʁe.si.ze/",
         "slot_level": "B1",
         "review": false
       },
@@ -1589,12 +1589,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:diriger:verb",
-        "word": "diriger",
+        "id": "fr:depasser:verb",
+        "word": "dépasser",
         "level": "B1",
-        "definition": "Commander ou guider.",
-        "example": "Il dirige l’équipe.",
-        "transcription": "/di.ʁi.ʒe/",
+        "definition": "Aller plus loin ou plus haut.",
+        "example": "Il dépasse la limite.",
+        "transcription": "/de.pa.se/",
         "slot_level": "B1",
         "review": false
       },
@@ -1662,12 +1662,16 @@
         "review": false
       },
       "B1": {
-        "id": "fr:enerver:verb",
-        "word": "énerver",
+        "id": "fr:naviguer:verb",
+        "word": "naviguer",
         "level": "B1",
-        "definition": "Rendre quelqu’un impatient.",
-        "example": "Le bruit l’énerve.",
-        "transcription": "/e.nɛʁ.ve/",
+        "definition": "Voyager sur l'eau ou parcourir le monde.",
+        "example": "Après avoir beaucoup navigué, il a besoin de repos.",
+        "transcription": "/naviɡʀ/",
+        "derivatives": [
+          "navigation (noun)",
+          "navigateur (noun)"
+        ],
         "slot_level": "B1",
         "review": false
       },
@@ -1733,12 +1737,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:entrainer:verb",
-        "word": "entraîner",
+        "id": "fr:diriger:verb",
+        "word": "diriger",
         "level": "B1",
-        "definition": "Porter avec soi ou provoquer.",
-        "example": "La pluie entraîne des problèmes.",
-        "transcription": "/ɑ̃.tʁe.ne/",
+        "definition": "Commander ou guider.",
+        "example": "Il dirige l’équipe.",
+        "transcription": "/di.ʁi.ʒe/",
         "slot_level": "B1",
         "review": false
       },
@@ -1809,12 +1813,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:etablir:verb",
-        "word": "établir",
+        "id": "fr:enerver:verb",
+        "word": "énerver",
         "level": "B1",
-        "definition": "Créer ou mettre en place.",
-        "example": "Ils établissent une règle.",
-        "transcription": "/e.ta.bliʁ/",
+        "definition": "Rendre quelqu’un impatient.",
+        "example": "Le bruit l’énerve.",
+        "transcription": "/e.nɛʁ.ve/",
         "slot_level": "B1",
         "review": false
       },
@@ -1886,12 +1890,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:deviner:verb",
-        "word": "deviner",
+        "id": "fr:entrainer:verb",
+        "word": "entraîner",
         "level": "B1",
-        "definition": "Trouver une réponse sans preuve.",
-        "example": "Il devine la réponse.",
-        "transcription": "/də.vi.ne/",
+        "definition": "Porter avec soi ou provoquer.",
+        "example": "La pluie entraîne des problèmes.",
+        "transcription": "/ɑ̃.tʁe.ne/",
         "slot_level": "B1",
         "review": false
       },
@@ -1957,12 +1961,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:situer:verb",
-        "word": "situer",
+        "id": "fr:etablir:verb",
+        "word": "établir",
         "level": "B1",
-        "definition": "Placer dans un lieu ou un temps.",
-        "example": "Il situe la ville sur la carte.",
-        "transcription": "/si.tɥe/",
+        "definition": "Créer ou mettre en place.",
+        "example": "Ils établissent une règle.",
+        "transcription": "/e.ta.bliʁ/",
         "slot_level": "B1",
         "review": false
       },
@@ -2030,13 +2034,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:provoquer:verb",
-        "word": "provoquer",
+        "id": "fr:deviner:verb",
+        "word": "deviner",
         "level": "B1",
-        "definition": "Être la cause de quelque chose.",
-        "example": "Cette décision a provoqué un débat.",
-        "transcription": "/pʁɔ.vɔ.ke/",
-        "emoji": "⚡",
+        "definition": "Trouver une réponse sans preuve.",
+        "example": "Il devine la réponse.",
+        "transcription": "/də.vi.ne/",
         "slot_level": "B1",
         "review": false
       },
@@ -2105,22 +2108,12 @@
         "review": false
       },
       "B1": {
-        "id": "fr:coordonner:verb",
-        "word": "coordonner",
+        "id": "fr:situer:verb",
+        "word": "situer",
         "level": "B1",
-        "definition": "Organiser et harmoniser les différentes activités ou personnes d'un projet.",
-        "example": "La responsable doit coordonner les efforts de toute l'équipe pour respecter les délais.",
-        "transcription": "/kɔ.ɔʁ.dɔ.ne/",
-        "emoji": "📋",
-        "synonyms": [
-          "organiser",
-          "harmoniser"
-        ],
-        "derivatives": [
-          "coordination (noun)",
-          "coordinateur (noun)",
-          "coordonné (adjective)"
-        ],
+        "definition": "Placer dans un lieu ou un temps.",
+        "example": "Il situe la ville sur la carte.",
+        "transcription": "/si.tɥe/",
         "slot_level": "B1",
         "review": false
       },
@@ -2187,12 +2180,13 @@
         "review": false
       },
       "B1": {
-        "id": "fr:emballer:verb",
-        "word": "emballer",
+        "id": "fr:provoquer:verb",
+        "word": "provoquer",
         "level": "B1",
-        "definition": "Mettre dans un paquet.",
-        "example": "Il emballe le cadeau.",
-        "transcription": "/ɑ̃.ba.le/",
+        "definition": "Être la cause de quelque chose.",
+        "example": "Cette décision a provoqué un débat.",
+        "transcription": "/pʁɔ.vɔ.ke/",
+        "emoji": "⚡",
         "slot_level": "B1",
         "review": false
       },
@@ -2263,12 +2257,22 @@
         "review": false
       },
       "B1": {
-        "id": "fr:consommer:verb",
-        "word": "consommer",
+        "id": "fr:coordonner:verb",
+        "word": "coordonner",
         "level": "B1",
-        "definition": "Utiliser ou manger quelque chose.",
-        "example": "Ils consomment beaucoup d’eau.",
-        "transcription": "/kɔ̃.sɔ.me/",
+        "definition": "Organiser et harmoniser les différentes activités ou personnes d'un projet.",
+        "example": "La responsable doit coordonner les efforts de toute l'équipe pour respecter les délais.",
+        "transcription": "/kɔ.ɔʁ.dɔ.ne/",
+        "emoji": "📋",
+        "synonyms": [
+          "organiser",
+          "harmoniser"
+        ],
+        "derivatives": [
+          "coordination (noun)",
+          "coordinateur (noun)",
+          "coordonné (adjective)"
+        ],
         "slot_level": "B1",
         "review": false
       },
