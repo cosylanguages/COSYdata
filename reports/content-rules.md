@@ -14,21 +14,21 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 42911 |
+| Entries scanned | 42971 |
 | Definitions containing the headword | 124 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1687 |
-| Strings with many unknown words | 17982 |
+| Strings with above-level content words | 1688 |
+| Strings with many unknown words | 18012 |
 | Sentences above the level length limit | 8 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1713 | 0 | 0 | 0 | 0 | 0 | 1226 | 0 |
+| ba | 1773 | 0 | 0 | 0 | 0 | 1 | 1256 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
@@ -166,6 +166,7 @@ None.
 
 A string is listed when it has at least two content words above the entry level and those words are at least 15% of its content words. The bracketed words are `token:level`.
 
+- `ba:muk:noun (A1, definitions)`: Дымлы урында үҫкән йәшел үҫемлек. [дымлы:A2, үҫемлек:A2]
 - `de:machen:verb (A1, definitions)`: Etwas erschaffen oder produzieren; etwas verursachen. [produzieren:B2, verursachen:B2]
 - `de:bringen:verb (A1, examples)`: Bringen Sie Ihren Ausweis zum Vorstellungsgespräch mit. [ausweis:A2, vorstellungsgesprach:A2]
 - `de:antworten:verb (A1, definitions)`: Auf eine Frage oder Mitteilung reagieren. [mitteilung:A2, reagieren:B1]
@@ -265,7 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
 - `en:let:verb (A1, examples)`: Please let me check your identity card at the gate. [identity:A2, gate:A2]
 - `en:clean-the-house:noun (A1, definitions)`: removing dirt from home [removing:B1, dirt:B1]
-- `en:cook-dinner:noun (A1, definitions)`: the activity of preparing an evening meal [activity:A2, preparing:A2]
 
 ### 3.2 Strings with many unknown words
 

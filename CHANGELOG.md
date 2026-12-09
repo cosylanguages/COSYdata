@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 ### Fixed
+- Bashkir A2 expansion, tenth batch (60 new A2 entries): A2 813 → 873, Bashkir entries 1,713 → 1,773, transliteration 1,713 → 1,773. Added 27 adjectives and 33 nouns across personality, descriptors, time, emotions, nature, geography, society, culture, technology, abstract concepts, communication and weather. A1 remains 900/900; the A2 floor remains 1,200 (deficit 327). Review list in `reports/needs-review/ba-a2-batch10-2026-12-09.md`.
 - Bashkir A2 expansion, ninth batch (60 new A2 entries): A2 753 → 813, Bashkir entries 1,653 → 1,713, transliteration 1,653 → 1,713. Added family, housing, clothing, food, body, animals, time, travel, shopping, education, work and communication vocabulary. A1 remains 900/900; the A2 floor remains 1,200 (deficit 387). Review list in `reports/needs-review/ba-a2-batch9-2026-12-09.md`.
 
 - Spanish A2 compound review: merged three duplicate pairs (`seguro de salud` → `seguro médico`, `historia clínica` → `historial médico`, `equipaje de cabina` → `equipaje de mano`) with aliases, added `botiquín`, `termómetro` and `maletero`, and corrected the themes of `cambio de moneda`, `tarjeta de crédito` and `guía turístico`. Added `reports/needs-review/es-a2-compounds-2026-12-09.md`, which records the 189 remaining A2 compounds, the borderline B1/B2 items, and the free collocations to review first. Spanish A2 remains 1,200/1,200.
