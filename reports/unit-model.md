@@ -8,10 +8,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 41775 |
-| Entries with `pos` | 14950 |
-| Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 12663 |
+| Entries scanned | 42851 |
+| Entries with `pos` | 14911 |
+| Entries missing `pos` where required | 184 |
+| Entries with `unit_type` | 12809 |
 | Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
@@ -31,14 +31,14 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1216 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| br | 753 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| ba | 1653 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| br | 584 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | cv | 598 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | el | 3130 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
-| en | 13854 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
-| es | 1495 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 5780 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
+| en | 13859 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
+| es | 2299 | 184 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
+| fr | 5779 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
 | it | 4030 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
@@ -50,13 +50,13 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Form | Count |
 | --- | ---: |
-| noun | 20496 |
-| verb | 6313 |
-| adjective | 5899 |
-| idiom | 3125 |
-| phrase | 2224 |
+| noun | 21673 |
+| verb | 6279 |
+| adjective | 5879 |
+| idiom | 3115 |
+| phrase | 2186 |
 | number | 1594 |
-| adverb | 1047 |
+| adverb | 1048 |
 | pronoun | 288 |
 | preposition | 242 |
 | interjection | 203 |
@@ -74,7 +74,46 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 `pos` is required for multiword units and for the forms `phrase`, `idiom`, `proverb`, `phrasal_verb`, `expression` and `interjection`.
 
-None.
+- `es:animal-domestico:noun` (noun, A2)
+- `es:peligro-de-extincion:noun` (noun, A2)
+- `es:animal-salvaje:noun` (noun, A2)
+- `es:especie-protegida:noun` (noun, A2)
+- `es:parque-zoologico:noun` (noun, A2)
+- `es:reserva-natural:noun` (noun, A2)
+- `es:ave-migratoria:noun` (noun, A2)
+- `es:pez-tropical:noun` (noun, A2)
+- `es:insecto-volador:noun` (noun, A2)
+- `es:granja-escuela:noun` (noun, A2)
+- `es:educacion-fisica:noun` (noun, A2)
+- `es:lengua-extranjera:noun` (noun, A2)
+- `es:trabajo-en-grupo:noun` (noun, A2)
+- `es:material-escolar:noun` (noun, A2)
+- `es:curso-academico:noun` (noun, A2)
+- `es:examen-final:noun` (noun, A2)
+- `es:viaje-de-estudios:noun` (noun, A2)
+- `es:ano-escolar:noun` (noun, A2)
+- `es:nota-media:noun` (noun, A2)
+- `es:libro-de-texto:noun` (noun, A2)
+- `es:patio-de-recreo:noun` (noun, A2)
+- `es:comedor-escolar:noun` (noun, A2)
+- `es:beca-de-estudios:noun` (noun, A2)
+- `es:educacion-secundaria:noun` (noun, A2)
+- `es:formacion-profesional:noun` (noun, A2)
+- `es:titulo-universitario:noun` (noun, A2)
+- `es:expediente-academico:noun` (noun, A2)
+- `es:horario-de-clases:noun` (noun, A2)
+- `es:transporte-escolar:noun` (noun, A2)
+- `es:aceite-de-oliva:noun` (noun, A2)
+- `es:zumo-de-naranja:noun` (noun, A2)
+- `es:agua-mineral:noun` (noun, A2)
+- `es:pan-integral:noun` (noun, A2)
+- `es:comida-rapida:noun` (noun, A2)
+- `es:dieta-equilibrada:noun` (noun, A2)
+- `es:carne-de-cerdo:noun` (noun, A2)
+- `es:carne-de-ternera:noun` (noun, A2)
+- `es:filete-de-pescado:noun` (noun, A2)
+- `es:leche-entera:noun` (noun, A2)
+- `es:queso-fresco:noun` (noun, A2)
 
 ### 2. `unit_type` missing on multiword units
 

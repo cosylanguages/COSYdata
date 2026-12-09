@@ -3,6 +3,13 @@
 Task: full correctness review of `vocabulary/el` (2026-12-08).
 Scope: all 2,651 Greek entries across A1–C2.
 
+## Open: transliteration review backlog (569 entries)
+
+- 569 Greek entries carry `status: needs_review` from the ISO 843 conversion. Every entry has a transliteration; the flag marks values not yet checked against a source.
+- Counts: A1 235, A2 105, B1 96, B2 57, C1 5, C2 71.
+- Full list: `reports/needs-review/el-transliteration-review-2026-12-08.md`.
+- The old P67 IPA note (`p67-el-transcription.md`) is marked resolved: Greek no longer uses `transcription`.
+
 ## Fixed in this pass
 
 51 entries corrected, 1 ID renamed (`el:pleno-ta-dontia:noun` → `el:pleno-ta-dontia:phrase`, alias recorded in `shared/id-aliases.json`):

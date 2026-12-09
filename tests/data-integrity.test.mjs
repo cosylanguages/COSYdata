@@ -750,11 +750,27 @@ test('Bashkir countries and nationality adjectives use the nationalities theme',
     assert.ok(entry, `${id} must exist`);
     assert.equal(entry.theme, 'geography', `${id} theme`);
     assert.equal(entry.sub_theme, 'nationalities_languages', `${id} sub-theme`);
-    assert.ok(entry.transcription, `${id} transcription must be filled`);
+    assert.ok(entry.transcription || entry.transliteration, `${id} pronunciation must be filled`);
   }
   for (const id of countries) {
     assert.notEqual(byId.get(id).emoji, '✨', `${id} must use a country flag`);
   }
   assert.equal(byId.get('ba:koyash:noun').theme, 'nature');
   assert.equal(byId.get('ba:yamgyr:noun').theme, 'weather');
+});
+
+test('Bashkir transliteration uses one Latin convention', () => {
+  const bad = [];
+  for (const { entry } of entries) {
+    if (entry.language !== 'ba' || !entry.transliteration) continue;
+    const value = entry.transliteration;
+    const word = entry.word.toLowerCase();
+    if (/[ðś]/.test(value) || /š(?!č)/.test(value)) bad.push(`${entry.id}: legacy variant in ${value}`);
+    if (value.includes('ch')) bad.push(`${entry.id}: ch in ${value}`);
+    if (value.includes('zh')) bad.push(`${entry.id}: zh in ${value}`);
+    if (value.includes('kh')) bad.push(`${entry.id}: kh in ${value}`);
+    if (value.includes('sh')) bad.push(`${entry.id}: sh in ${value}`);
+    if (/[aeiouäöüı]u/.test(value)) bad.push(`${entry.id}: u after a vowel in ${value}`);
+  }
+  assert.deepEqual(bad, []);
 });
