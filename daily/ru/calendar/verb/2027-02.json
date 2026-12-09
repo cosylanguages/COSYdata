@@ -45,22 +45,23 @@
         "review": true
       },
       "C1": {
-        "id": "ru:varit:verb",
-        "word": "варить",
-        "level": "A2",
-        "definition": "Готовить пищу в кипящей воде на плите.",
-        "example": "Бабушка учит меня варить вкусный овощной суп.",
-        "emoji": "🍲",
+        "id": "ru:ubezhdat:verb",
+        "word": "убеждать",
+        "level": "B1",
+        "definition": "Склонять к своей точке зрения доводами.",
+        "example": "Она убеждает его отдохнуть.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "ru:stroit:verb",
-        "word": "строить",
-        "level": "A2",
-        "definition": "Создавать что-либо, соединяя части.",
-        "example": "Они хотят строить новый дом.",
-        "emoji": "🏗️",
+        "id": "ru:razrushat:verb",
+        "word": "разрушать",
+        "level": "B1",
+        "definition": "Уничтожать строение.",
+        "example": "Война разрушает города и судьбы.",
+        "antonyms": [
+          "строить"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -90,12 +91,15 @@
         "review": true
       },
       "B1": {
-        "id": "ru:zavtrakat:verb",
-        "word": "завтракать",
-        "level": "A2",
-        "definition": "Есть утреннюю пищу в начале дня.",
-        "example": "Вся наша семья завтракает вместе на светлой кухне.",
-        "emoji": "🍳",
+        "id": "ru:umirat:verb",
+        "word": "умирать",
+        "level": "A1",
+        "definition": "Прекращать жить.",
+        "example": "Зимой некоторые растения умирают без света.",
+        "emoji": "⚰️",
+        "antonyms": [
+          "жить"
+        ],
         "slot_level": "B1",
         "review": true
       },
@@ -120,12 +124,12 @@
         "review": true
       },
       "C2": {
-        "id": "ru:nravitsya:verb",
-        "word": "нравиться",
-        "level": "A1",
-        "definition": "Вызывать приятное впечатление у кого-либо.",
-        "example": "Мне очень нравится эта красивая книга.",
-        "emoji": "👍",
+        "id": "ru:rasti:verb",
+        "word": "расти",
+        "level": "A2",
+        "definition": "Увеличиваться в размерах с течением времени.",
+        "example": "Дети быстро растут в тёплое летнее время.",
+        "emoji": "🌱",
         "slot_level": "C2",
         "review": true
       }
@@ -165,25 +169,27 @@
         "review": true
       },
       "B2": {
-        "id": "ru:rabotat:verb",
-        "word": "работать",
-        "level": "A1",
-        "definition": "Заниматься трудом, выполнять свою работу.",
-        "example": "Мой отец работает в центральной больнице.",
-        "emoji": "💼",
+        "id": "ru:pogresti:verb",
+        "word": "погрести",
+        "level": "B1",
+        "definition": "Двигаться веслами.",
+        "example": "Он погрёб к берегу.",
         "antonyms": [
-          "отдыхать"
+          "стоять"
         ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:znachit:verb",
-        "word": "значить",
+        "id": "ru:prodavat:verb",
+        "word": "продавать",
         "level": "A1",
-        "definition": "Иметь определённое значение.",
-        "example": "Что значит это слово?",
-        "emoji": "❔",
+        "definition": "Отдавать товар за деньги покупателям.",
+        "example": "Магазин продаёт вкусный хлеб и молоко.",
+        "emoji": "🏷️",
+        "antonyms": [
+          "покупать"
+        ],
         "slot_level": "C1",
         "review": true
       },
@@ -223,22 +229,21 @@
         "review": true
       },
       "B1": {
-        "id": "ru:sushchestvovat:verb",
-        "word": "существовать",
-        "level": "A2",
-        "definition": "Быть в реальности, находиться в мире.",
-        "example": "В мире существуют тысячи разных красивых городов.",
-        "emoji": "🌐",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
         "id": "ru:zhit:verb",
         "word": "жить",
         "level": "A1",
         "definition": "Существовать, находиться в живых, обитать.",
         "example": "Моя семья живёт в большом городе.",
         "emoji": "🏠",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "ru:uvolitsya:verb",
+        "word": "уволиться",
+        "level": "B1",
+        "definition": "Оставлять работу по собственному желанию.",
+        "example": "Она уволилась и нашла новую работу.",
         "slot_level": "B2",
         "review": true
       },
@@ -253,12 +258,12 @@
         "review": true
       },
       "C2": {
-        "id": "ru:est:verb",
-        "word": "есть",
+        "id": "ru:gotovit:verb",
+        "word": "готовить",
         "level": "A1",
-        "definition": "Принимать пищу, питаться едой.",
-        "example": "Мы едим свежие фрукты каждый день.",
-        "emoji": "🍽️",
+        "definition": "Варить или жарить еду на кухне.",
+        "example": "Мама готовит вкусный суп на кухне.",
+        "emoji": "🍳",
         "slot_level": "C2",
         "review": true
       }
@@ -295,12 +300,12 @@
         "review": true
       },
       "B2": {
-        "id": "ru:razgovarivat:verb",
-        "word": "разговаривать",
+        "id": "ru:dobavlyat:verb",
+        "word": "добавлять",
         "level": "A1",
-        "definition": "Вести беседу с кем-либо.",
-        "example": "Друзья приятно разговаривают в уютном городском кафе.",
-        "emoji": "💬",
+        "definition": "Соединять вещи вместе для создания большой группы.",
+        "example": "Она добавляет сахар в чай.",
+        "emoji": "➕",
         "slot_level": "B2",
         "review": true
       },
@@ -318,12 +323,12 @@
         "review": true
       },
       "C2": {
-        "id": "ru:nenavidet:verb",
-        "word": "ненавидеть",
+        "id": "ru:razgovarivat:verb",
+        "word": "разговаривать",
         "level": "A1",
-        "definition": "Испытывать сильную неприязнь.",
-        "example": "Я ненавижу холодную погоду.",
-        "emoji": "😡",
+        "definition": "Вести беседу с кем-либо.",
+        "example": "Друзья приятно разговаривают в уютном городском кафе.",
+        "emoji": "💬",
         "slot_level": "C2",
         "review": true
       }
@@ -353,12 +358,12 @@
         "review": true
       },
       "B1": {
-        "id": "ru:vesti:verb",
-        "word": "вести",
-        "level": "A2",
-        "definition": "Указывать путь или руководить группой.",
-        "example": "Она будет вести группу.",
-        "emoji": "👑",
+        "id": "ru:rezat:verb",
+        "word": "резать",
+        "level": "A1",
+        "definition": "Разделять на части чем-то острым.",
+        "example": "Мама режет хлеб на куски.",
+        "emoji": "✂️",
         "slot_level": "B1",
         "review": true
       },
@@ -373,22 +378,25 @@
         "review": true
       },
       "C1": {
-        "id": "ru:obeshchat:verb",
-        "word": "обещать",
-        "level": "A2",
-        "definition": "Давать честное слово исполнить чью-то просьбу.",
-        "example": "Мальчик обещает хорошо учиться в новой школе.",
-        "emoji": "🤝",
+        "id": "ru:zakryvat:verb",
+        "word": "закрывать",
+        "level": "A1",
+        "definition": "Затворять открытую дверь или окно.",
+        "example": "Вечером мы закрываем окна от холода.",
+        "emoji": "🔒",
+        "antonyms": [
+          "открывать"
+        ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "ru:zavtrakat:verb",
-        "word": "завтракать",
+        "id": "ru:kazat-sya:verb",
+        "word": "казаться",
         "level": "A2",
-        "definition": "Есть утреннюю пищу в начале дня.",
-        "example": "Вся наша семья завтракает вместе на светлой кухне.",
-        "emoji": "🍳",
+        "definition": "Производить какое-либо впечатление.",
+        "example": "Это может казаться странным.",
+        "emoji": "🤔",
         "slot_level": "C2",
         "review": true
       }
@@ -418,45 +426,40 @@
         "review": true
       },
       "B1": {
-        "id": "ru:predlagat:verb",
-        "word": "предлагать",
+        "id": "ru:sushchestvovat:verb",
+        "word": "существовать",
         "level": "A2",
-        "definition": "Заявлять о своем желании предоставить что-либо.",
-        "example": "Он хочет предлагать свои идеи.",
-        "emoji": "🤲",
+        "definition": "Быть в реальности, находиться в мире.",
+        "example": "В мире существуют тысячи разных красивых городов.",
+        "emoji": "🌐",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "ru:vyzdoravlivat:verb",
-        "word": "выздоравливать",
-        "level": "A2",
-        "definition": "Восстанавливать своё здоровье после перенесенной болезни.",
-        "example": "После приёма лекарств больной начал быстро выздоравливать.",
-        "emoji": "💪",
-        "antonyms": [
-          "заболевать"
-        ],
+        "id": "ru:zatsvesti:verb",
+        "word": "зацвести",
+        "level": "B1",
+        "definition": "Начать цвести.",
+        "example": "Сирень зацвела в начале мая.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:chistit:verb",
-        "word": "чистить",
-        "level": "A1",
-        "definition": "Удалять грязь с поверхности предметов.",
-        "example": "Дети чистят зубы каждое утро водою.",
-        "emoji": "🪥",
+        "id": "ru:varit:verb",
+        "word": "варить",
+        "level": "A2",
+        "definition": "Готовить пищу в кипящей воде на плите.",
+        "example": "Бабушка учит меня варить вкусный овощной суп.",
+        "emoji": "🍲",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "ru:tratit:verb",
-        "word": "тратить",
-        "level": "A1",
-        "definition": "Использовать деньги или время.",
-        "example": "Она не любит тратить деньги на пустяки.",
-        "emoji": "💸",
+        "id": "ru:uvolitsya:verb",
+        "word": "уволиться",
+        "level": "B1",
+        "definition": "Оставлять работу по собственному желанию.",
+        "example": "Она уволилась и нашла новую работу.",
         "slot_level": "C2",
         "review": true
       }
@@ -564,12 +567,12 @@
         "review": true
       },
       "B2": {
-        "id": "ru:slyshat:verb",
-        "word": "слышать",
+        "id": "ru:poiti:verb",
+        "word": "пойти",
         "level": "A1",
-        "definition": "Воспринимать звуки ушами.",
-        "example": "Я слышу музыку из соседней комнаты.",
-        "emoji": "👂",
+        "definition": "Начать движение пешком в направлении.",
+        "example": "Завтра мы хотим пойти в кинотеатр.",
+        "emoji": "🚶‍♂️",
         "slot_level": "B2",
         "review": true
       },
@@ -632,12 +635,12 @@
         "review": true
       },
       "B2": {
-        "id": "ru:izvinyatsya:verb",
-        "word": "извиняться",
-        "level": "A2",
-        "definition": "Просить прощения за плохой поступок.",
-        "example": "Ученик должен извиняться перед учителем за опоздание.",
-        "emoji": "🙏",
+        "id": "ru:slyshat:verb",
+        "word": "слышать",
+        "level": "A1",
+        "definition": "Воспринимать звуки ушами.",
+        "example": "Я слышу музыку из соседней комнаты.",
+        "emoji": "👂",
         "slot_level": "B2",
         "review": true
       },
@@ -700,25 +703,26 @@
         "review": true
       },
       "B2": {
-        "id": "ru:naiti:verb",
-        "word": "найти",
-        "level": "A1",
-        "definition": "Успешно обнаружить потерянную вещь.",
-        "example": "Я смог найти свои ключи дома.",
-        "emoji": "🎯",
+        "id": "ru:lizat:verb",
+        "word": "лизать",
+        "level": "B1",
+        "definition": "Касаться языком.",
+        "example": "Собака лижет руку хозяина.",
         "antonyms": [
-          "потерять"
+          "кусать"
         ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:nesti:verb",
-        "word": "нести",
-        "level": "A1",
-        "definition": "Перемещать тяжесть руками в движении.",
-        "example": "Ученик несёт тяжёлый портфель в школу.",
-        "emoji": "🎒",
+        "id": "ru:zavidovat:verb",
+        "word": "завидовать",
+        "level": "B1",
+        "definition": "Испытывать зависть.",
+        "example": "Он завидует успеху брата.",
+        "antonyms": [
+          "радоваться"
+        ],
         "slot_level": "C1",
         "review": true
       },
@@ -771,14 +775,14 @@
         "review": true
       },
       "B2": {
-        "id": "ru:vyklyuchat:verb",
-        "word": "выключать",
-        "level": "A2",
-        "definition": "Прекращать работу электрического прибора.",
-        "example": "Перед сном необходимо выключать свет в комнате.",
-        "emoji": "🛑",
+        "id": "ru:rabotat:verb",
+        "word": "работать",
+        "level": "A1",
+        "definition": "Заниматься трудом, выполнять свою работу.",
+        "example": "Мой отец работает в центральной больнице.",
+        "emoji": "💼",
         "antonyms": [
-          "включать"
+          "отдыхать"
         ],
         "slot_level": "B2",
         "review": true
@@ -794,12 +798,14 @@
         "review": true
       },
       "C2": {
-        "id": "ru:vypit:verb",
-        "word": "выпить",
-        "level": "A1",
-        "definition": "Проглотить определённое количество жидкости полностью.",
-        "example": "Я хочу выпить стакан свежего сока.",
-        "emoji": "☕",
+        "id": "ru:possoritsya:verb",
+        "word": "поссориться",
+        "level": "B1",
+        "definition": "Вступать в состязание или ссору с кем-либо.",
+        "example": "Друзья поссорились из-за пустяка.",
+        "antonyms": [
+          "мириться"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -839,28 +845,22 @@
         "review": true
       },
       "B2": {
-        "id": "ru:vykhodit:verb",
-        "word": "выходить",
-        "level": "A1",
-        "definition": "Идти наружу из здания помещения.",
-        "example": "Люди выходят из здания большого магазина.",
-        "emoji": "🚪",
-        "antonyms": [
-          "входить"
-        ],
+        "id": "ru:izvinyatsya:verb",
+        "word": "извиняться",
+        "level": "A2",
+        "definition": "Просить прощения за плохой поступок.",
+        "example": "Ученик должен извиняться перед учителем за опоздание.",
+        "emoji": "🙏",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:vyzdoravlivat:verb",
-        "word": "выздоравливать",
+        "id": "ru:obeshchat:verb",
+        "word": "обещать",
         "level": "A2",
-        "definition": "Восстанавливать своё здоровье после перенесенной болезни.",
-        "example": "После приёма лекарств больной начал быстро выздоравливать.",
-        "emoji": "💪",
-        "antonyms": [
-          "заболевать"
-        ],
+        "definition": "Давать честное слово исполнить чью-то просьбу.",
+        "example": "Мальчик обещает хорошо учиться в новой школе.",
+        "emoji": "🤝",
         "slot_level": "C1",
         "review": true
       },
@@ -933,12 +933,11 @@
         "review": true
       },
       "C2": {
-        "id": "ru:zharit:verb",
-        "word": "жарить",
-        "level": "A2",
-        "definition": "Готовить пищу на раскаленной сковороде с маслом.",
-        "example": "Мама начинает жарить свежую рыбу на обед.",
-        "emoji": "🍳",
+        "id": "ru:ubezhdat:verb",
+        "word": "убеждать",
+        "level": "B1",
+        "definition": "Склонять к своей точке зрения доводами.",
+        "example": "Она убеждает его отдохнуть.",
         "slot_level": "C2",
         "review": true
       }
@@ -978,25 +977,24 @@
         "review": true
       },
       "B2": {
-        "id": "ru:ulybatsya:verb",
-        "word": "улыбаться",
-        "level": "A1",
-        "definition": "Делать счастливое выражение лица ртом.",
-        "example": "Она улыбается своим друзьям.",
-        "emoji": "😊",
-        "antonyms": [
-          "плакать"
-        ],
+        "id": "ru:vozvesti:verb",
+        "word": "возвести",
+        "level": "B1",
+        "definition": "Ведя, поднять вверх; построить.",
+        "example": "Строители возвели новый мост.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:zhit:verb",
-        "word": "жить",
-        "level": "A1",
-        "definition": "Существовать, находиться в живых, обитать.",
-        "example": "Моя семья живёт в большом городе.",
-        "emoji": "🏠",
+        "id": "ru:vyzdoravlivat:verb",
+        "word": "выздоравливать",
+        "level": "A2",
+        "definition": "Восстанавливать своё здоровье после перенесенной болезни.",
+        "example": "После приёма лекарств больной начал быстро выздоравливать.",
+        "emoji": "💪",
+        "antonyms": [
+          "заболевать"
+        ],
         "slot_level": "C1",
         "review": true
       },
@@ -1036,12 +1034,15 @@
         "review": false
       },
       "B1": {
-        "id": "ru:poiti:verb",
-        "word": "пойти",
+        "id": "ru:naiti:verb",
+        "word": "найти",
         "level": "A1",
-        "definition": "Начать движение пешком в направлении.",
-        "example": "Завтра мы хотим пойти в кинотеатр.",
-        "emoji": "🚶‍♂️",
+        "definition": "Успешно обнаружить потерянную вещь.",
+        "example": "Я смог найти свои ключи дома.",
+        "emoji": "🎯",
+        "antonyms": [
+          "потерять"
+        ],
         "slot_level": "B1",
         "review": true
       },
@@ -1056,14 +1057,14 @@
         "review": true
       },
       "C1": {
-        "id": "ru:soglashatsya:verb",
-        "word": "соглашаться",
-        "level": "A2",
-        "definition": "Выражать полное согласие с мнением другого.",
-        "example": "Брат быстро соглашается с предложенным планом поездки.",
-        "emoji": "🤝",
+        "id": "ru:priezzhat:verb",
+        "word": "приезжать",
+        "level": "A1",
+        "definition": "Прибывать на транспорте в город.",
+        "example": "Гости приезжают в наш город сегодня.",
+        "emoji": "🚆",
         "antonyms": [
-          "разногласить"
+          "уезжать"
         ],
         "slot_level": "C1",
         "review": true
@@ -1101,49 +1102,48 @@
         "review": true
       },
       "B1": {
-        "id": "ru:otpravlyat:verb",
-        "word": "отправлять",
-        "level": "A2",
-        "definition": "Посылать письмо или файл через интернет.",
-        "example": "Студенты должны отправлять готовые работы учителю вовремя.",
-        "emoji": "📤",
-        "antonyms": [
-          "получать"
-        ],
+        "id": "ru:snimat:verb",
+        "word": "снимать",
+        "level": "A1",
+        "definition": "Платить деньги за пользование домом или квартирой, принадлежащей кому-то другому.",
+        "example": "Мы снимаем небольшую квартиру в центре.",
+        "emoji": "🏠",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "ru:umirat:verb",
-        "word": "умирать",
-        "level": "A1",
-        "definition": "Прекращать жить.",
-        "example": "Зимой некоторые растения умирают без света.",
-        "emoji": "⚰️",
+        "id": "ru:vyzdoravlivat:verb",
+        "word": "выздоравливать",
+        "level": "A2",
+        "definition": "Восстанавливать своё здоровье после перенесенной болезни.",
+        "example": "После приёма лекарств больной начал быстро выздоравливать.",
+        "emoji": "💪",
         "antonyms": [
-          "жить"
+          "заболевать"
         ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:provesti:verb",
-        "word": "провести",
-        "level": "B1",
-        "definition": "Осуществить, выполнить; потратить время.",
-        "example": "Я проведу встречу завтра.",
+        "id": "ru:zapryach:verb",
+        "word": "запрячь",
+        "level": "B2",
+        "definition": "Готовить лошадь.",
+        "example": "Нужно запрячь лошадь до рассвета.",
+        "antonyms": [
+          "распрягать"
+        ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "ru:govorit:verb",
-        "word": "говорить",
-        "level": "A1",
-        "definition": "Владеть речью, выражать мысли словами.",
-        "example": "Она прекрасно говорит по-русски и по-английски.",
-        "emoji": "🗣️",
+        "id": "ru:gresti:verb",
+        "word": "грести",
+        "level": "B1",
+        "definition": "Двигаться веслами.",
+        "example": "Он гребёт веслами к берегу.",
         "antonyms": [
-          "молчать"
+          "стоять"
         ],
         "slot_level": "C2",
         "review": true
@@ -1171,32 +1171,35 @@
         "review": true
       },
       "B1": {
-        "id": "ru:vstretit:verb",
-        "word": "встретить",
-        "level": "A2",
-        "definition": "Случайно увидеть кого-либо на улице.",
-        "example": "Я случайно смог встретить своего школьного учителя.",
-        "emoji": "🫂",
+        "id": "ru:dumat:verb",
+        "word": "думать",
+        "level": "A1",
+        "definition": "Размышлять, задействовать свой разум.",
+        "example": "Он долго думает над этим вопросом.",
+        "emoji": "🤔",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "ru:uchitsya:verb",
-        "word": "учиться",
-        "level": "A1",
-        "definition": "Приобретать знания и навыки в школе.",
-        "example": "Дети учатся в нашей новой школе.",
-        "emoji": "📚",
+        "id": "ru:obeshchat:verb",
+        "word": "обещать",
+        "level": "A2",
+        "definition": "Давать честное слово исполнить чью-то просьбу.",
+        "example": "Мальчик обещает хорошо учиться в новой школе.",
+        "emoji": "🤝",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:nuzhdatsya:verb",
-        "word": "нуждаться",
-        "level": "A1",
-        "definition": "Испытывать потребность в чем-либо.",
-        "example": "Растения нуждаются в воде и свете.",
-        "emoji": "🆘",
+        "id": "ru:soglashatsya:verb",
+        "word": "соглашаться",
+        "level": "A2",
+        "definition": "Выражать полное согласие с мнением другого.",
+        "example": "Брат быстро соглашается с предложенным планом поездки.",
+        "emoji": "🤝",
+        "antonyms": [
+          "разногласить"
+        ],
         "slot_level": "C1",
         "review": true
       },
@@ -1233,48 +1236,43 @@
         "review": true
       },
       "B1": {
-        "id": "ru:priezzhat:verb",
-        "word": "приезжать",
-        "level": "A1",
-        "definition": "Прибывать на транспорте в город.",
-        "example": "Гости приезжают в наш город сегодня.",
-        "emoji": "🚆",
-        "antonyms": [
-          "уезжать"
-        ],
+        "id": "ru:zavtrakat:verb",
+        "word": "завтракать",
+        "level": "A2",
+        "definition": "Есть утреннюю пищу в начале дня.",
+        "example": "Вся наша семья завтракает вместе на светлой кухне.",
+        "emoji": "🍳",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "ru:ubirat:verb",
-        "word": "убирать",
-        "level": "A1",
-        "definition": "Делать помещение чистым.",
-        "example": "Я убираю комнату по субботам.",
-        "emoji": "🧹",
+        "id": "ru:possoritsya:verb",
+        "word": "поссориться",
+        "level": "B1",
+        "definition": "Вступать в состязание или ссору с кем-либо.",
+        "example": "Друзья поссорились из-за пустяка.",
+        "antonyms": [
+          "мириться"
+        ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:priiti:verb",
-        "word": "прийти",
+        "id": "ru:dumat:verb",
+        "word": "думать",
         "level": "A1",
-        "definition": "Прибыть пешком в место назначения.",
-        "example": "Отец должен прийти домой в шесть.",
-        "emoji": "🏁",
-        "antonyms": [
-          "уйти"
-        ],
+        "definition": "Размышлять, задействовать свой разум.",
+        "example": "Он долго думает над этим вопросом.",
+        "emoji": "🤔",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "ru:reshat:verb",
-        "word": "решать",
-        "level": "A2",
-        "definition": "Обдумывать задачу для нахождения нужного ответа.",
-        "example": "Ученики начинают решать сложные математические задачи.",
-        "emoji": "🤔",
+        "id": "ru:obvesti:verb",
+        "word": "обвести",
+        "level": "B1",
+        "definition": "Ведя вокруг, окружить.",
+        "example": "Учитель обвёл ошибку красным карандашом.",
         "slot_level": "C2",
         "review": true
       }
@@ -1304,45 +1302,45 @@
         "review": true
       },
       "B1": {
-        "id": "ru:gulyat:verb",
-        "word": "гулять",
-        "level": "A1",
-        "definition": "Идти пешком.",
-        "example": "Дети любят весело гулять в школьном саду.",
-        "emoji": "🚶",
+        "id": "ru:verit:verb",
+        "word": "верить",
+        "level": "A2",
+        "definition": "Иметь убеждённость в истинности чьих-либо слов.",
+        "example": "Мы всегда верим в честность нашего друга.",
+        "emoji": "🙏",
+        "antonyms": [
+          "сомневаться"
+        ],
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "ru:khodit:verb",
-        "word": "ходить",
-        "level": "A1",
-        "definition": "Двигаться пешком регулярно в разные стороны.",
-        "example": "Дети любят ходить в городской парк.",
-        "emoji": "🚶",
+        "id": "ru:trebovat:verb",
+        "word": "требовать",
+        "level": "A2",
+        "definition": "Нуждаться в чем-либо.",
+        "example": "Работа может требовать внимания.",
+        "emoji": "📜",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:nanimat:verb",
-        "word": "нанимать",
-        "level": "A2",
-        "definition": "Брать человека на работу по контракту.",
-        "example": "Наша компания начинает нанимать новых молодых сотрудников сегодня.",
-        "emoji": "📝",
-        "antonyms": [
-          "увольнять"
-        ],
+        "id": "ru:chistit:verb",
+        "word": "чистить",
+        "level": "A1",
+        "definition": "Удалять грязь с поверхности предметов.",
+        "example": "Дети чистят зубы каждое утро водою.",
+        "emoji": "🪥",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "ru:iskat:verb",
-        "word": "искать",
+        "id": "ru:podumat:verb",
+        "word": "подумать",
         "level": "A1",
-        "definition": "Пытаться найти потерянный предмет.",
-        "example": "Я ищу свой синий карандаш везде.",
-        "emoji": "🔍",
+        "definition": "Поразмышлять некоторое время над чем-либо.",
+        "example": "Мне нужно подумать перед вашим ответом.",
+        "emoji": "💭",
         "slot_level": "C2",
         "review": true
       }
@@ -1382,24 +1380,26 @@
         "review": true
       },
       "B2": {
-        "id": "ru:est:verb",
-        "word": "есть",
-        "level": "A1",
-        "definition": "Принимать пищу, питаться едой.",
-        "example": "Мы едим свежие фрукты каждый день.",
-        "emoji": "🍽️",
+        "id": "ru:vyklyuchat:verb",
+        "word": "выключать",
+        "level": "A2",
+        "definition": "Прекращать работу электрического прибора.",
+        "example": "Перед сном необходимо выключать свет в комнате.",
+        "emoji": "🛑",
+        "antonyms": [
+          "включать"
+        ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:prodat:verb",
-        "word": "продать",
-        "level": "A1",
-        "definition": "Завершить продажу товара за деньги.",
-        "example": "Фермер смог продать все спелые яблоки.",
-        "emoji": "💰",
+        "id": "ru:lizat:verb",
+        "word": "лизать",
+        "level": "B1",
+        "definition": "Касаться языком.",
+        "example": "Собака лижет руку хозяина.",
         "antonyms": [
-          "купить"
+          "кусать"
         ],
         "slot_level": "C1",
         "review": true
@@ -1440,45 +1440,47 @@
         "review": true
       },
       "B1": {
-        "id": "ru:vyklyuchat:verb",
-        "word": "выключать",
+        "id": "ru:varit:verb",
+        "word": "варить",
         "level": "A2",
-        "definition": "Прекращать работу электрического прибора.",
-        "example": "Перед сном необходимо выключать свет в комнате.",
-        "emoji": "🛑",
-        "antonyms": [
-          "включать"
-        ],
+        "definition": "Готовить пищу в кипящей воде на плите.",
+        "example": "Бабушка учит меня варить вкусный овощной суп.",
+        "emoji": "🍲",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "ru:begat:verb",
-        "word": "бегать",
+        "id": "ru:naiti:verb",
+        "word": "найти",
         "level": "A1",
-        "definition": "Двигаться очень быстро ногами по земле.",
-        "example": "Собака весело бегает по зелёной траве.",
-        "emoji": "🏃",
+        "definition": "Успешно обнаружить потерянную вещь.",
+        "example": "Я смог найти свои ключи дома.",
+        "emoji": "🎯",
+        "antonyms": [
+          "потерять"
+        ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:predstavlyat:verb",
-        "word": "представлять",
-        "level": "A2",
-        "definition": "Знакомить одного человека с другими людьми.",
-        "example": "Директор начинает представлять нового сотрудника нашему коллективу.",
-        "emoji": "🙋",
+        "id": "ru:nesti:verb",
+        "word": "нести",
+        "level": "A1",
+        "definition": "Перемещать тяжесть руками в движении.",
+        "example": "Ученик несёт тяжёлый портфель в школу.",
+        "emoji": "🎒",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "ru:vstrechat:verb",
-        "word": "встречать",
-        "level": "A2",
-        "definition": "Видеться с человеком при его прибытии.",
-        "example": "Отец едет на вокзал встречать приезжающих гостей.",
-        "emoji": "🤝",
+        "id": "ru:zapryach:verb",
+        "word": "запрячь",
+        "level": "B2",
+        "definition": "Готовить лошадь.",
+        "example": "Нужно запрячь лошадь до рассвета.",
+        "antonyms": [
+          "распрягать"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -1528,15 +1530,12 @@
         "review": true
       },
       "C1": {
-        "id": "ru:umirat:verb",
-        "word": "умирать",
+        "id": "ru:chuvstvovat:verb",
+        "word": "чувствовать",
         "level": "A1",
-        "definition": "Прекращать жить.",
-        "example": "Зимой некоторые растения умирают без света.",
-        "emoji": "⚰️",
-        "antonyms": [
-          "жить"
-        ],
+        "definition": "Испытывать эмоции или физические ощущения.",
+        "example": "Я чувствую себя отлично сегодняшним утром.",
+        "emoji": "❤️",
         "slot_level": "C1",
         "review": true
       },
@@ -1576,15 +1575,12 @@
         "review": true
       },
       "B1": {
-        "id": "ru:soglashatsya:verb",
-        "word": "соглашаться",
-        "level": "A2",
-        "definition": "Выражать полное согласие с мнением другого.",
-        "example": "Брат быстро соглашается с предложенным планом поездки.",
-        "emoji": "🤝",
-        "antonyms": [
-          "разногласить"
-        ],
+        "id": "ru:dobavlyat:verb",
+        "word": "добавлять",
+        "level": "A1",
+        "definition": "Соединять вещи вместе для создания большой группы.",
+        "example": "Она добавляет сахар в чай.",
+        "emoji": "➕",
         "slot_level": "B1",
         "review": true
       },
@@ -1599,25 +1595,23 @@
         "review": true
       },
       "C1": {
-        "id": "ru:ponimat:verb",
-        "word": "понимать",
-        "level": "A1",
-        "definition": "Усваивать смысл слов и чужих мыслей.",
-        "example": "Студенты хорошо понимают новое правило учителя.",
-        "emoji": "💡",
+        "id": "ru:possoritsya:verb",
+        "word": "поссориться",
+        "level": "B1",
+        "definition": "Вступать в состязание или ссору с кем-либо.",
+        "example": "Друзья поссорились из-за пустяка.",
+        "antonyms": [
+          "мириться"
+        ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "ru:zabyvat:verb",
-        "word": "забывать",
-        "level": "A1",
-        "definition": "Утрачивать информацию из своей памяти.",
-        "example": "Ученик иногда забывает свою новую тетрадь.",
-        "emoji": "🤷",
-        "antonyms": [
-          "помнить"
-        ],
+        "id": "ru:ponuzhdatsya:verb",
+        "word": "понуждаться",
+        "level": "B2",
+        "definition": "Подвергаться принуждению; быть вынужденным делать что-либо.",
+        "example": "Он понуждается обстоятельствами к переезду.",
         "slot_level": "C2",
         "review": true
       }
@@ -1647,48 +1641,43 @@
         "review": true
       },
       "B1": {
-        "id": "ru:stoyat:verb",
-        "word": "стоять",
+        "id": "ru:klast:verb",
+        "word": "класть",
         "level": "A1",
-        "definition": "Находиться в вертикальном положении ногами.",
-        "example": "Учитель стоит возле большой классной доски.",
-        "emoji": "🧍",
-        "antonyms": [
-          "сидеть"
-        ],
+        "definition": "Помещать что-либо куда-либо.",
+        "example": "Ученик аккуратно кладёт новую тетрадь на стол.",
+        "emoji": "📥",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "ru:vyiti:verb",
-        "word": "выйти",
-        "level": "A1",
-        "definition": "Оказаться снаружи после выхода.",
-        "example": "Студент хочет выйти из аудитории на минутку.",
-        "emoji": "🚶‍♂️",
-        "antonyms": [
-          "войти"
-        ],
+        "id": "ru:provesti:verb",
+        "word": "провести",
+        "level": "B1",
+        "definition": "Осуществить, выполнить; потратить время.",
+        "example": "Я проведу встречу завтра.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:sdelat:verb",
-        "word": "сделать",
-        "level": "A1",
-        "definition": "Закончить выполнение работы, завершить действие.",
-        "example": "Студент должен сделать домашнее задание сегодня.",
-        "emoji": "✅",
+        "id": "ru:ponuzhdatsya:verb",
+        "word": "понуждаться",
+        "level": "B2",
+        "definition": "Подвергаться принуждению; быть вынужденным делать что-либо.",
+        "example": "Он понуждается обстоятельствами к переезду.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "ru:prochitat:verb",
-        "word": "прочитать",
+        "id": "ru:zakryvat:verb",
+        "word": "закрывать",
         "level": "A1",
-        "definition": "Закончить чтение книги или статьи.",
-        "example": "Я смог прочитать всю книгу за день.",
-        "emoji": "📕",
+        "definition": "Затворять открытую дверь или окно.",
+        "example": "Вечером мы закрываем окна от холода.",
+        "emoji": "🔒",
+        "antonyms": [
+          "открывать"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -1718,12 +1707,12 @@
         "review": true
       },
       "B1": {
-        "id": "ru:uzhinat:verb",
-        "word": "ужинать",
-        "level": "A1",
-        "definition": "Принимать пищу вечером.",
-        "example": "Семья ужинает вместе в семь часов.",
-        "emoji": "🍽️",
+        "id": "ru:vesti:verb",
+        "word": "вести",
+        "level": "A2",
+        "definition": "Указывать путь или руководить группой.",
+        "example": "Она будет вести группу.",
+        "emoji": "👑",
         "slot_level": "B1",
         "review": true
       },
@@ -1741,12 +1730,14 @@
         "review": true
       },
       "C1": {
-        "id": "ru:slyshat:verb",
-        "word": "слышать",
-        "level": "A1",
-        "definition": "Воспринимать звуки ушами.",
-        "example": "Я слышу музыку из соседней комнаты.",
-        "emoji": "👂",
+        "id": "ru:obsudit:verb",
+        "word": "обсудить",
+        "level": "B1",
+        "definition": "Всесторонне рассматривать, разбирать какой-либо вопрос.",
+        "example": "Мы обсудили план на встрече.",
+        "antonyms": [
+          "игнорировать"
+        ],
         "slot_level": "C1",
         "review": true
       },
@@ -1816,12 +1807,12 @@
         "review": true
       },
       "C2": {
-        "id": "ru:dobavlyat:verb",
-        "word": "добавлять",
+        "id": "ru:nenavidet:verb",
+        "word": "ненавидеть",
         "level": "A1",
-        "definition": "Соединять вещи вместе для создания большой группы.",
-        "example": "Она добавляет сахар в чай.",
-        "emoji": "➕",
+        "definition": "Испытывать сильную неприязнь.",
+        "example": "Я ненавижу холодную погоду.",
+        "emoji": "😡",
         "slot_level": "C2",
         "review": true
       }
@@ -1851,42 +1842,46 @@
         "review": true
       },
       "B1": {
-        "id": "ru:uchit:verb",
-        "word": "учить",
-        "level": "A1",
-        "definition": "Запоминать знания или передавать их другим.",
-        "example": "Учитель учит детей читать и писать.",
-        "emoji": "👨‍🏫",
+        "id": "ru:obyasnit:verb",
+        "word": "объяснить",
+        "level": "A2",
+        "definition": "Понятно изложить смысл вопроса ученику полностью.",
+        "example": "Учитель смог быстро объяснить задачу слабому ученику.",
+        "emoji": "💡",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "ru:varit:verb",
-        "word": "варить",
-        "level": "A2",
-        "definition": "Готовить пищу в кипящей воде на плите.",
-        "example": "Бабушка учит меня варить вкусный овощной суп.",
-        "emoji": "🍲",
+        "id": "ru:ubedit:verb",
+        "word": "убедить",
+        "level": "B1",
+        "definition": "Склонять к своей точке зрения доводами.",
+        "example": "Он убедил друга поехать с ним.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "ru:sozdavat:verb",
-        "word": "создавать",
-        "level": "A2",
-        "definition": "Делать что-то новое.",
-        "example": "Они хотят создавать новые проекты.",
-        "emoji": "✨",
+        "id": "ru:nastaivat:verb",
+        "word": "настаивать",
+        "level": "B1",
+        "definition": "Упорно добиваться своего или утверждать позицию.",
+        "example": "Он настаивает на своём решении.",
+        "antonyms": [
+          "уступать"
+        ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "ru:obeshchat:verb",
-        "word": "обещать",
-        "level": "A2",
-        "definition": "Давать честное слово исполнить чью-то просьбу.",
-        "example": "Мальчик обещает хорошо учиться в новой школе.",
-        "emoji": "🤝",
+        "id": "ru:prosypatsya:verb",
+        "word": "просыпаться",
+        "level": "A1",
+        "definition": "Прекращать спать в утренние часы суток.",
+        "example": "Каждое утро я привык просыпаться ровно в семь часов.",
+        "emoji": "⏰",
+        "antonyms": [
+          "засыпать"
+        ],
         "slot_level": "C2",
         "review": true
       }
