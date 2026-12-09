@@ -2,7 +2,7 @@
 
 Generated: 2026-12-09
 
-Entries with `valency`: **5007**
+Entries with `valency`: **5019**
 Entries with a complement-taking transitivity but no `valency`: **13** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
@@ -10,7 +10,7 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Language | Entries with valency |
 | --- | ---: |
-| `ba` | 111 |
+| `ba` | 123 |
 | `br` | 114 |
 | `cv` | 92 |
 | `de` | 381 |
@@ -32,14 +32,14 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 266 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4688 |
+| `verb` | 4700 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
 | A1 | 1485 |
-| A2 | 1305 |
+| A2 | 1317 |
 | B1 | 713 |
 | B2 | 538 |
 | C1 | 413 |
@@ -49,7 +49,7 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3210 |
+| `sth` | 3221 |
 | `sb` | 455 |
 | `sb/sth` | 446 |
 | `to-infinitive` | 158 |
@@ -59,7 +59,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `adj` | 72 |
 | `to sth` | 65 |
 | `in sth` | 57 |
-| `to sb` | 46 |
+| `to sb` | 47 |
 | `on sth` | 45 |
 | `with sb` | 43 |
 | `on sb/sth` | 34 |
