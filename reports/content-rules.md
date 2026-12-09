@@ -14,21 +14,21 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 43650 |
+| Entries scanned | 43710 |
 | Definitions containing the headword | 124 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1733 |
-| Strings with many unknown words | 17593 |
+| Strings with above-level content words | 1735 |
+| Strings with many unknown words | 17638 |
 | Sentences above the level length limit | 8 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1833 | 0 | 0 | 0 | 0 | 3 | 1310 | 0 |
+| ba | 1893 | 0 | 0 | 0 | 0 | 5 | 1355 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
@@ -166,6 +166,8 @@ None.
 
 A string is listed when it has at least two content words above the entry level and those words are at least 15% of its content words. The bracketed words are `token:level`.
 
+- `ba:qyyar:noun (A1, definitions)`: Йәшел төҫлө оҙонса йәшелсә. [төҫлө:A2, йәшелсә:A2]
+- `ba:saska:noun (A1, definitions)`: Хуш еҫле, төҫлө үҫемлек. [төҫлө:A2, үҫемлек:A2]
 - `ba:muk:noun (A1, definitions)`: Дымлы урында үҫкән йәшел үҫемлек. [дымлы:A2, үҫемлек:A2]
 - `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
 - `ba:timerse:noun (A1, definitions)`: Тимерҙән әйбер эшләүсе оҫта. [әйбер:A2, оҫта:A2]
@@ -264,8 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:show:verb (A1, definitions)`: to allow something to be seen; display [allow:A2, display:A2]
 - `en:smell:verb (A1, definitions)`: to perceive or notice a scent using your nose [perceive:B1, notice:A2]
 - `en:help:noun (A1, definitions)`: assistance or support given to someone [assistance:A2, support:A2]
-- `en:look:noun (A1, definitions)`: an act of directing your eyes toward something [act:A2, directing:A2]
-- `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
 
 ### 3.2 Strings with many unknown words
 
