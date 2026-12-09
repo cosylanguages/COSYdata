@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 45041 |
+| Entries scanned | 45066 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1735 |
-| Strings with many unknown words | 15500 |
+| Strings with above-level content words | 1741 |
+| Strings with many unknown words | 15503 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -31,7 +31,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | ba | 2100 | 0 | 0 | 0 | 0 | 14 | 1444 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 654 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| de | 2525 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| de | 2550 | 0 | 0 | 0 | 0 | 6 | 3 | 0 |
 | el | 3130 | 0 | 3 | 0 | 0 | 22 | 2349 | 0 |
 | en | 13859 | 0 | 0 | 0 | 0 | 1242 | 77 | 1 |
 | es | 2301 | 0 | 0 | 0 | 0 | 127 | 747 | 1 |
@@ -94,6 +94,12 @@ A string is listed when it has at least two content words above the entry level 
 - `ba:tungarak:adjective (A1, definitions)`: Тигеҙ йомро формалы. [тигеҙ:A2, йомро:A2, формалы:A2]
 - `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
 - `ba:timerse:noun (A1, definitions)`: Тимерҙән әйбер эшләүсе оҫта. [әйбер:A2, оҫта:A2]
+- `de:versuchen:verb (A1, definitions)`: Sich bemühen, etwas zu schaffen; etwas testen. [schaffen:B1, testen:A2]
+- `de:abfahren:verb (A1, definitions)`: Mit einem Fahrzeug einen Ort verlassen. [fahrzeug:A2, ort:A2]
+- `de:rechnen:verb (A1, definitions)`: Mathematische Aufgaben lösen. [aufgaben:A2, losen:B1]
+- `de:zaehlen:verb (A1, definitions)`: Nummern der Reihe nach nennen oder eine Menge ermitteln. [nummern:A2, nennen:A2]
+- `de:rufen:verb (A1, definitions)`: Mit lauter Stimme nach jemandem verlangen. [stimme:A2, verlangen:B1]
+- `de:nase:noun (A1, definitions)`: Ein Teil des Gesichts zum Riechen. [gesichts:A2, riechen:A2]
 - `el:mathaino:verb (A1, definitions)`: αποκτώ γνώσεις [αποκτω:A2, γνωσεις:B1]
 - `el:didasko:verb (A1, definitions)`: μεταδίδω γνώσεις σε άλλους [μεταδιδω:A2, γνωσεις:B1]
 - `el:akyrono:verb (A1, definitions)`: ματαιώνω μια προγραμματισμένη ενέργεια [ματαιωνω:A2, ενεργεια:B1]
@@ -174,12 +180,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:off:preposition (A1, definitions)`: away from or removing something [away:A2, removing:B1]
 - `en:belt:noun (A1, definitions)`: a band worn around waist trousers [band:A2, waist:A2]
 - `en:clothes:noun (A1, definitions)`: things worn to cover human body [cover:B1, human:B1]
-- `en:t-shirt:noun (A1, definitions)`: a simple short-sleeved shirt without buttons [simple:A2, sleeved:B1]
-- `en:coat:noun (A1, definitions)`: a heavy clothing item worn over clothes [heavy:A2, item:A2]
-- `en:sweater:noun (A1, definitions)`: a knitted clothing item upper body [knitted:B1, item:A2, upper:B1]
-- `en:hat:noun (A1, definitions)`: a covering item worn on head [covering:B1, item:A2]
-- `en:necklace:noun (A1, definitions)`: a decorative chain worn around neck [decorative:B2, chain:B1]
-- `en:clothing:noun (A1, definitions)`: items worn to cover the body [items:A2, cover:B1]
 
 ### 3.2 Strings with many unknown words
 
