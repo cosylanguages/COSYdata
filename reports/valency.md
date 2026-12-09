@@ -2,13 +2,8 @@
 
 Generated: 2026-12-09
 
-<<<<<<< HEAD
-Entries with `valency`: **5072**
+Entries with `valency`: **5012**
 Entries with a complement-taking transitivity but no `valency`: **19** (report-only)
-=======
-Entries with `valency`: **5088**
-Entries with a complement-taking transitivity but no `valency`: **13** (report-only)
->>>>>>> origin/main
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -34,84 +29,48 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Form | Entries with valency |
 | --- | ---: |
-<<<<<<< HEAD
-| `idiom` | 262 |
+| `idiom` | 261 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4757 |
-=======
-| `idiom` | 266 |
-| `phrasal_verb` | 37 |
-| `phrase` | 16 |
-| `verb` | 4769 |
->>>>>>> origin/main
+| `verb` | 4698 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-<<<<<<< HEAD
-| A1 | 1477 |
-| A2 | 1313 |
-| B1 | 711 |
-| B2 | 516 |
-| C1 | 443 |
-| C2 | 612 |
-=======
 | A1 | 1485 |
-| A2 | 1386 |
-| B1 | 713 |
-| B2 | 538 |
-| C1 | 413 |
-| C2 | 553 |
->>>>>>> origin/main
+| A2 | 1396 |
+| B1 | 712 |
+| B2 | 516 |
+| C1 | 396 |
+| C2 | 507 |
 
 ## Pattern frequency
 
 | Pattern | Entries |
 | --- | ---: |
-<<<<<<< HEAD
-| `sth` | 3277 |
-| `sb/sth` | 455 |
-| `sb` | 449 |
-=======
-| `sth` | 3263 |
-| `sb` | 465 |
-| `sb/sth` | 451 |
->>>>>>> origin/main
+| `sth` | 3207 |
+| `sb` | 456 |
+| `sb/sth` | 450 |
 | `to-infinitive` | 158 |
 | `sth to sb` | 154 |
 | `that-clause` | 151 |
 | `sb sth` | 79 |
 | `adj` | 72 |
-| `to sth` | 65 |
+| `to sth` | 62 |
 | `in sth` | 57 |
 | `to sb` | 50 |
 | `with sb` | 46 |
 | `on sth` | 45 |
-<<<<<<< HEAD
-| `to sb` | 45 |
-| `with sb` | 43 |
-| `on sb/sth` | 35 |
-=======
-| `on sb/sth` | 34 |
->>>>>>> origin/main
 | `gerund` | 33 |
-| `with sth` | 31 |
+| `on sb/sth` | 33 |
 | `to a place` | 30 |
-<<<<<<< HEAD
-| `sb to do sth` | 29 |
-| `with sth` | 28 |
-| `in a place` | 26 |
-| `to sb/sth` | 25 |
-=======
+| `with sth` | 29 |
 | `sb to do sth` | 28 |
-| `about sb/sth` | 27 |
 | `in a place` | 26 |
 | `to sb/sth` | 26 |
->>>>>>> origin/main
+| `about sb/sth` | 23 |
 | `for sth` | 22 |
-| `about sb/sth` | 21 |
 | `from sth` | 21 |
 | `with sb/sth` | 18 |
 | `into sth` | 17 |

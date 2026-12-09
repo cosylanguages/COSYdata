@@ -6,17 +6,10 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-<<<<<<< HEAD
-- Entries audited: **42,675**
-- Entries inside declared scope: **38,777**
-- Missing against in-scope floors: **17,287** entries
-- Missing pronunciation (IPA or transliteration): **2,503**
-=======
-- Entries audited: **43,890**
-- Entries inside declared scope: **40,052**
-- Missing against in-scope floors: **16,017** entries
-- Missing pronunciation (IPA or transliteration): **2,342**
->>>>>>> origin/main
+- Entries audited: **44,314**
+- Entries inside declared scope: **40,828**
+- Missing against in-scope floors: **15,241** entries
+- Missing pronunciation (IPA or transliteration): **2,058**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **0**
@@ -56,25 +49,14 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 3 | `it` | 3484 | 2041 | 1 |
 | 4 | `fr` | 5332 | 1759 | 2 |
 | 5 | `br` | 584 | 1516 | 49 |
-<<<<<<< HEAD
 | 6 | `ka` | 597 | 1503 | 52 |
 | 7 | `cv` | 598 | 1502 | 54 |
-| 8 | `pt` | 1276 | 824 | 28 |
-| 9 | `es` | 1287 | 813 | 28 |
-| 10 | `hy` | 1362 | 738 | 17 |
-| 11 | `de` | 1561 | 572 | 20 |
-| 12 | `ba` | 1664 | 436 | 0 |
-| 13 | `en` | 12884 | 0 | 0 |
-=======
-| 6 | `hy` | 586 | 1514 | 53 |
-| 7 | `ka` | 597 | 1503 | 52 |
-| 8 | `cv` | 598 | 1502 | 54 |
+| 8 | `hy` | 1362 | 738 | 17 |
 | 9 | `de` | 1561 | 572 | 20 |
 | 10 | `ba` | 2073 | 27 | 0 |
 | 11 | `en` | 12889 | 0 | 0 |
 | 12 | `es` | 2100 | 0 | 0 |
 | 13 | `pt` | 2100 | 0 | 0 |
->>>>>>> origin/main
 | 14 | `tt` | 2129 | 0 | 0 |
 
 ## Per-language detail

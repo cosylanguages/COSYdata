@@ -2,25 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-<<<<<<< HEAD
-  "entries": 42675,
-  "findings": 1953,
-  "entries_with_findings": 1899,
-  "findings_share": 4.4,
+  "entries": 44314,
+  "findings": 1508,
+  "entries_with_findings": 1454,
+  "findings_share": 3.3,
   "baseline": {
-    "total": 1953,
-=======
-  "entries": 43890,
-  "findings": 1792,
-  "entries_with_findings": 1738,
-  "findings_share": 4,
-  "baseline": {
-    "total": 1792,
->>>>>>> origin/main
+    "total": 2076,
     "generated": "2026-12-09"
   },
   "new": 0,
-  "resolved": 0,
+  "resolved": 568,
   "rules": [
     {
       "code": "missing-definitions",
@@ -103,11 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-<<<<<<< HEAD
-      "findings": 1829,
-=======
-      "findings": 1668,
->>>>>>> origin/main
+      "findings": 1384,
       "new": 0
     },
     {
@@ -162,11 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-<<<<<<< HEAD
-      "findings": 1829,
-=======
-      "findings": 1668,
->>>>>>> origin/main
+      "findings": 1384,
       "examples": [
         "cv:pulma:verb",
         "cv:vulama:verb",
@@ -178,11 +161,7 @@
         "cv:pakhma:verb"
       ],
       "new": 0,
-<<<<<<< HEAD
-      "share": 93.7
-=======
-      "share": 93.1
->>>>>>> origin/main
+      "share": 91.8
     },
     {
       "code": "definition-contains-word",
@@ -198,11 +177,7 @@
         "cv:kaiak:noun"
       ],
       "new": 0,
-<<<<<<< HEAD
-      "share": 6.3
-=======
-      "share": 6.9
->>>>>>> origin/main
+      "share": 8.2
     }
   ],
   "by_language": [
@@ -219,19 +194,6 @@
       "share": 21.1
     },
     {
-<<<<<<< HEAD
-      "code": "es",
-      "findings": 284,
-      "entries": 1693,
-      "share": 16.8
-=======
-      "code": "hy",
-      "findings": 284,
-      "entries": 938,
-      "share": 30.3
->>>>>>> origin/main
-    },
-    {
       "code": "ka",
       "findings": 533,
       "entries": 948,
@@ -241,61 +203,33 @@
   "by_level": [
     {
       "level": "A1",
-<<<<<<< HEAD
-      "findings": 1218,
-      "entries": 13922,
-      "share": 8.7
-=======
-      "findings": 1121,
-      "entries": 13965,
-      "share": 8
->>>>>>> origin/main
+      "findings": 1034,
+      "entries": 14289,
+      "share": 7.2
     },
     {
       "level": "A2",
       "findings": 1,
-<<<<<<< HEAD
-      "entries": 11699,
-=======
-      "entries": 12926,
->>>>>>> origin/main
+      "entries": 13378,
       "share": 0
     },
     {
       "level": "B2",
-<<<<<<< HEAD
       "findings": 128,
-      "entries": 4939,
+      "entries": 4943,
       "share": 2.6
     },
     {
       "level": "C1",
       "findings": 88,
-      "entries": 3515,
-      "share": 2.5
+      "entries": 3372,
+      "share": 2.6
     },
     {
       "level": "C2",
-      "findings": 518,
-      "entries": 2449,
-      "share": 21.2
-=======
-      "findings": 160,
-      "entries": 5074,
-      "share": 3.2
-    },
-    {
-      "level": "C1",
-      "findings": 157,
-      "entries": 3462,
-      "share": 4.5
-    },
-    {
-      "level": "C2",
-      "findings": 353,
-      "entries": 2296,
-      "share": 15.4
->>>>>>> origin/main
+      "findings": 257,
+      "entries": 2168,
+      "share": 11.9
     }
   ],
   "sample": [
@@ -307,15 +241,6 @@
     {
       "code": "missing-transcription",
       "subject": "de:fuehlen:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-<<<<<<< HEAD
-      "subject": "es:abrir:verb",
-=======
-      "subject": "hy:teghapokhvel:verb",
->>>>>>> origin/main
       "detail": "transcription and transliteration are absent or empty"
     },
     {
@@ -497,14 +422,16 @@
       "code": "missing-transcription",
       "subject": "cv:usa-kurma:verb",
       "detail": "transcription and transliteration are absent or empty"
-<<<<<<< HEAD
-=======
     },
     {
       "code": "missing-transcription",
       "subject": "cv:pulashma:verb",
       "detail": "transcription and transliteration are absent or empty"
->>>>>>> origin/main
+    },
+    {
+      "code": "missing-transcription",
+      "subject": "cv:enenme:verb",
+      "detail": "transcription and transliteration are absent or empty"
     }
   ]
 }
