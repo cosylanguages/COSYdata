@@ -768,8 +768,8 @@ test('Bashkir transliteration uses one Latin convention', () => {
     if (/[ðś]/.test(value) || /š(?!č)/.test(value)) bad.push(`${entry.id}: legacy variant in ${value}`);
     if (value.includes('ch')) bad.push(`${entry.id}: ch in ${value}`);
     if (value.includes('zh')) bad.push(`${entry.id}: zh in ${value}`);
-    if (value.includes('kh') && !word.includes('кһ')) bad.push(`${entry.id}: kh outside кһ in ${value}`);
-    if (value.includes('sh') && !word.includes('сһ')) bad.push(`${entry.id}: sh outside сһ in ${value}`);
+    if (value.includes('kh')) bad.push(`${entry.id}: kh in ${value}`);
+    if (value.includes('sh')) bad.push(`${entry.id}: sh in ${value}`);
     if (/[aeiouäöüı]u/.test(value)) bad.push(`${entry.id}: u after a vowel in ${value}`);
   }
   assert.deepEqual(bad, []);
