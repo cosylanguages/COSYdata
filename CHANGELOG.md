@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 ### Fixed
+- Bashkir A2 expansion, ninth batch (60 new A2 entries): A2 753 → 813, Bashkir entries 1,653 → 1,713, transliteration 1,653 → 1,713. Added family, housing, clothing, food, body, animals, time, travel, shopping, education, work and communication vocabulary. A1 remains 900/900; the A2 floor remains 1,200 (deficit 387). Review list in `reports/needs-review/ba-a2-batch9-2026-12-09.md`.
 
 - Bashkir review and native-word audit: cleared all **21** `needs_review` entries, simplified **7** A1 definitions to A1 vocabulary, merged **11** duplicate A2 loanwords into existing A1 native entries, and renamed **18** A2 loanwords to native Bashkir words. The Bashkir content audit now reports 0 definitions containing the headword, 0 wrong-script strings, 0 English strings, 0 above-level strings and 0 long sentences. **All 1,653** entries now use `transliteration`; the remaining **426** IPA `transcription` fields were converted in the follow-up transliteration pass. Bashkir now has **1,653** entries: A1 900 / A2 753 (A2 deficit 447). Report: `reports/needs-review/ba-review-native-audit-2026-12-08.md`.
 - Bashkir transliteration normalisation: replaced the remaining `š` → `ş`, `ð` → `ź` and `ś`/`s` → `θ` variants in **94** entries. All 1,653 Bashkir transliterations now use `ş`, `ź` and `θ` consistently; 0 entries retain `š`, `ð` or `ś`. Other conventions (`č`/`ch`, `ž`/`zh`, `x`/`kh`, `ı`/`y`, `w`/`u`) remain mixed.
