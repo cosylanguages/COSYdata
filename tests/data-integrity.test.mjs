@@ -758,3 +758,19 @@ test('Bashkir countries and nationality adjectives use the nationalities theme',
   assert.equal(byId.get('ba:koyash:noun').theme, 'nature');
   assert.equal(byId.get('ba:yamgyr:noun').theme, 'weather');
 });
+
+test('Bashkir transliteration uses one Latin convention', () => {
+  const bad = [];
+  for (const { entry } of entries) {
+    if (entry.language !== 'ba' || !entry.transliteration) continue;
+    const value = entry.transliteration;
+    const word = entry.word.toLowerCase();
+    if (/[ðś]/.test(value) || /š(?!č)/.test(value)) bad.push(`${entry.id}: legacy variant in ${value}`);
+    if (value.includes('ch')) bad.push(`${entry.id}: ch in ${value}`);
+    if (value.includes('zh')) bad.push(`${entry.id}: zh in ${value}`);
+    if (value.includes('kh') && !word.includes('кһ')) bad.push(`${entry.id}: kh outside кһ in ${value}`);
+    if (value.includes('sh') && !word.includes('сһ')) bad.push(`${entry.id}: sh outside сһ in ${value}`);
+    if (/[aeiouäöüı]u/.test(value)) bad.push(`${entry.id}: u after a vowel in ${value}`);
+  }
+  assert.deepEqual(bad, []);
+});
