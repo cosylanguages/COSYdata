@@ -86,14 +86,14 @@
   },
   "totals": {
     "languages": 14,
-    "entries": 41973,
-    "inScopeEntries": 37196,
-    "inScopeDeficit": 18873
+    "entries": 42592,
+    "inScopeEntries": 38020,
+    "inScopeDeficit": 18049
   },
   "defects": {
     "duplicateIds": 0,
     "duplicateWordFormSense": 0,
-    "missingTranscription": 2897,
+    "missingTranscription": 2736,
     "foreignScript": 0,
     "levelFolderMismatch": 120,
     "invalidJson": 0
@@ -1196,68 +1196,38 @@
         "A2"
       ],
       "counts": {
-        "A1": 710,
-        "A2": 566,
-        "B1": 72,
+        "A1": 900,
+        "A2": 1200,
+        "B1": 84,
         "B2": 80,
-        "C1": 77,
-        "C2": 140
+        "C1": 0,
+        "C2": 0
       },
-      "total": 1645,
-      "totalInScope": 1276,
-      "totalDeficit": 824,
-      "missingThemeCount": 28,
+      "total": 2264,
+      "totalInScope": 2100,
+      "totalDeficit": 0,
+      "missingThemeCount": 0,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 710,
+          "count": 900,
           "floor": 900,
-          "deficit": 190,
-          "missingThemes": [
-            "activities",
-            "arts",
-            "colors",
-            "leisure",
-            "measurement",
-            "media",
-            "nature",
-            "navigation",
-            "objects",
-            "personality",
-            "shapes",
-            "shopping",
-            "society",
-            "sports",
-            "transport"
-          ]
+          "deficit": 0,
+          "missingThemes": []
         },
         {
           "level": "A2",
           "inScope": true,
-          "count": 566,
+          "count": 1200,
           "floor": 1200,
-          "deficit": 634,
-          "missingThemes": [
-            "activities",
-            "business",
-            "colors",
-            "crime",
-            "general",
-            "measurement",
-            "media",
-            "numbers",
-            "personality",
-            "philosophy",
-            "science",
-            "shapes",
-            "sports"
-          ]
+          "deficit": 0,
+          "missingThemes": []
         },
         {
           "level": "B1",
           "inScope": false,
-          "count": 72,
+          "count": 84,
           "floor": 1500,
           "deficit": 0,
           "missingThemes": []
@@ -1273,7 +1243,7 @@
         {
           "level": "C1",
           "inScope": false,
-          "count": 77,
+          "count": 0,
           "floor": 1000,
           "deficit": 0,
           "missingThemes": []
@@ -1281,7 +1251,7 @@
         {
           "level": "C2",
           "inScope": false,
-          "count": 140,
+          "count": 0,
           "floor": 800,
           "deficit": 0,
           "missingThemes": []

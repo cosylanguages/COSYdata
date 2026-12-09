@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 41973,
-  "findings": 2347,
-  "entries_with_findings": 2293,
-  "findings_share": 5.5,
+  "entries": 42592,
+  "findings": 2186,
+  "entries_with_findings": 2132,
+  "findings_share": 5,
   "baseline": {
-    "total": 2347,
+    "total": 2186,
     "generated": "2026-12-08"
   },
   "new": 0,
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 2223,
+      "findings": 2062,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 2223,
+      "findings": 2062,
       "examples": [
         "br:ezhomm-kaout-1:phrase",
         "br:rankout-beazn-1:phrase",
@@ -161,7 +161,7 @@
         "br:tri:number"
       ],
       "new": 0,
-      "share": 94.7
+      "share": 94.3
     },
     {
       "code": "definition-contains-word",
@@ -177,7 +177,7 @@
         "cv:kaiak:noun"
       ],
       "new": 0,
-      "share": 5.3
+      "share": 5.7
     }
   ],
   "by_language": [
@@ -216,25 +216,19 @@
       "findings": 533,
       "entries": 948,
       "share": 56.2
-    },
-    {
-      "code": "pt",
-      "findings": 161,
-      "entries": 1645,
-      "share": 9.8
     }
   ],
   "by_level": [
     {
       "level": "A1",
-      "findings": 1415,
-      "entries": 13598,
-      "share": 10.4
+      "findings": 1384,
+      "entries": 13788,
+      "share": 10
     },
     {
       "level": "A2",
       "findings": 1,
-      "entries": 11124,
+      "entries": 11758,
       "share": 0
     },
     {
@@ -246,14 +240,14 @@
     {
       "level": "C1",
       "findings": 157,
-      "entries": 3042,
-      "share": 5.2
+      "entries": 2965,
+      "share": 5.3
     },
     {
       "level": "C2",
-      "findings": 614,
-      "entries": 3018,
-      "share": 20.3
+      "findings": 484,
+      "entries": 2878,
+      "share": 16.8
     }
   ],
   "sample": [
@@ -285,11 +279,6 @@
     {
       "code": "missing-transcription",
       "subject": "ka:dzili:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "pt:gato:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
@@ -455,6 +444,11 @@
     {
       "code": "missing-transcription",
       "subject": "br:tri-ha-tregont:number",
+      "detail": "transcription and transliteration are absent or empty"
+    },
+    {
+      "code": "missing-transcription",
+      "subject": "br:pevar-ha-tregont:number",
       "detail": "transcription and transliteration are absent or empty"
     }
   ]
