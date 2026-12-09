@@ -214,8 +214,7 @@ Current transitivity coverage: every lexical verb and every verb idiom now carri
 `transitivity` in all fourteen languages. `valency` is the next layer. The canonical
 pattern set lives in `shared/valency-patterns.json`; English A1-C2 lexical verbs,
 the English phrasal verbs and the A1-C2 verb idioms now carry `valency`.
-German, Spanish and French are complete A1-C2 and carry `valency`; German and Spanish
-also carry `governs_case`. Italian is complete A1-C2, and Portuguese A1-A2 also carries
+German and French are complete A1-C2 and carry `valency`; Spanish is complete A1-B2 after C1/C2 were removed on 2026-12-08; German and Spanish also carry `governs_case`. Italian is complete A1-C2, and Portuguese A1-A2 also carries
 `valency`. The remaining work is the eight other languages, using the same
 labels and recording language-specific case government in `governs_case`.
 

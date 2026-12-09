@@ -86,14 +86,14 @@
   },
   "totals": {
     "languages": 14,
-    "entries": 42305,
-    "inScopeEntries": 38055,
-    "inScopeDeficit": 18014
+    "entries": 42911,
+    "inScopeEntries": 38868,
+    "inScopeDeficit": 17201
   },
   "defects": {
     "duplicateIds": 0,
     "duplicateWordFormSense": 0,
-    "missingTranscription": 2787,
+    "missingTranscription": 2503,
     "foreignScript": 0,
     "levelFolderMismatch": 100,
     "invalidJson": 0
@@ -703,63 +703,33 @@
         "A2"
       ],
       "counts": {
-        "A1": 723,
-        "A2": 564,
+        "A1": 900,
+        "A2": 1200,
         "B1": 102,
         "B2": 97,
-        "C1": 66,
-        "C2": 141
+        "C1": 0,
+        "C2": 0
       },
-      "total": 1693,
-      "totalInScope": 1287,
-      "totalDeficit": 813,
-      "missingThemeCount": 28,
+      "total": 2299,
+      "totalInScope": 2100,
+      "totalDeficit": 0,
+      "missingThemeCount": 0,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 723,
+          "count": 900,
           "floor": 900,
-          "deficit": 177,
-          "missingThemes": [
-            "activities",
-            "arts",
-            "colors",
-            "leisure",
-            "measurement",
-            "media",
-            "nature",
-            "navigation",
-            "objects",
-            "personality",
-            "shapes",
-            "shopping",
-            "society",
-            "sports",
-            "technology",
-            "transport"
-          ]
+          "deficit": 0,
+          "missingThemes": []
         },
         {
           "level": "A2",
           "inScope": true,
-          "count": 564,
+          "count": 1200,
           "floor": 1200,
-          "deficit": 636,
-          "missingThemes": [
-            "activities",
-            "arts",
-            "business",
-            "colors",
-            "crime",
-            "measurement",
-            "numbers",
-            "personality",
-            "philosophy",
-            "science",
-            "shapes",
-            "sports"
-          ]
+          "deficit": 0,
+          "missingThemes": []
         },
         {
           "level": "B1",
@@ -780,7 +750,7 @@
         {
           "level": "C1",
           "inScope": false,
-          "count": 66,
+          "count": 0,
           "floor": 1000,
           "deficit": 0,
           "missingThemes": []
@@ -788,7 +758,7 @@
         {
           "level": "C2",
           "inScope": false,
-          "count": 141,
+          "count": 0,
           "floor": 800,
           "deficit": 0,
           "missingThemes": []

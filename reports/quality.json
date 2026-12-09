@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 42305,
-  "findings": 2237,
-  "entries_with_findings": 2183,
-  "findings_share": 5.2,
+  "entries": 42911,
+  "findings": 1953,
+  "entries_with_findings": 1899,
+  "findings_share": 4.4,
   "baseline": {
-    "total": 2237,
+    "total": 2201,
     "generated": "2026-12-09"
   },
   "new": 0,
-  "resolved": 0,
+  "resolved": 248,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 2113,
+      "findings": 1829,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 2113,
+      "findings": 1829,
       "examples": [
         "cv:pulma:verb",
         "cv:vulama:verb",
@@ -161,7 +161,7 @@
         "cv:pakhma:verb"
       ],
       "new": 0,
-      "share": 94.5
+      "share": 93.7
     },
     {
       "code": "definition-contains-word",
@@ -177,7 +177,7 @@
         "cv:kaiak:noun"
       ],
       "new": 0,
-      "share": 5.5
+      "share": 6.3
     }
   ],
   "by_language": [
@@ -192,12 +192,6 @@
       "findings": 420,
       "entries": 1994,
       "share": 21.1
-    },
-    {
-      "code": "es",
-      "findings": 284,
-      "entries": 1693,
-      "share": 16.8
     },
     {
       "code": "hy",
@@ -221,14 +215,14 @@
   "by_level": [
     {
       "level": "A1",
-      "findings": 1305,
-      "entries": 13598,
-      "share": 9.6
+      "findings": 1152,
+      "entries": 13775,
+      "share": 8.4
     },
     {
       "level": "A2",
       "findings": 1,
-      "entries": 11296,
+      "entries": 11932,
       "share": 0
     },
     {
@@ -240,14 +234,14 @@
     {
       "level": "C1",
       "findings": 157,
-      "entries": 3605,
+      "entries": 3539,
       "share": 4.4
     },
     {
       "level": "C2",
-      "findings": 614,
-      "entries": 2577,
-      "share": 23.8
+      "findings": 483,
+      "entries": 2436,
+      "share": 19.8
     }
   ],
   "sample": [
@@ -259,11 +253,6 @@
     {
       "code": "missing-transcription",
       "subject": "de:fuehlen:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "es:abrir:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
@@ -449,6 +438,11 @@
     {
       "code": "missing-transcription",
       "subject": "cv:tuyanma:verb",
+      "detail": "transcription and transliteration are absent or empty"
+    },
+    {
+      "code": "missing-transcription",
+      "subject": "cv:usa-kurma:verb",
       "detail": "transcription and transliteration are absent or empty"
     }
   ]

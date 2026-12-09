@@ -109,7 +109,7 @@ Highest-impact problems:
 | ba | 32 | 498 | 17 | 11 | 127 | 0 | 0 | 685 |
 | tt | 31 | 495 | 17 | 11 | 123 | 0 | 0 | 677 |
 
-- **German/Spanish/Portuguese C2-only blocks:** `de` has 133 C2 entries and zero B2/C1; `es` 132; `pt` 131. The C2 files look like real philosophical vocabulary but are `status: needs_review`; the level jump is not credible and needs review.
+- **C2-heavy blocks:** `de` has 133 C2 entries and zero B2/C1; `es` has 141 C2 entries but only 66 C1, 97 B2 and 102 B1; `pt` has 131 C2 entries. The C2 files look like real philosophical vocabulary but are mostly `status: needs_review`; the level jump is not credible and needs review.
 - **French A1/A1 imbalance:** 1,062 A1 vs 611 A1, while the parity target is 474 A1 / 1,195 A1. This looks like mass A1 labeling, not progression.
 
 ### S3 - Stray, dead and duplicate artefacts (Low/Medium)
@@ -157,7 +157,7 @@ Highest-impact problems:
   - The 56 Spanish `:other` entries were repaired in P9: four were merged into canonical nouns and 52 now use `:noun`.
   - **4 Italian entries:** `it:ma:phrase`/`it:e:phrase`/`it:o:phrase` had `form: conjunction`; `it:non-piacere:verb` had `form: phrase`. P11 renamed them to `:conjunction` and `:phrase`; the latter duplicated an existing phrase entry, which now remains as the single canonical entry.
 - **1 ID has a non-ASCII slug:** `fr:fêter-un-anniversaire:phrase`. Most French IDs drop accents; this one does not.
-- **Accent-stripping creates ambiguity:** `es:teleologa:noun` (word `teleología`) collides conceptually with `teleóloga` (a female teleologist); `es:ontologa:noun` has the same issue.
+- **Accent-stripping previously created ambiguity:** `es:teleologa:noun` (word `teleología`) collided conceptually with `teleóloga` (a female teleologist); `es:ontologa:noun` had the same issue. Both IDs are now normalised to `es:teleologia:noun` and `es:ontologia:noun`.
 - Consequence: `resolveVocab("fr:avoir-faim:phrase")` now resolves directly; the retired `fr:avoir-faim:idiom` ID is also aliased. The Italian conjunction aliases and the Spanish `:other` aliases are in place too.
 
 ### Q6 - Pronunciation/transcription is unreliable (High)

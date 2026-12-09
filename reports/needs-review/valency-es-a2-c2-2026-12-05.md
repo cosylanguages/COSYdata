@@ -49,13 +49,13 @@ patterns or transitivity conflicts and no Spanish entry whose transitivity needs
 | `es:obligar:verb` | `["sb", "to-infinitive"]` | `obligar a alguien a hacer algo`. |
 | `es:atribuir:verb` | `["sth", "to sb/sth"]` | Added `to sb/sth` to the complex-transitive audit set. |
 | `es:ser-pan-comido:idiom` | `copular`, `["sb/sth"]` | Noun predicate: `el examen fue pan comido`. |
-| `es:ser-u-a-y-carne:idiom` | `copular`, `["sb/sth"]` | Noun predicate: `son uña y carne`. |
+| `es:ser-una-y-carne:idiom` | `copular`, `["sb/sth"]` | Noun predicate: `son uña y carne`. |
 | `es:quedarse-de-piedra:idiom` | `copular`, `["adj"]` | Adjectival state: `me quedé de piedra`. |
 | `es:estar-como-una-cabra:idiom` | `copular`, `["adj"]` | Adjectival state: `está como una cabra`. |
 | `es:estar-hecho-polvo:idiom` | `copular`, `["adj"]` | Adjectival state: `estoy hecho polvo`. |
 | `es:tomar-el-pelo:idiom` | `["sb"]`, dative | `tomar el pelo a alguien`. |
 | `es:dar-la-lata:idiom` | `["sb"]`, dative | `dar la lata a alguien`. |
-| `es:dar-un-plant-n:idiom` | `["sb"]`, dative | `dar un plantón a alguien`. |
+| `es:dar-un-planton:idiom` | `["sb"]`, dative | `dar un plantón a alguien`. |
 | `es:poner-los-pelos-de-punta:idiom` | `["sb"]`, dative | `poner los pelos de punta a alguien`. |
 | `es:militar:verb` | `["against sth"]` | `militar contra algo`; added `against sth` to the Spanish allowed set. |
 
