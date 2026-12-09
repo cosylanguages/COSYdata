@@ -46,12 +46,12 @@ These are the entries whose value is not the default `transitive`. They are the 
 | `de:vermitteln:verb` | vermitteln | `ambitransitive` | Als Vermittler zwischen zwei Dingen oder Personen fungieren; eine Beziehung modifizieren. |
 | `de:verschmelzen:verb` | verschmelzen | `ambitransitive` | Zwei verschiedene Dinge so kombinieren, als wären sie dasselbe. |
 | `de:entgegenstehen:verb` | entgegenstehen | `intransitive` | Ein mächtiger Faktor sein, der gegen etwas arbeitet. |
-| `de:abhngen-von:verb` | abhängen von | `prepositional` | Gänzlich von einem bestimmten Faktor bestimmt werden. |
+| `de:abhaengen-von:verb` | abhängen von | `prepositional` | Gänzlich von einem bestimmten Faktor bestimmt werden. |
 | `de:basieren-auf:verb` | basieren auf | `prepositional` | Eine Aussage oder Handlung auf eine bestimmte Bedingung stützen; behaupten. |
 | `de:einwilligen:verb` | einwilligen | `prepositional` | Etwas ohne Einspruch akzeptieren. |
 | `de:ringen-mit:verb` | ringen mit | `prepositional` | Sich bemühen, etwas zu verstehen oder damit umzugehen. |
 | `de:sich-berufen-auf:verb` | sich berufen auf | `prepositional` | Etwas heranziehen oder zitieren, um ein Argument zu stützen. |
-| `de:verstoen-gegen:verb` | verstoßen gegen | `prepositional` | Gegen eine Regel, ein Gesetz oder eine Vereinbarung handeln. |
+| `de:verstossen-gegen:verb` | verstoßen gegen | `prepositional` | Gegen eine Regel, ein Gesetz oder eine Vereinbarung handeln. |
 | `el:diamesolavo:verb` | διαμεσολαβώ | `ambitransitive` | Παρεμβαίνω για να συμφιλιώσω ή να συνδέσω δύο μέρη. |
 | `el:exartomai-apo:verb` | εξαρτώμαι από | `prepositional` | Καθορίζομαι από κάτι. |
 | `el:igemoneyo:verb` | ηγεμονεύω | `prepositional` | Ασκώ κυρίαρχη επιρροή σε ένα πεδίο ή λόγο |

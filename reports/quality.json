@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 44341,
-  "findings": 827,
-  "entries_with_findings": 827,
-  "findings_share": 1.9,
+  "entries": 44870,
+  "findings": 407,
+  "entries_with_findings": 407,
+  "findings_share": 0.9,
   "baseline": {
-    "total": 2076,
+    "total": 407,
     "generated": "2026-12-09"
   },
   "new": 0,
-  "resolved": 1249,
+  "resolved": 0,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 703,
+      "findings": 283,
       "new": 0
     },
     {
@@ -149,19 +149,19 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 703,
+      "findings": 283,
       "examples": [
-        "de:fuehlen:verb",
-        "de:geben:verb",
-        "de:nehmen:verb",
-        "de:bekommen:verb",
-        "de:stellen:verb",
-        "de:machen:verb",
-        "de:tun:verb",
-        "de:benutzen:verb"
+        "ka:1bfbauq:verb",
+        "ka:6t9hac:verb",
+        "ka:1t94equ:verb",
+        "ka:xyna2t:verb",
+        "ka:diaocq:verb",
+        "ka:c9y340:verb",
+        "ka:830l2v:verb",
+        "ka:1vz28aw:verb"
       ],
       "new": 0,
-      "share": 85
+      "share": 69.5
     },
     {
       "code": "definition-contains-word",
@@ -177,7 +177,7 @@
         "cv:kaiak:noun"
       ],
       "new": 0,
-      "share": 15
+      "share": 30.5
     }
   ],
   "by_language": [
@@ -186,12 +186,6 @@
       "findings": 124,
       "entries": 598,
       "share": 20.7
-    },
-    {
-      "code": "de",
-      "findings": 420,
-      "entries": 1994,
-      "share": 21.1
     },
     {
       "code": "ka",
@@ -203,9 +197,9 @@
   "by_level": [
     {
       "level": "A1",
-      "findings": 412,
-      "entries": 14289,
-      "share": 2.9
+      "findings": 124,
+      "entries": 14355,
+      "share": 0.9
     },
     {
       "level": "B2",
@@ -216,14 +210,14 @@
     {
       "level": "C1",
       "findings": 88,
-      "entries": 3372,
-      "share": 2.6
+      "entries": 3304,
+      "share": 2.7
     },
     {
       "level": "C2",
-      "findings": 199,
-      "entries": 2168,
-      "share": 9.2
+      "findings": 67,
+      "entries": 2026,
+      "share": 3.3
     }
   ],
   "sample": [
@@ -231,11 +225,6 @@
       "code": "definition-contains-word",
       "subject": "cv:kurma:verb",
       "detail": "definition contains 'курма'"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:fuehlen:verb",
-      "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
@@ -426,6 +415,11 @@
       "code": "definition-contains-word",
       "subject": "cv:shalakhi:adjective",
       "detail": "definition contains 'шалахи'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "cv:tulashri:adjective",
+      "detail": "definition contains 'тулашри'"
     }
   ]
 }

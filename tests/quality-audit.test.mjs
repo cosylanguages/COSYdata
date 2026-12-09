@@ -82,3 +82,15 @@ test('does not treat a Latin-script word as a spelling transcription', () => {
   const french = { ...validEntry, id: 'fr:zero:number', word: 'zéro', language: 'fr', form: 'number', transcription: '/zéro/' };
   assert.deepEqual(findingsFor([french]), {});
 });
+
+test('accepts verified German monosyllables whose IPA equals the slug', () => {
+  const entry = {
+    ...validEntry,
+    id: 'de:alt:adjective',
+    word: 'alt',
+    language: 'de',
+    form: 'adjective',
+    transcription: '/alt/',
+  };
+  assert.deepEqual(findingsFor([entry]), {});
+});
