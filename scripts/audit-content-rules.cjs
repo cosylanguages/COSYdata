@@ -417,6 +417,77 @@ function tatarCandidates(token) {
   return candidates;
 }
 
+// Chuvash is agglutinative, so the exact-token lookup treats ordinary case,
+// plural, possessive and verb forms as unknown. The fallback only proposes
+// stems; a candidate still has to exist in the Chuvash index.
+const CHUVASH_INFLECTION_SUFFIXES = [
+  ['сенчен', 2], ['сенче', 2], ['сене', 2], ['семпе', 2], ['сен', 2], ['сем', 2],
+  ['ран', 2], ['рен', 2], ['тан', 2], ['тен', 2], ['тра', 2], ['тре', 2],
+  ['ра', 2], ['ре', 2], ['та', 2], ['те', 2], ['на', 2], ['не', 2],
+  ['ӑн', 2], ['ӗн', 2], ['па', 2], ['пе', 2], ['шӑн', 2], ['шӗн', 2],
+  ['сӑр', 2], ['сӗр', 2], ['алла', 2], ['елле', 2], ['лла', 2], ['лле', 2],
+  ['чен', 2], ['ччен', 2], ['ӑмӑр', 2], ['ӗмӗр', 2], ['ӑм', 2], ['ӗм', 2],
+  ['ӗнче', 2], ['инче', 2], ['ӗнчен', 2], ['инчен', 2],
+  ['ӑв', 2], ['ӗв', 2], ['у', 2], ['ӳ', 2], ['и', 2], ['ӗ', 2],
+  ['ла', 3], ['ле', 3], ['а', 2], ['е', 2], ['хи', 2], ['ри', 2], ['ти', 2], ['чи', 2], ['лӑ', 2], ['лӗ', 2],
+];
+
+// Verb endings propose the infinitive (stem + -ма/-ме). They do not add the
+// bare stem, so a noun such as апат cannot be mistaken for an unrelated verb.
+const CHUVASH_VERB_SUFFIXES = [
+  ['атӑп', 2], ['етӗп', 2], ['тӑп', 2], ['тӗп', 2],
+  ['рӑмӑр', 2], ['рӗмӗр', 2], ['тӑмӑр', 2], ['тӗмӗр', 2],
+  ['рӑм', 2], ['рӗм', 2], ['тӑм', 2], ['тӗм', 2],
+  ['малли', 2], ['мелли', 2], ['масӑр', 2], ['месӗр', 2],
+  ['асӑр', 2], ['есӗр', 2], ['ман', 2], ['мен', 2],
+  ['нинчен', 2], ['нинче', 2], ['нисен', 2], ['нисем', 2],
+  ['нипе', 2], ['нине', 2], ['акан', 2], ['екен', 2],
+  ['ани', 2], ['ени', 2], ['рӑн', 2], ['рӗн', 2],
+  ['аҫҫӗ', 2], ['еҫҫӗ', 2], ['ать', 2], ['ет', 2], ['ҫҫӗ', 2], ['кан', 2], ['кен', 2],
+  ['сан', 2], ['сен', 2], ['са', 2], ['се', 2],
+  ['ас', 2], ['ес', 2],
+  ['ччӗ', 2], ['чӗ', 2], ['ни', 2], ['нӑ', 2], ['нӗ', 2], ['рӗ', 2], ['рӑ', 2], ['ть', 2],
+  ['ма', 2], ['ме', 2],
+];
+
+const CHUVASH_VERB_ENDINGS = ['ма', 'ме'];
+
+function chuvashCandidates(token) {
+  const candidates = new Set();
+  const addVerbStems = (stem) => {
+    for (const ending of CHUVASH_VERB_ENDINGS) candidates.add(`${stem}${ending}`);
+  };
+  const addPossessiveStems = (word) => {
+    if (word.endsWith('чӗ') && word.length >= 4) candidates.add(`${word.slice(0, -2)}т`);
+    if (word.endsWith('и') && word.length >= 3) {
+      const stem = word.slice(0, -1);
+      candidates.add(`${stem}а`);
+      candidates.add(`${stem}ӑ`);
+    }
+    if (word.endsWith('ӗ') && word.length >= 3) candidates.add(`${word.slice(0, -1)}е`);
+  };
+  addPossessiveStems(token);
+  const visit = (word, depth) => {
+    if (depth >= 2) return;
+    for (const [suffix, minStem] of CHUVASH_INFLECTION_SUFFIXES) {
+      if (!word.endsWith(suffix)) continue;
+      const stem = word.slice(0, -suffix.length);
+      if (stem.length < minStem) continue;
+      candidates.add(stem);
+      visit(stem, depth + 1);
+    }
+    for (const [suffix, minStem] of CHUVASH_VERB_SUFFIXES) {
+      if (!word.endsWith(suffix)) continue;
+      const stem = word.slice(0, -suffix.length);
+      if (stem.length < minStem) continue;
+      addVerbStems(stem);
+      visit(stem, depth + 1);
+    }
+  };
+  visit(token, 0);
+  return candidates;
+}
+
 function lookupLevel(map, token, language) {
   if (!map) return null;
   if (map.has(token)) return map.get(token).level;
@@ -427,6 +498,11 @@ function lookupLevel(map, token, language) {
   }
   if (language === 'tt') {
     for (const candidate of tatarCandidates(token)) {
+      if (map.has(candidate)) return map.get(candidate).level;
+    }
+  }
+  if (language === 'cv') {
+    for (const candidate of chuvashCandidates(token)) {
       if (map.has(candidate)) return map.get(candidate).level;
     }
   }
@@ -777,6 +853,7 @@ module.exports = {
   scriptOf,
   lookupLevel,
   tatarCandidates,
+  chuvashCandidates,
   buildLanguageIndex,
   buildClosedClass,
   collect,

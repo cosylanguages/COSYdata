@@ -12,6 +12,7 @@ const {
   scriptOf,
   lookupLevel,
   tatarCandidates,
+  chuvashCandidates,
 } = require('../scripts/audit-content-rules.cjs');
 
 test('containsSequence catches the headword as a token sequence', () => {
@@ -141,6 +142,35 @@ test('Tatar fallback does not apply to other languages', () => {
   const map = new Map([['тору', { level: 1, id: 'tt:toru:verb' }]]);
   assert.equal(lookupLevel(map, 'торган', 'en'), null);
   assert.equal(tatarCandidates('торган').has('тору'), true);
+});
+
+test('lookupLevel resolves common Chuvash noun inflections', () => {
+  const map = new Map([
+    ['ял', { level: 1, id: 'cv:yal:noun' }],
+    ['урам', { level: 1, id: 'cv:uram:noun' }],
+    ['шкул', { level: 1, id: 'cv:shkul:noun' }],
+    ['тумтир', { level: 1, id: 'cv:tumtir:noun' }],
+    ['каҫ', { level: 1, id: 'cv:kac:noun' }],
+  ]);
+  assert.equal(lookupLevel(map, 'ялта', 'cv'), 1);
+  assert.equal(lookupLevel(map, 'урамра', 'cv'), 1);
+  assert.equal(lookupLevel(map, 'шкулта', 'cv'), 1);
+  assert.equal(lookupLevel(map, 'тумтирлӗ', 'cv'), 1);
+  assert.equal(lookupLevel(map, 'каҫхи', 'cv'), 1);
+});
+
+test('lookupLevel resolves common Chuvash verb forms from their infinitives', () => {
+  const map = new Map([
+    ['ҫырма', { level: 1, id: 'cv:cyrma:verb' }],
+    ['вӗренме', { level: 1, id: 'cv:verenme:verb' }],
+    ['пулма', { level: 1, id: 'cv:pulma:verb' }],
+    ['тупма', { level: 1, id: 'cv:tupma:verb' }],
+    ['хӑварма', { level: 1, id: 'cv:khavarma:verb' }],
+  ]);
+  for (const token of ['ҫыратӑп', 'вӗренетӗп', 'пулатӑп', 'туптӑм', 'хӑвартӑм']) {
+    assert.notEqual(lookupLevel(map, token, 'cv'), null, token);
+  }
+  assert.equal(chuvashCandidates('ҫыратӑп').has('ҫырма'), true);
 });
 
 test('normalize keeps Cyrillic й distinct from и', () => {

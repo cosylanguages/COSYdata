@@ -2,8 +2,8 @@
 
 Generated: 2026-12-09
 
-Entries with `valency`: **5016**
-Entries with a complement-taking transitivity but no `valency`: **19** (report-only)
+Entries with `valency`: **5023**
+Entries with a complement-taking transitivity but no `valency`: **21** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -12,7 +12,7 @@ Invalid patterns or transitivity conflicts: **0**
 | --- | ---: |
 | `ba` | 196 |
 | `br` | 114 |
-| `cv` | 92 |
+| `cv` | 99 |
 | `de` | 381 |
 | `el` | 298 |
 | `en` | 1782 |
@@ -32,13 +32,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 261 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4702 |
+| `verb` | 4709 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1485 |
+| A1 | 1492 |
 | A2 | 1400 |
 | B1 | 712 |
 | B2 | 516 |
@@ -49,10 +49,10 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3208 |
-| `sb` | 456 |
+| `sth` | 3213 |
+| `sb` | 457 |
 | `sb/sth` | 451 |
-| `to-infinitive` | 158 |
+| `to-infinitive` | 159 |
 | `sth to sb` | 154 |
 | `that-clause` | 151 |
 | `sb sth` | 79 |
@@ -142,6 +142,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `ba:heperteu:verb` | A1 | `verb` | `transitive` |
 | `ba:hoyou:verb` | A1 | `verb` | `transitive` |
 | `ba:oyrateu:verb` | A1 | `verb` | `transitive` |
+| `cv:tereslev-tuma:verb` | A1 | `verb` | `transitive` |
+| `cv:suylama:verb` | A1 | `verb` | `transitive` |
 | `hy:khndrel:verb` | A1 | `verb` | `transitive` |
 | `hy:merjel:verb` | A1 | `verb` | `transitive` |
 | `hy:arrajarkel:verb` | A1 | `verb` | `transitive` |
