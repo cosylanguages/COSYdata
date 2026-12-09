@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 43031,
-  "findings": 1953,
-  "entries_with_findings": 1899,
-  "findings_share": 4.4,
+  "entries": 43650,
+  "findings": 1792,
+  "entries_with_findings": 1738,
+  "findings_share": 4,
   "baseline": {
-    "total": 2201,
+    "total": 1792,
     "generated": "2026-12-09"
   },
   "new": 0,
-  "resolved": 248,
+  "resolved": 0,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 1829,
+      "findings": 1668,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 1829,
+      "findings": 1668,
       "examples": [
         "cv:pulma:verb",
         "cv:vulama:verb",
@@ -161,7 +161,7 @@
         "cv:pakhma:verb"
       ],
       "new": 0,
-      "share": 93.7
+      "share": 93.1
     },
     {
       "code": "definition-contains-word",
@@ -177,7 +177,7 @@
         "cv:kaiak:noun"
       ],
       "new": 0,
-      "share": 6.3
+      "share": 6.9
     }
   ],
   "by_language": [
@@ -204,25 +204,19 @@
       "findings": 533,
       "entries": 948,
       "share": 56.2
-    },
-    {
-      "code": "pt",
-      "findings": 161,
-      "entries": 1645,
-      "share": 9.8
     }
   ],
   "by_level": [
     {
       "level": "A1",
-      "findings": 1152,
-      "entries": 13775,
-      "share": 8.4
+      "findings": 1121,
+      "entries": 13965,
+      "share": 8
     },
     {
       "level": "A2",
       "findings": 1,
-      "entries": 12052,
+      "entries": 12686,
       "share": 0
     },
     {
@@ -234,14 +228,14 @@
     {
       "level": "C1",
       "findings": 157,
-      "entries": 3539,
-      "share": 4.4
+      "entries": 3462,
+      "share": 4.5
     },
     {
       "level": "C2",
-      "findings": 483,
-      "entries": 2436,
-      "share": 19.8
+      "findings": 353,
+      "entries": 2296,
+      "share": 15.4
     }
   ],
   "sample": [
@@ -263,11 +257,6 @@
     {
       "code": "missing-transcription",
       "subject": "ka:dzili:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "pt:gato:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
@@ -443,6 +432,11 @@
     {
       "code": "missing-transcription",
       "subject": "cv:usa-kurma:verb",
+      "detail": "transcription and transliteration are absent or empty"
+    },
+    {
+      "code": "missing-transcription",
+      "subject": "cv:pulashma:verb",
       "detail": "transcription and transliteration are absent or empty"
     }
   ]

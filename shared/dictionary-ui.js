@@ -891,6 +891,18 @@ const TAXONOMY_LOCALIZATIONS = {
       city: "Cidade e Locais",
       objects: "Objetos do dia a dia",
       numbers: "Números e Medidas",
+      activities: "Atividades",
+      colors: "Cores",
+      leisure: "Lazer",
+      measurement: "Medidas",
+      media: "Media",
+      navigation: "Navegação",
+      personality: "Personalidade",
+      shapes: "Formas",
+      transport: "Transporte",
+      crime: "Crime e Justiça",
+      philosophy: "Filosofia",
+      grammar: "Gramática",
       general: "Vocabulário geral"
     }
   },
