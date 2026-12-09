@@ -207,7 +207,7 @@ Examples:
 
 A follow-up normalisation pass replaced the remaining `š` → `ş`, `ð` → `ź` and `ś`/`s` → `θ` variants in **94** entries. All 1,653 Bashkir transliterations now use `ş`, `ź` and `θ` consistently; 0 entries retain `š`, `ð` or `ś`.
 
-A second variant pass normalised the remaining `ch`/`zh`/`kh`/`ı`/`w` cases in **65** entries: `ch` → `č`, `zh` → `ž`, `kh` → `x` (except the `кһ` sequences), `y` → `ı` where it represented `ы`, and `u` → `w` after vowels. The only remaining `kh` strings are the `кһ` sequences in `hikhän` and `käräkheź`; the only remaining `sh` strings are the `сһ` sequences in `oshoź` and `köshöź`.
+A second variant pass normalised the remaining `ch`/`zh`/`kh`/`ı`/`w` cases in **65** entries: `ch` → `č`, `zh` → `ž`, `kh` → `x` (except the `кһ` sequences), `y` → `ı` where it represented `ы`, and `u` → `w` after vowels. A final separator pass replaced those sequences with an explicit hyphen in **13** entries: `hikhän` → `hik-hän` (and 9 compounds), `käräkheź` → `käräk-heź`, `oshoź` → `os-hoź`, `köshöź` → `kös-höź`. No Bashkir transliteration now contains the `kh` or `sh` digraphs.
 
 ## 8. Remaining work
 
