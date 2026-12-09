@@ -208,3 +208,28 @@ test('lookupLevel resolves French irregular verb forms only through verb entries
   assert.equal(lookupLevel(map, 'etait', 'fr'), 1);
   assert.equal(lookupLevel(map, 'pris', 'fr'), 1);
 });
+
+test('lookupLevel resolves German verb, adjective and noun inflections', () => {
+  const map = new Map([
+    ['sein', { level: 1, id: 'de:sein:verb', form: 'verb' }],
+    ['laufen', { level: 1, id: 'de:laufen:verb', form: 'verb' }],
+    ['klein', { level: 1, id: 'de:klein:adjective', form: 'adjective' }],
+    ['person', { level: 2, id: 'de:person:noun', form: 'noun' }],
+    ['haus', { level: 1, id: 'de:haus:noun', form: 'noun' }],
+  ]);
+  for (const token of ['ist', 'lauft', 'kleine', 'personen', 'hauser']) {
+    assert.notEqual(lookupLevel(map, token, 'de'), null, token);
+  }
+});
+
+test('German fallback requires the matching word class', () => {
+  const map = new Map([
+    ['person', { level: 2, id: 'de:person:noun', form: 'verb' }],
+  ]);
+  assert.equal(lookupLevel(map, 'personen', 'de'), null);
+});
+
+test('German fallback does not apply to other languages', () => {
+  const map = new Map([['sein', { level: 1, id: 'de:sein:verb', form: 'verb' }]]);
+  assert.equal(lookupLevel(map, 'ist', 'en'), null);
+});

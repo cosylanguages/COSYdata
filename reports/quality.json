@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 44397,
-  "findings": 703,
-  "entries_with_findings": 703,
-  "findings_share": 1.6,
+  "entries": 44926,
+  "findings": 283,
+  "entries_with_findings": 283,
+  "findings_share": 0.6,
   "baseline": {
-    "total": 2076,
+    "total": 407,
     "generated": "2026-12-09"
   },
   "new": 0,
-  "resolved": 1373,
+  "resolved": 124,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 703,
+      "findings": 283,
       "new": 0
     },
     {
@@ -149,28 +149,22 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 703,
+      "findings": 283,
       "examples": [
-        "de:fuehlen:verb",
-        "de:geben:verb",
-        "de:nehmen:verb",
-        "de:bekommen:verb",
-        "de:stellen:verb",
-        "de:machen:verb",
-        "de:tun:verb",
-        "de:benutzen:verb"
+        "ka:1bfbauq:verb",
+        "ka:6t9hac:verb",
+        "ka:1t94equ:verb",
+        "ka:xyna2t:verb",
+        "ka:diaocq:verb",
+        "ka:c9y340:verb",
+        "ka:830l2v:verb",
+        "ka:1vz28aw:verb"
       ],
       "new": 0,
       "share": 100
     }
   ],
   "by_language": [
-    {
-      "code": "de",
-      "findings": 420,
-      "entries": 1994,
-      "share": 21.1
-    },
     {
       "code": "ka",
       "findings": 283,
@@ -180,12 +174,6 @@
   ],
   "by_level": [
     {
-      "level": "A1",
-      "findings": 288,
-      "entries": 14344,
-      "share": 2
-    },
-    {
       "level": "B2",
       "findings": 128,
       "entries": 4943,
@@ -194,22 +182,17 @@
     {
       "level": "C1",
       "findings": 88,
-      "entries": 3372,
-      "share": 2.6
+      "entries": 3304,
+      "share": 2.7
     },
     {
       "level": "C2",
-      "findings": 199,
-      "entries": 2168,
-      "share": 9.2
+      "findings": 67,
+      "entries": 2026,
+      "share": 3.3
     }
   ],
   "sample": [
-    {
-      "code": "missing-transcription",
-      "subject": "de:fuehlen:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
     {
       "code": "missing-transcription",
       "subject": "ka:1bfbauq:verb",
@@ -217,192 +200,197 @@
     },
     {
       "code": "missing-transcription",
-      "subject": "de:geben:verb",
+      "subject": "ka:6t9hac:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:nehmen:verb",
+      "subject": "ka:1t94equ:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:bekommen:verb",
+      "subject": "ka:xyna2t:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:stellen:verb",
+      "subject": "ka:diaocq:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:machen:verb",
+      "subject": "ka:c9y340:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:tun:verb",
+      "subject": "ka:830l2v:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:benutzen:verb",
+      "subject": "ka:1vz28aw:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:oeffnen:verb",
+      "subject": "ka:1w6n2di:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:schliessen:verb",
+      "subject": "ka:1dkhiyj:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:beginnen:verb",
+      "subject": "ka:1kfdnxc:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:beenden:verb",
+      "subject": "ka:1kncktz:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:helfen:verb",
+      "subject": "ka:d1xd23:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:versuchen:verb",
+      "subject": "ka:3lq0f0:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:zeigen:verb",
+      "subject": "ka:1aldx9z:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:finden:verb",
+      "subject": "ka:153af7n:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:behalten:verb",
+      "subject": "ka:hgfj64:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:verlieren:verb",
+      "subject": "ka:13u3uv4:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:schneiden:verb",
+      "subject": "ka:imv3w0:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:drehen:verb",
+      "subject": "ka:2lebyv:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:bringen:verb",
+      "subject": "ka:hrdpn8:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:sagen:verb",
+      "subject": "ka:xtulpx:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:erzaehlen:verb",
+      "subject": "ka:1hfwa2k:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:fragen:verb",
+      "subject": "ka:2bpbxg:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:sprechen:verb",
+      "subject": "ka:5r9ner:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:reden:verb",
+      "subject": "ka:qus110:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:anrufen:verb",
+      "subject": "ka:asjuuw:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:schreiben:verb",
+      "subject": "ka:1mr0rmn:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:lesen:verb",
+      "subject": "ka:16sptk5:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:hoeren:verb",
+      "subject": "ka:lxb31c:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:antworten:verb",
+      "subject": "ka:11w4d4l:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:wiederholen:verb",
+      "subject": "ka:s9nua3:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:gehen:verb",
+      "subject": "ka:1jednaw:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:kommen:verb",
+      "subject": "ka:1nq2o4l:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:laufen:verb",
+      "subject": "ka:1tfvrda:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:fahren:verb",
+      "subject": "ka:1wwtk3m:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:fliegen:verb",
+      "subject": "ka:1ffucdx:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:ankommen:verb",
+      "subject": "ka:r012pp:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:verlassen:verb",
+      "subject": "ka:1w3uqqk:adjective",
+      "detail": "transcription and transliteration are absent or empty"
+    },
+    {
+      "code": "missing-transcription",
+      "subject": "ka:1dqyg77:adjective",
       "detail": "transcription and transliteration are absent or empty"
     }
   ]

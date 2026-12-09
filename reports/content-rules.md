@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 44401 |
-| Definitions containing the headword | 4 |
+| Entries scanned | 44926 |
+| Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1749 |
-| Strings with many unknown words | 18060 |
+| Strings with above-level content words | 1710 |
+| Strings with many unknown words | 15507 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -30,8 +30,8 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 2100 | 0 | 0 | 0 | 0 | 14 | 1444 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
-| cv | 658 | 4 | 0 | 0 | 0 | 0 | 222 | 0 |
-| de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
+| cv | 654 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| de | 2523 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | el | 3130 | 0 | 3 | 0 | 0 | 22 | 2349 | 0 |
 | en | 13859 | 0 | 0 | 0 | 0 | 1242 | 77 | 1 |
 | es | 2299 | 0 | 0 | 0 | 0 | 127 | 752 | 1 |
@@ -49,10 +49,7 @@ All columns except `Entries` count definition/example strings, not unique entrie
 
 These are exact token-sequence matches after accent folding. They are the clearest violations of the rule and should be fixed first.
 
-- `cv:ishetme:verb (A1, definitions)`: Хӑлхапа ишӗтме.
-- `cv:alshalli:noun (A1, definitions)`: Мӑйра тӑхӑнмалли алшалли.
-- `cv:ucalav:noun (A1, definitions)`: Сывлӑшри уҫӑлав.
-- `cv:kashna:adjective (A1, definitions)`: Ӗҫлесе ывӑннӑ, кашнӑ.
+None.
 
 ## 2. Monolingual check
 
@@ -97,45 +94,6 @@ A string is listed when it has at least two content words above the entry level 
 - `ba:tungarak:adjective (A1, definitions)`: Тигеҙ йомро формалы. [тигеҙ:A2, йомро:A2, формалы:A2]
 - `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
 - `ba:timerse:noun (A1, definitions)`: Тимерҙән әйбер эшләүсе оҫта. [әйбер:A2, оҫта:A2]
-- `de:machen:verb (A1, definitions)`: Etwas erschaffen oder produzieren; etwas verursachen. [produzieren:B2, verursachen:B2]
-- `de:bringen:verb (A1, examples)`: Bringen Sie Ihren Ausweis zum Vorstellungsgespräch mit. [ausweis:A2, vorstellungsgesprach:A2]
-- `de:antworten:verb (A1, definitions)`: Auf eine Frage oder Mitteilung reagieren. [mitteilung:A2, reagieren:B1]
-- `de:arbeiten:verb (A1, definitions)`: Aufgaben als Teil einer Arbeit erledigen. [aufgaben:A2, erledigen:B1]
-- `de:aufwachen:verb (A1, definitions)`: Aufhören zu schlafen; nach dem Schlaf bei Bewusstsein werden. [aufhoren:A2, bewusstsein:B2]
-- `de:spielen:verb (A1, definitions)`: An einem Spiel oder Sport teilnehmen; Musik erzeugen. [spiel:A2, sport:A2, teilnehmen:A2, musik:A2]
-- `de:empfehlen:verb (A1, definitions)`: Etwas als gut oder geeignet vorschlagen. [geeignet:B1, vorschlagen:A2]
-- `de:ruhen:verb (A1, definitions)`: Aufhören zu arbeiten und sich entspannen, um Energie zurückzugewinnen. [aufhoren:A2, energie:B1]
-- `de:erholen:verb (A1, definitions)`: Nach einer Krankheit oder Verletzung zur Gesundheit zurückkehren. [krankheit:B1, verletzung:A2, gesundheit:B1]
-- `de:stornieren:verb (A1, examples)`: Sie musste ihren Flug wegen Krankheit stornieren. [flug:A2, krankheit:B1]
-- `de:folgen:verb (A1, examples)`: Bitte folgen Sie den Anweisungen sorgfältig. Er verfolgt die Nachrichten. [sorgfaltig:A2, nachrichten:A2]
-- `de:wachsen:verb (A1, definitions)`: An Größe oder Menge zunehmen; sich entwickeln. [große:A2, zunehmen:A2, entwickeln:B2]
-- `de:spazieren:verb (A1, definitions)`: Ruhig und ohne Ziel zu gehen. [ruhig:A2, ziel:A2]
-- `de:biene:noun (A1, definitions)`: Ein kleines Insekt, das Honig macht. [insekt:A2, honig:A2]
-- `de:weh-tun:phrase (A1, definitions)`: Schmerzen verursachen. [schmerzen:A2, verursachen:B2]
-- `de:heiss:adjective (A1, definitions)`: Eine hohe Temperatur habend. [hohe:A2, temperatur:A2]
-- `de:gut:adjective (A1, definitions)`: Von hoher Qualität oder angenehm. [qualitat:B1, angenehm:A2]
-- `de:einfach:adjective (A1, definitions)`: Ohne große Mühe zu schaffen. [große:A2, schaffen:B1]
-- `de:erstaunlich:adjective (A1, definitions)`: Große Überraschung verursachend. [große:A2, uberraschung:A2]
-- `de:gelangweilt:adjective (A1, examples)`: Er fühlt sich in langen Besprechungen gelangweilt. [langen:A2, besprechungen:A2]
-- `de:suppe:noun (A1, definitions)`: Ein warmes Gericht aus Wasser und Zutaten. [gericht:A2, zutaten:A2]
-- `de:deutsch:adjective (A1, definitions)`: Aus Deutschland stammend oder Deutschland betreffend. [deutschland:A2, deutschland:A2]
-- `de:kanadisch:adjective (A1, definitions)`: Aus Kanada stammend oder Kanada betreffend. [kanada:A2, kanada:A2]
-- `de:tuerkisch:adjective (A1, definitions)`: Aus der Türkei stammend oder die Türkei betreffend. [turkei:A2, turkei:A2]
-- `de:portugiesisch:adjective (A1, definitions)`: Aus Portugal stammend oder Portugal betreffend. [portugal:A2, portugal:A2]
-- `de:china:noun (A1, examples)`: China hat eine lange Geschichte. [lange:A2, geschichte:A2]
-- `de:brasilien:noun (A1, examples)`: Brasilien ist für seinen Fußball bekannt. [fußball:A2, bekannt:A2]
-- `de:australisch:adjective (A1, examples)`: Die australische Landschaft ist vielfältig. [landschaft:A2, vielfaltig:C2]
-- `de:irland:noun (A1, examples)`: Irland ist für seine Landschaft bekannt. [landschaft:A2, bekannt:A2]
-- `de:zimmer:noun (A1, examples)`: Das Zimmer ist hell und ruhig. [hell:A2, ruhig:A2]
-- `de:buerste:noun (A1, definitions)`: Ein Werkzeug mit Borsten zum Säubern oder Kämmen. [werkzeug:A2, kammen:A2]
-- `de:batterie:noun (A1, definitions)`: Speichert Energie und gibt Strom. [energie:B1, strom:A2]
-- `de:stecker:noun (A1, definitions)`: Verbindet ein Gerät mit der Steckdose. [gerat:B1, steckdose:A2]
-- `de:donnerstag:noun (A1, examples)`: Am Donnerstag spiele ich Fußball. [spiele:A2, fußball:A2]
-- `de:waerme:noun (A1, definitions)`: Die milde Temperatur, die man angenehm spürt. [temperatur:A2, angenehm:A2]
-- `de:baum:noun (A1, definitions)`: Hohe Pflanze mit Stamm und Blättern. [hohe:A2, pflanze:A2]
-- `de:berg:noun (A1, definitions)`: Hohe Erhebung der Landschaft. [hohe:A2, landschaft:A2]
-- `de:ziel:noun (A2, definitions)`: Das Ergebnis, das man erreichen will. [ergebnis:B1, erreichen:B1]
-- `de:erziehung:noun (B1, definitions)`: Die Förderung der Entwicklung eines Kindes. [forderung:B2, entwicklung:B2]
 - `el:mathaino:verb (A1, definitions)`: αποκτώ γνώσεις [αποκτω:A2, γνωσεις:B1]
 - `el:didasko:verb (A1, definitions)`: μεταδίδω γνώσεις σε άλλους [μεταδιδω:A2, γνωσεις:B1]
 - `el:akyrono:verb (A1, definitions)`: ματαιώνω μια προγραμματισμένη ενέργεια [ματαιωνω:A2, ενεργεια:B1]
@@ -183,6 +141,45 @@ A string is listed when it has at least two content words above the entry level 
 - `en:enjoy:verb (A1, definitions)`: to get pleasure from activity [pleasure:A2, activity:A2]
 - `en:born:verb (A1, definitions)`: to come into life birth [life:A2, birth:A2]
 - `en:print:verb (A1, examples)`: He printed his boarding pass. [boarding:A2, pass:A2]
+- `en:delete:verb (A1, definitions)`: to remove text or computer file [remove:B1, file:A2]
+- `en:click:verb (A1, examples)`: Double-click the file icon. [double:B1, file:A2]
+- `en:care:verb (A1, definitions)`: to feel concern or interest for someone or something [concern:A2, interest:A2]
+- `en:fit:verb (A1, examples)`: These shoes fit my feet perfectly. [shoes:A2, perfectly:A2]
+- `en:fit:verb (A1, examples)`: These new shoes fit me perfectly. [shoes:A2, perfectly:A2]
+- `en:raise:verb (A1, examples)`: The campaign raised awareness of workplace mental health. [campaign:A2, awareness:B1, workplace:B1, mental:B1, health:B1]
+- `en:show:verb (A1, definitions)`: to allow something to be seen; display [allow:A2, display:A2]
+- `en:smell:verb (A1, definitions)`: to perceive or notice a scent using your nose [perceive:B1, notice:A2]
+- `en:help:noun (A1, definitions)`: assistance or support given to someone [assistance:A2, support:A2]
+- `en:look:noun (A1, definitions)`: an act of directing your eyes toward something [act:A2, directing:A2]
+- `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
+- `en:let:verb (A1, examples)`: Please let me check your identity card at the gate. [identity:A2, gate:A2]
+- `en:clean-the-house:noun (A1, definitions)`: removing dirt from home [removing:B1, dirt:B1]
+- `en:cook-dinner:noun (A1, definitions)`: the activity of preparing an evening meal [activity:A2, preparing:A2]
+- `en:take-out-the-trash:phrase (A1, definitions)`: the act of carrying garbage outside the house [act:A2, garbage:A2]
+- `en:walk:verb (A1, definitions)`: to move on foot at a regular speed [regular:A2, speed:A2]
+- `en:touch:verb (A1, definitions)`: to put hand on a surface or item [surface:B1, item:A2]
+- `en:fly:verb (A1, definitions)`: to move through air using wings [air:A2, wings:A2]
+- `en:shave:verb (A1, definitions)`: to remove beard hair with razor [remove:B1, beard:A2]
+- `en:plug:verb (A1, definitions)`: to connect a machine to power [connect:A2, power:A2]
+- `en:mix:verb (A1, definitions)`: to combine ingredients together [combine:A2, ingredients:A2]
+- `en:kiss:verb (A1, definitions)`: to touch someone with your lips to show love or greeting [lips:A2, greeting:B1]
+- `en:world:noun (A1, definitions)`: the earth with all its land [earth:A2, all:A2, land:A2]
+- `en:dog:noun (A1, definitions)`: a loyal pet animal that barks [loyal:A2, pet:A2, barks:A2]
+- `en:fish:noun (A1, definitions)`: a creature that lives and swims in water [creature:A2, lives:A2]
+- `en:pig:noun (A1, examples)`: The pig plays in wet mud. [plays:A2, mud:B1]
+- `en:tiger:noun (A1, definitions)`: a large wild cat with stripes [wild:A2, stripes:B1]
+- `en:farm:noun (A1, definitions)`: land used for growing food crops [land:A2, crops:B1]
+- `en:insect:noun (A1, examples)`: Protect your skin against insect bites. [protect:A2, bites:A2]
+- `en:on:preposition (A1, definitions)`: touching upper surface of something [upper:B1, surface:B1]
+- `en:off:preposition (A1, definitions)`: away from or removing something [away:A2, removing:B1]
+- `en:belt:noun (A1, definitions)`: a band worn around waist trousers [band:A2, waist:A2]
+- `en:clothes:noun (A1, definitions)`: things worn to cover human body [cover:B1, human:B1]
+- `en:t-shirt:noun (A1, definitions)`: a simple short-sleeved shirt without buttons [simple:A2, sleeved:B1]
+- `en:coat:noun (A1, definitions)`: a heavy clothing item worn over clothes [heavy:A2, item:A2]
+- `en:sweater:noun (A1, definitions)`: a knitted clothing item upper body [knitted:B1, item:A2, upper:B1]
+- `en:hat:noun (A1, definitions)`: a covering item worn on head [covering:B1, item:A2]
+- `en:necklace:noun (A1, definitions)`: a decorative chain worn around neck [decorative:B2, chain:B1]
+- `en:clothing:noun (A1, definitions)`: items worn to cover the body [items:A2, cover:B1]
 
 ### 3.2 Strings with many unknown words
 
