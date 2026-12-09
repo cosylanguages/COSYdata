@@ -2,8 +2,8 @@
 
 Generated: 2026-12-09
 
-Entries with `valency`: **4959**
-Entries with a complement-taking transitivity but no `valency`: **29** (report-only)
+Entries with `valency`: **4960**
+Entries with a complement-taking transitivity but no `valency`: **33** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -16,7 +16,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `de` | 317 |
 | `el` | 298 |
 | `en` | 1782 |
-| `es` | 221 |
+| `es` | 222 |
 | `fr` | 546 |
 | `hy` | 115 |
 | `it` | 355 |
@@ -32,13 +32,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 258 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4648 |
+| `verb` | 4649 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1492 |
+| A1 | 1493 |
 | A2 | 1412 |
 | B1 | 712 |
 | B2 | 516 |
@@ -55,7 +55,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `to-infinitive` | 158 |
 | `sth to sb` | 154 |
 | `that-clause` | 151 |
-| `sb sth` | 81 |
+| `sb sth` | 82 |
 | `adj` | 72 |
 | `to sth` | 63 |
 | `in sth` | 57 |
@@ -152,6 +152,10 @@ Invalid patterns or transitivity conflicts: **0**
 | `de:schlagen:verb` | A2 | `verb` | `transitive` |
 | `de:testen:verb` | A2 | `verb` | `transitive` |
 | `de:vergleichen:verb` | A2 | `verb` | `transitive` |
+| `es:buscar:verb` | A1 | `verb` | `transitive` |
+| `es:comprender:verb` | A1 | `verb` | `transitive` |
+| `es:detestar:verb` | A1 | `verb` | `transitive` |
+| `es:fabricar:verb` | A2 | `verb` | `transitive` |
 | `hy:khndrel:verb` | A1 | `verb` | `transitive` |
 | `hy:merjel:verb` | A1 | `verb` | `transitive` |
 | `hy:arrajarkel:verb` | A1 | `verb` | `transitive` |
