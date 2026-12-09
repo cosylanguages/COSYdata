@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+- French noun/tool parity: added 51 French noun entries and 10 verb entries so every French noun and infinitive in COSYtools has a COSYdata vocabulary entry; linked all 396 nouns to `COSYtools:fr-genre` and all 684 verbs to `COSYtools:fr-conjugeur`. Refreshed the COSYtools catalog and verb snapshot to `532c95a` (684 conjugable verbs, 228 governance entries). French entries 5,823 → 5,884. Added derivatives for the new B2 entries so French B2 derivative coverage stays above 90%.
+- French verb coverage: added 44 French verb entries (A1-C2) so every unique single-word French verb in COSYdata has a conjugation table or is documented as defective. French entries 5,779 → 5,823; all new entries carry IPA, a French definition, an example, theme, emoji and a `COSYtools:fr-conjugeur` link. Linked 565 existing French verb entries to their tables; rebuilt indexes, search, themes, relations, definition index, daily calendars, stats, quality report and exports. `frire` and `forclore` remain untabulated because they are defective. `npm run validate`, `npm run test:conjugation` and `npm run test:integrity` pass.
+
 ### Fixed
 - Bashkir review cleanup: removed the last `status: needs_review` from `ba:kukrau:noun` after confirming `күкрәү` as the noun “thunder” (Russian Wiktionary, Tatar parallel), and refreshed the stale Bashkir review reports with current totals. Bashkir remains 2,100 entries (A1 900, A2 1,200), transliteration 100%, 0 entries with `status: needs_review`, 0 missing A1/A2 themes. Current status in `reports/needs-review/ba-status-2026-12-09.md`.
 - Bashkir A2 expansion, sixteenth batch (27 new A2 entries): A2 1,173 → 1,200, Bashkir entries 2,073 → 2,100, transliteration 100%. Added 9 verbs, 9 adjectives and 9 nouns across health, food, weather, descriptors, arts, education, technology and actions. **A2 now meets the 1,200 floor**; A1 remains 900/900. Review list in `reports/needs-review/ba-a2-batch16-2026-12-09.md`.

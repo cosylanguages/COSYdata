@@ -14,7 +14,7 @@
     ],
     "domain": "Général",
     "theme": "Voyages & Transport",
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "emoji": "🎟️",
     "no_antonym": true,
     "countability": "countable",
@@ -25,7 +25,10 @@
     "sense_group": "fr:billet",
     "sense_index": 2,
     "sense": "ticket",
-    "sense_label": "billet (transport)"
+    "sense_label": "billet (transport)",
+    "related_forms": [
+      "COSYtools:fr-genre:billet"
+    ]
   },
   {
     "id": "fr:passeport:noun",
@@ -42,14 +45,17 @@
     ],
     "domain": "Général",
     "theme": "Administration",
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "emoji": "🛂",
     "no_antonym": true,
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
     "plural_form": "passeports",
-    "sub_theme": "Documents officiels"
+    "sub_theme": "Documents officiels",
+    "related_forms": [
+      "COSYtools:fr-genre:passeport"
+    ]
   },
   {
     "id": "fr:voyage:noun",
@@ -66,14 +72,17 @@
     ],
     "domain": "Général",
     "theme": "Voyages & Transport",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "emoji": "✈️",
     "no_antonym": true,
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
     "plural_form": "voyages",
-    "sub_theme": "Véhicules et transport"
+    "sub_theme": "Véhicules et transport",
+    "related_forms": [
+      "COSYtools:fr-genre:voyage"
+    ]
   },
   {
     "id": "fr:tout-droit:adverb",
@@ -112,11 +121,14 @@
     ],
     "domain": "Général",
     "theme": "Voyages & Transport",
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "emoji": "↪️",
     "no_antonym": true,
     "sub_theme": "Véhicules et transport",
-    "transitivity": "ambitransitive"
+    "transitivity": "ambitransitive",
+    "related_forms": [
+      "COSYtools:fr-conjugeur:tourner"
+    ]
   },
   {
     "id": "fr:nord:noun",
@@ -451,13 +463,16 @@
     "domain": "Général",
     "theme": "Voyages & Transport",
     "sub_theme": "Véhicules et transport",
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "examples": [
       "Nous voulons atteindre le sommet avant midi."
     ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "related_forms": [
+      "COSYtools:fr-conjugeur:atteindre"
     ]
   },
   {
@@ -586,5 +601,33 @@
     },
     "pos": "noun",
     "unit_type": "compound"
+  },
+  {
+    "id": "fr:camp:noun",
+    "word": "camp",
+    "language": "fr",
+    "form": "noun",
+    "level": "A2",
+    "pos": "noun",
+    "transcription": "/kɑ̃/",
+    "definitions": [
+      "Lieu de séjour temporaire sous la tente."
+    ],
+    "examples": [
+      "Ils installent leur camp près de la rivière."
+    ],
+    "domain": "Général",
+    "theme": "Voyages & Transport",
+    "sub_theme": "Véhicules et transport",
+    "updated": "2026-12-09",
+    "no_antonym": true,
+    "gender": "masculine",
+    "article": "le",
+    "countability": "countable",
+    "plural_form": "camps",
+    "no_emoji": true,
+    "related_forms": [
+      "COSYtools:fr-genre:camp"
+    ]
   }
 ]
