@@ -205,10 +205,11 @@ Examples:
 | `ba:kiseu:verb` | киҫеү | `/kiθeˈy/` | `kiθeü` |
 | `ba:yazhyu:verb` | яҙыу | `/jaðɯˈu/` | `yaźıw` |
 
-A follow-up normalisation pass replaced the remaining `š` → `ş`, `ð` → `ź` and `ś`/`s` → `θ` variants in **94** entries. All 1,653 Bashkir transliterations now use `ş`, `ź` and `θ` consistently; 0 entries retain `š`, `ð` or `ś`. Other conventions (`č`/`ch`, `ž`/`zh`, `x`/`kh`, `ı`/`y`, `w`/`u`) remain mixed.
+A follow-up normalisation pass replaced the remaining `š` → `ş`, `ð` → `ź` and `ś`/`s` → `θ` variants in **94** entries. All 1,653 Bashkir transliterations now use `ş`, `ź` and `θ` consistently; 0 entries retain `š`, `ð` or `ś`.
+
+A second variant pass normalised the remaining `ch`/`zh`/`kh`/`ı`/`w` cases in **65** entries: `ch` → `č`, `zh` → `ž`, `kh` → `x` (except the `кһ` sequences), `y` → `ı` where it represented `ы`, and `u` → `w` after vowels. The only remaining `kh` strings are the `кһ` sequences in `hikhän` and `käräkheź`; the only remaining `sh` strings are the `сһ` sequences in `oshoź` and `köshöź`.
 
 ## 8. Remaining work
 
 - A2 is **753 / 1,200**; **447** entries remain to reach the floor.
-- Optional: normalise the remaining `č`/`ch`, `ž`/`zh`, `x`/`kh`, `ı`/`y` and `w`/`u` variants.
 - The loanword candidates in section 6 need native-speaker confirmation before renaming.
