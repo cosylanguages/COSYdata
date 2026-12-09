@@ -2,7 +2,7 @@
 
 Generated: 2026-12-09
 
-Entries with `valency`: **5117**
+Entries with `valency`: **5007**
 Entries with a complement-taking transitivity but no `valency`: **13** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
@@ -10,13 +10,13 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Language | Entries with valency |
 | --- | ---: |
-| `ba` | 117 |
-| `br` | 144 |
+| `ba` | 111 |
+| `br` | 114 |
 | `cv` | 92 |
 | `de` | 381 |
 | `el` | 298 |
 | `en` | 1782 |
-| `es` | 295 |
+| `es` | 221 |
 | `fr` | 546 |
 | `hy` | 191 |
 | `it` | 355 |
@@ -29,53 +29,53 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 267 |
+| `idiom` | 266 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4797 |
+| `verb` | 4688 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
 | A1 | 1485 |
-| A2 | 1335 |
-| B1 | 700 |
-| B2 | 562 |
-| C1 | 399 |
-| C2 | 636 |
+| A2 | 1305 |
+| B1 | 713 |
+| B2 | 538 |
+| C1 | 413 |
+| C2 | 553 |
 
 ## Pattern frequency
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3302 |
-| `sb` | 457 |
-| `sb/sth` | 454 |
-| `to-infinitive` | 160 |
-| `sth to sb` | 155 |
-| `that-clause` | 155 |
+| `sth` | 3210 |
+| `sb` | 455 |
+| `sb/sth` | 446 |
+| `to-infinitive` | 158 |
+| `sth to sb` | 153 |
+| `that-clause` | 151 |
 | `sb sth` | 79 |
 | `adj` | 72 |
-| `to sth` | 66 |
-| `in sth` | 59 |
+| `to sth` | 65 |
+| `in sth` | 57 |
 | `to sb` | 46 |
 | `on sth` | 45 |
-| `with sb` | 42 |
-| `on sb/sth` | 35 |
+| `with sb` | 43 |
+| `on sb/sth` | 34 |
 | `gerund` | 33 |
 | `to a place` | 30 |
 | `with sth` | 30 |
 | `sb to do sth` | 28 |
 | `about sb/sth` | 27 |
 | `in a place` | 26 |
-| `to sb/sth` | 25 |
+| `to sb/sth` | 24 |
 | `for sth` | 22 |
 | `from sth` | 21 |
-| `with sb/sth` | 18 |
 | `into sth` | 17 |
-| `for sb/sth` | 16 |
+| `with sb/sth` | 17 |
 | `at sth` | 15 |
+| `for sb/sth` | 15 |
 | `about sth` | 14 |
 | `at sb/sth` | 13 |
 | `through sth` | 13 |
@@ -84,9 +84,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `of sb/sth` | 12 |
 | `of sth` | 10 |
 | `from sb/sth` | 8 |
-| `against sth` | 7 |
 | `at sb` | 7 |
 | `sth with sth` | 7 |
+| `against sth` | 6 |
 | `out of sth` | 6 |
 | `sb do sth` | 6 |
 | `sth from sb` | 6 |

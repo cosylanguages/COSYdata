@@ -38,8 +38,8 @@ Breton: four entries are proverbs from Wikiquote rather than idioms proper. If t
 
 ## Data the audit found but did not change
 
-1. **112 words entered twice at two levels** (85 English, 12 Italian, 12 French, 2 Russian, 1 Breton) — see section 4 of `reports/vocabulary-theme-level-audit-2026-12-02.md`. Merging needs a decision on the surviving id and a reference sweep; automating it would guess at intent.
+1. **112 words entered twice at two levels** (85 English, 12 Italian, 12 French, 2 Russian, 1 Breton) — see section 4 of `reports/vocabulary-theme-level-audit-2026-12-02.md`. The 12 French entries were adjudicated on 2026-12-08 as six legitimate sense pairs; see `fr-cross-level-2026-12-08.md`. The other languages still need a decision on the surviving id and a reference sweep.
 2. **Uniform idiom levels** in the English, French, Italian and Russian idiom sets (a quintile split that does not match real CEFR distribution). Re-levelling 3,400 entries needs a linguistic pass.
 3. **5,107 empty transcriptions**, by language, in section 5 of the audit report.
 4. **252 single-token entries typed `phrase`** outside geography (`en` 113, `it` 29, `es` 22, `fr` 21, `ru` 17, `el` 13, `hy` 8, `ba` 7, `ka` 5, `de` 5, `pt` 4, `br` 3, `cv` 3, `tt` 2). Many are discourse markers that belong to `phrase`; the list needs a decision per entry.
-5. **`fr:passer-du-coq-lne:idiom`** — corrupted slug (should be `passer-du-coq-a-l-ane`). Left as is because renaming needs an alias and reference sweep.
+5. **`fr:passer-du-coq-lne:idiom`** — resolved on 2026-12-08: renamed to `fr:passer-du-coq-a-l-ane:idiom`, with the old ID kept as an alias.

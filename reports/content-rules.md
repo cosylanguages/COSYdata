@@ -14,33 +14,33 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 42592 |
+| Entries scanned | 43590 |
 | Definitions containing the headword | 124 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1727 |
-| Strings with many unknown words | 17603 |
-| Sentences above the level length limit | 7 |
+| Strings with above-level content words | 1731 |
+| Strings with many unknown words | 17539 |
+| Sentences above the level length limit | 8 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1216 | 0 | 0 | 0 | 0 | 4 | 842 | 0 |
-| br | 753 | 0 | 0 | 0 | 0 | 1 | 632 | 3 |
+| ba | 1773 | 0 | 0 | 0 | 0 | 1 | 1256 | 0 |
+| br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
 | el | 3130 | 0 | 3 | 0 | 0 | 22 | 2349 | 0 |
-| en | 13854 | 0 | 0 | 0 | 0 | 1263 | 77 | 0 |
-| es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
-| fr | 5780 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| en | 13859 | 0 | 0 | 0 | 0 | 1242 | 77 | 1 |
+| es | 2299 | 0 | 0 | 0 | 0 | 127 | 752 | 1 |
+| fr | 5779 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
-| it | 4030 | 0 | 0 | 0 | 0 | 204 | 2854 | 3 |
+| it | 4030 | 0 | 0 | 0 | 0 | 191 | 2854 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
 | pt | 2264 | 0 | 0 | 0 | 0 | 80 | 819 | 0 |
-| ru | 3265 | 0 | 3 | 0 | 0 | 30 | 4162 | 0 |
+| ru | 3265 | 0 | 3 | 0 | 0 | 29 | 4162 | 0 |
 | tt | 2129 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
@@ -166,11 +166,7 @@ None.
 
 A string is listed when it has at least two content words above the entry level and those words are at least 15% of its content words. The bracketed words are `token:level`.
 
-- `ba:kunegeuzhar-eshlau:verb (A1, definitions)`: Тән үҫтереү өсөн эшләү. [тән:A2, үҫтереү:B2]
-- `ba:tozhou:verb (A1, definitions)`: Йорт йәки бина һалыу. [йорт:A2, бина:A2]
-- `ba:elmak:noun (A1, definitions)`: Кейем элә торған әйбер. [кейем:A2, әйбер:A2]
-- `ba:baksa:noun (A1, definitions)`: Йорт янында үҫемлектәр үҫтерелгән ер. [йорт:A2, үҫемлектәр:A2]
-- `br:kentel-1:noun (A1, definitions)`: Deskadurezh roet gant ar kelennour. [deskadurezh:B1, kelennour:B2]
+- `ba:muk:noun (A1, definitions)`: Дымлы урында үҫкән йәшел үҫемлек. [дымлы:A2, үҫемлек:A2]
 - `de:machen:verb (A1, definitions)`: Etwas erschaffen oder produzieren; etwas verursachen. [produzieren:B2, verursachen:B2]
 - `de:bringen:verb (A1, examples)`: Bringen Sie Ihren Ausweis zum Vorstellungsgespräch mit. [ausweis:A2, vorstellungsgesprach:A2]
 - `de:antworten:verb (A1, definitions)`: Auf eine Frage oder Mitteilung reagieren. [mitteilung:A2, reagieren:B1]
@@ -266,6 +262,10 @@ A string is listed when it has at least two content words above the entry level 
 - `en:show:verb (A1, definitions)`: to allow something to be seen; display [allow:A2, display:A2]
 - `en:smell:verb (A1, definitions)`: to perceive or notice a scent using your nose [perceive:B1, notice:A2]
 - `en:help:noun (A1, definitions)`: assistance or support given to someone [assistance:A2, support:A2]
+- `en:look:noun (A1, definitions)`: an act of directing your eyes toward something [act:A2, directing:A2]
+- `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
+- `en:let:verb (A1, examples)`: Please let me check your identity card at the gate. [identity:A2, gate:A2]
+- `en:clean-the-house:noun (A1, definitions)`: removing dirt from home [removing:B1, dirt:B1]
 
 ### 3.2 Strings with many unknown words
 
@@ -275,7 +275,7 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:eya-bulyu:verb (A1, examples)`: Минең машинам бар. [минең, машинам, бар]
 - `ba:toyou:verb (A1, definitions)`: Ниндәйҙер хәлде йәки хис-тойғоно кисереү. [ниндәйҙер, хәлде, тойғоно, кисереү]
 - `ba:toyou:verb (A1, examples)`: Ул үҙен арыған итеп тоя. [үҙен, итеп, тоя]
-- `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәй, нәмәне, кешегә]
+- `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәй, нәмәне, кешегә, тапшырыу]
 - `ba:bireu:verb (A1, examples)`: Ул миңә күп эш бирә. [миңә, күп, бирә]
 - `ba:alyu:verb (A1, definitions)`: Берәй нәмәне тотоу йәки ҡулланыу. [берәй, нәмәне, тотоу]
 - `ba:halyu:verb (A1, definitions)`: Берәй нәмәне билдәле бер урынға ҡуйыу. [берәй, нәмәне, билдәле, урынға, ҡуйыу]
@@ -300,7 +300,7 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:yugaltyu:verb (A1, definitions)`: Берәй нәмәгә хужа булыуҙан туҡтау. [берәй, нәмәгә, булыуҙан]
 - `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [берәй, нәмәне, үткер, менән, бүлеү]
 - `ba:borou:verb (A1, definitions)`: Берәй йүнәлешкә боролоу. [берәй, йүнәлешкә, боролоу]
-- `ba:borou:verb (A1, examples)`: Офис янында һулға боролоғоҙ. [офис, янында, һулға, боролоғоҙ]
+- `ba:borou:verb (A1, examples)`: Офис янында һулға боролоғоҙ. [янында, һулға, боролоғоҙ]
 - `ba:kiltereu:verb (A1, definitions)`: Берәй нәмәне үҙең менән алып килеү. [берәй, нәмәне, үҙең, менән, алып]
 - `ba:kiltereu:verb (A1, examples)`: Эшкә үҙең менән төшкө аш килтер. [эшкә, үҙең, менән, төшкө, килтер]
 - `ba:ayteu:verb (A1, definitions)`: Берәй нәмәне һүҙ менән белдереү. [берәй, нәмәне, менән, белдереү]
@@ -339,7 +339,8 @@ Limits: A1 14, A2 18, B1 22, B2 28, C1 34, C2 40 words.
 - `br:en-em-zistendan-1:verb (A1, examples)`: En em zistendañ a ran e-pad an dibenn-sizhun ha ne wirian ket ma fosteloù morse.
 - `br:dipitet-1:adjective (A1, definitions)`: Bezañ trist abalamour d'un dra bennak n'eo ket bet ken mat ha ma oa rakwelet.
 - `br:kenderc-hel-1:verb (A1, examples)`: Kendalc'het en deus da labourat goude c'hwec'h eur daoust ma ne oa ket e-tailh.
-- `es:irlanda:noun (A1, definitions)`: El país que ocupa la mayor parte de la isla al oeste de Gran Bretaña.
+- `en:come-full-circle:idiom (B1, examples)`: Her career came full circle when she returned as university dean to the very department where she began her academic journey thirty years ago.
+- `es:vecino:noun (A1, definitions)`: Una persona que vive cerca, en el mismo edificio o en la casa de al lado.
 - `it:fare-il-pendolare:verb (A1, definitions)`: Viaggiare per una certa distanza tra la propria casa e il posto di lavoro regolarmente.
 - `it:cereali:noun (A1, definitions)`: Cibo fatto di chicchi di grano che le persone mangiano spesso a colazione con il latte.
 - `it:gli:determiner (A1, definitions)`: Articolo determinativo maschile plurale usato prima di vocali o s+consonante, z, ps, gn, x.

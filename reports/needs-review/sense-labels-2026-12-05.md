@@ -29,6 +29,12 @@ glosses. No external dictionary was fetched for this batch.
 | `br:meurzh:noun` | Tuesday | Capitalised day name. |
 | `br:meurzh-miz:noun` | March | Capitalised month name. |
 
+## French labels reviewed 2026-12-08
+
+The French `sense_label` values were rechecked. All are now written in French; no English
+label remains. The entries cited above now use the current IDs (`fr:est:noun`,
+`fr:tout:pronoun`) and some no longer carry a `sense_label`.
+
 ## Not changed
 
 - The `sense` slugs themselves are unchanged.
