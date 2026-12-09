@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 43890,
-  "findings": 983,
-  "entries_with_findings": 983,
-  "findings_share": 2.2,
+  "entries": 44314,
+  "findings": 827,
+  "entries_with_findings": 827,
+  "findings_share": 1.9,
   "baseline": {
-    "total": 983,
+    "total": 2076,
     "generated": "2026-12-09"
   },
   "new": 0,
-  "resolved": 0,
+  "resolved": 1249,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 859,
+      "findings": 703,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 859,
+      "findings": 703,
       "examples": [
         "de:fuehlen:verb",
         "de:geben:verb",
@@ -161,7 +161,7 @@
         "de:benutzen:verb"
       ],
       "new": 0,
-      "share": 87.4
+      "share": 85
     },
     {
       "code": "definition-contains-word",
@@ -177,7 +177,7 @@
         "cv:kaiak:noun"
       ],
       "new": 0,
-      "share": 12.6
+      "share": 15
     }
   ],
   "by_language": [
@@ -194,12 +194,6 @@
       "share": 21.1
     },
     {
-      "code": "hy",
-      "findings": 156,
-      "entries": 938,
-      "share": 16.6
-    },
-    {
       "code": "ka",
       "findings": 283,
       "entries": 948,
@@ -210,26 +204,26 @@
     {
       "level": "A1",
       "findings": 412,
-      "entries": 13965,
-      "share": 3
+      "entries": 14289,
+      "share": 2.9
     },
     {
       "level": "B2",
-      "findings": 160,
-      "entries": 5074,
-      "share": 3.2
+      "findings": 128,
+      "entries": 4943,
+      "share": 2.6
     },
     {
       "level": "C1",
-      "findings": 157,
-      "entries": 3462,
-      "share": 4.5
+      "findings": 88,
+      "entries": 3372,
+      "share": 2.6
     },
     {
       "level": "C2",
-      "findings": 254,
-      "entries": 2296,
-      "share": 11.1
+      "findings": 199,
+      "entries": 2168,
+      "share": 9.2
     }
   ],
   "sample": [
@@ -241,11 +235,6 @@
     {
       "code": "missing-transcription",
       "subject": "de:fuehlen:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "hy:twin3v:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
@@ -432,6 +421,11 @@
       "code": "definition-contains-word",
       "subject": "cv:irkhi:adjective",
       "detail": "definition contains 'ирхи'"
+    },
+    {
+      "code": "definition-contains-word",
+      "subject": "cv:shalakhi:adjective",
+      "detail": "definition contains 'шалахи'"
     }
   ]
 }

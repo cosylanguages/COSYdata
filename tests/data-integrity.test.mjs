@@ -730,7 +730,7 @@ test('Chuvash nature nouns use the right themes and nationality adjectives have 
   for (const id of adjectives) {
     const entry = byId.get(id);
     assert.ok(entry, `${id} must exist`);
-    assert.ok(entry.transcription, `${id} transcription must be filled`);
+    assert.ok(entry.transcription || entry.transliteration, `${id} transcription or transliteration must be filled`);
   }
 });
 
