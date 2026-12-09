@@ -205,10 +205,10 @@ Examples:
 | `ba:kiseu:verb` | киҫеү | `/kiθeˈy/` | `kiθeü` |
 | `ba:yazhyu:verb` | яҙыу | `/jaðɯˈu/` | `yaźıw` |
 
-The existing 1,227 transliterations still use mixed conventions (`ş`/`š`, `ź`/`ð`, `θ`/`s`). This pass used the majority style and did not rewrite the older entries. A future normalisation pass can unify the remaining variants.
+A follow-up normalisation pass replaced the remaining `š` → `ş`, `ð` → `ź` and `ś`/`s` → `θ` variants in **94** entries. All 1,653 Bashkir transliterations now use `ş`, `ź` and `θ` consistently; 0 entries retain `š`, `ð` or `ś`. Other conventions (`č`/`ch`, `ž`/`zh`, `x`/`kh`, `ı`/`y`, `w`/`u`) remain mixed.
 
 ## 8. Remaining work
 
 - A2 is **753 / 1,200**; **447** entries remain to reach the floor.
-- Optional: normalise the mixed transliteration conventions across the older 1,227 entries.
+- Optional: normalise the remaining `č`/`ch`, `ž`/`zh`, `x`/`kh`, `ı`/`y` and `w`/`u` variants.
 - The loanword candidates in section 6 need native-speaker confirmation before renaming.
