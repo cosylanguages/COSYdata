@@ -14,21 +14,21 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 43770 |
+| Entries scanned | 43830 |
 | Definitions containing the headword | 124 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1739 |
-| Strings with many unknown words | 17671 |
+| Strings with above-level content words | 1742 |
+| Strings with many unknown words | 17697 |
 | Sentences above the level length limit | 8 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1953 | 0 | 0 | 0 | 0 | 9 | 1388 | 0 |
+| ba | 2013 | 0 | 0 | 0 | 0 | 12 | 1414 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
@@ -166,13 +166,16 @@ None.
 
 A string is listed when it has at least two content words above the entry level and those words are at least 15% of its content words. The bracketed words are `token:level`.
 
-- `ba:harymhaq:noun (A1, definitions)`: Үткер еҫле, тешле үҫемлек. [еҫле:A2, үҫемлек:A2]
+- `ba:qondoz:noun (A1, definitions)`: Һыу буйында йәшәгән тешле йәнлек. [тешле:A2, йәнлек:A2]
+- `ba:selawsen:noun (A1, definitions)`: Оҙон ҡойроҡло төҫлө ҡош. [ҡойроҡло:A2, төҫлө:A2]
+- `ba:harymhaq:noun (A1, definitions)`: Үткер еҫле, тешле үҫемлек. [үткер:A2, еҫле:A2, тешле:A2, үҫемлек:A2]
 - `ba:qyyar:noun (A1, definitions)`: Йәшел төҫлө оҙонса йәшелсә. [төҫлө:A2, йәшелсә:A2]
 - `ba:konbaghysh:noun (A1, definitions)`: Һары сәскәле майлы үҫемлек. [майлы:A2, үҫемлек:A2]
 - `ba:norvegiya:noun (A1, definitions)`: Төньяҡ Европала урынлашҡан дәүләт, баш ҡалаһы — Осло. [дәүләт:A2, осло:A2]
 - `ba:saska:noun (A1, definitions)`: Хуш еҫле, төҫлө үҫемлек. [еҫле:A2, төҫлө:A2, үҫемлек:A2]
 - `ba:muk:noun (A1, definitions)`: Дымлы урында үҫкән йәшел үҫемлек. [дымлы:A2, үҫемлек:A2]
 - `ba:ena:noun (A1, definitions)`: Тегеү өсөн ҡулланылған осло ҡорал. [тегеү:A2, осло:A2]
+- `ba:tungarak:adjective (A1, definitions)`: Тигеҙ йомро формалы. [тигеҙ:A2, йомро:A2, формалы:A2]
 - `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
 - `ba:timerse:noun (A1, definitions)`: Тимерҙән әйбер эшләүсе оҫта. [әйбер:A2, оҫта:A2]
 - `de:machen:verb (A1, definitions)`: Etwas erschaffen oder produzieren; etwas verursachen. [produzieren:B2, verursachen:B2]
@@ -263,9 +266,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:print:verb (A1, examples)`: He printed his boarding pass. [boarding:A2, pass:A2]
 - `en:delete:verb (A1, definitions)`: to remove text or computer file [remove:B1, file:A2]
 - `en:click:verb (A1, examples)`: Double-click the file icon. [double:B1, file:A2]
-- `en:care:verb (A1, definitions)`: to feel concern or interest for someone or something [concern:A2, interest:A2]
-- `en:fit:verb (A1, examples)`: These shoes fit my feet perfectly. [shoes:A2, perfectly:A2]
-- `en:fit:verb (A1, examples)`: These new shoes fit me perfectly. [shoes:A2, perfectly:A2]
 
 ### 3.2 Strings with many unknown words
 
@@ -275,12 +275,11 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:eya-bulyu:verb (A1, examples)`: Минең машинам бар. [минең, машинам, бар]
 - `ba:toyou:verb (A1, definitions)`: Ниндәйҙер хәлде йәки хис-тойғоно кисереү. [ниндәйҙер, хәлде, тойғоно, кисереү]
 - `ba:toyou:verb (A1, examples)`: Ул үҙен арыған итеп тоя. [үҙен, итеп, тоя]
-- `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәй, нәмәне, кешегә, тапшырыу]
+- `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәй, нәмәне, кешегә]
 - `ba:bireu:verb (A1, examples)`: Ул миңә күп эш бирә. [миңә, күп, бирә]
 - `ba:alyu:verb (A1, definitions)`: Берәй нәмәне тотоу йәки ҡулланыу. [берәй, нәмәне, тотоу]
 - `ba:halyu:verb (A1, definitions)`: Берәй нәмәне билдәле бер урынға ҡуйыу. [берәй, нәмәне, билдәле, урынға, ҡуйыу]
 - `ba:halyu:verb (A1, examples)`: Сумкаңды бында һал. [сумкаңды, бында, һал]
-- `ba:eshlau:verb (A1, definitions)`: Берәй нәмәне булдырыу йәки сығарыу. [берәй, нәмәне, сығарыу]
 - `ba:kullanyu:verb (A1, definitions)`: Берәй нәмәне ниндәйҙер маҡсатта файҙаланыу. [берәй, нәмәне, ниндәйҙер, маҡсатта, файҙаланыу]
 - `ba:kullanyu:verb (A1, examples)`: Мин телефонымды бөтә нәмә өсөн дә ҡулланам. [телефонымды, бөтә, ҡулланам]
 - `ba:asyu:verb (A1, definitions)`: Ябыҡ нәмәне асып ҡуйыу. [нәмәне, асып, ҡуйыу]
@@ -298,7 +297,7 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:tabyu:verb (A1, definitions)`: Эҙләү һөҙөмтәһендә осратыу. [эҙләү, һөҙөмтәһендә, осратыу]
 - `ba:haklau:verb (A1, definitions)`: Берәй нәмәне үҙеңдә ҡалдырыу. [берәй, нәмәне, үҙеңдә, ҡалдырыу]
 - `ba:yugaltyu:verb (A1, definitions)`: Берәй нәмәгә хужа булыуҙан туҡтау. [берәй, нәмәгә, булыуҙан]
-- `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [берәй, нәмәне, үткер, менән, бүлеү]
+- `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [берәй, нәмәне, менән, бүлеү]
 - `ba:borou:verb (A1, definitions)`: Берәй йүнәлешкә боролоу. [берәй, йүнәлешкә, боролоу]
 - `ba:borou:verb (A1, examples)`: Офис янында һулға боролоғоҙ. [янында, һулға, боролоғоҙ]
 - `ba:kiltereu:verb (A1, definitions)`: Берәй нәмәне үҙең менән алып килеү. [берәй, нәмәне, үҙең, менән, алып]
@@ -331,6 +330,7 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:karau:verb (A1, definitions)`: Берәй нәмәгә күҙәтеп туҡтау. [берәй, нәмәгә, күҙәтеп]
 - `ba:ultyryu:verb (A1, definitions)`: Кәүҙәне урындыҡта йәки ерҙә вертикаль булмаған хәлдә тотоу. [кәүҙәне, урындыҡта, ерҙә, вертикаль, булмаған, хәлдә, тотоу]
 - `ba:torou:verb (A1, definitions)`: Аяҡ өҫтөндә вертикаль хәлдә булыу. [өҫтөндә, вертикаль, хәлдә]
+- `ba:osrashyu:verb (A1, definitions)`: Берәй кеше менән күрешеү. [берәй, менән, күрешеү]
 
 ### 3.3 Sentences above the level length limit
 
