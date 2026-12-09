@@ -261,7 +261,7 @@
     ],
     "domain": "Général",
     "theme": "Achats & Commerces",
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "emoji": "💵",
     "no_antonym": true,
     "countability": "countable",
@@ -272,7 +272,10 @@
     "sense": "banknote",
     "sense_group": "fr:billet",
     "sense_index": 1,
-    "sense_label": "billet de banque"
+    "sense_label": "billet de banque",
+    "related_forms": [
+      "COSYtools:fr-genre:billet"
+    ]
   },
   {
     "id": "fr:essayer:verb",
@@ -363,14 +366,17 @@
     ],
     "domain": "Général",
     "theme": "Achats & Commerces",
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "emoji": "🚶",
     "no_antonym": true,
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
     "plural_form": "clients",
-    "sub_theme": "Monnaie et devises"
+    "sub_theme": "Monnaie et devises",
+    "related_forms": [
+      "COSYtools:fr-genre:client"
+    ]
   },
   {
     "id": "fr:centre-commercial:noun",
@@ -437,14 +443,17 @@
     ],
     "domain": "Général",
     "theme": "Achats & Commerces",
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "emoji": "💊",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
     "plural_form": "pharmacies",
-    "sub_theme": "Monnaie et devises"
+    "sub_theme": "Monnaie et devises",
+    "related_forms": [
+      "COSYtools:fr-genre:pharmacie"
+    ]
   },
   {
     "id": "fr:supermarche:noun",
@@ -485,13 +494,16 @@
     ],
     "domain": "Général",
     "theme": "Achats & Commerces",
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "emoji": "🐖",
     "antonyms": [
       "dépenser"
     ],
     "sub_theme": "Monnaie et devises",
-    "transitivity": "ambitransitive"
+    "transitivity": "ambitransitive",
+    "related_forms": [
+      "COSYtools:fr-conjugeur:économiser"
+    ]
   },
   {
     "id": "fr:carte-de-debit:noun",
@@ -531,5 +543,33 @@
     },
     "pos": "noun",
     "unit_type": "compound"
+  },
+  {
+    "id": "fr:commerce:noun",
+    "word": "commerce",
+    "language": "fr",
+    "form": "noun",
+    "level": "A2",
+    "pos": "noun",
+    "transcription": "/kɔ.mɛʁs/",
+    "definitions": [
+      "Achat et vente de marchandises."
+    ],
+    "examples": [
+      "Le commerce du quartier ferme tôt."
+    ],
+    "domain": "Général",
+    "theme": "Achats & Commerces",
+    "sub_theme": "Monnaie et devises",
+    "updated": "2026-12-09",
+    "no_antonym": true,
+    "gender": "masculine",
+    "article": "le",
+    "countability": "countable",
+    "plural_form": "commerces",
+    "no_emoji": true,
+    "related_forms": [
+      "COSYtools:fr-genre:commerce"
+    ]
   }
 ]

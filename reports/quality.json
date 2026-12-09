@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 44926,
+  "entries": 45031,
   "findings": 283,
   "entries_with_findings": 283,
   "findings_share": 0.6,
   "baseline": {
-    "total": 407,
+    "total": 283,
     "generated": "2026-12-09"
   },
   "new": 0,
-  "resolved": 124,
+  "resolved": 0,
   "rules": [
     {
       "code": "missing-definitions",
@@ -176,7 +176,7 @@
     {
       "level": "B2",
       "findings": 128,
-      "entries": 4943,
+      "entries": 4949,
       "share": 2.6
     },
     {
