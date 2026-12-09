@@ -3,7 +3,7 @@
 Generated: 2026-12-09
 
 Entries with `valency`: **4960**
-Entries with a complement-taking transitivity but no `valency`: **39** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **40** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -168,6 +168,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `pt:procurar:verb` | A1 | `verb` | `transitive` |
 | `pt:detestar:verb` | A1 | `verb` | `transitive` |
 | `pt:observar:verb` | A2 | `verb` | `transitive` |
+| `ru:pozdravit:verb` | A2 | `verb` | `transitive` |
 | `tt:atu:verb` | A2 | `verb` | `transitive` |
 | `tt:vatu:verb` | A2 | `verb` | `transitive` |
 | `tt:yandyru:verb` | A2 | `verb` | `transitive` |
