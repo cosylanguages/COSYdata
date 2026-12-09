@@ -6,10 +6,10 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **41,973**
-- Entries inside declared scope: **37,196**
-- Missing against in-scope floors: **18,873** entries
-- Missing pronunciation (IPA or transliteration): **2,897**
+- Entries audited: **42,579**
+- Entries inside declared scope: **38,009**
+- Missing against in-scope floors: **18,060** entries
+- Missing pronunciation (IPA or transliteration): **2,613**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **0**
@@ -29,7 +29,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
 | `el` | 1196 | 1213 | **266** ! | **228** ! | - (84) | - (143) | 3130 | 2506 |
 | `en` | 1776 | 3161 | 3230 | 2717 | 1874 | - (1096) | 13854 | 0 |
-| `es` | **723** ! | **564** ! | - (102) | - (97) | - (66) | - (141) | 1693 | 813 |
+| `es` | 900 | 1200 | - (102) | - (97) | - (0) | - (0) | 2299 | 0 |
 | `fr` | 1782 | 1377 | **1101** ! | **572** ! | **439** ! | - (509) | 5780 | 1888 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
 | `it` | 1325 | **909** ! | **961** ! | **365** ! | - (165) | - (305) | 4030 | 1965 |
@@ -54,9 +54,9 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 8 | `cv` | 598 | 1502 | 54 |
 | 9 | `ba` | 1109 | 991 | 0 |
 | 10 | `pt` | 1276 | 824 | 28 |
-| 11 | `es` | 1287 | 813 | 28 |
-| 12 | `de` | 1561 | 572 | 20 |
-| 13 | `en` | 12758 | 0 | 0 |
+| 11 | `de` | 1561 | 572 | 20 |
+| 12 | `en` | 12758 | 0 | 0 |
+| 13 | `es` | 2100 | 0 | 0 |
 | 14 | `tt` | 2129 | 0 | 0 |
 
 ## Per-language detail
@@ -122,12 +122,12 @@ Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 12758. Missing
 
 ### `es`
 
-Declared scope: A1 → A2. In-scope entries: 1287. Missing against floors: **813**. Missing core themes: **28**.
+Declared scope: A1 → A2. In-scope entries: 2100. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 723 | 900 | 177 | activities, arts, colors, leisure, measurement, media, nature, navigation, objects, personality, shapes, shopping, society, sports, technology, transport |
-| A2 | 564 | 1200 | 636 | activities, arts, business, colors, crime, measurement, numbers, personality, philosophy, science, shapes, sports |
+| A1 | 900 | 900 | 0 | — |
+| A2 | 1200 | 1200 | 0 | — |
 
 ### `fr`
 

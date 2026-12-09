@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 41973,
-  "findings": 2347,
-  "entries_with_findings": 2293,
-  "findings_share": 5.5,
+  "entries": 42579,
+  "findings": 2063,
+  "entries_with_findings": 2009,
+  "findings_share": 4.7,
   "baseline": {
-    "total": 2347,
+    "total": 2063,
     "generated": "2026-12-08"
   },
   "new": 0,
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 2223,
+      "findings": 1939,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 2223,
+      "findings": 1939,
       "examples": [
         "br:ezhomm-kaout-1:phrase",
         "br:rankout-beazn-1:phrase",
@@ -161,7 +161,7 @@
         "br:tri:number"
       ],
       "new": 0,
-      "share": 94.7
+      "share": 94
     },
     {
       "code": "definition-contains-word",
@@ -177,7 +177,7 @@
         "cv:kaiak:noun"
       ],
       "new": 0,
-      "share": 5.3
+      "share": 6
     }
   ],
   "by_language": [
@@ -198,12 +198,6 @@
       "findings": 420,
       "entries": 1994,
       "share": 21.1
-    },
-    {
-      "code": "es",
-      "findings": 284,
-      "entries": 1693,
-      "share": 16.8
     },
     {
       "code": "hy",
@@ -227,14 +221,14 @@
   "by_level": [
     {
       "level": "A1",
-      "findings": 1415,
-      "entries": 13598,
-      "share": 10.4
+      "findings": 1262,
+      "entries": 13775,
+      "share": 9.2
     },
     {
       "level": "A2",
       "findings": 1,
-      "entries": 11124,
+      "entries": 11760,
       "share": 0
     },
     {
@@ -246,14 +240,14 @@
     {
       "level": "C1",
       "findings": 157,
-      "entries": 3042,
-      "share": 5.2
+      "entries": 2976,
+      "share": 5.3
     },
     {
       "level": "C2",
-      "findings": 614,
-      "entries": 3018,
-      "share": 20.3
+      "findings": 483,
+      "entries": 2877,
+      "share": 16.8
     }
   ],
   "sample": [
@@ -270,11 +264,6 @@
     {
       "code": "missing-transcription",
       "subject": "de:fuehlen:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "es:abrir:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
@@ -455,6 +444,11 @@
     {
       "code": "missing-transcription",
       "subject": "br:tri-ha-tregont:number",
+      "detail": "transcription and transliteration are absent or empty"
+    },
+    {
+      "code": "missing-transcription",
+      "subject": "br:pevar-ha-tregont:number",
       "detail": "transcription and transliteration are absent or empty"
     }
   ]

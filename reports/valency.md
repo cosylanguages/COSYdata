@@ -1,8 +1,8 @@
 # Valency audit
 
-Generated: 2026-12-08
+Generated: 2026-12-09
 
-Entries with `valency`: **5184**
+Entries with `valency`: **5110**
 Entries with a complement-taking transitivity but no `valency`: **13** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
@@ -16,7 +16,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `de` | 381 |
 | `el` | 298 |
 | `en` | 1782 |
-| `es` | 295 |
+| `es` | 221 |
 | `fr` | 546 |
 | `hy` | 191 |
 | `it` | 355 |
@@ -29,10 +29,10 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 267 |
+| `idiom` | 266 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4864 |
+| `verb` | 4791 |
 
 ## Coverage by level
 
@@ -42,39 +42,39 @@ Invalid patterns or transitivity conflicts: **0**
 | A2 | 1333 |
 | B1 | 699 |
 | B2 | 562 |
-| C1 | 425 |
-| C2 | 688 |
+| C1 | 404 |
+| C2 | 635 |
 
 ## Pattern frequency
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3364 |
-| `sb` | 458 |
-| `sb/sth` | 458 |
-| `to-infinitive` | 158 |
+| `sth` | 3303 |
+| `sb` | 456 |
+| `sb/sth` | 452 |
+| `to-infinitive` | 156 |
 | `sth to sb` | 155 |
-| `that-clause` | 155 |
+| `that-clause` | 151 |
 | `sb sth` | 79 |
 | `adj` | 72 |
-| `to sth` | 68 |
-| `in sth` | 58 |
+| `to sth` | 67 |
+| `in sth` | 57 |
 | `on sth` | 45 |
 | `to sb` | 45 |
 | `with sb` | 42 |
-| `on sb/sth` | 36 |
+| `on sb/sth` | 35 |
 | `gerund` | 33 |
 | `to a place` | 30 |
 | `with sth` | 30 |
 | `sb to do sth` | 29 |
 | `in a place` | 26 |
 | `about sb/sth` | 25 |
-| `to sb/sth` | 25 |
+| `to sb/sth` | 24 |
 | `for sth` | 22 |
 | `from sth` | 21 |
 | `into sth` | 17 |
-| `with sb/sth` | 17 |
 | `for sb/sth` | 16 |
+| `with sb/sth` | 16 |
 | `about sth` | 14 |
 | `at sth` | 14 |
 | `at sb/sth` | 13 |
@@ -82,10 +82,10 @@ Invalid patterns or transitivity conflicts: **0**
 | `wh-clause` | 13 |
 | `bare infinitive` | 12 |
 | `of sth` | 10 |
-| `against sth` | 8 |
 | `from sb/sth` | 8 |
 | `of sb/sth` | 8 |
 | `sth with sth` | 8 |
+| `against sth` | 7 |
 | `at sb` | 7 |
 | `out of sth` | 6 |
 | `sb do sth` | 6 |
