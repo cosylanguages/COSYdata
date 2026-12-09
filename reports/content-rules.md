@@ -14,21 +14,21 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 42255 |
+| Entries scanned | 42675 |
 | Definitions containing the headword | 124 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1645 |
-| Strings with many unknown words | 18280 |
+| Strings with above-level content words | 1649 |
+| Strings with many unknown words | 18715 |
 | Sentences above the level length limit | 8 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1668 | 0 | 0 | 0 | 0 | 8 | 1191 | 0 |
+| ba | 1664 | 0 | 0 | 0 | 0 | 7 | 1197 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
@@ -36,7 +36,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | en | 13854 | 0 | 0 | 0 | 0 | 1235 | 77 | 1 |
 | es | 1693 | 0 | 0 | 0 | 0 | 84 | 1085 | 1 |
 | fr | 5779 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
+| hy | 1362 | 0 | 0 | 0 | 0 | 5 | 1630 | 0 |
 | it | 4030 | 0 | 0 | 0 | 0 | 191 | 2854 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
 | pt | 1645 | 0 | 0 | 0 | 0 | 37 | 1292 | 0 |
@@ -166,7 +166,6 @@ None.
 
 A string is listed when it has at least two content words above the entry level and those words are at least 15% of its content words. The bracketed words are `token:level`.
 
-- `ba:kunegeuzhar-eshlau:verb (A1, definitions)`: Тән үҫтереү өсөн эшләү. [тән:A2, үҫтереү:B2]
 - `ba:tozhou:verb (A1, definitions)`: Йорт йәки бина һалыу. [йорт:A2, бина:A2]
 - `ba:oyrateu:verb (A1, definitions)`: Берәй кешегә белем йәки күнекмә биреү. [белем:A2, күнекмә:A2]
 - `ba:elmak:noun (A1, definitions)`: Кейем элә торған әйбер. [кейем:A2, әйбер:A2]
@@ -266,6 +265,7 @@ A string is listed when it has at least two content words above the entry level 
 - `en:fit:verb (A1, examples)`: These shoes fit my feet perfectly. [shoes:A2, perfectly:A2]
 - `en:fit:verb (A1, examples)`: These new shoes fit me perfectly. [shoes:A2, perfectly:A2]
 - `en:raise:verb (A1, examples)`: The campaign raised awareness of workplace mental health. [campaign:A2, awareness:B1, workplace:B1, mental:B1, health:B1]
+- `en:show:verb (A1, definitions)`: to allow something to be seen; display [allow:A2, display:A2]
 
 ### 3.2 Strings with many unknown words
 
@@ -275,7 +275,7 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:eya-bulyu:verb (A1, examples)`: Минең машинам бар. [минең, машинам, бар]
 - `ba:toyou:verb (A1, definitions)`: Ниндәйҙер хәлде йәки хис-тойғоно кисереү. [ниндәйҙер, хәлде, тойғоно, кисереү]
 - `ba:toyou:verb (A1, examples)`: Ул үҙен арыған итеп тоя. [үҙен, итеп, тоя]
-- `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәй, нәмәне, кешегә]
+- `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәй, нәмәне, кешегә, тапшырыу]
 - `ba:bireu:verb (A1, examples)`: Ул миңә күп эш бирә. [миңә, күп, бирә]
 - `ba:alyu:verb (A1, definitions)`: Берәй нәмәне тотоу йәки ҡулланыу. [берәй, нәмәне, тотоу]
 - `ba:halyu:verb (A1, definitions)`: Берәй нәмәне билдәле бер урынға ҡуйыу. [берәй, нәмәне, билдәле, урынға, ҡуйыу]

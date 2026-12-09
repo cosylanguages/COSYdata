@@ -2,16 +2,16 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 42251,
-  "findings": 2237,
-  "entries_with_findings": 2183,
-  "findings_share": 5.2,
+  "entries": 42675,
+  "findings": 1953,
+  "entries_with_findings": 1899,
+  "findings_share": 4.4,
   "baseline": {
-    "total": 2347,
-    "generated": "2026-12-08"
+    "total": 1953,
+    "generated": "2026-12-09"
   },
   "new": 0,
-  "resolved": 110,
+  "resolved": 0,
   "rules": [
     {
       "code": "missing-definitions",
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 2113,
+      "findings": 1829,
       "new": 0
     },
     {
@@ -149,7 +149,7 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 2113,
+      "findings": 1829,
       "examples": [
         "cv:pulma:verb",
         "cv:vulama:verb",
@@ -161,7 +161,7 @@
         "cv:pakhma:verb"
       ],
       "new": 0,
-      "share": 94.5
+      "share": 93.7
     },
     {
       "code": "definition-contains-word",
@@ -177,7 +177,7 @@
         "cv:kaiak:noun"
       ],
       "new": 0,
-      "share": 5.5
+      "share": 6.3
     }
   ],
   "by_language": [
@@ -200,12 +200,6 @@
       "share": 16.8
     },
     {
-      "code": "hy",
-      "findings": 284,
-      "entries": 938,
-      "share": 30.3
-    },
-    {
       "code": "ka",
       "findings": 533,
       "entries": 948,
@@ -221,33 +215,33 @@
   "by_level": [
     {
       "level": "A1",
-      "findings": 1305,
-      "entries": 13598,
-      "share": 9.6
+      "findings": 1218,
+      "entries": 13922,
+      "share": 8.7
     },
     {
       "level": "A2",
       "findings": 1,
-      "entries": 11247,
+      "entries": 11699,
       "share": 0
     },
     {
       "level": "B2",
-      "findings": 160,
-      "entries": 5070,
-      "share": 3.2
+      "findings": 128,
+      "entries": 4939,
+      "share": 2.6
     },
     {
       "level": "C1",
-      "findings": 157,
-      "entries": 3605,
-      "share": 4.4
+      "findings": 88,
+      "entries": 3515,
+      "share": 2.5
     },
     {
       "level": "C2",
-      "findings": 614,
-      "entries": 2577,
-      "share": 23.8
+      "findings": 518,
+      "entries": 2449,
+      "share": 21.2
     }
   ],
   "sample": [
@@ -264,11 +258,6 @@
     {
       "code": "missing-transcription",
       "subject": "es:abrir:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "hy:teghapokhvel:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
@@ -449,6 +438,11 @@
     {
       "code": "missing-transcription",
       "subject": "cv:tuyanma:verb",
+      "detail": "transcription and transliteration are absent or empty"
+    },
+    {
+      "code": "missing-transcription",
+      "subject": "cv:usa-kurma:verb",
       "detail": "transcription and transliteration are absent or empty"
     }
   ]

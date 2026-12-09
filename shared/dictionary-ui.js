@@ -1052,6 +1052,8 @@ const TAXONOMY_LOCALIZATIONS = {
     showMore: "Ցույց տալ ավելին",
     subThemesCount: "ենթաթեմա",
     levelPrefix: "Մակարդակ",
+    transcription: "Արտասանություն",
+    transliteration: "Տառադարձություն",
     themes: {
       housing: "Բնակարան և Տուն",
       family: "Ընտանիք և Ազգականներ",
@@ -1076,10 +1078,20 @@ const TAXONOMY_LOCALIZATIONS = {
       law: "Օրենք և Արդարադատություն",
       business: "Բիզնես և Առևտուր",
       science: "Գիտություն",
+      politics: "Քաղաքականություն",
+      environment: "Շրջակա միջավայր",
+      crime: "Հանցագործություն",
       city: "Քաղաք և Վայրեր",
       objects: "Արտադրական և Կենցաղային իրեր",
       numbers: "Թվեր և Չափումներ",
-      general: "Ընդհանուր բառապաշար"
+      general: "Ընդհանուր բառապաշար",
+      geography: "Աշխարհագրություն",
+      grammar: "Քերականություն",
+      animals: "Կենդանիներ",
+      clothing: "Հագուստ",
+      media: "Լրատվամիջոցներ",
+      transport: "Տրանսպորտ",
+      personality: "Անհատականություն"
     }
   },
   ka: {

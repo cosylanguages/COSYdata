@@ -1,9 +1,9 @@
 # Valency audit
 
-Generated: 2026-12-08
+Generated: 2026-12-09
 
-Entries with `valency`: **5148**
-Entries with a complement-taking transitivity but no `valency`: **13** (report-only)
+Entries with `valency`: **5072**
+Entries with a complement-taking transitivity but no `valency`: **19** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -18,7 +18,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `en` | 1782 |
 | `es` | 295 |
 | `fr` | 546 |
-| `hy` | 191 |
+| `hy` | 115 |
 | `it` | 355 |
 | `ka` | 194 |
 | `pt` | 276 |
@@ -29,48 +29,48 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 267 |
+| `idiom` | 262 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4828 |
+| `verb` | 4757 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
 | A1 | 1477 |
-| A2 | 1303 |
-| B1 | 712 |
-| B2 | 538 |
-| C1 | 460 |
-| C2 | 658 |
+| A2 | 1313 |
+| B1 | 711 |
+| B2 | 516 |
+| C1 | 443 |
+| C2 | 612 |
 
 ## Pattern frequency
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3333 |
-| `sb` | 458 |
-| `sb/sth` | 456 |
+| `sth` | 3277 |
+| `sb/sth` | 455 |
+| `sb` | 449 |
 | `to-infinitive` | 158 |
 | `that-clause` | 155 |
 | `sth to sb` | 153 |
 | `sb sth` | 79 |
 | `adj` | 72 |
-| `to sth` | 68 |
+| `to sth` | 65 |
 | `in sth` | 57 |
 | `on sth` | 45 |
 | `to sb` | 45 |
 | `with sb` | 43 |
-| `on sb/sth` | 36 |
+| `on sb/sth` | 35 |
 | `gerund` | 33 |
 | `to a place` | 30 |
-| `with sth` | 30 |
 | `sb to do sth` | 29 |
+| `with sth` | 28 |
 | `in a place` | 26 |
-| `about sb/sth` | 25 |
 | `to sb/sth` | 25 |
 | `for sth` | 22 |
+| `about sb/sth` | 21 |
 | `from sth` | 21 |
 | `into sth` | 17 |
 | `with sb/sth` | 17 |
@@ -142,6 +142,12 @@ Invalid patterns or transitivity conflicts: **0**
 | `ba:heperteu:verb` | A1 | `verb` | `transitive` |
 | `ba:hoyou:verb` | A1 | `verb` | `transitive` |
 | `ba:oyrateu:verb` | A1 | `verb` | `transitive` |
+| `hy:khndrel:verb` | A1 | `verb` | `transitive` |
+| `hy:merjel:verb` | A1 | `verb` | `transitive` |
+| `hy:arrajarkel:verb` | A1 | `verb` | `transitive` |
+| `hy:hastatel:verb` | A1 | `verb` | `transitive` |
+| `hy:hamburel:verb` | A1 | `verb` | `transitive` |
+| `hy:grkel:verb` | A1 | `verb` | `transitive` |
 | `tt:atu:verb` | A2 | `verb` | `transitive` |
 | `tt:vatu:verb` | A2 | `verb` | `transitive` |
 | `tt:yandyru:verb` | A2 | `verb` | `transitive` |
