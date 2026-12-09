@@ -1,5 +1,7 @@
 # Bashkir review backlog and monolingual/native-word audit
 
+> **Status update (2026-12-09):** this report is historical. Bashkir now has **2,100** entries — A1 **900**, A2 **1,200** — and **0** entries carrying `status: needs_review`. See `reports/needs-review/ba-status-2026-12-09.md`.
+
 Date: 2026-12-08  
 Branch: `jules/ba-review-native-audit-2026-12-08`
 
@@ -209,7 +211,7 @@ A follow-up normalisation pass replaced the remaining `š` → `ş`, `ð` → `�
 
 A second variant pass normalised the remaining `ch`/`zh`/`kh`/`ı`/`w` cases in **65** entries: `ch` → `č`, `zh` → `ž`, `kh` → `x` (except the `кһ` sequences), `y` → `ı` where it represented `ы`, and `u` → `w` after vowels. A final separator pass replaced those sequences with an explicit hyphen in **13** entries: `hikhän` → `hik-hän` (and 9 compounds), `käräkheź` → `käräk-heź`, `oshoź` → `os-hoź`, `köshöź` → `kös-höź`. No Bashkir transliteration now contains the `kh` or `sh` digraphs.
 
-## 8. Remaining work
+## 8. Remaining work at the time of this pass (2026-12-08)
 
 - A2 is **753 / 1,200**; **447** entries remain to reach the floor.
 - The loanword candidates in section 6 need native-speaker confirmation before renaming.

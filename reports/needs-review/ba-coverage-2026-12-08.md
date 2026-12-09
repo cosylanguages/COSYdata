@@ -2,6 +2,8 @@
 
 # Bashkir A1/A2 coverage pass — items to review
 
+> **Status update (2026-12-09):** this report is historical. A1 is now **900 / 900** and A2 is **1,200 / 1,200**; both floors are met. Current totals and open review items are in `reports/needs-review/ba-status-2026-12-09.md`.
+
 Date: 2026-12-08  
 Task: Bashkir A1/A2 coverage  
 Branch: `jules/ba-monolingual-2026-12-08`
@@ -154,7 +156,7 @@ Every new entry uses `transliteration` (no IPA). Please confirm the Latin transl
 
 The 61 retagged entries changed only `theme`, `sub_theme`, `secondary_themes` and `updated`; their headwords, definitions, examples and pronunciation were not changed. The moves are listed in the commit message and in `reports/dictionary-coverage.md`.
 
-## Still open
+## Still open at the time of this pass (2026-12-08)
 
 - A1 is still 296 entries below the 900 floor and A2 is 1,151 below the 1,200 floor. Closing those floors needs a much larger curated vocabulary programme, not another theme-only pass.
 - The existing A1/B2 `needs_review` items from the earlier Bashkir pass remain in `reports/needs-review/ba-monolingual-2026-12-08.md`.
