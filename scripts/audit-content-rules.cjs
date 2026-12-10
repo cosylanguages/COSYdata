@@ -213,6 +213,12 @@ function frenchVerbCandidates(token) {
 // One deliberate Latin-script string. Everything else must use the entry script.
 const SCRIPT_EXCEPTION_NOTES = new Map([
   ['ru:stavit-tochki-nad-i:idiom', 'The Latin i is part of the idiom.'],
+  ['el:in-dubio-pro-reo:noun', 'Latin legal maxim quoted in a C2 law example.'],
+  ['el:nulla-poena-sine-lege:noun', 'Latin legal maxim quoted in a C2 law example.'],
+  ['el:ne-bis-in-idem:noun', 'Latin legal maxim quoted in a C2 law example.'],
+  ['ru:in-dubio-pro-reo:noun', 'Latin legal maxim quoted in a C2 law example.'],
+  ['ru:nulla-poena-sine-lege:noun', 'Latin legal maxim quoted in a C2 law example.'],
+  ['ru:ne-bis-in-idem:noun', 'Latin legal maxim quoted in a C2 law example.'],
 ]);
 
 const SENTENCE_LIMIT = { A1: 14, A2: 18, B1: 22, B2: 28, C1: 34, C2: 40 };
@@ -1005,7 +1011,12 @@ function writeReport(results, languages) {
   lines.push('');
   lines.push(sampleList(results.wrongScript, 80) || 'None.');
   lines.push('');
-  lines.push('Accepted exception: `ru:stavit-tochki-nad-i:idiom` (the Latin `i` is part of the idiom).');
+  if (SCRIPT_EXCEPTION_NOTES.size) {
+    lines.push('Accepted exceptions:');
+    for (const [id, note] of SCRIPT_EXCEPTION_NOTES) {
+      lines.push(`- \`${id}\` (${note})`);
+    }
+  }
   lines.push('');
   lines.push('### 2.2 Chuvash Latin substitutions');
   lines.push('');

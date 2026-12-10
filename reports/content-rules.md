@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 45091 |
+| Entries scanned | 45419 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
-| Wrong-script strings | 6 |
+| Wrong-script strings | 0 |
 | Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1746 |
-| Strings with many unknown words | 15521 |
+| Strings with above-level content words | 1756 |
+| Strings with many unknown words | 15546 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -32,15 +32,15 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 654 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | de | 2550 | 0 | 0 | 0 | 0 | 6 | 3 | 0 |
-| el | 3130 | 0 | 3 | 0 | 0 | 22 | 2349 | 0 |
+| el | 3130 | 0 | 0 | 0 | 0 | 21 | 2349 | 0 |
 | en | 13859 | 0 | 0 | 0 | 0 | 1242 | 77 | 1 |
 | es | 2314 | 0 | 0 | 0 | 0 | 130 | 760 | 1 |
-| fr | 5884 | 0 | 0 | 0 | 0 | 22 | 1 | 0 |
+| fr | 5909 | 0 | 0 | 0 | 0 | 30 | 2 | 0 |
 | hy | 1362 | 0 | 0 | 0 | 0 | 5 | 1630 | 0 |
 | it | 4030 | 0 | 0 | 0 | 0 | 191 | 2854 | 3 |
 | ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
 | pt | 2282 | 0 | 0 | 0 | 0 | 85 | 821 | 0 |
-| ru | 3265 | 0 | 3 | 0 | 0 | 29 | 4162 | 0 |
+| ru | 3568 | 0 | 0 | 0 | 0 | 32 | 4186 | 0 |
 | tt | 2129 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
@@ -55,14 +55,16 @@ None.
 
 ### 2.1 Wrong script
 
-- `el:in-dubio-pro-reo:noun (C2, examples)`: Το δικαστήριο αθώωσε τον κατηγορούμενο in dubio pro reo.
-- `el:nulla-poena-sine-lege:noun (C2, examples)`: Η καταδίκη ακυρώθηκε για παραβίαση της αρχής nulla poena sine lege.
-- `el:ne-bis-in-idem:noun (C2, examples)`: Η νέα δίκη παραβίασε την αρχή ne bis in idem.
-- `ru:in-dubio-pro-reo:noun (C2, examples)`: Суд оправдал подсудимого, руководствуясь принципом in dubio pro reo.
-- `ru:nulla-poena-sine-lege:noun (C2, examples)`: Приговор был отменён из-за нарушения принципа nulla poena sine lege.
-- `ru:ne-bis-in-idem:noun (C2, examples)`: Новый процесс нарушил принцип ne bis in idem.
+None.
 
-Accepted exception: `ru:stavit-tochki-nad-i:idiom` (the Latin `i` is part of the idiom).
+Accepted exceptions:
+- `ru:stavit-tochki-nad-i:idiom` (The Latin i is part of the idiom.)
+- `el:in-dubio-pro-reo:noun` (Latin legal maxim quoted in a C2 law example.)
+- `el:nulla-poena-sine-lege:noun` (Latin legal maxim quoted in a C2 law example.)
+- `el:ne-bis-in-idem:noun` (Latin legal maxim quoted in a C2 law example.)
+- `ru:in-dubio-pro-reo:noun` (Latin legal maxim quoted in a C2 law example.)
+- `ru:nulla-poena-sine-lege:noun` (Latin legal maxim quoted in a C2 law example.)
+- `ru:ne-bis-in-idem:noun` (Latin legal maxim quoted in a C2 law example.)
 
 ### 2.2 Chuvash Latin substitutions
 
@@ -106,7 +108,6 @@ A string is listed when it has at least two content words above the entry level 
 - `el:kerdizo:verb (A1, definitions)`: βγαίνω πρώτος ή αποκτώ όφελος [αποκτω:A2, οφελος:B2]
 - `el:xekino:verb (A1, definitions)`: αρχίζω μια δραστηριότητα ή διαδρομή [δραστηριοτητα:A2, διαδρομη:C1]
 - `el:chamogelo:verb (A1, definitions)`: σηκώνω τις άκρες του στόματος σε έκφραση ευχαρίστησης [σηκωνω:A2, ακρες:A2]
-- `el:chrosto:verb (A1, examples)`: Χρωστάω δέκα ευρώ στον φίλο μου. [χρωσταω:A2, ευρω:A2]
 - `el:aristera:adverb (A1, definitions)`: προς την πλευρά που βρίσκεται αντίθετα από τη δεξιά [πλευρα:A2, αντιθετα:B2]
 - `el:provlima:noun (A1, definitions)`: δύσκολη κατάσταση που ζητά λύση [κατασταση:A2, λυση:B1]
 - `el:fotia:noun (A1, definitions)`: φως και θερμότητα από καύση [φως:A2, θερμοτητα:A2]
@@ -180,6 +181,7 @@ A string is listed when it has at least two content words above the entry level 
 - `en:off:preposition (A1, definitions)`: away from or removing something [away:A2, removing:B1]
 - `en:belt:noun (A1, definitions)`: a band worn around waist trousers [band:A2, waist:A2]
 - `en:clothes:noun (A1, definitions)`: things worn to cover human body [cover:B1, human:B1]
+- `en:t-shirt:noun (A1, definitions)`: a simple short-sleeved shirt without buttons [simple:A2, sleeved:B1]
 
 ### 3.2 Strings with many unknown words
 
