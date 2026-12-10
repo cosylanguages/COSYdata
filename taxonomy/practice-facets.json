@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "owners": {
+    "COSYdata": {
+      "domain": "word",
+      "surface": "Word Lab",
+      "url": "https://cosylanguages.github.io/COSYdata/products/word-lab/",
+      "question": "What is this word?"
+    },
+    "COSYtools": {
+      "domain": "form",
+      "surface": "Form Lab",
+      "url": "https://cosylanguages.github.io/COSYtools/practice/",
+      "question": "How does this word change?"
+    },
+    "COSYpractice": {
+      "domain": "skill",
+      "surface": "Practice Studio",
+      "url": "https://cosylanguages.github.io/COSYpractice/",
+      "question": "Can I use it?"
+    }
+  },
+  "facets": [
+    {
+      "id": "word.gender",
+      "title": "Noun gender",
+      "owner": "COSYdata",
+      "status": "pilot",
+      "formats": ["classify", "choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:article"],
+      "languages": ["fr"],
+      "notes": "Classify a noun or noun compound as masculine or feminine. The entry gender is the answer; the article and example are the explanation. An entry without a gender, such as a Latin maxim, produces no item."
+    },
+    {
+      "id": "word.number",
+      "title": "Noun number",
+      "owner": "COSYdata",
+      "status": "pilot",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:countability", "vocabulary/<lang>/<level>/*.json:plural_form", "vocabulary/<lang>/<level>/*.json:singular_workaround"],
+      "languages": ["fr"],
+      "notes": "Classify a noun as singular only, plural only, both, or the same form in both. Uncountable nouns are singular only, pluralia tantum are plural only, and invariable nouns keep one form. Phrases without a noun produce no item."
+    },
+    {
+      "id": "word.plural",
+      "title": "Noun plurals",
+      "owner": "COSYdata",
+      "status": "pilot",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:plural_form"],
+      "languages": ["fr"],
+      "notes": "Choose the plural of a countable noun. Pluralia tantum and invariable nouns belong to word.number. Full case paradigms belong to form.declension."
+    },
+    {
+      "id": "word.agreement",
+      "title": "Adjective agreement",
+      "owner": "COSYdata",
+      "status": "pilot",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:feminine", "vocabulary/<lang>/<level>/*.json:masculine_plural", "vocabulary/<lang>/<level>/*.json:feminine_plural", "vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:article"],
+      "languages": ["fr"],
+      "notes": "Choose the adjective form that agrees with a singular noun. Nominative concord only; case forms belong to form.declension. The first pilot generates French items from adjectives with all four forms."
+    },
+    {
+      "id": "word.article.definite",
+      "title": "Definite articles",
+      "owner": "COSYdata",
+      "status": "pilot",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:article", "vocabulary/<lang>/<level>/*.json:countability"],
+      "languages": ["fr"],
+      "notes": "Choose le or la for a singular noun. Vowel-initial and h-initial nouns are skipped because the article does not distinguish gender; pluralia tantum and common-gender nouns are skipped too."
+    },
+    {
+      "id": "word.article.indefinite",
+      "title": "Indefinite articles",
+      "owner": "COSYdata",
+      "status": "pilot",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:countability"],
+      "languages": ["fr"],
+      "notes": "Choose un or une for a singular countable noun. Uncountable and pluralia tantum nouns are skipped because they take a partitive or plural article."
+    },
+    {
+      "id": "word.article.partitive",
+      "title": "Partitive articles",
+      "owner": "COSYdata",
+      "status": "pilot",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:countability", "vocabulary/<lang>/<level>/*.json:partitive"],
+      "languages": ["fr"],
+      "notes": "Choose du or de la for a singular uncountable noun. Vowel-initial and h-initial nouns are skipped because the partitive contracts to de l'; pluralia tantum are skipped because they take des."
+    },
+    {
+      "id": "word.quantifier",
+      "title": "Quantifiers",
+      "owner": "COSYdata",
+      "status": "planned",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:countability", "vocabulary/<lang>/<level>/*.json:plural_form"],
+      "languages": ["en"],
+      "notes": "Choose some, a/an, much or many from countability and number. The English pilot waits for the Word Lab language selector; a/an also needs the entry's initial sound, not just its spelling."
+    },
+    {
+      "id": "word.vocab.recognize",
+      "title": "Vocabulary recognition",
+      "owner": "COSYdata",
+      "status": "pilot",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:definitions", "vocabulary/<lang>/<level>/*.json:emoji", "vocabulary/<lang>/<level>/*.json:transcription", "vocabulary/<lang>/<level>/*.json:theme"],
+      "languages": ["fr"],
+      "notes": "Choose the meaning of a word from three definitions. The first pilot covers French A1-A2; distractors come from the same level and, where possible, the same theme."
+    },
+    {
+      "id": "word.vocab.recall",
+      "title": "Vocabulary recall",
+      "owner": "COSYdata",
+      "status": "planned",
+      "formats": ["type", "blank"],
+      "source": ["vocabulary/<lang>/<level>/*.json:definitions", "vocabulary/<lang>/<level>/*.json:examples"],
+      "languages": [],
+      "notes": "Produce the word from its meaning, audio or a gapped example."
+    },
+    {
+      "id": "word.families",
+      "title": "Word families",
+      "owner": "COSYdata",
+      "status": "planned",
+      "formats": ["match", "choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:derivatives"],
+      "languages": [],
+      "notes": "Link a headword to its noun, verb, adjective and adverb relatives."
+    },
+    {
+      "id": "word.relations",
+      "title": "Synonyms and antonyms",
+      "owner": "COSYdata",
+      "status": "planned",
+      "formats": ["choice", "match"],
+      "source": ["vocabulary/<lang>/<level>/*.json:synonyms", "vocabulary/<lang>/<level>/*.json:antonyms", "shared/data/vocabulary-relations.json"],
+      "languages": [],
+      "notes": "Choose the synonym or the opposite. Uses the relations built from COSYdata entries."
+    },
+    {
+      "id": "form.conjugation",
+      "title": "Verb conjugation",
+      "owner": "COSYtools",
+      "status": "live",
+      "formats": ["type", "conjugate", "choice"],
+      "source": ["shared/data/verbs-<lang>.json:tenses", "tools/<lang>/<tool>/data/verbs.json:tenses"],
+      "languages": ["en", "fr", "it", "de", "ru", "el", "es", "pt"],
+      "notes": "Produce a person and tense form. Only a lexical verb is drilled: one word, or a French pronominal verb such as se lever. A phrase with its own object or adverbial, such as кататься на лыжах or κάνω σκι, is not a conjugation item."
+    },
+    {
+      "id": "form.declension",
+      "title": "Noun and adjective declension",
+      "owner": "COSYtools",
+      "status": "planned",
+      "formats": ["type", "conjugate", "choice"],
+      "source": ["tools/<lang>/<tool>/data/declensions.json", "tools/<lang>/<tool>/data/nouns.json"],
+      "languages": ["ru", "el", "ba", "cv", "hy", "ka", "tt"],
+      "notes": "Produce a case form. The case paradigm is the question; nominative concord stays in word.agreement."
+    },
+    {
+      "id": "form.case-government",
+      "title": "Case government",
+      "owner": "COSYtools",
+      "status": "planned",
+      "formats": ["choice", "type", "correct"],
+      "source": ["shared/data/preposition-rules.json", "vocabulary/<lang>/<level>/*.json:governs_case"],
+      "languages": [],
+      "notes": "Choose the case a preposition or verb governs."
+    },
+    {
+      "id": "form.verb-preposition",
+      "title": "Verb + preposition",
+      "owner": "COSYtools",
+      "status": "live",
+      "formats": ["choice", "type", "blank", "correct"],
+      "source": ["tools/<lang>/<tool>/data/verbs.json:prepositions", "tools/<lang>/<tool>/data/verbs.json:pattern"],
+      "languages": ["en", "fr", "it", "de", "el"],
+      "notes": "Choose the preposition governed by a single lexical verb: dépendre de, penser à, depend on, listen to. Skip entries with is_phrasal true; a multiword phrasal verb belongs to form.phrasal-verb, and a verb plus a noun or adjective belongs to form.collocation."
+    },
+    {
+      "id": "form.phrasal-verb",
+      "title": "Phrasal verbs",
+      "owner": "COSYtools",
+      "status": "live",
+      "formats": ["choice", "type", "blank", "correct"],
+      "source": ["tools/en/verb-prep/data/verbs.json:is_phrasal", "tools/en/verb-prep/data/verbs.json:particle_count"],
+      "languages": ["en"],
+      "notes": "Choose the particle of a phrasal verb. Simple phrasal verbs have one particle (give up); complex phrasal verbs have two (put up with). Drill only entries with is_phrasal true and particle_count 1 or 2. A bare verb + preposition such as depend on stays in form.verb-preposition."
+    },
+    {
+      "id": "form.collocation",
+      "title": "Verb, noun and adjective patterns",
+      "owner": "COSYtools",
+      "status": "live",
+      "formats": ["choice", "type", "blank", "correct"],
+      "source": ["tools/<lang>/<tool>/data/verbs.json:pattern", "tools/<lang>/<tool>/data/nouns.json:prepositions", "tools/<lang>/<tool>/data/adjectives.json:prepositions"],
+      "languages": ["en", "fr", "it", "de", "el"],
+      "notes": "Choose the preposition in a verb + noun or verb + adjective pattern: avoir besoin de, être content de, be interested in, have an interest in. A bare verb + preposition belongs to form.verb-preposition; a phrasal verb belongs to form.phrasal-verb."
+    },
+    {
+      "id": "form.error-correction",
+      "title": "Form error correction",
+      "owner": "COSYtools",
+      "status": "planned",
+      "formats": ["correct", "choice"],
+      "source": ["tools/<lang>/<tool>/data/*.json:common_mistake"],
+      "languages": [],
+      "notes": "Spot and fix a form or government mistake. Meaning and usage mistakes stay in COSYpractice."
+    },
+    {
+      "id": "skill.speaking",
+      "title": "Speaking",
+      "owner": "COSYpractice",
+      "status": "live",
+      "formats": ["speak"],
+      "source": ["data/daily/<lang>/speaking.json"],
+      "languages": ["en", "fr", "it", "ru", "el"],
+      "notes": "Prompt, preparation time and spoken output. Owned by COSYpractice."
+    },
+    {
+      "id": "skill.writing",
+      "title": "Writing",
+      "owner": "COSYpractice",
+      "status": "live",
+      "formats": ["write"],
+      "source": ["data/daily/<lang>/writing.json", "types/writing/daily_data.js"],
+      "languages": ["en", "fr", "it", "ru", "el"],
+      "notes": "Prompt, word target and written output. Owned by COSYpractice."
+    },
+    {
+      "id": "skill.listening",
+      "title": "Listening",
+      "owner": "COSYpractice",
+      "status": "planned",
+      "formats": ["choice", "type", "blank"],
+      "source": ["COSYmanuals reference audio", "COSYdata transcriptions"],
+      "languages": [],
+      "notes": "Hear a word or sentence and answer. Owned by COSYpractice."
+    },
+    {
+      "id": "skill.reading",
+      "title": "Reading",
+      "owner": "COSYpractice",
+      "status": "planned",
+      "formats": ["choice", "correct"],
+      "source": ["COSYplatform lessons", "COSYmanuals reference"],
+      "languages": [],
+      "notes": "Read a text and answer comprehension questions. Owned by COSYpractice."
+    },
+    {
+      "id": "skill.mixed",
+      "title": "Mixed review",
+      "owner": "COSYpractice",
+      "status": "planned",
+      "formats": ["mixed"],
+      "source": ["shared progress store across COSYdata and COSYtools facets"],
+      "languages": [],
+      "notes": "One due queue across every facet the learner has met. Reads the shared progress store; owns no item bank."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cosylanguages.github.io/COSYdata/schemas/practice-feed.schema.json",
+  "title": "COSY practice item feed",
+  "description": "One shard of practice items: one owner, one language, one facet, one CEFR level.",
+  "type": "object",
+  "required": ["schema", "owner", "lang", "facet", "level", "count", "items"],
+  "properties": {
+    "schema": { "const": "cosy.practice.feed/1" },
+    "owner": { "enum": ["COSYdata", "COSYtools", "COSYpractice"] },
+    "lang": { "type": "string", "pattern": "^[a-z]{2,3}$" },
+    "facet": { "type": "string", "pattern": "^(word|form|skill)\\.[a-z0-9][a-z0-9.-]*$" },
+    "level": { "enum": ["A1", "A2", "B1", "B2", "C1", "C2"] },
+    "count": { "type": "integer", "minimum": 0 },
+    "items": {
+      "type": "array",
+      "items": { "$ref": "https://cosylanguages.github.io/COSYdata/schemas/practice-item.schema.json" }
+    }
+  },
+  "additionalProperties": false
+}
