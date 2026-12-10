@@ -1,6 +1,7 @@
 /*
   Install and offline controls for the per-language dictionary apps.
-  Loaded after handmade.css so the printed-lexicon rules win.
+  Loaded after handmade.css. Styled with the ecosystem tokens so the
+  controls read as part of the same interface as the dictionary.
 */
 
 .cosy-pwa-bar {
@@ -12,33 +13,33 @@
   flex-wrap: wrap;
   justify-content: flex-start;
   gap: 0.45rem;
-  max-width: min(26rem, calc(100vw - 8rem));
-  font-family: "Commissioner", system-ui, sans-serif;
-  font-size: 0.78rem;
-  letter-spacing: 0.04em;
+  max-width: min(28rem, calc(100vw - 8rem));
+  font-family: var(--cosy-font-sans, 'Commissioner', system-ui, sans-serif);
+  font-size: 0.82rem;
 }
 
 .cosy-pwa-bar button,
 .cosy-pwa-bar span {
-  border: 1px solid var(--rule-strong, rgba(33, 27, 20, 0.52));
-  background: var(--paper-3, #f7f0e1);
-  color: var(--ink, #211b14);
-  box-shadow: 3px 3px 0 var(--rule, rgba(33, 27, 20, 0.22));
-  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.12));
+  background: var(--cosy-color-warm-white, #fffefb);
+  color: var(--cosy-color-ink, #1c1917);
+  border-radius: var(--cosy-radius-full, 100px);
+  box-shadow: var(--cosy-shadow-sm, 0 2px 8px rgba(46, 74, 51, 0.08));
+  padding: 0.5rem 0.95rem;
   line-height: 1.2;
 }
 
 .cosy-pwa-bar button {
   cursor: pointer;
   font: inherit;
-  text-transform: none;
+  font-weight: 600;
 }
 
 .cosy-pwa-bar button:hover,
 .cosy-pwa-bar button:focus-visible {
-  background: var(--red-soft, rgba(166, 59, 43, 0.12));
-  outline: 2px solid var(--red, #a63b2b);
-  outline-offset: 2px;
+  background: var(--cosy-color-sage-mist, #f0f5f1);
+  border-color: var(--cosy-signal-ink, #087a80);
+  color: var(--cosy-signal-ink, #087a80);
 }
 
 .cosy-pwa-bar button[hidden],
@@ -47,14 +48,18 @@
 }
 
 .cosy-pwa-bar .cosy-pwa-install {
-  background: var(--red, #a63b2b);
-  color: var(--paper-3, #f7f0e1);
-  border-color: var(--red, #a63b2b);
+  background: var(--cosy-fill-signal, #0abbb5);
+  color: var(--cosy-on-signal, #06201f);
+  border-color: transparent;
+  box-shadow: var(--cosy-shadow-raised, 0 4px 12px rgba(35, 56, 39, 0.2));
 }
 
 .cosy-pwa-bar .cosy-pwa-status {
   box-shadow: none;
-  color: var(--ink-soft, #4b4033);
+  background: transparent;
+  border-color: transparent;
+  color: var(--cosy-color-ink-muted, #5c5957);
+  padding-left: 0.25rem;
 }
 
 .cosy-pwa-ios-hint {
@@ -63,13 +68,14 @@
   bottom: 4.5rem;
   z-index: 81;
   max-width: min(24rem, calc(100vw - 2rem));
-  border: 1px solid var(--rule-strong, rgba(33, 27, 20, 0.52));
-  background: var(--paper-3, #f7f0e1);
-  color: var(--ink, #211b14);
-  box-shadow: 4px 4px 0 var(--rule, rgba(33, 27, 20, 0.22));
-  padding: 0.8rem 0.9rem;
-  font-family: "Commissioner", system-ui, sans-serif;
-  font-size: 0.82rem;
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.12));
+  border-radius: var(--cosy-radius-base, 18px);
+  background: var(--cosy-color-warm-white, #fffefb);
+  color: var(--cosy-color-ink, #1c1917);
+  box-shadow: var(--cosy-shadow-base, 0 6px 28px rgba(46, 74, 51, 0.1));
+  padding: 0.9rem 1rem;
+  font-family: var(--cosy-font-sans, 'Commissioner', system-ui, sans-serif);
+  font-size: 0.85rem;
   line-height: 1.45;
 }
 

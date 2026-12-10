@@ -10,15 +10,15 @@ body {
   font-family: var(--cosy-font-sans, 'Nunito', 'DM Sans', sans-serif);
 }
 .hub-container {
-  max-width: 1000px;
-  margin: 30px auto;
-  padding: 0 20px;
+  max-width: 1200px;
+  margin: 3.5rem auto 5rem;
+  padding: 0 1.5rem;
   box-sizing: border-box;
 }
 .hub-section-title {
-  font-size: 22px;
-  font-weight: 700;
-  margin-bottom: 20px;
+  font-size: clamp(1.9rem, 3vw, 2.4rem);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
 }
 .dh-today[hidden] { display: none; }
 .today-picker { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }

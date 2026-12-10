@@ -7,11 +7,6 @@
   --st-measure: 1080px;
 }
 
-html[data-theme="cosy-dark-disabled"] {
-  --st-link: var(--cosy-signal);
-  --st-tint: color-mix(in srgb, var(--cosy-signal) 20%, var(--cosy-color-surface));
-}
-
 *,
 *::before,
 *::after {
@@ -76,21 +71,7 @@ code {
   color: var(--cosy-color-ink-muted);
 }
 
-.st-theme-btn {
-  border: 1px solid var(--cosy-color-border);
-  background: var(--cosy-color-surface);
-  color: var(--cosy-color-ink);
-  border-radius: 999px;
-  width: 36px;
-  height: 36px;
-  cursor: pointer;
-  font-size: 1rem;
-  line-height: 1;
-}
 
-.st-theme-btn:hover {
-  border-color: var(--cosy-color-border-hover);
-}
 
 /* Page frame */
 
