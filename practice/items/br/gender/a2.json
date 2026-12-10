@@ -1,0 +1,148 @@
+{
+  "schema": "cosy.practice.feed/1",
+  "owner": "COSYdata",
+  "lang": "br",
+  "facet": "word.gender",
+  "level": "A2",
+  "count": 3,
+  "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:hin:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "hin",
+        "emoji": "🌤️",
+        "transcription": "/ˈhĩːn/",
+        "definition": "Hollad ar perzhioù zo heverk eus an amzer a ra en un tolead eus ar bed.",
+        "example": "An hin a zo tomm."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« hin » is feminine. Example: An hin a zo tomm.",
+      "source": {
+        "entry": "br:hin:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a2/weather.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=hin",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "weather",
+        "temperature_climate"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:micher:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "micher",
+        "emoji": "💼",
+        "transcription": "/ˈmiʃːɛr/",
+        "definition": "Obererezh a vez graet evit gounit e vuhez.",
+        "example": "Micher ar c'helenner a zo pouezus."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« micher » is feminine. Example: Micher ar c'helenner a zo pouezus.",
+      "source": {
+        "entry": "br:micher:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=micher",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:pobl:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "pobl",
+        "emoji": "👥",
+        "transcription": "/ˈpoːpˡ/",
+        "definition": "Hollad an dud a vev en ur vro.",
+        "example": "Pobl a zo laouen."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« pobl » is feminine. Example: Pobl a zo laouen.",
+      "source": {
+        "entry": "br:pobl:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=pobl",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "society",
+        "community"
+      ]
+    }
+  ]
+}

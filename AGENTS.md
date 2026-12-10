@@ -148,14 +148,22 @@ For policies, sources, domain rules, allowed forms, counting rules, and parity t
 
 ### Practice surfaces
 
+Every language has a COSYpractice landing page at `practice/<lang>/index.html`. Word Lab
+vocabulary recognition covers A1–A2 in all 14 languages; number and plural cover every language,
+and gender covers the eight languages with gendered nouns. French also has articles and adjective
+agreement. Use `products/word-lab/?lang=<code>` for a language-specific deck. The dictionary pages
+link to Word Lab and Practice Studio for their language.
+
+
 Practice is split by the question each repository answers: COSYdata owns word knowledge
 (`word.*`), COSYtools owns form (`form.*`), COSYpractice owns skill (`skill.*`). The ownership
 table is `taxonomy/practice-facets.json`; the contract is `docs/practice.md`.
 
 Word Lab (`products/word-lab/`) is the COSYdata drill host. It renders generated items from
-`practice/items/<lang>/<facet>/<level>.json`, never hand-written questions. The French pilot covers
-noun gender, number, plural, definite/indefinite/partitive articles, adjective agreement and
-vocabulary recognition. Regenerate and check with:
+`practice/items/<lang>/<facet>/<level>.json`, never hand-written questions. Vocabulary recognition
+covers A1–A2 in all 14 languages; number and plural cover every language; gender covers the eight
+languages with gendered nouns; French also has articles and adjective agreement. Regenerate and
+check with:
 
 ```
 npm run build:practice

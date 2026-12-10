@@ -1,8 +1,10 @@
 # Word Lab
 
-Practice what this repository knows. The French drills are noun gender, number, plural,
-definite/indefinite/partitive articles, adjective agreement and vocabulary recognition: a word from
-`vocabulary/fr/`, a short answer, and an explanation taken from the entry itself. Gender answers
+Practice what this repository knows. Vocabulary recognition runs for A1–A2 in all 14 languages.
+Number and plural run for every language; gender runs for French, Italian, Spanish, Portuguese,
+German, Russian, Greek and Breton. French also has definite/indefinite/partitive articles and
+adjective agreement. Each question uses a word from `vocabulary/<lang>/`, a short answer, and an
+explanation taken from the entry itself. Gender answers
 come from the entry's `gender` field; number and plural answers come from `countability` and
 `plural_form`; article answers come from `gender` and the article rules; agreement answers come from
 the entry's four adjective forms; vocabulary answers come from the entry's definition. None is a
@@ -31,12 +33,12 @@ shared/vendor/js/ecosystem-strip.js        ecosystem strip
 shared/vendor/practice-kit/scheduler.js    canonical SRS scheduler from COSYpractice
 shared/vendor/practice-kit/store.js        canonical study store (cosy_study_v1)
 practice/manifest.json                     what COSYdata publishes
-practice/items/fr/gender/index.json        gender levels and counts
-practice/items/fr/gender/<level>.json      gender shards (a1..c2)
-practice/items/fr/number/index.json        number levels and counts
-practice/items/fr/number/<level>.json      number shards (a1..c2)
-practice/items/fr/plural/index.json        plural levels and counts
-practice/items/fr/plural/<level>.json      plural shards (a1..c2)
+practice/items/<lang>/gender/index.json        gender levels and counts
+practice/items/<lang>/gender/<level>.json      gender shards (a1..c2)
+practice/items/<lang>/number/index.json        number levels and counts
+practice/items/<lang>/number/<level>.json      number shards (a1..c2)
+practice/items/<lang>/plural/index.json        plural levels and counts
+practice/items/<lang>/plural/<level>.json      plural shards (a1..c2)
 practice/items/fr/agreement/index.json     agreement levels and counts
 practice/items/fr/agreement/<level>.json   agreement shards (a1..c2)
 practice/items/fr/article.definite/index.json      definite article levels and counts
@@ -45,12 +47,13 @@ practice/items/fr/article.indefinite/index.json    indefinite article levels and
 practice/items/fr/article.indefinite/<level>.json  indefinite article shards (a1..c2)
 practice/items/fr/article.partitive/index.json     partitive article levels and counts
 practice/items/fr/article.partitive/<level>.json   partitive article shards (a1..c2)
-practice/items/fr/vocab.recognize/index.json   vocabulary levels and counts
-practice/items/fr/vocab.recognize/<level>.json vocabulary shards (a1..a2)
+practice/items/<lang>/vocab.recognize/index.json   vocabulary levels and counts
+practice/items/<lang>/vocab.recognize/<level>.json vocabulary shards (a1..a2)
 ```
 
 Paths are relative, so the folder works at this depth. To move it deeper, move the `../../`
-prefix of the shared and practice paths with it.
+prefix of the shared and practice paths with it. Open `?lang=<code>` to preselect a language and
+`&facet=<facet>` to preselect a deck; unavailable facets are hidden for that language.
 
 ## How it works
 

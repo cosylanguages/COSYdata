@@ -3543,6 +3543,24 @@ export async function initDictionaryUI(container, options = {}) {
         ).join('')}
       </div>
       ${renderCosytoolsLinks(cosytoolsCatalog, cosytoolsToolsForLanguage(cosytoolsCatalog, lang), `${i18n.cosytoolsFor || 'COSYtools for'} ${languageName}`, lang)}
+      <div class="cosy-dict-tools">
+        <div class="cosy-dict-tools-title">Word Lab</div>
+        <div class="cosy-dict-tools-list">
+          <a class="cosy-dict-tool-link" href="https://cosylanguages.github.io/COSYdata/products/word-lab/?lang=${lang}" target="_blank" rel="noopener noreferrer">
+            <span class="cosy-dict-tool-name">Word Lab</span>
+            <span class="cosy-dict-tool-meta">${escapeHtml(languageName)}</span>
+          </a>
+        </div>
+      </div>
+      <div class="cosy-dict-tools">
+        <div class="cosy-dict-tools-title">COSYpractice</div>
+        <div class="cosy-dict-tools-list">
+          <a class="cosy-dict-tool-link" href="https://cosylanguages.github.io/COSYpractice/practice/${lang}/" target="_blank" rel="noopener noreferrer">
+            <span class="cosy-dict-tool-name">Practice Studio</span>
+            <span class="cosy-dict-tool-meta">${escapeHtml(languageName)}</span>
+          </a>
+        </div>
+      </div>
       <p style="margin-top: 24px; font-size: 13px; color: var(--cosy-dict-text-muted, #666);">${escapeHtml(i18n.copyright || "Copyright (c) 2025-2026 COSY Languages. All rights reserved.")}</p>
     </div>
   `;

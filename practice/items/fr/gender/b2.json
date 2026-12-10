@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "B2",
-  "count": 317,
+  "count": 318,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -14,7 +14,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "absurdité",
         "transcription": "/ap.syʁ.di.te/",
@@ -29,6 +29,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -55,7 +59,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "addiction",
         "emoji": "🔗",
@@ -71,6 +75,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -91,13 +99,58 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:adepte:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "adepte",
+        "transcription": "/a.dɛpt/",
+        "definition": "Une personne qui suit une idée ou un groupe.",
+        "example": "Elle est une adepte de yoga."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "common",
+      "explain": "« adepte » is common (un adepte). Example: Elle est une adepte de yoga.",
+      "source": {
+        "entry": "fr:adepte:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=adepte",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:admission:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "admission",
         "transcription": "/ad.mi.sjɔ̃/",
@@ -112,6 +165,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -138,7 +195,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "aération",
         "transcription": "/a.e.ʁa.sjɔ̃/",
@@ -153,6 +210,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -179,7 +240,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "affirmation",
         "transcription": "/a.fiʁ.ma.sjɔ̃/",
@@ -194,6 +255,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -220,7 +285,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "affrontement",
         "transcription": "/a.fʁɔ̃t.mɑ̃/",
@@ -235,6 +300,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -261,7 +330,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "aliénation",
         "transcription": "/a.lje.na.sjɔ̃/",
@@ -276,6 +345,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -302,7 +375,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "allusion",
         "transcription": "/a.ly.zjɔ̃/",
@@ -317,6 +390,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -343,7 +420,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "ambassade",
         "transcription": "/ɑ̃.ba.sad/",
@@ -358,6 +435,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -384,7 +465,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "ambiguïté",
         "transcription": "/ɑ̃.bi.ɡɥi.te/",
@@ -399,6 +480,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -425,7 +510,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "ambivalence",
         "emoji": "⚖️",
@@ -441,6 +526,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -467,7 +556,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "amende",
         "emoji": "🧾",
@@ -483,6 +572,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -509,7 +602,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "anonymat",
         "transcription": "/a.nɔ.ni.ma/",
@@ -524,6 +617,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -550,7 +647,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "antithèse",
         "transcription": "/ɑ̃.ti.tɛz/",
@@ -565,6 +662,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -591,7 +692,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "apaisement",
         "transcription": "/a.pɛz.mɑ̃/",
@@ -606,6 +707,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -632,7 +737,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "arène",
         "transcription": "/a.ʁɛn/",
@@ -647,6 +752,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -673,7 +782,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "armistice",
         "transcription": "/aʁ.mis.tis/",
@@ -688,6 +797,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -714,7 +827,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "asile",
         "transcription": "/a.zil/",
@@ -729,6 +842,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -755,7 +872,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "atelier",
         "transcription": "/a.tə.lje/",
@@ -770,6 +887,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -796,7 +917,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "attachement",
         "transcription": "/a.taʃ.mɑ̃/",
@@ -811,6 +932,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -837,7 +962,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "atténuation",
         "emoji": "🌡️",
@@ -853,6 +978,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -879,7 +1008,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "attirance",
         "transcription": "/a.ti.ʁɑ̃s/",
@@ -894,6 +1023,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -920,7 +1053,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "audace",
         "transcription": "/o.das/",
@@ -935,6 +1068,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -961,7 +1098,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "auditeur",
         "emoji": "📋",
@@ -977,6 +1114,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1003,7 +1144,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "auditoire",
         "transcription": "/o.di.twaʁ/",
@@ -1018,6 +1159,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1044,7 +1189,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "austérité",
         "emoji": "✂️",
@@ -1060,6 +1205,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -1086,7 +1235,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "authenticité",
         "transcription": "/ɔ.tɑ̃.ti.si.te/",
@@ -1101,6 +1250,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -1127,7 +1280,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "avant-garde",
         "emoji": "🎨",
@@ -1143,6 +1296,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -1169,7 +1326,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "avertissement",
         "transcription": "/a.vɛʁ.tis.mɑ̃/",
@@ -1184,6 +1341,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1210,7 +1371,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "ban",
         "transcription": "/bɑ̃/",
@@ -1225,6 +1386,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1251,7 +1416,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "battement",
         "transcription": "/bat.mɑ̃/",
@@ -1266,6 +1431,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1292,7 +1461,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "belligérant",
         "transcription": "/be.li.ʒe.ʁɑ̃/",
@@ -1307,6 +1476,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1333,7 +1506,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "bénévolat",
         "transcription": "/be.ne.vɔ.la/",
@@ -1348,6 +1521,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1374,7 +1551,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "bouc émissaire",
         "transcription": "/bu.k‿e.mi.sɛʁ/",
@@ -1389,6 +1566,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1415,7 +1596,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "bourse",
         "emoji": "💶",
@@ -1431,6 +1612,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -1457,7 +1642,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "câblage électrique",
         "transcription": "/kɑ.blaʒ e.lɛk.tʁik/",
@@ -1472,6 +1657,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1498,7 +1687,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "câblage",
         "transcription": "/kɑ.blaʒ/",
@@ -1513,6 +1702,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1539,7 +1732,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "cadence",
         "transcription": "/ka.dɑ̃s/",
@@ -1554,6 +1747,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -1580,7 +1777,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "candeur",
         "transcription": "/kɑ̃.dœʁ/",
@@ -1595,6 +1792,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -1621,7 +1822,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "canicule",
         "emoji": "🌡️",
@@ -1637,6 +1838,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -1663,7 +1868,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "casier",
         "transcription": "/ka.zje/",
@@ -1678,6 +1883,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1704,7 +1913,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "cessez-le-feu",
         "transcription": "/sɛ.se l(ə) fø/",
@@ -1719,6 +1928,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1745,7 +1958,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "château",
         "transcription": "/ʃɑ.to/",
@@ -1760,6 +1973,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1786,7 +2003,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "chef-d'œuvre",
         "emoji": "🏆",
@@ -1802,6 +2019,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1828,7 +2049,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "citoyenneté",
         "emoji": "🪪",
@@ -1844,6 +2065,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -1870,7 +2095,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "clause",
         "transcription": "/kloz/",
@@ -1885,6 +2110,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -1911,7 +2140,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "cohésion",
         "emoji": "🤝",
@@ -1927,6 +2156,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -1953,7 +2186,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "commentaire",
         "emoji": "💬",
@@ -1969,6 +2202,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -1995,7 +2232,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "commission",
         "transcription": "/kɔ.mi.sjɔ̃/",
@@ -2010,6 +2247,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -2036,7 +2277,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "compétitivité",
         "emoji": "📈",
@@ -2052,6 +2293,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -2078,7 +2323,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "complication",
         "transcription": "/kɔ̃.pli.ka.sjɔ̃/",
@@ -2093,6 +2338,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -2119,7 +2368,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "complicité",
         "transcription": "/kɔ̃.pli.si.te/",
@@ -2134,6 +2383,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -2160,7 +2413,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "composant",
         "transcription": "/kɔ̃.pɔ.zɑ̃/",
@@ -2175,6 +2428,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2201,7 +2458,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "conclusion",
         "transcription": "/kɔ̃.kly.zjɔ̃/",
@@ -2216,6 +2473,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -2242,7 +2503,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "conscience",
         "emoji": "💡",
@@ -2258,6 +2519,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -2284,7 +2549,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "consentement",
         "transcription": "/kɔ̃.sɑ̃t.mɑ̃/",
@@ -2299,6 +2564,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2325,7 +2594,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "consultant",
         "emoji": "🧑‍💼",
@@ -2341,6 +2610,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2367,7 +2640,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "contexte",
         "transcription": "/kɔ̃.tɛkst/",
@@ -2382,6 +2655,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2408,7 +2685,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "contradicteur",
         "transcription": "/kɔ̃.tʁa.dik.tœʁ/",
@@ -2423,6 +2700,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2449,7 +2730,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "corollaire",
         "emoji": "📌",
@@ -2465,6 +2746,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2491,7 +2776,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "corrélation",
         "emoji": "📐",
@@ -2507,6 +2792,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -2533,7 +2822,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "couturier",
         "transcription": "/ku.ty.ʁje/",
@@ -2548,6 +2837,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2574,7 +2867,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "crise du logement abordable",
         "transcription": "/kʁiz dy lɔ.ʒə.mɑ̃ a.bɔʁ.dabl/",
@@ -2589,6 +2882,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -2615,7 +2912,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "critique",
         "transcription": "/kʁi.tik/",
@@ -2630,6 +2927,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -2656,7 +2957,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "curriculum",
         "emoji": "🎓",
@@ -2672,6 +2973,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2698,7 +3003,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "cylindre",
         "transcription": "/si.lɛ̃dʁ/",
@@ -2713,6 +3018,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2739,7 +3048,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "déficit",
         "emoji": "📊",
@@ -2755,6 +3064,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2781,7 +3094,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "déforestation",
         "emoji": "🌳",
@@ -2797,6 +3110,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -2823,7 +3140,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "dégât",
         "transcription": "/deɡa/",
@@ -2838,6 +3155,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2864,7 +3185,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "délai minimum de correspondance",
         "transcription": "/de.lɛ mi.ni.mɔm də kɔ.ʁɛs.pɔ̃.dɑ̃s/",
@@ -2879,6 +3200,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2905,7 +3230,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "délinquance",
         "emoji": "🚨",
@@ -2921,6 +3246,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -2947,7 +3276,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "délit",
         "emoji": "🚫",
@@ -2963,6 +3292,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -2989,7 +3322,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "demeure",
         "transcription": "/də.mœʁ/",
@@ -3004,6 +3337,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -3030,7 +3367,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "désabonné",
         "transcription": "/dezabɔne/",
@@ -3045,6 +3382,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -3071,7 +3412,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "désillusion",
         "transcription": "/de.zi.ly.zjɔ̃/",
@@ -3086,6 +3427,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -3112,7 +3457,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "destin",
         "transcription": "/dɛs.tɛ̃/",
@@ -3127,6 +3472,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -3153,7 +3502,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "destruction",
         "transcription": "/dɛs.tʁyk.sjɔ̃/",
@@ -3168,6 +3517,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -3194,7 +3547,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "détachement",
         "transcription": "/de.taʃ.mɑ̃/",
@@ -3209,6 +3562,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -3235,7 +3592,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "détention",
         "transcription": "/de.tɑ̃.sjɔ̃/",
@@ -3250,6 +3607,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -3276,7 +3637,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "détérioration",
         "transcription": "/de.te.ʁjɔ.ʁa.sjɔ̃/",
@@ -3291,6 +3652,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -3317,7 +3682,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "déterminisme",
         "transcription": "/de.tɛʁ.mi.nism/",
@@ -3332,6 +3697,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -3358,7 +3727,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "détriment",
         "transcription": "/de.tʁi.mɑ̃/",
@@ -3373,6 +3742,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -3399,7 +3772,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "deuil",
         "transcription": "/dœj/",
@@ -3414,6 +3787,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -3440,7 +3817,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "diable",
         "transcription": "/djɑbl/",
@@ -3455,6 +3832,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -3481,7 +3862,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "diagnostic",
         "emoji": "🩺",
@@ -3497,6 +3878,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -3523,7 +3908,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "différend",
         "transcription": "/di.fe.ʁɑ̃/",
@@ -3538,6 +3923,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -3564,7 +3953,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "dignité",
         "transcription": "/di.ɲi.te/",
@@ -3579,6 +3968,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -3605,7 +3998,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "diplomate",
         "emoji": "💼",
@@ -3621,6 +4014,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -3647,7 +4044,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "directive",
         "transcription": "/di.ʁɛk.tiv/",
@@ -3662,6 +4059,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -3688,7 +4089,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "discrétion",
         "transcription": "/dis.kʁe.sjɔ̃/",
@@ -3703,6 +4104,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -3729,7 +4134,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "discrimination",
         "emoji": "🚫",
@@ -3745,6 +4150,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -3771,7 +4180,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "dispositif",
         "transcription": "/dis.pɔ.zi.tif/",
@@ -3786,6 +4195,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -3812,7 +4225,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "diversité",
         "emoji": "🌍",
@@ -3828,6 +4241,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -3854,7 +4271,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "doctrine",
         "transcription": "/dɔk.tʁin/",
@@ -3869,6 +4286,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -3895,7 +4316,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "domination",
         "transcription": "/dɔ.mi.na.sjɔ̃/",
@@ -3910,6 +4331,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -3936,7 +4361,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "dynamisme",
         "transcription": "/di.na.mism/",
@@ -3951,6 +4376,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -3977,7 +4406,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "échantillon",
         "transcription": "/e.ʃɑ̃.ti.jɔ̃/",
@@ -3992,6 +4421,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4018,7 +4451,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "écho",
         "transcription": "/e.ko/",
@@ -4033,6 +4466,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4059,7 +4496,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "économiste",
         "emoji": "📊",
@@ -4075,6 +4512,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4101,7 +4542,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "égalité",
         "emoji": "⚖️",
@@ -4117,6 +4558,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -4143,7 +4588,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "élan",
         "transcription": "/e.lɑ̃/",
@@ -4158,6 +4603,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4184,7 +4633,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "élevage",
         "transcription": "/el.vaʒ/",
@@ -4199,6 +4648,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4225,7 +4678,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "élévation",
         "transcription": "/e.le.va.sjɔ̃/",
@@ -4240,6 +4693,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -4266,7 +4723,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "émail",
         "transcription": "/e.maj/",
@@ -4281,6 +4738,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4307,7 +4768,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "émerveillement",
         "transcription": "/e.mɛʁ.vɛj.mɑ̃/",
@@ -4322,6 +4783,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4348,7 +4813,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "emprise",
         "transcription": "/ɑ̃.pʁiz/",
@@ -4363,6 +4828,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -4389,7 +4858,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "enchaînement",
         "transcription": "/ɑ̃.ʃɛn.mɑ̃/",
@@ -4404,6 +4873,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4430,7 +4903,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "endettement",
         "emoji": "💳",
@@ -4446,6 +4919,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4472,7 +4949,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "engrenage",
         "transcription": "/ɑ̃.ɡʁə.naʒ/",
@@ -4487,6 +4964,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4513,7 +4994,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "enseignement",
         "emoji": "🏫",
@@ -4529,6 +5010,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4555,7 +5040,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "entourage",
         "transcription": "/ɑ̃.tu.ʁaʒ/",
@@ -4570,6 +5055,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4596,7 +5085,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "épée",
         "emoji": "⚔️",
@@ -4612,6 +5101,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -4638,7 +5131,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "épidémie",
         "emoji": "🦠",
@@ -4654,6 +5147,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -4680,7 +5177,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "époque",
         "transcription": "/e.pɔk/",
@@ -4695,6 +5192,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -4721,7 +5222,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "équité",
         "transcription": "/e.ki.te/",
@@ -4736,6 +5237,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -4762,7 +5267,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "équivalence",
         "transcription": "/e.ki.va.lɑ̃s/",
@@ -4777,6 +5282,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -4803,7 +5312,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "escroquerie",
         "transcription": "/ɛs.kʁɔ.kʁi/",
@@ -4818,6 +5327,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -4844,7 +5357,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "esthétique",
         "transcription": "/ɛs.te.tik/",
@@ -4859,6 +5372,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -4885,7 +5402,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "estime de soi",
         "emoji": "🪞",
@@ -4901,6 +5418,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -4927,7 +5448,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "étalage",
         "transcription": "/e.ta.laʒ/",
@@ -4942,6 +5463,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -4968,7 +5493,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "évaluation",
         "transcription": "/e.va.lɥa.sjɔ̃/",
@@ -4983,6 +5508,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5009,7 +5538,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "exactitude",
         "transcription": "/ɛɡ.zak.ti.tyd/",
@@ -5024,6 +5553,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5050,7 +5583,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "exclusion",
         "transcription": "/ɛk.skly.zjɔ̃/",
@@ -5065,6 +5598,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5091,7 +5628,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "exécution",
         "transcription": "/ɛɡ.ze.ky.sjɔ̃/",
@@ -5106,6 +5643,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5132,7 +5673,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "exposé",
         "transcription": "/ɛks.po.ze/",
@@ -5147,6 +5688,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -5173,7 +5718,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "extradition",
         "transcription": "/ɛk.stʁa.di.sjɔ̃/",
@@ -5188,6 +5733,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5214,7 +5763,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "extrémité",
         "transcription": "/ɛk.stʁe.mi.te/",
@@ -5229,6 +5778,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5255,7 +5808,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "faillite",
         "emoji": "🏚️",
@@ -5271,6 +5824,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5297,7 +5854,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "fardeau",
         "transcription": "/faʁ.do/",
@@ -5312,6 +5869,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -5338,7 +5899,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "filiale",
         "transcription": "/fi.ljal/",
@@ -5353,6 +5914,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5379,7 +5944,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "filiation",
         "transcription": "/fi.lja.sjɔ̃/",
@@ -5394,6 +5959,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5420,7 +5989,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "finalité",
         "emoji": "🎯",
@@ -5436,6 +6005,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5462,7 +6035,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "fiscalité",
         "emoji": "🧾",
@@ -5478,6 +6051,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5504,7 +6081,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "flanc",
         "transcription": "/flɑ̃/",
@@ -5519,6 +6096,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -5545,7 +6126,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "formulation",
         "transcription": "/fɔʁ.my.la.sjɔ̃/",
@@ -5560,6 +6141,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5586,7 +6171,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "franchise",
         "transcription": "/fʁɑ̃.ʃiz/",
@@ -5601,6 +6186,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5627,7 +6216,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "fraternité",
         "transcription": "/fʁa.tɛʁ.ni.te/",
@@ -5642,6 +6231,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5668,7 +6261,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "froideur",
         "transcription": "/fʁwa.dœʁ/",
@@ -5683,6 +6276,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5709,7 +6306,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "galop",
         "transcription": "/ɡa.lo/",
@@ -5724,6 +6321,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -5750,7 +6351,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "garnison",
         "transcription": "/ɡaʁ.ni.zɔ̃/",
@@ -5765,6 +6366,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5791,7 +6396,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "générosité",
         "transcription": "/ʒe.ne.ʁo.zi.te/",
@@ -5806,6 +6411,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5832,7 +6441,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "gouvernance",
         "transcription": "/ɡu.vɛʁ.nɑ̃s/",
@@ -5847,6 +6456,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5873,7 +6486,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "grappe",
         "transcription": "/ɡʁap/",
@@ -5888,6 +6501,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5914,7 +6531,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "habitation à loyer modéré",
         "transcription": "/a.bi.ta.sjɔ̃ a lwa.je mɔ.de.ʁe/",
@@ -5929,6 +6546,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5955,7 +6576,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "habitation",
         "transcription": "/a.bi.ta.sjɔ̃/",
@@ -5970,6 +6591,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -5996,7 +6621,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "harmonisation",
         "transcription": "/aʁ.mɔ.ni.za.sjɔ̃/",
@@ -6011,6 +6636,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6037,7 +6666,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "hostilité",
         "transcription": "/ɔs.ti.li.te/",
@@ -6052,6 +6681,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6078,7 +6711,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "houblon",
         "transcription": "/u.blɔ̃/",
@@ -6093,6 +6726,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -6119,7 +6756,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "identité personnelle",
         "emoji": "👤",
@@ -6135,6 +6772,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6161,7 +6802,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "immigration",
         "emoji": "🌍",
@@ -6177,6 +6818,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6203,7 +6848,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "immobilité",
         "transcription": "/i.mɔ.bi.li.te/",
@@ -6218,6 +6863,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6244,7 +6893,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "implication",
         "transcription": "/ɛ̃.pli.ka.sjɔ̃/",
@@ -6259,6 +6908,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6285,7 +6938,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "impulsion",
         "transcription": "/ɛ̃.pyl.sjɔ̃/",
@@ -6300,6 +6953,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6326,7 +6983,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "inclusion",
         "emoji": "🤝",
@@ -6342,6 +6999,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6368,7 +7029,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "indignation",
         "transcription": "/ɛ̃.di.ɲa.sjɔ̃/",
@@ -6383,6 +7044,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6409,7 +7074,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "inflation",
         "emoji": "📊",
@@ -6425,6 +7090,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6451,7 +7120,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "infraction",
         "transcription": "/ɛ̃.fʁak.sjɔ̃/",
@@ -6466,6 +7135,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6492,7 +7165,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "ingérence",
         "transcription": "/ɛ̃.ʒe.ʁɑ̃s/",
@@ -6507,6 +7180,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6533,7 +7210,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "insomnie",
         "transcription": "/ɛ̃.sɔm.ni/",
@@ -6548,6 +7225,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6574,7 +7255,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "intégrité",
         "transcription": "/ɛ̃.te.ɡʁi.te/",
@@ -6589,6 +7270,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6615,7 +7300,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "interprétation",
         "transcription": "/ɛ̃.tɛʁ.pʁe.ta.sjɔ̃/",
@@ -6630,6 +7315,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6656,7 +7345,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "interview",
         "emoji": "🎙️",
@@ -6672,6 +7361,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6698,7 +7391,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "investissement",
         "emoji": "💰",
@@ -6714,6 +7407,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -6740,7 +7437,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "isolation thermique",
         "transcription": "/i.zɔ.la.sjɔ̃ tɛʁ.mik/",
@@ -6755,6 +7452,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6781,7 +7482,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "isolation",
         "transcription": "/i.zɔ.la.sjɔ̃/",
@@ -6796,6 +7497,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6822,7 +7527,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "journalisme",
         "emoji": "📰",
@@ -6838,6 +7543,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -6864,7 +7573,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "juge",
         "emoji": "🧑‍⚖️",
@@ -6880,6 +7589,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -6906,7 +7619,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "juridiction",
         "emoji": "⚖️",
@@ -6922,6 +7635,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6948,7 +7665,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "jurisprudence",
         "transcription": "/ʒy.ʁis.pʁy.dɑ̃s/",
@@ -6963,6 +7680,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -6989,7 +7710,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "justesse",
         "transcription": "/ʒys.tɛs/",
@@ -7004,6 +7725,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7030,7 +7755,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "laboratoire",
         "emoji": "🧪",
@@ -7046,6 +7771,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -7072,7 +7801,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "lâcheté",
         "transcription": "/laʃ.te/",
@@ -7087,6 +7816,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7113,7 +7846,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "laïcité",
         "emoji": "🏛️",
@@ -7129,6 +7862,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7155,7 +7892,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "légitimité",
         "transcription": "/le.ʒi.ti.mi.te/",
@@ -7170,6 +7907,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7196,7 +7937,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "libre arbitre",
         "emoji": "💡",
@@ -7212,6 +7953,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -7238,7 +7983,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "lien filial",
         "transcription": "/ljən filjal/",
@@ -7253,6 +7998,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -7279,7 +8028,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "litige",
         "emoji": "📑",
@@ -7295,6 +8044,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -7321,7 +8074,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "locution",
         "transcription": "/lɔ.ky.sjɔ̃/",
@@ -7336,6 +8089,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7362,7 +8119,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "logement abordable",
         "transcription": "/lɔ.ʒə.mɑ̃ a.bɔʁ.dabl/",
@@ -7377,6 +8134,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -7403,7 +8164,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "logique",
         "emoji": "🧠",
@@ -7419,6 +8180,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7445,7 +8210,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "maille",
         "transcription": "/maj/",
@@ -7460,6 +8225,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7486,7 +8255,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "maintenance",
         "transcription": "/mɛ̃.tə.nɑ̃s/",
@@ -7501,6 +8270,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7527,7 +8300,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "maladresse",
         "transcription": "/ma.la.dʁɛs/",
@@ -7542,6 +8315,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7568,7 +8345,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "malentendu",
         "transcription": "/ma.lɑ̃.tɑ̃.dy/",
@@ -7583,6 +8360,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -7609,7 +8390,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "mandat",
         "transcription": "/mɑ̃.da/",
@@ -7624,6 +8405,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -7650,7 +8435,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "marginalité",
         "transcription": "/maʀʒinalite/",
@@ -7665,6 +8450,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7691,7 +8480,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "mélancolie",
         "transcription": "/me.lɑ̃.kɔ.li/",
@@ -7706,6 +8495,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7732,7 +8525,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "mépris",
         "transcription": "/me.pʁi/",
@@ -7747,6 +8540,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -7773,7 +8570,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "métamorphose",
         "transcription": "/me.ta.mɔʁ.foz/",
@@ -7788,6 +8585,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7814,7 +8615,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "métisse",
         "transcription": "/metis/",
@@ -7829,6 +8630,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7855,7 +8660,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "métropole",
         "transcription": "/me.tʁɔ.pɔl/",
@@ -7870,6 +8675,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -7896,7 +8705,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "milliard",
         "emoji": "🔢",
@@ -7912,6 +8721,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -7938,7 +8751,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "mirage",
         "transcription": "/mi.ʁaʒ/",
@@ -7953,6 +8766,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -7979,7 +8796,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "mise en scène",
         "emoji": "🎬",
@@ -7995,6 +8812,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8021,7 +8842,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "mobilité",
         "transcription": "/mɔ.bi.li.te/",
@@ -8036,6 +8857,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8062,7 +8887,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "modèle",
         "transcription": "/mɔ.dɛl/",
@@ -8077,6 +8902,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -8103,7 +8932,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "modélisation",
         "emoji": "🖥️",
@@ -8119,6 +8948,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8145,7 +8978,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "mondialisation",
         "emoji": "🌐",
@@ -8161,6 +8994,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8187,7 +9024,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "moralité",
         "emoji": "⚖️",
@@ -8203,6 +9040,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8229,7 +9070,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "moule",
         "transcription": "/mul/",
@@ -8244,6 +9085,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -8270,7 +9115,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "moyenne",
         "emoji": "📊",
@@ -8286,6 +9131,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8312,7 +9161,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "mucus",
         "transcription": "/my.kys/",
@@ -8327,6 +9176,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -8353,7 +9206,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "multilatéralisme",
         "transcription": "/myl.ti.la.te.ʁa.lism/",
@@ -8368,6 +9221,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -8394,7 +9251,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "narration",
         "emoji": "📖",
@@ -8410,6 +9267,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8436,7 +9297,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "nationalisme",
         "transcription": "/na.sjɔ.na.lism/",
@@ -8451,6 +9312,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -8477,7 +9342,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "navigation",
         "emoji": "🧭",
@@ -8493,6 +9358,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8519,7 +9388,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "négociateur",
         "transcription": "/ne.ɡɔ.sja.tœʁ/",
@@ -8534,6 +9403,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -8560,7 +9433,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "norme",
         "transcription": "/nɔʁm/",
@@ -8575,6 +9448,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8601,7 +9478,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "nostalgie",
         "transcription": "/nɔs.tal.ʒi/",
@@ -8616,6 +9493,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8642,7 +9523,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "nuance",
         "emoji": "🎨",
@@ -8658,6 +9539,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8684,7 +9569,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "occupant",
         "transcription": "/ɔ.ky.pɑ̃/",
@@ -8699,6 +9584,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -8725,7 +9614,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "œuvre",
         "emoji": "🖼️",
@@ -8741,6 +9630,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8767,7 +9660,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "offense",
         "transcription": "/ɔ.fɑ̃s/",
@@ -8782,6 +9675,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8808,7 +9705,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "opposition",
         "transcription": "/ɔ.po.zi.sjɔ̃/",
@@ -8823,6 +9720,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8849,7 +9750,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "orateur",
         "transcription": "/ɔ.ʁa.tœʁ/",
@@ -8864,6 +9765,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -8890,7 +9795,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "orgue",
         "transcription": "/ɔʁɡ/",
@@ -8905,6 +9810,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -8931,7 +9840,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "orientation",
         "emoji": "🧭",
@@ -8947,6 +9856,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -8973,7 +9886,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "outil",
         "emoji": "🔧",
@@ -8989,6 +9902,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -9015,7 +9932,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "paon",
         "transcription": "/pɑ̃/",
@@ -9030,6 +9947,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -9056,7 +9977,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "paradoxe",
         "transcription": "/pa.ʁa.dɔks/",
@@ -9071,6 +9992,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -9097,7 +10022,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "peine",
         "emoji": "🔨",
@@ -9113,6 +10038,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9139,7 +10068,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "personnalité",
         "emoji": "👤",
@@ -9155,6 +10084,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9181,7 +10114,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "persuasion",
         "emoji": "🗣️",
@@ -9197,6 +10130,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9223,7 +10160,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "perturbation",
         "transcription": "/pɛʁ.tyʁ.ba.sjɔ̃/",
@@ -9238,6 +10175,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9264,7 +10205,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "piratage",
         "transcription": "/pi.ʁa.taʒ/",
@@ -9279,6 +10220,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -9305,7 +10250,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "placement",
         "transcription": "/plas.mɑ̃/",
@@ -9320,6 +10265,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -9346,7 +10295,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "plagiat",
         "transcription": "/pla.ʒja/",
@@ -9361,6 +10310,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -9387,7 +10340,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "plaidoyer",
         "transcription": "/plɛ.dwa.je/",
@@ -9402,6 +10355,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -9428,7 +10385,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "plaque tournante",
         "transcription": "/plak tuʁ.nɑ̃t/",
@@ -9443,6 +10400,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9469,7 +10430,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "plateforme",
         "transcription": "/plat.fɔʁm/",
@@ -9484,6 +10445,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9510,7 +10475,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "politique de surréservation",
         "transcription": "/pɔ.li.tik də syʁ.ʁe.zɛʁ.va.sjɔ̃/",
@@ -9525,6 +10490,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9551,7 +10520,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "possession",
         "transcription": "/pɔ.sɛ.sjɔ̃/",
@@ -9566,6 +10535,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9592,7 +10565,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "précarité",
         "emoji": "🏚️",
@@ -9608,6 +10581,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9634,7 +10611,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "précision",
         "transcription": "/pʁe.si.zjɔ̃/",
@@ -9649,6 +10626,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9675,7 +10656,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "prédiction",
         "transcription": "/pʁe.dik.sjɔ̃/",
@@ -9690,6 +10671,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9716,7 +10701,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "préjudice",
         "transcription": "/pʁe.ʒy.dis/",
@@ -9731,6 +10716,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -9757,7 +10746,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "préjugé",
         "transcription": "/pʁe.ʒy.ʒe/",
@@ -9772,6 +10761,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -9798,7 +10791,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "prémisse",
         "emoji": "🧩",
@@ -9814,6 +10807,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9840,7 +10837,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "presse",
         "emoji": "🗞️",
@@ -9856,6 +10853,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9882,7 +10883,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "pressentiment",
         "transcription": "/pʀɛsɑ̃timɑ̃/",
@@ -9897,6 +10898,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -9923,7 +10928,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "problématique",
         "transcription": "/pʁɔ.ble.ma.tik/",
@@ -9938,6 +10943,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -9964,7 +10973,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "procédé",
         "transcription": "/pʁɔ.se.de/",
@@ -9979,6 +10988,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -10005,7 +11018,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "procédure",
         "transcription": "/pʁɔ.se.dyʁ/",
@@ -10020,6 +11033,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10046,7 +11063,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "profit",
         "emoji": "📈",
@@ -10062,6 +11079,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -10088,7 +11109,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "prospérité",
         "emoji": "🌅",
@@ -10104,6 +11125,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10130,7 +11155,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "protocole",
         "transcription": "/pʁɔ.tɔ.kɔl/",
@@ -10145,6 +11170,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -10171,7 +11200,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "publication",
         "emoji": "📄",
@@ -10187,6 +11216,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10213,7 +11246,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "rafale",
         "transcription": "/ʁa.fal/",
@@ -10228,6 +11261,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10254,7 +11291,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "ralentissement",
         "transcription": "/ʁa.lɑ̃.tis.mɑ̃/",
@@ -10269,6 +11306,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -10295,7 +11336,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "rancœur",
         "transcription": "/ʁɑ̃.kœʁ/",
@@ -10310,6 +11351,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10336,7 +11381,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "ratification",
         "transcription": "/ʁa.ti.fi.ka.sjɔ̃/",
@@ -10351,6 +11396,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10377,7 +11426,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "récession",
         "emoji": "📉",
@@ -10393,6 +11442,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10419,7 +11472,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "recherche",
         "transcription": "/ʁə.ʃɛʁʃ/",
@@ -10434,6 +11487,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10460,7 +11517,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "recommandation",
         "transcription": "/ʁə.kɔ.mɑ̃.da.sjɔ̃/",
@@ -10475,6 +11532,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10501,7 +11562,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "recours",
         "transcription": "/ʁə.kuʁ/",
@@ -10516,6 +11577,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -10542,7 +11607,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "redistribution",
         "emoji": "⚖️",
@@ -10558,6 +11623,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10584,7 +11653,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "réfutation",
         "transcription": "/ʁe.fy.ta.sjɔ̃/",
@@ -10599,6 +11668,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10625,7 +11698,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "registre",
         "transcription": "/ʁə.ʒistʁ/",
@@ -10640,6 +11713,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -10666,7 +11743,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "réglementation",
         "transcription": "/ʁe.ɡlə.mɑ̃.ta.sjɔ̃/",
@@ -10681,6 +11758,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10707,7 +11788,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "rejet",
         "transcription": "/ʁə.ʒɛ/",
@@ -10722,6 +11803,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -10748,7 +11833,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "renaissance",
         "transcription": "/ʁə.nɛ.sɑ̃s/",
@@ -10763,6 +11848,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10789,7 +11878,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "rentabilité",
         "emoji": "💰",
@@ -10805,6 +11894,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10831,7 +11924,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "réplique",
         "transcription": "/ʁe.plik/",
@@ -10846,6 +11939,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10872,7 +11969,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "reportage",
         "emoji": "🎥",
@@ -10888,6 +11985,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -10914,7 +12015,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "reproduction",
         "emoji": "🧬",
@@ -10930,6 +12031,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10956,7 +12061,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "résidence autonomie",
         "transcription": "/ʁe.zi.dɑ̃s o.tɔ.nɔ.mi/",
@@ -10971,6 +12076,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -10997,7 +12106,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "résidence fermée",
         "transcription": "/ʁe.zi.dɑ̃s fɛʁ.me/",
@@ -11012,6 +12121,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11038,7 +12151,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "résilience",
         "transcription": "/ʁe.zi.ljɑ̃s/",
@@ -11053,6 +12166,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11079,7 +12196,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "responsabilité morale",
         "emoji": "⚖️",
@@ -11095,6 +12212,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11121,7 +12242,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "revers",
         "transcription": "/ʁə.vɛʁ/",
@@ -11136,6 +12257,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -11162,7 +12287,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "riad",
         "transcription": "/ʁjad/",
@@ -11177,6 +12302,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -11203,7 +12332,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "rondeur",
         "transcription": "/ʁɔ̃.dœʁ/",
@@ -11218,6 +12347,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11244,7 +12377,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "sanction",
         "transcription": "/sɑ̃k.sjɔ̃/",
@@ -11259,6 +12392,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11285,7 +12422,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "saturation",
         "transcription": "/sa.ty.ʁa.sjɔ̃/",
@@ -11300,6 +12437,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11326,7 +12467,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "sculpture",
         "emoji": "🗿",
@@ -11342,6 +12483,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11368,7 +12513,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "ségrégation",
         "emoji": "⛔",
@@ -11384,6 +12529,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11410,7 +12559,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "sein",
         "transcription": "/sɛ̃/",
@@ -11425,6 +12574,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -11451,7 +12604,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "séjour",
         "transcription": "/se.ʒuʁ/",
@@ -11466,6 +12619,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -11492,7 +12649,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "sélection",
         "transcription": "/se.lɛk.sjɔ̃/",
@@ -11507,6 +12664,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11533,7 +12694,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "sens de la vie",
         "transcription": "/sɑ̃s də la vi/",
@@ -11548,6 +12709,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -11574,7 +12739,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "service public",
         "transcription": "/sɛʁ.vis py.blik/",
@@ -11589,6 +12754,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -11615,7 +12784,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "sincérité",
         "transcription": "/sɛ̃.se.ʁi.te/",
@@ -11630,6 +12799,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11656,7 +12829,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "singularité",
         "transcription": "/sɛ̃.ɡy.la.ʁi.te/",
@@ -11671,6 +12844,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11697,7 +12874,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "souveraineté",
         "transcription": "/su.vʁɛn.te/",
@@ -11712,6 +12889,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11738,7 +12919,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "spéculation",
         "emoji": "🎲",
@@ -11754,6 +12935,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11780,7 +12965,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "stéréotype",
         "transcription": "/ste.ʁe.ɔ.tip/",
@@ -11795,6 +12980,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -11821,7 +13010,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "stratégie",
         "transcription": "/stʁa.te.ʒi/",
@@ -11836,6 +13025,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11862,7 +13055,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "stress",
         "emoji": "😰",
@@ -11878,6 +13071,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -11904,7 +13101,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "subordonnée",
         "transcription": "/sy.bɔʁ.dɔ.ne/",
@@ -11919,6 +13116,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11945,7 +13146,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "substance",
         "transcription": "/syp.stɑ̃s/",
@@ -11960,6 +13161,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -11986,7 +13191,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "subvention",
         "emoji": "🏦",
@@ -12002,6 +13207,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -12028,7 +13237,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "surmenage",
         "transcription": "/syʁ.mə.naʒ/",
@@ -12043,6 +13252,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -12069,7 +13282,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "sursaut",
         "transcription": "/syʁ.so/",
@@ -12084,6 +13297,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -12110,7 +13327,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "surveillance",
         "transcription": "/syʁ.vɛ.jɑ̃s/",
@@ -12125,6 +13342,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -12151,7 +13372,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "symbiose",
         "transcription": "/sɛ̃.bjoz/",
@@ -12166,6 +13387,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -12192,7 +13417,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "syndic de copropriété",
         "transcription": "/sɛ̃.dik də ko.pʁo.pʁi.je.te/",
@@ -12207,6 +13432,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -12233,7 +13462,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "synthèse",
         "transcription": "/sɛ̃.tɛz/",
@@ -12248,6 +13477,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -12274,7 +13507,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "tact",
         "transcription": "/takt/",
@@ -12289,6 +13522,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -12315,7 +13552,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "tambour",
         "emoji": "🥁",
@@ -12331,6 +13568,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -12357,7 +13598,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "ténacité",
         "transcription": "/te.na.si.te/",
@@ -12372,6 +13613,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -12398,7 +13643,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "tendresse",
         "transcription": "/tɑ̃.dʁɛs/",
@@ -12413,6 +13658,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -12439,7 +13688,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "terrain",
         "transcription": "/tɛ.ʁɛ̃/",
@@ -12454,6 +13703,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -12480,7 +13733,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "traduction",
         "transcription": "/tʁa.dyk.sjɔ̃/",
@@ -12495,6 +13748,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -12521,7 +13778,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "traité",
         "transcription": "/tʁe.te/",
@@ -12536,6 +13793,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -12562,7 +13823,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "traitement",
         "emoji": "💊",
@@ -12578,6 +13839,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -12604,7 +13869,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "transparence",
         "transcription": "/tʁɑ̃s.pa.ʁɑ̃s/",
@@ -12619,6 +13884,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -12645,7 +13914,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "travers",
         "transcription": "/tʁa.vɛʁ/",
@@ -12660,6 +13929,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -12686,7 +13959,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "trouble",
         "emoji": "🧠",
@@ -12702,6 +13975,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -12728,7 +14005,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "tutorat",
         "emoji": "👩‍🏫",
@@ -12744,6 +14021,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -12770,7 +14051,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "usure normale",
         "transcription": "/y.zyʁ nɔʁ.mal/",
@@ -12785,6 +14066,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -12811,7 +14096,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "usure",
         "transcription": "/y.zyʁ/",
@@ -12826,6 +14111,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -12852,7 +14141,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "vanité",
         "transcription": "/va.ni.te/",
@@ -12867,6 +14156,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -12893,7 +14186,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "véhicule",
         "emoji": "🚗",
@@ -12909,6 +14202,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -12935,7 +14232,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "vertu",
         "transcription": "/vɛʁ.ty/",
@@ -12950,6 +14247,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -12976,7 +14277,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "vitalité",
         "transcription": "/vitaˈlite/",
@@ -12991,6 +14292,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",
@@ -13017,7 +14322,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "voile",
         "transcription": "/vwal/",
@@ -13032,6 +14337,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "masculine",
@@ -13058,7 +14367,7 @@
       "level": "B2",
       "facet": "word.gender",
       "format": "classify",
-      "prompt": "Masculine or feminine?",
+      "prompt": "Choose the gender.",
       "stimulus": {
         "text": "vulnérabilité",
         "transcription": "/vyl.ne.ʁa.bi.li.te/",
@@ -13073,6 +14382,10 @@
         {
           "value": "feminine",
           "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
         }
       ],
       "answer": "feminine",

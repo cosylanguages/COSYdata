@@ -47,6 +47,10 @@ function articleFor(entry) {
 
 const VOWEL = /^[aeiouyéèêàâîïôûùœæ]/i;
 
+function capitalized(word) {
+  return /^\p{Lu}/u.test(word);
+}
+
 function definiteArticle(entry) {
   const article = String(entry.article || '').trim();
   const word = String(entry.word || '').trim();
@@ -96,11 +100,18 @@ function shuffle(list, seed) {
   return out;
 }
 
-function genderItem(entry, file) {
+const GENDER_LABELS = {
+  masculine: 'Masculine',
+  feminine: 'Feminine',
+  neuter: 'Neuter',
+  common: 'Common'
+};
+
+function genderItem(entry, file, genders) {
   const word = String(entry.word || '').trim();
   const gender = String(entry.gender || '').trim();
-  if (!word || (gender !== 'masculine' && gender !== 'feminine')) return null;
-  if (/^\p{Lu}/u.test(word)) return null;
+  if (!word || !GENDER_LABELS[gender] || !genders.includes(gender)) return null;
+  if (capitalized(word) && entry.language !== 'de') return null;
 
   const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
   const example = Array.isArray(entry.examples) ? String(entry.examples[0] || '').trim() : '';
@@ -123,14 +134,11 @@ function genderItem(entry, file) {
     level: entry.level,
     facet: 'word.gender',
     format: 'classify',
-    prompt: 'Masculine or feminine?',
+    prompt: genders.length === 2 ? 'Masculine or feminine?' : 'Choose the gender.',
     stimulus,
-    options: [
-      { value: 'masculine', label: 'Masculine' },
-      { value: 'feminine', label: 'Feminine' }
-    ],
+    options: genders.map((value) => ({ value, label: GENDER_LABELS[value] })),
     answer: gender,
-    explain: `« ${word} » is ${gender}${phrase}.${exampleLine}`.trim(),
+    explain: `« ${word} » is ${GENDER_LABELS[gender].toLowerCase()}${phrase}.${exampleLine}`.trim(),
     source: { entry: entry.id, repo: 'COSYdata', path: relative(file) },
     links: {
       entry: `vocabulary/${entry.language || 'fr'}/index.html?word=${encodeURIComponent(word)}`,
@@ -203,7 +211,7 @@ function agreementItems(entry, file, nounPools) {
 function vocabularyItem(entry, file, pool) {
   const word = String(entry.word || '').trim();
   const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
-  if (!word || definition.length < 12 || /^\p{Lu}/u.test(word)) return null;
+  if (!word || definition.length < 12 || (capitalized(word) && entry.language !== 'de')) return null;
 
   const lowerWord = word.toLowerCase();
   const synonyms = new Set(
@@ -283,7 +291,7 @@ function numberItem(entry, file) {
   const word = String(entry.word || '').trim();
   const number = nounNumber(entry);
   if (!word || !number || !NUMBER_LABELS[number]) return null;
-  if (/^\p{Lu}/u.test(word)) return null;
+  if (capitalized(word) && entry.language !== 'de') return null;
 
   const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
   const example = Array.isArray(entry.examples) ? String(entry.examples[0] || '').trim() : '';
@@ -335,7 +343,7 @@ function pluralItem(entry, file, pool) {
   const word = String(entry.word || '').trim();
   const plural = String(entry.plural_form || '').trim();
   if (nounNumber(entry) !== 'both' || !plural) return null;
-  if (/^\p{Lu}/u.test(word)) return null;
+  if (capitalized(word) && entry.language !== 'de') return null;
 
   const lowerPlural = plural.toLowerCase();
   const candidates = pool.filter(function (other) {
@@ -389,7 +397,7 @@ function articleItem(entry, file, kind) {
   const gender = String(entry.gender || '').trim();
   if (entry.form !== 'noun' || !word) return null;
   if (gender !== 'masculine' && gender !== 'feminine') return null;
-  if (/^\p{Lu}/u.test(word)) return null;
+  if (capitalized(word) && entry.language !== 'de') return null;
 
   const countability = String(entry.countability || '').trim();
   let answer;
@@ -487,10 +495,12 @@ function feedFor(lang, facet, byLevel) {
 function buildGender(lang) {
   const { entries } = readEntries(path.join(ROOT, 'vocabulary', lang));
   const byLevel = Object.fromEntries(LEVELS.map((level) => [level, []]));
+  const present = new Set(entries.filter(({ entry }) => entry.form === 'noun').map(({ entry }) => entry.gender));
+  const genders = ['masculine', 'feminine', 'neuter', 'common'].filter((gender) => present.has(gender));
 
   for (const { entry, file } of entries) {
     if (entry.form !== 'noun') continue;
-    const item = genderItem(entry, file);
+    const item = genderItem(entry, file, genders);
     if (!item || !byLevel[item.level]) continue;
     byLevel[item.level].push(item);
   }

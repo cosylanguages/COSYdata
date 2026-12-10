@@ -28,7 +28,7 @@
       "status": "pilot",
       "formats": ["classify", "choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:article"],
-      "languages": ["fr"],
+      "languages": ["fr", "it", "es", "pt", "de", "ru", "el", "br"],
       "notes": "Classify a noun or noun compound as masculine or feminine. The entry gender is the answer; the article and example are the explanation. An entry without a gender, such as a Latin maxim, produces no item."
     },
     {
@@ -38,7 +38,7 @@
       "status": "pilot",
       "formats": ["choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:countability", "vocabulary/<lang>/<level>/*.json:plural_form", "vocabulary/<lang>/<level>/*.json:singular_workaround"],
-      "languages": ["fr"],
+      "languages": ["en", "fr", "it", "ru", "el", "de", "es", "pt", "hy", "ka", "tt", "ba", "cv", "br"],
       "notes": "Classify a noun as singular only, plural only, both, or the same form in both. Uncountable nouns are singular only, pluralia tantum are plural only, and invariable nouns keep one form. Phrases without a noun produce no item."
     },
     {
@@ -48,7 +48,7 @@
       "status": "pilot",
       "formats": ["choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:plural_form"],
-      "languages": ["fr"],
+      "languages": ["en", "fr", "it", "ru", "el", "de", "es", "pt", "hy", "ka", "tt", "ba", "cv", "br"],
       "notes": "Choose the plural of a countable noun. Pluralia tantum and invariable nouns belong to word.number. Full case paradigms belong to form.declension."
     },
     {
@@ -108,8 +108,8 @@
       "status": "pilot",
       "formats": ["choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:definitions", "vocabulary/<lang>/<level>/*.json:emoji", "vocabulary/<lang>/<level>/*.json:transcription", "vocabulary/<lang>/<level>/*.json:theme"],
-      "languages": ["fr"],
-      "notes": "Choose the meaning of a word from three definitions. The first pilot covers French A1-A2; distractors come from the same level and, where possible, the same theme."
+      "languages": ["en", "fr", "it", "ru", "el", "de", "es", "pt", "hy", "ka", "tt", "ba", "cv", "br"],
+      "notes": "Choose the meaning of a word from three definitions. Covers A1-A2 in all 14 languages; distractors come from the same level and, where possible, the same theme."
     },
     {
       "id": "word.vocab.recall",

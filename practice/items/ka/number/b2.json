@@ -1,0 +1,104 @@
+{
+  "schema": "cosy.practice.feed/1",
+  "owner": "COSYdata",
+  "lang": "ka",
+  "facet": "word.number",
+  "level": "B2",
+  "count": 2,
+  "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:kiberusaprtkhoeba:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "კიბერუსაფრთხოება",
+        "emoji": "🔒",
+        "definition": "ციფრული მონაცემების დაცვა."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« კიბერუსაფრთხოება » has the same form in the singular and the plural. Example: კიბერუსაფრთხოება ძალიან მნიშვნელოვანია.",
+      "source": {
+        "entry": "ka:kiberusaprtkhoeba:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%99%E1%83%98%E1%83%91%E1%83%94%E1%83%A0%E1%83%A3%E1%83%A1%E1%83%90%E1%83%A4%E1%83%A0%E1%83%97%E1%83%AE%E1%83%9D%E1%83%94%E1%83%91%E1%83%90"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:samartlianoba:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "სამართლიანობა",
+        "emoji": "⚖️",
+        "definition": "კანონის წინაშე თანასწორობა."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« სამართლიანობა » has the same form in the singular and the plural. Example: საზოგადოებაში სამართლიანობა უნდა სუფევდეს.",
+      "source": {
+        "entry": "ka:samartlianoba:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%97%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%9D%E1%83%91%E1%83%90"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    }
+  ]
+}

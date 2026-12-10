@@ -11,6 +11,12 @@
   var SESSION_SIZE = 10;
   var LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
+  var LANGUAGES = {
+    en: 'English', fr: 'French', it: 'Italian', ru: 'Russian', el: 'Greek',
+    de: 'German', es: 'Spanish', pt: 'Portuguese', hy: 'Armenian', ka: 'Georgian',
+    tt: 'Tatar', ba: 'Bashkir', cv: 'Chuvash', br: 'Breton'
+  };
+
   var FACETS = {
     'word.gender': { label: 'Gender', kind: 'grammar', theme: 'gender' },
     'word.number': { label: 'Number', kind: 'grammar', theme: 'number' },
@@ -34,7 +40,9 @@
     position: 0,
     correct: 0,
     answered: false,
-    store: null
+    store: null,
+    manifest: null,
+    available: []
   };
 
   var loadToken = 0;
@@ -288,6 +296,34 @@
     }
   }
 
+  function setFacetButtons() {
+    Array.prototype.forEach.call(document.querySelectorAll('.wl-facet[data-facet]'), function (button) {
+      var available = state.available.some(function (facet) { return facet.id === button.dataset.facet; });
+      button.hidden = !available;
+      button.classList.toggle('is-active', button.dataset.facet === state.facet);
+      if (button.dataset.facet === state.facet) button.setAttribute('aria-current', 'page');
+      else button.removeAttribute('aria-current');
+    });
+  }
+
+  function populateLanguages() {
+    var select = $('wl-lang');
+    select.replaceChildren();
+    var seen = new Set();
+    (state.manifest.facets || []).forEach(function (facet) {
+      Object.keys(facet.languages || {}).forEach(function (code) {
+        if (seen.has(code)) return;
+        seen.add(code);
+        var option = document.createElement('option');
+        option.value = code;
+        option.textContent = LANGUAGES[code] || code.toUpperCase();
+        select.append(option);
+      });
+    });
+    if (!seen.has(state.lang)) state.lang = select.options[0] ? select.options[0].value : 'fr';
+    select.value = state.lang;
+  }
+
   function populateLevels(index) {
     var select = $('wl-level');
     select.replaceChildren();
@@ -313,16 +349,23 @@
       return fail('The practice kit did not load.');
     }
     var token = ++loadToken;
-    state.lang = $('wl-lang').value || state.lang;
-    state.store = window.COSYStudy.store.createStudyStore({ autoSyncMs: -1 });
+    state.store = state.store || window.COSYStudy.store.createStudyStore({ autoSyncMs: -1 });
 
     try {
-      var manifest = await getJson(repoUrl('practice/manifest.json'));
+      state.manifest = state.manifest || await getJson(repoUrl('practice/manifest.json'));
       if (token !== loadToken) return;
-      var facet = (manifest.facets || []).find(function (candidate) { return candidate.id === state.facet; });
-      if (!facet || !facet.languages || !facet.languages[state.lang]) {
-        return fail('No ' + facetInfo().label.toLowerCase() + ' deck is published for this language yet.');
+      populateLanguages();
+      state.available = (state.manifest.facets || []).filter(function (facet) {
+        return facet.languages && facet.languages[state.lang];
+      });
+      if (!state.available.length) {
+        return fail('No Word Lab deck is published for ' + (LANGUAGES[state.lang] || state.lang) + ' yet.');
       }
+      if (!state.available.some(function (facet) { return facet.id === state.facet; })) {
+        state.facet = state.available[0].id;
+      }
+      setFacetButtons();
+      var facet = state.available.find(function (candidate) { return candidate.id === state.facet; });
       var index = facet.languages[state.lang].index;
       state.indexDir = index.replace(/index\.json$/, '');
       state.index = await getJson(repoUrl(index));
@@ -360,6 +403,14 @@
 
     boot();
   }
+
+  (function readQuery() {
+    var params = new URLSearchParams(window.location.search);
+    var lang = (params.get('lang') || '').toLowerCase();
+    var facet = params.get('facet');
+    if (lang && LANGUAGES[lang]) state.lang = lang;
+    if (facet && FACETS[facet]) state.facet = facet;
+  })();
 
   $('wl-start').addEventListener('click', startSession);
   $('wl-next').addEventListener('click', next);

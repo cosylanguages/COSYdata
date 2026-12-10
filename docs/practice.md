@@ -215,8 +215,10 @@ article; h-initial nouns are skipped because the entry does not mark mute versus
 
 A vocabulary recognition item needs a headword and a first definition of at least 12 characters.
 Its two distractors are definitions from the same level, chosen with a deterministic shuffle; a
-distractor is skipped if it repeats the answer or contains the headword. The first pilot covers
-French A1–A2.
+distractor is skipped if it repeats the answer or contains the headword. Vocabulary recognition
+covers A1–A2 in all 14 languages. Number and plural cover every language; gender covers the
+languages whose nouns carry masculine, feminine, neuter or common gender (French, Italian, Spanish,
+Portuguese, German, Russian, Greek and Breton). Articles and adjective agreement remain French.
 
 ## Shared progress
 
@@ -277,8 +279,9 @@ split:
 ## Rollout
 
 1. Contract: this page, the facet registry, the item schema and the ownership check.
-2. Pilot: French noun gender, number, plural, definite/indefinite/partitive articles, adjective
-   agreement and vocabulary recognition in COSYdata Word Lab, linked from the COSYtools reference tool.
+2. Word Lab: vocabulary recognition for all 14 languages, number and plural for all 14, gender for
+   the eight languages with gendered nouns, and French articles and adjective agreement. The
+   COSYtools gender tools link to Word Lab and keep lookup, ending and case practice.
 3. Word Lab: vocabulary recall, families, relations and English quantifiers.
 4. Form Lab: declension and case government are live for Russian; error correction is next. The existing conjugation,
    verb + preposition, phrasal verb and collocation drills follow the bare lemma rule above.

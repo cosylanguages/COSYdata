@@ -1,0 +1,154 @@
+{
+  "schema": "cosy.practice.feed/1",
+  "owner": "COSYdata",
+  "lang": "br",
+  "facet": "word.number",
+  "level": "A2",
+  "count": 3,
+  "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:hin:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "hin",
+        "emoji": "🌤️",
+        "transcription": "/ˈhĩːn/",
+        "definition": "Hollad ar perzhioù zo heverk eus an amzer a ra en un tolead eus ar bed."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« hin » has a singular and a plural: « hinoù ». Example: An hin a zo tomm.",
+      "source": {
+        "entry": "br:hin:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a2/weather.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=hin"
+      },
+      "tags": [
+        "weather",
+        "temperature_climate"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:micher:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "micher",
+        "emoji": "💼",
+        "transcription": "/ˈmiʃːɛr/",
+        "definition": "Obererezh a vez graet evit gounit e vuhez."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« micher » has a singular and a plural: « micherioù ». Example: Micher ar c'helenner a zo pouezus.",
+      "source": {
+        "entry": "br:micher:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=micher"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:pobl:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "pobl",
+        "emoji": "👥",
+        "transcription": "/ˈpoːpˡ/",
+        "definition": "Hollad an dud a vev en ur vro."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« pobl » has a singular and a plural: « pobloù ». Example: Pobl a zo laouen.",
+      "source": {
+        "entry": "br:pobl:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=pobl"
+      },
+      "tags": [
+        "society",
+        "community"
+      ]
+    }
+  ]
+}

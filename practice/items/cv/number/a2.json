@@ -1,0 +1,56 @@
+{
+  "schema": "cosy.practice.feed/1",
+  "owner": "COSYdata",
+  "lang": "cv",
+  "facet": "word.number",
+  "level": "A2",
+  "count": 1,
+  "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:pultaru:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "пултару",
+        "definition": "Шухӑш, ӗҫ тума вӑй."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« пултару » is uncountable, so it is used in the singular only. Example: Унӑн пултару пысӑк.",
+      "source": {
+        "entry": "cv:pultaru:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/education.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BF%D1%83%D0%BB%D1%82%D0%B0%D1%80%D1%83"
+      },
+      "tags": [
+        "education",
+        "school_subjects"
+      ]
+    }
+  ]
+}
