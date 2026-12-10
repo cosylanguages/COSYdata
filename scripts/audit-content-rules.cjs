@@ -213,9 +213,6 @@ function frenchVerbCandidates(token) {
 // One deliberate Latin-script string. Everything else must use the entry script.
 const SCRIPT_EXCEPTION_NOTES = new Map([
   ['ru:stavit-tochki-nad-i:idiom', 'The Latin i is part of the idiom.'],
-  ['el:in-dubio-pro-reo:noun', 'Latin legal maxim quoted in a C2 law example.'],
-  ['el:nulla-poena-sine-lege:noun', 'Latin legal maxim quoted in a C2 law example.'],
-  ['el:ne-bis-in-idem:noun', 'Latin legal maxim quoted in a C2 law example.'],
   ['ru:in-dubio-pro-reo:noun', 'Latin legal maxim quoted in a C2 law example.'],
   ['ru:nulla-poena-sine-lege:noun', 'Latin legal maxim quoted in a C2 law example.'],
   ['ru:ne-bis-in-idem:noun', 'Latin legal maxim quoted in a C2 law example.'],

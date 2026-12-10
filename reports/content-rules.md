@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 45647 |
+| Entries scanned | 45644 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 0 |
 | Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
 | Strings with above-level content words | 1772 |
-| Strings with many unknown words | 15775 |
+| Strings with many unknown words | 15770 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -32,7 +32,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 654 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | de | 2550 | 0 | 0 | 0 | 0 | 6 | 3 | 0 |
-| el | 3358 | 0 | 0 | 0 | 0 | 37 | 2578 | 0 |
+| el | 3355 | 0 | 0 | 0 | 0 | 37 | 2573 | 0 |
 | en | 13859 | 0 | 0 | 0 | 0 | 1242 | 77 | 1 |
 | es | 2314 | 0 | 0 | 0 | 0 | 130 | 760 | 1 |
 | fr | 5909 | 0 | 0 | 0 | 0 | 30 | 2 | 0 |
@@ -59,9 +59,6 @@ None.
 
 Accepted exceptions:
 - `ru:stavit-tochki-nad-i:idiom` (The Latin i is part of the idiom.)
-- `el:in-dubio-pro-reo:noun` (Latin legal maxim quoted in a C2 law example.)
-- `el:nulla-poena-sine-lege:noun` (Latin legal maxim quoted in a C2 law example.)
-- `el:ne-bis-in-idem:noun` (Latin legal maxim quoted in a C2 law example.)
 - `ru:in-dubio-pro-reo:noun` (Latin legal maxim quoted in a C2 law example.)
 - `ru:nulla-poena-sine-lege:noun` (Latin legal maxim quoted in a C2 law example.)
 - `ru:ne-bis-in-idem:noun` (Latin legal maxim quoted in a C2 law example.)
