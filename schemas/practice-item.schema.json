@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cosylanguages.github.io/COSYdata/schemas/practice-item.schema.json",
+  "title": "COSY practice item",
+  "description": "One question in a practice session. The id is the vocabulary entry id plus a facet path, so the same word keeps one identity across every COSY practice surface.",
+  "type": "object",
+  "required": ["schema", "id", "owner", "lang", "facet", "format", "prompt", "stimulus", "answer", "explain", "source"],
+  "properties": {
+    "schema": {
+      "const": "cosy.practice.item/1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}:[^#\\s]+#[a-z0-9][a-z0-9.-]*(?::[a-z0-9][a-z0-9.-]*)*$",
+      "description": "Vocabulary entry id plus #facet, for example fr:chat:noun#gender."
+    },
+    "owner": {
+      "enum": ["COSYdata", "COSYtools", "COSYpractice"]
+    },
+    "lang": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}$"
+    },
+    "level": {
+      "enum": ["A1", "A2", "B1", "B2", "C1", "C2"]
+    },
+    "facet": {
+      "type": "string",
+      "pattern": "^(word|form|skill)\\.[a-z0-9][a-z0-9.-]*$"
+    },
+    "format": {
+      "enum": ["classify", "choice", "type", "blank", "order", "match", "conjugate", "correct", "speak", "write", "mixed"]
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "instruction": {
+      "type": "string"
+    },
+    "stimulus": {
+      "type": "object",
+      "required": ["text"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "emoji": { "type": "string" },
+        "transcription": { "type": "string" },
+        "definition": { "type": "string" },
+        "example": { "type": "string" },
+        "audio": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "options": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["value", "label"],
+        "properties": {
+          "value": { "type": "string" },
+          "label": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "answer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "accepted": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "explain": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "required": ["entry", "repo"],
+      "properties": {
+        "entry": { "type": "string" },
+        "repo": { "enum": ["COSYdata", "COSYtools", "COSYpractice"] },
+        "path": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "links": {
+      "type": "object",
+      "properties": {
+        "entry": { "type": "string" },
+        "tool": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": false
+}

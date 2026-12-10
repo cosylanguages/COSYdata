@@ -134,3 +134,27 @@ For policies, sources, domain rules, allowed forms, counting rules, and parity t
 - **Grammar-field corruption can look like a valid string.** `gender: "i"`/`"e"` and `plural_form: "il"`/`"la"` passed the old schema because `gender` was unconstrained. `schemas/vocabulary.schema.json` now restricts `gender` to `masculine`, `feminine`, `neuter`, `common` and the Russian pluralia-tantum convention `plural`; `npm run audit:units` also gates article-like `plural_form` values. `plural_form` equal to the singular is valid for German invariant nouns and is not gated.
 - **Valency labels are canonical, not free text.** Add a new label to `shared/valency-patterns.json` and to the language's `allowed` list before using it; `npm run check:valency` rejects unknown labels and transitivity conflicts. Intransitive, impersonal and ambitransitive verbs with no selected complement should have no `valency`, not an empty array. Use `governs_case` for case government, not a second pattern vocabulary.
 - **`governs_case` is allowed on verbs and verb idioms**, not only prepositions. German dative-object verbs are `transitive` with `governs_case: "dative"`; German ditransitive verbs use `sb sth` with `["accusative", "dative"]`; two person objects use `sb sb`. Spanish direct objects use `"accusative"`, and ditransitive verbs use `["accusative", "dative"]`. German (381 entries with valency), French (351) and Italian (363) are complete A1-C2; Spanish (221) is complete A1-B2 after C1/C2 were removed on 2026-12-08; and Portuguese A1-A2 is complete (160); the remaining languages are tracked in `reports/valency.md` and `docs/valency-patterns.md`.
+
+### Practice surfaces
+
+Practice is split by the question each repository answers: COSYdata owns word knowledge
+(`word.*`), COSYtools owns form (`form.*`), COSYpractice owns skill (`skill.*`). The ownership
+table is `taxonomy/practice-facets.json`; the contract is `docs/practice.md`.
+
+Word Lab (`products/word-lab/`) is the COSYdata drill host. It renders generated items from
+`practice/items/<lang>/<facet>/<level>.json`, never hand-written questions. The first facets are
+French noun gender, adjective agreement and vocabulary recognition. Regenerate and check with:
+
+```
+npm run build:practice
+npm run check:practice
+npm run test:practice
+```
+
+Progress uses COSYpractice's study store (`cosy_study_v1`) through the vendored
+`shared/vendor/practice-kit/`. Bump the pinned source commit in
+`scripts/sync-ecosystem-assets.cjs` to update it; never edit a vendored file. Entries without a
+grammatical gender (Latin maxims, English nouns) produce no gender item. Adjectives without a
+distinct feminine and at least three distinct forms produce no agreement item. Vocabulary items
+need a definition of at least 12 characters; distractors come from the same level.
+

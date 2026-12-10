@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cosylanguages.github.io/COSYdata/schemas/taxonomy-practice-facets.schema.json",
+  "title": "COSY practice facet registry",
+  "description": "The single ownership table for practice facets. A facet belongs to exactly one repository, and its prefix must match that repository's domain.",
+  "type": "object",
+  "required": ["version", "owners", "facets"],
+  "properties": {
+    "version": { "const": 1 },
+    "owners": {
+      "type": "object",
+      "required": ["COSYdata", "COSYtools", "COSYpractice"],
+      "additionalProperties": false,
+      "properties": {
+        "COSYdata": { "$ref": "#/$defs/owner" },
+        "COSYtools": { "$ref": "#/$defs/owner" },
+        "COSYpractice": { "$ref": "#/$defs/owner" }
+      }
+    },
+    "facets": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/facet" }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "owner": {
+      "type": "object",
+      "required": ["domain", "surface", "url", "question"],
+      "properties": {
+        "domain": { "enum": ["word", "form", "skill"] },
+        "surface": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri" },
+        "question": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "facet": {
+      "type": "object",
+      "required": ["id", "title", "owner", "status", "formats", "source", "languages", "notes"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^(word|form|skill)\\.[a-z0-9][a-z0-9.-]*$" },
+        "title": { "type": "string", "minLength": 1 },
+        "owner": { "enum": ["COSYdata", "COSYtools", "COSYpractice"] },
+        "status": { "enum": ["live", "pilot", "planned"] },
+        "formats": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "enum": ["classify", "choice", "type", "blank", "order", "match", "conjugate", "correct", "speak", "write", "mixed"] }
+        },
+        "source": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "languages": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^[a-z]{2,3}$" }
+        },
+        "notes": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": { "properties": { "id": { "pattern": "^word\\." } } },
+          "then": { "properties": { "owner": { "const": "COSYdata" } } }
+        },
+        {
+          "if": { "properties": { "id": { "pattern": "^form\\." } } },
+          "then": { "properties": { "owner": { "const": "COSYtools" } } }
+        },
+        {
+          "if": { "properties": { "id": { "pattern": "^skill\\." } } },
+          "then": { "properties": { "owner": { "const": "COSYpractice" } } }
+        }
+      ]
+    }
+  }
+}

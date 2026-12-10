@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Lab — gender, agreement and vocabulary drills | COSYdata</title>
+  <meta name="description" content="Practise noun gender, adjective agreement and vocabulary with questions generated from the COSYdata dictionary entries. Progress is shared with the other COSY practice surfaces." />
+  <link rel="canonical" href="https://cosylanguages.github.io/COSYdata/products/word-lab/" />
+  <link rel="icon" href="favicon.png" type="image/png" sizes="192x192" />
+
+  <meta property="og:title" content="Word Lab — gender, agreement and vocabulary drills | COSYdata" />
+  <meta property="og:description" content="Gender, adjective agreement and vocabulary drills generated from the dictionary entries, with shared spaced-repetition progress." />
+  <meta property="og:url" content="https://cosylanguages.github.io/COSYdata/products/word-lab/" />
+  <meta property="og:type" content="website" />
+
+  <script src="../../shared/cosy-theme.js"></script>
+  <link rel="stylesheet" href="../../shared/vendor/css/fonts.css" />
+  <link rel="stylesheet" href="../../shared/vendor/tokens.css" />
+  <link rel="stylesheet" href="../../shared/vendor/css/ecosystem-strip.css?v=20261202-3" />
+  <link rel="stylesheet" href="./word-lab.css" />
+</head>
+<body>
+  <div data-ecosystem-strip data-self="data"></div>
+
+  <header class="wl-topbar">
+    <a class="wl-back" href="../../index.html">← COSYdata</a>
+    <span class="wl-topbar-title">Word Lab</span>
+    <button type="button" class="wl-theme" data-cosy-theme-toggle aria-label="Switch theme">Theme</button>
+  </header>
+
+  <main class="wl-main">
+    <section class="wl-hero">
+      <p class="wl-eyebrow">Practice what this repository knows</p>
+      <h1 class="wl-title">Word Lab</h1>
+      <p class="wl-lede">
+        Gender, agreement and vocabulary drills built from the dictionary entries themselves.
+        Your progress stays in this browser and is shared with the other COSY practice surfaces.
+      </p>
+      <nav class="wl-facets" aria-label="Word Lab drills">
+        <button type="button" class="wl-facet is-active" data-facet="word.gender" aria-current="page">Gender</button>
+        <button type="button" class="wl-facet" data-facet="word.agreement">Agreement</button>
+        <button type="button" class="wl-facet" data-facet="word.vocab.recognize">Vocabulary</button>
+        <button type="button" class="wl-facet" disabled>Families <span>soon</span></button>
+      </nav>
+    </section>
+
+    <section class="wl-setup" id="wl-setup" aria-labelledby="wl-setup-title">
+      <h2 class="wl-h2" id="wl-setup-title">Start a set</h2>
+      <div class="wl-controls">
+        <label class="wl-field">
+          <span>Language</span>
+          <select id="wl-lang">
+            <option value="fr">French</option>
+          </select>
+        </label>
+        <label class="wl-field">
+          <span>Level</span>
+          <select id="wl-level"></select>
+        </label>
+        <button type="button" class="wl-btn" id="wl-start">Start 10 questions</button>
+      </div>
+      <p class="wl-status" id="wl-status">Loading the deck…</p>
+      <p class="wl-error" id="wl-error" role="alert" hidden></p>
+    </section>
+
+    <section class="wl-session" id="wl-session" hidden aria-labelledby="wl-question">
+      <div class="wl-progress">
+        <span id="wl-count">1 / 10</span>
+        <div class="wl-track" id="wl-track" role="progressbar" aria-label="Set progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <i id="wl-fill"></i>
+        </div>
+        <span id="wl-score">0 correct</span>
+      </div>
+
+      <article class="wl-card">
+        <p class="wl-instruction" id="wl-instruction">Masculine or feminine?</p>
+        <h2 class="wl-word" id="wl-question">—</h2>
+        <div class="wl-meta" id="wl-meta"></div>
+        <div class="wl-options" id="wl-options" role="group" aria-labelledby="wl-question"></div>
+        <p class="wl-feedback" id="wl-feedback" role="status" aria-live="polite" hidden></p>
+        <div class="wl-card-actions">
+          <div class="wl-card-links">
+            <a class="wl-link" id="wl-entry-link" href="../../index.html">Open the dictionary entry</a>
+            <a class="wl-link" id="wl-tool-link" href="https://cosylanguages.github.io/COSYtools/" target="_blank" rel="noopener">Open the reference</a>
+          </div>
+          <button type="button" class="wl-btn" id="wl-next" hidden>Next question</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="wl-done" id="wl-done" hidden aria-labelledby="wl-done-title">
+      <p class="wl-eyebrow">Set complete</p>
+      <h2 class="wl-title wl-title-small" id="wl-done-title">—</h2>
+      <p class="wl-lede" id="wl-done-copy"></p>
+      <div class="wl-done-actions">
+        <button type="button" class="wl-btn" id="wl-again">Practise again</button>
+        <a class="wl-link" href="../../index.html">Back to COSYdata</a>
+      </div>
+    </section>
+
+    <section class="wl-about" aria-labelledby="wl-about-title">
+      <h2 class="wl-h2" id="wl-about-title">How this works</h2>
+      <p>
+        Each question is generated from a dictionary entry. The answer is the entry's own field — its
+        gender for a noun, its four forms for an adjective, its definition for a word — never a guess.
+        Gender questions ask for the entry's gender; agreement questions place an adjective next to a
+        singular noun and ask for the form that agrees; vocabulary questions ask which definition
+        matches the word. Progress is written to the shared <code>cosy_study_v1</code> store, so the
+        same word is scheduled the same way in Practice Studio.
+      </p>
+      <p>
+        Ownership: gender, agreement and vocabulary belong to COSYdata; conjugation, declension and collocations
+        belong to <a href="https://cosylanguages.github.io/COSYtools/practice/">COSYtools Form Lab</a>; speaking and
+        writing belong to <a href="https://cosylanguages.github.io/COSYpractice/">COSYpractice</a>. The contract is in
+        <a href="../../docs/practice.md">docs/practice.md</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="wl-footer">
+    <p>Generated from <code>vocabulary/fr/</code>. No question is written by hand.</p>
+    <p class="wl-fine">COSYdata is the data layer of the COSY Languages ecosystem. No sibling repository is needed to render this page.</p>
+  </footer>
+
+  <noscript><p class="wl-main wl-status">Word Lab runs in the browser, so JavaScript is required.</p></noscript>
+
+  <script src="../../shared/vendor/practice-kit/scheduler.js"></script>
+  <script src="../../shared/vendor/practice-kit/store.js"></script>
+  <script src="./word-lab.js"></script>
+  <script src="../../shared/vendor/js/ecosystem-strip.js?v=20261202-3" defer></script>
+</body>
+</html>

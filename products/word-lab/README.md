@@ -1,0 +1,79 @@
+# Word Lab
+
+Practice what this repository knows. The first three drills are French noun gender, adjective
+agreement and vocabulary recognition: a word from `vocabulary/fr/`, a short answer, and an
+explanation taken from the entry itself. Gender answers come from the entry's `gender` field;
+agreement answers come from the entry's four adjective forms; vocabulary answers come from the
+entry's definition. None is a guess.
+
+## Files
+
+| File | Role |
+| --- | --- |
+| `index.html` | Markup only. Empty containers, no questions. |
+| `word-lab.css` | Layout and accents. Colour, spacing and type come from tokens. |
+| `word-lab.js` | Loads the selected facet's item feed, runs a set and grades answers. |
+
+## What it needs
+
+Everything below is read at runtime. Nothing else in the repository is touched.
+
+```
+products/word-lab/                         this folder, self-contained
+products/word-lab/favicon.png              favicon
+shared/cosy-theme.js                       theme toggle
+shared/vendor/css/fonts.css                self-hosted fonts
+shared/vendor/tokens.css                   design tokens
+shared/vendor/css/ecosystem-strip.css      ecosystem strip styling
+shared/vendor/js/ecosystem-strip.js        ecosystem strip
+shared/vendor/practice-kit/scheduler.js    canonical SRS scheduler from COSYpractice
+shared/vendor/practice-kit/store.js        canonical study store (cosy_study_v1)
+practice/manifest.json                     what COSYdata publishes
+practice/items/fr/gender/index.json        gender levels and counts
+practice/items/fr/gender/<level>.json      gender shards (a1..c2)
+practice/items/fr/agreement/index.json     agreement levels and counts
+practice/items/fr/agreement/<level>.json   agreement shards (a1..c2)
+practice/items/fr/vocab.recognize/index.json   vocabulary levels and counts
+practice/items/fr/vocab.recognize/<level>.json vocabulary shards (a1..a2)
+```
+
+Paths are relative, so the folder works at this depth. To move it deeper, move the `../../`
+prefix of the shared and practice paths with it.
+
+## How it works
+
+1. Read `practice/manifest.json` to find the selected facet (`word.gender`,
+   `word.agreement` or `word.vocab.recognize`) for the selected language.
+2. Read that deck's `index.json` to populate the level selector.
+3. Fetch one level shard. Every item carries the entry id, the prompt, the options, the answer,
+   the explanation and the source path.
+4. Ask up to ten questions. Due items come first, then new ones; when neither is left, the set is
+   filled from the level at random.
+5. Grade each answer `good` or `again` into COSYpractice's study store. The store key is
+   `cosy_study_v1` and the item id is the vocabulary entry id plus `#gender`,
+   `#agreement:fs`/`#agreement:ms` or `#vocab:recognize`, so Practice Studio schedules the same
+   word the same way.
+
+## Editing
+
+Change the feed through its generator, never here:
+
+```
+npm run build:practice
+```
+
+The page renders whatever the feed says. If a level is missing, the selector does not offer it.
+
+## Checking
+
+```
+npm run check:practice     # registry, schema, ids and feeds are consistent
+npm run test:practice      # the generator and the feed contract
+npm run test:products      # this folder still honours the product contract
+```
+
+## Ownership
+
+`word.gender`, `word.agreement` and `word.vocab.recognize` belong to COSYdata. Conjugation,
+declension and collocations belong to COSYtools; speaking, writing and mixed review belong to
+COSYpractice. The full contract is in [`docs/practice.md`](../../docs/practice.md).

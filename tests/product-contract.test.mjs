@@ -22,7 +22,8 @@ const PRODUCT_DIRS = fs
 
 const EXTERNAL = /^(https?:|mailto:|#|\/$)/;
 const SHARED_PREFIXES = ['shared/'];
-const DATA_FILES = ['stats.json', 'reports/quality.json', 'reports/quality-baseline.json', 'exports/manifest.json'];
+const DATA_FILES = ['stats.json', 'reports/quality.json', 'reports/quality-baseline.json', 'exports/manifest.json', 'practice/manifest.json'];
+const DATA_PREFIXES = ['practice/items/'];
 const ASSET_EXTENSIONS = /\.(css|js|json|png|svg|woff2?|ico)$/;
 
 // Assets are loaded by the page; navigation is only a link a reader may follow.
@@ -46,7 +47,7 @@ function resolve(productDir, ref) {
 }
 
 function isAllowed(productDir, target) {
-  return target.startsWith(`products/${productDir}/`) || SHARED_PREFIXES.some((prefix) => target.startsWith(prefix)) || DATA_FILES.includes(target);
+  return target.startsWith(`products/${productDir}/`) || SHARED_PREFIXES.some((prefix) => target.startsWith(prefix)) || DATA_FILES.includes(target) || DATA_PREFIXES.some((prefix) => target.startsWith(prefix));
 }
 
 test('every product has markup, styles, script and a README', () => {

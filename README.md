@@ -173,6 +173,32 @@ rotates by date. Proper names are limited to countries: city names are not dicti
 (`scripts/validate.cjs` rejects them), and the German calendars exclude the 15 country names because
 German capitalises every noun and the picker cannot tell a place name from a common noun.
 
+## Practice
+
+Practice is split by the question each repository answers. COSYdata owns word knowledge, COSYtools
+owns form, and COSYpractice owns skill.
+
+| Question | Owner | Surface |
+|---|---|---|
+| What is this word? | COSYdata | [Word Lab](./products/word-lab/) |
+| How does this word change? | COSYtools | [Form Lab](https://cosylanguages.github.io/COSYtools/practice/) |
+| Can I use it? | COSYpractice | [Practice Studio](https://cosylanguages.github.io/COSYpractice/) |
+
+Word Lab is the COSYdata drill host. Its first facets are French noun gender, adjective agreement
+and vocabulary recognition: questions are generated from `vocabulary/fr/` into
+`practice/items/fr/<facet>/<level>.json`, and the page renders them without a build step. Progress
+is written to COSYpractice's shared `cosy_study_v1` store, so the same word is scheduled the same
+way in every COSY practice surface.
+
+```
+npm run build:practice     # regenerate the item feeds
+npm run check:practice     # registry, schema, ids and feeds
+npm run test:practice      # generator and feed contract
+```
+
+The full contract, including the facet registry and the ID scheme, is in
+[`docs/practice.md`](./docs/practice.md).
+
 Emoji graphics: OpenMoji 17.0.0, CC BY-SA 4.0. See `THIRD_PARTY_NOTICES.md`.
 
 Copyright (c) 2025-2026 COSY Languages. All rights reserved.

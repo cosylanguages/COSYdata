@@ -22,7 +22,7 @@ const VENDOR = path.join(ROOT, 'shared', 'vendor');
 const MANIFEST = path.join(VENDOR, 'ASSETS.json');
 
 const LANGUAGES = 'https://cosylanguages.github.io/COSYlanguages';
-
+const PRACTICE_KIT = 'https://raw.githubusercontent.com/cosylanguages/COSYpractice/6ff4b8a3d5efbdafbef1346818917c004da7863f/_engine/study';
 
 const FONT_FILES = [
   'commissioner-cyrillic-ext-wght-normal.woff2',
@@ -77,6 +77,16 @@ const ASSETS = [
     dest: 'js/daily-directory.js',
     source: `${LANGUAGES}/js/daily-directory.js`,
     note: 'Daily directory card grid. Contains no asset URLs.'
+  },
+  {
+    dest: 'practice-kit/scheduler.js',
+    source: `${PRACTICE_KIT}/scheduler.js`,
+    note: 'Canonical spaced-repetition scheduler from COSYpractice. Word Lab uses the same boxes and grades as Practice Studio.'
+  },
+  {
+    dest: 'practice-kit/store.js',
+    source: `${PRACTICE_KIT}/store.js`,
+    note: 'Canonical study store from COSYpractice (localStorage key cosy_study_v1). Requires ./scheduler.js.'
   },
 ].concat(
   FONT_FILES.map((file) => ({

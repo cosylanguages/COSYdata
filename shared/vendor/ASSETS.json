@@ -143,6 +143,20 @@
       "note": "Cross-site navigation strip. Reads the shared cosy-auth key; contains no asset URLs."
     },
     {
+      "dest": "practice-kit/scheduler.js",
+      "source": "https://raw.githubusercontent.com/cosylanguages/COSYpractice/6ff4b8a3d5efbdafbef1346818917c004da7863f/_engine/study/scheduler.js",
+      "sha256": "21f5e6c1a317245d6519aefdb74d826818f20caba86797daba0ff71dfc9e0aa9",
+      "bytes": 6222,
+      "note": "Canonical spaced-repetition scheduler from COSYpractice. Word Lab uses the same boxes and grades as Practice Studio."
+    },
+    {
+      "dest": "practice-kit/store.js",
+      "source": "https://raw.githubusercontent.com/cosylanguages/COSYpractice/6ff4b8a3d5efbdafbef1346818917c004da7863f/_engine/study/store.js",
+      "sha256": "b8a0b65e352d8855f54d98da6155b12cf8f75e3d17b61e602f8b4d931f4adf35",
+      "bytes": 16599,
+      "note": "Canonical study store from COSYpractice (localStorage key cosy_study_v1). Requires ./scheduler.js."
+    },
+    {
       "dest": "tokens.css",
       "source": "https://cosylanguages.github.io/COSYlanguages/shared/css/tokens.css",
       "sha256": "bd1aef0d473ed927ce1589be04a90cfb5e1b4764fd19fabeea7390c6612fa082",
