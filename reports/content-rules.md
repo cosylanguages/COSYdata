@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 45419 |
+| Entries scanned | 45647 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 0 |
 | Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1756 |
-| Strings with many unknown words | 15546 |
+| Strings with above-level content words | 1772 |
+| Strings with many unknown words | 15775 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -32,7 +32,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 654 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | de | 2550 | 0 | 0 | 0 | 0 | 6 | 3 | 0 |
-| el | 3130 | 0 | 0 | 0 | 0 | 21 | 2349 | 0 |
+| el | 3358 | 0 | 0 | 0 | 0 | 37 | 2578 | 0 |
 | en | 13859 | 0 | 0 | 0 | 0 | 1242 | 77 | 1 |
 | es | 2314 | 0 | 0 | 0 | 0 | 130 | 760 | 1 |
 | fr | 5909 | 0 | 0 | 0 | 0 | 30 | 2 | 0 |
@@ -105,24 +105,40 @@ A string is listed when it has at least two content words above the entry level 
 - `el:mathaino:verb (A1, definitions)`: αποκτώ γνώσεις [αποκτω:A2, γνωσεις:B1]
 - `el:didasko:verb (A1, definitions)`: μεταδίδω γνώσεις σε άλλους [μεταδιδω:A2, γνωσεις:B1]
 - `el:akyrono:verb (A1, definitions)`: ματαιώνω μια προγραμματισμένη ενέργεια [ματαιωνω:A2, ενεργεια:B1]
+- `el:diacheirizomai:verb (A1, definitions)`: διοικώ ή κατευθύνω μια υπόθεση [διοικω:B1, κατευθυνω:B2, υποθεση:B2]
 - `el:kerdizo:verb (A1, definitions)`: βγαίνω πρώτος ή αποκτώ όφελος [αποκτω:A2, οφελος:B2]
 - `el:xekino:verb (A1, definitions)`: αρχίζω μια δραστηριότητα ή διαδρομή [δραστηριοτητα:A2, διαδρομη:C1]
 - `el:chamogelo:verb (A1, definitions)`: σηκώνω τις άκρες του στόματος σε έκφραση ευχαρίστησης [σηκωνω:A2, ακρες:A2]
 - `el:aristera:adverb (A1, definitions)`: προς την πλευρά που βρίσκεται αντίθετα από τη δεξιά [πλευρα:A2, αντιθετα:B2]
+- `el:eidikos:adjective (A1, examples)`: Χρειάζεται ειδικός εξοπλισμός για το άθλημα. [εξοπλισμος:A2, αθλημα:A2]
+- `el:m-aresei:verb (A1, definitions)`: Έχω θετική γνώμη ή συναίσθημα για κάτι. [γνωμη:B1, συναισθημα:A2]
+- `el:areso:verb (A1, definitions)`: Προκαλώ ευχάριστο συναισθήμα σε κάποιον. [προκαλω:B1, συναισθημα:A2]
 - `el:provlima:noun (A1, definitions)`: δύσκολη κατάσταση που ζητά λύση [κατασταση:A2, λυση:B1]
+- `el:mple:noun (A1, examples)`: Ο ουρανός είναι γαλάζιος, σχεδόν μπλε. [γαλαζιος:A2, σχεδον:A2]
+- `el:soma:noun (A1, examples)`: Το σώμα χρειάζεται άσκηση και ξεκούραση. [ασκηση:B1, ξεκουραση:A2]
 - `el:fotia:noun (A1, definitions)`: φως και θερμότητα από καύση [φως:A2, θερμοτητα:A2]
 - `el:episis:adverb (A1, definitions)`: ακόμη, επιπλέον [ακομη:A2, επιπλεον:A2]
 - `el:akoma:adverb (A1, definitions)`: ως αυτή τη στιγμή, επιπλέον [στιγμη:A2, επιπλεον:A2]
 - `el:syrtariera:noun (A1, definitions)`: Έπιπλο με συρτάρια. [επιπλο:A2, συρταρια:A2]
+- `el:mpasket:noun (A1, definitions)`: ομαδικό άθλημα με καλάθι [αθλημα:A2, καλαθι:A2]
+- `el:volei:noun (A1, definitions)`: άθλημα με φιλέ και μπάλα [αθλημα:A2, μπαλα:A2]
 - `el:kolympi:noun (A1, definitions)`: η αθλητική δραστηριότητα μέσα στο νερό [δραστηριοτητα:A2, μεσα:B2]
 - `el:tsanta-agoron:noun (A1, definitions)`: σακούλα για τα ψώνια [σακουλα:A2, ψωνια:A2]
 - `el:fortistis:noun (A1, definitions)`: εργαλείο για τη φόρτιση μπαταρίας [εργαλειο:A2, φορτιση:B1]
+- `el:chora:noun (A1, definitions)`: γεωγραφικό και πολιτικό κράτος [πολιτικο:B2, κρατος:A2]
 - `el:eisitirio:noun (A1, definitions)`: Έγγραφο που επιτρέπει τη μετακίνηση με μεταφορικό μέσο. [εγγραφο:A2, μεσο:B2]
 - `el:odontiatros:noun (A1, definitions)`: γιατρός ειδικός στη φροντίδα και θεραπεία των δοντιών [φροντιδα:A2, θεραπεια:B1]
 - `el:katharistis:noun (A1, definitions)`: εργαζόμενος που αναλαμβάνει τον καθαρισμό και τη φροντίδα χώρων [εργαζομενος:B1, φροντιδα:A2]
 - `el:grammateas:noun (A1, definitions)`: υπάλληλος γραφείου που απαντά σε κλήσεις και διαχειρίζεται έγγραφα [υπαλληλος:A2, εγγραφα:A2]
+- `el:giatreyomai:verb (A2, definitions)`: Ανακτώ την υγεία μου μετά από ασθένεια. [ανακτω:C2, ασθενεια:B1]
+- `el:timoro:verb (A2, definitions)`: Επιβάλλω ποινή σε κάποιον για παράβαση. [επιβαλλω:B1, ποινη:B2, παραβαση:B1]
+- `el:yposchomai:verb (A2, examples)`: Ο πολιτικός υποσχέθηκε βοήθεια στους πολίτες. [πολιτικος:B2, πολιτες:B1]
 - `el:fortizo:verb (A2, definitions)`: Δίνω ενέργεια σε μια συσκευή με ένα καλώδιο. [ενεργεια:B1, συσκευη:B1]
 - `el:syndesi:noun (A2, definitions)`: Η επαφή με το διαδίκτυο ή με ένα δίκτυο. [διαδικτυο:B1, δικτυο:B1]
+- `el:ekmetallevomai:verb (B1, definitions)`: Αξιοποιώ μια ευκαιρία ή καταχρώμαι κάποιον προς όφελός μου. [αξιοποιω:C2, οφελος:B2]
+- `el:epivallo:verb (B1, definitions)`: Υποχρεώνω κάποιον να δεχτεί έναν κανόνα ή ποινή. [υποχρεωνω:C2, ποινη:B2]
+- `el:epivallo:verb (B1, examples)`: Ο δικαστής επέβαλε πρόστιμο. [δικαστης:B2, προστιμο:B2]
+- `el:stochevo:verb (B1, examples)`: Η πολιτική στοχεύει στην ανάπτυξη. [πολιτικη:B2, αναπτυξη:B2]
 - `en:lie-down:phrase (A1, definitions)`: to rest in a flat position [rest:A2, position:B1]
 - `en:break:verb (A1, definitions)`: to separate into pieces by force [separate:A2, force:A2]
 - `en:learn:verb (A1, definitions)`: to gain knowledge skill study [gain:B1, knowledge:A2, skill:A2]
@@ -166,22 +182,6 @@ A string is listed when it has at least two content words above the entry level 
 - `en:walk:verb (A1, definitions)`: to move on foot at a regular speed [regular:A2, speed:A2]
 - `en:touch:verb (A1, definitions)`: to put hand on a surface or item [surface:B1, item:A2]
 - `en:fly:verb (A1, definitions)`: to move through air using wings [air:A2, wings:A2]
-- `en:shave:verb (A1, definitions)`: to remove beard hair with razor [remove:B1, beard:A2]
-- `en:plug:verb (A1, definitions)`: to connect a machine to power [connect:A2, power:A2]
-- `en:mix:verb (A1, definitions)`: to combine ingredients together [combine:A2, ingredients:A2]
-- `en:kiss:verb (A1, definitions)`: to touch someone with your lips to show love or greeting [lips:A2, greeting:B1]
-- `en:world:noun (A1, definitions)`: the earth with all its land [earth:A2, all:A2, land:A2]
-- `en:dog:noun (A1, definitions)`: a loyal pet animal that barks [loyal:A2, pet:A2, barks:A2]
-- `en:fish:noun (A1, definitions)`: a creature that lives and swims in water [creature:A2, lives:A2]
-- `en:pig:noun (A1, examples)`: The pig plays in wet mud. [plays:A2, mud:B1]
-- `en:tiger:noun (A1, definitions)`: a large wild cat with stripes [wild:A2, stripes:B1]
-- `en:farm:noun (A1, definitions)`: land used for growing food crops [land:A2, crops:B1]
-- `en:insect:noun (A1, examples)`: Protect your skin against insect bites. [protect:A2, bites:A2]
-- `en:on:preposition (A1, definitions)`: touching upper surface of something [upper:B1, surface:B1]
-- `en:off:preposition (A1, definitions)`: away from or removing something [away:A2, removing:B1]
-- `en:belt:noun (A1, definitions)`: a band worn around waist trousers [band:A2, waist:A2]
-- `en:clothes:noun (A1, definitions)`: things worn to cover human body [cover:B1, human:B1]
-- `en:t-shirt:noun (A1, definitions)`: a simple short-sleeved shirt without buttons [simple:A2, sleeved:B1]
 
 ### 3.2 Strings with many unknown words
 
