@@ -198,10 +198,21 @@ function vocabularyItem(entry, file, pool) {
   const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
   if (!word || definition.length < 12 || /^\p{Lu}/u.test(word)) return null;
 
+  const lowerWord = word.toLowerCase();
+  const synonyms = new Set(
+    (Array.isArray(entry.synonyms) ? entry.synonyms : []).map((value) => String(value).toLowerCase())
+  );
   const candidates = pool.filter(function (other) {
     if (other.entry.id === entry.id) return false;
     if (other.definition === definition) return false;
-    return !other.definition.toLowerCase().includes(word.toLowerCase());
+    const otherWord = String(other.entry.word || '').trim().toLowerCase();
+    if (otherWord === lowerWord || synonyms.has(otherWord)) return false;
+    if (Array.isArray(other.entry.synonyms)) {
+      for (const value of other.entry.synonyms) {
+        if (String(value).toLowerCase() === lowerWord) return false;
+      }
+    }
+    return !other.definition.toLowerCase().includes(lowerWord);
   });
   const similar = candidates.filter(function (other) {
     return other.definition.length >= definition.length * 0.5 && other.definition.length <= definition.length * 2;
