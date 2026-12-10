@@ -6,14 +6,14 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **43,031**
-- Entries inside declared scope: **38,988**
-- Missing against in-scope floors: **17,081** entries
-- Missing pronunciation (IPA or transliteration): **2,503**
+- Entries audited: **45,502**
+- Entries inside declared scope: **41,663**
+- Missing against in-scope floors: **14,761** entries
+- Missing pronunciation (IPA or transliteration, excluding idioms and proverbs): **32**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
 - Duplicate word+form+sense groups: **0**
-- Level/folder mismatches: **100**
+- Level/folder mismatches: **0**
 
 ## Coverage matrix
 
@@ -25,17 +25,17 @@ Missing themes are measured against the English theme set at the same level: the
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `ba` | 900 | **933** ! | - (0) | - (0) | - (0) | - (0) | 1833 | 267 |
 | `br` | **572** ! | **12** ! | - (0) | - (0) | - (0) | - (0) | 584 | 1516 |
-| `cv` | **597** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 598 | 1502 |
+| `cv` | **595** ! | **1** ! | - (0) | - (0) | - (0) | - (0) | 596 | 1504 |
 | `de` | 933 | **628** ! | - (133) | - (90) | - (68) | - (142) | 1994 | 572 |
-| `el` | 1196 | 1213 | **266** ! | **228** ! | - (84) | - (143) | 3130 | 2506 |
+| `el` | 1196 | 1211 | **265** ! | **228** ! | - (84) | - (143) | 3127 | 2507 |
 | `en` | 1776 | 3049 | 3263 | 2827 | 1974 | - (970) | 13859 | 0 |
 | `es` | 900 | 1200 | - (102) | - (97) | - (0) | - (0) | 2299 | 0 |
-| `fr` | 1782 | 1309 | **1051** ! | **636** ! | **554** ! | - (447) | 5779 | 1759 |
+| `fr` | 1782 | 1309 | **1050** ! | **636** ! | **554** ! | - (447) | 5778 | 1760 |
 | `hy` | **576** ! | **10** ! | - (3) | - (131) | - (90) | - (128) | 938 | 1514 |
-| `it` | 1325 | **805** ! | **892** ! | **462** ! | - (355) | - (191) | 4030 | 2041 |
-| `ka` | **586** ! | **11** ! | - (2) | - (133) | - (90) | - (126) | 948 | 1503 |
-| `pt` | **710** ! | **566** ! | - (72) | - (80) | - (77) | - (140) | 1645 | 824 |
-| `ru` | 993 | **1115** ! | **371** ! | **390** ! | **247** ! | - (149) | 3265 | 3077 |
+| `it` | 1325 | **805** ! | **891** ! | **462** ! | - (355) | - (191) | 4029 | 2042 |
+| `ka` | 1155 | 1302 | - (7) | - (129) | - (90) | - (126) | 2809 | 0 |
+| `pt` | 900 | 1200 | - (84) | - (80) | - (0) | - (0) | 2264 | 0 |
+| `ru` | 993 | **1115** ! | **369** ! | **390** ! | **247** ! | - (149) | 3263 | 3079 |
 | `tt` | 929 | 1200 | - (0) | - (0) | - (0) | - (0) | 2129 | 0 |
 
 ## Priority ranking
@@ -44,19 +44,19 @@ Languages sorted by the number of entries missing inside their declared scope. S
 
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | `ru` | 3116 | 3077 | 46 |
-| 2 | `el` | 2903 | 2506 | 46 |
-| 3 | `it` | 3484 | 2041 | 1 |
-| 4 | `fr` | 5332 | 1759 | 2 |
+| 1 | `ru` | 3114 | 3079 | 46 |
+| 2 | `el` | 2900 | 2507 | 46 |
+| 3 | `it` | 3483 | 2042 | 1 |
+| 4 | `fr` | 5331 | 1760 | 2 |
 | 5 | `br` | 584 | 1516 | 49 |
 | 6 | `hy` | 586 | 1514 | 53 |
-| 7 | `ka` | 597 | 1503 | 52 |
-| 8 | `cv` | 598 | 1502 | 54 |
-| 9 | `pt` | 1276 | 824 | 28 |
-| 10 | `de` | 1561 | 572 | 20 |
-| 11 | `ba` | 1833 | 267 | 0 |
-| 12 | `en` | 12889 | 0 | 0 |
-| 13 | `es` | 2100 | 0 | 0 |
+| 7 | `cv` | 596 | 1504 | 54 |
+| 8 | `de` | 1561 | 572 | 20 |
+| 9 | `ba` | 1833 | 267 | 0 |
+| 10 | `en` | 12889 | 0 | 0 |
+| 11 | `es` | 2100 | 0 | 0 |
+| 12 | `ka` | 2457 | 0 | 0 |
+| 13 | `pt` | 2100 | 0 | 0 |
 | 14 | `tt` | 2129 | 0 | 0 |
 
 ## Per-language detail
@@ -77,15 +77,15 @@ Declared scope: A1 → A2. In-scope entries: 584. Missing against floors: **1516
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 572 | 900 | 328 | activities, arts, leisure, measurement, nature, navigation, objects, personality, shapes, society, sports, technology, transport |
-| A2 | 12 | 1200 | 1188 | activities, animals, arts, body, business, clothing, colors, communication, crime, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, sports, technology, time, transport |
+| A2 | 12 | 1200 | 1188 | activities, animals, arts, body, business, clothing, colors, communication, crime, descriptors, education, emotions, family, food, general, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, sports, technology, time, transport, travel |
 
 ### `cv`
 
-Declared scope: A1 → A2. In-scope entries: 598. Missing against floors: **1502**. Missing core themes: **54**.
+Declared scope: A1 → A2. In-scope entries: 596. Missing against floors: **1504**. Missing core themes: **54**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 597 | 900 | 303 | activities, arts, colors, leisure, measurement, media, navigation, objects, personality, shapes, shopping, sports, technology, transport |
+| A1 | 595 | 900 | 305 | activities, arts, colors, leisure, measurement, media, navigation, objects, personality, shapes, shopping, sports, technology, transport |
 | A2 | 1 | 1200 | 1199 | actions, activities, animals, arts, body, business, clothing, colors, crime, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, travel, weather, work |
 
 ### `de`
@@ -99,13 +99,13 @@ Declared scope: A1 → A2. In-scope entries: 1561. Missing against floors: **572
 
 ### `el`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2903. Missing against floors: **2506**. Missing core themes: **46**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2900. Missing against floors: **2507**. Missing core themes: **46**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1196 | 900 | 0 | activities, arts, media, navigation, personality, sports, transport |
-| A2 | 1213 | 1200 | 0 | — |
-| B1 | 266 | 1500 | 1234 | activities, animals, business, clothing, crime, descriptors, internet, leisure, measurement, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, time, transport, weather |
+| A2 | 1211 | 1200 | 0 | — |
+| B1 | 265 | 1500 | 1235 | activities, animals, business, clothing, crime, descriptors, internet, leisure, measurement, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, time, transport, weather |
 | B2 | 228 | 1500 | 1272 | activities, animals, business, crime, family, geography, internet, measurement, navigation, numbers, objects, personality, religion, sports, time, transport, travel, weather |
 
 ### `en`
@@ -131,13 +131,13 @@ Declared scope: A1 → A2. In-scope entries: 2100. Missing against floors: **0**
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 5332. Missing against floors: **1759**. Missing core themes: **2**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 5331. Missing against floors: **1760**. Missing core themes: **2**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1782 | 900 | 0 | — |
 | A2 | 1309 | 1200 | 0 | — |
-| B1 | 1051 | 1500 | 449 | navigation |
+| B1 | 1050 | 1500 | 450 | navigation |
 | B2 | 636 | 1500 | 864 | — |
 | C1 | 554 | 1000 | 446 | transport |
 
@@ -148,46 +148,46 @@ Declared scope: A1 → A2. In-scope entries: 586. Missing against floors: **1514
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 576 | 900 | 324 | activities, arts, colors, general, leisure, measurement, media, navigation, objects, personality, shapes, shopping, society, sports, technology |
-| A2 | 10 | 1200 | 1190 | activities, animals, arts, body, business, clothing, colors, crime, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, weather, work |
+| A2 | 10 | 1200 | 1190 | activities, animals, arts, body, business, clothing, colors, crime, descriptors, education, emotions, family, food, general, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, time, transport, travel, weather, work |
 
 ### `it`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3484. Missing against floors: **2041**. Missing core themes: **1**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3483. Missing against floors: **2042**. Missing core themes: **1**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1325 | 900 | 0 | — |
 | A2 | 805 | 1200 | 395 | — |
-| B1 | 892 | 1500 | 608 | — |
+| B1 | 891 | 1500 | 609 | — |
 | B2 | 462 | 1500 | 1038 | sports |
 
 ### `ka`
 
-Declared scope: A1 → A2. In-scope entries: 597. Missing against floors: **1503**. Missing core themes: **52**.
+Declared scope: A1 → A2. In-scope entries: 2457. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 586 | 900 | 314 | activities, arts, colors, general, leisure, measurement, media, navigation, objects, personality, shapes, shopping, society, sports, technology |
-| A2 | 11 | 1200 | 1189 | activities, animals, arts, body, business, clothing, colors, crime, descriptors, education, emotions, family, food, general, geography, grammar, health, housing, leisure, measurement, media, money, nature, navigation, numbers, objects, personality, philosophy, science, shapes, shopping, society, sports, technology, transport, weather, work |
+| A1 | 1155 | 900 | 0 | — |
+| A2 | 1302 | 1200 | 0 | — |
 
 ### `pt`
 
-Declared scope: A1 → A2. In-scope entries: 1276. Missing against floors: **824**. Missing core themes: **28**.
+Declared scope: A1 → A2. In-scope entries: 2100. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 710 | 900 | 190 | activities, arts, colors, leisure, measurement, media, nature, navigation, objects, personality, shapes, shopping, society, sports, transport |
-| A2 | 566 | 1200 | 634 | activities, business, colors, crime, general, measurement, media, numbers, personality, philosophy, science, shapes, sports |
+| A1 | 900 | 900 | 0 | — |
+| A2 | 1200 | 1200 | 0 | — |
 
 ### `ru`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 3116. Missing against floors: **3077**. Missing core themes: **46**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 3114. Missing against floors: **3079**. Missing core themes: **46**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 993 | 900 | 0 | arts, measurement, media, personality, shapes, transport |
 | A2 | 1115 | 1200 | 85 | body, clothing, colors, personality, science, transport |
-| B1 | 371 | 1500 | 1129 | activities, animals, body, clothing, crime, internet, law, measurement, navigation, numbers, shapes, shopping, sports |
+| B1 | 369 | 1500 | 1131 | activities, animals, body, clothing, crime, internet, law, measurement, navigation, numbers, shapes, shopping, sports |
 | B2 | 390 | 1500 | 1110 | activities, animals, business, crime, food, geography, internet, navigation, numbers, religion, transport, weather |
 | C1 | 247 | 1000 | 753 | arts, body, business, crime, environment, general, grammar, media, transport |
 
@@ -208,108 +208,9 @@ These are not editorial judgements; each one is checkable against the data.
 
 None.
 
-### Level/folder mismatches (100)
+### Level/folder mismatches (0)
 
-- `fr:retrouver:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
-- `fr:reflechir:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
-- `fr:assister:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
-- `fr:participer:verb` is in `b1/` but carries level A2 (fr/b1/actions.json).
-- `fr:magnifique:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
-- `fr:divers:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
-- `fr:humoristique:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:identique:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
-- `fr:complet:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
-- `fr:analytique:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:attrayant:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:classique:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
-- `fr:colonial:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:divin:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:expert:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
-- `fr:hante:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:imminent:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:lucide:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:monetaire:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:obscur:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:occidental:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:pertinent:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:poignant:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:prompt:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:recurrent:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:secondaire:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
-- `fr:sensible:adjective` is in `b1/` but carries level A2 (fr/b1/descriptors.json).
-- `fr:souverain:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:theatral:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:trivial:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:trompeur:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:troublant:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:vif:adjective` is in `b1/` but carries level B2 (fr/b1/descriptors.json).
-- `fr:rejet:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:chant:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:tarte:noun` is in `b1/` but carries level A1 (fr/b1/general.json).
-- `fr:creme:noun` is in `b1/` but carries level A1 (fr/b1/general.json).
-- `fr:profession:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:peuple:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:membre:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:hote:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:categorie:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:liste:noun` is in `b1/` but carries level A1 (fr/b1/general.json).
-- `fr:foule:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:secteur:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:procedure:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:recommandation:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:avertissement:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:prediction:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:admission:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:affrontement:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:indignation:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:orateur:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:casier:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:bal:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:ardeur:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:nationalisme:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:discretion:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:adepte:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:argumentation:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:speculateur:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:vehemence:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:execution:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:intrusion:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:composant:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:implication:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:cylindre:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:blizzard:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:escroquerie:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:formulation:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:niaiserie:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:velleite:noun` is in `b1/` but carries level C2 (fr/b1/general.json).
-- `fr:artifice:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:email:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:convenance:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:guise:noun` is in `b1/` but carries level C2 (fr/b1/general.json).
-- `fr:creancier:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:decence:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:procede:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:pulsion:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:surmenage:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:couturier:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:capitaine:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:defaut:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:deterioration:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:divulgation:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:egard:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:enchainement:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:hostilite:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:maladresse:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:metropole:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:minutie:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:offense:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:partenaire:noun` is in `b1/` but carries level A2 (fr/b1/general.json).
-- `fr:prejudice:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:ralentissement:noun` is in `b1/` but carries level B2 (fr/b1/general.json).
-- `fr:restructuration:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:severite:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:vestige:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
-- `fr:pourparlers:noun` is in `b1/` but carries level C1 (fr/b1/general.json).
+None.
 
 ### Duplicate word+form+sense groups (0)
 

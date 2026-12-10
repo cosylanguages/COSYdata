@@ -1,16 +1,16 @@
 # Valency audit
 
-Generated: 2026-12-09
+Generated: 2026-12-10
 
-Entries with `valency`: **5019**
-Entries with a complement-taking transitivity but no `valency`: **13** (report-only)
+Entries with `valency`: **5030**
+Entries with a complement-taking transitivity but no `valency`: **10** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
 
 | Language | Entries with valency |
 | --- | ---: |
-| `ba` | 123 |
+| `ba` | 126 |
 | `br` | 114 |
 | `cv` | 92 |
 | `de` | 381 |
@@ -20,10 +20,10 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr` | 546 |
 | `hy` | 191 |
 | `it` | 355 |
-| `ka` | 194 |
+| `ka` | 192 |
 | `pt` | 209 |
 | `ru` | 355 |
-| `tt` | 158 |
+| `tt` | 168 |
 
 ## Coverage by form
 
@@ -32,16 +32,16 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 266 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4700 |
+| `verb` | 4711 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1485 |
-| A2 | 1317 |
+| A1 | 1489 |
+| A2 | 1327 |
 | B1 | 713 |
-| B2 | 538 |
+| B2 | 535 |
 | C1 | 413 |
 | C2 | 553 |
 
@@ -49,11 +49,11 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3221 |
+| `sth` | 3230 |
 | `sb` | 455 |
-| `sb/sth` | 446 |
+| `sb/sth` | 448 |
 | `to-infinitive` | 158 |
-| `sth to sb` | 153 |
+| `sth to sb` | 152 |
 | `that-clause` | 151 |
 | `sb sth` | 79 |
 | `adj` | 72 |
@@ -66,7 +66,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `gerund` | 33 |
 | `to a place` | 30 |
 | `with sth` | 30 |
-| `sb to do sth` | 28 |
+| `sb to do sth` | 29 |
 | `about sb/sth` | 27 |
 | `in a place` | 26 |
 | `to sb/sth` | 24 |
@@ -139,17 +139,14 @@ Invalid patterns or transitivity conflicts: **0**
 
 | ID | Level | Form | Transitivity |
 | --- | --- | --- | --- |
-| `ba:heperteu:verb` | A1 | `verb` | `transitive` |
-| `ba:hoyou:verb` | A1 | `verb` | `transitive` |
-| `ba:oyrateu:verb` | A1 | `verb` | `transitive` |
-| `tt:atu:verb` | A2 | `verb` | `transitive` |
-| `tt:vatu:verb` | A2 | `verb` | `transitive` |
-| `tt:yandyru:verb` | A2 | `verb` | `transitive` |
-| `tt:uru:verb` | A2 | `verb` | `transitive` |
-| `tt:chachu:verb` | A2 | `verb` | `transitive` |
-| `tt:tosheru:verb` | A2 | `verb` | `transitive` |
-| `tt:tegu:verb` | A2 | `verb` | `transitive` |
-| `tt:bizau:verb` | A2 | `verb` | `transitive` |
-| `tt:isaplau:verb` | A2 | `verb` | `transitive` |
-| `tt:chagyshtyru:verb` | A2 | `verb` | `transitive` |
+| `ka:khdis:verb` | A1 | `verb` | `transitive` |
+| `ka:ikavs:verb` | A1 | `verb` | `transitive` |
+| `ka:gadaakvs:verb` | A1 | `verb` | `transitive` |
+| `ka:gamoiwvia:verb` | A2 | `verb` | `transitive` |
+| `ka:uzrunvelqops:verb` | A2 | `verb` | `transitive` |
+| `ka:autsvebs:verb` | A2 | `verb` | `transitive` |
+| `ka:atsesrigebs:verb` | A2 | `verb` | `transitive` |
+| `ka:anitsvebs:verb` | A2 | `verb` | `transitive` |
+| `ka:izidavs:verb` | A2 | `verb` | `transitive` |
+| `ka:itvalistsinebs:verb` | A2 | `verb` | `transitive` |
 

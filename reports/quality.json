@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 43650,
-  "findings": 1792,
-  "entries_with_findings": 1738,
-  "findings_share": 4,
+  "entries": 45502,
+  "findings": 32,
+  "entries_with_findings": 32,
+  "findings_share": 0.1,
   "baseline": {
-    "total": 1792,
+    "total": 32,
     "generated": "2026-12-09"
   },
   "new": 0,
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 1668,
+      "findings": 32,
       "new": 0
     },
     {
@@ -130,7 +130,7 @@
     {
       "code": "definition-contains-word",
       "description": "A definition contains the word it defines.",
-      "findings": 124,
+      "findings": 0,
       "new": 0
     },
     {
@@ -149,294 +149,202 @@
   "by_code": [
     {
       "code": "missing-transcription",
-      "findings": 1668,
+      "findings": 32,
       "examples": [
-        "cv:pulma:verb",
-        "cv:vulama:verb",
-        "cv:cyrma:verb",
-        "cv:ecleme:verb",
-        "cv:verenme:verb",
-        "cv:kayma:verb",
-        "cv:kilme:verb",
-        "cv:pakhma:verb"
+        "de:tut-mir-leid:phrase",
+        "de:ins-bett-gehen:phrase",
+        "de:sich-leisten:phrase",
+        "de:basieren-auf:verb",
+        "de:instanziieren:verb",
+        "de:sich-berufen-auf:verb",
+        "de:in-den-vordergrund-stellen:verb",
+        "de:hegemonisieren:verb"
       ],
       "new": 0,
-      "share": 93.1
-    },
-    {
-      "code": "definition-contains-word",
-      "findings": 124,
-      "examples": [
-        "cv:kurma:verb",
-        "cv:puranma:verb",
-        "cv:ishetme:verb",
-        "cv:kushak:noun",
-        "cv:iyta:noun",
-        "cv:lasha:noun",
-        "cv:surakh:noun",
-        "cv:kaiak:noun"
-      ],
-      "new": 0,
-      "share": 6.9
+      "share": 100
     }
   ],
   "by_language": [
     {
-      "code": "cv",
-      "findings": 555,
-      "entries": 598,
-      "share": 92.8
-    },
-    {
       "code": "de",
-      "findings": 420,
+      "findings": 32,
       "entries": 1994,
-      "share": 21.1
-    },
-    {
-      "code": "hy",
-      "findings": 284,
-      "entries": 938,
-      "share": 30.3
-    },
-    {
-      "code": "ka",
-      "findings": 533,
-      "entries": 948,
-      "share": 56.2
+      "share": 1.6
     }
   ],
   "by_level": [
     {
       "level": "A1",
-      "findings": 1121,
-      "entries": 13965,
-      "share": 8
-    },
-    {
-      "level": "A2",
-      "findings": 1,
-      "entries": 12686,
+      "findings": 3,
+      "entries": 14532,
       "share": 0
     },
     {
-      "level": "B2",
-      "findings": 160,
-      "entries": 5074,
-      "share": 3.2
-    },
-    {
-      "level": "C1",
-      "findings": 157,
-      "entries": 3462,
-      "share": 4.5
-    },
-    {
       "level": "C2",
-      "findings": 353,
+      "findings": 29,
       "entries": 2296,
-      "share": 15.4
+      "share": 1.3
     }
   ],
   "sample": [
     {
       "code": "missing-transcription",
-      "subject": "cv:pulma:verb",
+      "subject": "de:tut-mir-leid:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "de:fuehlen:verb",
+      "subject": "de:ins-bett-gehen:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "hy:teghapokhvel:verb",
+      "subject": "de:sich-leisten:phrase",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "ka:dzili:verb",
+      "subject": "de:basieren-auf:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:vulama:verb",
+      "subject": "de:instanziieren:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:cyrma:verb",
+      "subject": "de:sich-berufen-auf:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:ecleme:verb",
+      "subject": "de:in-den-vordergrund-stellen:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:verenme:verb",
+      "subject": "de:hegemonisieren:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:kayma:verb",
+      "subject": "de:dekonstruieren:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:kilme:verb",
+      "subject": "de:dialektisieren:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:pakhma:verb",
+      "subject": "de:verstoen-gegen:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:chupma:verb",
+      "subject": "de:abhngen-von:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:utma:verb",
+      "subject": "de:ringen-mit:verb",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:cime:verb",
+      "subject": "de:antithetisch:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:ecme:verb",
+      "subject": "de:elusiv:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:pecerme:verb",
+      "subject": "de:inzidentell:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:yuratma:verb",
+      "subject": "de:insidis:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:pelme:verb",
+      "subject": "de:liminal:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:ilme:verb",
+      "subject": "de:spezis:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:parma:verb",
+      "subject": "de:spurios:adjective",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:tuma:verb",
+      "subject": "de:apophenie:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:ucma:verb",
+      "subject": "de:motivierte-kognition:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:khupma:verb",
+      "subject": "de:proaktives-prinzip:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:larma:verb",
+      "subject": "de:vorsorgeprinzip:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:tama:verb",
+      "subject": "de:liberale-neutralitt:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:iltme:verb",
+      "subject": "de:pronatalismus:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:kalama:verb",
+      "subject": "de:jouissance:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:yytma:verb",
+      "subject": "de:thanatos:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:khuravlama:verb",
+      "subject": "de:bathos:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:vylyama:verb",
+      "subject": "de:apophase:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:yerme:verb",
+      "subject": "de:liminaler-raum:noun",
       "detail": "transcription and transliteration are absent or empty"
     },
     {
       "code": "missing-transcription",
-      "subject": "cv:kulma:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "cv:varanma:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "cv:cuyma:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "cv:takhanma:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "cv:citekhme:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "cv:sutma:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "cv:tuyanma:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "cv:usa-kurma:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "cv:pulashma:verb",
+      "subject": "de:seminal:adjective",
       "detail": "transcription and transliteration are absent or empty"
     }
   ]

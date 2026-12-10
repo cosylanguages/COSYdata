@@ -8,10 +8,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 43650 |
-| Entries with `pos` | 14937 |
+| Entries scanned | 45448 |
+| Entries with `pos` | 16768 |
 | Entries missing `pos` where required | 185 |
-| Entries with `unit_type` | 12835 |
+| Entries with `unit_type` | 13119 |
 | Multiword entries missing `unit_type` | 1 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
@@ -24,7 +24,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Idioms/proverbs/interjections/formulas missing `register` | 4 |
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
-| Interjections | 203 |
+| Interjections | 207 |
 | Proverbs | 70 |
 
 ## By language
@@ -33,40 +33,41 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 1833 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| cv | 598 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| cv | 596 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
-| el | 3130 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
+| el | 3127 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
 | en | 13859 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
 | es | 2299 | 184 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 5779 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
+| fr | 5778 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| it | 4030 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
-| ka | 948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
+| it | 4029 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
+| ka | 2755 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
 | pt | 2264 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| ru | 3265 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
+| ru | 3263 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
 | tt | 2129 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 6 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 22529 |
-| verb | 6220 |
-| adjective | 5864 |
+| noun | 24013 |
+| verb | 6232 |
+| adjective | 6075 |
 | idiom | 3100 |
-| phrase | 2187 |
-| number | 1596 |
-| adverb | 1045 |
-| pronoun | 291 |
+| phrase | 2191 |
+| number | 1605 |
+| adverb | 1076 |
+| pronoun | 311 |
 | preposition | 242 |
-| interjection | 203 |
-| conjunction | 126 |
-| determiner | 96 |
+| interjection | 207 |
+| conjunction | 128 |
+| determiner | 100 |
 | proverb | 70 |
 | phrasal_verb | 45 |
-| particle | 14 |
-| postposition | 13 |
+| postposition | 23 |
+| particle | 16 |
 | article | 8 |
+| suffix | 5 |
 | expression | 1 |
 
 ## Findings

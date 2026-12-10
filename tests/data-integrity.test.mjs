@@ -564,7 +564,7 @@ test('Georgian country entries carry real examples and the nationalities theme',
     'ka:saprangeti:noun', 'ka:italia:noun', 'ka:ruseti:noun', 'ka:saberdzneti:noun',
     'ka:inglisi:noun', 'ka:espaneti:noun', 'ka:ashsh:noun', 'ka:poloneti:noun',
     'ka:ukraina:noun', 'ka:irlandia:noun', 'ka:shvedeti:noun', 'ka:norvegia:noun',
-    'ka:dania:noun', 'ka:fineti:noun', 'ka:belgia:noun', 'ka:niderlandebi:noun',
+    'ka:dania:noun', 'ka:pineti:noun', 'ka:belgia:noun', 'ka:niderlandebi:noun',
   ];
   const byId = new Map(entries.map(({ entry }) => [entry.id, entry]));
   for (const id of ids) {
@@ -697,7 +697,45 @@ test('Tatar entries carry an ASCII Latin transliteration', () => {
   assert.deepEqual(bad, []);
 });
 
-test('Chuvash nature nouns use the right themes and nationality adjectives have transcriptions', () => {
+test('Georgian entries carry an ASCII Latin transliteration and no IPA transcription', () => {
+  const bad = [];
+  for (const { entry } of entries) {
+    if (entry.language !== 'ka') continue;
+    if (entry.transcription) bad.push(`${entry.id}: must not carry transcription`);
+    if (!entry.transliteration) {
+      bad.push(`${entry.id}: missing transliteration`);
+    } else if (!/^[A-Za-z ,-]+$/.test(entry.transliteration)) {
+      bad.push(`${entry.id}: transliteration is not ASCII Latin: ${entry.transliteration}`);
+    }
+  }
+  assert.deepEqual(bad, []);
+});
+
+test('Chuvash entries carry transliteration and no IPA transcription', () => {
+  const bad = [];
+  for (const { entry } of entries) {
+    if (entry.language !== 'cv') continue;
+    if (entry.transcription) bad.push(`${entry.id}: must not carry transcription`);
+    if (!entry.transliteration) bad.push(`${entry.id}: missing transliteration`);
+  }
+  assert.deepEqual(bad, []);
+});
+
+test('Armenian entries carry an ASCII Latin transliteration and no IPA transcription', () => {
+  const bad = [];
+  for (const { entry } of entries) {
+    if (entry.language !== 'hy') continue;
+    if (entry.transcription) bad.push(`${entry.id}: must not carry transcription`);
+    if (!entry.transliteration) {
+      bad.push(`${entry.id}: missing transliteration`);
+    } else if (!/^[A-Za-z ,-]+$/.test(entry.transliteration)) {
+      bad.push(`${entry.id}: transliteration is not ASCII Latin: ${entry.transliteration}`);
+    }
+  }
+  assert.deepEqual(bad, []);
+});
+
+test('Chuvash nature nouns use the right themes and nationality adjectives have transliteration', () => {
   const moved = {
     'cv:pakhcha:noun': ['housing', 'daily_life'],
     'cv:iyvac:noun': ['nature', 'plants_trees'],
@@ -730,7 +768,8 @@ test('Chuvash nature nouns use the right themes and nationality adjectives have 
   for (const id of adjectives) {
     const entry = byId.get(id);
     assert.ok(entry, `${id} must exist`);
-    assert.ok(entry.transcription, `${id} transcription must be filled`);
+    assert.ok(entry.transliteration, `${id} transliteration must be filled`);
+    assert.ok(!entry.transcription, `${id} must not carry transcription`);
   }
 });
 

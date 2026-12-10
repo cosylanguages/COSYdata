@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 43650 |
-| Definitions containing the headword | 124 |
+| Entries scanned | 45502 |
+| Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
 | Chuvash Latin substitutions | 8 |
 | English-looking strings in non-English entries | 0 |
 | Strings with above-level content words | 1733 |
-| Strings with many unknown words | 17593 |
+| Strings with many unknown words | 16689 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -30,17 +30,17 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 1833 | 0 | 0 | 0 | 0 | 3 | 1310 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
-| cv | 598 | 124 | 0 | 8 | 0 | 0 | 318 | 0 |
+| cv | 596 | 0 | 0 | 8 | 0 | 0 | 356 | 0 |
 | de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 3130 | 0 | 3 | 0 | 0 | 22 | 2349 | 0 |
+| el | 3127 | 0 | 3 | 0 | 0 | 22 | 2344 | 0 |
 | en | 13859 | 0 | 0 | 0 | 0 | 1242 | 77 | 1 |
 | es | 2299 | 0 | 0 | 0 | 0 | 127 | 752 | 1 |
-| fr | 5779 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| fr | 5778 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
-| it | 4030 | 0 | 0 | 0 | 0 | 191 | 2854 | 3 |
-| ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
+| it | 4029 | 0 | 0 | 0 | 0 | 191 | 2854 | 3 |
+| ka | 2809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | pt | 2264 | 0 | 0 | 0 | 0 | 80 | 819 | 0 |
-| ru | 3265 | 0 | 3 | 0 | 0 | 29 | 4162 | 0 |
+| ru | 3263 | 0 | 3 | 0 | 0 | 29 | 4158 | 0 |
 | tt | 2129 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
@@ -49,86 +49,7 @@ All columns except `Entries` count definition/example strings, not unique entrie
 
 These are exact token-sequence matches after accent folding. They are the clearest violations of the rule and should be fixed first.
 
-- `cv:kurma:verb (A1, definitions)`: Куҫпа курма.
-- `cv:puranma:verb (A1, definitions)`: Пӗр-пӗр вырӑнта пурӑнма.
-- `cv:ishetme:verb (A1, definitions)`: Хӑлхапа ишӗтме.
-- `cv:kushak:noun (A1, definitions)`: Килти пӗчӗк килти кушак.
-- `cv:iyta:noun (A1, definitions)`: Ҫурт сыхлакан йытӑ.
-- `cv:lasha:noun (A1, definitions)`: Утмалли тата ӗҫлемелли лаша.
-- `cv:surakh:noun (A1, definitions)`: Ҫӑм паракан сурӑх.
-- `cv:kaiak:noun (A1, definitions)`: Пӗлӗтре вӗҫекен кайӑк.
-- `cv:pula:noun (A1, definitions)`: Шывра ишекен пулӑ.
-- `cv:iem:noun (A1, definitions)`: Ура тумтирӗ, йӗм-шалавар.
-- `cv:ata:noun (A1, definitions)`: Ҫиелти ура тумтирӗ, атӑ.
-- `cv:alshalli:noun (A1, definitions)`: Мӑйра тӑхӑнмалли алшалли.
-- `cv:cam:noun (A1, definitions)`: Сурӑхран тухнӑ ӑшӑ ҫӑм.
-- `cv:uyav:noun (A1, definitions)`: Савӑнӑҫлӑ уяв кунӗ.
-- `cv:samakh:noun (A1, definitions)`: Калаҫмалли сӑмах.
-- `cv:yumakh:noun (A1, definitions)`: Ачасемшӑн калакан юмах.
-- `cv:khypar:noun (A1, definitions)`: Ҫӗнӗтен уҫӑлнӑ хыпар.
-- `cv:ucalav:noun (A1, definitions)`: Сывлӑшри уҫӑлав.
-- `cv:asha:adjective (A1, definitions)`: Ҫемҫе, ӑшӑ температураллӑ.
-- `cv:yra:adjective (A1, definitions)`: Кам-ха бӗр ҫынна пулӑшакан, ырӑ кӑмӑллӑ.
-- `cv:usal:adjective (A1, definitions)`: Ҫынсене усал тӑвакан.
-- `cv:khavart:adjective (A1, definitions)`: Вӑхӑта перекетлесе хӑвӑрт куҫакан.
-- `cv:tutla:adjective (A1, definitions)`: Ҫиме питӗ юрӑхлӑ, тутлӑ апат.
-- `cv:y-ce:adjective (A1, definitions)`: Лимон пек яки йӳҫӗ тӗслӗ.
-- `cv:camal:adjective (A1, definitions)`: Йӑтма ҫӑмӑл, йивӗр мар.
-- `cv:tasa:adjective (A1, definitions)`: Вараланман, тап-таса япала.
-- `cv:tirpeyle:adjective (A1, definitions)`: Йӗркеллӗ, таса та тирпейлӗ.
-- `cv:kasakla:adjective (A1, definitions)`: Интереслӗ, ӑслама кӑсӑклӑ.
-- `cv:shap:adjective (A1, definitions)`: Сас-хус ҫук, шӑп вырӑн.
-- `cv:cemce:adjective (A1, definitions)`: Хытӑ мар, ҫемҫе сӗтел-пукан.
-- `cv:teres:adjective (A1, definitions)`: Йӑнӑшсӑр, тӗрӗс каланӑ.
-- `cv:yanash:adjective (A1, definitions)`: Тӗрӗс мар, йӑнӑш тунӑ.
-- `cv:kashna:adjective (A1, definitions)`: Ӗҫлесе ывӑннӑ, кашнӑ.
-- `cv:pattar:adjective (A1, definitions)`: Хӑраман, паттӑр кӑмӑллӑ.
-- `cv:kharakan:adjective (A1, definitions)`: Мӗнрен те пулин хӑракан.
-- `cv:kackhi:adjective (A1, definitions)`: Каҫхи вӑхӑтра пулакан.
-- `cv:irkhi:adjective (A1, definitions)`: Ирхи вӑхӑтра пулакан.
-- `cv:shalakhi:adjective (A1, definitions)`: Ҫурт ӑшӗнчи, шалахи вырӑн.
-- `cv:tulashri:adjective (A1, definitions)`: Урамри, ҫурт тулашри.
-- `cv:syva:adjective (A1, definitions)`: Чирлемен, сывӑ ӳт-пӳллӗ.
-- `cv:teleyle:adjective (A1, definitions)`: Ҫутӑ кӑмӑллӑ, телейлӗ ҫын.
-- `cv:tavarla:adjective (A1, definitions)`: Тӑвар хушнӑ, тӑварлӑ шӳрпе.
-- `cv:palartna:adjective (A1, definitions)`: Палӑртнӑ, йӗркеленӗ.
-- `cv:verenne:adjective (A1, definitions)`: Пӗлӳ илнӗ, вӗреннӗ ҫын.
-- `cv:pecerne:adjective (A1, definitions)`: Ҫу өсӗпе пӗҫернӗ апат.
-- `cv:cuntarna:adjective (A1, definitions)`: Кӑмакара ҫунтарнӑ ҫӑкӑр.
-- `cv:perlekhi:adjective (A1, definitions)`: Пӗрле тунӑ, пӗрлехи ӗҫ.
-- `cv:uyram:adjective (A1, definitions)`: Уйрӑм ларакан, уйрӑм ҫурт.
-- `cv:tep:adjective (A1, definitions)`: Тӗп, чи пӗлтерӗшлӗ.
-- `cv:k-rshe:adjective (A1, definitions)`: Ҫывӑхри кӳршӗ ҫурт.
-- `cv:ucamla:adjective (A1, definitions)`: Ӑнланма ҫӑмӑл, уҫӑмлӑ.
-- `cv:yyvar:adjective (A1, definitions)`: Ӑнланма йынӑш яки тума йывӑр.
-- `cv:khalkhi:adjective (A1, definitions)`: Ҫак вӑхӑтри, хальхи.
-- `cv:kilti:adjective (A1, definitions)`: Килте бар, килти кушак.
-- `cv:tavan:adjective (A1, definitions)`: Ҫывӑх, тӑван ҫын яки чӗлхе.
-- `cv:yatla:adjective (A1, definitions)`: Ят бар, ятлӑ кӗнеке.
-- `cv:layakh-kamalla:adjective (A1, definitions)`: Питӗ ушлӑ та лайӑх кӑмӑллӑ ҫын.
-- `cv:chirlemen:adjective (A1, definitions)`: Сывӑ, чирлемен.
-- `cv:pallaman:adjective (A1, definitions)`: Паллӑ мар, палламан ҫын.
-- `cv:vayla:adjective (A1, definitions)`: Кӑра, вӑйлӑ, хӑватлӑ.
-- `cv:keneke:noun (A1, definitions)`: Вуламалли кӗнеке.
-- `cv:ruchka:noun (A1, definitions)`: Тетрадре ҫырмалли ручка.
-- `cv:karandash:noun (A1, definitions)`: Ӳкермелли карандаш.
-- `cv:parta:noun (A1, definitions)`: Урокра лармалли партӑ.
-- `cv:khisep:noun (A1, definitions)`: Шутлав, хисеп ячӗ.
-- `cv:kamal:noun (A1, definitions)`: Ҫыннӑн кӑмӑл-тӗсӗ.
-- `cv:anne:noun (A1, definitions)`: Анне, иң ҫывӑх ҫын.
-- `cv:atte:noun (A1, definitions)`: Атте, ҫемье пуҫӗ.
-- `cv:pichche:noun (A1, definitions)`: Асли пичче.
-- `cv:appa:noun (A1, definitions)`: Асли аппа.
-- `cv:shalla:noun (A1, definitions)`: Кӗҫӗн шӑллӑ.
-- `cv:chei:noun (A1, definitions)`: Вӗри ӗҫме, чей япрахӗнчен пӗҫернӗ.
-- `cv:yashka:noun (A1, definitions)`: Аш-пӑшпа пӗҫернӗ вӗри яшка.
-- `cv:camarta:noun (A1, definitions)`: Чӑх тунӑ ҫӑмарта.
-- `cv:cu:noun (A1, definitions)`: Ҫӑкӑр ҫине сӑрмалли ҫу.
-- `cv:sakhar:noun (A1, definitions)`: Чейме ҫимелли тутлӑ сахар.
-- `cv:tavar:noun (A1, definitions)`: Апата хушмалли тӑвар.
-- `cv:stakan:noun (A1, definitions)`: Шыв ӗҫмелли стакан.
-- `cv:chashak:noun (A1, definitions)`: Апат ямалли чашӑк.
-- `cv:cecce:noun (A1, definitions)`: Ҫӑкӑр касмалли ҫӗҫҫӗ.
+None.
 
 ## 2. Monolingual check
 
