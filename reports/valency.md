@@ -2,8 +2,8 @@
 
 Generated: 2026-12-10
 
-Entries with `valency`: **4960**
-Entries with a complement-taking transitivity but no `valency`: **170** (report-only)
+Entries with `valency`: **4958**
+Entries with a complement-taking transitivity but no `valency`: **180** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -20,7 +20,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr` | 546 |
 | `hy` | 115 |
 | `it` | 355 |
-| `ka` | 194 |
+| `ka` | 192 |
 | `pt` | 209 |
 | `ru` | 355 |
 | `tt` | 158 |
@@ -32,16 +32,16 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 258 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4649 |
+| `verb` | 4647 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1493 |
+| A1 | 1494 |
 | A2 | 1412 |
 | B1 | 712 |
-| B2 | 516 |
+| B2 | 513 |
 | C1 | 369 |
 | C2 | 458 |
 
@@ -49,11 +49,11 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3160 |
+| `sth` | 3159 |
 | `sb` | 453 |
 | `sb/sth` | 449 |
 | `to-infinitive` | 158 |
-| `sth to sb` | 154 |
+| `sth to sb` | 153 |
 | `that-clause` | 151 |
 | `sb sth` | 82 |
 | `adj` | 72 |
@@ -292,6 +292,16 @@ Invalid patterns or transitivity conflicts: **0**
 | `hy:hastatel:verb` | A1 | `verb` | `transitive` |
 | `hy:hamburel:verb` | A1 | `verb` | `transitive` |
 | `hy:grkel:verb` | A1 | `verb` | `transitive` |
+| `ka:khdis:verb` | A1 | `verb` | `transitive` |
+| `ka:ikavs:verb` | A1 | `verb` | `transitive` |
+| `ka:gadaakvs:verb` | A1 | `verb` | `transitive` |
+| `ka:gamoiwvia:verb` | A2 | `verb` | `transitive` |
+| `ka:uzrunvelqops:verb` | A2 | `verb` | `transitive` |
+| `ka:autsvebs:verb` | A2 | `verb` | `transitive` |
+| `ka:atsesrigebs:verb` | A2 | `verb` | `transitive` |
+| `ka:anitsvebs:verb` | A2 | `verb` | `transitive` |
+| `ka:izidavs:verb` | A2 | `verb` | `transitive` |
+| `ka:itvalistsinebs:verb` | A2 | `verb` | `transitive` |
 | `pt:acreditar:verb` | A1 | `verb` | `prepositional` |
 | `pt:chamar:verb` | A1 | `verb` | `transitive` |
 | `pt:compreender:verb` | A1 | `verb` | `transitive` |
