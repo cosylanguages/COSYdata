@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.partitive",
   "level": "B2",
-  "count": 70,
+  "count": 76,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -280,6 +280,45 @@
       },
       "tags": [
         "Philosophie",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:consensus:noun#article:partitive",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.article.partitive",
+      "format": "choice",
+      "prompt": "Choose the partitive article.",
+      "stimulus": {
+        "text": "___ consensus",
+        "transcription": "/kɔ̃sɛ̃sys/",
+        "definition": "Accord général d'un groupe sur une question."
+      },
+      "options": [
+        {
+          "value": "du",
+          "label": "du"
+        },
+        {
+          "value": "de la",
+          "label": "de la"
+        }
+      ],
+      "answer": "du",
+      "explain": "« consensus » is masculine and uncountable, so « du consensus ». Example: Le conseil a trouvé un consensus sur le budget.",
+      "source": {
+        "entry": "fr:consensus:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=consensus"
+      },
+      "tags": [
+        "Société & Politique",
         "Général"
       ]
     },
@@ -665,7 +704,7 @@
       "source": {
         "entry": "fr:discretion:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/b1/general.json"
+        "path": "vocabulary/fr/b2/general.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=discr%C3%A9tion"
@@ -1424,6 +1463,45 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:mecenat:noun#article:partitive",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.article.partitive",
+      "format": "choice",
+      "prompt": "Choose the partitive article.",
+      "stimulus": {
+        "text": "___ mécénat",
+        "transcription": "/mesena/",
+        "definition": "Soutien financier apporté aux arts ou à la culture."
+      },
+      "options": [
+        {
+          "value": "du",
+          "label": "du"
+        },
+        {
+          "value": "de la",
+          "label": "de la"
+        }
+      ],
+      "answer": "du",
+      "explain": "« mécénat » is masculine and uncountable, so « du mécénat ». Example: Le musée vit grâce au mécénat de plusieurs entreprises.",
+      "source": {
+        "entry": "fr:mecenat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=m%C3%A9c%C3%A9nat"
+      },
+      "tags": [
+        "Arts & Culture",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:mepris:noun#article:partitive",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1497,6 +1575,45 @@
       },
       "tags": [
         "Travail & Professions",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:moderation:noun#article:partitive",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.article.partitive",
+      "format": "choice",
+      "prompt": "Choose the partitive article.",
+      "stimulus": {
+        "text": "___ modération",
+        "transcription": "/mɔdeʁasjɔ̃/",
+        "definition": "Qualité de ce qui reste mesuré et sans excès."
+      },
+      "options": [
+        {
+          "value": "du",
+          "label": "du"
+        },
+        {
+          "value": "de la",
+          "label": "de la"
+        }
+      ],
+      "answer": "de la",
+      "explain": "« modération » is feminine and uncountable, so « de la modération ». Example: Il faut consommer le sucre avec modération.",
+      "source": {
+        "entry": "fr:moderation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=mod%C3%A9ration"
+      },
+      "tags": [
+        "Descriptions & Adjectifs",
         "Général"
       ]
     },
@@ -1687,7 +1804,7 @@
       "source": {
         "entry": "fr:nationalisme:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/b1/general.json"
+        "path": "vocabulary/fr/b2/general.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=nationalisme"
@@ -2011,6 +2128,84 @@
       "tags": [
         "Argent & Finance",
         "Finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:prudence:noun#article:partitive",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.article.partitive",
+      "format": "choice",
+      "prompt": "Choose the partitive article.",
+      "stimulus": {
+        "text": "___ prudence",
+        "transcription": "/pʁydɑ̃s/",
+        "definition": "Attitude qui évite les risques inutiles."
+      },
+      "options": [
+        {
+          "value": "du",
+          "label": "du"
+        },
+        {
+          "value": "de la",
+          "label": "de la"
+        }
+      ],
+      "answer": "de la",
+      "explain": "« prudence » is feminine and uncountable, so « de la prudence ». Example: La prudence est nécessaire sur une route verglacée.",
+      "source": {
+        "entry": "fr:prudence:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=prudence"
+      },
+      "tags": [
+        "Descriptions & Adjectifs",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:remords:noun#article:partitive",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.article.partitive",
+      "format": "choice",
+      "prompt": "Choose the partitive article.",
+      "stimulus": {
+        "text": "___ remords",
+        "transcription": "/ʁəmɔʁ/",
+        "definition": "Sentiment de regret après avoir fait quelque chose de mal."
+      },
+      "options": [
+        {
+          "value": "du",
+          "label": "du"
+        },
+        {
+          "value": "de la",
+          "label": "de la"
+        }
+      ],
+      "answer": "du",
+      "explain": "« remords » is masculine and uncountable, so « du remords ». Example: Elle éprouve des remords depuis cette dispute.",
+      "source": {
+        "entry": "fr:remords:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=remords"
+      },
+      "tags": [
+        "Émotions & Sentiments",
+        "Général"
       ]
     },
     {
@@ -2435,7 +2630,7 @@
       "source": {
         "entry": "fr:surmenage:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/b1/general.json"
+        "path": "vocabulary/fr/b2/general.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=surmenage"
@@ -2716,6 +2911,45 @@
       "tags": [
         "Vocabulaire général",
         "Divers"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:volatilite:noun#article:partitive",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.article.partitive",
+      "format": "choice",
+      "prompt": "Choose the partitive article.",
+      "stimulus": {
+        "text": "___ volatilité",
+        "transcription": "/vɔlatilite/",
+        "definition": "Tendance à varier rapidement et fortement."
+      },
+      "options": [
+        {
+          "value": "du",
+          "label": "du"
+        },
+        {
+          "value": "de la",
+          "label": "de la"
+        }
+      ],
+      "answer": "de la",
+      "explain": "« volatilité » is feminine and uncountable, so « de la volatilité ». Example: La volatilité des prix inquiète les consommateurs.",
+      "source": {
+        "entry": "fr:volatilite:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=volatilit%C3%A9"
+      },
+      "tags": [
+        "Argent & Finance",
+        "Finance"
       ]
     },
     {

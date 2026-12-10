@@ -327,7 +327,8 @@ SLOTS['phrasal-verb'] = {
 // ---- verb and verb-prep slots ---------------------------------------------------------------------------------
 // Verb of the day (to conjugate) and verb + preposition of the day (to guess). Only verbs the COSYtools drills can
 // handle are featured, taken from shared/cosytools-verbs.json (see scripts/sync-cosytools-verbs.cjs). Pools are
-// cumulative: the B1 pool holds every eligible verb up to B1, because verbs are drilled, not read once.
+// per-level: each band only features verbs introduced at that band, so advanced bands are not filled with beginner
+// review cards. A band with fewer than minPool own-level verbs is omitted.
 const verbLemma = (w) => String(w || '').normalize('NFC').toLowerCase().replace(/\u0301/g, '').replace(/^to\s+/, '').trim();
 let toolsVerbs = null;
 function loadToolsVerbs() {
@@ -345,7 +346,7 @@ function governanceFor(lang, word) {
 function verbSlot(kind) {
   return {
     levels: LEVELS_ALL,
-    cumulative: true,
+    lemmaUnique: true,
     reviewable: true,
     collect(lang) {
       const out = [];
@@ -442,28 +443,22 @@ function buildPools(slotName, lang, minPool) {
     (pools[level] = pools[level] || []).push(entry);
   }
   const skipped = [];
-  if (!spec.cumulative) {
+  if (!spec.lemmaUnique) {
     for (const level of Object.keys(pools)) {
       if (pools[level].length < (minPool || 1)) { skipped.push(`${level}(${pools[level].length})`); delete pools[level]; continue; }
       pools[level].sort((a, b) => (a.id < b.id ? -1 : 1));
     }
   }
-  if (spec.cumulative) {
-    // one verb per lemma (the lowest level wins), and each level's pool is every verb up to that level
+  if (spec.lemmaUnique) {
+    // one verb per lemma (the lowest level wins), and each band publishes only its own entries
     const own = {};
     const taken = new Set();
     for (const level of spec.levels) {
       own[level] = (pools[level] || []).filter((e) => !taken.has(verbLemma(e.word)));
       own[level].forEach((e) => taken.add(verbLemma(e.word)));
     }
-    const merged = {};
-    let running = [];
-    for (const level of spec.levels) {
-      running = running.concat(own[level]);
-      if (running.length) merged[level] = running.slice();
-    }
     for (const level of Object.keys(pools)) delete pools[level];
-    Object.assign(pools, merged);
+    Object.assign(pools, own);
     for (const level of Object.keys(pools)) {
       if (pools[level].length < (minPool || 1)) { skipped.push(`${level}(${pools[level].length})`); delete pools[level]; continue; }
       pools[level].sort((a, b) => (a.id < b.id ? -1 : 1));

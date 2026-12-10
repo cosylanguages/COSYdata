@@ -16,13 +16,13 @@
         "review": false
       },
       "A2": {
-        "id": "fr:promouvoir:verb",
-        "word": "promouvoir",
+        "id": "fr:prevenir:verb",
+        "word": "prévenir",
         "level": "A2",
-        "definition": "Déplacer un employé vers un poste supérieur.",
-        "example": "Le directeur veut promouvoir son assistante.",
-        "transcription": "/pʁɔmuvwaʁ/",
-        "emoji": "📈",
+        "definition": "Empêcher quelque chose de mal de se produire.",
+        "example": "Il faut prévenir les accidents.",
+        "transcription": "/pʁevniʁ/",
+        "emoji": "🛡️",
         "slot_level": "A2",
         "review": false
       },
@@ -37,40 +37,43 @@
         "review": false
       },
       "B2": {
-        "id": "fr:contacter:verb",
-        "word": "contacter",
-        "level": "A2",
-        "definition": "Entrer en contact avec quelqu'un.",
-        "example": "Je vous contacterai d'ici la fin de la semaine avec une réponse.",
-        "transcription": "/kɔ̃takte/",
-        "emoji": "📞",
+        "id": "fr:dorer:verb",
+        "word": "dorer",
+        "level": "B2",
+        "definition": "Donner une couleur brune et dorée en cuisant.",
+        "example": "Faites dorer les oignons dans l'huile.",
+        "transcription": "/dɔ.ʁe/",
+        "derivatives": [
+          "dorure (noun)",
+          "doré (adjective)",
+          "doreur (noun)"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
-        "id": "fr:recuser:verb",
-        "word": "récuser",
+        "id": "fr:censurer:verb",
+        "word": "censurer",
         "level": "C1",
-        "definition": "Refuser une affirmation ou une personne.",
-        "example": "L'avocat récuse l'argument.",
-        "transcription": "/ʁe.ky.ze/",
+        "definition": "Interdire une œuvre ou un propos.",
+        "example": "La commission censure le passage.",
+        "transcription": "/sɑ̃.sy.ʁe/",
         "derivatives": [
-          "récusation (noun)"
+          "censure (noun)"
         ],
         "slot_level": "C1",
         "review": false
       },
       "C2": {
-        "id": "fr:encapsuler:verb",
-        "word": "encapsuler",
+        "id": "fr:engendrer:verb",
+        "word": "engendrer",
         "level": "C2",
-        "definition": "Exprimer les caractéristiques essentielles de quelque chose de manière concise.",
-        "example": "L'expression encapsule parfaitement le paradoxe du travail moderne.",
-        "transcription": "/ɑ̃.kap.sy.le/",
-        "emoji": "💊",
+        "definition": "Provoquer ou donner naissance à un sentiment ou à une situation.",
+        "example": "La nouvelle politique a engendré un ressentiment considérable parmi le personnel.",
+        "transcription": "/ɑ̃.ʒɑ̃.dʁe/",
+        "emoji": "🌱",
         "derivatives": [
-          "encapsulation (noun)",
-          "encapsulé (adjective)"
+          "engendrement (noun)"
         ],
         "slot_level": "C2",
         "review": false
@@ -92,13 +95,13 @@
         "review": false
       },
       "A2": {
-        "id": "fr:collectionner:verb",
-        "word": "collectionner",
+        "id": "fr:rester:verb",
+        "word": "rester",
         "level": "A2",
-        "definition": "Rassembleur d'objets rares par passion.",
-        "example": "Mon frère aime collectionner les timbres anciens.",
-        "transcription": "/kɔ.lɛk.sjɔ.ne/",
-        "emoji": "📦",
+        "definition": "Demeurer au même endroit ou dans le même état.",
+        "example": "Veuillez rester assis jusqu'à l'arrêt de l'avion.",
+        "transcription": "/ʁɛste/",
+        "emoji": "⏳",
         "slot_level": "A2",
         "review": false
       },
@@ -113,15 +116,1619 @@
         "review": false
       },
       "B2": {
-        "id": "fr:rejeter:verb",
-        "word": "rejeter",
-        "level": "A2",
-        "definition": "Refuser une offre ou une demande.",
-        "example": "Le comité peut rejeter la demande.",
-        "transcription": "/ʁəʒəte/",
-        "emoji": "👎",
+        "id": "fr:s-emparer:verb",
+        "word": "s'emparer",
+        "level": "B2",
+        "definition": "Prendre une chose par la force.",
+        "example": "Les soldats s’emparent de la ville.",
+        "transcription": "/sɑ̃.pa.ʁe/",
+        "derivatives": [
+          "emprise (noun)"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
+      },
+      "C1": {
+        "id": "fr:normaliser:verb",
+        "word": "normaliser",
+        "level": "C1",
+        "definition": "Rendre conforme à une norme.",
+        "example": "Les deux pays normalisent leurs relations.",
+        "transcription": "/nɔʁ.ma.li.ze/",
+        "derivatives": [
+          "normalisation (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:assujettir:verb",
+        "word": "assujettir",
+        "level": "C2",
+        "definition": "Soumettre à une autorité ou à une règle.",
+        "example": "La loi assujettit les entreprises à un contrôle.",
+        "transcription": "/a.sy.ʒe.tiʁ/",
+        "derivatives": [
+          "assujettissement (noun)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-03": {
+      "A1": {
+        "id": "fr:mourir:verb",
+        "word": "mourir",
+        "level": "A1",
+        "definition": "Cesser de vivre.",
+        "example": "Les plantes meurent sans eau.",
+        "transcription": "/mu.ʁiʁ/",
+        "emoji": "⚰️",
+        "antonyms": [
+          "vivre"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:reparer:verb",
+        "word": "réparer",
+        "level": "A2",
+        "definition": "Fixer quelque chose qui est cassé ou ne fonctionne pas.",
+        "example": "Le propriétaire est lent à réparer les choses dans l'appartement.",
+        "transcription": "/ʁepaʁe/",
+        "emoji": "🔧",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:representer:verb",
+        "word": "représenter",
+        "level": "B1",
+        "definition": "Montrer ou être le symbole de.",
+        "example": "Ce dessin représente un chat.",
+        "transcription": "/ʁə.pʁe.zɑ̃.te/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:formaliser:verb",
+        "word": "formaliser",
+        "level": "B2",
+        "definition": "Donner une forme officielle.",
+        "example": "Ils formalisent l’accord.",
+        "transcription": "/fɔʁ.ma.li.ze/",
+        "derivatives": [
+          "forme (noun)",
+          "formalité (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:perenniser:verb",
+        "word": "pérenniser",
+        "level": "C1",
+        "definition": "Rendre quelque chose durable.",
+        "example": "La loi pérennise le dispositif.",
+        "transcription": "/pe.ʁɛ.ni.ze/",
+        "derivatives": [
+          "pérennisation (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:dejouer:verb",
+        "word": "déjouer",
+        "level": "C2",
+        "definition": "Faire échouer un projet.",
+        "example": "La police déjoue le complot.",
+        "transcription": "/de.ʒwe/",
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-04": {
+      "A1": {
+        "id": "fr:sortir:verb",
+        "word": "sortir",
+        "level": "A1",
+        "definition": "Passer de l'intérieur à l'extérieur.",
+        "example": "Il sort de la maison pour se promener.",
+        "transcription": "/sɔʁ.tiʁ/",
+        "emoji": "🚪",
+        "antonyms": [
+          "entrer"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:considerer:verb",
+        "word": "considérer",
+        "level": "A2",
+        "definition": "Examiner attentivement quelque chose.",
+        "example": "Nous devons considérer toutes les options.",
+        "transcription": "/kɔ̃sideʁe/",
+        "emoji": "🤔",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:defaire:verb",
+        "word": "défaire",
+        "level": "B1",
+        "definition": "Annuler ce qui avait été fait.",
+        "example": "Elle doit défaire son nœud.",
+        "transcription": "/de.fɛʁ/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:s-accorder:verb",
+        "word": "s'accorder",
+        "level": "B2",
+        "definition": "Être d'accord, ou se mettre d'accord.",
+        "example": "Ils s'accordent sur le prix de la maison.",
+        "transcription": "/sa.kɔʁ.de/",
+        "derivatives": [
+          "accorder (verb)",
+          "accord (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:apprehender:verb",
+        "word": "appréhender",
+        "level": "C1",
+        "definition": "Saisir une personne ou comprendre une idée.",
+        "example": "La police appréhende le suspect.",
+        "transcription": "/a.pʁe.ɑ̃.de/",
+        "derivatives": [
+          "appréhension (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:agreger:verb",
+        "word": "agréger",
+        "level": "C2",
+        "definition": "Réunir des éléments en un ensemble.",
+        "example": "Le mouvement agrège plusieurs partis.",
+        "transcription": "/a.ɡʁe.ʒe/",
+        "derivatives": [
+          "agrégation (noun)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-05": {
+      "A1": {
+        "id": "fr:aider:verb",
+        "word": "aider",
+        "level": "A1",
+        "definition": "Apporter son assistance à quelqu'un.",
+        "example": "Je peux vous aider à porter votre sac.",
+        "transcription": "/e.de/",
+        "emoji": "🤝",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:monter:verb",
+        "word": "monter",
+        "level": "A2",
+        "definition": "Commencer ou établir quelque chose (comme une entreprise).",
+        "example": "Ils veulent monter leur propre entreprise.",
+        "transcription": "/mɔ̃te/",
+        "emoji": "🏗️",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:achever:verb",
+        "word": "achever",
+        "level": "B1",
+        "definition": "Finir une action.",
+        "example": "Ils achèvent le travail.",
+        "transcription": "/aʃ.ve/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:parfaire:verb",
+        "word": "parfaire",
+        "level": "B2",
+        "definition": "Achever, rendre parfait.",
+        "example": "Il faut parfaire ce travail.",
+        "transcription": "/paʁ.fɛʁ/",
+        "derivatives": [
+          "parfait (adjective)",
+          "parfaitement (adverb)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:relativiser:verb",
+        "word": "relativiser",
+        "level": "C1",
+        "definition": "Remettre une chose dans une perspective plus large.",
+        "example": "Il relativise son échec.",
+        "transcription": "/ʁə.la.ti.vi.ze/",
+        "derivatives": [
+          "relativisation (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:entraver:verb",
+        "word": "entraver",
+        "level": "C2",
+        "definition": "Retarder ou empêcher la progression de quelque chose.",
+        "example": "Une réglementation excessive peut entraver l'innovation dans de nouvelles industries.",
+        "transcription": "/ɑ̃.tʁa.ve/",
+        "emoji": "🛑",
+        "derivatives": [
+          "entrave (noun)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-06": {
+      "A1": {
+        "id": "fr:arriver:verb",
+        "word": "arriver",
+        "level": "A1",
+        "definition": "Venir à un endroit après un voyage.",
+        "example": "Le train arrive à la gare à neuf heures.",
+        "transcription": "/a.ʁi.ve/",
+        "emoji": "🛬",
+        "antonyms": [
+          "partir"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:prevoir:verb",
+        "word": "prévoir",
+        "level": "A2",
+        "definition": "Réfléchir à et organiser des actions futures.",
+        "example": "Il faut prévoir un peu plus de temps.",
+        "transcription": "/pʁevwaʁ/",
+        "emoji": "📅",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:critiquer:verb",
+        "word": "critiquer",
+        "level": "B1",
+        "definition": "Dire ce qui ne va pas.",
+        "example": "Il critique le film.",
+        "transcription": "/kʁi.ti.ke/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:entretenir:verb",
+        "word": "entretenir",
+        "level": "B2",
+        "definition": "Prendre soin de quelque chose pour qu'il reste en bon état.",
+        "example": "Il faut entretenir le jardin tout l'été.",
+        "transcription": "/ɑ̃.tʁə.tə.niʁ/",
+        "derivatives": [
+          "entretien (noun)",
+          "entretenu (adjective)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:extrapoler:verb",
+        "word": "extrapoler",
+        "level": "C1",
+        "definition": "Tirer une conclusion au-delà des données disponibles.",
+        "example": "Le chercheur extrapole les résultats à l'ensemble du pays.",
+        "transcription": "/ɛks.tʁa.pɔ.le/",
+        "derivatives": [
+          "extrapolation (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:conjecturer:verb",
+        "word": "conjecturer",
+        "level": "C2",
+        "definition": "Former une hypothèse.",
+        "example": "Les historiens conjecturent l'origine du mot.",
+        "transcription": "/kɔ̃.ʒɛk.ty.ʁe/",
+        "derivatives": [
+          "conjecture (noun)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-07": {
+      "A1": {
+        "id": "fr:preferer:verb",
+        "word": "préférer",
+        "level": "A1",
+        "definition": "Aimer une chose plus qu'une autre.",
+        "example": "Je préfère le thé au café.",
+        "transcription": "/pʁe.fe.ʁe/",
+        "emoji": "👉",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:continuer:verb",
+        "word": "continuer",
+        "level": "A2",
+        "definition": "Poursuivre ce qu'on a commencé.",
+        "example": "Continuez tout droit jusqu'au feu de circulation.",
+        "transcription": "/kɔ̃.ti.nɥe/",
+        "emoji": "▶️",
+        "antonyms": [
+          "s'arrêter"
+        ],
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:reutiliser:verb",
+        "word": "réutiliser",
+        "level": "B1",
+        "definition": "Utiliser de nouveau au lieu de jeter.",
+        "example": "On peut réutiliser ce bocal.",
+        "transcription": "/ʁe.y.ti.li.ze/",
+        "emoji": "♻️",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:recouvrir:verb",
+        "word": "recouvrir",
+        "level": "B2",
+        "definition": "Couvrir entièrement.",
+        "example": "La neige recouvre la route.",
+        "transcription": "/ʁə.ku.vʁiʁ/",
+        "derivatives": [
+          "recouvrement (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:contraindre:verb",
+        "word": "contraindre",
+        "level": "C1",
+        "definition": "Forcer à agir.",
+        "example": "La règle contraint les entreprises à déclarer.",
+        "transcription": "/kɔ̃.tʁɛ̃dʁ/",
+        "derivatives": [
+          "contrainte (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:deconstruire:verb",
+        "word": "déconstruire",
+        "level": "C2",
+        "definition": "Analyser les hypothèses et les contradictions au sein d'un texte ou d'un argument.",
+        "example": "Elle a déconstruit le document politique pour en révéler les hypothèses idéologiques.",
+        "transcription": "/de.kɔ̃s.tʁɥiʁ/",
+        "emoji": "🏚️",
+        "derivatives": [
+          "déconstruction (noun)",
+          "déconstruit (adjective)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-08": {
+      "A1": {
+        "id": "fr:penser:verb",
+        "word": "penser",
+        "level": "A1",
+        "definition": "Avoir des idées dans la tête.",
+        "example": "Je pense que c'est une excellente idée.",
+        "transcription": "/pɑ̃.se/",
+        "emoji": "🤔",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:couter:verb",
+        "word": "coûter",
+        "level": "A2",
+        "definition": "Avoir un certain prix en argent.",
+        "example": "Ce beau livre coûte vingt euros.",
+        "transcription": "/ku.te/",
+        "emoji": "💰",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:composer:verb",
+        "word": "composer",
+        "level": "B1",
+        "definition": "Créer ou former un ensemble.",
+        "example": "Elle compose une chanson.",
+        "transcription": "/kɔ̃.po.ze/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:s-attribuer:verb",
+        "word": "s'attribuer",
+        "level": "B2",
+        "definition": "Se donner quelque chose, souvent à tort.",
+        "example": "Il s'attribue tout le mérite du projet.",
+        "transcription": "/sa.tʁi.bɥe/",
+        "derivatives": [
+          "attribuer (verb)",
+          "attribution (noun)",
+          "attribut (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:stipuler:verb",
+        "word": "stipuler",
+        "level": "C1",
+        "definition": "Prévoir une condition dans un contrat.",
+        "example": "Le contrat stipule une clause de confidentialité.",
+        "transcription": "/sti.py.le/",
+        "derivatives": [
+          "stipulation (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:aneantir:verb",
+        "word": "anéantir",
+        "level": "C2",
+        "definition": "Détruire complètement.",
+        "example": "Le séisme anéantit le village.",
+        "transcription": "/a.ne.ɑ̃.tiʁ/",
+        "derivatives": [
+          "anéantissement (noun)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-09": {
+      "A1": {
+        "id": "fr:cacher:verb",
+        "word": "cacher",
+        "level": "A1",
+        "definition": "Mettre quelque chose ou quelqu'un hors de la vue.",
+        "example": "Il se cache derrière la porte.",
+        "transcription": "/ka.ʃe/",
+        "emoji": "🙈",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:discuter:verb",
+        "word": "discuter",
+        "level": "A2",
+        "definition": "Parler de quelque chose en détail.",
+        "example": "Nous devons discuter du projet ensemble.",
+        "transcription": "/diskyte/",
+        "emoji": "🗣️",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:retarder:verb",
+        "word": "retarder",
+        "level": "B1",
+        "definition": "Rendre plus lent ou plus tard.",
+        "example": "La pluie retarde le train.",
+        "transcription": "/ʁə.taʁ.de/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:comporter:verb",
+        "word": "comporter",
+        "level": "B2",
+        "definition": "Avoir en soi ou inclure.",
+        "example": "Ce texte comporte trois parties.",
+        "transcription": "/kɔ̃.pɔʁ.te/",
+        "derivatives": [
+          "comportement (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:conceptualiser:verb",
+        "word": "conceptualiser",
+        "level": "C1",
+        "definition": "Former une idée générale à partir de faits.",
+        "example": "L'équipe conceptualise le produit.",
+        "transcription": "/kɔ̃.sɛp.tɥa.li.ze/",
+        "derivatives": [
+          "conceptualisation (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:exacerber:verb",
+        "word": "exacerber",
+        "level": "C2",
+        "definition": "Rendre un problème ou une situation pire.",
+        "example": "Le ralentissement économique a exacerbé les inégalités sociales existantes.",
+        "transcription": "/ɛɡ.za.sɛʁ.be/",
+        "emoji": "📈",
+        "derivatives": [
+          "exacerbation (noun)",
+          "exacerbé (adjective)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-10": {
+      "A1": {
+        "id": "fr:couper:verb",
+        "word": "couper",
+        "level": "A1",
+        "definition": "Diviser avec quelque chose de tranchant ; réduire.",
+        "example": "Elle écourte sa pause déjeuner.",
+        "transcription": "/ku.pe/",
+        "emoji": "✂️",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:guerir:verb",
+        "word": "guérir",
+        "level": "A2",
+        "definition": "Retrouver sa santé après une maladie.",
+        "example": "Le patient a rapidement guéri grâce aux soins.",
+        "transcription": "/ɡe.ʁiʁ/",
+        "emoji": "🩺",
+        "antonyms": [
+          "tomber malade"
+        ],
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:dominer:verb",
+        "word": "dominer",
+        "level": "B1",
+        "definition": "Être plus fort ou plus haut.",
+        "example": "La montagne domine la vallée.",
+        "transcription": "/dɔ.mi.ne/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:affiner:verb",
+        "word": "affiner",
+        "level": "B2",
+        "definition": "Rendre plus fin ou plus précis.",
+        "example": "Il affine son projet.",
+        "transcription": "/a.fi.ne/",
+        "derivatives": [
+          "affinage (noun)",
+          "finesse (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:objectiver:verb",
+        "word": "objectiver",
+        "level": "C1",
+        "definition": "Rendre une idée mesurable ou vérifiable.",
+        "example": "Le test objective les progrès des élèves.",
+        "transcription": "/ɔb.ʒɛk.ti.ve/",
+        "derivatives": [
+          "objectivation (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:aliener:verb",
+        "word": "aliéner",
+        "level": "C2",
+        "definition": "Dans la théorie marxiste, séparer les travailleurs du produit de leur travail ; plus largement, provoquer l'éloignement.",
+        "example": "Les conditions de travail industrielles aliènent les travailleurs de tout sens de l'artisanat.",
+        "transcription": "/a.lje.ne/",
+        "emoji": "⛓️",
+        "derivatives": [
+          "aliénation (noun)",
+          "aliéné (adjective)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-11": {
+      "A1": {
+        "id": "fr:detester:verb",
+        "word": "détester",
+        "level": "A1",
+        "definition": "Fortement ne pas aimer.",
+        "example": "Il déteste faire le trajet en bus.",
+        "transcription": "/de.tɛs.te/",
+        "emoji": "😡",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:remplacer:verb",
+        "word": "remplacer",
+        "level": "A2",
+        "definition": "Prendre la place de quelqu'un ou de quelque chose.",
+        "example": "Le nouveau logiciel remplacera l'ancien système l'année prochaine.",
+        "transcription": "/ʁɑ̃plase/",
+        "emoji": "🔄",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:envoler:verb",
+        "word": "s'envoler",
+        "level": "B1",
+        "definition": "Partir dans les airs.",
+        "example": "L’oiseau s’envole.",
+        "transcription": "/sɑ̃.vɔ.le/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:envisager:verb",
+        "word": "envisager",
+        "level": "B2",
+        "definition": "Considérer comme possible pour l'avenir.",
+        "example": "Nous envisageons un voyage en Italie.",
+        "transcription": "/ɑ̃.vi.za.ʒe/",
+        "antonyms": [
+          "écarter"
+        ],
+        "derivatives": [
+          "envisageable (adjective)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:denaturer:verb",
+        "word": "dénaturer",
+        "level": "C1",
+        "definition": "Altérer le sens ou la nature de quelque chose.",
+        "example": "La rumeur dénature ses propos.",
+        "transcription": "/de.na.ty.ʁe/",
+        "derivatives": [
+          "dénaturation (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:contrevenir:verb",
+        "word": "contrevenir",
+        "level": "C2",
+        "definition": "Agir contre une règle, une loi ou un accord.",
+        "example": "La décision a été jugée contrevenir au droit de la concurrence de l'UE.",
+        "transcription": "/kɔ̃.tʁəv.niʁ/",
+        "emoji": "📜",
+        "derivatives": [
+          "contravention (noun)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-12": {
+      "A1": {
+        "id": "fr:marcher:verb",
+        "word": "marcher",
+        "level": "A1",
+        "definition": "Se bouger à pied en faisant des pas.",
+        "example": "Nous marchons dans le parc au soleil.",
+        "transcription": "/maʁ.ʃe/",
+        "emoji": "🚶",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:construire:verb",
+        "word": "construire",
+        "level": "A2",
+        "definition": "Faire quelque chose en assemblant des parties.",
+        "example": "Ils veulent construire une nouvelle école.",
+        "transcription": "/kɔ̃stʁɥiʁ/",
+        "emoji": "🏗️",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:valoir:verb",
+        "word": "valoir",
+        "level": "B1",
+        "definition": "Avoir un certain prix ou mériter quelque chose.",
+        "example": "Ce livre vaut vingt euros.",
+        "transcription": "/va.lwaʁ/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:troquer:verb",
+        "word": "troquer",
+        "level": "B2",
+        "definition": "Échanger une chose contre une autre.",
+        "example": "Ils ont troqué leur maison contre un appartement.",
+        "transcription": "/tʁɔ.ke/",
+        "derivatives": [
+          "troc (noun)",
+          "troqueur (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:bannir:verb",
+        "word": "bannir",
+        "level": "C1",
+        "definition": "Exclure définitivement.",
+        "example": "Le club bannit la violence.",
+        "transcription": "/ba.niʁ/",
+        "derivatives": [
+          "bannissement (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:dialectiser:verb",
+        "word": "dialectiser",
+        "level": "C2",
+        "definition": "Aborder quelque chose par la méthode du raisonnement dialectique.",
+        "example": "Il dialectise l'opposition entre liberté et sécurité.",
+        "transcription": "/dja.lɛk.ti.ze/",
+        "emoji": "☯️",
+        "derivatives": [
+          "dialectisation (noun)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-13": {
+      "A1": {
+        "id": "fr:trouver:verb",
+        "word": "trouver",
+        "level": "A1",
+        "definition": "Découvrir ce qu'on cherchait.",
+        "example": "J'ai enfin trouvé mon livre préféré.",
+        "transcription": "/tʁu.ve/",
+        "emoji": "🎯",
+        "antonyms": [
+          "chercher"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:recevoir:verb",
+        "word": "recevoir",
+        "level": "A2",
+        "definition": "Obtenir quelque chose qui vous est donné ou présenté.",
+        "example": "Elle espère recevoir une réponse rapidement.",
+        "transcription": "/ʁəsəvwaʁ/",
+        "emoji": "📩",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:encadrer:verb",
+        "word": "encadrer",
+        "level": "B1",
+        "definition": "Entourer ou diriger un groupe.",
+        "example": "Elle encadre les enfants.",
+        "transcription": "/ɑ̃.ka.dʁe/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:persuader:verb",
+        "word": "persuader",
+        "level": "B2",
+        "definition": "Amener une personne à adhérer pleinement à une idée ou une décision.",
+        "example": "Le candidat a réussi à persuader le jury grâce à la clarté de son exposé.",
+        "transcription": "/pɛʁ.sɥa.de/",
+        "emoji": "🗣️",
+        "antonyms": [
+          "dissuader"
+        ],
+        "synonyms": [
+          "convaincre",
+          "séduire"
+        ],
+        "derivatives": [
+          "persuasion (noun)",
+          "persuasif (adjective)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:edicter:verb",
+        "word": "édicter",
+        "level": "C1",
+        "definition": "Établir une règle par une autorité.",
+        "example": "La loi édicte de nouvelles règles.",
+        "transcription": "/e.dik.te/",
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:instrumentaliser:verb",
+        "word": "instrumentaliser",
+        "level": "C2",
+        "definition": "Traiter quelque chose comme un simple outil ou un moyen pour une fin.",
+        "example": "Les critiques ont soutenu que la politique instrumentalisait la santé des travailleurs.",
+        "transcription": "/ɛ̃s.tʁy.mɑ̃.ta.li.ze/",
+        "emoji": "🛠️",
+        "derivatives": [
+          "instrumentalisation (noun)",
+          "instrumentalisé (adjective)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-14": {
+      "A1": {
+        "id": "fr:apprendre:verb",
+        "word": "apprendre",
+        "level": "A1",
+        "definition": "Acquérir des connaissances nouvelles.",
+        "example": "J'apprends le français avec enthousiasme.",
+        "transcription": "/a.pʁɑ̃dʁ/",
+        "emoji": "🎓",
+        "antonyms": [
+          "enseigner"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:gaspiller:verb",
+        "word": "gaspiller",
+        "level": "A2",
+        "definition": "Dépenser inutilement du temps ou de l'argent.",
+        "example": "Il ne faut pas gaspiller la nourriture.",
+        "transcription": "/ɡas.pi.je/",
+        "emoji": "🗑️",
+        "antonyms": [
+          "économiser"
+        ],
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:exagerer:verb",
+        "word": "exagérer",
+        "level": "B1",
+        "definition": "Donner à une chose une importance trop grande.",
+        "example": "Il exagère toujours.",
+        "transcription": "/ɛɡ.za.ʒe.ʁe/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:s-approprier:verb",
+        "word": "s'approprier",
+        "level": "B2",
+        "definition": "Faire sienne une chose.",
+        "example": "Il s’approprie l’idée du groupe.",
+        "transcription": "/sa.pʁɔ.pʁi.je/",
+        "derivatives": [
+          "appropriation (noun)",
+          "approprié (adjective)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:elucider:verb",
+        "word": "élucider",
+        "level": "C1",
+        "definition": "Rendre clair ce qui était obscur ou inexpliqué.",
+        "example": "La police élucide l'affaire.",
+        "transcription": "/e.ly.si.de/",
+        "derivatives": [
+          "élucidation (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:reifier:verb",
+        "word": "réifier",
+        "level": "C2",
+        "definition": "Traiter un concept abstrait comme s'il s'agissait d'une chose concrète et réelle.",
+        "example": "Les modèles économiques réifient les forces du marché, les faisant paraître naturelles et inévitables.",
+        "transcription": "/ʁe.i.fje/",
+        "emoji": "🗿",
+        "derivatives": [
+          "réification (noun)",
+          "réifié (adjective)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-15": {
+      "A1": {
+        "id": "fr:sauter:verb",
+        "word": "sauter",
+        "level": "A1",
+        "definition": "Se propulser du sol avec ses jambes.",
+        "example": "Peux-tu sauter haut ?",
+        "transcription": "/so.te/",
+        "emoji": "🦘",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:emprunter:verb",
+        "word": "emprunter",
+        "level": "A2",
+        "definition": "Prendre quelque chose avec l'intention de le rendre.",
+        "example": "Elle a emprunté de l'argent à ses parents pour le dépôt.",
+        "transcription": "/ɑ̃pʁœ̃te/",
+        "emoji": "💸",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:heberger:verb",
+        "word": "héberger",
+        "level": "B1",
+        "definition": "Donner un logement à une personne.",
+        "example": "Ils hébergent un ami.",
+        "transcription": "/e.bɛʁ.ʒe/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:guetter:verb",
+        "word": "guetter",
+        "level": "B2",
+        "definition": "Observer avec attention dans l'attente d'un signe.",
+        "example": "Seule à sa fenêtre, elle semble guetter la moindre lumière.",
+        "transcription": "/ɡɥɛtəʀ/",
+        "derivatives": [
+          "guet (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:homogeneiser:verb",
+        "word": "homogénéiser",
+        "level": "C1",
+        "definition": "Rendre un mélange uniforme.",
+        "example": "Le mixeur homogénéise la sauce.",
+        "transcription": "/ɔ.mɔ.ʒe.ne.i.ze/",
+        "derivatives": [
+          "homogénéisation (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:supplanter:verb",
+        "word": "supplanter",
+        "level": "C2",
+        "definition": "Prendre la place de quelque chose précédemment utilisé.",
+        "example": "Les nouvelles directives supplanteront toutes les versions précédentes.",
+        "transcription": "/sy.plɑ̃.te/",
+        "emoji": "🚀",
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-16": {
+      "A1": {
+        "id": "fr:etudier:verb",
+        "word": "étudier",
+        "level": "A1",
+        "definition": "Apprendre une matière en lisant et en travaillant.",
+        "example": "Elle étudie le français à l'université.",
+        "transcription": "/e.ty.dje/",
+        "emoji": "📚",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:attraper:verb",
+        "word": "attraper",
+        "level": "A2",
+        "definition": "Prendre quelque chose qui bouge.",
+        "example": "Essaie d'attraper la balle !",
+        "transcription": "/atʁape/",
+        "emoji": "🎣",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:eveiller:verb",
+        "word": "éveiller",
+        "level": "B1",
+        "definition": "Faire sortir du sommeil ou faire naître.",
+        "example": "Le bruit l’éveille.",
+        "transcription": "/e.vɛ.je/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:deposer:verb",
+        "word": "déposer",
+        "level": "B2",
+        "definition": "Mettre en confiance ce qu'on a de plus cher entre des mains.",
+        "example": "Elle dépose tout ce qu'elle possède dans ses paroles.",
+        "transcription": "/depɔzəʀ/",
+        "derivatives": [
+          "dépôt (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:articuler:verb",
+        "word": "articuler",
+        "level": "C1",
+        "definition": "Organiser en parties distinctes.",
+        "example": "Le rapport articule plusieurs axes.",
+        "transcription": "/aʁ.ti.ky.le/",
+        "derivatives": [
+          "articulation (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:sublimer:verb",
+        "word": "sublimer",
+        "level": "C2",
+        "definition": "Rediriger un désir ou une impulsion vers une forme socialement acceptable.",
+        "example": "Il a sublimé sa frustration politique dans la recherche académique.",
+        "transcription": "/sy.bli.me/",
+        "emoji": "🌫️",
+        "derivatives": [
+          "sublimation (noun)",
+          "sublimé (adjective)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-17": {
+      "A1": {
+        "id": "fr:ecouter:verb",
+        "word": "écouter",
+        "level": "A1",
+        "definition": "Prêter l'oreille pour entendre un son.",
+        "example": "J'écoute de la musique douce le soir.",
+        "transcription": "/e.ku.te/",
+        "emoji": "🎧",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:embaucher:verb",
+        "word": "embaucher",
+        "level": "A2",
+        "definition": "Engager quelqu'un pour un travail payé.",
+        "example": "L'entreprise veut embaucher deux nouveaux ingénieurs.",
+        "transcription": "/ɑ̃.bo.ʃe/",
+        "emoji": "🤝",
+        "antonyms": [
+          "licencier"
+        ],
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:renvoyer:verb",
+        "word": "renvoyer",
+        "level": "B1",
+        "definition": "Faire retourner quelque chose ou quelqu'un.",
+        "example": "J'ai renvoyé le colis au vendeur.",
+        "transcription": "/ʁɑ̃.vwa.je/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:delivrer:verb",
+        "word": "délivrer",
+        "level": "B2",
+        "definition": "Donner un document officiel.",
+        "example": "Le bureau délivre un papier.",
+        "transcription": "/de.li.vʁe/",
+        "derivatives": [
+          "délivrance (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:calibrer:verb",
+        "word": "calibrer",
+        "level": "C1",
+        "definition": "Ajuster avec précision.",
+        "example": "L'ingénieur calibre l'instrument.",
+        "transcription": "/ka.li.bʁe/",
+        "derivatives": [
+          "calibrage (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:infirmer:verb",
+        "word": "infirmer",
+        "level": "C2",
+        "definition": "Déclarer faux ou annuler.",
+        "example": "La cour infirme le jugement.",
+        "transcription": "/ɛ̃.fiʁ.me/",
+        "derivatives": [
+          "infirmation (noun)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-18": {
+      "A1": {
+        "id": "fr:pouvoir:verb",
+        "word": "pouvoir",
+        "level": "A1",
+        "definition": "Être capable de faire quelque chose.",
+        "example": "Pouvez-vous m'aider s'il vous plaît ?",
+        "transcription": "/pu.vwaʁ/",
+        "emoji": "💪",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:voyager:verb",
+        "word": "voyager",
+        "level": "A2",
+        "definition": "Aller dans un autre pays.",
+        "example": "J'adore voyager et découvrir de nouvelles cultures.",
+        "transcription": "/vwa.ja.ʒe/",
+        "emoji": "✈️",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:ronger:verb",
+        "word": "ronger",
+        "level": "B1",
+        "definition": "Tourmenter l'esprit de façon continue et obsessionnelle.",
+        "example": "Les doutes et les questions finissent par ronger son esprit.",
+        "transcription": "/ʀɔ̃ʒəʀ/",
+        "derivatives": [
+          "rongeur (noun)"
+        ],
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:contrefaire:verb",
+        "word": "contrefaire",
+        "level": "B2",
+        "definition": "Imiter frauduleusement ; faire le contraire de.",
+        "example": "Il tente de contrefaire la signature.",
+        "transcription": "/kɔ̃.tʁə.fɛʁ/",
+        "derivatives": [
+          "contrefaçon (noun)",
+          "contrefait (adjective)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:retordre:verb",
+        "word": "retordre",
+        "level": "C1",
+        "definition": "Tordre de nouveau, ou tordre plusieurs fois.",
+        "example": "Il a retordu le linge mouillé.",
+        "transcription": "/ʁə.tɔʁdʁ/",
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:fomenter:verb",
+        "word": "fomenter",
+        "level": "C2",
+        "definition": "Provoquer un trouble.",
+        "example": "Il fomente une révolte.",
+        "transcription": "/fɔ.mɑ̃.te/",
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-19": {
+      "A1": {
+        "id": "fr:remarquer:verb",
+        "word": "remarquer",
+        "level": "A1",
+        "definition": "Voir ou comprendre une chose.",
+        "example": "As-tu remarqué le nouveau bureau ?",
+        "transcription": "/ʁə.maʁ.ke/",
+        "emoji": "👀",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:preter:verb",
+        "word": "prêter",
+        "level": "A2",
+        "definition": "Donner temporairement quelque chose à quelqu'un.",
+        "example": "La banque a refusé de lui prêter plus d'argent.",
+        "transcription": "/pʁɛte/",
+        "emoji": "🤝",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:appartenir:verb",
+        "word": "appartenir",
+        "level": "B1",
+        "definition": "Être la propriété de quelqu'un.",
+        "example": "Ce livre appartient à mon ami.",
+        "transcription": "/a.paʁ.tə.niʁ/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:parer:verb",
+        "word": "parer",
+        "level": "B2",
+        "definition": "Éviter un danger ou se préparer à y faire face.",
+        "example": "Il faut parer aux problèmes avant qu'ils arrivent.",
+        "transcription": "/pa.ʁe/",
+        "derivatives": [
+          "parade (noun)",
+          "parade (verb)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:astreindre:verb",
+        "word": "astreindre",
+        "level": "C1",
+        "definition": "Obliger à une contrainte.",
+        "example": "La règle astreint les candidats à une formation.",
+        "transcription": "/as.tʁɛ̃dʁ/",
+        "derivatives": [
+          "astreinte (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:problematiser:verb",
+        "word": "problématiser",
+        "level": "C2",
+        "definition": "Identifier et articuler les aspects problématiques d'un concept ou d'une pratique.",
+        "example": "La conférence problématise la notion de choix individuel dans la société de consommation.",
+        "transcription": "/pʁo.ble.ma.ti.ze/",
+        "derivatives": [
+          "problématisation (noun)",
+          "problématisé (adjective)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-20": {
+      "A1": {
+        "id": "fr:porter:verb",
+        "word": "porter",
+        "level": "A1",
+        "definition": "Prendre une chose et la bouger.",
+        "example": "Il porte une valise lourde dans la main.",
+        "transcription": "/pɔʁ.te/",
+        "emoji": "🎒",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:esperer:verb",
+        "word": "espérer",
+        "level": "A2",
+        "definition": "Attendre avec confiance une bonne chose.",
+        "example": "J'espère qu'il fera très beau demain.",
+        "transcription": "/ɛs.pe.ʁe/",
+        "emoji": "🤞",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:tailler:verb",
+        "word": "tailler",
+        "level": "B1",
+        "definition": "Couper ou donner une forme à quelque chose.",
+        "example": "Le jardinier taille les rosiers.",
+        "transcription": "/ta.je/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:fremir:verb",
+        "word": "frémir",
+        "level": "B2",
+        "definition": "Trembler de manière imperceptible sous le coup de l'émotion.",
+        "example": "L'enfant qu'on est resté frémira toujours à ce souvenir.",
+        "transcription": "/fʀemiʀ/",
+        "derivatives": [
+          "frémissement (noun)",
+          "frémissant (adjective)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:cautionner:verb",
+        "word": "cautionner",
+        "level": "C1",
+        "definition": "Garantir ou approuver.",
+        "example": "La banque cautionne le prêt.",
+        "transcription": "/ko.sjɔ.ne/",
+        "derivatives": [
+          "caution (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:contredire:verb",
+        "word": "contredire",
+        "level": "C2",
+        "definition": "Nier ce que dit quelqu'un.",
+        "example": "Il est difficile de contredire les preuves présentées par le comité.",
+        "transcription": "/kɔ̃.tʁə.diʁ/",
+        "emoji": "🗣️",
+        "derivatives": [
+          "contradiction (noun)",
+          "contradictoire (adjective)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-21": {
+      "A1": {
+        "id": "fr:comprendre:verb",
+        "word": "comprendre",
+        "level": "A1",
+        "definition": "Saisir le sens de quelque chose.",
+        "example": "Je comprends très bien la leçon aujourd'hui.",
+        "transcription": "/kɔ̃.pʁɑ̃dʁ/",
+        "emoji": "💡",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:partager:verb",
+        "word": "partager",
+        "level": "A2",
+        "definition": "Diviser quelque chose entre plusieurs personnes ; dire aux autres.",
+        "example": "Il aime partager ses idées avec l'équipe.",
+        "transcription": "/paʁtaʒe/",
+        "emoji": "🤝",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:preciser:verb",
+        "word": "préciser",
+        "level": "B1",
+        "definition": "Dire une chose avec plus de détails.",
+        "example": "Il précise son idée.",
+        "transcription": "/pʁe.si.ze/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:habiliter:verb",
+        "word": "habiliter",
+        "level": "B2",
+        "definition": "Donner le droit de faire quelque chose.",
+        "example": "La loi habilite le bureau.",
+        "transcription": "/a.bi.li.te/",
+        "derivatives": [
+          "habilitation (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:mutualiser:verb",
+        "word": "mutualiser",
+        "level": "C1",
+        "definition": "Mettre des moyens en commun.",
+        "example": "Les communes mutualisent leurs ressources.",
+        "transcription": "/my.tɥa.li.ze/",
+        "derivatives": [
+          "mutualisation (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:hegemoniser:verb",
+        "word": "hégémoniser",
+        "level": "C2",
+        "definition": "Établir ou étendre une domination par des moyens culturels ou idéologiques.",
+        "example": "Une seule plateforme ne peut hégémoniser le discours public sans résistance.",
+        "transcription": "/e.ʒe.mɔ.ni.ze/",
+        "emoji": "👑",
+        "derivatives": [
+          "hégémonisation (noun)",
+          "hégémonisé (adjective)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-22": {
+      "A1": {
+        "id": "fr:tomber:verb",
+        "word": "tomber",
+        "level": "A1",
+        "definition": "Aller vers le sol.",
+        "example": "Les feuilles mortes tombent des arbres.",
+        "transcription": "/tɔ̃.be/",
+        "emoji": "🍂",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:demissionner:verb",
+        "word": "démissionner",
+        "level": "A2",
+        "definition": "Quitter formellement un emploi par choix.",
+        "example": "Il a décidé de démissionner pour changer de vie.",
+        "transcription": "/demisjɔne/",
+        "emoji": "🚪",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:depasser:verb",
+        "word": "dépasser",
+        "level": "B1",
+        "definition": "Aller plus loin ou plus haut.",
+        "example": "Il dépasse la limite.",
+        "transcription": "/de.pa.se/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:s-incliner:verb",
+        "word": "s'incliner",
+        "level": "B2",
+        "definition": "Baisser le corps en signe de respect, ou céder.",
+        "example": "Il s'incline devant le public à la fin du concert.",
+        "transcription": "/sɛ̃.kli.ne/",
+        "derivatives": [
+          "incliner (verb)",
+          "inclinaison (noun)",
+          "incliné (adjective)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:baliser:verb",
+        "word": "baliser",
+        "level": "C1",
+        "definition": "Marquer un parcours ou préparer une voie.",
+        "example": "L'équipe balise le sentier.",
+        "transcription": "/ba.li.ze/",
+        "derivatives": [
+          "balisage (noun)"
+        ],
+        "slot_level": "C1",
+        "review": false
+      },
+      "C2": {
+        "id": "fr:invoquer:verb",
+        "word": "invoquer",
+        "level": "C2",
+        "definition": "Faire appel à ou citer quelque chose pour soutenir un argument.",
+        "example": "Elle a invoqué le droit à la liberté d'expression pour défendre la publication.",
+        "transcription": "/ɛ̃.vɔ.ke/",
+        "emoji": "📜",
+        "derivatives": [
+          "invocation (noun)"
+        ],
+        "slot_level": "C2",
+        "review": false
+      }
+    },
+    "2027-08-23": {
+      "A1": {
+        "id": "fr:danser:verb",
+        "word": "danser",
+        "level": "A1",
+        "definition": "Bouger le corps avec de la musique.",
+        "example": "Nous dansons sur une musique joyeuse.",
+        "transcription": "/dɑ̃.se/",
+        "emoji": "💃",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "fr:louer:verb",
+        "word": "louer",
+        "level": "A2",
+        "definition": "Payer régulièrement pour utiliser un bien appartenant à quelqu'un d'autre.",
+        "example": "Ils préfèrent louer un appartement meublé.",
+        "transcription": "/lwe/",
+        "emoji": "🏠",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:naviguer:verb",
+        "word": "naviguer",
+        "level": "B1",
+        "definition": "Voyager sur l'eau ou parcourir le monde.",
+        "example": "Après avoir beaucoup navigué, il a besoin de repos.",
+        "transcription": "/naviɡʀ/",
+        "derivatives": [
+          "navigation (noun)",
+          "navigateur (noun)"
+        ],
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:convoiter:verb",
+        "word": "convoiter",
+        "level": "B2",
+        "definition": "Vouloir une chose que l’on n’a pas.",
+        "example": "Elle convoite cette maison.",
+        "transcription": "/kɔ̃.vwa.te/",
+        "derivatives": [
+          "convoitise (noun)",
+          "convoité (adjective)"
+        ],
+        "slot_level": "B2",
+        "review": false
       },
       "C1": {
         "id": "fr:adjuger:verb",
@@ -151,1571 +1758,6 @@
         "review": false
       }
     },
-    "2027-08-03": {
-      "A1": {
-        "id": "fr:mourir:verb",
-        "word": "mourir",
-        "level": "A1",
-        "definition": "Cesser de vivre.",
-        "example": "Les plantes meurent sans eau.",
-        "transcription": "/mu.ʁiʁ/",
-        "emoji": "⚰️",
-        "antonyms": [
-          "vivre"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:soutenir:verb",
-        "word": "soutenir",
-        "level": "A2",
-        "definition": "Aider et encourager quelqu'un dans les difficultés.",
-        "example": "Nous devons soutenir les élèves en difficulté.",
-        "transcription": "/sutniʁ/",
-        "emoji": "🤝",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:representer:verb",
-        "word": "représenter",
-        "level": "B1",
-        "definition": "Montrer ou être le symbole de.",
-        "example": "Ce dessin représente un chat.",
-        "transcription": "/ʁə.pʁe.zɑ̃.te/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:barrer:verb",
-        "word": "barrer",
-        "level": "A1",
-        "definition": "Mettre une ligne.",
-        "example": "Barre la mauvaise réponse.",
-        "transcription": "/ba.ʁe/",
-        "emoji": "❌",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:discerner:verb",
-        "word": "discerner",
-        "level": "C1",
-        "definition": "Distinguer une chose d'une autre avec attention.",
-        "example": "On discerne mal les détails dans la pénombre.",
-        "transcription": "/di.sɛʁ.ne/",
-        "derivatives": [
-          "discernement (noun)"
-        ],
-        "slot_level": "C1",
-        "review": false
-      },
-      "C2": {
-        "id": "fr:invoquer:verb",
-        "word": "invoquer",
-        "level": "C2",
-        "definition": "Faire appel à ou citer quelque chose pour soutenir un argument.",
-        "example": "Elle a invoqué le droit à la liberté d'expression pour défendre la publication.",
-        "transcription": "/ɛ̃.vɔ.ke/",
-        "emoji": "📜",
-        "derivatives": [
-          "invocation (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-04": {
-      "A1": {
-        "id": "fr:sortir:verb",
-        "word": "sortir",
-        "level": "A1",
-        "definition": "Passer de l'intérieur à l'extérieur.",
-        "example": "Il sort de la maison pour se promener.",
-        "transcription": "/sɔʁ.tiʁ/",
-        "emoji": "🚪",
-        "antonyms": [
-          "entrer"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:planifier:verb",
-        "word": "planifier",
-        "level": "A2",
-        "definition": "Organiser un moment pour que quelque chose se produise.",
-        "example": "Pouvons-nous planifier une réunion pour jeudi après-midi ?",
-        "transcription": "/planifje/",
-        "emoji": "📅",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:designer:verb",
-        "word": "désigner",
-        "level": "B1",
-        "definition": "Montrer ou nommer une personne.",
-        "example": "Elle désigne le coupable.",
-        "transcription": "/de.zi.ɲe/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:retourner:verb",
-        "word": "retourner",
-        "level": "A1",
-        "definition": "Revenir au point de départ.",
-        "example": "Ils retournent à la maison après le travail.",
-        "transcription": "/ʁə.tuʁ.ne/",
-        "emoji": "🔄",
-        "antonyms": [
-          "partir"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:baliser:verb",
-        "word": "baliser",
-        "level": "C1",
-        "definition": "Marquer un parcours ou préparer une voie.",
-        "example": "L'équipe balise le sentier.",
-        "transcription": "/ba.li.ze/",
-        "derivatives": [
-          "balisage (noun)"
-        ],
-        "slot_level": "C1",
-        "review": false
-      },
-      "C2": {
-        "id": "fr:obfusquer:verb",
-        "word": "obfusquer",
-        "level": "C2",
-        "definition": "Rendre délibérément quelque chose flou ou difficile à comprendre.",
-        "example": "Le langage technique a été utilisé pour obfusquer plutôt que pour clarifier.",
-        "transcription": "/ɔb.fys.ke/",
-        "emoji": "🌫️",
-        "derivatives": [
-          "obfuscation (noun)",
-          "obfusqué (adjective)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-05": {
-      "A1": {
-        "id": "fr:aider:verb",
-        "word": "aider",
-        "level": "A1",
-        "definition": "Apporter son assistance à quelqu'un.",
-        "example": "Je peux vous aider à porter votre sac.",
-        "transcription": "/e.de/",
-        "emoji": "🤝",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:etonner:verb",
-        "word": "étonner",
-        "level": "A2",
-        "definition": "Provoquer la surprise.",
-        "example": "Son talent étonne tout le monde.",
-        "transcription": "/e.tɔ.ne/",
-        "emoji": "😲",
-        "antonyms": [
-          "rassurer"
-        ],
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:achever:verb",
-        "word": "achever",
-        "level": "B1",
-        "definition": "Finir une action.",
-        "example": "Ils achèvent le travail.",
-        "transcription": "/aʃ.ve/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:entreprendre:verb",
-        "word": "entreprendre",
-        "level": "B1",
-        "definition": "Commencer une action ou un projet.",
-        "example": "Ils veulent entreprendre des travaux.",
-        "transcription": "/ɑ̃.tʁə.pʁɑ̃dʁ/",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:commuer:verb",
-        "word": "commuer",
-        "level": "C1",
-        "definition": "Remplacer une peine par une autre.",
-        "example": "Le tribunal commue la peine.",
-        "transcription": "/kɔ.mɥe/",
-        "derivatives": [
-          "commutation (noun)"
-        ],
-        "slot_level": "C1",
-        "review": false
-      },
-      "C2": {
-        "id": "fr:infirmer:verb",
-        "word": "infirmer",
-        "level": "C2",
-        "definition": "Déclarer faux ou annuler.",
-        "example": "La cour infirme le jugement.",
-        "transcription": "/ɛ̃.fiʁ.me/",
-        "derivatives": [
-          "infirmation (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-06": {
-      "A1": {
-        "id": "fr:arriver:verb",
-        "word": "arriver",
-        "level": "A1",
-        "definition": "Venir à un endroit après un voyage.",
-        "example": "Le train arrive à la gare à neuf heures.",
-        "transcription": "/a.ʁi.ve/",
-        "emoji": "🛬",
-        "antonyms": [
-          "partir"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:contenir:verb",
-        "word": "contenir",
-        "level": "A2",
-        "definition": "Avoir quelque chose à l'intérieur ; inclure.",
-        "example": "Cette boîte doit contenir toutes les photos.",
-        "transcription": "/kɔ̃tniʁ/",
-        "emoji": "📦",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:critiquer:verb",
-        "word": "critiquer",
-        "level": "B1",
-        "definition": "Dire ce qui ne va pas.",
-        "example": "Il critique le film.",
-        "transcription": "/kʁi.ti.ke/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:jeter:verb",
-        "word": "jeter",
-        "level": "A1",
-        "definition": "Faire bouger quelque chose dans l'air en le poussant de la main.",
-        "example": "Peux-tu me jeter le ballon ?",
-        "transcription": "/ʒə.te/",
-        "emoji": "⚾",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:certifier:verb",
-        "word": "certifier",
-        "level": "C1",
-        "definition": "Affirmer officiellement.",
-        "example": "L'expert certifie l'authenticité.",
-        "transcription": "/sɛʁ.ti.fje/",
-        "derivatives": [
-          "certification (noun)"
-        ],
-        "slot_level": "C1",
-        "review": false
-      },
-      "C2": {
-        "id": "fr:sublimer:verb",
-        "word": "sublimer",
-        "level": "C2",
-        "definition": "Rediriger un désir ou une impulsion vers une forme socialement acceptable.",
-        "example": "Il a sublimé sa frustration politique dans la recherche académique.",
-        "transcription": "/sy.bli.me/",
-        "emoji": "🌫️",
-        "derivatives": [
-          "sublimation (noun)",
-          "sublimé (adjective)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-07": {
-      "A1": {
-        "id": "fr:preferer:verb",
-        "word": "préférer",
-        "level": "A1",
-        "definition": "Aimer une chose plus qu'une autre.",
-        "example": "Je préfère le thé au café.",
-        "transcription": "/pʁe.fe.ʁe/",
-        "emoji": "👉",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:accuser:verb",
-        "word": "accuser",
-        "level": "A2",
-        "definition": "Imputer une faute à quelqu'un.",
-        "example": "Le juge accuse le suspect de vol.",
-        "transcription": "/a.ky.ze/",
-        "emoji": "⚖️",
-        "antonyms": [
-          "innocenter"
-        ],
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:reutiliser:verb",
-        "word": "réutiliser",
-        "level": "B1",
-        "definition": "Utiliser de nouveau au lieu de jeter.",
-        "example": "On peut réutiliser ce bocal.",
-        "transcription": "/ʁe.y.ti.li.ze/",
-        "emoji": "♻️",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:conduire:verb",
-        "word": "conduire",
-        "level": "A1",
-        "definition": "Aller avec une voiture.",
-        "example": "Mon frère conduit sa voiture prudemment.",
-        "transcription": "/kɔ̃.dɥiʁ/",
-        "emoji": "🚗",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:acter:verb",
-        "word": "acter",
-        "level": "C1",
-        "definition": "Prendre acte officiellement de quelque chose.",
-        "example": "Le conseil acte la décision.",
-        "transcription": "/ak.te/",
-        "derivatives": [
-          "acte (noun)"
-        ],
-        "slot_level": "C1",
-        "review": false
-      },
-      "C2": {
-        "id": "fr:destabiliser:verb",
-        "word": "déstabiliser",
-        "level": "C2",
-        "definition": "Affaiblir la stabilité d'un système, d'un concept ou d'une position.",
-        "example": "L'argument déstabilise la prémisse centrale du libéralisme.",
-        "transcription": "/de.sta.bi.li.ze/",
-        "emoji": "🌪️",
-        "derivatives": [
-          "déstabilisation (noun)",
-          "déstabilisant (adjective)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-08": {
-      "A1": {
-        "id": "fr:penser:verb",
-        "word": "penser",
-        "level": "A1",
-        "definition": "Avoir des idées dans la tête.",
-        "example": "Je pense que c'est une excellente idée.",
-        "transcription": "/pɑ̃.se/",
-        "emoji": "🤔",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:atteindre:verb",
-        "word": "atteindre",
-        "level": "A2",
-        "definition": "Arriver à un lieu ou un niveau.",
-        "example": "Nous voulons atteindre le sommet avant midi.",
-        "transcription": "/atɛ̃dʁ/",
-        "emoji": "🏁",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:prononcer:verb",
-        "word": "prononcer",
-        "level": "B1",
-        "definition": "Dire un mot à voix haute.",
-        "example": "Il prononce son nom.",
-        "transcription": "/pʁɔ.nɔ̃.se/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:juger:verb",
-        "word": "juger",
-        "level": "A2",
-        "definition": "Porter un jugement.",
-        "example": "Le tribunal juge l'affaire demain.",
-        "transcription": "/ʒy.ʒe/",
-        "emoji": "⚖️",
-        "antonyms": [
-          "absoudre"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:extrapoler:verb",
-        "word": "extrapoler",
-        "level": "C1",
-        "definition": "Tirer une conclusion au-delà des données disponibles.",
-        "example": "Le chercheur extrapole les résultats à l'ensemble du pays.",
-        "transcription": "/ɛks.tʁa.pɔ.le/",
-        "derivatives": [
-          "extrapolation (noun)"
-        ],
-        "slot_level": "C1",
-        "review": false
-      },
-      "C2": {
-        "id": "fr:amoindrir:verb",
-        "word": "amoindrir",
-        "level": "C2",
-        "definition": "Rendre plus faible ou plus petit.",
-        "example": "La crise amoindrit les ressources.",
-        "transcription": "/a.mwɛ̃.dʁiʁ/",
-        "derivatives": [
-          "amoindrissement (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-09": {
-      "A1": {
-        "id": "fr:cacher:verb",
-        "word": "cacher",
-        "level": "A1",
-        "definition": "Mettre quelque chose ou quelqu'un hors de la vue.",
-        "example": "Il se cache derrière la porte.",
-        "transcription": "/ka.ʃe/",
-        "emoji": "🙈",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:developper:verb",
-        "word": "développer",
-        "level": "A2",
-        "definition": "Faire croître ou changer vers quelque chose de plus avancé.",
-        "example": "L'entreprise veut développer un nouveau produit.",
-        "transcription": "/devlɔpe/",
-        "emoji": "💻",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:retarder:verb",
-        "word": "retarder",
-        "level": "B1",
-        "definition": "Rendre plus lent ou plus tard.",
-        "example": "La pluie retarde le train.",
-        "transcription": "/ʁə.taʁ.de/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:adopter:verb",
-        "word": "adopter",
-        "level": "B1",
-        "definition": "Prendre une personne ou une chose comme la sienne.",
-        "example": "Ils adoptent un enfant.",
-        "transcription": "/a.dɔp.te/",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:guetter:verb",
-        "word": "guetter",
-        "level": "B2",
-        "definition": "Observer avec attention dans l'attente d'un signe.",
-        "example": "Seule à sa fenêtre, elle semble guetter la moindre lumière.",
-        "transcription": "/ɡɥɛtəʀ/",
-        "derivatives": [
-          "guet (noun)"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:reifier:verb",
-        "word": "réifier",
-        "level": "C2",
-        "definition": "Traiter un concept abstrait comme s'il s'agissait d'une chose concrète et réelle.",
-        "example": "Les modèles économiques réifient les forces du marché, les faisant paraître naturelles et inévitables.",
-        "transcription": "/ʁe.i.fje/",
-        "emoji": "🗿",
-        "derivatives": [
-          "réification (noun)",
-          "réifié (adjective)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-10": {
-      "A1": {
-        "id": "fr:couper:verb",
-        "word": "couper",
-        "level": "A1",
-        "definition": "Diviser avec quelque chose de tranchant ; réduire.",
-        "example": "Elle écourte sa pause déjeuner.",
-        "transcription": "/ku.pe/",
-        "emoji": "✂️",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:servir:verb",
-        "word": "servir",
-        "level": "A2",
-        "definition": "Fournir de la nourriture ou un service.",
-        "example": "Le serveur doit servir le dîner à huit heures.",
-        "transcription": "/sɛʁviʁ/",
-        "emoji": "🍽️",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:fondre:verb",
-        "word": "fondre",
-        "level": "B1",
-        "definition": "Devenir liquide sous l'effet de la chaleur.",
-        "example": "Le beurre fond dans la poêle.",
-        "transcription": "/fɔ̃dʁ/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:importer:verb",
-        "word": "importer",
-        "level": "A2",
-        "definition": "Faire entrer des marchandises.",
-        "example": "La France importe du café.",
-        "transcription": "/ɛ̃.pɔʁ.te/",
-        "emoji": "📦",
-        "antonyms": [
-          "exporter"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:guerir:verb",
-        "word": "guérir",
-        "level": "A2",
-        "definition": "Retrouver sa santé après une maladie.",
-        "example": "Le patient a rapidement guéri grâce aux soins.",
-        "transcription": "/ɡe.ʁiʁ/",
-        "emoji": "🩺",
-        "antonyms": [
-          "tomber malade"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:instaurer:verb",
-        "word": "instaurer",
-        "level": "C2",
-        "definition": "Établir durablement.",
-        "example": "Le gouvernement instaure une taxe.",
-        "transcription": "/ɛ̃s.tɔ.ʁe/",
-        "derivatives": [
-          "instauration (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-11": {
-      "A1": {
-        "id": "fr:detester:verb",
-        "word": "détester",
-        "level": "A1",
-        "definition": "Fortement ne pas aimer.",
-        "example": "Il déteste faire le trajet en bus.",
-        "transcription": "/de.tɛs.te/",
-        "emoji": "😡",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:oser:verb",
-        "word": "oser",
-        "level": "A2",
-        "definition": "Avoir le courage de faire.",
-        "example": "Elle ose poser la question.",
-        "transcription": "/o.ze/",
-        "emoji": "🦁",
-        "antonyms": [
-          "craindre"
-        ],
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:s-epanouir:verb",
-        "word": "s'épanouir",
-        "level": "B1",
-        "definition": "Atteindre un plein développement heureux.",
-        "example": "Elle voit son cœur s'épanouir au contact de l'autre.",
-        "transcription": "/s'epanwiʀ/",
-        "derivatives": [
-          "épanouissement (noun)",
-          "épanoui (adjective)"
-        ],
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:pousser:verb",
-        "word": "pousser",
-        "level": "A1",
-        "definition": "Éloigner quelque chose de vous.",
-        "example": "Appuie sur le bouton.",
-        "transcription": "/pu.se/",
-        "emoji": "🛒",
-        "antonyms": [
-          "tirer"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:decorer:verb",
-        "word": "décorer",
-        "level": "A2",
-        "definition": "Rendre un lieu plus attrayant, notamment par la peinture.",
-        "example": "Elle veut décorer la salle pour la fête.",
-        "transcription": "/dekɔre/",
-        "emoji": "🎨",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:medier:verb",
-        "word": "médier",
-        "level": "C2",
-        "definition": "Agir comme intermédiaire entre deux choses ou personnes ; modifier une relation.",
-        "example": "Le langage médie notre relation avec la réalité.",
-        "transcription": "/me.dje/",
-        "emoji": "⚖️",
-        "derivatives": [
-          "médiation (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-12": {
-      "A1": {
-        "id": "fr:marcher:verb",
-        "word": "marcher",
-        "level": "A1",
-        "definition": "Se bouger à pied en faisant des pas.",
-        "example": "Nous marchons dans le parc au soleil.",
-        "transcription": "/maʁ.ʃe/",
-        "emoji": "🚶",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:budgetiser:verb",
-        "word": "budgétiser",
-        "level": "A2",
-        "definition": "Planifier comment l'argent sera dépensé.",
-        "example": "Nous devons budgétiser les dépenses du mois.",
-        "transcription": "/bydʒetize/",
-        "emoji": "📊",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:valoir:verb",
-        "word": "valoir",
-        "level": "B1",
-        "definition": "Avoir un certain prix ou mériter quelque chose.",
-        "example": "Ce livre vaut vingt euros.",
-        "transcription": "/va.lwaʁ/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:insister:verb",
-        "word": "insister",
-        "level": "A2",
-        "definition": "Maintenir avec force une demande.",
-        "example": "Le professeur insiste sur l'importance de la grammaire.",
-        "transcription": "/ɛ̃.sis.te/",
-        "emoji": "💪",
-        "antonyms": [
-          "céder"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:diminuer:verb",
-        "word": "diminuer",
-        "level": "B1",
-        "definition": "Rendre plus petit.",
-        "example": "Le bruit diminue.",
-        "transcription": "/di.mi.nɥe/",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:instancier:verb",
-        "word": "instancier",
-        "level": "C2",
-        "definition": "Représenter un concept abstrait par un exemple concret.",
-        "example": "L'étude de cas instancie la théorie de la capture réglementaire.",
-        "transcription": "/ɛ̃s.tɑ̃.sje/",
-        "emoji": "🧱",
-        "derivatives": [
-          "instanciation (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-13": {
-      "A1": {
-        "id": "fr:trouver:verb",
-        "word": "trouver",
-        "level": "A1",
-        "definition": "Découvrir ce qu'on cherchait.",
-        "example": "J'ai enfin trouvé mon livre préféré.",
-        "transcription": "/tʁu.ve/",
-        "emoji": "🎯",
-        "antonyms": [
-          "chercher"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:assumer:verb",
-        "word": "assumer",
-        "level": "A2",
-        "definition": "Accepter une responsabilité ou un travail.",
-        "example": "Elle doit assumer ses responsabilités.",
-        "transcription": "/asyme/",
-        "emoji": "💪",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:encadrer:verb",
-        "word": "encadrer",
-        "level": "B1",
-        "definition": "Entourer ou diriger un groupe.",
-        "example": "Elle encadre les enfants.",
-        "transcription": "/ɑ̃.ka.dʁe/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:atteindre:verb",
-        "word": "atteindre",
-        "level": "A2",
-        "definition": "Arriver à un lieu ou un niveau.",
-        "example": "Nous voulons atteindre le sommet avant midi.",
-        "transcription": "/atɛ̃dʁ/",
-        "emoji": "🏁",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:produire:verb",
-        "word": "produire",
-        "level": "A2",
-        "definition": "Faire ou créer quelque chose.",
-        "example": "Cette usine peut produire mille bouteilles par jour.",
-        "transcription": "/pʁɔdɥiʁ/",
-        "emoji": "🏭",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:exclure:verb",
-        "word": "exclure",
-        "level": "C2",
-        "definition": "Empêcher quelque chose d'arriver.",
-        "example": "Son manque d'expérience pertinente l'a exclu de la liste restreinte.",
-        "transcription": "/ɛk.sklyʁ/",
-        "emoji": "🚫",
-        "derivatives": [
-          "exclusion (noun)",
-          "exclusif (adjective)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-14": {
-      "A1": {
-        "id": "fr:apprendre:verb",
-        "word": "apprendre",
-        "level": "A1",
-        "definition": "Acquérir des connaissances nouvelles.",
-        "example": "J'apprends le français avec enthousiasme.",
-        "transcription": "/a.pʁɑ̃dʁ/",
-        "emoji": "🎓",
-        "antonyms": [
-          "enseigner"
-        ],
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:deleguer:verb",
-        "word": "déléguer",
-        "level": "A2",
-        "definition": "Donner une tâche ou une responsabilité à quelqu'un d'autre.",
-        "example": "Un bon manager sait comment déléguer efficacement.",
-        "transcription": "/deleɡe/",
-        "emoji": "📋",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:exagerer:verb",
-        "word": "exagérer",
-        "level": "B1",
-        "definition": "Donner à une chose une importance trop grande.",
-        "example": "Il exagère toujours.",
-        "transcription": "/ɛɡ.za.ʒe.ʁe/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:agacer:verb",
-        "word": "agacer",
-        "level": "A2",
-        "definition": "Irriter légèrement.",
-        "example": "Ce bruit m'agace beaucoup.",
-        "transcription": "/a.ɡa.se/",
-        "emoji": "😤",
-        "antonyms": [
-          "calmer"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:recouvrir:verb",
-        "word": "recouvrir",
-        "level": "B2",
-        "definition": "Couvrir entièrement.",
-        "example": "La neige recouvre la route.",
-        "transcription": "/ʁə.ku.vʁiʁ/",
-        "derivatives": [
-          "recouvrement (noun)"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:subsumer:verb",
-        "word": "subsumer",
-        "level": "C2",
-        "definition": "Inclure ou absorber quelque chose au sein d'une catégorie plus large.",
-        "example": "Sa théorie subsume tous les récits précédents au sein d'un cadre unique.",
-        "transcription": "/syp.sy.me/",
-        "emoji": "📂",
-        "derivatives": [
-          "subsomption (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-15": {
-      "A1": {
-        "id": "fr:sauter:verb",
-        "word": "sauter",
-        "level": "A1",
-        "definition": "Se propulser du sol avec ses jambes.",
-        "example": "Peux-tu sauter haut ?",
-        "transcription": "/so.te/",
-        "emoji": "🦘",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:repasser:verb",
-        "word": "repasser",
-        "level": "A2",
-        "definition": "Lisser le linge au fer chaud.",
-        "example": "Ma mère repasse les chemises.",
-        "transcription": "/ʁə.pɑ.se/",
-        "emoji": "👕",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:conserver:verb",
-        "word": "conserver",
-        "level": "B1",
-        "definition": "Garder une chose.",
-        "example": "Elle conserve les photos.",
-        "transcription": "/kɔ̃.sɛʁ.ve/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:facturer:verb",
-        "word": "facturer",
-        "level": "A2",
-        "definition": "Demander une somme d'argent pour un service.",
-        "example": "L'entreprise doit facturer la prestation.",
-        "transcription": "/faktyʁe/",
-        "emoji": "💳",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:interroger:verb",
-        "word": "interroger",
-        "level": "B1",
-        "definition": "Poser des questions à une personne.",
-        "example": "Le journaliste interroge le maire.",
-        "transcription": "/ɛ̃.te.ʁɔ.ʒe/",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:aliener:verb",
-        "word": "aliéner",
-        "level": "C2",
-        "definition": "Dans la théorie marxiste, séparer les travailleurs du produit de leur travail ; plus largement, provoquer l'éloignement.",
-        "example": "Les conditions de travail industrielles aliènent les travailleurs de tout sens de l'artisanat.",
-        "transcription": "/a.lje.ne/",
-        "emoji": "⛓️",
-        "derivatives": [
-          "aliénation (noun)",
-          "aliéné (adjective)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-16": {
-      "A1": {
-        "id": "fr:etudier:verb",
-        "word": "étudier",
-        "level": "A1",
-        "definition": "Apprendre une matière en lisant et en travaillant.",
-        "example": "Elle étudie le français à l'université.",
-        "transcription": "/e.ty.dje/",
-        "emoji": "📚",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:voter:verb",
-        "word": "voter",
-        "level": "A2",
-        "definition": "Exprimer son choix lors d'une élection.",
-        "example": "Les citoyens vont voter ce dimanche.",
-        "transcription": "/vɔ.te/",
-        "emoji": "🗳️",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:diminuer:verb",
-        "word": "diminuer",
-        "level": "B1",
-        "definition": "Rendre plus petit.",
-        "example": "Le bruit diminue.",
-        "transcription": "/di.mi.nɥe/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:chercher:verb",
-        "word": "chercher",
-        "level": "A1",
-        "definition": "Faire des efforts pour trouver quelqu'un ou quelque chose.",
-        "example": "Je cherche mes clés dans mon sac.",
-        "transcription": "/ʃɛʁ.ʃe/",
-        "emoji": "🔍",
-        "antonyms": [
-          "trouver"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:mentionner:verb",
-        "word": "mentionner",
-        "level": "B1",
-        "definition": "Signaler ou citer brièvement.",
-        "example": "Le rapport mentionne plusieurs problèmes.",
-        "transcription": "/mɑ̃.sjɔ.ne/",
-        "antonyms": [
-          "omettre"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:agreger:verb",
-        "word": "agréger",
-        "level": "C2",
-        "definition": "Réunir des éléments en un ensemble.",
-        "example": "Le mouvement agrège plusieurs partis.",
-        "transcription": "/a.ɡʁe.ʒe/",
-        "derivatives": [
-          "agrégation (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-17": {
-      "A1": {
-        "id": "fr:ecouter:verb",
-        "word": "écouter",
-        "level": "A1",
-        "definition": "Prêter l'oreille pour entendre un son.",
-        "example": "J'écoute de la musique douce le soir.",
-        "transcription": "/e.ku.te/",
-        "emoji": "🎧",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:epouser:verb",
-        "word": "épouser",
-        "level": "A2",
-        "definition": "S'unir par le mariage avec une personne.",
-        "example": "Il va épouser sa fiancée le mois prochain.",
-        "transcription": "/e.pu.ze/",
-        "emoji": "💍",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:renvoyer:verb",
-        "word": "renvoyer",
-        "level": "B1",
-        "definition": "Faire retourner quelque chose ou quelqu'un.",
-        "example": "J'ai renvoyé le colis au vendeur.",
-        "transcription": "/ʁɑ̃.vwa.je/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:comparer:verb",
-        "word": "comparer",
-        "level": "A2",
-        "definition": "Examiner les ressemblances entre deux choses.",
-        "example": "Nous comparons les prix des deux ordinateurs.",
-        "transcription": "/kɔ̃.pa.ʁe/",
-        "emoji": "⚖️",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:signaler:verb",
-        "word": "signaler",
-        "level": "A2",
-        "definition": "Attirer l'attention sur.",
-        "example": "Le passant signale l'accident.",
-        "transcription": "/si.ɲa.le/",
-        "emoji": "🚨",
-        "antonyms": [
-          "cacher"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:dialectiser:verb",
-        "word": "dialectiser",
-        "level": "C2",
-        "definition": "Aborder quelque chose par la méthode du raisonnement dialectique.",
-        "example": "Il dialectise l'opposition entre liberté et sécurité.",
-        "transcription": "/dja.lɛk.ti.ze/",
-        "emoji": "☯️",
-        "derivatives": [
-          "dialectisation (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-18": {
-      "A1": {
-        "id": "fr:pouvoir:verb",
-        "word": "pouvoir",
-        "level": "A1",
-        "definition": "Être capable de faire quelque chose.",
-        "example": "Pouvez-vous m'aider s'il vous plaît ?",
-        "transcription": "/pu.vwaʁ/",
-        "emoji": "💪",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:rejeter:verb",
-        "word": "rejeter",
-        "level": "A2",
-        "definition": "Refuser une offre ou une demande.",
-        "example": "Le comité peut rejeter la demande.",
-        "transcription": "/ʁəʒəte/",
-        "emoji": "👎",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:ronger:verb",
-        "word": "ronger",
-        "level": "B1",
-        "definition": "Tourmenter l'esprit de façon continue et obsessionnelle.",
-        "example": "Les doutes et les questions finissent par ronger son esprit.",
-        "transcription": "/ʀɔ̃ʒəʀ/",
-        "derivatives": [
-          "rongeur (noun)"
-        ],
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:conserver:verb",
-        "word": "conserver",
-        "level": "B1",
-        "definition": "Garder une chose.",
-        "example": "Elle conserve les photos.",
-        "transcription": "/kɔ̃.sɛʁ.ve/",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:dejeuner:verb",
-        "word": "déjeuner",
-        "level": "A1",
-        "definition": "Prendre le repas de midi.",
-        "example": "Nous déjeunons ensemble à midi.",
-        "transcription": "/de.ʒœ.ne/",
-        "emoji": "🍽️",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:deliberer:verb",
-        "word": "délibérer",
-        "level": "C2",
-        "definition": "Examiner une question avant de décider.",
-        "example": "Le jury délibère sur le verdict.",
-        "transcription": "/de.li.be.ʁe/",
-        "derivatives": [
-          "délibération (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-19": {
-      "A1": {
-        "id": "fr:remarquer:verb",
-        "word": "remarquer",
-        "level": "A1",
-        "definition": "Voir ou comprendre une chose.",
-        "example": "As-tu remarqué le nouveau bureau ?",
-        "transcription": "/ʁə.maʁ.ke/",
-        "emoji": "👀",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:facturer:verb",
-        "word": "facturer",
-        "level": "A2",
-        "definition": "Demander une somme d'argent pour un service.",
-        "example": "L'entreprise doit facturer la prestation.",
-        "transcription": "/faktyʁe/",
-        "emoji": "💳",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:appartenir:verb",
-        "word": "appartenir",
-        "level": "B1",
-        "definition": "Être la propriété de quelqu'un.",
-        "example": "Ce livre appartient à mon ami.",
-        "transcription": "/a.paʁ.tə.niʁ/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:s-inquieter:verb",
-        "word": "s'inquiéter",
-        "level": "A2",
-        "definition": "Ressentir de l'angoisse pour un sujet.",
-        "example": "Ne vous inquiétez pas, tout va très bien.",
-        "transcription": "/sɛ̃.kje.te/",
-        "emoji": "😟",
-        "antonyms": [
-          "se détendre"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:rejeter:verb",
-        "word": "rejeter",
-        "level": "A2",
-        "definition": "Refuser une offre ou une demande.",
-        "example": "Le comité peut rejeter la demande.",
-        "transcription": "/ʁəʒəte/",
-        "emoji": "👎",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:accentuer:verb",
-        "word": "accentuer",
-        "level": "C2",
-        "definition": "Rendre quelque chose plus proéminent ou évident.",
-        "example": "La crise a accentué les inégalités existantes au sein de la main-d'œuvre.",
-        "transcription": "/ak.sɑ̃.tɥe/",
-        "emoji": "💡",
-        "derivatives": [
-          "accentuation (noun)",
-          "accentué (adjective)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-20": {
-      "A1": {
-        "id": "fr:porter:verb",
-        "word": "porter",
-        "level": "A1",
-        "definition": "Prendre une chose et la bouger.",
-        "example": "Il porte une valise lourde dans la main.",
-        "transcription": "/pɔʁ.te/",
-        "emoji": "🎒",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:insister:verb",
-        "word": "insister",
-        "level": "A2",
-        "definition": "Maintenir avec force une demande.",
-        "example": "Le professeur insiste sur l'importance de la grammaire.",
-        "transcription": "/ɛ̃.sis.te/",
-        "emoji": "💪",
-        "antonyms": [
-          "céder"
-        ],
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:tailler:verb",
-        "word": "tailler",
-        "level": "B1",
-        "definition": "Couper ou donner une forme à quelque chose.",
-        "example": "Le jardinier taille les rosiers.",
-        "transcription": "/ta.je/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:developper:verb",
-        "word": "développer",
-        "level": "A2",
-        "definition": "Faire croître ou changer vers quelque chose de plus avancé.",
-        "example": "L'entreprise veut développer un nouveau produit.",
-        "transcription": "/devlɔpe/",
-        "emoji": "💻",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:poursuivre:verb",
-        "word": "poursuivre",
-        "level": "A2",
-        "definition": "Continuer à faire quelque chose.",
-        "example": "Il doit poursuivre ses études l'année prochaine.",
-        "transcription": "/puʁsɥivʁ/",
-        "emoji": "⏩",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:homologuer:verb",
-        "word": "homologuer",
-        "level": "C2",
-        "definition": "Approuver officiellement.",
-        "example": "Le ministère homologue le diplôme.",
-        "transcription": "/ɔ.mɔ.lɔ.ɡe/",
-        "derivatives": [
-          "homologation (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-21": {
-      "A1": {
-        "id": "fr:comprendre:verb",
-        "word": "comprendre",
-        "level": "A1",
-        "definition": "Saisir le sens de quelque chose.",
-        "example": "Je comprends très bien la leçon aujourd'hui.",
-        "transcription": "/kɔ̃.pʁɑ̃dʁ/",
-        "emoji": "💡",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:promettre:verb",
-        "word": "promettre",
-        "level": "A2",
-        "definition": "Dire que l'on va faire quelque chose.",
-        "example": "Je vous promets d'arriver parfaitement à l'heure.",
-        "transcription": "/pʁɔ.mɛtʁ/",
-        "emoji": "🤝",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:preciser:verb",
-        "word": "préciser",
-        "level": "B1",
-        "definition": "Dire une chose avec plus de détails.",
-        "example": "Il précise son idée.",
-        "transcription": "/pʁe.si.ze/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:corriger:verb",
-        "word": "corriger",
-        "level": "A2",
-        "definition": "Faire disparaître les erreurs.",
-        "example": "Le professeur corrige les copies.",
-        "transcription": "/kɔ.ʁi.ʒe/",
-        "emoji": "✏️",
-        "antonyms": [
-          "falsifier"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:savoir:verb",
-        "word": "savoir",
-        "level": "A1",
-        "definition": "Avoir la connaissance de quelque chose.",
-        "example": "Je sais lire et écrire en français.",
-        "transcription": "/sa.vwaʁ/",
-        "emoji": "🧠",
-        "antonyms": [
-          "ignorer"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:diffamer:verb",
-        "word": "diffamer",
-        "level": "C2",
-        "definition": "Attaquer la réputation.",
-        "example": "Le journal diffame le candidat.",
-        "transcription": "/di.fa.me/",
-        "derivatives": [
-          "diffamation (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-22": {
-      "A1": {
-        "id": "fr:tomber:verb",
-        "word": "tomber",
-        "level": "A1",
-        "definition": "Aller vers le sol.",
-        "example": "Les feuilles mortes tombent des arbres.",
-        "transcription": "/tɔ̃.be/",
-        "emoji": "🍂",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:vieillir:verb",
-        "word": "vieillir",
-        "level": "A2",
-        "definition": "Devenir plus âgé.",
-        "example": "Les gens vieillissent avec le temps.",
-        "transcription": "/vje.jiʁ/",
-        "emoji": "👴",
-        "antonyms": [
-          "rajeunir"
-        ],
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:depasser:verb",
-        "word": "dépasser",
-        "level": "B1",
-        "definition": "Aller plus loin ou plus haut.",
-        "example": "Il dépasse la limite.",
-        "transcription": "/de.pa.se/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:proposer:verb",
-        "word": "proposer",
-        "level": "A2",
-        "definition": "Offrir une idée ou un choix.",
-        "example": "Je propose une promenade au parc.",
-        "transcription": "/pʁɔ.po.ze/",
-        "emoji": "💡",
-        "antonyms": [
-          "refuser"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:expliquer:verb",
-        "word": "expliquer",
-        "level": "A2",
-        "definition": "Faire comprendre une chose clairement.",
-        "example": "Le professeur explique la règle de grammaire.",
-        "transcription": "/ɛks.pli.ke/",
-        "emoji": "🗣️",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:abroger:verb",
-        "word": "abroger",
-        "level": "C2",
-        "definition": "Révoquer ou abolir formellement une loi ou un accord.",
-        "example": "Le gouvernement a cherché à abroger unilatéralement l'accord commercial.",
-        "transcription": "/a.bʁɔ.ʒe/",
-        "emoji": "🔨",
-        "derivatives": [
-          "abrogation (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
-    "2027-08-23": {
-      "A1": {
-        "id": "fr:danser:verb",
-        "word": "danser",
-        "level": "A1",
-        "definition": "Bouger le corps avec de la musique.",
-        "example": "Nous dansons sur une musique joyeuse.",
-        "transcription": "/dɑ̃.se/",
-        "emoji": "💃",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "fr:transferer:verb",
-        "word": "transférer",
-        "level": "A2",
-        "definition": "Déplacer de l'argent d'un compte à un autre.",
-        "example": "Elle veut transférer les fonds sur un autre compte.",
-        "transcription": "/tʁɑ̃sfeʁe/",
-        "emoji": "📲",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:naviguer:verb",
-        "word": "naviguer",
-        "level": "B1",
-        "definition": "Voyager sur l'eau ou parcourir le monde.",
-        "example": "Après avoir beaucoup navigué, il a besoin de repos.",
-        "transcription": "/naviɡʀ/",
-        "derivatives": [
-          "navigation (noun)",
-          "navigateur (noun)"
-        ],
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:refuter:verb",
-        "word": "réfuter",
-        "level": "B1",
-        "definition": "Démontrer qu'une idée est fausse.",
-        "example": "Il a réfuté la thèse de son adversaire.",
-        "transcription": "/ʁe.fy.te/",
-        "emoji": "🚫",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "fr:subir:verb",
-        "word": "subir",
-        "level": "B2",
-        "definition": "Supporter quelque chose de pénible.",
-        "example": "Ils ont subi une longue attente.",
-        "transcription": "/sy.biʁ/",
-        "derivatives": [
-          "subi (adjective)"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:decreter:verb",
-        "word": "décréter",
-        "level": "C2",
-        "definition": "Décider par une autorité.",
-        "example": "Le gouvernement décrète un couvre-feu.",
-        "transcription": "/de.kʁe.te/",
-        "derivatives": [
-          "décret (noun)"
-        ],
-        "slot_level": "C2",
-        "review": false
-      }
-    },
     "2027-08-24": {
       "A1": {
         "id": "fr:dejeuner:verb",
@@ -1729,13 +1771,13 @@
         "review": false
       },
       "A2": {
-        "id": "fr:decrire:verb",
-        "word": "décrire",
+        "id": "fr:s-excuser:verb",
+        "word": "s'excuser",
         "level": "A2",
-        "definition": "Représenter en détail une personne ou un objet.",
-        "example": "Pouvez-vous décrire l'objet que vous avez perdu ?",
-        "transcription": "/de.kʁiʁ/",
-        "emoji": "📝",
+        "definition": "Demander pardon pour une erreur.",
+        "example": "Il s'excuse pour son léger retard ce matin.",
+        "transcription": "/sɛks.ky.ze/",
+        "emoji": "🙏",
         "slot_level": "A2",
         "review": false
       },
@@ -1750,37 +1792,41 @@
         "review": false
       },
       "B2": {
-        "id": "fr:decorer:verb",
-        "word": "décorer",
-        "level": "A2",
-        "definition": "Rendre un lieu plus attrayant, notamment par la peinture.",
-        "example": "Elle veut décorer la salle pour la fête.",
-        "transcription": "/dekɔre/",
-        "emoji": "🎨",
+        "id": "fr:figer:verb",
+        "word": "figer",
+        "level": "B2",
+        "definition": "Rendre immobile sous le coup d'une vive émotion.",
+        "example": "La peur de perdre l'autre peut figer nos paroles.",
+        "transcription": "/fiʒəʀ/",
+        "derivatives": [
+          "figement (noun)",
+          "figé (adjective)"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
-        "id": "fr:representer:verb",
-        "word": "représenter",
-        "level": "B1",
-        "definition": "Montrer ou être le symbole de.",
-        "example": "Ce dessin représente un chat.",
-        "transcription": "/ʁə.pʁe.zɑ̃.te/",
+        "id": "fr:promulguer:verb",
+        "word": "promulguer",
+        "level": "C1",
+        "definition": "Publier officiellement une loi.",
+        "example": "Le président promulgue la loi.",
+        "transcription": "/pʁɔ.myl.ɡe/",
+        "derivatives": [
+          "promulgation (noun)"
+        ],
         "slot_level": "C1",
-        "review": true
+        "review": false
       },
       "C2": {
-        "id": "fr:transcender:verb",
-        "word": "transcender",
+        "id": "fr:converger:verb",
+        "word": "converger",
         "level": "C2",
-        "definition": "Aller au-delà des limites de quelque chose.",
-        "example": "Le grand art transcende le moment historique de sa création.",
-        "transcription": "/tʁɑ̃.sɑ̃.de/",
-        "emoji": "🌌",
+        "definition": "Aller vers un même point.",
+        "example": "Les deux routes convergent vers la place.",
+        "transcription": "/kɔ̃.vɛʁ.ʒe/",
         "derivatives": [
-          "transcendance (noun)",
-          "transcendant (adjective)"
+          "convergence (noun)"
         ],
         "slot_level": "C2",
         "review": false
@@ -1802,15 +1848,15 @@
         "review": false
       },
       "A2": {
-        "id": "fr:economiser:verb",
-        "word": "économiser",
+        "id": "fr:gagner:verb",
+        "word": "gagner",
         "level": "A2",
-        "definition": "Réduire ses dépenses pour garder de l'argent.",
-        "example": "J'économise de l'argent pour mon voyage.",
-        "transcription": "/e.kɔ.nɔ.mi.ze/",
-        "emoji": "🐖",
+        "definition": "Être le premier dans un jeu.",
+        "example": "Notre équipe de football a gagné le match.",
+        "transcription": "/ɡa.ɲe/",
+        "emoji": "🏆",
         "antonyms": [
-          "dépenser"
+          "perdre"
         ],
         "slot_level": "A2",
         "review": false
@@ -1826,42 +1872,39 @@
         "review": false
       },
       "B2": {
-        "id": "fr:susciter:verb",
-        "word": "susciter",
+        "id": "fr:cherir:verb",
+        "word": "chérir",
         "level": "B2",
-        "definition": "Faire naître un sentiment ou une réaction.",
-        "example": "Son discours suscite l’intérêt.",
-        "transcription": "/sy.si.te/",
+        "definition": "Aimer d'une affection tendre et constante.",
+        "example": "Chérir ses souvenirs ne nous empêche pas d'aimer au présent.",
+        "transcription": "/ʃeʀiʀ/",
         "derivatives": [
-          "suscité (adjective)"
+          "chéri (adjective)"
         ],
         "slot_level": "B2",
         "review": false
       },
       "C1": {
-        "id": "fr:nommer:verb",
-        "word": "nommer",
-        "level": "A2",
-        "definition": "Désigner par un nom.",
-        "example": "Le président nomme un nouveau ministre.",
-        "transcription": "/nɔ.me/",
-        "emoji": "📛",
-        "antonyms": [
-          "oublier"
+        "id": "fr:confisquer:verb",
+        "word": "confisquer",
+        "level": "C1",
+        "definition": "Retirer au profit de l'autorité.",
+        "example": "La douane confisque la marchandise.",
+        "transcription": "/kɔ̃.fis.ke/",
+        "derivatives": [
+          "confiscation (noun)"
         ],
         "slot_level": "C1",
-        "review": true
+        "review": false
       },
       "C2": {
-        "id": "fr:aneantir:verb",
-        "word": "anéantir",
+        "id": "fr:vicier:verb",
+        "word": "vicier",
         "level": "C2",
-        "definition": "Détruire complètement.",
-        "example": "Le séisme anéantit le village.",
-        "transcription": "/a.ne.ɑ̃.tiʁ/",
-        "derivatives": [
-          "anéantissement (noun)"
-        ],
+        "definition": "Altérer la qualité ou l'efficacité de quelque chose ; invalider.",
+        "example": "Le défaut méthodologique vicie les conclusions de l'ensemble de l'étude.",
+        "transcription": "/vi.sje/",
+        "emoji": "🧪",
         "slot_level": "C2",
         "review": false
       }
@@ -1879,59 +1922,64 @@
         "review": false
       },
       "A2": {
-        "id": "fr:desirer:verb",
-        "word": "désirer",
+        "id": "fr:reussir:verb",
+        "word": "réussir",
         "level": "A2",
-        "definition": "Souhaiter vivement.",
-        "example": "Elle désire un café chaud.",
-        "transcription": "/de.zi.ʁe/",
-        "emoji": "💭",
+        "definition": "Obtenir un bon résultat dans une action.",
+        "example": "Elle a réussi son examen avec brio.",
+        "transcription": "/ʁe.y.siʁ/",
+        "emoji": "🎉",
         "antonyms": [
-          "refuser"
+          "échouer"
         ],
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:entrainer:verb",
-        "word": "entraîner",
+        "id": "fr:souligner:verb",
+        "word": "souligner",
         "level": "B1",
-        "definition": "Porter avec soi ou provoquer.",
-        "example": "La pluie entraîne des problèmes.",
-        "transcription": "/ɑ̃.tʁe.ne/",
+        "definition": "Mettre en évidence ou insister sur un point.",
+        "example": "Le professeur souligne les erreurs importantes.",
+        "transcription": "/su.li.ɲe/",
         "slot_level": "B1",
         "review": false
       },
       "B2": {
-        "id": "fr:encadrer:verb",
-        "word": "encadrer",
-        "level": "B1",
-        "definition": "Entourer ou diriger un groupe.",
-        "example": "Elle encadre les enfants.",
-        "transcription": "/ɑ̃.ka.dʁe/",
+        "id": "fr:revetir:verb",
+        "word": "revêtir",
+        "level": "B2",
+        "definition": "Mettre un vêtement ou une surface.",
+        "example": "Il revêt un manteau.",
+        "transcription": "/ʁə.vɛ.tiʁ/",
+        "derivatives": [
+          "revêtement (noun)"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
-        "id": "fr:trahir:verb",
-        "word": "trahir",
-        "level": "B1",
-        "definition": "Ne pas être fidèle à quelqu’un.",
-        "example": "Il trahit son ami.",
-        "transcription": "/tʁa.iʁ/",
+        "id": "fr:rationaliser:verb",
+        "word": "rationaliser",
+        "level": "C1",
+        "definition": "Organiser quelque chose selon la raison et l'efficacité.",
+        "example": "Le service rationalise ses procédures.",
+        "transcription": "/ʁa.sjɔ.na.li.ze/",
+        "derivatives": [
+          "rationalisation (noun)"
+        ],
         "slot_level": "C1",
-        "review": true
+        "review": false
       },
       "C2": {
-        "id": "fr:engendrer:verb",
-        "word": "engendrer",
+        "id": "fr:diffamer:verb",
+        "word": "diffamer",
         "level": "C2",
-        "definition": "Provoquer ou donner naissance à un sentiment ou à une situation.",
-        "example": "La nouvelle politique a engendré un ressentiment considérable parmi le personnel.",
-        "transcription": "/ɑ̃.ʒɑ̃.dʁe/",
-        "emoji": "🌱",
+        "definition": "Attaquer la réputation.",
+        "example": "Le journal diffame le candidat.",
+        "transcription": "/di.fa.me/",
         "derivatives": [
-          "engendrement (noun)"
+          "diffamation (noun)"
         ],
         "slot_level": "C2",
         "review": false
@@ -1953,13 +2001,13 @@
         "review": false
       },
       "A2": {
-        "id": "fr:collaborer:verb",
-        "word": "collaborer",
+        "id": "fr:comparer:verb",
+        "word": "comparer",
         "level": "A2",
-        "definition": "Travailler conjointement avec d'autres sur un projet commun.",
-        "example": "Les deux équipes veulent collaborer au projet.",
-        "transcription": "/kɔlabɔʁe/",
-        "emoji": "👥",
+        "definition": "Examiner les ressemblances entre deux choses.",
+        "example": "Nous comparons les prix des deux ordinateurs.",
+        "transcription": "/kɔ̃.pa.ʁe/",
+        "emoji": "⚖️",
         "slot_level": "A2",
         "review": false
       },
@@ -1974,37 +2022,42 @@
         "review": false
       },
       "B2": {
-        "id": "fr:grandir:verb",
-        "word": "grandir",
-        "level": "A2",
-        "definition": "Devenir plus grand en âge et taille.",
-        "example": "Les enfants grandissent très vite en été.",
-        "transcription": "/ɡʁɑ̃.diʁ/",
-        "emoji": "🌱",
+        "id": "fr:s-attirer:verb",
+        "word": "s'attirer",
+        "level": "B2",
+        "definition": "Provoquer quelque chose envers soi.",
+        "example": "Il s'attire des critiques par ses propos.",
+        "transcription": "/sa.ti.ʁe/",
+        "derivatives": [
+          "attirer (verb)",
+          "attirance (noun)",
+          "attirant (adjective)"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
-        "id": "fr:apprecier:verb",
-        "word": "apprécier",
-        "level": "A1",
-        "definition": "Prendre du plaisir à quelque chose.",
-        "example": "Il apprécie de travailler à domicile.",
-        "transcription": "/a.pʁe.sje/",
-        "emoji": "😊",
+        "id": "fr:hierarchiser:verb",
+        "word": "hiérarchiser",
+        "level": "C1",
+        "definition": "Classer par ordre d'importance.",
+        "example": "La direction hiérarchise les priorités.",
+        "transcription": "/je.ʁaʁ.ʃi.ze/",
+        "derivatives": [
+          "hiérarchie (noun)"
+        ],
         "slot_level": "C1",
-        "review": true
+        "review": false
       },
       "C2": {
-        "id": "fr:minimiser:verb",
-        "word": "minimiser",
+        "id": "fr:desavouer:verb",
+        "word": "désavouer",
         "level": "C2",
-        "definition": "Traiter quelque chose trop rapidement pour éviter les difficultés.",
-        "example": "Le rapport minimise les détails financiers les plus controversés.",
-        "transcription": "/mi.ni.mi.ze/",
-        "emoji": "🎨",
+        "definition": "Refuser de reconnaître.",
+        "example": "Le ministre désavoue son collègue.",
+        "transcription": "/de.za.vwe/",
         "derivatives": [
-          "minimisation (noun)"
+          "désaveu (noun)"
         ],
         "slot_level": "C2",
         "review": false
@@ -2023,62 +2076,63 @@
         "review": false
       },
       "A2": {
-        "id": "fr:allumer:verb",
-        "word": "allumer",
+        "id": "fr:expliquer:verb",
+        "word": "expliquer",
         "level": "A2",
-        "definition": "Faire marcher une lampe.",
-        "example": "J'allume la lampe de bureau pour lire.",
-        "transcription": "/a.ly.me/",
-        "emoji": "💡",
-        "antonyms": [
-          "éteindre"
-        ],
+        "definition": "Faire comprendre une chose clairement.",
+        "example": "Le professeur explique la règle de grammaire.",
+        "transcription": "/ɛks.pli.ke/",
+        "emoji": "🗣️",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:deviner:verb",
-        "word": "deviner",
+        "id": "fr:adopter:verb",
+        "word": "adopter",
         "level": "B1",
-        "definition": "Trouver une réponse sans preuve.",
-        "example": "Il devine la réponse.",
-        "transcription": "/də.vi.ne/",
+        "definition": "Prendre une personne ou une chose comme la sienne.",
+        "example": "Ils adoptent un enfant.",
+        "transcription": "/a.dɔp.te/",
         "slot_level": "B1",
         "review": false
       },
       "B2": {
-        "id": "fr:essayer:verb",
-        "word": "essayer",
-        "level": "A2",
-        "definition": "Mettre un vêtement pour vérifier sa taille.",
-        "example": "Je vais essayer cette robe en cabine.",
-        "transcription": "/e.sɛ.je/",
-        "emoji": "👗",
+        "id": "fr:prescrire:verb",
+        "word": "prescrire",
+        "level": "B2",
+        "definition": "Demander un médicament ou une règle.",
+        "example": "Le médecin prescrit un sirop.",
+        "transcription": "/pʁɛs.kʁiʁ/",
+        "derivatives": [
+          "prescription (noun)"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
-        "id": "fr:barrer:verb",
-        "word": "barrer",
-        "level": "A1",
-        "definition": "Mettre une ligne.",
-        "example": "Barre la mauvaise réponse.",
-        "transcription": "/ba.ʁe/",
-        "emoji": "❌",
+        "id": "fr:affranchir:verb",
+        "word": "affranchir",
+        "level": "C1",
+        "definition": "Rendre libre ou délivrer d'une charge.",
+        "example": "La loi affranchit les esclaves.",
+        "transcription": "/a.fʁɑ̃.ʃiʁ/",
+        "derivatives": [
+          "affranchissement (noun)"
+        ],
         "slot_level": "C1",
-        "review": true
+        "review": false
       },
       "C2": {
-        "id": "fr:delimiter:verb",
-        "word": "délimiter",
+        "id": "fr:recuperer:verb",
+        "word": "récupérer",
         "level": "C2",
-        "definition": "Déterminer les limites de quelque chose.",
-        "example": "L'étude délimite délibérément son champ pour éviter les généralisations excessives.",
-        "transcription": "/de.li.mi.te/",
-        "emoji": "🚧",
+        "definition": "Absorber et neutraliser des idées subversives au sein d'un système dominant.",
+        "example": "L'industrie de la mode a récupéré l'esthétique rebelle du punk.",
+        "transcription": "/ʁe.ky.pe.ʁe/",
+        "emoji": "🧽",
         "derivatives": [
-          "délimitation (noun)",
-          "délimité (adjective)"
+          "récupération (noun)",
+          "récupéré (adjective)"
         ],
         "slot_level": "C2",
         "review": false
@@ -2097,60 +2151,61 @@
         "review": false
       },
       "A2": {
-        "id": "fr:juger:verb",
-        "word": "juger",
+        "id": "fr:resoudre:verb",
+        "word": "résoudre",
         "level": "A2",
-        "definition": "Porter un jugement.",
-        "example": "Le tribunal juge l'affaire demain.",
-        "transcription": "/ʒy.ʒe/",
-        "emoji": "⚖️",
-        "antonyms": [
-          "absoudre"
-        ],
+        "definition": "Trouver une solution à un problème ou s'occuper de quelque chose.",
+        "example": "Pouvez-vous résoudre le problème avec le contrat ?",
+        "transcription": "/ʁezudʁ/",
+        "emoji": "🔧",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:situer:verb",
-        "word": "situer",
-        "level": "B1",
-        "definition": "Placer dans un lieu ou un temps.",
-        "example": "Il situe la ville sur la carte.",
-        "transcription": "/si.tɥe/",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "fr:planifier:verb",
-        "word": "planifier",
-        "level": "A2",
-        "definition": "Organiser un moment pour que quelque chose se produise.",
-        "example": "Pouvons-nous planifier une réunion pour jeudi après-midi ?",
-        "transcription": "/planifje/",
-        "emoji": "📅",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
         "id": "fr:accomplir:verb",
         "word": "accomplir",
         "level": "B1",
         "definition": "Faire une action jusqu’au bout.",
         "example": "Il accomplit son travail.",
         "transcription": "/a.kɔ̃.pliʁ/",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "fr:disposer:verb",
+        "word": "disposer",
+        "level": "B2",
+        "definition": "Placer ou avoir à sa disposition.",
+        "example": "Elle dispose les livres sur la table.",
+        "transcription": "/dis.po.ze/",
+        "derivatives": [
+          "disposition (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "fr:expliciter:verb",
+        "word": "expliciter",
+        "level": "C1",
+        "definition": "Rendre explicite.",
+        "example": "L'auteur explicite sa méthode.",
+        "transcription": "/ɛks.pli.si.te/",
+        "derivatives": [
+          "explicitation (noun)"
+        ],
         "slot_level": "C1",
-        "review": true
+        "review": false
       },
       "C2": {
-        "id": "fr:demarquer:verb",
-        "word": "démarquer",
+        "id": "fr:homologuer:verb",
+        "word": "homologuer",
         "level": "C2",
-        "definition": "Établir la limite ou les frontières de quelque chose.",
-        "example": "La loi tente de démarquer la ligne entre régulation et censure.",
-        "transcription": "/de.maʁ.ke/",
-        "emoji": "📏",
+        "definition": "Approuver officiellement.",
+        "example": "Le ministère homologue le diplôme.",
+        "transcription": "/ɔ.mɔ.lɔ.ɡe/",
         "derivatives": [
-          "démarcation (noun)"
+          "homologation (noun)"
         ],
         "slot_level": "C2",
         "review": false
@@ -2172,69 +2227,67 @@
         "review": false
       },
       "A2": {
-        "id": "fr:prevenir:verb",
-        "word": "prévenir",
+        "id": "fr:essayer:verb",
+        "word": "essayer",
         "level": "A2",
-        "definition": "Empêcher quelque chose de mal de se produire.",
-        "example": "Il faut prévenir les accidents.",
-        "transcription": "/pʁevniʁ/",
-        "emoji": "🛡️",
+        "definition": "Mettre un vêtement pour vérifier sa taille.",
+        "example": "Je vais essayer cette robe en cabine.",
+        "transcription": "/e.sɛ.je/",
+        "emoji": "👗",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:provoquer:verb",
-        "word": "provoquer",
+        "id": "fr:reveler:verb",
+        "word": "révéler",
         "level": "B1",
-        "definition": "Être la cause de quelque chose.",
-        "example": "Cette décision a provoqué un débat.",
-        "transcription": "/pʁɔ.vɔ.ke/",
-        "emoji": "⚡",
+        "definition": "Faire connaître une chose cachée.",
+        "example": "Elle révèle son secret.",
+        "transcription": "/ʁe.ve.le/",
         "slot_level": "B1",
         "review": false
       },
       "B2": {
-        "id": "fr:admirer:verb",
-        "word": "admirer",
-        "level": "A2",
-        "definition": "Contempler avec plaisir.",
-        "example": "Nous admirons le coucher du soleil.",
-        "transcription": "/ad.mi.ʁe/",
-        "emoji": "👀",
-        "antonyms": [
-          "mépriser"
+        "id": "fr:arbitrer:verb",
+        "word": "arbitrer",
+        "level": "B2",
+        "definition": "Trancher un différend ou diriger un débat en tant que tiers impartial.",
+        "example": "Le médiateur a été nommé pour arbitrer le conflit entre les deux partenaires sociaux.",
+        "transcription": "/aʁ.bi.tʁe/",
+        "emoji": "⚖️",
+        "synonyms": [
+          "trancher",
+          "médiatiser"
+        ],
+        "derivatives": [
+          "arbitrage (noun)",
+          "arbitre (noun)"
         ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
-        "id": "fr:compromettre:verb",
-        "word": "compromettre",
-        "level": "B2",
-        "definition": "Mettre en péril une situation ou une réputation.",
-        "example": "Cette décision compromet l'accord.",
-        "transcription": "/kɔ̃.pʁɔ.mɛtʁ/",
-        "antonyms": [
-          "garantir"
-        ],
+        "id": "fr:enteriner:verb",
+        "word": "entériner",
+        "level": "C1",
+        "definition": "Approuver officiellement une décision.",
+        "example": "Le conseil entérine la décision.",
+        "transcription": "/ɑ̃.te.ʁi.ne/",
         "derivatives": [
-          "compromis (noun)",
-          "compromettant (adjective)"
+          "entérinement (noun)"
         ],
         "slot_level": "C1",
-        "review": true
+        "review": false
       },
       "C2": {
-        "id": "fr:fetichiser:verb",
-        "word": "fétichiser",
+        "id": "fr:deliberer:verb",
+        "word": "délibérer",
         "level": "C2",
-        "definition": "Avoir une vénération excessive pour quelque chose ; ou dans la théorie marxiste, attribuer par erreur des relations sociales à des objets.",
-        "example": "La culture des startups fétichise la disruption comme une fin en soi.",
-        "transcription": "/fe.ti.ʃi.ze/",
-        "emoji": "🧿",
+        "definition": "Examiner une question avant de décider.",
+        "example": "Le jury délibère sur le verdict.",
+        "transcription": "/de.li.be.ʁe/",
         "derivatives": [
-          "fétichisation (noun)",
-          "fétichisé (adjective)"
+          "délibération (noun)"
         ],
         "slot_level": "C2",
         "review": false
@@ -2253,13 +2306,13 @@
         "review": false
       },
       "A2": {
-        "id": "fr:rester:verb",
-        "word": "rester",
+        "id": "fr:decider:verb",
+        "word": "décider",
         "level": "A2",
-        "definition": "Demeurer au même endroit ou dans le même état.",
-        "example": "Veuillez rester assis jusqu'à l'arrêt de l'avion.",
-        "transcription": "/ʁɛste/",
-        "emoji": "⏳",
+        "definition": "Prendre une décision claire.",
+        "example": "Nous avons décidé de partir en vacances à la mer.",
+        "transcription": "/de.si.de/",
+        "emoji": "🎯",
         "slot_level": "A2",
         "review": false
       },
@@ -2284,37 +2337,44 @@
         "review": false
       },
       "B2": {
-        "id": "fr:epouser:verb",
-        "word": "épouser",
-        "level": "A2",
-        "definition": "S'unir par le mariage avec une personne.",
-        "example": "Il va épouser sa fiancée le mois prochain.",
-        "transcription": "/e.pu.ze/",
-        "emoji": "💍",
+        "id": "fr:jouir:verb",
+        "word": "jouir",
+        "level": "B2",
+        "definition": "Avoir du plaisir.",
+        "example": "Il jouit de la vie.",
+        "transcription": "/ʒwiʁ/",
+        "derivatives": [
+          "jouissance (noun)"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
-        "id": "fr:remplacer:verb",
-        "word": "remplacer",
-        "level": "A2",
-        "definition": "Prendre la place de quelqu'un ou de quelque chose.",
-        "example": "Le nouveau logiciel remplacera l'ancien système l'année prochaine.",
-        "transcription": "/ʁɑ̃plase/",
-        "emoji": "🔄",
+        "id": "fr:circonscrire:verb",
+        "word": "circonscrire",
+        "level": "C1",
+        "definition": "Limiter quelque chose à un espace ou à un domaine précis.",
+        "example": "Les pompiers circonscrivent l'incendie.",
+        "transcription": "/siʁ.kɔ̃s.kʁiʁ/",
+        "derivatives": [
+          "circonscription (noun)"
+        ],
         "slot_level": "C1",
-        "review": true
+        "review": false
       },
       "C2": {
-        "id": "fr:confirmer:verb",
-        "word": "confirmer",
-        "level": "A2",
-        "definition": "Dire définitivement que quelque chose est vrai ou va se produire.",
-        "example": "Veuillez confirmer votre présence avant vendredi matin.",
-        "transcription": "/kɔ̃fiʁme/",
-        "emoji": "✅",
+        "id": "fr:impregner:verb",
+        "word": "imprégner",
+        "level": "C2",
+        "definition": "Se propager à travers et être présent dans chaque partie de quelque chose.",
+        "example": "Une culture de surmenage imprègne le secteur des services financiers.",
+        "transcription": "/ɛ̃.pʁe.ɲe/",
+        "emoji": "🌊",
+        "derivatives": [
+          "imprégnation (noun)"
+        ],
         "slot_level": "C2",
-        "review": true
+        "review": false
       }
     }
   }

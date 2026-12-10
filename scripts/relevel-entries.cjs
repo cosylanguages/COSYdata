@@ -62,7 +62,7 @@ function indexEntries() {
 
 function levelOf(entry, file) {
   const relative = path.relative(vocabDir, file).split(path.sep);
-  return String(entry.level || relative[1] || '').toLowerCase();
+  return String(relative[1] || entry.level || '').toLowerCase();
 }
 
 function targetFile(sourceFile, to) {

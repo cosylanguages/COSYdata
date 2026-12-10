@@ -177,6 +177,34 @@ test('verb and verb-prep cards state their level and review status', () => {
   }
 });
 
+test('verb cards are never lower-level review cards', () => {
+  for (const { lang, slot, month, file } of calendarFiles) {
+    if (slot !== 'verb' && slot !== 'verb-prep') continue;
+    const cal = JSON.parse(fs.readFileSync(file, 'utf8'));
+    for (const [date, day] of Object.entries(cal.days)) {
+      for (const [level, card] of Object.entries(day)) {
+        const where = `${lang}/${slot}/${month} ${date} ${level}`;
+        assert.equal(card.level, level, `${where} (${card.word}): card must be its own level`);
+        assert.equal(card.review, false, `${where} (${card.word}): card must not be a review card`);
+      }
+    }
+  }
+});
+
+test('verb pools contain only own-level entries', () => {
+  for (const [slot, { languages }] of Object.entries(config)) {
+    if (slot !== 'verb' && slot !== 'verb-prep') continue;
+    for (const lang of languages) {
+      const { pools } = poolsFor(slot, lang);
+      for (const level of Object.keys(pools)) {
+        for (const entry of pools[level] || []) {
+          assert.equal(String(entry.level).toUpperCase(), level, `${slot}/${lang}/${level}: ${entry.id}`);
+        }
+      }
+    }
+  }
+});
+
 test('every configured slot and language is published for the current month', () => {
   const month = TODAY.slice(0, 7);
   for (const [slot, { languages }] of Object.entries(config)) {

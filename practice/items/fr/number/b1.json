@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "B1",
-  "count": 670,
+  "count": 722,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -852,6 +852,53 @@
       "tags": [
         "Émotions & Sentiments",
         "Sentiments négatifs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:affluence:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "affluence",
+        "transcription": "/a.fly.ɑ̃s/",
+        "definition": "Nombre important de personnes qui arrivent dans un lieu."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« affluence » is uncountable, so it is used in the singular only. Example: L'affluence est plus forte le week-end.",
+      "source": {
+        "entry": "fr:affluence:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=affluence"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
       ]
     },
     {
@@ -2086,6 +2133,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:artisanat:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "artisanat",
+        "transcription": "/aʁ.ti.za.na/",
+        "definition": "Activité de fabrication d'objets réalisés à la main."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« artisanat » is uncountable, so it is used in the singular only. Example: L'artisanat local attire de nombreux touristes.",
+      "source": {
+        "entry": "fr:artisanat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=artisanat"
+      },
+      "tags": [
+        "Arts & Culture",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:assurance:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -2130,6 +2224,53 @@
       "tags": [
         "Argent & Finance",
         "Finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:astronaute:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "astronaute",
+        "transcription": "/as.tʁɔ.not/",
+        "definition": "Personne formée pour voyager et travailler dans l'espace."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« astronaute » has a singular and a plural: « astronautes ». Example: L'astronaute a passé six mois dans la station spatiale.",
+      "source": {
+        "entry": "fr:astronaute:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=astronaute"
+      },
+      "tags": [
+        "Science",
+        "Général"
       ]
     },
     {
@@ -3364,6 +3505,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:bibliographie:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "bibliographie",
+        "transcription": "/bi.bli.jɔ.ɡʁa.fi/",
+        "definition": "Liste des ouvrages et articles utilisés pour un travail."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« bibliographie » has a singular and a plural: « bibliographies ». Example: La bibliographie du mémoire compte plus de cinquante titres.",
+      "source": {
+        "entry": "fr:bibliographie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=bibliographie"
+      },
+      "tags": [
+        "Éducation & Écoles",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:bien-etre:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -3549,6 +3737,53 @@
       },
       "tags": [
         "Nature & Environnement",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:biologie:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "biologie",
+        "transcription": "/bjɔ.lɔ.ʒi/",
+        "definition": "Science qui étudie les êtres vivants et leurs fonctions."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« biologie » is uncountable, so it is used in the singular only. Example: Elle étudie la biologie à l'université.",
+      "source": {
+        "entry": "fr:biologie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=biologie"
+      },
+      "tags": [
+        "Science",
         "Général"
       ]
     },
@@ -4023,6 +4258,53 @@
       "tags": [
         "Personnalité",
         "Caractère"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:carbone:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "carbone",
+        "transcription": "/kaʁ.bɔn/",
+        "definition": "Élément chimique présent dans le charbon, les êtres vivants et de nombreux gaz."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« carbone » is uncountable, so it is used in the singular only. Example: Le carbone joue un rôle central dans le cycle du vivant.",
+      "source": {
+        "entry": "fr:carbone:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=carbone"
+      },
+      "tags": [
+        "Environnement",
+        "Général"
       ]
     },
     {
@@ -5588,6 +5870,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:compostage:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "compostage",
+        "transcription": "/kɔ̃.pɔs.taʒ/",
+        "definition": "Transformation de déchets organiques en engrais naturel."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« compostage » is uncountable, so it is used in the singular only. Example: Le compostage des déchets de cuisine enrichit le jardin.",
+      "source": {
+        "entry": "fr:compostage:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=compostage"
+      },
+      "tags": [
+        "Environnement",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:comprehension:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -6673,6 +7002,53 @@
       },
       "tags": [
         "Société & Politique",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:contraste:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "contraste",
+        "transcription": "/kɔ̃.tʁast/",
+        "definition": "Différence nette entre deux choses opposées."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« contraste » has a singular and a plural: « contrastes ». Example: Le contraste entre le bleu du ciel et le sable est saisissant.",
+      "source": {
+        "entry": "fr:contraste:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=contraste"
+      },
+      "tags": [
+        "Arts & Culture",
         "Général"
       ]
     },
@@ -8522,6 +8898,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:demarrage:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "démarrage",
+        "transcription": "/de.ma.ʁaʒ/",
+        "definition": "Moment où une activité ou une machine commence à fonctionner."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« démarrage » has a singular and a plural: « démarrages ». Example: Le démarrage de l'ordinateur prend quelques secondes.",
+      "source": {
+        "entry": "fr:demarrage:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=d%C3%A9marrage"
+      },
+      "tags": [
+        "Actions & Verbes",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:demeure-seigneuriale:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -8706,6 +9129,53 @@
       },
       "tags": [
         "Géographie",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:depistage:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "dépistage",
+        "transcription": "/de.pis.taʒ/",
+        "definition": "Recherche systématique d'une maladie chez des personnes qui ne présentent pas encore de symptômes."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« dépistage » is uncountable, so it is used in the singular only. Example: Le dépistage précoce améliore les chances de guérison.",
+      "source": {
+        "entry": "fr:depistage:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=d%C3%A9pistage"
+      },
+      "tags": [
+        "Santé & Corps",
         "Général"
       ]
     },
@@ -10415,6 +10885,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:echauffement:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "échauffement",
+        "transcription": "/e.ʃof.mɑ̃/",
+        "definition": "Préparation du corps par des exercices légers avant une activité sportive."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« échauffement » has a singular and a plural: « échauffements ». Example: Un échauffement de dix minutes précède la séance.",
+      "source": {
+        "entry": "fr:echauffement:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=%C3%A9chauffement"
+      },
+      "tags": [
+        "Sports & Loisirs",
+        "Sports"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:echeance:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "échéance",
+        "transcription": "/e.ʃe.ɑ̃s/",
+        "definition": "Date à laquelle une somme doit être payée ou une tâche terminée."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« échéance » has a singular and a plural: « échéances ». Example: L'échéance du loyer est fixée au premier jour du mois.",
+      "source": {
+        "entry": "fr:echeance:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=%C3%A9ch%C3%A9ance"
+      },
+      "tags": [
+        "Argent & Finance",
+        "Finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:echeancier:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -11649,6 +12213,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:endurance:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "endurance",
+        "transcription": "/ɑ̃.dy.ʁɑ̃s/",
+        "definition": "Capacité à supporter un effort long sans s'arrêter."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« endurance » is uncountable, so it is used in the singular only. Example: L'endurance des coureurs a impressionné le public.",
+      "source": {
+        "entry": "fr:endurance:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=endurance"
+      },
+      "tags": [
+        "Sports & Loisirs",
+        "Sports"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:energie-renouvelable:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -11834,6 +12445,53 @@
       "tags": [
         "Vocabulaire général",
         "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:epuisement:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "épuisement",
+        "transcription": "/e.pɥiz.mɑ̃/",
+        "definition": "État de très grande fatigue physique ou mentale."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« épuisement » is uncountable, so it is used in the singular only. Example: L'épuisement l'a obligé à prendre quelques jours de repos.",
+      "source": {
+        "entry": "fr:epuisement:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=%C3%A9puisement"
+      },
+      "tags": [
+        "Santé & Corps",
+        "Général"
       ]
     },
     {
@@ -12830,6 +13488,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:expatriation:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "expatriation",
+        "transcription": "/ɛks.pa.tʁi.ja.sjɔ̃/",
+        "definition": "Fait de s'installer et de travailler dans un pays étranger."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« expatriation » is uncountable, so it is used in the singular only. Example: Son expatriation lui a permis de découvrir une nouvelle culture.",
+      "source": {
+        "entry": "fr:expatriation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=expatriation"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:exploitation:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -12966,6 +13671,53 @@
       },
       "tags": [
         "Travail & Professions",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:facade:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "façade",
+        "transcription": "/fa.sad/",
+        "definition": "Face visible d'un bâtiment, souvent donnant sur la rue."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« façade » has a singular and a plural: « façades ». Example: La façade de l'immeuble a été repeinte en blanc.",
+      "source": {
+        "entry": "fr:facade:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=fa%C3%A7ade"
+      },
+      "tags": [
+        "Arts & Culture",
         "Général"
       ]
     },
@@ -13583,6 +14335,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:filiere:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "filière",
+        "transcription": "/fi.ljɛʁ/",
+        "definition": "Ensemble des étapes et des acteurs d'une même activité économique."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« filière » has a singular and a plural: « filières ». Example: La filière du bois emploie beaucoup de personnes dans la région.",
+      "source": {
+        "entry": "fr:filiere:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=fili%C3%A8re"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Bureau et affaires"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:firme:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -13816,6 +14615,53 @@
       "tags": [
         "Travail & Professions",
         "Bureau et affaires"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:flore:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "flore",
+        "transcription": "/flɔʁ/",
+        "definition": "Ensemble des plantes qui poussent dans une région ou un milieu."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« flore » is uncountable, so it is used in the singular only. Example: La flore locale comprend plusieurs plantes rares.",
+      "source": {
+        "entry": "fr:flore:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=flore"
+      },
+      "tags": [
+        "Nature & Environnement",
+        "Plantes et arbres"
       ]
     },
     {
@@ -14057,6 +14903,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:francophonie:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "francophonie",
+        "transcription": "/fʁɑ̃.kɔ.fɔ.ni/",
+        "definition": "Ensemble des personnes et des pays qui utilisent le français."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« francophonie » is uncountable, so it is used in the singular only. Example: La francophonie rassemble des locuteurs sur cinq continents.",
+      "source": {
+        "entry": "fr:francophonie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=francophonie"
+      },
+      "tags": [
+        "Société & Politique",
+        "Culture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:frein:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -14245,6 +15138,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:galaxie:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "galaxie",
+        "transcription": "/ɡa.lak.si/",
+        "definition": "Vaste ensemble d'étoiles, de gaz et de poussières liés par la gravité."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« galaxie » has a singular and a plural: « galaxies ». Example: Notre galaxie contient des milliards d'étoiles.",
+      "source": {
+        "entry": "fr:galaxie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=galaxie"
+      },
+      "tags": [
+        "Science",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:galerie:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -14383,6 +15323,53 @@
       "tags": [
         "Vocabulaire général",
         "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:garantie:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "garantie",
+        "transcription": "/ɡa.ʁɑ̃.ti/",
+        "definition": "Engagement à réparer ou à remplacer un produit en cas de défaut."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« garantie » has a singular and a plural: « garanties ». Example: La garantie couvre les réparations pendant deux ans.",
+      "source": {
+        "entry": "fr:garantie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=garantie"
+      },
+      "tags": [
+        "Argent & Finance",
+        "Finance"
       ]
     },
     {
@@ -14574,6 +15561,53 @@
       "tags": [
         "Société & Politique",
         "Structures sociales"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:genetique:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "génétique",
+        "transcription": "/ʒe.ne.tik/",
+        "definition": "Science qui étudie l'hérédité et les gènes."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« génétique » is uncountable, so it is used in the singular only. Example: La génétique permet de comprendre certaines maladies héréditaires.",
+      "source": {
+        "entry": "fr:genetique:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=g%C3%A9n%C3%A9tique"
+      },
+      "tags": [
+        "Science",
+        "Général"
       ]
     },
     {
@@ -15091,6 +16125,53 @@
       },
       "tags": [
         "Société & Politique",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:habitat:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "habitat",
+        "transcription": "/a.bi.tɑ/",
+        "definition": "Lieu ou milieu dans lequel vit une espèce ou un groupe humain."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« habitat » has a singular and a plural: « habitats ». Example: La forêt tropicale est l'habitat de nombreuses espèces.",
+      "source": {
+        "entry": "fr:habitat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=habitat"
+      },
+      "tags": [
+        "Environnement",
         "Général"
       ]
     },
@@ -15661,6 +16742,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:immersion:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "immersion",
+        "transcription": "/i.mɛʁ.sjɔ̃/",
+        "definition": "Fait de plonger quelqu'un dans un environnement ou une activité."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« immersion » is uncountable, so it is used in the singular only. Example: L'immersion est la meilleure façon d'apprendre une langue.",
+      "source": {
+        "entry": "fr:immersion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=immersion"
+      },
+      "tags": [
+        "Éducation & Écoles",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:immobilier:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -15941,6 +17069,53 @@
       "tags": [
         "Vocabulaire général",
         "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:incitation:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "incitation",
+        "transcription": "/ɛ̃.si.ta.sjɔ̃/",
+        "definition": "Action de pousser quelqu'un à faire quelque chose."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« incitation » has a singular and a plural: « incitations ». Example: Cette campagne est une incitation à réduire la consommation d'eau.",
+      "source": {
+        "entry": "fr:incitation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=incitation"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
       ]
     },
     {
@@ -17132,6 +18307,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:interaction:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "interaction",
+        "transcription": "/ɛ̃.tɛʁ.ak.sjɔ̃/",
+        "definition": "Échange ou action réciproque entre deux personnes ou éléments."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« interaction » has a singular and a plural: « interactions ». Example: L'interaction entre les élèves rend le cours plus vivant.",
+      "source": {
+        "entry": "fr:interaction:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=interaction"
+      },
+      "tags": [
+        "Communication",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:intervenant:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -17554,6 +18776,53 @@
       "tags": [
         "Société & Politique",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:label:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "label",
+        "transcription": "/la.bɛl/",
+        "definition": "Marque ou signe officiel qui garantit une qualité ou une origine."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« label » has a singular and a plural: « labels ». Example: Ce label garantit que le produit vient d'une agriculture biologique.",
+      "source": {
+        "entry": "fr:label:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=label"
+      },
+      "tags": [
+        "Argent & Finance",
+        "Finance"
       ]
     },
     {
@@ -19636,6 +20905,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:melodie:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "mélodie",
+        "transcription": "/me.lɔ.di/",
+        "definition": "Suite de sons organisée de manière agréable à écouter."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« mélodie » has a singular and a plural: « mélodies ». Example: Une mélodie douce accompagne la scène finale du film.",
+      "source": {
+        "entry": "fr:melodie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=m%C3%A9lodie"
+      },
+      "tags": [
+        "Arts & Culture",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:metal:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -19968,6 +21284,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:mission:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "mission",
+        "transcription": "/mi.sjɔ̃/",
+        "definition": "Tâche précise confiée à une personne ou à une équipe."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« mission » has a singular and a plural: « missions ». Example: La mission a pour but d'explorer le fond de l'océan.",
+      "source": {
+        "entry": "fr:mission:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=mission"
+      },
+      "tags": [
+        "Science",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:mitigation:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -20252,6 +21615,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:mutuelle:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "mutuelle",
+        "transcription": "/my.tɥɛl/",
+        "definition": "Organisme ou contrat qui complète la couverture santé d'une personne."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« mutuelle » has a singular and a plural: « mutuelles ». Example: Sa mutuelle rembourse une partie des frais dentaires.",
+      "source": {
+        "entry": "fr:mutuelle:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=mutuelle"
+      },
+      "tags": [
+        "Santé & Corps",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:mystere:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -20437,6 +21847,53 @@
       "tags": [
         "Vocabulaire général",
         "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:nutriment:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "nutriment",
+        "transcription": "/ny.tʁi.mɑ̃/",
+        "definition": "Substance présente dans les aliments et nécessaire au corps."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« nutriment » has a singular and a plural: « nutriments ». Example: Chaque nutriment joue un rôle précis dans l'organisme.",
+      "source": {
+        "entry": "fr:nutriment:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=nutriment"
+      },
+      "tags": [
+        "Santé & Corps",
+        "Général"
       ]
     },
     {
@@ -21478,6 +22935,53 @@
       "tags": [
         "Travail & Professions",
         "Bureau et affaires"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:parite:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "parité",
+        "transcription": "/pa.ʁi.te/",
+        "definition": "Égalité de statut ou de traitement entre deux groupes."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« parité » is uncountable, so it is used in the singular only. Example: L'entreprise défend la parité entre les femmes et les hommes.",
+      "source": {
+        "entry": "fr:parite:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=parit%C3%A9"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
       ]
     },
     {
@@ -23231,6 +24735,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:portion:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "portion",
+        "transcription": "/pɔʁ.sjɔ̃/",
+        "definition": "Part d'un aliment ou d'une quantité attribuée à une personne."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« portion » has a singular and a plural: « portions ». Example: Cette portion de riz suffit pour deux personnes.",
+      "source": {
+        "entry": "fr:portion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=portion"
+      },
+      "tags": [
+        "Nourriture & Boissons",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:poteau:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -23368,6 +24919,53 @@
       },
       "tags": [
         "Mesures",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:preavis:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "préavis",
+        "transcription": "/pʁe.a.vi/",
+        "definition": "Délai à respecter avant de quitter un contrat ou un logement."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« préavis » has the same form in the singular and the plural. Example: Le locataire doit respecter un préavis de trois mois.",
+      "source": {
+        "entry": "fr:preavis:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=pr%C3%A9avis"
+      },
+      "tags": [
+        "Société & Politique",
         "Général"
       ]
     },
@@ -23602,6 +25200,53 @@
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=pr%C3%A9sentiel"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Bureau et affaires"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:prestation:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "prestation",
+        "transcription": "/pʁɛs.ta.sjɔ̃/",
+        "definition": "Service fourni à une personne ou à une organisation."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« prestation » has a singular and a plural: « prestations ». Example: La prestation comprend l'hébergement et les repas.",
+      "source": {
+        "entry": "fr:prestation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=prestation"
       },
       "tags": [
         "Travail & Professions",
@@ -23986,6 +25631,53 @@
       "tags": [
         "Vocabulaire général",
         "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:producteur:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "producteur",
+        "transcription": "/pʁɔ.dyk.tœʁ/",
+        "definition": "Personne ou entreprise qui fabrique ou cultive des biens."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« producteur » has a singular and a plural: « producteurs ». Example: Le producteur livre ses légumes directement aux restaurants.",
+      "source": {
+        "entry": "fr:producteur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=producteur"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Professions et métiers"
       ]
     },
     {
@@ -24413,6 +26105,100 @@
       "tags": [
         "Logement & Maison",
         "Types de bâtiments"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:protection:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "protection",
+        "transcription": "/pʁɔ.tɛk.sjɔ̃/",
+        "definition": "Action de défendre quelqu'un ou quelque chose contre un danger."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« protection » is uncountable, so it is used in the singular only. Example: La protection des données personnelles est devenue essentielle.",
+      "source": {
+        "entry": "fr:protection:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=protection"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:prototype:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "prototype",
+        "transcription": "/pʁɔ.tɔ.tip/",
+        "definition": "Premier modèle d'un produit, construit pour être testé."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« prototype » has a singular and a plural: « prototypes ». Example: Le prototype a été testé pendant plusieurs mois.",
+      "source": {
+        "entry": "fr:prototype:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=prototype"
+      },
+      "tags": [
+        "Science",
+        "Général"
       ]
     },
     {
@@ -24982,6 +26768,53 @@
       "tags": [
         "Société & Politique",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:rayonnement:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "rayonnement",
+        "transcription": "/ʁɛ.jɔn.mɑ̃/",
+        "definition": "Influence ou éclat qu'une personne ou une culture exerce autour d'elle."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« rayonnement » is uncountable, so it is used in the singular only. Example: Le rayonnement de cette école dépasse les frontières du pays.",
+      "source": {
+        "entry": "fr:rayonnement:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=rayonnement"
+      },
+      "tags": [
+        "Société & Politique",
+        "Culture"
       ]
     },
     {
@@ -25791,6 +27624,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:remboursement:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "remboursement",
+        "transcription": "/ʁɑ̃.buʁ.sə.mɑ̃/",
+        "definition": "Somme rendue à une personne après un paiement ou une dépense."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« remboursement » has a singular and a plural: « remboursements ». Example: Le remboursement sera effectué sous dix jours.",
+      "source": {
+        "entry": "fr:remboursement:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=remboursement"
+      },
+      "tags": [
+        "Argent & Finance",
+        "Finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:remise:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -25887,6 +27767,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:rendement:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "rendement",
+        "transcription": "/ʁɑ̃d.mɑ̃/",
+        "definition": "Quantité de produit ou de résultat obtenue pour un effort ou une surface donnés."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« rendement » has a singular and a plural: « rendements ». Example: Le rendement de cette machine a augmenté après la réparation.",
+      "source": {
+        "entry": "fr:rendement:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=rendement"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Bureau et affaires"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:renovation:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -25930,6 +27857,53 @@
       "tags": [
         "Logement & Maison",
         "Meubles"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:repere:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "repère",
+        "transcription": "/ʁə.pɛʁ/",
+        "definition": "Élément qui permet de se situer ou de comprendre une situation."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« repère » has a singular and a plural: « repères ». Example: La tour sert de repère aux visiteurs.",
+      "source": {
+        "entry": "fr:repere:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=rep%C3%A8re"
+      },
+      "tags": [
+        "Actions & Verbes",
+        "Général"
       ]
     },
     {
@@ -26311,6 +28285,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:respiration:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "respiration",
+        "transcription": "/ʁɛs.pi.ʁa.sjɔ̃/",
+        "definition": "Mouvement par lequel l'air entre et sort des poumons."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« respiration » is uncountable, so it is used in the singular only. Example: La respiration profonde aide à retrouver son calme.",
+      "source": {
+        "entry": "fr:respiration:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=respiration"
+      },
+      "tags": [
+        "Santé & Corps",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:responsabilite:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -26550,6 +28571,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:retrospective:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "rétrospective",
+        "transcription": "/ʁe.tʁɔ.spɛk.tiv/",
+        "definition": "Exposition ou récit qui parcourt l'ensemble d'une carrière, d'une œuvre ou d'une période."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« rétrospective » has a singular and a plural: « rétrospectives ». Example: Le musée organise une rétrospective consacrée à cette réalisatrice.",
+      "source": {
+        "entry": "fr:retrospective:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=r%C3%A9trospective"
+      },
+      "tags": [
+        "Arts & Culture",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:revanche:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -26784,6 +28852,53 @@
       "tags": [
         "Argent & Finance",
         "Finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:rigueur:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "rigueur",
+        "transcription": "/ʁi.ɡœʁ/",
+        "definition": "Qualité de ce qui est exact, strict et appliqué avec soin."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« rigueur » is uncountable, so it is used in the singular only. Example: La rigueur de son travail a convaincu toute l'équipe.",
+      "source": {
+        "entry": "fr:rigueur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=rigueur"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
       ]
     },
     {
@@ -27781,6 +29896,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:sedentarite:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sédentarité",
+        "transcription": "/se.dɑ̃.ta.ʁi.te/",
+        "definition": "Habitude de passer beaucoup de temps assis ou sans activité physique."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« sédentarité » is uncountable, so it is used in the singular only. Example: La sédentarité augmente le risque de maladies cardiaques.",
+      "source": {
+        "entry": "fr:sedentarite:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=s%C3%A9dentarit%C3%A9"
+      },
+      "tags": [
+        "Santé & Corps",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:sensibilite:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -28158,6 +30320,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:sobriete:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sobriété",
+        "transcription": "/sɔ.bʁi.je.te/",
+        "definition": "Qualité de ce qui est simple, mesuré et sans excès."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« sobriété » is uncountable, so it is used in the singular only. Example: La sobriété énergétique réduit la consommation inutile.",
+      "source": {
+        "entry": "fr:sobriete:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=sobri%C3%A9t%C3%A9"
+      },
+      "tags": [
+        "Environnement",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:soie:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -28343,6 +30552,100 @@
       },
       "tags": [
         "Médias",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:sonde:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sonde",
+        "transcription": "/sɔ̃d/",
+        "definition": "Appareil envoyé dans l'espace ou dans un milieu pour recueillir des informations."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sonde » has a singular and a plural: « sondes ». Example: La sonde a envoyé des images de la planète.",
+      "source": {
+        "entry": "fr:sonde:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=sonde"
+      },
+      "tags": [
+        "Science",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:sonorite:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sonorité",
+        "transcription": "/sɔ.nɔ.ʁi.te/",
+        "definition": "Qualité du son produit par une voix, un instrument ou un mot."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sonorité » has a singular and a plural: « sonorités ». Example: La sonorité de ce violon est particulièrement chaude.",
+      "source": {
+        "entry": "fr:sonorite:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=sonorit%C3%A9"
+      },
+      "tags": [
+        "Arts & Culture",
         "Général"
       ]
     },
@@ -28580,6 +30883,53 @@
       },
       "tags": [
         "Médias",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:soutenance:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "soutenance",
+        "transcription": "/sut.nɑ̃s/",
+        "definition": "Présentation orale d'un mémoire ou d'une thèse devant un jury."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« soutenance » has a singular and a plural: « soutenances ». Example: La soutenance durera environ une heure.",
+      "source": {
+        "entry": "fr:soutenance:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=soutenance"
+      },
+      "tags": [
+        "Éducation & Écoles",
         "Général"
       ]
     },
@@ -30385,6 +32735,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:transaction:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "transaction",
+        "transcription": "/tʁɑ̃.zak.sjɔ̃/",
+        "definition": "Opération commerciale ou financière entre deux parties."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« transaction » has a singular and a plural: « transactions ». Example: La transaction a été validée par la banque.",
+      "source": {
+        "entry": "fr:transaction:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=transaction"
+      },
+      "tags": [
+        "Argent & Finance",
+        "Finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:transfert:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -30901,6 +33298,53 @@
       },
       "tags": [
         "Philosophie",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:vaccination:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "vaccination",
+        "transcription": "/vak.si.na.sjɔ̃/",
+        "definition": "Injection ou administration qui protège contre une maladie."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« vaccination » has a singular and a plural: « vaccinations ». Example: La vaccination protège les enfants contre plusieurs maladies.",
+      "source": {
+        "entry": "fr:vaccination:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=vaccination"
+      },
+      "tags": [
+        "Santé & Corps",
         "Général"
       ]
     },
