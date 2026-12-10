@@ -69,6 +69,11 @@ const ASSETS = [
     note: 'Daily strip renderer. Its vocabulary calendars are COSYdata/daily/ data, so it belongs here.'
   },
   {
+    dest: 'language-menu.js',
+    source: `${LANGUAGES}/shared/js/language-menu.js`,
+    note: 'Shared five-plus-nine language picker. Dependency-free so sibling COSY sites can vendor it.'
+  },
+  {
     dest: 'css/daily-directory.css',
     source: `${LANGUAGES}/css/daily-directory.css`,
     note: 'Daily directory card grid styling.'
