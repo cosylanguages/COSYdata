@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **47,505**
-- Entries inside declared scope: **44,206**
-- Missing against in-scope floors: **12,807** entries
+- Entries audited: **47,589**
+- Entries inside declared scope: **44,290**
+- Missing against in-scope floors: **12,749** entries
 - Missing pronunciation (IPA or transliteration, excluding idioms and proverbs): **0**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -30,7 +30,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `el` | 1246 | 1279 | **315** ! | **291** ! | - (84) | - (140) | 3355 | 2394 |
 | `en` | 1776 | 3049 | 3263 | 2827 | 1974 | - (970) | 13859 | 0 |
 | `es` | 913 | 1202 | - (102) | - (97) | - (0) | - (0) | 2314 | 0 |
-| `fr` | 1826 | 1361 | **1071** ! | **651** ! | **554** ! | - (446) | 5909 | 1724 |
+| `fr` | 1840 | 1373 | **1093** ! | **687** ! | **554** ! | - (446) | 5993 | 1666 |
 | `hy` | 900 | **462** ! | - (0) | - (0) | - (0) | - (0) | 1362 | 738 |
 | `it` | 1325 | **805** ! | **892** ! | **462** ! | - (355) | - (191) | 4030 | 2041 |
 | `ka` | 1155 | 1302 | - (7) | - (129) | - (90) | - (126) | 2809 | 0 |
@@ -47,7 +47,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 1 | `ru` | 3419 | 2948 | 46 |
 | 2 | `el` | 3131 | 2394 | 46 |
 | 3 | `it` | 3484 | 2041 | 1 |
-| 4 | `fr` | 5463 | 1724 | 2 |
+| 4 | `fr` | 5547 | 1666 | 2 |
 | 5 | `br` | 584 | 1516 | 49 |
 | 6 | `cv` | 654 | 1446 | 53 |
 | 7 | `hy` | 1362 | 738 | 17 |
@@ -131,14 +131,14 @@ Declared scope: A1 → A2. In-scope entries: 2115. Missing against floors: **0**
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 5463. Missing against floors: **1724**. Missing core themes: **2**.
+Declared scope: A1 → A2 → B1 → B2 → C1. In-scope entries: 5547. Missing against floors: **1666**. Missing core themes: **2**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1826 | 900 | 0 | — |
-| A2 | 1361 | 1200 | 0 | — |
-| B1 | 1071 | 1500 | 429 | navigation |
-| B2 | 651 | 1500 | 849 | — |
+| A1 | 1840 | 900 | 0 | — |
+| A2 | 1373 | 1200 | 0 | — |
+| B1 | 1093 | 1500 | 407 | navigation |
+| B2 | 687 | 1500 | 813 | — |
 | C1 | 554 | 1000 | 446 | transport |
 
 ### `hy`
