@@ -3426,6 +3426,13 @@ export async function initDictionaryUI(container, options = {}) {
           activeState.expandedEntryId = selectedEntry.id;
           hideAutocomplete();
           renderApp();
+          if (!resolvedFullEntries.has(selectedEntry.id)) {
+            resolveVocab(selectedEntry.id, { baseUrl }).then((full) => {
+              if (!full) return;
+              resolvedFullEntries.set(selectedEntry.id, full);
+              if (activeState.expandedEntryId === selectedEntry.id) renderApp();
+            });
+          }
         }
       });
     });
