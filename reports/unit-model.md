@@ -8,15 +8,15 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 47505 |
-| Entries with `pos` | 17194 |
+| Entries scanned | 49668 |
+| Entries with `pos` | 18737 |
 | Entries missing `pos` where required | 194 |
-| Entries with `unit_type` | 13326 |
-| Multiword entries missing `unit_type` | 7 |
+| Entries with `unit_type` | 14505 |
+| Multiword entries missing `unit_type` | 20 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) missing `transitivity` | 312 |
+| Verbs (and verb idioms) missing `transitivity` | 330 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
@@ -34,13 +34,13 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | ba | 2100 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | cv | 654 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 2550 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
+| de | 2808 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | el | 3355 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
-| en | 13859 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
-| es | 2314 | 184 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 5909 | 0 | 4 | 54 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
+| en | 15032 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
+| es | 2434 | 184 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
+| fr | 6145 | 0 | 17 | 72 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
 | hy | 1362 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| it | 4030 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
+| it | 4406 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
 | ka | 2809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
 | pt | 2282 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
 | ru | 3568 | 0 | 0 | 254 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
@@ -50,20 +50,20 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Form | Count |
 | --- | ---: |
-| noun | 25551 |
-| verb | 6687 |
-| adjective | 6074 |
+| noun | 26019 |
+| verb | 8142 |
+| adjective | 6294 |
 | idiom | 3083 |
-| phrase | 2163 |
+| phrase | 2165 |
 | number | 1605 |
-| adverb | 1088 |
-| pronoun | 346 |
+| adverb | 1090 |
+| pronoun | 347 |
 | preposition | 278 |
 | interjection | 207 |
 | conjunction | 145 |
 | determiner | 103 |
 | proverb | 70 |
-| phrasal_verb | 45 |
+| phrasal_verb | 60 |
 | postposition | 27 |
 | particle | 19 |
 | article | 8 |
@@ -122,7 +122,20 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 - `cv:kamal-pur:phrase` (phrase, A1)
 - `cv:ucalsa-cyreni:noun` (noun, A1)
 - `fr:se-tenir:verb` (verb, A1)
+- `fr:avoir-besoin:verb` (verb, A1)
+- `fr:avoir-envie:verb` (verb, A1)
+- `fr:avoir-peur:verb` (verb, A1)
+- `fr:appartenir-a:verb` (verb, A1)
+- `fr:avoir-besoin-de:verb` (verb, A1)
+- `fr:arriver-a:verb` (verb, A1)
+- `fr:voyager-a:verb` (verb, A1)
+- `fr:se-tromper:verb` (verb, A2)
 - `fr:se-brosser:verb` (verb, A2)
+- `fr:se-moquer:verb` (verb, B1)
+- `fr:se-rendre-compte:verb` (verb, B1)
+- `fr:avoir-marre:verb` (verb, B1)
+- `fr:s-etonner-de:verb` (verb, B1)
+- `fr:s-interesser-a:verb` (verb, B1)
 - `fr:se-debattre:verb` (verb, B2)
 - `fr:se-fonder:verb` (verb, B2)
 - `pt:centro-comercial:noun` (noun, A2)
@@ -153,6 +166,13 @@ None.
 - `fr:naitre:verb` (A1)
 - `fr:retourner:verb` (A1)
 - `fr:telephoner:verb` (A1)
+- `fr:avoir-besoin:verb` (A1)
+- `fr:avoir-envie:verb` (A1)
+- `fr:avoir-peur:verb` (A1)
+- `fr:appartenir-a:verb` (A1)
+- `fr:avoir-besoin-de:verb` (A1)
+- `fr:arriver-a:verb` (A1)
+- `fr:voyager-a:verb` (A1)
 - `fr:accuser:verb` (A2)
 - `fr:admirer:verb` (A2)
 - `fr:agacer:verb` (A2)
@@ -178,13 +198,6 @@ None.
 - `fr:prier:verb` (A2)
 - `fr:proposer:verb` (A2)
 - `fr:punir:verb` (A2)
-- `fr:ramasser:verb` (A2)
-- `fr:remplir:verb` (A2)
-- `fr:repasser:verb` (A2)
-- `fr:sauver:verb` (A2)
-- `fr:signaler:verb` (A2)
-- `fr:vieillir:verb` (A2)
-- `fr:etonner:verb` (A2)
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
@@ -206,8 +219,8 @@ None.
 ### 10. `register` missing on idioms/proverbs/interjections/formulas
 
 - `el:eviva:interjection` (interjection, A2)
-- `en:no-smoke-without-fire:proverb` (proverb, C1)
 - `en:necessity-is-the-mother-of-invention:proverb` (proverb, C1)
+- `en:no-smoke-without-fire:proverb` (proverb, C1)
 - `en:you-can-t-have-your-cake-and-eat-it-too:proverb` (proverb, C2)
 
 ### 11. Invalid `gender` values
@@ -224,7 +237,7 @@ None.
 
 ## Recommended order
 
-1. Fill `transitivity` for the 312 verb(s) listed above.
+1. Fill `transitivity` for the 330 verb(s) listed above.
 2. Fill `number_type` for the 2 number(s) listed above.
 3. Fill `register` for the 4 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 
