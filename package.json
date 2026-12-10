@@ -9,6 +9,7 @@
     "audit:coverage": "node scripts/audit-dictionary-coverage.cjs",
     "audit:core": "node scripts/audit-core-vocabulary.cjs",
     "audit:content": "node scripts/audit-content-rules.cjs",
+    "audit:transliteration": "python3 scripts/audit-transliteration.py",
     "audit:units": "node scripts/audit-unit-model.cjs",
     "audit:valency": "node scripts/audit-valency.cjs",
     "audit:units:baseline": "node scripts/audit-unit-model.cjs --write-baseline",

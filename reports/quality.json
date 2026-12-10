@@ -2,13 +2,13 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 45502,
-  "findings": 32,
-  "entries_with_findings": 32,
-  "findings_share": 0.1,
+  "entries": 47508,
+  "findings": 0,
+  "entries_with_findings": 0,
+  "findings_share": 0,
   "baseline": {
-    "total": 32,
-    "generated": "2026-12-09"
+    "total": 0,
+    "generated": "2026-12-10"
   },
   "new": 0,
   "resolved": 0,
@@ -94,7 +94,7 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 32,
+      "findings": 0,
       "new": 0
     },
     {
@@ -146,206 +146,8 @@
       "new": 0
     }
   ],
-  "by_code": [
-    {
-      "code": "missing-transcription",
-      "findings": 32,
-      "examples": [
-        "de:tut-mir-leid:phrase",
-        "de:ins-bett-gehen:phrase",
-        "de:sich-leisten:phrase",
-        "de:basieren-auf:verb",
-        "de:instanziieren:verb",
-        "de:sich-berufen-auf:verb",
-        "de:in-den-vordergrund-stellen:verb",
-        "de:hegemonisieren:verb"
-      ],
-      "new": 0,
-      "share": 100
-    }
-  ],
-  "by_language": [
-    {
-      "code": "de",
-      "findings": 32,
-      "entries": 1994,
-      "share": 1.6
-    }
-  ],
-  "by_level": [
-    {
-      "level": "A1",
-      "findings": 3,
-      "entries": 14532,
-      "share": 0
-    },
-    {
-      "level": "C2",
-      "findings": 29,
-      "entries": 2296,
-      "share": 1.3
-    }
-  ],
-  "sample": [
-    {
-      "code": "missing-transcription",
-      "subject": "de:tut-mir-leid:phrase",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:ins-bett-gehen:phrase",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:sich-leisten:phrase",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:basieren-auf:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:instanziieren:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:sich-berufen-auf:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:in-den-vordergrund-stellen:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:hegemonisieren:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:dekonstruieren:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:dialektisieren:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:verstoen-gegen:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:abhngen-von:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:ringen-mit:verb",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:antithetisch:adjective",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:elusiv:adjective",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:inzidentell:adjective",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:insidis:adjective",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:liminal:adjective",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:spezis:adjective",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:spurios:adjective",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:apophenie:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:motivierte-kognition:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:proaktives-prinzip:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:vorsorgeprinzip:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:liberale-neutralitt:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:pronatalismus:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:jouissance:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:thanatos:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:bathos:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:apophase:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:liminaler-raum:noun",
-      "detail": "transcription and transliteration are absent or empty"
-    },
-    {
-      "code": "missing-transcription",
-      "subject": "de:seminal:adjective",
-      "detail": "transcription and transliteration are absent or empty"
-    }
-  ]
+  "by_code": [],
+  "by_language": [],
+  "by_level": [],
+  "sample": []
 }

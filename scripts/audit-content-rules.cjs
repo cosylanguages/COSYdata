@@ -213,6 +213,12 @@ function frenchVerbCandidates(token) {
 // One deliberate Latin-script string. Everything else must use the entry script.
 const SCRIPT_EXCEPTION_NOTES = new Map([
   ['ru:stavit-tochki-nad-i:idiom', 'The Latin i is part of the idiom.'],
+  ['el:in-dubio-pro-reo:noun', 'Latin legal maxim quoted in a C2 law example.'],
+  ['el:nulla-poena-sine-lege:noun', 'Latin legal maxim quoted in a C2 law example.'],
+  ['el:ne-bis-in-idem:noun', 'Latin legal maxim quoted in a C2 law example.'],
+  ['ru:in-dubio-pro-reo:noun', 'Latin legal maxim quoted in a C2 law example.'],
+  ['ru:nulla-poena-sine-lege:noun', 'Latin legal maxim quoted in a C2 law example.'],
+  ['ru:ne-bis-in-idem:noun', 'Latin legal maxim quoted in a C2 law example.'],
 ]);
 
 const SENTENCE_LIMIT = { A1: 14, A2: 18, B1: 22, B2: 28, C1: 34, C2: 40 };
@@ -1078,6 +1084,223 @@ function georgianCandidates(token) {
   return candidates;
 }
 
+
+// German articles, determiners and pronouns are highly inflected and are not
+// stored as dictionary entries. They are closed-class forms, not coverage gaps.
+const GERMAN_CLOSED_CLASS = new Set(`
+der die das den dem des ein eine einen einem einer eines kein keine keinen
+keinem keiner keines mein meine meinen meinem meiner meines dein deine deinen
+deinem deiner deines sein seine seinen seinem seiner seines ihr ihre ihren
+ihrem ihrer ihres unser unsere unseren unserem unserer unseres euer eure euren
+eurem eurer eures dieser diese diesen diesem dieser dieses jener jene jenen
+jenem jener jenes welcher welche welchen welchem welcher welches man jemand
+niemand etwas nichts alle alles viele vielen viel wenige wenigen einige
+einigen andere anderen anderes anderm ich du er sie es wir mich dich sich uns
+euch mir dir ihm ihnen wem wen wessen im am um zum zur vom beim ins ans aufs
+durchs fürs ums als wie wenn dass ob weil aber oder und doch auch nur noch
+schon sehr mehr weniger mit ohne für gegen über unter vor nach bei aus von zu
+in an auf durch um bis seit während wegen trotz statt außer hinter neben
+zwischen jemandem jemanden solche mehrere allen sodass
+`.split(/\s+/).filter(Boolean).map(normalize));
+
+// German verbs are not stored with their inflected forms (COSYtools owns the
+// full paradigms), so the audit maps the common irregular forms back to their
+// infinitives. Regular forms are handled by germanVerbCandidates.
+const GERMAN_IRREGULAR_LEMMAS = new Map(Object.entries({
+  bin: 'sein', bist: 'sein', ist: 'sein', sind: 'sein', seid: 'sein',
+  war: 'sein', warst: 'sein', waren: 'sein', wart: 'sein', gewesen: 'sein',
+  sei: 'sein', seien: 'sein',
+  habe: 'haben', hast: 'haben', hat: 'haben', haben: 'haben', habt: 'haben',
+  hatte: 'haben', hattest: 'haben', hatten: 'haben', hattet: 'haben', gehabt: 'haben',
+  werde: 'werden', wirst: 'werden', wird: 'werden', werden: 'werden',
+  werdet: 'werden', wurde: 'werden', wurdest: 'werden', wurden: 'werden',
+  wurdet: 'werden', geworden: 'werden',
+  kann: 'können', kannst: 'können', können: 'können', könnt: 'können',
+  konnte: 'können', konntest: 'können', konnten: 'können', konntet: 'können',
+  gekonnt: 'können',
+  muss: 'müssen', musst: 'müssen', müssen: 'müssen', musste: 'müssen',
+  musstest: 'müssen', mussten: 'müssen', musstet: 'müssen', gemusst: 'müssen',
+  will: 'wollen', willst: 'wollen', wollen: 'wollen', wollt: 'wollen',
+  wollte: 'wollen', wolltest: 'wollen', wollten: 'wollen', wolltet: 'wollen',
+  gewollt: 'wollen',
+  soll: 'sollen', sollst: 'sollen', sollen: 'sollen', sollt: 'sollen',
+  sollte: 'sollen', solltest: 'sollen', sollten: 'sollen', solltet: 'sollen',
+  gesollt: 'sollen',
+  darf: 'dürfen', darfst: 'dürfen', dürfen: 'dürfen', dürft: 'dürfen',
+  durfte: 'dürfen', durftest: 'dürfen', durften: 'dürfen', durftet: 'dürfen',
+  gedurft: 'dürfen',
+  mag: 'mögen', magst: 'mögen', mögen: 'mögen', mögt: 'mögen',
+  mochte: 'mögen', mochtest: 'mögen', mochten: 'mögen', mochtet: 'mögen',
+  gemocht: 'mögen',
+  weiß: 'wissen', weißt: 'wissen', wissen: 'wissen', wisst: 'wissen',
+  wusste: 'wissen', wusstest: 'wissen', wussten: 'wissen', wusstet: 'wissen',
+  gewusst: 'wissen',
+  tue: 'tun', tust: 'tun', tut: 'tun', tat: 'tun', taten: 'tun', getan: 'tun',
+  isst: 'essen', esse: 'essen', esst: 'essen', ass: 'essen', assen: 'essen',
+  gegessen: 'essen',
+  trinkt: 'trinken', trinke: 'trinken', trinkst: 'trinken', trinken: 'trinken',
+  trank: 'trinken', tranken: 'trinken', getrunken: 'trinken',
+  spricht: 'sprechen', spreche: 'sprechen', sprichst: 'sprechen',
+  sprechen: 'sprechen', sprach: 'sprechen', sprachen: 'sprechen',
+  gesprochen: 'sprechen',
+  liest: 'lesen', lese: 'lesen', lesen: 'lesen', las: 'lesen', lasen: 'lesen',
+  gelesen: 'lesen',
+  fährt: 'fahren', fahre: 'fahren', fährst: 'fahren', fahren: 'fahren',
+  fuhr: 'fahren', fuhren: 'fahren', gefahren: 'fahren',
+  schläft: 'schlafen', schlafe: 'schlafen', schlafen: 'schlafen',
+  schlief: 'schlafen', schliefen: 'schlafen', geschlafen: 'schlafen',
+  nimmt: 'nehmen', nehme: 'nehmen', nimmst: 'nehmen', nehmen: 'nehmen',
+  nahm: 'nehmen', nahmen: 'nehmen', genommen: 'nehmen',
+  gibt: 'geben', gebe: 'geben', gibst: 'geben', geben: 'geben', gab: 'geben',
+  gaben: 'geben', gegeben: 'geben',
+  hilft: 'helfen', helfe: 'helfen', hilfst: 'helfen', helfen: 'helfen',
+  half: 'helfen', halfen: 'helfen', geholfen: 'helfen',
+  wirft: 'werfen', werfe: 'werfen', wirfst: 'werfen', werfen: 'werfen',
+  warf: 'werfen', warfen: 'werfen', geworfen: 'werfen',
+  trifft: 'treffen', treffe: 'treffen', triffst: 'treffen', treffen: 'treffen',
+  traf: 'treffen', trafen: 'treffen', getroffen: 'treffen',
+  hält: 'halten', halte: 'halten', hältst: 'halten', halten: 'halten',
+  hielt: 'halten', hielten: 'halten', gehalten: 'halten',
+  lässt: 'lassen', lasse: 'lassen', lassen: 'lassen', ließ: 'lassen',
+  ließen: 'lassen', gelassen: 'lassen',
+  fällt: 'fallen', falle: 'fallen', fällst: 'fallen', fallen: 'fallen',
+  fiel: 'fallen', fielen: 'fallen', gefallen: 'fallen',
+  wächst: 'wachsen', wachse: 'wachsen', wachsen: 'wachsen', wuchs: 'wachsen',
+  wuchsen: 'wachsen', gewachsen: 'wachsen',
+  wäscht: 'waschen', wasche: 'waschen', waschen: 'waschen', wusch: 'waschen',
+  wuschen: 'waschen', gewaschen: 'waschen',
+  backt: 'backen', backe: 'backen', backen: 'backen', buk: 'backen',
+  buken: 'backen', gebacken: 'backen',
+  gräbt: 'graben', grabe: 'graben', graben: 'graben', grub: 'graben',
+  gruben: 'graben', gegraben: 'graben',
+  lädt: 'laden', lade: 'laden', laden: 'laden', lud: 'laden', luden: 'laden',
+  geladen: 'laden',
+  schlägt: 'schlagen', schlage: 'schlagen', schlagen: 'schlagen',
+  schlug: 'schlagen', schlugen: 'schlagen', geschlagen: 'schlagen',
+  trägt: 'tragen', trage: 'tragen', tragen: 'tragen', trug: 'tragen',
+  trugen: 'tragen', getragen: 'tragen',
+  empfiehlt: 'empfehlen', empfehle: 'empfehlen', empfehlen: 'empfehlen',
+  empfahl: 'empfehlen', empfahlen: 'empfehlen', empfohlen: 'empfehlen',
+  stirbt: 'sterben', sterbe: 'sterben', sterben: 'sterben', starb: 'sterben',
+  starben: 'sterben', gestorben: 'sterben',
+  beginnt: 'beginnen', beginne: 'beginnen', beginnen: 'beginnen',
+  begann: 'beginnen', begannen: 'beginnen', begonnen: 'beginnen',
+  gewinnt: 'gewinnen', gewinne: 'gewinnen', gewinnen: 'gewinnen',
+  gewann: 'gewinnen', gewannen: 'gewinnen', gewonnen: 'gewinnen',
+  schwimmt: 'schwimmen', schwimme: 'schwimmen', schwimmen: 'schwimmen',
+  schwamm: 'schwimmen', schwammen: 'schwimmen', geschwommen: 'schwimmen',
+  läuft: 'laufen', laufe: 'laufen', laufen: 'laufen', lief: 'laufen',
+  liefen: 'laufen', gelaufen: 'laufen',
+  ruft: 'rufen', rufe: 'rufen', rufen: 'rufen', rief: 'rufen', riefen: 'rufen',
+  gerufen: 'rufen',
+  heißt: 'heißen', heiße: 'heißen', heißen: 'heißen', hieß: 'heißen',
+  hießen: 'heißen', geheißen: 'heißen',
+  sieht: 'sehen', sehe: 'sehen', siehst: 'sehen', sehen: 'sehen', sah: 'sehen',
+  sahen: 'sehen', gesehen: 'sehen',
+  geht: 'gehen', gehe: 'gehen', gehst: 'gehen', gehen: 'gehen', ging: 'gehen',
+  gingen: 'gehen', gegangen: 'gehen',
+  steht: 'stehen', stehe: 'stehen', stehst: 'stehen', stehen: 'stehen',
+  stand: 'stehen', standen: 'stehen', gestanden: 'stehen',
+  kommt: 'kommen', komme: 'kommen', kommst: 'kommen', kommen: 'kommen',
+  kam: 'kommen', kamen: 'kommen', gekommen: 'kommen',
+  bleibt: 'bleiben', bleibe: 'bleiben', bleiben: 'bleiben', blieb: 'bleiben',
+  blieben: 'bleiben', geblieben: 'bleiben',
+  bringt: 'bringen', bringe: 'bringen', bringen: 'bringen', brachte: 'bringen',
+  brachten: 'bringen', gebracht: 'bringen',
+  denkt: 'denken', denke: 'denken', denken: 'denken', dachte: 'denken',
+  dachten: 'denken', gedacht: 'denken',
+  findet: 'finden', finde: 'finden', finden: 'finden', fand: 'finden',
+  fanden: 'finden', gefunden: 'finden',
+  liegt: 'liegen', liege: 'liegen', liegen: 'liegen', lag: 'liegen',
+  lagen: 'liegen', gelegen: 'liegen',
+  misst: 'messen', messe: 'messen', messen: 'messen', maß: 'messen',
+  maßen: 'messen', gemessen: 'messen',
+  gilt: 'gelten', gelte: 'gelten', gelten: 'gelten', galt: 'gelten',
+  galten: 'gelten', gegolten: 'gelten',
+  frisst: 'fressen', fresse: 'fressen', fressen: 'fressen', fraß: 'fressen',
+  fraßen: 'fressen', gefressen: 'fressen',
+  beträgt: 'betragen', betrage: 'betragen', betragen: 'betragen',
+  betrug: 'betragen', betrugen: 'betragen',
+  regnet: 'regnen', regne: 'regnen', regnen: 'regnen', regnete: 'regnen',
+  geregnet: 'regnen',
+  verwendet: 'verwenden', verwende: 'verwenden', verwenden: 'verwenden',
+  verwendete: 'verwenden', verwendeten: 'verwenden',
+  stammt: 'stammen', stamme: 'stammen', stammen: 'stammen', stammte: 'stammen',
+  stammten: 'stammen', gestammt: 'stammen',
+  betrifft: 'betreffen', betreffe: 'betreffen', betreffen: 'betreffen',
+  betraf: 'betreffen', betrafen: 'betreffen', betroffen: 'betreffen',
+  empfindet: 'empfinden', empfinde: 'empfinden', empfinden: 'empfinden',
+  empfand: 'empfinden', empfanden: 'empfinden', empfunden: 'empfinden',
+  dauert: 'dauern', dauere: 'dauern', dauern: 'dauern', dauerte: 'dauern',
+  dauerten: 'dauern', gedauert: 'dauern',
+  wohnt: 'wohnen', wohne: 'wohnen', wohnen: 'wohnen', wohnte: 'wohnen',
+  wohnten: 'wohnen', gewohnt: 'wohnen',
+  schmeckt: 'schmecken', schmecke: 'schmecken', schmecken: 'schmecken',
+  schmeckte: 'schmecken', geschmeckt: 'schmecken',
+  schützt: 'schützen', schütze: 'schützen', schützen: 'schützen',
+  schützte: 'schützen', geschützt: 'schützen',
+  verbindet: 'verbinden', verbinde: 'verbinden', verbinden: 'verbinden',
+  verband: 'verbinden', verbanden: 'verbinden', verbunden: 'verbinden',
+  bewegt: 'bewegen', bewege: 'bewegen', bewegen: 'bewegen',
+  bewegte: 'bewegen', bewegten: 'bewegen', bewegt: 'bewegen',
+}).map(([form, lemma]) => [normalize(form), normalize(lemma)]));
+
+const GERMAN_VERB_SUFFIXES = ['est', 'et', 'st', 'en', 'te', 'test', 'ten', 'tet', 'e', 't', 'end'];
+
+function germanVerbCandidates(token) {
+  const candidates = new Set();
+  const irregular = GERMAN_IRREGULAR_LEMMAS.get(token);
+  if (irregular) candidates.add(irregular);
+  for (const suffix of GERMAN_VERB_SUFFIXES) {
+    if (!token.endsWith(suffix) || token.length - suffix.length < 3) continue;
+    const base = token.slice(0, -suffix.length);
+    for (const infinitive of ['en', 'n', 'eln', 'ern']) candidates.add(base + infinitive);
+  }
+  if (token.startsWith('ge') && token.length > 4) {
+    const base = token.slice(2);
+    for (const suffix of ['t', 'en', 'et']) {
+      if (!base.endsWith(suffix) || base.length - suffix.length < 3) continue;
+      const stem = base.slice(0, -suffix.length);
+      for (const infinitive of ['en', 'n', 'eln', 'ern']) candidates.add(stem + infinitive);
+    }
+  }
+  return candidates;
+}
+
+const GERMAN_ADJECTIVE_SUFFIXES = ['sten', 'stem', 'ster', 'stes', 'ste', 'en', 'em', 'er', 'es', 'e'];
+
+function germanAdjectiveCandidates(token) {
+  const candidates = new Set();
+  for (const suffix of GERMAN_ADJECTIVE_SUFFIXES) {
+    if (!token.endsWith(suffix) || token.length - suffix.length < 3) continue;
+    candidates.add(token.slice(0, -suffix.length));
+  }
+  return candidates;
+}
+
+const GERMAN_NOUN_SUFFIXES = ['n', 'en', 'es', 's', 'e', 'er', 'ern'];
+
+function germanNounCandidates(token) {
+  const candidates = new Set();
+  for (const suffix of GERMAN_NOUN_SUFFIXES) {
+    if (!token.endsWith(suffix) || token.length - suffix.length < 3) continue;
+    candidates.add(token.slice(0, -suffix.length));
+  }
+  return candidates;
+}
+
+const GERMAN_NUMBER_SUFFIXES = ['ten', 'ter', 'tes', 'tem', 'te', 'n', 'r', 's', 'm', 'e'];
+
+function germanNumberCandidates(token) {
+  const candidates = new Set();
+  for (const suffix of GERMAN_NUMBER_SUFFIXES) {
+    if (!token.endsWith(suffix) || token.length - suffix.length < 3) continue;
+    candidates.add(token.slice(0, -suffix.length));
+  }
+  return candidates;
+}
+
+
 function tatarCandidates(token) {
   const candidates = new Set();
   const addVerbStems = (stem) => {
@@ -1093,6 +1316,77 @@ function tatarCandidates(token) {
       visit(stem, depth + 1);
     }
     for (const [suffix, minStem] of TATAR_VERB_SUFFIXES) {
+      if (!word.endsWith(suffix)) continue;
+      const stem = word.slice(0, -suffix.length);
+      if (stem.length < minStem) continue;
+      addVerbStems(stem);
+      visit(stem, depth + 1);
+    }
+  };
+  visit(token, 0);
+  return candidates;
+}
+
+// Chuvash is agglutinative, so the exact-token lookup treats ordinary case,
+// plural, possessive and verb forms as unknown. The fallback only proposes
+// stems; a candidate still has to exist in the Chuvash index.
+const CHUVASH_INFLECTION_SUFFIXES = [
+  ['сенчен', 2], ['сенче', 2], ['сене', 2], ['семпе', 2], ['сен', 2], ['сем', 2],
+  ['ран', 2], ['рен', 2], ['тан', 2], ['тен', 2], ['тра', 2], ['тре', 2],
+  ['ра', 2], ['ре', 2], ['та', 2], ['те', 2], ['на', 2], ['не', 2],
+  ['ӑн', 2], ['ӗн', 2], ['па', 2], ['пе', 2], ['шӑн', 2], ['шӗн', 2],
+  ['сӑр', 2], ['сӗр', 2], ['алла', 2], ['елле', 2], ['лла', 2], ['лле', 2],
+  ['чен', 2], ['ччен', 2], ['ӑмӑр', 2], ['ӗмӗр', 2], ['ӑм', 2], ['ӗм', 2],
+  ['ӗнче', 2], ['инче', 2], ['ӗнчен', 2], ['инчен', 2],
+  ['ӑв', 2], ['ӗв', 2], ['у', 2], ['ӳ', 2], ['и', 2], ['ӗ', 2],
+  ['ла', 3], ['ле', 3], ['а', 2], ['е', 2], ['хи', 2], ['ри', 2], ['ти', 2], ['чи', 2], ['лӑ', 2], ['лӗ', 2],
+];
+
+// Verb endings propose the infinitive (stem + -ма/-ме). They do not add the
+// bare stem, so a noun such as апат cannot be mistaken for an unrelated verb.
+const CHUVASH_VERB_SUFFIXES = [
+  ['атӑп', 2], ['етӗп', 2], ['тӑп', 2], ['тӗп', 2],
+  ['рӑмӑр', 2], ['рӗмӗр', 2], ['тӑмӑр', 2], ['тӗмӗр', 2],
+  ['рӑм', 2], ['рӗм', 2], ['тӑм', 2], ['тӗм', 2],
+  ['малли', 2], ['мелли', 2], ['масӑр', 2], ['месӗр', 2],
+  ['асӑр', 2], ['есӗр', 2], ['ман', 2], ['мен', 2],
+  ['нинчен', 2], ['нинче', 2], ['нисен', 2], ['нисем', 2],
+  ['нипе', 2], ['нине', 2], ['акан', 2], ['екен', 2],
+  ['ани', 2], ['ени', 2], ['рӑн', 2], ['рӗн', 2],
+  ['аҫҫӗ', 2], ['еҫҫӗ', 2], ['ать', 2], ['ет', 2], ['ҫҫӗ', 2], ['кан', 2], ['кен', 2],
+  ['сан', 2], ['сен', 2], ['са', 2], ['се', 2],
+  ['ас', 2], ['ес', 2],
+  ['ччӗ', 2], ['чӗ', 2], ['ни', 2], ['нӑ', 2], ['нӗ', 2], ['рӗ', 2], ['рӑ', 2], ['ть', 2],
+  ['ма', 2], ['ме', 2],
+];
+
+const CHUVASH_VERB_ENDINGS = ['ма', 'ме'];
+
+function chuvashCandidates(token) {
+  const candidates = new Set();
+  const addVerbStems = (stem) => {
+    for (const ending of CHUVASH_VERB_ENDINGS) candidates.add(`${stem}${ending}`);
+  };
+  const addPossessiveStems = (word) => {
+    if (word.endsWith('чӗ') && word.length >= 4) candidates.add(`${word.slice(0, -2)}т`);
+    if (word.endsWith('и') && word.length >= 3) {
+      const stem = word.slice(0, -1);
+      candidates.add(`${stem}а`);
+      candidates.add(`${stem}ӑ`);
+    }
+    if (word.endsWith('ӗ') && word.length >= 3) candidates.add(`${word.slice(0, -1)}е`);
+  };
+  addPossessiveStems(token);
+  const visit = (word, depth) => {
+    if (depth >= 2) return;
+    for (const [suffix, minStem] of CHUVASH_INFLECTION_SUFFIXES) {
+      if (!word.endsWith(suffix)) continue;
+      const stem = word.slice(0, -suffix.length);
+      if (stem.length < minStem) continue;
+      candidates.add(stem);
+      visit(stem, depth + 1);
+    }
+    for (const [suffix, minStem] of CHUVASH_VERB_SUFFIXES) {
       if (!word.endsWith(suffix)) continue;
       const stem = word.slice(0, -suffix.length);
       if (stem.length < minStem) continue;
@@ -1122,12 +1416,40 @@ function lookupLevel(map, token, language) {
       if (map.has(candidate)) return map.get(candidate).level;
     }
   }
+  if (language === 'cv') {
+    for (const candidate of chuvashCandidates(token)) {
+      if (map.has(candidate)) return map.get(candidate).level;
+    }
+  }
   if (language === 'fr') {
     const elided = FRENCH_ELISIONS.get(token);
     if (elided && map.has(elided)) return map.get(elided).level;
     for (const candidate of frenchVerbCandidates(token)) {
       const hit = map.get(candidate);
       if (hit && hit.form === 'verb') return hit.level;
+    }
+  }
+  if (language === 'de') {
+    const irregular = GERMAN_IRREGULAR_LEMMAS.get(token);
+    if (irregular) {
+      const hit = map.get(irregular);
+      if (hit) return hit.level;
+    }
+    for (const candidate of germanVerbCandidates(token)) {
+      const hit = map.get(candidate);
+      if (hit && hit.form === 'verb') return hit.level;
+    }
+    for (const candidate of germanAdjectiveCandidates(token)) {
+      const hit = map.get(candidate);
+      if (hit && hit.form === 'adjective') return hit.level;
+    }
+    for (const candidate of germanNounCandidates(token)) {
+      const hit = map.get(candidate);
+      if (hit && hit.form === 'noun') return hit.level;
+    }
+    for (const candidate of germanNumberCandidates(token)) {
+      const hit = map.get(candidate);
+      if (hit && hit.form === 'number') return hit.level;
     }
   }
   return null;
@@ -1176,6 +1498,9 @@ function collect(entries) {
     const level = LEVEL_VALUE[entry.level];
     const headwordTokens = tokenize(entry.word || '');
     const closed = new Set(closedClass.get(language) || []);
+    if (language === 'de') {
+      for (const token of GERMAN_CLOSED_CLASS) closed.add(token);
+    }
     if (language === 'fr') {
       // Contraction and tokenizer fragments of aujourd'hui.
       for (const token of ['aux', 'aujourd', 'hui']) closed.add(token);
@@ -1379,7 +1704,12 @@ function writeReport(results, languages) {
   lines.push('');
   lines.push(sampleList(results.wrongScript, 80) || 'None.');
   lines.push('');
-  lines.push('Accepted exception: `ru:stavit-tochki-nad-i:idiom` (the Latin `i` is part of the idiom).');
+  if (SCRIPT_EXCEPTION_NOTES.size) {
+    lines.push('Accepted exceptions:');
+    for (const [id, note] of SCRIPT_EXCEPTION_NOTES) {
+      lines.push(`- \`${id}\` (${note})`);
+    }
+  }
   lines.push('');
   lines.push('### 2.2 Chuvash Latin substitutions');
   lines.push('');
@@ -1470,6 +1800,12 @@ module.exports = {
   lookupLevel,
   tatarCandidates,
   georgianCandidates,
+
+  chuvashCandidates,
+  germanVerbCandidates,
+  germanAdjectiveCandidates,
+  germanNounCandidates,
+  germanNumberCandidates,
   buildLanguageIndex,
   buildClosedClass,
   collect,

@@ -57,6 +57,16 @@ const SCHEMA_CODE_BY_ERROR = {
   transcriptionPlaceholder: 'transcription-placeholder',
 };
 
+// Monosyllabic German words whose real IPA genuinely equals the ID slug. The
+// slug heuristic cannot distinguish these from copied transcriptions.
+const VERIFIED_SLUG_IPA = new Set([
+  'de:alt:adjective',
+  'de:kalt:adjective',
+  'de:an:preposition',
+  'de:als:conjunction',
+  'de:man:pronoun',
+]);
+
 const TEMPLATE_EXAMPLE_PATTERNS = [
   /^Il utilise l'expression(?=\s|$)/i,
   /^Usa l'espressione(?=\s|$)/i,
@@ -213,7 +223,7 @@ function collectFindings(entries) {
       // A monosyllabic clitic's real IPA can equal its Latin transliteration
       // (Greek να /na/), which this heuristic cannot distinguish from a copied
       // slug. Those entries must be flagged needs_review to pass.
-      if (slug && transcription === `/${slug}/` && entry.status !== 'needs_review') {
+      if (slug && transcription === `/${slug}/` && entry.status !== 'needs_review' && !VERIFIED_SLUG_IPA.has(id)) {
         addFinding(findings, 'pseudo-transcription', id, `transcription is only /${slug}/`);
       }
       if (transcription.includes('\\u')) {
@@ -365,5 +375,5 @@ if (require.main === module) {
   main();
 }
 
-module.exports = { collectFindings, recordsByCode, RULES };
+module.exports = { collectFindings, recordsByCode, RULES, VERIFIED_SLUG_IPA };
 

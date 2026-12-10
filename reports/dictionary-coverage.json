@@ -86,16 +86,16 @@
   },
   "totals": {
     "languages": 14,
-    "entries": 45502,
-    "inScopeEntries": 41663,
-    "inScopeDeficit": 14761
+    "entries": 47508,
+    "inScopeEntries": 44206,
+    "inScopeDeficit": 12807
   },
   "defects": {
     "duplicateIds": 0,
     "duplicateWordFormSense": 0,
-    "missingTranscription": 32,
+    "missingTranscription": 0,
     "foreignScript": 0,
-    "levelFolderMismatch": 0,
+    "levelFolderMismatch": 552,
     "invalidJson": 0
   },
   "languages": [
@@ -107,15 +107,15 @@
       ],
       "counts": {
         "A1": 900,
-        "A2": 933,
+        "A2": 1200,
         "B1": 0,
         "B2": 0,
         "C1": 0,
         "C2": 0
       },
-      "total": 1833,
-      "totalInScope": 1833,
-      "totalDeficit": 267,
+      "total": 2100,
+      "totalInScope": 2100,
+      "totalDeficit": 0,
       "missingThemeCount": 0,
       "levels": [
         {
@@ -129,9 +129,9 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 933,
+          "count": 1200,
           "floor": 1200,
-          "deficit": 267,
+          "deficit": 0,
           "missingThemes": []
         },
         {
@@ -231,6 +231,7 @@
             "family",
             "food",
             "general",
+            "geography",
             "grammar",
             "health",
             "housing",
@@ -250,8 +251,7 @@
             "sports",
             "technology",
             "time",
-            "transport",
-            "travel"
+            "transport"
           ]
         },
         {
@@ -295,24 +295,24 @@
         "A2"
       ],
       "counts": {
-        "A1": 595,
-        "A2": 1,
+        "A1": 652,
+        "A2": 2,
         "B1": 0,
         "B2": 0,
         "C1": 0,
         "C2": 0
       },
-      "total": 596,
-      "totalInScope": 596,
-      "totalDeficit": 1504,
-      "missingThemeCount": 54,
+      "total": 654,
+      "totalInScope": 654,
+      "totalDeficit": 1446,
+      "missingThemeCount": 53,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 595,
+          "count": 652,
           "floor": 900,
-          "deficit": 305,
+          "deficit": 248,
           "missingThemes": [
             "activities",
             "arts",
@@ -333,9 +333,9 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 1,
+          "count": 2,
           "floor": 1200,
-          "deficit": 1199,
+          "deficit": 1198,
           "missingThemes": [
             "actions",
             "activities",
@@ -347,7 +347,6 @@
             "colors",
             "crime",
             "descriptors",
-            "education",
             "emotions",
             "family",
             "food",
@@ -420,60 +419,38 @@
         "A2"
       ],
       "counts": {
-        "A1": 933,
-        "A2": 628,
-        "B1": 133,
+        "A1": 1015,
+        "A2": 1286,
+        "B1": 159,
         "B2": 90,
-        "C1": 68,
-        "C2": 142
+        "C1": 0,
+        "C2": 0
       },
-      "total": 1994,
-      "totalInScope": 1561,
-      "totalDeficit": 572,
-      "missingThemeCount": 20,
+      "total": 2550,
+      "totalInScope": 2301,
+      "totalDeficit": 0,
+      "missingThemeCount": 0,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 933,
+          "count": 1015,
           "floor": 900,
           "deficit": 0,
-          "missingThemes": [
-            "arts",
-            "measurement",
-            "nature",
-            "navigation",
-            "personality",
-            "shapes",
-            "society",
-            "sports",
-            "transport"
-          ]
+          "missingThemes": []
         },
         {
           "level": "A2",
           "inScope": true,
-          "count": 628,
+          "count": 1286,
           "floor": 1200,
-          "deficit": 572,
-          "missingThemes": [
-            "activities",
-            "business",
-            "colors",
-            "crime",
-            "grammar",
-            "numbers",
-            "objects",
-            "personality",
-            "philosophy",
-            "science",
-            "shapes"
-          ]
+          "deficit": 0,
+          "missingThemes": []
         },
         {
           "level": "B1",
           "inScope": false,
-          "count": 133,
+          "count": 159,
           "floor": 1500,
           "deficit": 0,
           "missingThemes": []
@@ -489,7 +466,7 @@
         {
           "level": "C1",
           "inScope": false,
-          "count": 68,
+          "count": 0,
           "floor": 1000,
           "deficit": 0,
           "missingThemes": []
@@ -497,7 +474,7 @@
         {
           "level": "C2",
           "inScope": false,
-          "count": 142,
+          "count": 0,
           "floor": 800,
           "deficit": 0,
           "missingThemes": []
@@ -513,22 +490,22 @@
         "B2"
       ],
       "counts": {
-        "A1": 1196,
-        "A2": 1211,
-        "B1": 265,
-        "B2": 228,
+        "A1": 1246,
+        "A2": 1279,
+        "B1": 315,
+        "B2": 291,
         "C1": 84,
         "C2": 143
       },
-      "total": 3127,
-      "totalInScope": 2900,
-      "totalDeficit": 2507,
+      "total": 3358,
+      "totalInScope": 3131,
+      "totalDeficit": 2394,
       "missingThemeCount": 46,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 1196,
+          "count": 1246,
           "floor": 900,
           "deficit": 0,
           "missingThemes": [
@@ -544,7 +521,7 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 1211,
+          "count": 1279,
           "floor": 1200,
           "deficit": 0,
           "missingThemes": []
@@ -552,9 +529,9 @@
         {
           "level": "B1",
           "inScope": true,
-          "count": 265,
+          "count": 315,
           "floor": 1500,
-          "deficit": 1235,
+          "deficit": 1185,
           "missingThemes": [
             "activities",
             "animals",
@@ -582,9 +559,9 @@
         {
           "level": "B2",
           "inScope": true,
-          "count": 228,
+          "count": 291,
           "floor": 1500,
-          "deficit": 1272,
+          "deficit": 1209,
           "missingThemes": [
             "activities",
             "animals",
@@ -703,22 +680,22 @@
         "A2"
       ],
       "counts": {
-        "A1": 900,
-        "A2": 1200,
+        "A1": 913,
+        "A2": 1202,
         "B1": 102,
         "B2": 97,
         "C1": 0,
         "C2": 0
       },
-      "total": 2299,
-      "totalInScope": 2100,
+      "total": 2314,
+      "totalInScope": 2115,
       "totalDeficit": 0,
       "missingThemeCount": 0,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 900,
+          "count": 913,
           "floor": 900,
           "deficit": 0,
           "missingThemes": []
@@ -726,7 +703,7 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 1200,
+          "count": 1202,
           "floor": 1200,
           "deficit": 0,
           "missingThemes": []
@@ -775,22 +752,22 @@
         "C1"
       ],
       "counts": {
-        "A1": 1782,
-        "A2": 1309,
-        "B1": 1050,
-        "B2": 636,
+        "A1": 1826,
+        "A2": 1361,
+        "B1": 1071,
+        "B2": 651,
         "C1": 554,
-        "C2": 447
+        "C2": 446
       },
-      "total": 5778,
-      "totalInScope": 5331,
-      "totalDeficit": 1760,
+      "total": 5909,
+      "totalInScope": 5463,
+      "totalDeficit": 1724,
       "missingThemeCount": 2,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 1782,
+          "count": 1826,
           "floor": 900,
           "deficit": 0,
           "missingThemes": []
@@ -798,7 +775,7 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 1309,
+          "count": 1361,
           "floor": 1200,
           "deficit": 0,
           "missingThemes": []
@@ -806,9 +783,9 @@
         {
           "level": "B1",
           "inScope": true,
-          "count": 1050,
+          "count": 1071,
           "floor": 1500,
-          "deficit": 450,
+          "deficit": 429,
           "missingThemes": [
             "navigation"
           ]
@@ -816,9 +793,9 @@
         {
           "level": "B2",
           "inScope": true,
-          "count": 636,
+          "count": 651,
           "floor": 1500,
-          "deficit": 864,
+          "deficit": 849,
           "missingThemes": []
         },
         {
@@ -834,7 +811,7 @@
         {
           "level": "C2",
           "inScope": false,
-          "count": 447,
+          "count": 446,
           "floor": 800,
           "deficit": 0,
           "missingThemes": []
@@ -848,93 +825,57 @@
         "A2"
       ],
       "counts": {
-        "A1": 576,
-        "A2": 10,
-        "B1": 3,
-        "B2": 131,
-        "C1": 90,
-        "C2": 128
+        "A1": 900,
+        "A2": 462,
+        "B1": 0,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0
       },
-      "total": 938,
-      "totalInScope": 586,
-      "totalDeficit": 1514,
-      "missingThemeCount": 53,
+      "total": 1362,
+      "totalInScope": 1362,
+      "totalDeficit": 738,
+      "missingThemeCount": 17,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 576,
+          "count": 900,
           "floor": 900,
-          "deficit": 324,
+          "deficit": 0,
           "missingThemes": [
             "activities",
-            "arts",
-            "colors",
-            "general",
             "leisure",
             "measurement",
-            "media",
             "navigation",
-            "objects",
-            "personality",
             "shapes",
-            "shopping",
-            "society",
-            "sports",
-            "technology"
+            "society"
           ]
         },
         {
           "level": "A2",
           "inScope": true,
-          "count": 10,
+          "count": 462,
           "floor": 1200,
-          "deficit": 1190,
+          "deficit": 738,
           "missingThemes": [
             "activities",
-            "animals",
-            "arts",
             "body",
-            "business",
-            "clothing",
-            "colors",
-            "crime",
             "descriptors",
-            "education",
-            "emotions",
-            "family",
-            "food",
-            "general",
             "grammar",
-            "health",
-            "housing",
             "leisure",
             "measurement",
-            "media",
-            "money",
-            "nature",
             "navigation",
             "numbers",
-            "objects",
-            "personality",
             "philosophy",
-            "science",
             "shapes",
-            "shopping",
-            "society",
-            "sports",
-            "technology",
-            "time",
-            "transport",
-            "travel",
-            "weather",
-            "work"
+            "time"
           ]
         },
         {
           "level": "B1",
           "inScope": false,
-          "count": 3,
+          "count": 0,
           "floor": 1500,
           "deficit": 0,
           "missingThemes": []
@@ -942,7 +883,7 @@
         {
           "level": "B2",
           "inScope": false,
-          "count": 131,
+          "count": 0,
           "floor": 1500,
           "deficit": 0,
           "missingThemes": []
@@ -950,7 +891,7 @@
         {
           "level": "C1",
           "inScope": false,
-          "count": 90,
+          "count": 0,
           "floor": 1000,
           "deficit": 0,
           "missingThemes": []
@@ -958,7 +899,7 @@
         {
           "level": "C2",
           "inScope": false,
-          "count": 128,
+          "count": 0,
           "floor": 800,
           "deficit": 0,
           "missingThemes": []
@@ -976,14 +917,14 @@
       "counts": {
         "A1": 1325,
         "A2": 805,
-        "B1": 891,
+        "B1": 892,
         "B2": 462,
         "C1": 355,
         "C2": 191
       },
-      "total": 4029,
-      "totalInScope": 3483,
-      "totalDeficit": 2042,
+      "total": 4030,
+      "totalInScope": 3484,
+      "totalDeficit": 2041,
       "missingThemeCount": 1,
       "levels": [
         {
@@ -1005,9 +946,9 @@
         {
           "level": "B1",
           "inScope": true,
-          "count": 891,
+          "count": 892,
           "floor": 1500,
-          "deficit": 609,
+          "deficit": 608,
           "missingThemes": []
         },
         {
@@ -1114,22 +1055,22 @@
         "A2"
       ],
       "counts": {
-        "A1": 900,
-        "A2": 1200,
+        "A1": 917,
+        "A2": 1201,
         "B1": 84,
         "B2": 80,
         "C1": 0,
         "C2": 0
       },
-      "total": 2264,
-      "totalInScope": 2100,
+      "total": 2282,
+      "totalInScope": 2118,
       "totalDeficit": 0,
       "missingThemeCount": 0,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 900,
+          "count": 917,
           "floor": 900,
           "deficit": 0,
           "missingThemes": []
@@ -1137,7 +1078,7 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 1200,
+          "count": 1201,
           "floor": 1200,
           "deficit": 0,
           "missingThemes": []
@@ -1186,22 +1127,22 @@
         "C1"
       ],
       "counts": {
-        "A1": 993,
-        "A2": 1115,
-        "B1": 369,
-        "B2": 390,
+        "A1": 1130,
+        "A2": 1237,
+        "B1": 403,
+        "B2": 402,
         "C1": 247,
         "C2": 149
       },
-      "total": 3263,
-      "totalInScope": 3114,
-      "totalDeficit": 3079,
+      "total": 3568,
+      "totalInScope": 3419,
+      "totalDeficit": 2948,
       "missingThemeCount": 46,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 993,
+          "count": 1130,
           "floor": 900,
           "deficit": 0,
           "missingThemes": [
@@ -1216,9 +1157,9 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 1115,
+          "count": 1237,
           "floor": 1200,
-          "deficit": 85,
+          "deficit": 0,
           "missingThemes": [
             "body",
             "clothing",
@@ -1231,9 +1172,9 @@
         {
           "level": "B1",
           "inScope": true,
-          "count": 369,
+          "count": 403,
           "floor": 1500,
-          "deficit": 1131,
+          "deficit": 1097,
           "missingThemes": [
             "activities",
             "animals",
@@ -1253,9 +1194,9 @@
         {
           "level": "B2",
           "inScope": true,
-          "count": 390,
+          "count": 402,
           "floor": 1500,
-          "deficit": 1110,
+          "deficit": 1098,
           "missingThemes": [
             "activities",
             "animals",

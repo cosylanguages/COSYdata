@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const require = createRequire(import.meta.url);
-const { collectFindings, recordsByCode } = require('../scripts/quality-audit.cjs');
+const { collectFindings, recordsByCode, VERIFIED_SLUG_IPA } = require('../scripts/quality-audit.cjs');
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const vocabularyDir = path.join(root, 'vocabulary');
@@ -84,7 +84,7 @@ test('no entry has a placeholder, slug-only or native-script transcription', () 
     // transliteration in the id (Greek να /na/), so the heuristic cannot tell
     // a copied slug from a correct transcription. Such entries must be
     // explicitly flagged for review instead of silently passing.
-    const slugCopyNeedsReview = value === `/${slug}/` && entry.status !== 'needs_review';
+    const slugCopyNeedsReview = value === `/${slug}/` && entry.status !== 'needs_review' && !VERIFIED_SLUG_IPA.has(entry.id);
     if (value === '-' || slugCopyNeedsReview) bad.push(entry.id);
     else if (nativeScript[entry.language]?.test(value)) bad.push(entry.id);
   }
@@ -209,7 +209,7 @@ test('German nationality entries keep adjective and noun forms separate', () => 
 test('German country exclude list covers the country entries', () => {
   const exclude = JSON.parse(fs.readFileSync(path.join(root, 'daily', 'de', 'calendar', 'exclude.json'), 'utf8')).noun;
   const expected = [
-    'de:agypten:noun',
+    'de:aegypten:noun',
     'de:armenien:noun',
     'de:australien:noun',
     'de:brasilien:noun',
@@ -229,7 +229,7 @@ test('German country exclude list covers the country entries', () => {
     'de:russland:noun',
     'de:schweiz:noun',
     'de:spanien:noun',
-    'de:turkei:noun',
+    'de:tuerkei:noun',
     'de:usa:noun',
     'de:polen:noun',
     'de:ukraine:noun',
@@ -697,45 +697,7 @@ test('Tatar entries carry an ASCII Latin transliteration', () => {
   assert.deepEqual(bad, []);
 });
 
-test('Georgian entries carry an ASCII Latin transliteration and no IPA transcription', () => {
-  const bad = [];
-  for (const { entry } of entries) {
-    if (entry.language !== 'ka') continue;
-    if (entry.transcription) bad.push(`${entry.id}: must not carry transcription`);
-    if (!entry.transliteration) {
-      bad.push(`${entry.id}: missing transliteration`);
-    } else if (!/^[A-Za-z ,-]+$/.test(entry.transliteration)) {
-      bad.push(`${entry.id}: transliteration is not ASCII Latin: ${entry.transliteration}`);
-    }
-  }
-  assert.deepEqual(bad, []);
-});
-
-test('Chuvash entries carry transliteration and no IPA transcription', () => {
-  const bad = [];
-  for (const { entry } of entries) {
-    if (entry.language !== 'cv') continue;
-    if (entry.transcription) bad.push(`${entry.id}: must not carry transcription`);
-    if (!entry.transliteration) bad.push(`${entry.id}: missing transliteration`);
-  }
-  assert.deepEqual(bad, []);
-});
-
-test('Armenian entries carry an ASCII Latin transliteration and no IPA transcription', () => {
-  const bad = [];
-  for (const { entry } of entries) {
-    if (entry.language !== 'hy') continue;
-    if (entry.transcription) bad.push(`${entry.id}: must not carry transcription`);
-    if (!entry.transliteration) {
-      bad.push(`${entry.id}: missing transliteration`);
-    } else if (!/^[A-Za-z ,-]+$/.test(entry.transliteration)) {
-      bad.push(`${entry.id}: transliteration is not ASCII Latin: ${entry.transliteration}`);
-    }
-  }
-  assert.deepEqual(bad, []);
-});
-
-test('Chuvash nature nouns use the right themes and nationality adjectives have transliteration', () => {
+test('Chuvash nature nouns use the right themes and nationality adjectives have transcriptions', () => {
   const moved = {
     'cv:pakhcha:noun': ['housing', 'daily_life'],
     'cv:iyvac:noun': ['nature', 'plants_trees'],
@@ -768,8 +730,7 @@ test('Chuvash nature nouns use the right themes and nationality adjectives have 
   for (const id of adjectives) {
     const entry = byId.get(id);
     assert.ok(entry, `${id} must exist`);
-    assert.ok(entry.transliteration, `${id} transliteration must be filled`);
-    assert.ok(!entry.transcription, `${id} must not carry transcription`);
+    assert.ok(entry.transcription || entry.transliteration, `${id} transcription or transliteration must be filled`);
   }
 });
 

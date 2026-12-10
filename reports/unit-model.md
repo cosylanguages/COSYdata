@@ -8,15 +8,15 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 45448 |
-| Entries with `pos` | 16768 |
-| Entries missing `pos` where required | 185 |
-| Entries with `unit_type` | 13119 |
-| Multiword entries missing `unit_type` | 1 |
+| Entries scanned | 47508 |
+| Entries with `pos` | 17197 |
+| Entries missing `pos` where required | 194 |
+| Entries with `unit_type` | 13329 |
+| Multiword entries missing `unit_type` | 7 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) missing `transitivity` | 4 |
+| Verbs (and verb idioms) missing `transitivity` | 312 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
@@ -31,41 +31,41 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1833 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| ba | 2100 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| cv | 596 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 1994 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
-| el | 3127 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
+| cv | 654 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| de | 2550 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
+| el | 3358 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
 | en | 13859 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
-| es | 2299 | 184 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 5778 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
-| hy | 938 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| it | 4029 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
-| ka | 2755 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
-| pt | 2264 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| ru | 3263 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
+| es | 2314 | 184 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
+| fr | 5909 | 0 | 4 | 54 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
+| hy | 1362 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
+| it | 4030 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
+| ka | 2809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
+| pt | 2282 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
+| ru | 3568 | 0 | 0 | 254 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
 | tt | 2129 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 6 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 24013 |
-| verb | 6232 |
-| adjective | 6075 |
-| idiom | 3100 |
-| phrase | 2191 |
+| noun | 25554 |
+| verb | 6687 |
+| adjective | 6074 |
+| idiom | 3083 |
+| phrase | 2163 |
 | number | 1605 |
-| adverb | 1076 |
-| pronoun | 311 |
-| preposition | 242 |
+| adverb | 1088 |
+| pronoun | 346 |
+| preposition | 278 |
 | interjection | 207 |
-| conjunction | 128 |
-| determiner | 100 |
+| conjunction | 145 |
+| determiner | 103 |
 | proverb | 70 |
 | phrasal_verb | 45 |
-| postposition | 23 |
-| particle | 16 |
+| postposition | 27 |
+| particle | 19 |
 | article | 8 |
 | suffix | 5 |
 | expression | 1 |
@@ -76,6 +76,11 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 `pos` is required for multiword units and for the forms `phrase`, `idiom`, `proverb`, `phrasal_verb`, `expression` and `interjection`.
 
+- `cv:pite-yuratma:verb` (verb, A1)
+- `cv:kamal-tuma:verb` (verb, A1)
+- `cv:kamal-pur:phrase` (phrase, A1)
+- `cv:ilse-ilme:verb` (verb, A1)
+- `cv:ucalsa-cyreni:noun` (noun, A1)
 - `es:animal-domestico:noun` (noun, A2)
 - `es:peligro-de-extincion:noun` (noun, A2)
 - `es:animal-salvaje:noun` (noun, A2)
@@ -111,14 +116,15 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 - `es:pan-integral:noun` (noun, A2)
 - `es:comida-rapida:noun` (noun, A2)
 - `es:dieta-equilibrada:noun` (noun, A2)
-- `es:carne-de-cerdo:noun` (noun, A2)
-- `es:carne-de-ternera:noun` (noun, A2)
-- `es:filete-de-pescado:noun` (noun, A2)
-- `es:leche-entera:noun` (noun, A2)
-- `es:queso-fresco:noun` (noun, A2)
 
 ### 2. `unit_type` missing on multiword units
 
+- `cv:kamal-pur:phrase` (phrase, A1)
+- `cv:ucalsa-cyreni:noun` (noun, A1)
+- `fr:se-tenir:verb` (verb, A1)
+- `fr:se-brosser:verb` (verb, A2)
+- `fr:se-debattre:verb` (verb, B2)
+- `fr:se-fonder:verb` (verb, B2)
 - `pt:centro-comercial:noun` (noun, A2)
 
 ### 3. `pos` / `form` mismatch on single tokens
@@ -139,10 +145,46 @@ None.
 
 ### 5. `transitivity` missing on verbs and verb idioms
 
-- `tt:kaitaru:verb` (A2)
-- `tt:alyshtyru:verb` (A2)
-- `tt:iste-kaldyru:verb` (A2)
-- `tt:utuklau:verb` (A2)
+- `fr:chauffer:verb` (A1)
+- `fr:descendre:verb` (A1)
+- `fr:embrasser:verb` (A1)
+- `fr:emmener:verb` (A1)
+- `fr:installer:verb` (A1)
+- `fr:naitre:verb` (A1)
+- `fr:retourner:verb` (A1)
+- `fr:telephoner:verb` (A1)
+- `fr:accuser:verb` (A2)
+- `fr:admirer:verb` (A2)
+- `fr:agacer:verb` (A2)
+- `fr:approuver:verb` (A2)
+- `fr:briller:verb` (A2)
+- `fr:batir:verb` (A2)
+- `fr:calmer:verb` (A2)
+- `fr:corriger:verb` (A2)
+- `fr:defendre:verb` (A2)
+- `fr:desirer:verb` (A2)
+- `fr:glisser:verb` (A2)
+- `fr:hair:verb` (A2)
+- `fr:imaginer:verb` (A2)
+- `fr:importer:verb` (A2)
+- `fr:inquieter:verb` (A2)
+- `fr:insister:verb` (A2)
+- `fr:juger:verb` (A2)
+- `fr:mesurer:verb` (A2)
+- `fr:nommer:verb` (A2)
+- `fr:obeir:verb` (A2)
+- `fr:occuper:verb` (A2)
+- `fr:oser:verb` (A2)
+- `fr:prier:verb` (A2)
+- `fr:proposer:verb` (A2)
+- `fr:punir:verb` (A2)
+- `fr:ramasser:verb` (A2)
+- `fr:remplir:verb` (A2)
+- `fr:repasser:verb` (A2)
+- `fr:sauver:verb` (A2)
+- `fr:signaler:verb` (A2)
+- `fr:vieillir:verb` (A2)
+- `fr:etonner:verb` (A2)
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
@@ -182,7 +224,7 @@ None.
 
 ## Recommended order
 
-1. Fill `transitivity` for the 4 verb(s) listed above.
+1. Fill `transitivity` for the 312 verb(s) listed above.
 2. Fill `number_type` for the 2 number(s) listed above.
 3. Fill `register` for the 4 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 

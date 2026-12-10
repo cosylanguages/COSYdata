@@ -131,7 +131,9 @@ const TAXONOMY_LOCALIZATIONS = {
     open: "Open",
     cosytoolsTypes: {
       conjugation: "Verb conjugation",
-      'gender-case': "Gender & declension",
+      gender: "Noun gender",
+      case: "Noun cases",
+      'gender-case': "Gender & cases",
       prepositions: "Prepositions",
       syntax: "Syntax",
       speaking: "Speaking practice"
@@ -268,7 +270,9 @@ const TAXONOMY_LOCALIZATIONS = {
     open: "Ouvrir",
     cosytoolsTypes: {
       conjugation: "Conjugaison",
-      'gender-case': "Genre et déclinaison",
+      gender: "Genre des noms",
+      case: "Cas des noms",
+      'gender-case': "Genre et cas",
       prepositions: "Prépositions",
       syntax: "Syntaxe",
       speaking: "Expression orale"
@@ -1525,6 +1529,8 @@ const TAXONOMY_LOCALIZATIONS = {
       social_expressions: "Սոցիալական արտահայտություններ",
       social_interaction: "Սոցիալական փոխազդեցություն"
     },
+    transcription: "Արտասանություն",
+    transliteration: "Տառադարձություն",
     themes: {
       housing: "Բնակարան և Տուն",
       family: "Ընտանիք և Ազգականներ",
@@ -1549,6 +1555,9 @@ const TAXONOMY_LOCALIZATIONS = {
       law: "Օրենք և Արդարադատություն",
       business: "Բիզնես և Առևտուր",
       science: "Գիտություն",
+      politics: "Քաղաքականություն",
+      environment: "Շրջակա միջավայր",
+      crime: "Հանցագործություն",
       city: "Քաղաք և Վայրեր",
       objects: "Արտադրական և Կենցաղային իրեր",
       numbers: "Թվեր և Չափումներ",
@@ -2887,12 +2896,14 @@ async function loadCosytoolsCatalog(baseUrl) {
 
 const COSYTOOLS_TYPE_LABELS = {
   conjugation: 'Verb conjugation',
-  'gender-case': 'Gender & declension',
+  gender: 'Noun gender',
+  case: 'Noun cases',
+  'gender-case': 'Gender & cases',
   prepositions: 'Prepositions',
   syntax: 'Syntax',
   speaking: 'Speaking practice'
 };
-const COSYTOOLS_TYPE_ORDER = ['conjugation', 'gender-case', 'prepositions', 'syntax', 'speaking'];
+const COSYTOOLS_TYPE_ORDER = ['conjugation', 'gender', 'case', 'gender-case', 'prepositions', 'syntax', 'speaking'];
 
 function cosytoolsUrl(catalog, tool) {
   const base = String(catalog.base_url || 'https://cosylanguages.github.io/COSYtools/').replace(/\/?$/, '/');
@@ -2911,7 +2922,7 @@ function cosytoolsToolsForEntry(catalog, lang, form) {
   if (form === 'verb' || form === 'phrasal_verb') {
     return tools.filter((tool) => tool.type === 'conjugation' || tool.type === 'prepositions');
   }
-  if (form === 'noun') return tools.filter((tool) => tool.type === 'gender-case');
+  if (form === 'noun') return tools.filter((tool) => ['gender', 'case', 'gender-case'].includes(tool.type));
   if (form === 'adjective') return tools.filter((tool) => tool.type === 'prepositions');
   return [];
 }

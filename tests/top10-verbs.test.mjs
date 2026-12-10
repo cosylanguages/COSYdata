@@ -24,6 +24,9 @@ const LABELS = {
   tt: ['мин', 'син', 'ул', 'без', 'сез', 'алар'],
 };
 
+// πρέπει is impersonal and has no first/second-person forms.
+const THIRD_PERSON_ONLY = new Set(['must_haveto/el']);
+
 const SCRIPT = {
   latin: /[A-Za-zÀ-ÖØ-öø-ÿĀ-žŒœ]/,
   cyrillic: /[\u0400-\u04ff]/,
@@ -48,7 +51,7 @@ function assertMonolingual(lang, text, where) {
   assert.ok(allowed);
 }
 
-test('core verb tables cover every concept and language with six persons', () => {
+test('core verb tables cover every concept and language with the expected person labels', () => {
   assert.equal(DATA.length, 40, '40 core verb concepts');
   assert.equal(new Set(DATA.map((entry) => entry.id)).size, DATA.length, 'concept ids are unique');
   for (const entry of DATA) {
@@ -56,7 +59,8 @@ test('core verb tables cover every concept and language with six persons', () =>
     for (const [lang, info] of Object.entries(entry.languages)) {
       const table = info.conjugation;
       assert.ok(table && typeof table === 'object', `${entry.id}/${lang} has a conjugation table`);
-      assert.deepEqual(Object.keys(table), LABELS[lang], `${entry.id}/${lang} has the expected six person labels`);
+      const expectedLabels = THIRD_PERSON_ONLY.has(`${entry.id}/${lang}`) ? [LABELS[lang][2]] : LABELS[lang];
+      assert.deepEqual(Object.keys(table), expectedLabels, `${entry.id}/${lang} has the expected person labels`);
       for (const [person, form] of Object.entries(table)) {
         assert.equal(typeof form, 'string', `${entry.id}/${lang}/${person} is a string`);
         assert.ok(form.trim().length > 0, `${entry.id}/${lang}/${person} is not empty`);

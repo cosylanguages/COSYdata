@@ -1,10 +1,28 @@
 {
   "source": "COSYtools",
-  "commit": "7ebd3c52445e0726c19f07c4716dc87dd55deb62",
+  "commit": "c78fd59c56db0354a8ab2eb2a5fbbc75a28bd828",
   "base_url": "https://cosylanguages.github.io/COSYtools/",
-  "catalog_url": "https://raw.githubusercontent.com/cosylanguages/COSYtools/7ebd3c52445e0726c19f07c4716dc87dd55deb62/catalog.json",
-  "generated": "2026-12-07",
+  "catalog_url": "https://raw.githubusercontent.com/cosylanguages/COSYtools/c78fd59c56db0354a8ab2eb2a5fbbc75a28bd828/catalog.json",
+  "generated": "2026-12-09",
   "tools": [
+    {
+      "id": "ba-cases",
+      "language": "ba",
+      "type": "case",
+      "status": "stub",
+      "title": "Башҡорт килештәре",
+      "description": "Башҡорт теле исемдәренең килеш ялғауҙары таблицаһы.",
+      "entry_url": "tools/ba/cases/index.html",
+      "data_file_paths": [
+        "tools/ba/cases/data/nouns.json"
+      ],
+      "entry_counts": {
+        "total": 5,
+        "by_file": {
+          "tools/ba/cases/data/nouns.json": 5
+        }
+      }
+    },
     {
       "id": "ba-conjugeur",
       "language": "ba",
@@ -20,24 +38,6 @@
         "total": 57,
         "by_file": {
           "tools/ba/conjugeur/data/verbs.json": 57
-        }
-      }
-    },
-    {
-      "id": "ba-cases",
-      "language": "ba",
-      "type": "gender-case",
-      "status": "stub",
-      "title": "Башҡорт килештәре",
-      "description": "Башҡорт теле исемдәренең килеш ялғауҙары таблицаһы.",
-      "entry_url": "tools/ba/cases/index.html",
-      "data_file_paths": [
-        "tools/ba/cases/data/nouns.json"
-      ],
-      "entry_counts": {
-        "total": 5,
-        "by_file": {
-          "tools/ba/cases/data/nouns.json": 5
         }
       }
     },
@@ -62,7 +62,7 @@
     {
       "id": "br-genre",
       "language": "br",
-      "type": "gender-case",
+      "type": "gender",
       "status": "stub",
       "title": "Rizh an Anvioù Brezhonek",
       "description": "Reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg.",
@@ -74,6 +74,24 @@
         "total": 4,
         "by_file": {
           "tools/br/genre/data/nouns.json": 4
+        }
+      }
+    },
+    {
+      "id": "cv-cases",
+      "language": "cv",
+      "type": "case",
+      "status": "stub",
+      "title": "Чӑваш ятсен падежĕсем",
+      "description": "Чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем.",
+      "entry_url": "tools/cv/cases/index.html",
+      "data_file_paths": [
+        "tools/cv/cases/data/nouns.json"
+      ],
+      "entry_counts": {
+        "total": 4,
+        "by_file": {
+          "tools/cv/cases/data/nouns.json": 4
         }
       }
     },
@@ -92,24 +110,6 @@
         "total": 53,
         "by_file": {
           "tools/cv/conjugeur/data/verbs.json": 53
-        }
-      }
-    },
-    {
-      "id": "cv-cases",
-      "language": "cv",
-      "type": "gender-case",
-      "status": "stub",
-      "title": "Чӑваш ятсен падежĕсем",
-      "description": "Чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем.",
-      "entry_url": "tools/cv/cases/index.html",
-      "data_file_paths": [
-        "tools/cv/cases/data/nouns.json"
-      ],
-      "entry_counts": {
-        "total": 4,
-        "by_file": {
-          "tools/cv/cases/data/nouns.json": 4
         }
       }
     },
@@ -134,7 +134,7 @@
     {
       "id": "de-genus",
       "language": "de",
-      "type": "gender-case",
+      "type": "gender",
       "status": "beta",
       "title": "Genus der Substantive & Artikel",
       "description": "Regeln für der, die, das und Genusbestimmung deutscher Nomen.",
@@ -308,7 +308,7 @@
     {
       "id": "es-genre",
       "language": "es",
-      "type": "gender-case",
+      "type": "gender",
       "status": "beta",
       "title": "Género de Sustantivos en Español",
       "description": "Reglas de género masculino y femenino para sustantivos en español.",
@@ -335,16 +335,16 @@
         "tools/fr/conjugeur/data/verbs.json"
       ],
       "entry_counts": {
-        "total": 241,
+        "total": 684,
         "by_file": {
-          "tools/fr/conjugeur/data/verbs.json": 241
+          "tools/fr/conjugeur/data/verbs.json": 684
         }
       }
     },
     {
       "id": "fr-genre",
       "language": "fr",
-      "type": "gender-case",
+      "type": "gender",
       "status": "stable",
       "title": "Genre des Noms et Pluriels en Français",
       "description": "Vérificateur de genre des noms français, terminaisons et règles du pluriel.",
@@ -353,9 +353,9 @@
         "tools/fr/genre/data/nouns.json"
       ],
       "entry_counts": {
-        "total": 357,
+        "total": 396,
         "by_file": {
-          "tools/fr/genre/data/nouns.json": 357
+          "tools/fr/genre/data/nouns.json": 396
         }
       }
     },
@@ -373,11 +373,29 @@
         "tools/fr/regime/data/verbs.json"
       ],
       "entry_counts": {
-        "total": 244,
+        "total": 262,
         "by_file": {
           "tools/fr/regime/data/adjectives.json": 16,
           "tools/fr/regime/data/nouns.json": 18,
-          "tools/fr/regime/data/verbs.json": 210
+          "tools/fr/regime/data/verbs.json": 228
+        }
+      }
+    },
+    {
+      "id": "hy-cases",
+      "language": "hy",
+      "type": "case",
+      "status": "stub",
+      "title": "Հայերեն հոլովումներ",
+      "description": "Գոյականների հոլովման աղյուսակներ և վերջավորություններ:",
+      "entry_url": "tools/hy/cases/index.html",
+      "data_file_paths": [
+        "tools/hy/cases/data/nouns.json"
+      ],
+      "entry_counts": {
+        "total": 4,
+        "by_file": {
+          "tools/hy/cases/data/nouns.json": 4
         }
       }
     },
@@ -396,24 +414,6 @@
         "total": 59,
         "by_file": {
           "tools/hy/conjugeur/data/verbs.json": 59
-        }
-      }
-    },
-    {
-      "id": "hy-cases",
-      "language": "hy",
-      "type": "gender-case",
-      "status": "stub",
-      "title": "Հայերեն հոլովումներ",
-      "description": "Գոյականների հոլովման աղյուսակներ և վերջավորություններ:",
-      "entry_url": "tools/hy/cases/index.html",
-      "data_file_paths": [
-        "tools/hy/cases/data/nouns.json"
-      ],
-      "entry_counts": {
-        "total": 4,
-        "by_file": {
-          "tools/hy/cases/data/nouns.json": 4
         }
       }
     },
@@ -438,7 +438,7 @@
     {
       "id": "it-genere",
       "language": "it",
-      "type": "gender-case",
+      "type": "gender",
       "status": "stable",
       "title": "Genere dei Nomi e Articoli Italiani",
       "description": "Guida al genere dei nomi italiani, regole ed eccezioni.",
@@ -476,6 +476,24 @@
       }
     },
     {
+      "id": "ka-cases",
+      "language": "ka",
+      "type": "case",
+      "status": "stub",
+      "title": "ქართული ბრუნება",
+      "description": "არსებითი სახელების ბრუნების ცხრილები და ნიშნები.",
+      "entry_url": "tools/ka/cases/index.html",
+      "data_file_paths": [
+        "tools/ka/cases/data/nouns.json"
+      ],
+      "entry_counts": {
+        "total": 4,
+        "by_file": {
+          "tools/ka/cases/data/nouns.json": 4
+        }
+      }
+    },
+    {
       "id": "ka-conjugeur",
       "language": "ka",
       "type": "conjugation",
@@ -490,24 +508,6 @@
         "total": 87,
         "by_file": {
           "tools/ka/conjugeur/data/verbs.json": 87
-        }
-      }
-    },
-    {
-      "id": "ka-cases",
-      "language": "ka",
-      "type": "gender-case",
-      "status": "stub",
-      "title": "ქართული ბრუნება",
-      "description": "არსებითი სახელების ბრუნების ცხრილები და ნიშნები.",
-      "entry_url": "tools/ka/cases/index.html",
-      "data_file_paths": [
-        "tools/ka/cases/data/nouns.json"
-      ],
-      "entry_counts": {
-        "total": 4,
-        "by_file": {
-          "tools/ka/cases/data/nouns.json": 4
         }
       }
     },
@@ -532,7 +532,7 @@
     {
       "id": "pt-genre",
       "language": "pt",
-      "type": "gender-case",
+      "type": "gender",
       "status": "beta",
       "title": "Gênero dos Substantivos em Português",
       "description": "Regras de gênero gramatical e uso de artigos em português.",
@@ -559,9 +559,9 @@
         "tools/ru/spryazhenie/data/verbs.json"
       ],
       "entry_counts": {
-        "total": 408,
+        "total": 426,
         "by_file": {
-          "tools/ru/spryazhenie/data/verbs.json": 408
+          "tools/ru/spryazhenie/data/verbs.json": 426
         }
       }
     },
@@ -584,6 +584,24 @@
       }
     },
     {
+      "id": "tt-cases",
+      "language": "tt",
+      "type": "case",
+      "status": "stub",
+      "title": "Татар килешләре",
+      "description": "Татар теле исемнәренең килеш аффикслары таблицасы.",
+      "entry_url": "tools/tt/cases/index.html",
+      "data_file_paths": [
+        "tools/tt/cases/data/nouns.json"
+      ],
+      "entry_counts": {
+        "total": 5,
+        "by_file": {
+          "tools/tt/cases/data/nouns.json": 5
+        }
+      }
+    },
+    {
       "id": "tt-conjugeur",
       "language": "tt",
       "type": "conjugation",
@@ -598,24 +616,6 @@
         "total": 57,
         "by_file": {
           "tools/tt/conjugeur/data/verbs.json": 57
-        }
-      }
-    },
-    {
-      "id": "tt-cases",
-      "language": "tt",
-      "type": "gender-case",
-      "status": "stub",
-      "title": "Татар килешләре",
-      "description": "Татар теле исемнәренең килеш аффикслары таблицасы.",
-      "entry_url": "tools/tt/cases/index.html",
-      "data_file_paths": [
-        "tools/tt/cases/data/nouns.json"
-      ],
-      "entry_counts": {
-        "total": 5,
-        "by_file": {
-          "tools/tt/cases/data/nouns.json": 5
         }
       }
     }

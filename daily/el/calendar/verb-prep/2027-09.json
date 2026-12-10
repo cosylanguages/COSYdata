@@ -41,76 +41,79 @@
         "review": false
       },
       "B1": {
-        "id": "el:fainomai:verb",
-        "word": "φαίνομαι",
-        "level": "A1",
-        "definition": "δίνω την εντύπωση ότι είμαι κάτι",
-        "example": "Φαίνεται κουρασμένος.",
-        "transcription": "faínomai",
-        "emoji": "👀",
+        "id": "el:epivevaiono:verb",
+        "word": "επιβεβαιώνω",
+        "level": "A2",
+        "definition": "Λέω οριστικά ότι κάτι είναι αλήθεια ή θα συμβεί.",
+        "example": "Ο γιατρός επιβεβαίωσε τη διάγνωση.",
+        "transcription": "epivevaióno",
+        "emoji": "✅",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "case": "nominative",
-        "pattern": "φαίνομαι + ονομαστική",
-        "common_mistake": "❌ Φαίνεται κουρασμένο. ➜ ✅ Φαίνεται κουρασμένος.",
+        "case": "accusative",
+        "pattern": "επιβεβαιώνω + αιτιατική",
+        "common_mistake": "❌ Επιβεβαιώνω για τη διάγνωση. ➜ ✅ Επιβεβαιώνω τη διάγνωση.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "el:agapao:verb",
-        "word": "αγαπάω",
-        "level": "A1",
-        "definition": "νιώθω έντονο συναίσθημα στοργής για κάποιον",
-        "example": "Αγαπάω πολύ την οικογένειά μου.",
-        "transcription": "agapáo",
-        "emoji": "❤️",
+        "id": "el:vasanizo:verb",
+        "word": "βασανίζω",
+        "level": "B1",
+        "definition": "Προκαλώ μεγάλο σωματικό ή ψυχικό πόνο σε κάποιον.",
+        "example": "Οι σκέψεις αυτές βασανίζουν τον μυαλό μου.",
+        "transcription": "vasanizo",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "αγαπάω + αιτιατική",
-        "common_mistake": "❌ Αγαπάω για την οικογένεια. ➜ ✅ Αγαπάω την οικογένεια.",
+        "pattern": "βασανίζω + αιτιατική",
+        "common_mistake": "❌ Βασανίζω σε τον άνθρωπο. ➜ ✅ Βασανίζω τον άνθρωπο.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:thelo:verb",
-        "word": "θέλω",
+        "id": "el:erchomai:verb",
+        "word": "έρχομαι",
         "level": "A1",
-        "definition": "έχω την επιθυμία για κάτι",
-        "example": "Θέλω έναν ζεστό καφέ.",
-        "transcription": "thélo",
-        "emoji": "💭",
-        "preposition": "none",
+        "definition": "πλησιάζω ή φτάνω σε έναν τόπο",
+        "example": "Έρχομαι από το σπίτι μου.",
+        "transcription": "érchomai",
+        "emoji": "🏃",
+        "preposition": "από",
         "prepositions": [
-          "none"
+          "από",
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "θέλω + αιτιατική",
-        "common_mistake": "❌ Θέλω για ένα νερό. ➜ ✅ Θέλω ένα νερό.",
+        "pattern": "έρχομαι + [από/σε + αιτιατική]",
+        "common_mistake": "❌ Έρχομαι εκ το σπίτι (archaic). ➜ ✅ Έρχομαι από το σπίτι.",
+        "antonyms": [
+          "πηγαίνω"
+        ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:feygo:verb",
-        "word": "φεύγω",
+        "id": "el:pigaino:verb",
+        "word": "πηγαίνω",
         "level": "A1",
-        "definition": "αποχωρώ από έναν τόπο",
-        "example": "Φεύγω από τη δουλειά στις πέντε.",
-        "transcription": "feúgo",
-        "emoji": "🛫",
-        "preposition": "από",
+        "definition": "μεταβαίνω σε έναν τόπο",
+        "example": "Πηγαίνω στο σχολείο κάθε πρωί.",
+        "transcription": "pigaíno",
+        "emoji": "🚶",
+        "preposition": "σε",
         "prepositions": [
-          "από"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "φεύγω + από + αιτιατική",
-        "common_mistake": "❌ Φεύγω εκ τη δουλειά. ➜ ✅ Φεύγω από τη δουλειά.",
+        "pattern": "πηγαίνω + σε + αιτιατική",
+        "common_mistake": "❌ Πηγαίνω προς το σχολείο (unless emphasizing direction towards). ➜ ✅ Πηγαίνω στο σχολείο.",
         "antonyms": [
-          "φτάνω"
+          "έρχομαι"
         ],
         "slot_level": "C2",
         "review": true
@@ -154,77 +157,80 @@
         "review": false
       },
       "B1": {
-        "id": "el:zo:verb",
-        "word": "ζω",
+        "id": "el:kano:verb",
+        "word": "κάνω",
         "level": "A1",
-        "definition": "βρίσκομαι στη ζωή, κατοικώ",
-        "example": "Ζω στην Αθήνα εδώ και δέκα χρόνια.",
-        "transcription": "zo",
-        "emoji": "🏠",
-        "preposition": "σε",
-        "prepositions": [
-          "σε"
-        ],
-        "case": "accusative",
-        "pattern": "ζω + σε + αιτιατική",
-        "common_mistake": "❌ Ζω με Αθήνα. ➔ ✅ Ζω στην Αθήνα.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "el:symfono:verb",
-        "word": "συμφωνώ",
-        "level": "A1",
-        "definition": "έχω την ίδια γνώμη με κάποιον",
-        "example": "Συμφωνώ απόλυτα με τη γνώμη σου.",
-        "transcription": "symfonó",
-        "emoji": "🤝",
-        "preposition": "με",
-        "prepositions": [
-          "με"
-        ],
-        "case": "accusative",
-        "pattern": "συμφωνώ + με + αιτιατική",
-        "common_mistake": "❌ Συμφωνώ σε τη γνώμη σου. ➜ ✅ Συμφωνώ με τη γνώμη σου.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "el:ftano:verb",
-        "word": "φτάνω",
-        "level": "A1",
-        "definition": "Φθάνω στον προορισμό.",
-        "example": "Φτάνω στον σταθμό σε δέκα λεπτά.",
-        "transcription": "ftáno",
-        "emoji": "🛬",
-        "preposition": "σε",
-        "prepositions": [
-          "σε"
-        ],
-        "case": "accusative",
-        "pattern": "φτάνω + σε + αιτιατική",
-        "common_mistake": "❌ Φτάνω σε το αεροδρόμιο χωρίς άρθρο. ➜ ✅ Φτάνω στο αεροδρόμιο.",
-        "antonyms": [
-          "φεύγω"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:voithao:verb",
-        "word": "βοηθάω",
-        "level": "A1",
-        "definition": "προσφέρω συνδρομή σε κάποιον",
-        "example": "Βοηθάω τη μητέρα μου στην κουζίνα.",
-        "transcription": "voitháo",
-        "emoji": "🤝",
+        "definition": "πράττω ή κατασκευάζω κάτι",
+        "example": "Κάνω τα μαθήματά μου.",
+        "transcription": "káno",
+        "emoji": "🛠️",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "βοηθάω + αιτιατική",
-        "common_mistake": "❌ Βοηθάω με τη μητέρα. ➜ ✅ Βοηθάω τη μητέρα.",
+        "pattern": "κάνω + αιτιατική",
+        "common_mistake": "❌ Κάνω για τα μαθήματά μου. ➜ ✅ Κάνω τα μαθήματά μου.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "el:apodechomai:verb",
+        "word": "αποδέχομαι",
+        "level": "A2",
+        "definition": "Συμφωνώ να πάρω ή να λάβω κάτι.",
+        "example": "Αποδέχομαι την πρόταση συνεργασίας.",
+        "transcription": "apodéchomai",
+        "emoji": "✅",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "αποδέχομαι + αιτιατική",
+        "common_mistake": "❌ Αποδέχομαι σε την πρόταση. ➜ ✅ Αποδέχομαι την πρόταση.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "el:stamatao:verb",
+        "word": "σταματάω",
+        "level": "A1",
+        "definition": "παύω να κινούμαι",
+        "example": "Σταμάτα να μιλάς.",
+        "transcription": "stamatáo",
+        "emoji": "🛑",
+        "preposition": "από",
+        "prepositions": [
+          "από"
+        ],
+        "case": "accusative",
+        "pattern": "σταματάω + να / από + αιτιατική",
+        "common_mistake": "❌ Σταμάτα για να μιλάς. ➜ ✅ Σταμάτα να μιλάς.",
+        "antonyms": [
+          "αρχίζω"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:teleiono:verb",
+        "word": "τελειώνω",
+        "level": "A1",
+        "definition": "ολοκληρώνω μια δραστηριότητα",
+        "example": "Τελειώνω τις ασκήσεις μου νωρίς.",
+        "transcription": "teleióno",
+        "emoji": "🏁",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "τελειώνω + αιτιατική",
+        "common_mistake": "❌ Τελείωσα για την εργασία. ➜ ✅ Τελείωσα την εργασία.",
+        "antonyms": [
+          "αρχίζω"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -270,78 +276,77 @@
         "review": false
       },
       "B1": {
-        "id": "el:erchomai:verb",
-        "word": "έρχομαι",
+        "id": "el:mou-aresei:verb",
+        "word": "μου αρέσει",
         "level": "A1",
-        "definition": "πλησιάζω ή φτάνω σε έναν τόπο",
-        "example": "Έρχομαι από το σπίτι μου.",
-        "transcription": "érchomai",
-        "emoji": "🏃",
-        "preposition": "από",
+        "definition": "βρίσκω κάτι ευχάριστο",
+        "example": "Μου αρέσει το σοκολατένιο παγωτό.",
+        "transcription": "mou arései",
+        "emoji": "👍",
+        "preposition": "none",
         "prepositions": [
-          "από",
-          "σε"
+          "none"
         ],
-        "case": "accusative",
-        "pattern": "έρχομαι + [από/σε + αιτιατική]",
-        "common_mistake": "❌ Έρχομαι εκ το σπίτι (archaic). ➜ ✅ Έρχομαι από το σπίτι.",
-        "antonyms": [
-          "πηγαίνω"
-        ],
+        "case": "genitive",
+        "pattern": "μου αρέσει + ονομαστική",
+        "common_mistake": "❌ Μου αρέσει για το παγωτό. ➜ ✅ Μου αρέσει το σοκολατένιο παγωτό.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "el:niotho:verb",
-        "word": "νιώθω",
-        "level": "A1",
-        "definition": "αισθάνομαι ένα συναισθημα",
-        "example": "Νιώθω χαρά.",
-        "transcription": "niótho",
-        "emoji": "😊",
+        "id": "el:empisteyomai:verb",
+        "word": "εμπιστεύομαι",
+        "level": "A2",
+        "definition": "Έχω εμπιστοσύνη στην ειλικρίνεια και την αξιοπιστία κάποιου.",
+        "example": "Εμπιστεύομαι τον γιατρό μου πλήρως.",
+        "transcription": "empisteúomai",
+        "emoji": "🤝",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "νιώθω + αιτιατική",
-        "common_mistake": "❌ Νιώθω για χαρά. ➜ ✅ Νιώθω χαρά.",
+        "pattern": "εμπιστεύομαι + αιτιατική",
+        "common_mistake": "❌ Εμπιστεύομαι σε τον γιατρό. ➜ ✅ Εμπιστεύομαι τον γιατρό μου.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:xypnao:verb",
-        "word": "ξυπνάω",
+        "id": "el:apantao:verb",
+        "word": "απαντάω",
         "level": "A1",
-        "definition": "σταματώ να κοιμάμαι",
-        "example": "Ξυπνάω στις επτά το πρωί.",
-        "transcription": "xypnáo",
-        "emoji": "⏰",
-        "preposition": "στις",
-        "prepositions": [
-          "στις"
-        ],
-        "case": "accusative",
-        "pattern": "ξυπνάω + στις + ώρα",
-        "common_mistake": "❌ Ξυπνάω σε επτά το πρωί. ➜ ✅ Ξυπνάω στις επτά το πρωί.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:proskalo:verb",
-        "word": "προσκαλώ",
-        "level": "A1",
-        "definition": "ζητώ από κάποιον να έρθει σε εκδήλωση",
-        "example": "Προσκαλώ τους φίλους μου στο γεύμα.",
-        "transcription": "proskaló",
-        "emoji": "✉️",
+        "definition": "λέω κάτι ως αντίδραση σε ερώτηση",
+        "example": "Απαντάω στην επιστολή του καθηγητή.",
+        "transcription": "apantáo",
+        "emoji": "💬",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "προσκαλώ + αιτιατική + [σε + αιτιατική]",
-        "common_mistake": "❌ Προσκαλώ για το γεύμα. ➜ ✅ Προσκαλώ στο γεύμα.",
+        "pattern": "απαντάω + σε + αιτιατική",
+        "common_mistake": "❌ Απαντάω την ερώτηση. ➜ ✅ Απαντάω στην ερώτηση.",
+        "antonyms": [
+          "ρωτάω"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:perimeno:verb",
+        "word": "περιμένω",
+        "level": "A1",
+        "definition": "μένω σε έναν τόπο προσδοκώντας κάτι",
+        "example": "Περιμένω το λεωφορείο στη στάση.",
+        "transcription": "periméno",
+        "emoji": "⏳",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "περιμένω + αιτιατική",
+        "common_mistake": "❌ Περιμένω για το λεωφορείο. ➜ ✅ Περιμένω το λεωφορείο.",
         "slot_level": "C2",
         "review": true
       }
@@ -387,77 +392,73 @@
         "review": false
       },
       "B1": {
-        "id": "el:proskalo:verb",
-        "word": "προσκαλώ",
+        "id": "el:perimeno:verb",
+        "word": "περιμένω",
         "level": "A1",
-        "definition": "ζητώ από κάποιον να έρθει σε εκδήλωση",
-        "example": "Προσκαλώ τους φίλους μου στο γεύμα.",
-        "transcription": "proskaló",
-        "emoji": "✉️",
-        "preposition": "σε",
-        "prepositions": [
-          "σε"
-        ],
-        "case": "accusative",
-        "pattern": "προσκαλώ + αιτιατική + [σε + αιτιατική]",
-        "common_mistake": "❌ Προσκαλώ για το γεύμα. ➜ ✅ Προσκαλώ στο γεύμα.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "el:stamatao:verb",
-        "word": "σταματάω",
-        "level": "A1",
-        "definition": "παύω να κινούμαι",
-        "example": "Σταμάτα να μιλάς.",
-        "transcription": "stamatáo",
-        "emoji": "🛑",
-        "preposition": "από",
-        "prepositions": [
-          "από"
-        ],
-        "case": "accusative",
-        "pattern": "σταματάω + να / από + αιτιατική",
-        "common_mistake": "❌ Σταμάτα για να μιλάς. ➜ ✅ Σταμάτα να μιλάς.",
-        "antonyms": [
-          "αρχίζω"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "el:zo:verb",
-        "word": "ζω",
-        "level": "A1",
-        "definition": "βρίσκομαι στη ζωή, κατοικώ",
-        "example": "Ζω στην Αθήνα εδώ και δέκα χρόνια.",
-        "transcription": "zo",
-        "emoji": "🏠",
-        "preposition": "σε",
-        "prepositions": [
-          "σε"
-        ],
-        "case": "accusative",
-        "pattern": "ζω + σε + αιτιατική",
-        "common_mistake": "❌ Ζω με Αθήνα. ➔ ✅ Ζω στην Αθήνα.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:troo:verb",
-        "word": "τρώω",
-        "level": "A1",
-        "definition": "καταναλώνω τροφή",
-        "example": "Τρώω φρέσκο ψωμί με τυρί.",
-        "transcription": "tróo",
-        "emoji": "🍽️",
+        "definition": "μένω σε έναν τόπο προσδοκώντας κάτι",
+        "example": "Περιμένω το λεωφορείο στη στάση.",
+        "transcription": "periméno",
+        "emoji": "⏳",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "τρώω + αιτιατική",
-        "common_mistake": "❌ Τρώω από το ψωμί. (Unless partitive context 'some of the bread') ➜ ✅ Τρώω το ψωμί.",
+        "pattern": "περιμένω + αιτιατική",
+        "common_mistake": "❌ Περιμένω για το λεωφορείο. ➜ ✅ Περιμένω το λεωφορείο.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "el:ekmetallevomai:verb",
+        "word": "εκμεταλλεύομαι",
+        "level": "B1",
+        "definition": "Αξιοποιώ μια ευκαιρία ή καταχρώμαι κάποιον προς όφελός μου.",
+        "example": "Εκμεταλλεύομαι την ευκαιρία για ταξίδι.",
+        "transcription": "ekmetallevomai",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "εκμεταλλεύομαι + αιτιατική",
+        "common_mistake": "❌ Εκμεταλλεύομαι από την ευκαιρία. ➜ ✅ Εκμεταλλεύομαι την ευκαιρία.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "el:areso:verb",
+        "word": "αρέσω",
+        "level": "A1",
+        "definition": "Προκαλώ ευχάριστο συναισθήμα σε κάποιον.",
+        "example": "Μου αρέσει η κλασική μουσική.",
+        "transcription": "aréso",
+        "emoji": "👍",
+        "preposition": "σε",
+        "prepositions": [
+          "σε"
+        ],
+        "case": "accusative",
+        "pattern": "μου / σου / σε + αιτιατική + αρέσει + ονομαστική",
+        "common_mistake": "❌ Αρέσω την μουσική. ➔ ✅ Μου αρέσει η μουσική.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:magireyo:verb",
+        "word": "μαγειρεύω",
+        "level": "A1",
+        "definition": "ετοιμάζω φαγητό",
+        "example": "Μαγειρεύω κρέας με πατάτες.",
+        "transcription": "mageireúo",
+        "emoji": "🍳",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "μαγειρεύω + αιτιατική",
+        "common_mistake": "❌ Μαγειρεύω για το φαγητό. ➜ ✅ Μαγειρεύω το φαγητό.",
         "slot_level": "C2",
         "review": true
       }
@@ -500,81 +501,74 @@
         "review": false
       },
       "B1": {
-        "id": "el:stelno:verb",
-        "word": "στέλνω",
+        "id": "el:troo:verb",
+        "word": "τρώω",
         "level": "A1",
-        "definition": "διαβιβάζω κάτι σε άλλον",
-        "example": "Στέλνω ένα μήνυμα στη μητέρα μου.",
-        "transcription": "stélno",
-        "emoji": "✉️",
+        "definition": "καταναλώνω τροφή",
+        "example": "Τρώω φρέσκο ψωμί με τυρί.",
+        "transcription": "tróo",
+        "emoji": "🍽️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "τρώω + αιτιατική",
+        "common_mistake": "❌ Τρώω από το ψωμί. (Unless partitive context 'some of the bread') ➜ ✅ Τρώω το ψωμί.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "el:symmetecho:verb",
+        "word": "συμμετέχω",
+        "level": "A2",
+        "definition": "Γίνομαι μέλος μιας ομάδας ή οργανισμού.",
+        "example": "Συμμετέχω στον αθλητικό αγώνα.",
+        "transcription": "symmetécho",
+        "emoji": "➕",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "στέλνω + αιτιατική + [σε + αιτιατική]",
-        "common_mistake": "❌ Στέλνω προς τη μητέρα. ➜ ✅ Στέλνω στη μητέρα.",
-        "antonyms": [
-          "λαμβάνω"
-        ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "el:katalavaino:verb",
-        "word": "καταλαβαίνω",
-        "level": "A1",
-        "definition": "νοώ το νόημα μιας έννοιας",
-        "example": "Καταλαβαίνω το μάθημα.",
-        "transcription": "katalavaíno",
-        "emoji": "💡",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "καταλαβαίνω + αιτιατική",
-        "common_mistake": "❌ Καταλαβαίνω για το μάθημα. ➜ ✅ Καταλαβαίνω το μάθημα.",
+        "pattern": "συμμετέχω + σε + αιτιατική",
+        "common_mistake": "❌ Συμμετέχω με τον αγώνα. ➜ ✅ Συμμετέχω στον αγώνα.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:milao:verb",
-        "word": "μιλάω",
-        "level": "A1",
-        "definition": "επικοινωνώ με λόγια",
-        "example": "Μιλάω στον φίλο μου για το ταξίδι.",
-        "transcription": "miláo",
-        "emoji": "💬",
-        "preposition": "για",
-        "prepositions": [
-          "για",
-          "σε"
-        ],
-        "case": "accusative",
-        "pattern": "μιλάω + [σε + αιτιατική] + [για + αιτιατική]",
-        "common_mistake": "❌ Μιλάω με τον φίλο για το ταξίδι (acceptable in informal Greek, but 'σε' marks indirect object target). ➜ ✅ Μιλάω στον φίλο μου.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:poulao:verb",
-        "word": "πουλάω",
-        "level": "A1",
-        "definition": "δίνω κάτι έναντι χρημάτων",
-        "example": "Πουλάω το παλιό μου σπίτι.",
-        "transcription": "pouláo",
-        "emoji": "🏷️",
+        "id": "el:apodechomai:verb",
+        "word": "αποδέχομαι",
+        "level": "A2",
+        "definition": "Συμφωνώ να πάρω ή να λάβω κάτι.",
+        "example": "Αποδέχομαι την πρόταση συνεργασίας.",
+        "transcription": "apodéchomai",
+        "emoji": "✅",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "πουλάω + αιτιατική",
-        "common_mistake": "❌ Πουλάω από το σπίτι. ➜ ✅ Πουλάω το σπίτι.",
-        "antonyms": [
-          "αγοράζω"
+        "pattern": "αποδέχομαι + αιτιατική",
+        "common_mistake": "❌ Αποδέχομαι σε την πρόταση. ➜ ✅ Αποδέχομαι την πρόταση.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:aniko:verb",
+        "word": "ανήκω",
+        "level": "A1",
+        "definition": "είμαι ιδιοκτησία ή μέρος κάποιου σύνολου",
+        "example": "Ανήκω σε μια τοπική αθλητική ομάδα.",
+        "transcription": "aníko",
+        "emoji": "🧩",
+        "preposition": "σε",
+        "prepositions": [
+          "σε"
         ],
+        "case": "accusative",
+        "pattern": "ανήκω + σε + αιτιατική",
+        "common_mistake": "❌ Ανήκει σε μένα το βιβλίο. ➜ ✅ Αυτό το βιβλίο ανήκει σε μένα.",
         "slot_level": "C2",
         "review": true
       }
@@ -617,83 +611,74 @@
         "review": false
       },
       "B1": {
-        "id": "el:echo:verb",
-        "word": "έχω",
+        "id": "el:doyleyo:verb",
+        "word": "δουλεύω",
         "level": "A1",
-        "definition": "ρήμα που δηλώνει κατοχή",
-        "example": "Έχω ένα βιβλίο.",
-        "transcription": "écho",
-        "emoji": "🤲",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "έχω + αιτιατική",
-        "common_mistake": "❌ Έχω για ένα βιβλίο. ➜ ✅ Έχω ένα βιβλίο.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "el:vazo:verb",
-        "word": "βάζω",
-        "level": "A1",
-        "definition": "τοποθετώ κάτι σε ένα μέρος",
-        "example": "Βάζω το παλτό μου.",
-        "transcription": "vázo",
-        "emoji": "📥",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "βάζω + αιτιατική",
-        "common_mistake": "❌ Βάζω για το παλτό μου. ➜ ✅ Βάζω το παλτό μου.",
-        "antonyms": [
-          "βγάζω"
-        ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "el:agorazo:verb",
-        "word": "αγοράζω",
-        "level": "A1",
-        "definition": "αποκτώ κάτι πληρώνοντας",
-        "example": "Αγοράζω ένα νέο αυτοκίνητο.",
-        "transcription": "agorázo",
-        "emoji": "🛒",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "αγοράζω + αιτιατική",
-        "common_mistake": "❌ Αγοράζω για ένα βιβλίο. ➜ ✅ Αγοράζω ένα βιβλίο.",
-        "antonyms": [
-          "πουλάω"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:kathomai:verb",
-        "word": "κάθομαι",
-        "level": "A1",
-        "definition": "Βρίσκομαι καθιστός σε μια καρέκλα.",
-        "example": "Κάθισε στην καρέκλα.",
-        "transcription": "káthomai",
-        "emoji": "🪑",
+        "definition": "εργάζομαι επαγγελματικά",
+        "example": "Δουλεύω σε μια μεγάλη τράπεζα.",
+        "transcription": "douleúo",
+        "emoji": "💼",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "κάθομαι + σε + αιτιατική",
-        "common_mistake": "❌ Κάθισε με την καρέκλα. ➜ ✅ Κάθισε στην καρέκλα.",
-        "antonyms": [
-          "στέκομαι"
+        "pattern": "δουλεύω + [σε + αιτιατική]",
+        "common_mistake": "❌ Δουλεύω για μια τράπεζα (acceptable for 'for', but workplace is 'σε'). ➜ ✅ Δουλεύω σε τράπεζα.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
+        "id": "el:paraitoymai:verb",
+        "word": "παραιτούμαι",
+        "level": "A2",
+        "definition": "Φεύγω επίσημα από μια δουλειά από επιλογή.",
+        "example": "Ο υπουργός παραιτήθηκε από τη θέση του.",
+        "transcription": "paraitoúmai",
+        "emoji": "🚪",
+        "preposition": "από",
+        "prepositions": [
+          "από"
         ],
+        "case": "accusative",
+        "pattern": "παραιτούμαι + από + αιτιατική",
+        "common_mistake": "❌ Παραιτούμαι σε τη θέση. ➜ ✅ Παραιτούμαι από τη θέση.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "el:perimeno:verb",
+        "word": "περιμένω",
+        "level": "A1",
+        "definition": "μένω σε έναν τόπο προσδοκώντας κάτι",
+        "example": "Περιμένω το λεωφορείο στη στάση.",
+        "transcription": "periméno",
+        "emoji": "⏳",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "περιμένω + αιτιατική",
+        "common_mistake": "❌ Περιμένω για το λεωφορείο. ➜ ✅ Περιμένω το λεωφορείο.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:skeftomai:verb",
+        "word": "σκέφτομαι",
+        "level": "A1",
+        "definition": "χρησιμοποιώ το μυαλό μου",
+        "example": "Σκέφτομαι για το μέλλον της επιχείρησης.",
+        "transcription": "skéftomai",
+        "emoji": "🤔",
+        "preposition": "για",
+        "prepositions": [
+          "για"
+        ],
+        "case": "accusative",
+        "pattern": "σκέφτομαι + αιτιατική / [για + αιτιατική]",
+        "common_mistake": "❌ Σκέφτομαι περί το μέλλον. ➜ ✅ Σκέφτομαι το μέλλον μου.",
         "slot_level": "C2",
         "review": true
       }
@@ -736,83 +721,76 @@
         "review": false
       },
       "B1": {
-        "id": "el:sikonomai:verb",
-        "word": "σηκώνομαι",
+        "id": "el:pethaino:verb",
+        "word": "πεθαίνω",
         "level": "A1",
-        "definition": "στέκομαι όρθιος από τη θέση μου",
-        "example": "Σηκώθηκε από την καρέκλα.",
-        "transcription": "sikónomai",
-        "emoji": "🧍",
+        "definition": "χάνω τη ζωή μου",
+        "example": "Πέθανε από γηρατειά.",
+        "transcription": "pethaíno",
+        "emoji": "🥀",
         "preposition": "από",
         "prepositions": [
           "από"
         ],
         "case": "accusative",
-        "pattern": "σηκώνομαι + από + αιτιατική",
-        "common_mistake": "❌ Σηκώνομαι σε τις οκτώ. ➜ ✅ Σηκώνομαι στις οκτώ.",
+        "pattern": "πεθαίνω + από + αιτιατική",
+        "common_mistake": "❌ Πεθαίνω από της ζέστης. ➜ ✅ Πεθαίνω από τη ζέστη.",
         "antonyms": [
-          "κάθομαι"
+          "ζω"
         ],
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "el:stelno:verb",
-        "word": "στέλνω",
-        "level": "A1",
-        "definition": "διαβιβάζω κάτι σε άλλον",
-        "example": "Στέλνω ένα μήνυμα στη μητέρα μου.",
-        "transcription": "stélno",
-        "emoji": "✉️",
+        "id": "el:epivallo:verb",
+        "word": "επιβάλλω",
+        "level": "B1",
+        "definition": "Υποχρεώνω κάποιον να δεχτεί έναν κανόνα ή ποινή.",
+        "example": "Η κυβέρνηση επιβάλλει νέους νόμους στους πολίτες.",
+        "transcription": "epivallo",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "στέλνω + αιτιατική + [σε + αιτιατική]",
-        "common_mistake": "❌ Στέλνω προς τη μητέρα. ➜ ✅ Στέλνω στη μητέρα.",
-        "antonyms": [
-          "λαμβάνω"
-        ],
+        "pattern": "επιβάλλω + αιτιατική + [σε + αιτιατική]",
+        "common_mistake": "❌ Επιβάλλω στους πολίτες νέους νόμους χωρίς αιτιατική. ➜ ✅ Επιβάλλω νέους νόμους στους πολίτες.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:episkeyazo:verb",
-        "word": "επισκευάζω",
+        "id": "el:ginomai:verb",
+        "word": "γίνομαι",
         "level": "A1",
-        "definition": "διορθώνω κάτι που είναι χαλασμένο",
-        "example": "Επισκευάζω το ποδήλατο.",
-        "transcription": "episkeuázo",
-        "emoji": "🛠️",
+        "definition": "μεταβάλλομαι σε κάτι άλλο",
+        "example": "Θέλει να γίνει γιατρός.",
+        "transcription": "gínomai",
+        "emoji": "🌱",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "case": "accusative",
-        "pattern": "επισκευάζω + αιτιατική",
-        "common_mistake": "❌ Επισκευάζω για το ποδήλατο. ➜ ✅ Επισκευάζω το ποδήλατο.",
+        "case": "nominative",
+        "pattern": "γίνομαι + ονομαστική",
+        "common_mistake": "❌ Θέλει να γίνει γιατρό. ➜ ✅ Θέλει να γίνει γιατρός.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:dino:verb",
-        "word": "δίνω",
+        "id": "el:xypnao:verb",
+        "word": "ξυπνάω",
         "level": "A1",
-        "definition": "προσφέρω κάτι σε κάποιον",
-        "example": "Δίνω το βιβλίο στον μαθητή.",
-        "transcription": "díno",
-        "emoji": "🎁",
-        "preposition": "σε",
+        "definition": "σταματώ να κοιμάμαι",
+        "example": "Ξυπνάω στις επτά το πρωί.",
+        "transcription": "xypnáo",
+        "emoji": "⏰",
+        "preposition": "στις",
         "prepositions": [
-          "σε"
+          "στις"
         ],
         "case": "accusative",
-        "pattern": "δίνω + αιτιατική + [σε + αιτιατική]",
-        "common_mistake": "❌ Δίνω το βιβλίο για τον μαθητή. ➜ ✅ Δίνω το βιβλίο στον μαθητή.",
-        "antonyms": [
-          "παίρνω"
-        ],
+        "pattern": "ξυπνάω + στις + ώρα",
+        "common_mistake": "❌ Ξυπνάω σε επτά το πρωί. ➜ ✅ Ξυπνάω στις επτά το πρωί.",
         "slot_level": "C2",
         "review": true
       }
@@ -858,83 +836,74 @@
         "review": false
       },
       "B1": {
-        "id": "el:vazo:verb",
-        "word": "βάζω",
+        "id": "el:plyrono:verb",
+        "word": "πληρώνω",
         "level": "A1",
-        "definition": "τοποθετώ κάτι σε ένα μέρος",
-        "example": "Βάζω το παλτό μου.",
-        "transcription": "vázo",
-        "emoji": "📥",
-        "preposition": "none",
+        "definition": "δίνω χρήματα για αγαθό",
+        "example": "Πλήρωσα δέκα ευρώ για τον καφέ.",
+        "transcription": "pliróno",
+        "emoji": "💳",
+        "preposition": "για",
         "prepositions": [
-          "none"
+          "για"
         ],
         "case": "accusative",
-        "pattern": "βάζω + αιτιατική",
-        "common_mistake": "❌ Βάζω για το παλτό μου. ➜ ✅ Βάζω το παλτό μου.",
-        "antonyms": [
-          "βγάζω"
-        ],
+        "pattern": "πληρώνω + αιτιατική + [για + αιτιατική]",
+        "common_mistake": "❌ Πληρώνω για τον λογαριασμό. ➜ ✅ Πληρώνω τον λογαριασμό.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "el:miso:verb",
-        "word": "μισώ",
-        "level": "A1",
-        "definition": "νιώθω έντονη απέχθεια για κάτι",
-        "example": "Μισώ το κρύο.",
-        "transcription": "misó",
-        "emoji": "😡",
+        "id": "el:exetazo:verb",
+        "word": "εξετάζω",
+        "level": "A2",
+        "definition": "Σκέφτομαι κάτι προσεκτικά.",
+        "example": "Ο γιατρός εξετάζει τον ασθενή.",
+        "transcription": "exetázo",
+        "emoji": "🤔",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "μισώ + αιτιατική",
-        "common_mistake": "❌ Μισώ για το κρύο. ➜ ✅ Μισώ το κρύο.",
-        "antonyms": [
-          "αγαπάω"
-        ],
+        "pattern": "εξετάζω + αιτιατική",
+        "common_mistake": "❌ Εξετάζω για τον ασθενή. ➜ ✅ Εξετάζω τον ασθενή.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:poulao:verb",
-        "word": "πουλάω",
+        "id": "el:elpizo:verb",
+        "word": "ελπίζω",
         "level": "A1",
-        "definition": "δίνω κάτι έναντι χρημάτων",
-        "example": "Πουλάω το παλιό μου σπίτι.",
-        "transcription": "pouláo",
-        "emoji": "🏷️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "πουλάω + αιτιατική",
-        "common_mistake": "❌ Πουλάω από το σπίτι. ➜ ✅ Πουλάω το σπίτι.",
-        "antonyms": [
-          "αγοράζω"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:meno:verb",
-        "word": "μένω",
-        "level": "A1",
-        "definition": "κατοικώ κάπου ή παραμένω σε ένα μέρος",
-        "example": "Μένω σε ένα όμορφο σπίτι στην Αθήνα.",
-        "transcription": "méno",
-        "emoji": "🏠",
+        "definition": "προσδοκώ κάτι καλό στο μέλλον",
+        "example": "Ελπίζω σε μια καλύτερη ζωή.",
+        "transcription": "elpízo",
+        "emoji": "🤞",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "μένω + σε + αιτιατική",
-        "common_mistake": "❌ Μένω σε την Αθήνα. ➜ ✅ Μένω στην Αθήνα.",
+        "pattern": "ελπίζω + σε + αιτιατική",
+        "common_mistake": "❌ Ελπίζω για μια καλύτερη ζωή. ➜ ✅ Ελπίζω σε μια καλύτερη ζωή.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:katharizo:verb",
+        "word": "καθαρίζω",
+        "level": "A1",
+        "definition": "αφαιρώ τη βρωμιά",
+        "example": "Καθαρίζω το δωμάτιό μου κάθε Σάββατο.",
+        "transcription": "katharízo",
+        "emoji": "🧹",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "καθαρίζω + αιτιατική",
+        "common_mistake": "❌ Καθαρίζω για το δωμάτιό μου. ➜ ✅ Καθαρίζω το δωμάτιό μου.",
         "slot_level": "C2",
         "review": true
       }
@@ -977,79 +946,76 @@
         "review": false
       },
       "B1": {
-        "id": "el:areso:verb",
-        "word": "αρέσω",
+        "id": "el:xero:verb",
+        "word": "ξέρω",
         "level": "A1",
-        "definition": "Προκαλώ ευχάριστο συναισθήμα σε κάποιον.",
-        "example": "Μου αρέσει η κλασική μουσική.",
-        "transcription": "aréso",
-        "emoji": "👍",
-        "preposition": "σε",
+        "definition": "γνωρίζω μια πληροφορία",
+        "example": "Ξέρεις για το πάρτι;",
+        "transcription": "xéro",
+        "emoji": "🧠",
+        "preposition": "για",
         "prepositions": [
-          "σε"
+          "για"
         ],
         "case": "accusative",
-        "pattern": "μου / σου / σε + αιτιατική + αρέσει + ονομαστική",
-        "common_mistake": "❌ Αρέσω την μουσική. ➔ ✅ Μου αρέσει η μουσική.",
+        "pattern": "ξέρω + αιτιατική / για + αιτιατική",
+        "common_mistake": "❌ Ξέρω για την απάντηση. ➜ ✅ Ξέρω την απάντηση.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "el:gemizo:verb",
-        "word": "γεμίζω",
+        "id": "el:analamvano:verb",
+        "word": "αναλαμβάνω",
         "level": "A2",
-        "definition": "Βάζω κάτι μέχρι πάνω.",
-        "example": "Γεμίζω το ποτήρι με νερό.",
-        "transcription": "gemízo",
-        "emoji": "🥛",
-        "preposition": "με",
-        "prepositions": [
-          "με"
-        ],
-        "case": "accusative",
-        "pattern": "γεμίζω + αιτιατική + [με + αιτιατική]",
-        "common_mistake": "❌ Γεμίζω το ποτήρι από νερό. ➜ ✅ Γεμίζω το ποτήρι με νερό.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "el:miso:verb",
-        "word": "μισώ",
-        "level": "A1",
-        "definition": "νιώθω έντονη απέχθεια για κάτι",
-        "example": "Μισώ το κρύο.",
-        "transcription": "misó",
-        "emoji": "😡",
+        "definition": "Αποδέχομαι μια ευθύνη ή μια εργασία.",
+        "example": "Αναλαμβάνω την ευθύνη για το λάθος.",
+        "transcription": "analamváno",
+        "emoji": "💪",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "μισώ + αιτιατική",
-        "common_mistake": "❌ Μισώ για το κρύο. ➜ ✅ Μισώ το κρύο.",
-        "antonyms": [
-          "αγαπάω"
+        "pattern": "αναλαμβάνω + αιτιατική",
+        "common_mistake": "❌ Αναλαμβάνω για την ευθύνη. ➜ ✅ Αναλαμβάνω την ευθύνη.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "el:sygchoro:verb",
+        "word": "συγχωρώ",
+        "level": "A2",
+        "definition": "Σταματάω να νιώθω θυμό με κάποιον για κάτι που έκανε.",
+        "example": "Συγχωρώ τον φίλο μου για το λάθος του.",
+        "transcription": "synchoró",
+        "emoji": "🤝",
+        "preposition": "none",
+        "prepositions": [
+          "none"
         ],
+        "case": "accusative",
+        "pattern": "συγχωρώ + αιτιατική",
+        "common_mistake": "❌ Συγχωρώ σε τον φίλο. ➜ ✅ Συγχωρώ τον φίλο μου.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:ftano:verb",
-        "word": "φτάνω",
+        "id": "el:stamatao:verb",
+        "word": "σταματάω",
         "level": "A1",
-        "definition": "Φθάνω στον προορισμό.",
-        "example": "Φτάνω στον σταθμό σε δέκα λεπτά.",
-        "transcription": "ftáno",
-        "emoji": "🛬",
-        "preposition": "σε",
+        "definition": "παύω να κινούμαι",
+        "example": "Σταμάτα να μιλάς.",
+        "transcription": "stamatáo",
+        "emoji": "🛑",
+        "preposition": "από",
         "prepositions": [
-          "σε"
+          "από"
         ],
         "case": "accusative",
-        "pattern": "φτάνω + σε + αιτιατική",
-        "common_mistake": "❌ Φτάνω σε το αεροδρόμιο χωρίς άρθρο. ➜ ✅ Φτάνω στο αεροδρόμιο.",
+        "pattern": "σταματάω + να / από + αιτιατική",
+        "common_mistake": "❌ Σταμάτα για να μιλάς. ➜ ✅ Σταμάτα να μιλάς.",
         "antonyms": [
-          "φεύγω"
+          "αρχίζω"
         ],
         "slot_level": "C2",
         "review": true
@@ -1093,77 +1059,80 @@
         "review": false
       },
       "B1": {
-        "id": "el:chano:verb",
-        "word": "χάνω",
+        "id": "el:magireyo:verb",
+        "word": "μαγειρεύω",
         "level": "A1",
-        "definition": "δεν έχω πια κάτι στην κατοχή μου",
-        "example": "Έχασα το τρένο των εννέα.",
-        "transcription": "cháno",
-        "emoji": "🔍",
+        "definition": "ετοιμάζω φαγητό",
+        "example": "Μαγειρεύω κρέας με πατάτες.",
+        "transcription": "mageireúo",
+        "emoji": "🍳",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "χάνω + αιτιατική",
-        "common_mistake": "❌ Χάνω από το τρένο. ➜ ✅ Χάνω το τρένο.",
-        "antonyms": [
-          "βρίσκω"
-        ],
+        "pattern": "μαγειρεύω + αιτιατική",
+        "common_mistake": "❌ Μαγειρεύω για το φαγητό. ➜ ✅ Μαγειρεύω το φαγητό.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "el:ependyo:verb",
-        "word": "επενδύω",
-        "level": "A2",
-        "definition": "Βάζω χρήματα σε κάτι περιμένοντας μελλοντική απόδοση.",
-        "example": "Η εταιρεία επενδύει στις νέες τεχνολογίες.",
-        "transcription": "ependýo",
-        "emoji": "📈",
+        "id": "el:apantao:verb",
+        "word": "απαντάω",
+        "level": "A1",
+        "definition": "λέω κάτι ως αντίδραση σε ερώτηση",
+        "example": "Απαντάω στην επιστολή του καθηγητή.",
+        "transcription": "apantáo",
+        "emoji": "💬",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "επενδύω + [αιτιατική] + σε + αιτιατική",
-        "common_mistake": "❌ Επενδύω για τις νέες τεχνολογίες. ➜ ✅ Επενδύει στις νέες τεχνολογίες.",
+        "pattern": "απαντάω + σε + αιτιατική",
+        "common_mistake": "❌ Απαντάω την ερώτηση. ➜ ✅ Απαντάω στην ερώτηση.",
+        "antonyms": [
+          "ρωτάω"
+        ],
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:empisteyomai:verb",
-        "word": "εμπιστεύομαι",
-        "level": "A2",
-        "definition": "Έχω εμπιστοσύνη στην ειλικρίνεια και την αξιοπιστία κάποιου.",
-        "example": "Εμπιστεύομαι τον γιατρό μου πλήρως.",
-        "transcription": "empisteúomai",
-        "emoji": "🤝",
+        "id": "el:xero:verb",
+        "word": "ξέρω",
+        "level": "A1",
+        "definition": "γνωρίζω μια πληροφορία",
+        "example": "Ξέρεις για το πάρτι;",
+        "transcription": "xéro",
+        "emoji": "🧠",
+        "preposition": "για",
+        "prepositions": [
+          "για"
+        ],
+        "case": "accusative",
+        "pattern": "ξέρω + αιτιατική / για + αιτιατική",
+        "common_mistake": "❌ Ξέρω για την απάντηση. ➜ ✅ Ξέρω την απάντηση.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:agapo:verb",
+        "word": "αγαπώ",
+        "level": "A1",
+        "definition": "Νιώθω έντονο συναίσθημα στοργής για κάποιον ή κάτι.",
+        "example": "Αγαπώ την οικογένειά μου.",
+        "transcription": "agapó",
+        "emoji": "❤️",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "εμπιστεύομαι + αιτιατική",
-        "common_mistake": "❌ Εμπιστεύομαι σε τον γιατρό. ➜ ✅ Εμπιστεύομαι τον γιατρό μου.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:ginomai:verb",
-        "word": "γίνομαι",
-        "level": "A1",
-        "definition": "μεταβάλλομαι σε κάτι άλλο",
-        "example": "Θέλει να γίνει γιατρός.",
-        "transcription": "gínomai",
-        "emoji": "🌱",
-        "preposition": "none",
-        "prepositions": [
-          "none"
+        "pattern": "αγαπώ + αιτιατική",
+        "common_mistake": "❌ Αγαπώ για την οικογένειά μου. ➜ ✅ Αγαπώ την οικογένειά μου.",
+        "antonyms": [
+          "μισώ"
         ],
-        "case": "nominative",
-        "pattern": "γίνομαι + ονομαστική",
-        "common_mistake": "❌ Θέλει να γίνει γιατρό. ➜ ✅ Θέλει να γίνει γιατρός.",
         "slot_level": "C2",
         "review": true
       }
@@ -1209,27 +1178,45 @@
         "review": false
       },
       "B1": {
-        "id": "el:thymamai:verb",
-        "word": "θυμάμαι",
+        "id": "el:apantao:verb",
+        "word": "απαντάω",
         "level": "A1",
-        "definition": "κρατώ στη μνήμη μου",
-        "example": "Θυμάμαι το όνομά σου πολύ καλά.",
-        "transcription": "thymámai",
-        "emoji": "🧠",
-        "preposition": "none",
+        "definition": "λέω κάτι ως αντίδραση σε ερώτηση",
+        "example": "Απαντάω στην επιστολή του καθηγητή.",
+        "transcription": "apantáo",
+        "emoji": "💬",
+        "preposition": "σε",
         "prepositions": [
-          "none"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "θυμάμαι + αιτιατική",
-        "common_mistake": "❌ Θυμάμαι για το όνομά σου. ➜ ✅ Θυμάμαι το όνομά σου.",
+        "pattern": "απαντάω + σε + αιτιατική",
+        "common_mistake": "❌ Απαντάω την ερώτηση. ➜ ✅ Απαντάω στην ερώτηση.",
         "antonyms": [
-          "ξεχνάω"
+          "ρωτάω"
         ],
         "slot_level": "B1",
         "review": true
       },
       "B2": {
+        "id": "el:diavazo:verb",
+        "word": "διαβάζω",
+        "level": "A1",
+        "definition": "κατανοώ γραπτό κείμενο",
+        "example": "Διαβάζω ένα ενδιαφέρον βιβλίο.",
+        "transcription": "diavázo",
+        "emoji": "📖",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "διαβάζω + αιτιατική",
+        "common_mistake": "❌ Διαβάζω για το βιβλίο. ➜ ✅ Διαβάζω το βιβλίο.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
         "id": "el:epivevaiono:verb",
         "word": "επιβεβαιώνω",
         "level": "A2",
@@ -1244,42 +1231,27 @@
         "case": "accusative",
         "pattern": "επιβεβαιώνω + αιτιατική",
         "common_mistake": "❌ Επιβεβαιώνω για τη διάγνωση. ➜ ✅ Επιβεβαιώνω τη διάγνωση.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "el:dimioyrgo:verb",
-        "word": "δημιουργώ",
-        "level": "A2",
-        "definition": "Φτιάχνω κάτι καινούριο.",
-        "example": "Ο καλλιτέχνης δημιουργεί ένα πίνακα.",
-        "transcription": "dimiourgó",
-        "emoji": "✨",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "δημιουργώ + αιτιατική",
-        "common_mistake": "❌ Δημιουργώ για ένα πίνακα. ➜ ✅ Δημιουργώ έναν πίνακα.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:thelo:verb",
-        "word": "θέλω",
+        "id": "el:feygo:verb",
+        "word": "φεύγω",
         "level": "A1",
-        "definition": "έχω την επιθυμία για κάτι",
-        "example": "Θέλω έναν ζεστό καφέ.",
-        "transcription": "thélo",
-        "emoji": "💭",
-        "preposition": "none",
+        "definition": "αποχωρώ από έναν τόπο",
+        "example": "Φεύγω από τη δουλειά στις πέντε.",
+        "transcription": "feúgo",
+        "emoji": "🛫",
+        "preposition": "από",
         "prepositions": [
-          "none"
+          "από"
         ],
         "case": "accusative",
-        "pattern": "θέλω + αιτιατική",
-        "common_mistake": "❌ Θέλω για ένα νερό. ➜ ✅ Θέλω ένα νερό.",
+        "pattern": "φεύγω + από + αιτιατική",
+        "common_mistake": "❌ Φεύγω εκ τη δουλειά. ➜ ✅ Φεύγω από τη δουλειά.",
+        "antonyms": [
+          "φτάνω"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -1325,80 +1297,74 @@
         "review": false
       },
       "B1": {
-        "id": "el:vrisko:verb",
-        "word": "βρίσκω",
+        "id": "el:akoyo:verb",
+        "word": "ακούω",
         "level": "A1",
-        "definition": "ανακαλύπτω αυτό που ψάχνω",
-        "example": "Βρίσκω τα κλειδιά μου στο συρτάρι.",
-        "transcription": "vrísko",
-        "emoji": "🎯",
+        "definition": "αντιλαμβάνομαι ήχους",
+        "example": "Ακούω μουσική στο δωμάτιό μου.",
+        "transcription": "akoúo",
+        "emoji": "🎧",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "βρίσκω + αιτιατική",
-        "common_mistake": "❌ Βρίσκω σε τα κλειδιά. ➜ ✅ Βρίσκω τα κλειδιά.",
-        "antonyms": [
-          "ψάχνω"
-        ],
+        "pattern": "ακούω + αιτιατική",
+        "common_mistake": "❌ Ακούω σε μουσική. ➜ ✅ Ακούω μουσική.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "el:skeftomai:verb",
-        "word": "σκέφτομαι",
-        "level": "A1",
-        "definition": "χρησιμοποιώ το μυαλό μου",
-        "example": "Σκέφτομαι για το μέλλον της επιχείρησης.",
-        "transcription": "skéftomai",
-        "emoji": "🤔",
-        "preposition": "για",
+        "id": "el:diafono:verb",
+        "word": "διαφωνώ",
+        "level": "A2",
+        "definition": "Έχω διαφορετική γνώμη από κάποιον.",
+        "example": "Διαφωνώ με την απόφαση της κυβέρνησης.",
+        "transcription": "diafonó",
+        "emoji": "👎",
+        "preposition": "με",
         "prepositions": [
-          "για"
+          "με"
         ],
         "case": "accusative",
-        "pattern": "σκέφτομαι + αιτιατική / [για + αιτιατική]",
-        "common_mistake": "❌ Σκέφτομαι περί το μέλλον. ➜ ✅ Σκέφτομαι το μέλλον μου.",
+        "pattern": "διαφωνώ + με + αιτιατική",
+        "common_mistake": "❌ Διαφωνώ από την απόφαση. ➜ ✅ Διαφωνώ με την απόφαση.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:analamvano:verb",
-        "word": "αναλαμβάνω",
-        "level": "A2",
-        "definition": "Αποδέχομαι μια ευθύνη ή μια εργασία.",
-        "example": "Αναλαμβάνω την ευθύνη για το λάθος.",
-        "transcription": "analamváno",
-        "emoji": "💪",
+        "id": "el:pino:verb",
+        "word": "πίνω",
+        "level": "A1",
+        "definition": "καταπίνω υγρό",
+        "example": "Πίνω ένα ποτήρι νερό.",
+        "transcription": "píno",
+        "emoji": "🥛",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "αναλαμβάνω + αιτιατική",
-        "common_mistake": "❌ Αναλαμβάνω για την ευθύνη. ➜ ✅ Αναλαμβάνω την ευθύνη.",
+        "pattern": "πίνω + αιτιατική",
+        "common_mistake": "❌ Πίνω από νερό. ➜ ✅ Πίνω νερό.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:miso:verb",
-        "word": "μισώ",
+        "id": "el:voithao:verb",
+        "word": "βοηθάω",
         "level": "A1",
-        "definition": "νιώθω έντονη απέχθεια για κάτι",
-        "example": "Μισώ το κρύο.",
-        "transcription": "misó",
-        "emoji": "😡",
+        "definition": "προσφέρω συνδρομή σε κάποιον",
+        "example": "Βοηθάω τη μητέρα μου στην κουζίνα.",
+        "transcription": "voitháo",
+        "emoji": "🤝",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "μισώ + αιτιατική",
-        "common_mistake": "❌ Μισώ για το κρύο. ➜ ✅ Μισώ το κρύο.",
-        "antonyms": [
-          "αγαπάω"
-        ],
+        "pattern": "βοηθάω + αιτιατική",
+        "common_mistake": "❌ Βοηθάω με τη μητέρα. ➜ ✅ Βοηθάω τη μητέρα.",
         "slot_level": "C2",
         "review": true
       }
@@ -1441,6 +1407,24 @@
         "review": false
       },
       "B1": {
+        "id": "el:diacheirizomai:verb",
+        "word": "διαχειρίζομαι",
+        "level": "A1",
+        "definition": "διοικώ ή κατευθύνω μια υπόθεση",
+        "example": "Διαχειρίζομαι τα οικονομικά της εταιρείας.",
+        "transcription": "diacheirízomai",
+        "emoji": "📊",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "διαχειρίζομαι + αιτιατική",
+        "common_mistake": "❌ Διαχειρίζομαι με τα οικονομικά. ➜ ✅ Διαχειρίζομαι τα οικονομικά.",
+        "slot_level": "B1",
+        "review": true
+      },
+      "B2": {
         "id": "el:pigaino:verb",
         "word": "πηγαίνω",
         "level": "A1",
@@ -1458,60 +1442,42 @@
         "antonyms": [
           "έρχομαι"
         ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "el:diekdiko:verb",
-        "word": "διεκδικώ",
-        "level": "A2",
-        "definition": "Ζητάω επίσημα χρήματα που μου οφείλονται, ειδικά ασφάλεια.",
-        "example": "Οι εργαζόμενοι διεκδικούν καλύτερους μισθούς.",
-        "transcription": "diekdikó",
-        "emoji": "📜",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "διεκδικώ + αιτιατική",
-        "common_mistake": "❌ Διεκδικώ για καλύτερους μισθούς. ➜ ✅ Διεκδικώ καλύτερους μισθούς.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:symvallo:verb",
-        "word": "συμβάλλω",
-        "level": "B1",
-        "definition": "Βοηθώ να γίνει κάτι.",
-        "example": "Η εκπαίδευση συμβάλλει στην ανάπτυξη της κοινωνίας.",
-        "transcription": "symvállo",
-        "emoji": "🤝",
+        "id": "el:mporo:verb",
+        "word": "μπορώ",
+        "level": "A1",
+        "definition": "έχω τη δυνατότητα να κάνω κάτι",
+        "example": "Μπορώ να σε βοηθήσω;",
+        "transcription": "mporó",
+        "emoji": "💪",
+        "preposition": "να",
+        "prepositions": [
+          "να"
+        ],
+        "case": "accusative",
+        "pattern": "μπορώ + να + υποτακτική",
+        "common_mistake": "❌ Μπορώ για να έρθω. ➔ ✅ Μπορώ να έρθω.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:proskalo:verb",
+        "word": "προσκαλώ",
+        "level": "A1",
+        "definition": "ζητώ από κάποιον να έρθει σε εκδήλωση",
+        "example": "Προσκαλώ τους φίλους μου στο γεύμα.",
+        "transcription": "proskaló",
+        "emoji": "✉️",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "συμβάλλω + σε + αιτιατική",
-        "common_mistake": "❌ Συμβάλλω για την ανάπτυξη. ➜ ✅ Συμβάλλει στην ανάπτυξη.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:diacheirizomai:verb",
-        "word": "διαχειρίζομαι",
-        "level": "A1",
-        "definition": "διοικώ ή κατευθύνω μια υπόθεση",
-        "example": "Διαχειρίζομαι τα οικονομικά της εταιρείας.",
-        "transcription": "diacheirízomai",
-        "emoji": "📊",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "διαχειρίζομαι + αιτιατική",
-        "common_mistake": "❌ Διαχειρίζομαι με τα οικονομικά. ➜ ✅ Διαχειρίζομαι τα οικονομικά.",
+        "pattern": "προσκαλώ + αιτιατική + [σε + αιτιατική]",
+        "common_mistake": "❌ Προσκαλώ για το γεύμα. ➜ ✅ Προσκαλώ στο γεύμα.",
         "slot_level": "C2",
         "review": true
       }
@@ -1554,82 +1520,76 @@
         "review": false
       },
       "B1": {
-        "id": "el:ftano:verb",
-        "word": "φτάνω",
+        "id": "el:fainomai:verb",
+        "word": "φαίνομαι",
         "level": "A1",
-        "definition": "Φθάνω στον προορισμό.",
-        "example": "Φτάνω στον σταθμό σε δέκα λεπτά.",
-        "transcription": "ftáno",
-        "emoji": "🛬",
-        "preposition": "σε",
+        "definition": "δίνω την εντύπωση ότι είμαι κάτι",
+        "example": "Φαίνεται κουρασμένος.",
+        "transcription": "faínomai",
+        "emoji": "👀",
+        "preposition": "none",
         "prepositions": [
-          "σε"
+          "none"
         ],
-        "case": "accusative",
-        "pattern": "φτάνω + σε + αιτιατική",
-        "common_mistake": "❌ Φτάνω σε το αεροδρόμιο χωρίς άρθρο. ➜ ✅ Φτάνω στο αεροδρόμιο.",
-        "antonyms": [
-          "φεύγω"
-        ],
+        "case": "nominative",
+        "pattern": "φαίνομαι + ονομαστική",
+        "common_mistake": "❌ Φαίνεται κουρασμένο. ➜ ✅ Φαίνεται κουρασμένος.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "el:apantao:verb",
-        "word": "απαντάω",
-        "level": "A1",
-        "definition": "λέω κάτι ως αντίδραση σε ερώτηση",
-        "example": "Απαντάω στην επιστολή του καθηγητή.",
-        "transcription": "apantáo",
-        "emoji": "💬",
-        "preposition": "σε",
+        "id": "el:paramorfono:verb",
+        "word": "παραμορφώνω",
+        "level": "B1",
+        "definition": "Αλλοιώνω τη φυσική ή αληθινή μορφή ενός πράγματος.",
+        "example": "Τα ψεύδη παραμορφώνουν την αλήθεια.",
+        "transcription": "paramorfono",
+        "preposition": "none",
         "prepositions": [
-          "σε"
+          "none"
         ],
         "case": "accusative",
-        "pattern": "απαντάω + σε + αιτιατική",
-        "common_mistake": "❌ Απαντάω την ερώτηση. ➜ ✅ Απαντάω στην ερώτηση.",
-        "antonyms": [
-          "ρωτάω"
-        ],
+        "pattern": "παραμορφώνω + αιτιατική",
+        "common_mistake": "❌ Παραμορφώνω από την αλήθεια. ➜ ✅ Παραμορφώνω την αλήθεια.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:diafono:verb",
-        "word": "διαφωνώ",
-        "level": "A2",
-        "definition": "Έχω διαφορετική γνώμη από κάποιον.",
-        "example": "Διαφωνώ με την απόφαση της κυβέρνησης.",
-        "transcription": "diafonó",
-        "emoji": "👎",
-        "preposition": "με",
+        "id": "el:taxideyo:verb",
+        "word": "ταξιδεύω",
+        "level": "A1",
+        "definition": "μεταβαίνω σε μακρινούς τόπους",
+        "example": "Ταξιδεύω στο νησί με αεροπλάνο.",
+        "transcription": "taxideúo",
+        "emoji": "✈️",
+        "preposition": "σε",
         "prepositions": [
+          "σε",
           "με"
         ],
         "case": "accusative",
-        "pattern": "διαφωνώ + με + αιτιατική",
-        "common_mistake": "❌ Διαφωνώ από την απόφαση. ➜ ✅ Διαφωνώ με την απόφαση.",
+        "pattern": "ταξιδεύω + [σε/με + αιτιατική]",
+        "common_mistake": "❌ Ταξιδεύω από αεροπλάνο. ➜ ✅ Ταξιδεύω με αεροπλάνο.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:sikonomai:verb",
-        "word": "σηκώνομαι",
+        "id": "el:poulao:verb",
+        "word": "πουλάω",
         "level": "A1",
-        "definition": "στέκομαι όρθιος από τη θέση μου",
-        "example": "Σηκώθηκε από την καρέκλα.",
-        "transcription": "sikónomai",
-        "emoji": "🧍",
-        "preposition": "από",
+        "definition": "δίνω κάτι έναντι χρημάτων",
+        "example": "Πουλάω το παλιό μου σπίτι.",
+        "transcription": "pouláo",
+        "emoji": "🏷️",
+        "preposition": "none",
         "prepositions": [
-          "από"
+          "none"
         ],
         "case": "accusative",
-        "pattern": "σηκώνομαι + από + αιτιατική",
-        "common_mistake": "❌ Σηκώνομαι σε τις οκτώ. ➜ ✅ Σηκώνομαι στις οκτώ.",
+        "pattern": "πουλάω + αιτιατική",
+        "common_mistake": "❌ Πουλάω από το σπίτι. ➜ ✅ Πουλάω το σπίτι.",
         "antonyms": [
-          "κάθομαι"
+          "αγοράζω"
         ],
         "slot_level": "C2",
         "review": true
@@ -1673,80 +1633,77 @@
         "review": false
       },
       "B1": {
-        "id": "el:koitazo:verb",
-        "word": "κοιτάζω",
+        "id": "el:zo:verb",
+        "word": "ζω",
         "level": "A1",
-        "definition": "στρέφω το βλέμμα σε κάτι",
-        "example": "Κοιτάζω τη θάλασσα από το μπαλκόνι.",
-        "transcription": "koitázo",
-        "emoji": "👀",
-        "preposition": "none",
+        "definition": "βρίσκομαι στη ζωή, κατοικώ",
+        "example": "Ζω στην Αθήνα εδώ και δέκα χρόνια.",
+        "transcription": "zo",
+        "emoji": "🏠",
+        "preposition": "σε",
         "prepositions": [
-          "none"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "κοιτάζω + αιτιατική",
-        "common_mistake": "❌ Κοιτάζω σε εσένα. ➔ ✅ Σε κοιτάζω / Κοιτάζω εσένα.",
+        "pattern": "ζω + σε + αιτιατική",
+        "common_mistake": "❌ Ζω με Αθήνα. ➔ ✅ Ζω στην Αθήνα.",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "el:analamvano:verb",
-        "word": "αναλαμβάνω",
+        "id": "el:pisteyo:verb",
+        "word": "πιστεύω",
         "level": "A2",
-        "definition": "Αποδέχομαι μια ευθύνη ή μια εργασία.",
-        "example": "Αναλαμβάνω την ευθύνη για το λάθος.",
-        "transcription": "analamváno",
-        "emoji": "💪",
-        "preposition": "none",
+        "definition": "Θεωρώ ότι κάτι είναι αλήθεια.",
+        "example": "Πιστεύω στις δυνατότητές μου.",
+        "transcription": "pisteúo",
+        "emoji": "🙏",
+        "preposition": "σε",
         "prepositions": [
-          "none"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "αναλαμβάνω + αιτιατική",
-        "common_mistake": "❌ Αναλαμβάνω για την ευθύνη. ➜ ✅ Αναλαμβάνω την ευθύνη.",
+        "pattern": "πιστεύω + σε + αιτιατική",
+        "common_mistake": "❌ Πιστεύω για σένα (when meaning trust). ➜ ✅ Πιστεύω σε σένα.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:teleiono:verb",
-        "word": "τελειώνω",
+        "id": "el:pigaino:verb",
+        "word": "πηγαίνω",
         "level": "A1",
-        "definition": "ολοκληρώνω μια δραστηριότητα",
-        "example": "Τελειώνω τις ασκήσεις μου νωρίς.",
-        "transcription": "teleióno",
-        "emoji": "🏁",
-        "preposition": "none",
+        "definition": "μεταβαίνω σε έναν τόπο",
+        "example": "Πηγαίνω στο σχολείο κάθε πρωί.",
+        "transcription": "pigaíno",
+        "emoji": "🚶",
+        "preposition": "σε",
         "prepositions": [
-          "none"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "τελειώνω + αιτιατική",
-        "common_mistake": "❌ Τελείωσα για την εργασία. ➜ ✅ Τελείωσα την εργασία.",
+        "pattern": "πηγαίνω + σε + αιτιατική",
+        "common_mistake": "❌ Πηγαίνω προς το σχολείο (unless emphasizing direction towards). ➜ ✅ Πηγαίνω στο σχολείο.",
         "antonyms": [
-          "αρχίζω"
+          "έρχομαι"
         ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:pethaino:verb",
-        "word": "πεθαίνω",
+        "id": "el:troo:verb",
+        "word": "τρώω",
         "level": "A1",
-        "definition": "χάνω τη ζωή μου",
-        "example": "Πέθανε από γηρατειά.",
-        "transcription": "pethaíno",
-        "emoji": "🥀",
-        "preposition": "από",
+        "definition": "καταναλώνω τροφή",
+        "example": "Τρώω φρέσκο ψωμί με τυρί.",
+        "transcription": "tróo",
+        "emoji": "🍽️",
+        "preposition": "none",
         "prepositions": [
-          "από"
+          "none"
         ],
         "case": "accusative",
-        "pattern": "πεθαίνω + από + αιτιατική",
-        "common_mistake": "❌ Πεθαίνω από της ζέστης. ➜ ✅ Πεθαίνω από τη ζέστη.",
-        "antonyms": [
-          "ζω"
-        ],
+        "pattern": "τρώω + αιτιατική",
+        "common_mistake": "❌ Τρώω από το ψωμί. (Unless partitive context 'some of the bread') ➜ ✅ Τρώω το ψωμί.",
         "slot_level": "C2",
         "review": true
       }
@@ -1792,76 +1749,75 @@
         "review": true
       },
       "B1": {
-        "id": "el:anagnorizo:verb",
-        "word": "αναγνωρίζω",
+        "id": "el:prokalo:verb",
+        "word": "προκαλώ",
         "level": "B1",
-        "definition": "Βλέπω κάποιον ή κάτι και θυμάμαι ποιος ή τι είναι.",
-        "example": "Αναγνώρισα τη φωνή του.",
-        "transcription": "anagnorízo",
-        "emoji": "👁️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "αναγνωρίζω + αιτιατική",
-        "common_mistake": "❌ Αναγνώρισα για τη φωνή του. ➜ ✅ Αναγνώρισα τη φωνή του.",
-        "slot_level": "B1",
-        "review": false
-      },
-      "B2": {
-        "id": "el:pisteyo:verb",
-        "word": "πιστεύω",
-        "level": "A2",
-        "definition": "Θεωρώ ότι κάτι είναι αλήθεια.",
-        "example": "Πιστεύω στις δυνατότητές μου.",
-        "transcription": "pisteúo",
-        "emoji": "🙏",
+        "definition": "Γίνομαι η αιτία να συμβεί κάτι ή προσκαλώ κάποιον σε αμφισβήτηση.",
+        "example": "Ο αθλητής προκάλεσε τον αντίπαλό του σε αγώνα.",
+        "transcription": "prokalo",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "πιστεύω + σε + αιτιατική",
-        "common_mistake": "❌ Πιστεύω για σένα (when meaning trust). ➜ ✅ Πιστεύω σε σένα.",
+        "pattern": "προκαλώ + αιτιατική + [σε + αιτιατική]",
+        "common_mistake": "❌ Προκαλώ για ζημιές. ➜ ✅ Προκαλώ ζημιές.",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "el:sygchoro:verb",
+        "word": "συγχωρώ",
+        "level": "A2",
+        "definition": "Σταματάω να νιώθω θυμό με κάποιον για κάτι που έκανε.",
+        "example": "Συγχωρώ τον φίλο μου για το λάθος του.",
+        "transcription": "synchoró",
+        "emoji": "🤝",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "συγχωρώ + αιτιατική",
+        "common_mistake": "❌ Συγχωρώ σε τον φίλο. ➜ ✅ Συγχωρώ τον φίλο μου.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:niotho:verb",
-        "word": "νιώθω",
+        "id": "el:agapao:verb",
+        "word": "αγαπάω",
         "level": "A1",
-        "definition": "αισθάνομαι ένα συναισθημα",
-        "example": "Νιώθω χαρά.",
-        "transcription": "niótho",
-        "emoji": "😊",
+        "definition": "νιώθω έντονο συναίσθημα στοργής για κάποιον",
+        "example": "Αγαπάω πολύ την οικογένειά μου.",
+        "transcription": "agapáo",
+        "emoji": "❤️",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "νιώθω + αιτιατική",
-        "common_mistake": "❌ Νιώθω για χαρά. ➜ ✅ Νιώθω χαρά.",
+        "pattern": "αγαπάω + αιτιατική",
+        "common_mistake": "❌ Αγαπάω για την οικογένεια. ➜ ✅ Αγαπάω την οικογένεια.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:vazo:verb",
-        "word": "βάζω",
+        "id": "el:dino:verb",
+        "word": "δίνω",
         "level": "A1",
-        "definition": "τοποθετώ κάτι σε ένα μέρος",
-        "example": "Βάζω το παλτό μου.",
-        "transcription": "vázo",
-        "emoji": "📥",
-        "preposition": "none",
+        "definition": "προσφέρω κάτι σε κάποιον",
+        "example": "Δίνω το βιβλίο στον μαθητή.",
+        "transcription": "díno",
+        "emoji": "🎁",
+        "preposition": "σε",
         "prepositions": [
-          "none"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "βάζω + αιτιατική",
-        "common_mistake": "❌ Βάζω για το παλτό μου. ➜ ✅ Βάζω το παλτό μου.",
+        "pattern": "δίνω + αιτιατική + [σε + αιτιατική]",
+        "common_mistake": "❌ Δίνω το βιβλίο για τον μαθητή. ➜ ✅ Δίνω το βιβλίο στον μαθητή.",
         "antonyms": [
-          "βγάζω"
+          "παίρνω"
         ],
         "slot_level": "C2",
         "review": true
@@ -1909,74 +1865,75 @@
         "review": true
       },
       "B1": {
-        "id": "el:epireazo:verb",
-        "word": "επηρεάζω",
+        "id": "el:epidioko:verb",
+        "word": "επιδιώκω",
         "level": "B1",
-        "definition": "Έχω επίδραση σε κάποιον ή σε κάτι.",
-        "example": "Η διαφήμιση επηρεάζει τους καταναλωτές.",
-        "transcription": "epireázo",
-        "emoji": "🔄",
+        "definition": "Προσπαθώ συστηματικά να πετύχω έναν στόχο.",
+        "example": "Επιδιώκω την επιτυχία στις εξετάσεις.",
+        "transcription": "epidioko",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "επηρεάζω + αιτιατική",
-        "common_mistake": "❌ Επηρεάζω πάνω στη γνώμη. ➜ ✅ Επηρεάζω τη γνώμη.",
+        "pattern": "επιδιώκω + αιτιατική",
+        "common_mistake": "❌ Επιδιώκω για την επιτυχία. ➜ ✅ Επιδιώκω την επιτυχία.",
         "slot_level": "B1",
         "review": false
       },
       "B2": {
-        "id": "el:mporo:verb",
-        "word": "μπορώ",
-        "level": "A1",
-        "definition": "έχω τη δυνατότητα να κάνω κάτι",
-        "example": "Μπορώ να σε βοηθήσω;",
-        "transcription": "mporó",
-        "emoji": "💪",
-        "preposition": "να",
-        "prepositions": [
-          "να"
-        ],
-        "case": "accusative",
-        "pattern": "μπορώ + να + υποτακτική",
-        "common_mistake": "❌ Μπορώ για να έρθω. ➔ ✅ Μπορώ να έρθω.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "el:frontizo:verb",
-        "word": "φροντίζω",
-        "level": "A2",
-        "definition": "Προσέχω κάποιον ή κάτι.",
-        "example": "Η γιαγιά φροντίζει τα εγγόνια της.",
-        "transcription": "frontízo",
-        "emoji": "👶",
-        "preposition": "για",
-        "prepositions": [
-          "για"
-        ],
-        "case": "accusative",
-        "pattern": "φροντίζω + αιτιατική / [για + αιτιατική]",
-        "common_mistake": "❌ Φροντίζω με τα παιδιά. ➜ ✅ Φροντίζω τα παιδιά.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:zo:verb",
-        "word": "ζω",
-        "level": "A1",
-        "definition": "βρίσκομαι στη ζωή, κατοικώ",
-        "example": "Ζω στην Αθήνα εδώ και δέκα χρόνια.",
-        "transcription": "zo",
-        "emoji": "🏠",
+        "id": "el:aposkopo:verb",
+        "word": "αποσκοπώ",
+        "level": "B1",
+        "definition": "Έχω ως τελικό σκοπό ένα συγκεκριμένο αποτέλεσμα.",
+        "example": "Το πρόγραμμα αποσκοπεί στη βελτίωση της υγείας.",
+        "transcription": "aposkopo",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "ζω + σε + αιτιατική",
-        "common_mistake": "❌ Ζω με Αθήνα. ➔ ✅ Ζω στην Αθήνα.",
+        "pattern": "αποσκοπώ + σε + αιτιατική",
+        "common_mistake": "❌ Αποσκοπώ για τη βελτίωση. ➜ ✅ Αποσκοπεί στη βελτίωση.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "el:thelo:verb",
+        "word": "θέλω",
+        "level": "A1",
+        "definition": "έχω την επιθυμία για κάτι",
+        "example": "Θέλω έναν ζεστό καφέ.",
+        "transcription": "thélo",
+        "emoji": "💭",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "θέλω + αιτιατική",
+        "common_mistake": "❌ Θέλω για ένα νερό. ➜ ✅ Θέλω ένα νερό.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:kathomai:verb",
+        "word": "κάθομαι",
+        "level": "A1",
+        "definition": "Βρίσκομαι καθιστός σε μια καρέκλα.",
+        "example": "Κάθισε στην καρέκλα.",
+        "transcription": "káthomai",
+        "emoji": "🪑",
+        "preposition": "σε",
+        "prepositions": [
+          "σε"
+        ],
+        "case": "accusative",
+        "pattern": "κάθομαι + σε + αιτιατική",
+        "common_mistake": "❌ Κάθισε με την καρέκλα. ➜ ✅ Κάθισε στην καρέκλα.",
+        "antonyms": [
+          "στέκομαι"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -2022,80 +1979,76 @@
         "review": true
       },
       "B1": {
-        "id": "el:symvallo:verb",
-        "word": "συμβάλλω",
+        "id": "el:epifero:verb",
+        "word": "επιφέρω",
         "level": "B1",
-        "definition": "Βοηθώ να γίνει κάτι.",
-        "example": "Η εκπαίδευση συμβάλλει στην ανάπτυξη της κοινωνίας.",
-        "transcription": "symvállo",
-        "emoji": "🤝",
-        "preposition": "σε",
+        "definition": "Προκαλώ ένα αποτέλεσμα.",
+        "example": "Ο νέος νόμος επέφερε σημαντικές αλλαγές.",
+        "transcription": "epifero",
+        "preposition": "none",
         "prepositions": [
-          "σε"
+          "none"
         ],
         "case": "accusative",
-        "pattern": "συμβάλλω + σε + αιτιατική",
-        "common_mistake": "❌ Συμβάλλω για την ανάπτυξη. ➜ ✅ Συμβάλλει στην ανάπτυξη.",
+        "pattern": "επιφέρω + αιτιατική",
+        "common_mistake": "❌ Επιφέρω σε αλλαγές. ➜ ✅ Επιφέρω αλλαγές.",
         "slot_level": "B1",
         "review": false
       },
       "B2": {
-        "id": "el:pigaino:verb",
-        "word": "πηγαίνω",
+        "id": "el:diekdiko:verb",
+        "word": "διεκδικώ",
+        "level": "A2",
+        "definition": "Ζητάω επίσημα χρήματα που μου οφείλονται, ειδικά ασφάλεια.",
+        "example": "Οι εργαζόμενοι διεκδικούν καλύτερους μισθούς.",
+        "transcription": "diekdikó",
+        "emoji": "📜",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "διεκδικώ + αιτιατική",
+        "common_mistake": "❌ Διεκδικώ για καλύτερους μισθούς. ➜ ✅ Διεκδικώ καλύτερους μισθούς.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "el:xypnao:verb",
+        "word": "ξυπνάω",
         "level": "A1",
-        "definition": "μεταβαίνω σε έναν τόπο",
-        "example": "Πηγαίνω στο σχολείο κάθε πρωί.",
-        "transcription": "pigaíno",
-        "emoji": "🚶",
+        "definition": "σταματώ να κοιμάμαι",
+        "example": "Ξυπνάω στις επτά το πρωί.",
+        "transcription": "xypnáo",
+        "emoji": "⏰",
+        "preposition": "στις",
+        "prepositions": [
+          "στις"
+        ],
+        "case": "accusative",
+        "pattern": "ξυπνάω + στις + ώρα",
+        "common_mistake": "❌ Ξυπνάω σε επτά το πρωί. ➜ ✅ Ξυπνάω στις επτά το πρωί.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:ftano:verb",
+        "word": "φτάνω",
+        "level": "A1",
+        "definition": "Φθάνω στον προορισμό.",
+        "example": "Φτάνω στον σταθμό σε δέκα λεπτά.",
+        "transcription": "ftáno",
+        "emoji": "🛬",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "πηγαίνω + σε + αιτιατική",
-        "common_mistake": "❌ Πηγαίνω προς το σχολείο (unless emphasizing direction towards). ➜ ✅ Πηγαίνω στο σχολείο.",
+        "pattern": "φτάνω + σε + αιτιατική",
+        "common_mistake": "❌ Φτάνω σε το αεροδρόμιο χωρίς άρθρο. ➜ ✅ Φτάνω στο αεροδρόμιο.",
         "antonyms": [
-          "έρχομαι"
+          "φεύγω"
         ],
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "el:sikonomai:verb",
-        "word": "σηκώνομαι",
-        "level": "A1",
-        "definition": "στέκομαι όρθιος από τη θέση μου",
-        "example": "Σηκώθηκε από την καρέκλα.",
-        "transcription": "sikónomai",
-        "emoji": "🧍",
-        "preposition": "από",
-        "prepositions": [
-          "από"
-        ],
-        "case": "accusative",
-        "pattern": "σηκώνομαι + από + αιτιατική",
-        "common_mistake": "❌ Σηκώνομαι σε τις οκτώ. ➜ ✅ Σηκώνομαι στις οκτώ.",
-        "antonyms": [
-          "κάθομαι"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:epilego:verb",
-        "word": "επιλέγω",
-        "level": "A1",
-        "definition": "διαλέγω ανάμεσα σε περισσότερα",
-        "example": "Επιλέγω μεταξύ δύο λύσεων.",
-        "transcription": "epilégo",
-        "emoji": "☑️",
-        "preposition": "μεταξύ",
-        "prepositions": [
-          "μεταξύ"
-        ],
-        "case": "accusative",
-        "pattern": "επιλέγω + μεταξύ + γενική",
-        "common_mistake": "❌ Επιλέγω από δύο λύσεις. ➜ ✅ Επιλέγω μεταξύ δύο λύσεων.",
         "slot_level": "C2",
         "review": true
       }
@@ -2141,77 +2094,75 @@
         "review": true
       },
       "B1": {
-        "id": "el:pairno:verb",
-        "word": "παίρνω",
-        "level": "A1",
-        "definition": "λαμβάνω κάτι στα χέρια μου",
-        "example": "Παίρνω το λεωφορείο για το σχολείο.",
-        "transcription": "paírno",
-        "emoji": "🤲",
-        "preposition": "none",
+        "id": "el:syntelo:verb",
+        "word": "συντελώ",
+        "level": "B1",
+        "definition": "Είμαι παράγοντας που βοηθά να συμβεί κάτι.",
+        "example": "Οι καλές συνθήκες συντέλεσαν στην επιτυχία.",
+        "transcription": "syntelo",
+        "preposition": "σε",
         "prepositions": [
-          "none"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "παίρνω + αιτιατική",
-        "common_mistake": "❌ Παίρνω για τα κλειδιά. ➜ ✅ Παίρνω τα κλειδιά.",
-        "antonyms": [
-          "δίνω"
-        ],
+        "pattern": "συντελώ + σε + αιτιατική",
+        "common_mistake": "❌ Συντελώ για την επιτυχία. ➜ ✅ Συντελεί στην επιτυχία.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
-        "id": "el:empisteyomai:verb",
-        "word": "εμπιστεύομαι",
-        "level": "A2",
-        "definition": "Έχω εμπιστοσύνη στην ειλικρίνεια και την αξιοπιστία κάποιου.",
-        "example": "Εμπιστεύομαι τον γιατρό μου πλήρως.",
-        "transcription": "empisteúomai",
-        "emoji": "🤝",
+        "id": "el:diasfalizo:verb",
+        "word": "διασφαλίζω",
+        "level": "B1",
+        "definition": "Εγγυώμαι την ασφάλεια ή την τήρηση μιας κατάστασης.",
+        "example": "Ο συμφωνία διασφαλίζει την ειρήνη στην περιοχή.",
+        "transcription": "diasfalizo",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "εμπιστεύομαι + αιτιατική",
-        "common_mistake": "❌ Εμπιστεύομαι σε τον γιατρό. ➜ ✅ Εμπιστεύομαι τον γιατρό μου.",
+        "pattern": "διασφαλίζω + αιτιατική",
+        "common_mistake": "❌ Διασφαλίζω για την ειρήνη. ➜ ✅ Διασφαλίζω την ειρήνη.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:symmetecho:verb",
-        "word": "συμμετέχω",
-        "level": "A2",
-        "definition": "Γίνομαι μέλος μιας ομάδας ή οργανισμού.",
-        "example": "Συμμετέχω στον αθλητικό αγώνα.",
-        "transcription": "symmetécho",
-        "emoji": "➕",
+        "id": "el:ftano:verb",
+        "word": "φτάνω",
+        "level": "A1",
+        "definition": "Φθάνω στον προορισμό.",
+        "example": "Φτάνω στον σταθμό σε δέκα λεπτά.",
+        "transcription": "ftáno",
+        "emoji": "🛬",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "συμμετέχω + σε + αιτιατική",
-        "common_mistake": "❌ Συμμετέχω με τον αγώνα. ➜ ✅ Συμμετέχω στον αγώνα.",
+        "pattern": "φτάνω + σε + αιτιατική",
+        "common_mistake": "❌ Φτάνω σε το αεροδρόμιο χωρίς άρθρο. ➜ ✅ Φτάνω στο αεροδρόμιο.",
+        "antonyms": [
+          "φεύγω"
+        ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:elpizo:verb",
-        "word": "ελπίζω",
+        "id": "el:meno:verb",
+        "word": "μένω",
         "level": "A1",
-        "definition": "προσδοκώ κάτι καλό στο μέλλον",
-        "example": "Ελπίζω σε μια καλύτερη ζωή.",
-        "transcription": "elpízo",
-        "emoji": "🤞",
+        "definition": "κατοικώ κάπου ή παραμένω σε ένα μέρος",
+        "example": "Μένω σε ένα όμορφο σπίτι στην Αθήνα.",
+        "transcription": "méno",
+        "emoji": "🏠",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "ελπίζω + σε + αιτιατική",
-        "common_mistake": "❌ Ελπίζω για μια καλύτερη ζωή. ➜ ✅ Ελπίζω σε μια καλύτερη ζωή.",
+        "pattern": "μένω + σε + αιτιατική",
+        "common_mistake": "❌ Μένω σε την Αθήνα. ➜ ✅ Μένω στην Αθήνα.",
         "slot_level": "C2",
         "review": true
       }
@@ -2254,77 +2205,73 @@
         "review": true
       },
       "B1": {
-        "id": "el:kathomai:verb",
-        "word": "κάθομαι",
-        "level": "A1",
-        "definition": "Βρίσκομαι καθιστός σε μια καρέκλα.",
-        "example": "Κάθισε στην καρέκλα.",
-        "transcription": "káthomai",
-        "emoji": "🪑",
-        "preposition": "σε",
-        "prepositions": [
-          "σε"
-        ],
-        "case": "accusative",
-        "pattern": "κάθομαι + σε + αιτιατική",
-        "common_mistake": "❌ Κάθισε με την καρέκλα. ➜ ✅ Κάθισε στην καρέκλα.",
-        "antonyms": [
-          "στέκομαι"
-        ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "el:parameno:verb",
-        "word": "παραμένω",
-        "level": "A2",
-        "definition": "Μένω στο ίδιο μέρος ή στην ίδια κατάσταση.",
-        "example": "Μείναμε στο ξενοδοχείο.",
-        "transcription": "paraméno",
-        "emoji": "⏳",
-        "preposition": "σε",
-        "prepositions": [
-          "σε"
-        ],
-        "case": "accusative",
-        "pattern": "παραμένω + σε + αιτιατική",
-        "common_mistake": "❌ Μείναμε για το ξενοδοχείο. ➜ ✅ Μείναμε στο ξενοδοχείο.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "el:epitrepo:verb",
-        "word": "επιτρέπω",
-        "level": "A2",
-        "definition": "Αφήνω κάποιον να κάνει κάτι.",
-        "example": "Ο φύλακας επιτρέπει την είσοδο στους επισκέπτες.",
-        "transcription": "epitrépo",
-        "emoji": "✅",
-        "preposition": "σε",
-        "prepositions": [
-          "σε"
-        ],
-        "case": "accusative",
-        "pattern": "επιτρέπω + αιτιατική + [σε + αιτιατική]",
-        "common_mistake": "❌ Επιτρέπω για τους επισκέπτες. ➜ ✅ Επιτρέπω στους επισκέπτες.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:katalavaino:verb",
-        "word": "καταλαβαίνω",
-        "level": "A1",
-        "definition": "νοώ το νόημα μιας έννοιας",
-        "example": "Καταλαβαίνω το μάθημα.",
-        "transcription": "katalavaíno",
-        "emoji": "💡",
+        "id": "el:paramorfono:verb",
+        "word": "παραμορφώνω",
+        "level": "B1",
+        "definition": "Αλλοιώνω τη φυσική ή αληθινή μορφή ενός πράγματος.",
+        "example": "Τα ψεύδη παραμορφώνουν την αλήθεια.",
+        "transcription": "paramorfono",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "καταλαβαίνω + αιτιατική",
-        "common_mistake": "❌ Καταλαβαίνω για το μάθημα. ➜ ✅ Καταλαβαίνω το μάθημα.",
+        "pattern": "παραμορφώνω + αιτιατική",
+        "common_mistake": "❌ Παραμορφώνω από την αλήθεια. ➜ ✅ Παραμορφώνω την αλήθεια.",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "el:skeftomai:verb",
+        "word": "σκέφτομαι",
+        "level": "A1",
+        "definition": "χρησιμοποιώ το μυαλό μου",
+        "example": "Σκέφτομαι για το μέλλον της επιχείρησης.",
+        "transcription": "skéftomai",
+        "emoji": "🤔",
+        "preposition": "για",
+        "prepositions": [
+          "για"
+        ],
+        "case": "accusative",
+        "pattern": "σκέφτομαι + αιτιατική / [για + αιτιατική]",
+        "common_mistake": "❌ Σκέφτομαι περί το μέλλον. ➜ ✅ Σκέφτομαι το μέλλον μου.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "el:zo:verb",
+        "word": "ζω",
+        "level": "A1",
+        "definition": "βρίσκομαι στη ζωή, κατοικώ",
+        "example": "Ζω στην Αθήνα εδώ και δέκα χρόνια.",
+        "transcription": "zo",
+        "emoji": "🏠",
+        "preposition": "σε",
+        "prepositions": [
+          "σε"
+        ],
+        "case": "accusative",
+        "pattern": "ζω + σε + αιτιατική",
+        "common_mistake": "❌ Ζω με Αθήνα. ➔ ✅ Ζω στην Αθήνα.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:ginomai:verb",
+        "word": "γίνομαι",
+        "level": "A1",
+        "definition": "μεταβάλλομαι σε κάτι άλλο",
+        "example": "Θέλει να γίνει γιατρός.",
+        "transcription": "gínomai",
+        "emoji": "🌱",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "nominative",
+        "pattern": "γίνομαι + ονομαστική",
+        "common_mistake": "❌ Θέλει να γίνει γιατρό. ➜ ✅ Θέλει να γίνει γιατρός.",
         "slot_level": "C2",
         "review": true
       }
@@ -2373,77 +2320,73 @@
         "review": true
       },
       "B1": {
-        "id": "el:apodechomai:verb",
-        "word": "αποδέχομαι",
-        "level": "A2",
-        "definition": "Συμφωνώ να πάρω ή να λάβω κάτι.",
-        "example": "Αποδέχομαι την πρόταση συνεργασίας.",
-        "transcription": "apodéchomai",
-        "emoji": "✅",
+        "id": "el:diasfalizo:verb",
+        "word": "διασφαλίζω",
+        "level": "B1",
+        "definition": "Εγγυώμαι την ασφάλεια ή την τήρηση μιας κατάστασης.",
+        "example": "Ο συμφωνία διασφαλίζει την ειρήνη στην περιοχή.",
+        "transcription": "diasfalizo",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "αποδέχομαι + αιτιατική",
-        "common_mistake": "❌ Αποδέχομαι σε την πρόταση. ➜ ✅ Αποδέχομαι την πρόταση.",
+        "pattern": "διασφαλίζω + αιτιατική",
+        "common_mistake": "❌ Διασφαλίζω για την ειρήνη. ➜ ✅ Διασφαλίζω την ειρήνη.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
-        "id": "el:paraitoymai:verb",
-        "word": "παραιτούμαι",
-        "level": "A2",
-        "definition": "Φεύγω επίσημα από μια δουλειά από επιλογή.",
-        "example": "Ο υπουργός παραιτήθηκε από τη θέση του.",
-        "transcription": "paraitoúmai",
-        "emoji": "🚪",
-        "preposition": "από",
+        "id": "el:stochevo:verb",
+        "word": "στοχεύω",
+        "level": "B1",
+        "definition": "Κατευθύνω την προσπάθειά μου προς έναν σκοπό.",
+        "example": "Στοχεύουμε στην αύξηση των πωλήσεων.",
+        "transcription": "stochevo",
+        "preposition": "σε",
         "prepositions": [
-          "από"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "παραιτούμαι + από + αιτιατική",
-        "common_mistake": "❌ Παραιτούμαι σε τη θέση. ➜ ✅ Παραιτούμαι από τη θέση.",
+        "pattern": "στοχεύω + σε + αιτιατική",
+        "common_mistake": "❌ Στοχεύω για την αύξηση. ➜ ✅ Στοχεύω στην αύξηση.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:zitao:verb",
-        "word": "ζητάω",
-        "level": "A2",
-        "definition": "Λέω ότι θέλω κάτι.",
-        "example": "Ζητάω βοήθεια από τον καθηγητή.",
-        "transcription": "zitáo",
-        "emoji": "🙋",
-        "preposition": "none",
+        "id": "el:milao:verb",
+        "word": "μιλάω",
+        "level": "A1",
+        "definition": "επικοινωνώ με λόγια",
+        "example": "Μιλάω στον φίλο μου για το ταξίδι.",
+        "transcription": "miláo",
+        "emoji": "💬",
+        "preposition": "για",
         "prepositions": [
-          "none"
+          "για",
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "ζητάω + αιτιατική",
-        "common_mistake": "❌ Ζητάω για βοήθεια. ➜ ✅ Ζητάω βοήθεια.",
+        "pattern": "μιλάω + [σε + αιτιατική] + [για + αιτιατική]",
+        "common_mistake": "❌ Μιλάω με τον φίλο για το ταξίδι (acceptable in informal Greek, but 'σε' marks indirect object target). ➜ ✅ Μιλάω στον φίλο μου.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:anoigo:verb",
-        "word": "ανοίγω",
+        "id": "el:thelo:verb",
+        "word": "θέλω",
         "level": "A1",
-        "definition": "κάνω κάτι προσβάσιμο",
-        "example": "Ανοίγω την πόρτα του σπιτιού.",
-        "transcription": "anoígo",
-        "emoji": "🔓",
+        "definition": "έχω την επιθυμία για κάτι",
+        "example": "Θέλω έναν ζεστό καφέ.",
+        "transcription": "thélo",
+        "emoji": "💭",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "ανοίγω + αιτιατική",
-        "common_mistake": "❌ Ανοίγω για το παράθυρο. ➜ ✅ Ανοίγω το παράθυρο.",
-        "antonyms": [
-          "κλείνω"
-        ],
+        "pattern": "θέλω + αιτιατική",
+        "common_mistake": "❌ Θέλω για ένα νερό. ➜ ✅ Θέλω ένα νερό.",
         "slot_level": "C2",
         "review": true
       }
@@ -2486,75 +2429,79 @@
         "review": true
       },
       "B1": {
-        "id": "el:taxideyo:verb",
-        "word": "ταξιδεύω",
-        "level": "A1",
-        "definition": "μεταβαίνω σε μακρινούς τόπους",
-        "example": "Ταξιδεύω στο νησί με αεροπλάνο.",
-        "transcription": "taxideúo",
-        "emoji": "✈️",
-        "preposition": "σε",
-        "prepositions": [
-          "σε",
-          "με"
-        ],
-        "case": "accusative",
-        "pattern": "ταξιδεύω + [σε/με + αιτιατική]",
-        "common_mistake": "❌ Ταξιδεύω από αεροπλάνο. ➜ ✅ Ταξιδεύω με αεροπλάνο.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "el:kano:verb",
-        "word": "κάνω",
-        "level": "A1",
-        "definition": "πράττω ή κατασκευάζω κάτι",
-        "example": "Κάνω τα μαθήματά μου.",
-        "transcription": "káno",
-        "emoji": "🛠️",
+        "id": "el:alloiono:verb",
+        "word": "αλλοιώνω",
+        "level": "B1",
+        "definition": "Μεταβάλλω προς το χειρότερο την ποιότητα ή το περιεχόμενο.",
+        "example": "Η υγρασία αλλοιώνει τα τρόφιμα.",
+        "transcription": "alloiono",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "κάνω + αιτιατική",
-        "common_mistake": "❌ Κάνω για τα μαθήματά μου. ➜ ✅ Κάνω τα μαθήματά μου.",
-        "slot_level": "B2",
-        "review": true
+        "pattern": "αλλοιώνω + αιτιατική",
+        "common_mistake": "❌ Αλλοιώνω σε τα τρόφιμα. ➜ ✅ Αλλοιώνω τα τρόφιμα.",
+        "slot_level": "B1",
+        "review": false
       },
-      "C1": {
-        "id": "el:leo:verb",
-        "word": "λέω",
-        "level": "A1",
-        "definition": "εκφράζω με λέξεις",
-        "example": "Λέω την αλήθεια στον φίλο μου.",
-        "transcription": "léo",
-        "emoji": "🗣️",
+      "B2": {
+        "id": "el:parameno:verb",
+        "word": "παραμένω",
+        "level": "A2",
+        "definition": "Μένω στο ίδιο μέρος ή στην ίδια κατάσταση.",
+        "example": "Μείναμε στο ξενοδοχείο.",
+        "transcription": "paraméno",
+        "emoji": "⏳",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "λέω + αιτιατική (πράγμα) + σε / αδύνατος τύπος (πρόσωπο)",
-        "common_mistake": "❌ Λέω για αυτόν την αλήθεια. ➔ ✅ Του λέω την αλήθεια.",
-        "slot_level": "C1",
+        "pattern": "παραμένω + σε + αιτιατική",
+        "common_mistake": "❌ Μείναμε για το ξενοδοχείο. ➜ ✅ Μείναμε στο ξενοδοχείο.",
+        "slot_level": "B2",
         "review": true
       },
-      "C2": {
-        "id": "el:fainomai:verb",
-        "word": "φαίνομαι",
+      "C1": {
+        "id": "el:agorazo:verb",
+        "word": "αγοράζω",
         "level": "A1",
-        "definition": "δίνω την εντύπωση ότι είμαι κάτι",
-        "example": "Φαίνεται κουρασμένος.",
-        "transcription": "faínomai",
-        "emoji": "👀",
+        "definition": "αποκτώ κάτι πληρώνοντας",
+        "example": "Αγοράζω ένα νέο αυτοκίνητο.",
+        "transcription": "agorázo",
+        "emoji": "🛒",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "case": "nominative",
-        "pattern": "φαίνομαι + ονομαστική",
-        "common_mistake": "❌ Φαίνεται κουρασμένο. ➜ ✅ Φαίνεται κουρασμένος.",
+        "case": "accusative",
+        "pattern": "αγοράζω + αιτιατική",
+        "common_mistake": "❌ Αγοράζω για ένα βιβλίο. ➜ ✅ Αγοράζω ένα βιβλίο.",
+        "antonyms": [
+          "πουλάω"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:miso:verb",
+        "word": "μισώ",
+        "level": "A1",
+        "definition": "νιώθω έντονη απέχθεια για κάτι",
+        "example": "Μισώ το κρύο.",
+        "transcription": "misó",
+        "emoji": "😡",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "μισώ + αιτιατική",
+        "common_mistake": "❌ Μισώ για το κρύο. ➜ ✅ Μισώ το κρύο.",
+        "antonyms": [
+          "αγαπάω"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -2600,83 +2547,77 @@
         "review": true
       },
       "B1": {
-        "id": "el:voithao:verb",
-        "word": "βοηθάω",
-        "level": "A1",
-        "definition": "προσφέρω συνδρομή σε κάποιον",
-        "example": "Βοηθάω τη μητέρα μου στην κουζίνα.",
-        "transcription": "voitháo",
-        "emoji": "🤝",
+        "id": "el:dioiko:verb",
+        "word": "διοικώ",
+        "level": "B1",
+        "definition": "Έχω την ηγεσία και διεύθυνση ενός οργανισμού.",
+        "example": "Ο στρατηγός διοικεί το στράτευμα.",
+        "transcription": "dioiko",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "βοηθάω + αιτιατική",
-        "common_mistake": "❌ Βοηθάω με τη μητέρα. ➜ ✅ Βοηθάω τη μητέρα.",
+        "pattern": "διοικώ + αιτιατική",
+        "common_mistake": "❌ Διοικώ σε την εταιρεία. ➜ ✅ Διοικώ την εταιρεία.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
-        "id": "el:ftano:verb",
-        "word": "φτάνω",
-        "level": "A1",
-        "definition": "Φθάνω στον προορισμό.",
-        "example": "Φτάνω στον σταθμό σε δέκα λεπτά.",
-        "transcription": "ftáno",
-        "emoji": "🛬",
-        "preposition": "σε",
+        "id": "el:diatiro:verb",
+        "word": "διατηρώ",
+        "level": "B1",
+        "definition": "Κρατώ κάτι στην αρχική του κατάσταση χωρίς αλλαγή.",
+        "example": "Διατηρώ την ψυχραιμία μου στις δυσκολίες.",
+        "transcription": "diatiro",
+        "preposition": "none",
         "prepositions": [
-          "σε"
+          "none"
         ],
         "case": "accusative",
-        "pattern": "φτάνω + σε + αιτιατική",
-        "common_mistake": "❌ Φτάνω σε το αεροδρόμιο χωρίς άρθρο. ➜ ✅ Φτάνω στο αεροδρόμιο.",
-        "antonyms": [
-          "φεύγω"
-        ],
+        "pattern": "διατηρώ + αιτιατική",
+        "common_mistake": "❌ Διατηρώ για την ψυχραιμία. ➜ ✅ Διατηρώ την ψυχραιμία.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:magireyo:verb",
-        "word": "μαγειρεύω",
+        "id": "el:episkeyazo:verb",
+        "word": "επισκευάζω",
         "level": "A1",
-        "definition": "ετοιμάζω φαγητό",
-        "example": "Μαγειρεύω κρέας με πατάτες.",
-        "transcription": "mageireúo",
-        "emoji": "🍳",
+        "definition": "διορθώνω κάτι που είναι χαλασμένο",
+        "example": "Επισκευάζω το ποδήλατο.",
+        "transcription": "episkeuázo",
+        "emoji": "🛠️",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "μαγειρεύω + αιτιατική",
-        "common_mistake": "❌ Μαγειρεύω για το φαγητό. ➜ ✅ Μαγειρεύω το φαγητό.",
+        "pattern": "επισκευάζω + αιτιατική",
+        "common_mistake": "❌ Επισκευάζω για το ποδήλατο. ➜ ✅ Επισκευάζω το ποδήλατο.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:amfisvito:verb",
-        "word": "αμφισβητώ",
-        "level": "C2",
-        "definition": "Αρνούμαι ή αντιλέγω σε κάτι",
-        "example": "Ο δικηγόρος αμφισβητεί τα ευρήματα.",
-        "transcription": "amfisvitó",
-        "emoji": "🗣️",
-        "preposition": "none",
+        "id": "el:sikonomai:verb",
+        "word": "σηκώνομαι",
+        "level": "A1",
+        "definition": "στέκομαι όρθιος από τη θέση μου",
+        "example": "Σηκώθηκε από την καρέκλα.",
+        "transcription": "sikónomai",
+        "emoji": "🧍",
+        "preposition": "από",
         "prepositions": [
-          "none"
+          "από"
         ],
         "case": "accusative",
-        "pattern": "αμφισβητώ + αιτιατική",
-        "common_mistake": "❌ Αμφισβητώ για τα ευρήματα. ➜ ✅ Αμφισβητώ τα ευρήματα.",
-        "derivatives": [
-          "αμφισβήτηση (noun)",
-          "αμφιλεγόμενος (adjective)"
+        "pattern": "σηκώνομαι + από + αιτιατική",
+        "common_mistake": "❌ Σηκώνομαι σε τις οκτώ. ➜ ✅ Σηκώνομαι στις οκτώ.",
+        "antonyms": [
+          "κάθομαι"
         ],
         "slot_level": "C2",
-        "review": false
+        "review": true
       }
     },
     "2027-09-24": {
@@ -2720,79 +2661,77 @@
         "review": true
       },
       "B1": {
-        "id": "el:apolamvano:verb",
-        "word": "απολαμβάνω",
-        "level": "A1",
-        "definition": "νιώθω μεγάλη ευχαρίστηση από κάτι",
-        "example": "Απολαμβάνω τον πρωινό μου καφέ.",
-        "transcription": "apolamváno",
-        "emoji": "😌",
+        "id": "el:diatiro:verb",
+        "word": "διατηρώ",
+        "level": "B1",
+        "definition": "Κρατώ κάτι στην αρχική του κατάσταση χωρίς αλλαγή.",
+        "example": "Διατηρώ την ψυχραιμία μου στις δυσκολίες.",
+        "transcription": "diatiro",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "απολαμβάνω + αιτιατική",
-        "common_mistake": "❌ Απολαμβάνω από τον καφέ. ➜ ✅ Απολαμβάνω τον καφέ.",
+        "pattern": "διατηρώ + αιτιατική",
+        "common_mistake": "❌ Διατηρώ για την ψυχραιμία. ➜ ✅ Διατηρώ την ψυχραιμία.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
-        "id": "el:apodechomai:verb",
-        "word": "αποδέχομαι",
-        "level": "A2",
-        "definition": "Συμφωνώ να πάρω ή να λάβω κάτι.",
-        "example": "Αποδέχομαι την πρόταση συνεργασίας.",
-        "transcription": "apodéchomai",
-        "emoji": "✅",
+        "id": "el:engyomai:verb",
+        "word": "εγγυώμαι",
+        "level": "B1",
+        "definition": "Αναλαμβάνω την ευθύνη για την εκπλήρωση υποχρέωσης.",
+        "example": "Η εταιρεία εγγυάται την ποιότητα των προϊόντων.",
+        "transcription": "engyomai",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "αποδέχομαι + αιτιατική",
-        "common_mistake": "❌ Αποδέχομαι σε την πρόταση. ➜ ✅ Αποδέχομαι την πρόταση.",
+        "pattern": "εγγυώμαι + αιτιατική",
+        "common_mistake": "❌ Εγγυώμαι για την ποιότητα (used informally, formal is direct accusative). ➜ ✅ Εγγυώμαι την ποιότητα.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:paraitoymai:verb",
-        "word": "παραιτούμαι",
-        "level": "A2",
-        "definition": "Φεύγω επίσημα από μια δουλειά από επιλογή.",
-        "example": "Ο υπουργός παραιτήθηκε από τη θέση του.",
-        "transcription": "paraitoúmai",
-        "emoji": "🚪",
-        "preposition": "από",
-        "prepositions": [
-          "από"
-        ],
-        "case": "accusative",
-        "pattern": "παραιτούμαι + από + αιτιατική",
-        "common_mistake": "❌ Παραιτούμαι σε τη θέση. ➜ ✅ Παραιτούμαι από τη θέση.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:anairo:verb",
-        "word": "αναιρώ",
-        "level": "C2",
-        "definition": "Ακυρώνω ή καθιστώ κάτι ανίσχυρο.",
-        "example": "Ο υπουργός αναίρεσε την προηγούμενη απόφασή του.",
-        "transcription": "anairó",
-        "emoji": "❌",
+        "id": "el:poulao:verb",
+        "word": "πουλάω",
+        "level": "A1",
+        "definition": "δίνω κάτι έναντι χρημάτων",
+        "example": "Πουλάω το παλιό μου σπίτι.",
+        "transcription": "pouláo",
+        "emoji": "🏷️",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "αναιρώ + αιτιατική",
-        "common_mistake": "❌ Αναιρώ από την απόφαση. ➜ ✅ Αναιρώ την απόφαση.",
-        "derivatives": [
-          "ακύρωση (noun)"
+        "pattern": "πουλάω + αιτιατική",
+        "common_mistake": "❌ Πουλάω από το σπίτι. ➜ ✅ Πουλάω το σπίτι.",
+        "antonyms": [
+          "αγοράζω"
         ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:diacheirizomai:verb",
+        "word": "διαχειρίζομαι",
+        "level": "A1",
+        "definition": "διοικώ ή κατευθύνω μια υπόθεση",
+        "example": "Διαχειρίζομαι τα οικονομικά της εταιρείας.",
+        "transcription": "diacheirízomai",
+        "emoji": "📊",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "διαχειρίζομαι + αιτιατική",
+        "common_mistake": "❌ Διαχειρίζομαι με τα οικονομικά. ➜ ✅ Διαχειρίζομαι τα οικονομικά.",
         "slot_level": "C2",
-        "review": false
+        "review": true
       }
     },
     "2027-09-25": {
@@ -2833,83 +2772,78 @@
         "review": true
       },
       "B1": {
-        "id": "el:xechnao:verb",
-        "word": "ξεχνάω",
-        "level": "A1",
-        "definition": "χάνω από τη μνήμη μου",
-        "example": "Ξεχνάω πάντα τα κλειδιά μου.",
-        "transcription": "xechnáo",
-        "emoji": "💭",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "ξεχνάω + αιτιατική",
-        "common_mistake": "❌ Ξέχασα για τα κλειδιά μου. ➜ ✅ Ξέχασα τα κλειδιά μου.",
-        "antonyms": [
-          "θυμάμαι"
-        ],
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "el:diavazo:verb",
-        "word": "διαβάζω",
-        "level": "A1",
-        "definition": "κατανοώ γραπτό κείμενο",
-        "example": "Διαβάζω ένα ενδιαφέρον βιβλίο.",
-        "transcription": "diavázo",
-        "emoji": "📖",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "διαβάζω + αιτιατική",
-        "common_mistake": "❌ Διαβάζω για το βιβλίο. ➜ ✅ Διαβάζω το βιβλίο.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "el:ependyo:verb",
-        "word": "επενδύω",
-        "level": "A2",
-        "definition": "Βάζω χρήματα σε κάτι περιμένοντας μελλοντική απόδοση.",
-        "example": "Η εταιρεία επενδύει στις νέες τεχνολογίες.",
-        "transcription": "ependýo",
-        "emoji": "📈",
+        "id": "el:stochevo:verb",
+        "word": "στοχεύω",
+        "level": "B1",
+        "definition": "Κατευθύνω την προσπάθειά μου προς έναν σκοπό.",
+        "example": "Στοχεύουμε στην αύξηση των πωλήσεων.",
+        "transcription": "stochevo",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "επενδύω + [αιτιατική] + σε + αιτιατική",
-        "common_mistake": "❌ Επενδύω για τις νέες τεχνολογίες. ➜ ✅ Επενδύει στις νέες τεχνολογίες.",
+        "pattern": "στοχεύω + σε + αιτιατική",
+        "common_mistake": "❌ Στοχεύω για την αύξηση. ➜ ✅ Στοχεύω στην αύξηση.",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "el:areso:verb",
+        "word": "αρέσω",
+        "level": "A1",
+        "definition": "Προκαλώ ευχάριστο συναισθήμα σε κάποιον.",
+        "example": "Μου αρέσει η κλασική μουσική.",
+        "transcription": "aréso",
+        "emoji": "👍",
+        "preposition": "σε",
+        "prepositions": [
+          "σε"
+        ],
+        "case": "accusative",
+        "pattern": "μου / σου / σε + αιτιατική + αρέσει + ονομαστική",
+        "common_mistake": "❌ Αρέσω την μουσική. ➔ ✅ Μου αρέσει η μουσική.",
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "el:empisteyomai:verb",
+        "word": "εμπιστεύομαι",
+        "level": "A2",
+        "definition": "Έχω εμπιστοσύνη στην ειλικρίνεια και την αξιοπιστία κάποιου.",
+        "example": "Εμπιστεύομαι τον γιατρό μου πλήρως.",
+        "transcription": "empisteúomai",
+        "emoji": "🤝",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "εμπιστεύομαι + αιτιατική",
+        "common_mistake": "❌ Εμπιστεύομαι σε τον γιατρό. ➜ ✅ Εμπιστεύομαι τον γιατρό μου.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:katigoro:verb",
-        "word": "κατηγορώ",
-        "level": "C2",
-        "definition": "Αποδίδω μια ιδιότητα σε ένα υποκείμενο",
-        "example": "Κατηγορούν τον υπάλληλο για την κλοπή.",
-        "transcription": "katigoró",
-        "emoji": "🗣️",
-        "preposition": "για",
+        "id": "el:pethaino:verb",
+        "word": "πεθαίνω",
+        "level": "A1",
+        "definition": "χάνω τη ζωή μου",
+        "example": "Πέθανε από γηρατειά.",
+        "transcription": "pethaíno",
+        "emoji": "🥀",
+        "preposition": "από",
         "prepositions": [
-          "για"
+          "από"
         ],
         "case": "accusative",
-        "pattern": "κατηγορώ + αιτιατική + [για + αιτιατική]",
-        "common_mistake": "❌ Κατηγορώ τον υπάλληλο από την κλοπή. ➜ ✅ Κατηγορώ τον υπάλληλο για την κλοπή.",
-        "derivatives": [
-          "κατηγόρημα (noun)",
-          "κατηγορηματικός (adjective)"
+        "pattern": "πεθαίνω + από + αιτιατική",
+        "common_mistake": "❌ Πεθαίνω από της ζέστης. ➜ ✅ Πεθαίνω από τη ζέστη.",
+        "antonyms": [
+          "ζω"
         ],
         "slot_level": "C2",
-        "review": false
+        "review": true
       }
     },
     "2027-09-26": {
@@ -2953,74 +2887,79 @@
         "review": true
       },
       "B1": {
-        "id": "el:aporripto:verb",
-        "word": "απορρίπτω",
-        "level": "A2",
-        "definition": "Αρνούμαι μια προσφορά ή ένα αίτημα.",
-        "example": "Το δικαστήριο απέρριψε την αίτηση.",
-        "transcription": "aporrípto",
-        "emoji": "👎",
+        "id": "el:engyomai:verb",
+        "word": "εγγυώμαι",
+        "level": "B1",
+        "definition": "Αναλαμβάνω την ευθύνη για την εκπλήρωση υποχρέωσης.",
+        "example": "Η εταιρεία εγγυάται την ποιότητα των προϊόντων.",
+        "transcription": "engyomai",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "απορρίπτω + αιτιατική",
-        "common_mistake": "❌ Απορρίπτω από την αίτηση. ➜ ✅ Απορρίπτω την αίτηση.",
+        "pattern": "εγγυώμαι + αιτιατική",
+        "common_mistake": "❌ Εγγυώμαι για την ποιότητα (used informally, formal is direct accusative). ➜ ✅ Εγγυώμαι την ποιότητα.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
-        "id": "el:frontizo:verb",
-        "word": "φροντίζω",
-        "level": "A2",
-        "definition": "Προσέχω κάποιον ή κάτι.",
-        "example": "Η γιαγιά φροντίζει τα εγγόνια της.",
-        "transcription": "frontízo",
-        "emoji": "👶",
-        "preposition": "για",
+        "id": "el:xypnao:verb",
+        "word": "ξυπνάω",
+        "level": "A1",
+        "definition": "σταματώ να κοιμάμαι",
+        "example": "Ξυπνάω στις επτά το πρωί.",
+        "transcription": "xypnáo",
+        "emoji": "⏰",
+        "preposition": "στις",
         "prepositions": [
-          "για"
+          "στις"
         ],
         "case": "accusative",
-        "pattern": "φροντίζω + αιτιατική / [για + αιτιατική]",
-        "common_mistake": "❌ Φροντίζω με τα παιδιά. ➜ ✅ Φροντίζω τα παιδιά.",
+        "pattern": "ξυπνάω + στις + ώρα",
+        "common_mistake": "❌ Ξυπνάω σε επτά το πρωί. ➜ ✅ Ξυπνάω στις επτά το πρωί.",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:parameno:verb",
-        "word": "παραμένω",
-        "level": "A2",
-        "definition": "Μένω στο ίδιο μέρος ή στην ίδια κατάσταση.",
-        "example": "Μείναμε στο ξενοδοχείο.",
-        "transcription": "paraméno",
-        "emoji": "⏳",
-        "preposition": "σε",
-        "prepositions": [
-          "σε"
-        ],
-        "case": "accusative",
-        "pattern": "παραμένω + σε + αιτιατική",
-        "common_mistake": "❌ Μείναμε για το ξενοδοχείο. ➜ ✅ Μείναμε στο ξενοδοχείο.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:simaino:verb",
-        "word": "σημαίνω",
+        "id": "el:miso:verb",
+        "word": "μισώ",
         "level": "A1",
-        "definition": "έχω μια συγκεκριμένη σημασία",
-        "example": "Τι σημαίνει αυτή η λέξη;",
-        "transcription": "simaíno",
-        "emoji": "💡",
+        "definition": "νιώθω έντονη απέχθεια για κάτι",
+        "example": "Μισώ το κρύο.",
+        "transcription": "misó",
+        "emoji": "😡",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "σημαίνω + αιτιατική",
-        "common_mistake": "❌ Τι σημαίνει για αυτή τη λέξη; ➜ ✅ Τι σημαίνει αυτή η λέξη;",
+        "pattern": "μισώ + αιτιατική",
+        "common_mistake": "❌ Μισώ για το κρύο. ➜ ✅ Μισώ το κρύο.",
+        "antonyms": [
+          "αγαπάω"
+        ],
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:vazo:verb",
+        "word": "βάζω",
+        "level": "A1",
+        "definition": "τοποθετώ κάτι σε ένα μέρος",
+        "example": "Βάζω το παλτό μου.",
+        "transcription": "vázo",
+        "emoji": "📥",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "βάζω + αιτιατική",
+        "common_mistake": "❌ Βάζω για το παλτό μου. ➜ ✅ Βάζω το παλτό μου.",
+        "antonyms": [
+          "βγάζω"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -3069,74 +3008,76 @@
         "review": true
       },
       "B1": {
-        "id": "el:chreiazomai:verb",
-        "word": "χρειάζομαι",
-        "level": "A1",
-        "definition": "έχω ανάγκη από κάτι",
-        "example": "Χρειάζομαι περισσότερο χρόνο.",
-        "transcription": "chreiázomai",
-        "emoji": "🤲",
+        "id": "el:diamorfono:verb",
+        "word": "διαμορφώνω",
+        "level": "B1",
+        "definition": "Δίνω συγκεκριμένη μορφή ή χαρακτήρα σε κάτι.",
+        "example": "Η παιδεία διαμορφώνει τον χαρακτήρα του ανθρώπου.",
+        "transcription": "diamorfono",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "χρειάζομαι + αιτιατική",
-        "common_mistake": "❌ Χρειάζομαι για νερό. ➜ ✅ Χρειάζομαι νερό.",
+        "pattern": "διαμορφώνω + αιτιατική",
+        "common_mistake": "❌ Διαμορφώνω σε τον χαρακτήρα. ➜ ✅ Διαμορφώνω τον χαρακτήρα.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
-        "id": "el:symmetecho:verb",
-        "word": "συμμετέχω",
+        "id": "el:agapo:verb",
+        "word": "αγαπώ",
+        "level": "A1",
+        "definition": "Νιώθω έντονο συναίσθημα στοργής για κάποιον ή κάτι.",
+        "example": "Αγαπώ την οικογένειά μου.",
+        "transcription": "agapó",
+        "emoji": "❤️",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "αγαπώ + αιτιατική",
+        "common_mistake": "❌ Αγαπώ για την οικογένειά μου. ➜ ✅ Αγαπώ την οικογένειά μου.",
+        "antonyms": [
+          "μισώ"
+        ],
+        "slot_level": "B2",
+        "review": true
+      },
+      "C1": {
+        "id": "el:dimioyrgo:verb",
+        "word": "δημιουργώ",
         "level": "A2",
-        "definition": "Γίνομαι μέλος μιας ομάδας ή οργανισμού.",
-        "example": "Συμμετέχω στον αθλητικό αγώνα.",
-        "transcription": "symmetécho",
-        "emoji": "➕",
+        "definition": "Φτιάχνω κάτι καινούριο.",
+        "example": "Ο καλλιτέχνης δημιουργεί ένα πίνακα.",
+        "transcription": "dimiourgó",
+        "emoji": "✨",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "δημιουργώ + αιτιατική",
+        "common_mistake": "❌ Δημιουργώ για ένα πίνακα. ➜ ✅ Δημιουργώ έναν πίνακα.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "el:zo:verb",
+        "word": "ζω",
+        "level": "A1",
+        "definition": "βρίσκομαι στη ζωή, κατοικώ",
+        "example": "Ζω στην Αθήνα εδώ και δέκα χρόνια.",
+        "transcription": "zo",
+        "emoji": "🏠",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "συμμετέχω + σε + αιτιατική",
-        "common_mistake": "❌ Συμμετέχω με τον αγώνα. ➜ ✅ Συμμετέχω στον αγώνα.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "el:diekdiko:verb",
-        "word": "διεκδικώ",
-        "level": "A2",
-        "definition": "Ζητάω επίσημα χρήματα που μου οφείλονται, ειδικά ασφάλεια.",
-        "example": "Οι εργαζόμενοι διεκδικούν καλύτερους μισθούς.",
-        "transcription": "diekdikó",
-        "emoji": "📜",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "διεκδικώ + αιτιατική",
-        "common_mistake": "❌ Διεκδικώ για καλύτερους μισθούς. ➜ ✅ Διεκδικώ καλύτερους μισθούς.",
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:kano:verb",
-        "word": "κάνω",
-        "level": "A1",
-        "definition": "πράττω ή κατασκευάζω κάτι",
-        "example": "Κάνω τα μαθήματά μου.",
-        "transcription": "káno",
-        "emoji": "🛠️",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "κάνω + αιτιατική",
-        "common_mistake": "❌ Κάνω για τα μαθήματά μου. ➜ ✅ Κάνω τα μαθήματά μου.",
+        "pattern": "ζω + σε + αιτιατική",
+        "common_mistake": "❌ Ζω με Αθήνα. ➔ ✅ Ζω στην Αθήνα.",
         "slot_level": "C2",
         "review": true
       }
@@ -3179,6 +3120,61 @@
         "review": true
       },
       "B1": {
+        "id": "el:dievthyno:verb",
+        "word": "διευθύνω",
+        "level": "B1",
+        "definition": "Καθοδηγώ τη λειτουργία ενός οργανισμού ή ορχήστρας.",
+        "example": "Ο διευθυντής διευθύνει το σχολείο.",
+        "transcription": "dievthyno",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "διευθύνω + αιτιατική",
+        "common_mistake": "❌ Διευθύνω για το σχολείο. ➜ ✅ Διευθύνω το σχολείο.",
+        "slot_level": "B1",
+        "review": false
+      },
+      "B2": {
+        "id": "el:melei:verb",
+        "word": "μέλει",
+        "level": "B2",
+        "definition": "Ενδιαφέρει ή απασχολεί κάποιον ένα ζήτημα.",
+        "example": "Δεν του μέλει των συνεπειών.",
+        "transcription": "melei",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "genitive",
+        "pattern": "μέλει + [μοι] + γενική",
+        "common_mistake": "❌ Δεν με μέλει για τις συνέπειες (informal 'με μέλει για' exists, formal is genitive). ➜ ✅ Δεν του μέλει των συνεπειών.",
+        "derivatives": [
+          "μέλημα (noun)"
+        ],
+        "slot_level": "B2",
+        "review": false
+      },
+      "C1": {
+        "id": "el:analamvano:verb",
+        "word": "αναλαμβάνω",
+        "level": "A2",
+        "definition": "Αποδέχομαι μια ευθύνη ή μια εργασία.",
+        "example": "Αναλαμβάνω την ευθύνη για το λάθος.",
+        "transcription": "analamváno",
+        "emoji": "💪",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "case": "accusative",
+        "pattern": "αναλαμβάνω + αιτιατική",
+        "common_mistake": "❌ Αναλαμβάνω για την ευθύνη. ➜ ✅ Αναλαμβάνω την ευθύνη.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
         "id": "el:epilego:verb",
         "word": "επιλέγω",
         "level": "A1",
@@ -3193,66 +3189,6 @@
         "case": "accusative",
         "pattern": "επιλέγω + μεταξύ + γενική",
         "common_mistake": "❌ Επιλέγω από δύο λύσεις. ➜ ✅ Επιλέγω μεταξύ δύο λύσεων.",
-        "slot_level": "B1",
-        "review": true
-      },
-      "B2": {
-        "id": "el:dimioyrgo:verb",
-        "word": "δημιουργώ",
-        "level": "A2",
-        "definition": "Φτιάχνω κάτι καινούριο.",
-        "example": "Ο καλλιτέχνης δημιουργεί ένα πίνακα.",
-        "transcription": "dimiourgó",
-        "emoji": "✨",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "δημιουργώ + αιτιατική",
-        "common_mistake": "❌ Δημιουργώ για ένα πίνακα. ➜ ✅ Δημιουργώ έναν πίνακα.",
-        "slot_level": "B2",
-        "review": true
-      },
-      "C1": {
-        "id": "el:feygo:verb",
-        "word": "φεύγω",
-        "level": "A1",
-        "definition": "αποχωρώ από έναν τόπο",
-        "example": "Φεύγω από τη δουλειά στις πέντε.",
-        "transcription": "feúgo",
-        "emoji": "🛫",
-        "preposition": "από",
-        "prepositions": [
-          "από"
-        ],
-        "case": "accusative",
-        "pattern": "φεύγω + από + αιτιατική",
-        "common_mistake": "❌ Φεύγω εκ τη δουλειά. ➜ ✅ Φεύγω από τη δουλειά.",
-        "antonyms": [
-          "φτάνω"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "el:chano:verb",
-        "word": "χάνω",
-        "level": "A1",
-        "definition": "δεν έχω πια κάτι στην κατοχή μου",
-        "example": "Έχασα το τρένο των εννέα.",
-        "transcription": "cháno",
-        "emoji": "🔍",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "case": "accusative",
-        "pattern": "χάνω + αιτιατική",
-        "common_mistake": "❌ Χάνω από το τρένο. ➜ ✅ Χάνω το τρένο.",
-        "antonyms": [
-          "βρίσκω"
-        ],
         "slot_level": "C2",
         "review": true
       }
@@ -3296,74 +3232,77 @@
         "review": true
       },
       "B1": {
-        "id": "el:diekdiko:verb",
-        "word": "διεκδικώ",
-        "level": "A2",
-        "definition": "Ζητάω επίσημα χρήματα που μου οφείλονται, ειδικά ασφάλεια.",
-        "example": "Οι εργαζόμενοι διεκδικούν καλύτερους μισθούς.",
-        "transcription": "diekdikó",
-        "emoji": "📜",
+        "id": "el:syntiro:verb",
+        "word": "συντηρώ",
+        "level": "B1",
+        "definition": "Φροντίζω για τη διατήρηση και επισκευή εξοπλισμού/κτιρίου.",
+        "example": "Ο τεχνικός συντηρεί τα μηχανήματα.",
+        "transcription": "syntiro",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "διεκδικώ + αιτιατική",
-        "common_mistake": "❌ Διεκδικώ για καλύτερους μισθούς. ➜ ✅ Διεκδικώ καλύτερους μισθούς.",
+        "pattern": "συντηρώ + αιτιατική",
+        "common_mistake": "❌ Συντηρώ σε τα μηχανήματα. ➜ ✅ Συντηρώ τα μηχανήματα.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
-        "id": "el:epitrepo:verb",
-        "word": "επιτρέπω",
-        "level": "A2",
-        "definition": "Αφήνω κάποιον να κάνει κάτι.",
-        "example": "Ο φύλακας επιτρέπει την είσοδο στους επισκέπτες.",
-        "transcription": "epitrépo",
-        "emoji": "✅",
+        "id": "el:exago:verb",
+        "word": "εξάγω",
+        "level": "B2",
+        "definition": "Πουλώ και στέλνω εμπορεύματα στο εξωτερικό.",
+        "example": "Η χώρα εξάγει ελαιόλαδο στην Ευρώπη.",
+        "transcription": "exago",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "επιτρέπω + αιτιατική + [σε + αιτιατική]",
-        "common_mistake": "❌ Επιτρέπω για τους επισκέπτες. ➜ ✅ Επιτρέπω στους επισκέπτες.",
+        "pattern": "εξάγω + αιτιατική + [σε + αιτιατική]",
+        "common_mistake": "❌ Εξάγω για την Ευρώπη. ➜ ✅ Εξάγει ελαιόλαδο στην Ευρώπη.",
+        "derivatives": [
+          "εξαγωγή (noun)"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
-        "id": "el:echo:verb",
-        "word": "έχω",
-        "level": "A1",
-        "definition": "ρήμα που δηλώνει κατοχή",
-        "example": "Έχω ένα βιβλίο.",
-        "transcription": "écho",
-        "emoji": "🤲",
+        "id": "el:diakindynevo:verb",
+        "word": "διακινδυνεύω",
+        "level": "B2",
+        "definition": "Εκθέτω κάτι πολύτιμο σε κίνδυνο.",
+        "example": "Ο πυροσβέστης διακινδυνεύει τη ζωή του.",
+        "transcription": "diakindynevo",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "έχω + αιτιατική",
-        "common_mistake": "❌ Έχω για ένα βιβλίο. ➜ ✅ Έχω ένα βιβλίο.",
+        "pattern": "διακινδυνεύω + αιτιατική",
+        "common_mistake": "❌ Διακινδυνεύω με τη ζωή. ➜ ✅ Διακινδυνεύω τη ζωή μου.",
+        "derivatives": [
+          "διακινδύνευση (noun)"
+        ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:plyrono:verb",
-        "word": "πληρώνω",
+        "id": "el:katalavaino:verb",
+        "word": "καταλαβαίνω",
         "level": "A1",
-        "definition": "δίνω χρήματα για αγαθό",
-        "example": "Πλήρωσα δέκα ευρώ για τον καφέ.",
-        "transcription": "pliróno",
-        "emoji": "💳",
-        "preposition": "για",
+        "definition": "νοώ το νόημα μιας έννοιας",
+        "example": "Καταλαβαίνω το μάθημα.",
+        "transcription": "katalavaíno",
+        "emoji": "💡",
+        "preposition": "none",
         "prepositions": [
-          "για"
+          "none"
         ],
         "case": "accusative",
-        "pattern": "πληρώνω + αιτιατική + [για + αιτιατική]",
-        "common_mistake": "❌ Πληρώνω για τον λογαριασμό. ➜ ✅ Πληρώνω τον λογαριασμό.",
+        "pattern": "καταλαβαίνω + αιτιατική",
+        "common_mistake": "❌ Καταλαβαίνω για το μάθημα. ➜ ✅ Καταλαβαίνω το μάθημα.",
         "slot_level": "C2",
         "review": true
       }
@@ -3409,77 +3348,74 @@
         "review": true
       },
       "B1": {
-        "id": "el:archizo:verb",
-        "word": "αρχίζω",
-        "level": "A1",
-        "definition": "ξεκινώ μια δραστηριότητα",
-        "example": "Αρχίζω τη δουλειά στις εννέα.",
-        "transcription": "archízo",
-        "emoji": "▶️",
+        "id": "el:ekmetallevomai:verb",
+        "word": "εκμεταλλεύομαι",
+        "level": "B1",
+        "definition": "Αξιοποιώ μια ευκαιρία ή καταχρώμαι κάποιον προς όφελός μου.",
+        "example": "Εκμεταλλεύομαι την ευκαιρία για ταξίδι.",
+        "transcription": "ekmetallevomai",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
         "case": "accusative",
-        "pattern": "αρχίζω + αιτιατική",
-        "common_mistake": "❌ Αρχίζουμε για το μάθημα. ➜ ✅ Αρχίζουμε το μάθημα.",
-        "antonyms": [
-          "τελειώνω"
-        ],
+        "pattern": "εκμεταλλεύομαι + αιτιατική",
+        "common_mistake": "❌ Εκμεταλλεύομαι από την ευκαιρία. ➜ ✅ Εκμεταλλεύομαι την ευκαιρία.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
-        "id": "el:exetazo:verb",
-        "word": "εξετάζω",
-        "level": "A2",
-        "definition": "Σκέφτομαι κάτι προσεκτικά.",
-        "example": "Ο γιατρός εξετάζει τον ασθενή.",
-        "transcription": "exetázo",
-        "emoji": "🤔",
-        "preposition": "none",
+        "id": "el:aposyndeo:verb",
+        "word": "αποσυνδέω",
+        "level": "B2",
+        "definition": "Διακόπτω τη σύνδεση μεταξύ συσκευών ή εννοιών.",
+        "example": "Αποσυνδέω τη συσκευή από το ρεύμα.",
+        "transcription": "aposyndeo",
+        "preposition": "από",
         "prepositions": [
-          "none"
+          "από"
         ],
         "case": "accusative",
-        "pattern": "εξετάζω + αιτιατική",
-        "common_mistake": "❌ Εξετάζω για τον ασθενή. ➜ ✅ Εξετάζω τον ασθενή.",
+        "pattern": "αποσυνδέω + αιτιατική + [από + αιτιατική]",
+        "common_mistake": "❌ Αποσυνδέω με το ρεύμα. ➜ ✅ Αποσυνδέω από το ρεύμα.",
+        "derivatives": [
+          "αποσύνδεση (noun)"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
-        "id": "el:aporripto:verb",
-        "word": "απορρίπτω",
-        "level": "A2",
-        "definition": "Αρνούμαι μια προσφορά ή ένα αίτημα.",
-        "example": "Το δικαστήριο απέρριψε την αίτηση.",
-        "transcription": "aporrípto",
-        "emoji": "👎",
-        "preposition": "none",
+        "id": "el:prokalo:verb",
+        "word": "προκαλώ",
+        "level": "B1",
+        "definition": "Γίνομαι η αιτία να συμβεί κάτι ή προσκαλώ κάποιον σε αμφισβήτηση.",
+        "example": "Ο αθλητής προκάλεσε τον αντίπαλό του σε αγώνα.",
+        "transcription": "prokalo",
+        "preposition": "σε",
         "prepositions": [
-          "none"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "απορρίπτω + αιτιατική",
-        "common_mistake": "❌ Απορρίπτω από την αίτηση. ➜ ✅ Απορρίπτω την αίτηση.",
+        "pattern": "προκαλώ + αιτιατική + [σε + αιτιατική]",
+        "common_mistake": "❌ Προκαλώ για ζημιές. ➜ ✅ Προκαλώ ζημιές.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "el:koitazo:verb",
-        "word": "κοιτάζω",
+        "id": "el:elpizo:verb",
+        "word": "ελπίζω",
         "level": "A1",
-        "definition": "στρέφω το βλέμμα σε κάτι",
-        "example": "Κοιτάζω τη θάλασσα από το μπαλκόνι.",
-        "transcription": "koitázo",
-        "emoji": "👀",
-        "preposition": "none",
+        "definition": "προσδοκώ κάτι καλό στο μέλλον",
+        "example": "Ελπίζω σε μια καλύτερη ζωή.",
+        "transcription": "elpízo",
+        "emoji": "🤞",
+        "preposition": "σε",
         "prepositions": [
-          "none"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "κοιτάζω + αιτιατική",
-        "common_mistake": "❌ Κοιτάζω σε εσένα. ➔ ✅ Σε κοιτάζω / Κοιτάζω εσένα.",
+        "pattern": "ελπίζω + σε + αιτιατική",
+        "common_mistake": "❌ Ελπίζω για μια καλύτερη ζωή. ➜ ✅ Ελπίζω σε μια καλύτερη ζωή.",
         "slot_level": "C2",
         "review": true
       }

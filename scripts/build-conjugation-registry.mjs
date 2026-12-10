@@ -138,7 +138,7 @@ function main() {
   // Compact index: id -> {lang, infinitive, concept, table} for the embed.
   const index = {};
   for (const e of entries) {
-    index[e.id] = { lang: e.lang, infinitive: e.infinitive, concept: e.concept, notes: e.notes, table: e.table };
+    index[e.id] = { lang: e.lang, infinitive: e.infinitive, form: e.form, form_label: e.form_label, concept: e.concept, notes: e.notes, table: e.table };
   }
 
   if (check) {

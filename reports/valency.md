@@ -2,74 +2,74 @@
 
 Generated: 2026-12-10
 
-Entries with `valency`: **5030**
-Entries with a complement-taking transitivity but no `valency`: **10** (report-only)
+Entries with `valency`: **4958**
+Entries with a complement-taking transitivity but no `valency`: **163** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
 
 | Language | Entries with valency |
 | --- | ---: |
-| `ba` | 126 |
+| `ba` | 196 |
 | `br` | 114 |
-| `cv` | 92 |
-| `de` | 381 |
+| `cv` | 99 |
+| `de` | 317 |
 | `el` | 298 |
 | `en` | 1782 |
-| `es` | 221 |
+| `es` | 222 |
 | `fr` | 546 |
-| `hy` | 191 |
+| `hy` | 115 |
 | `it` | 355 |
 | `ka` | 192 |
 | `pt` | 209 |
 | `ru` | 355 |
-| `tt` | 168 |
+| `tt` | 158 |
 
 ## Coverage by form
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 266 |
+| `idiom` | 258 |
 | `phrasal_verb` | 37 |
 | `phrase` | 16 |
-| `verb` | 4711 |
+| `verb` | 4647 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1489 |
-| A2 | 1327 |
-| B1 | 713 |
-| B2 | 535 |
-| C1 | 413 |
-| C2 | 553 |
+| A1 | 1494 |
+| A2 | 1412 |
+| B1 | 712 |
+| B2 | 513 |
+| C1 | 369 |
+| C2 | 458 |
 
 ## Pattern frequency
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3230 |
-| `sb` | 455 |
-| `sb/sth` | 448 |
+| `sth` | 3159 |
+| `sb` | 453 |
+| `sb/sth` | 449 |
 | `to-infinitive` | 158 |
-| `sth to sb` | 152 |
+| `sth to sb` | 153 |
 | `that-clause` | 151 |
-| `sb sth` | 79 |
+| `sb sth` | 82 |
 | `adj` | 72 |
-| `to sth` | 65 |
+| `to sth` | 63 |
 | `in sth` | 57 |
-| `to sb` | 47 |
+| `to sb` | 50 |
+| `with sb` | 46 |
 | `on sth` | 45 |
-| `with sb` | 43 |
-| `on sb/sth` | 34 |
 | `gerund` | 33 |
+| `on sb/sth` | 30 |
 | `to a place` | 30 |
-| `with sth` | 30 |
-| `sb to do sth` | 29 |
-| `about sb/sth` | 27 |
+| `with sth` | 29 |
+| `sb to do sth` | 28 |
 | `in a place` | 26 |
-| `to sb/sth` | 24 |
+| `to sb/sth` | 26 |
+| `about sb/sth` | 23 |
 | `for sth` | 22 |
 | `from sth` | 21 |
 | `into sth` | 17 |
@@ -83,16 +83,16 @@ Invalid patterns or transitivity conflicts: **0**
 | `bare infinitive` | 12 |
 | `of sb/sth` | 12 |
 | `of sth` | 10 |
-| `from sb/sth` | 8 |
+| `from sb/sth` | 9 |
 | `at sb` | 7 |
 | `sth with sth` | 7 |
-| `against sth` | 6 |
-| `out of sth` | 6 |
 | `sb do sth` | 6 |
 | `sth from sb` | 6 |
 | `sth into sth` | 6 |
 | `sth to sth` | 6 |
+| `against sth` | 5 |
 | `like sb/sth` | 5 |
+| `out of sth` | 5 |
 | `sb about sth` | 5 |
 | `sb sb` | 5 |
 | `sb to sb` | 5 |
@@ -139,6 +139,142 @@ Invalid patterns or transitivity conflicts: **0**
 
 | ID | Level | Form | Transitivity |
 | --- | --- | --- | --- |
+| `ba:heperteu:verb` | A1 | `verb` | `transitive` |
+| `ba:hoyou:verb` | A1 | `verb` | `transitive` |
+| `ba:oyrateu:verb` | A1 | `verb` | `transitive` |
+| `cv:tereslev-tuma:verb` | A1 | `verb` | `transitive` |
+| `cv:suylama:verb` | A1 | `verb` | `transitive` |
+| `de:kennen:verb` | A1 | `verb` | `transitive` |
+| `de:entschuldigen:verb` | A1 | `verb` | `transitive` |
+| `de:ablehnen:verb` | A2 | `verb` | `transitive` |
+| `de:bitten:verb` | A2 | `verb` | `transitive` |
+| `de:gebrauchen:verb` | A2 | `verb` | `transitive` |
+| `de:schlagen:verb` | A2 | `verb` | `transitive` |
+| `de:testen:verb` | A2 | `verb` | `transitive` |
+| `de:vergleichen:verb` | A2 | `verb` | `transitive` |
+| `el:afino:verb` | A1 | `verb` | `transitive` |
+| `el:chairomai:verb` | A1 | `verb` | `prepositional` |
+| `el:etoimazo:verb` | A1 | `verb` | `transitive` |
+| `el:fantazomai:verb` | A1 | `verb` | `transitive` |
+| `el:genniemai:verb` | A1 | `verb` | `prepositional` |
+| `el:gnorizo:verb` | A1 | `verb` | `transitive` |
+| `el:kourazomai:verb` | A1 | `verb` | `prepositional` |
+| `el:ntyno:verb` | A1 | `verb` | `transitive` |
+| `el:ntynomai:verb` | A1 | `verb` | `prepositional` |
+| `el:plenomai:verb` | A1 | `verb` | `prepositional` |
+| `el:protimo:verb` | A1 | `verb` | `transitive` |
+| `el:vgazo:verb` | A1 | `verb` | `transitive` |
+| `el:xyrizomai:verb` | A1 | `verb` | `prepositional` |
+| `el:akougomai:verb` | A2 | `verb` | `prepositional` |
+| `el:ameivo:verb` | A2 | `verb` | `transitive` |
+| `el:amfivallo:verb` | A2 | `verb` | `prepositional` |
+| `el:antapokrinomai:verb` | A2 | `verb` | `prepositional` |
+| `el:antidro:verb` | A2 | `verb` | `prepositional` |
+| `el:ascholoumai:verb` | A2 | `verb` | `prepositional` |
+| `el:diafero:verb` | A2 | `verb` | `prepositional` |
+| `el:endiaferomai:verb` | A2 | `verb` | `prepositional` |
+| `el:enimerono:verb` | A2 | `verb` | `transitive` |
+| `el:erotevomai:verb` | A2 | `verb` | `transitive` |
+| `el:evcharisto:verb` | A2 | `verb` | `transitive` |
+| `el:exartomai:verb` | A2 | `verb` | `prepositional` |
+| `el:giatreyo:verb` | A2 | `verb` | `transitive` |
+| `el:giatreyomai:verb` | A2 | `verb` | `prepositional` |
+| `el:glitono:verb` | A2 | `verb` | `prepositional` |
+| `el:kindynevo:verb` | A2 | `verb` | `prepositional` |
+| `el:kourazo:verb` | A2 | `verb` | `transitive` |
+| `el:moiazo:verb` | A2 | `verb` | `prepositional` |
+| `el:parakalo:verb` | A2 | `verb` | `transitive` |
+| `el:proeidopoio:verb` | A2 | `verb` | `transitive` |
+| `el:prostatevo:verb` | A2 | `verb` | `transitive` |
+| `el:stirizo:verb` | A2 | `verb` | `transitive` |
+| `el:stirizomai:verb` | A2 | `verb` | `prepositional` |
+| `el:sygchairo:verb` | A2 | `verb` | `transitive` |
+| `el:synithizo:verb` | A2 | `verb` | `prepositional` |
+| `el:tavtizomai:verb` | A2 | `verb` | `prepositional` |
+| `el:thymono:verb` | A2 | `verb` | `prepositional` |
+| `el:timoro:verb` | A2 | `verb` | `transitive` |
+| `el:vasizomai:verb` | A2 | `verb` | `prepositional` |
+| `el:vicho:verb` | A2 | `verb` | `prepositional` |
+| `el:vlepomai:verb` | A2 | `verb` | `prepositional` |
+| `el:yposchomai:verb` | A2 | `verb` | `transitive` |
+| `el:alloiono:verb` | B1 | `verb` | `transitive` |
+| `el:aposkopo:verb` | B1 | `verb` | `prepositional` |
+| `el:apotrepo:verb` | B1 | `verb` | `transitive` |
+| `el:diamorfono:verb` | B1 | `verb` | `transitive` |
+| `el:diapsevdo:verb` | B1 | `verb` | `transitive` |
+| `el:diasfalizo:verb` | B1 | `verb` | `transitive` |
+| `el:diatiro:verb` | B1 | `verb` | `transitive` |
+| `el:dievthyno:verb` | B1 | `verb` | `transitive` |
+| `el:dioiko:verb` | B1 | `verb` | `transitive` |
+| `el:ekmetallevomai:verb` | B1 | `verb` | `transitive` |
+| `el:engyomai:verb` | B1 | `verb` | `transitive` |
+| `el:epidioko:verb` | B1 | `verb` | `transitive` |
+| `el:epifero:verb` | B1 | `verb` | `transitive` |
+| `el:epimeno:verb` | B1 | `verb` | `prepositional` |
+| `el:epivallo:verb` | B1 | `verb` | `transitive` |
+| `el:paramorfono:verb` | B1 | `verb` | `transitive` |
+| `el:prokalo:verb` | B1 | `verb` | `transitive` |
+| `el:stochevo:verb` | B1 | `verb` | `prepositional` |
+| `el:syntelo:verb` | B1 | `verb` | `prepositional` |
+| `el:syntiro:verb` | B1 | `verb` | `transitive` |
+| `el:vasanizo:verb` | B1 | `verb` | `transitive` |
+| `el:analyo:verb` | B2 | `verb` | `transitive` |
+| `el:apoprosanatolizo:verb` | B2 | `verb` | `transitive` |
+| `el:aposyndeo:verb` | B2 | `verb` | `transitive` |
+| `el:aposyntheto:verb` | B2 | `verb` | `transitive` |
+| `el:aposyro:verb` | B2 | `verb` | `transitive` |
+| `el:archo:verb` | B2 | `verb` | `transitive` |
+| `el:diakindynevo:verb` | B2 | `verb` | `transitive` |
+| `el:diakopto:verb` | B2 | `verb` | `transitive` |
+| `el:dialyo:verb` | B2 | `verb` | `transitive` |
+| `el:diaspo:verb` | B2 | `verb` | `transitive` |
+| `el:diochetevo:verb` | B2 | `verb` | `transitive` |
+| `el:enono:verb` | B2 | `verb` | `transitive` |
+| `el:epalithevo:verb` | B2 | `verb` | `transitive` |
+| `el:epexergazomai:verb` | B2 | `verb` | `transitive` |
+| `el:epikrato:verb` | B2 | `verb` | `prepositional` |
+| `el:exago:verb` | B2 | `verb` | `transitive` |
+| `el:exakoloutho:verb` | B2 | `verb` | `transitive` |
+| `el:igoumai:verb` | B2 | `verb` | `transitive` |
+| `el:katagrafo:verb` | B2 | `verb` | `transitive` |
+| `el:katevthyno:verb` | B2 | `verb` | `transitive` |
+| `el:katochyrono:verb` | B2 | `verb` | `transitive` |
+| `el:kyriarcho:verb` | B2 | `verb` | `transitive` |
+| `el:paraviazo:verb` | B2 | `verb` | `transitive` |
+| `el:peitharcho:verb` | B2 | `verb` | `prepositional` |
+| `el:proistamai:verb` | B2 | `verb` | `transitive` |
+| `el:prosanatolizo:verb` | B2 | `verb` | `transitive` |
+| `el:provlepo:verb` | B2 | `verb` | `transitive` |
+| `el:riskaro:verb` | B2 | `verb` | `transitive` |
+| `el:sygkroto:verb` | B2 | `verb` | `transitive` |
+| `el:syntheto:verb` | B2 | `verb` | `transitive` |
+| `el:tiro:verb` | B2 | `verb` | `transitive` |
+| `el:yperaspizomai:verb` | B2 | `verb` | `transitive` |
+| `el:ypotassomai:verb` | B2 | `verb` | `prepositional` |
+| `el:ypotheto:verb` | B2 | `verb` | `complex_transitive` |
+| `es:buscar:verb` | A1 | `verb` | `transitive` |
+| `es:comprender:verb` | A1 | `verb` | `transitive` |
+| `es:detestar:verb` | A1 | `verb` | `transitive` |
+| `es:fabricar:verb` | A2 | `verb` | `transitive` |
+| `fr:craindre:verb` | B1 | `verb` | `transitive` |
+| `fr:joindre:verb` | B1 | `verb` | `transitive` |
+| `fr:traduire:verb` | B1 | `verb` | `transitive` |
+| `fr:remettre:verb` | B1 | `verb` | `transitive` |
+| `fr:inscrire:verb` | B1 | `verb` | `transitive` |
+| `fr:relire:verb` | B1 | `verb` | `transitive` |
+| `fr:taire:verb` | B1 | `verb` | `transitive` |
+| `fr:acquerir:verb` | B1 | `verb` | `transitive` |
+| `fr:combattre:verb` | B2 | `verb` | `transitive` |
+| `fr:satisfaire:verb` | B2 | `verb` | `transitive` |
+| `fr:conquerir:verb` | B2 | `verb` | `transitive` |
+| `fr:maudire:verb` | B2 | `verb` | `transitive` |
+| `fr:se-fonder:verb` | B2 | `verb` | `prepositional` |
+| `hy:khndrel:verb` | A1 | `verb` | `transitive` |
+| `hy:merjel:verb` | A1 | `verb` | `transitive` |
+| `hy:arrajarkel:verb` | A1 | `verb` | `transitive` |
+| `hy:hastatel:verb` | A1 | `verb` | `transitive` |
+| `hy:hamburel:verb` | A1 | `verb` | `transitive` |
+| `hy:grkel:verb` | A1 | `verb` | `transitive` |
 | `ka:khdis:verb` | A1 | `verb` | `transitive` |
 | `ka:ikavs:verb` | A1 | `verb` | `transitive` |
 | `ka:gadaakvs:verb` | A1 | `verb` | `transitive` |
@@ -149,4 +285,21 @@ Invalid patterns or transitivity conflicts: **0**
 | `ka:anitsvebs:verb` | A2 | `verb` | `transitive` |
 | `ka:izidavs:verb` | A2 | `verb` | `transitive` |
 | `ka:itvalistsinebs:verb` | A2 | `verb` | `transitive` |
+| `pt:acreditar:verb` | A1 | `verb` | `prepositional` |
+| `pt:chamar:verb` | A1 | `verb` | `transitive` |
+| `pt:compreender:verb` | A1 | `verb` | `transitive` |
+| `pt:procurar:verb` | A1 | `verb` | `transitive` |
+| `pt:detestar:verb` | A1 | `verb` | `transitive` |
+| `pt:observar:verb` | A2 | `verb` | `transitive` |
+| `ru:pozdravit:verb` | A2 | `verb` | `transitive` |
+| `tt:atu:verb` | A2 | `verb` | `transitive` |
+| `tt:vatu:verb` | A2 | `verb` | `transitive` |
+| `tt:yandyru:verb` | A2 | `verb` | `transitive` |
+| `tt:uru:verb` | A2 | `verb` | `transitive` |
+| `tt:chachu:verb` | A2 | `verb` | `transitive` |
+| `tt:tosheru:verb` | A2 | `verb` | `transitive` |
+| `tt:tegu:verb` | A2 | `verb` | `transitive` |
+| `tt:bizau:verb` | A2 | `verb` | `transitive` |
+| `tt:isaplau:verb` | A2 | `verb` | `transitive` |
+| `tt:chagyshtyru:verb` | A2 | `verb` | `transitive` |
 

@@ -14,33 +14,33 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 45502 |
+| Entries scanned | 47508 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
-| Wrong-script strings | 6 |
-| Chuvash Latin substitutions | 8 |
+| Wrong-script strings | 0 |
+| Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1733 |
-| Strings with many unknown words | 16689 |
+| Strings with above-level content words | 1772 |
+| Strings with many unknown words | 14842 |
 | Sentences above the level length limit | 8 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 1833 | 0 | 0 | 0 | 0 | 3 | 1310 | 0 |
+| ba | 2100 | 0 | 0 | 0 | 0 | 14 | 1444 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
-| cv | 596 | 0 | 0 | 8 | 0 | 0 | 356 | 0 |
-| de | 1994 | 0 | 0 | 0 | 0 | 39 | 2331 | 0 |
-| el | 3127 | 0 | 3 | 0 | 0 | 22 | 2344 | 0 |
+| cv | 654 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| de | 2550 | 0 | 0 | 0 | 0 | 6 | 3 | 0 |
+| el | 3358 | 0 | 0 | 0 | 0 | 37 | 2578 | 0 |
 | en | 13859 | 0 | 0 | 0 | 0 | 1242 | 77 | 1 |
-| es | 2299 | 0 | 0 | 0 | 0 | 127 | 752 | 1 |
-| fr | 5778 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| hy | 938 | 0 | 0 | 0 | 0 | 0 | 1201 | 0 |
-| it | 4029 | 0 | 0 | 0 | 0 | 191 | 2854 | 3 |
+| es | 2314 | 0 | 0 | 0 | 0 | 130 | 760 | 1 |
+| fr | 5909 | 0 | 0 | 0 | 0 | 30 | 2 | 0 |
+| hy | 1362 | 0 | 0 | 0 | 0 | 5 | 1630 | 0 |
+| it | 4030 | 0 | 0 | 0 | 0 | 191 | 2854 | 3 |
 | ka | 2809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| pt | 2264 | 0 | 0 | 0 | 0 | 80 | 819 | 0 |
-| ru | 3263 | 0 | 3 | 0 | 0 | 29 | 4158 | 0 |
+| pt | 2282 | 0 | 0 | 0 | 0 | 85 | 821 | 0 |
+| ru | 3568 | 0 | 0 | 0 | 0 | 32 | 4186 | 0 |
 | tt | 2129 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
@@ -55,27 +55,22 @@ None.
 
 ### 2.1 Wrong script
 
-- `el:in-dubio-pro-reo:noun (C2, examples)`: Το δικαστήριο αθώωσε τον κατηγορούμενο in dubio pro reo.
-- `el:nulla-poena-sine-lege:noun (C2, examples)`: Η καταδίκη ακυρώθηκε για παραβίαση της αρχής nulla poena sine lege.
-- `el:ne-bis-in-idem:noun (C2, examples)`: Η νέα δίκη παραβίασε την αρχή ne bis in idem.
-- `ru:in-dubio-pro-reo:noun (C2, examples)`: Суд оправдал подсудимого, руководствуясь принципом in dubio pro reo.
-- `ru:nulla-poena-sine-lege:noun (C2, examples)`: Приговор был отменён из-за нарушения принципа nulla poena sine lege.
-- `ru:ne-bis-in-idem:noun (C2, examples)`: Новый процесс нарушил принцип ne bis in idem.
+None.
 
-Accepted exception: `ru:stavit-tochki-nad-i:idiom` (the Latin `i` is part of the idiom).
+Accepted exceptions:
+- `ru:stavit-tochki-nad-i:idiom` (The Latin i is part of the idiom.)
+- `el:in-dubio-pro-reo:noun` (Latin legal maxim quoted in a C2 law example.)
+- `el:nulla-poena-sine-lege:noun` (Latin legal maxim quoted in a C2 law example.)
+- `el:ne-bis-in-idem:noun` (Latin legal maxim quoted in a C2 law example.)
+- `ru:in-dubio-pro-reo:noun` (Latin legal maxim quoted in a C2 law example.)
+- `ru:nulla-poena-sine-lege:noun` (Latin legal maxim quoted in a C2 law example.)
+- `ru:ne-bis-in-idem:noun` (Latin legal maxim quoted in a C2 law example.)
 
 ### 2.2 Chuvash Latin substitutions
 
 Chuvash Cyrillic uses `ӑ ӗ ҫ ӳ`. These strings use the Latin lookalikes `ă ĕ ç ÿ` instead, producing mixed-script text. This is a systematic orthography defect, not a foreign-language contamination.
 
-- `cv:akh:interjection (A1, definitions)`: Ӳкĕнӳ туйăмне кăтартать.
-- `cv:akh:interjection (A1, examples)`: Ах, вăхăта манса кайрăм!
-- `cv:ay:interjection (A1, definitions)`: Хăвăрт ыратассине кăтартать.
-- `cv:ay:interjection (A1, examples)`: Ай, алла касрăм!
-- `cv:fu:interjection (A1, definitions)`: Йĕрĕнӳ туйăмне кăтартать.
-- `cv:fu:interjection (A1, examples)`: Фу, ку тутлă мар!
-- `cv:ey:interjection (A2, definitions)`: Асăрхатас тесе калаççĕ.
-- `cv:ey:interjection (A2, examples)`: Эй, мана кĕт!
+None.
 
 ### 2.3 English-looking strings in non-English entries
 
@@ -87,70 +82,63 @@ None.
 
 A string is listed when it has at least two content words above the entry level and those words are at least 15% of its content words. The bracketed words are `token:level`.
 
+- `ba:qondoz:noun (A1, definitions)`: Һыу буйында йәшәгән тешле йәнлек. [тешле:A2, йәнлек:A2]
+- `ba:selawsen:noun (A1, definitions)`: Оҙон ҡойроҡло төҫлө ҡош. [ҡойроҡло:A2, төҫлө:A2]
+- `ba:harymhaq:noun (A1, definitions)`: Үткер еҫле, тешле үҫемлек. [үткер:A2, еҫле:A2, тешле:A2, үҫемлек:A2]
+- `ba:qyyar:noun (A1, definitions)`: Йәшел төҫлө оҙонса йәшелсә. [төҫлө:A2, йәшелсә:A2]
+- `ba:qoymaq:noun (A1, definitions)`: Йоҡа итеп бешерелгән ҡамыр аҙығы. [йоҡа:A2, ҡамыр:A2]
+- `ba:konbaghysh:noun (A1, definitions)`: Һары сәскәле майлы үҫемлек. [майлы:A2, үҫемлек:A2]
+- `ba:norvegiya:noun (A1, definitions)`: Төньяҡ Европала урынлашҡан дәүләт, баш ҡалаһы — Осло. [дәүләт:A2, осло:A2]
+- `ba:saska:noun (A1, definitions)`: Хуш еҫле, төҫлө үҫемлек. [еҫле:A2, төҫлө:A2, үҫемлек:A2]
 - `ba:muk:noun (A1, definitions)`: Дымлы урында үҫкән йәшел үҫемлек. [дымлы:A2, үҫемлек:A2]
+- `ba:ena:noun (A1, definitions)`: Тегеү өсөн ҡулланылған осло ҡорал. [тегеү:A2, осло:A2]
+- `ba:es-1:noun (A1, definitions)`: Тегеү өсөн ҡулланылған йоҡа еп. [тегеү:A2, йоҡа:A2]
+- `ba:tungarak:adjective (A1, definitions)`: Тигеҙ йомро формалы. [тигеҙ:A2, йомро:A2, формалы:A2]
 - `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
 - `ba:timerse:noun (A1, definitions)`: Тимерҙән әйбер эшләүсе оҫта. [әйбер:A2, оҫта:A2]
-- `de:machen:verb (A1, definitions)`: Etwas erschaffen oder produzieren; etwas verursachen. [produzieren:B2, verursachen:B2]
-- `de:bringen:verb (A1, examples)`: Bringen Sie Ihren Ausweis zum Vorstellungsgespräch mit. [ausweis:A2, vorstellungsgesprach:A2]
-- `de:antworten:verb (A1, definitions)`: Auf eine Frage oder Mitteilung reagieren. [mitteilung:A2, reagieren:B1]
-- `de:arbeiten:verb (A1, definitions)`: Aufgaben als Teil einer Arbeit erledigen. [aufgaben:A2, erledigen:B1]
-- `de:aufwachen:verb (A1, definitions)`: Aufhören zu schlafen; nach dem Schlaf bei Bewusstsein werden. [aufhoren:A2, bewusstsein:B2]
-- `de:spielen:verb (A1, definitions)`: An einem Spiel oder Sport teilnehmen; Musik erzeugen. [spiel:A2, sport:A2, teilnehmen:A2, musik:A2]
-- `de:empfehlen:verb (A1, definitions)`: Etwas als gut oder geeignet vorschlagen. [geeignet:B1, vorschlagen:A2]
-- `de:ruhen:verb (A1, definitions)`: Aufhören zu arbeiten und sich entspannen, um Energie zurückzugewinnen. [aufhoren:A2, energie:B1]
-- `de:erholen:verb (A1, definitions)`: Nach einer Krankheit oder Verletzung zur Gesundheit zurückkehren. [krankheit:B1, verletzung:A2, gesundheit:B1]
-- `de:stornieren:verb (A1, examples)`: Sie musste ihren Flug wegen Krankheit stornieren. [flug:A2, krankheit:B1]
-- `de:folgen:verb (A1, examples)`: Bitte folgen Sie den Anweisungen sorgfältig. Er verfolgt die Nachrichten. [sorgfaltig:A2, nachrichten:A2]
-- `de:wachsen:verb (A1, definitions)`: An Größe oder Menge zunehmen; sich entwickeln. [große:A2, zunehmen:A2, entwickeln:B2]
-- `de:spazieren:verb (A1, definitions)`: Ruhig und ohne Ziel zu gehen. [ruhig:A2, ziel:A2]
-- `de:biene:noun (A1, definitions)`: Ein kleines Insekt, das Honig macht. [insekt:A2, honig:A2]
-- `de:weh-tun:phrase (A1, definitions)`: Schmerzen verursachen. [schmerzen:A2, verursachen:B2]
-- `de:heiss:adjective (A1, definitions)`: Eine hohe Temperatur habend. [hohe:A2, temperatur:A2]
-- `de:gut:adjective (A1, definitions)`: Von hoher Qualität oder angenehm. [qualitat:B1, angenehm:A2]
-- `de:einfach:adjective (A1, definitions)`: Ohne große Mühe zu schaffen. [große:A2, schaffen:B1]
-- `de:erstaunlich:adjective (A1, definitions)`: Große Überraschung verursachend. [große:A2, uberraschung:A2]
-- `de:gelangweilt:adjective (A1, examples)`: Er fühlt sich in langen Besprechungen gelangweilt. [langen:A2, besprechungen:A2]
-- `de:suppe:noun (A1, definitions)`: Ein warmes Gericht aus Wasser und Zutaten. [gericht:A2, zutaten:A2]
-- `de:deutsch:adjective (A1, definitions)`: Aus Deutschland stammend oder Deutschland betreffend. [deutschland:A2, deutschland:A2]
-- `de:kanadisch:adjective (A1, definitions)`: Aus Kanada stammend oder Kanada betreffend. [kanada:A2, kanada:A2]
-- `de:tuerkisch:adjective (A1, definitions)`: Aus der Türkei stammend oder die Türkei betreffend. [turkei:A2, turkei:A2]
-- `de:portugiesisch:adjective (A1, definitions)`: Aus Portugal stammend oder Portugal betreffend. [portugal:A2, portugal:A2]
-- `de:china:noun (A1, examples)`: China hat eine lange Geschichte. [lange:A2, geschichte:A2]
-- `de:brasilien:noun (A1, examples)`: Brasilien ist für seinen Fußball bekannt. [fußball:A2, bekannt:A2]
-- `de:australisch:adjective (A1, examples)`: Die australische Landschaft ist vielfältig. [landschaft:A2, vielfaltig:C2]
-- `de:irland:noun (A1, examples)`: Irland ist für seine Landschaft bekannt. [landschaft:A2, bekannt:A2]
-- `de:zimmer:noun (A1, examples)`: Das Zimmer ist hell und ruhig. [hell:A2, ruhig:A2]
-- `de:buerste:noun (A1, definitions)`: Ein Werkzeug mit Borsten zum Säubern oder Kämmen. [werkzeug:A2, kammen:A2]
-- `de:batterie:noun (A1, definitions)`: Speichert Energie und gibt Strom. [energie:B1, strom:A2]
-- `de:stecker:noun (A1, definitions)`: Verbindet ein Gerät mit der Steckdose. [gerat:B1, steckdose:A2]
-- `de:donnerstag:noun (A1, examples)`: Am Donnerstag spiele ich Fußball. [spiele:A2, fußball:A2]
-- `de:waerme:noun (A1, definitions)`: Die milde Temperatur, die man angenehm spürt. [temperatur:A2, angenehm:A2]
-- `de:baum:noun (A1, definitions)`: Hohe Pflanze mit Stamm und Blättern. [hohe:A2, pflanze:A2]
-- `de:berg:noun (A1, definitions)`: Hohe Erhebung der Landschaft. [hohe:A2, landschaft:A2]
-- `de:ziel:noun (A2, definitions)`: Das Ergebnis, das man erreichen will. [ergebnis:B1, erreichen:B1]
-- `de:erziehung:noun (B1, definitions)`: Die Förderung der Entwicklung eines Kindes. [forderung:B2, entwicklung:B2]
+- `de:versuchen:verb (A1, definitions)`: Sich bemühen, etwas zu schaffen; etwas testen. [schaffen:B1, testen:A2]
+- `de:abfahren:verb (A1, definitions)`: Mit einem Fahrzeug einen Ort verlassen. [fahrzeug:A2, ort:A2]
+- `de:rechnen:verb (A1, definitions)`: Mathematische Aufgaben lösen. [aufgaben:A2, losen:B1]
+- `de:zaehlen:verb (A1, definitions)`: Nummern der Reihe nach nennen oder eine Menge ermitteln. [nummern:A2, nennen:A2]
+- `de:rufen:verb (A1, definitions)`: Mit lauter Stimme nach jemandem verlangen. [stimme:A2, verlangen:B1]
+- `de:nase:noun (A1, definitions)`: Ein Teil des Gesichts zum Riechen. [gesichts:A2, riechen:A2]
 - `el:mathaino:verb (A1, definitions)`: αποκτώ γνώσεις [αποκτω:A2, γνωσεις:B1]
 - `el:didasko:verb (A1, definitions)`: μεταδίδω γνώσεις σε άλλους [μεταδιδω:A2, γνωσεις:B1]
 - `el:akyrono:verb (A1, definitions)`: ματαιώνω μια προγραμματισμένη ενέργεια [ματαιωνω:A2, ενεργεια:B1]
+- `el:diacheirizomai:verb (A1, definitions)`: διοικώ ή κατευθύνω μια υπόθεση [διοικω:B1, κατευθυνω:B2, υποθεση:B2]
 - `el:kerdizo:verb (A1, definitions)`: βγαίνω πρώτος ή αποκτώ όφελος [αποκτω:A2, οφελος:B2]
 - `el:xekino:verb (A1, definitions)`: αρχίζω μια δραστηριότητα ή διαδρομή [δραστηριοτητα:A2, διαδρομη:C1]
 - `el:chamogelo:verb (A1, definitions)`: σηκώνω τις άκρες του στόματος σε έκφραση ευχαρίστησης [σηκωνω:A2, ακρες:A2]
-- `el:chrosto:verb (A1, examples)`: Χρωστάω δέκα ευρώ στον φίλο μου. [χρωσταω:A2, ευρω:A2]
 - `el:aristera:adverb (A1, definitions)`: προς την πλευρά που βρίσκεται αντίθετα από τη δεξιά [πλευρα:A2, αντιθετα:B2]
+- `el:eidikos:adjective (A1, examples)`: Χρειάζεται ειδικός εξοπλισμός για το άθλημα. [εξοπλισμος:A2, αθλημα:A2]
+- `el:m-aresei:verb (A1, definitions)`: Έχω θετική γνώμη ή συναίσθημα για κάτι. [γνωμη:B1, συναισθημα:A2]
+- `el:areso:verb (A1, definitions)`: Προκαλώ ευχάριστο συναισθήμα σε κάποιον. [προκαλω:B1, συναισθημα:A2]
 - `el:provlima:noun (A1, definitions)`: δύσκολη κατάσταση που ζητά λύση [κατασταση:A2, λυση:B1]
+- `el:mple:noun (A1, examples)`: Ο ουρανός είναι γαλάζιος, σχεδόν μπλε. [γαλαζιος:A2, σχεδον:A2]
+- `el:soma:noun (A1, examples)`: Το σώμα χρειάζεται άσκηση και ξεκούραση. [ασκηση:B1, ξεκουραση:A2]
 - `el:fotia:noun (A1, definitions)`: φως και θερμότητα από καύση [φως:A2, θερμοτητα:A2]
 - `el:episis:adverb (A1, definitions)`: ακόμη, επιπλέον [ακομη:A2, επιπλεον:A2]
 - `el:akoma:adverb (A1, definitions)`: ως αυτή τη στιγμή, επιπλέον [στιγμη:A2, επιπλεον:A2]
 - `el:syrtariera:noun (A1, definitions)`: Έπιπλο με συρτάρια. [επιπλο:A2, συρταρια:A2]
+- `el:mpasket:noun (A1, definitions)`: ομαδικό άθλημα με καλάθι [αθλημα:A2, καλαθι:A2]
+- `el:volei:noun (A1, definitions)`: άθλημα με φιλέ και μπάλα [αθλημα:A2, μπαλα:A2]
 - `el:kolympi:noun (A1, definitions)`: η αθλητική δραστηριότητα μέσα στο νερό [δραστηριοτητα:A2, μεσα:B2]
 - `el:tsanta-agoron:noun (A1, definitions)`: σακούλα για τα ψώνια [σακουλα:A2, ψωνια:A2]
 - `el:fortistis:noun (A1, definitions)`: εργαλείο για τη φόρτιση μπαταρίας [εργαλειο:A2, φορτιση:B1]
+- `el:chora:noun (A1, definitions)`: γεωγραφικό και πολιτικό κράτος [πολιτικο:B2, κρατος:A2]
 - `el:eisitirio:noun (A1, definitions)`: Έγγραφο που επιτρέπει τη μετακίνηση με μεταφορικό μέσο. [εγγραφο:A2, μεσο:B2]
 - `el:odontiatros:noun (A1, definitions)`: γιατρός ειδικός στη φροντίδα και θεραπεία των δοντιών [φροντιδα:A2, θεραπεια:B1]
 - `el:katharistis:noun (A1, definitions)`: εργαζόμενος που αναλαμβάνει τον καθαρισμό και τη φροντίδα χώρων [εργαζομενος:B1, φροντιδα:A2]
 - `el:grammateas:noun (A1, definitions)`: υπάλληλος γραφείου που απαντά σε κλήσεις και διαχειρίζεται έγγραφα [υπαλληλος:A2, εγγραφα:A2]
+- `el:giatreyomai:verb (A2, definitions)`: Ανακτώ την υγεία μου μετά από ασθένεια. [ανακτω:C2, ασθενεια:B1]
+- `el:timoro:verb (A2, definitions)`: Επιβάλλω ποινή σε κάποιον για παράβαση. [επιβαλλω:B1, ποινη:B2, παραβαση:B1]
+- `el:yposchomai:verb (A2, examples)`: Ο πολιτικός υποσχέθηκε βοήθεια στους πολίτες. [πολιτικος:B2, πολιτες:B1]
 - `el:fortizo:verb (A2, definitions)`: Δίνω ενέργεια σε μια συσκευή με ένα καλώδιο. [ενεργεια:B1, συσκευη:B1]
 - `el:syndesi:noun (A2, definitions)`: Η επαφή με το διαδίκτυο ή με ένα δίκτυο. [διαδικτυο:B1, δικτυο:B1]
+- `el:ekmetallevomai:verb (B1, definitions)`: Αξιοποιώ μια ευκαιρία ή καταχρώμαι κάποιον προς όφελός μου. [αξιοποιω:C2, οφελος:B2]
+- `el:epivallo:verb (B1, definitions)`: Υποχρεώνω κάποιον να δεχτεί έναν κανόνα ή ποινή. [υποχρεωνω:C2, ποινη:B2]
+- `el:epivallo:verb (B1, examples)`: Ο δικαστής επέβαλε πρόστιμο. [δικαστης:B2, προστιμο:B2]
+- `el:stochevo:verb (B1, examples)`: Η πολιτική στοχεύει στην ανάπτυξη. [πολιτικη:B2, αναπτυξη:B2]
 - `en:lie-down:phrase (A1, definitions)`: to rest in a flat position [rest:A2, position:B1]
 - `en:break:verb (A1, definitions)`: to separate into pieces by force [separate:A2, force:A2]
 - `en:learn:verb (A1, definitions)`: to gain knowledge skill study [gain:B1, knowledge:A2, skill:A2]
@@ -187,6 +175,13 @@ A string is listed when it has at least two content words above the entry level 
 - `en:help:noun (A1, definitions)`: assistance or support given to someone [assistance:A2, support:A2]
 - `en:look:noun (A1, definitions)`: an act of directing your eyes toward something [act:A2, directing:A2]
 - `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
+- `en:let:verb (A1, examples)`: Please let me check your identity card at the gate. [identity:A2, gate:A2]
+- `en:clean-the-house:noun (A1, definitions)`: removing dirt from home [removing:B1, dirt:B1]
+- `en:cook-dinner:noun (A1, definitions)`: the activity of preparing an evening meal [activity:A2, preparing:A2]
+- `en:take-out-the-trash:phrase (A1, definitions)`: the act of carrying garbage outside the house [act:A2, garbage:A2]
+- `en:walk:verb (A1, definitions)`: to move on foot at a regular speed [regular:A2, speed:A2]
+- `en:touch:verb (A1, definitions)`: to put hand on a surface or item [surface:B1, item:A2]
+- `en:fly:verb (A1, definitions)`: to move through air using wings [air:A2, wings:A2]
 
 ### 3.2 Strings with many unknown words
 
@@ -196,12 +191,10 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:eya-bulyu:verb (A1, examples)`: Минең машинам бар. [минең, машинам, бар]
 - `ba:toyou:verb (A1, definitions)`: Ниндәйҙер хәлде йәки хис-тойғоно кисереү. [ниндәйҙер, хәлде, тойғоно, кисереү]
 - `ba:toyou:verb (A1, examples)`: Ул үҙен арыған итеп тоя. [үҙен, итеп, тоя]
-- `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәй, нәмәне, кешегә, тапшырыу]
+- `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәй, нәмәне, кешегә]
 - `ba:bireu:verb (A1, examples)`: Ул миңә күп эш бирә. [миңә, күп, бирә]
-- `ba:alyu:verb (A1, definitions)`: Берәй нәмәне тотоу йәки ҡулланыу. [берәй, нәмәне, тотоу]
 - `ba:halyu:verb (A1, definitions)`: Берәй нәмәне билдәле бер урынға ҡуйыу. [берәй, нәмәне, билдәле, урынға, ҡуйыу]
 - `ba:halyu:verb (A1, examples)`: Сумкаңды бында һал. [сумкаңды, бында, һал]
-- `ba:eshlau:verb (A1, definitions)`: Берәй нәмәне булдырыу йәки сығарыу. [берәй, нәмәне, сығарыу]
 - `ba:kullanyu:verb (A1, definitions)`: Берәй нәмәне ниндәйҙер маҡсатта файҙаланыу. [берәй, нәмәне, ниндәйҙер, маҡсатта, файҙаланыу]
 - `ba:kullanyu:verb (A1, examples)`: Мин телефонымды бөтә нәмә өсөн дә ҡулланам. [телефонымды, бөтә, ҡулланам]
 - `ba:asyu:verb (A1, definitions)`: Ябыҡ нәмәне асып ҡуйыу. [нәмәне, асып, ҡуйыу]
@@ -217,9 +210,9 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:kurhateu:verb (A1, definitions)`: Берәй нәмәне башҡаларға күрергә мөмкинлек биреү. [берәй, нәмәне, башҡаларға, күрергә]
 - `ba:kurhateu:verb (A1, examples)`: Һеҙ миңә системаның нисек эшләгәнен күрһәтә алаһығыҙмы? [миңә, системаның, нисек, эшләгәнен, күрһәтә, алаһығыҙмы]
 - `ba:tabyu:verb (A1, definitions)`: Эҙләү һөҙөмтәһендә осратыу. [эҙләү, һөҙөмтәһендә, осратыу]
-- `ba:haklau:verb (A1, definitions)`: Берәй нәмәне үҙеңдә ҡалдырыу. [берәй, нәмәне, үҙеңдә, ҡалдырыу]
+- `ba:haklau:verb (A1, definitions)`: Берәй нәмәне үҙеңдә ҡалдырыу. [берәй, нәмәне, үҙеңдә]
 - `ba:yugaltyu:verb (A1, definitions)`: Берәй нәмәгә хужа булыуҙан туҡтау. [берәй, нәмәгә, булыуҙан]
-- `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [берәй, нәмәне, үткер, менән, бүлеү]
+- `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [берәй, нәмәне, менән, бүлеү]
 - `ba:borou:verb (A1, definitions)`: Берәй йүнәлешкә боролоу. [берәй, йүнәлешкә, боролоу]
 - `ba:borou:verb (A1, examples)`: Офис янында һулға боролоғоҙ. [янында, һулға, боролоғоҙ]
 - `ba:kiltereu:verb (A1, definitions)`: Берәй нәмәне үҙең менән алып килеү. [берәй, нәмәне, үҙең, менән, алып]
@@ -230,7 +223,6 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:horau:verb (A1, definitions)`: Яуап алыу өсөн һүҙ менән мөрәжәғәт итеү. [менән, мөрәжәғәт, итеү]
 - `ba:shynggyrtyu:verb (A1, definitions)`: Телефон аша бәйләнешкә инеү. [аша, бәйләнешкә, инеү]
 - `ba:shynggyrtyu:verb (A1, examples)`: Мин һәр иртә дуҫтарыма шыңғыртам. [һәр, дуҫтарыма, шыңғыртам]
-- `ba:yazhyu:verb (A1, definitions)`: Ҡағыҙға йәки экранға һүҙҙәр төшөрөү. [ҡағыҙға, экранға, төшөрөү]
 - `ba:tynglau:verb (A1, definitions)`: Тауыштарға иғтибар итеү. [тауыштарға, иғтибар, итеү]
 - `ba:kileu:verb (A1, definitions)`: Берәй урынға йәки кешегә яҡынлашыу. [берәй, урынға, кешегә, яҡынлашыу]
 - `ba:mashina-yorotou:verb (A1, definitions)`: Транспорт сараһын идара итеү. [сараһын, идара, итеү]
@@ -248,10 +240,13 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:telau:verb (A1, definitions)`: Күңел һөйгән нәмәгә ынтылыу. [күңел, һөйгән, нәмәгә, ынтылыу]
 - `ba:karak-bulyu:verb (A1, definitions)`: Ниндәйҙер нәмәгә мохтажлыҡ кисереү. [ниндәйҙер, нәмәгә, мохтажлыҡ, кисереү]
 - `ba:oshatyu:verb (A1, examples)`: Ул был китапты ошата. [был, китапты, ошата]
-- `ba:yaratyu:verb (A1, definitions)`: Берәй кешегә йәки нәмәгә ныҡ һөйөү хисе тотоу. [берәй, кешегә, нәмәгә, ныҡ, хисе, тотоу]
+- `ba:yaratyu:verb (A1, definitions)`: Берәй кешегә йәки нәмәгә ныҡ һөйөү хисе тотоу. [берәй, кешегә, нәмәгә, ныҡ, хисе]
 - `ba:lazzat-alyu:verb (A1, definitions)`: Берәй нәмәнән кәнәғәтләнеү. [берәй, нәмәнән, кәнәғәтләнеү]
 - `ba:karau:verb (A1, definitions)`: Берәй нәмәгә күҙәтеп туҡтау. [берәй, нәмәгә, күҙәтеп]
-- `ba:ultyryu:verb (A1, definitions)`: Кәүҙәне урындыҡта йәки ерҙә вертикаль булмаған хәлдә тотоу. [кәүҙәне, урындыҡта, ерҙә, вертикаль, булмаған, хәлдә, тотоу]
+- `ba:ultyryu:verb (A1, definitions)`: Кәүҙәне урындыҡта йәки ерҙә вертикаль булмаған хәлдә тотоу. [кәүҙәне, урындыҡта, ерҙә, вертикаль, булмаған, хәлдә]
+- `ba:torou:verb (A1, definitions)`: Аяҡ өҫтөндә вертикаль хәлдә булыу. [өҫтөндә, вертикаль, хәлдә]
+- `ba:osrashyu:verb (A1, definitions)`: Берәй кеше менән күрешеү. [берәй, менән, күрешеү]
+- `ba:ostau:verb (A1, definitions)`: Берәй нәмәгә икенсе нәмәне ҡушыу. [берәй, нәмәгә, нәмәне, ҡушыу]
 
 ### 3.3 Sentences above the level length limit
 
