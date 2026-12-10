@@ -2,7 +2,7 @@
 'use strict';
 
 const LANG = "it";
-const VERSION = "7188594dcede";
+const VERSION = "d343773de11b";
 const CACHE_PREFIX = "cosy-pwa-it-";
 const SHELL_CACHE = CACHE_PREFIX + 'shell-' + VERSION;
 const PACK_CACHE = CACHE_PREFIX + 'pack-' + VERSION;
@@ -117,7 +117,8 @@ self.addEventListener('fetch', (event) => {
   }
 
   event.respondWith((async () => {
-    const cached = await caches.match(request);
+    // Versioned asset URLs (?v=...) must still hit the unversioned precache entry.
+    const cached = await caches.match(request, { ignoreSearch: true });
     if (cached) return cached;
     try {
       const response = await fetch(request);

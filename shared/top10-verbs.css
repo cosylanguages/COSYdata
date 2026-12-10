@@ -49,7 +49,7 @@ body {
   font-family: var(--cosy-font-serif, 'Fraunces', 'Lora', serif);
   font-size: 34px;
   margin: 0 0 10px 0;
-  color: var(--cosy-sage);
+  color: var(--cosy-text);
 }
 .hero-subtitle {
   font-size: 16px;
@@ -187,6 +187,7 @@ select:focus, input[type="text"]:focus {
   gap: 8px;
   margin: 0;
 }
+.verb-title > span:first-child { display: none; }
 .part-badge {
   font-size: 11px;
   font-weight: 700;
@@ -250,4 +251,3 @@ select:focus, input[type="text"]:focus {
   font-size: 14px;
 }
 
-html[data-theme="cosy-dark-disabled"] .hero { background-color: var(--cosy-card-bg); }

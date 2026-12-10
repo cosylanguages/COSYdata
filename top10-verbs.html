@@ -8,15 +8,14 @@
   <link rel="canonical" href="https://cosylanguages.github.io/COSYdata/top10-verbs.html" />
   <link rel="icon" href="./images/cosylanguages-192.png" type="image/png" sizes="192x192" />
 
-  <script src="./shared/cosy-theme.js"></script>
+  <script src="./shared/cosy-theme.js?v=20261210-4"></script>
   <link rel="stylesheet" href="./shared/vendor/css/fonts.css" />
   <link rel="stylesheet" href="./shared/vendor/tokens.css" />
-  <link rel="stylesheet" href="./shared/dictionary-ui.css" />
-  <link rel="stylesheet" href="./shared/top10-verbs.css" />
-  <link rel="stylesheet" href="./shared/handmade.css" />
+  <link rel="stylesheet" href="./shared/dictionary-ui.css?v=20261210-4" />
+  <link rel="stylesheet" href="./shared/top10-verbs.css?v=20261210-4" />
+  <link rel="stylesheet" href="./shared/handmade.css?v=20261210-4" />
 </head>
 <body>
-  <button type="button" class="cosy-theme-fab" id="theme-btn" data-cosy-theme-toggle data-keep-label aria-label="Changer de thème">Thème</button>
   <header class="hero">
     <span class="hero-badge" id="hero-badge">COSYdata · 03</span>
     <h1 class="hero-title" id="hero-title">Tableaux de conjugaison des verbes essentiels</h1>
@@ -313,8 +312,6 @@
       document.documentElement.lang = lang;
       document.title = `${t.title} — COSYdata`;
       document.getElementById('page-description').setAttribute('content', t.subtitle);
-      document.getElementById('theme-btn').textContent = t.theme;
-      document.getElementById('theme-btn').setAttribute('aria-label', t.themeLabel);
       document.getElementById('hero-title').textContent = t.title;
       document.getElementById('hero-subtitle').textContent = t.subtitle;
       document.getElementById('back-link').textContent = t.back;
@@ -405,6 +402,6 @@
 
     init();
   </script>
-  <script src="./shared/handmade.js" defer></script>
+  <script src="./shared/handmade.js?v=20261210-4" defer></script>
 </body>
 </html>

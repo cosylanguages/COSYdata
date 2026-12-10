@@ -2403,7 +2403,7 @@ function formatSlugLabelLocalized(str, lang, kind) {
   return str
     .replace(/_/g, " ")
     .replace(/-/g, " ")
-    .replace(/\b\w/g, (c) => c.toUpperCase());
+    .replace(/(^|\s)(\p{L})/gu, (_, sep, c) => sep + c.toUpperCase());
 }
 
 function pluralLabel(count, singular, plural) {
@@ -2740,7 +2740,7 @@ function formatSlugLabel(str) {
   return str
     .replace(/_/g, ' ')
     .replace(/-/g, ' ')
-    .replace(/\b\w/g, (c) => c.toUpperCase());
+    .replace(/(^|\s)(\p{L})/gu, (_, sep, c) => sep + c.toUpperCase());
 }
 
 // Helper: Escape HTML
@@ -2987,11 +2987,9 @@ export async function initDictionaryUI(container, options = {}) {
   const languageName = i18n.languageName || (SUPPORTED_LANGUAGES.find((item) => item.code === lang) || {}).name || lang.toUpperCase();
 
   const homeLink = document.querySelector('.cosy-dict-home-link');
-  if (homeLink) homeLink.textContent = i18n.catalogue || '← The catalogue';
-  const themeFab = document.querySelector('[data-cosy-theme-toggle]');
-  if (themeFab) {
-    themeFab.textContent = i18n.theme || 'Theme';
-    themeFab.setAttribute('aria-label', i18n.switchTheme || 'Switch theme');
+  if (homeLink) {
+    const label = homeLink.querySelector('span') || homeLink;
+    label.textContent = i18n.catalogue || '← The catalogue';
   }
   const attributionEl = document.querySelector('.cosy-dict-attribution');
   if (attributionEl && i18n.emojiAttribution) attributionEl.innerHTML = i18n.emojiAttribution;

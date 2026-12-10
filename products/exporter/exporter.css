@@ -7,11 +7,6 @@
   --ex-measure: 1080px;
 }
 
-html[data-theme="cosy-dark-disabled"] {
-  --ex-link: var(--cosy-signal);
-  --ex-tint: color-mix(in srgb, var(--cosy-signal) 20%, var(--cosy-color-surface));
-}
-
 *,
 *::before,
 *::after {
@@ -79,25 +74,8 @@ td code {
   color: var(--cosy-color-ink-faint);
 }
 
-.ex-theme-btn {
-  border: 1px solid var(--cosy-color-border);
-  background: var(--cosy-color-surface);
-  border-radius: var(--cosy-radius-full);
-  padding: 0.35rem 0.6rem;
-  font-size: 0.9rem;
-  cursor: pointer;
-  transition: border-color 140ms ease, transform 140ms ease;
-}
 
-.ex-theme-btn:hover {
-  border-color: var(--cosy-signal);
-  transform: translateY(-1px);
-}
 
-.ex-theme-btn:focus-visible {
-  outline: none;
-  box-shadow: var(--focus-ring);
-}
 
 .ex-main {
   max-width: var(--ex-measure);

@@ -1,16 +1,11 @@
 /* COSYdata home hero: same layout language as COSYlanguages (serif headline left, live card right).
    Two accents, used consistently: honey-gold is editorial (eyebrow, the italic word in the headline)
    and the brand signal (#0ABBB5 to #0CA2B0) is interactive (buttons, links, chips, focus rings).
-   All colours come from the shared tokens so dark mode follows. */
+   All colours come from the shared tokens; the ecosystem is light-only. */
 
 .dh-topbar,
 .dh-hero {
   --dh-accent: var(--cosy-signal-ink);
-}
-
-html[data-theme="cosy-dark-disabled"] .dh-topbar,
-html[data-theme="cosy-dark-disabled"] .dh-hero {
-  --dh-accent: var(--cosy-signal);
 }
 
 .dh-topbar {
@@ -33,28 +28,13 @@ html[data-theme="cosy-dark-disabled"] .dh-hero {
   font-size: 1.2rem;
 }
 .dh-brand-mark {
-  display: inline-grid;
-  place-items: center;
+  display: block;
   width: 1.9rem;
   height: 1.9rem;
   border-radius: 8px;
-  background: var(--cosy-color-honey-pale, #fff8e7);
-  font-size: 1.05rem;
+  object-fit: cover;
 }
 
-.dh-theme-btn {
-  width: 2.4rem;
-  height: 2.4rem;
-  border-radius: 50%;
-  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.2));
-  background: var(--cosy-color-warm-white, #fff);
-  color: inherit;
-  font-size: 1.05rem;
-  line-height: 1;
-  cursor: pointer;
-}
-.dh-theme-btn:hover { border-color: var(--dh-accent); }
-.dh-theme-btn:focus-visible,
 .dh-btn:focus-visible,
 .dh-chip:focus-visible,
 .dh-link:focus-visible,
@@ -177,11 +157,4 @@ html[data-theme="cosy-dark-disabled"] .dh-hero {
 @media (prefers-reduced-motion: reduce) {
   .dh-btn { transition: none; }
   .dh-btn:hover { transform: none; }
-}
-
-html[data-theme="cosy-dark-disabled"] .dh-eyebrow,
-html[data-theme="cosy-dark-disabled"] .dh-title em { color: #f0b34a; }
-html[data-theme="cosy-dark-disabled"] .dh-btn-primary { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4); }
-html[data-theme="cosy-dark-disabled"] .dh-hero {
-  background: radial-gradient(60% 70% at 85% 10%, #2d2417 0, transparent 70%), var(--cosy-color-cream, #1a1f1a);
 }

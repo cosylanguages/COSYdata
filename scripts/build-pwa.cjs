@@ -19,8 +19,8 @@ const path = require('node:path');
 const ROOT = path.resolve(__dirname, '..');
 const VOCAB = path.join(ROOT, 'vocabulary');
 const DICTIONARIES = JSON.parse(fs.readFileSync(path.join(ROOT, 'templates/dictionaries.json'), 'utf8'));
-const THEME_COLOR = '#a63b2b';
-const BACKGROUND_COLOR = '#efe6d2';
+const THEME_COLOR = '#FAF7F2';
+const BACKGROUND_COLOR = '#FAF7F2';
 
 const SHARED_SHELL = [
   'shared/cosy-theme.js',
@@ -310,7 +310,8 @@ self.addEventListener('fetch', (event) => {
   }
 
   event.respondWith((async () => {
-    const cached = await caches.match(request);
+    // Versioned asset URLs (?v=...) must still hit the unversioned precache entry.
+    const cached = await caches.match(request, { ignoreSearch: true });
     if (cached) return cached;
     try {
       const response = await fetch(request);
