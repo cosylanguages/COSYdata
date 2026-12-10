@@ -3,7 +3,7 @@
 Generated: 2026-12-10
 
 Entries with `valency`: **4965**
-Entries with a complement-taking transitivity but no `valency`: **435** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **514** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -186,6 +186,59 @@ Invalid patterns or transitivity conflicts: **0**
 | `de:verfuegen:verb` | B1 | `verb` | `prepositional` |
 | `de:zweifeln:verb` | B1 | `verb` | `prepositional` |
 | `de:ueberreden:verb` | B1 | `verb` | `prepositional` |
+| `de:abwagen:verb` | B1 | `verb` | `transitive` |
+| `de:auern:verb` | B1 | `verb` | `transitive` |
+| `de:respektieren:verb` | B1 | `verb` | `transitive` |
+| `de:auswahlen:verb` | B1 | `verb` | `transitive` |
+| `de:finanzieren:verb` | B1 | `verb` | `transitive` |
+| `de:wahrnehmen:verb` | B1 | `verb` | `transitive` |
+| `de:verzichten:verb` | B1 | `verb` | `prepositional` |
+| `de:vermeiden:verb` | B1 | `verb` | `transitive` |
+| `de:trennen:verb` | B1 | `verb` | `transitive` |
+| `de:bereichern:verb` | B1 | `verb` | `transitive` |
+| `de:pragen:verb` | B1 | `verb` | `transitive` |
+| `de:benachteiligen:verb` | B1 | `verb` | `transitive` |
+| `de:verdrangen:verb` | B1 | `verb` | `transitive` |
+| `de:deuten:verb` | B1 | `verb` | `transitive` |
+| `de:kompensieren:verb` | B1 | `verb` | `transitive` |
+| `de:speichern:verb` | B1 | `verb` | `transitive` |
+| `de:missbrauchen:verb` | B1 | `verb` | `transitive` |
+| `de:verantworten:verb` | B1 | `verb` | `transitive` |
+| `de:gestalten:verb` | B1 | `verb` | `transitive` |
+| `de:abbezahlen:verb` | B1 | `verb` | `transitive` |
+| `de:qualifizieren:verb` | B1 | `verb` | `transitive` |
+| `de:kontrollieren:verb` | B1 | `verb` | `transitive` |
+| `de:erwarten:verb` | B1 | `verb` | `transitive` |
+| `de:vorhersagen:verb` | B1 | `verb` | `transitive` |
+| `de:bedauern:verb` | B1 | `verb` | `transitive` |
+| `de:bereuen:verb` | B1 | `verb` | `transitive` |
+| `de:planen:verb` | B1 | `verb` | `transitive` |
+| `de:abmachen:verb` | B1 | `verb` | `transitive` |
+| `de:abonnieren:verb` | B1 | `verb` | `transitive` |
+| `de:absagen:verb` | B1 | `verb` | `transitive` |
+| `de:abwaschen:verb` | B1 | `verb` | `transitive` |
+| `de:beachten:verb` | B1 | `verb` | `transitive` |
+| `de:akzeptieren:verb` | B1 | `verb` | `transitive` |
+| `de:anhaben:verb` | B1 | `verb` | `transitive` |
+| `de:anklicken:verb` | B1 | `verb` | `transitive` |
+| `de:annehmen:verb` | B1 | `verb` | `transitive` |
+| `de:angeben:verb` | B1 | `verb` | `transitive` |
+| `de:anzeigen:verb` | B1 | `verb` | `transitive` |
+| `de:anschliessen:verb` | B1 | `verb` | `transitive` |
+| `de:anschnallen:verb` | B1 | `verb` | `transitive` |
+| `de:ansprechen:verb` | B1 | `verb` | `transitive` |
+| `de:anwenden:verb` | B1 | `verb` | `transitive` |
+| `de:auffordern:verb` | B1 | `verb` | `transitive` |
+| `de:auffuhren:verb` | B1 | `verb` | `transitive` |
+| `de:aufgeben:verb` | B1 | `verb` | `transitive` |
+| `de:aufhalten:verb` | B1 | `verb` | `transitive` |
+| `de:beantworten:verb` | B1 | `verb` | `transitive` |
+| `de:aufladen:verb` | B1 | `verb` | `transitive` |
+| `de:auflosen:verb` | B1 | `verb` | `transitive` |
+| `de:aufnehmen:verb` | B1 | `verb` | `transitive` |
+| `de:aussprechen:verb` | B1 | `verb` | `transitive` |
+| `de:ausstellen:verb` | B1 | `verb` | `transitive` |
+| `de:beantragen:verb` | B1 | `verb` | `transitive` |
 | `el:afino:verb` | A1 | `verb` | `transitive` |
 | `el:chairomai:verb` | A1 | `verb` | `prepositional` |
 | `el:etoimazo:verb` | A1 | `verb` | `transitive` |
@@ -372,6 +425,18 @@ Invalid patterns or transitivity conflicts: **0**
 | `es:comprender:verb` | A1 | `verb` | `transitive` |
 | `es:detestar:verb` | A1 | `verb` | `transitive` |
 | `es:fabricar:verb` | A2 | `verb` | `transitive` |
+| `es:convencer:verb` | B1 | `verb` | `transitive` |
+| `es:comprobar:verb` | B1 | `verb` | `transitive` |
+| `es:expresar:verb` | B1 | `verb` | `transitive` |
+| `es:respetar:verb` | B1 | `verb` | `transitive` |
+| `es:financiar:verb` | B1 | `verb` | `transitive` |
+| `es:separar:verb` | B1 | `verb` | `transitive` |
+| `es:compatibilizar:verb` | B1 | `verb` | `transitive` |
+| `es:enriquecer:verb` | B1 | `verb` | `transitive` |
+| `es:cubrir:verb` | B2 | `verb` | `transitive` |
+| `es:percibir:verb` | B2 | `verb` | `transitive` |
+| `es:diversificar:verb` | B2 | `verb` | `transitive` |
+| `es:frenar:verb` | B2 | `verb` | `transitive` |
 | `fr:se-laver:verb` | A1 | `verb` | `transitive` |
 | `fr:avoir-honte:verb` | A1 | `verb` | `prepositional` |
 | `fr:demeurer:verb` | A1 | `verb` | `prepositional` |
@@ -439,6 +504,10 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:se-concentrer:verb` | B1 | `verb` | `prepositional` |
 | `fr:penser-de:verb` | B1 | `verb` | `prepositional` |
 | `fr:empecher:verb` | B1 | `verb` | `prepositional` |
+| `fr:sensibiliser:verb` | B1 | `verb` | `transitive` |
+| `fr:mobiliser:verb` | B1 | `verb` | `transitive` |
+| `fr:relancer:verb` | B1 | `verb` | `transitive` |
+| `fr:clarifier:verb` | B1 | `verb` | `transitive` |
 | `fr:aspirer:verb` | B2 | `verb` | `prepositional` |
 | `fr:combattre:verb` | B2 | `verb` | `transitive` |
 | `fr:conquerir:verb` | B2 | `verb` | `transitive` |
@@ -474,6 +543,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:tendre:verb` | B2 | `verb` | `prepositional` |
 | `fr:temoigner:verb` | B2 | `verb` | `prepositional` |
 | `fr:veiller-a:verb` | B2 | `verb` | `prepositional` |
+| `fr:pretendre:verb` | B2 | `verb` | `transitive` |
+| `fr:rattraper:verb` | B2 | `verb` | `transitive` |
+| `fr:evoquer:verb` | B2 | `verb` | `transitive` |
 | `hy:khndrel:verb` | A1 | `verb` | `transitive` |
 | `hy:merjel:verb` | A1 | `verb` | `transitive` |
 | `hy:arrajarkel:verb` | A1 | `verb` | `transitive` |
@@ -491,6 +563,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `it:rallegrarsi:verb` | A2 | `verb` | `prepositional` |
 | `it:vergognarsi:verb` | A2 | `verb` | `prepositional` |
 | `it:vietare-di:verb` | A2 | `verb` | `transitive` |
+| `it:aggiustare:verb` | A2 | `verb` | `transitive` |
+| `it:disdire:verb` | A2 | `verb` | `transitive` |
+| `it:celebrare:verb` | A2 | `verb` | `transitive` |
 | `it:abbondare:verb` | B1 | `verb` | `prepositional` |
 | `it:abituare:verb` | B1 | `verb` | `prepositional` |
 | `it:accennare:verb` | B1 | `verb` | `prepositional` |
@@ -518,6 +593,10 @@ Invalid patterns or transitivity conflicts: **0**
 | `it:sconsigliare:verb` | B1 | `verb` | `prepositional` |
 | `it:sottomettersi:verb` | B1 | `verb` | `prepositional` |
 | `it:ubbidire:verb` | B1 | `verb` | `prepositional` |
+| `it:restituire:verb` | B1 | `verb` | `transitive` |
+| `it:riassumere:verb` | B1 | `verb` | `transitive` |
+| `it:riformulare:verb` | B1 | `verb` | `transitive` |
+| `it:rileggere:verb` | B1 | `verb` | `transitive` |
 | `it:appellarsi:verb` | B2 | `verb` | `prepositional` |
 | `it:astenersi:verb` | B2 | `verb` | `prepositional` |
 | `it:cedere:verb` | B2 | `verb` | `prepositional` |
@@ -560,18 +639,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `pt:acreditar:verb` | A1 | `verb` | `prepositional` |
 | `pt:chamar:verb` | A1 | `verb` | `transitive` |
 | `pt:compreender:verb` | A1 | `verb` | `transitive` |
-| `pt:procurar:verb` | A1 | `verb` | `transitive` |
-| `pt:detestar:verb` | A1 | `verb` | `transitive` |
-| `pt:observar:verb` | A2 | `verb` | `transitive` |
-| `ru:pozdravit:verb` | A2 | `verb` | `transitive` |
-| `tt:atu:verb` | A2 | `verb` | `transitive` |
-| `tt:vatu:verb` | A2 | `verb` | `transitive` |
-| `tt:yandyru:verb` | A2 | `verb` | `transitive` |
-| `tt:uru:verb` | A2 | `verb` | `transitive` |
-| `tt:chachu:verb` | A2 | `verb` | `transitive` |
-| `tt:tosheru:verb` | A2 | `verb` | `transitive` |
-| `tt:tegu:verb` | A2 | `verb` | `transitive` |
-| `tt:bizau:verb` | A2 | `verb` | `transitive` |
-| `tt:isaplau:verb` | A2 | `verb` | `transitive` |
-| `tt:chagyshtyru:verb` | A2 | `verb` | `transitive` |
+| … | | | 14 more |
 

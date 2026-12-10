@@ -30,20 +30,21 @@ const LANGUAGES = ['ba', 'br', 'cv', 'de', 'el', 'en', 'es', 'fr', 'hy', 'it', '
 const FLOORS = { A1: 900, A2: 1200, B1: 1500, B2: 1500, C1: 1000, C2: 800 };
 
 // Declared product scope. Levels outside the scope are reported as extra, never as a deficit.
+// Ceilings: A2 for ba/br/cv/hy/ka/tt, B2 for de/es/pt, C2 for el/en/fr/it/ru.
 const SCOPE = {
-  en: ['A1', 'A2', 'B1', 'B2', 'C1'],
-  fr: ['A1', 'A2', 'B1', 'B2', 'C1'],
-  ru: ['A1', 'A2', 'B1', 'B2', 'C1'],
-  it: ['A1', 'A2', 'B1', 'B2'],
-  el: ['A1', 'A2', 'B1', 'B2'],
+  en: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+  fr: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+  ru: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+  it: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+  el: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+  de: ['A1', 'A2', 'B1', 'B2'],
+  es: ['A1', 'A2', 'B1', 'B2'],
+  pt: ['A1', 'A2', 'B1', 'B2'],
   ba: ['A1', 'A2'],
   br: ['A1', 'A2'],
   cv: ['A1', 'A2'],
-  de: ['A1', 'A2'],
-  es: ['A1', 'A2'],
   hy: ['A1', 'A2'],
   ka: ['A1', 'A2'],
-  pt: ['A1', 'A2'],
   tt: ['A1', 'A2'],
 };
 

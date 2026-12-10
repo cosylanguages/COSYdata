@@ -258,6 +258,21 @@
     margin-bottom: 0;
 }
 
+/* Exam/general track switch: same pill shape as the level filter, signal tint
+   so the two controls read as different questions (level vs. purpose). */
+.daily-strip-track-bar {
+    background: var(--cosy-signal-soft, #DFFAF8);
+}
+
+.daily-strip-track-bar .daily-strip-level-label {
+    color: var(--cosy-signal-ink, #087A80);
+}
+
+.daily-strip-track-bar .daily-strip-level-btn.active {
+    background: var(--cosy-signal-deep, #087A80);
+    color: var(--cosy-on-brand, #ffffff);
+}
+
 /* Panels */
 .daily-strip-panel {
     background: var(--cosy-color-cream, #FAF7F2);
@@ -430,6 +445,38 @@
     font-weight: 600;
 }
 
+.daily-strip-draft-label {
+    display: block;
+    margin-top: 0.85rem;
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--cosy-color-sage-dark, #375742);
+}
+
+.daily-strip-draft {
+    display: block;
+    width: 100%;
+    min-height: 120px;
+    margin-top: 0.35rem;
+    padding: 0.7rem 0.8rem;
+    border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.2));
+    border-radius: var(--cosy-radius-sm, 8px);
+    background: var(--cosy-color-warm-white, #FFFEFB);
+    color: var(--cosy-color-ink, #1C1917);
+    font: inherit;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    resize: vertical;
+}
+
+.daily-strip-draft:focus-visible {
+    outline: none;
+    border-color: var(--cosy-signal-deep, #087A80);
+    box-shadow: var(--focus-ring, 0 0 0 3px rgba(65, 107, 73, 0.4));
+}
+
 .daily-strip-followups {
     margin-top: 0.5rem;
     padding: 0.6rem 0.85rem;
@@ -523,6 +570,8 @@
 }
 
 .daily-strip-listen-btn,
+.daily-strip-game-link,
+.daily-strip-copy-btn,
 .daily-strip-card-done {
     display: inline-flex;
     align-items: center;
@@ -539,9 +588,16 @@
     transition: all var(--cosy-transition-fast, 0.15s ease);
 }
 .daily-strip-listen-btn:hover,
+.daily-strip-game-link:hover,
+.daily-strip-copy-btn:hover,
 .daily-strip-card-done:hover {
     background: var(--cosy-color-sage-light, #E8F0E9);
     border-color: var(--cosy-color-sage, #416B49);
+}
+.daily-strip-copy-status {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--cosy-color-sage-dark, #375742);
 }
 .daily-strip-card-done.completed {
     background: var(--cosy-color-sage, #416B49);
@@ -549,6 +605,8 @@
     color: var(--cosy-on-brand);
 }
 .daily-strip-listen-btn:focus-visible,
+.daily-strip-game-link:focus-visible,
+.daily-strip-copy-btn:focus-visible,
 .daily-strip-card-done:focus-visible,
 .daily-strip-all-link:focus-visible {
     outline: none;
@@ -756,6 +814,27 @@ body.cosy-dark-disabled .daily-strip-followups-list {
 html[data-theme="cosy-dark-disabled"] .daily-strip-footer,
 body.cosy-dark-disabled .daily-strip-footer {
     border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="cosy-dark-disabled"] .daily-strip-draft,
+body.cosy-dark-disabled .daily-strip-draft {
+    background: #243127;
+    border-color: rgba(255, 255, 255, 0.15);
+    color: #F1F5F2;
+}
+
+html[data-theme="cosy-dark-disabled"] .daily-strip-draft-label,
+body.cosy-dark-disabled .daily-strip-draft-label,
+html[data-theme="cosy-dark-disabled"] .daily-strip-copy-status,
+body.cosy-dark-disabled .daily-strip-copy-status {
+    color: #8FB193;
+}
+
+html[data-theme="cosy-dark-disabled"] .daily-strip-copy-btn,
+body.cosy-dark-disabled .daily-strip-copy-btn {
+    background: #243127;
+    border-color: rgba(255, 255, 255, 0.15);
+    color: #D6E8D9;
 }
 
 html[data-theme="cosy-dark-disabled"] .daily-strip-toggle-translation-btn,
@@ -994,6 +1073,26 @@ body.cosy-dark-disabled .daily-strip-panel {
     .daily-strip-prompt { font-size: 1.15rem; }
 }
 
+/* Keep the six exact levels on one row when the strip is narrow. */
+@container (max-width: 420px) {
+    .daily-strip-filters { width: 100%; }
+    .daily-strip-level-bar:not(.daily-strip-track-bar) {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        width: 100%;
+        border-radius: 16px;
+    }
+    .daily-strip-level-bar:not(.daily-strip-track-bar) .daily-strip-level-label,
+    .daily-strip-level-bar:not(.daily-strip-track-bar) .daily-strip-levels-note {
+        grid-column: 1 / -1;
+    }
+    .daily-strip-level-bar:not(.daily-strip-track-bar) .daily-strip-level-btn {
+        min-height: 28px;
+        padding: .3rem 0;
+        font-size: .72rem;
+    }
+}
+
 /* Line-art icons: no emoji font dependency, no tofu boxes. */
 .daily-strip-icon {
     display: inline-flex;
@@ -1025,5 +1124,6 @@ body.cosy-dark-disabled .daily-strip-panel {
 .daily-strip-streak .daily-strip-icon { width: 1rem; height: 1rem; color: var(--cosy-color-honey-dark, #7D4D03); }
 .daily-strip-chip .daily-strip-icon { width: .95rem; height: .95rem; margin-right: .15rem; }
 .daily-strip-listen-btn .daily-strip-icon,
+.daily-strip-game-link .daily-strip-icon,
 .daily-strip-toggle-translation-btn .daily-strip-icon,
 .daily-strip-reveal-btn .daily-strip-icon { width: .95rem; height: .95rem; margin-right: .1rem; }

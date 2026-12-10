@@ -12,8 +12,8 @@
     {
       "dest": "css/daily-strip.css",
       "source": "https://cosylanguages.github.io/COSYlanguages/css/daily-strip.css",
-      "sha256": "09646472428433357f7920842fd17a5c3bdddfc8945182c1aacf6023074137ea",
-      "bytes": 28446,
+      "sha256": "fb40f686e354e156b3e74d4cceb5eb34f1d3e86ccca6422856e6833a5ad3e5cd",
+      "bytes": 31474,
       "note": "Daily strip widget styling."
     },
     {
@@ -131,16 +131,23 @@
     {
       "dest": "js/daily-strip.js",
       "source": "https://cosylanguages.github.io/COSYlanguages/js/daily-strip.js",
-      "sha256": "b3735add8ad37ab93cb7caa091a7c58861a04700ae575c9d8f4c64db28937a0c",
-      "bytes": 68629,
+      "sha256": "1212ae68bc5bab13238c5dd93cd2c9d64b4512e3a3e9045c4c53c29e0d336a73",
+      "bytes": 82022,
       "note": "Daily strip renderer. Its vocabulary calendars are COSYdata/daily/ data, so it belongs here."
     },
     {
       "dest": "js/ecosystem-strip.js",
       "source": "https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js",
-      "sha256": "0564bc1ec5081dbb70495e3c9267b4087b636e19ca5432ecefdf9dd65a911f0c",
-      "bytes": 38139,
+      "sha256": "9c0ae470aba2392d668d3b1b172cbf80d333f8ad20f006b070201935508d656a",
+      "bytes": 38182,
       "note": "Cross-site navigation strip. Reads the shared cosy-auth key; contains no asset URLs."
+    },
+    {
+      "dest": "language-menu.js",
+      "source": "https://cosylanguages.github.io/COSYlanguages/shared/js/language-menu.js",
+      "sha256": "73da18fa21e6f9c97a4b46a7aad8553fe178c93f208946fb7d2442bd38abf364",
+      "bytes": 15165,
+      "note": "Shared five-plus-nine language picker. Dependency-free so sibling COSY sites can vendor it."
     },
     {
       "dest": "practice-kit/scheduler.js",

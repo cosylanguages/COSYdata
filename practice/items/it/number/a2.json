@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A2",
-  "count": 429,
+  "count": 463,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -290,6 +290,53 @@
       "tags": [
         "health",
         "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:alternativa:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "alternativa",
+        "transcription": "/alternaˈtiva/",
+        "definition": "Ciascuna delle possibilità tra cui si può scegliere."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« alternativa » has a singular and a plural: « alternative ». Example: Non resta che scegliere l'alternativa più semplice.",
+      "source": {
+        "entry": "it:alternativa:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=alternativa"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {
@@ -1676,6 +1723,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:azione:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "azione",
+        "transcription": "/atˈtsjone/",
+        "definition": "Ciò che una persona fa; atto o comportamento."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« azione » has a singular and a plural: « azioni ». Example: La sua azione ha salvato il progetto.",
+      "source": {
+        "entry": "it:azione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=azione"
+      },
+      "tags": [
+        "actions",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:baffi:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -2245,6 +2339,53 @@
       "tags": [
         "travel",
         "vehicles_transportation"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:biografia:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "biografia",
+        "transcription": "/bioɡraˈfia/",
+        "definition": "Racconto della vita di una persona scritto da qualcun altro."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« biografia » has a singular and a plural: « biografie ». Example: Ho letto la biografia di un famoso scienziato.",
+      "source": {
+        "entry": "it:biografia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=biografia"
+      },
+      "tags": [
+        "media",
+        "general"
       ]
     },
     {
@@ -4245,6 +4386,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:certificato:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "certificato",
+        "transcription": "/tʃertifiˈkato/",
+        "definition": "Documento ufficiale che attesta un fatto o una qualifica."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« certificato » has a singular and a plural: « certificati ». Example: Ho richiesto un certificato di nascita.",
+      "source": {
+        "entry": "it:certificato:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=certificato"
+      },
+      "tags": [
+        "administration",
+        "official-documents"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:cestino-della-spazzatura:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -4384,6 +4572,53 @@
       "tags": [
         "work",
         "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:chilo:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "chilo",
+        "transcription": "/ˈkilo/",
+        "definition": "Unità di misura del peso pari a mille grammi."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« chilo » has a singular and a plural: « chili ». Example: Ho comprato un chilo di mele.",
+      "source": {
+        "entry": "it:chilo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=chilo"
+      },
+      "tags": [
+        "measurement",
+        "units_scales"
       ]
     },
     {
@@ -4720,6 +4955,53 @@
       "tags": [
         "weather",
         "precipitation_sky"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:coda:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "coda",
+        "transcription": "/ˈkoda/",
+        "definition": "Parte posteriore di un animale o fila di persone in attesa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« coda » has a singular and a plural: « code ». Example: C'era una lunga coda davanti al museo.",
+      "source": {
+        "entry": "it:coda:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=coda"
+      },
+      "tags": [
+        "general",
+        "common_things"
       ]
     },
     {
@@ -5486,6 +5768,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:connessione:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "connessione",
+        "transcription": "/konnesˈsjone/",
+        "definition": "Collegamento tra due elementi o sistemi; anche accesso a una rete."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« connessione » has a singular and a plural: « connessioni ». Example: La connessione internet è caduta durante la videochiamata.",
+      "source": {
+        "entry": "it:connessione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=connessione"
+      },
+      "tags": [
+        "technology",
+        "communication_tech"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:connettivo:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "connettivo",
+        "transcription": "/konnetˈtivo/",
+        "definition": "Elemento che collega due parti di un discorso o di un testo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« connettivo » has a singular and a plural: « connettivi ». Example: Il connettivo 'però' introduce un contrasto.",
+      "source": {
+        "entry": "it:connettivo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=connettivo"
+      },
+      "tags": [
+        "grammar",
+        "conjunctions_connectors"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:consiglio:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -5677,6 +6053,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:correzione:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "correzione",
+        "transcription": "/korretˈtsjone/",
+        "definition": "Intervento che elimina un errore o migliora qualcosa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« correzione » has a singular and a plural: « correzioni ». Example: L'insegnante ha fatto una correzione sul tema.",
+      "source": {
+        "entry": "it:correzione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=correzione"
+      },
+      "tags": [
+        "education",
+        "learning_activities"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:corridoio:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -5720,6 +6143,53 @@
       "tags": [
         "housing",
         "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:corso:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "corso",
+        "transcription": "/ˈkorso/",
+        "definition": "Insieme di lezioni su una materia; anche percorso di un fiume."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« corso » has a singular and a plural: « corsi ». Example: Frequento un corso di italiano da un mese.",
+      "source": {
+        "entry": "it:corso:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=corso"
+      },
+      "tags": [
+        "education",
+        "general"
       ]
     },
     {
@@ -6394,6 +6864,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:definizione:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "definizione",
+        "transcription": "/definitˈtsjone/",
+        "definition": "Spiegazione precisa del significato di una parola o di un concetto."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« definizione » has a singular and a plural: « definizioni ». Example: Il dizionario riporta una definizione chiara del termine.",
+      "source": {
+        "entry": "it:definizione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=definizione"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:dentista:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -6438,6 +6955,53 @@
       "tags": [
         "health",
         "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:descrizione:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "descrizione",
+        "transcription": "/deskritˈtsjone/",
+        "definition": "Esposizione dettagliata delle caratteristiche di qualcosa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« descrizione » has a singular and a plural: « descrizioni ». Example: La descrizione della casa era molto precisa.",
+      "source": {
+        "entry": "it:descrizione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=descrizione"
+      },
+      "tags": [
+        "communication",
+        "general"
       ]
     },
     {
@@ -7398,6 +7962,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:eccesso:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "eccesso",
+        "transcription": "/etˈtʃɛsso/",
+        "definition": "Quantità che supera il limite necessario o normale."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« eccesso » has a singular and a plural: « eccessi ». Example: L'eccesso di zucchero nuoce alla salute.",
+      "source": {
+        "entry": "it:eccesso:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=eccesso"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:economia:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -8020,6 +8631,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:etto:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "etto",
+        "transcription": "/ˈetto/",
+        "definition": "Unità di misura del peso pari a cento grammi."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« etto » has a singular and a plural: « etti ». Example: Vorrei un etto di formaggio.",
+      "source": {
+        "entry": "it:etto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=etto"
+      },
+      "tags": [
+        "measurement",
+        "units_scales"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:fabbrica:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -8543,6 +9201,53 @@
       "tags": [
         "leisure",
         "sports"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:fetta:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "fetta",
+        "transcription": "/ˈfetta/",
+        "definition": "Parte tagliata di un alimento o di un oggetto."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« fetta » has a singular and a plural: « fette ». Example: Ha mangiato una fetta di torta.",
+      "source": {
+        "entry": "it:fetta:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=fetta"
+      },
+      "tags": [
+        "food",
+        "general"
       ]
     },
     {
@@ -9551,6 +10256,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:giudizio:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "giudizio",
+        "transcription": "/dʒuˈdittsjo/",
+        "definition": "Valutazione espressa su una persona, una cosa o una situazione."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« giudizio » has a singular and a plural: « giudizi ». Example: Il giudizio del professore è stato positivo.",
+      "source": {
+        "entry": "it:giudizio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=giudizio"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:golfo:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -9691,6 +10443,53 @@
       "tags": [
         "weather",
         "precipitation_sky"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:gruppo:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "gruppo",
+        "transcription": "/ˈɡruppo/",
+        "definition": "Insieme di persone o cose riunite da un legame o da uno scopo comune."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« gruppo » has a singular and a plural: « gruppi ». Example: Il gruppo di studenti si è riunito in biblioteca.",
+      "source": {
+        "entry": "it:gruppo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=gruppo"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {
@@ -11315,6 +12114,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:luogo:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "luogo",
+        "transcription": "/ˈlwɔɡo/",
+        "definition": "Spazio o posto in cui si trova qualcosa o avviene un fatto."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« luogo » has a singular and a plural: « luoghi ». Example: Questo luogo è perfetto per un picnic.",
+      "source": {
+        "entry": "it:luogo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=luogo"
+      },
+      "tags": [
+        "geography",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:macchina-del-caffe:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -12458,6 +13304,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:obbligo:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "obbligo",
+        "transcription": "/ˈɔbbliɡo/",
+        "definition": "Dovere imposto da una legge, da un contratto o da una regola."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« obbligo » has a singular and a plural: « obblighi ». Example: È obbligo del conducente rispettare i limiti di velocità.",
+      "source": {
+        "entry": "it:obbligo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=obbligo"
+      },
+      "tags": [
+        "law",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:occhiali:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -12550,6 +13443,53 @@
       "tags": [
         "work",
         "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:oggetto:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "oggetto",
+        "transcription": "/odˈdʒɛtto/",
+        "definition": "Cosa materiale che si può vedere o toccare."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« oggetto » has a singular and a plural: « oggetti ». Example: L'oggetto sul tavolo appartiene a mio fratello.",
+      "source": {
+        "entry": "it:oggetto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=oggetto"
+      },
+      "tags": [
+        "general",
+        "common_things"
       ]
     },
     {
@@ -12937,6 +13877,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:paragrafo:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "paragrafo",
+        "transcription": "/paˈraɡrafo/",
+        "definition": "Parte di un testo scritto, separata dalle altre."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« paragrafo » has a singular and a plural: « paragrafi ». Example: Leggi il primo paragrafo del capitolo.",
+      "source": {
+        "entry": "it:paragrafo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=paragrafo"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:parcheggio:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -13221,6 +14208,53 @@
       "tags": [
         "work",
         "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:peccato:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "peccato",
+        "transcription": "/pekˈkato/",
+        "definition": "Azione considerata sbagliata dal punto di vista morale o religioso."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« peccato » has a singular and a plural: « peccati ». Example: Confessò il suo peccato al sacerdote.",
+      "source": {
+        "entry": "it:peccato:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=peccato"
+      },
+      "tags": [
+        "religion",
+        "general"
       ]
     },
     {
@@ -14662,6 +15696,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:processo:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "processo",
+        "transcription": "/proˈtʃɛsso/",
+        "definition": "Insieme di azioni che portano a un risultato; anche procedimento giudiziario."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« processo » has a singular and a plural: « processi ». Example: Il processo di apprendimento richiede tempo.",
+      "source": {
+        "entry": "it:processo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=processo"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:profilo:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -15282,6 +16363,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:reclamo:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "reclamo",
+        "transcription": "/reˈklamo/",
+        "definition": "Richiesta formale per segnalare un problema o un disservizio."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« reclamo » has a singular and a plural: « reclami ». Example: Ho presentato un reclamo per il ritardo del treno.",
+      "source": {
+        "entry": "it:reclamo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=reclamo"
+      },
+      "tags": [
+        "shopping",
+        "transactions_pricing"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:referenza:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "referenza",
+        "transcription": "/refeˈrɛntsa/",
+        "definition": "Lettera o dichiarazione che attesta le qualità di una persona."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« referenza » has a singular and a plural: « referenze ». Example: Il professore mi ha scritto una referenza per il lavoro.",
+      "source": {
+        "entry": "it:referenza:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=referenza"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:regola:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -15761,6 +16936,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:riferimento:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "riferimento",
+        "transcription": "/riferiˈmento/",
+        "definition": "Elemento o persona a cui ci si rivolge per orientarsi o informarsi."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« riferimento » has a singular and a plural: « riferimenti ». Example: Il libro è un riferimento importante per gli studenti.",
+      "source": {
+        "entry": "it:riferimento:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=riferimento"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:rifugio:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -15804,6 +17026,53 @@
       "tags": [
         "housing",
         "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:rilettura:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "rilettura",
+        "transcription": "/riletˈtura/",
+        "definition": "Azione di leggere di nuovo un testo per controllarlo o capirlo meglio."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« rilettura » has a singular and a plural: « riletture ». Example: La rilettura del contratto ha rivelato un errore.",
+      "source": {
+        "entry": "it:rilettura:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=rilettura"
+      },
+      "tags": [
+        "education",
+        "learning_activities"
       ]
     },
     {
@@ -15898,6 +17167,53 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:riposo:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "riposo",
+        "transcription": "/riˈpɔzo/",
+        "definition": "Sospensione dell'attività per recuperare energia."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« riposo » is uncountable, so it is used in the singular only. Example: Dopo il viaggio ha bisogno di riposo.",
+      "source": {
+        "entry": "it:riposo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=riposo"
+      },
+      "tags": [
+        "health",
+        "fitness_hygiene"
       ]
     },
     {
@@ -17339,6 +18655,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:sequenza:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sequenza",
+        "transcription": "/seˈkwɛntsa/",
+        "definition": "Serie ordinata di elementi o di azioni."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sequenza » has a singular and a plural: « sequenze ». Example: La sequenza delle immagini racconta una storia.",
+      "source": {
+        "entry": "it:sequenza:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sequenza"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:servizi:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -17762,6 +19125,53 @@
       },
       "tags": [
         "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:sostituzione:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sostituzione",
+        "transcription": "/sostitutˈtsjone/",
+        "definition": "Fatto di mettere una persona o una cosa al posto di un'altra."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sostituzione » has a singular and a plural: « sostituzioni ». Example: La sostituzione del vecchio computer era necessaria.",
+      "source": {
+        "entry": "it:sostituzione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sostituzione"
+      },
+      "tags": [
+        "actions",
         "general"
       ]
     },
@@ -19297,6 +20707,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:totale:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "totale",
+        "transcription": "/toˈtale/",
+        "definition": "Somma complessiva di più quantità o elementi."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« totale » has a singular and a plural: « totali ». Example: Il totale della spesa è di venti euro.",
+      "source": {
+        "entry": "it:totale:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=totale"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:traghetto:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -19337,6 +20794,53 @@
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=traghetto"
+      },
+      "tags": [
+        "travel",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:trasferimento:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "trasferimento",
+        "transcription": "/trasferiˈmento/",
+        "definition": "Passaggio da un luogo o da una posizione a un'altra."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« trasferimento » has a singular and a plural: « trasferimenti ». Example: Il trasferimento in nuova sede è previsto per giugno.",
+      "source": {
+        "entry": "it:trasferimento:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=trasferimento"
       },
       "tags": [
         "travel",
@@ -19579,6 +21083,53 @@
       "tags": [
         "travel",
         "vehicles_transportation"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:turno:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "turno",
+        "transcription": "/ˈturno/",
+        "definition": "Momento o periodo in cui una persona svolge un'attività a rotazione."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« turno » has a singular and a plural: « turni ». Example: Oggi ho il turno di notte in ospedale.",
+      "source": {
+        "entry": "it:turno:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=turno"
+      },
+      "tags": [
+        "work",
+        "general"
       ]
     },
     {
@@ -20343,6 +21894,53 @@
       },
       "tags": [
         "health",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:vittima:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "vittima",
+        "transcription": "/ˈvittima/",
+        "definition": "Persona che subisce un danno, una violenza o un incidente."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« vittima » has a singular and a plural: « vittime ». Example: La vittima dell'incidente è stata portata in ospedale.",
+      "source": {
+        "entry": "it:vittima:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=vittima"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },

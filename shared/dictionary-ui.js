@@ -2618,6 +2618,22 @@ const SUPPORTED_LANGUAGES = [
   { code: 'tt', name: 'Tatar' }
 ];
 
+let languageMenuPromise = null;
+function ensureLanguageMenu() {
+  if (typeof window === 'undefined' || typeof document === 'undefined') return Promise.resolve();
+  if (window.COSYLanguageMenu) return Promise.resolve();
+  if (languageMenuPromise) return languageMenuPromise;
+  languageMenuPromise = new Promise((resolve) => {
+    const script = document.createElement('script');
+    script.src = new URL('./vendor/language-menu.js', import.meta.url).href;
+    script.defer = true;
+    script.onload = () => resolve();
+    script.onerror = () => resolve();
+    document.head.appendChild(script);
+  });
+  return languageMenuPromise;
+}
+
 const ECOSYSTEM_REPOS = [
   { name: 'COSYlanguages', desc: 'Learning Platform', descFr: "Plateforme d'apprentissage", pagesUrl: 'https://cosylanguages.github.io/COSYlanguages/' },
   { name: 'COSYmanuals', desc: 'Grammar Manuals', descFr: 'Manuels de grammaire', pagesUrl: 'https://cosylanguages.github.io/COSYmanuals/' },
@@ -3278,9 +3294,9 @@ export async function initDictionaryUI(container, options = {}) {
   langSelectWrapper.className = 'cosy-dict-lang-switcher';
   langSelectWrapper.innerHTML = `
     <label for="cosy-lang-select" class="cosy-dict-lang-label">${i18n.language || 'Language'}:</label>
-    <select id="cosy-lang-select" class="cosy-dict-lang-select" aria-label="${i18n.switchLanguage || 'Switch dictionary language'}">
+    <select id="cosy-lang-select" class="cosy-dict-lang-select" data-language-menu data-language-more-label="+ 9 languages" aria-label="${i18n.switchLanguage || 'Switch dictionary language'}">
       ${SUPPORTED_LANGUAGES.map(
-        (l) => `<option value="${l.code}" ${l.code === lang ? 'selected' : ''}>${(i18n.languageNames && i18n.languageNames[l.code]) || l.name} (${l.code.toUpperCase()})</option>`
+        (l) => `<option value="${l.code}" ${l.code === lang ? 'selected' : ''}>${(i18n.languageNames && i18n.languageNames[l.code]) || l.name}</option>`
       ).join('')}
     </select>
   `;
@@ -3294,6 +3310,9 @@ export async function initDictionaryUI(container, options = {}) {
   });
 
   titleRow.appendChild(langSelectWrapper);
+  ensureLanguageMenu().then(() => {
+    if (window.COSYLanguageMenu) window.COSYLanguageMenu.enhance(langSelect);
+  });
 
   if (varietyOptions.length > 1) {
     const varietySelectWrapper = document.createElement('div');

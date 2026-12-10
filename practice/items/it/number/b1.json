@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "B1",
-  "count": 447,
+  "count": 459,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -426,6 +426,53 @@
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=agente%20immobiliare"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:agente:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "agente",
+        "transcription": "/aˈdʒɛnte/",
+        "definition": "Persona che agisce per conto di un'organizzazione o di un cliente."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« agente » has a singular and a plural: « agenti ». Example: L'agente immobiliare ha mostrato due appartamenti.",
+      "source": {
+        "entry": "it:agente:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=agente"
       },
       "tags": [
         "work",
@@ -1004,6 +1051,100 @@
       "tags": [
         "society",
         "culture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:anteriorita:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "anteriorità",
+        "transcription": "/anterioriˈta/",
+        "definition": "Carattere di ciò che viene prima nel tempo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« anteriorità » is uncountable, so it is used in the singular only. Example: L'anteriorità dell'evento è dimostrata dai documenti.",
+      "source": {
+        "entry": "it:anteriorita:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=anteriorit%C3%A0"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:appartenenza:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "appartenenza",
+        "transcription": "/apparteˈnentsa/",
+        "definition": "Sensazione o fatto di far parte di un gruppo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« appartenenza » is uncountable, so it is used in the singular only. Example: La squadra ha creato un forte senso di appartenenza.",
+      "source": {
+        "entry": "it:appartenenza:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=appartenenza"
+      },
+      "tags": [
+        "society",
+        "community"
       ]
     },
     {
@@ -1769,6 +1910,53 @@
       "tags": [
         "time",
         "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:autore:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "autore",
+        "transcription": "/auˈtore/",
+        "definition": "Persona che crea un'opera letteraria, artistica o scientifica."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« autore » has a singular and a plural: « autori ». Example: L'autore del romanzo ha firmato le copie in libreria.",
+      "source": {
+        "entry": "it:autore:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=autore"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
       ]
     },
     {
@@ -11617,6 +11805,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:normativa:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "normativa",
+        "transcription": "/normaˈtiva/",
+        "definition": "Insieme di leggi e regole che disciplinano una materia."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« normativa » has a singular and a plural: « normative ». Example: La nuova normativa sulla privacy è entrata in vigore.",
+      "source": {
+        "entry": "it:normativa:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=normativa"
+      },
+      "tags": [
+        "law",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:nostalgia:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -12522,6 +12757,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:passato:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "passato",
+        "transcription": "/pasˈsato/",
+        "definition": "Tempo già trascorso; anche forma verbale che esprime un'azione conclusa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« passato » has a singular and a plural: « passati ». Example: Il passato della città è raccontato nel museo.",
+      "source": {
+        "entry": "it:passato:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=passato"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:passione:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -13378,6 +13660,53 @@
       "tags": [
         "housing",
         "daily_life"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:procedura:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "procedura",
+        "transcription": "/protʃeˈdura/",
+        "definition": "Sequenza di passi stabiliti per svolgere un'attività."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« procedura » has a singular and a plural: « procedure ». Example: La procedura per richiedere il passaporto è semplice.",
+      "source": {
+        "entry": "it:procedura:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=procedura"
+      },
+      "tags": [
+        "work",
+        "office_business"
       ]
     },
     {
@@ -18783,6 +19112,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:stage:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "stage",
+        "transcription": "/ˈstaʒ/",
+        "definition": "Periodo di formazione pratica svolto presso un'azienda."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« stage » has the same form in the singular and the plural. Example: Ha trovato uno stage estivo in una società di design.",
+      "source": {
+        "entry": "it:stage:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=stage"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:stampa:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -18826,6 +19202,100 @@
       },
       "tags": [
         "media",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:stereotipo:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "stereotipo",
+        "transcription": "/stereoˈtipo/",
+        "definition": "Immagine semplificata e rigida di un gruppo o di una persona."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« stereotipo » has a singular and a plural: « stereotipi ». Example: Quel film usa uno stereotipo facile da riconoscere.",
+      "source": {
+        "entry": "it:stereotipo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=stereotipo"
+      },
+      "tags": [
+        "society",
+        "culture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:stile:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "stile",
+        "transcription": "/ˈstile/",
+        "definition": "Modo personale o caratteristico di esprimersi o di fare qualcosa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« stile » has a singular and a plural: « stili ». Example: Il suo stile di scrittura è molto diretto.",
+      "source": {
+        "entry": "it:stile:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=stile"
+      },
+      "tags": [
+        "arts",
         "general"
       ]
     },
@@ -19310,6 +19780,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:team:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "team",
+        "transcription": "/ˈtim/",
+        "definition": "Gruppo di persone che collaborano a un obiettivo comune."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« team » has the same form in the singular and the plural. Example: Il team ha preparato il progetto in una settimana.",
+      "source": {
+        "entry": "it:team:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=team"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:telegiornale:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -19640,6 +20157,53 @@
       "tags": [
         "health",
         "medical_care"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:termine:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "termine",
+        "transcription": "/ˈtermine/",
+        "definition": "Parola o espressione; anche fine di un periodo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« termine » has a singular and a plural: « termini ». Example: Quel termine tecnico non è facile da capire.",
+      "source": {
+        "entry": "it:termine:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=termine"
+      },
+      "tags": [
+        "communication",
+        "general"
       ]
     },
     {

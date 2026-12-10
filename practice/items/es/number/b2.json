@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.number",
   "level": "B2",
-  "count": 25,
+  "count": 61,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -104,6 +104,147 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:autonomia:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "autonomía",
+        "transcription": "/autonoˈmia/",
+        "definition": "Capacidad de actuar sin depender de otra persona."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« autonomía » is uncountable, so it is used in the singular only. Example: El puesto exige autonomía en la toma de decisiones.",
+      "source": {
+        "entry": "es:autonomia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=autonom%C3%ADa"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:caida:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "caída",
+        "transcription": "/kaˈiða/",
+        "definition": "Descenso o disminución de algo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« caída » has a singular and a plural: « caídas ». Example: La caída de las ventas alarmó a la dirección.",
+      "source": {
+        "entry": "es:caida:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=ca%C3%ADda"
+      },
+      "tags": [
+        "money",
+        "finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:captacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "captación",
+        "transcription": "/kaptaˈsjon/",
+        "definition": "Acción de atraer o conseguir personas o recursos."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« captación » is uncountable, so it is used in the singular only. Example: La captación de clientes es prioritaria este trimestre.",
+      "source": {
+        "entry": "es:captacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=captaci%C3%B3n"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:competencia:noun#number",
       "owner": "COSYdata",
       "lang": "es",
@@ -147,6 +288,100 @@
       },
       "tags": [
         "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:conciliacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "conciliación",
+        "transcription": "/konsiljaˈsjon/",
+        "definition": "Equilibrio entre la vida laboral y la vida personal."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« conciliación » is uncountable, so it is used in the singular only. Example: La empresa promueve la conciliación familiar.",
+      "source": {
+        "entry": "es:conciliacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=conciliaci%C3%B3n"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:confianza:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "confianza",
+        "transcription": "/komˈfjanθa/",
+        "definition": "Seguridad que se tiene en alguien o en algo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« confianza » is uncountable, so it is used in the singular only. Example: La confianza del equipo creció tras el éxito.",
+      "source": {
+        "entry": "es:confianza:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=confianza"
+      },
+      "tags": [
+        "emotions",
         "general"
       ]
     },
@@ -200,6 +435,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:coyuntura:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "coyuntura",
+        "transcription": "/koʝunˈtuɾa/",
+        "definition": "Situación momentánea que afecta a un proceso."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« coyuntura » has a singular and a plural: « coyunturas ». Example: La coyuntura económica favorece la inversión.",
+      "source": {
+        "entry": "es:coyuntura:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=coyuntura"
+      },
+      "tags": [
+        "money",
+        "finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:criterio:noun#number",
       "owner": "COSYdata",
       "lang": "es",
@@ -248,6 +530,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:dependencia:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "dependencia",
+        "transcription": "/depenˈdenθja/",
+        "definition": "Situación de necesitar a alguien o algo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« dependencia » has a singular and a plural: « dependencias ». Example: La dependencia de las importaciones preocupa al país.",
+      "source": {
+        "entry": "es:dependencia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=dependencia"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:directriz:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "directriz",
+        "transcription": "/diɾekˈtɾiθ/",
+        "definition": "Norma o indicación que orienta una actuación."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« directriz » has a singular and a plural: « directrices ». Example: La directriz del ministerio afecta a todas las escuelas.",
+      "source": {
+        "entry": "es:directriz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=directriz"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:enfoque:noun#number",
       "owner": "COSYdata",
       "lang": "es",
@@ -288,6 +664,100 @@
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=enfoque"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:equilibrio:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "equilibrio",
+        "transcription": "/ekiˈliβɾjo/",
+        "definition": "Estado de estabilidad entre fuerzas o partes."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« equilibrio » has a singular and a plural: « equilibrios ». Example: El equilibrio entre trabajo y descanso es importante.",
+      "source": {
+        "entry": "es:equilibrio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=equilibrio"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:escasez:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "escasez",
+        "transcription": "/eskaˈseθ/",
+        "definition": "Falta de algo que se necesita."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« escasez » is uncountable, so it is used in the singular only. Example: La escasez de agua afecta a la región.",
+      "source": {
+        "entry": "es:escasez:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=escasez"
       },
       "tags": [
         "general",
@@ -344,6 +814,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:exigencia:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "exigencia",
+        "transcription": "/eksiˈxenθja/",
+        "definition": "Petición o condición que requiere esfuerzo o cumplimiento."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« exigencia » has a singular and a plural: « exigencias ». Example: La exigencia del cliente obligó a revisar el diseño.",
+      "source": {
+        "entry": "es:exigencia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=exigencia"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:factor:noun#number",
       "owner": "COSYdata",
       "lang": "es",
@@ -388,6 +905,147 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:financiacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "financiación",
+        "transcription": "/finanθjaˈsjon/",
+        "definition": "Aportación de dinero necesaria para un proyecto."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« financiación » is uncountable, so it is used in the singular only. Example: La financiación del proyecto depende del banco.",
+      "source": {
+        "entry": "es:financiacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=financiaci%C3%B3n"
+      },
+      "tags": [
+        "money",
+        "finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:flexibilidad:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "flexibilidad",
+        "transcription": "/fleksibiliˈðað/",
+        "definition": "Capacidad de adaptarse a cambios o condiciones distintas."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« flexibilidad » is uncountable, so it is used in the singular only. Example: El horario ofrece flexibilidad para los empleados.",
+      "source": {
+        "entry": "es:flexibilidad:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=flexibilidad"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:fundacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "fundación",
+        "transcription": "/fundaˈsjon/",
+        "definition": "Organización sin ánimo de lucro dedicada a una causa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« fundación » has a singular and a plural: « fundaciones ». Example: La fundación apoya proyectos educativos.",
+      "source": {
+        "entry": "es:fundacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=fundaci%C3%B3n"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {
@@ -487,6 +1145,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:globalizacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "globalización",
+        "transcription": "/ɡlobalisaˈsjon/",
+        "definition": "Proceso de conexión económica y cultural entre países."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« globalización » is uncountable, so it is used in the singular only. Example: La globalización ha transformado el comercio.",
+      "source": {
+        "entry": "es:globalizacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=globalizaci%C3%B3n"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:impacto:noun#number",
       "owner": "COSYdata",
       "lang": "es",
@@ -535,6 +1240,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:incentivo:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "incentivo",
+        "transcription": "/inθenˈtibo/",
+        "definition": "Estímulo que anima a realizar una acción."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« incentivo » has a singular and a plural: « incentivos ». Example: La empresa ofrece un incentivo por cumplir objetivos.",
+      "source": {
+        "entry": "es:incentivo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=incentivo"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:indicador:noun#number",
       "owner": "COSYdata",
       "lang": "es",
@@ -579,6 +1331,147 @@
       "tags": [
         "work",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:inflacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "inflación",
+        "transcription": "/inflaˈsjon/",
+        "definition": "Aumento general de los precios."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« inflación » is uncountable, so it is used in the singular only. Example: La inflación redujo el poder de compra.",
+      "source": {
+        "entry": "es:inflacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=inflaci%C3%B3n"
+      },
+      "tags": [
+        "money",
+        "finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:iniciativa:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "iniciativa",
+        "transcription": "/initsjaˈtiba/",
+        "definition": "Capacidad de empezar acciones por cuenta propia."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« iniciativa » has a singular and a plural: « iniciativas ». Example: Tuvo la iniciativa de proponer una solución.",
+      "source": {
+        "entry": "es:iniciativa:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=iniciativa"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:inmigracion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "inmigración",
+        "transcription": "/inmiɣɾaˈsjon/",
+        "definition": "Llegada de personas a un país para vivir en él."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« inmigración » is uncountable, so it is used in the singular only. Example: La inmigración ha cambiado la composición del barrio.",
+      "source": {
+        "entry": "es:inmigracion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=inmigraci%C3%B3n"
+      },
+      "tags": [
+        "society",
+        "demographics"
       ]
     },
     {
@@ -675,6 +1568,194 @@
       "tags": [
         "society",
         "social_structures"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:intervencion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "intervención",
+        "transcription": "/inteɾbenˈsjon/",
+        "definition": "Participación de alguien en una situación para modificarla."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« intervención » has a singular and a plural: « intervenciones ». Example: La intervención del mediador evitó el conflicto.",
+      "source": {
+        "entry": "es:intervencion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=intervenci%C3%B3n"
+      },
+      "tags": [
+        "actions",
+        "social_interaction"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:inversor:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "inversor",
+        "transcription": "/imbeɾˈsoɾ/",
+        "definition": "Persona que aporta dinero a un proyecto esperando un beneficio."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« inversor » has a singular and a plural: « inversores ». Example: El inversor apostó por la nueva empresa.",
+      "source": {
+        "entry": "es:inversor:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=inversor"
+      },
+      "tags": [
+        "money",
+        "finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:liderazgo:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "liderazgo",
+        "transcription": "/liðeˈɾaθɣo/",
+        "definition": "Capacidad de dirigir o influir en un grupo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« liderazgo » is uncountable, so it is used in the singular only. Example: Su liderazgo fue clave para alcanzar el acuerdo.",
+      "source": {
+        "entry": "es:liderazgo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=liderazgo"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:margen:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "margen",
+        "transcription": "/ˈmaɾxen/",
+        "definition": "Espacio o tiempo disponible para actuar."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« margen » has a singular and a plural: « márgenes ». Example: Hay un margen de dos días para presentar el recurso.",
+      "source": {
+        "entry": "es:margen:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=margen"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {
@@ -816,6 +1897,100 @@
       },
       "tags": [
         "emotions",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:organizacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "organización",
+        "transcription": "/oɾɣanisaˈsjon/",
+        "definition": "Conjunto de personas y medios que trabajan para un objetivo común."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« organización » has a singular and a plural: « organizaciones ». Example: La organización del evento requiere mucha coordinación.",
+      "source": {
+        "entry": "es:organizacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=organizaci%C3%B3n"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:planificacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "planificación",
+        "transcription": "/planifikaˈsjon/",
+        "definition": "Organización anticipada de acciones y recursos."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« planificación » is uncountable, so it is used in the singular only. Example: La planificación del viaje llevó varias semanas.",
+      "source": {
+        "entry": "es:planificacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=planificaci%C3%B3n"
+      },
+      "tags": [
+        "work",
         "general"
       ]
     },
@@ -965,6 +2140,288 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:prevision:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "previsión",
+        "transcription": "/pɾebiˈsjon/",
+        "definition": "Cálculo anticipado de lo que puede ocurrir."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« previsión » has a singular and a plural: « previsiones ». Example: La previsión meteorológica anuncia lluvia.",
+      "source": {
+        "entry": "es:prevision:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=previsi%C3%B3n"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:prioridad:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "prioridad",
+        "transcription": "/pɾjoɾiˈðað/",
+        "definition": "Cosa que debe atenderse antes que las demás."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« prioridad » has a singular and a plural: « prioridades ». Example: La seguridad es la prioridad del plan.",
+      "source": {
+        "entry": "es:prioridad:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=prioridad"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:realizacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "realización",
+        "transcription": "/realisaˈsjon/",
+        "definition": "Acción de llevar a cabo algo o de sentirse cumplido."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« realización » has a singular and a plural: « realizaciones ». Example: La realización del proyecto duró seis meses.",
+      "source": {
+        "entry": "es:realizacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=realizaci%C3%B3n"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:recesion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "recesión",
+        "transcription": "/reθeˈsjon/",
+        "definition": "Periodo de disminución de la actividad económica."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« recesión » has a singular and a plural: « recesiones ». Example: La recesión provocó pérdidas de empleo.",
+      "source": {
+        "entry": "es:recesion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=recesi%C3%B3n"
+      },
+      "tags": [
+        "money",
+        "finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:recuperacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "recuperación",
+        "transcription": "/rekupeɾaˈsjon/",
+        "definition": "Vuelta a un estado normal después de una dificultad."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« recuperación » has a singular and a plural: « recuperaciones ». Example: La recuperación del sector será lenta.",
+      "source": {
+        "entry": "es:recuperacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=recuperaci%C3%B3n"
+      },
+      "tags": [
+        "money",
+        "finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:regulacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "regulación",
+        "transcription": "/reɣulaˈsjon/",
+        "definition": "Conjunto de normas que controlan una actividad."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« regulación » has a singular and a plural: « regulaciones ». Example: La regulación protege a los consumidores.",
+      "source": {
+        "entry": "es:regulacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=regulaci%C3%B3n"
+      },
+      "tags": [
+        "law",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:rentabilidad:noun#number",
       "owner": "COSYdata",
       "lang": "es",
@@ -1013,6 +2470,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:retroalimentacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "retroalimentación",
+        "transcription": "/retɾoalimentaˈsjon/",
+        "definition": "Información que se devuelve para mejorar una acción o un resultado."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« retroalimentación » is uncountable, so it is used in the singular only. Example: La retroalimentación del profesor ayudó a corregir el trabajo.",
+      "source": {
+        "entry": "es:retroalimentacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=retroalimentaci%C3%B3n"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:riesgo:noun#number",
       "owner": "COSYdata",
       "lang": "es",
@@ -1057,6 +2561,147 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:satisfaccion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "satisfacción",
+        "transcription": "/satisfakˈsjon/",
+        "definition": "Sentimiento de contento por un resultado."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« satisfacción » has a singular and a plural: « satisfacciones ». Example: La satisfacción del público fue evidente.",
+      "source": {
+        "entry": "es:satisfaccion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=satisfacci%C3%B3n"
+      },
+      "tags": [
+        "emotions",
+        "positive_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:sede:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sede",
+        "transcription": "/ˈseðe/",
+        "definition": "Lugar donde se establece una organización."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sede » has a singular and a plural: « sedes ». Example: La sede de la asociación está en el centro.",
+      "source": {
+        "entry": "es:sede:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=sede"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:sobrecarga:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sobrecarga",
+        "transcription": "/soβɾeˈkaɾɣa/",
+        "definition": "Exceso de trabajo o de peso que supera la capacidad."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sobrecarga » has a singular and a plural: « sobrecargas ». Example: La sobrecarga de tareas afecta al equipo.",
+      "source": {
+        "entry": "es:sobrecarga:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=sobrecarga"
+      },
+      "tags": [
+        "work",
+        "general"
       ]
     },
     {
@@ -1152,6 +2797,53 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:transparencia:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "transparencia",
+        "transcription": "/tɾanspaˈɾenθja/",
+        "definition": "Cualidad de actuar con claridad y sin ocultar información."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« transparencia » is uncountable, so it is used in the singular only. Example: La transparencia del proceso aumentó la confianza.",
+      "source": {
+        "entry": "es:transparencia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=transparencia"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {
