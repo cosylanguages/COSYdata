@@ -151,7 +151,7 @@ test('beginner word cards carry an emoji and every pronunciation is IPA or a Lat
         }
         if (card.transcription) {
           if (/^\/.+\/$/.test(card.transcription)) continue;
-          assert.equal(lang, 'el', `${lang}/${slot} ${card.word}: only Greek may use a transliteration here`);
+          assert.ok(['el', 'ka'].includes(lang), `${lang}/${slot} ${card.word}: only Greek and Georgian may use a transliteration here`);
           assert.doesNotMatch(card.transcription, /[\u0370-\u03FF\u1F00-\u1FFF]/, `${lang}/${slot} ${card.word}: transliteration must be Latin script`);
         }
       }

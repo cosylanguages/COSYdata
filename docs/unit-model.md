@@ -144,7 +144,9 @@ true second sense; merge paraphrases.
 
 - `transcription` is optional for idioms and proverbs. They are long units, mostly taught at
   B1 and above, and learners at those levels already read the headword. Existing IPA may stay;
-  new idiom and proverb entries do not need it.
+  new idiom and proverb entries do not need it. The coverage audit excludes idioms and proverbs
+  from `missingTranscription`; do not fill phrase IPA by joining the transcriptions of the
+  individual words.
 - `literal_terms` is optional. It lists vocabulary entry IDs for content words in the literal
   reading, so the learner can practise those words separately. Use it for the colour in
   `once in a blue moon`, the body parts in `cost an arm and a leg`, or the animal in

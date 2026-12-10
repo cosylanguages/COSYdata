@@ -38,13 +38,13 @@
         "review": true
       },
       "B2": {
-        "id": "de:entscheiden:verb",
-        "word": "entscheiden",
+        "id": "de:sehen:verb",
+        "word": "sehen",
         "level": "A1",
-        "definition": "Eine Wahl treffen.",
-        "example": "Wir müssen uns heute entscheiden.",
-        "transcription": "/ɛntˈʃaɪ̯dn̩/",
-        "emoji": "⚖️",
+        "definition": "Mit den Augen bemerken oder wahrnehmen.",
+        "example": "Ich sehe einen Vogel im Garten.",
+        "transcription": "/ˈzeːən/",
+        "emoji": "👁️",
         "slot_level": "B2",
         "review": true
       },
@@ -314,13 +314,13 @@
         "review": false
       },
       "B1": {
-        "id": "de:aufhoeren:verb",
-        "word": "aufhören",
-        "level": "A2",
-        "definition": "Nicht mehr weitermachen.",
-        "example": "Du sollst mit dem Lärm aufhören.",
-        "transcription": "/ˈaʊfˌhøːʁən/",
-        "emoji": "⏹️",
+        "id": "de:bestellen:verb",
+        "word": "bestellen",
+        "level": "A1",
+        "definition": "Etwas formell anfordern, besonders Essen oder Waren.",
+        "example": "Wir bestellen heute Pizza.",
+        "transcription": "/bəˈʃtɛlən/",
+        "emoji": "📦",
         "slot_level": "B1",
         "review": true
       },
@@ -336,24 +336,24 @@
         "review": true
       },
       "C1": {
-        "id": "de:fliegen:verb",
-        "word": "fliegen",
+        "id": "de:einladen:verb",
+        "word": "einladen",
         "level": "A1",
-        "definition": "Mit dem Flugzeug reisen.",
-        "example": "Wir fliegen im Sommer nach Spanien.",
-        "transcription": "/ˈfliːɡn̩/",
-        "emoji": "✈️",
+        "definition": "Jemanden zu sich bitten.",
+        "example": "Ich lade meine Freunde zum Essen ein.",
+        "transcription": "/ˈaɪ̯nˌlaːdn̩/",
+        "emoji": "✉️",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "de:erzaehlen:verb",
-        "word": "erzählen",
+        "id": "de:kochen:verb",
+        "word": "kochen",
         "level": "A1",
-        "definition": "Jemandem Informationen oder Anweisungen geben.",
-        "example": "Oma erzählt uns eine Geschichte.",
-        "transcription": "/ɛɐ̯ˈt͡sɛːlən/",
-        "emoji": "🗣️",
+        "definition": "Essen durch Erhitzen zubereiten.",
+        "example": "Meine Mutter kocht heute Suppe.",
+        "transcription": "/ˈkɔxn̩/",
+        "emoji": "🍳",
         "slot_level": "C2",
         "review": true
       }
@@ -415,13 +415,16 @@
         "review": true
       },
       "C2": {
-        "id": "de:verstehen:verb",
-        "word": "verstehen",
+        "id": "de:kommen:verb",
+        "word": "kommen",
         "level": "A1",
-        "definition": "Die Bedeutung von etwas erfassen.",
-        "example": "Ich verstehe die Frage nicht.",
-        "transcription": "/fɛɐ̯ˈʃteːən/",
-        "emoji": "💡",
+        "definition": "Sich auf einen Ort oder eine Person zubewegen.",
+        "example": "Wann kommst du nach Hause?",
+        "transcription": "/ˈkɔmən/",
+        "emoji": "🏃‍♂️",
+        "antonyms": [
+          "gehen"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -461,13 +464,16 @@
         "review": true
       },
       "B2": {
-        "id": "de:kosten:verb",
-        "word": "kosten",
+        "id": "de:weinen:verb",
+        "word": "weinen",
         "level": "A1",
-        "definition": "Einen Preis haben von.",
-        "example": "Das Brot kostet zwei Euro.",
-        "transcription": "/ˈkɔstn̩/",
-        "emoji": "💰",
+        "definition": "Tränen vergießen, weil man traurig ist oder Schmerzen hat.",
+        "example": "Das Baby weint laut.",
+        "transcription": "/ˈvaɪ̯nən/",
+        "emoji": "😢",
+        "antonyms": [
+          "lächeln"
+        ],
         "slot_level": "B2",
         "review": true
       },
@@ -486,16 +492,13 @@
         "review": true
       },
       "C2": {
-        "id": "de:kommen:verb",
-        "word": "kommen",
+        "id": "de:erzaehlen:verb",
+        "word": "erzählen",
         "level": "A1",
-        "definition": "Sich auf einen Ort oder eine Person zubewegen.",
-        "example": "Wann kommst du nach Hause?",
-        "transcription": "/ˈkɔmən/",
-        "emoji": "🏃‍♂️",
-        "antonyms": [
-          "gehen"
-        ],
+        "definition": "Jemandem Informationen oder Anweisungen geben.",
+        "example": "Oma erzählt uns eine Geschichte.",
+        "transcription": "/ɛɐ̯ˈt͡sɛːlən/",
+        "emoji": "🗣️",
         "slot_level": "C2",
         "review": true
       }
@@ -535,16 +538,13 @@
         "review": true
       },
       "B2": {
-        "id": "de:weinen:verb",
-        "word": "weinen",
+        "id": "de:kosten:verb",
+        "word": "kosten",
         "level": "A1",
-        "definition": "Tränen vergießen, weil man traurig ist oder Schmerzen hat.",
-        "example": "Das Baby weint laut.",
-        "transcription": "/ˈvaɪ̯nən/",
-        "emoji": "😢",
-        "antonyms": [
-          "lächeln"
-        ],
+        "definition": "Einen Preis haben von.",
+        "example": "Das Brot kostet zwei Euro.",
+        "transcription": "/ˈkɔstn̩/",
+        "emoji": "💰",
         "slot_level": "B2",
         "review": true
       },
@@ -606,13 +606,13 @@
         "review": true
       },
       "B2": {
-        "id": "de:besuchen:verb",
-        "word": "besuchen",
+        "id": "de:entscheiden:verb",
+        "word": "entscheiden",
         "level": "A1",
-        "definition": "Zu einem Ort oder einer Person gehen.",
-        "example": "Ich besuche meine Großeltern am Sonntag.",
-        "transcription": "/bəˈzuːxn̩/",
-        "emoji": "📅",
+        "definition": "Eine Wahl treffen.",
+        "example": "Wir müssen uns heute entscheiden.",
+        "transcription": "/ɛntˈʃaɪ̯dn̩/",
+        "emoji": "⚖️",
         "slot_level": "B2",
         "review": true
       },
@@ -677,24 +677,24 @@
         "review": true
       },
       "B2": {
-        "id": "de:umziehen:verb",
-        "word": "umziehen",
+        "id": "de:besuchen:verb",
+        "word": "besuchen",
         "level": "A1",
-        "definition": "An einen anderen Ort ziehen, um dort zu wohnen oder zu arbeiten.",
-        "example": "Wir ziehen im Sommer in eine neue Wohnung um.",
-        "transcription": "/ˈʊmˌt͡siːən/",
-        "emoji": "📦",
+        "definition": "Zu einem Ort oder einer Person gehen.",
+        "example": "Ich besuche meine Großeltern am Sonntag.",
+        "transcription": "/bəˈzuːxn̩/",
+        "emoji": "📅",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "de:bestellen:verb",
-        "word": "bestellen",
+        "id": "de:fliegen:verb",
+        "word": "fliegen",
         "level": "A1",
-        "definition": "Etwas formell anfordern, besonders Essen oder Waren.",
-        "example": "Wir bestellen heute Pizza.",
-        "transcription": "/bəˈʃtɛlən/",
-        "emoji": "📦",
+        "definition": "Mit dem Flugzeug reisen.",
+        "example": "Wir fliegen im Sommer nach Spanien.",
+        "transcription": "/ˈfliːɡn̩/",
+        "emoji": "✈️",
         "slot_level": "C1",
         "review": true
       },
@@ -712,13 +712,13 @@
     },
     "2027-07-11": {
       "A1": {
-        "id": "de:warten:verb",
-        "word": "warten",
+        "id": "de:legen:verb",
+        "word": "legen",
         "level": "A1",
-        "definition": "An einem Ort bleiben, bis etwas passiert.",
-        "example": "Ich warte auf den Bus.",
-        "transcription": "/ˈvaʁtn̩/",
-        "emoji": "⏳",
+        "definition": "Etwas flach hinzulegen.",
+        "example": "Leg das Buch auf den Tisch.",
+        "transcription": "/ˈleːɡən/",
+        "emoji": "📥",
         "slot_level": "A1",
         "review": false
       },
@@ -814,16 +814,13 @@
         "review": true
       },
       "B1": {
-        "id": "de:beginnen:verb",
-        "word": "beginnen",
+        "id": "de:sehen:verb",
+        "word": "sehen",
         "level": "A1",
-        "definition": "Mit etwas anfangen.",
-        "example": "Der Unterricht beginnt um neun Uhr.",
-        "transcription": "/bəˈɡɪnən/",
-        "emoji": "▶️",
-        "antonyms": [
-          "beenden"
-        ],
+        "definition": "Mit den Augen bemerken oder wahrnehmen.",
+        "example": "Ich sehe einen Vogel im Garten.",
+        "transcription": "/ˈzeːən/",
+        "emoji": "👁️",
         "slot_level": "B1",
         "review": true
       },
@@ -839,24 +836,24 @@
         "review": true
       },
       "C1": {
-        "id": "de:lachen:verb",
-        "word": "lachen",
-        "level": "A2",
-        "definition": "Freude mit dem Gesicht und mit Lauten zu zeigen.",
-        "example": "Die Kinder wollen laut lachen.",
-        "transcription": "/ˈlaxn̩/",
-        "emoji": "😂",
+        "id": "de:bestellen:verb",
+        "word": "bestellen",
+        "level": "A1",
+        "definition": "Etwas formell anfordern, besonders Essen oder Waren.",
+        "example": "Wir bestellen heute Pizza.",
+        "transcription": "/bəˈʃtɛlən/",
+        "emoji": "📦",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "de:fangen:verb",
-        "word": "fangen",
+        "id": "de:verstehen:verb",
+        "word": "verstehen",
         "level": "A1",
-        "definition": "Etwas in der Luft oder am Boden zu greifen.",
-        "example": "Der Hund fängt den Ball.",
-        "transcription": "/ˈfaŋən/",
-        "emoji": "🧤",
+        "definition": "Die Bedeutung von etwas erfassen.",
+        "example": "Ich verstehe die Frage nicht.",
+        "transcription": "/fɛɐ̯ˈʃteːən/",
+        "emoji": "💡",
         "slot_level": "C2",
         "review": true
       }
@@ -959,24 +956,24 @@
         "review": true
       },
       "B1": {
-        "id": "de:sehen:verb",
-        "word": "sehen",
+        "id": "de:sprechen:verb",
+        "word": "sprechen",
         "level": "A1",
-        "definition": "Mit den Augen bemerken oder wahrnehmen.",
-        "example": "Ich sehe einen Vogel im Garten.",
-        "transcription": "/ˈzeːən/",
-        "emoji": "👁️",
+        "definition": "Worte sagen; mündlich kommunizieren.",
+        "example": "Sprechen Sie bitte langsam.",
+        "transcription": "/ˈʃpʁɛçn̩/",
+        "emoji": "🗣️",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "de:ueben:verb",
-        "word": "üben",
-        "level": "A2",
-        "definition": "Etwas oft zu wiederholen, um es zu lernen.",
-        "example": "Ich muss noch Klavier üben.",
-        "transcription": "/ˈyːbn̩/",
-        "emoji": "🎯",
+        "id": "de:umziehen:verb",
+        "word": "umziehen",
+        "level": "A1",
+        "definition": "An einen anderen Ort ziehen, um dort zu wohnen oder zu arbeiten.",
+        "example": "Wir ziehen im Sommer in eine neue Wohnung um.",
+        "transcription": "/ˈʊmˌt͡siːən/",
+        "emoji": "📦",
         "slot_level": "B2",
         "review": true
       },
@@ -1510,13 +1507,16 @@
         "review": false
       },
       "A2": {
-        "id": "de:stellen:verb",
-        "word": "stellen",
+        "id": "de:sitzen:verb",
+        "word": "sitzen",
         "level": "A1",
-        "definition": "Etwas in eine Position bringen.",
-        "example": "Wir stellen das Buch auf den Tisch.",
-        "transcription": "/ˈʃtɛlən/",
-        "emoji": "📥",
+        "definition": "Auf einem Stuhl sein.",
+        "example": "Wir sitzen im Café und trinken Kaffee.",
+        "transcription": "/ˈzɪt͡sn̩/",
+        "emoji": "🪑",
+        "antonyms": [
+          "stehen"
+        ],
         "slot_level": "A2",
         "review": true
       },
@@ -1578,16 +1578,13 @@
         "review": false
       },
       "A2": {
-        "id": "de:sitzen:verb",
-        "word": "sitzen",
+        "id": "de:warten:verb",
+        "word": "warten",
         "level": "A1",
-        "definition": "Auf einem Stuhl sein.",
-        "example": "Wir sitzen im Café und trinken Kaffee.",
-        "transcription": "/ˈzɪt͡sn̩/",
-        "emoji": "🪑",
-        "antonyms": [
-          "stehen"
-        ],
+        "definition": "An einem Ort bleiben, bis etwas passiert.",
+        "example": "Ich warte auf den Bus.",
+        "transcription": "/ˈvaʁtn̩/",
+        "emoji": "⏳",
         "slot_level": "A2",
         "review": true
       },
@@ -1649,24 +1646,30 @@
         "review": false
       },
       "A2": {
-        "id": "de:warten:verb",
-        "word": "warten",
+        "id": "de:nehmen:verb",
+        "word": "nehmen",
         "level": "A1",
-        "definition": "An einem Ort bleiben, bis etwas passiert.",
-        "example": "Ich warte auf den Bus.",
-        "transcription": "/ˈvaʁtn̩/",
-        "emoji": "⏳",
+        "definition": "Etwas halten und bewegen; benutzen oder konsumieren.",
+        "example": "Ich nehme den Bus zur Arbeit.",
+        "transcription": "/ˈneːmən/",
+        "emoji": "👜",
+        "antonyms": [
+          "geben"
+        ],
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "de:ankommen:verb",
-        "word": "ankommen",
+        "id": "de:beginnen:verb",
+        "word": "beginnen",
         "level": "A1",
-        "definition": "Einen Bestimmungsort erreichen.",
-        "example": "Wir wollen heute in Berlin ankommen.",
-        "transcription": "/ˈanˌkɔmən/",
-        "emoji": "🏁",
+        "definition": "Mit etwas anfangen.",
+        "example": "Der Unterricht beginnt um neun Uhr.",
+        "transcription": "/bəˈɡɪnən/",
+        "emoji": "▶️",
+        "antonyms": [
+          "beenden"
+        ],
         "slot_level": "B1",
         "review": true
       },
@@ -1717,16 +1720,13 @@
         "review": false
       },
       "A2": {
-        "id": "de:nehmen:verb",
-        "word": "nehmen",
+        "id": "de:anrufen:verb",
+        "word": "anrufen",
         "level": "A1",
-        "definition": "Etwas halten und bewegen; benutzen oder konsumieren.",
-        "example": "Ich nehme den Bus zur Arbeit.",
-        "transcription": "/ˈneːmən/",
-        "emoji": "👜",
-        "antonyms": [
-          "geben"
-        ],
+        "definition": "Jemanden telefonisch kontaktieren.",
+        "example": "Ich rufe meine Mutter jeden Sonntag an.",
+        "transcription": "/ˈanˌʁuːfn̩/",
+        "emoji": "📞",
         "slot_level": "A2",
         "review": true
       },
@@ -1788,13 +1788,16 @@
         "review": false
       },
       "A2": {
-        "id": "de:anrufen:verb",
-        "word": "anrufen",
+        "id": "de:schlafen:verb",
+        "word": "schlafen",
         "level": "A1",
-        "definition": "Jemanden telefonisch kontaktieren.",
-        "example": "Ich rufe meine Mutter jeden Sonntag an.",
-        "transcription": "/ˈanˌʁuːfn̩/",
-        "emoji": "📞",
+        "definition": "Mit geschlossenen Augen in einem natürlichen Zustand der Bewusstlosigkeit ruhen.",
+        "example": "Ich schlafe jede Nacht acht Stunden.",
+        "transcription": "/ˈʃlaːfn̩/",
+        "emoji": "😴",
+        "antonyms": [
+          "aufwachen"
+        ],
         "slot_level": "A2",
         "review": true
       },
@@ -1856,30 +1859,24 @@
         "review": false
       },
       "A2": {
-        "id": "de:schlafen:verb",
-        "word": "schlafen",
+        "id": "de:antworten:verb",
+        "word": "antworten",
         "level": "A1",
-        "definition": "Mit geschlossenen Augen in einem natürlichen Zustand der Bewusstlosigkeit ruhen.",
-        "example": "Ich schlafe jede Nacht acht Stunden.",
-        "transcription": "/ˈʃlaːfn̩/",
-        "emoji": "😴",
-        "antonyms": [
-          "aufwachen"
-        ],
+        "definition": "Auf eine Frage sagen, was man denkt.",
+        "example": "Bitte antworte auf meine Frage.",
+        "transcription": "/ˈantˌvɔʁtn̩/",
+        "emoji": "📞",
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "de:verlieren:verb",
-        "word": "verlieren",
+        "id": "de:legen:verb",
+        "word": "legen",
         "level": "A1",
-        "definition": "Etwas nicht mehr haben; nicht gewinnen.",
-        "example": "Ich möchte meinen Schlüssel nicht verlieren.",
-        "transcription": "/fɛɐ̯ˈliːʁən/",
-        "emoji": "📉",
-        "antonyms": [
-          "gewinnen"
-        ],
+        "definition": "Etwas flach hinzulegen.",
+        "example": "Leg das Buch auf den Tisch.",
+        "transcription": "/ˈleːɡən/",
+        "emoji": "📥",
         "slot_level": "B1",
         "review": true
       },
@@ -1998,13 +1995,13 @@
         "review": false
       },
       "A2": {
-        "id": "de:antworten:verb",
-        "word": "antworten",
+        "id": "de:waehlen:verb",
+        "word": "wählen",
         "level": "A1",
-        "definition": "Auf eine Frage sagen, was man denkt.",
-        "example": "Bitte antworte auf meine Frage.",
-        "transcription": "/ˈantˌvɔʁtn̩/",
-        "emoji": "📞",
+        "definition": "Aus Optionen auswählen.",
+        "example": "Ich wähle das blaue Hemd.",
+        "transcription": "/ˈvɛːlən/",
+        "emoji": "👉",
         "slot_level": "A2",
         "review": true
       },

@@ -1,0 +1,47 @@
+{
+  "id": "./",
+  "name": "COSYdata Pocket: English Dictionary & Vocabulary Data",
+  "short_name": "COSY EN",
+  "description": "Browse English vocabulary dataset with CEFR levels, definitions, and pronunciations in COSYdata.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#efe6d2",
+  "theme_color": "#a63b2b",
+  "categories": [
+    "education",
+    "reference"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "../../images/app-icons/en-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../../images/app-icons/en-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Search",
+      "short_name": "Search",
+      "url": "./index.html?focus=search",
+      "icons": [
+        {
+          "src": "../../images/app-icons/en-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

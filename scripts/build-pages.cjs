@@ -32,6 +32,7 @@ const PAGES = [
       title: entry.title,
       description: entry.description,
       heading: entry.heading,
+      app_name: entry.app_name,
       url: `${SITE_URL}/vocabulary/${entry.code}/`
     })
   }
@@ -74,6 +75,7 @@ function main() {
     let pageChanged = 0;
 
     for (const entry of entries) {
+      if (!entry.app_name) throw new Error(`${page.name}: ${entry.code} has no app_name in ${page.entries}`);
       const relative = page.output(entry);
       if (written.has(relative)) throw new Error(`${page.name}: two entries write ${relative}`);
       written.add(relative);

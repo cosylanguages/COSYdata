@@ -1277,3 +1277,61 @@ input::placeholder, textarea::placeholder {
   font-weight: 700;
   color: var(--cosy-dict-accent);
 }
+
+/* Grammar glance and full grammar block */
+.cosy-dict-grammar-glance {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0.2rem 0 0.45rem;
+}
+
+.cosy-dict-grammar-chip {
+  border: 1px solid var(--cosy-dict-border);
+  background: var(--cosy-dict-chip-bg);
+  color: var(--cosy-dict-chip-text);
+  padding: 0.16rem 0.42rem;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.cosy-dict-grammar-block {
+  margin: 0.55rem 0 0.8rem;
+  border-left: 3px solid var(--cosy-dict-accent);
+  background: var(--cosy-dict-highlight);
+  padding: 0.55rem 0.7rem;
+}
+
+.cosy-dict-grammar-title {
+  margin-bottom: 0.35rem;
+  color: var(--cosy-dict-text-muted);
+  font-family: "Commissioner", system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.cosy-dict-grammar-block dl {
+  display: grid;
+  grid-template-columns: minmax(6rem, max-content) 1fr;
+  gap: 0.18rem 0.7rem;
+  margin: 0;
+}
+
+.cosy-dict-grammar-block dl > div {
+  display: contents;
+}
+
+.cosy-dict-grammar-block dt {
+  color: var(--cosy-dict-text-muted);
+  font-size: 0.78rem;
+}
+
+.cosy-dict-grammar-block dd {
+  margin: 0;
+  color: var(--cosy-dict-text);
+  font-size: 0.84rem;
+  font-weight: 600;
+}

@@ -567,6 +567,9 @@ const TAXONOMY_LOCALIZATIONS = {
     showMore: "Показать еще",
     subThemesCount: "подтем",
     levelPrefix: "Уровень",
+    subTheme: "Подтема",
+    theme: "Тема",
+    domain: "Сфера",
     themes: {
       housing: "Жилье и дом",
       family: "Семья и родственники",
@@ -806,6 +809,97 @@ const TAXONOMY_LOCALIZATIONS = {
     showMore: "Mostrar más",
     subThemesCount: "subtemas",
     levelPrefix: "Nivel",
+    subTheme: "Subtema",
+    theme: "Tema",
+    domain: "Ámbito",
+    subThemes: {
+      abstract_concepts: "Conceptos abstractos",
+      appliances: "Electrodomésticos",
+      asking_giving_directions: "Pedir y dar direcciones",
+      banking: "Banca",
+      body_parts: "Partes del cuerpo",
+      building_types: "Tipos de edificios",
+      cardinal_directions: "Puntos cardinales",
+      cardinal_numbers: "Números cardinales",
+      character: "Carácter",
+      chores: "Tareas domésticas",
+      classroom_language: "Lenguaje de clase",
+      classroom_objects: "Objetos de clase",
+      common_things: "Objetos comunes",
+      communication_tech: "Tecnología de comunicación",
+      community: "Comunidad",
+      conditions: "Condiciones",
+      conjunctions_connectors: "Conjunciones y conectores",
+      courtesy: "Cortesía",
+      culture: "Cultura",
+      daily_life: "Vida cotidiana",
+      daily_routines: "Rutinas diarias",
+      days_months_seasons: "Días, meses y estaciones",
+      demographics: "Demografía",
+      devices_hardware: "Dispositivos y hardware",
+      drinks: "Bebidas",
+      entertainment_arts: "Entretenimiento y arte",
+      everyday_wear: "Ropa diaria",
+      extended_family: "Familia extensa",
+      farm_animals: "Animales de granja",
+      finance: "Finanzas",
+      fitness_hygiene: "Fitness e higiene",
+      frequency_duration: "Frecuencia y duración",
+      furniture: "Muebles",
+      games_hobbies: "Juegos y aficiones",
+      general: "General",
+      geometric_shapes: "Formas geométricas",
+      greetings: "Saludos",
+      hobbies: "Aficiones",
+      home_fixtures: "Instalaciones del hogar",
+      illness_symptoms: "Enfermedades y síntomas",
+      immediate_family: "Familia directa",
+      insects: "Insectos",
+      landscape_features: "Accidentes geográficos",
+      meals: "Comidas",
+      medical_care: "Atención médica",
+      mental_cognition: "Cognición mental",
+      miscellaneous: "Varios",
+      money_currency: "Dinero y moneda",
+      nationalities_languages: "Nacionalidades e idiomas",
+      negative_feelings: "Sentimientos negativos",
+      office_business: "Oficina y negocios",
+      "official-documents": "Documentos oficiales",
+      ordinal_numbers: "Números ordinales",
+      payments: "Pagos",
+      personal_items: "Objetos personales",
+      personality_traits: "Rasgos de personalidad",
+      physical_actions: "Acciones físicas",
+      physical_appearance: "Apariencia física",
+      physical_movement: "Movimiento físico",
+      places_destinations: "Lugares y destinos",
+      plants_trees: "Plantas y árboles",
+      positive_feelings: "Sentimientos positivos",
+      precipitation_sky: "Precipitación y cielo",
+      prepositions_spatial: "Preposiciones espaciales",
+      professions_jobs: "Profesiones y oficios",
+      pronouns: "Pronombres",
+      quality_condition: "Cualidades y estados",
+      relationships: "Relaciones",
+      rooms_spaces: "Habitaciones y espacios",
+      school_subjects: "Asignaturas escolares",
+      seasons_atmosphere: "Estaciones y atmósfera",
+      size_dimension: "Tamaño y dimensiones",
+      snacks_sweets: "Aperitivos y dulces",
+      social_expressions: "Expresiones sociales",
+      social_interaction: "Interacción social",
+      social_structures: "Estructuras sociales",
+      stores_shops: "Tiendas y comercios",
+      temperature_climate: "Temperatura y clima",
+      time_periods: "Períodos de tiempo",
+      transactions_pricing: "Transacciones y precios",
+      transit_booking: "Tránsito y reservas",
+      transport: "Transporte",
+      units_scales: "Unidades y escalas",
+      vacation_lodging: "Vacaciones y alojamiento",
+      vehicles_transportation: "Vehículos y transporte",
+      workplace_locations: "Lugares de trabajo"
+    },
     themes: {
       housing: "Vivienda y Hogar",
       family: "Familia y Relaciones",
@@ -833,6 +927,23 @@ const TAXONOMY_LOCALIZATIONS = {
       city: "Ciudad y Lugares",
       objects: "Objetos cotidianos",
       numbers: "Números y Medidas",
+      activities: "Actividades",
+      administration: "Administración",
+      animals: "Animales",
+      body: "Cuerpo",
+      clothing: "Ropa",
+      colors: "Colores",
+      crime: "Crimen",
+      geography: "Geografía",
+      grammar: "Gramática",
+      leisure: "Ocio",
+      measurement: "Medidas",
+      media: "Medios",
+      navigation: "Navegación",
+      personality: "Personalidad",
+      philosophy: "Filosofía",
+      shapes: "Formas",
+      transport: "Transporte",
       general: "Vocabulario general"
     }
   },
@@ -868,6 +979,103 @@ const TAXONOMY_LOCALIZATIONS = {
     showMore: "Mostrar mais",
     subThemesCount: "subtemas",
     levelPrefix: "Nível",
+    subTheme: "Subtópico",
+    theme: "Tema",
+    domain: "Domínio",
+    subThemes: {
+      abstract_concepts: "Conceitos abstratos",
+      academic_roles: "Funções académicas",
+      appliances: "Eletrodomésticos",
+      artificial_intelligence: "Inteligência artificial",
+      auxiliaries_modals: "Auxiliares e modais",
+      banking: "Banca",
+      body_parts: "Partes do corpo",
+      building_types: "Tipos de edifícios",
+      cardinal_numbers: "Números cardinais",
+      chores: "Tarefas domésticas",
+      classroom_objects: "Objetos de sala de aula",
+      commerce: "Comércio",
+      common_things: "Objetos comuns",
+      communication_tech: "Tecnologias de comunicação",
+      community: "Comunidade",
+      conditions: "Condições",
+      conjunctions_connectors: "Conjunções e conectores",
+      countries_regions: "Países e regiões",
+      courtesy: "Cortesia",
+      culture: "Cultura",
+      cybersecurity: "Cibersegurança",
+      daily_life: "Vida quotidiana",
+      daily_routines: "Rotinas diárias",
+      days_months_seasons: "Dias, meses e estações",
+      demographics: "Demografia",
+      devices_hardware: "Dispositivos e hardware",
+      dimensions_weight: "Dimensões e peso",
+      drinks: "Bebidas",
+      entertainment_arts: "Entretenimento e arte",
+      events: "Eventos",
+      everyday_wear: "Vestuário diário",
+      extended_family: "Família alargada",
+      farm_animals: "Animais de quinta",
+      finance: "Finanças",
+      frequency_duration: "Frequência e duração",
+      furniture: "Mobiliário",
+      games_hobbies: "Jogos e passatempos",
+      general: "Geral",
+      geometric_shapes: "Formas geométricas",
+      greetings: "Saudações",
+      home_fixtures: "Instalações da casa",
+      illness_symptoms: "Doenças e sintomas",
+      immediate_family: "Família direta",
+      insects: "Insetos",
+      landscape_features: "Elementos da paisagem",
+      learning_activities: "Atividades de aprendizagem",
+      "legal-english": "Inglês jurídico",
+      legal_system: "Sistema jurídico",
+      meals: "Refeições",
+      medical_care: "Cuidados médicos",
+      mental_cognition: "Cognição mental",
+      miscellaneous: "Diversos",
+      nationalities_languages: "Nacionalidades e línguas",
+      negative_feelings: "Sentimentos negativos",
+      office_business: "Escritório e negócios",
+      "official-documents": "Documentos oficiais",
+      ordinal_numbers: "Números ordinais",
+      payments: "Pagamentos",
+      personal_items: "Objetos pessoais",
+      personality_traits: "Traços de personalidade",
+      physical_actions: "Ações físicas",
+      physical_appearance: "Aparência física",
+      physical_movement: "Movimento físico",
+      places_destinations: "Locais e destinos",
+      plants_trees: "Plantas e árvores",
+      pollution: "Poluição",
+      positive_feelings: "Sentimentos positivos",
+      precipitation_sky: "Precipitação e céu",
+      prepositions_spatial: "Preposições espaciais",
+      professions_jobs: "Profissões e ofícios",
+      pronouns: "Pronomes",
+      quality_condition: "Qualidades e estados",
+      relationships: "Relações",
+      rooms_spaces: "Quartos e espaços",
+      school_subjects: "Disciplinas escolares",
+      seasons_atmosphere: "Estações e atmosfera",
+      size_dimension: "Tamanho e dimensões",
+      snacks_sweets: "Snacks e doces",
+      social_expressions: "Expressões sociais",
+      social_interaction: "Interação social",
+      social_structures: "Estruturas sociais",
+      sports: "Desporto",
+      stores_shops: "Lojas e estabelecimentos",
+      temperature_climate: "Temperatura e clima",
+      time_periods: "Períodos de tempo",
+      transactions_pricing: "Transações e preços",
+      transit_booking: "Trânsito e reservas",
+      transport: "Transporte",
+      units_scales: "Unidades e escalas",
+      vacation_lodging: "Férias e alojamento",
+      vehicles_transportation: "Veículos e transporte",
+      workplace_locations: "Locais de trabalho"
+    },
     themes: {
       housing: "Habitação e Casa",
       family: "Família e Relações",
@@ -907,6 +1115,12 @@ const TAXONOMY_LOCALIZATIONS = {
       crime: "Crime e Justiça",
       philosophy: "Filosofia",
       grammar: "Gramática",
+      administration: "Administração",
+      animals: "Animais",
+      body: "Corpo",
+      clothing: "Vestuário",
+      environment: "Ambiente",
+      geography: "Geografia",
       general: "Vocabulário geral"
     }
   },
@@ -942,6 +1156,91 @@ const TAXONOMY_LOCALIZATIONS = {
     showMore: "Mehr anzeigen",
     subThemesCount: "Unterthemen",
     levelPrefix: "Stufe",
+    subTheme: "Unterthema",
+    theme: "Thema",
+    domain: "Bereich",
+    subThemes: {
+      abstract_concepts: "Abstrakte Konzepte",
+      adverbs: "Adverbien",
+      appliances: "Haushaltsgeräte",
+      asking_giving_directions: "Nach dem Weg fragen und Wege beschreiben",
+      auxiliaries_modals: "Hilfs- und Modalverben",
+      banking: "Bankwesen",
+      body_parts: "Körperteile",
+      building_types: "Gebäudetypen",
+      cardinal_directions: "Himmelsrichtungen",
+      cardinal_numbers: "Kardinalzahlen",
+      chores: "Hausarbeit",
+      classroom_objects: "Unterrichtsgegenstände",
+      common_things: "Alltagsdinge",
+      communication_tech: "Kommunikationstechnik",
+      community: "Gemeinschaft",
+      conjunctions_connectors: "Konjunktionen und Konnektoren",
+      courtesy: "Höflichkeit",
+      daily_life: "Alltagsleben",
+      daily_routines: "Tagesablauf",
+      days_months_seasons: "Tage, Monate und Jahreszeiten",
+      devices_hardware: "Geräte und Hardware",
+      dimensions_weight: "Maße und Gewicht",
+      drinks: "Getränke",
+      entertainment_arts: "Unterhaltung und Kunst",
+      everyday_wear: "Alltagskleidung",
+      extended_family: "Erweiterte Familie",
+      farm_animals: "Nutztiere",
+      finance: "Finanzen",
+      fitness_hygiene: "Fitness und Hygiene",
+      frequency_duration: "Häufigkeit und Dauer",
+      furniture: "Möbel",
+      games_hobbies: "Spiele und Hobbys",
+      general: "Allgemein",
+      greetings: "Begrüßungen",
+      home_fixtures: "Hausinstallationen",
+      illness_symptoms: "Krankheiten und Symptome",
+      landscape_features: "Landschaftsformen",
+      learning_activities: "Lernaktivitäten",
+      legal_system: "Rechtssystem",
+      meals: "Mahlzeiten",
+      medical_care: "Medizinische Versorgung",
+      mental_cognition: "Denken und Wahrnehmung",
+      miscellaneous: "Verschiedenes",
+      money_currency: "Geld und Währung",
+      nationalities_languages: "Nationalitäten und Sprachen",
+      negative_feelings: "Negative Gefühle",
+      office_business: "Büro und Geschäft",
+      ordinal_numbers: "Ordinalzahlen",
+      payments: "Zahlungen",
+      personal_items: "Persönliche Gegenstände",
+      personality_traits: "Persönlichkeitsmerkmale",
+      physical_actions: "Körperliche Handlungen",
+      physical_appearance: "Körperliches Aussehen",
+      physical_movement: "Körperliche Bewegung",
+      places_destinations: "Orte und Reiseziele",
+      plants_trees: "Pflanzen und Bäume",
+      positive_feelings: "Positive Gefühle",
+      precipitation_sky: "Niederschlag und Himmel",
+      prepositions_spatial: "Räumliche Präpositionen",
+      primary_colors: "Grundfarben",
+      professions_jobs: "Berufe und Tätigkeiten",
+      pronouns: "Pronomen",
+      quality_condition: "Eigenschaften und Zustände",
+      rooms_spaces: "Räume und Bereiche",
+      school_subjects: "Schulfächer",
+      snacks_sweets: "Snacks und Süßigkeiten",
+      social_expressions: "Soziale Ausdrücke",
+      social_interaction: "Soziale Interaktion",
+      social_structures: "Soziale Strukturen",
+      sports: "Sport",
+      stores_shops: "Geschäfte und Läden",
+      temperature_climate: "Temperatur und Klima",
+      time_periods: "Zeiträume",
+      transactions_pricing: "Transaktionen und Preise",
+      transit_booking: "Transit und Buchung",
+      transport: "Transport",
+      units_scales: "Einheiten und Skalen",
+      vacation_lodging: "Urlaub und Unterkunft",
+      vehicles_transportation: "Fahrzeuge und Beförderung",
+      workplace_locations: "Arbeitsorte"
+    },
     themes: {
       housing: "Wohnen & Haus",
       family: "Familie & Beziehungen",
@@ -969,6 +1268,19 @@ const TAXONOMY_LOCALIZATIONS = {
       city: "Stadt & Orte",
       objects: "Alltagsgegenstände",
       numbers: "Zahlen & Maße",
+      activities: "Aktivitäten",
+      animals: "Tiere",
+      body: "Körper",
+      clothing: "Kleidung",
+      colors: "Farben",
+      environment: "Umwelt",
+      geography: "Geografie",
+      grammar: "Grammatik",
+      leisure: "Freizeit",
+      measurement: "Maße",
+      media: "Medien",
+      navigation: "Navigation",
+      transport: "Transport",
       general: "Allgemeiner Wortschatz"
     }
   },
@@ -1004,6 +1316,101 @@ const TAXONOMY_LOCALIZATIONS = {
     showMore: "Mostra altro",
     subThemesCount: "sottotemi",
     levelPrefix: "Livello",
+    subTheme: "Sottotema",
+    theme: "Tema",
+    domain: "Ambito",
+    subThemes: {
+      abstract_concepts: "Concetti astratti",
+      adverbs: "Avverbi",
+      appliances: "Elettrodomestici",
+      artificial_intelligence: "Intelligenza artificiale",
+      asking_giving_directions: "Chiedere e dare indicazioni",
+      auxiliaries_modals: "Ausiliari e modali",
+      banking: "Banca",
+      body_parts: "Parti del corpo",
+      building_types: "Tipi di edifici",
+      cardinal_numbers: "Numeri cardinali",
+      chores: "Faccende domestiche",
+      classroom_language: "Linguaggio di classe",
+      common_things: "Oggetti comuni",
+      communication_tech: "Tecnologie di comunicazione",
+      conditions: "Condizioni",
+      conjunctions_connectors: "Congiunzioni e connettivi",
+      courtesy: "Cortesia",
+      culture: "Cultura",
+      cybersecurity: "Cybersicurezza",
+      daily_life: "Vita quotidiana",
+      daily_routines: "Routine quotidiane",
+      days_months_seasons: "Giorni, mesi e stagioni",
+      descriptors: "Descrittori",
+      devices_hardware: "Dispositivi e hardware",
+      dimensions_weight: "Dimensioni e peso",
+      drinks: "Bevande",
+      entertainment_arts: "Intrattenimento e arte",
+      epistemology: "Epistemologia",
+      ethics_morality: "Etica e moralità",
+      events: "Eventi",
+      everyday_wear: "Abbigliamento quotidiano",
+      existentialism: "Esistenzialismo",
+      extended_family: "Famiglia estesa",
+      finance: "Finanza",
+      fitness_hygiene: "Fitness e igiene",
+      frequency_duration: "Frequenza e durata",
+      furniture: "Mobili",
+      games_hobbies: "Giochi e hobby",
+      general: "Generale",
+      geometric_shapes: "Forme geometriche",
+      greetings: "Saluti",
+      home_fixtures: "Impianti domestici",
+      immediate_family: "Famiglia stretta",
+      landscape_features: "Elementi del paesaggio",
+      learning_activities: "Attività di apprendimento",
+      "legal-contracts": "Contratti legali",
+      legal_system: "Sistema giuridico",
+      logic: "Logica",
+      management: "Gestione",
+      meals: "Pasti",
+      medical_care: "Assistenza medica",
+      mental_cognition: "Cognizione mentale",
+      miscellaneous: "Varie",
+      money_currency: "Denaro e valuta",
+      nationalities_languages: "Nazionalità e lingue",
+      negative_feelings: "Sentimenti negativi",
+      offenses: "Reati",
+      office_business: "Ufficio e affari",
+      "official-documents": "Documenti ufficiali",
+      ontology: "Ontologia",
+      ordinal_numbers: "Numeri ordinali",
+      payments: "Pagamenti",
+      "personal-data-forms": "Dati personali e moduli",
+      personal_items: "Oggetti personali",
+      personality_traits: "Tratti della personalità",
+      physical_actions: "Azioni fisiche",
+      physical_appearance: "Aspetto fisico",
+      physical_movement: "Movimento fisico",
+      places_destinations: "Luoghi e destinazioni",
+      plants_trees: "Piante e alberi",
+      positive_feelings: "Sentimenti positivi",
+      precipitation_sky: "Precipitazioni e cielo",
+      prepositions_spatial: "Preposizioni spaziali",
+      professions_jobs: "Professioni e mestieri",
+      pronouns: "Pronomi",
+      quality_condition: "Qualità e condizioni",
+      relationships: "Relazioni",
+      rooms_spaces: "Stanze e spazi",
+      social_expressions: "Espressioni sociali",
+      social_interaction: "Interazione sociale",
+      sports: "Sport",
+      stores_shops: "Negozi e botteghe",
+      temperature_climate: "Temperatura e clima",
+      time_periods: "Periodi di tempo",
+      transactions_pricing: "Transazioni e prezzi",
+      transit_booking: "Transito e prenotazioni",
+      units_scales: "Unità e scale",
+      vacation_lodging: "Vacanze e alloggio",
+      vehicles_transportation: "Veicoli e trasporti",
+      web_social_media: "Web e social media"
+    },
     themes: {
       housing: "Casa e Abitazione",
       family: "Famiglia e Relazioni",
@@ -1031,6 +1438,27 @@ const TAXONOMY_LOCALIZATIONS = {
       city: "Città e Luoghi",
       objects: "Oggetti quotidiani",
       numbers: "Numeri e Misure",
+      activities: "Attività",
+      administration: "Amministrazione",
+      animals: "Animali",
+      body: "Corpo",
+      clothing: "Abbigliamento",
+      colors: "Colori",
+      crime: "Criminalità",
+      environment: "Ambiente",
+      geography: "Geografia",
+      grammar: "Grammatica",
+      internet: "Internet",
+      leisure: "Tempo libero",
+      measurement: "Misure",
+      media: "Media",
+      navigation: "Navigazione",
+      personality: "Personalità",
+      philosophy: "Filosofia",
+      politics: "Politica",
+      religion: "Religione",
+      shapes: "Forme",
+      transport: "Trasporti",
       general: "Vocabolario generale"
     }
   },
@@ -1068,6 +1496,39 @@ const TAXONOMY_LOCALIZATIONS = {
     showMore: "Ցույց տալ ավելին",
     subThemesCount: "ենթաթեմա",
     levelPrefix: "Մակարդակ",
+    subTheme: "Ենթաթեմա",
+    theme: "Թեմա",
+    domain: "Ոլորտ",
+    subThemes: {
+      auxiliaries_modals: "Օժանդակ և եղանակավոր բայեր",
+      building_types: "Շենքերի տեսակներ",
+      cardinal_numbers: "Քանակական թվականներ",
+      character: "Բնավորություն",
+      conjunctions_connectors: "Շաղկապներ և կապեր",
+      courtesy: "Քաղաքավարություն",
+      daily_routines: "Ամենօրյա ռեժիմ",
+      days_months_seasons: "Օրեր, ամիսներ և եղանակներ",
+      frequency_duration: "Հաճախականություն և տևողություն",
+      furniture: "Կահույք",
+      general: "Ընդհանուր",
+      home_fixtures: "Տան սարքավորումներ",
+      immediate_family: "Մերձավոր ընտանիք",
+      mental_cognition: "Մտավոր ճանաչողություն",
+      miscellaneous: "Զանազան",
+      nationalities_languages: "Ազգություններ և լեզուներ",
+      negative_feelings: "Բացասական զգացմունքներ",
+      office_business: "Գրասենյակ և բիզնես",
+      ordinal_numbers: "Դասական թվականներ",
+      positive_feelings: "Դրական զգացմունքներ",
+      precipitation_sky: "Տեղումներ և երկինք",
+      prepositions_spatial: "Տարածական կապեր",
+      pronouns: "Դերանուններ",
+      relationships: "Հարաբերություններ",
+      rooms_spaces: "Սենյակներ և տարածքներ",
+      seasons_atmosphere: "Եղանակներ և մթնոլորտ",
+      social_expressions: "Սոցիալական արտահայտություններ",
+      social_interaction: "Սոցիալական փոխազդեցություն"
+    },
     transcription: "Արտասանություն",
     transliteration: "Տառադարձություն",
     themes: {
@@ -1100,21 +1561,64 @@ const TAXONOMY_LOCALIZATIONS = {
       city: "Քաղաք և Վայրեր",
       objects: "Արտադրական և Կենցաղային իրեր",
       numbers: "Թվեր և Չափումներ",
-      general: "Ընդհանուր բառապաշար",
-      geography: "Աշխարհագրություն",
-      grammar: "Քերականություն",
       animals: "Կենդանիներ",
       clothing: "Հագուստ",
+      geography: "Աշխարհագրություն",
+      grammar: "Քերականություն",
       media: "Լրատվամիջոցներ",
+      personality: "Անհատականություն",
       transport: "Տրանսպորտ",
-      personality: "Անհատականություն"
+      general: "Ընդհանուր բառապաշար"
     }
   },
   ka: {
     titleSuffix: "ლექსიკონი",
     words: "სიტყვა",
+    wordSingular: "სიტყვა",
+    subThemeSingular: "ქვეთემა",
+    showingResults: "ნაჩვენებია {shown} / {total} {word}",
+    searchDefinitionsLabel: "განმარტებებისა და დაკავშირებული სიტყვების ძიება",
+    ecosystemTitle: "COSYlanguages ეკოსისტემა",
+    ecosystemDesc: "გამოიკვლიეთ დაკავშირებული ხელსაწყოები, სასწავლო მოდულები და სახელმძღვანელოები COSY ეკოსისტემაში:",
+    definitionUnavailable: "განმარტება მიუწვდომელია.",
+    savedWords: "{count} შენახული სიტყვა",
+    recentWords: "{count} სიტყვა",
+    showFewerCategories: "ნაკლები კატეგორიის ჩვენება",
+    showAllCategories: "ყველა {count} კატეგორიის ჩვენება",
     searchPlaceholder: "სიტყვების ძიება...",
     language: "ენა",
+    variety: "ვარიანტი",
+    switchLanguage: "ლექსიკონის ენის შეცვლა",
+    chooseVariety: "აირჩიეთ რეგიონული ვარიანტი",
+    searchWords: "სიტყვების ძიება",
+    clearSearch: "ძიების გასუფთავება",
+    searchSuggestions: "ძიების შემოთავაზებები",
+    languageName: "ქართული",
+    languageNames: {
+      en: "ინგლისური",
+      fr: "ფრანგული",
+      it: "იტალიური",
+      de: "გერმანული",
+      ru: "რუსული",
+      el: "ბერძნული",
+      es: "ესპანური",
+      pt: "პორტუგალიური",
+      br: "ბრეტონული",
+      cv: "ჩუვაშური",
+      hy: "სომხური",
+      ka: "ქართული",
+      ba: "ბაშკირული",
+      tt: "თათრული"
+    },
+    titleTemplate: "ქართული ენის ლექსიკონი",
+    catalogue: "← კატალოგი",
+    theme: "თემა",
+    switchTheme: "თემის შეცვლა",
+    exportList: "ჩემი სიის ექსპორტი (CSV)",
+    addFavorite: "რჩეულებში დამატება",
+    removeFavorite: "რჩეულებიდან წაშლა",
+    loadingIndex: "იტვირთება {lang} ლექსიკონის ინდექსი...",
+    emojiAttribution: "ემოჯიები შექმნილია <a href=\"https://openmoji.org\" target=\"_blank\" rel=\"noopener\">OpenMoji</a> — <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>.",
     primaryCategoryTitle: "🎯 ძირითადი კატეგორია: CEFR დონე",
     primaryCategorySubtitle: "აირჩიეთ დონე თქვენი სწავლის ეტაპისთვის განკუთვნილი ლექსიკის პრაქტიკისთვის:",
     secondaryCategoryTitle: "📚 მეორადი კატეგორია: ლექსიკური თემები და ქვეთემები",
@@ -1140,14 +1644,201 @@ const TAXONOMY_LOCALIZATIONS = {
     allForms: "მეტყველების ყველა ნაწილი",
     noMatchingWords: "შესაბამისი სიტყვები ვერ მოიძებნა.",
     showMore: "მეტის ჩვენება",
+    remaining: "დარჩენილი",
     subThemesCount: "ქვეთემა",
     levelPrefix: "დონე",
+    subTheme: "ქვეთემა",
+    domain: "სფერო",
+    formsLabel: "ფორმები",
+    viewDetails: "დეტალების ნახვა",
+    hideDetails: "დეტალების დამალვა",
+    fetchingDetails: "სრული განმარტებისა და მაგალითების ჩატვირთვა...",
+    playAudio: "აუდიოს დაკვრა",
+    listen: "მოსმენა",
+    regionalUsage: "რეგიონული გამოყენება",
+    regionalVariants: "რეგიონული ვარიანტები",
+    current: "მიმდინარე",
+    addToList: "ჩემს სიაში დამატება",
+    preferredVariety: "სასურველი ვარიანტი",
+    myFavorites: "ჩემი შენახული რჩეულები",
+    recentlyViewedWords: "ბოლოს ნანახი სიტყვები",
+    showingVarietyForms: "ნაჩვენებია {variety} ფორმები, სადაც შესაძლებელია.",
+    searchDefinitionsSuffix: " (განმარტებები და დაკავშირებული სიტყვები)",
+    synonyms: "სინონიმები",
+    antonyms: "ანტონიმები",
+    wordFamily: "სიტყვების ოჯახი",
+    practiseInCosytools: "ივარჯიშეთ COSYtools-ში",
+    cosytoolsFor: "COSYtools ენისთვის",
+    entries: "ჩანაწერი",
+    open: "გახსნა",
+    transliteration: "ტრანსლიტერაცია",
+    copyright: "საავტორო უფლებები (c) 2025-2026 COSY Languages. ყველა უფლება დაცულია.",
+    formFilters: {
+      ALL: "მეტყველების ყველა ნაწილი",
+      noun: "არსებითი სახელი",
+      verb: "ზმნა",
+      adjective: "ზედსართავი სახელი",
+      adverb: "ზმნიზედა",
+      phrase: "ფრაზა",
+      idiom: "იდიომა",
+      pronoun: "ნაცვალსახელი",
+      determiner: "განმსაზღვრელი",
+      preposition: "წინდებული",
+      conjunction: "კავშირი",
+      interjection: "შორისდებული",
+      number: "რიცხვი",
+      proverb: "ანდაზა",
+      suffix: "სუფიქსი",
+      particle: "ნაწილაკი"
+    },
+    formFieldLabels: {
+      feminine: "მდედრობითი",
+      feminine_plural: "მდედრობითი მრავლობითი",
+      masculine_plural: "მამრობითი მრავლობითი",
+      neuter: "საშუალო",
+      neuter_plural: "საშუალო მრავლობითი",
+      plural: "მრავლობითი"
+    },
+    cosytoolsTypes: {
+      conjugation: "ზმნის უღლება",
+      'gender-case': "გენდერი და ბრუნება",
+      prepositions: "წინდებულები",
+      syntax: "სინტაქსი",
+      speaking: "საუბრის პრაქტიკა"
+    },
+    toolStatuses: {
+      stable: "სტაბილური",
+      beta: "ბეტა",
+      experimental: "ექსპერიმენტული",
+      stub: "მონახაზი"
+    },
+    subThemes: {
+      building_types: "შენობების ტიპები",
+      cardinal_numbers: "რაოდენობითი რიცხვები",
+      conjunctions_connectors: "კავშირები და დამაკავშირებელი სიტყვები",
+      courtesy: "თავაზიანობა",
+      daily_routines: "ყოველდღიური რუტინა",
+      days_months_seasons: "დღეები, თვეები და სეზონები",
+      devices_hardware: "მოწყობილობები და ტექნიკა",
+      frequency_duration: "სიხშირე და ხანგრძლივობა",
+      furniture: "ავეჯი",
+      general: "ზოგადი",
+      greetings: "მისალმებები",
+      home_fixtures: "სახლის მოწყობილობები",
+      immediate_family: "ახლო ოჯახი",
+      mental_cognition: "გონებრივი შემეცნება",
+      miscellaneous: "სხვადასხვა",
+      nationalities_languages: "ეროვნებები და ენები",
+      negative_feelings: "ნეგატიური გრძნობები",
+      office_business: "ოფისი და ბიზნესი",
+      ordinal_numbers: "რიგობითი რიცხვები",
+      payments: "გადახდები",
+      physical_actions: "ფიზიკური მოქმედებები",
+      plants_trees: "მცენარეები და ხეები",
+      positive_feelings: "პოზიტიური გრძნობები",
+      precipitation_sky: "ნალექი და ცა",
+      prepositions_spatial: "სივრცითი წინდებულები",
+      pronouns: "ნაცვალსახელები",
+      relationships: "ურთიერთობები",
+      rooms_spaces: "ოთახები და სივრცეები",
+      seasons_atmosphere: "სეზონები და ატმოსფერო",
+      social_expressions: "სოციალური გამოთქმები",
+      hobbies: "ჰობი",
+      events: "ღონისძიებები",
+      entertainment_arts: "გართობა და ხელოვნება",
+      places_destinations: "ადგილები და მიმართულებები",
+      units_scales: "ერთეულები და სკალები",
+      dimensions_weight: "ზომები და წონა",
+      cardinal_directions: "ძირითადი მიმართულებები",
+      personal_items: "პირადი ნივთები",
+      appliances: "საყოფაცხოვრებო ტექნიკა",
+      personality_traits: "ხასიათის თვისებები",
+      character: "ხასიათი",
+      behavior: "ქცევა",
+      geometric_shapes: "გეომეტრიული ფიგურები",
+      stores_shops: "მაღაზიები",
+      transactions_pricing: "გარიგებები და ფასები",
+      demographics: "დემოგრაფია",
+      community: "საზოგადოება",
+      culture: "კულტურა",
+      sports: "სპორტი",
+      games_hobbies: "თამაშები და ჰობი",
+      farm_animals: "ფერმის ცხოველები",
+      body_parts: "სხეულის ნაწილები",
+      everyday_wear: "ყოველდღიური ტანსაცმელი",
+      learning_activities: "სასწავლო აქტივობები",
+      academic_roles: "აკადემიური როლები",
+      classroom_objects: "საკლასო ნივთები",
+      extended_family: "გაფართოებული ოჯახი",
+      medical_care: "სამედიცინო დახმარება",
+      illness_symptoms: "ავადმყოფობის სიმპტომები",
+      finance: "ფინანსები",
+      cybersecurity: "კიბერუსაფრთხოება",
+      time_periods: "დროის მონაკვეთები",
+      transit_booking: "ტრანზიტი და ჯავშანი",
+      professions_jobs: "პროფესიები და სამუშაოები",
+      commerce: "კომერცია",
+      offenses: "დანაშაულები",
+      abstract_concepts: "აბსტრაქტული ცნებები",
+      ethics_morality: "ეთიკა და ზნეობა",
+      existentialism: "ეგზისტენციალიზმი",
+      ontology: "ონტოლოგია",
+      social_structures: "სოციალური სტრუქტურები",
+      management: "მენეჯმენტი",
+      biology: "ბიოლოგია",
+      celebrations: "დღესასწაულები",
+      accessories: "აქსესუარები",
+      rooms: "ოთახები",
+      banking: "საბანკო საქმე",
+      landscape_features: "ლანდშაფტის ელემენტები",
+      kitchen_items: "სამზარეულოს ნივთები",
+      vehicles: "სატრანსპორტო საშუალებები",
+      accommodation: "განთავსება",
+      professions: "პროფესიები",
+      workplace: "სამუშაო ადგილი",
+      social_interaction: "სოციალური ურთიერთობა",
+      size_dimension: "ზომა და განზომილება",
+      vacation_lodging: "დასასვენებელი განთავსება",
+      workplace_locations: "სამუშაო ადგილები",
+      insects: "მწერები",
+      descriptors: "აღწერითი ფერები",
+      quality_condition: "ხარისხი და მდგომარეობა",
+      drinks: "სასმელები",
+      meals: "კერძები",
+      snacks_sweets: "საჭმელები და ტკბილეული",
+      adverbs: "ზმნიზედები",
+      conditions: "მდგომარეობები",
+      body_substances: "სხეულის სითხეები",
+      temperature_climate: "ტემპერატურა და კლიმატი",
+      daily_life: "ყოველდღიური ცხოვრება"
+    },
+    domains: {
+      general: "ზოგადი",
+      spoken: "სალაპარაკო",
+      travel: "მოგზაურობა",
+      professional: "პროფესიული"
+    },
+    forms: {
+      noun: "არსებითი სახელი",
+      verb: "ზმნა",
+      adjective: "ზედსართავი სახელი",
+      number: "რიცხვი",
+      phrase: "ფრაზა",
+      interjection: "შორისდებული",
+      idiom: "იდიომა",
+      adverb: "ზმნიზედა",
+      suffix: "სუფიქსი",
+      conjunction: "კავშირი",
+      particle: "ნაწილაკი",
+      pronoun: "ნაცვალსახელი"
+    },
     themes: {
       housing: "საცხოვრებელი და სახლი",
       family: "ოჯახი და ურთიერთობები",
       food: "საკვები და სასმელი",
       work: "სამუშაო და პროფესიები",
       education: "განათლება და სკოლა",
+      body: "სხეული",
       health: "ჯანმრთელობა და სხეული",
       travel: "მოგზაურობა და ტრანსპორტი",
       shopping: "ყიდვა და მაღაზიები",
@@ -1169,7 +1860,22 @@ const TAXONOMY_LOCALIZATIONS = {
       city: "ქალაქი და ადგილები",
       objects: "ყოველდღიური ნივთები",
       numbers: "რიცხვები და ზომები",
-      general: "ზოგადი ლექსიკა"
+      general: "ზოგადი ლექსიკა",
+      grammar: "გრამატიკა",
+      animals: "ცხოველები",
+      clothing: "ტანსაცმელი",
+      geography: "გეოგრაფია",
+      media: "მედია",
+      transport: "ტრანსპორტი",
+      activities: "საქმიანობები და ჰობი",
+      colors: "ფერები",
+      leisure: "დასვენება და გართობა",
+      measurement: "ზომები და გაზომვა",
+      navigation: "ნავიგაცია",
+      personality: "პიროვნება და ხასიათი",
+      shapes: "ფორმები და ფიგურები",
+      crime: "დანაშაული და სამართალი",
+      philosophy: "ფილოსოფია"
     }
   },
   br: {
@@ -1204,6 +1910,38 @@ const TAXONOMY_LOCALIZATIONS = {
     showMore: "Diskouez muioc h",
     subThemesCount: "is-danvez",
     levelPrefix: "Live",
+    subTheme: "Is-tem",
+    theme: "Tem",
+    domain: "Domini",
+    subThemes: {
+      abstract_concepts: "Meizadoù difetis",
+      cardinal_numbers: "Niveroù kardinal",
+      common_things: "Traoù pemdez",
+      community: "Kumuniezh",
+      conjunctions_connectors: "Kevreñvarioù ha liammoù",
+      daily_life: "Buhez pemdez",
+      daily_routines: "Boazioù pemdez",
+      days_months_seasons: "Deizioù, mizioù ha koulzoù-amzer",
+      farm_animals: "Loened-feurm",
+      furniture: "Arrebeuri",
+      general: "Hollek",
+      mental_cognition: "Spered hag anaoudegezh",
+      nationalities_languages: "Broadelezhioù ha yezhoù",
+      negative_feelings: "Santroù fall",
+      office_business: "Burev ha kenwerzh",
+      ordinal_numbers: "Niveroù urzhiañ",
+      places_destinations: "Lec'hioù ha palioù",
+      positive_feelings: "Santroù mat",
+      prepositions_spatial: "Araogennoù lec'hel",
+      professions_jobs: "Micherioù",
+      pronouns: "Raganvioù",
+      quality_condition: "Perzhioù ha stad",
+      rooms_spaces: "Kambroù ha lec'hioù",
+      social_expressions: "Lavarioù sokial",
+      social_interaction: "Etregwezhañ sokial",
+      stores_shops: "Stalioù",
+      temperature_climate: "Gwrezverk ha hin"
+    },
     themes: {
       housing: "Lojeiz & Ti",
       family: "Lec h-familh & Darempredoù",
@@ -1231,6 +1969,12 @@ const TAXONOMY_LOCALIZATIONS = {
       city: "Kêr & Lec hioù",
       objects: "Traoù pemdeziek",
       numbers: "Niveroù & Muzulioù",
+      animals: "Loened",
+      clothing: "Dilhad",
+      colors: "Livioù",
+      geography: "Douaroniezh",
+      grammar: "Yezhadur",
+      media: "Mediaoù",
       general: "Geriaoueg hollek"
     }
   },
@@ -1268,6 +2012,112 @@ const TAXONOMY_LOCALIZATIONS = {
     showMore: "Εμφάνιση περισσότερων",
     subThemesCount: "υποθέματα",
     levelPrefix: "Επίπεδο",
+    subTheme: "Υποθέμα",
+    theme: "Θέμα",
+    domain: "Τομέας",
+    subThemes: {
+      abstract_concepts: "Αφηρημένες έννοιες",
+      adverbs: "Επιρρήματα",
+      appliances: "Οικιακές συσκευές",
+      artificial_intelligence: "Τεχνητή νοημοσύνη",
+      asking_giving_directions: "Ερώτηση και καθοδήγηση δρόμου",
+      auxiliaries_modals: "Βοηθητικά και τροπικά ρήματα",
+      banking: "Τραπεζικές υπηρεσίες",
+      body_parts: "Μέρη του σώματος",
+      building_types: "Τύποι κτιρίων",
+      cardinal_directions: "Προσανατολισμοί",
+      cardinal_numbers: "Απόλυτοι αριθμοί",
+      chores: "Οικιακές εργασίες",
+      classroom_language: "Γλώσσα της τάξης",
+      classroom_objects: "Αντικείμενα τάξης",
+      commerce: "Εμπόριο",
+      common_things: "Καθημερινά αντικείμενα",
+      communication_tech: "Τεχνολογία επικοινωνίας",
+      community: "Κοινότητα",
+      conditions: "Συνθήκες",
+      conjunctions_connectors: "Σύνδεσμοι και συνδετικά",
+      court_procedures: "Δικαστικές διαδικασίες",
+      courtesy: "Ευγένεια",
+      culture: "Πολιτισμός",
+      cybersecurity: "Κυβερνοασφάλεια",
+      daily_life: "Καθημερινή ζωή",
+      daily_routines: "Καθημερινές συνήθειες",
+      days_months_seasons: "Ημέρες, μήνες και εποχές",
+      demographics: "Δημογραφικά στοιχεία",
+      devices_hardware: "Συσκευές και υλικό",
+      dimensions_weight: "Διαστάσεις και βάρος",
+      drinks: "Ποτά",
+      entertainment_arts: "Ψυχαγωγία και τέχνη",
+      epistemology: "Επιστημολογία",
+      ethics_morality: "Ηθική και ηθικότητα",
+      events: "Γεγονότα",
+      everyday_wear: "Καθημερινά ρούχα",
+      existentialism: "Υπαρξισμός",
+      extended_family: "Ευρύτερη οικογένεια",
+      farm_animals: "Ζώα φάρμας",
+      finance: "Χρηματοοικονομικά",
+      fitness_hygiene: "Φυσική κατάσταση και υγιεινή",
+      frequency_duration: "Συχνότητα και διάρκεια",
+      furniture: "Έπιπλα",
+      games_hobbies: "Παιχνίδια και χόμπι",
+      general: "Γενικά",
+      geometric_shapes: "Γεωμετρικά σχήματα",
+      government: "Κυβέρνηση",
+      greetings: "Χαιρετισμοί",
+      hobbies: "Χόμπι",
+      home_fixtures: "Οικιακές εγκαταστάσεις",
+      illness_symptoms: "Ασθένειες και συμπτώματα",
+      immediate_family: "Στενή οικογένεια",
+      insects: "Έντομα",
+      landscape_features: "Χαρακτηριστικά τοπίου",
+      learning_activities: "Μαθησιακές δραστηριότητες",
+      legal_system: "Νομικό σύστημα",
+      logic: "Λογική",
+      meals: "Γεύματα",
+      medical_care: "Ιατρική περίθαλψη",
+      mental_cognition: "Νοητική γνώση",
+      miscellaneous: "Διάφορα",
+      money_currency: "Χρήματα και νόμισμα",
+      nationalities_languages: "Εθνικότητες και γλώσσες",
+      negative_feelings: "Αρνητικά συναισθήματα",
+      offenses: "Αδικήματα",
+      office_business: "Γραφείο και επιχειρήσεις",
+      ontology: "Οντολογία",
+      ordinal_numbers: "Τακτικοί αριθμοί",
+      payments: "Πληρωμές",
+      personal_items: "Προσωπικά αντικείμενα",
+      personality_traits: "Χαρακτηριστικά προσωπικότητας",
+      physical_actions: "Σωματικές ενέργειες",
+      physical_appearance: "Σωματική εμφάνιση",
+      physical_movement: "Σωματική κίνηση",
+      places_destinations: "Μέρη και προορισμοί",
+      plants_trees: "Φυτά και δέντρα",
+      pollution: "Ρύπανση",
+      positive_feelings: "Θετικά συναισθήματα",
+      precipitation_sky: "Κατακρημνίσεις και ουρανός",
+      prepositions_spatial: "Τοπικές προθέσεις",
+      professions_jobs: "Επαγγέλματα και εργασίες",
+      pronouns: "Αντωνυμίες",
+      quality_condition: "Ποιότητες και καταστάσεις",
+      relationships: "Σχέσεις",
+      rooms_spaces: "Δωμάτια και χώροι",
+      school_subjects: "Σχολικά μαθήματα",
+      size_dimension: "Μέγεθος και διαστάσεις",
+      snacks_sweets: "Σνακ και γλυκά",
+      social_expressions: "Κοινωνικές εκφράσεις",
+      social_interaction: "Κοινωνική αλληλεπίδραση",
+      social_structures: "Κοινωνικές δομές",
+      sports: "Αθλήματα",
+      stores_shops: "Καταστήματα",
+      temperature_climate: "Θερμοκρασία και κλίμα",
+      time_periods: "Χρονικές περίοδοι",
+      transactions_pricing: "Συναλλαγές και τιμές",
+      transit_booking: "Διέλευση και κρατήσεις",
+      transport: "Μεταφορές",
+      units_scales: "Μονάδες και κλίμακες",
+      vacation_lodging: "Διακοπές και διαμονή",
+      vehicles_transportation: "Οχήματα και μεταφορές"
+    },
     themes: {
       housing: "Σπίτι & Κατοικία",
       family: "Οικογένεια & Σχέσεις",
@@ -1295,6 +2145,25 @@ const TAXONOMY_LOCALIZATIONS = {
       city: "Πόλη & Τοποθεσίες",
       objects: "Καθημερινά αντικείμενα",
       numbers: "Αριθμοί & Μέτρα",
+      activities: "Δραστηριότητες",
+      animals: "Ζώα",
+      body: "Σώμα",
+      clothing: "Ρούχα",
+      colors: "Χρώματα",
+      crime: "Έγκλημα",
+      environment: "Περιβάλλον",
+      geography: "Γεωγραφία",
+      grammar: "Γραμματική",
+      leisure: "Ελεύθερος χρόνος",
+      measurement: "Μετρήσεις",
+      media: "Μέσα ενημέρωσης",
+      navigation: "Πλοήγηση",
+      personality: "Προσωπικότητα",
+      philosophy: "Φιλοσοφία",
+      politics: "Πολιτική",
+      religion: "Θρησκεία",
+      shapes: "Σχήματα",
+      transport: "Μεταφορές",
       general: "Γενικό λεξιλόγιο"
     }
   },
@@ -1330,6 +2199,9 @@ const TAXONOMY_LOCALIZATIONS = {
     showMore: "Күберәк күрһәтеү",
     subThemesCount: "ярҙамсы тема",
     levelPrefix: "Дәрәжә",
+    subTheme: "Ярты тема",
+    theme: "Тема",
+    domain: "Өлкә",
     themes: {
       housing: "Торлаҡ һәм өй",
       family: "Ғаилә һәм ҙур туғандар",
@@ -1392,6 +2264,9 @@ const TAXONOMY_LOCALIZATIONS = {
     showMore: "Нумайрах кăтартасси",
     subThemesCount: "кĕçĕн тема",
     levelPrefix: "Шай",
+    subTheme: "Подтема",
+    theme: "Тема",
+    domain: "Сфера",
     themes: {
       housing: "Çึрт-çĕр тата кил",
       family: "Çемье тата тăвансем",
@@ -1455,6 +2330,9 @@ const TAXONOMY_LOCALIZATIONS = {
     showMore: "Күбрәк күрсәтү",
     subThemesCount: "ярдәмче тема",
     levelPrefix: "Дәрәҗә",
+    subTheme: "Ярты тема",
+    theme: "Тема",
+    domain: "Өлкә",
     themes: {
       housing: "Торак һәм өй",
       family: "Гаилә һәм туганнар",
@@ -1559,16 +2437,140 @@ function formatUnitTypeLabel(str, lang) {
   return localizedSlug(getI18n(lang).unitTypes, str);
 }
 
+const GRAMMAR_LABELS = {
+  en: {
+    grammar: 'Grammar', article: 'Article', gender: 'Gender', plural: 'Plural',
+    countability: 'Countability', transitivity: 'Transitivity', valency: 'Valency',
+    auxiliary: 'Auxiliary', separable: 'Separable', case: 'Case',
+    comparative: 'Comparative', superlative: 'Superlative',
+    presentForms: 'Present forms', participle: 'Participle', yes: 'Yes', no: 'No',
+    genders: { masculine: 'Masculine', feminine: 'Feminine', neuter: 'Neuter', common: 'Common', plural: 'Plural' },
+    countabilities: { countable: 'Countable', uncountable: 'Uncountable', pluralia_tantum: 'Pluralia tantum', invariable: 'Invariable', false_plural: 'False plural' },
+    transitivities: { intransitive: 'Intransitive', transitive: 'Transitive', ditransitive: 'Ditransitive', ambitransitive: 'Ambitransitive', impersonal: 'Impersonal', copular: 'Copular', complex_transitive: 'Complex transitive', prepositional: 'Prepositional' }
+  },
+  de: {
+    grammar: 'Grammatik', article: 'Artikel', gender: 'Genus', plural: 'Plural',
+    countability: 'Zählbarkeit', transitivity: 'Transitivität', valency: 'Valenz',
+    auxiliary: 'Hilfsverb', separable: 'Trennbar', case: 'Kasus',
+    comparative: 'Komparativ', superlative: 'Superlativ',
+    presentForms: 'Präsensformen', participle: 'Partizip', yes: 'Ja', no: 'Nein',
+    genders: { masculine: 'Maskulinum', feminine: 'Femininum', neuter: 'Neutrum', common: 'Utrum', plural: 'Plural' },
+    countabilities: { countable: 'zählbar', uncountable: 'nicht zählbar', pluralia_tantum: 'Pluraletantum', invariable: 'unveränderlich', false_plural: 'falscher Plural' },
+    transitivities: { intransitive: 'intransitiv', transitive: 'transitiv', ditransitive: 'ditransitiv', ambitransitive: 'ambitransitiv', impersonal: 'unpersönlich', copular: 'kopulativ', complex_transitive: 'komplex transitiv', prepositional: 'präpositional' }
+  },
+  fr: {
+    grammar: 'Grammaire', article: 'Article', gender: 'Genre', plural: 'Pluriel',
+    countability: 'Comptabilité', transitivity: 'Transitivité', valency: 'Valence',
+    auxiliary: 'Auxiliaire', separable: 'Séparable', case: 'Cas',
+    comparative: 'Comparatif', superlative: 'Superlatif',
+    presentForms: 'Formes du présent', participle: 'Participe', yes: 'Oui', no: 'Non',
+    genders: { masculine: 'Masculin', feminine: 'Féminin', neuter: 'Neutre', common: 'Commun', plural: 'Pluriel' },
+    countabilities: { countable: 'Dénombrable', uncountable: 'Indénombrable', pluralia_tantum: 'Pluralia tantum', invariable: 'Invariable', false_plural: 'Faux pluriel' },
+    transitivities: { intransitive: 'Intransitif', transitive: 'Transitif', ditransitive: 'Ditransitif', ambitransitive: 'Ambitransitif', impersonal: 'Impersonnel', copular: 'Copulatif', complex_transitive: 'Transitif complexe', prepositional: 'Prépositionnel' }
+  },
+  es: {
+    grammar: 'Gramática', article: 'Artículo', gender: 'Género', plural: 'Plural',
+    countability: 'Contabilidad', transitivity: 'Transitividad', valency: 'Valencia',
+    auxiliary: 'Auxiliar', separable: 'Separable', case: 'Caso',
+    comparative: 'Comparativo', superlative: 'Superlativo',
+    presentForms: 'Formas del presente', participle: 'Participio', yes: 'Sí', no: 'No',
+    genders: { masculine: 'Masculino', feminine: 'Femenino', neuter: 'Neutro', common: 'Común', plural: 'Plural' },
+    countabilities: { countable: 'Contable', uncountable: 'Incontable', pluralia_tantum: 'Pluralia tantum', invariable: 'Invariable', false_plural: 'Falso plural' },
+    transitivities: { intransitive: 'Intransitivo', transitive: 'Transitivo', ditransitive: 'Ditransitivo', ambitransitive: 'Ambitransitivo', impersonal: 'Impersonal', copular: 'Copulativo', complex_transitive: 'Transitivo complejo', prepositional: 'Preposicional' }
+  },
+  it: {
+    grammar: 'Grammatica', article: 'Articolo', gender: 'Genere', plural: 'Plurale',
+    countability: 'Numerabilità', transitivity: 'Transitività', valency: 'Valenza',
+    auxiliary: 'Ausiliare', separable: 'Separabile', case: 'Caso',
+    comparative: 'Comparativo', superlative: 'Superlativo',
+    presentForms: 'Forme del presente', participle: 'Participio', yes: 'Sì', no: 'No',
+    genders: { masculine: 'Maschile', feminine: 'Femminile', neuter: 'Neutro', common: 'Comune', plural: 'Plurale' },
+    countabilities: { countable: 'Numerabile', uncountable: 'Non numerabile', pluralia_tantum: 'Pluralia tantum', invariable: 'Invariabile', false_plural: 'Falso plurale' },
+    transitivities: { intransitive: 'Intransitivo', transitive: 'Transitivo', ditransitive: 'Ditransitivo', ambitransitive: 'Ambitransitivo', impersonal: 'Impersonale', copular: 'Copulativo', complex_transitive: 'Transitivo complesso', prepositional: 'Preposizionale' }
+  },
+  pt: {
+    grammar: 'Gramática', article: 'Artigo', gender: 'Género', plural: 'Plural',
+    countability: 'Contabilidade', transitivity: 'Transitividade', valency: 'Valência',
+    auxiliary: 'Auxiliar', separable: 'Separável', case: 'Caso',
+    comparative: 'Comparativo', superlative: 'Superlativo',
+    presentForms: 'Formas do presente', participle: 'Particípio', yes: 'Sim', no: 'Não',
+    genders: { masculine: 'Masculino', feminine: 'Feminino', neuter: 'Neutro', common: 'Comum', plural: 'Plural' },
+    countabilities: { countable: 'Contável', uncountable: 'Incontável', pluralia_tantum: 'Pluralia tantum', invariable: 'Invariável', false_plural: 'Falso plural' },
+    transitivities: { intransitive: 'Intransitivo', transitive: 'Transitivo', ditransitive: 'Ditransitivo', ambitransitive: 'Ambitransitivo', impersonal: 'Impessoal', copular: 'Copulativo', complex_transitive: 'Transitivo complexo', prepositional: 'Preposicional' }
+  },
+  ru: {
+    grammar: 'Грамматика', article: 'Артикль', gender: 'Род', plural: 'Множественное число',
+    countability: 'Исчисляемость', transitivity: 'Переходность', valency: 'Валентность',
+    auxiliary: 'Вспомогательный глагол', separable: 'Отделяемый', case: 'Падеж',
+    comparative: 'Сравнительная степень', superlative: 'Превосходная степень',
+    presentForms: 'Формы настоящего времени', participle: 'Причастие', yes: 'Да', no: 'Нет',
+    genders: { masculine: 'Мужской', feminine: 'Женский', neuter: 'Средний', common: 'Общий', plural: 'Множественный' },
+    countabilities: { countable: 'Исчисляемое', uncountable: 'Неисчисляемое', pluralia_tantum: 'Pluralia tantum', invariable: 'Неизменяемое', false_plural: 'Ложное множественное' },
+    transitivities: { intransitive: 'Непереходный', transitive: 'Переходный', ditransitive: 'Двупереходный', ambitransitive: 'Лабильный', impersonal: 'Безличный', copular: 'Связочный', complex_transitive: 'Сложно-переходный', prepositional: 'Предложный' }
+  },
+  el: {
+    grammar: 'Γραμματική', article: 'Άρθρο', gender: 'Γένος', plural: 'Πληθυντικός',
+    countability: 'Μετρησιμότητα', transitivity: 'Μεταβατικότητα', valency: 'Σύνταξη',
+    auxiliary: 'Βοηθητικό ρήμα', separable: 'Διαχωρίσιμο', case: 'Πτώση',
+    comparative: 'Συγκριτικός', superlative: 'Υπερθετικός',
+    presentForms: 'Τύποι ενεστώτα', participle: 'Μετοχή', yes: 'Ναι', no: 'Όχι',
+    genders: { masculine: 'Αρσενικό', feminine: 'Θηλυκό', neuter: 'Ουδέτερο', common: 'Κοινό', plural: 'Πληθυντικό' },
+    countabilities: { countable: 'Μετρήσιμο', uncountable: 'Μη μετρήσιμο', pluralia_tantum: 'Pluralia tantum', invariable: 'Άκλιτο', false_plural: 'Ψευδής πληθυντικός' },
+    transitivities: { intransitive: 'Αμετάβατο', transitive: 'Μεταβατικό', ditransitive: 'Διμεταβατικό', ambitransitive: 'Αμφιμεταβατικό', impersonal: 'Απρόσωπο', copular: 'Συνδετικό', complex_transitive: 'Σύνθετα μεταβατικό', prepositional: 'Προθετικό' }
+  },
+  hy: {
+    grammar: 'Քերականություն', article: 'Հոդ', gender: 'Սեռ', plural: 'Հոգնակի',
+    countability: 'Հաշվելիություն', transitivity: 'Անցողականություն', valency: 'Վալենտականություն',
+    auxiliary: 'Օժանդակ բայ', separable: 'Անջատվող', case: 'Հոլով',
+    comparative: 'Համեմատական', superlative: 'Գերադրական',
+    presentForms: 'Ներկա ժամանակի ձևեր', participle: 'Դերբայ', yes: 'Այո', no: 'Ոչ',
+    genders: { masculine: 'Արական', feminine: 'Իգական', neuter: 'Չեզոք', common: 'Ընդհանուր', plural: 'Հոգնակի' },
+    countabilities: { countable: 'Հաշվելի', uncountable: 'Անհաշվելի', pluralia_tantum: 'Pluralia tantum', invariable: 'Անփոփոխ', false_plural: 'Կեղծ հոգնակի' },
+    transitivities: { intransitive: 'Անանցողական', transitive: 'Անցողական', ditransitive: 'Երկակի անցողական', ambitransitive: 'Երկուսն էլ', impersonal: 'Անանձնական', copular: 'Հանգույց', complex_transitive: 'Բարդ անցողական', prepositional: 'Կապային' }
+  },
+  ka: {
+    grammar: 'გრამატიკა', article: 'არტიკლი', gender: 'სქესი', plural: 'მრავლობითი',
+    countability: 'თვლადობა', transitivity: 'გარდამავლობა', valency: 'ვალენტობა',
+    auxiliary: 'დამხმარე ზმნა', separable: 'განცალკევებადი', case: 'ბრუნვა',
+    comparative: 'შედარებითი', superlative: 'აღმატებითი',
+    presentForms: 'აწმყო დროის ფორმები', participle: 'მიმღეობა', yes: 'დიახ', no: 'არა',
+    genders: { masculine: 'მამრობითი', feminine: 'მდედრობითი', neuter: 'საშუალო', common: 'საერთო', plural: 'მრავლობითი' },
+    countabilities: { countable: 'თვლადი', uncountable: 'უთვლადი', pluralia_tantum: 'Pluralia tantum', invariable: 'უცვლელი', false_plural: 'ცრუ მრავლობითი' },
+    transitivities: { intransitive: 'გარდაუვალი', transitive: 'გარდამავალი', ditransitive: 'ორმაგად გარდამავალი', ambitransitive: 'ორმხრივი გარდამავალი', impersonal: 'უპირო', copular: 'დამაკავშირებელი', complex_transitive: 'რთული გარდამავალი', prepositional: 'წინდებულებიანი' }
+  }
+};
+
+const CASE_ABBREVIATIONS = {
+  nominative: 'NOM', accusative: 'ACC', dative: 'DAT', genitive: 'GEN',
+  instrumental: 'INS', prepositional: 'PREP', locative: 'LOC', vocative: 'VOC'
+};
+
+function grammarLabel(lang, key) {
+  return (GRAMMAR_LABELS[lang] || GRAMMAR_LABELS.en)[key] || GRAMMAR_LABELS.en[key] || key;
+}
+
+function grammarTerm(lang, kind, value) {
+  const custom = (GRAMMAR_LABELS[lang] || GRAMMAR_LABELS.en)[kind];
+  if (custom && custom[value]) return custom[value];
+  return localizedSlug(getI18n(lang)[kind], value);
+}
+
+function formatCaseLabel(value) {
+  if (!value) return '';
+  const values = Array.isArray(value) ? value : [value];
+  return values.map((item) => CASE_ABBREVIATIONS[String(item).toLowerCase()] || item).join(' / ');
+}
+
 function formatGenderLabel(str, lang) {
-  return localizedSlug(getI18n(lang).genders, str);
+  return grammarTerm(lang, 'genders', str);
 }
 
 function formatCountabilityLabel(str, lang) {
-  return localizedSlug(getI18n(lang).countabilities, str);
+  return grammarTerm(lang, 'countabilities', str);
 }
 
 function formatTransitivityLabel(str, lang) {
-  return localizedSlug(getI18n(lang).transitivities, str);
+  return grammarTerm(lang, 'transitivities', str);
 }
 
 function formatRegisterLabel(str, lang) {
@@ -2536,7 +3538,7 @@ export async function initDictionaryUI(container, options = {}) {
         ).join('')}
       </div>
       ${renderCosytoolsLinks(cosytoolsCatalog, cosytoolsToolsForLanguage(cosytoolsCatalog, lang), `${i18n.cosytoolsFor || 'COSYtools for'} ${languageName}`, lang)}
-      <p style="margin-top: 24px; font-size: 13px; color: var(--cosy-dict-text-muted, #666);">Copyright (c) 2025-2026 COSY Languages. All rights reserved.</p>
+      <p style="margin-top: 24px; font-size: 13px; color: var(--cosy-dict-text-muted, #666);">${escapeHtml(i18n.copyright || "Copyright (c) 2025-2026 COSY Languages. All rights reserved.")}</p>
     </div>
   `;
   targetEl.appendChild(footerEl);
@@ -2654,7 +3656,7 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
               const count = entries.filter((e) => entryLevels(e).includes(lvl)).length;
               return `
                 <button type="button" class="cosy-dict-level-card cosy-dict-level-${lvl.toLowerCase()}" data-level="${lvl}">
-                  <strong>Level ${lvl}</strong>
+                  <strong>${escapeHtml(i18n.levelPrefix || "Level")} ${lvl}</strong>
                   <span>${count.toLocaleString()} ${pluralLabel(count, i18n.wordSingular || "word", i18n.words || "words")}</span>
                 </button>
               `;
@@ -2925,6 +3927,24 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
       filtered = filtered.filter((e) => e && e.sub_theme === activeState.filterSubTheme);
     }
 
+    // Put exact and prefix matches first. The index is sorted by ID, which is
+    // stable but not useful when a short query matches a longer compound.
+    if (activeState.mode === 'search') {
+      const normQuery = normalizeText(activeState.searchQuery);
+      const score = (entry) => {
+        if (!entry) return 3;
+        const word = normalizeText(entry.word || '');
+        const display = normalizeText(displayWord(entry));
+        if (word === normQuery || display === normQuery) return 0;
+        if (word.startsWith(normQuery) || display.startsWith(normQuery)) return 1;
+        return 2;
+      };
+      filtered = filtered
+        .map((entry, index) => ({ entry, index, score: score(entry) }))
+        .sort((a, b) => a.score - b.score || a.index - b.index)
+        .map((item) => item.entry);
+    }
+
     // Pin the learner's regional form to the top of a search result set.
     if (activeState.mode === 'search' && preferredVariety) {
       const rank = (e) => {
@@ -2962,7 +3982,7 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
     const headerBar = document.createElement('div');
     headerBar.className = 'cosy-dict-results-header';
     headerBar.innerHTML = `
-      <button type="button" class="cosy-dict-back-btn" id="cosy-back-to-home">← Back to Dictionary Home</button>
+      <button type="button" class="cosy-dict-back-btn" id="cosy-back-to-home">${escapeHtml(i18n.backToHome || "← Back to Dictionary Home")}</button>
       <h2 class="cosy-dict-results-title">${titleText}</h2>
       <div class="cosy-dict-results-status" role="status" aria-live="polite">${(i18n.showingResults || "Showing {shown} of {total} words").replace("{shown}", Math.min(activeState.visibleCount, filtered.length).toLocaleString()).replace("{total}", filtered.length.toLocaleString()).replace("{word}", pluralLabel(filtered.length, i18n.wordSingular || "word", i18n.words || "words"))}</div>
     `;
@@ -3228,6 +4248,67 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
     hydrateVocabElements(mainEl, { baseUrl });
   }
 
+  function grammarGlanceItems(entry, lang) {
+    const form = entry.form || entry.pos || '';
+    const items = [];
+    const push = (value, title) => {
+      if (value === undefined || value === null || String(value).trim() === '') return;
+      items.push({ value: String(value), title: title || '' });
+    };
+
+    if (form === 'noun') {
+      if (entry.article) push(entry.article, grammarLabel(lang, 'article'));
+      else if (entry.gender) push(formatGenderLabel(entry.gender, lang), grammarLabel(lang, 'gender'));
+      if (entry.plural_form) push(`${grammarLabel(lang, 'plural')}: ${entry.plural_form}`, grammarLabel(lang, 'plural'));
+    } else if (form === 'verb' || form === 'phrasal_verb') {
+      if (entry.transitivity) push(formatTransitivityLabel(entry.transitivity, lang), grammarLabel(lang, 'transitivity'));
+      if (Array.isArray(entry.valency) && entry.valency.length) {
+        push(`+ ${entry.valency.join(', ')}`, grammarLabel(lang, 'valency'));
+      }
+      if (entry.auxiliary) push(entry.auxiliary, grammarLabel(lang, 'auxiliary'));
+      if (entry.separable === true) push(grammarLabel(lang, 'separable'), grammarLabel(lang, 'separable'));
+      if (entry.governs_case) push(`+ ${formatCaseLabel(entry.governs_case)}`, grammarLabel(lang, 'case'));
+    } else if (form === 'adjective' || form === 'adverb') {
+      if (entry.comparative) push(entry.comparative, grammarLabel(lang, 'comparative'));
+      if (entry.superlative) push(entry.superlative, grammarLabel(lang, 'superlative'));
+    }
+    return items;
+  }
+
+  function renderGrammarBlock(entry, lang) {
+    const form = entry.form || entry.pos || '';
+    const rows = [];
+    const add = (label, value) => {
+      if (value === undefined || value === null || String(value).trim() === '') return;
+      rows.push([label, String(value)]);
+    };
+
+    if (form === 'noun') {
+      add(grammarLabel(lang, 'article'), entry.article);
+      add(grammarLabel(lang, 'gender'), entry.gender ? formatGenderLabel(entry.gender, lang) : '');
+      add(grammarLabel(lang, 'plural'), entry.plural_form);
+      add(grammarLabel(lang, 'countability'), entry.countability ? formatCountabilityLabel(entry.countability, lang) : '');
+    } else if (form === 'verb' || form === 'phrasal_verb') {
+      add(grammarLabel(lang, 'transitivity'), entry.transitivity ? formatTransitivityLabel(entry.transitivity, lang) : '');
+      add(grammarLabel(lang, 'valency'), Array.isArray(entry.valency) && entry.valency.length ? entry.valency.join(', ') : '');
+      add(grammarLabel(lang, 'auxiliary'), entry.auxiliary);
+      add(grammarLabel(lang, 'separable'), typeof entry.separable === 'boolean' ? grammarLabel(lang, entry.separable ? 'yes' : 'no') : '');
+      add(grammarLabel(lang, 'case'), entry.governs_case ? formatCaseLabel(entry.governs_case) : '');
+      if (entry.present_forms && typeof entry.present_forms === 'object') {
+        add(grammarLabel(lang, 'presentForms'), Object.values(entry.present_forms).filter(Boolean).join(' · '));
+      }
+      add(grammarLabel(lang, 'participle'), entry.present_participle);
+    } else if (form === 'adjective' || form === 'adverb') {
+      add(grammarLabel(lang, 'comparative'), entry.comparative);
+      add(grammarLabel(lang, 'superlative'), entry.superlative);
+    }
+
+    if (!rows.length) return '';
+    return `<div class="cosy-dict-grammar-block"><div class="cosy-dict-grammar-title">${escapeHtml(grammarLabel(lang, 'grammar'))}</div><dl>${rows
+      .map(([label, value]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`)
+      .join('')}</dl></div>`;
+  }
+
   /**
    * Creates a Lightweight Card Element with On-Demand Expanded Details.
    */
@@ -3321,6 +4402,20 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
 
     card.appendChild(header);
 
+    const glanceItems = grammarGlanceItems(lightweightEntry, lang);
+    if (glanceItems.length) {
+      const glance = document.createElement('div');
+      glance.className = 'cosy-dict-grammar-glance';
+      for (const item of glanceItems) {
+        const chip = document.createElement('span');
+        chip.className = 'cosy-dict-grammar-chip';
+        chip.textContent = item.value;
+        if (item.title) chip.title = item.title;
+        glance.appendChild(chip);
+      }
+      card.appendChild(glance);
+    }
+
     if (varietyOptions.length > 1 && preferredVariety && languageVarieties && preferredVariety !== languageVarieties.default && variantSiblings.has(lightweightEntry.id)) {
       const varietyNote = document.createElement('div');
       varietyNote.className = 'cosy-dict-variety-note';
@@ -3391,6 +4486,9 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
           }
           html += `</div>`;
         }
+
+        // Grammar at a glance: article, gender, plural, verb profile.
+        html += renderGrammarBlock(fullEntry, lang);
 
         // Definitions
         if (Array.isArray(fullEntry.definitions) && fullEntry.definitions.length > 0) {
