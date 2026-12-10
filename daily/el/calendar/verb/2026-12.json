@@ -690,26 +690,27 @@
         "review": false
       },
       "B1": {
-        "id": "el:epitrepo:verb",
-        "word": "επιτρέπω",
-        "level": "A2",
-        "definition": "Αφήνω κάποιον να κάνει κάτι.",
-        "example": "Οι γονείς επιτρέπουν στα παιδιά να παίξουν έξω.",
-        "transcription": "epitrépo",
-        "emoji": "✅",
+        "id": "el:epimeno:verb",
+        "word": "επιμένω",
+        "level": "B1",
+        "definition": "Υποστηρίζω σταθερά μια θέση χωρίς να υποχωρώ.",
+        "example": "Επιμένω στη γνώμη μου παρά τις αντιρρήσεις.",
+        "transcription": "epimeno",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
-        "id": "el:trecho:verb",
-        "word": "τρέχω",
-        "level": "A1",
-        "definition": "κινούμαι πολύ γρήγορα με τα πόδια",
-        "example": "Τρέχω για να προλάβω το λεωφορείο.",
-        "transcription": "trécho",
-        "emoji": "🏃",
+        "id": "el:provlepo:verb",
+        "word": "προβλέπω",
+        "level": "B2",
+        "definition": "Εκτιμώ εκ των προτέρων τι πρόκειται να συμβεί.",
+        "example": "Προβλέπω την εξέλιξη.",
+        "transcription": "provlepo",
+        "derivatives": [
+          "πρόβλεψη (noun)"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
         "id": "el:taxideyo:verb",
@@ -772,15 +773,17 @@
         "review": true
       },
       "B2": {
-        "id": "el:apotygchano:verb",
-        "word": "αποτυγχάνω",
-        "level": "A2",
-        "definition": "Δεν πετυχαίνω· δεν κάνω κάτι που απαιτείται.",
-        "example": "Αποτυγχάνω στις εξετάσεις όταν δεν διαβάζω.",
-        "transcription": "apotyncháno",
-        "emoji": "❌",
+        "id": "el:ypotheto:verb",
+        "word": "υποθέτω",
+        "level": "B2",
+        "definition": "Θεωρώ κάτι πιθανό χωρίς βεβαιότητα.",
+        "example": "Υποθέτω ότι έχει δίκιο.",
+        "transcription": "ypotheto",
+        "derivatives": [
+          "υπόθεση (noun)"
+        ],
         "slot_level": "B2",
-        "review": true
+        "review": false
       },
       "C1": {
         "id": "el:klaio:verb",
@@ -797,15 +800,14 @@
         "review": true
       },
       "C2": {
-        "id": "el:gelao:verb",
-        "word": "γελάω",
-        "level": "A1",
-        "definition": "εκφράζω χαρά με ήχους",
-        "example": "Γελάμε με το αστείο.",
-        "transcription": "geláo",
-        "emoji": "😂",
-        "antonyms": [
-          "κλαίω"
+        "id": "el:provlepo:verb",
+        "word": "προβλέπω",
+        "level": "B2",
+        "definition": "Εκτιμώ εκ των προτέρων τι πρόκειται να συμβεί.",
+        "example": "Προβλέπω την εξέλιξη.",
+        "transcription": "provlepo",
+        "derivatives": [
+          "πρόβλεψη (noun)"
         ],
         "slot_level": "C2",
         "review": true
@@ -945,13 +947,15 @@
         "review": true
       },
       "C2": {
-        "id": "el:odigo:verb",
-        "word": "οδηγώ",
-        "level": "A1",
-        "definition": "κατευθύνω ένα όχημα",
-        "example": "Οδηγώ το αυτοκίνητο προσεκτικά.",
-        "transcription": "odigó",
-        "emoji": "🚗",
+        "id": "el:ypotheto:verb",
+        "word": "υποθέτω",
+        "level": "B2",
+        "definition": "Θεωρώ κάτι πιθανό χωρίς βεβαιότητα.",
+        "example": "Υποθέτω ότι έχει δίκιο.",
+        "transcription": "ypotheto",
+        "derivatives": [
+          "υπόθεση (noun)"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -1294,13 +1298,16 @@
         "review": true
       },
       "C2": {
-        "id": "el:niotho:verb",
-        "word": "νιώθω",
+        "id": "el:gelao:verb",
+        "word": "γελάω",
         "level": "A1",
-        "definition": "αισθάνομαι ένα συναισθημα",
-        "example": "Νιώθω πολύ χαρούμενος σήμερα.",
-        "transcription": "niótho",
-        "emoji": "😊",
+        "definition": "εκφράζω χαρά με ήχους",
+        "example": "Γελάμε με το αστείο.",
+        "transcription": "geláo",
+        "emoji": "😂",
+        "antonyms": [
+          "κλαίω"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -1346,26 +1353,25 @@
         "review": true
       },
       "B2": {
-        "id": "el:aniko:verb",
-        "word": "ανήκω",
+        "id": "el:trecho:verb",
+        "word": "τρέχω",
         "level": "A1",
-        "definition": "είμαι ιδιοκτησία ή μέρος κάποιου σύνολου",
-        "example": "Αυτό το βιβλίο ανήκει στη βιβλιοθήκη.",
-        "transcription": "aníko",
-        "emoji": "🧩",
+        "definition": "κινούμαι πολύ γρήγορα με τα πόδια",
+        "example": "Τρέχω για να προλάβω το λεωφορείο.",
+        "transcription": "trécho",
+        "emoji": "🏃",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "el:psachno:verb",
-        "word": "ψάχνω",
-        "level": "A1",
-        "definition": "αναζητώ κάτι που χάθηκε",
-        "example": "Ψάχνω τα κλειδιά μου.",
-        "transcription": "psáchno",
-        "emoji": "🔍",
-        "antonyms": [
-          "βρίσκω"
+        "id": "el:ypotheto:verb",
+        "word": "υποθέτω",
+        "level": "B2",
+        "definition": "Θεωρώ κάτι πιθανό χωρίς βεβαιότητα.",
+        "example": "Υποθέτω ότι έχει δίκιο.",
+        "transcription": "ypotheto",
+        "derivatives": [
+          "υπόθεση (noun)"
         ],
         "slot_level": "C1",
         "review": true
@@ -1491,13 +1497,13 @@
         "review": true
       },
       "B2": {
-        "id": "el:anafero:verb",
-        "word": "αναφέρω",
-        "level": "A2",
-        "definition": "Δίνω πληροφορίες για κάτι.",
-        "example": "Αναφέρω το πρόβλημα στον διευθυντή.",
-        "transcription": "anaféro",
-        "emoji": "📋",
+        "id": "el:aniko:verb",
+        "word": "ανήκω",
+        "level": "A1",
+        "definition": "είμαι ιδιοκτησία ή μέρος κάποιου σύνολου",
+        "example": "Αυτό το βιβλίο ανήκει στη βιβλιοθήκη.",
+        "transcription": "aníko",
+        "emoji": "🧩",
         "slot_level": "B2",
         "review": true
       },
@@ -1877,13 +1883,12 @@
         "review": true
       },
       "C2": {
-        "id": "el:epitrepo:verb",
-        "word": "επιτρέπω",
-        "level": "A2",
-        "definition": "Αφήνω κάποιον να κάνει κάτι.",
-        "example": "Οι γονείς επιτρέπουν στα παιδιά να παίξουν έξω.",
-        "transcription": "epitrépo",
-        "emoji": "✅",
+        "id": "el:epimeno:verb",
+        "word": "επιμένω",
+        "level": "B1",
+        "definition": "Υποστηρίζω σταθερά μια θέση χωρίς να υποχωρώ.",
+        "example": "Επιμένω στη γνώμη μου παρά τις αντιρρήσεις.",
+        "transcription": "epimeno",
         "slot_level": "C2",
         "review": true
       }
@@ -1937,15 +1942,14 @@
         "review": true
       },
       "C1": {
-        "id": "el:gelao:verb",
-        "word": "γελάω",
-        "level": "A1",
-        "definition": "εκφράζω χαρά με ήχους",
-        "example": "Γελάμε με το αστείο.",
-        "transcription": "geláo",
-        "emoji": "😂",
-        "antonyms": [
-          "κλαίω"
+        "id": "el:provlepo:verb",
+        "word": "προβλέπω",
+        "level": "B2",
+        "definition": "Εκτιμώ εκ των προτέρων τι πρόκειται να συμβεί.",
+        "example": "Προβλέπω την εξέλιξη.",
+        "transcription": "provlepo",
+        "derivatives": [
+          "πρόβλεψη (noun)"
         ],
         "slot_level": "C1",
         "review": true
@@ -2161,13 +2165,13 @@
         "review": true
       },
       "C2": {
-        "id": "el:malono:verb",
-        "word": "μαλώνω",
-        "level": "A2",
-        "definition": "Διαφωνώ με κάποιον με θυμωμένο ή έντονο τρόπο.",
-        "example": "Τα αδέλφια μαλώνουν για το παιχνίδι.",
-        "transcription": "malóno",
-        "emoji": "🗣️",
+        "id": "el:niotho:verb",
+        "word": "νιώθω",
+        "level": "A1",
+        "definition": "αισθάνομαι ένα συναισθημα",
+        "example": "Νιώθω πολύ χαρούμενος σήμερα.",
+        "transcription": "niótho",
+        "emoji": "😊",
         "slot_level": "C2",
         "review": true
       }
@@ -2207,13 +2211,13 @@
         "review": true
       },
       "B2": {
-        "id": "el:pefto:verb",
-        "word": "πέφτω",
-        "level": "A1",
-        "definition": "κινούμαι προς τα κάτω λόγω βαρύτητας",
-        "example": "Τα φύλλα πέφτουν από το δέντρο.",
-        "transcription": "péfto",
-        "emoji": "🍂",
+        "id": "el:apotygchano:verb",
+        "word": "αποτυγχάνω",
+        "level": "A2",
+        "definition": "Δεν πετυχαίνω· δεν κάνω κάτι που απαιτείται.",
+        "example": "Αποτυγχάνω στις εξετάσεις όταν δεν διαβάζω.",
+        "transcription": "apotyncháno",
+        "emoji": "❌",
         "slot_level": "B2",
         "review": true
       },
