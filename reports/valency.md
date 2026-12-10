@@ -3,7 +3,7 @@
 Generated: 2026-12-10
 
 Entries with `valency`: **4960**
-Entries with a complement-taking transitivity but no `valency`: **53** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **70** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -156,6 +156,21 @@ Invalid patterns or transitivity conflicts: **0**
 | `es:comprender:verb` | A1 | `verb` | `transitive` |
 | `es:detestar:verb` | A1 | `verb` | `transitive` |
 | `es:fabricar:verb` | A2 | `verb` | `transitive` |
+| `fr:rappeler:verb` | A2 | `verb` | `transitive` |
+| `fr:peler:verb` | A2 | `verb` | `transitive` |
+| `fr:peser:verb` | A2 | `verb` | `transitive` |
+| `fr:semer:verb` | A2 | `verb` | `transitive` |
+| `fr:ennuyer:verb` | A2 | `verb` | `transitive` |
+| `fr:completer:verb` | A2 | `verb` | `transitive` |
+| `fr:copier:verb` | A2 | `verb` | `transitive` |
+| `fr:plaindre:verb` | A2 | `verb` | `transitive` |
+| `fr:introduire:verb` | A2 | `verb` | `transitive` |
+| `fr:seduire:verb` | A2 | `verb` | `transitive` |
+| `fr:tordre:verb` | A2 | `verb` | `transitive` |
+| `fr:interrompre:verb` | A2 | `verb` | `transitive` |
+| `fr:elever:verb` | A2 | `verb` | `transitive` |
+| `fr:enlever:verb` | A2 | `verb` | `transitive` |
+| `fr:soulever:verb` | A2 | `verb` | `transitive` |
 | `fr:craindre:verb` | B1 | `verb` | `transitive` |
 | `fr:joindre:verb` | B1 | `verb` | `transitive` |
 | `fr:traduire:verb` | B1 | `verb` | `transitive` |
@@ -164,6 +179,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:relire:verb` | B1 | `verb` | `transitive` |
 | `fr:taire:verb` | B1 | `verb` | `transitive` |
 | `fr:acquerir:verb` | B1 | `verb` | `transitive` |
+| `fr:preceder:verb` | B1 | `verb` | `transitive` |
+| `fr:exceder:verb` | B1 | `verb` | `transitive` |
 | `fr:combattre:verb` | B2 | `verb` | `transitive` |
 | `fr:satisfaire:verb` | B2 | `verb` | `transitive` |
 | `fr:conquerir:verb` | B2 | `verb` | `transitive` |
