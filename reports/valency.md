@@ -1,9 +1,9 @@
 # Valency audit
 
-Generated: 2026-12-09
+Generated: 2026-12-10
 
 Entries with `valency`: **4960**
-Entries with a complement-taking transitivity but no `valency`: **40** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **53** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -156,6 +156,19 @@ Invalid patterns or transitivity conflicts: **0**
 | `es:comprender:verb` | A1 | `verb` | `transitive` |
 | `es:detestar:verb` | A1 | `verb` | `transitive` |
 | `es:fabricar:verb` | A2 | `verb` | `transitive` |
+| `fr:craindre:verb` | B1 | `verb` | `transitive` |
+| `fr:joindre:verb` | B1 | `verb` | `transitive` |
+| `fr:traduire:verb` | B1 | `verb` | `transitive` |
+| `fr:remettre:verb` | B1 | `verb` | `transitive` |
+| `fr:inscrire:verb` | B1 | `verb` | `transitive` |
+| `fr:relire:verb` | B1 | `verb` | `transitive` |
+| `fr:taire:verb` | B1 | `verb` | `transitive` |
+| `fr:acquerir:verb` | B1 | `verb` | `transitive` |
+| `fr:combattre:verb` | B2 | `verb` | `transitive` |
+| `fr:satisfaire:verb` | B2 | `verb` | `transitive` |
+| `fr:conquerir:verb` | B2 | `verb` | `transitive` |
+| `fr:maudire:verb` | B2 | `verb` | `transitive` |
+| `fr:se-fonder:verb` | B2 | `verb` | `prepositional` |
 | `hy:khndrel:verb` | A1 | `verb` | `transitive` |
 | `hy:merjel:verb` | A1 | `verb` | `transitive` |
 | `hy:arrajarkel:verb` | A1 | `verb` | `transitive` |
