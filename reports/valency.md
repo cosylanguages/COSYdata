@@ -2,8 +2,8 @@
 
 Generated: 2026-12-10
 
-Entries with `valency`: **4960**
-Entries with a complement-taking transitivity but no `valency`: **153** (report-only)
+Entries with `valency`: **4967**
+Entries with a complement-taking transitivity but no `valency`: **364** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -15,7 +15,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv` | 99 |
 | `de` | 317 |
 | `el` | 298 |
-| `en` | 1782 |
+| `en` | 1789 |
 | `es` | 222 |
 | `fr` | 546 |
 | `hy` | 115 |
@@ -30,7 +30,7 @@ Invalid patterns or transitivity conflicts: **0**
 | Form | Entries with valency |
 | --- | ---: |
 | `idiom` | 258 |
-| `phrasal_verb` | 37 |
+| `phrasal_verb` | 44 |
 | `phrase` | 16 |
 | `verb` | 4649 |
 
@@ -39,9 +39,9 @@ Invalid patterns or transitivity conflicts: **0**
 | Level | Entries with valency |
 | --- | ---: |
 | A1 | 1493 |
-| A2 | 1412 |
-| B1 | 712 |
-| B2 | 516 |
+| A2 | 1413 |
+| B1 | 717 |
+| B2 | 517 |
 | C1 | 369 |
 | C2 | 458 |
 
@@ -49,8 +49,8 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3160 |
-| `sb` | 453 |
+| `sth` | 3165 |
+| `sb` | 455 |
 | `sb/sth` | 449 |
 | `to-infinitive` | 158 |
 | `sth to sb` | 154 |
@@ -146,12 +146,46 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv:suylama:verb` | A1 | `verb` | `transitive` |
 | `de:kennen:verb` | A1 | `verb` | `transitive` |
 | `de:entschuldigen:verb` | A1 | `verb` | `transitive` |
+| `de:achten:verb` | A1 | `verb` | `prepositional` |
+| `de:bedanken:verb` | A1 | `verb` | `prepositional` |
+| `de:einverstanden-sein:verb` | A1 | `verb` | `copular` |
+| `de:freuen:verb` | A1 | `verb` | `prepositional` |
+| `de:gratulieren:verb` | A1 | `verb` | `prepositional` |
+| `de:interessieren:verb` | A1 | `verb` | `prepositional` |
+| `de:kuemmern:verb` | A1 | `verb` | `prepositional` |
+| `de:sorgen:verb` | A1 | `verb` | `prepositional` |
+| `de:traeumen:verb` | A1 | `verb` | `prepositional` |
+| `de:verlieben:verb` | A1 | `verb` | `prepositional` |
+| `de:zusammenpassen:verb` | A1 | `verb` | `prepositional` |
+| `de:aergern:verb` | A1 | `verb` | `prepositional` |
 | `de:ablehnen:verb` | A2 | `verb` | `transitive` |
 | `de:bitten:verb` | A2 | `verb` | `transitive` |
 | `de:gebrauchen:verb` | A2 | `verb` | `transitive` |
 | `de:schlagen:verb` | A2 | `verb` | `transitive` |
 | `de:testen:verb` | A2 | `verb` | `transitive` |
 | `de:vergleichen:verb` | A2 | `verb` | `transitive` |
+| `de:abhaengen:verb` | A2 | `verb` | `prepositional` |
+| `de:aufregen:verb` | A2 | `verb` | `prepositional` |
+| `de:beschweren:verb` | A2 | `verb` | `prepositional` |
+| `de:erkundigen:verb` | A2 | `verb` | `prepositional` |
+| `de:gewoehnen:verb` | A2 | `verb` | `prepositional` |
+| `de:konzentrieren:verb` | A2 | `verb` | `prepositional` |
+| `de:protestieren:verb` | A2 | `verb` | `prepositional` |
+| `de:schuetzen:verb` | A2 | `verb` | `prepositional` |
+| `de:staunen:verb` | A2 | `verb` | `prepositional` |
+| `de:unterhalten:verb` | A2 | `verb` | `prepositional` |
+| `de:verabreden:verb` | A2 | `verb` | `prepositional` |
+| `de:wundern:verb` | A2 | `verb` | `prepositional` |
+| `de:zurechtkommen:verb` | A2 | `verb` | `prepositional` |
+| `de:abstimmen:verb` | B1 | `verb` | `prepositional` |
+| `de:eignen:verb` | B1 | `verb` | `prepositional` |
+| `de:klagen:verb` | B1 | `verb` | `prepositional` |
+| `de:leiden:verb` | B1 | `verb` | `prepositional` |
+| `de:sehnen:verb` | B1 | `verb` | `prepositional` |
+| `de:trauern:verb` | B1 | `verb` | `prepositional` |
+| `de:verfuegen:verb` | B1 | `verb` | `prepositional` |
+| `de:zweifeln:verb` | B1 | `verb` | `prepositional` |
+| `de:ueberreden:verb` | B1 | `verb` | `prepositional` |
 | `el:afino:verb` | A1 | `verb` | `transitive` |
 | `el:chairomai:verb` | A1 | `verb` | `prepositional` |
 | `el:etoimazo:verb` | A1 | `verb` | `transitive` |
@@ -252,10 +286,91 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:yperaspizomai:verb` | B2 | `verb` | `transitive` |
 | `el:ypotassomai:verb` | B2 | `verb` | `prepositional` |
 | `el:ypotheto:verb` | B2 | `verb` | `complex_transitive` |
+| `en:apologize-to:verb` | A2 | `verb` | `prepositional` |
+| `en:awake:verb` | A2 | `verb` | `transitive` |
+| `en:belong-in:verb` | A2 | `verb` | `prepositional` |
+| `en:feed:verb` | A2 | `verb` | `transitive` |
+| `en:focus-on:verb` | A2 | `verb` | `prepositional` |
+| `en:glance-at:verb` | A2 | `verb` | `prepositional` |
+| `en:kneel:verb` | A2 | `verb` | `transitive` |
+| `en:mistake:verb` | A2 | `verb` | `transitive` |
+| `en:pay-for:verb` | A2 | `verb` | `prepositional` |
+| `en:shut:verb` | A2 | `verb` | `transitive` |
+| `en:sink:verb` | A2 | `verb` | `transitive` |
+| `en:slide:verb` | A2 | `verb` | `transitive` |
+| `en:speak-with:verb` | A2 | `verb` | `prepositional` |
+| `en:speed:verb` | A2 | `verb` | `transitive` |
+| `en:spring:verb` | A2 | `verb` | `transitive` |
+| `en:stare-at:verb` | A2 | `verb` | `prepositional` |
+| `en:stick:verb` | A2 | `verb` | `transitive` |
+| `en:talk-to:verb` | A2 | `verb` | `prepositional` |
+| `en:think-of:verb` | A2 | `verb` | `prepositional` |
+| `en:work-with:verb` | A2 | `verb` | `prepositional` |
+| `en:write-to:verb` | A2 | `verb` | `prepositional` |
+| `en:bear:verb` | B1 | `verb` | `transitive` |
+| `en:benefit-from:verb` | B1 | `verb` | `prepositional` |
+| `en:bid:verb` | B1 | `verb` | `transitive` |
+| `en:consist-of:verb` | B1 | `verb` | `prepositional` |
+| `en:coordinate-with:verb` | B1 | `verb` | `prepositional` |
+| `en:grind:verb` | B1 | `verb` | `transitive` |
+| `en:insist-on:verb` | B1 | `verb` | `prepositional` |
+| `en:lack:verb` | B1 | `verb` | `transitive` |
+| `en:participate-in:verb` | B1 | `verb` | `prepositional` |
+| `en:prevent-from:verb` | B1 | `verb` | `prepositional` |
+| `en:report-to:verb` | B1 | `verb` | `prepositional` |
+| `en:saw:verb` | B1 | `verb` | `transitive` |
+| `en:specialize-in:verb` | B1 | `verb` | `prepositional` |
+| `en:succeed-in:verb` | B1 | `verb` | `prepositional` |
+| `en:suffer-from:verb` | B1 | `verb` | `prepositional` |
+| `en:unwind:verb` | B1 | `verb` | `transitive` |
+| `en:abide-by:verb` | B2 | `verb` | `prepositional` |
+| `en:adhere-to:verb` | B2 | `verb` | `prepositional` |
+| `en:approve-of:verb` | B2 | `verb` | `prepositional` |
+| `en:bestrew:verb` | B2 | `verb` | `transitive` |
+| `en:cater-to:verb` | B2 | `verb` | `prepositional` |
+| `en:coincide-with:verb` | B2 | `verb` | `prepositional` |
+| `en:comply-with:verb` | B2 | `verb` | `prepositional` |
+| `en:conduce-to:verb` | B2 | `verb` | `prepositional` |
+| `en:confer-on:verb` | B2 | `verb` | `prepositional` |
+| `en:conform-to:verb` | B2 | `verb` | `prepositional` |
+| `en:deliberate-on:verb` | B2 | `verb` | `prepositional` |
+| `en:desist-from:verb` | B2 | `verb` | `prepositional` |
+| `en:deviate-from:verb` | B2 | `verb` | `prepositional` |
+| `en:discriminate-against:verb` | B2 | `verb` | `prepositional` |
+| `en:dispose-of:verb` | B2 | `verb` | `prepositional` |
+| `en:embark-on:verb` | B2 | `verb` | `prepositional` |
+| `en:forecast:verb` | B2 | `verb` | `transitive` |
+| `en:impinge-on:verb` | B2 | `verb` | `prepositional` |
+| `en:indulge-in:verb` | B2 | `verb` | `prepositional` |
+| `en:infringe-on:verb` | B2 | `verb` | `prepositional` |
+| `en:interfere-with:verb` | B2 | `verb` | `prepositional` |
+| `en:misspend:verb` | B2 | `verb` | `transitive` |
+| `en:pertain-to:verb` | B2 | `verb` | `prepositional` |
+| `en:prevail-over:verb` | B2 | `verb` | `prepositional` |
+| `en:prevail-upon:verb` | B2 | `verb` | `prepositional` |
+| `en:refrain-from:verb` | B2 | `verb` | `prepositional` |
+| `en:remake:verb` | B2 | `verb` | `transitive` |
+| `en:resign-from:verb` | B2 | `verb` | `prepositional` |
+| `en:resort-to:verb` | B2 | `verb` | `prepositional` |
+| `en:string:verb` | B2 | `verb` | `transitive` |
+| `en:strive-for:verb` | B2 | `verb` | `prepositional` |
+| `en:subjugate-to:verb` | B2 | `verb` | `prepositional` |
+| `en:substitute-for:verb` | B2 | `verb` | `prepositional` |
+| `en:succumb-to:verb` | B2 | `verb` | `prepositional` |
+| `en:tamper-with:verb` | B2 | `verb` | `prepositional` |
+| `en:upset:verb` | B2 | `verb` | `transitive` |
+| `en:weave:verb` | B2 | `verb` | `transitive` |
+| `en:yield-to:verb` | B2 | `verb` | `prepositional` |
 | `es:buscar:verb` | A1 | `verb` | `transitive` |
 | `es:comprender:verb` | A1 | `verb` | `transitive` |
 | `es:detestar:verb` | A1 | `verb` | `transitive` |
 | `es:fabricar:verb` | A2 | `verb` | `transitive` |
+| `fr:demeurer:verb` | A1 | `verb` | `prepositional` |
+| `fr:se-raser:verb` | A1 | `verb` | `prepositional` |
+| `fr:travailler-sur:verb` | A1 | `verb` | `prepositional` |
+| `fr:dependre:verb` | A2 | `verb` | `prepositional` |
+| `fr:rappeler:verb` | A2 | `verb` | `prepositional` |
+| `fr:tenter:verb` | A2 | `verb` | `prepositional` |
 | `fr:craindre:verb` | B1 | `verb` | `transitive` |
 | `fr:joindre:verb` | B1 | `verb` | `transitive` |
 | `fr:traduire:verb` | B1 | `verb` | `transitive` |
@@ -264,17 +379,113 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:relire:verb` | B1 | `verb` | `transitive` |
 | `fr:taire:verb` | B1 | `verb` | `transitive` |
 | `fr:acquerir:verb` | B1 | `verb` | `transitive` |
+| `fr:avoir-marre:verb` | B1 | `verb` | `prepositional` |
+| `fr:conseiller:verb` | B1 | `verb` | `prepositional` |
+| `fr:consister:verb` | B1 | `verb` | `prepositional` |
+| `fr:contribuer:verb` | B1 | `verb` | `prepositional` |
+| `fr:empecher:verb` | B1 | `verb` | `prepositional` |
+| `fr:renoncer:verb` | B1 | `verb` | `prepositional` |
+| `fr:s-adresser:verb` | B1 | `verb` | `prepositional` |
+| `fr:s-exposer:verb` | B1 | `verb` | `prepositional` |
+| `fr:se-soucier:verb` | B1 | `verb` | `prepositional` |
 | `fr:combattre:verb` | B2 | `verb` | `transitive` |
 | `fr:satisfaire:verb` | B2 | `verb` | `transitive` |
 | `fr:conquerir:verb` | B2 | `verb` | `transitive` |
 | `fr:maudire:verb` | B2 | `verb` | `transitive` |
 | `fr:se-fonder:verb` | B2 | `verb` | `prepositional` |
+| `fr:consister-en:verb` | B2 | `verb` | `prepositional` |
+| `fr:imputer:verb` | B2 | `verb` | `prepositional` |
+| `fr:inciter:verb` | B2 | `verb` | `prepositional` |
+| `fr:incomber:verb` | B2 | `verb` | `prepositional` |
+| `fr:reprocher:verb` | B2 | `verb` | `prepositional` |
+| `fr:s-abstenir:verb` | B2 | `verb` | `prepositional` |
+| `fr:s-adonner:verb` | B2 | `verb` | `prepositional` |
+| `fr:s-enfuir:verb` | B2 | `verb` | `prepositional` |
+| `fr:s-enquerir:verb` | B2 | `verb` | `prepositional` |
+| `fr:s-ingerer:verb` | B2 | `verb` | `prepositional` |
+| `fr:s-offenser:verb` | B2 | `verb` | `prepositional` |
+| `fr:se-mefier:verb` | B2 | `verb` | `prepositional` |
+| `fr:sommer:verb` | B2 | `verb` | `prepositional` |
+| `fr:soumettre:verb` | B2 | `verb` | `prepositional` |
+| `fr:succomber:verb` | B2 | `verb` | `prepositional` |
+| `fr:suppleer:verb` | B2 | `verb` | `transitive` |
+| `fr:suspendre:verb` | B2 | `verb` | `prepositional` |
+| `fr:tendre:verb` | B2 | `verb` | `prepositional` |
+| `fr:temoigner:verb` | B2 | `verb` | `prepositional` |
+| `fr:veiller-a:verb` | B2 | `verb` | `prepositional` |
 | `hy:khndrel:verb` | A1 | `verb` | `transitive` |
 | `hy:merjel:verb` | A1 | `verb` | `transitive` |
 | `hy:arrajarkel:verb` | A1 | `verb` | `transitive` |
 | `hy:hastatel:verb` | A1 | `verb` | `transitive` |
 | `hy:hamburel:verb` | A1 | `verb` | `transitive` |
 | `hy:grkel:verb` | A1 | `verb` | `transitive` |
+| `it:attraversare:verb` | A1 | `verb` | `transitive` |
+| `it:tentare:verb` | A1 | `verb` | `prepositional` |
+| `it:terminare:verb` | A1 | `verb` | `prepositional` |
+| `it:diffidare:verb` | A2 | `verb` | `prepositional` |
+| `it:identificarsi:verb` | A2 | `verb` | `prepositional` |
+| `it:innamorarsi:verb` | A2 | `verb` | `prepositional` |
+| `it:occuparsi:verb` | A2 | `verb` | `prepositional` |
+| `it:pentirsi:verb` | A2 | `verb` | `prepositional` |
+| `it:rallegrarsi:verb` | A2 | `verb` | `prepositional` |
+| `it:vergognarsi:verb` | A2 | `verb` | `prepositional` |
+| `it:vietare-di:verb` | A2 | `verb` | `transitive` |
+| `it:abbondare:verb` | B1 | `verb` | `prepositional` |
+| `it:abituare:verb` | B1 | `verb` | `prepositional` |
+| `it:accennare:verb` | B1 | `verb` | `prepositional` |
+| `it:adeguarsi:verb` | B1 | `verb` | `prepositional` |
+| `it:alludere:verb` | B1 | `verb` | `prepositional` |
+| `it:assistere:verb` | B1 | `verb` | `prepositional` |
+| `it:assomigliare:verb` | B1 | `verb` | `prepositional` |
+| `it:coincidere:verb` | B1 | `verb` | `prepositional` |
+| `it:conformarsi:verb` | B1 | `verb` | `prepositional` |
+| `it:consistere:verb` | B1 | `verb` | `prepositional` |
+| `it:cooperare:verb` | B1 | `verb` | `prepositional` |
+| `it:corrispondere:verb` | B1 | `verb` | `prepositional` |
+| `it:costringere:verb` | B1 | `verb` | `prepositional` |
+| `it:differire:verb` | B1 | `verb` | `prepositional` |
+| `it:disobbedire:verb` | B1 | `verb` | `prepositional` |
+| `it:dissuadere:verb` | B1 | `verb` | `prepositional` |
+| `it:distinguersi:verb` | B1 | `verb` | `prepositional` |
+| `it:esortare:verb` | B1 | `verb` | `prepositional` |
+| `it:incitare:verb` | B1 | `verb` | `prepositional` |
+| `it:obbedire:verb` | B1 | `verb` | `prepositional` |
+| `it:porre:verb` | B1 | `verb` | `transitive` |
+| `it:presenziare:verb` | B1 | `verb` | `prepositional` |
+| `it:ribellarsi:verb` | B1 | `verb` | `prepositional` |
+| `it:scarseggiare:verb` | B1 | `verb` | `prepositional` |
+| `it:sconsigliare:verb` | B1 | `verb` | `prepositional` |
+| `it:sottomettersi:verb` | B1 | `verb` | `prepositional` |
+| `it:ubbidire:verb` | B1 | `verb` | `prepositional` |
+| `it:appellarsi:verb` | B2 | `verb` | `prepositional` |
+| `it:astenersi:verb` | B2 | `verb` | `prepositional` |
+| `it:cedere:verb` | B2 | `verb` | `prepositional` |
+| `it:compiacersi:verb` | B2 | `verb` | `prepositional` |
+| `it:disfarsi:verb` | B2 | `verb` | `prepositional` |
+| `it:dispensare:verb` | B2 | `verb` | `prepositional` |
+| `it:dolersi:verb` | B2 | `verb` | `prepositional` |
+| `it:esentare:verb` | B2 | `verb` | `prepositional` |
+| `it:estraniarsi:verb` | B2 | `verb` | `prepositional` |
+| `it:immischiarsi:verb` | B2 | `verb` | `prepositional` |
+| `it:incappare:verb` | B2 | `verb` | `prepositional` |
+| `it:ingerirsi:verb` | B2 | `verb` | `prepositional` |
+| `it:intervenire:verb` | B2 | `verb` | `prepositional` |
+| `it:intromettersi:verb` | B2 | `verb` | `prepositional` |
+| `it:ispirarsi:verb` | B2 | `verb` | `prepositional` |
+| `it:prescindere:verb` | B2 | `verb` | `prepositional` |
+| `it:privarsi:verb` | B2 | `verb` | `prepositional` |
+| `it:protestare:verb` | B2 | `verb` | `prepositional` |
+| `it:reclamare:verb` | B2 | `verb` | `prepositional` |
+| `it:resistere:verb` | B2 | `verb` | `prepositional` |
+| `it:ricorrere:verb` | B2 | `verb` | `prepositional` |
+| `it:sbarazzarsi:verb` | B2 | `verb` | `prepositional` |
+| `it:scampare:verb` | B2 | `verb` | `prepositional` |
+| `it:scontrarsi:verb` | B2 | `verb` | `prepositional` |
+| `it:sfuggire:verb` | B2 | `verb` | `prepositional` |
+| `it:soccombere:verb` | B2 | `verb` | `prepositional` |
+| `it:sollecitare:verb` | B2 | `verb` | `prepositional` |
+| `it:sottrarsi:verb` | B2 | `verb` | `prepositional` |
+| `it:svincolarsi:verb` | B2 | `verb` | `prepositional` |
 | `pt:acreditar:verb` | A1 | `verb` | `prepositional` |
 | `pt:chamar:verb` | A1 | `verb` | `transitive` |
 | `pt:compreender:verb` | A1 | `verb` | `transitive` |

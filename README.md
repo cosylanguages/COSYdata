@@ -184,11 +184,11 @@ owns form, and COSYpractice owns skill.
 | How does this word change? | COSYtools | [Form Lab](https://cosylanguages.github.io/COSYtools/practice/) |
 | Can I use it? | COSYpractice | [Practice Studio](https://cosylanguages.github.io/COSYpractice/) |
 
-Word Lab is the COSYdata drill host. Its first facets are French noun gender, adjective agreement
-and vocabulary recognition: questions are generated from `vocabulary/fr/` into
-`practice/items/fr/<facet>/<level>.json`, and the page renders them without a build step. Progress
-is written to COSYpractice's shared `cosy_study_v1` store, so the same word is scheduled the same
-way in every COSY practice surface.
+Word Lab is the COSYdata drill host. Its French pilot covers noun gender, number, plural,
+definite/indefinite/partitive articles, adjective agreement and vocabulary recognition: questions
+are generated from `vocabulary/fr/` into `practice/items/fr/<facet>/<level>.json`, and the page
+renders them without a build step. Progress is written to COSYpractice's shared `cosy_study_v1`
+store, so the same word is scheduled the same way in every COSY practice surface.
 
 ```
 npm run build:practice     # regenerate the item feeds

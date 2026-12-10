@@ -13,6 +13,23 @@ const { readEntries } = require('../scripts/lib/vocabulary-scan.cjs');
 
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'practice', 'manifest.json'), 'utf8'));
 
+const INITIAL_VOWEL_OR_H = /^[aeiouyéèêàâîïôûùœæh]/i;
+
+function nounNumber(entry) {
+  const word = String(entry.word || '').trim();
+  const countability = String(entry.countability || '').trim();
+  const plural = String(entry.plural_form || '').trim();
+  if (!word) return '';
+  if (countability === 'pluralia_tantum') return 'plural';
+  if (countability === 'invariable') return 'invariable';
+  if (countability === 'uncountable') return 'singular';
+  if (countability === 'countable') {
+    if (!plural) return '';
+    return plural.toLowerCase() === word.toLowerCase() ? 'invariable' : 'both';
+  }
+  return '';
+}
+
 test('the practice contract validates', () => {
   execFileSync(process.execPath, ['scripts/validate-practice.cjs'], { cwd: root, stdio: 'pipe' });
 });
@@ -62,6 +79,29 @@ test('every item is the entry it claims to be', () => {
             assert.equal(item.options.length, 3, `${item.id}: three options`);
             assert.equal(new Set(item.options.map((option) => option.value)).size, 3, `${item.id}: options are distinct`);
             assert.ok(!item.stimulus.definition, `${item.id}: stimulus does not give away the definition`);
+          } else if (item.facet === 'word.number') {
+            assert.equal(item.id, `${entry.id}#number`, `${item.id}: id is the entry id plus the facet`);
+            assert.equal(item.answer, nounNumber(entry), `${item.id}: answer is the entry number`);
+            assert.equal(item.stimulus.text, entry.word, `${item.id}: stimulus is the headword`);
+            assert.equal(item.options.length, 4, `${item.id}: four number options`);
+            assert.equal(new Set(item.options.map((option) => option.value)).size, 4, `${item.id}: options are distinct`);
+          } else if (item.facet === 'word.plural') {
+            assert.equal(item.id, `${entry.id}#plural`, `${item.id}: id is the entry id plus the facet`);
+            assert.equal(item.answer, entry.plural_form, `${item.id}: answer is the entry plural`);
+            assert.equal(item.stimulus.text, entry.word, `${item.id}: stimulus is the headword`);
+            assert.equal(item.options.length, 4, `${item.id}: four plural options`);
+            assert.equal(new Set(item.options.map((option) => option.value)).size, 4, `${item.id}: options are distinct`);
+          } else if (item.facet.startsWith('word.article.')) {
+            const kind = item.facet.split('.').pop();
+            assert.equal(item.id, `${entry.id}#article:${kind}`, `${item.id}: id is the entry id plus the article kind`);
+            assert.ok(item.stimulus.text.startsWith('___ '), `${item.id}: stimulus leaves a gap for the article`);
+            assert.equal(item.options.length, 2, `${item.id}: two article options`);
+            const expected = kind === 'definite'
+              ? (entry.gender === 'masculine' ? 'le' : 'la')
+              : kind === 'indefinite'
+                ? (entry.gender === 'masculine' ? 'un' : 'une')
+                : (entry.gender === 'masculine' ? 'du' : 'de la');
+            assert.equal(item.answer, expected, `${item.id}: answer matches the gender`);
           } else {
             assert.fail(`${item.id}: unexpected facet ${item.facet}`);
           }
@@ -145,6 +185,76 @@ test('vocabulary items use same-level definitions and three distinct options', (
   if (shortEntry) {
     const ids = new Set(feed.items.map((item) => item.id));
     assert.ok(!ids.has(`${shortEntry.entry.id}#vocab:recognize`), 'short definitions produce no item');
+  }
+});
+
+test('number, plural and article items only cover nouns that can answer', () => {
+  const all = readEntries(path.join(root, 'vocabulary', 'fr')).entries;
+  const feeds = new Map();
+  for (const facet of ['number', 'plural', 'article.definite', 'article.indefinite', 'article.partitive']) {
+    const items = new Map();
+    for (const level of ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']) {
+      const file = path.join(root, 'practice', 'items', 'fr', facet, `${level}.json`);
+      if (!fs.existsSync(file)) continue;
+      const feed = JSON.parse(fs.readFileSync(file, 'utf8'));
+      for (const item of feed.items) items.set(item.id, item);
+    }
+    feeds.set(facet, items);
+  }
+
+  for (const { entry } of all) {
+    if (entry.form !== 'noun' || !entry.word) continue;
+    if (/^\p{Lu}/u.test(entry.word)) continue;
+
+    const number = nounNumber(entry);
+    if (number) {
+      const item = feeds.get('number').get(`${entry.id}#number`);
+      assert.ok(item, `${entry.id}: number item exists`);
+      assert.equal(item.answer, number, `${entry.id}: number answer`);
+    }
+
+    if (number === 'both') {
+      assert.ok(feeds.get('plural').has(`${entry.id}#plural`), `${entry.id}: plural item exists`);
+    } else {
+      assert.ok(!feeds.get('plural').has(`${entry.id}#plural`), `${entry.id}: no plural item for ${number || 'unknown number'}`);
+    }
+
+    const gender = String(entry.gender || '');
+    if (gender !== 'masculine' && gender !== 'feminine') {
+      for (const facet of ['article.definite', 'article.indefinite', 'article.partitive']) {
+        const kind = facet.split('.').pop();
+        assert.ok(!feeds.get(facet).has(`${entry.id}#article:${kind}`), `${entry.id}: no ${facet} item for ${gender}`);
+      }
+      continue;
+    }
+
+    const pluralia = entry.countability === 'pluralia_tantum';
+    const vowelOrH = INITIAL_VOWEL_OR_H.test(entry.word);
+    const definiteId = `${entry.id}#article:definite`;
+    if (pluralia || vowelOrH) {
+      assert.ok(!feeds.get('article.definite').has(definiteId), `${entry.id}: no definite item`);
+    } else {
+      assert.ok(feeds.get('article.definite').has(definiteId), `${entry.id}: definite item exists`);
+    }
+
+    const indefiniteId = `${entry.id}#article:indefinite`;
+    if (entry.countability === 'countable' || entry.countability === 'invariable') {
+      assert.ok(feeds.get('article.indefinite').has(indefiniteId), `${entry.id}: indefinite item exists`);
+    } else {
+      assert.ok(!feeds.get('article.indefinite').has(indefiniteId), `${entry.id}: no indefinite item`);
+    }
+
+    const expectedPartitive = gender === 'masculine' ? 'du' : 'de la';
+    const explicit = String(entry.partitive || '').trim();
+    const partitiveId = `${entry.id}#article:partitive`;
+    const canPartitive = !pluralia && !vowelOrH
+      && (entry.countability === 'uncountable' || explicit === expectedPartitive)
+      && (!explicit || explicit === expectedPartitive);
+    if (canPartitive) {
+      assert.ok(feeds.get('article.partitive').has(partitiveId), `${entry.id}: partitive item exists`);
+    } else {
+      assert.ok(!feeds.get('article.partitive').has(partitiveId), `${entry.id}: no partitive item`);
+    }
   }
 });
 

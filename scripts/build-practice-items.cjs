@@ -23,6 +23,13 @@ const FACETS = path.join(ROOT, 'taxonomy', 'practice-facets.json');
 const DEFINING_ARTICLES = new Set(['le', 'la', 'les', "l'", 'l’']);
 const INDEFINITE_ARTICLES = new Set(['un', 'une']);
 const VOCAB_LEVELS = new Set(['A1', 'A2']);
+const NUMBER_LABELS = {
+  singular: 'Singular only',
+  both: 'Singular and plural',
+  plural: 'Plural only',
+  invariable: 'Same form in both'
+};
+const INITIAL_VOWEL_OR_H = /^[aeiouyéèêàâîïôûùœæh]/i;
 
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -257,6 +264,193 @@ function vocabularyItem(entry, file, pool) {
   };
 }
 
+function nounNumber(entry) {
+  const word = String(entry.word || '').trim();
+  const countability = String(entry.countability || '').trim();
+  const plural = String(entry.plural_form || '').trim();
+  if (!word) return '';
+  if (countability === 'pluralia_tantum') return 'plural';
+  if (countability === 'invariable') return 'invariable';
+  if (countability === 'uncountable') return 'singular';
+  if (countability === 'countable') {
+    if (!plural) return '';
+    return plural.toLowerCase() === word.toLowerCase() ? 'invariable' : 'both';
+  }
+  return '';
+}
+
+function numberItem(entry, file) {
+  const word = String(entry.word || '').trim();
+  const number = nounNumber(entry);
+  if (!word || !number || !NUMBER_LABELS[number]) return null;
+  if (/^\p{Lu}/u.test(word)) return null;
+
+  const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
+  const example = Array.isArray(entry.examples) ? String(entry.examples[0] || '').trim() : '';
+  const workaround = String(entry.singular_workaround || '').trim();
+  const options = ['singular', 'both', 'plural', 'invariable'].map(function (value) {
+    return { value, label: NUMBER_LABELS[value] };
+  });
+
+  let explain;
+  if (number === 'plural') {
+    explain = `« ${word} » is plural only (pluralia tantum).`;
+    if (workaround) explain += ` For one item, say « ${workaround} ».`;
+  } else if (number === 'singular') {
+    explain = `« ${word} » is uncountable, so it is used in the singular only.`;
+  } else if (number === 'invariable') {
+    explain = `« ${word} » has the same form in the singular and the plural.`;
+  } else {
+    explain = `« ${word} » has a singular and a plural: « ${entry.plural_form} ».`;
+  }
+  if (example) explain += ` Example: ${example}`;
+
+  const stimulus = { text: word };
+  if (entry.emoji) stimulus.emoji = entry.emoji;
+  if (entry.transcription) stimulus.transcription = entry.transcription;
+  if (definition) stimulus.definition = definition;
+
+  return {
+    schema: 'cosy.practice.item/1',
+    id: `${entry.id}#number`,
+    owner: 'COSYdata',
+    lang: entry.language || 'fr',
+    level: entry.level,
+    facet: 'word.number',
+    format: 'choice',
+    prompt: 'Which number does this noun have?',
+    stimulus,
+    options,
+    answer: number,
+    explain,
+    source: { entry: entry.id, repo: 'COSYdata', path: relative(file) },
+    links: {
+      entry: `vocabulary/${entry.language || 'fr'}/index.html?word=${encodeURIComponent(word)}`
+    },
+    tags: [entry.theme, entry.sub_theme].filter(Boolean)
+  };
+}
+
+function pluralItem(entry, file, pool) {
+  const word = String(entry.word || '').trim();
+  const plural = String(entry.plural_form || '').trim();
+  if (nounNumber(entry) !== 'both' || !plural) return null;
+  if (/^\p{Lu}/u.test(word)) return null;
+
+  const lowerPlural = plural.toLowerCase();
+  const candidates = pool.filter(function (other) {
+    if (other.entry.id === entry.id) return false;
+    if (other.plural.toLowerCase() === lowerPlural) return false;
+    return other.plural.toLowerCase() !== word.toLowerCase();
+  });
+  if (candidates.length < 3) return null;
+
+  const picked = shuffle(candidates, `${entry.id}#plural`).slice(0, 3);
+  const options = shuffle(
+    [{ value: plural, label: plural }].concat(
+      picked.map(function (other) {
+        return { value: other.plural, label: other.plural };
+      })
+    ),
+    `${entry.id}#plural:options`
+  );
+
+  const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
+  const example = Array.isArray(entry.examples) ? String(entry.examples[0] || '').trim() : '';
+  const exampleLine = example ? ` Example: ${example}` : '';
+  const stimulus = { text: word };
+  if (entry.emoji) stimulus.emoji = entry.emoji;
+  if (entry.transcription) stimulus.transcription = entry.transcription;
+  if (definition) stimulus.definition = definition;
+
+  return {
+    schema: 'cosy.practice.item/1',
+    id: `${entry.id}#plural`,
+    owner: 'COSYdata',
+    lang: entry.language || 'fr',
+    level: entry.level,
+    facet: 'word.plural',
+    format: 'choice',
+    prompt: 'Choose the plural form.',
+    stimulus,
+    options,
+    answer: plural,
+    explain: `The plural of « ${word} » is « ${plural} ».${exampleLine}`,
+    source: { entry: entry.id, repo: 'COSYdata', path: relative(file) },
+    links: {
+      entry: `vocabulary/${entry.language || 'fr'}/index.html?word=${encodeURIComponent(word)}`
+    },
+    tags: [entry.theme, entry.sub_theme].filter(Boolean)
+  };
+}
+
+function articleItem(entry, file, kind) {
+  const word = String(entry.word || '').trim();
+  const gender = String(entry.gender || '').trim();
+  if (entry.form !== 'noun' || !word) return null;
+  if (gender !== 'masculine' && gender !== 'feminine') return null;
+  if (/^\p{Lu}/u.test(word)) return null;
+
+  const countability = String(entry.countability || '').trim();
+  let answer;
+  let options;
+  let prompt;
+  let explain;
+
+  if (kind === 'definite') {
+    if (countability === 'pluralia_tantum' || INITIAL_VOWEL_OR_H.test(word)) return null;
+    answer = gender === 'masculine' ? 'le' : 'la';
+    options = [{ value: 'le', label: 'le' }, { value: 'la', label: 'la' }];
+    prompt = 'Choose the definite article.';
+    explain = `« ${word} » is ${gender}, so « ${answer} ${word} ».`;
+  } else if (kind === 'indefinite') {
+    if (countability !== 'countable' && countability !== 'invariable') return null;
+    answer = gender === 'masculine' ? 'un' : 'une';
+    options = [{ value: 'un', label: 'un' }, { value: 'une', label: 'une' }];
+    prompt = 'Choose the indefinite article.';
+    explain = `« ${word} » is ${gender}, so « ${answer} ${word} ».`;
+  } else if (kind === 'partitive') {
+    if (countability === 'pluralia_tantum' || INITIAL_VOWEL_OR_H.test(word)) return null;
+    const explicit = String(entry.partitive || '').trim();
+    answer = gender === 'masculine' ? 'du' : 'de la';
+    if (explicit && explicit !== answer) return null;
+    if (countability !== 'uncountable' && explicit !== answer) return null;
+    options = [{ value: 'du', label: 'du' }, { value: 'de la', label: 'de la' }];
+    prompt = 'Choose the partitive article.';
+    explain = `« ${word} » is ${gender} and uncountable, so « ${answer} ${word} ».`;
+  } else {
+    return null;
+  }
+
+  const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
+  const example = Array.isArray(entry.examples) ? String(entry.examples[0] || '').trim() : '';
+  const exampleLine = example ? ` Example: ${example}` : '';
+  const stimulus = { text: `___ ${word}` };
+  if (entry.emoji) stimulus.emoji = entry.emoji;
+  if (entry.transcription) stimulus.transcription = entry.transcription;
+  if (definition) stimulus.definition = definition;
+
+  return {
+    schema: 'cosy.practice.item/1',
+    id: `${entry.id}#article:${kind}`,
+    owner: 'COSYdata',
+    lang: entry.language || 'fr',
+    level: entry.level,
+    facet: `word.article.${kind}`,
+    format: 'choice',
+    prompt,
+    stimulus,
+    options,
+    answer,
+    explain: `${explain}${exampleLine}`,
+    source: { entry: entry.id, repo: 'COSYdata', path: relative(file) },
+    links: {
+      entry: `vocabulary/${entry.language || 'fr'}/index.html?word=${encodeURIComponent(word)}`
+    },
+    tags: [entry.theme, entry.sub_theme].filter(Boolean)
+  };
+}
+
 function feedFor(lang, facet, byLevel) {
   const levels = {};
   let total = 0;
@@ -364,6 +558,61 @@ function buildVocabulary(lang) {
   return feedFor(lang, 'word.vocab.recognize', byLevel);
 }
 
+function buildNumber(lang) {
+  const { entries } = readEntries(path.join(ROOT, 'vocabulary', lang));
+  const byLevel = Object.fromEntries(LEVELS.map((level) => [level, []]));
+
+  for (const { entry, file } of entries) {
+    if (entry.form !== 'noun') continue;
+    const item = numberItem(entry, file);
+    if (!item || !byLevel[item.level]) continue;
+    byLevel[item.level].push(item);
+  }
+
+  for (const level of LEVELS) byLevel[level].sort((a, b) => a.id.localeCompare(b.id));
+  return feedFor(lang, 'word.number', byLevel);
+}
+
+function buildPlural(lang) {
+  const { entries } = readEntries(path.join(ROOT, 'vocabulary', lang));
+  const pools = new Map();
+
+  for (const { entry, file } of entries) {
+    if (entry.form !== 'noun' || nounNumber(entry) !== 'both') continue;
+    const plural = String(entry.plural_form || '').trim();
+    if (!plural) continue;
+    if (!pools.has(entry.level)) pools.set(entry.level, []);
+    pools.get(entry.level).push({ entry, file, plural });
+  }
+  for (const pool of pools.values()) pool.sort((a, b) => a.entry.id.localeCompare(b.entry.id));
+
+  const byLevel = Object.fromEntries(LEVELS.map((level) => [level, []]));
+  for (const { entry, file } of entries) {
+    if (entry.form !== 'noun') continue;
+    const item = pluralItem(entry, file, pools.get(entry.level) || []);
+    if (!item || !byLevel[item.level]) continue;
+    byLevel[item.level].push(item);
+  }
+
+  for (const level of LEVELS) byLevel[level].sort((a, b) => a.id.localeCompare(b.id));
+  return feedFor(lang, 'word.plural', byLevel);
+}
+
+function buildArticles(lang, kind) {
+  const { entries } = readEntries(path.join(ROOT, 'vocabulary', lang));
+  const byLevel = Object.fromEntries(LEVELS.map((level) => [level, []]));
+
+  for (const { entry, file } of entries) {
+    if (entry.form !== 'noun') continue;
+    const item = articleItem(entry, file, kind);
+    if (!item || !byLevel[item.level]) continue;
+    byLevel[item.level].push(item);
+  }
+
+  for (const level of LEVELS) byLevel[level].sort((a, b) => a.id.localeCompare(b.id));
+  return feedFor(lang, `word.article.${kind}`, byLevel);
+}
+
 function buildAll() {
   const registry = readJson(FACETS);
   const builds = [];
@@ -371,7 +620,12 @@ function buildAll() {
     if (facet.status === 'planned') continue;
     for (const lang of facet.languages) {
       if (facet.id === 'word.gender') builds.push(buildGender(lang));
+      else if (facet.id === 'word.number') builds.push(buildNumber(lang));
+      else if (facet.id === 'word.plural') builds.push(buildPlural(lang));
       else if (facet.id === 'word.agreement') builds.push(buildAgreement(lang));
+      else if (facet.id === 'word.article.definite') builds.push(buildArticles(lang, 'definite'));
+      else if (facet.id === 'word.article.indefinite') builds.push(buildArticles(lang, 'indefinite'));
+      else if (facet.id === 'word.article.partitive') builds.push(buildArticles(lang, 'partitive'));
       else if (facet.id === 'word.vocab.recognize') builds.push(buildVocabulary(lang));
     }
   }

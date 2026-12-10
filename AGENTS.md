@@ -142,8 +142,9 @@ Practice is split by the question each repository answers: COSYdata owns word kn
 table is `taxonomy/practice-facets.json`; the contract is `docs/practice.md`.
 
 Word Lab (`products/word-lab/`) is the COSYdata drill host. It renders generated items from
-`practice/items/<lang>/<facet>/<level>.json`, never hand-written questions. The first facets are
-French noun gender, adjective agreement and vocabulary recognition. Regenerate and check with:
+`practice/items/<lang>/<facet>/<level>.json`, never hand-written questions. The French pilot covers
+noun gender, number, plural, definite/indefinite/partitive articles, adjective agreement and
+vocabulary recognition. Regenerate and check with:
 
 ```
 npm run build:practice
@@ -154,7 +155,10 @@ npm run test:practice
 Progress uses COSYpractice's study store (`cosy_study_v1`) through the vendored
 `shared/vendor/practice-kit/`. Bump the pinned source commit in
 `scripts/sync-ecosystem-assets.cjs` to update it; never edit a vendored file. Entries without a
-grammatical gender (Latin maxims, English nouns) produce no gender item. Adjectives without a
-distinct feminine and at least three distinct forms produce no agreement item. Vocabulary items
-need a definition of at least 12 characters; distractors come from the same level.
+grammatical gender (Latin maxims, English nouns) produce no gender or article item. Number items
+classify uncountable nouns as singular only, pluralia tantum as plural only, and countable nouns
+with a distinct plural as both; invariable nouns keep one form. Vowel-initial and h-initial nouns
+produce no definite or partitive item because the article does not distinguish gender. Adjectives
+without a distinct feminine and at least three distinct forms produce no agreement item.
+Vocabulary items need a definition of at least 12 characters; distractors come from the same level.
 

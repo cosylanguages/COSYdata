@@ -29,17 +29,27 @@
       "formats": ["classify", "choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:article"],
       "languages": ["fr"],
-      "notes": "Classify a noun as masculine or feminine. The entry gender is the answer; the article and example are the explanation."
+      "notes": "Classify a noun or noun compound as masculine or feminine. The entry gender is the answer; the article and example are the explanation. An entry without a gender, such as a Latin maxim, produces no item."
+    },
+    {
+      "id": "word.number",
+      "title": "Noun number",
+      "owner": "COSYdata",
+      "status": "pilot",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:countability", "vocabulary/<lang>/<level>/*.json:plural_form", "vocabulary/<lang>/<level>/*.json:singular_workaround"],
+      "languages": ["fr"],
+      "notes": "Classify a noun as singular only, plural only, both, or the same form in both. Uncountable nouns are singular only, pluralia tantum are plural only, and invariable nouns keep one form. Phrases without a noun produce no item."
     },
     {
       "id": "word.plural",
       "title": "Noun plurals",
       "owner": "COSYdata",
-      "status": "planned",
-      "formats": ["type", "choice"],
+      "status": "pilot",
+      "formats": ["choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:plural_form"],
-      "languages": [],
-      "notes": "Produce the plural of a noun. Full case paradigms belong to form.declension."
+      "languages": ["fr"],
+      "notes": "Choose the plural of a countable noun. Pluralia tantum and invariable nouns belong to word.number. Full case paradigms belong to form.declension."
     },
     {
       "id": "word.agreement",
@@ -50,6 +60,46 @@
       "source": ["vocabulary/<lang>/<level>/*.json:feminine", "vocabulary/<lang>/<level>/*.json:masculine_plural", "vocabulary/<lang>/<level>/*.json:feminine_plural", "vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:article"],
       "languages": ["fr"],
       "notes": "Choose the adjective form that agrees with a singular noun. Nominative concord only; case forms belong to form.declension. The first pilot generates French items from adjectives with all four forms."
+    },
+    {
+      "id": "word.article.definite",
+      "title": "Definite articles",
+      "owner": "COSYdata",
+      "status": "pilot",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:article", "vocabulary/<lang>/<level>/*.json:countability"],
+      "languages": ["fr"],
+      "notes": "Choose le or la for a singular noun. Vowel-initial and h-initial nouns are skipped because the article does not distinguish gender; pluralia tantum and common-gender nouns are skipped too."
+    },
+    {
+      "id": "word.article.indefinite",
+      "title": "Indefinite articles",
+      "owner": "COSYdata",
+      "status": "pilot",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:countability"],
+      "languages": ["fr"],
+      "notes": "Choose un or une for a singular countable noun. Uncountable and pluralia tantum nouns are skipped because they take a partitive or plural article."
+    },
+    {
+      "id": "word.article.partitive",
+      "title": "Partitive articles",
+      "owner": "COSYdata",
+      "status": "pilot",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:countability", "vocabulary/<lang>/<level>/*.json:partitive"],
+      "languages": ["fr"],
+      "notes": "Choose du or de la for a singular uncountable noun. Vowel-initial and h-initial nouns are skipped because the partitive contracts to de l'; pluralia tantum are skipped because they take des."
+    },
+    {
+      "id": "word.quantifier",
+      "title": "Quantifiers",
+      "owner": "COSYdata",
+      "status": "planned",
+      "formats": ["choice"],
+      "source": ["vocabulary/<lang>/<level>/*.json:countability", "vocabulary/<lang>/<level>/*.json:plural_form"],
+      "languages": ["en"],
+      "notes": "Choose some, a/an, much or many from countability and number. The English pilot waits for the Word Lab language selector; a/an also needs the entry's initial sound, not just its spelling."
     },
     {
       "id": "word.vocab.recognize",
@@ -97,9 +147,9 @@
       "owner": "COSYtools",
       "status": "live",
       "formats": ["type", "conjugate", "choice"],
-      "source": ["tools/<lang>/<tool>/data/verbs.json"],
+      "source": ["shared/data/verbs-<lang>.json:tenses", "tools/<lang>/<tool>/data/verbs.json:tenses"],
       "languages": ["en", "fr", "it", "de", "ru", "el", "es", "pt"],
-      "notes": "Produce a person and tense form. The full paradigm stays in COSYtools."
+      "notes": "Produce a person and tense form. Only a lexical verb is drilled: one word, or a French pronominal verb such as se lever. A phrase with its own object or adverbial, such as кататься на лыжах or κάνω σκι, is not a conjugation item."
     },
     {
       "id": "form.declension",
@@ -122,14 +172,34 @@
       "notes": "Choose the case a preposition or verb governs."
     },
     {
+      "id": "form.verb-preposition",
+      "title": "Verb + preposition",
+      "owner": "COSYtools",
+      "status": "live",
+      "formats": ["choice", "type", "blank", "correct"],
+      "source": ["tools/<lang>/<tool>/data/verbs.json:prepositions", "tools/<lang>/<tool>/data/verbs.json:pattern"],
+      "languages": ["en", "fr", "it", "de", "el"],
+      "notes": "Choose the preposition governed by a single lexical verb: dépendre de, penser à, depend on, listen to. Skip entries with is_phrasal true; a multiword phrasal verb belongs to form.phrasal-verb, and a verb plus a noun or adjective belongs to form.collocation."
+    },
+    {
+      "id": "form.phrasal-verb",
+      "title": "Phrasal verbs",
+      "owner": "COSYtools",
+      "status": "live",
+      "formats": ["choice", "type", "blank", "correct"],
+      "source": ["tools/en/verb-prep/data/verbs.json:is_phrasal", "tools/en/verb-prep/data/verbs.json:particle_count"],
+      "languages": ["en"],
+      "notes": "Choose the particle of a phrasal verb. Simple phrasal verbs have one particle (give up); complex phrasal verbs have two (put up with). Drill only entries with is_phrasal true and particle_count 1 or 2. A bare verb + preposition such as depend on stays in form.verb-preposition."
+    },
+    {
       "id": "form.collocation",
       "title": "Verb, noun and adjective patterns",
       "owner": "COSYtools",
       "status": "live",
       "formats": ["choice", "type", "blank", "correct"],
-      "source": ["tools/<lang>/<tool>/data/verbs.json", "tools/<lang>/<tool>/data/nouns.json", "tools/<lang>/<tool>/data/adjectives.json", "shared/data/verb-families.json"],
-      "languages": ["en", "fr", "it", "de", "ru", "el", "es", "pt"],
-      "notes": "Choose the preposition or complete the phrase: depend on, avoir besoin de, be interested in, have an interest in."
+      "source": ["tools/<lang>/<tool>/data/verbs.json:pattern", "tools/<lang>/<tool>/data/nouns.json:prepositions", "tools/<lang>/<tool>/data/adjectives.json:prepositions"],
+      "languages": ["en", "fr", "it", "de", "el"],
+      "notes": "Choose the preposition in a verb + noun or verb + adjective pattern: avoir besoin de, être content de, be interested in, have an interest in. A bare verb + preposition belongs to form.verb-preposition; a phrasal verb belongs to form.phrasal-verb."
     },
     {
       "id": "form.error-correction",

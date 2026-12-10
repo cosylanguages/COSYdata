@@ -13,7 +13,12 @@
 
   var FACETS = {
     'word.gender': { label: 'Gender', kind: 'grammar', theme: 'gender' },
+    'word.number': { label: 'Number', kind: 'grammar', theme: 'number' },
+    'word.plural': { label: 'Plural', kind: 'grammar', theme: 'plural' },
     'word.agreement': { label: 'Agreement', kind: 'grammar', theme: 'agreement' },
+    'word.article.definite': { label: 'Definite article', kind: 'grammar', theme: 'article.definite' },
+    'word.article.indefinite': { label: 'Indefinite article', kind: 'grammar', theme: 'article.indefinite' },
+    'word.article.partitive': { label: 'Partitive article', kind: 'grammar', theme: 'article.partitive' },
     'word.vocab.recognize': { label: 'Vocabulary', kind: 'vocab', theme: 'vocab.recognize' }
   };
 
@@ -88,7 +93,7 @@
       ipa.textContent = stimulus.transcription;
       meta.append(ipa);
     }
-    if (stimulus.definition) {
+    if (stimulus.definition && state.facet !== 'word.agreement') {
       var definition = document.createElement('span');
       definition.className = 'wl-definition';
       definition.textContent = stimulus.definition;
@@ -178,7 +183,10 @@
 
     var feedback = $('wl-feedback');
     feedback.className = 'wl-feedback ' + (isCorrect ? 'is-correct' : 'is-wrong');
-    feedback.textContent = (isCorrect ? 'Correct. ' : 'Not quite. ') + item.explain;
+    var detail = state.facet === 'word.agreement' && item.stimulus.definition
+      ? ' — ' + item.stimulus.definition
+      : '';
+    feedback.textContent = (isCorrect ? 'Correct. ' : 'Not quite. ') + item.explain + detail;
     show(feedback);
     updateScore();
 

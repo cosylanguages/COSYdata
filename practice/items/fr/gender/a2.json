@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "A2",
-  "count": 782,
+  "count": 784,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -15994,6 +15994,47 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:interdiction:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Masculine or feminine?",
+      "stimulus": {
+        "text": "interdiction",
+        "transcription": "/ɛ̃.tɛʁ.dik.sjɔ̃/",
+        "definition": "Action de défendre ou d'empêcher une activité.",
+        "example": "L'interdiction de fumer est stricte dans les lieux publics."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« interdiction » is feminine (l'interdiction). Example: L'interdiction de fumer est stricte dans les lieux publics.",
+      "source": {
+        "entry": "fr:interdiction:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=interdiction",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Divers"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:interet:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -20272,6 +20313,47 @@
       "tags": [
         "Travail & Professions",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:occasion:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Masculine or feminine?",
+      "stimulus": {
+        "text": "occasion",
+        "transcription": "/ɔ.ka.zjɔ̃/",
+        "definition": "Circonstance favorable pour faire quelque chose.",
+        "example": "C'est une belle occasion de visiter la région."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« occasion » is feminine (l'occasion). Example: C'est une belle occasion de visiter la région.",
+      "source": {
+        "entry": "fr:occasion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=occasion",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Divers"
       ]
     },
     {

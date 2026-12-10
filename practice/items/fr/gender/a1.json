@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "A1",
-  "count": 835,
+  "count": 836,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -10922,6 +10922,47 @@
       "tags": [
         "Communication",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:envie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Masculine or feminine?",
+      "stimulus": {
+        "text": "envie",
+        "transcription": "/ɑ̃.vi/",
+        "definition": "Désir spontané d'avoir ou de faire quelque chose.",
+        "example": "J'ai une grande envie de voyager cet été."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« envie » is feminine (la envie). Example: J'ai une grande envie de voyager cet été.",
+      "source": {
+        "entry": "fr:envie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=envie",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Divers"
       ]
     },
     {
