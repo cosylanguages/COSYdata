@@ -41,13 +41,13 @@
         "review": true
       },
       "B2": {
-        "id": "de:lieben:verb",
-        "word": "lieben",
-        "level": "A1",
-        "definition": "Starke Zuneigung haben; sehr genießen.",
-        "example": "Ich liebe meine Familie.",
-        "transcription": "/ˈliːbn̩/",
-        "emoji": "❤️",
+        "id": "de:ueben:verb",
+        "word": "üben",
+        "level": "A2",
+        "definition": "Etwas oft zu wiederholen, um es zu lernen.",
+        "example": "Ich muss noch Klavier üben.",
+        "transcription": "/ˈyːbn̩/",
+        "emoji": "🎯",
         "slot_level": "B2",
         "review": true
       },
@@ -112,13 +112,13 @@
         "review": true
       },
       "B2": {
-        "id": "de:erinnern:verb",
-        "word": "erinnern",
+        "id": "de:lieben:verb",
+        "word": "lieben",
         "level": "A1",
-        "definition": "Eine Erinnerung an etwas haben; nicht vergessen.",
-        "example": "Ich erinnere mich an meinen ersten Schultag.",
-        "transcription": "/ɛɐ̯ˈʔɪnɐn/",
-        "emoji": "🧠",
+        "definition": "Starke Zuneigung haben; sehr genießen.",
+        "example": "Ich liebe meine Familie.",
+        "transcription": "/ˈliːbn̩/",
+        "emoji": "❤️",
         "slot_level": "B2",
         "review": true
       },
@@ -320,13 +320,13 @@
         "review": false
       },
       "B1": {
-        "id": "de:legen:verb",
-        "word": "legen",
-        "level": "A1",
-        "definition": "Etwas flach hinzulegen.",
-        "example": "Leg das Buch auf den Tisch.",
-        "transcription": "/ˈleːɡən/",
-        "emoji": "📥",
+        "id": "de:aufhoeren:verb",
+        "word": "aufhören",
+        "level": "A2",
+        "definition": "Nicht mehr weitermachen.",
+        "example": "Du sollst mit dem Lärm aufhören.",
+        "transcription": "/ˈaʊfˌhøːʁən/",
+        "emoji": "⏹️",
         "slot_level": "B1",
         "review": true
       },
@@ -555,13 +555,13 @@
         "review": true
       },
       "C1": {
-        "id": "de:brauchen:verb",
-        "word": "brauchen",
+        "id": "de:bekommen:verb",
+        "word": "bekommen",
         "level": "A1",
-        "definition": "Etwas benötigen; das Gefühl haben, dass etwas notwendig ist.",
-        "example": "Ich brauche noch etwas Zeit.",
-        "transcription": "/ˈbʁaʊ̯xn̩/",
-        "emoji": "🆘",
+        "definition": "Erhalten oder in den Besitz von etwas kommen.",
+        "example": "Wir bekommen heute Besuch.",
+        "transcription": "/bəˈkɔmən/",
+        "emoji": "📥",
         "slot_level": "C1",
         "review": true
       },
@@ -1161,13 +1161,16 @@
         "review": false
       },
       "A2": {
-        "id": "de:fangen:verb",
-        "word": "fangen",
+        "id": "de:zustimmen:verb",
+        "word": "zustimmen",
         "level": "A1",
-        "definition": "Etwas in der Luft oder am Boden zu greifen.",
-        "example": "Der Hund fängt den Ball.",
-        "transcription": "/ˈfaŋən/",
-        "emoji": "🧤",
+        "definition": "Die gleiche Meinung wie jemand anderes haben.",
+        "example": "Ich stimme dir zu.",
+        "transcription": "/ˈt͡suːˌʃtɪmən/",
+        "emoji": "👍",
+        "antonyms": [
+          "widersprechen"
+        ],
         "slot_level": "A2",
         "review": true
       },
@@ -1576,24 +1579,24 @@
     },
     "2027-09-23": {
       "A1": {
-        "id": "de:kosten:verb",
-        "word": "kosten",
+        "id": "de:warten:verb",
+        "word": "warten",
         "level": "A1",
-        "definition": "Einen Preis haben von.",
-        "example": "Das Brot kostet zwei Euro.",
-        "transcription": "/ˈkɔstn̩/",
-        "emoji": "💰",
+        "definition": "An einem Ort bleiben, bis etwas passiert.",
+        "example": "Ich warte auf den Bus.",
+        "transcription": "/ˈvaʁtn̩/",
+        "emoji": "⏳",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "de:versuchen:verb",
-        "word": "versuchen",
+        "id": "de:malen:verb",
+        "word": "malen",
         "level": "A1",
-        "definition": "Sich bemühen, etwas zu schaffen; etwas testen.",
-        "example": "Ich versuche es noch einmal.",
-        "transcription": "/fɛɐ̯ˈzuːxn̩/",
-        "emoji": "🎯",
+        "definition": "Mit Farben Bilder zu machen.",
+        "example": "Die Kinder malen ein Bild.",
+        "transcription": "/ˈmaːlən/",
+        "emoji": "🎨",
         "slot_level": "A2",
         "review": true
       },
@@ -1655,12 +1658,12 @@
         "review": false
       },
       "A2": {
-        "id": "de:malen:verb",
-        "word": "malen",
+        "id": "de:zeichnen:verb",
+        "word": "zeichnen",
         "level": "A1",
-        "definition": "Mit Farben Bilder zu machen.",
-        "example": "Die Kinder malen ein Bild.",
-        "transcription": "/ˈmaːlən/",
+        "definition": "Ein Bild mit einem Stift oder Bleistift machen.",
+        "example": "Ich zeichne gerne Tiere.",
+        "transcription": "/ˈt͡saɪ̯çnən/",
         "emoji": "🎨",
         "slot_level": "A2",
         "review": true
@@ -1726,13 +1729,16 @@
         "review": false
       },
       "A2": {
-        "id": "de:zeichnen:verb",
-        "word": "zeichnen",
+        "id": "de:kaufen:verb",
+        "word": "kaufen",
         "level": "A1",
-        "definition": "Ein Bild mit einem Stift oder Bleistift machen.",
-        "example": "Ich zeichne gerne Tiere.",
-        "transcription": "/ˈt͡saɪ̯çnən/",
-        "emoji": "🎨",
+        "definition": "Ware gegen Geld erwerben.",
+        "example": "Ich kaufe jeden Morgen frisches Brot.",
+        "transcription": "/ˈkaʊ̯fn̩/",
+        "emoji": "🛒",
+        "antonyms": [
+          "verkaufen"
+        ],
         "slot_level": "A2",
         "review": true
       },
@@ -1786,30 +1792,24 @@
     },
     "2027-09-26": {
       "A1": {
-        "id": "de:beginnen:verb",
-        "word": "beginnen",
+        "id": "de:kosten:verb",
+        "word": "kosten",
         "level": "A1",
-        "definition": "Mit etwas anfangen.",
-        "example": "Der Unterricht beginnt um neun Uhr.",
-        "transcription": "/bəˈɡɪnən/",
-        "emoji": "▶️",
-        "antonyms": [
-          "beenden"
-        ],
+        "definition": "Einen Preis haben von.",
+        "example": "Das Brot kostet zwei Euro.",
+        "transcription": "/ˈkɔstn̩/",
+        "emoji": "💰",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "de:kaufen:verb",
-        "word": "kaufen",
+        "id": "de:fangen:verb",
+        "word": "fangen",
         "level": "A1",
-        "definition": "Ware gegen Geld erwerben.",
-        "example": "Ich kaufe jeden Morgen frisches Brot.",
-        "transcription": "/ˈkaʊ̯fn̩/",
-        "emoji": "🛒",
-        "antonyms": [
-          "verkaufen"
-        ],
+        "definition": "Etwas in der Luft oder am Boden zu greifen.",
+        "example": "Der Hund fängt den Ball.",
+        "transcription": "/ˈfaŋən/",
+        "emoji": "🧤",
         "slot_level": "A2",
         "review": true
       },
@@ -2073,13 +2073,16 @@
     },
     "2027-09-30": {
       "A1": {
-        "id": "de:erzaehlen:verb",
-        "word": "erzählen",
+        "id": "de:beginnen:verb",
+        "word": "beginnen",
         "level": "A1",
-        "definition": "Jemandem Informationen oder Anweisungen geben.",
-        "example": "Oma erzählt uns eine Geschichte.",
-        "transcription": "/ɛɐ̯ˈt͡sɛːlən/",
-        "emoji": "🗣️",
+        "definition": "Mit etwas anfangen.",
+        "example": "Der Unterricht beginnt um neun Uhr.",
+        "transcription": "/bəˈɡɪnən/",
+        "emoji": "▶️",
+        "antonyms": [
+          "beenden"
+        ],
         "slot_level": "A1",
         "review": false
       },

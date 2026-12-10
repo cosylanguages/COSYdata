@@ -5,13 +5,13 @@
   "days": {
     "2027-03-01": {
       "A1": {
-        "id": "de:hassen:verb",
-        "word": "hassen",
+        "id": "de:erzaehlen:verb",
+        "word": "erzählen",
         "level": "A1",
-        "definition": "Starke Abneigung empfinden.",
-        "example": "Ich hasse es, früh aufzustehen.",
-        "transcription": "/ˈhasn̩/",
-        "emoji": "😡",
+        "definition": "Jemandem Informationen oder Anweisungen geben.",
+        "example": "Oma erzählt uns eine Geschichte.",
+        "transcription": "/ɛɐ̯ˈt͡sɛːlən/",
+        "emoji": "🗣️",
         "slot_level": "A1",
         "review": false
       },
@@ -27,13 +27,13 @@
         "review": false
       },
       "B1": {
-        "id": "de:sehen:verb",
-        "word": "sehen",
+        "id": "de:sprechen:verb",
+        "word": "sprechen",
         "level": "A1",
-        "definition": "Mit den Augen bemerken oder wahrnehmen.",
-        "example": "Ich sehe einen Vogel im Garten.",
-        "transcription": "/ˈzeːən/",
-        "emoji": "👁️",
+        "definition": "Worte sagen; mündlich kommunizieren.",
+        "example": "Sprechen Sie bitte langsam.",
+        "transcription": "/ˈʃpʁɛçn̩/",
+        "emoji": "🗣️",
         "slot_level": "B1",
         "review": true
       },
@@ -76,13 +76,13 @@
     },
     "2027-03-02": {
       "A1": {
-        "id": "de:legen:verb",
-        "word": "legen",
+        "id": "de:hassen:verb",
+        "word": "hassen",
         "level": "A1",
-        "definition": "Etwas flach hinzulegen.",
-        "example": "Leg das Buch auf den Tisch.",
-        "transcription": "/ˈleːɡən/",
-        "emoji": "📥",
+        "definition": "Starke Abneigung empfinden.",
+        "example": "Ich hasse es, früh aufzustehen.",
+        "transcription": "/ˈhasn̩/",
+        "emoji": "😡",
         "slot_level": "A1",
         "review": false
       },
@@ -123,24 +123,24 @@
         "review": true
       },
       "C1": {
-        "id": "de:lachen:verb",
-        "word": "lachen",
-        "level": "A2",
-        "definition": "Freude mit dem Gesicht und mit Lauten zu zeigen.",
-        "example": "Die Kinder wollen laut lachen.",
-        "transcription": "/ˈlaxn̩/",
-        "emoji": "😂",
+        "id": "de:bestellen:verb",
+        "word": "bestellen",
+        "level": "A1",
+        "definition": "Etwas formell anfordern, besonders Essen oder Waren.",
+        "example": "Wir bestellen heute Pizza.",
+        "transcription": "/bəˈʃtɛlən/",
+        "emoji": "📦",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "de:fangen:verb",
-        "word": "fangen",
+        "id": "de:verstehen:verb",
+        "word": "verstehen",
         "level": "A1",
-        "definition": "Etwas in der Luft oder am Boden zu greifen.",
-        "example": "Der Hund fängt den Ball.",
-        "transcription": "/ˈfaŋən/",
-        "emoji": "🧤",
+        "definition": "Die Bedeutung von etwas erfassen.",
+        "example": "Ich verstehe die Frage nicht.",
+        "transcription": "/fɛɐ̯ˈʃteːən/",
+        "emoji": "💡",
         "slot_level": "C2",
         "review": true
       }
@@ -183,13 +183,13 @@
         "review": true
       },
       "B2": {
-        "id": "de:ueben:verb",
-        "word": "üben",
-        "level": "A2",
-        "definition": "Etwas oft zu wiederholen, um es zu lernen.",
-        "example": "Ich muss noch Klavier üben.",
-        "transcription": "/ˈyːbn̩/",
-        "emoji": "🎯",
+        "id": "de:umziehen:verb",
+        "word": "umziehen",
+        "level": "A1",
+        "definition": "An einen anderen Ort ziehen, um dort zu wohnen oder zu arbeiten.",
+        "example": "Wir ziehen im Sommer in eine neue Wohnung um.",
+        "transcription": "/ˈʊmˌt͡siːən/",
+        "emoji": "📦",
         "slot_level": "B2",
         "review": true
       },
@@ -507,13 +507,13 @@
         "review": false
       },
       "A2": {
-        "id": "de:helfen:verb",
-        "word": "helfen",
+        "id": "de:stellen:verb",
+        "word": "stellen",
         "level": "A1",
-        "definition": "Es jemandem erleichtern, etwas zu tun.",
-        "example": "Kannst du mir bitte helfen?",
-        "transcription": "/ˈhɛlfn̩/",
-        "emoji": "🤝",
+        "definition": "Etwas in eine Position bringen.",
+        "example": "Wir stellen das Buch auf den Tisch.",
+        "transcription": "/ˈʃtɛlən/",
+        "emoji": "📥",
         "slot_level": "A2",
         "review": true
       },
@@ -643,13 +643,16 @@
         "review": false
       },
       "A2": {
-        "id": "de:brauchen:verb",
-        "word": "brauchen",
+        "id": "de:oeffnen:verb",
+        "word": "öffnen",
         "level": "A1",
-        "definition": "Etwas benötigen; das Gefühl haben, dass etwas notwendig ist.",
-        "example": "Ich brauche noch etwas Zeit.",
-        "transcription": "/ˈbʁaʊ̯xn̩/",
-        "emoji": "🆘",
+        "definition": "Etwas nicht geschlossen machen; oder beginnen.",
+        "example": "Kannst du bitte das Fenster öffnen?",
+        "transcription": "/ˈœfnən/",
+        "emoji": "📖",
+        "antonyms": [
+          "schließen"
+        ],
         "slot_level": "A2",
         "review": true
       },
@@ -722,13 +725,16 @@
         "review": true
       },
       "B1": {
-        "id": "de:ankommen:verb",
-        "word": "ankommen",
+        "id": "de:beginnen:verb",
+        "word": "beginnen",
         "level": "A1",
-        "definition": "Einen Bestimmungsort erreichen.",
-        "example": "Wir wollen heute in Berlin ankommen.",
-        "transcription": "/ˈanˌkɔmən/",
-        "emoji": "🏁",
+        "definition": "Mit etwas anfangen.",
+        "example": "Der Unterricht beginnt um neun Uhr.",
+        "transcription": "/bəˈɡɪnən/",
+        "emoji": "▶️",
+        "antonyms": [
+          "beenden"
+        ],
         "slot_level": "B1",
         "review": true
       },
@@ -932,16 +938,13 @@
         "review": true
       },
       "B1": {
-        "id": "de:verlieren:verb",
-        "word": "verlieren",
+        "id": "de:legen:verb",
+        "word": "legen",
         "level": "A1",
-        "definition": "Etwas nicht mehr haben; nicht gewinnen.",
-        "example": "Ich möchte meinen Schlüssel nicht verlieren.",
-        "transcription": "/fɛɐ̯ˈliːʁən/",
-        "emoji": "📉",
-        "antonyms": [
-          "gewinnen"
-        ],
+        "definition": "Etwas flach hinzulegen.",
+        "example": "Leg das Buch auf den Tisch.",
+        "transcription": "/ˈleːɡən/",
+        "emoji": "📥",
         "slot_level": "B1",
         "review": true
       },
@@ -1063,16 +1066,13 @@
         "review": false
       },
       "A2": {
-        "id": "de:oeffnen:verb",
-        "word": "öffnen",
+        "id": "de:versuchen:verb",
+        "word": "versuchen",
         "level": "A1",
-        "definition": "Etwas nicht geschlossen machen; oder beginnen.",
-        "example": "Kannst du bitte das Fenster öffnen?",
-        "transcription": "/ˈœfnən/",
-        "emoji": "📖",
-        "antonyms": [
-          "schließen"
-        ],
+        "definition": "Sich bemühen, etwas zu schaffen; etwas testen.",
+        "example": "Ich versuche es noch einmal.",
+        "transcription": "/fɛɐ̯ˈzuːxn̩/",
+        "emoji": "🎯",
         "slot_level": "A2",
         "review": true
       },
@@ -1358,13 +1358,13 @@
         "review": true
       },
       "B1": {
-        "id": "de:stellen:verb",
-        "word": "stellen",
+        "id": "de:ankommen:verb",
+        "word": "ankommen",
         "level": "A1",
-        "definition": "Etwas in eine Position bringen.",
-        "example": "Wir stellen das Buch auf den Tisch.",
-        "transcription": "/ˈʃtɛlən/",
-        "emoji": "📥",
+        "definition": "Einen Bestimmungsort erreichen.",
+        "example": "Wir wollen heute in Berlin ankommen.",
+        "transcription": "/ˈanˌkɔmən/",
+        "emoji": "🏁",
         "slot_level": "B1",
         "review": true
       },
@@ -1486,24 +1486,24 @@
         "review": false
       },
       "A2": {
-        "id": "de:waehlen:verb",
-        "word": "wählen",
+        "id": "de:helfen:verb",
+        "word": "helfen",
         "level": "A1",
-        "definition": "Aus Optionen auswählen.",
-        "example": "Ich wähle das blaue Hemd.",
-        "transcription": "/ˈvɛːlən/",
-        "emoji": "👉",
+        "definition": "Es jemandem erleichtern, etwas zu tun.",
+        "example": "Kannst du mir bitte helfen?",
+        "transcription": "/ˈhɛlfn̩/",
+        "emoji": "🤝",
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "de:sprechen:verb",
-        "word": "sprechen",
-        "level": "A1",
-        "definition": "Worte sagen; mündlich kommunizieren.",
-        "example": "Sprechen Sie bitte langsam.",
-        "transcription": "/ˈʃpʁɛçn̩/",
-        "emoji": "🗣️",
+        "id": "de:anziehen:verb",
+        "word": "anziehen",
+        "level": "A2",
+        "definition": "Kleidung an den Körper legen.",
+        "example": "Du sollst die Jacke anziehen.",
+        "transcription": "/ˈanˌt͡siːən/",
+        "emoji": "👕",
         "slot_level": "B1",
         "review": true
       },
@@ -1565,16 +1565,13 @@
         "review": true
       },
       "B1": {
-        "id": "de:schliessen:verb",
-        "word": "schließen",
+        "id": "de:stellen:verb",
+        "word": "stellen",
         "level": "A1",
-        "definition": "Etwas nicht offen machen; oder beenden.",
-        "example": "Bitte schließen Sie die Tür.",
-        "transcription": "/ˈʃliːsn̩/",
-        "emoji": "🔒",
-        "antonyms": [
-          "öffnen"
-        ],
+        "definition": "Etwas in eine Position bringen.",
+        "example": "Wir stellen das Buch auf den Tisch.",
+        "transcription": "/ˈʃtɛlən/",
+        "emoji": "📥",
         "slot_level": "B1",
         "review": true
       },
@@ -1636,13 +1633,16 @@
         "review": false
       },
       "B1": {
-        "id": "de:benutzen:verb",
-        "word": "benutzen",
+        "id": "de:verlieren:verb",
+        "word": "verlieren",
         "level": "A1",
-        "definition": "Etwas für einen Zweck einsetzen.",
-        "example": "Ich benutze den Aufzug jeden Tag.",
-        "transcription": "/bəˈnʊt͡sn̩/",
-        "emoji": "🛠️",
+        "definition": "Etwas nicht mehr haben; nicht gewinnen.",
+        "example": "Ich möchte meinen Schlüssel nicht verlieren.",
+        "transcription": "/fɛɐ̯ˈliːʁən/",
+        "emoji": "📉",
+        "antonyms": [
+          "gewinnen"
+        ],
         "slot_level": "B1",
         "review": true
       },
@@ -1753,13 +1753,13 @@
     },
     "2027-03-26": {
       "A1": {
-        "id": "de:warten:verb",
-        "word": "warten",
+        "id": "de:legen:verb",
+        "word": "legen",
         "level": "A1",
-        "definition": "An einem Ort bleiben, bis etwas passiert.",
-        "example": "Ich warte auf den Bus.",
-        "transcription": "/ˈvaʁtn̩/",
-        "emoji": "⏳",
+        "definition": "Etwas flach hinzulegen.",
+        "example": "Leg das Buch auf den Tisch.",
+        "transcription": "/ˈleːɡən/",
+        "emoji": "📥",
         "slot_level": "A1",
         "review": false
       },
@@ -1846,13 +1846,13 @@
         "review": true
       },
       "B1": {
-        "id": "de:bestellen:verb",
-        "word": "bestellen",
+        "id": "de:benutzen:verb",
+        "word": "benutzen",
         "level": "A1",
-        "definition": "Etwas formell anfordern, besonders Essen oder Waren.",
-        "example": "Wir bestellen heute Pizza.",
-        "transcription": "/bəˈʃtɛlən/",
-        "emoji": "📦",
+        "definition": "Etwas für einen Zweck einsetzen.",
+        "example": "Ich benutze den Aufzug jeden Tag.",
+        "transcription": "/bəˈnʊt͡sn̩/",
+        "emoji": "🛠️",
         "slot_level": "B1",
         "review": true
       },
@@ -1994,13 +1994,13 @@
         "review": true
       },
       "B1": {
-        "id": "de:anziehen:verb",
-        "word": "anziehen",
-        "level": "A2",
-        "definition": "Kleidung an den Körper legen.",
-        "example": "Du sollst die Jacke anziehen.",
-        "transcription": "/ˈanˌt͡siːən/",
-        "emoji": "👕",
+        "id": "de:entscheiden:verb",
+        "word": "entscheiden",
+        "level": "A1",
+        "definition": "Eine Wahl treffen.",
+        "example": "Wir müssen uns heute entscheiden.",
+        "transcription": "/ɛntˈʃaɪ̯dn̩/",
+        "emoji": "⚖️",
         "slot_level": "B1",
         "review": true
       },
@@ -2139,13 +2139,16 @@
         "review": true
       },
       "B1": {
-        "id": "de:entscheiden:verb",
-        "word": "entscheiden",
+        "id": "de:schliessen:verb",
+        "word": "schließen",
         "level": "A1",
-        "definition": "Eine Wahl treffen.",
-        "example": "Wir müssen uns heute entscheiden.",
-        "transcription": "/ɛntˈʃaɪ̯dn̩/",
-        "emoji": "⚖️",
+        "definition": "Etwas nicht offen machen; oder beenden.",
+        "example": "Bitte schließen Sie die Tür.",
+        "transcription": "/ˈʃliːsn̩/",
+        "emoji": "🔒",
+        "antonyms": [
+          "öffnen"
+        ],
         "slot_level": "B1",
         "review": true
       },

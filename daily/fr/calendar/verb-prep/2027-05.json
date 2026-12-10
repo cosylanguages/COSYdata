@@ -74,21 +74,22 @@
         "review": true
       },
       "C1": {
-        "id": "fr:hesiter:verb",
-        "word": "hésiter",
-        "level": "B1",
-        "definition": "Balancer entre deux décisions sans réussir à choisir.",
-        "example": "J’hésite à accepter cette offre.",
-        "transcription": "/ezitəʀ/",
-        "preposition": "à",
+        "id": "fr:s-habiller:verb",
+        "word": "s'habiller",
+        "level": "A2",
+        "definition": "Mettre ses vêtements du jour.",
+        "example": "Je m'habille en uniforme pour sortir.",
+        "transcription": "/sa.bi.je/",
+        "emoji": "👔",
+        "preposition": "en",
         "prepositions": [
-          "à"
+          "en",
+          "de"
         ],
-        "pattern": "hésiter à [infinitif]",
-        "common_mistake": "❌ J’hésite de partir. ➜ ✅ J’hésite à partir.",
-        "derivatives": [
-          "hésitation (noun)",
-          "hésitant (adjective)"
+        "pattern": "s'habiller [en / de vêtements]",
+        "common_mistake": "❌ Je m'habille de un uniforme. ➜ ✅ Je m'habille en uniforme.",
+        "antonyms": [
+          "se déshabiller"
         ],
         "slot_level": "C1",
         "review": true
@@ -174,21 +175,22 @@
         "review": true
       },
       "B2": {
-        "id": "fr:prier:verb",
-        "word": "prier",
+        "id": "fr:croire:verb",
+        "word": "croire",
         "level": "A2",
-        "definition": "Demander avec ferveur.",
-        "example": "Le gardien prie les visiteurs de sortir.",
-        "transcription": "/pʁi.je/",
-        "emoji": "🙏",
-        "preposition": "de",
+        "definition": "Tenir une chose pour vraie.",
+        "example": "Je crois à cette solution.",
+        "transcription": "/kʁwaʁ/",
+        "emoji": "🤝",
+        "preposition": "à",
         "prepositions": [
-          "de"
+          "à",
+          "en"
         ],
-        "pattern": "prier [quelqu'un] de [verbe]",
-        "common_mistake": "❌ Je prie à vous de patienter. ➜ ✅ Je vous prie de patienter.",
+        "pattern": "croire à [chose] / croire en [personne] / croire que",
+        "common_mistake": "❌ Je crois en cette idée. ➜ ✅ Je crois à cette idée.",
         "antonyms": [
-          "ordonner"
+          "douter"
         ],
         "slot_level": "B2",
         "review": true
@@ -312,22 +314,19 @@
         "review": true
       },
       "C1": {
-        "id": "fr:insister:verb",
-        "word": "insister",
+        "id": "fr:esperer:verb",
+        "word": "espérer",
         "level": "A2",
-        "definition": "Maintenir avec force une demande.",
-        "example": "Le professeur insiste sur l'importance de la grammaire.",
-        "transcription": "/ɛ̃.sis.te/",
-        "emoji": "💪",
-        "preposition": "sur",
+        "definition": "Attendre avec confiance une bonne chose.",
+        "example": "J'espère réussir mon examen avec mention.",
+        "transcription": "/ɛs.pe.ʁe/",
+        "emoji": "🤞",
+        "preposition": "none",
         "prepositions": [
-          "sur"
+          "none"
         ],
-        "pattern": "insister sur [un point / une règle]",
-        "common_mistake": "❌ J'insiste à vous dire la vérité. ➜ ✅ J'insiste sur ce point. (OU : J'insiste pour vous dire...)",
-        "antonyms": [
-          "céder"
-        ],
+        "pattern": "espérer [quelque chose / verbe]",
+        "common_mistake": "❌ J'espère de réussir. ➜ ✅ J'espère réussir.",
         "slot_level": "C1",
         "review": true
       },
@@ -550,23 +549,18 @@
         "review": true
       },
       "C1": {
-        "id": "fr:s-habiller:verb",
-        "word": "s'habiller",
-        "level": "A2",
-        "definition": "Mettre ses vêtements du jour.",
-        "example": "Je m'habille en uniforme pour sortir.",
-        "transcription": "/sa.bi.je/",
-        "emoji": "👔",
-        "preposition": "en",
+        "id": "fr:accorder:verb",
+        "word": "accorder",
+        "level": "B1",
+        "definition": "Donner quelque chose à quelqu’un.",
+        "example": "La banque a accordé un prêt immobilier au jeune couple.",
+        "transcription": "/a.kɔʁ.de/",
+        "preposition": "none",
         "prepositions": [
-          "en",
-          "de"
+          "none"
         ],
-        "pattern": "s'habiller [en / de vêtements]",
-        "common_mistake": "❌ Je m'habille de un uniforme. ➜ ✅ Je m'habille en uniforme.",
-        "antonyms": [
-          "se déshabiller"
-        ],
+        "pattern": "accorder [quelque chose] à [quelqu'un]",
+        "common_mistake": "❌ La banque accorde pour un prêt à le client. ➜ ✅ La banque accorde un prêt au client.",
         "slot_level": "C1",
         "review": true
       },
@@ -667,18 +661,22 @@
         "review": true
       },
       "C1": {
-        "id": "fr:accorder:verb",
-        "word": "accorder",
-        "level": "B1",
-        "definition": "Donner quelque chose à quelqu’un.",
-        "example": "La banque a accordé un prêt immobilier au jeune couple.",
-        "transcription": "/a.kɔʁ.de/",
-        "preposition": "none",
+        "id": "fr:insister:verb",
+        "word": "insister",
+        "level": "A2",
+        "definition": "Maintenir avec force une demande.",
+        "example": "Le professeur insiste sur l'importance de la grammaire.",
+        "transcription": "/ɛ̃.sis.te/",
+        "emoji": "💪",
+        "preposition": "sur",
         "prepositions": [
-          "none"
+          "sur"
         ],
-        "pattern": "accorder [quelque chose] à [quelqu'un]",
-        "common_mistake": "❌ La banque accorde pour un prêt à le client. ➜ ✅ La banque accorde un prêt au client.",
+        "pattern": "insister sur [un point / une règle]",
+        "common_mistake": "❌ J'insiste à vous dire la vérité. ➜ ✅ J'insiste sur ce point. (OU : J'insiste pour vous dire...)",
+        "antonyms": [
+          "céder"
+        ],
         "slot_level": "C1",
         "review": true
       },
@@ -832,22 +830,19 @@
         "review": false
       },
       "A2": {
-        "id": "fr:insister:verb",
-        "word": "insister",
+        "id": "fr:expliquer:verb",
+        "word": "expliquer",
         "level": "A2",
-        "definition": "Maintenir avec force une demande.",
-        "example": "Le professeur insiste sur l'importance de la grammaire.",
-        "transcription": "/ɛ̃.sis.te/",
-        "emoji": "💪",
-        "preposition": "sur",
+        "definition": "Faire comprendre une chose clairement.",
+        "example": "J’explique la règle aux élèves.",
+        "transcription": "/ɛks.pli.ke/",
+        "emoji": "🗣️",
+        "preposition": "à",
         "prepositions": [
-          "sur"
+          "à"
         ],
-        "pattern": "insister sur [un point / une règle]",
-        "common_mistake": "❌ J'insiste à vous dire la vérité. ➜ ✅ J'insiste sur ce point. (OU : J'insiste pour vous dire...)",
-        "antonyms": [
-          "céder"
-        ],
+        "pattern": "expliquer [quelque chose] à [quelqu’un]",
+        "common_mistake": "❌ J’explique les élèves la règle. ➜ ✅ J’explique la règle aux élèves.",
         "slot_level": "A2",
         "review": false
       },
@@ -906,18 +901,20 @@
         "review": true
       },
       "C2": {
-        "id": "fr:resister:verb",
-        "word": "résister",
-        "level": "B1",
-        "definition": "Ne pas céder à une force.",
-        "example": "Il est difficile de résister à la tentation du chocolat.",
-        "transcription": "/ʁe.zis.te/",
-        "preposition": "à",
+        "id": "fr:entendre:verb",
+        "word": "entendre",
+        "level": "A1",
+        "definition": "Percevoir les sons par les oreilles.",
+        "example": "J’entends des oiseaux chanter.",
+        "transcription": "/ɑ̃.tɑ̃dʁ/",
+        "emoji": "👂",
+        "preposition": "none",
         "prepositions": [
-          "à"
+          "none",
+          "de"
         ],
-        "pattern": "résister à [quelqu'un / une tentation]",
-        "common_mistake": "❌ L'armée a résisté contre l'attaque (s'emploie avec à). ➜ ✅ L'armée a résisté à l'attaque.",
+        "pattern": "entendre [un bruit / quelqu’un] / entendre parler de [quelque chose]",
+        "common_mistake": "❌ J’entends à la musique. ➜ ✅ J’entends la musique.",
         "slot_level": "C2",
         "review": true
       }
@@ -999,40 +996,40 @@
         "review": true
       },
       "C1": {
-        "id": "fr:nettoyer:verb",
-        "word": "nettoyer",
+        "id": "fr:parler:verb",
+        "word": "parler",
         "level": "A1",
-        "definition": "Enlever la saleté pour rendre propre.",
-        "example": "Je nettoie ma chambre.",
-        "transcription": "/nɛ.twa.je/",
-        "emoji": "🧹",
-        "preposition": "none",
+        "definition": "Exprimer sa pensée par la parole.",
+        "example": "Elle parle de ses vacances à ses collègues.",
+        "transcription": "/paʁ.le/",
+        "emoji": "🗣️",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à",
+          "de"
         ],
-        "pattern": "nettoyer [lieu / objet]",
-        "common_mistake": "❌ Je nettoie de ma chambre. ➜ ✅ Je nettoie ma chambre.",
-        "antonyms": [
-          "salir"
-        ],
+        "pattern": "parler à [quelqu'un] / parler de [sujet]",
+        "common_mistake": "❌ Je parle mon ami. ➜ ✅ Je parle à mon ami.",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "fr:entendre:verb",
-        "word": "entendre",
+        "id": "fr:chercher:verb",
+        "word": "chercher",
         "level": "A1",
-        "definition": "Percevoir les sons par les oreilles.",
-        "example": "J’entends des oiseaux chanter.",
-        "transcription": "/ɑ̃.tɑ̃dʁ/",
-        "emoji": "👂",
+        "definition": "Faire des efforts pour trouver quelqu'un ou quelque chose.",
+        "example": "Je cherche mes clés de voiture partout.",
+        "transcription": "/ʃɛʁ.ʃe/",
+        "emoji": "🔍",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "de"
+          "none"
         ],
-        "pattern": "entendre [un bruit / quelqu’un] / entendre parler de [quelque chose]",
-        "common_mistake": "❌ J’entends à la musique. ➜ ✅ J’entends la musique.",
+        "pattern": "chercher [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je cherche pour mes clés. ➜ ✅ Je cherche mes clés.",
+        "antonyms": [
+          "trouver"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -1060,19 +1057,22 @@
         "review": false
       },
       "A2": {
-        "id": "fr:expliquer:verb",
-        "word": "expliquer",
+        "id": "fr:imaginer:verb",
+        "word": "imaginer",
         "level": "A2",
-        "definition": "Faire comprendre une chose clairement.",
-        "example": "J’explique la règle aux élèves.",
-        "transcription": "/ɛks.pli.ke/",
-        "emoji": "🗣️",
-        "preposition": "à",
+        "definition": "Se représenter en esprit.",
+        "example": "J'imagine la scène.",
+        "transcription": "/i.ma.ʒi.ne/",
+        "emoji": "💭",
+        "preposition": "none",
         "prepositions": [
-          "à"
+          "none"
         ],
-        "pattern": "expliquer [quelque chose] à [quelqu’un]",
-        "common_mistake": "❌ J’explique les élèves la règle. ➜ ✅ J’explique la règle aux élèves.",
+        "pattern": "imaginer [quelque chose]",
+        "common_mistake": "❌ J'imagine de la scène. ➜ ✅ J'imagine la scène.",
+        "antonyms": [
+          "observer"
+        ],
         "slot_level": "A2",
         "review": false
       },
@@ -1172,21 +1172,21 @@
         "review": false
       },
       "A2": {
-        "id": "fr:imaginer:verb",
-        "word": "imaginer",
+        "id": "fr:prier:verb",
+        "word": "prier",
         "level": "A2",
-        "definition": "Se représenter en esprit.",
-        "example": "J'imagine la scène.",
-        "transcription": "/i.ma.ʒi.ne/",
-        "emoji": "💭",
-        "preposition": "none",
+        "definition": "Demander avec ferveur.",
+        "example": "Le gardien prie les visiteurs de sortir.",
+        "transcription": "/pʁi.je/",
+        "emoji": "🙏",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "imaginer [quelque chose]",
-        "common_mistake": "❌ J'imagine de la scène. ➜ ✅ J'imagine la scène.",
+        "pattern": "prier [quelqu'un] de [verbe]",
+        "common_mistake": "❌ Je prie à vous de patienter. ➜ ✅ Je vous prie de patienter.",
         "antonyms": [
-          "observer"
+          "ordonner"
         ],
         "slot_level": "A2",
         "review": false
@@ -1226,19 +1226,22 @@
         "review": true
       },
       "C1": {
-        "id": "fr:aimer-bien:verb",
-        "word": "aimer bien",
+        "id": "fr:nettoyer:verb",
+        "word": "nettoyer",
         "level": "A1",
-        "definition": "Apprécier quelque chose ou quelqu'un de façon modérée.",
-        "example": "J'aime bien ce film.",
-        "transcription": "/ɛ.me bjɛ̃/",
-        "emoji": "👍",
+        "definition": "Enlever la saleté pour rendre propre.",
+        "example": "Je nettoie ma chambre.",
+        "transcription": "/nɛ.twa.je/",
+        "emoji": "🧹",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "aimer bien [quelqu'un / quelque chose]",
-        "common_mistake": "❌ J'aime bien de ce film. ➜ ✅ J'aime bien ce film.",
+        "pattern": "nettoyer [lieu / objet]",
+        "common_mistake": "❌ Je nettoie de ma chambre. ➜ ✅ Je nettoie ma chambre.",
+        "antonyms": [
+          "salir"
+        ],
         "slot_level": "C1",
         "review": true
       },
@@ -1282,20 +1285,22 @@
         "review": false
       },
       "A2": {
-        "id": "fr:monter:verb",
-        "word": "monter",
+        "id": "fr:insister:verb",
+        "word": "insister",
         "level": "A2",
-        "definition": "Commencer ou établir quelque chose (comme une entreprise).",
-        "example": "Elle monte dans le train.",
-        "transcription": "/mɔ̃te/",
-        "emoji": "🏗️",
-        "preposition": "dans",
+        "definition": "Maintenir avec force une demande.",
+        "example": "Le professeur insiste sur l'importance de la grammaire.",
+        "transcription": "/ɛ̃.sis.te/",
+        "emoji": "💪",
+        "preposition": "sur",
         "prepositions": [
-          "dans",
-          "à"
+          "sur"
         ],
-        "pattern": "monter dans [véhicule] / monter à [étage]",
-        "common_mistake": "❌ Elle monte le train. ➜ ✅ Elle monte dans le train.",
+        "pattern": "insister sur [un point / une règle]",
+        "common_mistake": "❌ J'insiste à vous dire la vérité. ➜ ✅ J'insiste sur ce point. (OU : J'insiste pour vous dire...)",
+        "antonyms": [
+          "céder"
+        ],
         "slot_level": "A2",
         "review": false
       },
@@ -1390,22 +1395,20 @@
         "review": false
       },
       "A2": {
-        "id": "fr:obeir:verb",
-        "word": "obéir",
+        "id": "fr:monter:verb",
+        "word": "monter",
         "level": "A2",
-        "definition": "Se soumettre aux ordres.",
-        "example": "Les chiens doivent obéir à leur maître.",
-        "transcription": "/ɔ.be.iʁ/",
-        "emoji": "🐕",
-        "preposition": "à",
+        "definition": "Commencer ou établir quelque chose (comme une entreprise).",
+        "example": "Elle monte dans le train.",
+        "transcription": "/mɔ̃te/",
+        "emoji": "🏗️",
+        "preposition": "dans",
         "prepositions": [
+          "dans",
           "à"
         ],
-        "pattern": "obéir à [quelqu'un / une règle]",
-        "common_mistake": "❌ Il faut obéir le professeur. ➜ ✅ Il faut obéir au professeur.",
-        "antonyms": [
-          "désobéir"
-        ],
+        "pattern": "monter dans [véhicule] / monter à [étage]",
+        "common_mistake": "❌ Elle monte le train. ➜ ✅ Elle monte dans le train.",
         "slot_level": "A2",
         "review": false
       },
@@ -1501,21 +1504,21 @@
         "review": false
       },
       "A2": {
-        "id": "fr:prier:verb",
-        "word": "prier",
+        "id": "fr:obeir:verb",
+        "word": "obéir",
         "level": "A2",
-        "definition": "Demander avec ferveur.",
-        "example": "Le gardien prie les visiteurs de sortir.",
-        "transcription": "/pʁi.je/",
-        "emoji": "🙏",
-        "preposition": "de",
+        "definition": "Se soumettre aux ordres.",
+        "example": "Les chiens doivent obéir à leur maître.",
+        "transcription": "/ɔ.be.iʁ/",
+        "emoji": "🐕",
+        "preposition": "à",
         "prepositions": [
-          "de"
+          "à"
         ],
-        "pattern": "prier [quelqu'un] de [verbe]",
-        "common_mistake": "❌ Je prie à vous de patienter. ➜ ✅ Je vous prie de patienter.",
+        "pattern": "obéir à [quelqu'un / une règle]",
+        "common_mistake": "❌ Il faut obéir le professeur. ➜ ✅ Il faut obéir au professeur.",
         "antonyms": [
-          "ordonner"
+          "désobéir"
         ],
         "slot_level": "A2",
         "review": false

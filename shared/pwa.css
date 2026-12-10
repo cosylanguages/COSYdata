@@ -1,0 +1,94 @@
+/*
+  Install and offline controls for the per-language dictionary apps.
+  Loaded after handmade.css so the printed-lexicon rules win.
+*/
+
+.cosy-pwa-bar {
+  position: fixed;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 80;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0.45rem;
+  max-width: min(26rem, calc(100vw - 8rem));
+  font-family: "Commissioner", system-ui, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+}
+
+.cosy-pwa-bar button,
+.cosy-pwa-bar span {
+  border: 1px solid var(--rule-strong, rgba(33, 27, 20, 0.52));
+  background: var(--paper-3, #f7f0e1);
+  color: var(--ink, #211b14);
+  box-shadow: 3px 3px 0 var(--rule, rgba(33, 27, 20, 0.22));
+  padding: 0.5rem 0.7rem;
+  line-height: 1.2;
+}
+
+.cosy-pwa-bar button {
+  cursor: pointer;
+  font: inherit;
+  text-transform: none;
+}
+
+.cosy-pwa-bar button:hover,
+.cosy-pwa-bar button:focus-visible {
+  background: var(--red-soft, rgba(166, 59, 43, 0.12));
+  outline: 2px solid var(--red, #a63b2b);
+  outline-offset: 2px;
+}
+
+.cosy-pwa-bar button[hidden],
+.cosy-pwa-bar span[hidden] {
+  display: none;
+}
+
+.cosy-pwa-bar .cosy-pwa-install {
+  background: var(--red, #a63b2b);
+  color: var(--paper-3, #f7f0e1);
+  border-color: var(--red, #a63b2b);
+}
+
+.cosy-pwa-bar .cosy-pwa-status {
+  box-shadow: none;
+  color: var(--ink-soft, #4b4033);
+}
+
+.cosy-pwa-ios-hint {
+  position: fixed;
+  right: 1rem;
+  bottom: 4.5rem;
+  z-index: 81;
+  max-width: min(24rem, calc(100vw - 2rem));
+  border: 1px solid var(--rule-strong, rgba(33, 27, 20, 0.52));
+  background: var(--paper-3, #f7f0e1);
+  color: var(--ink, #211b14);
+  box-shadow: 4px 4px 0 var(--rule, rgba(33, 27, 20, 0.22));
+  padding: 0.8rem 0.9rem;
+  font-family: "Commissioner", system-ui, sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.cosy-pwa-ios-hint[hidden] {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .cosy-pwa-bar {
+    left: 0.75rem;
+    right: 4.25rem;
+    bottom: 0.75rem;
+    max-width: none;
+  }
+
+  .cosy-pwa-ios-hint {
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 4.25rem;
+    max-width: none;
+  }
+}

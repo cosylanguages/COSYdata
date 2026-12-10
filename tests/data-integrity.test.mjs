@@ -564,7 +564,7 @@ test('Georgian country entries carry real examples and the nationalities theme',
     'ka:saprangeti:noun', 'ka:italia:noun', 'ka:ruseti:noun', 'ka:saberdzneti:noun',
     'ka:inglisi:noun', 'ka:espaneti:noun', 'ka:ashsh:noun', 'ka:poloneti:noun',
     'ka:ukraina:noun', 'ka:irlandia:noun', 'ka:shvedeti:noun', 'ka:norvegia:noun',
-    'ka:dania:noun', 'ka:fineti:noun', 'ka:belgia:noun', 'ka:niderlandebi:noun',
+    'ka:dania:noun', 'ka:pineti:noun', 'ka:belgia:noun', 'ka:niderlandebi:noun',
   ];
   const byId = new Map(entries.map(({ entry }) => [entry.id, entry]));
   for (const id of ids) {

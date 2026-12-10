@@ -1,0 +1,47 @@
+{
+  "id": "./",
+  "name": "COSYdata Pocket: Dicionário de português e dados léxicos",
+  "short_name": "COSY PT",
+  "description": "Consulte o dicionário de português com níveis QCE, definições e pronúncias no COSYdata.",
+  "lang": "pt",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#efe6d2",
+  "theme_color": "#a63b2b",
+  "categories": [
+    "education",
+    "reference"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "../../images/app-icons/pt-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../../images/app-icons/pt-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Search",
+      "short_name": "Search",
+      "url": "./index.html?focus=search",
+      "icons": [
+        {
+          "src": "../../images/app-icons/pt-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
