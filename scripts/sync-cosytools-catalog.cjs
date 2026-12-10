@@ -20,7 +20,7 @@ const SNAPSHOT = path.join(ROOT, 'shared', 'cosytools-catalog.json');
 const DEFAULT_SOURCE = path.resolve(ROOT, '..', 'COSYtools');
 const BASE_URL = 'https://cosylanguages.github.io/COSYtools/';
 const LANGUAGES = new Set(['en', 'fr', 'it', 'de', 'ru', 'el', 'es', 'pt', 'hy', 'ka', 'ba', 'br', 'cv', 'tt']);
-const TYPES = new Set(['conjugation', 'gender', 'case', 'gender-case', 'prepositions', 'syntax', 'speaking']);
+const TYPES = new Set(['conjugation', 'gender', 'nouns', 'case', 'gender-case', 'prepositions', 'syntax', 'speaking']);
 const STATUSES = new Set(['stable', 'beta', 'stub']);
 
 function fail(message) {
@@ -76,7 +76,7 @@ function check(data) {
       fail(`${tool.id}: entry_url must be a relative tools/.../index.html path`);
     }
     for (const file of tool.data_file_paths || []) {
-      if (!/^tools\/[a-z]{2,3}\/[a-z0-9-]+\/data\/[a-z0-9._-]+\.json$/.test(String(file))) {
+      if (!/^tools\/[a-z]{2,3}\/[a-z0-9-]+(?:\/data)?\/[a-z0-9._-]+\.json$/.test(String(file))) {
         fail(`${tool.id}: unsafe data path ${file}`);
       }
     }

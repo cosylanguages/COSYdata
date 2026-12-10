@@ -1,13 +1,13 @@
 {
   "generatedAt": "2026-12-10",
-  "entries": 47505,
+  "entries": 49668,
   "summary": {
     "posMissing": 194,
-    "unitTypeMissing": 7,
+    "unitTypeMissing": 20,
     "posFormMismatch": 0,
     "singleWordPhrase": 0,
     "singleWordIdiom": 0,
-    "transitivityMissing": 312,
+    "transitivityMissing": 330,
     "animacyMissing": 0,
     "senseLabelMissing": 0,
     "senseGroupMissing": 0,
@@ -17,32 +17,32 @@
     "pluralFormArticle": 0
   },
   "formCounts": {
-    "phrase": 2163,
-    "verb": 6687,
-    "noun": 25551,
-    "adjective": 6074,
+    "phrase": 2165,
+    "verb": 8142,
+    "noun": 26019,
+    "adjective": 6294,
     "interjection": 207,
-    "pronoun": 346,
+    "pronoun": 347,
     "postposition": 27,
     "conjunction": 145,
-    "adverb": 1088,
+    "adverb": 1090,
     "particle": 19,
     "number": 1605,
     "preposition": 278,
     "determiner": 103,
     "idiom": 3083,
     "proverb": 70,
-    "phrasal_verb": 45,
+    "phrasal_verb": 60,
     "expression": 1,
     "suffix": 5,
     "article": 8
   },
   "posCounts": {
     "sentence": 591,
-    "verb": 4712,
+    "verb": 6085,
     "noun": 8289,
     "interjection": 361,
-    "adjective": 1317,
+    "adjective": 1487,
     "numeral": 679,
     "conjunction": 156,
     "preposition": 130,
@@ -55,27 +55,27 @@
   },
   "unitTypeCounts": {
     "sentence": 419,
-    "collocation": 2324,
-    "compound": 4694,
-    "word": 2443,
+    "collocation": 2415,
+    "compound": 4727,
+    "word": 3483,
     "formula": 161,
     "connector": 51,
     "idiom": 3077,
     "proverb": 67,
-    "phrasal_verb": 42,
+    "phrasal_verb": 57,
     "expression": 3,
     "prepositional_verb": 35,
     "simile": 10
   },
   "transitivityCounts": {
-    "transitive": 3766,
-    "copular": 95,
-    "prepositional": 430,
-    "ambitransitive": 676,
-    "ditransitive": 216,
-    "intransitive": 3582,
-    "complex_transitive": 136,
-    "impersonal": 16
+    "transitive": 4488,
+    "copular": 96,
+    "prepositional": 651,
+    "ambitransitive": 924,
+    "ditransitive": 222,
+    "intransitive": 3822,
+    "complex_transitive": 148,
+    "impersonal": 18
   },
   "animacyCounts": {
     "animate": 359,
@@ -135,7 +135,7 @@
       "proverbs": 0
     },
     "de": {
-      "entries": 2550,
+      "entries": 2808,
       "posMissing": 0,
       "unitTypeMissing": 0,
       "transitivityMissing": 0,
@@ -165,7 +165,7 @@
       "proverbs": 10
     },
     "en": {
-      "entries": 13859,
+      "entries": 15032,
       "posMissing": 0,
       "unitTypeMissing": 0,
       "transitivityMissing": 0,
@@ -180,7 +180,7 @@
       "proverbs": 30
     },
     "es": {
-      "entries": 2314,
+      "entries": 2434,
       "posMissing": 184,
       "unitTypeMissing": 0,
       "transitivityMissing": 0,
@@ -195,10 +195,10 @@
       "proverbs": 0
     },
     "fr": {
-      "entries": 5909,
+      "entries": 6145,
       "posMissing": 0,
-      "unitTypeMissing": 4,
-      "transitivityMissing": 54,
+      "unitTypeMissing": 17,
+      "transitivityMissing": 72,
       "animacyMissing": 0,
       "senseLabelMissing": 0,
       "senseGroupMissing": 0,
@@ -225,7 +225,7 @@
       "proverbs": 0
     },
     "it": {
-      "entries": 4030,
+      "entries": 4406,
       "posMissing": 0,
       "unitTypeMissing": 0,
       "transitivityMissing": 0,
@@ -1820,7 +1820,7 @@
         "language": "hy",
         "form": "noun",
         "level": "A2",
-        "file": "vocabulary/hy/a1/clothing.json"
+        "file": "vocabulary/hy/a2/clothing.json"
       },
       {
         "id": "hy:shrjaka-mijavayr:noun",
@@ -1828,7 +1828,7 @@
         "language": "hy",
         "form": "noun",
         "level": "A2",
-        "file": "vocabulary/hy/a1/environment.json"
+        "file": "vocabulary/hy/a2/environment.json"
       },
       {
         "id": "hy:khort-hayr:noun",
@@ -1836,7 +1836,7 @@
         "language": "hy",
         "form": "noun",
         "level": "A2",
-        "file": "vocabulary/hy/a1/family.json"
+        "file": "vocabulary/hy/a2/family.json"
       },
       {
         "id": "hy:khort-mayr:noun",
@@ -1844,7 +1844,7 @@
         "language": "hy",
         "form": "noun",
         "level": "A2",
-        "file": "vocabulary/hy/a1/family.json"
+        "file": "vocabulary/hy/a2/family.json"
       },
       {
         "id": "pt:centro-comercial:noun",
@@ -1881,12 +1881,116 @@
         "file": "vocabulary/fr/a1/actions.json"
       },
       {
+        "id": "fr:avoir-besoin:verb",
+        "word": "avoir besoin",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:avoir-envie:verb",
+        "word": "avoir envie",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:avoir-peur:verb",
+        "word": "avoir peur",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:appartenir-a:verb",
+        "word": "appartenir à",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:avoir-besoin-de:verb",
+        "word": "avoir besoin de",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:arriver-a:verb",
+        "word": "arriver à",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:voyager-a:verb",
+        "word": "voyager à",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:se-tromper:verb",
+        "word": "se tromper",
+        "language": "fr",
+        "form": "verb",
+        "level": "A2",
+        "file": "vocabulary/fr/a2/actions.json"
+      },
+      {
         "id": "fr:se-brosser:verb",
         "word": "se brosser",
         "language": "fr",
         "form": "verb",
         "level": "A2",
         "file": "vocabulary/fr/a2/body.json"
+      },
+      {
+        "id": "fr:se-moquer:verb",
+        "word": "se moquer",
+        "language": "fr",
+        "form": "verb",
+        "level": "B1",
+        "file": "vocabulary/fr/b1/actions.json"
+      },
+      {
+        "id": "fr:se-rendre-compte:verb",
+        "word": "se rendre compte",
+        "language": "fr",
+        "form": "verb",
+        "level": "B1",
+        "file": "vocabulary/fr/b1/actions.json"
+      },
+      {
+        "id": "fr:avoir-marre:verb",
+        "word": "avoir marre",
+        "language": "fr",
+        "form": "verb",
+        "level": "B1",
+        "file": "vocabulary/fr/b1/actions.json"
+      },
+      {
+        "id": "fr:s-etonner-de:verb",
+        "word": "s'étonner de",
+        "language": "fr",
+        "form": "verb",
+        "level": "B1",
+        "file": "vocabulary/fr/b1/actions.json"
+      },
+      {
+        "id": "fr:s-interesser-a:verb",
+        "word": "s'intéresser à",
+        "language": "fr",
+        "form": "verb",
+        "level": "B1",
+        "file": "vocabulary/fr/b1/actions.json"
       },
       {
         "id": "fr:se-debattre:verb",
@@ -1976,6 +2080,62 @@
       {
         "id": "fr:telephoner:verb",
         "word": "téléphoner",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:avoir-besoin:verb",
+        "word": "avoir besoin",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:avoir-envie:verb",
+        "word": "avoir envie",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:avoir-peur:verb",
+        "word": "avoir peur",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:appartenir-a:verb",
+        "word": "appartenir à",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:avoir-besoin-de:verb",
+        "word": "avoir besoin de",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:arriver-a:verb",
+        "word": "arriver à",
+        "language": "fr",
+        "form": "verb",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/actions.json"
+      },
+      {
+        "id": "fr:voyager-a:verb",
+        "word": "voyager à",
         "language": "fr",
         "form": "verb",
         "level": "A1",
@@ -2270,6 +2430,46 @@
         "file": "vocabulary/fr/a2/actions.json"
       },
       {
+        "id": "fr:rentrer:verb",
+        "word": "rentrer",
+        "language": "fr",
+        "form": "verb",
+        "level": "A2",
+        "file": "vocabulary/fr/a2/actions.json"
+      },
+      {
+        "id": "fr:ressortir:verb",
+        "word": "ressortir",
+        "language": "fr",
+        "form": "verb",
+        "level": "A2",
+        "file": "vocabulary/fr/a2/actions.json"
+      },
+      {
+        "id": "fr:remonter:verb",
+        "word": "remonter",
+        "language": "fr",
+        "form": "verb",
+        "level": "A2",
+        "file": "vocabulary/fr/a2/actions.json"
+      },
+      {
+        "id": "fr:redescendre:verb",
+        "word": "redescendre",
+        "language": "fr",
+        "form": "verb",
+        "level": "A2",
+        "file": "vocabulary/fr/a2/actions.json"
+      },
+      {
+        "id": "fr:se-tromper:verb",
+        "word": "se tromper",
+        "language": "fr",
+        "form": "verb",
+        "level": "A2",
+        "file": "vocabulary/fr/a2/actions.json"
+      },
+      {
         "id": "fr:mentionner:verb",
         "word": "mentionner",
         "language": "fr",
@@ -2310,12 +2510,52 @@
         "file": "vocabulary/fr/b1/actions.json"
       },
       {
-        "id": "fr:envisager:verb",
-        "word": "envisager",
+        "id": "fr:se-moquer:verb",
+        "word": "se moquer",
         "language": "fr",
         "form": "verb",
-        "level": "B2",
-        "file": "vocabulary/fr/b2/actions.json"
+        "level": "B1",
+        "file": "vocabulary/fr/b1/actions.json"
+      },
+      {
+        "id": "fr:se-rendre-compte:verb",
+        "word": "se rendre compte",
+        "language": "fr",
+        "form": "verb",
+        "level": "B1",
+        "file": "vocabulary/fr/b1/actions.json"
+      },
+      {
+        "id": "fr:s-attendre:verb",
+        "word": "s'attendre",
+        "language": "fr",
+        "form": "verb",
+        "level": "B1",
+        "file": "vocabulary/fr/b1/actions.json"
+      },
+      {
+        "id": "fr:avoir-marre:verb",
+        "word": "avoir marre",
+        "language": "fr",
+        "form": "verb",
+        "level": "B1",
+        "file": "vocabulary/fr/b1/actions.json"
+      },
+      {
+        "id": "fr:s-etonner-de:verb",
+        "word": "s'étonner de",
+        "language": "fr",
+        "form": "verb",
+        "level": "B1",
+        "file": "vocabulary/fr/b1/actions.json"
+      },
+      {
+        "id": "fr:s-interesser-a:verb",
+        "word": "s'intéresser à",
+        "language": "fr",
+        "form": "verb",
+        "level": "B1",
+        "file": "vocabulary/fr/b1/actions.json"
       },
       {
         "id": "fr:compromettre:verb",
@@ -2328,6 +2568,14 @@
       {
         "id": "fr:contrefaire:verb",
         "word": "contrefaire",
+        "language": "fr",
+        "form": "verb",
+        "level": "B2",
+        "file": "vocabulary/fr/b2/actions.json"
+      },
+      {
+        "id": "fr:envisager:verb",
+        "word": "envisager",
         "language": "fr",
         "form": "verb",
         "level": "B2",
@@ -3372,150 +3620,6 @@
         "form": "verb",
         "level": "A2",
         "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:katatsya:verb",
-        "word": "кататься",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:pomeshat:verb",
-        "word": "помешать",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:spryatat:verb",
-        "word": "спрятать",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:poplavat:verb",
-        "word": "поплавать",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:ponadeyatsya:verb",
-        "word": "понадеяться",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:ispachkat:verb",
-        "word": "испачкать",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:pozhelat:verb",
-        "word": "пожелать",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:poobeshchat:verb",
-        "word": "пообещать",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:sobrat:verb",
-        "word": "собрать",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:posheptat:verb",
-        "word": "пошептать",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:pozhalet:verb",
-        "word": "пожалеть",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:sberech:verb",
-        "word": "сберечь",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:vyzvat:verb",
-        "word": "вызвать",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:podvinut:verb",
-        "word": "подвинуть",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:pochuvstvovat:verb",
-        "word": "почувствовать",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:rastsvesti:verb",
-        "word": "расцвести",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:ponesti:verb",
-        "word": "понести",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
-      },
-      {
-        "id": "ru:povezti:verb",
-        "word": "повезти",
-        "language": "ru",
-        "form": "verb",
-        "level": "A2",
-        "file": "vocabulary/ru/a2/general.json"
       }
     ],
     "animacyMissing": [],
@@ -3549,16 +3653,16 @@
         "file": "vocabulary/el/a2/communication.json"
       },
       {
-        "id": "en:no-smoke-without-fire:proverb",
-        "word": "No smoke without fire",
+        "id": "en:necessity-is-the-mother-of-invention:proverb",
+        "word": "Necessity is the mother of invention",
         "language": "en",
         "form": "proverb",
         "level": "C1",
         "file": "vocabulary/en/c1/communication.json"
       },
       {
-        "id": "en:necessity-is-the-mother-of-invention:proverb",
-        "word": "Necessity is the mother of invention",
+        "id": "en:no-smoke-without-fire:proverb",
+        "word": "No smoke without fire",
         "language": "en",
         "form": "proverb",
         "level": "C1",

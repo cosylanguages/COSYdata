@@ -2913,13 +2913,14 @@ async function loadCosytoolsCatalog(baseUrl) {
 const COSYTOOLS_TYPE_LABELS = {
   conjugation: 'Verb conjugation',
   gender: 'Noun gender',
+  nouns: 'Nouns & articles',
   case: 'Noun cases',
   'gender-case': 'Gender & cases',
   prepositions: 'Prepositions',
   syntax: 'Syntax',
   speaking: 'Speaking practice'
 };
-const COSYTOOLS_TYPE_ORDER = ['conjugation', 'gender', 'case', 'gender-case', 'prepositions', 'syntax', 'speaking'];
+const COSYTOOLS_TYPE_ORDER = ['conjugation', 'gender', 'nouns', 'case', 'gender-case', 'prepositions', 'syntax', 'speaking'];
 
 function cosytoolsUrl(catalog, tool) {
   const base = String(catalog.base_url || 'https://cosylanguages.github.io/COSYtools/').replace(/\/?$/, '/');
@@ -2938,7 +2939,7 @@ function cosytoolsToolsForEntry(catalog, lang, form) {
   if (form === 'verb' || form === 'phrasal_verb') {
     return tools.filter((tool) => tool.type === 'conjugation' || tool.type === 'prepositions');
   }
-  if (form === 'noun') return tools.filter((tool) => ['gender', 'case', 'gender-case'].includes(tool.type));
+  if (form === 'noun') return tools.filter((tool) => ['gender', 'nouns', 'case', 'gender-case'].includes(tool.type));
   if (form === 'adjective') return tools.filter((tool) => tool.type === 'prepositions');
   return [];
 }
@@ -2946,7 +2947,7 @@ function cosytoolsToolsForEntry(catalog, lang, form) {
 function renderCosytoolsLinks(catalog, tools, title, lang) {
   if (!catalog || !tools.length) return '';
   const i18n = getI18n(lang);
-  const typeLabels = i18n.cosytoolsTypes || COSYTOOLS_TYPE_LABELS;
+  const typeLabels = { ...COSYTOOLS_TYPE_LABELS, ...(i18n.cosytoolsTypes || {}) };
   const statusLabels = i18n.toolStatuses || {};
   const links = tools.map((tool) => {
     const count = tool.entry_counts && Number.isFinite(tool.entry_counts.total) ? ` · ${tool.entry_counts.total} ${i18n.entries || 'entries'}` : '';

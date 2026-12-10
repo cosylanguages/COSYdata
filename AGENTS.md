@@ -183,3 +183,10 @@ produce no definite or partitive item because the article does not distinguish g
 without a distinct feminine and at least three distinct forms produce no agreement item.
 Vocabulary items need a definition of at least 12 characters; distractors come from the same level.
 
+
+## Spanish preposition links
+- `COSYtools/tools/es/regimen/` is the Spanish preposition drill (109 records: verbs, nouns,
+  adjectives). 77 Spanish entries carry `related_forms: ["COSYtools:es-regimen:<word>"]`;
+  reflexive tool keys (`acordarse`, `quejarse`) have no matching dictionary headword, so they
+  carry no link. The unlinked 29 records are listed in
+  `reports/needs-review/es-regimen-2026-12-10.md`.
