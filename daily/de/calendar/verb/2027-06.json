@@ -505,13 +505,13 @@
     },
     "2027-06-08": {
       "A1": {
-        "id": "de:kosten:verb",
-        "word": "kosten",
+        "id": "de:warten:verb",
+        "word": "warten",
         "level": "A1",
-        "definition": "Einen Preis haben von.",
-        "example": "Das Brot kostet zwei Euro.",
-        "transcription": "/ˈkɔstn̩/",
-        "emoji": "💰",
+        "definition": "An einem Ort bleiben, bis etwas passiert.",
+        "example": "Ich warte auf den Bus.",
+        "transcription": "/ˈvaʁtn̩/",
+        "emoji": "⏳",
         "slot_level": "A1",
         "review": false
       },
@@ -721,16 +721,13 @@
     },
     "2027-06-11": {
       "A1": {
-        "id": "de:beginnen:verb",
-        "word": "beginnen",
+        "id": "de:kosten:verb",
+        "word": "kosten",
         "level": "A1",
-        "definition": "Mit etwas anfangen.",
-        "example": "Der Unterricht beginnt um neun Uhr.",
-        "transcription": "/bəˈɡɪnən/",
-        "emoji": "▶️",
-        "antonyms": [
-          "beenden"
-        ],
+        "definition": "Einen Preis haben von.",
+        "example": "Das Brot kostet zwei Euro.",
+        "transcription": "/ˈkɔstn̩/",
+        "emoji": "💰",
         "slot_level": "A1",
         "review": false
       },
@@ -1011,13 +1008,16 @@
     },
     "2027-06-15": {
       "A1": {
-        "id": "de:erzaehlen:verb",
-        "word": "erzählen",
+        "id": "de:beginnen:verb",
+        "word": "beginnen",
         "level": "A1",
-        "definition": "Jemandem Informationen oder Anweisungen geben.",
-        "example": "Oma erzählt uns eine Geschichte.",
-        "transcription": "/ɛɐ̯ˈt͡sɛːlən/",
-        "emoji": "🗣️",
+        "definition": "Mit etwas anfangen.",
+        "example": "Der Unterricht beginnt um neun Uhr.",
+        "transcription": "/bəˈɡɪnən/",
+        "emoji": "▶️",
+        "antonyms": [
+          "beenden"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1082,26 +1082,26 @@
     },
     "2027-06-16": {
       "A1": {
-        "id": "de:hassen:verb",
-        "word": "hassen",
+        "id": "de:erzaehlen:verb",
+        "word": "erzählen",
         "level": "A1",
-        "definition": "Starke Abneigung empfinden.",
-        "example": "Ich hasse es, früh aufzustehen.",
-        "transcription": "/ˈhasn̩/",
-        "emoji": "😡",
+        "definition": "Jemandem Informationen oder Anweisungen geben.",
+        "example": "Oma erzählt uns eine Geschichte.",
+        "transcription": "/ɛɐ̯ˈt͡sɛːlən/",
+        "emoji": "🗣️",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "de:arbeiten:verb",
-        "word": "arbeiten",
-        "level": "A1",
-        "definition": "Etwas tun, um Geld zu bekommen.",
-        "example": "Ich arbeite von Montag bis Freitag.",
-        "transcription": "/ˈaʁbaɪ̯tn̩/",
-        "emoji": "💼",
+        "id": "de:aussteigen:verb",
+        "word": "aussteigen",
+        "level": "A2",
+        "definition": "Ein Verkehrsmittel zu verlassen.",
+        "example": "Wir wollen am Bahnhof aussteigen.",
+        "transcription": "/ˈaʊsˌʃtaɪ̯ɡn̩/",
+        "emoji": "🚪",
         "slot_level": "A2",
-        "review": true
+        "review": false
       },
       "B1": {
         "id": "de:bedeuten:verb",
@@ -1126,13 +1126,13 @@
         "review": true
       },
       "C1": {
-        "id": "de:senden:verb",
-        "word": "senden",
+        "id": "de:hassen:verb",
+        "word": "hassen",
         "level": "A1",
-        "definition": "Etwas an jemanden übermitteln, besonders elektronisch.",
-        "example": "Ich sende dir morgen eine E-Mail.",
-        "transcription": "/ˈzɛndn̩/",
-        "emoji": "✉️",
+        "definition": "Starke Abneigung empfinden.",
+        "example": "Ich hasse es, früh aufzustehen.",
+        "transcription": "/ˈhasn̩/",
+        "emoji": "😡",
         "slot_level": "C1",
         "review": true
       },
@@ -1153,28 +1153,17 @@
     },
     "2027-06-17": {
       "A1": {
-        "id": "de:legen:verb",
-        "word": "legen",
+        "id": "de:hassen:verb",
+        "word": "hassen",
         "level": "A1",
-        "definition": "Etwas flach hinzulegen.",
-        "example": "Leg das Buch auf den Tisch.",
-        "transcription": "/ˈleːɡən/",
-        "emoji": "📥",
+        "definition": "Starke Abneigung empfinden.",
+        "example": "Ich hasse es, früh aufzustehen.",
+        "transcription": "/ˈhasn̩/",
+        "emoji": "😡",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "de:verstehen:verb",
-        "word": "verstehen",
-        "level": "A1",
-        "definition": "Die Bedeutung von etwas erfassen.",
-        "example": "Ich verstehe die Frage nicht.",
-        "transcription": "/fɛɐ̯ˈʃteːən/",
-        "emoji": "💡",
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
         "id": "de:arbeiten:verb",
         "word": "arbeiten",
         "level": "A1",
@@ -1182,6 +1171,17 @@
         "example": "Ich arbeite von Montag bis Freitag.",
         "transcription": "/ˈaʁbaɪ̯tn̩/",
         "emoji": "💼",
+        "slot_level": "A2",
+        "review": true
+      },
+      "B1": {
+        "id": "de:schauen:verb",
+        "word": "schauen",
+        "level": "A1",
+        "definition": "Etwas eine Zeit lang ansehen.",
+        "example": "Schau bitte aus dem Fenster.",
+        "transcription": "/ˈʃaʊ̯ən/",
+        "emoji": "📺",
         "slot_level": "B1",
         "review": true
       },
@@ -1200,13 +1200,13 @@
         "review": true
       },
       "C1": {
-        "id": "de:hassen:verb",
-        "word": "hassen",
+        "id": "de:senden:verb",
+        "word": "senden",
         "level": "A1",
-        "definition": "Starke Abneigung empfinden.",
-        "example": "Ich hasse es, früh aufzustehen.",
-        "transcription": "/ˈhasn̩/",
-        "emoji": "😡",
+        "definition": "Etwas an jemanden übermitteln, besonders elektronisch.",
+        "example": "Ich sende dir morgen eine E-Mail.",
+        "transcription": "/ˈzɛndn̩/",
+        "emoji": "✉️",
         "slot_level": "C1",
         "review": true
       },
@@ -1235,24 +1235,24 @@
         "review": false
       },
       "A2": {
-        "id": "de:tragen:verb",
-        "word": "tragen",
+        "id": "de:verstehen:verb",
+        "word": "verstehen",
         "level": "A1",
-        "definition": "Kleidung oder Accessoires am Körper haben.",
-        "example": "Sie trägt heute einen roten Mantel.",
-        "transcription": "/ˈtʁaːɡn̩/",
-        "emoji": "👕",
+        "definition": "Die Bedeutung von etwas erfassen.",
+        "example": "Ich verstehe die Frage nicht.",
+        "transcription": "/fɛɐ̯ˈʃteːən/",
+        "emoji": "💡",
         "slot_level": "A2",
         "review": true
       },
       "B1": {
-        "id": "de:schauen:verb",
-        "word": "schauen",
+        "id": "de:arbeiten:verb",
+        "word": "arbeiten",
         "level": "A1",
-        "definition": "Etwas eine Zeit lang ansehen.",
-        "example": "Schau bitte aus dem Fenster.",
-        "transcription": "/ˈʃaʊ̯ən/",
-        "emoji": "📺",
+        "definition": "Etwas tun, um Geld zu bekommen.",
+        "example": "Ich arbeite von Montag bis Freitag.",
+        "transcription": "/ˈaʁbaɪ̯tn̩/",
+        "emoji": "💼",
         "slot_level": "B1",
         "review": true
       },
@@ -1303,13 +1303,13 @@
         "review": false
       },
       "A2": {
-        "id": "de:lieben:verb",
-        "word": "lieben",
+        "id": "de:tragen:verb",
+        "word": "tragen",
         "level": "A1",
-        "definition": "Starke Zuneigung haben; sehr genießen.",
-        "example": "Ich liebe meine Familie.",
-        "transcription": "/ˈliːbn̩/",
-        "emoji": "❤️",
+        "definition": "Kleidung oder Accessoires am Körper haben.",
+        "example": "Sie trägt heute einen roten Mantel.",
+        "transcription": "/ˈtʁaːɡn̩/",
+        "emoji": "👕",
         "slot_level": "A2",
         "review": true
       },
@@ -1380,13 +1380,13 @@
         "review": false
       },
       "A2": {
-        "id": "de:kosten:verb",
-        "word": "kosten",
+        "id": "de:lieben:verb",
+        "word": "lieben",
         "level": "A1",
-        "definition": "Einen Preis haben von.",
-        "example": "Das Brot kostet zwei Euro.",
-        "transcription": "/ˈkɔstn̩/",
-        "emoji": "💰",
+        "definition": "Starke Zuneigung haben; sehr genießen.",
+        "example": "Ich liebe meine Familie.",
+        "transcription": "/ˈliːbn̩/",
+        "emoji": "❤️",
         "slot_level": "A2",
         "review": true
       },
@@ -1451,13 +1451,13 @@
         "review": false
       },
       "A2": {
-        "id": "de:bekommen:verb",
-        "word": "bekommen",
+        "id": "de:kosten:verb",
+        "word": "kosten",
         "level": "A1",
-        "definition": "Erhalten oder in den Besitz von etwas kommen.",
-        "example": "Wir bekommen heute Besuch.",
-        "transcription": "/bəˈkɔmən/",
-        "emoji": "📥",
+        "definition": "Einen Preis haben von.",
+        "example": "Das Brot kostet zwei Euro.",
+        "transcription": "/ˈkɔstn̩/",
+        "emoji": "💰",
         "slot_level": "A2",
         "review": true
       },
@@ -1522,13 +1522,13 @@
         "review": false
       },
       "A2": {
-        "id": "de:hoffen:verb",
-        "word": "hoffen",
+        "id": "de:bekommen:verb",
+        "word": "bekommen",
         "level": "A1",
-        "definition": "Sich wünschen, dass etwas passiert.",
-        "example": "Ich hoffe auf gutes Wetter.",
-        "transcription": "/ˈhɔfn̩/",
-        "emoji": "🤞",
+        "definition": "Erhalten oder in den Besitz von etwas kommen.",
+        "example": "Wir bekommen heute Besuch.",
+        "transcription": "/bəˈkɔmən/",
+        "emoji": "📥",
         "slot_level": "A2",
         "review": true
       },
@@ -1544,13 +1544,13 @@
         "review": true
       },
       "B2": {
-        "id": "de:sehen:verb",
-        "word": "sehen",
+        "id": "de:erinnern:verb",
+        "word": "erinnern",
         "level": "A1",
-        "definition": "Mit den Augen bemerken oder wahrnehmen.",
-        "example": "Ich sehe einen Vogel im Garten.",
-        "transcription": "/ˈzeːən/",
-        "emoji": "👁️",
+        "definition": "Eine Erinnerung an etwas haben; nicht vergessen.",
+        "example": "Ich erinnere mich an meinen ersten Schultag.",
+        "transcription": "/ɛɐ̯ˈʔɪnɐn/",
+        "emoji": "🧠",
         "slot_level": "B2",
         "review": true
       },
@@ -1590,15 +1590,15 @@
         "review": false
       },
       "A2": {
-        "id": "de:aussteigen:verb",
-        "word": "aussteigen",
-        "level": "A2",
-        "definition": "Ein Verkehrsmittel zu verlassen.",
-        "example": "Wir wollen am Bahnhof aussteigen.",
-        "transcription": "/ˈaʊsˌʃtaɪ̯ɡn̩/",
-        "emoji": "🚪",
+        "id": "de:hoffen:verb",
+        "word": "hoffen",
+        "level": "A1",
+        "definition": "Sich wünschen, dass etwas passiert.",
+        "example": "Ich hoffe auf gutes Wetter.",
+        "transcription": "/ˈhɔfn̩/",
+        "emoji": "🤞",
         "slot_level": "A2",
-        "review": false
+        "review": true
       },
       "B1": {
         "id": "de:leben:verb",
@@ -1921,13 +1921,13 @@
         "review": true
       },
       "C2": {
-        "id": "de:kochen:verb",
-        "word": "kochen",
+        "id": "de:besuchen:verb",
+        "word": "besuchen",
         "level": "A1",
-        "definition": "Essen durch Erhitzen zubereiten.",
-        "example": "Meine Mutter kocht heute Suppe.",
-        "transcription": "/ˈkɔxn̩/",
-        "emoji": "🍳",
+        "definition": "Zu einem Ort oder einer Person gehen.",
+        "example": "Ich besuche meine Großeltern am Sonntag.",
+        "transcription": "/bəˈzuːxn̩/",
+        "emoji": "📅",
         "slot_level": "C2",
         "review": true
       }
@@ -1981,16 +1981,13 @@
         "review": true
       },
       "C1": {
-        "id": "de:geben:verb",
-        "word": "geben",
+        "id": "de:brauchen:verb",
+        "word": "brauchen",
         "level": "A1",
-        "definition": "Jemandem etwas überreichen oder übertragen.",
-        "example": "Kannst du mir bitte das Buch geben?",
-        "transcription": "/ˈɡeːbn̩/",
-        "emoji": "🎁",
-        "antonyms": [
-          "nehmen"
-        ],
+        "definition": "Etwas benötigen; das Gefühl haben, dass etwas notwendig ist.",
+        "example": "Ich brauche noch etwas Zeit.",
+        "transcription": "/ˈbʁaʊ̯xn̩/",
+        "emoji": "🆘",
         "slot_level": "C1",
         "review": true
       },
@@ -2132,13 +2129,16 @@
         "review": true
       },
       "C1": {
-        "id": "de:einladen:verb",
-        "word": "einladen",
+        "id": "de:geben:verb",
+        "word": "geben",
         "level": "A1",
-        "definition": "Jemanden zu sich bitten.",
-        "example": "Ich lade meine Freunde zum Essen ein.",
-        "transcription": "/ˈaɪ̯nˌlaːdn̩/",
-        "emoji": "✉️",
+        "definition": "Jemandem etwas überreichen oder übertragen.",
+        "example": "Kannst du mir bitte das Buch geben?",
+        "transcription": "/ˈɡeːbn̩/",
+        "emoji": "🎁",
+        "antonyms": [
+          "nehmen"
+        ],
         "slot_level": "C1",
         "review": true
       },

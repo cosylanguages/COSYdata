@@ -585,31 +585,6 @@
     },
     "2026-12-09": {
       "A1": {
-        "id": "de:warten:verb",
-        "word": "warten",
-        "level": "A1",
-        "definition": "An einem Ort bleiben, bis etwas passiert.",
-        "example": "Ich warte auf den Bus.",
-        "transcription": "/ˈvaʁtn̩/",
-        "emoji": "⏳",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "de:zustimmen:verb",
-        "word": "zustimmen",
-        "level": "A1",
-        "definition": "Die gleiche Meinung wie jemand anderes haben.",
-        "example": "Ich stimme dir zu.",
-        "transcription": "/ˈt͡suːˌʃtɪmən/",
-        "emoji": "👍",
-        "antonyms": [
-          "widersprechen"
-        ],
-        "slot_level": "A2",
-        "review": true
-      },
-      "B1": {
         "id": "de:legen:verb",
         "word": "legen",
         "level": "A1",
@@ -617,39 +592,61 @@
         "example": "Leg das Buch auf den Tisch.",
         "transcription": "/ˈleːɡən/",
         "emoji": "📥",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "de:aussteigen:verb",
+        "word": "aussteigen",
+        "level": "A2",
+        "definition": "Ein Verkehrsmittel zu verlassen.",
+        "example": "Wir wollen am Bahnhof aussteigen.",
+        "transcription": "/ˈaʊsˌʃtaɪ̯ɡn̩/",
+        "emoji": "🚪",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "de:aufhoeren:verb",
+        "word": "aufhören",
+        "level": "A2",
+        "definition": "Nicht mehr weitermachen.",
+        "example": "Du sollst mit dem Lärm aufhören.",
+        "transcription": "/ˈaʊfˌhøːʁən/",
+        "emoji": "⏹️",
         "slot_level": "B1",
         "review": true
       },
       "B2": {
-        "id": "de:erinnern:verb",
-        "word": "erinnern",
-        "level": "A1",
-        "definition": "Eine Erinnerung an etwas haben; nicht vergessen.",
-        "example": "Ich erinnere mich an meinen ersten Schultag.",
-        "transcription": "/ɛɐ̯ˈʔɪnɐn/",
-        "emoji": "🧠",
+        "id": "de:ueben:verb",
+        "word": "üben",
+        "level": "A2",
+        "definition": "Etwas oft zu wiederholen, um es zu lernen.",
+        "example": "Ich muss noch Klavier üben.",
+        "transcription": "/ˈyːbn̩/",
+        "emoji": "🎯",
         "slot_level": "B2",
         "review": true
       },
       "C1": {
-        "id": "de:bekommen:verb",
-        "word": "bekommen",
-        "level": "A1",
-        "definition": "Erhalten oder in den Besitz von etwas kommen.",
-        "example": "Wir bekommen heute Besuch.",
-        "transcription": "/bəˈkɔmən/",
-        "emoji": "📥",
+        "id": "de:lachen:verb",
+        "word": "lachen",
+        "level": "A2",
+        "definition": "Freude mit dem Gesicht und mit Lauten zu zeigen.",
+        "example": "Die Kinder wollen laut lachen.",
+        "transcription": "/ˈlaxn̩/",
+        "emoji": "😂",
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "de:besuchen:verb",
-        "word": "besuchen",
+        "id": "de:fangen:verb",
+        "word": "fangen",
         "level": "A1",
-        "definition": "Zu einem Ort oder einer Person gehen.",
-        "example": "Ich besuche meine Großeltern am Sonntag.",
-        "transcription": "/bəˈzuːxn̩/",
-        "emoji": "📅",
+        "definition": "Etwas in der Luft oder am Boden zu greifen.",
+        "example": "Der Hund fängt den Ball.",
+        "transcription": "/ˈfaŋən/",
+        "emoji": "🧤",
         "slot_level": "C2",
         "review": true
       }
@@ -1090,15 +1087,15 @@
         "review": false
       },
       "A2": {
-        "id": "de:aussteigen:verb",
-        "word": "aussteigen",
-        "level": "A2",
-        "definition": "Ein Verkehrsmittel zu verlassen.",
-        "example": "Wir wollen am Bahnhof aussteigen.",
-        "transcription": "/ˈaʊsˌʃtaɪ̯ɡn̩/",
-        "emoji": "🚪",
+        "id": "de:brauchen:verb",
+        "word": "brauchen",
+        "level": "A1",
+        "definition": "Etwas benötigen; das Gefühl haben, dass etwas notwendig ist.",
+        "example": "Ich brauche noch etwas Zeit.",
+        "transcription": "/ˈbʁaʊ̯xn̩/",
+        "emoji": "🆘",
         "slot_level": "A2",
-        "review": false
+        "review": true
       },
       "B1": {
         "id": "de:wechseln:verb",
@@ -1259,13 +1256,13 @@
         "review": true
       },
       "C1": {
-        "id": "de:brauchen:verb",
-        "word": "brauchen",
+        "id": "de:bekommen:verb",
+        "word": "bekommen",
         "level": "A1",
-        "definition": "Etwas benötigen; das Gefühl haben, dass etwas notwendig ist.",
-        "example": "Ich brauche noch etwas Zeit.",
-        "transcription": "/ˈbʁaʊ̯xn̩/",
-        "emoji": "🆘",
+        "definition": "Erhalten oder in den Besitz von etwas kommen.",
+        "example": "Wir bekommen heute Besuch.",
+        "transcription": "/bəˈkɔmən/",
+        "emoji": "📥",
         "slot_level": "C1",
         "review": true
       },

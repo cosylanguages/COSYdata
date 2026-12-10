@@ -966,6 +966,10 @@
         ],
         "pattern": "nuire à [quelqu'un / quelque chose]",
         "common_mistake": "❌ Le stress nuit la santé. ➜ ✅ Le stress nuit à la santé.",
+        "derivatives": [
+          "nuisance (noun)",
+          "nuisible (adjective)"
+        ],
         "slot_level": "B2",
         "review": false
       },
@@ -1070,7 +1074,7 @@
         "id": "fr:suppleer:verb",
         "word": "suppléer",
         "level": "B2",
-        "definition": "Remplacer ce qui manque OU assurer temporairement la fonction d'une personne absente.",
+        "definition": "Remplacer ce qui manque (à + nom) OU remplacer provisoirement une personne (qqn).",
         "example": "L'expérience peut parfois suppléer aux diplômes.",
         "transcription": "/sy.ple.e/",
         "preposition": "à",
@@ -1081,7 +1085,7 @@
         "common_mistake": "❌ Cet outil supplée au directeur (pour remplacer une personne = suppléer le directeur). ➜ ✅ Cet outil supplée le directeur.",
         "derivatives": [
           "suppléance (noun)",
-          "suppléant (adjective)"
+          "suppléant (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1099,16 +1103,9 @@
         ],
         "pattern": "reprocher [qqch] à [qqn] / de [verbe]",
         "common_mistake": "❌ Il lui reproche pour son retard. ➜ ✅ Il lui reproche son retard (ou de être en retard).",
-        "antonyms": [
-          "féliciter de",
-          "louer pour"
-        ],
-        "synonyms": [
-          "blâmer pour",
-          "incriminer"
-        ],
         "derivatives": [
-          "reproche (noun)"
+          "reproche (noun)",
+          "reprochable (adjective)"
         ],
         "slot_level": "C1",
         "review": true
@@ -1126,16 +1123,9 @@
         ],
         "pattern": "inciter [quelqu'un] à [faire quelque chose]",
         "common_mistake": "❌ La pub incite les gens de consommer. ➜ ✅ La pub incite les gens à consommer.",
-        "antonyms": [
-          "dissuader de",
-          "décourager de"
-        ],
-        "synonyms": [
-          "encourager à",
-          "pousser à"
-        ],
         "derivatives": [
-          "incitation (noun)"
+          "incitation (noun)",
+          "incitatif (adjective)"
         ],
         "slot_level": "C2",
         "review": true
@@ -1180,18 +1170,18 @@
         "review": false
       },
       "B1": {
-        "id": "fr:se-concentrer:verb",
-        "word": "se concentrer",
+        "id": "fr:penser-de:verb",
+        "word": "penser de",
         "level": "B1",
-        "definition": "Mobiliser toute son attention et son esprit sur un point précis.",
-        "example": "Elle se concentre sur sa préparation aux examens.",
-        "transcription": "/sə kɔ̃.sɑ̃.tʁe/",
-        "preposition": "sur",
+        "definition": "Avoir ou demander un avis, un jugement ou une opinion.",
+        "example": "Que pensez-vous du nouveau système de travail ?",
+        "transcription": "/pɑ̃.se də/",
+        "preposition": "de",
         "prepositions": [
-          "sur"
+          "de"
         ],
-        "pattern": "se concentrer sur [un travail / une tâche]",
-        "common_mistake": "❌ Je me concentre à mes devoirs. ➜ ✅ Je me concentre sur mes devoirs.",
+        "pattern": "penser de [opinion sur quelqu'un / qqch]",
+        "common_mistake": "❌ Que pensez-vous à ce film ? ➜ ✅ Que pensez-vous de ce film ?",
         "slot_level": "B1",
         "review": false
       },
@@ -1208,14 +1198,6 @@
         ],
         "pattern": "sommer [quelqu'un] de [faire qqch]",
         "common_mistake": "❌ Il somme à l'accusé de parler. ➜ ✅ Il somme l'accusé de parler.",
-        "antonyms": [
-          "prier de",
-          "solliciter"
-        ],
-        "synonyms": [
-          "ordonner de",
-          "enjoindre de"
-        ],
         "derivatives": [
           "sommation (noun)"
         ],
@@ -1283,46 +1265,35 @@
         "review": false
       },
       "A2": {
-        "id": "fr:imaginer:verb",
-        "word": "imaginer",
+        "id": "fr:rappeler:verb",
+        "word": "rappeler",
         "level": "A2",
-        "definition": "Se représenter en esprit.",
-        "example": "J'imagine la scène.",
-        "transcription": "/i.ma.ʒi.ne/",
-        "emoji": "💭",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "imaginer [quelque chose]",
-        "common_mistake": "❌ J'imagine de la scène. ➜ ✅ J'imagine la scène.",
-        "antonyms": [
-          "observer"
-        ],
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:empecher:verb",
-        "word": "empêcher",
-        "level": "B1",
-        "definition": "Faire obstacle à une action ou à quelqu’un.",
-        "example": "La pluie m’empêche de sortir.",
-        "transcription": "/ɑ̃.pe.ʃe/",
+        "definition": "Faire revenir dans la mémoire de quelqu'un.",
+        "example": "Rappelle à ton frère d'acheter du pain.",
+        "transcription": "/ʁa.pə.le/",
+        "emoji": "📞",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "empêcher [quelqu’un] de [infinitif]",
-        "common_mistake": "❌ La pluie m’empêche sortir. ➜ ✅ La pluie m’empêche de sortir.",
-        "antonyms": [
-          "permettre",
-          "autoriser"
+        "pattern": "rappeler [qqch] à [qqn] / de [verbe]",
+        "common_mistake": "❌ Je rappelle à mon ami le rendez-vous (si infinitif) ➜ ✅ Je rappelle à mon ami de venir.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:manquer-de:verb",
+        "word": "manquer de",
+        "level": "B1",
+        "definition": "Pâtir d'une absence (de) OU faire ressentir son absence à quelqu'un (à).",
+        "example": "Ce projet manque de financement.",
+        "transcription": "/mɑ̃.ke də/",
+        "preposition": "de",
+        "prepositions": [
+          "de"
         ],
-        "synonyms": [
-          "bloquer",
-          "interdire"
-        ],
+        "pattern": "manquer de [qualité / temps] vs manquer à [personne]",
+        "common_mistake": "❌ Il manque à l'expérience nécessaire. ➜ ✅ Il manque d'expérience nécessaire.",
         "slot_level": "B1",
         "review": false
       },
@@ -1330,7 +1301,7 @@
         "id": "fr:temoigner:verb",
         "word": "témoigner",
         "level": "B2",
-        "definition": "Atteindre la preuve manifeste d'une qualité ou déposer en justice.",
+        "definition": "Attester ou révéler une qualité, ou déposer en justice.",
         "example": "Ces ruines témoignent de la grandeur passée de la cité.",
         "transcription": "/te.mwa.ɲe/",
         "preposition": "de",
@@ -1339,16 +1310,9 @@
         ],
         "pattern": "témoigner de [quelque chose] / témoigner en faveur de",
         "common_mistake": "❌ Ces faits témoignent sur la crise. ➜ ✅ Ces faits témoignent de la crise.",
-        "antonyms": [
-          "démentir",
-          "masquer"
-        ],
-        "synonyms": [
-          "attester de",
-          "révéler"
-        ],
         "derivatives": [
-          "témoignage (noun)"
+          "témoignage (noun)",
+          "témoin (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1377,7 +1341,7 @@
         "id": "fr:consister:verb",
         "word": "consister",
         "level": "B1",
-        "definition": "Avoir pour contenu ou objectif OU être composé de matériels ou de substances.",
+        "definition": "Avoir pour contenu ou objectif (à + infinitif) OU être composé de matériels ou de substances (en + nom).",
         "example": "Mon travail consiste à répondre aux demandes des clients.",
         "transcription": "/kɔ̃.sis.te/",
         "preposition": "à",
@@ -1442,14 +1406,6 @@
         ],
         "pattern": "renoncer à [quelque chose / verbe]",
         "common_mistake": "❌ Il a renoncé de participer au projet. ➜ ✅ Il a renoncé à participer au projet.",
-        "antonyms": [
-          "persister dans",
-          "maintenir"
-        ],
-        "synonyms": [
-          "abandonner",
-          "abdiquer"
-        ],
         "slot_level": "B1",
         "review": false
       },
@@ -1474,29 +1430,19 @@
         "review": false
       },
       "C1": {
-        "id": "fr:inciter:verb",
-        "word": "inciter",
-        "level": "B2",
-        "definition": "Pousser ou encourager vivement une personne à accomplir une action.",
-        "example": "La baisse des prix incite les clients à consommer.",
-        "transcription": "/ɛ̃.si.te/",
-        "preposition": "à",
+        "id": "fr:rappeler:verb",
+        "word": "rappeler",
+        "level": "A2",
+        "definition": "Faire revenir dans la mémoire de quelqu'un.",
+        "example": "Rappelle à ton frère d'acheter du pain.",
+        "transcription": "/ʁa.pə.le/",
+        "emoji": "📞",
+        "preposition": "de",
         "prepositions": [
-          "à"
+          "de"
         ],
-        "pattern": "inciter [quelqu'un] à [faire quelque chose]",
-        "common_mistake": "❌ La pub incite les gens de consommer. ➜ ✅ La pub incite les gens à consommer.",
-        "antonyms": [
-          "dissuader de",
-          "décourager de"
-        ],
-        "synonyms": [
-          "encourager à",
-          "pousser à"
-        ],
-        "derivatives": [
-          "incitation (noun)"
-        ],
+        "pattern": "rappeler [qqch] à [qqn] / de [verbe]",
+        "common_mistake": "❌ Je rappelle à mon ami le rendez-vous (si infinitif) ➜ ✅ Je rappelle à mon ami de venir.",
         "slot_level": "C1",
         "review": true
       },
@@ -1560,18 +1506,18 @@
         "review": false
       },
       "B1": {
-        "id": "fr:avoir-marre:verb",
-        "word": "avoir marre",
+        "id": "fr:empecher:verb",
+        "word": "empêcher",
         "level": "B1",
-        "definition": "Être exaspéré, fatigué ou lassé par une situation désagréable.",
-        "example": "J'en ai marre de la pluie constante !",
-        "transcription": "/a.vwaʁ maʁ/",
+        "definition": "Faire obstacle à une action ou à quelqu’un.",
+        "example": "La pluie m’empêche de sortir.",
+        "transcription": "/ɑ̃.pe.ʃe/",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "en avoir marre de [quelque chose / verbe]",
-        "common_mistake": "❌ J'en ai marre à attendre. ➜ ✅ J'en ai marre d'attendre.",
+        "pattern": "empêcher [quelqu’un] de [infinitif]",
+        "common_mistake": "❌ La pluie m’empêche sortir. ➜ ✅ La pluie m’empêche de sortir.",
         "slot_level": "B1",
         "review": false
       },
@@ -1592,18 +1538,22 @@
         "review": false
       },
       "C1": {
-        "id": "fr:veiller:verb",
-        "word": "veiller",
-        "level": "B1",
-        "definition": "Prendre soin de faire une action OU surveiller une personne.",
-        "example": "Veillez à bien fermer la porte à clé.",
-        "transcription": "/vɛ.je/",
-        "preposition": "à",
+        "id": "fr:s-interroger:verb",
+        "word": "s'interroger",
+        "level": "B2",
+        "definition": "Se poser à soi-même des questions et réfléchir mûrement.",
+        "example": "Les experts s'interrogent sur les causes du réchauffement.",
+        "transcription": "/s‿ɛ̃.te.ʁɔ.ʒe/",
+        "preposition": "sur",
         "prepositions": [
-          "à"
+          "sur"
         ],
-        "pattern": "veiller à [faire qqch] / veiller sur [garder]",
-        "common_mistake": "❌ Veillez de remplir le formulaire. ➜ ✅ Veillez à remplir le formulaire.",
+        "pattern": "s'interroger sur [une question / l'avenir]",
+        "common_mistake": "❌ Je m'interroge de cette décision. ➜ ✅ Je m'interroge sur cette décision.",
+        "derivatives": [
+          "interrogation (noun)",
+          "interrogateur (noun)"
+        ],
         "slot_level": "C1",
         "review": true
       },
@@ -1620,16 +1570,9 @@
         ],
         "pattern": "reprocher [qqch] à [qqn] / de [verbe]",
         "common_mistake": "❌ Il lui reproche pour son retard. ➜ ✅ Il lui reproche son retard (ou de être en retard).",
-        "antonyms": [
-          "féliciter de",
-          "louer pour"
-        ],
-        "synonyms": [
-          "blâmer pour",
-          "incriminer"
-        ],
         "derivatives": [
-          "reproche (noun)"
+          "reproche (noun)",
+          "reprochable (adjective)"
         ],
         "slot_level": "C2",
         "review": true
@@ -1702,33 +1645,23 @@
         ],
         "pattern": "incomber à [quelqu'un] de [faire qqch]",
         "common_mistake": "❌ Il incombe sur le maire de réagir. ➜ ✅ Il incombe au maire de réagir.",
-        "antonyms": [
-          "décharger"
-        ],
-        "synonyms": [
-          "revenir à",
-          "appartenir à"
-        ],
-        "derivatives": [
-          "incombance (noun)"
-        ],
         "slot_level": "B2",
         "review": false
       },
       "C1": {
-        "id": "fr:reparer:verb",
-        "word": "réparer",
+        "id": "fr:enlever:verb",
+        "word": "enlever",
         "level": "A2",
-        "definition": "Fixer quelque chose qui est cassé ou ne fonctionne pas.",
-        "example": "Il répare sa voiture.",
-        "transcription": "/ʁepaʁe/",
-        "emoji": "🔧",
+        "definition": "Retirer une chose de sa place.",
+        "example": "Enlève tes chaussures.",
+        "transcription": "/ɑ̃l.ve/",
+        "emoji": "🧥",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "réparer [objet]",
-        "common_mistake": "❌ Il répare de sa voiture. ➜ ✅ Il répare sa voiture.",
+        "pattern": "enlever [un vêtement]",
+        "common_mistake": "❌ Enlève de tes chaussures. ➜ ✅ Enlève tes chaussures.",
         "slot_level": "C1",
         "review": true
       },
@@ -1791,26 +1724,18 @@
         "review": false
       },
       "B1": {
-        "id": "fr:se-soucier:verb",
-        "word": "se soucier",
+        "id": "fr:se-debarrasser:verb",
+        "word": "se débarrasser",
         "level": "B1",
-        "definition": "Accorder de l'intérêt, de l'inquiétude ou de l'importance.",
-        "example": "Elle se soucie profondément du bien-être de ses animaux.",
-        "transcription": "/sə su.sje/",
+        "definition": "Se délivrer d'une chose encombrante ou d'une personne gênante.",
+        "example": "Il s'est débarrassé de ses vieux vêtements.",
+        "transcription": "/sə de.ba.ʁa.se/",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "se soucier de [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Il se soucie à l'opinion des gens. ➜ ✅ Il se soucie de l'opinion des gens.",
-        "antonyms": [
-          "se moquer de",
-          "négliger"
-        ],
-        "synonyms": [
-          "s'inquiéter de",
-          "se préoccuper de"
-        ],
+        "pattern": "se débarrasser de [quelque chose / quelqu'un]",
+        "common_mistake": "❌ Il se débarrasse à ses soucis. ➜ ✅ Il se débarrasse de ses soucis.",
         "slot_level": "B1",
         "review": false
       },
@@ -1827,15 +1752,9 @@
         ],
         "pattern": "s'abstenir de [commenter / agir]",
         "common_mistake": "❌ Il s'abstient à s'exprimer. ➜ ✅ Il s'abstient de s'exprimer.",
-        "antonyms": [
-          "s'engager dans"
-        ],
-        "synonyms": [
-          "se contenir",
-          "éviter de"
-        ],
         "derivatives": [
-          "abstention (noun)"
+          "abstention (noun)",
+          "abstentionniste (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1914,44 +1833,37 @@
         "review": false
       },
       "B1": {
-        "id": "fr:s-attacher:verb",
-        "word": "s'attacher",
+        "id": "fr:se-concentrer:verb",
+        "word": "se concentrer",
         "level": "B1",
-        "definition": "Éprouver de l'affection ou se consacrer avec fermeté à une tâche.",
-        "example": "Le petit garçon s'est vite attaché à son chiot.",
-        "transcription": "/s‿a.ta.ʃe/",
-        "preposition": "à",
+        "definition": "Mobiliser toute son attention et son esprit sur un point précis.",
+        "example": "Elle se concentre sur sa préparation aux examens.",
+        "transcription": "/sə kɔ̃.sɑ̃.tʁe/",
+        "preposition": "sur",
         "prepositions": [
-          "à"
+          "sur"
         ],
-        "pattern": "s'attacher à [quelqu'un / une valeur]",
-        "common_mistake": "❌ Il s'attache de ses souvenirs. ➜ ✅ Il s'attache à ses souvenirs.",
+        "pattern": "se concentrer sur [un travail / une tâche]",
+        "common_mistake": "❌ Je me concentre à mes devoirs. ➜ ✅ Je me concentre sur mes devoirs.",
         "slot_level": "B1",
         "review": false
       },
       "B2": {
-        "id": "fr:s-offenser:verb",
-        "word": "s'offenser",
+        "id": "fr:s-interroger:verb",
+        "word": "s'interroger",
         "level": "B2",
-        "definition": "Ressentir une injure ou une blessure d'amour-propre.",
-        "example": "Il s'est offensé de cette remarque pourtant anodine.",
-        "transcription": "/s‿o.fɑ̃.se/",
-        "preposition": "de",
+        "definition": "Se poser à soi-même des questions et réfléchir mûrement.",
+        "example": "Les experts s'interrogent sur les causes du réchauffement.",
+        "transcription": "/s‿ɛ̃.te.ʁɔ.ʒe/",
+        "preposition": "sur",
         "prepositions": [
-          "de"
+          "sur"
         ],
-        "pattern": "s'offenser de [une remarque / un comportement]",
-        "common_mistake": "❌ Il s'offense à la remarque. ➜ ✅ Il s'offense de la remarque.",
-        "antonyms": [
-          "passer outre",
-          "pardonner"
-        ],
-        "synonyms": [
-          "s'offusquer de",
-          "se vexer de"
-        ],
+        "pattern": "s'interroger sur [une question / l'avenir]",
+        "common_mistake": "❌ Je m'interroge de cette décision. ➜ ✅ Je m'interroge sur cette décision.",
         "derivatives": [
-          "offense (noun)"
+          "interrogation (noun)",
+          "interrogateur (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1989,6 +1901,10 @@
         ],
         "pattern": "nuire à [quelqu'un / quelque chose]",
         "common_mistake": "❌ Le stress nuit la santé. ➜ ✅ Le stress nuit à la santé.",
+        "derivatives": [
+          "nuisance (noun)",
+          "nuisible (adjective)"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -2015,62 +1931,51 @@
         "review": false
       },
       "A2": {
-        "id": "fr:essayer:verb",
-        "word": "essayer",
+        "id": "fr:enlever:verb",
+        "word": "enlever",
         "level": "A2",
-        "definition": "Mettre un vêtement pour vérifier sa taille.",
-        "example": "J'essaie de comprendre cette règle complexe.",
-        "transcription": "/e.sɛ.je/",
-        "emoji": "👗",
-        "preposition": "de",
+        "definition": "Retirer une chose de sa place.",
+        "example": "Enlève tes chaussures.",
+        "transcription": "/ɑ̃l.ve/",
+        "emoji": "🧥",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "essayer de [faire quelque chose]",
-        "common_mistake": "❌ J'essaie à parler français. ➜ ✅ J'essaie de parler français.",
+        "pattern": "enlever [un vêtement]",
+        "common_mistake": "❌ Enlève de tes chaussures. ➜ ✅ Enlève tes chaussures.",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:veiller:verb",
-        "word": "veiller",
+        "id": "fr:s-attacher:verb",
+        "word": "s'attacher",
         "level": "B1",
-        "definition": "Prendre soin de faire une action OU surveiller une personne.",
-        "example": "Veillez à bien fermer la porte à clé.",
-        "transcription": "/vɛ.je/",
+        "definition": "Éprouver de l'affection ou se consacrer avec fermeté à une tâche.",
+        "example": "Le petit garçon s'est vite attaché à son chiot.",
+        "transcription": "/s‿a.ta.ʃe/",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "veiller à [faire qqch] / veiller sur [garder]",
-        "common_mistake": "❌ Veillez de remplir le formulaire. ➜ ✅ Veillez à remplir le formulaire.",
+        "pattern": "s'attacher à [quelqu'un / une valeur]",
+        "common_mistake": "❌ Il s'attache de ses souvenirs. ➜ ✅ Il s'attache à ses souvenirs.",
         "slot_level": "B1",
         "review": false
       },
       "B2": {
-        "id": "fr:imputer:verb",
-        "word": "imputer",
+        "id": "fr:s-en-prendre:verb",
+        "word": "s'en prendre",
         "level": "B2",
-        "definition": "Attribuer la responsabilité d'un fait dommageable ou d'un coût à une personne.",
-        "example": "L'expert impute l'accident au mauvais entretien des freins.",
-        "transcription": "/ɛ̃.py.te/",
+        "definition": "Attaquer, critiquer ou rendre responsable injustement une personne.",
+        "example": "Il ne faut pas s'en prendre au messager pour les mauvaises nouvelles.",
+        "transcription": "/sɑ̃ pʁɑ̃dʁ/",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "imputer [une faute / des pertes] à [qqn]",
-        "common_mistake": "❌ Il impute la faute sur son adjoint. ➜ ✅ Il impute la faute à son adjoint.",
-        "antonyms": [
-          "disculper",
-          "blanchir"
-        ],
-        "synonyms": [
-          "attribuer à",
-          "mettre sur le compte de"
-        ],
-        "derivatives": [
-          "imputation (noun)"
-        ],
+        "pattern": "s'en prendre à [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Il s'en prend sur son collègue. ➜ ✅ Il s'en prend à son collègue.",
         "slot_level": "B2",
         "review": false
       },
@@ -2135,46 +2040,38 @@
         "review": false
       },
       "A2": {
-        "id": "fr:s-inquieter:verb",
-        "word": "s'inquiéter",
+        "id": "fr:imaginer:verb",
+        "word": "imaginer",
         "level": "A2",
-        "definition": "Ressentir de l'angoisse pour un sujet.",
-        "example": "Elle s'inquiète du retard de son train.",
-        "transcription": "/sɛ̃.kje.te/",
-        "emoji": "😟",
-        "preposition": "de",
+        "definition": "Se représenter en esprit.",
+        "example": "J'imagine la scène.",
+        "transcription": "/i.ma.ʒi.ne/",
+        "emoji": "💭",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "s'inquiéter de / pour [quelqu'un / qqch]",
-        "common_mistake": "❌ Elle s'inquiète à le problème. ➜ ✅ Elle s'inquiète du problème.",
+        "pattern": "imaginer [quelque chose]",
+        "common_mistake": "❌ J'imagine de la scène. ➜ ✅ J'imagine la scène.",
         "antonyms": [
-          "se détendre"
+          "observer"
         ],
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:conseiller:verb",
-        "word": "conseiller",
+        "id": "fr:s-interesser-a:verb",
+        "word": "s'intéresser à",
         "level": "B1",
-        "definition": "Donner un conseil à quelqu’un.",
-        "example": "Je conseille à Paul de partir plus tôt.",
-        "transcription": "/kɔ̃.sɛ.je/",
+        "definition": "Porter de la curiosité active et du goût pour un domaine.",
+        "example": "Elle s'intéresse à la recherche biomédicale.",
+        "transcription": "/s‿ɛ̃.te.ʁɛ.se a/",
         "preposition": "à",
         "prepositions": [
-          "à",
-          "de"
+          "à"
         ],
-        "pattern": "conseiller à [quelqu’un] de [infinitif]",
-        "common_mistake": "❌ Je conseille Paul de partir. ➜ ✅ Je conseille à Paul de partir.",
-        "antonyms": [
-          "déconseiller"
-        ],
-        "synonyms": [
-          "recommander",
-          "suggérer"
-        ],
+        "pattern": "s'intéresser à [un domaine / une personne]",
+        "common_mistake": "❌ Il s'intéresse de la politique. ➜ ✅ Il s'intéresse à la politique.",
         "slot_level": "B1",
         "review": false
       },
@@ -2193,7 +2090,7 @@
         "common_mistake": "❌ Il s'insurge à cette mesure. ➜ ✅ Il s'insurge contre cette mesure.",
         "derivatives": [
           "insurrection (noun)",
-          "insurgé (adjective)"
+          "insurgé (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -2211,33 +2108,30 @@
         ],
         "pattern": "s'enfuir de / hors de [un lieu]",
         "common_mistake": "❌ Il s'enfuit à la prison. ➜ ✅ Il s'enfuit de la prison.",
-        "antonyms": [
-          "rester",
-          "se rendre"
-        ],
-        "synonyms": [
-          "s'échapper de",
-          "déguerpir de"
-        ],
         "derivatives": [
-          "fuite (noun)"
+          "fuite (noun)",
+          "fuyard (noun)"
         ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "fr:se-baser:verb",
-        "word": "se baser",
-        "level": "B1",
-        "definition": "Fonder son raisonnement ou sa décision sur des éléments solides.",
-        "example": "Le juge se base sur des preuves tangibles pour trancher.",
-        "transcription": "/sə ba.ze/",
+        "id": "fr:s-interroger:verb",
+        "word": "s'interroger",
+        "level": "B2",
+        "definition": "Se poser à soi-même des questions et réfléchir mûrement.",
+        "example": "Les experts s'interrogent sur les causes du réchauffement.",
+        "transcription": "/s‿ɛ̃.te.ʁɔ.ʒe/",
         "preposition": "sur",
         "prepositions": [
           "sur"
         ],
-        "pattern": "se baser sur [faits / preuves / données]",
-        "common_mistake": "❌ Je me base à la loi. ➜ ✅ Je me base sur la loi.",
+        "pattern": "s'interroger sur [une question / l'avenir]",
+        "common_mistake": "❌ Je m'interroge de cette décision. ➜ ✅ Je m'interroge sur cette décision.",
+        "derivatives": [
+          "interrogation (noun)",
+          "interrogateur (noun)"
+        ],
         "slot_level": "C2",
         "review": true
       }
@@ -2266,39 +2160,35 @@
         "review": false
       },
       "A2": {
-        "id": "fr:souffrir:verb",
-        "word": "souffrir",
+        "id": "fr:essayer:verb",
+        "word": "essayer",
         "level": "A2",
-        "definition": "Éprouver de la douleur ou de la détresse.",
-        "example": "Ce patient souffre de migraines chroniques.",
-        "transcription": "/sufʁiʁ/",
-        "emoji": "🤕",
+        "definition": "Mettre un vêtement pour vérifier sa taille.",
+        "example": "J'essaie de comprendre cette règle complexe.",
+        "transcription": "/e.sɛ.je/",
+        "emoji": "👗",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "souffrir de [maladie / douleur]",
-        "common_mistake": "❌ Il souffre avec une maladie grave. ➜ ✅ Il souffre d'une maladie grave.",
+        "pattern": "essayer de [faire quelque chose]",
+        "common_mistake": "❌ J'essaie à parler français. ➜ ✅ J'essaie de parler français.",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:hesiter:verb",
-        "word": "hésiter",
+        "id": "fr:s-attendre:verb",
+        "word": "s'attendre",
         "level": "B1",
-        "definition": "Balancer entre deux décisions sans réussir à choisir.",
-        "example": "J’hésite à accepter cette offre.",
-        "transcription": "/ezitəʀ/",
+        "definition": "Prévoir un événement ou compter sur sa réalisation.",
+        "example": "Nous ne nous attendions pas à un tel succès.",
+        "transcription": "/s‿a.tɑ̃dʁ/",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "hésiter à [infinitif]",
-        "common_mistake": "❌ J’hésite de partir. ➜ ✅ J’hésite à partir.",
-        "derivatives": [
-          "hésitation (noun)",
-          "hésitant (adjective)"
-        ],
+        "pattern": "s'attendre à [quelque chose / verbe]",
+        "common_mistake": "❌ Je m'attends de voir mon ami. ➜ ✅ Je m'attends à voir mon ami.",
         "slot_level": "B1",
         "review": false
       },
@@ -2315,17 +2205,6 @@
         ],
         "pattern": "succomber à [une tentation / la maladie]",
         "common_mistake": "❌ Il a succombé de la maladie (mourir = succomber à). ➜ ✅ Il a succombé à la maladie.",
-        "antonyms": [
-          "résister à",
-          "surmonter"
-        ],
-        "synonyms": [
-          "céder à",
-          "fléchir sous"
-        ],
-        "derivatives": [
-          "succombement (noun)"
-        ],
         "slot_level": "B2",
         "review": false
       },
@@ -2342,15 +2221,9 @@
         ],
         "pattern": "s'abstenir de [commenter / agir]",
         "common_mistake": "❌ Il s'abstient à s'exprimer. ➜ ✅ Il s'abstient de s'exprimer.",
-        "antonyms": [
-          "s'engager dans"
-        ],
-        "synonyms": [
-          "se contenir",
-          "éviter de"
-        ],
         "derivatives": [
-          "abstention (noun)"
+          "abstention (noun)",
+          "abstentionniste (noun)"
         ],
         "slot_level": "C1",
         "review": true
@@ -2359,7 +2232,7 @@
         "id": "fr:veiller:verb",
         "word": "veiller",
         "level": "B1",
-        "definition": "Prendre soin de faire une action OU surveiller une personne.",
+        "definition": "Prendre soin de faire une action (à) OU surveiller une personne (sur).",
         "example": "Veillez à bien fermer la porte à clé.",
         "transcription": "/vɛ.je/",
         "preposition": "à",
@@ -2395,35 +2268,38 @@
         "review": false
       },
       "A2": {
-        "id": "fr:esperer:verb",
-        "word": "espérer",
+        "id": "fr:s-inquieter:verb",
+        "word": "s'inquiéter",
         "level": "A2",
-        "definition": "Attendre avec confiance une bonne chose.",
-        "example": "J'espère réussir mon examen avec mention.",
-        "transcription": "/ɛs.pe.ʁe/",
-        "emoji": "🤞",
-        "preposition": "none",
+        "definition": "Ressentir de l'angoisse pour un sujet.",
+        "example": "Elle s'inquiète du retard de son train.",
+        "transcription": "/sɛ̃.kje.te/",
+        "emoji": "😟",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "espérer [quelque chose / verbe]",
-        "common_mistake": "❌ J'espère de réussir. ➜ ✅ J'espère réussir.",
+        "pattern": "s'inquiéter de / pour [quelqu'un / qqch]",
+        "common_mistake": "❌ Elle s'inquiète à le problème. ➜ ✅ Elle s'inquiète du problème.",
+        "antonyms": [
+          "se détendre"
+        ],
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:se-baser:verb",
-        "word": "se baser",
+        "id": "fr:se-soucier:verb",
+        "word": "se soucier",
         "level": "B1",
-        "definition": "Fonder son raisonnement ou sa décision sur des éléments solides.",
-        "example": "Le juge se base sur des preuves tangibles pour trancher.",
-        "transcription": "/sə ba.ze/",
-        "preposition": "sur",
+        "definition": "Accorder de l'intérêt, de l'inquiétude ou de l'importance.",
+        "example": "Elle se soucie profondément du bien-être de ses animaux.",
+        "transcription": "/sə su.sje/",
+        "preposition": "de",
         "prepositions": [
-          "sur"
+          "de"
         ],
-        "pattern": "se baser sur [faits / preuves / données]",
-        "common_mistake": "❌ Je me base à la loi. ➜ ✅ Je me base sur la loi.",
+        "pattern": "se soucier de [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Il se soucie à l'opinion des gens. ➜ ✅ Il se soucie de l'opinion des gens.",
         "slot_level": "B1",
         "review": false
       },
@@ -2448,22 +2324,18 @@
         "review": false
       },
       "C1": {
-        "id": "fr:enseigner:verb",
-        "word": "enseigner",
-        "level": "A1",
-        "definition": "Transmettre des connaissances à un élève.",
-        "example": "Elle enseigne le français à des adultes.",
-        "transcription": "/ɑ̃.sɛ.ɲe/",
-        "emoji": "👨‍🏫",
-        "preposition": "à",
+        "id": "fr:se-debarrasser:verb",
+        "word": "se débarrasser",
+        "level": "B1",
+        "definition": "Se délivrer d'une chose encombrante ou d'une personne gênante.",
+        "example": "Il s'est débarrassé de ses vieux vêtements.",
+        "transcription": "/sə de.ba.ʁa.se/",
+        "preposition": "de",
         "prepositions": [
-          "à"
+          "de"
         ],
-        "pattern": "enseigner [quelque chose] à [quelqu’un]",
-        "common_mistake": "❌ Elle enseigne le français des adultes. ➜ ✅ Elle enseigne le français à des adultes.",
-        "antonyms": [
-          "apprendre"
-        ],
+        "pattern": "se débarrasser de [quelque chose / quelqu'un]",
+        "common_mistake": "❌ Il se débarrasse à ses soucis. ➜ ✅ Il se débarrasse de ses soucis.",
         "slot_level": "C1",
         "review": true
       },
@@ -2504,43 +2376,35 @@
         "review": false
       },
       "A2": {
-        "id": "fr:s-excuser:verb",
-        "word": "s'excuser",
+        "id": "fr:souffrir:verb",
+        "word": "souffrir",
         "level": "A2",
-        "definition": "Demander pardon pour une erreur.",
-        "example": "Je m'excuse de mon retard ce matin.",
-        "transcription": "/sɛks.ky.ze/",
-        "emoji": "🙏",
+        "definition": "Éprouver de la douleur ou de la détresse.",
+        "example": "Ce patient souffre de migraines chroniques.",
+        "transcription": "/sufʁiʁ/",
+        "emoji": "🤕",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "s'excuser de / pour [quelque chose]",
-        "common_mistake": "❌ Je m'excuse à le bruit. ➜ ✅ Je m'excuse du bruit.",
+        "pattern": "souffrir de [maladie / douleur]",
+        "common_mistake": "❌ Il souffre avec une maladie grave. ➜ ✅ Il souffre d'une maladie grave.",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:contribuer:verb",
-        "word": "contribuer",
+        "id": "fr:veiller:verb",
+        "word": "veiller",
         "level": "B1",
-        "definition": "Apporter sa part à une œuvre commune ou participer à un résultat.",
-        "example": "Le sport contribue à maintenir une bonne santé.",
-        "transcription": "/kɔ̃.tʁi.bɥe/",
+        "definition": "Prendre soin de faire une action (à) OU surveiller une personne (sur).",
+        "example": "Veillez à bien fermer la porte à clé.",
+        "transcription": "/vɛ.je/",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "contribuer à [quelque chose / verbe]",
-        "common_mistake": "❌ Il contribue de l'effort collectif. ➜ ✅ Il contribue à l'effort collectif.",
-        "antonyms": [
-          "nuire à",
-          "entraver"
-        ],
-        "synonyms": [
-          "participer à",
-          "concourir à"
-        ],
+        "pattern": "veiller à [faire qqch] / veiller sur [garder]",
+        "common_mistake": "❌ Veillez de remplir le formulaire. ➜ ✅ Veillez à remplir le formulaire.",
         "slot_level": "B1",
         "review": false
       },
@@ -2557,14 +2421,9 @@
         ],
         "pattern": "s'estimer [heureux / satisfait]",
         "common_mistake": "❌ Il s'estime d'être heureux. ➜ ✅ Il s'estime heureux.",
-        "antonyms": [
-          "se déprécier"
-        ],
-        "synonyms": [
-          "se considérer comme"
-        ],
         "derivatives": [
-          "estime (noun)"
+          "estime (noun)",
+          "estimable (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -2582,38 +2441,26 @@
         ],
         "pattern": "soumettre [qqch] à [qqn] / se soumettre à",
         "common_mistake": "❌ Il soumet son dossier devant le directeur. ➜ ✅ Il soumet son dossier au directeur.",
-        "antonyms": [
-          "s'affranchir de",
-          "rebeller"
-        ],
-        "synonyms": [
-          "présenter à",
-          "assujettir à"
-        ],
         "derivatives": [
-          "soumission (noun)"
+          "soumission (noun)",
+          "soumis (adjective)"
         ],
         "slot_level": "C1",
         "review": true
       },
       "C2": {
-        "id": "fr:continuer:verb",
-        "word": "continuer",
-        "level": "A2",
-        "definition": "Poursuivre ce qu'on a commencé.",
-        "example": "Le vent continue à souffler fort sur la côte.",
-        "transcription": "/kɔ̃.ti.nɥe/",
-        "emoji": "▶️",
+        "id": "fr:s-amuser:verb",
+        "word": "s'amuser",
+        "level": "B1",
+        "definition": "Passer du temps agréablement à accomplir un jeu ou un divertissement.",
+        "example": "Les enfants s'amusent à construire un château de sable.",
+        "transcription": "/s‿a.my.ze/",
         "preposition": "à",
         "prepositions": [
-          "à",
-          "de"
+          "à"
         ],
-        "pattern": "continuer à / de [faire quelque chose]",
-        "common_mistake": "❌ Continuez pour lire. ➜ ✅ Continuez à lire.",
-        "antonyms": [
-          "s'arrêter"
-        ],
+        "pattern": "s'amuser à [faire quelque chose]",
+        "common_mistake": "❌ Il s'amuse de jouer au ballon. ➜ ✅ Il s'amuse à jouer au ballon.",
         "slot_level": "C2",
         "review": true
       }
@@ -2641,35 +2488,35 @@
         "review": false
       },
       "A2": {
-        "id": "fr:feliciter:verb",
-        "word": "féliciter",
+        "id": "fr:esperer:verb",
+        "word": "espérer",
         "level": "A2",
-        "definition": "Complimenter quelqu'un pour un succès.",
-        "example": "Le directeur félicite l'équipe de son excellent travail.",
-        "transcription": "/fe.li.si.te/",
-        "emoji": "🎉",
-        "preposition": "de",
+        "definition": "Attendre avec confiance une bonne chose.",
+        "example": "J'espère réussir mon examen avec mention.",
+        "transcription": "/ɛs.pe.ʁe/",
+        "emoji": "🤞",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "féliciter [quelqu'un] de / pour [réussite]",
-        "common_mistake": "❌ Je félicite à mon ami pour son succès. ➜ ✅ Je félicite mon ami pour son succès.",
+        "pattern": "espérer [quelque chose / verbe]",
+        "common_mistake": "❌ J'espère de réussir. ➜ ✅ J'espère réussir.",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:se-rendre-compte:verb",
-        "word": "se rendre compte",
+        "id": "fr:se-baser:verb",
+        "word": "se baser",
         "level": "B1",
-        "definition": "Prendre conscience ou réaliser la portée d'une réalité.",
-        "example": "Il s'est rendu compte de son erreur un peu tard.",
-        "transcription": "/sə ʁɑ̃.dʁə kɔ̃t/",
-        "preposition": "de",
+        "definition": "Fonder son raisonnement ou sa décision sur des éléments solides.",
+        "example": "Le juge se base sur des preuves tangibles pour trancher.",
+        "transcription": "/sə bɑ.ze/",
+        "preposition": "sur",
         "prepositions": [
-          "de"
+          "sur"
         ],
-        "pattern": "se rendre compte de [quelque chose]",
-        "common_mistake": "❌ Je me rends compte sur le problème. ➜ ✅ Je me rends compte du problème.",
+        "pattern": "se baser sur [faits / preuves / données]",
+        "common_mistake": "❌ Je me base à la loi. ➜ ✅ Je me base sur la loi.",
         "slot_level": "B1",
         "review": false
       },
@@ -2686,13 +2533,6 @@
         ],
         "pattern": "s'ingérer dans [les affaires d'autrui]",
         "common_mistake": "❌ Il s'ingère à mes affaires. ➜ ✅ Il s'ingère dans mes affaires.",
-        "antonyms": [
-          "se tenir à l'écart de"
-        ],
-        "synonyms": [
-          "s'immiscer dans",
-          "se mêler de"
-        ],
         "derivatives": [
           "ingérence (noun)"
         ],
@@ -2700,50 +2540,35 @@
         "review": false
       },
       "C1": {
-        "id": "fr:descendre:verb",
-        "word": "descendre",
-        "level": "A1",
-        "definition": "Aller de haut en bas.",
-        "example": "Il descend du train à Lyon.",
-        "transcription": "/de.sɑ̃dʁ/",
-        "emoji": "⬇️",
-        "preposition": "de",
-        "prepositions": [
-          "de",
-          "à"
-        ],
-        "pattern": "descendre de [véhicule] / descendre à [étage]",
-        "common_mistake": "❌ Il descend le train. ➜ ✅ Il descend du train.",
-        "antonyms": [
-          "monter"
-        ],
-        "slot_level": "C1",
-        "review": true
-      },
-      "C2": {
-        "id": "fr:sommer:verb",
-        "word": "sommer",
+        "id": "fr:s-abstenir-de:verb",
+        "word": "s'abstenir de",
         "level": "B2",
-        "definition": "Exiger impérativement et officiellement d'une personne qu'elle s'exécute.",
-        "example": "Le juge somme l'accusé de dire la vérité.",
-        "transcription": "/sɔ.me/",
+        "definition": "Se retenir de manière délibérée d'exprimer un avis ou d'agir.",
+        "example": "L'avocat s'abstient de tout commentaire avant le procès.",
+        "transcription": "/s‿ap.stə.niʁ də/",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "sommer [quelqu'un] de [faire qqch]",
-        "common_mistake": "❌ Il somme à l'accusé de parler. ➜ ✅ Il somme l'accusé de parler.",
-        "antonyms": [
-          "prier de",
-          "solliciter"
+        "pattern": "s'abstenir de [tout commentaire / verbe]",
+        "common_mistake": "❌ Il s'abstient à intervenir dans le débat. ➜ ✅ Il s'abstient d'intervenir dans le débat.",
+        "slot_level": "C1",
+        "review": true
+      },
+      "C2": {
+        "id": "fr:enlever:verb",
+        "word": "enlever",
+        "level": "A2",
+        "definition": "Retirer une chose de sa place.",
+        "example": "Enlève tes chaussures.",
+        "transcription": "/ɑ̃l.ve/",
+        "emoji": "🧥",
+        "preposition": "none",
+        "prepositions": [
+          "none"
         ],
-        "synonyms": [
-          "ordonner de",
-          "enjoindre de"
-        ],
-        "derivatives": [
-          "sommation (noun)"
-        ],
+        "pattern": "enlever [un vêtement]",
+        "common_mistake": "❌ Enlève de tes chaussures. ➜ ✅ Enlève tes chaussures.",
         "slot_level": "C2",
         "review": true
       }
@@ -2770,22 +2595,19 @@
         "review": false
       },
       "A2": {
-        "id": "fr:reussir:verb",
-        "word": "réussir",
+        "id": "fr:s-excuser:verb",
+        "word": "s'excuser",
         "level": "A2",
-        "definition": "Obtenir un bon résultat dans une action.",
-        "example": "Elle a réussi à obtenir son permis de conduire.",
-        "transcription": "/ʁe.y.siʁ/",
-        "emoji": "🎉",
-        "preposition": "à",
+        "definition": "Demander pardon pour une erreur.",
+        "example": "Je m'excuse de mon retard ce matin.",
+        "transcription": "/sɛks.ky.ze/",
+        "emoji": "🙏",
+        "preposition": "de",
         "prepositions": [
-          "à"
+          "de"
         ],
-        "pattern": "réussir [examen] / réussir à [verbe]",
-        "common_mistake": "❌ Il a réussi de trouver une solution. ➜ ✅ Il a réussi à trouver une solution.",
-        "antonyms": [
-          "échouer"
-        ],
+        "pattern": "s'excuser de / pour [quelque chose]",
+        "common_mistake": "❌ Je m'excuse à le bruit. ➜ ✅ Je m'excuse du bruit.",
         "slot_level": "A2",
         "review": false
       },
@@ -2793,7 +2615,7 @@
         "id": "fr:consister:verb",
         "word": "consister",
         "level": "B1",
-        "definition": "Avoir pour contenu ou objectif OU être composé de matériels ou de substances.",
+        "definition": "Avoir pour contenu ou objectif (à + infinitif) OU être composé de matériels ou de substances (en + nom).",
         "example": "Mon travail consiste à répondre aux demandes des clients.",
         "transcription": "/kɔ̃.sis.te/",
         "preposition": "à",
@@ -2825,7 +2647,7 @@
         "id": "fr:temoigner:verb",
         "word": "témoigner",
         "level": "B2",
-        "definition": "Atteindre la preuve manifeste d'une qualité ou déposer en justice.",
+        "definition": "Attester ou révéler une qualité, ou déposer en justice.",
         "example": "Ces ruines témoignent de la grandeur passée de la cité.",
         "transcription": "/te.mwa.ɲe/",
         "preposition": "de",
@@ -2834,16 +2656,9 @@
         ],
         "pattern": "témoigner de [quelque chose] / témoigner en faveur de",
         "common_mistake": "❌ Ces faits témoignent sur la crise. ➜ ✅ Ces faits témoignent de la crise.",
-        "antonyms": [
-          "démentir",
-          "masquer"
-        ],
-        "synonyms": [
-          "attester de",
-          "révéler"
-        ],
         "derivatives": [
-          "témoignage (noun)"
+          "témoignage (noun)",
+          "témoin (noun)"
         ],
         "slot_level": "C1",
         "review": true
@@ -2861,14 +2676,6 @@
         ],
         "pattern": "se soucier de [quelqu'un / quelque chose]",
         "common_mistake": "❌ Il se soucie à l'opinion des gens. ➜ ✅ Il se soucie de l'opinion des gens.",
-        "antonyms": [
-          "se moquer de",
-          "négliger"
-        ],
-        "synonyms": [
-          "s'inquiéter de",
-          "se préoccuper de"
-        ],
         "slot_level": "C2",
         "review": true
       }
@@ -2892,19 +2699,19 @@
         "review": false
       },
       "A2": {
-        "id": "fr:epouser:verb",
-        "word": "épouser",
+        "id": "fr:feliciter:verb",
+        "word": "féliciter",
         "level": "A2",
-        "definition": "S'unir par le mariage avec une personne.",
-        "example": "Il va épouser sa fiancée en été.",
-        "transcription": "/e.pu.ze/",
-        "emoji": "💍",
-        "preposition": "none",
+        "definition": "Complimenter quelqu'un pour un succès.",
+        "example": "Le directeur félicite l'équipe de son excellent travail.",
+        "transcription": "/fe.li.si.te/",
+        "emoji": "🎉",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de"
         ],
-        "pattern": "épouser [quelqu'un]",
-        "common_mistake": "❌ Il a épousé avec son amie. ➜ ✅ Il a épousé son amie. (OU : Il s'est marié avec son amie.)",
+        "pattern": "féliciter [quelqu'un] de / pour [réussite]",
+        "common_mistake": "❌ Je félicite à mon ami pour son succès. ➜ ✅ Je félicite mon ami pour son succès.",
         "slot_level": "A2",
         "review": false
       },
@@ -2921,14 +2728,6 @@
         ],
         "pattern": "s'exposer à [un danger / une amende]",
         "common_mistake": "❌ Il s'expose de lourdes sanctions. ➜ ✅ Il s'expose à de lourdes sanctions.",
-        "antonyms": [
-          "se protéger de",
-          "se mettre à l'abri"
-        ],
-        "synonyms": [
-          "s'aventurer",
-          "risquer"
-        ],
         "slot_level": "B1",
         "review": false
       },
@@ -2947,7 +2746,7 @@
         "common_mistake": "❌ L'alarme s'enclenche à la nuit. ➜ ✅ L'alarme s'enclenche la nuit.",
         "derivatives": [
           "enclenchement (noun)",
-          "enclenché (adjective)"
+          "enclencheur (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -3008,60 +2807,57 @@
         "review": false
       },
       "A2": {
-        "id": "fr:sembler:verb",
-        "word": "sembler",
+        "id": "fr:reussir:verb",
+        "word": "réussir",
         "level": "A2",
-        "definition": "Donner l'impression d'être quelque chose.",
-        "example": "Il semble fatigué.",
-        "transcription": "/sɑ̃ble/",
-        "emoji": "🤔",
-        "preposition": "none",
+        "definition": "Obtenir un bon résultat dans une action.",
+        "example": "Elle a réussi à obtenir son permis de conduire.",
+        "transcription": "/ʁe.y.siʁ/",
+        "emoji": "🎉",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à"
         ],
-        "pattern": "sembler [adjectif / infinitif]",
-        "common_mistake": "Usage incorrect ➜ Il semble fatigué.",
+        "pattern": "réussir [examen] / réussir à [verbe]",
+        "common_mistake": "❌ Il a réussi de trouver une solution. ➜ ✅ Il a réussi à trouver une solution.",
+        "antonyms": [
+          "échouer"
+        ],
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:s-informer:verb",
-        "word": "s'informer",
+        "id": "fr:se-rendre-compte:verb",
+        "word": "se rendre compte",
         "level": "B1",
-        "definition": "Chercher à connaître des renseignements sur un fait.",
-        "example": "Elle s'informe des conditions d'inscription.",
-        "transcription": "/s‿ɛ̃.fɔʁ.me/",
+        "definition": "Prendre conscience ou réaliser la portée d'une réalité.",
+        "example": "Il s'est rendu compte de son erreur un peu tard.",
+        "transcription": "/sə ʁɑ̃.dʁə kɔ̃t/",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "s'informer de / sur [un sujet]",
-        "common_mistake": "❌ Il s'informe à la météo. ➜ ✅ Il s'informe de la météo (ou sur la météo).",
+        "pattern": "se rendre compte de [quelque chose]",
+        "common_mistake": "❌ Je me rends compte sur le problème. ➜ ✅ Je me rends compte du problème.",
         "slot_level": "B1",
         "review": false
       },
       "B2": {
-        "id": "fr:s-enquerir:verb",
-        "word": "s'enquérir",
+        "id": "fr:s-imposer:verb",
+        "word": "s'imposer",
         "level": "B2",
-        "definition": "Chercher à obtenir des nouvelles précises sur la situation de quelqu'un.",
-        "example": "Le médecin s'enquiert de la santé de son patient.",
-        "transcription": "/s‿ɑ̃.ke.ʁiʁ/",
-        "preposition": "de",
+        "definition": "Devenir une évidence incontournable ou faire accepter sa présence.",
+        "example": "Cette vérité s'impose à tous les esprits lucides.",
+        "transcription": "/s‿ɛ̃.po.ze/",
+        "preposition": "à",
         "prepositions": [
-          "de"
+          "à"
         ],
-        "pattern": "s'enquérir de [quelqu'un / la santé]",
-        "common_mistake": "❌ Il s'enquiert à la situation. ➜ ✅ Il s'enquiert de la situation.",
-        "antonyms": [
-          "délaisser"
-        ],
-        "synonyms": [
-          "s'informer de",
-          "se renseigner sur"
-        ],
+        "pattern": "s'imposer à [la mémoire / la société]",
+        "common_mistake": "❌ Cette évidence s'impose sur tous. ➜ ✅ Cette évidence s'impose à tous.",
         "derivatives": [
-          "enquête (noun)"
+          "imposition (noun)",
+          "imposant (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -3085,22 +2881,18 @@
         "review": true
       },
       "C2": {
-        "id": "fr:enseigner:verb",
-        "word": "enseigner",
-        "level": "A1",
-        "definition": "Transmettre des connaissances à un élève.",
-        "example": "Elle enseigne le français à des adultes.",
-        "transcription": "/ɑ̃.sɛ.ɲe/",
-        "emoji": "👨‍🏫",
+        "id": "fr:s-interesser-a:verb",
+        "word": "s'intéresser à",
+        "level": "B1",
+        "definition": "Porter de la curiosité active et du goût pour un domaine.",
+        "example": "Elle s'intéresse à la recherche biomédicale.",
+        "transcription": "/s‿ɛ̃.te.ʁɛ.se a/",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "enseigner [quelque chose] à [quelqu’un]",
-        "common_mistake": "❌ Elle enseigne le français des adultes. ➜ ✅ Elle enseigne le français à des adultes.",
-        "antonyms": [
-          "apprendre"
-        ],
+        "pattern": "s'intéresser à [un domaine / une personne]",
+        "common_mistake": "❌ Il s'intéresse de la politique. ➜ ✅ Il s'intéresse à la politique.",
         "slot_level": "C2",
         "review": true
       }
@@ -3124,62 +2916,51 @@
         "review": false
       },
       "A2": {
-        "id": "fr:se-plaindre:verb",
-        "word": "se plaindre",
+        "id": "fr:epouser:verb",
+        "word": "épouser",
         "level": "A2",
-        "definition": "Exprimer son mécontentement.",
-        "example": "Il se plaint de douleurs au dos.",
-        "transcription": "/sə.plɛ̃dʁ/",
-        "emoji": "🗣️",
-        "preposition": "de",
+        "definition": "S'unir par le mariage avec une personne.",
+        "example": "Il va épouser sa fiancée en été.",
+        "transcription": "/e.pu.ze/",
+        "emoji": "💍",
+        "preposition": "none",
         "prepositions": [
-          "de"
+          "none"
         ],
-        "pattern": "se plaindre de [quelqu'un / quelque chose]",
-        "common_mistake": "❌ Elle se plaint à la chaleur. ➜ ✅ Elle se plaint de la chaleur.",
+        "pattern": "épouser [quelqu'un]",
+        "common_mistake": "❌ Il a épousé avec son amie. ➜ ✅ Il a épousé son amie. (OU : Il s'est marié avec son amie.)",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:s-associer:verb",
-        "word": "s'associer",
+        "id": "fr:s-opposer:verb",
+        "word": "s'opposer",
         "level": "B1",
-        "definition": "Se joindre à d'autres personnes pour réaliser un projet commun.",
-        "example": "Il s'est associé à son ami pour créer une startup.",
-        "transcription": "/s‿a.sɔ.sje/",
+        "definition": "Se dresser contre une décision, une force ou une volonté.",
+        "example": "Les citoyens s'opposent à la fermeture de la gare.",
+        "transcription": "/s‿ɔ.po.ze/",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "s'associer à [quelqu'un / un projet]",
-        "common_mistake": "❌ Il s'associe avec le projet (s'associer à un projet). ➜ ✅ Il s'associe au projet.",
+        "pattern": "s'opposer à [une loi / une décision]",
+        "common_mistake": "❌ Il s'oppose contre la loi. ➜ ✅ Il s'oppose à la loi.",
         "slot_level": "B1",
         "review": false
       },
       "B2": {
-        "id": "fr:s-enfuir:verb",
-        "word": "s'enfuir",
+        "id": "fr:s-en-remettre:verb",
+        "word": "s'en remettre",
         "level": "B2",
-        "definition": "Quitter précipitamment un endroit pour échapper à un danger.",
-        "example": "Les prisonniers se sont enfuis de la cellule.",
-        "transcription": "/s‿ɑ̃.fɥiʁ/",
-        "preposition": "de",
+        "definition": "S'en confier totalement au jugement ou à la décision d'un tiers.",
+        "example": "Je m'en remets entièrement à votre sagesse pour décider.",
+        "transcription": "/sɑ̃ ʁə.mɛtʁ/",
+        "preposition": "à",
         "prepositions": [
-          "de"
+          "à"
         ],
-        "pattern": "s'enfuir de / hors de [un lieu]",
-        "common_mistake": "❌ Il s'enfuit à la prison. ➜ ✅ Il s'enfuit de la prison.",
-        "antonyms": [
-          "rester",
-          "se rendre"
-        ],
-        "synonyms": [
-          "s'échapper de",
-          "déguerpir de"
-        ],
-        "derivatives": [
-          "fuite (noun)"
-        ],
+        "pattern": "s'en remettre à [quelqu'un / la justice]",
+        "common_mistake": "❌ Il s'en remet sur le médecin. ➜ ✅ Il s'en remet au médecin.",
         "slot_level": "B2",
         "review": false
       },
@@ -3187,7 +2968,7 @@
         "id": "fr:suppleer:verb",
         "word": "suppléer",
         "level": "B2",
-        "definition": "Remplacer ce qui manque OU assurer temporairement la fonction d'une personne absente.",
+        "definition": "Remplacer ce qui manque (à + nom) OU remplacer provisoirement une personne (qqn).",
         "example": "L'expérience peut parfois suppléer aux diplômes.",
         "transcription": "/sy.ple.e/",
         "preposition": "à",
@@ -3198,7 +2979,7 @@
         "common_mistake": "❌ Cet outil supplée au directeur (pour remplacer une personne = suppléer le directeur). ➜ ✅ Cet outil supplée le directeur.",
         "derivatives": [
           "suppléance (noun)",
-          "suppléant (adjective)"
+          "suppléant (noun)"
         ],
         "slot_level": "C1",
         "review": true
@@ -3247,69 +3028,54 @@
         "review": false
       },
       "A2": {
-        "id": "fr:devoir:verb",
-        "word": "devoir",
+        "id": "fr:sembler:verb",
+        "word": "sembler",
         "level": "A2",
-        "definition": "Être tenu de payer de l'argent à quelqu'un.",
-        "example": "Je dois partir maintenant.",
-        "transcription": "/doˈvwaʁ/",
-        "emoji": "💸",
+        "definition": "Donner l'impression d'être quelque chose.",
+        "example": "Il semble fatigué.",
+        "transcription": "/sɑ̃ble/",
+        "emoji": "🤔",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "à"
+          "none"
         ],
-        "pattern": "devoir [verbe à l’infinitif] / devoir [somme/chose] à [quelqu’un]",
-        "common_mistake": "❌ Je dois de partir. ➜ ✅ Je dois partir.",
+        "pattern": "sembler [adjectif / infinitif]",
+        "common_mistake": "Usage incorrect ➜ Il semble fatigué.",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:s-adresser:verb",
-        "word": "s'adresser",
+        "id": "fr:s-associer:verb",
+        "word": "s'associer",
         "level": "B1",
-        "definition": "Porter la parole ou faire une démarche auprès d'une personne.",
-        "example": "Veuillez vous adresser au guichet numéro trois.",
-        "transcription": "/s‿a.dʁɛ.se/",
+        "definition": "Se joindre à d'autres personnes pour réaliser un projet commun.",
+        "example": "Il s'est associé à son ami pour créer une startup.",
+        "transcription": "/s‿a.sɔ.sje/",
         "preposition": "à",
         "prepositions": [
           "à"
         ],
-        "pattern": "s'adresser à [quelqu'un]",
-        "common_mistake": "❌ Il s'adresse vers le directeur. ➜ ✅ Il s'adresse au directeur.",
-        "antonyms": [
-          "ignorer"
-        ],
-        "synonyms": [
-          "parler à",
-          "solliciter"
-        ],
+        "pattern": "s'associer à [quelqu'un / un projet]",
+        "common_mistake": "❌ Il s'associe avec le projet (s'associer à un projet). ➜ ✅ Il s'associe au projet.",
         "slot_level": "B1",
         "review": false
       },
       "B2": {
-        "id": "fr:inciter:verb",
-        "word": "inciter",
+        "id": "fr:s-enfuir:verb",
+        "word": "s'enfuir",
         "level": "B2",
-        "definition": "Pousser ou encourager vivement une personne à accomplir une action.",
-        "example": "La baisse des prix incite les clients à consommer.",
-        "transcription": "/ɛ̃.si.te/",
-        "preposition": "à",
+        "definition": "Quitter précipitamment un endroit pour échapper à un danger.",
+        "example": "Les prisonniers se sont enfuis de la cellule.",
+        "transcription": "/s‿ɑ̃.fɥiʁ/",
+        "preposition": "de",
         "prepositions": [
-          "à"
+          "de"
         ],
-        "pattern": "inciter [quelqu'un] à [faire quelque chose]",
-        "common_mistake": "❌ La pub incite les gens de consommer. ➜ ✅ La pub incite les gens à consommer.",
-        "antonyms": [
-          "dissuader de",
-          "décourager de"
-        ],
-        "synonyms": [
-          "encourager à",
-          "pousser à"
-        ],
+        "pattern": "s'enfuir de / hors de [un lieu]",
+        "common_mistake": "❌ Il s'enfuit à la prison. ➜ ✅ Il s'enfuit de la prison.",
         "derivatives": [
-          "incitation (noun)"
+          "fuite (noun)",
+          "fuyard (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -3343,16 +3109,9 @@
         ],
         "pattern": "soumettre [qqch] à [qqn] / se soumettre à",
         "common_mistake": "❌ Il soumet son dossier devant le directeur. ➜ ✅ Il soumet son dossier au directeur.",
-        "antonyms": [
-          "s'affranchir de",
-          "rebeller"
-        ],
-        "synonyms": [
-          "présenter à",
-          "assujettir à"
-        ],
         "derivatives": [
-          "soumission (noun)"
+          "soumission (noun)",
+          "soumis (adjective)"
         ],
         "slot_level": "C2",
         "review": true
@@ -3378,38 +3137,37 @@
         "review": false
       },
       "A2": {
-        "id": "fr:rencontrer:verb",
-        "word": "rencontrer",
+        "id": "fr:se-plaindre:verb",
+        "word": "se plaindre",
         "level": "A2",
-        "definition": "Se trouver en présence de quelqu'un.",
-        "example": "J'ai rencontré mon ami par hasard au centre-ville.",
-        "transcription": "/ʁɑ̃.kɔ̃.tʁe/",
-        "emoji": "🤝",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "rencontrer [quelqu'un]",
-        "common_mistake": "❌ J'ai rencontré avec mon ami. ➜ ✅ J'ai rencontré mon ami.",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:feliciter:verb",
-        "word": "féliciter",
-        "level": "A2",
-        "definition": "Complimenter quelqu'un pour un succès.",
-        "example": "Le directeur félicite l'équipe de son excellent travail.",
-        "transcription": "/fe.li.si.te/",
-        "emoji": "🎉",
+        "definition": "Exprimer son mécontentement.",
+        "example": "Il se plaint de douleurs au dos.",
+        "transcription": "/sə.plɛ̃dʁ/",
+        "emoji": "🗣️",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "féliciter [quelqu'un] de / pour [réussite]",
-        "common_mistake": "❌ Je félicite à mon ami pour son succès. ➜ ✅ Je félicite mon ami pour son succès.",
+        "pattern": "se plaindre de [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Elle se plaint à la chaleur. ➜ ✅ Elle se plaint de la chaleur.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:s-adresser:verb",
+        "word": "s'adresser",
+        "level": "B1",
+        "definition": "Porter la parole ou faire une démarche auprès d'une personne.",
+        "example": "Veuillez vous adresser au guichet numéro trois.",
+        "transcription": "/s‿a.dʁe.se/",
+        "preposition": "à",
+        "prepositions": [
+          "à"
+        ],
+        "pattern": "s'adresser à [quelqu'un]",
+        "common_mistake": "❌ Il s'adresse vers le directeur. ➜ ✅ Il s'adresse au directeur.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
         "id": "fr:aspirer:verb",
@@ -3426,7 +3184,7 @@
         "common_mistake": "❌ Il aspire de devenir directeur. ➜ ✅ Il aspire à devenir directeur.",
         "derivatives": [
           "aspiration (noun)",
-          "aspirant (adjective)"
+          "aspirant (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -3445,13 +3203,6 @@
         ],
         "pattern": "conseiller à [quelqu’un] de [infinitif]",
         "common_mistake": "❌ Je conseille Paul de partir. ➜ ✅ Je conseille à Paul de partir.",
-        "antonyms": [
-          "déconseiller"
-        ],
-        "synonyms": [
-          "recommander",
-          "suggérer"
-        ],
         "slot_level": "C1",
         "review": true
       },
@@ -3468,15 +3219,9 @@
         ],
         "pattern": "s'abstenir de [commenter / agir]",
         "common_mistake": "❌ Il s'abstient à s'exprimer. ➜ ✅ Il s'abstient de s'exprimer.",
-        "antonyms": [
-          "s'engager dans"
-        ],
-        "synonyms": [
-          "se contenir",
-          "éviter de"
-        ],
         "derivatives": [
-          "abstention (noun)"
+          "abstention (noun)",
+          "abstentionniste (noun)"
         ],
         "slot_level": "C2",
         "review": true
@@ -3501,36 +3246,37 @@
         "review": false
       },
       "A2": {
-        "id": "fr:recevoir:verb",
-        "word": "recevoir",
+        "id": "fr:devoir:verb",
+        "word": "devoir",
         "level": "A2",
-        "definition": "Obtenir quelque chose qui vous est donné ou présenté.",
-        "example": "J’ai reçu une lettre de ma sœur.",
-        "transcription": "/ʁəsəvwaʁ/",
-        "emoji": "📩",
+        "definition": "Être tenu de payer de l'argent à quelqu'un.",
+        "example": "Je dois partir maintenant.",
+        "transcription": "/doˈvwaʁ/",
+        "emoji": "💸",
         "preposition": "none",
         "prepositions": [
           "none",
-          "de"
+          "à"
         ],
-        "pattern": "recevoir [quelque chose] de [quelqu’un]",
-        "common_mistake": "❌ Recevoir par mon ami. ➜ ✅ Recevoir de mon ami.",
+        "pattern": "devoir [verbe à l’infinitif] / devoir [somme/chose] à [quelqu’un]",
+        "common_mistake": "❌ Je dois de partir. ➜ ✅ Je dois partir.",
         "slot_level": "A2",
         "review": false
       },
       "B1": {
-        "id": "fr:se-promener:verb",
-        "word": "se promener",
+        "id": "fr:conseiller:verb",
+        "word": "conseiller",
         "level": "B1",
-        "definition": "Faire une promenade pour le plaisir.",
-        "example": "Nous nous promenons dans le parc tous les dimanches.",
-        "transcription": "/sə pʀɔmɛnəʀ/",
-        "preposition": "dans",
+        "definition": "Donner un conseil à quelqu’un.",
+        "example": "Je conseille à Paul de partir plus tôt.",
+        "transcription": "/kɔ̃.sɛ.je/",
+        "preposition": "à",
         "prepositions": [
-          "dans"
+          "à",
+          "de"
         ],
-        "pattern": "se promener dans / à [lieu]",
-        "common_mistake": "❌ Nous nous promenons à le parc. ➜ ✅ Nous nous promenons au parc (ou dans le parc).",
+        "pattern": "conseiller à [quelqu’un] de [infinitif]",
+        "common_mistake": "❌ Je conseille Paul de partir. ➜ ✅ Je conseille à Paul de partir.",
         "slot_level": "B1",
         "review": false
       },
@@ -3547,17 +3293,6 @@
         ],
         "pattern": "s'adonner à [une passion / un vice]",
         "common_mistake": "❌ Il s'adonne de la lecture. ➜ ✅ Il s'adonne à la lecture.",
-        "antonyms": [
-          "renoncer à",
-          "délaisser"
-        ],
-        "synonyms": [
-          "se livrer à",
-          "s'adonner à"
-        ],
-        "derivatives": [
-          "adonnement (noun)"
-        ],
         "slot_level": "B2",
         "review": false
       },
@@ -3574,6 +3309,10 @@
         ],
         "pattern": "nuire à [quelqu'un / quelque chose]",
         "common_mistake": "❌ Le stress nuit la santé. ➜ ✅ Le stress nuit à la santé.",
+        "derivatives": [
+          "nuisance (noun)",
+          "nuisible (adjective)"
+        ],
         "slot_level": "C1",
         "review": true
       },
@@ -3618,58 +3357,51 @@
         "review": false
       },
       "A2": {
-        "id": "fr:se-passer:verb",
-        "word": "se passer",
+        "id": "fr:rencontrer:verb",
+        "word": "rencontrer",
         "level": "A2",
-        "definition": "Arriver, avoir lieu.",
-        "example": "Elle ne peut plus se passer de son ordinateur.",
-        "transcription": "/sə pɑse/",
-        "emoji": "⚡",
-        "preposition": "de",
-        "prepositions": [
-          "de"
-        ],
-        "pattern": "se passer de [quelque chose / quelqu'un]",
-        "common_mistake": "❌ Je ne peux pas me passer à mon café. ➜ ✅ Je ne peux pas me passer de mon café.",
-        "slot_level": "A2",
-        "review": false
-      },
-      "B1": {
-        "id": "fr:sembler:verb",
-        "word": "sembler",
-        "level": "A2",
-        "definition": "Donner l'impression d'être quelque chose.",
-        "example": "Il semble fatigué.",
-        "transcription": "/sɑ̃ble/",
-        "emoji": "🤔",
+        "definition": "Se trouver en présence de quelqu'un.",
+        "example": "J'ai rencontré mon ami par hasard au centre-ville.",
+        "transcription": "/ʁɑ̃.kɔ̃.tʁe/",
+        "emoji": "🤝",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "sembler [adjectif / infinitif]",
-        "common_mistake": "Usage incorrect ➜ Il semble fatigué.",
+        "pattern": "rencontrer [quelqu'un]",
+        "common_mistake": "❌ J'ai rencontré avec mon ami. ➜ ✅ J'ai rencontré mon ami.",
+        "slot_level": "A2",
+        "review": false
+      },
+      "B1": {
+        "id": "fr:s-amuser:verb",
+        "word": "s'amuser",
+        "level": "B1",
+        "definition": "Passer du temps agréablement à accomplir un jeu ou un divertissement.",
+        "example": "Les enfants s'amusent à construire un château de sable.",
+        "transcription": "/s‿a.my.ze/",
+        "preposition": "à",
+        "prepositions": [
+          "à"
+        ],
+        "pattern": "s'amuser à [faire quelque chose]",
+        "common_mistake": "❌ Il s'amuse de jouer au ballon. ➜ ✅ Il s'amuse à jouer au ballon.",
         "slot_level": "B1",
-        "review": true
+        "review": false
       },
       "B2": {
-        "id": "fr:se-mefier:verb",
-        "word": "se méfier",
+        "id": "fr:se-feliciter:verb",
+        "word": "se féliciter",
         "level": "B2",
-        "definition": "Demeurer vigilant face à un risque de tromperie.",
-        "example": "Elle se méfie des promesses trop belles.",
-        "transcription": "/sə me.fje/",
+        "definition": "Exprimer une grande satisfaction personnelle ou se réjouir d'un bon résultat.",
+        "example": "Le ministre se félicite du succès des négociations de paix.",
+        "transcription": "/sə fe.li.si.te/",
         "preposition": "de",
         "prepositions": [
           "de"
         ],
-        "pattern": "se méfier de [la fraude]",
-        "common_mistake": "❌ Se méfier sur les arnaques. ➜ ✅ Se méfier des arnaques.",
-        "antonyms": [
-          "faire confiance à"
-        ],
-        "synonyms": [
-          "être vigilant envers"
-        ],
+        "pattern": "se féliciter de [quelque chose / verbe]",
+        "common_mistake": "❌ Le maire se félicite pour le projet (se féliciter de). ➜ ✅ Le maire se félicite du projet.",
         "slot_level": "B2",
         "review": false
       },
@@ -3707,15 +3439,9 @@
         ],
         "pattern": "tendre à [un objectif / une évolution]",
         "common_mistake": "❌ Les prix tendent de baisser. ➜ ✅ Les prix tendent à baisser.",
-        "antonyms": [
-          "s'éloigner de"
-        ],
-        "synonyms": [
-          "viser à",
-          "aspirer à"
-        ],
         "derivatives": [
-          "tension (noun)"
+          "tension (noun)",
+          "tendance (noun)"
         ],
         "slot_level": "C2",
         "review": true

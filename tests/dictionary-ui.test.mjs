@@ -1124,6 +1124,30 @@ test('regional usage notes are visible without a sibling entry', async () => {
 });
 
 
+test('selecting an autocomplete suggestion loads the full entry', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-search-input', { timeout: 20000 });
+
+    await page.fill('.cosy-dict-search-input', 'easy');
+    await page.locator('.cosy-dict-autocomplete-item').first().click();
+    const definitions = page.locator('.cosy-dict-card.is-expanded .cosy-dict-definitions li');
+    await definitions.first().waitFor({ timeout: 10000 });
+    assert.ok(await definitions.count() > 0, 'the selected suggestion renders its definitions');
+    assert.doesNotMatch(
+      await page.locator('.cosy-dict-card.is-expanded .cosy-dict-expanded-details').innerText(),
+      /Fetching full definition|loading/i
+    );
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
 test('dictionary pages link to the language COSYtools tools and to the matching entry tool', async () => {
   const { base, close } = await startStaticServer(ROOT);
   const browser = await chromium.launch({ headless: true });

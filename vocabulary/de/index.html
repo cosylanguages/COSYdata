@@ -7,6 +7,12 @@
   <title>Deutsches Wörterbuch &amp; Sprachdaten — COSYdata</title>
   <meta name="description" content="Durchsuchen Sie das deutsche Wörterbuch mit GERS-Stufen, Definitionen und Aussprachen in COSYdata." />
   <link rel="canonical" href="https://cosylanguages.github.io/COSYdata/vocabulary/de/" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#a63b2b" />
+  <meta name="application-name" content="Deutsch" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Deutsch" />
+  <link rel="apple-touch-icon" href="../../images/app-icons/de-192.png" />
   <link rel="icon" href="../../images/cosylanguages-192.png" type="image/png" sizes="192x192" />
 
   <!-- Open Graph -->
@@ -27,6 +33,7 @@
   <link rel="stylesheet" href="../../shared/dictionary-ui.css" />
   <link rel="stylesheet" href="../../shared/vendor/css/ecosystem-strip.css?v=20261202-3">
   <link rel="stylesheet" href="../../shared/handmade.css" />
+  <link rel="stylesheet" href="../../shared/pwa.css" />
 </head>
 <body>
   <button type="button" class="cosy-theme-fab" data-cosy-theme-toggle data-keep-label aria-label="Switch theme">Theme</button>
@@ -42,6 +49,7 @@
     import { initDictionaryUI } from '../../shared/dictionary-ui.js';
     initDictionaryUI('#dictionary-app', { lang: 'de', baseUrl: '../../' });
   </script>
+  <script type="module" src="../../shared/pwa.js"></script>
   <script src="../../shared/vendor/js/ecosystem-strip.js?v=20261202-3" defer></script>
   <script src="../../shared/handmade.js" defer></script>
 </body>

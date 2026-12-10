@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 46279 |
+| Entries scanned | 47589 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 0 |
 | Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 1923 |
-| Strings with many unknown words | 15954 |
+| Strings with above-level content words | 1792 |
+| Strings with many unknown words | 14841 |
 | Sentences above the level length limit | 8 |
 
 ## By language
@@ -31,14 +31,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | ba | 2100 | 0 | 0 | 0 | 0 | 14 | 1444 | 0 |
 | br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
 | cv | 654 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| de | 2598 | 0 | 0 | 0 | 0 | 18 | 21 | 0 |
-| el | 3358 | 0 | 0 | 0 | 0 | 37 | 2578 | 0 |
-| en | 14067 | 0 | 0 | 0 | 0 | 1276 | 76 | 1 |
+| de | 2550 | 0 | 0 | 0 | 0 | 6 | 3 | 0 |
+| el | 3355 | 0 | 0 | 0 | 0 | 37 | 2573 | 0 |
+| en | 13859 | 0 | 0 | 0 | 0 | 1242 | 77 | 1 |
 | es | 2314 | 0 | 0 | 0 | 0 | 130 | 760 | 1 |
-| fr | 5980 | 0 | 0 | 0 | 0 | 59 | 10 | 0 |
+| fr | 5993 | 0 | 0 | 0 | 0 | 50 | 6 | 0 |
 | hy | 1362 | 0 | 0 | 0 | 0 | 5 | 1630 | 0 |
-| it | 4335 | 0 | 0 | 0 | 0 | 267 | 3008 | 3 |
-| ka | 948 | 0 | 0 | 0 | 0 | 0 | 933 | 0 |
+| it | 4030 | 0 | 0 | 0 | 0 | 191 | 2854 | 3 |
+| ka | 2809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | pt | 2282 | 0 | 0 | 0 | 0 | 85 | 821 | 0 |
 | ru | 3568 | 0 | 0 | 0 | 0 | 32 | 4186 | 0 |
 | tt | 2129 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -59,9 +59,6 @@ None.
 
 Accepted exceptions:
 - `ru:stavit-tochki-nad-i:idiom` (The Latin i is part of the idiom.)
-- `el:in-dubio-pro-reo:noun` (Latin legal maxim quoted in a C2 law example.)
-- `el:nulla-poena-sine-lege:noun` (Latin legal maxim quoted in a C2 law example.)
-- `el:ne-bis-in-idem:noun` (Latin legal maxim quoted in a C2 law example.)
 - `ru:in-dubio-pro-reo:noun` (Latin legal maxim quoted in a C2 law example.)
 - `ru:nulla-poena-sine-lege:noun` (Latin legal maxim quoted in a C2 law example.)
 - `ru:ne-bis-in-idem:noun` (Latin legal maxim quoted in a C2 law example.)
@@ -101,19 +98,7 @@ A string is listed when it has at least two content words above the entry level 
 - `de:rechnen:verb (A1, definitions)`: Mathematische Aufgaben lösen. [aufgaben:A2, losen:B1]
 - `de:zaehlen:verb (A1, definitions)`: Nummern der Reihe nach nennen oder eine Menge ermitteln. [nummern:A2, nennen:A2]
 - `de:rufen:verb (A1, definitions)`: Mit lauter Stimme nach jemandem verlangen. [stimme:A2, verlangen:B1]
-- `de:krank:adjective (A1, definitions)`: Leidet an einer Krankheit oder fühlt sich unwohl. [leidet:B1, krankheit:B1]
-- `de:dank:noun (A1, definitions)`: Ausdruck der Anerkennung für eine erhaltene Hilfe oder ein Geschenk. [anerkennung:B2, hilfe:A2]
-- `de:interesse:noun (A1, definitions)`: Aufmerksamkeit oder Neugier für ein Thema oder eine Sache. [neugier:A2, thema:A2, sache:A2]
-- `de:lust:noun (A1, definitions)`: Verlangen oder Wunsch nach etwas Gemütlichem oder Leckerem. [verlangen:B1, gemutlichem:A2, leckerem:A2]
-- `de:achten:verb (A1, examples)`: Beim Einkaufen achtet sie immer auf die Qualität. [einkaufen:A2, qualitat:B1]
-- `de:einverstanden-sein:verb (A1, definitions)`: Eine Entscheidung oder Meinung zustimmend akzeptieren. [entscheidung:B1, meinung:B1]
-- `de:interessieren:verb (A1, examples)`: Er interessiert sich sehr für Geschichte. [interessiert:A2, geschichte:A2]
-- `de:traeumen:verb (A1, definitions)`: Im Schlaf oder in Gedanken Sehnsucht nach etwas haben. [gedanken:B1, sehnsucht:A2]
-- `de:traeumen:verb (A1, examples)`: Ich träume oft von einer langen Reise um die Welt. [langen:A2, welt:A2]
-- `de:zusammenpassen:verb (A1, examples)`: Diese zwei Farben passen sehr gut zusammen. [farben:A2, passen:A2]
-- `de:zusammenpassen:verb (A1, examples)`: Das Hemd passt nicht mit dieser Krawatte zusammen. [passt:A2, krawatte:A2]
 - `de:nase:noun (A1, definitions)`: Ein Teil des Gesichts zum Riechen. [gesichts:A2, riechen:A2]
-- `de:abhaengen:verb (A2, definitions)`: Von Bedingungen oder Entscheidungen bestimmt werden. [bedingungen:B1, entscheidungen:B1, bestimmt:B1]
 - `el:mathaino:verb (A1, definitions)`: αποκτώ γνώσεις [αποκτω:A2, γνωσεις:B1]
 - `el:didasko:verb (A1, definitions)`: μεταδίδω γνώσεις σε άλλους [μεταδιδω:A2, γνωσεις:B1]
 - `el:akyrono:verb (A1, definitions)`: ματαιώνω μια προγραμματισμένη ενέργεια [ματαιωνω:A2, ενεργεια:B1]
@@ -151,37 +136,49 @@ A string is listed when it has at least two content words above the entry level 
 - `el:epivallo:verb (B1, definitions)`: Υποχρεώνω κάποιον να δεχτεί έναν κανόνα ή ποινή. [υποχρεωνω:C2, ποινη:B2]
 - `el:epivallo:verb (B1, examples)`: Ο δικαστής επέβαλε πρόστιμο. [δικαστης:B2, προστιμο:B2]
 - `el:stochevo:verb (B1, examples)`: Η πολιτική στοχεύει στην ανάπτυξη. [πολιτικη:B2, αναπτυξη:B2]
-- `en:arrive:verb (A1, definitions)`: to reach a destination place [reach:A2, destination:A2]
-- `en:begin:verb (A1, definitions)`: to start an activity task [activity:A2, task:A2]
-- `en:born:verb (A1, definitions)`: to come into life birth [life:A2, birth:A2]
+- `en:lie-down:phrase (A1, definitions)`: to rest in a flat position [rest:A2, position:B1]
 - `en:break:verb (A1, definitions)`: to separate into pieces by force [separate:A2, force:A2]
-- `en:care:verb (A1, definitions)`: to feel concern or interest for someone or something [concern:A2, interest:A2]
-- `en:choose:verb (A1, definitions)`: to select from options [select:A2, options:B1]
-- `en:click:verb (A1, examples)`: Double-click the file icon. [double:B1, file:A2]
-- `en:cost:verb (A1, definitions)`: to require payment of price [require:B1, payment:A2]
-- `en:delete:verb (A1, definitions)`: to remove text or computer file [remove:B1, file:A2]
-- `en:drink:verb (A1, definitions)`: to swallow liquid into body [swallow:A2, liquid:A2]
-- `en:enjoy:verb (A1, definitions)`: to get pleasure from activity [pleasure:A2, activity:A2]
+- `en:learn:verb (A1, definitions)`: to gain knowledge skill study [gain:B1, knowledge:A2, skill:A2]
+- `en:speak:verb (A1, definitions)`: to express words out loud [express:A2, loud:A2]
+- `en:think:verb (A1, definitions)`: to use mind to consider [mind:A2, consider:B1]
+- `en:move:verb (A1, definitions)`: to change position or location [position:B1, location:A2]
+- `en:wake:verb (A1, definitions)`: to become awake from sleep [become:A2, awake:A2]
 - `en:find:verb (A1, definitions)`: to discover something after searching [discover:B1, searching:A2]
+- `en:grow:verb (A1, definitions)`: to increase size or develop [increase:A2, develop:B1]
+- `en:choose:verb (A1, definitions)`: to select from options [select:A2, options:B1]
+- `en:plan:verb (A1, definitions)`: to arrange actions in advance [arrange:A2, actions:A2, advance:A2]
+- `en:cost:verb (A1, definitions)`: to require payment of price [require:B1, payment:A2]
+- `en:stop:verb (A1, definitions)`: to end an action or movement [action:A2, movement:C1]
+- `en:know:verb (A1, definitions)`: to hold facts in mind [facts:A2, mind:A2]
+- `en:love:verb (A1, definitions)`: to feel strong deep affection [deep:A2, affection:B1]
+- `en:hate:verb (A1, definitions)`: to dislike something very strongly [dislike:A2, strongly:A2]
+- `en:drink:verb (A1, definitions)`: to swallow liquid into body [swallow:A2, liquid:A2]
+- `en:sleep:verb (A1, definitions)`: to rest your body and mind with your eyes closed at night [rest:A2, mind:A2]
+- `en:begin:verb (A1, definitions)`: to start an activity task [activity:A2, task:A2]
 - `en:finish:verb (A1, definitions)`: to complete a task or lesson [complete:B1, task:A2]
+- `en:wait:verb (A1, definitions)`: to stay until event happens [event:A2, happens:A2]
+- `en:arrive:verb (A1, definitions)`: to reach a destination place [reach:A2, destination:A2]
+- `en:enjoy:verb (A1, definitions)`: to get pleasure from activity [pleasure:A2, activity:A2]
+- `en:born:verb (A1, definitions)`: to come into life birth [life:A2, birth:A2]
+- `en:print:verb (A1, examples)`: He printed his boarding pass. [boarding:A2, pass:A2]
+- `en:delete:verb (A1, definitions)`: to remove text or computer file [remove:B1, file:A2]
+- `en:click:verb (A1, examples)`: Double-click the file icon. [double:B1, file:A2]
+- `en:care:verb (A1, definitions)`: to feel concern or interest for someone or something [concern:A2, interest:A2]
 - `en:fit:verb (A1, examples)`: These shoes fit my feet perfectly. [shoes:A2, perfectly:A2]
 - `en:fit:verb (A1, examples)`: These new shoes fit me perfectly. [shoes:A2, perfectly:A2]
-- `en:grow:verb (A1, definitions)`: to increase size or develop [increase:A2, develop:B1]
-- `en:hate:verb (A1, definitions)`: to dislike something very strongly [dislike:A2, strongly:A2]
-- `en:help:noun (A1, definitions)`: assistance or support given to someone [assistance:A2, support:A2]
-- `en:know:verb (A1, definitions)`: to hold facts in mind [facts:A2, mind:A2]
-- `en:learn:verb (A1, definitions)`: to gain knowledge skill study [gain:B1, knowledge:A2, skill:A2]
-- `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
-- `en:let:verb (A1, examples)`: Please let me check your identity card at the gate. [identity:A2, gate:A2]
-- `en:lie-down:phrase (A1, definitions)`: to rest in a flat position [rest:A2, position:B1]
-- `en:look:noun (A1, definitions)`: an act of directing your eyes toward something [act:A2, directing:A2]
-- `en:love:verb (A1, definitions)`: to feel strong deep affection [deep:A2, affection:B1]
-- `en:move:verb (A1, definitions)`: to change position or location [position:B1, location:A2]
-- `en:plan:verb (A1, definitions)`: to arrange actions in advance [arrange:A2, actions:A2, advance:A2]
-- `en:print:verb (A1, examples)`: He printed his boarding pass. [boarding:A2, pass:A2]
 - `en:raise:verb (A1, examples)`: The campaign raised awareness of workplace mental health. [campaign:A2, awareness:B1, workplace:B1, mental:B1, health:B1]
 - `en:show:verb (A1, definitions)`: to allow something to be seen; display [allow:A2, display:A2]
-- `en:sleep:verb (A1, definitions)`: to rest your body and mind with your eyes closed at night [rest:A2, mind:A2]
+- `en:smell:verb (A1, definitions)`: to perceive or notice a scent using your nose [perceive:B1, notice:A2]
+- `en:help:noun (A1, definitions)`: assistance or support given to someone [assistance:A2, support:A2]
+- `en:look:noun (A1, definitions)`: an act of directing your eyes toward something [act:A2, directing:A2]
+- `en:let:verb (A1, definitions)`: to allow or permit someone to do something [allow:A2, permit:A2]
+- `en:let:verb (A1, examples)`: Please let me check your identity card at the gate. [identity:A2, gate:A2]
+- `en:clean-the-house:noun (A1, definitions)`: removing dirt from home [removing:B1, dirt:B1]
+- `en:cook-dinner:noun (A1, definitions)`: the activity of preparing an evening meal [activity:A2, preparing:A2]
+- `en:take-out-the-trash:phrase (A1, definitions)`: the act of carrying garbage outside the house [act:A2, garbage:A2]
+- `en:walk:verb (A1, definitions)`: to move on foot at a regular speed [regular:A2, speed:A2]
+- `en:touch:verb (A1, definitions)`: to put hand on a surface or item [surface:B1, item:A2]
+- `en:fly:verb (A1, definitions)`: to move through air using wings [air:A2, wings:A2]
 
 ### 3.2 Strings with many unknown words
 
