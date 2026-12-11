@@ -12,12 +12,39 @@ export type LanguageCode =
 export type GrammaticalForm =
   | 'noun' | 'verb' | 'adjective' | 'adverb' | 'pronoun' | 'preposition'
   | 'postposition' | 'conjunction' | 'interjection' | 'phrase' | 'number'
-  | 'determiner' | 'article' | 'particle' | 'phrasal_verb' | 'idiom'
-  | 'expression' | 'prefix' | 'suffix';
+  | 'determiner' | 'particle' | 'phrasal_verb' | 'idiom';
 
 export type Countability = 'countable' | 'uncountable' | 'pluralia_tantum' | 'invariable';
 
 export type Gender = 'masculine' | 'feminine' | 'neuter';
+
+export type DeterminerType =
+  | 'article' | 'demonstrative' | 'possessive' | 'quantifier'
+  | 'interrogative' | 'relative' | 'indefinite';
+
+export interface Morphology {
+  determiner_type?: DeterminerType;
+  definiteness?: 'definite' | 'indefinite';
+  gender?: Gender | 'common' | 'plural';
+  number?: 'singular' | 'plural';
+  case?: 'nominative' | 'accusative' | 'dative' | 'genitive';
+  contraction?: {
+    preposition: string;
+    article: string;
+  };
+  governs_case?: string | string[];
+  case_forms?: Record<string, string>;
+  person_forms?: {
+    sg1?: string;
+    sg2?: string;
+    sg3?: string;
+    sg3m?: string;
+    sg3f?: string;
+    pl1?: string;
+    pl2?: string;
+    pl3?: string;
+  };
+}
 
 export type Register = 'formal' | 'neutral' | 'informal';
 
@@ -32,26 +59,38 @@ export interface VocabularyDerivative {
 }
 
 /**
+ * Per-CEFR-level content for a vocabulary entry.
+ */
+export interface CefrView {
+  definitions: string[];
+  examples?: string[];
+  usage_note?: string;
+  valency?: string[];
+}
+
+/**
  * Vocabulary Entry Model
  */
 export interface VocabEntry {
   id: string;
   language: LanguageCode;
   word: string;
-  form: GrammaticalForm;
+  form?: GrammaticalForm;
+  unit_type?: string;
+  pos?: string;
+  morphology?: Morphology;
   level: CEFRLevel;
-  levels?: CEFRLevel[];
+  introduced_at: CEFRLevel;
+  cefr_views: Partial<Record<CEFRLevel, CefrView>>;
   sense?: string;
   sense_label?: string;
   theme: string;
   sub_theme?: string;
   secondary_themes?: string[];
-  domain?: string;
   transcription?: string;
   transcription_variants?: Record<string, string>;
+  valency?: string[];
   emoji?: string;
-  definitions?: string[];
-  examples?: string[];
   synonyms?: string[];
   antonyms?: string[];
   see_also?: string[];

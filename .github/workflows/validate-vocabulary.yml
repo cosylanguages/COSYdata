@@ -85,6 +85,9 @@ jobs:
       - name: Test Data Integrity
         run: npm run test:integrity
 
+      - name: Test Language Folder Placement
+        run: npm run test:language-folders
+
       - name: Test Derivatives
         run: npm run test:derivatives
 

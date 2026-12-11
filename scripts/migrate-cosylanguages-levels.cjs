@@ -167,6 +167,7 @@ function main() {
 
     const { entry, filePath } = matches[0];
     const existingLevels = new Set([
+      ...Object.keys(entry.cefr_views || {}),
       ...(Array.isArray(entry.levels) ? entry.levels : []),
       ...(entry.level ? [entry.level] : [])
     ]);
@@ -178,16 +179,33 @@ function main() {
       continue;
     }
 
-    const levelsChanged = !Array.isArray(entry.levels) ||
-      orderedLevels.length !== entry.levels.length ||
-      orderedLevels.some((level, index) => level !== entry.levels[index]);
+    const currentLevels = Object.keys(entry.cefr_views || {})
+      .sort((a, b) => levelOrder.indexOf(a) - levelOrder.indexOf(b));
+    const levelsChanged = orderedLevels.length !== currentLevels.length ||
+      orderedLevels.some((level, index) => level !== currentLevels[index]);
 
     if (!levelsChanged) {
       alreadyRepresented++;
       continue;
     }
 
-    entry.levels = orderedLevels;
+    const views = { ...(entry.cefr_views || {}) };
+    const template = views[entry.level] || views[entry.introduced_at] || Object.values(views)[0] ||
+      (Array.isArray(entry.definitions) ? { definitions: entry.definitions, examples: entry.examples } : null);
+    if (!template) {
+      missing++;
+      continue;
+    }
+    for (const level of orderedLevels) {
+      if (!views[level]) views[level] = { ...template };
+    }
+    const orderedViews = {};
+    for (const level of orderedLevels) {
+      if (views[level]) orderedViews[level] = views[level];
+    }
+    entry.cefr_views = orderedViews;
+    entry.introduced_at = orderedLevels[0];
+    delete entry.levels;
     entry.updated = new Date().toISOString().slice(0, 10);
     changedEntries++;
     changedFiles.add(filePath);

@@ -20,8 +20,12 @@ let entriesCount = 0;
 // page renders this catalogue, including the rules that found nothing: a clean
 // rule is information too.
 const RULES = {
-  'missing-definitions': 'The entry has no definitions field.',
-  'missing-examples': 'The entry has no examples field.',
+  'missing-definitions': 'The entry has no definitions field in a CEFR view.',
+  'missing-examples': 'The entry has no examples field in a CEFR view.',
+  'missing-cefr-views': 'The entry has no cefr_views object.',
+  'invalid-cefr-views': 'The cefr_views field is not an object of CEFR views.',
+  'missing-introduced-at': 'The entry has no introduced_at field.',
+  'invalid-introduced-at': 'The introduced_at field is not a CEFR level.',
   'empty-definitions': 'The definitions array is empty.',
   'empty-examples': 'The examples array is empty.',
   'definition-too-short': 'A definition is shorter than two characters.',
@@ -47,6 +51,10 @@ const RULES = {
 const SCHEMA_CODE_BY_ERROR = {
   missingDefinitions: 'missing-definitions',
   missingExamples: 'missing-examples',
+  missingCefrViews: 'missing-cefr-views',
+  invalidCefrViews: 'invalid-cefr-views',
+  missingIntroducedAt: 'missing-introduced-at',
+  invalidIntroducedAt: 'invalid-introduced-at',
   emptyDefinitions: 'empty-definitions',
   emptyExamples: 'empty-examples',
   shortDefinition: 'definition-too-short',
@@ -132,26 +140,36 @@ function addFinding(findings, code, subject, detail) {
 }
 
 function mapSchemaError(err) {
+  const viewMatch = /^\/cefr_views\/([A-Z0-9]+)\/(definitions|examples)/.exec(err.instancePath || '');
   if (err.keyword === 'required') {
+    if (err.params && err.params.missingProperty === 'cefr_views') return SCHEMA_CODE_BY_ERROR.missingCefrViews;
+    if (err.params && err.params.missingProperty === 'introduced_at') return SCHEMA_CODE_BY_ERROR.missingIntroducedAt;
     if (err.params && err.params.missingProperty === 'definitions') return SCHEMA_CODE_BY_ERROR.missingDefinitions;
     if (err.params && err.params.missingProperty === 'examples') return SCHEMA_CODE_BY_ERROR.missingExamples;
     return null;
   }
-  if (err.keyword === 'minItems' && err.instancePath === '/definitions') return SCHEMA_CODE_BY_ERROR.emptyDefinitions;
-  if (err.keyword === 'minItems' && err.instancePath === '/examples') return SCHEMA_CODE_BY_ERROR.emptyExamples;
-  if (err.keyword === 'minLength' && err.instancePath.startsWith('/definitions/')) return SCHEMA_CODE_BY_ERROR.shortDefinition;
-  if (err.keyword === 'minLength' && err.instancePath.startsWith('/examples/')) return SCHEMA_CODE_BY_ERROR.shortExample;
+  if (err.keyword === 'minItems' && viewMatch) {
+    return viewMatch[2] === 'definitions' ? SCHEMA_CODE_BY_ERROR.emptyDefinitions : SCHEMA_CODE_BY_ERROR.emptyExamples;
+  }
+  if (err.keyword === 'minLength' && viewMatch) {
+    return viewMatch[2] === 'definitions' ? SCHEMA_CODE_BY_ERROR.shortDefinition : SCHEMA_CODE_BY_ERROR.shortExample;
+  }
   if (err.keyword === 'pattern' && err.instancePath === '/id') return SCHEMA_CODE_BY_ERROR.invalidId;
   if (err.keyword === 'enum' && err.instancePath === '/form') return SCHEMA_CODE_BY_ERROR.invalidForm;
+  if (err.keyword === 'enum' && err.instancePath === '/introduced_at') return SCHEMA_CODE_BY_ERROR.invalidIntroducedAt;
   if (err.keyword === 'pattern' && err.instancePath === '/emoji') return SCHEMA_CODE_BY_ERROR.invalidEmoji;
   if (err.keyword === 'not' && err.instancePath === '/transcription') return SCHEMA_CODE_BY_ERROR.transcriptionPlaceholder;
   if (err.keyword === 'type') {
-    if (err.instancePath === '/definitions') return 'invalid-definitions';
-    if (err.instancePath === '/examples') return 'invalid-examples';
+    if (err.instancePath === '/cefr_views') return SCHEMA_CODE_BY_ERROR.invalidCefrViews;
+    if (err.instancePath === '/introduced_at') return SCHEMA_CODE_BY_ERROR.invalidIntroducedAt;
+    if (viewMatch) return viewMatch[2] === 'definitions' ? 'invalid-definitions' : 'invalid-examples';
     if (err.instancePath === '/id') return SCHEMA_CODE_BY_ERROR.invalidId;
     if (err.instancePath === '/form') return SCHEMA_CODE_BY_ERROR.invalidForm;
     if (err.instancePath === '/emoji') return SCHEMA_CODE_BY_ERROR.invalidEmoji;
     if (err.instancePath === '/transcription') return 'invalid-transcription';
+  }
+  if ((err.keyword === 'propertyNames' || err.keyword === 'additionalProperties') && (err.instancePath === '/cefr_views' || err.instancePath.startsWith('/cefr_views/'))) {
+    return SCHEMA_CODE_BY_ERROR.invalidCefrViews;
   }
   return null;
 }
@@ -188,7 +206,7 @@ function collectFindings(entries) {
 
     const id = String(entry.id || '');
     const idParts = id.split(':');
-    if (idParts.length === 3 && idParts[2] !== entry.form) {
+    if (entry.form && idParts.length === 3 && idParts[2] !== entry.form) {
       addFinding(
         findings,
         'id-form-mismatch',
@@ -197,19 +215,23 @@ function collectFindings(entries) {
       );
     }
 
-    if (Array.isArray(entry.definitions)) {
-      const word = normalizeText(entry.word || '');
-      if (word && entry.definitions.some((d) => normalizeText(d) === word)) {
-        addFinding(findings, 'definition-equals-word', id, `definition repeats '${entry.word}'`);
-      } else if (word && entry.definitions.some((d) => definitionRestatesWord(d, entry.word))) {
-        addFinding(findings, 'definition-contains-word', id, `definition contains '${entry.word}'`);
+    const word = normalizeText(entry.word || '');
+    const views = entry.cefr_views && typeof entry.cefr_views === 'object' && !Array.isArray(entry.cefr_views)
+      ? Object.entries(entry.cefr_views)
+      : [];
+    for (const [level, view] of views) {
+      if (Array.isArray(view.definitions)) {
+        if (word && view.definitions.some((d) => normalizeText(d) === word)) {
+          addFinding(findings, 'definition-equals-word', id, `definition repeats '${entry.word}' at ${level}`);
+        } else if (word && view.definitions.some((d) => definitionRestatesWord(d, entry.word))) {
+          addFinding(findings, 'definition-contains-word', id, `definition contains '${entry.word}' at ${level}`);
+        }
       }
-    }
-
-    if (Array.isArray(entry.examples) && entry.examples.some((ex) => {
-      return TEMPLATE_EXAMPLE_PATTERNS.some((re) => re.test(String(ex).trim()));
-    })) {
-      addFinding(findings, 'template-example', id, 'example uses a fixed template sentence');
+      if (Array.isArray(view.examples) && view.examples.some((ex) => {
+        return TEMPLATE_EXAMPLE_PATTERNS.some((re) => re.test(String(ex).trim()));
+      })) {
+        addFinding(findings, 'template-example', id, `example uses a fixed template sentence at ${level}`);
+      }
     }
 
     const transcription = typeof entry.transcription === 'string' ? entry.transcription.trim() : '';
@@ -246,7 +268,7 @@ function collectFindings(entries) {
       }
     }
 
-    const duplicateKey = [entry.language, entry.word, entry.form, entry.sense || ''].join('\u0000');
+    const duplicateKey = [entry.language, entry.word, entry.form || entry.unit_type || entry.pos || '', entry.sense || ''].join('\u0000');
     if (!wordFormSense.has(duplicateKey)) wordFormSense.set(duplicateKey, []);
     wordFormSense.get(duplicateKey).push(id);
   }

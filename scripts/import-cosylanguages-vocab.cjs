@@ -278,27 +278,6 @@ function toTargetEntry(item, usedIds, knownThemes) {
   // gender is only valid on nouns; the schema forbids it elsewhere.
   if (item.form === 'noun' && src.gender) out.gender = String(src.gender);
 
-  // domain is constrained to a fixed set; drop anything outside it.
-  const DOMAINS = new Set([
-    'general', 'travelling', 'travel', 'relocation', 'spoken',
-    'exam_preparation', 'exam', 'professional', 'general_adjectives'
-  ]);
-  const FRENCH_DOMAIN_LABELS = {
-    general: 'Général',
-    travelling: 'Voyage',
-    travel: 'Voyage',
-    relocation: 'Installation',
-    spoken: 'Oral',
-    exam_preparation: "Préparation d'examen",
-    exam: 'Examen',
-    professional: 'Professionnel',
-    general_adjectives: 'Adjectifs généraux'
-  };
-  const domain = String(src.domain || '').toLowerCase().trim();
-  if (DOMAINS.has(domain)) {
-    out.domain = item.language === 'fr' ? FRENCH_DOMAIN_LABELS[domain] : domain;
-  }
-
   // The schema requires countability for every noun, with no needs_review waiver, and
   // a plural_form for countable nouns at A1-B1. Use the source values when valid;
   // otherwise default to countable and mark the entry needs_review so a human confirms.
@@ -330,8 +309,13 @@ function toTargetEntry(item, usedIds, knownThemes) {
     }
   }
   if (Array.isArray(src.examples)) examples.push(...src.examples.map(String));
-  if (defs.length) out.definitions = defs;
-  if (examples.length) out.examples = examples;
+  const view = {};
+  if (defs.length) view.definitions = defs;
+  if (examples.length) view.examples = examples;
+  if (view.definitions) {
+    out.cefr_views = { [out.level]: view };
+    out.introduced_at = out.level;
+  }
 
   out.updated = new Date().toISOString().slice(0, 10);
   return out;

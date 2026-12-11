@@ -8,14 +8,13 @@
     "id",
     "word",
     "language",
-    "form",
-    "definitions",
-    "examples"
+    "cefr_views",
+    "introduced_at"
   ],
   "properties": {
     "id": {
       "type": "string",
-      "pattern": "^[a-z]{2}:[a-z0-9]+(?:-[a-z0-9]+)*:(noun|verb|adjective|adverb|phrase|idiom|proverb|preposition|pronoun|determiner|conjunction|interjection|expression|number|article|postposition|particle|phrasal_verb|prefix|suffix)$"
+      "pattern": "^[a-z]{2}:[a-z0-9]+(?:-[a-z0-9]+)*:(noun|verb|adjective|adverb|phrase|idiom|proverb|preposition|pronoun|determiner|conjunction|interjection|expression|number|article|postposition|particle|phrasal_verb)$"
     },
     "word": {
       "type": "string",
@@ -40,32 +39,95 @@
         "determiner",
         "conjunction",
         "interjection",
-        "expression",
         "number",
-        "article",
         "postposition",
         "particle",
-        "phrasal_verb",
-        "prefix",
-        "suffix"
+        "phrasal_verb"
       ]
     },
-    "definitions": {
-      "type": "array",
-      "minItems": 1,
-      "items": {
-        "type": "string",
-        "minLength": 2
+    "morphology": {
+      "type": "object",
+      "properties": {
+        "determiner_type": {
+          "type": "string",
+          "enum": ["article", "demonstrative", "possessive", "quantifier", "interrogative", "relative", "indefinite"]
+        },
+        "definiteness": {
+          "type": "string",
+          "enum": ["definite", "indefinite"]
+        },
+        "gender": {
+          "type": "string",
+          "enum": ["masculine", "feminine", "neuter", "common", "plural"]
+        },
+        "number": {
+          "type": "string",
+          "enum": ["singular", "plural"]
+        },
+        "case": {
+          "type": "string",
+          "enum": ["nominative", "accusative", "dative", "genitive"]
+        },
+        "contraction": {
+          "type": "object",
+          "required": ["preposition", "article"],
+          "properties": {
+            "preposition": { "type": "string" },
+            "article": { "type": "string" }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "cefr_views": {
+      "type": "object",
+      "propertyNames": {
+        "enum": ["A1", "A2", "B1", "B2", "C1", "C2"]
+      },
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["definitions", "examples"],
+        "properties": {
+          "definitions": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 2
+            }
+          },
+          "examples": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 2
+            }
+          },
+          "usage_note": {
+            "type": "string"
+          },
+          "valency": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "additionalProperties": false
       }
     },
-    "examples": {
-      "type": "array",
-      "minItems": 1,
-      "items": {
-        "type": "string",
-        "minLength": 2
-      }
+    "introduced_at": {
+      "type": "string",
+      "enum": ["A1", "A2", "B1", "B2", "C1", "C2"]
     },
+    "definitions": false,
+    "examples": false,
+    "usage_note": false,
     "transcription": {
       "type": "string",
       "not": {

@@ -23,6 +23,13 @@ const completeEntry = {
   language: 'en',
   form: 'idiom',
   level: 'B1',
+  introduced_at: 'B1',
+  cefr_views: {
+    B1: {
+      definitions: ['Reveal a secret.'],
+      examples: ['She spilled the beans about the party.'],
+    },
+  },
   emoji: '🫘',
   transcription: '/spɪl ðə biːnz/',
   no_antonym: true,
@@ -43,6 +50,8 @@ const base = {
   language: 'en',
   form: 'noun',
   level: 'A1',
+  introduced_at: 'A1',
+  cefr_views: { A1: { definitions: ['A trial or examination.'] } },
 };
 
 function findingsFor(entries) {
@@ -63,6 +72,23 @@ test('isMultiword detects multiword units', () => {
 test('expectedPos maps number to numeral', () => {
   assert.equal(expectedPos('number'), 'numeral');
   assert.equal(expectedPos('noun'), 'noun');
+});
+
+test('does not flag a formless formula for pos/form mismatch', () => {
+  const results = findingsFor([{
+    ...base,
+    id: 'en:let-s:expression',
+    word: "let's",
+    form: undefined,
+    level: 'A2',
+    introduced_at: 'A2',
+    pos: 'verb',
+    unit_type: 'formula',
+    cefr_views: { A2: { definitions: ['Used to make a suggestion involving yourself and others.'], examples: ["Let's go to the park together."], valency: ['+ bare infinitive'] } },
+  }]);
+  assert.deepEqual(results.posFormMismatch, []);
+  assert.deepEqual(results.singleWordPhrase, []);
+  assert.deepEqual(results.singleWordIdiom, []);
 });
 
 test('flags an unclassified single-token phrase and allows a classified formula', () => {
@@ -143,6 +169,31 @@ test('the schema accepts the new unit-model fields', () => {
   assert.equal(validateEntry(completeEntry), true, JSON.stringify(validateEntry.errors));
   assert.equal(validateEntry({ ...completeEntry, form: 'proverb', pos: 'sentence', unit_type: 'proverb' }), true, JSON.stringify(validateEntry.errors));
   assert.equal(validateEntry({ ...completeEntry, register: 'slang' }), true, JSON.stringify(validateEntry.errors));
+});
+
+test('the schema accepts a formless formula with view valency', () => {
+  const formula = {
+    id: 'en:let-s:expression',
+    word: "let's",
+    language: 'en',
+    level: 'A2',
+    introduced_at: 'A2',
+    cefr_views: {
+      A2: {
+        definitions: ['Used to make a suggestion involving yourself and others.'],
+        examples: ["Let's go to the park together."],
+        valency: ['+ bare infinitive'],
+      },
+    },
+    transcription: '/lets/',
+    emoji: '🤝',
+    no_antonym: true,
+    theme: 'communication',
+    sub_theme: 'greetings',
+    pos: 'verb',
+    unit_type: 'formula',
+  };
+  assert.equal(validateEntry(formula), true, JSON.stringify(validateEntry.errors));
 });
 
 test('the schema rejects invalid unit-model values', () => {

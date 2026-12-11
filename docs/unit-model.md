@@ -9,9 +9,10 @@ The machine-readable definition is `schemas/vocabulary.schema.json`. The report-
 
 ## Core distinction: `form`, `pos`, `unit_type`
 
-- `form` is the entry kind used by the UI, indexes and IDs. It stays the primary field.
+- `form` is the entry kind used by the UI, indexes and IDs. It stays the primary field for ordinary words. A formula may omit `form`, set `unit_type: "formula"` and use `pos` as its syntactic anchor.
 - `pos` is the grammatical category of the whole unit.
 - `unit_type` is the structural type of a multiword unit.
+- Formless determiners use `pos: "determiner"`, `unit_type: "word"`, no `form`, and `morphology` (`determiner_type`, `definiteness`, `gender`, `number`, `case`, optional `contraction`).
 
 For a single word, `pos` normally equals `form`. The exception is `form: number`, whose `pos`
 is `numeral`.
@@ -23,13 +24,14 @@ is `numeral`.
 | `en:spill-the-beans:idiom` | `idiom` | `verb` | `idiom` |
 | `en:better-late-than-never:proverb` | `proverb` | `sentence` | `proverb` |
 | `en:thank-you:phrase` | `phrase` | `interjection` | `formula` |
+| `en:let-s:expression` | — | `verb` | `formula` |
 | `en:however:adverb` | `adverb` | `adverb` | `connector` |
 | `en:ouch:interjection` | `interjection` | `interjection` | `word` |
 
 Rules:
 
-- `pos` is required for `phrase`, `idiom`, `proverb`, `phrasal_verb`, `expression`,
-  `interjection`, and for any multiword unit.
+- `pos` is required for `phrase`, `idiom`, `proverb`, `phrasal_verb`, `interjection`,
+  for any multiword unit, and for any formless formula.
 - `unit_type` is required for any multiword unit.
 - Do not use `form: idiom` for a phrasal verb, a proverb, a formula or a plain collocation.
 - Single-word interjections use `form: interjection`, `pos: interjection` and
@@ -38,6 +40,7 @@ Rules:
   `unit_type: formula`, and adverbial phrases such as `all'angolo` remain `form: phrase`
   with `pos: adverb` and `unit_type: collocation`.
 - Add `proverb` to `form` when the unit is a proverb; use `unit_type: proverb` as well.
+- A formula may omit `form`; use `unit_type: "formula"` and `pos` as the syntactic anchor. For `let's`, `pos` is `verb` and the active `cefr_views[level]` carries `valency: ["+ bare infinitive"]`.
 
 ## Verbs
 
@@ -84,6 +87,20 @@ entry is not a citation infinitive; the UI then leaves it unchanged. Fixed sente
 `Can I`, `You should` or `It's necessary` are `form: phrase`, `pos: sentence`,
 `unit_type: formula`; they never receive `to`.
 
+## Postpositions
+
+Postpositions are formless units: `pos: "postposition"`, `unit_type: "word"` for a single word and `unit_type: "phrase"` for a multiword postposition. Do not set `form`.
+
+Case government and verified paradigms belong in `morphology`, not at the top level:
+
+| Field | Values | Notes |
+| --- | --- | --- |
+| `governs_case` | string or array | Case(s) selected by the postposition. |
+| `case_forms` | object | Verified case forms only; map case names such as `locative`, `dative` and `ablative` to forms. Never fill a paradigm by analogy. |
+| `person_forms` | object | Verified person forms for relational postpositions; omit unverified slots. |
+
+Relational nouns used as postpositions, such as Tatar `өстендә`, carry only the spatial forms that a source attests. Missing paradigm slots go in `reports/needs-review/`, not into the entry.
+
 ## Nouns
 
 | Field | Values | Notes |
@@ -127,7 +144,7 @@ level-per-sense, examples and UI filters.
 | `sense_frequency` | `common`, `uncommon`, `rare`, `technical`. |
 
 If two entries share `(language, word, form)`, each must have a distinct `sense` and a
-non-empty `sense_label`. `definitions` should contain one definition for the sense. Split a
+non-empty `sense_label`. `cefr_views[level].definitions` should contain one definition for the sense. Split a
 true second sense; merge paraphrases.
 
 ## Numbers
@@ -156,7 +173,7 @@ true second sense; merge paraphrases.
   `once in a blue moon`, `animals` for `let the cat out of the bag`, `body` for
   `cost an arm and a leg`). Never change `theme` to the literal word's theme.
 - `register` is required for idioms, proverbs, interjections and formulas.
-- `usage_note` is required when the unit is restricted: negative, question, formal, dated,
+- `cefr_views[level].usage_note` is required when the unit is restricted: negative, question, formal, dated,
   regional or taboo.
 - `head_word` is optional, but useful for search and for `pos` validation.
 - A single-word interjection uses `form: interjection`, `pos: interjection`,

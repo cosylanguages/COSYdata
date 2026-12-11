@@ -6,6 +6,8 @@
  * localStorage-backed personal dictionary.
  */
 
+import { viewDefinitions, viewExamples } from './cefr-views.js';
+
 const DICT_STORAGE_PREFIX = 'cosydata:dictionary:';
 const STYLE_ELEMENT_ID = 'cosy-word-popup-styles';
 
@@ -490,10 +492,11 @@ export function attachPopupHandler(root = typeof document !== 'undefined' ? docu
         wordRow.appendChild(transEl);
       }
 
-      if (entry.form) {
+      const formLabel = entry.form || entry.pos || entry.unit_type;
+      if (formLabel) {
         const formEl = doc.createElement('span');
         formEl.className = 'cosy-popup-badge';
-        formEl.textContent = entry.form;
+        formEl.textContent = formLabel;
         wordRow.appendChild(formEl);
       }
 
@@ -520,17 +523,20 @@ export function attachPopupHandler(root = typeof document !== 'undefined' ? docu
       const body = doc.createElement('div');
       body.className = 'cosy-popup-body';
 
-      if (Array.isArray(entry.definitions) && entry.definitions.length > 0) {
+      const viewLevel = entry.level || entry.introduced_at;
+      const definitions = viewDefinitions(entry, viewLevel);
+      if (definitions.length > 0) {
         const defEl = doc.createElement('div');
         defEl.className = 'cosy-popup-definition';
-        defEl.textContent = entry.definitions[0];
+        defEl.textContent = definitions[0];
         body.appendChild(defEl);
       }
 
-      if (Array.isArray(entry.examples) && entry.examples.length > 0) {
+      const examples = viewExamples(entry, viewLevel);
+      if (examples.length > 0) {
         const exEl = doc.createElement('div');
         exEl.className = 'cosy-popup-example';
-        exEl.textContent = `"${entry.examples[0]}"`;
+        exEl.textContent = `"${examples[0]}"`;
         body.appendChild(exEl);
       }
 

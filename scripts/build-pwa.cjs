@@ -25,6 +25,7 @@ const BACKGROUND_COLOR = '#FAF7F2';
 const SHARED_SHELL = [
   'shared/cosy-theme.js',
   'shared/dictionary-ui.js',
+  'shared/cefr-views.js',
   'shared/vocab-resolver.js',
   'shared/dictionary-ui.css',
   'shared/handmade.css',

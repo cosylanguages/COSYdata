@@ -8,67 +8,64 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 49668 |
-| Entries with `pos` | 18737 |
+| Entries scanned | 51533 |
+| Entries with `pos` | 20710 |
 | Entries missing `pos` where required | 194 |
-| Entries with `unit_type` | 14505 |
+| Entries with `unit_type` | 16507 |
 | Multiword entries missing `unit_type` | 20 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) missing `transitivity` | 330 |
+| Verbs (and verb idioms) missing `transitivity` | 493 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 2 |
-| Idioms/proverbs/interjections/formulas missing `register` | 4 |
+| Idioms/proverbs/interjections/formulas missing `register` | 5 |
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
 | Interjections | 207 |
-| Proverbs | 70 |
+| Proverbs | 99 |
 
 ## By language
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2100 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| br | 584 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| cv | 654 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 2808 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
-| el | 3355 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
-| en | 15032 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 30 |
-| es | 2434 | 184 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 6145 | 0 | 17 | 72 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
-| hy | 1362 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| it | 4406 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
-| ka | 2809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
-| pt | 2282 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| ru | 3568 | 0 | 0 | 254 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
-| tt | 2129 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 6 | 0 |
+| ba | 2165 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| br | 606 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| cv | 677 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| de | 2927 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
+| el | 3449 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
+| en | 16108 | 0 | 0 | 163 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 24 | 59 |
+| es | 2498 | 184 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
+| fr | 6175 | 0 | 17 | 72 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
+| hy | 1415 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
+| it | 4479 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
+| ka | 2853 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
+| pt | 2349 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
+| ru | 3660 | 0 | 0 | 254 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
+| tt | 2172 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 6 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 26019 |
+| noun | 26052 |
 | verb | 8142 |
-| adjective | 6294 |
-| idiom | 3083 |
-| phrase | 2165 |
+| adjective | 6302 |
+| idiom | 3526 |
+| phrase | 2176 |
 | number | 1605 |
 | adverb | 1090 |
+| determiner | 625 |
+| phrasal_verb | 563 |
 | pronoun | 347 |
 | preposition | 278 |
+| particle | 210 |
 | interjection | 207 |
+| (none) | 166 |
 | conjunction | 145 |
-| determiner | 103 |
-| proverb | 70 |
-| phrasal_verb | 60 |
-| postposition | 27 |
-| particle | 19 |
-| article | 8 |
-| suffix | 5 |
-| expression | 1 |
+| proverb | 99 |
 
 ## Findings
 
@@ -158,46 +155,46 @@ None.
 
 ### 5. `transitivity` missing on verbs and verb idioms
 
-- `fr:chauffer:verb` (A1)
-- `fr:descendre:verb` (A1)
-- `fr:embrasser:verb` (A1)
-- `fr:emmener:verb` (A1)
-- `fr:installer:verb` (A1)
-- `fr:naitre:verb` (A1)
-- `fr:retourner:verb` (A1)
-- `fr:telephoner:verb` (A1)
-- `fr:avoir-besoin:verb` (A1)
-- `fr:avoir-envie:verb` (A1)
-- `fr:avoir-peur:verb` (A1)
-- `fr:appartenir-a:verb` (A1)
-- `fr:avoir-besoin-de:verb` (A1)
-- `fr:arriver-a:verb` (A1)
-- `fr:voyager-a:verb` (A1)
-- `fr:accuser:verb` (A2)
-- `fr:admirer:verb` (A2)
-- `fr:agacer:verb` (A2)
-- `fr:approuver:verb` (A2)
-- `fr:briller:verb` (A2)
-- `fr:batir:verb` (A2)
-- `fr:calmer:verb` (A2)
-- `fr:corriger:verb` (A2)
-- `fr:defendre:verb` (A2)
-- `fr:desirer:verb` (A2)
-- `fr:glisser:verb` (A2)
-- `fr:hair:verb` (A2)
-- `fr:imaginer:verb` (A2)
-- `fr:importer:verb` (A2)
-- `fr:inquieter:verb` (A2)
-- `fr:insister:verb` (A2)
-- `fr:juger:verb` (A2)
-- `fr:mesurer:verb` (A2)
-- `fr:nommer:verb` (A2)
-- `fr:obeir:verb` (A2)
-- `fr:occuper:verb` (A2)
-- `fr:oser:verb` (A2)
-- `fr:prier:verb` (A2)
-- `fr:proposer:verb` (A2)
-- `fr:punir:verb` (A2)
+- `en:blow-a-fuse:idiom` (B1)
+- `en:break-even:idiom` (B1)
+- `en:break-the-bank:idiom` (B1)
+- `en:buy-a-lemon:idiom` (B1)
+- `en:catch-someone-s-eye:idiom` (B1)
+- `en:chew-someone-out:idiom` (B1)
+- `en:come-a-long-way:idiom` (B1)
+- `en:cost-me-a-mint:idiom` (B1)
+- `en:cut-them-some-slack:idiom` (B1)
+- `en:eat-like-a-horse:idiom` (B1)
+- `en:feel-the-pinch:idiom` (B1)
+- `en:find-your-feet:idiom` (B1)
+- `en:get-one-s-feet-wet:idiom` (B1)
+- `en:get-to-the-point:idiom` (B1)
+- `en:get-your-goat:idiom` (B1)
+- `en:give-someone-a-hard-time:idiom` (B1)
+- `en:give-someone-a-piece-of-my-mind:idiom` (B1)
+- `en:go-bananas:idiom` (B1)
+- `en:go-haywire:idiom` (B1)
+- `en:go-overboard:idiom` (B1)
+- `en:go-south:idiom` (B1)
+- `en:hang-tight:idiom` (B1)
+- `en:have-two-left-feet:idiom` (B1)
+- `en:hit-the-hay:idiom` (B1)
+- `en:hold-the-fort:idiom` (B1)
+- `en:jump-down-someone-s-throat:idiom` (B1)
+- `en:keep-the-ball-rolling:idiom` (B1)
+- `en:keep-you-posted:idiom` (B1)
+- `en:keep-your-mouth-shut:idiom` (B1)
+- `en:knock-it-off:idiom` (B1)
+- `en:know-the-ins-and-outs:idiom` (B1)
+- `en:let-the-dust-settle:idiom` (B1)
+- `en:living-the-dream:idiom` (B1)
+- `en:make-a-scene:idiom` (B1)
+- `en:paint-the-town-red:idiom` (B1)
+- `en:pig-out:idiom` (B1)
+- `en:pipe-down:idiom` (B1)
+- `en:pitch-in:idiom` (B1)
+- `en:say-your-piece:idiom` (B1)
+- `en:sit-tight:idiom` (B1)
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
@@ -219,6 +216,7 @@ None.
 ### 10. `register` missing on idioms/proverbs/interjections/formulas
 
 - `el:eviva:interjection` (interjection, A2)
+- `en:let-s:expression` (undefined, A2)
 - `en:necessity-is-the-mother-of-invention:proverb` (proverb, C1)
 - `en:no-smoke-without-fire:proverb` (proverb, C1)
 - `en:you-can-t-have-your-cake-and-eat-it-too:proverb` (proverb, C2)
@@ -237,9 +235,9 @@ None.
 
 ## Recommended order
 
-1. Fill `transitivity` for the 330 verb(s) listed above.
+1. Fill `transitivity` for the 493 verb(s) listed above.
 2. Fill `number_type` for the 2 number(s) listed above.
-3. Fill `register` for the 4 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
+3. Fill `register` for the 5 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 

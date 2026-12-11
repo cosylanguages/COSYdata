@@ -307,13 +307,16 @@ for (const cItem of cosylangEntries) {
     // Definitions & Examples
     if (cItem.definitions) {
       const cDefs = Array.isArray(cItem.definitions) ? cItem.definitions : [cItem.definitions];
-      for (const d of cDefs) {
-        if (typeof d === "object" && d.examples) {
-          target.examples = target.examples || [];
-          for (const ex of d.examples) {
-            if (!target.examples.includes(ex)) {
-              target.examples.push(ex);
-              modified = true;
+      const targetView = target.cefr_views && (target.cefr_views[target.level] || target.cefr_views[target.introduced_at]);
+      if (targetView) {
+        targetView.examples = targetView.examples || [];
+        for (const d of cDefs) {
+          if (typeof d === "object" && d.examples) {
+            for (const ex of d.examples) {
+              if (!targetView.examples.includes(ex)) {
+                targetView.examples.push(ex);
+                modified = true;
+              }
             }
           }
         }
@@ -388,9 +391,9 @@ for (const cItem of cosylangEntries) {
       language: "en",
       form: form,
       level: lvlCode,
+      introduced_at: lvlCode,
+      cefr_views: { [lvlCode]: { definitions: defs, examples: exList.slice(0, 3) } },
       theme: getCanonicalTheme(cItem.theme),
-      definitions: defs,
-      examples: exList.slice(0, 3),
       transcription: formatIPA(cItem.transcription)
     };
 

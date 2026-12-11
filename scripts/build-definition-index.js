@@ -70,9 +70,14 @@ function entriesForLanguage(langDir) {
   const byId = new Map(source.map((entry) => [entry.id, entry]));
   const entries = [];
   for (const entry of source) {
-    const definitions = Array.isArray(entry.definitions)
-      ? entry.definitions.filter((value) => typeof value === 'string' && value.trim()).map((value) => value.trim())
-      : [];
+    const definitions = [];
+    for (const view of Object.values(entry.cefr_views || {})) {
+      for (const value of Array.isArray(view.definitions) ? view.definitions : []) {
+        if (typeof value !== 'string') continue;
+        const text = value.trim();
+        if (text && !definitions.includes(text)) definitions.push(text);
+      }
+    }
     const synonyms = relationValues(entry.synonyms, byId);
     const antonyms = relationValues(entry.antonyms, byId);
     if (definitions.length || synonyms.length || antonyms.length) {

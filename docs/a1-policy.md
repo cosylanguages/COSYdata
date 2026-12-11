@@ -17,10 +17,10 @@ This policy defines the standards, level evidence requirements, domain rules, al
   - Personal pronouns.
   - Most essential verbs (e.g., be, have, go, want).
 - **A1**: Everything else at CEFR A1.
-- **`level` and `levels` Fields**:
-  - Inside `vocabulary/<lang>/a1/`, the `level` field must be either `"A1"` or `"A1"`.
-  - The `levels` array lists extra CEFR levels for other senses or usage levels.
-  - The `level` property must equal the lowest value in the `levels` array.
+- **`level`, `introduced_at` and `cefr_views` Fields**:
+  - Inside `vocabulary/<lang>/a1/`, the `level` field must be `"A1"`.
+  - `introduced_at` must equal the lowest CEFR level in `cefr_views`.
+  - `cefr_views` holds the definitions, examples and usage note for each level at which the entry is taught.
 
 ---
 

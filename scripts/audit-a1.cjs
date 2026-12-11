@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const { canonicalTheme, canonicalSubTheme, canonicalSecondaryTheme } = require('./lib/metadata-aliases.cjs');
+const { viewDefinitions, viewExamples } = require('./lib/cefr-views.cjs');
 
 const ALL_LANGS = [
   'ba', 'br', 'cv', 'de', 'el', 'en', 'es', 'fr', 'hy', 'it', 'ka', 'pt', 'ru', 'tt'
@@ -243,7 +244,8 @@ function auditLanguage(rootDir, lang, knownThemes, englishIds) {
   // Check 5: Identical first definition on two different entries
   const defMap = new Map();
   entries.forEach((e) => {
-    const def = e.definitions && e.definitions[0] ? e.definitions[0].trim() : '';
+    const defs = viewDefinitions(e, e.level);
+    const def = defs[0] ? defs[0].trim() : '';
     if (def) {
       if (!defMap.has(def)) defMap.set(def, []);
       defMap.get(def).push(e);
@@ -261,7 +263,8 @@ function auditLanguage(rootDir, lang, knownThemes, englishIds) {
   // Check 6: Identical example sentence on two different entries
   const exMap = new Map();
   entries.forEach((e) => {
-    const ex = e.examples && e.examples[0] ? e.examples[0].trim() : '';
+    const exs = viewExamples(e, e.level);
+    const ex = exs[0] ? exs[0].trim() : '';
     if (ex) {
       if (!exMap.has(ex)) exMap.set(ex, []);
       exMap.get(ex).push(e);

@@ -6,25 +6,9 @@ const path = require('node:path');
 const aliasesPath = path.join(__dirname, '..', '..', 'shared', 'metadata-aliases.json');
 const aliases = JSON.parse(fs.readFileSync(aliasesPath, 'utf8'));
 
-const CANONICAL_DOMAINS = [
-  'general',
-  'travelling',
-  'travel',
-  'relocation',
-  'spoken',
-  'exam_preparation',
-  'exam',
-  'professional',
-  'general_adjectives'
-];
-
 function canonicalValue(field, value, lang) {
   const map = aliases[lang] && aliases[lang][field];
   return (map && map[value]) || value;
-}
-
-function canonicalDomain(value, lang) {
-  return canonicalValue('domain', value, lang);
 }
 
 function canonicalTheme(value, lang) {
@@ -46,8 +30,6 @@ function canonicalSecondaryTheme(value, lang) {
 
 module.exports = {
   aliases,
-  CANONICAL_DOMAINS,
-  canonicalDomain,
   canonicalTheme,
   canonicalSubTheme,
   canonicalSecondaryTheme

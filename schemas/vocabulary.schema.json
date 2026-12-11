@@ -8,7 +8,8 @@
     "id",
     "word",
     "language",
-    "form"
+    "cefr_views",
+    "introduced_at"
   ],
   "properties": {
     "id": {
@@ -40,14 +41,10 @@
         "determiner",
         "conjunction",
         "interjection",
-        "expression",
         "number",
-        "article",
         "postposition",
         "particle",
-        "phrasal_verb",
-        "prefix",
-        "suffix"
+        "phrasal_verb"
       ],
       "description": "Grammatical form or part of speech, e.g. noun, verb, adjective, adverb"
     },
@@ -63,22 +60,59 @@
       ],
       "description": "CEFR level"
     },
-    "levels": {
-      "type": "array",
-      "items": {
-        "type": "string",
-        "enum": [
-          "A1",
-          "A2",
-          "B1",
-          "B2",
-          "C1",
-          "C2"
-        ]
+    "cefr_views": {
+      "type": "object",
+      "description": "Per-CEFR-level definitions, examples and usage notes. Keys are CEFR levels.",
+      "propertyNames": {
+        "enum": ["A1", "A2", "B1", "B2", "C1", "C2"]
       },
-      "minItems": 1,
-      "description": "Array of all CEFR levels this word appears at across merged source entries"
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["definitions"],
+        "properties": {
+          "definitions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "usage_note": {
+            "type": "string"
+          },
+          "valency": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "additionalProperties": false
+      }
     },
+    "introduced_at": {
+      "type": "string",
+      "enum": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "description": "Lowest CEFR level at which this entry is introduced"
+    },
+    "levels": false,
     "emoji": {
       "type": "string",
       "description": "Representative emoji string"
@@ -262,10 +296,7 @@
       "minLength": 1,
       "description": "Short English gloss that tells the senses apart, for example 'financial institution' or 'river bank'"
     },
-    "usage_note": {
-      "type": "string",
-      "description": "Short sentence of usage guidance in English"
-    },
+    "usage_note": false,
     "literal_terms": {
       "type": "array",
       "items": {
@@ -304,21 +335,8 @@
       "type": "string",
       "description": "Image file path or URL"
     },
-    "definitions": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      },
-      "minItems": 1,
-      "description": "Array of definition strings (min 1 if present)"
-    },
-    "examples": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      },
-      "description": "Array of example usage strings"
-    },
+    "definitions": false,
+    "examples": false,
     "synonyms": {
       "type": "array",
       "items": {
@@ -378,11 +396,6 @@
       },
       "minItems": 1,
       "description": "Array of grammar topic references governing this entry"
-    },
-    "domain": {
-      "type": "string",
-      "pattern": "^(general|travelling|travel|relocation|spoken|exam_preparation|exam|professional|general_adjectives|Général|Examen|Préparation d'examen|Professionnel|Oral|Voyage|Installation|Adjectifs généraux)(, (general|travelling|travel|relocation|spoken|exam_preparation|exam|professional|general_adjectives|Général|Examen|Préparation d'examen|Professionnel|Oral|Voyage|Installation|Adjectifs généraux))*$",
-      "description": "Subject domain course tracks (single tag or comma-separated list). Canonical English values are used by default; French entries use the localized labels defined in shared/metadata-aliases.json."
     },
     "scenario": {
       "type": "string",
@@ -497,6 +510,136 @@
       },
       "additionalProperties": false,
       "description": "Preposition + article contraction details"
+    },
+    "morphology": {
+      "type": "object",
+      "properties": {
+        "determiner_type": {
+          "type": "string",
+          "enum": [
+            "article",
+            "demonstrative",
+            "possessive",
+            "quantifier",
+            "interrogative",
+            "relative",
+            "indefinite"
+          ],
+          "description": "Determiner subclass for formless determiner units"
+        },
+        "definiteness": {
+          "type": "string",
+          "enum": [
+            "definite",
+            "indefinite"
+          ],
+          "description": "Definiteness carried by a determiner"
+        },
+        "gender": {
+          "type": "string",
+          "enum": [
+            "masculine",
+            "feminine",
+            "neuter",
+            "common",
+            "plural"
+          ],
+          "description": "Grammatical gender carried by a determiner"
+        },
+        "number": {
+          "type": "string",
+          "enum": [
+            "singular",
+            "plural"
+          ],
+          "description": "Grammatical number carried by a determiner"
+        },
+        "case": {
+          "type": "string",
+          "enum": [
+            "nominative",
+            "accusative",
+            "dative",
+            "genitive"
+          ],
+          "description": "Grammatical case carried by a determiner"
+        },
+        "contraction": {
+          "type": "object",
+          "required": [
+            "preposition",
+            "article"
+          ],
+          "properties": {
+            "preposition": {
+              "type": "string",
+              "description": "Base preposition before contraction (e.g. à, de, a, di, da, in, su, σε)"
+            },
+            "article": {
+              "type": "string",
+              "description": "Definite article before contraction (e.g. le, les, il, lo, la, l', i, gli, le, το, τη, την, στον, etc.)"
+            }
+          },
+          "additionalProperties": false,
+          "description": "Preposition + article contraction details"
+        },
+        "governs_case": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "Grammatical case(s) governed by a postposition"
+        },
+        "case_forms": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Map of grammatical case names to verified forms"
+        },
+        "person_forms": {
+          "type": "object",
+          "properties": {
+            "sg1": {
+              "type": "string"
+            },
+            "sg2": {
+              "type": "string"
+            },
+            "sg3": {
+              "type": "string"
+            },
+            "sg3m": {
+              "type": "string"
+            },
+            "sg3f": {
+              "type": "string"
+            },
+            "pl1": {
+              "type": "string"
+            },
+            "pl2": {
+              "type": "string"
+            },
+            "pl3": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "description": "Verified person forms for relational postpositions"
+        }
+      },
+      "additionalProperties": false,
+      "description": "Morphology for formless units such as determiners and postpositions"
     },
     "h_aspire": {
       "type": "boolean",
@@ -886,7 +1029,6 @@
               "interjection",
               "expression",
               "number",
-              "article",
               "postposition",
               "particle",
               "phrasal_verb",
@@ -919,7 +1061,6 @@
         "adverb",
         "pronoun",
         "determiner",
-        "article",
         "preposition",
         "postposition",
         "conjunction",
@@ -934,6 +1075,7 @@
       "type": "string",
       "enum": [
         "word",
+        "phrase",
         "compound",
         "collocation",
         "phrasal_verb",

@@ -19,7 +19,7 @@ const validateDerivatives = ajv.compile(schema.properties.derivatives);
 const FORMS = new Set([
   'noun', 'verb', 'adjective', 'adverb', 'phrase', 'idiom', 'preposition',
   'pronoun', 'determiner', 'conjunction', 'interjection', 'expression',
-  'number', 'article', 'postposition', 'particle', 'phrasal_verb', 'prefix', 'suffix'
+  'number', 'postposition', 'particle', 'phrasal_verb', 'prefix', 'suffix'
 ]);
 
 function walk(dir) {

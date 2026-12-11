@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generator": "scripts/build-exports.cjs",
   "source": "vocabulary/<language>/<level>/*.json",
-  "rows": 50690,
+  "rows": 51533,
   "ordering": "sorted by id",
   "csv_columns": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "name": "level",
-      "note": "CEFR level: A1, A2, B1, B2, C1 or C2."
+      "note": "CEFR level of the file that stores the entry: A1, A2, B1, B2, C1 or C2."
     },
     {
       "name": "word",
@@ -35,15 +35,11 @@
     },
     {
       "name": "definitions",
-      "note": "Definitions in the entry's own language, joined with \" | \"."
+      "note": "Definitions from the CEFR view for the entry's level, joined with \" | \"."
     },
     {
       "name": "examples",
-      "note": "Example sentences, joined with \" | \"."
-    },
-    {
-      "name": "domain",
-      "note": "Comma-separated domains, general first when present."
+      "note": "Example sentences from the CEFR view for the entry's level, joined with \" | \"."
     },
     {
       "name": "theme",
@@ -72,78 +68,82 @@
     {
       "name": "derivatives",
       "note": "Derivative terms as \"term (form)\", joined with \" | \"."
+    },
+    {
+      "name": "introduced_at",
+      "note": "Lowest CEFR level at which the entry is introduced."
     }
   ],
   "jsonl_note": "One JSON object per line: the entry exactly as stored, no columns dropped.",
   "languages": [
     {
       "code": "ba",
-      "rows": 2100,
+      "rows": 2165,
       "csv": "by-language/ba.csv"
     },
     {
       "code": "br",
-      "rows": 584,
+      "rows": 606,
       "csv": "by-language/br.csv"
     },
     {
       "code": "cv",
-      "rows": 654,
+      "rows": 677,
       "csv": "by-language/cv.csv"
     },
     {
       "code": "de",
-      "rows": 2808,
+      "rows": 2927,
       "csv": "by-language/de.csv"
     },
     {
       "code": "el",
-      "rows": 3355,
+      "rows": 3449,
       "csv": "by-language/el.csv"
     },
     {
       "code": "en",
-      "rows": 16054,
+      "rows": 16108,
       "csv": "by-language/en.csv"
     },
     {
       "code": "es",
-      "rows": 2434,
+      "rows": 2498,
       "csv": "by-language/es.csv"
     },
     {
       "code": "fr",
-      "rows": 6145,
+      "rows": 6175,
       "csv": "by-language/fr.csv"
     },
     {
       "code": "hy",
-      "rows": 1362,
+      "rows": 1415,
       "csv": "by-language/hy.csv"
     },
     {
       "code": "it",
-      "rows": 4406,
+      "rows": 4479,
       "csv": "by-language/it.csv"
     },
     {
       "code": "ka",
-      "rows": 2809,
+      "rows": 2853,
       "csv": "by-language/ka.csv"
     },
     {
       "code": "pt",
-      "rows": 2282,
+      "rows": 2349,
       "csv": "by-language/pt.csv"
     },
     {
       "code": "ru",
-      "rows": 3568,
+      "rows": 3660,
       "csv": "by-language/ru.csv"
     },
     {
       "code": "tt",
-      "rows": 2129,
+      "rows": 2172,
       "csv": "by-language/tt.csv"
     }
   ],
@@ -151,114 +151,114 @@
     {
       "path": "vocabulary.jsonl",
       "format": "jsonl",
-      "rows": 50690,
-      "bytes": 25828954,
-      "sha256": "305a21bd003ac7f4df8c9bf27073b2f48686aa869c15b2b06ab1163426d5e6b8"
+      "rows": 51533,
+      "bytes": 27638849,
+      "sha256": "1e480301c06eef943bc92e3f96f8364049d420600e23b3a7847a39733e6e6a45"
     },
     {
       "path": "vocabulary.csv",
       "format": "csv",
-      "rows": 50690,
-      "bytes": 12136259,
-      "sha256": "c65bf96af4c8f599e85d0649a61c06dfda57349fb176c02afd4fb23e197b9858"
+      "rows": 51533,
+      "bytes": 11855665,
+      "sha256": "2c19598bd4347d7867c83f3022eef80a90a99e196f6253c2f8f5880df69d5fcc"
     },
     {
       "path": "by-language/ba.csv",
       "format": "csv",
-      "rows": 2100,
-      "bytes": 405190,
-      "sha256": "7186f16a61aed8703716f0604836305f38a1751598240cfbb985b12e937a7c3b"
+      "rows": 2165,
+      "bytes": 406021,
+      "sha256": "6676987885f12453d4bdd36733efee8e3de57b5ce5724c94ab1a5dabd0735ea4"
     },
     {
       "path": "by-language/br.csv",
       "format": "csv",
-      "rows": 584,
-      "bytes": 101658,
-      "sha256": "02b49383e88d3015c9a0ba4796e727a13869e0876501c4eae36837e291b4be8e"
+      "rows": 606,
+      "bytes": 100653,
+      "sha256": "03bf6e518205417d47d4e186af7adef77a87a7be2b83725cf4de7c5ca681f6e9"
     },
     {
       "path": "by-language/cv.csv",
       "format": "csv",
-      "rows": 654,
-      "bytes": 129678,
-      "sha256": "8d59956e30f290206977c4984a3826a612d63335a31457e78a2f273bde00b769"
+      "rows": 677,
+      "bytes": 129774,
+      "sha256": "dfb64f89d63de2516a595cfd408bce8c3f69346c546ba56c7c42dc23622af58f"
     },
     {
       "path": "by-language/de.csv",
       "format": "csv",
-      "rows": 2808,
-      "bytes": 496201,
-      "sha256": "6ae20fc456c8ad12233e3b8e36e56e1f907019a96783da9df839909e4a7cc98d"
+      "rows": 2927,
+      "bytes": 504296,
+      "sha256": "b10e08ee423c74dc3626ce184826b8d34d125f1ed4201c676c8a594d380f9f8e"
     },
     {
       "path": "by-language/el.csv",
       "format": "csv",
-      "rows": 3355,
-      "bytes": 844017,
-      "sha256": "abbf354997ef0fb19af4ffd3d1a20577e3339687859565f11e3443d04415c366"
+      "rows": 3449,
+      "bytes": 852472,
+      "sha256": "22a82d79031a1003c30c3a4d1a08defc195e65874c31204745f2f005e8fbebb6"
     },
     {
       "path": "by-language/en.csv",
       "format": "csv",
-      "rows": 16054,
-      "bytes": 4576837,
-      "sha256": "5661fb388e70d4b8f18925468f2531b7f8fdfbed94c2bf4d0dcb0064aedb3d6a"
+      "rows": 16108,
+      "bytes": 4342958,
+      "sha256": "1849aebbb6b3ae15f6caceba72cb6f3bb6db3c185c4212b7e1ec2f7c9dc0e138"
     },
     {
       "path": "by-language/es.csv",
       "format": "csv",
-      "rows": 2434,
-      "bytes": 417834,
-      "sha256": "f8123f0708da5e4fb21127ac882ed23c075c2c4b6cd07d9127f854293ef2b1ac"
+      "rows": 2498,
+      "bytes": 415046,
+      "sha256": "7de763bc636bda550fd476c425dee494335bd19ae4e19f033de8fcb483012e57"
     },
     {
       "path": "by-language/fr.csv",
       "format": "csv",
-      "rows": 6145,
-      "bytes": 1306592,
-      "sha256": "26ca898d74b2d25b5c02164ecb5912680c21d764b31058160e1ffbc6f72e982f"
+      "rows": 6175,
+      "bytes": 1257855,
+      "sha256": "198fe0943a186ce48df7ec45953bdd9671635f6e4b44c001dfee80cf26da10d8"
     },
     {
       "path": "by-language/hy.csv",
       "format": "csv",
-      "rows": 1362,
-      "bytes": 304394,
-      "sha256": "4e4657b1311793b0382ea65beb4f333618e94ceef414e78336c1e8e17fa20ab6"
+      "rows": 1415,
+      "bytes": 307862,
+      "sha256": "7cf3d77143326478d93c336a172ec1e32806469cb8deff41d3e305bfe53ef3f7"
     },
     {
       "path": "by-language/it.csv",
       "format": "csv",
-      "rows": 4406,
-      "bytes": 1005023,
-      "sha256": "3583e7a90cf161893f55663bf4c6c52ac8c71d979d01a6e7e6045a49ebf1a4d0"
+      "rows": 4479,
+      "bytes": 991047,
+      "sha256": "a50df87b56476db3d1578ddc8eba3db55a501dda3091f8aa48e9ba2ed18ae19b"
     },
     {
       "path": "by-language/ka.csv",
       "format": "csv",
-      "rows": 2809,
-      "bytes": 823385,
-      "sha256": "ab95b795b76e2e4f94cfd6fef5bcf3e8b7db562e20aa055de4d235bc5906b5b4"
+      "rows": 2853,
+      "bytes": 820880,
+      "sha256": "3d28e4a9ac76eb869fffebbc73627b7dc15a9e22ec0526088805fcc093740733"
     },
     {
       "path": "by-language/pt.csv",
       "format": "csv",
-      "rows": 2282,
-      "bytes": 373610,
-      "sha256": "6d96879c09f5c7bffb0c80a96b29a2e7c570c93cdca4af046a7ad6d359f39556"
+      "rows": 2349,
+      "bytes": 372413,
+      "sha256": "2725fcc4af8f720743ca7501dc673a81415d6bc736a1507e967bbde18f801153"
     },
     {
       "path": "by-language/ru.csv",
       "format": "csv",
-      "rows": 3568,
-      "bytes": 973459,
-      "sha256": "4dbdc66778fd52da4aeaac4ca4d97bf906f5e82e0b2eed985e1b7888be5223eb"
+      "rows": 3660,
+      "bytes": 979519,
+      "sha256": "91b3df356909d9d7afe83bf057d7de004c16cf9d94e06e13c8f98519095a802b"
     },
     {
       "path": "by-language/tt.csv",
       "format": "csv",
-      "rows": 2129,
-      "bytes": 380279,
-      "sha256": "7bafb97079d516909e546fa12a63d31a7f20334546344e8a3de4b8ed97213abb"
+      "rows": 2172,
+      "bytes": 376858,
+      "sha256": "80a5d7a2abaa42bc12906a6cc746588bf2b685e28b7d01f60d2d01eb209a0c80"
     }
   ]
 }

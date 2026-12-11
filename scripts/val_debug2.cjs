@@ -451,32 +451,29 @@ console.log("hasError set at line " + 446); hasError = true;
       }
 
       // Check definition / example language script suitability for contracted entries
-      if (Array.isArray(entry.definitions)) {
-        for (const def of entry.definitions) {
+      for (const [viewLevel, view] of Object.entries(entry.cefr_views || {})) {
+        for (const def of view.definitions || []) {
           if (lang === 'el' && !/[\u0370-\u03ff\u1f00-\u1fff]/.test(def)) {
-console.log("hasError set at line " + 457); hasError = true;
+            hasError = true;
             console.error(`\n[VALIDATION ERROR] File: ${relPath} (ID: ${entry.id})`);
-            console.error(`  - Field 'definitions': Definition '${def}' is not written in Greek`);
+            console.error(`  - Field 'definitions[${viewLevel}]': Definition '${def}' is not written in Greek`);
           }
           if ((lang === 'fr' || lang === 'it') && /[\u0400-\u04ff\u0370-\u03ff]/.test(def)) {
-console.log("hasError set at line " + 462); hasError = true;
+            hasError = true;
             console.error(`\n[VALIDATION ERROR] File: ${relPath} (ID: ${entry.id})`);
-            console.error(`  - Field 'definitions': Definition '${def}' is not in the entry's language (${lang})`);
+            console.error(`  - Field 'definitions[${viewLevel}]': Definition '${def}' is not in the entry's language (${lang})`);
           }
         }
-      }
-
-      if (Array.isArray(entry.examples)) {
-        for (const ex of entry.examples) {
+        for (const ex of view.examples || []) {
           if (lang === 'el' && !/[\u0370-\u03ff\u1f00-\u1fff]/.test(ex)) {
-console.log("hasError set at line " + 472); hasError = true;
+            hasError = true;
             console.error(`\n[VALIDATION ERROR] File: ${relPath} (ID: ${entry.id})`);
-            console.error(`  - Field 'examples': Example '${ex}' is not written in Greek`);
+            console.error(`  - Field 'examples[${viewLevel}]': Example '${ex}' is not written in Greek`);
           }
           if ((lang === 'fr' || lang === 'it') && /[\u0400-\u04ff\u0370-\u03ff]/.test(ex)) {
-console.log("hasError set at line " + 477); hasError = true;
+            hasError = true;
             console.error(`\n[VALIDATION ERROR] File: ${relPath} (ID: ${entry.id})`);
-            console.error(`  - Field 'examples': Example '${ex}' is not in the entry's language (${lang})`);
+            console.error(`  - Field 'examples[${viewLevel}]': Example '${ex}' is not in the entry's language (${lang})`);
           }
         }
       }

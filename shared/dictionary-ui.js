@@ -11,6 +11,7 @@
  */
 
 import { resolveVocab, hydrateVocabElements } from './vocab-resolver.js';
+import { cefrLevels, viewDefinitions, viewExamples } from './cefr-views.js';
 
 // Section labels in the shared taxonomy carry a leading emoji. The hand-set
 // dictionary page uses typographic section marks instead, so strip only the
@@ -2743,11 +2744,9 @@ function normalizeText(text) {
     .toLowerCase();
 }
 
-// An entry can belong to several CEFR levels; `level` is the lowest one.
+// An entry belongs to the CEFR levels that have a view in cefr_views.
 function entryLevels(entry) {
-  if (!entry) return [];
-  if (Array.isArray(entry.levels) && entry.levels.length) return entry.levels;
-  return entry.level ? [entry.level] : [];
+  return entry ? cefrLevels(entry) : [];
 }
 
 // Helper: Format category / domain slug
@@ -2768,6 +2767,16 @@ function escapeHtml(str) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#039;');
+}
+
+// Helper: resolve the preferred-variety IPA or the base transcription
+function transcriptionText(entry, preferredKey) {
+  if (!entry) return '';
+  const key = preferredKey ? String(preferredKey).toLowerCase() : '';
+  if (key && entry.transcription_variants && typeof entry.transcription_variants[key] === 'string') {
+    return entry.transcription_variants[key];
+  }
+  return typeof entry.transcription === 'string' ? entry.transcription : '';
 }
 
 /**
@@ -3644,7 +3653,7 @@ export async function initDictionaryUI(container, options = {}) {
           <div class="cosy-dict-wotd-header">
             ${wotdLightweight.emoji ? emojiHtml(wotdLightweight.emoji, { className: 'cosy-dict-wotd-emoji' }) : ''}
             <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(wotdLightweight))}</strong>
-            <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(wotdLightweight.form || '', lang, 'form'))}</span>
+            <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(wotdLightweight.form || wotdLightweight.pos || wotdLightweight.unit_type || '', lang, 'form'))}</span>
             <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((wotdLightweight.level || 'a1').toLowerCase())}">${escapeHtml(wotdLightweight.level || '')}</span>
           </div>
           <p class="cosy-dict-wotd-loading">Fetching definition...</p>
@@ -3659,14 +3668,16 @@ export async function initDictionaryUI(container, options = {}) {
           const wotdCardBody = wotdSection.querySelector('#cosy-wotd-card-body');
           if (wotdCardBody && fullWotd) {
             resolvedFullEntries.set(fullWotd.id, fullWotd);
-            const def = (fullWotd.definitions && fullWotd.definitions[0]) || '';
-            const ex = (fullWotd.examples && fullWotd.examples[0]) || '';
+            const wotdLevel = fullWotd.level || fullWotd.introduced_at;
+            const def = viewDefinitions(fullWotd, wotdLevel)[0] || '';
+            const ex = viewExamples(fullWotd, wotdLevel)[0] || '';
+            const wotdIpa = transcriptionText(fullWotd);
             wotdCardBody.innerHTML = `
               <div class="cosy-dict-wotd-header">
                 ${fullWotd.emoji ? emojiHtml(fullWotd.emoji, { className: 'cosy-dict-wotd-emoji' }) : ''}
                 <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(fullWotd))}</strong>
-${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.transcription)}</span>` : (fullWotd.transliteration ? `<span class="cosy-dict-ipa cosy-dict-translit" title="${escapeHtml(i18n.transliteration || 'Transliteration')}">${escapeHtml(fullWotd.transliteration)}</span>` : '')}
-                <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(fullWotd.form, lang, 'form'))}</span>
+${wotdIpa ? `<span class="cosy-dict-ipa">${escapeHtml(wotdIpa)}</span>` : (fullWotd.transliteration ? `<span class="cosy-dict-ipa cosy-dict-translit" title="${escapeHtml(i18n.transliteration || 'Transliteration')}">${escapeHtml(fullWotd.transliteration)}</span>` : '')}
+                <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(fullWotd.form || fullWotd.pos || fullWotd.unit_type || '', lang, 'form'))}</span>
                 <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((fullWotd.level || 'a1').toLowerCase())}">${escapeHtml(fullWotd.level || '')}</span>
               </div>
               ${def ? `<p class="cosy-dict-wotd-def">${escapeHtml(def)}</p>` : ''}
@@ -3964,7 +3975,7 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
       filtered = filtered.filter((e) => e && entryLevels(e).includes(activeState.filterLevel));
     }
     if (activeState.filterForm !== 'ALL') {
-      filtered = filtered.filter((e) => e && e.form === activeState.filterForm);
+      filtered = filtered.filter((e) => e && (e.form || e.pos || e.unit_type) === activeState.filterForm);
     }
     if (activeState.filterSubTheme !== 'ALL') {
       filtered = filtered.filter((e) => e && e.sub_theme === activeState.filterSubTheme);
@@ -4192,7 +4203,7 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
           const row = [
             `"${entry.id || ''}"`,
             `"${(entry.word || '').replace(/"/g, '""')}"`,
-            `"${(entry.form || '').replace(/"/g, '""')}"`,
+            `"${(entry.form || entry.pos || entry.unit_type || '').replace(/"/g, '""')}"`,
             `"${(entry.level || '').replace(/"/g, '""')}"`,
             `"${(entry.theme || '').replace(/"/g, '""')}"`
           ].join(',');
@@ -4311,6 +4322,9 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
       if (entry.auxiliary) push(entry.auxiliary, grammarLabel(lang, 'auxiliary'));
       if (entry.separable === true) push(grammarLabel(lang, 'separable'), grammarLabel(lang, 'separable'));
       if (entry.governs_case) push(`+ ${formatCaseLabel(entry.governs_case)}`, grammarLabel(lang, 'case'));
+    } else if (form === 'postposition') {
+      const governs = entry.morphology?.governs_case ?? entry.governs_case;
+      if (governs) push(`+ ${formatCaseLabel(governs)}`, grammarLabel(lang, 'case'));
     } else if (form === 'adjective' || form === 'adverb') {
       if (entry.comparative) push(entry.comparative, grammarLabel(lang, 'comparative'));
       if (entry.superlative) push(entry.superlative, grammarLabel(lang, 'superlative'));
@@ -4341,6 +4355,9 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
         add(grammarLabel(lang, 'presentForms'), Object.values(entry.present_forms).filter(Boolean).join(' · '));
       }
       add(grammarLabel(lang, 'participle'), entry.present_participle);
+    } else if (form === 'postposition') {
+      const governs = entry.morphology?.governs_case ?? entry.governs_case;
+      add(grammarLabel(lang, 'case'), governs ? formatCaseLabel(governs) : '');
     } else if (form === 'adjective' || form === 'adverb') {
       add(grammarLabel(lang, 'comparative'), entry.comparative);
       add(grammarLabel(lang, 'superlative'), entry.superlative);
@@ -4364,6 +4381,8 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
     const card = document.createElement('article');
     card.className = `cosy-dict-card ${isExpanded ? 'is-expanded' : ''}`;
     card.setAttribute('data-entry-id', lightweightEntry.id);
+    const posKey = lightweightEntry.form || lightweightEntry.pos;
+    if (posKey) card.setAttribute('data-form', posKey);
 
     // Card Header Row
     const header = document.createElement('div');
@@ -4388,10 +4407,11 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
       titleGroup.appendChild(senseSpan);
     }
 
-    if (lightweightEntry.form) {
+    const formKey = lightweightEntry.form || lightweightEntry.pos || lightweightEntry.unit_type;
+    if (formKey) {
       const formBadge = document.createElement('span');
       formBadge.className = 'cosy-dict-badge cosy-dict-badge-form';
-      formBadge.textContent = formatSlugLabelLocalized(lightweightEntry.form, lang, 'form');
+      formBadge.textContent = formatSlugLabelLocalized(formKey, lang, 'form');
       titleGroup.appendChild(formBadge);
     }
 
@@ -4507,10 +4527,7 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
 
         // IPA & Audio
         const preferredKey = preferredVariety ? preferredVariety.toLowerCase() : null;
-        const variantIpa = preferredKey && fullEntry.transcription_variants && typeof fullEntry.transcription_variants === 'object'
-          ? fullEntry.transcription_variants[preferredKey]
-          : null;
-        const displayIpa = variantIpa || fullEntry.transcription;
+        const displayIpa = transcriptionText(fullEntry, preferredKey);
         const displayTranslit = fullEntry.transliteration;
         if (displayIpa || displayTranslit || fullEntry.audio) {
           html += `<div class="cosy-dict-meta-row">`;
@@ -4530,13 +4547,21 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
           html += `</div>`;
         }
 
+        // Secondary part-of-speech role (e.g. an idiom used as a verb).
+        if (fullEntry.pos && fullEntry.pos !== fullEntry.form) {
+          const posLabel = formatSlugLabelLocalized(fullEntry.pos, lang, 'form');
+          html += `<div class="cosy-dict-meta-row cosy-dict-pos-row"><span class="cosy-dict-badge cosy-dict-badge-pos">${escapeHtml(posLabel)}</span></div>`;
+        }
+
         // Grammar at a glance: article, gender, plural, verb profile.
         html += renderGrammarBlock(fullEntry, lang);
 
         // Definitions
-        if (Array.isArray(fullEntry.definitions) && fullEntry.definitions.length > 0) {
+        const viewLevel = fullEntry.level || fullEntry.introduced_at;
+        const definitions = viewDefinitions(fullEntry, viewLevel);
+        if (definitions.length > 0) {
           html += `<ol class="cosy-dict-definitions">`;
-          for (const def of fullEntry.definitions) {
+          for (const def of definitions) {
             html += `<li>${escapeHtml(def)}</li>`;
           }
           html += `</ol>`;
@@ -4558,9 +4583,10 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
         }
 
         // Example Sentences
-        if (Array.isArray(fullEntry.examples) && fullEntry.examples.length > 0) {
+        const examples = viewExamples(fullEntry, viewLevel);
+        if (examples.length > 0) {
           html += `<div class="cosy-dict-examples">`;
-          for (const ex of fullEntry.examples) {
+          for (const ex of examples) {
             html += `<blockquote class="cosy-dict-example-item">"${escapeHtml(ex)}"</blockquote>`;
           }
           html += `</div>`;
@@ -4587,7 +4613,7 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
             html += `<div class="cosy-dict-variant-row${isPreferred ? ' is-preferred' : ''}">`;
             html += `<span class="cosy-dict-variant-region">${escapeHtml(labels)}</span>`;
             html += `<span class="cosy-dict-variant-word">${escapeHtml(displayWord(variant))}</span>`;
-            const variantPron = variant.transcription || variant.transliteration;
+            const variantPron = transcriptionText(variant) || variant.transliteration;
             if (variantPron) {
               html += `<span class="cosy-dict-variant-ipa">${escapeHtml(variantPron)}</span>`;
             }
@@ -4696,7 +4722,7 @@ ${fullWotd.transcription ? `<span class="cosy-dict-ipa">${escapeHtml(fullWotd.tr
           html += `</div></div>`;
         }
 
-        const entryTools = cosytoolsToolsForEntry(cosytoolsCatalog, lang, fullEntry.form);
+        const entryTools = cosytoolsToolsForEntry(cosytoolsCatalog, lang, fullEntry.form || fullEntry.pos);
         if (entryTools.length) {
           html += renderCosytoolsLinks(cosytoolsCatalog, entryTools, i18n.practiseInCosytools || 'Practise in COSYtools', lang);
         }

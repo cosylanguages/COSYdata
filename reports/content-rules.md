@@ -14,34 +14,34 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 50690 |
+| Entries scanned | 51533 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 0 |
 | Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 2139 |
-| Strings with many unknown words | 15004 |
-| Sentences above the level length limit | 8 |
+| Strings with above-level content words | 2714 |
+| Strings with many unknown words | 15172 |
+| Sentences above the level length limit | 18 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2100 | 0 | 0 | 0 | 0 | 14 | 1444 | 0 |
-| br | 584 | 0 | 0 | 0 | 0 | 0 | 487 | 3 |
-| cv | 654 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| de | 2808 | 0 | 0 | 0 | 0 | 47 | 40 | 0 |
-| el | 3355 | 0 | 0 | 0 | 0 | 37 | 2573 | 0 |
-| en | 16054 | 0 | 0 | 0 | 0 | 1389 | 57 | 1 |
-| es | 2434 | 0 | 0 | 0 | 0 | 136 | 846 | 1 |
-| fr | 6145 | 0 | 0 | 0 | 0 | 81 | 15 | 0 |
-| hy | 1362 | 0 | 0 | 0 | 0 | 5 | 1630 | 0 |
-| it | 4406 | 0 | 0 | 0 | 0 | 313 | 2905 | 3 |
-| ka | 2809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| pt | 2282 | 0 | 0 | 0 | 0 | 85 | 821 | 0 |
-| ru | 3568 | 0 | 0 | 0 | 0 | 32 | 4186 | 0 |
-| tt | 2129 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ba | 2165 | 0 | 0 | 0 | 0 | 28 | 1235 | 0 |
+| br | 606 | 0 | 0 | 0 | 0 | 0 | 525 | 3 |
+| cv | 677 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| de | 2927 | 0 | 0 | 0 | 0 | 91 | 119 | 6 |
+| el | 3449 | 0 | 0 | 0 | 0 | 43 | 2616 | 0 |
+| en | 16108 | 0 | 0 | 0 | 0 | 1807 | 63 | 4 |
+| es | 2498 | 0 | 0 | 0 | 0 | 85 | 777 | 1 |
+| fr | 6175 | 0 | 0 | 0 | 0 | 89 | 23 | 0 |
+| hy | 1415 | 0 | 0 | 0 | 0 | 5 | 1679 | 0 |
+| it | 4479 | 0 | 0 | 0 | 0 | 425 | 3039 | 4 |
+| ka | 2853 | 0 | 0 | 0 | 0 | 6 | 15 | 0 |
+| pt | 2349 | 0 | 0 | 0 | 0 | 85 | 846 | 0 |
+| ru | 3660 | 0 | 0 | 0 | 0 | 33 | 4229 | 0 |
+| tt | 2172 | 0 | 0 | 0 | 0 | 17 | 2 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
 
@@ -79,19 +79,33 @@ None.
 
 A string is listed when it has at least two content words above the entry level and those words are at least 15% of its content words. The bracketed words are `token:level`.
 
+- `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [үткер:A2, менән:A2]
+- `ba:osou:verb (A1, definitions)`: Һауа аша хәрәкәт итеү. [һауа:A2, аша:A2]
+- `ba:tartyu:verb (A1, definitions)`: Нәмәне үҙеңә табан көс менән йүнәлтеү. [табан:A2, менән:A2]
+- `ba:tanyshtyryu:verb (A1, definitions)`: Яңы кешене икенсе кеше менән таныш итеү. [менән:A2, таныш:A2]
 - `ba:qondoz:noun (A1, definitions)`: Һыу буйында йәшәгән тешле йәнлек. [тешле:A2, йәнлек:A2]
 - `ba:selawsen:noun (A1, definitions)`: Оҙон ҡойроҡло төҫлө ҡош. [ҡойроҡло:A2, төҫлө:A2]
+- `ba:muyyn:noun (A1, definitions)`: Баш менән кәүҙәне тоташтырған өлөш. [менән:A2, өлөш:A2]
+- `ba:baltyr:noun (A1, definitions)`: Аяҡтың тубыҡ менән табан араһы. [менән:A2, табан:A2]
+- `ba:alhyw:adjective (A1, definitions)`: Аҡ менән ҡыҙыл ҡушылған төҫ. [менән:A2, төҫ:A2]
+- `ba:horo:adjective (A1, definitions)`: Аҡ менән ҡара араһындағы төҫ. [менән:A2, төҫ:A2]
+- `ba:tatly:adjective (A1, definitions)`: Шәкәр кеүек тойолған. [шәкәр:A2, кеүек:A2]
+- `ba:rasem:noun (A1, definitions)`: Ҡәләм йәки буяу менән төшөрөлгән һүрәт. [буяу:A2, менән:A2]
 - `ba:harymhaq:noun (A1, definitions)`: Үткер еҫле, тешле үҫемлек. [үткер:A2, еҫле:A2, тешле:A2, үҫемлек:A2]
 - `ba:qyyar:noun (A1, definitions)`: Йәшел төҫлө оҙонса йәшелсә. [төҫлө:A2, йәшелсә:A2]
 - `ba:qoymaq:noun (A1, definitions)`: Йоҡа итеп бешерелгән ҡамыр аҙығы. [йоҡа:A2, ҡамыр:A2]
 - `ba:konbaghysh:noun (A1, definitions)`: Һары сәскәле майлы үҫемлек. [майлы:A2, үҫемлек:A2]
 - `ba:norvegiya:noun (A1, definitions)`: Төньяҡ Европала урынлашҡан дәүләт, баш ҡалаһы — Осло. [дәүләт:A2, осло:A2]
+- `ba:radio:noun (A1, definitions)`: Тауышты һауа аша тапшырыусы ҡорал. [һауа:A2, аша:A2]
+- `ba:internet:noun (A1, examples)`: Интернет аша белем алырға була. [аша:A2, белем:A2]
 - `ba:saska:noun (A1, definitions)`: Хуш еҫле, төҫлө үҫемлек. [еҫле:A2, төҫлө:A2, үҫемлек:A2]
 - `ba:muk:noun (A1, definitions)`: Дымлы урында үҫкән йәшел үҫемлек. [дымлы:A2, үҫемлек:A2]
 - `ba:ena:noun (A1, definitions)`: Тегеү өсөн ҡулланылған осло ҡорал. [тегеү:A2, осло:A2]
 - `ba:es-1:noun (A1, definitions)`: Тегеү өсөн ҡулланылған йоҡа еп. [тегеү:A2, йоҡа:A2]
 - `ba:tungarak:adjective (A1, definitions)`: Тигеҙ йомро формалы. [тигеҙ:A2, йомро:A2, формалы:A2]
+- `ba:tawlek:noun (A1, definitions)`: Көн менән төндән торған ваҡыт. [менән:A2, ваҡыт:A2]
 - `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
+- `ba:ghalim:noun (A1, definitions)`: Фән менән шөғөлләнгән кеше. [фән:A2, менән:A2]
 - `ba:timerse:noun (A1, definitions)`: Тимерҙән әйбер эшләүсе оҫта. [әйбер:A2, оҫта:A2]
 - `de:sollen:verb (A1, definitions)`: Dass etwas erwartet oder verlangt wird. [erwartet:B1, verlangt:B1]
 - `de:versuchen:verb (A1, definitions)`: Sich bemühen, etwas zu schaffen; etwas testen. [schaffen:B1, testen:A2]
@@ -107,10 +121,12 @@ A string is listed when it has at least two content words above the entry level 
 - `de:hoch:adjective (A1, examples)`: Die Miete in dieser Gegend ist sehr hoch. [miete:A2, gegend:B1]
 - `de:niedrig:adjective (A1, definitions)`: Unter dem Durchschnitt an Höhe. [durchschnitt:B1, hohe:A2]
 - `de:schnell:adjective (A1, definitions)`: Sich mit hoher Geschwindigkeit bewegend. [geschwindigkeit:B1, bewegend:A2]
+- `de:guetig:adjective (A1, definitions)`: Großzügig gegenüber anderen. [großzugig:A2, gegenuber:B1]
 - `de:dank:noun (A1, definitions)`: Ausdruck der Anerkennung für eine erhaltene Hilfe oder ein Geschenk. [ausdruck:B1, anerkennung:B2, hilfe:A2, geschenk:B1]
 - `de:interesse:noun (A1, definitions)`: Aufmerksamkeit oder Neugier für ein Thema oder eine Sache. [neugier:A2, thema:A2, sache:A2]
 - `de:lust:noun (A1, definitions)`: Verlangen oder Wunsch nach etwas Gemütlichem oder Leckerem. [verlangen:B1, gemutlichem:A2, leckerem:A2]
 - `de:achten:verb (A1, examples)`: Beim Einkaufen achtet sie immer auf die Qualität. [einkaufen:A2, qualitat:B1]
+- `de:bedanken:verb (A1, definitions)`: Seinen Dank gegenüber einer Person für etwas ausdrücken. [gegenuber:B1, ausdrucken:B2]
 - `de:einverstanden-sein:verb (A1, definitions)`: Eine Entscheidung oder Meinung zustimmend akzeptieren. [entscheidung:B1, meinung:B1, akzeptieren:B1]
 - `de:freuen:verb (A1, definitions)`: Freude bezüglich eines zukünftigen («auf») oder vergangenen/gegenwärtigen Ereignisses («über») empfinden. [freude:A2, ereignisses:B1]
 - `de:interessieren:verb (A1, examples)`: Interessierst du dich für moderne Kunst? [moderne:B1, kunst:A2]
@@ -123,108 +139,78 @@ A string is listed when it has at least two content words above the entry level 
 - `de:zusammenpassen:verb (A1, examples)`: Das Hemd passt nicht mit dieser Krawatte zusammen. [passt:A2, krawatte:A2]
 - `de:wie:adverb (A1, definitions)`: Fragt nach einer Art oder einem Zustand. [art:B1, zustand:A2]
 - `de:fuer:preposition (A1, definitions)`: Drückt einen Zweck oder einen Empfänger aus. [zweck:A2, empfanger:B1]
-- `de:nase:noun (A1, definitions)`: Ein Teil des Gesichts zum Riechen. [gesichts:A2, riechen:A2]
-- `de:stiege:noun (A1, definitions)`: Eine Folge von Stufen, die von einem Stockwerk zum anderen führt. [folge:B1, fuhrt:B1]
-- `de:aussehen:verb (A2, definitions)`: Einen bestimmten Eindruck zu machen. [bestimmten:B1, eindruck:B1]
-- `de:ungesund:adjective (A2, definitions)`: Der Gesundheit schädlich. [gesundheit:B1, schadlich:B1]
-- `de:abhaengen:verb (A2, definitions)`: Von Bedingungen oder Entscheidungen bestimmt werden. [bedingungen:B1, entscheidungen:B1, bestimmt:B1]
-- `de:interessiert:adjective (A2, examples)`: Er ist sehr interessiert an moderner Technologie. [moderner:B1, technologie:B1]
-- `de:problem:noun (A2, definitions)`: Schwierige Situation, die gelöst werden muss. [situation:B1, gelost:B1]
-- `de:schuetzen:verb (A2, definitions)`: Vor Gefahren, Kälte oder Schaden bewahren. [gefahren:B1, schaden:B1]
-- `de:versicherung:noun (A2, definitions)`: Schützt vor hohen Kosten bei Schäden oder Krankheit. [schaden:B1, krankheit:B1]
-- `de:brettspiel:noun (A2, definitions)`: Ein Spiel mit Figuren oder Karten auf einem flachen Karton. [figuren:B1, flachen:B1]
-- `de:charakter:noun (A2, definitions)`: Die Art, wie ein Mensch denkt und handelt. [art:B1, handelt:B1]
-- `de:bildschirm:noun (A2, definitions)`: Die Fläche, auf der ein Gerät Bilder und Texte zeigt. [flache:B1, gerat:B1]
-- `de:ladegeraet:noun (A2, definitions)`: Ein Gerät zum Aufladen einer Batterie. [gerat:B1, aufladen:B1]
-- `de:ladekabel:noun (A2, definitions)`: Ein Kabel, mit dem man ein Gerät auflädt. [gerat:B1, aufladt:B1]
-- `de:abenteuer:noun (A2, definitions)`: Ein spannendes Erlebnis. [spannendes:B1, erlebnis:B1]
-- `de:reisewarnung:noun (A2, definitions)`: Eine offizielle Nachricht vor Gefahren in einem Land. [offizielle:B1, gefahren:B1]
-- `de:stipendium:noun (B1, definitions)`: Finanzielle Förderung für ein Studium oder eine Forschung. [forderung:B2, forschung:B2]
-- `el:mathaino:verb (A1, definitions)`: αποκτώ γνώσεις [αποκτω:A2, γνωσεις:B1]
-- `el:didasko:verb (A1, definitions)`: μεταδίδω γνώσεις σε άλλους [μεταδιδω:A2, γνωσεις:B1]
-- `el:akyrono:verb (A1, definitions)`: ματαιώνω μια προγραμματισμένη ενέργεια [ματαιωνω:A2, ενεργεια:B1]
-- `el:diacheirizomai:verb (A1, definitions)`: διοικώ ή κατευθύνω μια υπόθεση [διοικω:B1, κατευθυνω:B2, υποθεση:B2]
-- `el:kerdizo:verb (A1, definitions)`: βγαίνω πρώτος ή αποκτώ όφελος [αποκτω:A2, οφελος:B2]
-- `el:xekino:verb (A1, definitions)`: αρχίζω μια δραστηριότητα ή διαδρομή [δραστηριοτητα:A2, διαδρομη:C1]
-- `el:chamogelo:verb (A1, definitions)`: σηκώνω τις άκρες του στόματος σε έκφραση ευχαρίστησης [σηκωνω:A2, ακρες:A2]
-- `el:aristera:adverb (A1, definitions)`: προς την πλευρά που βρίσκεται αντίθετα από τη δεξιά [πλευρα:A2, αντιθετα:B2]
-- `el:eidikos:adjective (A1, examples)`: Χρειάζεται ειδικός εξοπλισμός για το άθλημα. [εξοπλισμος:A2, αθλημα:A2]
-- `el:m-aresei:verb (A1, definitions)`: Έχω θετική γνώμη ή συναίσθημα για κάτι. [γνωμη:B1, συναισθημα:A2]
-- `el:areso:verb (A1, definitions)`: Προκαλώ ευχάριστο συναισθήμα σε κάποιον. [προκαλω:B1, συναισθημα:A2]
-- `el:provlima:noun (A1, definitions)`: δύσκολη κατάσταση που ζητά λύση [κατασταση:A2, λυση:B1]
-- `el:mple:noun (A1, examples)`: Ο ουρανός είναι γαλάζιος, σχεδόν μπλε. [γαλαζιος:A2, σχεδον:A2]
-- `el:soma:noun (A1, examples)`: Το σώμα χρειάζεται άσκηση και ξεκούραση. [ασκηση:B1, ξεκουραση:A2]
-- `el:fotia:noun (A1, definitions)`: φως και θερμότητα από καύση [φως:A2, θερμοτητα:A2]
-- `el:episis:adverb (A1, definitions)`: ακόμη, επιπλέον [ακομη:A2, επιπλεον:A2]
-- `el:akoma:adverb (A1, definitions)`: ως αυτή τη στιγμή, επιπλέον [στιγμη:A2, επιπλεον:A2]
-- `el:syrtariera:noun (A1, definitions)`: Έπιπλο με συρτάρια. [επιπλο:A2, συρταρια:A2]
-- `el:mpasket:noun (A1, definitions)`: ομαδικό άθλημα με καλάθι [αθλημα:A2, καλαθι:A2]
-- `el:volei:noun (A1, definitions)`: άθλημα με φιλέ και μπάλα [αθλημα:A2, μπαλα:A2]
-- `el:kolympi:noun (A1, definitions)`: η αθλητική δραστηριότητα μέσα στο νερό [δραστηριοτητα:A2, μεσα:B2]
-- `el:tsanta-agoron:noun (A1, definitions)`: σακούλα για τα ψώνια [σακουλα:A2, ψωνια:A2]
-- `el:fortistis:noun (A1, definitions)`: εργαλείο για τη φόρτιση μπαταρίας [εργαλειο:A2, φορτιση:B1]
-- `el:chora:noun (A1, definitions)`: γεωγραφικό και πολιτικό κράτος [πολιτικο:B2, κρατος:A2]
-- `el:eisitirio:noun (A1, definitions)`: Έγγραφο που επιτρέπει τη μετακίνηση με μεταφορικό μέσο. [εγγραφο:A2, μεσο:B2]
-- `el:odontiatros:noun (A1, definitions)`: γιατρός ειδικός στη φροντίδα και θεραπεία των δοντιών [φροντιδα:A2, θεραπεια:B1]
-- `el:katharistis:noun (A1, definitions)`: εργαζόμενος που αναλαμβάνει τον καθαρισμό και τη φροντίδα χώρων [εργαζομενος:B1, φροντιδα:A2]
-- `el:grammateas:noun (A1, definitions)`: υπάλληλος γραφείου που απαντά σε κλήσεις και διαχειρίζεται έγγραφα [υπαλληλος:A2, εγγραφα:A2]
-- `el:giatreyomai:verb (A2, definitions)`: Ανακτώ την υγεία μου μετά από ασθένεια. [ανακτω:C2, ασθενεια:B1]
-- `el:timoro:verb (A2, definitions)`: Επιβάλλω ποινή σε κάποιον για παράβαση. [επιβαλλω:B1, ποινη:B2, παραβαση:B1]
-- `el:yposchomai:verb (A2, examples)`: Ο πολιτικός υποσχέθηκε βοήθεια στους πολίτες. [πολιτικος:B2, πολιτες:B1]
-- `el:fortizo:verb (A2, definitions)`: Δίνω ενέργεια σε μια συσκευή με ένα καλώδιο. [ενεργεια:B1, συσκευη:B1]
-- `el:syndesi:noun (A2, definitions)`: Η επαφή με το διαδίκτυο ή με ένα δίκτυο. [διαδικτυο:B1, δικτυο:B1]
-- `el:ekmetallevomai:verb (B1, definitions)`: Αξιοποιώ μια ευκαιρία ή καταχρώμαι κάποιον προς όφελός μου. [αξιοποιω:C2, οφελος:B2]
-- `el:epivallo:verb (B1, definitions)`: Υποχρεώνω κάποιον να δεχτεί έναν κανόνα ή ποινή. [υποχρεωνω:C2, ποινη:B2]
-- `el:epivallo:verb (B1, examples)`: Ο δικαστής επέβαλε πρόστιμο. [δικαστης:B2, προστιμο:B2]
-- `el:stochevo:verb (B1, examples)`: Η πολιτική στοχεύει στην ανάπτυξη. [πολιτικη:B2, αναπτυξη:B2]
-- `en:arrive:verb (A1, definitions)`: to reach a destination place [reach:A2, destination:A2]
-- `en:begin:verb (A1, definitions)`: to start an activity task [activity:A2, task:A2]
+- `de:der:determiner (A1, definitions)`: Bestimmter Artikel für ein männliches Nomen im Nominativ. [bestimmter:B1, artikel:A2, mannliches:A2]
+- `de:die:determiner (A1, definitions)`: Bestimmter Artikel für ein weibliches Nomen im Nominativ. [bestimmter:B1, artikel:A2, weibliches:A2]
+- `de:das:determiner (A1, definitions)`: Bestimmter Artikel für ein neutrales Nomen im Nominativ. [bestimmter:B1, artikel:A2]
+- `de:ein:determiner (A1, definitions)`: Unbestimmter Artikel für männliche oder neutrale Nomen im Nominativ. [artikel:A2, mannliche:A2]
+- `de:eine:determiner (A1, definitions)`: Unbestimmter Artikel für ein weibliches Nomen im Nominativ. [artikel:A2, weibliches:A2]
+- `de:alle:determiner (A1, definitions)`: Quantifizierender Artikel für die gesamte Gruppe. [artikel:A2, gruppe:A2]
+- `de:den:determiner (A1, definitions)`: Bestimmter Artikel für ein männliches Nomen im Akkusativ. [bestimmter:B1, artikel:A2, mannliches:A2]
+- `de:dem:determiner (A1, definitions)`: Bestimmter Artikel für ein männliches oder neutrales Nomen im Dativ. [bestimmter:B1, artikel:A2, mannliches:A2]
+- `de:des:determiner (A1, definitions)`: Bestimmter Artikel für ein männliches oder neutrales Nomen im Genitiv. [bestimmter:B1, artikel:A2, mannliches:A2]
+- `de:einen:determiner (A1, definitions)`: Unbestimmter Artikel für ein männliches Nomen im Akkusativ. [artikel:A2, mannliches:A2]
+- `de:einem:determiner (A1, definitions)`: Unbestimmter Artikel für ein männliches oder neutrales Nomen im Dativ. [artikel:A2, mannliches:A2]
+- `de:eines:determiner (A1, definitions)`: Unbestimmter Artikel für ein männliches oder neutrales Nomen im Genitiv. [artikel:A2, mannliches:A2]
+- `de:einer:determiner (A1, definitions)`: Unbestimmter Artikel für ein weibliches Nomen im Dativ oder Genitiv. [artikel:A2, weibliches:A2]
+- `de:viele:determiner (A1, definitions)`: Quantifizierender Artikel für eine große Anzahl. [artikel:A2, große:A2]
+- `de:wenige:determiner (A1, examples)`: Wenige Schüler haben die Aufgabe gelöst. [aufgabe:A2, gelost:B1]
+- `de:jeder:determiner (A1, definitions)`: Quantifizierender Artikel für jede männliche Person oder Sache im Nominativ. [artikel:A2, mannliche:A2, sache:A2]
+- `de:jede:determiner (A1, definitions)`: Quantifizierender Artikel für eine weibliche Person oder Sache im Nominativ. [artikel:A2, weibliche:A2, sache:A2]
+- `de:jedes:determiner (A1, definitions)`: Quantifizierender Artikel für ein neutrales Ding im Nominativ. [artikel:A2, ding:A2]
+- `de:dein:determiner (A1, definitions)`: Possessivartikel für eine männliche oder neutrale Sache, die einer angesprochenen Person gehört. [mannliche:A2, sache:A2]
+- `de:deine:determiner (A1, definitions)`: Possessivartikel für eine weibliche Sache oder eine Pluralgruppe, die einer angesprochenen Person gehört. [weibliche:A2, sache:A2]
+- `de:deinen:determiner (A1, definitions)`: Possessivartikel für eine männliche Sache im Akkusativ, die einer angesprochenen Person gehört. [mannliche:A2, sache:A2]
+- `de:sein:determiner (A1, definitions)`: Possessivartikel für eine männliche oder neutrale Sache, die einer männlichen Person oder Sache gehört. [mannliche:A2, sache:A2, mannlichen:A2, sache:A2]
+- `de:seine:determiner (A1, definitions)`: Possessivartikel für eine weibliche Sache oder eine Pluralgruppe, die einer männlichen Person oder Sache gehört. [weibliche:A2, sache:A2, mannlichen:A2, sache:A2]
+- `de:seinen:determiner (A1, definitions)`: Possessivartikel für eine männliche Sache im Akkusativ, die einer männlichen Person oder Sache gehört. [mannliche:A2, sache:A2, mannlichen:A2, sache:A2]
+- `de:ihr:determiner (A1, definitions)`: Possessivartikel für eine männliche oder neutrale Sache, die einer weiblichen Person oder Gruppe gehört. [mannliche:A2, sache:A2, weiblichen:A2, gruppe:A2]
+- `de:ihre:determiner (A1, definitions)`: Possessivartikel für eine weibliche Sache oder eine Pluralgruppe, die einer weiblichen Person oder Gruppe gehört. [weibliche:A2, sache:A2, weiblichen:A2, gruppe:A2]
+- `de:ihren:determiner (A1, definitions)`: Possessivartikel für eine männliche Sache im Akkusativ, die einer weiblichen Person oder Gruppe gehört. [mannliche:A2, sache:A2, weiblichen:A2, gruppe:A2]
+- `de:unser:determiner (A1, definitions)`: Possessivartikel für eine männliche oder neutrale Sache, die dem Sprecher und mindestens einer weiteren Person gehört. [mannliche:A2, sache:A2]
+- `de:unsere:determiner (A1, definitions)`: Possessivartikel für eine weibliche Sache oder eine Pluralgruppe, die dem Sprecher und mindestens einer weiteren Person gehört. [weibliche:A2, sache:A2]
+- `de:unseren:determiner (A1, definitions)`: Possessivartikel für eine männliche Sache im Akkusativ, die dem Sprecher und mindestens einer weiteren Person gehört. [mannliche:A2, sache:A2]
+- `de:euer:determiner (A1, definitions)`: Possessivartikel für eine männliche oder neutrale Sache, die mehreren angesprochenen Personen gehört. [mannliche:A2, sache:A2]
+- `de:eure:determiner (A1, definitions)`: Possessivartikel für eine weibliche Sache oder eine Pluralgruppe, die mehreren angesprochenen Personen gehört. [weibliche:A2, sache:A2]
+- `de:euren:determiner (A1, definitions)`: Possessivartikel für eine männliche Sache im Akkusativ, die mehreren angesprochenen Personen gehört. [mannliche:A2, sache:A2]
+- `de:meine:determiner (A1, definitions)`: Possessivartikel für eine weibliche Sache oder eine Pluralgruppe, die dem Sprecher gehört. [weibliche:A2, sache:A2]
+- `de:meinen:determiner (A1, definitions)`: Possessivartikel für eine männliche Sache im Akkusativ, die dem Sprecher gehört. [mannliche:A2, sache:A2]
+- `de:der-1:determiner (A1, definitions)`: Bestimmter Artikel für ein weibliches Nomen im Dativ oder Genitiv. [bestimmter:B1, artikel:A2, weibliches:A2]
+- `de:die-1:determiner (A1, definitions)`: Bestimmter Artikel für ein weibliches Nomen im Akkusativ oder für eine Pluralgruppe im Nominativ und Akkusativ. [bestimmter:B1, artikel:A2, weibliches:A2]
+- `de:das-1:determiner (A1, definitions)`: Bestimmter Artikel für ein neutrales Nomen im Akkusativ. [bestimmter:B1, artikel:A2]
+- `de:ihr-formal:determiner (A1, definitions)`: Possessivartikel der höflichen Anrede für eine männliche oder neutrale Sache. [anrede:B1, mannliche:A2, sache:A2]
+- `de:ihre-formal:determiner (A1, definitions)`: Possessivartikel der höflichen Anrede für eine weibliche Sache oder eine Pluralgruppe. [anrede:B1, weibliche:A2, sache:A2]
 
 ### 3.2 Strings with many unknown words
 
 A string is listed when at least three content words are not in the dictionary and they are at least 40% of its content words. This is usually a coverage signal, not a defect.
 
 - `ba:bulyu:verb (A1, definitions)`: Барлыҡта тороу, ниндәйҙер хәлдә тороу. [барлыҡта, ниндәйҙер, хәлдә]
-- `ba:eya-bulyu:verb (A1, examples)`: Минең машинам бар. [минең, машинам, бар]
 - `ba:toyou:verb (A1, definitions)`: Ниндәйҙер хәлде йәки хис-тойғоно кисереү. [ниндәйҙер, хәлде, тойғоно, кисереү]
 - `ba:toyou:verb (A1, examples)`: Ул үҙен арыған итеп тоя. [үҙен, итеп, тоя]
-- `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [берәй, нәмәне, кешегә]
-- `ba:bireu:verb (A1, examples)`: Ул миңә күп эш бирә. [миңә, күп, бирә]
-- `ba:halyu:verb (A1, definitions)`: Берәй нәмәне билдәле бер урынға ҡуйыу. [берәй, нәмәне, билдәле, урынға, ҡуйыу]
+- `ba:halyu:verb (A1, definitions)`: Берәй нәмәне билдәле бер урынға ҡуйыу. [нәмәне, билдәле, урынға, ҡуйыу]
 - `ba:halyu:verb (A1, examples)`: Сумкаңды бында һал. [сумкаңды, бында, һал]
-- `ba:kullanyu:verb (A1, definitions)`: Берәй нәмәне ниндәйҙер маҡсатта файҙаланыу. [берәй, нәмәне, ниндәйҙер, маҡсатта, файҙаланыу]
-- `ba:kullanyu:verb (A1, examples)`: Мин телефонымды бөтә нәмә өсөн дә ҡулланам. [телефонымды, бөтә, ҡулланам]
+- `ba:kullanyu:verb (A1, definitions)`: Берәй нәмәне ниндәйҙер маҡсатта файҙаланыу. [нәмәне, ниндәйҙер, маҡсатта, файҙаланыу]
 - `ba:asyu:verb (A1, definitions)`: Ябыҡ нәмәне асып ҡуйыу. [нәмәне, асып, ҡуйыу]
 - `ba:asyu:verb (A1, examples)`: Ул офисты иртәнге һағат һигеҙҙә аса. [офисты, иртәнге, һағат, һигеҙҙә, аса]
+- `ba:asyu:verb (B2, definitions)`: Ябыҡ нәмәне асып ҡуйыу. [нәмәне, асып, ҡуйыу]
+- `ba:asyu:verb (B2, examples)`: Ул офисты иртәнге һағат һигеҙҙә аса. [офисты, иртәнге, һағат, һигеҙҙә, аса]
 - `ba:yabyu:verb (A1, definitions)`: Асыҡ нәмәне ябып ҡуйыу. [нәмәне, ябып, ҡуйыу]
 - `ba:yabyu:verb (A1, examples)`: Ул офисты алтыла яба. [офисты, алтыла, яба]
-- `ba:bashlau:verb (A1, definitions)`: Берәй эште башлап ебәреү. [берәй, эште, башлап]
 - `ba:bashlau:verb (A1, examples)`: Мин эшкә һигеҙ тулыуҙа башлайым. [эшкә, тулыуҙа, башлайым]
 - `ba:tamamlau:verb (A1, examples)`: Ул эшен биштә тамамлай. [эшен, биштә, тамамлай]
-- `ba:yarzham-iteu:verb (A1, definitions)`: Берәй кешегә икенсе нәмәне эшләргә булышыу. [берәй, кешегә, нәмәне, эшләргә, булышыу]
-- `ba:tyryshyu:verb (A1, definitions)`: Берәй нәмәне эшләргә маташыу. [берәй, нәмәне, эшләргә, маташыу]
-- `ba:tyryshyu:verb (A1, examples)`: Мин һәр ваҡыт яуап бирергә тырышам. [һәр, бирергә, тырышам]
-- `ba:kurhateu:verb (A1, definitions)`: Берәй нәмәне башҡаларға күрергә мөмкинлек биреү. [берәй, нәмәне, башҡаларға, күрергә]
+- `ba:yarzham-iteu:verb (A1, definitions)`: Берәй кешегә икенсе нәмәне эшләргә булышыу. [кешегә, нәмәне, эшләргә, булышыу]
+- `ba:tyryshyu:verb (A1, definitions)`: Берәй нәмәне эшләргә маташыу. [нәмәне, эшләргә, маташыу]
+- `ba:kurhateu:verb (A1, definitions)`: Берәй нәмәне башҡаларға күрергә мөмкинлек биреү. [нәмәне, башҡаларға, күрергә]
 - `ba:kurhateu:verb (A1, examples)`: Һеҙ миңә системаның нисек эшләгәнен күрһәтә алаһығыҙмы? [миңә, системаның, нисек, эшләгәнен, күрһәтә, алаһығыҙмы]
 - `ba:tabyu:verb (A1, definitions)`: Эҙләү һөҙөмтәһендә осратыу. [эҙләү, һөҙөмтәһендә, осратыу]
-- `ba:haklau:verb (A1, definitions)`: Берәй нәмәне үҙеңдә ҡалдырыу. [берәй, нәмәне, үҙеңдә]
-- `ba:yugaltyu:verb (A1, definitions)`: Берәй нәмәгә хужа булыуҙан туҡтау. [берәй, нәмәгә, булыуҙан]
-- `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [берәй, нәмәне, менән, бүлеү]
-- `ba:borou:verb (A1, definitions)`: Берәй йүнәлешкә боролоу. [берәй, йүнәлешкә, боролоу]
 - `ba:borou:verb (A1, examples)`: Офис янында һулға боролоғоҙ. [янында, һулға, боролоғоҙ]
-- `ba:kiltereu:verb (A1, definitions)`: Берәй нәмәне үҙең менән алып килеү. [берәй, нәмәне, үҙең, менән, алып]
-- `ba:kiltereu:verb (A1, examples)`: Эшкә үҙең менән төшкө аш килтер. [эшкә, үҙең, менән, төшкө, килтер]
-- `ba:ayteu:verb (A1, definitions)`: Берәй нәмәне һүҙ менән белдереү. [берәй, нәмәне, менән, белдереү]
-- `ba:ayteu:verb (A1, examples)`: Ул һәр иртә һаумы тип әйтә. [һәр, һаумы, тип, әйтә]
+- `ba:kiltereu:verb (A1, definitions)`: Берәй нәмәне үҙең менән алып килеү. [нәмәне, үҙең, алып]
+- `ba:kiltereu:verb (A1, examples)`: Эшкә үҙең менән төшкө аш килтер. [эшкә, үҙең, төшкө, килтер]
+- `ba:ayteu:verb (A1, examples)`: Ул һәр иртә һаумы тип әйтә. [һаумы, тип, әйтә]
 - `ba:hoylau:verb (A1, examples)`: Ул үҙенең тарихын һөйләй. [үҙенең, тарихын, һөйләй]
-- `ba:horau:verb (A1, definitions)`: Яуап алыу өсөн һүҙ менән мөрәжәғәт итеү. [менән, мөрәжәғәт, итеү]
-- `ba:shynggyrtyu:verb (A1, definitions)`: Телефон аша бәйләнешкә инеү. [аша, бәйләнешкә, инеү]
-- `ba:shynggyrtyu:verb (A1, examples)`: Мин һәр иртә дуҫтарыма шыңғыртам. [һәр, дуҫтарыма, шыңғыртам]
 - `ba:tynglau:verb (A1, definitions)`: Тауыштарға иғтибар итеү. [тауыштарға, иғтибар, итеү]
-- `ba:kileu:verb (A1, definitions)`: Берәй урынға йәки кешегә яҡынлашыу. [берәй, урынға, кешегә, яҡынлашыу]
+- `ba:kileu:verb (A1, definitions)`: Берәй урынға йәки кешегә яҡынлашыу. [урынға, кешегә, яҡынлашыу]
 - `ba:mashina-yorotou:verb (A1, definitions)`: Транспорт сараһын идара итеү. [сараһын, идара, итеү]
-- `ba:osou:verb (A1, definitions)`: Һауа аша хәрәкәт итеү. [аша, хәрәкәт, итеү]
-- `ba:kiteu:verb (A1, definitions)`: Берәй урындан китеп барыу. [берәй, урындан, китеп]
 - `ba:sayakhat-iteu:verb (A1, definitions)`: Бер урындан икенсе урынға сәфәр ҡылыу. [урындан, урынға, ҡылыу]
 - `ba:ashau:verb (A1, definitions)`: Ризыҡты ауыҙға алып йотоу. [ризыҡты, ауыҙға, алып, йотоу]
 - `ba:eseu:verb (A1, definitions)`: Шыйыҡлыҡты ауыҙға алып йотоу. [шыйыҡлыҡты, ауыҙға, алып, йотоу]
@@ -232,18 +218,32 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:ash-beshereu:verb (A1, definitions)`: Ризыҡты йылытып әҙерләү. [ризыҡты, йылытып, әҙерләү]
 - `ba:totonou:verb (A1, definitions)`: Аҡсаны билдәле бер нәмәгә сарыф итеү. [аҡсаны, билдәле, нәмәгә, сарыф, итеү]
 - `ba:uylau:verb (A1, definitions)`: Аҡылды ҡулланып фекер йөрөтөү. [аҡылды, ҡулланып, йөрөтөү]
-- `ba:uylau:verb (A1, examples)`: Мин был турала уйлайым. [был, турала, уйлайым]
-- `ba:beleu:verb (A1, examples)`: Мин уның исемен беләм. [уның, исемен, беләм]
 - `ba:telau:verb (A1, definitions)`: Күңел һөйгән нәмәгә ынтылыу. [күңел, һөйгән, нәмәгә, ынтылыу]
 - `ba:karak-bulyu:verb (A1, definitions)`: Ниндәйҙер нәмәгә мохтажлыҡ кисереү. [ниндәйҙер, нәмәгә, мохтажлыҡ, кисереү]
-- `ba:oshatyu:verb (A1, examples)`: Ул был китапты ошата. [был, китапты, ошата]
-- `ba:yaratyu:verb (A1, definitions)`: Берәй кешегә йәки нәмәгә ныҡ һөйөү хисе тотоу. [берәй, кешегә, нәмәгә, ныҡ, хисе]
-- `ba:lazzat-alyu:verb (A1, definitions)`: Берәй нәмәнән кәнәғәтләнеү. [берәй, нәмәнән, кәнәғәтләнеү]
-- `ba:karau:verb (A1, definitions)`: Берәй нәмәгә күҙәтеп туҡтау. [берәй, нәмәгә, күҙәтеп]
+- `ba:yaratyu:verb (A1, definitions)`: Берәй кешегә йәки нәмәгә ныҡ һөйөү хисе тотоу. [кешегә, нәмәгә, ныҡ, хисе]
 - `ba:ultyryu:verb (A1, definitions)`: Кәүҙәне урындыҡта йәки ерҙә вертикаль булмаған хәлдә тотоу. [кәүҙәне, урындыҡта, ерҙә, вертикаль, булмаған, хәлдә]
 - `ba:torou:verb (A1, definitions)`: Аяҡ өҫтөндә вертикаль хәлдә булыу. [өҫтөндә, вертикаль, хәлдә]
-- `ba:osrashyu:verb (A1, definitions)`: Берәй кеше менән күрешеү. [берәй, менән, күрешеү]
-- `ba:ostau:verb (A1, definitions)`: Берәй нәмәгә икенсе нәмәне ҡушыу. [берәй, нәмәгә, нәмәне, ҡушыу]
+- `ba:ostau:verb (A1, definitions)`: Берәй нәмәгә икенсе нәмәне ҡушыу. [нәмәгә, нәмәне, ҡушыу]
+- `ba:engeu:verb (A1, definitions)`: Ярышта еңеп сығыу. [ярышта, еңеп, сығыу]
+- `ba:engeu:verb (B2, definitions)`: Ярышта еңеп сығыу. [ярышта, еңеп, сығыу]
+- `ba:kotou:verb (A1, definitions)`: Берәй нәмәнең булыуын көтөп тороу. [нәмәнең, булыуын, көтөп]
+- `ba:ebareu:verb (A1, definitions)`: Берәй нәмәне адресатҡа юллау. [нәмәне, адресатҡа, юллау]
+- `ba:kalyu:verb (A1, definitions)`: Берәй ерҙә булып, китеүҙән туҡтау. [ерҙә, булып, китеүҙән]
+- `ba:tartyu:verb (A1, definitions)`: Нәмәне үҙеңә табан көс менән йүнәлтеү. [нәмәне, үҙеңә, көс, йүнәлтеү]
+- `ba:etareu:verb (A1, definitions)`: Нәмәне үҙеңдән ситкә көс менән йүнәлтеү. [нәмәне, үҙеңдән, ситкә, көс, йүнәлтеү]
+- `ba:bulesheu:verb (A1, definitions)`: Берәй нәмәне башҡалар менән бүлеү. [нәмәне, башҡалар, бүлеү]
+- `ba:beyeu:verb (A1, definitions)`: Музыкаға хәрәкәт итеү. [музыкаға, хәрәкәт, итеү]
+- `ba:yyrlau:verb (A1, definitions)`: Музыкаль тауыш менән көйләп башҡарыу. [музыкаль, тауыш, көйләп, башҡарыу]
+- `ba:hikereu:verb (A1, definitions)`: Аяҡ менән ерҙән күтәрелеп кире төшөү. [ерҙән, күтәрелеп, кире]
+- `ba:yozhou:verb (A1, definitions)`: Һыу өҫтөндә хәрәкәт итеү. [өҫтөндә, хәрәкәт, итеү]
+- `ba:yozhou:verb (B2, definitions)`: Һыу өҫтөндә хәрәкәт итеү. [өҫтөндә, хәрәкәт, итеү]
+- `ba:kurtymga-alyu:verb (A1, definitions)`: Аҡсаға ваҡытлыса файҙаланыу. [аҡсаға, ваҡытлыса, файҙаланыу]
+- `ba:sakyryu:verb (A1, examples)`: Ул мине ҡунаҡҡа саҡырҙы. [мине, ҡунаҡҡа, саҡырҙы]
+- `ba:toshou:verb (A1, definitions)`: Өҫтән аҫҡа табан хәрәкәт итеү. [өҫтән, аҫҡа, хәрәкәт, итеү]
+- `ba:tikshereu:verb (A1, definitions)`: Нәмәнең хәлен, сифатын ҡарап сығыу. [нәмәнең, хәлен, сифатын, ҡарап, сығыу]
+- `ba:tikshereu:verb (B2, definitions)`: Нәмәнең хәлен, сифатын ҡарап сығыу. [нәмәнең, хәлен, сифатын, ҡарап, сығыу]
+- `ba:katnashyu:verb (A1, definitions)`: Йыйылышта, сарала бергә булыу. [йыйылышта, сарала, бергә]
+- `ba:katnashyu:verb (B2, definitions)`: Йыйылышта, сарала бергә булыу. [йыйылышта, сарала, бергә]
 
 ### 3.3 Sentences above the level length limit
 
@@ -252,11 +252,21 @@ Limits: A1 14, A2 18, B1 22, B2 28, C1 34, C2 40 words.
 - `br:en-em-zistendan-1:verb (A1, examples)`: En em zistendañ a ran e-pad an dibenn-sizhun ha ne wirian ket ma fosteloù morse.
 - `br:dipitet-1:adjective (A1, definitions)`: Bezañ trist abalamour d'un dra bennak n'eo ket bet ken mat ha ma oa rakwelet.
 - `br:kenderc-hel-1:verb (A1, examples)`: Kendalc'het en deus da labourat goude c'hwec'h eur daoust ma ne oa ket e-tailh.
+- `de:seine:determiner (A1, definitions)`: Possessivartikel für eine weibliche Sache oder eine Pluralgruppe, die einer männlichen Person oder Sache gehört.
+- `de:ihre:determiner (A1, definitions)`: Possessivartikel für eine weibliche Sache oder eine Pluralgruppe, die einer weiblichen Person oder Gruppe gehört.
+- `de:unser:determiner (A1, definitions)`: Possessivartikel für eine männliche oder neutrale Sache, die dem Sprecher und mindestens einer weiteren Person gehört.
+- `de:unsere:determiner (A1, definitions)`: Possessivartikel für eine weibliche Sache oder eine Pluralgruppe, die dem Sprecher und mindestens einer weiteren Person gehört.
+- `de:unseren:determiner (A1, definitions)`: Possessivartikel für eine männliche Sache im Akkusativ, die dem Sprecher und mindestens einer weiteren Person gehört.
+- `de:die-1:determiner (A1, definitions)`: Bestimmter Artikel für ein weibliches Nomen im Akkusativ oder für eine Pluralgruppe im Nominativ und Akkusativ.
 - `en:come-full-circle:idiom (B1, examples)`: Her career came full circle when she returned as university dean to the very department where she began her academic journey thirty years ago.
+- `en:hazard:noun (A2, definitions)`: A situation where one party takes increased risks because the financial burden of potential failure will be borne by another.
+- `en:hazard:noun (A2, examples)`: Government bailouts of insolvent megabanks inadvertently created severe moral hazard by encouraging executives to undertake excessively speculative investments without accountability.
+- `en:clear:adjective (A2, examples)`: The professor provided a clear explanation of complex economic principles, breaking down intricate statistical models into intuitive concepts for first-year students.
 - `es:vecino:noun (A1, definitions)`: Una persona que vive cerca, en el mismo edificio o en la casa de al lado.
 - `it:fare-il-pendolare:verb (A1, definitions)`: Viaggiare per una certa distanza tra la propria casa e il posto di lavoro regolarmente.
 - `it:cereali:noun (A1, definitions)`: Cibo fatto di chicchi di grano che le persone mangiano spesso a colazione con il latte.
 - `it:gli:determiner (A1, definitions)`: Articolo determinativo maschile plurale usato prima di vocali o s+consonante, z, ps, gn, x.
+- `it:quello:determiner (A1, definitions)`: Determinante dimostrativo maschile singolare usato prima di s più consonante, z, ps, gn o x.
 
 ## 4. Machine-readable output
 

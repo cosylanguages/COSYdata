@@ -2,7 +2,7 @@
 
 A word with several meanings gets **one entry per meaning**, not one entry with a
 list of unrelated senses. Each entry keeps the same `word` and `form`, has its
-own `id`, `level`, `definitions`, `examples`, `synonyms`, `antonyms` and
+own `id`, `level`, `cefr_views`, `synonyms`, `antonyms` and
 `derivatives`, and carries a `sense` slug plus a short English `sense_label`.
 
 ```json
@@ -11,10 +11,15 @@ own `id`, `level`, `definitions`, `examples`, `synonyms`, `antonyms` and
   "word": "bank",
   "form": "noun",
   "level": "B1",
+  "introduced_at": "B1",
   "sense": "river",
   "sense_label": "land beside a river",
-  "definitions": ["The land along the side of a river."],
-  "examples": ["We sat on the bank and watched the boats go by."]
+  "cefr_views": {
+    "B1": {
+      "definitions": ["The land along the side of a river."],
+      "examples": ["We sat on the bank and watched the boats go by."]
+    }
+  }
 }
 ```
 
@@ -44,8 +49,8 @@ own `id`, `level`, `definitions`, `examples`, `synonyms`, `antonyms` and
 The `level` of the entry is the level of **that meaning**, established with the
 same sources as any other entry (Oxford 3000/5000 sense-aware tags, EVP,
 Cambridge, Larousse, Treccani, Babiniotis, Ozhegov and the language policy in
-`docs/a1-policy.md`). If a meaning is used at more than one level, list every
-level in `levels` and keep `level` equal to the lowest one.
+`docs/a1-policy.md`). If a meaning is used at more than one level, add a view for every
+level in `cefr_views` and keep `introduced_at` equal to the lowest one.
 
 Definitions and examples must be understandable at the entry's own level. For a
 B1 sense, use B1 words and short sentences; do not copy the C1 definition of the

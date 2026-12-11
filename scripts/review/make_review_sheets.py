@@ -52,7 +52,7 @@ def collect(lang, practice, data):
             level = e.get('level', '') + (' (curated)' if e.get('curated') else '')
             rows.append([e['id'], label, level, e['prompt'], '', ''])
     for e in read(os.path.join(data, 'daily', lang, 'idioms.json')):
-        rows.append([e['id'], 'Idiom', '', e['idiom'], e.get('real_meaning', ''), e.get('example', '')])
+        rows.append([e['id'], 'Idiom', '', e['idiom'], e.get('real_meaning', ''), (e.get('examples') or [''])[0]])
     return rows
 
 

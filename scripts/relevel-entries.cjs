@@ -16,6 +16,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+const { CEFR_ORDER } = require('./lib/cefr-views.cjs');
 
 const rootDir = path.join(__dirname, '..');
 const vocabDir = path.join(rootDir, 'vocabulary');
@@ -74,12 +75,19 @@ function targetFile(sourceFile, to) {
 function withLevel(entry, to) {
   const level = to.toUpperCase();
   const previous = String(entry.level || '').toUpperCase();
-  const updated = { ...entry, level };
-  if (Array.isArray(entry.levels)) {
-    const others = entry.levels.filter((value) => String(value).toUpperCase() !== previous);
-    updated.levels = [...new Set([...others, level])].sort();
-  }
-  return updated;
+  const views = { ...(entry.cefr_views || {}) };
+  const view = views[previous] || views[entry.introduced_at] || Object.values(views)[0];
+  if (!view) throw new Error(`Entry ${entry.id} has no cefr_views to move`);
+  delete views[previous];
+  views[level] = view;
+  const ordered = {};
+  for (const candidate of CEFR_ORDER) if (views[candidate]) ordered[candidate] = views[candidate];
+  return {
+    ...entry,
+    level,
+    cefr_views: ordered,
+    introduced_at: Object.keys(ordered)[0] || level
+  };
 }
 
 function main() {

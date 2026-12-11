@@ -58,7 +58,6 @@ const EXPECTED_SCRIPT = {
 const CLOSED_CLASS_FORMS = new Set([
   'pronoun',
   'determiner',
-  'article',
   'preposition',
   'postposition',
   'conjunction',
@@ -340,8 +339,8 @@ function buildLanguageIndex(entries) {
     ]) {
       addFormValues(map, entry[field], level, entry.id, entry.form);
     }
-    addFormValues(map, entry.case_forms, level, entry.id, entry.form);
-    addFormValues(map, entry.person_forms, level, entry.id, entry.form);
+    addFormValues(map, entry.morphology?.case_forms ?? entry.case_forms, level, entry.id, entry.form);
+    addFormValues(map, entry.morphology?.person_forms ?? entry.person_forms, level, entry.id, entry.form);
     addFormValues(map, entry.present_forms, level, entry.id, entry.form);
   }
   addConjugationForms(byLanguage, verbIndex);
@@ -1492,7 +1491,6 @@ function collect(entries) {
 
   for (const { entry, file } of entries) {
     const language = entry.language;
-    const level = LEVEL_VALUE[entry.level];
     const headwordTokens = tokenize(entry.word || '');
     const closed = new Set(closedClass.get(language) || []);
     if (language === 'de') {
@@ -1525,104 +1523,115 @@ function collect(entries) {
     }
     results.byLanguage[language].entries += 1;
 
-    for (const definition of entry.definitions || []) {
-      if (containsSequence(definition, headwordTokens)) {
-        results.definitionContainsHeadword.push({ ...record, text: definition });
-        results.byLanguage[language].definitionContainsHeadword += 1;
-        if (normalize(definition).trim() === normalize(entry.word || '').trim()) {
-          results.definitionEqualsHeadword.push({ ...record, text: definition });
+    const views = Object.entries(entry.cefr_views || {});
+    for (const [viewLevel, view] of views) {
+      const viewRecord = { ...record, level: viewLevel };
+      for (const definition of view.definitions || []) {
+        if (containsSequence(definition, headwordTokens)) {
+          results.definitionContainsHeadword.push({ ...viewRecord, text: definition });
+          results.byLanguage[language].definitionContainsHeadword += 1;
+          if (normalize(definition).trim() === normalize(entry.word || '').trim()) {
+            results.definitionEqualsHeadword.push({ ...viewRecord, text: definition });
+          }
         }
       }
     }
 
-    for (const field of ['definitions', 'examples']) {
-      for (const text of entry[field] || []) {
-        const expected = EXPECTED_SCRIPT[language];
-        let scriptText = text;
-        if (language === 'cv' && /[ăĕçÿĂĔÇŸ]/.test(text)) {
-          results.chuvashLatin.push({ ...record, field, text });
-          results.byLanguage[language].chuvashLatin += 1;
-          scriptText = scriptText.replace(CHUVASH_LATIN_SUBSTITUTIONS, '');
-        }
-        if (expected && expected !== 'latin') {
-          scriptText = stripRomanNumerals(scriptText);
-        }
-        const scripts = scriptOf(scriptText);
-        if (expected) {
-          const wrong = [...scripts].filter((script) => script !== expected);
-          if (wrong.length && !SCRIPT_EXCEPTION_NOTES.has(entry.id)) {
-            results.wrongScript.push({ ...record, field, text, scripts: wrong });
-            results.byLanguage[language].wrongScript += 1;
+    for (const [viewLevel, view] of views) {
+      const viewRecord = { ...record, level: viewLevel };
+      for (const field of ['definitions', 'examples']) {
+        for (const text of view[field] || []) {
+          const expected = EXPECTED_SCRIPT[language];
+          let scriptText = text;
+          if (language === 'cv' && /[ăĕçÿĂĔÇŸ]/.test(text)) {
+            results.chuvashLatin.push({ ...viewRecord, field, text });
+            results.byLanguage[language].chuvashLatin += 1;
+            scriptText = scriptText.replace(CHUVASH_LATIN_SUBSTITUTIONS, '');
           }
-        }
-        if (language !== 'en' && expected === 'latin' && isEnglishContamination(text)) {
-          results.englishInNonEnglish.push({ ...record, field, text });
-          results.byLanguage[language].englishInNonEnglish += 1;
+          if (expected && expected !== 'latin') {
+            scriptText = stripRomanNumerals(scriptText);
+          }
+          const scripts = scriptOf(scriptText);
+          if (expected) {
+            const wrong = [...scripts].filter((script) => script !== expected);
+            if (wrong.length && !SCRIPT_EXCEPTION_NOTES.has(entry.id)) {
+              results.wrongScript.push({ ...viewRecord, field, text, scripts: wrong });
+              results.byLanguage[language].wrongScript += 1;
+            }
+          }
+          if (language !== 'en' && expected === 'latin' && isEnglishContamination(text)) {
+            results.englishInNonEnglish.push({ ...viewRecord, field, text });
+            results.byLanguage[language].englishInNonEnglish += 1;
+          }
         }
       }
     }
 
-    if (!level) continue;
-    for (const field of ['definitions', 'examples']) {
-      for (const text of entry[field] || []) {
-        let content = 0;
-        let above = 0;
-        let unknown = 0;
-        const aboveWords = [];
-        const unknownWords = [];
-        for (const token of wordTokens(text)) {
-          if (token.length < 3) continue;
-          if (closed.has(token)) continue;
-          if (headwordTokens.includes(token)) continue;
-          if (isRomanNumeral(token)) continue;
-          content += 1;
-          const tokenLevel = lookupLevel(languageIndex, token, language);
-          if (tokenLevel === null) {
-            unknown += 1;
-            if (unknownWords.length < 8) unknownWords.push(token);
-          } else if (tokenLevel > level) {
-            above += 1;
-            if (aboveWords.length < 8) aboveWords.push(`${token}:${LEVEL_NAME[tokenLevel]}`);
+    for (const [viewLevel, view] of views) {
+      const viewRecord = { ...record, level: viewLevel };
+      const level = LEVEL_VALUE[viewLevel];
+      if (!level) continue;
+      for (const field of ['definitions', 'examples']) {
+        for (const text of view[field] || []) {
+          let content = 0;
+          let above = 0;
+          let unknown = 0;
+          const aboveWords = [];
+          const unknownWords = [];
+          for (const token of wordTokens(text)) {
+            if (token.length < 3) continue;
+            if (closed.has(token)) continue;
+            if (headwordTokens.includes(token)) continue;
+            if (isRomanNumeral(token)) continue;
+            content += 1;
+            const tokenLevel = lookupLevel(languageIndex, token, language);
+            if (tokenLevel === null) {
+              unknown += 1;
+              if (unknownWords.length < 8) unknownWords.push(token);
+            } else if (tokenLevel > level) {
+              above += 1;
+              if (aboveWords.length < 8) aboveWords.push(`${token}:${LEVEL_NAME[tokenLevel]}`);
+            }
           }
-        }
-        if (content === 0) continue;
-        const aboveShare = above / content;
-        const unknownShare = unknown / content;
-        if (above >= 2 && aboveShare >= 0.15) {
-          results.aboveLevel.push({
-            ...record,
-            field,
-            text,
-            above,
-            content,
-            share: Number(aboveShare.toFixed(3)),
-            words: aboveWords,
-          });
-          results.byLanguage[language].aboveLevel += 1;
-        }
-        if (unknown >= 3 && unknownShare >= 0.4) {
-          results.unknownWords.push({
-            ...record,
-            field,
-            text,
-            unknown,
-            content,
-            share: Number(unknownShare.toFixed(3)),
-            words: unknownWords,
-          });
-          results.byLanguage[language].unknownWords += 1;
-        }
-        const limit = SENTENCE_LIMIT[entry.level];
-        const maxSentence = Math.max(...sentenceWordCounts(text), 0);
-        if (limit && maxSentence > limit) {
-          results.longSentences.push({
-            ...record,
-            field,
-            text,
-            maxSentence,
-            limit,
-          });
-          results.byLanguage[language].longSentences += 1;
+          if (content === 0) continue;
+          const aboveShare = above / content;
+          const unknownShare = unknown / content;
+          if (above >= 2 && aboveShare >= 0.15) {
+            results.aboveLevel.push({
+              ...viewRecord,
+              field,
+              text,
+              above,
+              content,
+              share: Number(aboveShare.toFixed(3)),
+              words: aboveWords,
+            });
+            results.byLanguage[language].aboveLevel += 1;
+          }
+          if (unknown >= 3 && unknownShare >= 0.4) {
+            results.unknownWords.push({
+              ...viewRecord,
+              field,
+              text,
+              unknown,
+              content,
+              share: Number(unknownShare.toFixed(3)),
+              words: unknownWords,
+            });
+            results.byLanguage[language].unknownWords += 1;
+          }
+          const limit = SENTENCE_LIMIT[viewLevel];
+          const maxSentence = Math.max(...sentenceWordCounts(text), 0);
+          if (limit && maxSentence > limit) {
+            results.longSentences.push({
+              ...viewRecord,
+              field,
+              text,
+              maxSentence,
+              limit,
+            });
+            results.byLanguage[language].longSentences += 1;
+          }
         }
       }
     }
