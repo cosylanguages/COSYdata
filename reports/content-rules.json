@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-11T11:17:37.070Z",
-  "entries": 50869,
+  "generated": "2026-12-11T11:51:50.541Z",
+  "entries": 52439,
   "summary": {
     "definitionContainsHeadword": 0,
     "definitionEqualsHeadword": 0,
     "wrongScript": 0,
     "chuvashLatin": 0,
     "englishInNonEnglish": 0,
-    "aboveLevel": 2140,
-    "unknownWords": 15009,
+    "aboveLevel": 2329,
+    "unknownWords": 14980,
     "longSentences": 8
   },
   "byLanguage": {
@@ -63,13 +63,13 @@
       "longSentences": 0
     },
     "en": {
-      "entries": 16054,
+      "entries": 17624,
       "definitionContainsHeadword": 0,
       "wrongScript": 0,
       "chuvashLatin": 0,
       "englishInNonEnglish": 0,
-      "aboveLevel": 1389,
-      "unknownWords": 57,
+      "aboveLevel": 1578,
+      "unknownWords": 28,
       "longSentences": 1
     },
     "es": {
@@ -1828,12 +1828,13 @@
         "file": "vocabulary/en/a1/actions.json",
         "field": "examples",
         "text": "Double-click the file icon.",
-        "above": 2,
+        "above": 3,
         "content": 3,
-        "share": 0.667,
+        "share": 1,
         "words": [
           "double:B1",
-          "file:A2"
+          "file:A2",
+          "icon:B2"
         ]
       },
       {
@@ -1965,6 +1966,22 @@
         ]
       },
       {
+        "id": "en:get-up:verb",
+        "language": "en",
+        "level": "A1",
+        "form": "verb",
+        "file": "vocabulary/en/a1/actions.json",
+        "field": "examples",
+        "text": "He gets up at seven and makes coffee immediately.",
+        "above": 2,
+        "content": 5,
+        "share": 0.4,
+        "words": [
+          "makes:B2",
+          "immediately:A2"
+        ]
+      },
+      {
         "id": "en:grow:verb",
         "language": "en",
         "level": "A1",
@@ -2010,22 +2027,6 @@
         "words": [
           "assistance:A2",
           "support:A2"
-        ]
-      },
-      {
-        "id": "en:know:verb",
-        "language": "en",
-        "level": "A1",
-        "form": "verb",
-        "file": "vocabulary/en/a1/actions.json",
-        "field": "definitions",
-        "text": "to hold facts in mind",
-        "above": 2,
-        "content": 3,
-        "share": 0.667,
-        "words": [
-          "facts:A2",
-          "mind:A2"
         ]
       },
       {
@@ -2210,22 +2211,6 @@
         ]
       },
       {
-        "id": "en:sleep:verb",
-        "language": "en",
-        "level": "A1",
-        "form": "verb",
-        "file": "vocabulary/en/a1/actions.json",
-        "field": "definitions",
-        "text": "to rest your body and mind with your eyes closed at night",
-        "above": 2,
-        "content": 6,
-        "share": 0.333,
-        "words": [
-          "rest:A2",
-          "mind:A2"
-        ]
-      },
-      {
         "id": "en:smell:verb",
         "language": "en",
         "level": "A1",
@@ -2274,22 +2259,6 @@
         ]
       },
       {
-        "id": "en:think:verb",
-        "language": "en",
-        "level": "A1",
-        "form": "verb",
-        "file": "vocabulary/en/a1/actions.json",
-        "field": "definitions",
-        "text": "to use mind to consider",
-        "above": 2,
-        "content": 3,
-        "share": 0.667,
-        "words": [
-          "mind:A2",
-          "consider:B1"
-        ]
-      },
-      {
         "id": "en:wait:verb",
         "language": "en",
         "level": "A1",
@@ -2319,6 +2288,55 @@
         "words": [
           "become:A2",
           "awake:A2"
+        ]
+      },
+      {
+        "id": "en:fight:noun",
+        "language": "en",
+        "level": "A1",
+        "form": "noun",
+        "file": "vocabulary/en/a1/actions.json",
+        "field": "definitions",
+        "text": "A bad argument or a physical battle between people.",
+        "above": 3,
+        "content": 5,
+        "share": 0.6,
+        "words": [
+          "argument:A2",
+          "physical:A2",
+          "battle:B2"
+        ]
+      },
+      {
+        "id": "en:move:noun",
+        "language": "en",
+        "level": "A1",
+        "form": "noun",
+        "file": "vocabulary/en/a1/actions.json",
+        "field": "definitions",
+        "text": "An action that changes where you are.",
+        "above": 2,
+        "content": 4,
+        "share": 0.5,
+        "words": [
+          "action:A2",
+          "changes:A2"
+        ]
+      },
+      {
+        "id": "en:throw:noun",
+        "language": "en",
+        "level": "A1",
+        "form": "noun",
+        "file": "vocabulary/en/a1/actions.json",
+        "field": "definitions",
+        "text": "An act of sending something through the air with your hand.",
+        "above": 2,
+        "content": 4,
+        "share": 0.5,
+        "words": [
+          "act:A2",
+          "air:A2"
         ]
       },
       {
@@ -2466,6 +2484,22 @@
         ]
       },
       {
+        "id": "en:take-a-nap:noun",
+        "language": "en",
+        "level": "A1",
+        "form": "noun",
+        "file": "vocabulary/en/a1/activities.json",
+        "field": "examples",
+        "text": "Grandma takes a nap daily.",
+        "above": 2,
+        "content": 3,
+        "share": 0.667,
+        "words": [
+          "takes:B1",
+          "daily:A2"
+        ]
+      },
+      {
         "id": "en:take-out-the-trash:phrase",
         "language": "en",
         "level": "A1",
@@ -2544,7 +2578,7 @@
         "words": [
           "loyal:A2",
           "pet:A2",
-          "barks:A2"
+          "barks:B1"
         ]
       },
       {
@@ -2596,6 +2630,22 @@
         ]
       },
       {
+        "id": "en:spider:noun",
+        "language": "en",
+        "level": "A1",
+        "form": "noun",
+        "file": "vocabulary/en/a1/animals.json",
+        "field": "definitions",
+        "text": "a small animal with eight legs that makes webs",
+        "above": 2,
+        "content": 6,
+        "share": 0.333,
+        "words": [
+          "makes:B2",
+          "webs:A2"
+        ]
+      },
+      {
         "id": "en:farm:noun",
         "language": "en",
         "level": "A1",
@@ -2625,6 +2675,39 @@
         "words": [
           "protect:A2",
           "bites:A2"
+        ]
+      },
+      {
+        "id": "en:spell:noun",
+        "language": "en",
+        "level": "A1",
+        "form": "noun",
+        "file": "vocabulary/en/a1/arts.json",
+        "field": "definitions",
+        "text": "Words that are believed to have magic power.",
+        "above": 3,
+        "content": 6,
+        "share": 0.5,
+        "words": [
+          "believed:A2",
+          "magic:A2",
+          "power:A2"
+        ]
+      },
+      {
+        "id": "en:haircut:noun",
+        "language": "en",
+        "level": "A1",
+        "form": "noun",
+        "file": "vocabulary/en/a1/body.json",
+        "field": "definitions",
+        "text": "The act of cutting someone's hair.",
+        "above": 2,
+        "content": 3,
+        "share": 0.667,
+        "words": [
+          "act:A2",
+          "cutting:B1"
         ]
       },
       {
@@ -2796,12 +2879,13 @@
         "file": "vocabulary/en/a1/clothing.json",
         "field": "definitions",
         "text": "a set of formal clothes made from matching fabric",
-        "above": 2,
+        "above": 3,
         "content": 6,
-        "share": 0.333,
+        "share": 0.5,
         "words": [
           "set:A2",
-          "formal:B1"
+          "formal:B1",
+          "fabric:B2"
         ]
       },
       {
@@ -2895,6 +2979,22 @@
         "file": "vocabulary/en/a1/colors.json",
         "field": "definitions",
         "text": "the color of earth and wood",
+        "above": 2,
+        "content": 3,
+        "share": 0.667,
+        "words": [
+          "earth:A2",
+          "wood:A2"
+        ]
+      },
+      {
+        "id": "en:brown:noun",
+        "language": "en",
+        "level": "A1",
+        "form": "noun",
+        "file": "vocabulary/en/a1/colors.json",
+        "field": "definitions",
+        "text": "The colour of earth or wood.",
         "above": 2,
         "content": 3,
         "share": 0.667,
@@ -3111,7 +3211,7 @@
         "content": 3,
         "share": 0.667,
         "words": [
-          "replying:B1",
+          "replying:A2",
           "health:B1"
         ]
       },
@@ -3127,7 +3227,7 @@
         "content": 3,
         "share": 1,
         "words": [
-          "replying:B1",
+          "replying:A2",
           "condition:A2",
           "fair:A2"
         ]
@@ -3144,7 +3244,7 @@
         "content": 3,
         "share": 1,
         "words": [
-          "replying:B1",
+          "replying:A2",
           "politely:B1",
           "introduced:A2"
         ]
@@ -3181,6 +3281,22 @@
           "expressing:A2",
           "deep:A2",
           "gratitude:B1"
+        ]
+      },
+      {
+        "id": "en:you-re-welcome:phrase",
+        "language": "en",
+        "level": "A1",
+        "form": "phrase",
+        "file": "vocabulary/en/a1/communication.json",
+        "field": "definitions",
+        "text": "used to reply when someone says thanks",
+        "above": 2,
+        "content": 3,
+        "share": 0.667,
+        "words": [
+          "reply:A2",
+          "says:B2"
         ]
       },
       {
@@ -3233,6 +3349,22 @@
         ]
       },
       {
+        "id": "en:how-often:pronoun",
+        "language": "en",
+        "level": "A1",
+        "form": "pronoun",
+        "file": "vocabulary/en/a1/communication.json",
+        "field": "definitions",
+        "text": "asking about frequency of action",
+        "above": 2,
+        "content": 3,
+        "share": 0.667,
+        "words": [
+          "frequency:B1",
+          "action:A2"
+        ]
+      },
+      {
         "id": "en:i-live-in:phrase",
         "language": "en",
         "level": "A1",
@@ -3264,136 +3396,6 @@
           "gentle:A2",
           "agreement:A2",
           "belief:A2"
-        ]
-      },
-      {
-        "id": "en:i-m-not-sure:phrase",
-        "language": "en",
-        "level": "A1",
-        "form": "phrase",
-        "file": "vocabulary/en/a1/communication.json",
-        "field": "definitions",
-        "text": "expressing uncertainty about a fact",
-        "above": 3,
-        "content": 3,
-        "share": 1,
-        "words": [
-          "expressing:A2",
-          "uncertainty:B1",
-          "fact:A2"
-        ]
-      },
-      {
-        "id": "en:can-i-help-you:phrase",
-        "language": "en",
-        "level": "A1",
-        "form": "phrase",
-        "file": "vocabulary/en/a1/communication.json",
-        "field": "definitions",
-        "text": "offering assistance politely to a person",
-        "above": 3,
-        "content": 4,
-        "share": 0.75,
-        "words": [
-          "offering:A2",
-          "assistance:A2",
-          "politely:B1"
-        ]
-      },
-      {
-        "id": "en:i-need-help:phrase",
-        "language": "en",
-        "level": "A1",
-        "form": "phrase",
-        "file": "vocabulary/en/a1/communication.json",
-        "field": "definitions",
-        "text": "asking someone for assistance with a task",
-        "above": 2,
-        "content": 3,
-        "share": 0.667,
-        "words": [
-          "assistance:A2",
-          "task:A2"
-        ]
-      },
-      {
-        "id": "en:can-i-have:phrase",
-        "language": "en",
-        "level": "A1",
-        "form": "phrase",
-        "file": "vocabulary/en/a1/communication.json",
-        "field": "definitions",
-        "text": "asking politely for a food or item",
-        "above": 2,
-        "content": 4,
-        "share": 0.5,
-        "words": [
-          "politely:B1",
-          "item:A2"
-        ]
-      },
-      {
-        "id": "en:i-d-like:phrase",
-        "language": "en",
-        "level": "A1",
-        "form": "phrase",
-        "file": "vocabulary/en/a1/communication.json",
-        "field": "definitions",
-        "text": "requesting a drink or meal politely",
-        "above": 2,
-        "content": 4,
-        "share": 0.5,
-        "words": [
-          "requesting:B1",
-          "politely:B1"
-        ]
-      },
-      {
-        "id": "en:i-want:phrase",
-        "language": "en",
-        "level": "A1",
-        "form": "phrase",
-        "file": "vocabulary/en/a1/communication.json",
-        "field": "definitions",
-        "text": "stating a strong desire for something",
-        "above": 2,
-        "content": 3,
-        "share": 0.667,
-        "words": [
-          "stating:B1",
-          "desire:A2"
-        ]
-      },
-      {
-        "id": "en:is-it-okay:phrase",
-        "language": "en",
-        "level": "A1",
-        "form": "phrase",
-        "file": "vocabulary/en/a1/communication.json",
-        "field": "definitions",
-        "text": "asking for permission or approval",
-        "above": 2,
-        "content": 3,
-        "share": 0.667,
-        "words": [
-          "permission:B1",
-          "approval:A2"
-        ]
-      },
-      {
-        "id": "en:let-s-go:phrase",
-        "language": "en",
-        "level": "A1",
-        "form": "phrase",
-        "file": "vocabulary/en/a1/communication.json",
-        "field": "definitions",
-        "text": "suggesting moving or starting an action",
-        "above": 2,
-        "content": 4,
-        "share": 0.5,
-        "words": [
-          "suggesting:B1",
-          "action:A2"
         ]
       }
     ],
