@@ -8,11 +8,11 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 51228 |
+| Entries scanned | 52785 |
 | Entries with `pos` | 20297 |
-| Entries missing `pos` where required | 194 |
+| Entries missing `pos` where required | 255 |
 | Entries with `unit_type` | 16065 |
-| Multiword entries missing `unit_type` | 20 |
+| Multiword entries missing `unit_type` | 81 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
@@ -36,7 +36,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | cv | 654 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 2808 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | el | 3355 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
-| en | 16413 | 0 | 0 | 158 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 60 |
+| en | 17970 | 61 | 61 | 158 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 60 |
 | es | 2434 | 184 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
 | fr | 6324 | 0 | 17 | 72 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 73 |
 | hy | 1362 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
@@ -50,13 +50,13 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Form | Count |
 | --- | ---: |
-| noun | 26075 |
+| noun | 27638 |
 | verb | 8142 |
-| adjective | 6316 |
+| adjective | 6314 |
 | idiom | 3660 |
 | phrase | 2449 |
 | number | 1605 |
-| adverb | 1099 |
+| adverb | 1095 |
 | phrasal_verb | 571 |
 | pronoun | 349 |
 | preposition | 278 |
@@ -81,64 +81,84 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 - `cv:kamal-pur:phrase` (phrase, A1)
 - `cv:ilse-ilme:verb` (verb, A1)
 - `cv:ucalsa-cyreni:noun` (noun, A1)
-- `es:animal-domestico:noun` (noun, A2)
-- `es:peligro-de-extincion:noun` (noun, A2)
-- `es:animal-salvaje:noun` (noun, A2)
-- `es:especie-protegida:noun` (noun, A2)
-- `es:parque-zoologico:noun` (noun, A2)
-- `es:reserva-natural:noun` (noun, A2)
-- `es:ave-migratoria:noun` (noun, A2)
-- `es:pez-tropical:noun` (noun, A2)
-- `es:insecto-volador:noun` (noun, A2)
-- `es:granja-escuela:noun` (noun, A2)
-- `es:educacion-fisica:noun` (noun, A2)
-- `es:lengua-extranjera:noun` (noun, A2)
-- `es:trabajo-en-grupo:noun` (noun, A2)
-- `es:material-escolar:noun` (noun, A2)
-- `es:curso-academico:noun` (noun, A2)
-- `es:examen-final:noun` (noun, A2)
-- `es:viaje-de-estudios:noun` (noun, A2)
-- `es:ano-escolar:noun` (noun, A2)
-- `es:nota-media:noun` (noun, A2)
-- `es:libro-de-texto:noun` (noun, A2)
-- `es:patio-de-recreo:noun` (noun, A2)
-- `es:comedor-escolar:noun` (noun, A2)
-- `es:beca-de-estudios:noun` (noun, A2)
-- `es:educacion-secundaria:noun` (noun, A2)
-- `es:formacion-profesional:noun` (noun, A2)
-- `es:titulo-universitario:noun` (noun, A2)
-- `es:expediente-academico:noun` (noun, A2)
-- `es:horario-de-clases:noun` (noun, A2)
-- `es:transporte-escolar:noun` (noun, A2)
-- `es:aceite-de-oliva:noun` (noun, A2)
-- `es:zumo-de-naranja:noun` (noun, A2)
-- `es:agua-mineral:noun` (noun, A2)
-- `es:pan-integral:noun` (noun, A2)
-- `es:comida-rapida:noun` (noun, A2)
-- `es:dieta-equilibrada:noun` (noun, A2)
+- `en:cd-player:noun` (noun, A1)
+- `en:classical-music:noun` (noun, A2)
+- `en:hip-hop:noun` (noun, A2)
+- `en:swimming-costume:noun` (noun, A2)
+- `en:text-message:noun` (noun, A2)
+- `en:mineral-water:noun` (noun, A2)
+- `en:olive-oil:noun` (noun, A2)
+- `en:capital-letter:noun` (noun, A2)
+- `en:sitting-room:noun` (noun, A2)
+- `en:web-page:noun` (noun, A2)
+- `en:sports-centre:noun` (noun, A2)
+- `en:table-tennis:noun` (noun, A2)
+- `en:digital-camera:noun` (noun, A2)
+- `en:mp3-player:noun` (noun, A2)
+- `en:driving-licence:noun` (noun, A2)
+- `en:disc-jockey:noun` (noun, B1)
+- `en:disk-jockey:noun` (noun, B1)
+- `en:chewing-gum:noun` (noun, B1)
+- `en:common-sense:noun` (noun, B1)
+- `en:full-stop:noun` (noun, B1)
+- `en:definite-article:noun` (noun, B1)
+- `en:indefinite-article:noun` (noun, B1)
+- `en:modal-verb:noun` (noun, B1)
+- `en:phrasal-verb:noun` (noun, B1)
+- `en:question-mark:noun` (noun, B1)
+- `en:heart-attack:noun` (noun, B1)
+- `en:central-heating:noun` (noun, B1)
+- `en:first-floor:noun` (noun, B1)
+- `en:ground-floor:noun` (noun, B1)
+- `en:chat-show:noun` (noun, B1)
+- `en:content-creator:noun` (noun, B1)
+- `en:video-clip:noun` (noun, B1)
+- `en:pocket-money:noun` (noun, B1)
+- `en:frying-pan:noun` (noun, B1)
+- `en:mixing-bowl:noun` (noun, B1)
 
 ### 2. `unit_type` missing on multiword units
 
 - `cv:kamal-pur:phrase` (phrase, A1)
 - `cv:ucalsa-cyreni:noun` (noun, A1)
-- `fr:se-tenir:verb` (verb, A1)
-- `fr:avoir-besoin:verb` (verb, A1)
-- `fr:avoir-envie:verb` (verb, A1)
-- `fr:avoir-peur:verb` (verb, A1)
-- `fr:appartenir-a:verb` (verb, A1)
-- `fr:avoir-besoin-de:verb` (verb, A1)
-- `fr:arriver-a:verb` (verb, A1)
-- `fr:voyager-a:verb` (verb, A1)
-- `fr:se-tromper:verb` (verb, A2)
-- `fr:se-brosser:verb` (verb, A2)
-- `fr:se-moquer:verb` (verb, B1)
-- `fr:se-rendre-compte:verb` (verb, B1)
-- `fr:avoir-marre:verb` (verb, B1)
-- `fr:s-etonner-de:verb` (verb, B1)
-- `fr:s-interesser-a:verb` (verb, B1)
-- `fr:se-debattre:verb` (verb, B2)
-- `fr:se-fonder:verb` (verb, B2)
-- `pt:centro-comercial:noun` (noun, A2)
+- `en:cd-player:noun` (noun, A1)
+- `en:classical-music:noun` (noun, A2)
+- `en:hip-hop:noun` (noun, A2)
+- `en:swimming-costume:noun` (noun, A2)
+- `en:text-message:noun` (noun, A2)
+- `en:mineral-water:noun` (noun, A2)
+- `en:olive-oil:noun` (noun, A2)
+- `en:capital-letter:noun` (noun, A2)
+- `en:sitting-room:noun` (noun, A2)
+- `en:web-page:noun` (noun, A2)
+- `en:sports-centre:noun` (noun, A2)
+- `en:table-tennis:noun` (noun, A2)
+- `en:digital-camera:noun` (noun, A2)
+- `en:mp3-player:noun` (noun, A2)
+- `en:driving-licence:noun` (noun, A2)
+- `en:disc-jockey:noun` (noun, B1)
+- `en:disk-jockey:noun` (noun, B1)
+- `en:chewing-gum:noun` (noun, B1)
+- `en:common-sense:noun` (noun, B1)
+- `en:full-stop:noun` (noun, B1)
+- `en:definite-article:noun` (noun, B1)
+- `en:indefinite-article:noun` (noun, B1)
+- `en:modal-verb:noun` (noun, B1)
+- `en:phrasal-verb:noun` (noun, B1)
+- `en:question-mark:noun` (noun, B1)
+- `en:heart-attack:noun` (noun, B1)
+- `en:central-heating:noun` (noun, B1)
+- `en:first-floor:noun` (noun, B1)
+- `en:ground-floor:noun` (noun, B1)
+- `en:chat-show:noun` (noun, B1)
+- `en:content-creator:noun` (noun, B1)
+- `en:video-clip:noun` (noun, B1)
+- `en:pocket-money:noun` (noun, B1)
+- `en:frying-pan:noun` (noun, B1)
+- `en:mixing-bowl:noun` (noun, B1)
+- `en:air-force:noun` (noun, B1)
+- `en:first-lady:noun` (noun, B1)
+- `en:vice-president:noun` (noun, B1)
 
 ### 3. `pos` / `form` mismatch on single tokens
 
