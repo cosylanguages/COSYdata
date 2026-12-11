@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "B2",
-  "count": 831,
+  "count": 839,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3155,6 +3155,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:being:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "being",
+        "emoji": "🧬",
+        "transcription": "/ˈbiːɪŋ/",
+        "definition": "A living creature."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« being » has a singular and a plural: « beings ». Example: Humans are social beings.",
+      "source": {
+        "entry": "en:being:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=being"
+      },
+      "tags": [
+        "science",
+        "biology"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:belonging:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -4488,6 +4536,54 @@
       },
       "tags": [
         "environment",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:case-study:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "case study",
+        "emoji": "📊",
+        "transcription": "/keɪs ˈstʌd.i/",
+        "definition": "A detailed examination of one example."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« case study » has a singular and a plural: « case studies ». Example: The report includes a case study of a small business.",
+      "source": {
+        "entry": "en:case-study:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b2/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=case%20study"
+      },
+      "tags": [
+        "business",
         "general"
       ]
     },
@@ -7264,6 +7360,53 @@
       "tags": [
         "nature",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:consideration:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "consideration",
+        "transcription": "/kənˌsɪdəˈreɪʃən/",
+        "definition": "careful thought about something before making a decision"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« consideration » is uncountable, so it is used in the singular only. Example: Further consideration is needed before we decide.",
+      "source": {
+        "entry": "en:consideration:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b2/actions.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=consideration"
+      },
+      "tags": [
+        "actions",
+        "mental_cognition"
       ]
     },
     {
@@ -15008,6 +15151,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:frequency:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "frequency",
+        "transcription": "/ˈfriːkwənsi/",
+        "definition": "the rate at which something happens"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« frequency » has a singular and a plural: « frequencies ». Example: The frequency of storms has increased.",
+      "source": {
+        "entry": "en:frequency:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=frequency"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:frequent-flyer-status:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -17297,6 +17487,54 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:human-being:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "human being",
+        "emoji": "🧑",
+        "transcription": "/ˈhjuː.mən ˈbiːɪŋ/",
+        "definition": "A person, especially considered as a member of the species."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« human being » has a singular and a plural: « human beings ». Example: Every human being deserves respect.",
+      "source": {
+        "entry": "en:human-being:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=human%20being"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {
@@ -21350,6 +21588,54 @@
       "tags": [
         "philosophy",
         "existentialism"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:means:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "means",
+        "emoji": "🔧",
+        "transcription": "/miːnz/",
+        "definition": "A method or way of doing something."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« means » has the same form in the singular and the plural. Example: The bicycle is a cheap means of transport.",
+      "source": {
+        "entry": "en:means:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=means"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
@@ -28705,6 +28991,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:ratio:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ratio",
+        "transcription": "/ˈreɪ.ʃi.əʊ/",
+        "definition": "the relationship between two amounts, shown as one number compared with another"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ratio » has a singular and a plural: « ratios ». Example: The ratio of students to teachers is ten to one.",
+      "source": {
+        "entry": "en:ratio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b2/measurement.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=ratio"
+      },
+      "tags": [
+        "measurement",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:reactivation:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -29084,6 +29417,53 @@
       "tags": [
         "business",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:reduction:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "reduction",
+        "transcription": "/rɪˈdʌk.ʃən/",
+        "definition": "the act of making something smaller or less"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« reduction » has a singular and a plural: « reductions ». Example: The reduction in prices helped sales.",
+      "source": {
+        "entry": "en:reduction:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=reduction"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {

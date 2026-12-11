@@ -610,7 +610,7 @@
     ],
     "domain": "general, spoken, relocation, professional",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-10",
     "transcription": "/ɪɡˈzæm.ɪn/",
     "emoji": "🩺",
     "no_antonym": true,
@@ -626,6 +626,9 @@
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "collocations": [
+      "examine the role of"
     ]
   },
   {
@@ -1215,7 +1218,11 @@
       "health-related"
     ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-10",
+    "collocations": [
+      "medical assistance",
+      "medical treatment"
+    ]
   },
   {
     "id": "en:medical-alert-bracelet:noun",
@@ -1469,7 +1476,24 @@
       "body-related"
     ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-10",
+    "collocations": [
+      "physical activity",
+      "physical appearance",
+      "physical characteristics",
+      "physical contact",
+      "physical development",
+      "physical environment",
+      "physical features",
+      "physical needs",
+      "physical presence",
+      "physical properties",
+      "physical proximity",
+      "physical science",
+      "physical space",
+      "physical symptom",
+      "physical world"
+    ]
   },
   {
     "id": "en:plaster:noun",
@@ -1658,7 +1682,7 @@
     ],
     "domain": "general, spoken, relocation, professional, exam",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-10",
     "tags": [
       "spoken"
     ],
@@ -1673,7 +1697,10 @@
     "sense": "relaxation",
     "sense_group": "en:rest",
     "sense_index": 1,
-    "sense_label": "relaxation"
+    "sense_label": "relaxation",
+    "collocations": [
+      "the rest of"
+    ]
   },
   {
     "id": "en:rest:verb",
@@ -1836,7 +1863,7 @@
     ],
     "domain": "general, relocation, professional, exam",
     "theme": "health",
-    "updated": "2026-12-07",
+    "updated": "2026-12-10",
     "countability": "uncountable",
     "transcription": "/stres/",
     "emoji": "😫",
@@ -1844,7 +1871,10 @@
       "relaxation",
       "calm"
     ],
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "collocations": [
+      "stress level"
+    ]
   },
   {
     "id": "en:stretch:verb",
@@ -2144,7 +2174,7 @@
     ],
     "domain": "general, relocation, professional",
     "theme": "health",
-    "updated": "2026-12-08",
+    "updated": "2026-12-10",
     "levels": [
       "A2"
     ],
@@ -2162,7 +2192,11 @@
       "sb"
     ],
     "sense_group": "en:treat-verb",
-    "sense_index": 1
+    "sense_index": 1,
+    "collocations": [
+      "treat differently",
+      "treat equally"
+    ]
   },
   {
     "id": "en:treatment:noun",
@@ -2178,7 +2212,7 @@
     ],
     "domain": "general, relocation, spoken, travel, professional, exam",
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-10",
     "plural_form": "treatments",
     "tags": [
       "spoken"
@@ -2187,7 +2221,10 @@
     "emoji": "🩺",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "collocations": [
+      "preferential treatment"
+    ]
   },
   {
     "id": "en:twist-an-ankle:phrase",
@@ -2436,5 +2473,79 @@
     "related_forms": [
       "to smoke"
     ]
+  },
+  {
+    "id": "en:in-hospital:phrase",
+    "word": "in hospital",
+    "language": "en",
+    "form": "phrase",
+    "level": "A2",
+    "definitions": [
+      "Receiving medical care as a patient."
+    ],
+    "examples": [
+      "He spent three days in hospital."
+    ],
+    "domain": "general",
+    "theme": "health",
+    "sub_theme": "medical_care",
+    "updated": "2026-12-10",
+    "transcription": "/ɪn ˈhɒs.pɪ.təl/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "adverb",
+    "unit_type": "collocation"
+  },
+  {
+    "id": "en:an-apple-a-day-keeps-the-doctor-away:proverb",
+    "word": "an apple a day keeps the doctor away",
+    "language": "en",
+    "form": "proverb",
+    "level": "A2",
+    "definitions": [
+      "eating healthy food keeps you well"
+    ],
+    "examples": [
+      "My mum always said an apple a day keeps the doctor away."
+    ],
+    "domain": "general, spoken",
+    "theme": "health",
+    "sub_theme": "general",
+    "updated": "2026-12-10",
+    "no_emoji": true,
+    "no_antonym": true,
+    "levels": [
+      "A2"
+    ],
+    "pos": "sentence",
+    "unit_type": "proverb",
+    "register": "neutral",
+    "transcription": "/ən/ /ˈæpl/ /ə/ /deɪ/ /kiːps/ /ðə/ /ˈdɒktə/ /əˈweɪ/"
+  },
+  {
+    "id": "en:dead-tired:idiom",
+    "word": "dead tired",
+    "language": "en",
+    "form": "idiom",
+    "level": "A2",
+    "definitions": [
+      "extremely tired"
+    ],
+    "examples": [
+      "I was dead tired after the long flight."
+    ],
+    "domain": "general, spoken",
+    "theme": "health",
+    "sub_theme": "general",
+    "updated": "2026-12-10",
+    "no_emoji": true,
+    "no_antonym": true,
+    "levels": [
+      "A2"
+    ],
+    "pos": "adjective",
+    "unit_type": "idiom",
+    "register": "informal",
+    "transcription": "/ded/ /taɪəd/"
   }
 ]

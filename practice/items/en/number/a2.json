@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "A2",
-  "count": 1755,
+  "count": 1757,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -62076,6 +62076,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:public-transport:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "public transport",
+        "emoji": "🚌",
+        "transcription": "/ˈpʌb.lɪk ˈtræn.spɔːt/",
+        "definition": "Buses, trains and other vehicles available to everyone."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« public transport » is uncountable, so it is used in the singular only. Example: We use public transport to get to work.",
+      "source": {
+        "entry": "en:public-transport:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a2/transport.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=public%20transport"
+      },
+      "tags": [
+        "transport",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:public-transportation:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -67105,6 +67153,54 @@
       "tags": [
         "education",
         "school_subjects"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:science-fiction:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "science fiction",
+        "emoji": "🚀",
+        "transcription": "/ˈsaɪ.əns ˈfɪk.ʃən/",
+        "definition": "Stories about imagined scientific discoveries and future worlds."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« science fiction » is uncountable, so it is used in the singular only. Example: She enjoys reading science fiction.",
+      "source": {
+        "entry": "en:science-fiction:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a2/media.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=science%20fiction"
+      },
+      "tags": [
+        "media",
+        "general"
       ]
     },
     {
