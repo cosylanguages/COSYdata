@@ -5,26 +5,26 @@
   "days": {
     "2028-03-01": {
       "A1": {
-        "id": "fr:assiette:noun",
-        "word": "assiette",
+        "id": "fr:solution:noun",
+        "word": "solution",
         "pos": "noun",
-        "definition": "Objet plat pour mettre la nourriture.",
-        "example": "Posez votre assiette sur la table.",
-        "transcription": "/a.sjɛt/",
-        "article": "l'",
+        "definition": "La réponse à un problème.",
+        "example": "Cette solution est bonne.",
+        "transcription": "/sɔ.ly.sjɔ̃/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "🍽️"
+        "emoji": "💡"
       },
       "A2": {
-        "id": "fr:chou:noun",
-        "word": "chou",
+        "id": "fr:poste:noun",
+        "word": "poste",
         "pos": "noun",
-        "definition": "Légume à feuilles denses de couleur verte ou rouge.",
-        "example": "Ma grand-mère prépare une bonne soupe au chou.",
-        "transcription": "/ʃu/",
+        "definition": "Emploi occupé par une personne dans une entreprise.",
+        "example": "Il a obtenu un poste d'ingénieur important.",
+        "transcription": "/pɔst/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🥬"
+        "emoji": "💼"
       },
       "B1": {
         "id": "fr:masse:noun",
@@ -41,49 +41,431 @@
         ]
       },
       "B2": {
-        "id": "fr:pressentiment:noun",
-        "word": "pressentiment",
+        "id": "fr:formulation:noun",
+        "word": "formulation",
         "pos": "noun",
-        "definition": "Sentiment intuitif d'un événement à venir.",
-        "example": "Elle est hantée par le pressentiment lucide de son départ imminente.",
-        "transcription": "/pʀɛsɑ̃timɑ̃/",
-        "article": "le",
-        "gender": "masculine",
+        "definition": "La façon d’exprimer une idée.",
+        "example": "Sa formulation est claire.",
+        "transcription": "/fɔʁ.my.la.sjɔ̃/",
+        "article": "la",
+        "gender": "feminine",
         "derivatives": [
-          "pressentir (verb)"
+          "formuler (verb)",
+          "formel (adjective)"
         ]
       },
       "C1": {
-        "id": "fr:systemique:adjective",
-        "word": "systémique",
+        "id": "fr:paritaire:adjective",
+        "word": "paritaire",
         "pos": "adjective",
-        "definition": "Qui concerne un ensemble et ses relations.",
-        "example": "Une analyse systémique révèle les dépendances.",
-        "transcription": "/sis.te.mik/"
+        "definition": "Qui réunit les deux côtés.",
+        "example": "C’est une commission paritaire.",
+        "transcription": "/paʁitɛʁ/"
       },
       "C2": {
-        "id": "fr:paradoxal:adjective",
-        "word": "paradoxal",
+        "id": "fr:evocateur:adjective",
+        "word": "évocateur",
         "pos": "adjective",
-        "definition": "Qui se contredit mais contient une vérité.",
-        "example": "Il est paradoxal que faire moins puisse parfois accomplir plus.",
-        "transcription": "/pa.ʁa.dɔk.sal/",
-        "emoji": "🔄",
-        "derivatives": [
-          "paradoxe (noun)",
-          "paradoxalement (adverb)"
-        ]
+        "definition": "Qui fait penser à quelque chose.",
+        "example": "C’est un titre évocateur.",
+        "transcription": "/evokatœʁ/"
       }
     },
     "2028-03-02": {
       "A1": {
-        "id": "fr:pratique:adjective",
-        "word": "pratique",
+        "id": "fr:utile:adjective",
+        "word": "utile",
         "pos": "adjective",
-        "definition": "Utile dans des situations réelles ; sensé.",
-        "example": "Elle a donné des conseils très pratiques.",
-        "transcription": "/pʁa.tik/",
-        "emoji": "🛠️"
+        "definition": "Qui rend un service appréciable.",
+        "example": "Ce dictionnaire de français est très utile.",
+        "transcription": "/y.til/",
+        "emoji": "🛠️",
+        "antonyms": [
+          "inutile"
+        ]
+      },
+      "A2": {
+        "id": "fr:droit:noun",
+        "word": "droit",
+        "pos": "noun",
+        "definition": "Permission légale accordée à chacun.",
+        "example": "Travailler est un droit fondamental.",
+        "transcription": "/dʁwa/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "⚖️"
+      },
+      "B1": {
+        "id": "fr:agence:noun",
+        "word": "agence",
+        "pos": "noun",
+        "definition": "Entreprise qui organise des voyages.",
+        "example": "L'agence propose un circuit.",
+        "transcription": "/a.ʒɑ̃s/",
+        "article": "l'",
+        "gender": "feminine"
+      },
+      "B2": {
+        "id": "fr:euphemisme:noun",
+        "word": "euphémisme",
+        "pos": "noun",
+        "definition": "Expression adoucie pour parler d'une réalité dure.",
+        "example": "Dire qu'il est parti pour toujours est un euphémisme.",
+        "transcription": "/øfemism/",
+        "article": "l'",
+        "gender": "masculine",
+        "derivatives": [
+          "euphémique (adjective)"
+        ]
+      },
+      "C1": {
+        "id": "fr:deletere:adjective",
+        "word": "délétère",
+        "pos": "adjective",
+        "definition": "Qui exerce une influence nuisible.",
+        "example": "Un climat délétère bloque les réformes.",
+        "transcription": "/de.le.tɛʁ/"
+      },
+      "C2": {
+        "id": "fr:axiomatiquement:adverb",
+        "word": "axiomatiquement",
+        "pos": "adverb",
+        "definition": "Selon un ensemble de principes admis.",
+        "example": "La théorie se construit axiomatiquement.",
+        "transcription": "/ak.sjɔ.ma.tik.mɑ̃/"
+      }
+    },
+    "2028-03-03": {
+      "A1": {
+        "id": "fr:reponse:noun",
+        "word": "réponse",
+        "pos": "noun",
+        "definition": "Parole ou écrit qui répond à une question.",
+        "example": "Voici ma réponse.",
+        "transcription": "/ʁe.pɔ̃s/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "💬"
+      },
+      "A2": {
+        "id": "fr:village:noun",
+        "word": "village",
+        "pos": "noun",
+        "definition": "Petite agglomération de maisons rurales.",
+        "example": "Ils habitent dans un calme petit village.",
+        "transcription": "/vi.laʒ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🏡"
+      },
+      "B1": {
+        "id": "fr:nomme:adjective",
+        "word": "nommé",
+        "pos": "adjective",
+        "definition": "Qui a reçu un nom.",
+        "example": "C’est un lieu nommé ainsi.",
+        "transcription": "/nɔ.me/"
+      },
+      "B2": {
+        "id": "fr:deterioration:noun",
+        "word": "détérioration",
+        "pos": "noun",
+        "definition": "Le fait de devenir moins bon.",
+        "example": "La détérioration du mur est visible.",
+        "transcription": "/de.te.ʁjɔ.ʁa.sjɔ̃/",
+        "article": "la",
+        "gender": "feminine",
+        "derivatives": [
+          "détériorer (verb)",
+          "détérioré (adjective)"
+        ]
+      },
+      "C1": {
+        "id": "fr:pesant:adjective",
+        "word": "pesant",
+        "pos": "adjective",
+        "definition": "Qui est lourd.",
+        "example": "C’est un silence pesant.",
+        "transcription": "/pøzɑ̃/"
+      },
+      "C2": {
+        "id": "fr:symetrique:adjective",
+        "word": "symétrique",
+        "pos": "adjective",
+        "definition": "Qui a deux côtés égaux.",
+        "example": "C’est un dessin symétrique.",
+        "transcription": "/simetʁik/"
+      }
+    },
+    "2028-03-04": {
+      "A1": {
+        "id": "fr:routine:noun",
+        "word": "routine",
+        "pos": "noun",
+        "definition": "Des choses que l'on fait chaque jour.",
+        "example": "Ma routine du matin commence par un bon café.",
+        "transcription": "/ʁu.tin/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🔄"
+      },
+      "A2": {
+        "id": "fr:dette:noun",
+        "word": "dette",
+        "pos": "noun",
+        "definition": "Argent que vous devez à une autre personne ou à une banque.",
+        "example": "Il a beaucoup de dettes.",
+        "transcription": "/dɛt/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "💸"
+      },
+      "B1": {
+        "id": "fr:rail:noun",
+        "word": "rail",
+        "pos": "noun",
+        "definition": "Une barre de métal pour le train.",
+        "example": "Le train roule sur le rail.",
+        "transcription": "/ʁaj/",
+        "article": "un",
+        "gender": "masculine"
+      },
+      "B2": {
+        "id": "fr:migrateur:adjective",
+        "word": "migrateur",
+        "pos": "adjective",
+        "definition": "Qui change de région selon la saison.",
+        "example": "C’est un oiseau migrateur.",
+        "transcription": "/migʁatœʁ/",
+        "derivatives": [
+          "migration (noun)",
+          "migratoirement (adverb)"
+        ]
+      },
+      "C1": {
+        "id": "fr:arabique:adjective",
+        "word": "arabique",
+        "pos": "adjective",
+        "definition": "Qui concerne l’Arabie.",
+        "example": "C’est un désert arabique.",
+        "transcription": "/aʁabik/"
+      },
+      "C2": {
+        "id": "fr:machiste:adjective",
+        "word": "machiste",
+        "pos": "adjective",
+        "definition": "Qui croit que les hommes sont supérieurs.",
+        "example": "C’est une attitude machiste.",
+        "transcription": "/matʃist/"
+      }
+    },
+    "2028-03-05": {
+      "A1": {
+        "id": "fr:montre:noun",
+        "word": "montre",
+        "pos": "noun",
+        "definition": "Petite horloge que l'on porte au bras.",
+        "example": "Ma montre indique exactement midi.",
+        "transcription": "/mɔ̃tʁ/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "⌚"
+      },
+      "A2": {
+        "id": "fr:president:noun",
+        "word": "président",
+        "pos": "noun",
+        "definition": "Chef d'État élu d'une république.",
+        "example": "Le président s'adresse à la nation.",
+        "transcription": "/pʁe.zi.dɑ̃/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "👔"
+      },
+      "B1": {
+        "id": "fr:comportement:noun",
+        "word": "comportement",
+        "pos": "noun",
+        "definition": "La manière d'agir d'une personne.",
+        "example": "Le comportement de l'enfant a changé.",
+        "transcription": "/kɔ̃.pɔʁ.tə.mɑ̃/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🧠"
+      },
+      "B2": {
+        "id": "fr:handicape:adjective",
+        "word": "handicapé",
+        "pos": "adjective",
+        "definition": "Qui a un handicap.",
+        "example": "C’est un sportif handicapé.",
+        "transcription": "/ɑ̃dikape/",
+        "derivatives": [
+          "handicap (noun)"
+        ]
+      },
+      "C1": {
+        "id": "fr:provisoire:adjective",
+        "word": "provisoire",
+        "pos": "adjective",
+        "definition": "Qui ne dure pas.",
+        "example": "C’est un gouvernement provisoire.",
+        "transcription": "/pʁɔvizwaʁ/"
+      },
+      "C2": {
+        "id": "fr:multidimensionnel:adjective",
+        "word": "multidimensionnel",
+        "pos": "adjective",
+        "definition": "Qui comporte plusieurs dimensions.",
+        "example": "Un problème multidimensionnel exige plusieurs méthodes.",
+        "transcription": "/myl.ti.di.mɑ̃.sjɔ.nɛl/",
+        "derivatives": [
+          "multidimensionnalité (noun)"
+        ]
+      }
+    },
+    "2028-03-06": {
+      "A1": {
+        "id": "fr:experience:noun",
+        "word": "expérience",
+        "pos": "noun",
+        "definition": "Ce que l'on apprend en faisant une chose.",
+        "example": "Il a cinq ans d'expérience.",
+        "transcription": "/ɛkspeʁjɑ̃s/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🧠"
+      },
+      "A2": {
+        "id": "fr:pasteque:noun",
+        "word": "pastèque",
+        "pos": "noun",
+        "definition": "Gros fruit très juteux à chair rouge.",
+        "example": "En été, la pastèque est très désaltérante.",
+        "transcription": "/pas.tɛk/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🍉"
+      },
+      "B1": {
+        "id": "fr:accessoire:noun",
+        "word": "accessoire",
+        "pos": "noun",
+        "definition": "Un objet qui complète une tenue.",
+        "example": "Cet accessoire est joli.",
+        "transcription": "/ak.sɛ.swaʁ/",
+        "article": "un",
+        "gender": "masculine"
+      },
+      "B2": {
+        "id": "fr:plaidoyer:noun",
+        "word": "plaidoyer",
+        "pos": "noun",
+        "definition": "Un discours qui défend une cause avec conviction.",
+        "example": "Son livre est un plaidoyer pour la liberté de la presse.",
+        "transcription": "/plɛ.dwa.je/",
+        "article": "le",
+        "gender": "masculine",
+        "derivatives": [
+          "plaider (verb)"
+        ]
+      },
+      "C1": {
+        "id": "fr:courbe:adjective",
+        "word": "courbe",
+        "pos": "adjective",
+        "definition": "Qui n’est pas droit.",
+        "example": "C’est une ligne courbe.",
+        "transcription": "/kuʁb/"
+      },
+      "C2": {
+        "id": "fr:formaliste:adjective",
+        "word": "formaliste",
+        "pos": "adjective",
+        "definition": "Qui privilégie la forme ou la règle.",
+        "example": "Une approche formaliste néglige le contexte.",
+        "transcription": "/fɔʁ.ma.list/",
+        "derivatives": [
+          "formalisme (noun)"
+        ]
+      }
+    },
+    "2028-03-07": {
+      "A1": {
+        "id": "fr:peau:noun",
+        "word": "peau",
+        "pos": "noun",
+        "definition": "Tissu protecteur recouvrant le corps.",
+        "example": "Le soleil brille sur ma peau.",
+        "transcription": "/po/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "✋"
+      },
+      "A2": {
+        "id": "fr:admirable:adjective",
+        "word": "admirable",
+        "pos": "adjective",
+        "definition": "Qui est très bien.",
+        "example": "Elle a fait un travail admirable.",
+        "transcription": "/admiʁabl/",
+        "emoji": "👏"
+      },
+      "B1": {
+        "id": "fr:ecureuil:noun",
+        "word": "écureuil",
+        "pos": "noun",
+        "definition": "Petit mammifère roux qui grimpe aux arbres.",
+        "example": "L'écureuil cache des noisettes.",
+        "transcription": "/e.kœ.ʁœj/",
+        "article": "l'",
+        "gender": "masculine"
+      },
+      "B2": {
+        "id": "fr:biais:noun",
+        "word": "biais",
+        "pos": "noun",
+        "definition": "Inclination ou erreur qui déforme un jugement.",
+        "example": "Ce test doit éviter tout biais dans l'évaluation.",
+        "transcription": "/bjɛ/",
+        "article": "le",
+        "gender": "masculine",
+        "derivatives": [
+          "biaisé (adjective)"
+        ]
+      },
+      "C1": {
+        "id": "fr:ambivalent:adjective",
+        "word": "ambivalent",
+        "pos": "adjective",
+        "definition": "Qui présente deux aspects opposés.",
+        "example": "Son discours ambivalent surprend ses collègues.",
+        "transcription": "/ɑ̃.bi.va.lɑ̃/",
+        "derivatives": [
+          "ambivalence (noun)"
+        ]
+      },
+      "C2": {
+        "id": "fr:etymologie:noun",
+        "word": "étymologie",
+        "pos": "noun",
+        "definition": "L'origine et l'histoire d'un mot.",
+        "example": "L'étymologie du terme remonte au latin.",
+        "transcription": "/e.ti.mɔ.lɔ.ʒi/",
+        "gender": "feminine"
+      }
+    },
+    "2028-03-08": {
+      "A1": {
+        "id": "fr:citron:noun",
+        "word": "citron",
+        "pos": "noun",
+        "definition": "Fruit jaune et très acide.",
+        "example": "Je mets du jus de citron dans mon thé.",
+        "transcription": "/si.tʁɔ̃/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🍋"
       },
       "A2": {
         "id": "fr:acteur:noun",
@@ -97,58 +479,61 @@
         "emoji": "🎭"
       },
       "B1": {
-        "id": "fr:agence:noun",
-        "word": "agence",
+        "id": "fr:favori:noun",
+        "word": "favori",
         "pos": "noun",
-        "definition": "Entreprise qui organise des voyages.",
-        "example": "L'agence propose un circuit.",
-        "transcription": "/a.ʒɑ̃s/",
-        "article": "l'",
-        "gender": "feminine"
+        "definition": "Une personne ou une chose que l’on préfère.",
+        "example": "Ce livre est mon favori.",
+        "transcription": "/fa.vɔ.ʁi/",
+        "article": "un",
+        "gender": "masculine"
       },
       "B2": {
-        "id": "fr:segregation:noun",
-        "word": "ségrégation",
+        "id": "fr:attenuation:noun",
+        "word": "atténuation",
         "pos": "noun",
-        "definition": "La séparation imposée entre des groupes.",
-        "example": "La ségrégation raciale a marqué l'histoire.",
-        "transcription": "/se.ɡʁe.ɡa.sjɔ̃/",
-        "article": "la",
+        "definition": "La réduction de l'intensité ou des effets négatifs d'un phénomène.",
+        "example": "L'atténuation du changement climatique exige des efforts.",
+        "transcription": "/a.te.nɥa.sjɔ̃/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "⛔",
+        "emoji": "🌡️",
         "derivatives": [
-          "ségréguer (verb)"
+          "atténuer (verb)"
         ]
       },
       "C1": {
-        "id": "fr:continuellement:adverb",
-        "word": "continuellement",
-        "pos": "adverb",
-        "definition": "Sans interruption.",
-        "example": "Le système est continuellement surveillé.",
-        "transcription": "/kɔ̃.ti.nɥɛl.mɑ̃/"
+        "id": "fr:incontournable:adjective",
+        "word": "incontournable",
+        "pos": "adjective",
+        "definition": "Qui ne peut pas être évité.",
+        "example": "Ce rendez-vous incontournable revient chaque année.",
+        "transcription": "/ɛ̃.kɔ̃.tuʁ.nabl/"
       },
       "C2": {
-        "id": "fr:specieux:adjective",
-        "word": "spécieux",
+        "id": "fr:incommensurable:adjective",
+        "word": "incommensurable",
         "pos": "adjective",
-        "definition": "Qui semble correct mais est en réalité faux ; trompeur.",
-        "example": "L'argument est superficiellement attrayant, mais finalement spécieux.",
-        "transcription": "/spe.sjø/",
-        "emoji": "🤥"
+        "definition": "Qui ne peut pas être mesuré par une commune mesure.",
+        "example": "Un écart incommensurable sépare les deux théories.",
+        "transcription": "/ɛ̃.kɔ.mɑ̃.sy.ʁabl/",
+        "derivatives": [
+          "incommensurabilité (noun)"
+        ]
       }
     },
-    "2028-03-03": {
+    "2028-03-09": {
       "A1": {
-        "id": "fr:reunion:noun",
-        "word": "réunion",
-        "pos": "noun",
-        "definition": "Un groupe de personnes qui parlent.",
-        "example": "La réunion de travail commence à neuf heures.",
-        "transcription": "/ʁe.y.njɔ̃/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🤝"
+        "id": "fr:lourd:adjective",
+        "word": "lourd",
+        "pos": "adjective",
+        "definition": "Qui a un poids important et difficile à soulever.",
+        "example": "Cette grosse valise noire est très lourde.",
+        "transcription": "/luʁ/",
+        "emoji": "🏋️",
+        "antonyms": [
+          "léger"
+        ]
       },
       "A2": {
         "id": "fr:bientot:adverb",
@@ -160,70 +545,62 @@
         "emoji": "⏩"
       },
       "B1": {
-        "id": "fr:harmonie:noun",
-        "word": "harmonie",
+        "id": "fr:sedentarite:noun",
+        "word": "sédentarité",
         "pos": "noun",
-        "definition": "Accord équilibré et pacifique entre des éléments divers.",
-        "example": "Vivre en harmonie exige le respect constant des différences d'autrui.",
-        "transcription": "/aʁ.mɔ.ni/",
-        "article": "l'",
-        "gender": "feminine",
-        "derivatives": [
-          "harmonieux (adjective)",
-          "harmonieusement (adverb)",
-          "harmoniser (verb)"
-        ]
-      },
-      "B2": {
-        "id": "fr:diable:noun",
-        "word": "diable",
-        "pos": "noun",
-        "definition": "Dans la religion chrétienne, l'esprit du mal.",
-        "example": "Ce film raconte un pacte avec le diable.",
-        "transcription": "/djɑbl/",
-        "article": "le",
-        "gender": "masculine",
-        "derivatives": [
-          "diabolique (adjective)",
-          "diablerie (noun)",
-          "diablement (adverb)"
-        ]
-      },
-      "C1": {
-        "id": "fr:argumentation:noun",
-        "word": "argumentation",
-        "pos": "noun",
-        "definition": "Un ensemble d’arguments.",
-        "example": "Son argumentation est solide.",
-        "transcription": "/aʁ.ɡy.mɑ̃.ta.sjɔ̃/",
+        "definition": "Habitude de passer beaucoup de temps assis ou sans activité physique.",
+        "example": "La sédentarité augmente le risque de maladies cardiaques.",
+        "transcription": "/se.dɑ̃.ta.ʁi.te/",
         "article": "la",
         "gender": "feminine"
       },
-      "C2": {
-        "id": "fr:clandestin:adjective",
-        "word": "clandestin",
+      "B2": {
+        "id": "fr:anonyme:adjective",
+        "word": "anonyme",
         "pos": "adjective",
-        "definition": "Caché ; secret ; non reconnu ouvertement.",
-        "example": "L'opération impliquait une surveillance clandestine du groupe.",
-        "transcription": "/klɑ̃.dɛs.tɛ̃/",
-        "emoji": "🕵️",
+        "definition": "Qui n’a pas de nom.",
+        "example": "C’est une lettre anonyme.",
+        "transcription": "/anɔnim/",
         "derivatives": [
-          "clandestinité (noun)",
-          "clandestinement (adverb)"
+          "anonymat (noun)",
+          "anonymement (adverb)"
+        ]
+      },
+      "C1": {
+        "id": "fr:rationnel:adjective",
+        "word": "rationnel",
+        "pos": "adjective",
+        "definition": "Qui repose sur la raison.",
+        "example": "Un argument rationnel convainc le jury.",
+        "transcription": "/ʁa.sjɔ.nɛl/",
+        "derivatives": [
+          "rationalité (noun)"
+        ]
+      },
+      "C2": {
+        "id": "fr:refutabilite:noun",
+        "word": "réfutabilité",
+        "pos": "noun",
+        "definition": "Le caractère de ce qui peut être contesté par l'expérience.",
+        "example": "La réfutabilité distingue science et croyance.",
+        "transcription": "/ʁe.fy.ta.bi.li.te/",
+        "gender": "feminine",
+        "derivatives": [
+          "réfutable (adjective)"
         ]
       }
     },
-    "2028-03-04": {
+    "2028-03-10": {
       "A1": {
-        "id": "fr:concert:noun",
-        "word": "concert",
+        "id": "fr:valise:noun",
+        "word": "valise",
         "pos": "noun",
-        "definition": "Un spectacle de musique.",
-        "example": "Nous allons à un concert de musique classique.",
-        "transcription": "/kɔ̃.sɛʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🎵"
+        "definition": "Un objet pour porter des vêtements.",
+        "example": "Elle prépare sa valise pour les vacances d'été.",
+        "transcription": "/va.liz/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🧳"
       },
       "A2": {
         "id": "fr:frit:adjective",
@@ -235,65 +612,60 @@
         "emoji": "🍟"
       },
       "B1": {
-        "id": "fr:rail:noun",
-        "word": "rail",
+        "id": "fr:scandale:noun",
+        "word": "scandale",
         "pos": "noun",
-        "definition": "Une barre de métal pour le train.",
-        "example": "Le train roule sur le rail.",
-        "transcription": "/ʁaj/",
-        "article": "un",
+        "definition": "Un événement qui provoque l'indignation publique.",
+        "example": "Le scandale a fait la une des journaux.",
+        "transcription": "/skɑ̃.dal/",
+        "article": "le",
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:maintenance:noun",
-        "word": "maintenance",
-        "pos": "noun",
-        "definition": "L'ensemble des opérations qui gardent un équipement en bon état.",
-        "example": "La maintenance de l'ascenseur a lieu chaque année.",
-        "transcription": "/mɛ̃.tə.nɑ̃s/",
-        "article": "la",
-        "gender": "feminine",
+        "id": "fr:venitien:adjective",
+        "word": "vénitien",
+        "pos": "adjective",
+        "definition": "Qui vient de Venise.",
+        "example": "C’est un peintre vénitien.",
+        "transcription": "/venisjɛ̃/",
         "derivatives": [
-          "maintenir (verb)",
-          "maintien (noun)"
+          "Venise (noun)"
         ]
       },
       "C1": {
-        "id": "fr:inertiel:adjective",
-        "word": "inertiel",
+        "id": "fr:preponderant:adjective",
+        "word": "prépondérant",
         "pos": "adjective",
-        "definition": "Qui concerne l'inertie ou un mouvement sans force motrice.",
-        "example": "Un repère inertiel simplifie le calcul.",
-        "transcription": "/i.nɛʁ.sjɛl/",
+        "definition": "Qui a le plus d'importance.",
+        "example": "Son rôle prépondérant oriente la décision.",
+        "transcription": "/pʁe.pɔ̃.de.ʁɑ̃/",
         "derivatives": [
-          "inertie (noun)"
+          "prépondérance (noun)"
         ]
       },
       "C2": {
-        "id": "fr:insoutenable:adjective",
-        "word": "insoutenable",
+        "id": "fr:etymologique:adjective",
+        "word": "étymologique",
         "pos": "adjective",
-        "definition": "Incapable d'être maintenu ou défendu.",
-        "example": "Sa position est devenue totalement insoutenable.",
-        "transcription": "/ɛ̃.sut.nabl/",
-        "emoji": "🏗️",
+        "definition": "Qui concerne l'origine des mots.",
+        "example": "Un lien étymologique unit les deux termes.",
+        "transcription": "/e.ti.mɔ.lɔ.ʒik/",
         "derivatives": [
-          "insoutenabilité (noun)",
-          "insoutenablement (adverb)"
+          "étymologie (noun)"
         ]
       }
     },
-    "2028-03-05": {
+    "2028-03-11": {
       "A1": {
-        "id": "fr:entreprise:noun",
-        "word": "entreprise",
+        "id": "fr:janvier:noun",
+        "word": "janvier",
         "pos": "noun",
-        "definition": "Un groupe qui fait des affaires.",
-        "example": "Cette grande entreprise emploie cent personnes.",
-        "transcription": "/ɑ̃.tʁə.pʁiz/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🏢"
+        "definition": "Le premier mois de l'année.",
+        "example": "En janvier, il fait souvent très froid.",
+        "transcription": "/ʒɑ̃.vje/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🗓️"
       },
       "A2": {
         "id": "fr:inquiet:adjective",
@@ -308,68 +680,59 @@
         ]
       },
       "B1": {
-        "id": "fr:comportement:noun",
-        "word": "comportement",
+        "id": "fr:regularite:noun",
+        "word": "régularité",
         "pos": "noun",
-        "definition": "La manière d'agir d'une personne.",
-        "example": "Le comportement de l'enfant a changé.",
-        "transcription": "/kɔ̃.pɔʁ.tə.mɑ̃/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🧠"
+        "definition": "Le fait de suivre un rythme stable.",
+        "example": "La régularité de son travail plaît.",
+        "transcription": "/ʁe.ɡy.la.ʁi.te/",
+        "article": "la",
+        "gender": "feminine"
       },
       "B2": {
-        "id": "fr:allusion:noun",
-        "word": "allusion",
+        "id": "fr:attirance:noun",
+        "word": "attirance",
         "pos": "noun",
-        "definition": "Une remarque indirecte qui fait penser à quelqu'un ou à quelque chose.",
-        "example": "Il a fait une allusion discrète au problème de la veille.",
-        "transcription": "/a.ly.zjɔ̃/",
-        "article": "une",
-        "gender": "feminine",
-        "derivatives": [
-          "allusif (adjective)",
-          "allusivement (adverb)"
-        ]
-      },
-      "C1": {
-        "id": "fr:restructuration:noun",
-        "word": "restructuration",
-        "pos": "noun",
-        "definition": "Le fait de changer l’organisation d’une chose.",
-        "example": "La restructuration de l’usine prend du temps.",
-        "transcription": "/ʁəs.tʁyk.ty.ʁa.sjɔ̃/",
+        "definition": "Le fait d’être attiré par quelqu’un.",
+        "example": "Il ressent une attirance pour elle.",
+        "transcription": "/a.ti.ʁɑ̃s/",
         "article": "la",
         "gender": "feminine",
         "derivatives": [
-          "restructurer (verb)"
+          "attirer (verb)"
         ]
       },
-      "C2": {
-        "id": "fr:hermeneutique:adjective",
-        "word": "herméneutique",
+      "C1": {
+        "id": "fr:irrecuperable:adjective",
+        "word": "irrécupérable",
         "pos": "adjective",
-        "definition": "Relatif à l'interprétation des textes ou du sens.",
-        "example": "Il a adopté une approche herméneutique pour analyser les discours politiques.",
-        "transcription": "/ɛʁ.me.nø.tik/",
-        "emoji": "📜",
+        "definition": "Qui ne peut pas être récupéré.",
+        "example": "C’est un déchet irrécupérable.",
+        "transcription": "/iʁekypeʁabl/"
+      },
+      "C2": {
+        "id": "fr:validable:adjective",
+        "word": "validable",
+        "pos": "adjective",
+        "definition": "Qui peut être validé.",
+        "example": "Un résultat validable exige des tests.",
+        "transcription": "/va.li.dabl/",
         "derivatives": [
-          "herméneutiquement (adverb)"
+          "valider (verb)"
         ]
       }
     },
-    "2028-03-06": {
+    "2028-03-12": {
       "A1": {
-        "id": "fr:occupe:adjective",
-        "word": "occupé",
-        "pos": "adjective",
-        "definition": "Qui a beaucoup de travail à faire.",
-        "example": "Le médecin est très occupé ce matin.",
-        "transcription": "/ɔ.ky.pe/",
-        "emoji": "💼",
-        "antonyms": [
-          "libre"
-        ]
+        "id": "fr:lune:noun",
+        "word": "lune",
+        "pos": "noun",
+        "definition": "Astre qui brille la nuit dans le ciel.",
+        "example": "La pleine lune brille dans le ciel sombre.",
+        "transcription": "/lyn/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🌙"
       },
       "A2": {
         "id": "fr:carotte:noun",
@@ -383,426 +746,6 @@
         "emoji": "🥕"
       },
       "B1": {
-        "id": "fr:accessoire:noun",
-        "word": "accessoire",
-        "pos": "noun",
-        "definition": "Un objet qui complète une tenue.",
-        "example": "Cet accessoire est joli.",
-        "transcription": "/ak.sɛ.swaʁ/",
-        "article": "un",
-        "gender": "masculine"
-      },
-      "B2": {
-        "id": "fr:atmospherique:adjective",
-        "word": "atmosphérique",
-        "pos": "adjective",
-        "definition": "Qui concerne l’air autour de la Terre.",
-        "example": "La pression atmosphérique baisse.",
-        "transcription": "/at.mɔs.fe.ʁik/",
-        "derivatives": [
-          "atmosphère (noun)"
-        ]
-      },
-      "C1": {
-        "id": "fr:reflexif:adjective",
-        "word": "réflexif",
-        "pos": "adjective",
-        "definition": "Qui revient sur lui-même.",
-        "example": "Un regard réflexif améliore la méthode.",
-        "transcription": "/ʁe.flɛk.sif/",
-        "derivatives": [
-          "réflexivité (noun)"
-        ]
-      },
-      "C2": {
-        "id": "fr:thanatos:noun",
-        "word": "thanatos",
-        "pos": "noun",
-        "definition": "Dans la théorie freudienne, la pulsion de mort.",
-        "example": "Le roman explore la tension entre eros et thanatos.",
-        "transcription": "/ta.na.tos/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "💀"
-      }
-    },
-    "2028-03-07": {
-      "A1": {
-        "id": "fr:ferme:adjective",
-        "word": "fermé",
-        "pos": "adjective",
-        "definition": "Qui n'est pas accessible ou ouvert.",
-        "example": "La porte principale est fermée le soir.",
-        "transcription": "/fɛʁ.me/",
-        "emoji": "🔒",
-        "antonyms": [
-          "ouvert"
-        ]
-      },
-      "A2": {
-        "id": "fr:gentil:adjective",
-        "word": "gentil",
-        "pos": "adjective",
-        "definition": "Généreux et attentionné envers les autres.",
-        "example": "Elle est gentille avec tout le monde, même sous pression.",
-        "transcription": "/ʒɑ̃.ti/",
-        "emoji": "❤️"
-      },
-      "B1": {
-        "id": "fr:ecureuil:noun",
-        "word": "écureuil",
-        "pos": "noun",
-        "definition": "Petit mammifère roux qui grimpe aux arbres.",
-        "example": "L'écureuil cache des noisettes.",
-        "transcription": "/e.kœ.ʁœj/",
-        "article": "l'",
-        "gender": "masculine"
-      },
-      "B2": {
-        "id": "fr:vulnerabilite:noun",
-        "word": "vulnérabilité",
-        "pos": "noun",
-        "definition": "Capacité d'accepter ses faiblesses et d'exposer son cœur.",
-        "example": "Elle transforme sa vulnérabilité en une force artistique majeure.",
-        "transcription": "/vyl.ne.ʁa.bi.li.te/",
-        "article": "la",
-        "gender": "feminine",
-        "derivatives": [
-          "vulnérable (adjective)"
-        ]
-      },
-      "C1": {
-        "id": "fr:empirique:adjective",
-        "word": "empirique",
-        "pos": "adjective",
-        "definition": "Qui repose sur l'expérience et non sur la théorie.",
-        "example": "Cette méthode empirique donne de bons résultats.",
-        "transcription": "/ɑ̃.pi.ʁik/",
-        "derivatives": [
-          "empirisme (noun)"
-        ]
-      },
-      "C2": {
-        "id": "fr:oblique:adjective",
-        "word": "oblique",
-        "pos": "adjective",
-        "definition": "Pas direct ; indirect ; qui n'est pas droit ou ouvert.",
-        "example": "Il a donné une réponse oblique qui n'a satisfait personne.",
-        "transcription": "/ɔ.blik/",
-        "emoji": "↗️",
-        "derivatives": [
-          "obliquement (adverb)"
-        ]
-      }
-    },
-    "2028-03-08": {
-      "A1": {
-        "id": "fr:juin:noun",
-        "word": "juin",
-        "pos": "noun",
-        "definition": "Le sixième mois de l'année.",
-        "example": "L'été commence au mois de juin.",
-        "transcription": "/ʒɥɛ̃/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🗓️"
-      },
-      "A2": {
-        "id": "fr:gout:noun",
-        "word": "goût",
-        "pos": "noun",
-        "definition": "Saveur décelée par la bouche.",
-        "example": "Ce gâteau a un goût délicieux de fraise.",
-        "transcription": "/ɡu/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "😋"
-      },
-      "B1": {
-        "id": "fr:favori:noun",
-        "word": "favori",
-        "pos": "noun",
-        "definition": "Une personne ou une chose que l’on préfère.",
-        "example": "Ce livre est mon favori.",
-        "transcription": "/fa.vɔ.ʁi/",
-        "article": "un",
-        "gender": "masculine"
-      },
-      "B2": {
-        "id": "fr:ambassade:noun",
-        "word": "ambassade",
-        "pos": "noun",
-        "definition": "La représentation permanente d'un État dans un pays étranger.",
-        "example": "Il a demandé un visa à l'ambassade de France.",
-        "transcription": "/ɑ̃.ba.sad/",
-        "article": "l'",
-        "gender": "feminine",
-        "derivatives": [
-          "ambassadeur (noun)"
-        ]
-      },
-      "C1": {
-        "id": "fr:frenetique:adjective",
-        "word": "frénétique",
-        "pos": "adjective",
-        "definition": "Qui est très rapide et agité.",
-        "example": "Une danse frénétique a suivi le concert.",
-        "transcription": "/fʁe.ne.tik/",
-        "derivatives": [
-          "frénésie (noun)",
-          "frénétiquement (adverb)"
-        ]
-      },
-      "C2": {
-        "id": "fr:univoque:adjective",
-        "word": "univoque",
-        "pos": "adjective",
-        "definition": "Qui ne laisse aucun doute ; tout à fait clair.",
-        "example": "Son soutien à la décision était univoque.",
-        "transcription": "/y.ni.vɔk/",
-        "emoji": "📢",
-        "derivatives": [
-          "univocité (noun)",
-          "univoquement (adverb)"
-        ]
-      }
-    },
-    "2028-03-09": {
-      "A1": {
-        "id": "fr:place:noun",
-        "word": "place",
-        "pos": "noun",
-        "definition": "Endroit ouvert dans une ville.",
-        "example": "La grande fontaine se trouve sur la place.",
-        "transcription": "/plas/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🏙️"
-      },
-      "A2": {
-        "id": "fr:brouillard:noun",
-        "word": "brouillard",
-        "pos": "noun",
-        "definition": "Nuage épais touchant le sol.",
-        "example": "Le brouillard masque la route ce matin.",
-        "transcription": "/bʁu.jaʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🌫️"
-      },
-      "B1": {
-        "id": "fr:sedentarite:noun",
-        "word": "sédentarité",
-        "pos": "noun",
-        "definition": "Habitude de passer beaucoup de temps assis ou sans activité physique.",
-        "example": "La sédentarité augmente le risque de maladies cardiaques.",
-        "transcription": "/se.dɑ̃.ta.ʁi.te/",
-        "article": "la",
-        "gender": "feminine"
-      },
-      "B2": {
-        "id": "fr:suppression:noun",
-        "word": "suppression",
-        "pos": "noun",
-        "definition": "Fait de retirer ou d'éliminer quelque chose.",
-        "example": "La suppression de cette taxe a été annoncée.",
-        "transcription": "/sypʁesjɔ̃/",
-        "article": "la",
-        "gender": "feminine",
-        "derivatives": [
-          "supprimer (verb)"
-        ]
-      },
-      "C1": {
-        "id": "fr:trepidant:adjective",
-        "word": "trépidant",
-        "pos": "adjective",
-        "definition": "Qui est plein d’activité.",
-        "example": "Le quartier est trépidant.",
-        "transcription": "/tʁe.pi.dɑ̃/",
-        "derivatives": [
-          "trépidation (noun)"
-        ]
-      },
-      "C2": {
-        "id": "fr:abstrus:adjective",
-        "word": "abstrus",
-        "pos": "adjective",
-        "definition": "Difficile à comprendre ; obscur ou complexe.",
-        "example": "L'article a été critiqué pour son cadre théorique abstrus.",
-        "transcription": "/ap.stʁy/",
-        "emoji": "🧐",
-        "derivatives": [
-          "abstrusité (noun)",
-          "abstrusément (adverb)"
-        ]
-      }
-    },
-    "2028-03-10": {
-      "A1": {
-        "id": "fr:pere:noun",
-        "word": "père",
-        "pos": "noun",
-        "definition": "L'homme qui a un ou plusieurs enfants.",
-        "example": "Mon père travaille dans une grande entreprise.",
-        "transcription": "/pɛʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "👨",
-        "antonyms": [
-          "mère"
-        ]
-      },
-      "A2": {
-        "id": "fr:rare:adjective",
-        "word": "rare",
-        "pos": "adjective",
-        "definition": "Ne se produisant pas souvent ; pas trouvé dans de nombreux endroits.",
-        "example": "Un manager vraiment solidaire est rare.",
-        "transcription": "/ʁaʁ/",
-        "emoji": "💎"
-      },
-      "B1": {
-        "id": "fr:scandale:noun",
-        "word": "scandale",
-        "pos": "noun",
-        "definition": "Un événement qui provoque l'indignation publique.",
-        "example": "Le scandale a fait la une des journaux.",
-        "transcription": "/skɑ̃.dal/",
-        "article": "le",
-        "gender": "masculine"
-      },
-      "B2": {
-        "id": "fr:demonstratif:adjective",
-        "word": "démonstratif",
-        "pos": "adjective",
-        "definition": "Qui montre une chose.",
-        "example": "C’est un adjectif démonstratif.",
-        "transcription": "/de.mɔ̃s.tʁa.tif/",
-        "derivatives": [
-          "démonstration (noun)",
-          "démontrer (verb)"
-        ]
-      },
-      "C1": {
-        "id": "fr:unilateral:adjective",
-        "word": "unilatéral",
-        "pos": "adjective",
-        "definition": "Qui ne concerne qu'une seule partie.",
-        "example": "La décision unilatérale froisse les partenaires.",
-        "transcription": "/y.ni.la.te.ʁal/",
-        "derivatives": [
-          "unilatéralement (adverb)"
-        ]
-      },
-      "C2": {
-        "id": "fr:heterodoxe:adjective",
-        "word": "hétérodoxe",
-        "pos": "adjective",
-        "definition": "Contraire aux croyances ou à la doctrine établies ou acceptées.",
-        "example": "Ses opinions économiques hétérodoxes n'étaient pas populaires dans les milieux universitaires traditionnels.",
-        "transcription": "/e.te.ʁɔ.dɔks/",
-        "emoji": "🚩",
-        "derivatives": [
-          "hétérodoxie (noun)"
-        ]
-      }
-    },
-    "2028-03-11": {
-      "A1": {
-        "id": "fr:quartier:noun",
-        "word": "quartier",
-        "pos": "noun",
-        "definition": "La zone autour de votre maison.",
-        "example": "Nous vivons dans un quartier sûr.",
-        "transcription": "/kaʁtje/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🏘️"
-      },
-      "A2": {
-        "id": "fr:infirmier:noun",
-        "word": "infirmier",
-        "pos": "noun",
-        "definition": "Une personne qui aide les médecins à soigner les malades.",
-        "example": "L'infirmier donne les médicaments.",
-        "transcription": "/ɛ̃fiʁmje/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "👩‍⚕️"
-      },
-      "B1": {
-        "id": "fr:regularite:noun",
-        "word": "régularité",
-        "pos": "noun",
-        "definition": "Le fait de suivre un rythme stable.",
-        "example": "La régularité de son travail plaît.",
-        "transcription": "/ʁe.ɡy.la.ʁi.te/",
-        "article": "la",
-        "gender": "feminine"
-      },
-      "B2": {
-        "id": "fr:infraction:noun",
-        "word": "infraction",
-        "pos": "noun",
-        "definition": "Le fait de ne pas respecter une règle.",
-        "example": "C’est une infraction grave.",
-        "transcription": "/ɛ̃.fʁak.sjɔ̃/",
-        "article": "la",
-        "gender": "feminine",
-        "derivatives": [
-          "enfreindre (verb)"
-        ]
-      },
-      "C1": {
-        "id": "fr:concertation:noun",
-        "word": "concertation",
-        "pos": "noun",
-        "definition": "La recherche d'un accord par la discussion.",
-        "example": "La concertation avec les habitants prend du temps.",
-        "transcription": "/kɔ̃.sɛʁ.ta.sjɔ̃/",
-        "gender": "feminine",
-        "derivatives": [
-          "concerter (verb)"
-        ]
-      },
-      "C2": {
-        "id": "fr:polarisant:adjective",
-        "word": "polarisant",
-        "pos": "adjective",
-        "definition": "Qui amène les gens à prendre des positions opposées.",
-        "example": "La proposition était profondément polarisante au sein de l'organisation.",
-        "transcription": "/pɔ.la.ʁi.zɑ̃/",
-        "emoji": "🧲",
-        "derivatives": [
-          "polarisation (noun)"
-        ]
-      }
-    },
-    "2028-03-12": {
-      "A1": {
-        "id": "fr:vent:noun",
-        "word": "vent",
-        "pos": "noun",
-        "definition": "Déplacement de l'air de l'atmosphère.",
-        "example": "Le vent souffle fort cet après-midi.",
-        "transcription": "/vɑ̃/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "💨"
-      },
-      "A2": {
-        "id": "fr:e-mail:noun",
-        "word": "e-mail",
-        "pos": "noun",
-        "definition": "Message électronique envoyé par le réseau.",
-        "example": "Envoyez-moi un e-mail avec les détails.",
-        "transcription": "/i.mɛl/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "📧"
-      },
-      "B1": {
         "id": "fr:epuisement:noun",
         "word": "épuisement",
         "pos": "noun",
@@ -813,64 +756,53 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:ecart:noun",
-        "word": "écart",
-        "pos": "noun",
-        "definition": "Différence ou distance entre deux éléments.",
-        "example": "L'écart entre les deux résultats est très faible.",
-        "transcription": "/ekaʁ/",
-        "article": "l'",
-        "gender": "masculine",
+        "id": "fr:contraignant:adjective",
+        "word": "contraignant",
+        "pos": "adjective",
+        "definition": "Qui impose des contraintes.",
+        "example": "C’est un règlement contraignant.",
+        "transcription": "/kɔ̃tʁɛɲɑ̃/",
         "derivatives": [
-          "écarter (verb)"
+          "contrainte (noun)"
         ]
       },
       "C1": {
-        "id": "fr:heterogene:adjective",
-        "word": "hétérogène",
+        "id": "fr:branlant:adjective",
+        "word": "branlant",
         "pos": "adjective",
-        "definition": "Qui est composé d'éléments différents.",
-        "example": "Le public hétérogène pose des questions variées.",
-        "transcription": "/e.te.ʁɔ.ʒɛn/",
-        "derivatives": [
-          "hétérogénéité (noun)"
-        ]
+        "definition": "Qui bouge et n’est pas stable.",
+        "example": "C’est une table branlante.",
+        "transcription": "/bʁɑ̃lɑ̃/"
       },
       "C2": {
-        "id": "fr:cosmopolite:adjective",
-        "word": "cosmopolite",
+        "id": "fr:manifeste:adjective",
+        "word": "manifeste",
         "pos": "adjective",
-        "definition": "Familier avec et à l'aise dans de nombreux pays et cultures différents.",
-        "example": "Elle avait une vision cosmopolite de l'obligation politique.",
-        "transcription": "/kɔs.mɔ.pɔ.lit/",
-        "emoji": "🏙️",
-        "derivatives": [
-          "cosmopolitisme (noun)"
-        ]
+        "definition": "Qui est clair et visible.",
+        "example": "C’est une erreur manifeste.",
+        "transcription": "/manifɛst/"
       }
     },
     "2028-03-13": {
       "A1": {
-        "id": "fr:nuage:noun",
-        "word": "nuage",
+        "id": "fr:fourchette:noun",
+        "word": "fourchette",
         "pos": "noun",
-        "definition": "Masse de vapeur d'eau suspendue dans le ciel.",
-        "example": "Un gros nuage gris cache le soleil.",
-        "transcription": "/nɥaʒ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "☁️"
-      },
-      "A2": {
-        "id": "fr:planete:noun",
-        "word": "planète",
-        "pos": "noun",
-        "definition": "Corps céleste qui tourne autour d'une étoile.",
-        "example": "La Terre est notre magnifique planète.",
-        "transcription": "/pla.nɛt/",
+        "definition": "Objet avec des dents pour manger.",
+        "example": "J'utilise une fourchette pour manger mes pâtes.",
+        "transcription": "/fuʁ.ʃɛt/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🌍"
+        "emoji": "🍴"
+      },
+      "A2": {
+        "id": "fr:gentil:adjective",
+        "word": "gentil",
+        "pos": "adjective",
+        "definition": "Généreux et attentionné envers les autres.",
+        "example": "Elle est gentille avec tout le monde, même sous pression.",
+        "transcription": "/ʒɑ̃.ti/",
+        "emoji": "❤️"
       },
       "B1": {
         "id": "fr:cupidite:noun",
@@ -883,63 +815,53 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:discretion:noun",
-        "word": "discrétion",
-        "pos": "noun",
-        "definition": "Le fait de ne pas attirer l’attention.",
-        "example": "Il agit avec discrétion.",
-        "transcription": "/dis.kʁe.sjɔ̃/",
-        "article": "la",
-        "gender": "feminine",
+        "id": "fr:prioritaire:adjective",
+        "word": "prioritaire",
+        "pos": "adjective",
+        "definition": "Qui doit être fait avant le reste.",
+        "example": "C’est une tâche prioritaire.",
+        "transcription": "/pʁijoʁitɛʁ/",
         "derivatives": [
-          "discret (adjective)",
-          "discrètement (adverb)"
+          "priorité (noun)"
         ]
       },
       "C1": {
-        "id": "fr:efficience:noun",
-        "word": "efficience",
-        "pos": "noun",
-        "definition": "Le rapport entre les moyens et les résultats.",
-        "example": "L'efficience du service progresse.",
-        "transcription": "/e.fi.sjɑ̃s/",
-        "gender": "feminine",
-        "derivatives": [
-          "efficient (adjective)"
-        ]
+        "id": "fr:concurremment:adverb",
+        "word": "concurremment",
+        "pos": "adverb",
+        "definition": "En même temps ou en concurrence.",
+        "example": "Deux procédures avancent concurremment.",
+        "transcription": "/kɔ̃.ky.ʁa.mɑ̃/"
       },
       "C2": {
-        "id": "fr:arcane:adjective",
-        "word": "arcane",
+        "id": "fr:letal:adjective",
+        "word": "létal",
         "pos": "adjective",
-        "definition": "Connu seulement de quelques personnes ; mystérieux et secret.",
-        "example": "La procédure était inutilement arcane et inaccessible.",
-        "transcription": "/aʁ.kan/",
-        "emoji": "🔮"
+        "definition": "Qui provoque la mort.",
+        "example": "C’est une dose létale.",
+        "transcription": "/le.tal/"
       }
     },
     "2028-03-14": {
       "A1": {
-        "id": "fr:macon:noun",
-        "word": "maçon",
+        "id": "fr:assiette:noun",
+        "word": "assiette",
         "pos": "noun",
-        "definition": "Ouvrier qui construit les murs et les maisons avec des briques.",
-        "example": "Le maçon travaille bien.",
-        "transcription": "/ma.sɔ̃/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🧱"
+        "definition": "Objet plat pour mettre la nourriture.",
+        "example": "Posez votre assiette sur la table.",
+        "transcription": "/a.sjɛt/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🍽️"
       },
       "A2": {
-        "id": "fr:guide:noun",
-        "word": "guide",
-        "pos": "noun",
-        "definition": "Personne qui fait visiter un lieu touristique.",
-        "example": "Le guide nous explique l'histoire du château.",
-        "transcription": "/ɡid/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "👨‍💼"
+        "id": "fr:international:adjective",
+        "word": "international",
+        "pos": "adjective",
+        "definition": "Impliquant plus d'un pays.",
+        "example": "C'est un festival international.",
+        "transcription": "/ɛ̃.tɛʁ.na.sjɔ.nal/",
+        "emoji": "🌎"
       },
       "B1": {
         "id": "fr:acceptation:noun",
@@ -956,60 +878,53 @@
         ]
       },
       "B2": {
-        "id": "fr:emprise:noun",
-        "word": "emprise",
-        "pos": "noun",
-        "definition": "Dominance psychologique exercée par le regard d'autrui.",
-        "example": "Elle se délivre de l'emprise des attentes extérieures.",
-        "transcription": "/ɑ̃.pʁiz/",
-        "article": "l'",
-        "gender": "feminine"
+        "id": "fr:sovietique:adjective",
+        "word": "soviétique",
+        "pos": "adjective",
+        "definition": "Qui concerne l’URSS.",
+        "example": "C’est un régime soviétique.",
+        "transcription": "/sovjetik/",
+        "derivatives": [
+          "soviétisme (noun)"
+        ]
       },
       "C1": {
-        "id": "fr:egard:noun",
-        "word": "égard",
-        "pos": "noun",
-        "definition": "Une attention envers quelqu’un.",
-        "example": "Il a des égards pour ses voisins.",
-        "transcription": "/e.ɡaʁ/",
-        "article": "un",
-        "gender": "masculine"
+        "id": "fr:oculaire:adjective",
+        "word": "oculaire",
+        "pos": "adjective",
+        "definition": "Qui concerne les yeux.",
+        "example": "C’est une pression oculaire.",
+        "transcription": "/okylɛʁ/"
       },
       "C2": {
-        "id": "fr:tenu:adjective",
-        "word": "ténu",
+        "id": "fr:ingenu:adjective",
+        "word": "ingénu",
         "pos": "adjective",
-        "definition": "Très faible ou léger ; pas fermement établi.",
-        "example": "Le lien entre les deux événements est très ténu.",
-        "transcription": "/te.ny/",
-        "emoji": "🕸️",
-        "derivatives": [
-          "ténuité (noun)"
-        ]
+        "definition": "Qui est simple et sans expérience.",
+        "example": "Il a un air ingénu.",
+        "transcription": "/ɛ̃ʒeny/"
       }
     },
     "2028-03-15": {
       "A1": {
-        "id": "fr:novembre:noun",
-        "word": "novembre",
-        "pos": "noun",
-        "definition": "Le onzième mois de l'année.",
-        "example": "En novembre, les jours deviennent plus courts.",
-        "transcription": "/nɔ.vɑ̃bʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🗓️"
+        "id": "fr:pratique:adjective",
+        "word": "pratique",
+        "pos": "adjective",
+        "definition": "Utile dans des situations réelles ; sensé.",
+        "example": "Elle a donné des conseils très pratiques.",
+        "transcription": "/pʁa.tik/",
+        "emoji": "🛠️"
       },
       "A2": {
-        "id": "fr:gouvernement:noun",
-        "word": "gouvernement",
+        "id": "fr:brouillard:noun",
+        "word": "brouillard",
         "pos": "noun",
-        "definition": "Organe qui dirige la politique d'un pays.",
-        "example": "Le gouvernement annonce de nouvelles mesures.",
-        "transcription": "/ɡu.vɛʁ.nə.mɑ̃/",
+        "definition": "Nuage épais touchant le sol.",
+        "example": "Le brouillard masque la route ce matin.",
+        "transcription": "/bʁu.jaʁ/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🏛️"
+        "emoji": "🌫️"
       },
       "B1": {
         "id": "fr:morale:noun",
@@ -1035,59 +950,60 @@
         ]
       },
       "B2": {
-        "id": "fr:thermique:adjective",
-        "word": "thermique",
+        "id": "fr:eclatant:adjective",
+        "word": "éclatant",
         "pos": "adjective",
-        "definition": "Qui concerne la chaleur.",
-        "example": "L'isolation thermique garde la chaleur en hiver.",
-        "transcription": "/tɛʁ.mik/",
+        "definition": "Qui brille fort.",
+        "example": "C’est un soleil éclatant.",
+        "transcription": "/eklatɑ̃/",
         "derivatives": [
-          "thermiquement (adverb)"
+          "éclat (noun)",
+          "éclatamment (adverb)"
         ]
       },
       "C1": {
-        "id": "fr:blizzard:noun",
-        "word": "blizzard",
+        "id": "fr:severite:noun",
+        "word": "sévérité",
         "pos": "noun",
-        "definition": "Une tempête de neige avec du vent fort.",
-        "example": "Le blizzard bloque la route.",
-        "transcription": "/bli.zaʁ/",
-        "article": "un",
-        "gender": "masculine"
+        "definition": "Une grande exigence envers les autres.",
+        "example": "La sévérité du juge est connue.",
+        "transcription": "/se.ve.ʁi.te/",
+        "article": "la",
+        "gender": "feminine",
+        "derivatives": [
+          "sévère (adjective)",
+          "sévèrement (adverb)"
+        ]
       },
       "C2": {
-        "id": "fr:inherent:adjective",
-        "word": "inhérent",
+        "id": "fr:infranchissable:adjective",
+        "word": "infranchissable",
         "pos": "adjective",
-        "definition": "Existant dans quelque chose comme une qualité naturelle et permanente.",
-        "example": "Ce défaut est inhérent au système.",
-        "transcription": "/i.ne.ʁɑ̃/",
-        "emoji": "⚛️",
-        "derivatives": [
-          "inhérence (noun)"
-        ]
+        "definition": "Qui ne peut pas être traversé.",
+        "example": "C’est une frontière infranchissable.",
+        "transcription": "/ɛ̃fʁɑ̃ʃisabl/"
       }
     },
     "2028-03-16": {
       "A1": {
-        "id": "fr:vide:adjective",
-        "word": "vide",
-        "pos": "adjective",
-        "definition": "Qui ne contient rien.",
-        "example": "La boîte de gâteaux est vide.",
-        "transcription": "/vid/",
-        "emoji": "🫙",
-        "antonyms": [
-          "plein"
-        ]
+        "id": "fr:reunion:noun",
+        "word": "réunion",
+        "pos": "noun",
+        "definition": "Un groupe de personnes qui parlent.",
+        "example": "La réunion de travail commence à neuf heures.",
+        "transcription": "/ʁe.y.njɔ̃/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🤝"
       },
       "A2": {
-        "id": "fr:independant:adjective",
-        "word": "indépendant",
+        "id": "fr:rare:adjective",
+        "word": "rare",
         "pos": "adjective",
-        "definition": "Qui n'a pas besoin de l'aide ou du soutien des autres.",
-        "example": "Elle est très indépendante et gère sa propre charge de travail.",
-        "emoji": "🦅"
+        "definition": "Ne se produisant pas souvent ; pas trouvé dans de nombreux endroits.",
+        "example": "Un manager vraiment solidaire est rare.",
+        "transcription": "/ʁaʁ/",
+        "emoji": "💎"
       },
       "B1": {
         "id": "fr:inondation:noun",
@@ -1101,67 +1017,55 @@
         "emoji": "🌊"
       },
       "B2": {
-        "id": "fr:legitimite:noun",
-        "word": "légitimité",
-        "pos": "noun",
-        "definition": "Qualité de ce qui est fondé en droit, en justice ou en raison.",
-        "example": "Elle affirme la légitimité des femmes à s'exprimer sans crainte.",
-        "transcription": "/le.ʒi.ti.mi.te/",
-        "article": "la",
-        "gender": "feminine",
+        "id": "fr:cellulaire:adjective",
+        "word": "cellulaire",
+        "pos": "adjective",
+        "definition": "Qui concerne les cellules.",
+        "example": "C’est une membrane cellulaire.",
+        "transcription": "/selylɛʁ/",
         "derivatives": [
-          "légitime (adjective)",
-          "légitimement (adverb)",
-          "légitimer (verb)"
+          "cellule (noun)"
         ]
       },
       "C1": {
-        "id": "fr:irrefutable:adjective",
-        "word": "irréfutable",
-        "pos": "adjective",
-        "definition": "Qui ne peut pas être contesté.",
-        "example": "La preuve irréfutable clôt le débat.",
-        "transcription": "/i.ʁe.fy.tabl/",
-        "derivatives": [
-          "irréfutabilité (noun)"
-        ]
+        "id": "fr:expressement:adverb",
+        "word": "expressément",
+        "pos": "adverb",
+        "definition": "De manière explicite.",
+        "example": "La loi prévoit expressément ce cas.",
+        "transcription": "/ɛks.pʁɛ.se.mɑ̃/"
       },
       "C2": {
-        "id": "fr:categorique:adjective",
-        "word": "catégorique",
+        "id": "fr:syllogistique:adjective",
+        "word": "syllogistique",
         "pos": "adjective",
-        "definition": "Absolu ; exprimé sans aucune exception ou condition.",
-        "example": "Elle a donné un déni catégorique des accusations.",
-        "transcription": "/ka.te.ɡɔ.ʁik/",
-        "emoji": "❗",
-        "derivatives": [
-          "catégorie (noun)",
-          "catégoriquement (adverb)"
-        ]
+        "definition": "Qui concerne le syllogisme.",
+        "example": "Un raisonnement syllogistique tire une conclusion.",
+        "transcription": "/si.lɔ.ʒis.tik/"
       }
     },
     "2028-03-17": {
       "A1": {
-        "id": "fr:avril:noun",
-        "word": "avril",
+        "id": "fr:concert:noun",
+        "word": "concert",
         "pos": "noun",
-        "definition": "Le quatrième mois de l'année.",
-        "example": "En avril, il pleut souvent.",
-        "transcription": "/a.vʁil/",
-        "article": "l'",
+        "definition": "Un spectacle de musique.",
+        "example": "Nous allons à un concert de musique classique.",
+        "transcription": "/kɔ̃.sɛʁ/",
+        "article": "le",
         "gender": "masculine",
-        "emoji": "🗓️"
+        "emoji": "🎵"
       },
       "A2": {
-        "id": "fr:douleur:noun",
-        "word": "douleur",
+        "id": "fr:infirmier:noun",
+        "word": "infirmier",
         "pos": "noun",
-        "definition": "Sensation physique pénible ressentie dans le corps.",
-        "example": "Le médicament a calmé ma douleur au dos.",
-        "transcription": "/du.lœʁ/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🤕"
+        "definition": "Une personne qui aide les médecins à soigner les malades.",
+        "example": "L'infirmier donne les médicaments.",
+        "transcription": "/ɛ̃fiʁmje/",
+        "article": "l'",
+        "gender": "masculine",
+        "emoji": "👩‍⚕️"
       },
       "B1": {
         "id": "fr:extreme:adjective",
@@ -1172,50 +1076,448 @@
         "transcription": "/ɛk.stʁɛm/"
       },
       "B2": {
-        "id": "fr:sot:adjective",
-        "word": "sot",
+        "id": "fr:favorable:adjective",
+        "word": "favorable",
         "pos": "adjective",
-        "definition": "Qui manque d'intelligence et de jugement.",
-        "example": "Il a fait un geste sot en refusant l'aide.",
-        "transcription": "/so/",
+        "definition": "Qui est bien disposé ou bienveillant envers un projet ou une proposition.",
+        "example": "La majorité du conseil est favorable à cette réforme.",
+        "transcription": "/fa.vɔ.ʁabl/",
+        "antonyms": [
+          "défavorable",
+          "hostile"
+        ],
+        "synonyms": [
+          "propice",
+          "bienveillant"
+        ],
         "derivatives": [
-          "sottise (noun)",
-          "sottement (adverb)"
+          "faveur (noun)"
         ]
       },
       "C1": {
-        "id": "fr:fidelement:adverb",
-        "word": "fidèlement",
-        "pos": "adverb",
-        "definition": "Avec fidélité.",
-        "example": "Le récit suit fidèlement les faits.",
-        "transcription": "/fi.dɛl.mɑ̃/"
+        "id": "fr:pathologique:adjective",
+        "word": "pathologique",
+        "pos": "adjective",
+        "definition": "Qui concerne une maladie.",
+        "example": "C’est un état pathologique.",
+        "transcription": "/patɔlɔʒik/"
       },
       "C2": {
-        "id": "fr:nuance:adjective",
-        "word": "nuancé",
+        "id": "fr:degoutant:adjective",
+        "word": "dégoûtant",
         "pos": "adjective",
-        "definition": "Montrant des distinctions subtiles ; pas simple ou extrême.",
-        "example": "Le rapport donne un compte-rendu très nuancé de la question.",
-        "transcription": "/nɥɑ̃.se/",
-        "emoji": "🌗",
-        "derivatives": [
-          "nuance (noun)",
-          "nuancer (verb)"
-        ]
+        "definition": "Qui provoque du dégoût.",
+        "example": "C’est un goût dégoûtant.",
+        "transcription": "/degutɑ̃/"
       }
     },
     "2028-03-18": {
       "A1": {
-        "id": "fr:ingenieur:noun",
-        "word": "ingénieur",
+        "id": "fr:entreprise:noun",
+        "word": "entreprise",
         "pos": "noun",
-        "definition": "Une personne qui fait des plans.",
-        "example": "Mon père est ingénieur en informatique.",
-        "transcription": "/ɛ̃.ʒe.njœʁ/",
+        "definition": "Un groupe qui fait des affaires.",
+        "example": "Cette grande entreprise emploie cent personnes.",
+        "transcription": "/ɑ̃.tʁə.pʁiz/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🏢"
+      },
+      "A2": {
+        "id": "fr:e-mail:noun",
+        "word": "e-mail",
+        "pos": "noun",
+        "definition": "Message électronique envoyé par le réseau.",
+        "example": "Envoyez-moi un e-mail avec les détails.",
+        "transcription": "/i.mɛl/",
         "article": "l'",
         "gender": "masculine",
-        "emoji": "👷"
+        "emoji": "📧"
+      },
+      "B1": {
+        "id": "fr:poche:noun",
+        "word": "poche",
+        "pos": "noun",
+        "definition": "Partie creuse d'un vêtement pour ranger des objets.",
+        "example": "Il met les clés dans sa poche.",
+        "transcription": "/pɔʃ/",
+        "article": "la",
+        "gender": "feminine"
+      },
+      "B2": {
+        "id": "fr:trompeur:adjective",
+        "word": "trompeur",
+        "pos": "adjective",
+        "definition": "Qui donne une fausse idée.",
+        "example": "Ce miroir est trompeur.",
+        "transcription": "/tʁɔ̃.pœʁ/",
+        "derivatives": [
+          "tromper (verb)",
+          "tromperie (noun)"
+        ]
+      },
+      "C1": {
+        "id": "fr:inextricable:adjective",
+        "word": "inextricable",
+        "pos": "adjective",
+        "definition": "Qui est très difficile à démêler.",
+        "example": "La situation est devenue inextricable.",
+        "transcription": "/i.nɛks.tʁi.kabl/",
+        "derivatives": [
+          "inextricablement (adverb)"
+        ]
+      },
+      "C2": {
+        "id": "fr:paralogisme:noun",
+        "word": "paralogisme",
+        "pos": "noun",
+        "definition": "Un raisonnement faux qui paraît valide.",
+        "example": "Le paralogisme échappe à la critique.",
+        "transcription": "/pa.ʁa.lɔ.ʒism/",
+        "gender": "masculine"
+      }
+    },
+    "2028-03-19": {
+      "A1": {
+        "id": "fr:occupe:adjective",
+        "word": "occupé",
+        "pos": "adjective",
+        "definition": "Qui a beaucoup de travail à faire.",
+        "example": "Le médecin est très occupé ce matin.",
+        "transcription": "/ɔ.ky.pe/",
+        "emoji": "💼",
+        "antonyms": [
+          "libre"
+        ]
+      },
+      "A2": {
+        "id": "fr:planete:noun",
+        "word": "planète",
+        "pos": "noun",
+        "definition": "Corps céleste qui tourne autour d'une étoile.",
+        "example": "La Terre est notre magnifique planète.",
+        "transcription": "/pla.nɛt/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🌍"
+      },
+      "B1": {
+        "id": "fr:royaume:noun",
+        "word": "royaume",
+        "pos": "noun",
+        "definition": "Un pays dirigé par un roi.",
+        "example": "Ce royaume est ancien.",
+        "transcription": "/ʁwa.jom/",
+        "article": "un",
+        "gender": "masculine"
+      },
+      "B2": {
+        "id": "fr:metropole:noun",
+        "word": "métropole",
+        "pos": "noun",
+        "definition": "Une grande ville importante.",
+        "example": "Cette métropole attire des touristes.",
+        "transcription": "/me.tʁɔ.pɔl/",
+        "article": "la",
+        "gender": "feminine",
+        "derivatives": [
+          "métropolitain (adjective)"
+        ]
+      },
+      "C1": {
+        "id": "fr:integrant:adjective",
+        "word": "intégrant",
+        "pos": "adjective",
+        "definition": "Qui fait partie d’un ensemble.",
+        "example": "C’est un élément intégrant.",
+        "transcription": "/ɛ̃tegʁɑ̃t/"
+      },
+      "C2": {
+        "id": "fr:spoliation:noun",
+        "word": "spoliation",
+        "pos": "noun",
+        "definition": "La privation injuste d'un bien.",
+        "example": "La spoliation des terres est dénoncée.",
+        "transcription": "/spɔ.lja.sjɔ̃/",
+        "gender": "feminine",
+        "derivatives": [
+          "spolier (verb)"
+        ]
+      }
+    },
+    "2028-03-20": {
+      "A1": {
+        "id": "fr:ferme:adjective",
+        "word": "fermé",
+        "pos": "adjective",
+        "definition": "Qui n'est pas accessible ou ouvert.",
+        "example": "La porte principale est fermée le soir.",
+        "transcription": "/fɛʁ.me/",
+        "emoji": "🔒",
+        "antonyms": [
+          "ouvert"
+        ]
+      },
+      "A2": {
+        "id": "fr:guide:noun",
+        "word": "guide",
+        "pos": "noun",
+        "definition": "Personne qui fait visiter un lieu touristique.",
+        "example": "Le guide nous explique l'histoire du château.",
+        "transcription": "/ɡid/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "👨‍💼"
+      },
+      "B1": {
+        "id": "fr:technologique:adjective",
+        "word": "technologique",
+        "pos": "adjective",
+        "definition": "Qui concerne la technologie.",
+        "example": "C’est un progrès technologique.",
+        "transcription": "/tɛknɔlɔʒik/"
+      },
+      "B2": {
+        "id": "fr:investigation:noun",
+        "word": "investigation",
+        "pos": "noun",
+        "definition": "Recherche approfondie pour établir les faits.",
+        "example": "L'investigation a révélé plusieurs irrégularités.",
+        "transcription": "/ɛ̃vɛstiɡasjɔ̃/",
+        "article": "l'",
+        "gender": "feminine",
+        "derivatives": [
+          "investiguer (verb)"
+        ]
+      },
+      "C1": {
+        "id": "fr:empathique:adjective",
+        "word": "empathique",
+        "pos": "adjective",
+        "definition": "Qui comprend les émotions.",
+        "example": "C’est un ami empathique.",
+        "transcription": "/ɑ̃patik/"
+      },
+      "C2": {
+        "id": "fr:morphosyntaxe:noun",
+        "word": "morphosyntaxe",
+        "pos": "noun",
+        "definition": "L'étude des formes et de leur organisation dans la phrase.",
+        "example": "La morphosyntaxe explique l'accord du verbe.",
+        "transcription": "/mɔʁ.fɔ.sɛ̃.taks/",
+        "gender": "feminine",
+        "derivatives": [
+          "morphosyntaxique (adjective)"
+        ]
+      }
+    },
+    "2028-03-21": {
+      "A1": {
+        "id": "fr:juin:noun",
+        "word": "juin",
+        "pos": "noun",
+        "definition": "Le sixième mois de l'année.",
+        "example": "L'été commence au mois de juin.",
+        "transcription": "/ʒɥɛ̃/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🗓️"
+      },
+      "A2": {
+        "id": "fr:gouvernement:noun",
+        "word": "gouvernement",
+        "pos": "noun",
+        "definition": "Organe qui dirige la politique d'un pays.",
+        "example": "Le gouvernement annonce de nouvelles mesures.",
+        "transcription": "/ɡu.vɛʁ.nə.mɑ̃/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🏛️"
+      },
+      "B1": {
+        "id": "fr:delai:noun",
+        "word": "délai",
+        "pos": "noun",
+        "definition": "Le temps accordé pour faire quelque chose.",
+        "example": "Le délai de livraison est de trois jours.",
+        "transcription": "/de.lɛ/",
+        "article": "le",
+        "gender": "masculine"
+      },
+      "B2": {
+        "id": "fr:federal:adjective",
+        "word": "fédéral",
+        "pos": "adjective",
+        "definition": "Qui concerne un État organisé en plusieurs régions.",
+        "example": "C’est une loi fédérale.",
+        "transcription": "/fedeʁal/",
+        "derivatives": [
+          "fédération (noun)",
+          "fédéralement (adverb)"
+        ]
+      },
+      "C1": {
+        "id": "fr:envisageable:adjective",
+        "word": "envisageable",
+        "pos": "adjective",
+        "definition": "Qui peut être imaginé.",
+        "example": "C’est une solution envisageable.",
+        "transcription": "/ɑ̃vizaʒabl/"
+      },
+      "C2": {
+        "id": "fr:bathos:noun",
+        "word": "bathos",
+        "pos": "noun",
+        "definition": "Une transition brusque et décevante de l'élevé au trivial.",
+        "example": "Le discours est descendu dans le bathos au moment crucial.",
+        "transcription": "/ba.tɔs/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "📉"
+      }
+    },
+    "2028-03-22": {
+      "A1": {
+        "id": "fr:place:noun",
+        "word": "place",
+        "pos": "noun",
+        "definition": "Endroit ouvert dans une ville.",
+        "example": "La grande fontaine se trouve sur la place.",
+        "transcription": "/plas/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🏙️"
+      },
+      "A2": {
+        "id": "fr:independant:adjective",
+        "word": "indépendant",
+        "pos": "adjective",
+        "definition": "Qui n'a pas besoin de l'aide ou du soutien des autres.",
+        "example": "Elle est très indépendante et gère sa propre charge de travail.",
+        "emoji": "🦅"
+      },
+      "B1": {
+        "id": "fr:historien:noun",
+        "word": "historien",
+        "pos": "noun",
+        "definition": "Une personne qui étudie le passé.",
+        "example": "L’historien écrit un livre.",
+        "transcription": "/is.tɔ.ʁjɛ̃/",
+        "article": "un",
+        "gender": "masculine"
+      },
+      "B2": {
+        "id": "fr:casier:noun",
+        "word": "casier",
+        "pos": "noun",
+        "definition": "Un meuble avec des cases.",
+        "example": "Il range ses livres dans un casier.",
+        "transcription": "/ka.zje/",
+        "article": "un",
+        "gender": "masculine",
+        "derivatives": [
+          "case (noun)"
+        ]
+      },
+      "C1": {
+        "id": "fr:strictement:adverb",
+        "word": "strictement",
+        "pos": "adverb",
+        "definition": "De façon rigoureuse.",
+        "example": "Le règlement est strictement appliqué.",
+        "transcription": "/stʁikt.mɑ̃/"
+      },
+      "C2": {
+        "id": "fr:axiomatisation:noun",
+        "word": "axiomatisation",
+        "pos": "noun",
+        "definition": "La mise en forme d'une théorie par des axiomes.",
+        "example": "L'axiomatisation clarifie les fondements.",
+        "transcription": "/ak.sjɔ.ma.ti.za.sjɔ̃/",
+        "gender": "feminine",
+        "derivatives": [
+          "axiomatique (adjective)"
+        ]
+      }
+    },
+    "2028-03-23": {
+      "A1": {
+        "id": "fr:pere:noun",
+        "word": "père",
+        "pos": "noun",
+        "definition": "L'homme qui a un ou plusieurs enfants.",
+        "example": "Mon père travaille dans une grande entreprise.",
+        "transcription": "/pɛʁ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "👨",
+        "antonyms": [
+          "mère"
+        ]
+      },
+      "A2": {
+        "id": "fr:echecs:noun",
+        "word": "échecs",
+        "pos": "noun",
+        "definition": "Jeu de réflexion sur plateau avec trente-deux pièces.",
+        "example": "Ils jouent aux échecs tous les samedis.",
+        "transcription": "/e.ʃɛk/",
+        "article": "les",
+        "gender": "masculine",
+        "emoji": "♟️"
+      },
+      "B1": {
+        "id": "fr:incomprehension:noun",
+        "word": "incompréhension",
+        "pos": "noun",
+        "definition": "Absence de partage ou de tolérance de l'entourage.",
+        "example": "Sa famille montre de l'incompréhension devant cet amour sans retour.",
+        "transcription": "/ɛ̃.kɔ̃.pʁe.ɑ̃.sjɔ̃/",
+        "article": "l'",
+        "gender": "feminine",
+        "derivatives": [
+          "incompréhensible (adjective)"
+        ]
+      },
+      "B2": {
+        "id": "fr:echo:noun",
+        "word": "écho",
+        "pos": "noun",
+        "definition": "Répétition ou résurgence d'un sentiment ancien.",
+        "example": "Cette chanson est l'écho d'un bonheur lointain mais vivant.",
+        "transcription": "/e.ko/",
+        "article": "l'",
+        "gender": "masculine"
+      },
+      "C1": {
+        "id": "fr:incidence:noun",
+        "word": "incidence",
+        "pos": "noun",
+        "definition": "Une conséquence ou un effet.",
+        "example": "L'incidence de la réforme reste faible.",
+        "transcription": "/ɛ̃.si.dɑ̃s/",
+        "gender": "feminine"
+      },
+      "C2": {
+        "id": "fr:hermeneutiquement:adverb",
+        "word": "herméneutiquement",
+        "pos": "adverb",
+        "definition": "Selon les principes de l'interprétation.",
+        "example": "Le texte est lu herméneutiquement.",
+        "transcription": "/ɛʁ.me.nø.tik.mɑ̃/"
+      }
+    },
+    "2028-03-24": {
+      "A1": {
+        "id": "fr:quartier:noun",
+        "word": "quartier",
+        "pos": "noun",
+        "definition": "La zone autour de votre maison.",
+        "example": "Nous vivons dans un quartier sûr.",
+        "transcription": "/kaʁtje/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🏘️"
       },
       "A2": {
         "id": "fr:impoli:adjective",
@@ -1230,65 +1532,65 @@
         ]
       },
       "B1": {
-        "id": "fr:poche:noun",
-        "word": "poche",
+        "id": "fr:taux:noun",
+        "word": "taux",
         "pos": "noun",
-        "definition": "Partie creuse d'un vêtement pour ranger des objets.",
-        "example": "Il met les clés dans sa poche.",
-        "transcription": "/pɔʃ/",
-        "article": "la",
-        "gender": "feminine"
+        "definition": "Un rapport exprimé en pourcentage.",
+        "example": "Le taux d’intérêt augmente.",
+        "transcription": "/to/",
+        "article": "le",
+        "gender": "masculine"
       },
       "B2": {
-        "id": "fr:mobilite:noun",
-        "word": "mobilité",
-        "pos": "noun",
-        "definition": "La possibilité de changer de poste, d'entreprise ou de pays pour travailler.",
-        "example": "La mobilité interne est présentée comme un avantage.",
-        "transcription": "/mɔ.bi.li.te/",
-        "article": "la",
-        "gender": "feminine",
+        "id": "fr:antique:adjective",
+        "word": "antique",
+        "pos": "adjective",
+        "definition": "Qui vient d’une époque très ancienne.",
+        "example": "C’est une statue antique.",
+        "transcription": "/ɑ̃tik/",
         "derivatives": [
-          "mobile (adjective)",
-          "mobiliser (verb)"
+          "antiquité (noun)",
+          "antiquement (adverb)"
         ]
       },
       "C1": {
-        "id": "fr:cognitif:adjective",
-        "word": "cognitif",
-        "pos": "adjective",
-        "definition": "Qui concerne la connaissance et la pensée.",
-        "example": "Le développement cognitif de l'enfant progresse.",
-        "transcription": "/kɔ.ɡni.tif/",
+        "id": "fr:artifice:noun",
+        "word": "artifice",
+        "pos": "noun",
+        "definition": "Un moyen habile pour tromper.",
+        "example": "Il use d’un artifice.",
+        "transcription": "/aʁ.ti.fis/",
+        "article": "un",
+        "gender": "masculine",
         "derivatives": [
-          "cognition (noun)"
+          "artificiel (adjective)",
+          "artificiellement (adverb)"
         ]
       },
       "C2": {
-        "id": "fr:antithetique:adjective",
-        "word": "antithétique",
-        "pos": "adjective",
-        "definition": "Directement opposé ou contraire à quelque chose.",
-        "example": "Ces deux conceptions sont antithétiques.",
-        "transcription": "/ɑ̃.ti.te.tik/",
-        "emoji": "⚖️",
+        "id": "fr:enonciation:noun",
+        "word": "énonciation",
+        "pos": "noun",
+        "definition": "L'acte de produire un énoncé.",
+        "example": "L'énonciation du jugement clarifie la décision.",
+        "transcription": "/e.nɔ̃.sja.sjɔ̃/",
+        "gender": "feminine",
         "derivatives": [
-          "antithèse (noun)",
-          "antithétiquement (adverb)"
+          "énoncer (verb)"
         ]
       }
     },
-    "2028-03-19": {
+    "2028-03-25": {
       "A1": {
-        "id": "fr:fevrier:noun",
-        "word": "février",
+        "id": "fr:vent:noun",
+        "word": "vent",
         "pos": "noun",
-        "definition": "Le deuxième mois de l'année.",
-        "example": "Février est le mois le plus court de l'année.",
-        "transcription": "/fe.vʁije/",
+        "definition": "Déplacement de l'air de l'atmosphère.",
+        "example": "Le vent souffle fort cet après-midi.",
+        "transcription": "/vɑ̃/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🗓️"
+        "emoji": "💨"
       },
       "A2": {
         "id": "fr:recyclage:noun",
@@ -1302,64 +1604,58 @@
         "emoji": "♻️"
       },
       "B1": {
-        "id": "fr:royaume:noun",
-        "word": "royaume",
+        "id": "fr:contrainte:noun",
+        "word": "contrainte",
         "pos": "noun",
-        "definition": "Un pays dirigé par un roi.",
-        "example": "Ce royaume est ancien.",
-        "transcription": "/ʁwa.jom/",
-        "article": "un",
-        "gender": "masculine"
+        "definition": "Une force qui limite la liberté.",
+        "example": "Le temps est une contrainte forte.",
+        "transcription": "/kɔ̃.tʁɛ̃t/",
+        "article": "la",
+        "gender": "feminine"
       },
       "B2": {
-        "id": "fr:flanc:noun",
-        "word": "flanc",
-        "pos": "noun",
-        "definition": "La partie du corps entre les côtes et la hanche.",
-        "example": "Il dormait sur le flanc.",
-        "transcription": "/flɑ̃/",
-        "article": "le",
-        "gender": "masculine",
+        "id": "fr:incomparable:adjective",
+        "word": "incomparable",
+        "pos": "adjective",
+        "definition": "Qui n’a pas d’égal.",
+        "example": "C’est une beauté incomparable.",
+        "transcription": "/ɛ̃kɔ̃paʁabl/",
         "derivatives": [
-          "flancher (verb)"
+          "incomparablement (adverb)"
         ]
       },
       "C1": {
-        "id": "fr:contingent:adjective",
-        "word": "contingent",
-        "pos": "adjective",
-        "definition": "Qui dépend des circonstances et peut changer.",
-        "example": "Ce résultat contingent n'est pas une loi.",
-        "transcription": "/kɔ̃.tɛ̃.ʒɑ̃/",
+        "id": "fr:conformite:noun",
+        "word": "conformité",
+        "pos": "noun",
+        "definition": "La correspondance à une règle.",
+        "example": "La conformité du produit est vérifiée.",
+        "transcription": "/kɔ̃.fɔʁ.mi.te/",
+        "gender": "feminine",
         "derivatives": [
-          "contingence (noun)"
+          "conforme (adjective)"
         ]
       },
       "C2": {
-        "id": "fr:impartial:adjective",
-        "word": "impartial",
+        "id": "fr:foetal:adjective",
+        "word": "foetal",
         "pos": "adjective",
-        "definition": "Qui ne favorise pas un côté plutôt qu'un autre ; juste.",
-        "example": "Le panel doit être complètement impartial dans son jugement.",
-        "transcription": "/ɛ̃.paʁ.sjal/",
-        "emoji": "⚖️",
-        "derivatives": [
-          "impartialité (noun)",
-          "impartialement (adverb)"
-        ]
+        "definition": "Qui concerne le fœtus.",
+        "example": "C’est un développement foetal.",
+        "transcription": "/fetal/"
       }
     },
-    "2028-03-20": {
+    "2028-03-26": {
       "A1": {
-        "id": "fr:pain:noun",
-        "word": "pain",
+        "id": "fr:nuage:noun",
+        "word": "nuage",
         "pos": "noun",
-        "definition": "Nourriture faite avec de la farine.",
-        "example": "J'achète une baguette de pain chaud.",
-        "transcription": "/pɛ̃/",
+        "definition": "Masse de vapeur d'eau suspendue dans le ciel.",
+        "example": "Un gros nuage gris cache le soleil.",
+        "transcription": "/nɥaʒ/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🍞"
+        "emoji": "☁️"
       },
       "A2": {
         "id": "fr:premierement:adverb",
@@ -1371,132 +1667,123 @@
         "emoji": "1️⃣"
       },
       "B1": {
-        "id": "fr:cerveau:noun",
-        "word": "cerveau",
+        "id": "fr:ecriture:noun",
+        "word": "écriture",
         "pos": "noun",
-        "definition": "Organe central du système nerveux, siège de la pensée, de la mémoire et des émotions.",
-        "example": "Le cerveau humain cherche constamment à analyser et comprendre le monde.",
-        "transcription": "/sɛʁ.vo/",
-        "article": "le",
-        "gender": "masculine",
-        "derivatives": [
-          "cérébral (adjective)"
-        ]
+        "definition": "Manière d'écrire d'un auteur.",
+        "example": "Son écriture est très poétique.",
+        "transcription": "/e.kʁi.tyʁ/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "✒️"
       },
       "B2": {
-        "id": "fr:diffamation:noun",
-        "word": "diffamation",
+        "id": "fr:destruction:noun",
+        "word": "destruction",
         "pos": "noun",
-        "definition": "Parole ou écrit qui porte atteinte à la réputation de quelqu'un.",
-        "example": "Il a poursuivi le journal pour diffamation.",
-        "transcription": "/difamasjɔ̃/",
+        "definition": "Action d'endommager les écosystèmes par l'industrialisation excessive.",
+        "example": "La destruction des forêts naturelles met en péril la biodiversité.",
+        "transcription": "/dɛs.tʁyk.sjɔ̃/",
         "article": "la",
         "gender": "feminine",
         "derivatives": [
-          "diffamer (verb)",
-          "diffamatoire (adjective)"
+          "détruire (verb)",
+          "destructeur (adjective)"
         ]
       },
       "C1": {
-        "id": "fr:distinctement:adverb",
-        "word": "distinctement",
-        "pos": "adverb",
-        "definition": "De façon claire et séparée.",
-        "example": "On entend distinctement chaque voix.",
-        "transcription": "/dis.tɛ̃k.tə.mɑ̃/"
+        "id": "fr:faisabilite:noun",
+        "word": "faisabilité",
+        "pos": "noun",
+        "definition": "La possibilité de réaliser un projet.",
+        "example": "La faisabilité du projet est étudiée.",
+        "transcription": "/fə.zi.bi.li.te/",
+        "gender": "feminine",
+        "derivatives": [
+          "faisable (adjective)"
+        ]
       },
       "C2": {
-        "id": "fr:liminal:adjective",
-        "word": "liminal",
-        "pos": "adjective",
-        "definition": "Relatif à un état de transition ou intermédiaire.",
-        "example": "Les mois suivant le licenciement sont une période vraiment liminale.",
-        "emoji": "🚪",
+        "id": "fr:infirmation:noun",
+        "word": "infirmation",
+        "pos": "noun",
+        "definition": "L'annulation d'un jugement.",
+        "example": "L'infirmation du verdict surprend.",
+        "transcription": "/ɛ̃.fiʁ.ma.sjɔ̃/",
+        "gender": "feminine",
         "derivatives": [
-          "liminalité (noun)"
+          "infirmer (verb)"
         ]
       }
     },
-    "2028-03-21": {
+    "2028-03-27": {
       "A1": {
-        "id": "fr:estomac:noun",
-        "word": "estomac",
+        "id": "fr:macon:noun",
+        "word": "maçon",
         "pos": "noun",
-        "definition": "Organe digestif où vont les aliments.",
-        "example": "J'ai l'estomac vide ce matin.",
-        "transcription": "/ɛs.tɔ.ma/",
-        "article": "l'",
+        "definition": "Ouvrier qui construit les murs et les maisons avec des briques.",
+        "example": "Le maçon travaille bien.",
+        "transcription": "/ma.sɔ̃/",
+        "article": "le",
         "gender": "masculine",
-        "emoji": "🫄"
+        "emoji": "🧱"
       },
       "A2": {
-        "id": "fr:danger:noun",
-        "word": "danger",
-        "pos": "noun",
-        "definition": "Une situation qui peut faire du mal.",
-        "example": "Il y a un danger à traverser ici la nuit.",
-        "transcription": "/dɑ̃.ʒe/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "⚠️"
+        "id": "fr:mignon:adjective",
+        "word": "mignon",
+        "pos": "adjective",
+        "definition": "Qui est joli et agréable.",
+        "example": "Ce chat est mignon.",
+        "transcription": "/miɲɔ̃/",
+        "emoji": "🥰"
       },
       "B1": {
-        "id": "fr:acceptable:adjective",
-        "word": "acceptable",
+        "id": "fr:dominant:adjective",
+        "word": "dominant",
         "pos": "adjective",
-        "definition": "Qui peut être accepté.",
-        "example": "C’est un prix acceptable.",
-        "transcription": "/ak.sɛp.tabl/"
+        "definition": "Qui est le plus fort.",
+        "example": "Le groupe dominant gagne.",
+        "transcription": "/dɔ.mi.nɑ̃/"
       },
       "B2": {
-        "id": "fr:filiation:noun",
-        "word": "filiation",
-        "pos": "noun",
-        "definition": "Lien de continuité, d'origine ou de parenté spirituelle ou historique.",
-        "example": "Ce mouvement revendique une filiation directe avec la philosophie des Lumières.",
-        "transcription": "/fi.lja.sjɔ̃/",
-        "article": "la",
-        "gender": "feminine",
+        "id": "fr:implacable:adjective",
+        "word": "implacable",
+        "pos": "adjective",
+        "definition": "Qui ne peut pas être arrêté.",
+        "example": "C’est un juge implacable.",
+        "transcription": "/ɛ̃plakabl/",
         "derivatives": [
-          "filial (adjective)"
+          "implacablement (adverb)"
         ]
       },
       "C1": {
-        "id": "fr:delimitation:noun",
-        "word": "délimitation",
-        "pos": "noun",
-        "definition": "La fixation des limites.",
-        "example": "La délimitation des zones protégées est publiée.",
-        "transcription": "/de.li.mi.ta.sjɔ̃/",
-        "gender": "feminine",
-        "derivatives": [
-          "délimiter (verb)"
-        ]
+        "id": "fr:minutieusement:adverb",
+        "word": "minutieusement",
+        "pos": "adverb",
+        "definition": "Avec grand soin.",
+        "example": "L'archiviste classe minutieusement les pièces.",
+        "transcription": "/mi.ny.sjøz.mɑ̃/"
       },
       "C2": {
-        "id": "fr:dialectique:adjective",
-        "word": "dialectique",
+        "id": "fr:interpretatif:adjective",
+        "word": "interprétatif",
         "pos": "adjective",
-        "definition": "Qui procède par le dépassement des contradictions dans un mouvement de pensée.",
-        "example": "La démarche dialectique permet de concilier thèse et antithèse dans une synthèse supérieure.",
-        "transcription": "/dja.lɛk.tik/",
-        "synonyms": [
-          "dialogique",
-          "argumentatif"
-        ],
+        "definition": "Qui concerne l'interprétation.",
+        "example": "Un choix interprétatif oriente la lecture.",
+        "transcription": "/ɛ̃.tɛʁ.pʁe.ta.tif/",
         "derivatives": [
-          "dialectiquement (adverb)"
+          "interprétation (noun)"
         ]
       }
     },
-    "2028-03-22": {
+    "2028-03-28": {
       "A1": {
-        "id": "fr:septembre:noun",
-        "word": "septembre",
+        "id": "fr:novembre:noun",
+        "word": "novembre",
         "pos": "noun",
-        "definition": "Le neuvième mois de l'année.",
-        "example": "La rentrée scolaire a endroit en septembre.",
-        "transcription": "/sɛp.tɑ̃bʁ/",
+        "definition": "Le onzième mois de l'année.",
+        "example": "En novembre, les jours deviennent plus courts.",
+        "transcription": "/nɔ.vɑ̃bʁ/",
         "article": "le",
         "gender": "masculine",
         "emoji": "🗓️"
@@ -1513,60 +1800,62 @@
         "emoji": "🚉"
       },
       "B1": {
-        "id": "fr:historien:noun",
-        "word": "historien",
+        "id": "fr:demonstration:noun",
+        "word": "démonstration",
         "pos": "noun",
-        "definition": "Une personne qui étudie le passé.",
-        "example": "L’historien écrit un livre.",
-        "transcription": "/is.tɔ.ʁjɛ̃/",
-        "article": "un",
-        "gender": "masculine"
+        "definition": "Le fait de montrer quelque chose.",
+        "example": "La démonstration est claire.",
+        "transcription": "/de.mɔ̃s.tʁa.sjɔ̃/",
+        "article": "la",
+        "gender": "feminine"
       },
       "B2": {
-        "id": "fr:insomnie:noun",
-        "word": "insomnie",
+        "id": "fr:asile:noun",
+        "word": "asile",
         "pos": "noun",
-        "definition": "Incapacité chronique ou passagère de trouver le sommeil.",
-        "example": "L'insomnie transforme le silence de la chambre en un espace de réflexion.",
-        "transcription": "/ɛ̃.sɔm.ni/",
+        "definition": "La protection accordée par un État à une personne persécutée.",
+        "example": "Elle a demandé l'asile après avoir fui son pays.",
+        "transcription": "/a.zil/",
         "article": "l'",
-        "gender": "feminine",
-        "derivatives": [
-          "insomniaque (adjective)"
-        ]
+        "gender": "masculine"
       },
       "C1": {
-        "id": "fr:ubiquitaire:adjective",
-        "word": "ubiquitaire",
+        "id": "fr:perenne:adjective",
+        "word": "pérenne",
         "pos": "adjective",
-        "definition": "Qui est présent partout à la fois.",
-        "example": "Un outil ubiquitaire accompagne l'équipe.",
-        "transcription": "/y.bi.kɥi.tɛʁ/",
+        "definition": "Qui dure longtemps.",
+        "example": "Ce financement pérenne sécurise le projet.",
+        "transcription": "/pe.ʁɛn/",
         "derivatives": [
-          "ubiquité (noun)"
+          "pérennité (noun)",
+          "pérenniser (verb)"
         ]
       },
       "C2": {
-        "id": "fr:irreconciliable:adjective",
-        "word": "irréconciliable",
-        "pos": "adjective",
-        "definition": "Incapable d'être concilié ou rendu compatible.",
-        "example": "Les deux positions sont fondamentalement irréconciliables.",
-        "transcription": "/i.ʁe.kɔ̃.si.ljabl/",
-        "emoji": "🚫"
+        "id": "fr:inference:noun",
+        "word": "inférence",
+        "pos": "noun",
+        "definition": "Une conclusion tirée de prémisses.",
+        "example": "L'inférence repose sur deux indices.",
+        "transcription": "/ɛ̃.fe.ʁɑ̃s/",
+        "gender": "feminine",
+        "derivatives": [
+          "inférentiel (adjective)"
+        ]
       }
     },
-    "2028-03-23": {
+    "2028-03-29": {
       "A1": {
-        "id": "fr:ete:noun",
-        "word": "été",
-        "pos": "noun",
-        "definition": "La saison la plus chaude de l'année.",
-        "example": "En été, nous allons nous baigner à la plage.",
-        "transcription": "/e.te/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "☀️"
+        "id": "fr:vide:adjective",
+        "word": "vide",
+        "pos": "adjective",
+        "definition": "Qui ne contient rien.",
+        "example": "La boîte de gâteaux est vide.",
+        "transcription": "/vid/",
+        "emoji": "🫙",
+        "antonyms": [
+          "plein"
+        ]
       },
       "A2": {
         "id": "fr:veterinaire:noun",
@@ -1580,63 +1869,67 @@
         "emoji": "🐾"
       },
       "B1": {
-        "id": "fr:incomprehension:noun",
-        "word": "incompréhension",
+        "id": "fr:durabilite:noun",
+        "word": "durabilité",
         "pos": "noun",
-        "definition": "Absence de partage ou de tolérance de l'entourage.",
-        "example": "Sa famille montre de l'incompréhension devant cet amour sans retour.",
-        "transcription": "/ɛ̃.kɔ̃.pʁe.ɑ̃.sjɔ̃/",
-        "article": "l'",
+        "definition": "Le caractère de ce qui peut se maintenir sans épuiser les ressources naturelles.",
+        "example": "Les entreprises investissent de plus en plus dans la durabilité de leurs produits.",
+        "transcription": "/dy.ʁa.bi.li.te/",
+        "article": "la",
         "gender": "feminine",
+        "emoji": "♻️",
+        "synonyms": [
+          "viabilité",
+          "pérennité"
+        ],
         "derivatives": [
-          "incompréhensible (adjective)"
+          "durable (adjective)",
+          "durablement (adverb)",
+          "durer (verb)"
         ]
       },
       "B2": {
-        "id": "fr:esthetique:noun",
-        "word": "esthétique",
+        "id": "fr:fardeau:noun",
+        "word": "fardeau",
         "pos": "noun",
-        "definition": "La conception du beau propre à une époque ou à un artiste.",
-        "example": "L'esthétique du film rappelle les années trente.",
-        "transcription": "/ɛs.te.tik/",
-        "article": "l'",
-        "gender": "feminine",
-        "derivatives": [
-          "esthète (noun)",
-          "esthétiquement (adverb)"
-        ]
+        "definition": "Charge lourde à porter au niveau émotionnel.",
+        "example": "Exprimer son art permet de se libérer d'un lourd fardeau.",
+        "transcription": "/faʁ.do/",
+        "article": "le",
+        "gender": "masculine"
       },
       "C1": {
-        "id": "fr:sibyllin:adjective",
-        "word": "sibyllin",
+        "id": "fr:avere:adjective",
+        "word": "avéré",
         "pos": "adjective",
-        "definition": "Qui s'exprime de façon obscure.",
-        "example": "Un propos sibyllin décourage l'analyse.",
-        "transcription": "/si.bi.lɛ̃/"
+        "definition": "Qui est prouvé.",
+        "example": "C’est un fait avéré.",
+        "transcription": "/aveʁe/"
       },
       "C2": {
-        "id": "fr:heuristique:noun",
-        "word": "heuristique",
+        "id": "fr:typologie:noun",
+        "word": "typologie",
         "pos": "noun",
-        "definition": "Une approche de résolution de problèmes basée sur l'expérience plutôt que sur une preuve garantie.",
-        "example": "'Suivez l'argent' est une heuristique utile dans le journalisme d'investigation.",
-        "transcription": "/ø.ʁis.tik/",
-        "article": "l'",
+        "definition": "Une classification par types.",
+        "example": "La typologie distingue trois familles de textes.",
+        "transcription": "/ti.pɔ.lɔ.ʒi/",
         "gender": "feminine",
-        "emoji": "💡"
+        "derivatives": [
+          "typologique (adjective)"
+        ]
       }
     },
-    "2028-03-24": {
+    "2028-03-30": {
       "A1": {
-        "id": "fr:cou:noun",
-        "word": "cou",
+        "id": "fr:avril:noun",
+        "word": "avril",
         "pos": "noun",
-        "definition": "La partie entre la tête et le corps.",
-        "example": "Elle met une écharpe autour de son cou.",
-        "transcription": "/ku/",
-        "article": "le",
+        "definition": "Le quatrième mois de l'année.",
+        "example": "En avril, il pleut souvent.",
+        "transcription": "/a.vʁil/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "🧣"
+        "emoji": "🗓️"
       },
       "A2": {
         "id": "fr:poids:noun",
@@ -1650,65 +1943,61 @@
         "emoji": "⚖️"
       },
       "B1": {
-        "id": "fr:fossile:noun",
-        "word": "fossile",
+        "id": "fr:mutuelle:noun",
+        "word": "mutuelle",
         "pos": "noun",
-        "definition": "Énergie venue du sous-sol, comme le pétrole ou le charbon.",
-        "example": "Les énergies fossiles polluent.",
-        "transcription": "/fɔ.sil/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🛢️"
-      },
-      "B2": {
-        "id": "fr:litige:noun",
-        "word": "litige",
-        "pos": "noun",
-        "definition": "Un désaccord qui doit être réglé par la justice.",
-        "example": "Le litige porte sur un contrat.",
-        "transcription": "/li.tiʒ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "📑",
-        "derivatives": [
-          "litigieux (adjective)"
-        ]
-      },
-      "C1": {
-        "id": "fr:perseverance:noun",
-        "word": "persévérance",
-        "pos": "noun",
-        "definition": "Qualité de celui qui continue malgré les difficultés.",
-        "example": "Sa persévérance lui a permis de réussir.",
-        "transcription": "/pɛʁ.se.ve.ʁɑ̃s/",
+        "definition": "Organisme ou contrat qui complète la couverture santé d'une personne.",
+        "example": "Sa mutuelle rembourse une partie des frais dentaires.",
+        "transcription": "/my.tɥɛl/",
         "article": "la",
         "gender": "feminine"
       },
-      "C2": {
-        "id": "fr:esoterique:adjective",
-        "word": "ésotérique",
-        "pos": "adjective",
-        "definition": "Compris par ou destiné à un petit groupe restreint.",
-        "example": "Le débat est devenu trop ésotérique pour un public général.",
-        "transcription": "/e.zɔ.te.ʁik/",
-        "emoji": "🗝️",
-        "derivatives": [
-          "ésotérisme (noun)",
-          "ésotériquement (adverb)"
-        ]
-      }
-    },
-    "2028-03-25": {
-      "A1": {
-        "id": "fr:pierre:noun",
-        "word": "pierre",
+      "B2": {
+        "id": "fr:generosite:noun",
+        "word": "générosité",
         "pos": "noun",
-        "definition": "Une chose dure.",
-        "example": "Les murs de la maison sont en pierre.",
-        "transcription": "/pjɛʁ/",
+        "definition": "La qualité d'une personne qui donne volontiers.",
+        "example": "Elle a montré une grande générosité envers ses voisins.",
+        "transcription": "/ʒe.ne.ʁo.zi.te/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🪨"
+        "derivatives": [
+          "généreux (adjective)",
+          "généreusement (adverb)"
+        ]
+      },
+      "C1": {
+        "id": "fr:deficience:noun",
+        "word": "déficience",
+        "pos": "noun",
+        "definition": "Une insuffisance ou un défaut.",
+        "example": "La déficience du système provoque des pannes.",
+        "transcription": "/de.fi.sjɑ̃s/",
+        "gender": "feminine",
+        "derivatives": [
+          "déficient (adjective)"
+        ]
+      },
+      "C2": {
+        "id": "fr:bidimensionnel:adjective",
+        "word": "bidimensionnel",
+        "pos": "adjective",
+        "definition": "Qui comporte deux dimensions.",
+        "example": "Un modèle bidimensionnel simplifie la carte.",
+        "transcription": "/bi.di.mɑ̃.sjɔ.nɛl/"
+      }
+    },
+    "2028-03-31": {
+      "A1": {
+        "id": "fr:ingenieur:noun",
+        "word": "ingénieur",
+        "pos": "noun",
+        "definition": "Une personne qui fait des plans.",
+        "example": "Mon père est ingénieur en informatique.",
+        "transcription": "/ɛ̃.ʒe.njœʁ/",
+        "article": "l'",
+        "gender": "masculine",
+        "emoji": "👷"
       },
       "A2": {
         "id": "fr:fil:noun",
@@ -1721,146 +2010,12 @@
         "emoji": "🧵"
       },
       "B1": {
-        "id": "fr:contrainte:noun",
-        "word": "contrainte",
-        "pos": "noun",
-        "definition": "Une force qui limite la liberté.",
-        "example": "Le temps est une contrainte forte.",
-        "transcription": "/kɔ̃.tʁɛ̃t/",
-        "article": "la",
-        "gender": "feminine"
-      },
-      "B2": {
-        "id": "fr:cessez-le-feu:noun",
-        "word": "cessez-le-feu",
-        "pos": "noun",
-        "definition": "L'ordre de cesser les combats, souvent pour une durée limitée.",
-        "example": "Les deux camps ont accepté un cessez-le-feu humanitaire.",
-        "transcription": "/sɛ.se l(ə) fø/",
-        "article": "le",
-        "gender": "masculine"
-      },
-      "C1": {
-        "id": "fr:adequation:noun",
-        "word": "adéquation",
-        "pos": "noun",
-        "definition": "La convenance entre deux éléments.",
-        "example": "L'adéquation entre l'offre et la demande varie.",
-        "transcription": "/a.de.kwa.sjɔ̃/",
-        "gender": "feminine",
-        "derivatives": [
-          "adéquat (adjective)"
-        ]
-      },
-      "C2": {
-        "id": "fr:prolonge:adjective",
-        "word": "prolongé",
+        "id": "fr:supplementaire:adjective",
+        "word": "supplémentaire",
         "pos": "adjective",
-        "definition": "Qui dure plus longtemps que prévu.",
-        "example": "Le différend juridique a été long et prolongé.",
-        "transcription": "/pʁɔ.lɔ̃.ʒe/",
-        "emoji": "⌛"
-      }
-    },
-    "2028-03-26": {
-      "A1": {
-        "id": "fr:juillet:noun",
-        "word": "juillet",
-        "pos": "noun",
-        "definition": "Le septième mois de l'année.",
-        "example": "En juillet, beaucoup de gens partent en vacances.",
-        "transcription": "/ʒɥi.jɛ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🗓️"
-      },
-      "A2": {
-        "id": "fr:chauve:adjective",
-        "word": "chauve",
-        "pos": "adjective",
-        "definition": "Qui n'a pas ou plus de cheveux.",
-        "example": "Cet homme sympathique est chauve.",
-        "transcription": "/ʃov/",
-        "emoji": "👨‍🦲"
-      },
-      "B1": {
-        "id": "fr:ecriture:noun",
-        "word": "écriture",
-        "pos": "noun",
-        "definition": "Manière d'écrire d'un auteur.",
-        "example": "Son écriture est très poétique.",
-        "transcription": "/e.kʁi.tyʁ/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "✒️"
-      },
-      "B2": {
-        "id": "fr:trouble:noun",
-        "word": "trouble",
-        "pos": "noun",
-        "definition": "Un dysfonctionnement qui perturbe le fonctionnement normal.",
-        "example": "Le trouble du sommeil fatigue.",
-        "transcription": "/tʁubl/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🧠",
-        "derivatives": [
-          "troubler (verb)",
-          "troublant (adjective)"
-        ]
-      },
-      "C1": {
-        "id": "fr:progressivement:adverb",
-        "word": "progressivement",
-        "pos": "adverb",
-        "definition": "Par étapes successives.",
-        "example": "Les prix augmentent progressivement.",
-        "transcription": "/pʁɔ.ɡʁe.siv.mɑ̃/"
-      },
-      "C2": {
-        "id": "fr:atypique:adjective",
-        "word": "atypique",
-        "pos": "adjective",
-        "definition": "Pas typique ; pas normal ou habituel.",
-        "example": "C'était un cas atypique qui ne reflète pas la norme.",
-        "transcription": "/a.ti.pik/",
-        "emoji": "🦄",
-        "derivatives": [
-          "atypie (noun)",
-          "atypiquement (adverb)"
-        ]
-      }
-    },
-    "2028-03-27": {
-      "A1": {
-        "id": "fr:mars:noun",
-        "word": "mars",
-        "pos": "noun",
-        "definition": "Le troisième mois de l'année.",
-        "example": "Le printemps commence au mois de mars.",
-        "transcription": "/maʁs/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🗓️"
-      },
-      "A2": {
-        "id": "fr:voyage:noun",
-        "word": "voyage",
-        "pos": "noun",
-        "definition": "Aller dans un autre pays.",
-        "example": "Nous faisons un merveilleux voyage en Italie.",
-        "transcription": "/vwa.jaʒ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "✈️"
-      },
-      "B1": {
-        "id": "fr:dominant:adjective",
-        "word": "dominant",
-        "pos": "adjective",
-        "definition": "Qui est le plus fort.",
-        "example": "Le groupe dominant gagne.",
-        "transcription": "/dɔ.mi.nɑ̃/"
+        "definition": "Qui est en plus.",
+        "example": "Il demande une heure supplémentaire.",
+        "transcription": "/syplemɑ̃tɛʁ/"
       },
       "B2": {
         "id": "fr:journalisme:noun",
@@ -1878,295 +2033,22 @@
         ]
       },
       "C1": {
-        "id": "fr:acuite:noun",
-        "word": "acuité",
+        "id": "fr:intrusion:noun",
+        "word": "intrusion",
         "pos": "noun",
-        "definition": "La finesse d'une perception ou d'un jugement.",
-        "example": "L'acuité du diagnostic surprend.",
-        "transcription": "/a.kɥi.te/",
-        "gender": "feminine"
-      },
-      "C2": {
-        "id": "fr:post-colonial:adjective",
-        "word": "post-colonial",
-        "pos": "adjective",
-        "definition": "Relatif à la période suivant la domination coloniale, ou à la critique des héritages coloniaux.",
-        "example": "La théorie post-coloniale remet en question les hypothèses occidentales sur le progrès.",
-        "transcription": "/pɔst.kɔ.lɔ.njal/",
-        "emoji": "🌍",
-        "derivatives": [
-          "post-colonialisme (noun)"
-        ]
-      }
-    },
-    "2028-03-28": {
-      "A1": {
-        "id": "fr:huile:noun",
-        "word": "huile",
-        "pos": "noun",
-        "definition": "Produit gras pour cuisiner.",
-        "example": "J'utilise de l'huile d'olive pour la cuisson.",
-        "transcription": "/ɥil/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🫒"
-      },
-      "A2": {
-        "id": "fr:cellulaire:noun",
-        "word": "cellulaire",
-        "pos": "noun",
-        "definition": "Téléphone mobile que l'on emporte avec soi.",
-        "example": "Il a oublié son cellulaire à la maison.",
-        "transcription": "/se.ly.lɛʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "📱"
-      },
-      "B1": {
-        "id": "fr:demonstration:noun",
-        "word": "démonstration",
-        "pos": "noun",
-        "definition": "Le fait de montrer quelque chose.",
-        "example": "La démonstration est claire.",
-        "transcription": "/de.mɔ̃s.tʁa.sjɔ̃/",
+        "definition": "Le fait d’entrer sans permission.",
+        "example": "L’intrusion est interdite.",
+        "transcription": "/ɛ̃.tʁy.zjɔ̃/",
         "article": "la",
         "gender": "feminine"
       },
-      "B2": {
-        "id": "fr:attirance:noun",
-        "word": "attirance",
-        "pos": "noun",
-        "definition": "Le fait d’être attiré par quelqu’un.",
-        "example": "Il ressent une attirance pour elle.",
-        "transcription": "/a.ti.ʁɑ̃s/",
-        "article": "la",
-        "gender": "feminine",
-        "derivatives": [
-          "attirer (verb)"
-        ]
-      },
-      "C1": {
-        "id": "fr:aisement:adverb",
-        "word": "aisément",
-        "pos": "adverb",
-        "definition": "Sans difficulté.",
-        "example": "Il résout aisément le problème.",
-        "transcription": "/ɛ.ze.mɑ̃/"
-      },
       "C2": {
-        "id": "fr:subversif:adjective",
-        "word": "subversif",
+        "id": "fr:paramedical:adjective",
+        "word": "paramédical",
         "pos": "adjective",
-        "definition": "Destiné à miner un système établi.",
-        "example": "L'œuvre d'art a été jugée subversive par les autorités.",
-        "transcription": "/syb.vɛʁ.sif/",
-        "emoji": "💣",
-        "derivatives": [
-          "subversion (noun)",
-          "subversivement (adverb)"
-        ]
-      }
-    },
-    "2028-03-29": {
-      "A1": {
-        "id": "fr:ceinture:noun",
-        "word": "ceinture",
-        "pos": "noun",
-        "definition": "Une bande pour tenir un pantalon.",
-        "example": "Il ajuste la ceinture de son pantalon.",
-        "transcription": "/sɛ̃.tyʁ/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🛞"
-      },
-      "A2": {
-        "id": "fr:concombre:noun",
-        "word": "concombre",
-        "pos": "noun",
-        "definition": "Légume vert allongé très rafraîchissant.",
-        "example": "Une salade de concombre est excellente en été.",
-        "transcription": "/kɔ̃.kɔ̃bʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🥒"
-      },
-      "B1": {
-        "id": "fr:concurrent:adjective",
-        "word": "concurrent",
-        "pos": "adjective",
-        "definition": "Qui fait la même chose qu’un autre.",
-        "example": "C’est un prix concurrent.",
-        "transcription": "/kɔ̃.ky.ʁɑ̃/"
-      },
-      "B2": {
-        "id": "fr:tambour:noun",
-        "word": "tambour",
-        "pos": "noun",
-        "definition": "Un instrument de musique que l'on frappe.",
-        "example": "Il joue du tambour dans un groupe.",
-        "transcription": "/tɑ̃.buʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🥁",
-        "derivatives": [
-          "tambouriner (verb)",
-          "tambourinage (noun)",
-          "tambourineur (noun)"
-        ]
-      },
-      "C1": {
-        "id": "fr:carence:noun",
-        "word": "carence",
-        "pos": "noun",
-        "definition": "Un manque ou une insuffisance.",
-        "example": "La carence de preuves affaiblit l'accusation.",
-        "transcription": "/ka.ʁɑ̃s/",
-        "gender": "feminine"
-      },
-      "C2": {
-        "id": "fr:apophenie:noun",
-        "word": "apophénie",
-        "pos": "noun",
-        "definition": "La tendance à percevoir des liens significatifs entre des choses sans rapport.",
-        "example": "La pensée conspirationniste est alimentée par l'apophénie.",
-        "transcription": "/a.pɔ.fe.ni/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🕸️"
-      }
-    },
-    "2028-03-30": {
-      "A1": {
-        "id": "fr:chapeau:noun",
-        "word": "chapeau",
-        "pos": "noun",
-        "definition": "Un objet pour la tête.",
-        "example": "Il met un chapeau de paille sous le soleil.",
-        "transcription": "/ʃa.po/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🎩"
-      },
-      "A2": {
-        "id": "fr:prive:adjective",
-        "word": "privé",
-        "pos": "adjective",
-        "definition": "Qui est réservé à une personne ou groupe.",
-        "example": "C'est une propriété privée interdisant l'accès.",
-        "transcription": "/pʁi.ve/",
-        "emoji": "🔒",
-        "antonyms": [
-          "public"
-        ]
-      },
-      "B1": {
-        "id": "fr:mutuelle:noun",
-        "word": "mutuelle",
-        "pos": "noun",
-        "definition": "Organisme ou contrat qui complète la couverture santé d'une personne.",
-        "example": "Sa mutuelle rembourse une partie des frais dentaires.",
-        "transcription": "/my.tɥɛl/",
-        "article": "la",
-        "gender": "feminine"
-      },
-      "B2": {
-        "id": "fr:strategie:noun",
-        "word": "stratégie",
-        "pos": "noun",
-        "definition": "Le plan d'ensemble qu'on suit pour atteindre un but à long terme.",
-        "example": "Sans stratégie, l'entreprise perd des parts de marché.",
-        "transcription": "/stʁa.te.ʒi/",
-        "article": "la",
-        "gender": "feminine",
-        "derivatives": [
-          "stratégique (adjective)",
-          "stratège (noun)"
-        ]
-      },
-      "C1": {
-        "id": "fr:irreversible:adjective",
-        "word": "irréversible",
-        "pos": "adjective",
-        "definition": "Qui ne peut pas revenir en arrière.",
-        "example": "Une décision irréversible ferme le débat.",
-        "transcription": "/i.ʁe.vɛʁ.sibl/",
-        "derivatives": [
-          "irréversibilité (noun)"
-        ]
-      },
-      "C2": {
-        "id": "fr:theoreme:noun",
-        "word": "théorème",
-        "pos": "noun",
-        "definition": "Une proposition démontrée par déduction.",
-        "example": "Le théorème résiste à la vérification.",
-        "transcription": "/te.ɔ.ʁɛm/",
-        "gender": "masculine",
-        "derivatives": [
-          "théorique (adjective)"
-        ]
-      }
-    },
-    "2028-03-31": {
-      "A1": {
-        "id": "fr:eglise:noun",
-        "word": "église",
-        "pos": "noun",
-        "definition": "Lieu de culte chrétien.",
-        "example": "L'église du village est belle.",
-        "transcription": "/e.ɡliz/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "⛪"
-      },
-      "A2": {
-        "id": "fr:ambitieux:adjective",
-        "word": "ambitieux",
-        "pos": "adjective",
-        "definition": "Ayant un fort désir de réussir.",
-        "example": "Il est très ambitieux et veut être directeur à quarante ans.",
-        "transcription": "/ɑ̃.bi.sjø/",
-        "emoji": "🚀"
-      },
-      "B1": {
-        "id": "fr:coupe:noun",
-        "word": "coupe",
-        "pos": "noun",
-        "definition": "Le fait de couper, ou un récipient large et peu profond.",
-        "example": "Elle a rempli la coupe de fruits.",
-        "transcription": "/kup/",
-        "article": "la",
-        "gender": "feminine"
-      },
-      "B2": {
-        "id": "fr:distribution:noun",
-        "word": "distribution",
-        "pos": "noun",
-        "definition": "Répartition de biens, de rôles ou de fonctions.",
-        "example": "La distribution des rôles a été annoncée hier.",
-        "transcription": "/distʁibysjɔ̃/",
-        "article": "la",
-        "gender": "feminine",
-        "derivatives": [
-          "distribuer (verb)",
-          "distributeur (noun)"
-        ]
-      },
-      "C1": {
-        "id": "fr:largement:adverb",
-        "word": "largement",
-        "pos": "adverb",
-        "definition": "De façon importante.",
-        "example": "Le projet est largement soutenu.",
-        "transcription": "/laʁʒ.mɑ̃/"
-      },
-      "C2": {
-        "id": "fr:consubstantiellement:adverb",
-        "word": "consubstantiellement",
-        "pos": "adverb",
-        "definition": "De manière inséparable.",
-        "example": "Le droit est consubstantiellement lié à la société.",
-        "transcription": "/kɔ̃.syp.stɑ̃.sjɛl.mɑ̃/"
+        "definition": "Qui aide les médecins.",
+        "example": "C’est un métier paramédical.",
+        "transcription": "/paʁamedikal/"
       }
     }
   }
