@@ -99,9 +99,9 @@
   },
   "totals": {
     "languages": 14,
-    "entries": 51533,
-    "inScopeEntries": 51181,
-    "inScopeDeficit": 24041
+    "entries": 55262,
+    "inScopeEntries": 54910,
+    "inScopeDeficit": 22703
   },
   "defects": {
     "duplicateIds": 0,
@@ -129,7 +129,7 @@
       "total": 2165,
       "totalInScope": 2165,
       "totalDeficit": 0,
-      "missingThemeCount": 1,
+      "missingThemeCount": 6,
       "levels": [
         {
           "level": "A1",
@@ -137,7 +137,11 @@
           "count": 932,
           "floor": 900,
           "deficit": 0,
-          "missingThemes": []
+          "missingThemes": [
+            "internet",
+            "religion",
+            "science"
+          ]
         },
         {
           "level": "A2",
@@ -146,7 +150,9 @@
           "floor": 1200,
           "deficit": 0,
           "missingThemes": [
-            "politics"
+            "internet",
+            "politics",
+            "religion"
           ]
         },
         {
@@ -200,7 +206,7 @@
       "total": 606,
       "totalInScope": 606,
       "totalDeficit": 1494,
-      "missingThemeCount": 50,
+      "missingThemeCount": 58,
       "levels": [
         {
           "level": "A1",
@@ -211,12 +217,17 @@
           "missingThemes": [
             "activities",
             "arts",
+            "body",
+            "internet",
             "leisure",
             "measurement",
+            "money",
             "nature",
             "navigation",
             "objects",
             "personality",
+            "religion",
+            "science",
             "shapes",
             "society",
             "sports",
@@ -250,6 +261,8 @@
             "grammar",
             "health",
             "housing",
+            "internet",
+            "law",
             "leisure",
             "measurement",
             "media",
@@ -261,6 +274,7 @@
             "personality",
             "philosophy",
             "politics",
+            "religion",
             "science",
             "shapes",
             "shopping",
@@ -321,7 +335,7 @@
       "total": 677,
       "totalInScope": 677,
       "totalDeficit": 1423,
-      "missingThemeCount": 54,
+      "missingThemeCount": 61,
       "levels": [
         {
           "level": "A1",
@@ -333,12 +347,16 @@
             "activities",
             "arts",
             "colors",
+            "internet",
             "leisure",
             "measurement",
             "media",
+            "money",
             "navigation",
             "objects",
             "personality",
+            "religion",
+            "science",
             "shapes",
             "shopping",
             "sports",
@@ -371,6 +389,8 @@
             "geography",
             "health",
             "housing",
+            "internet",
+            "law",
             "leisure",
             "measurement",
             "media",
@@ -382,6 +402,7 @@
             "personality",
             "philosophy",
             "politics",
+            "religion",
             "science",
             "shapes",
             "shopping",
@@ -448,7 +469,7 @@
       "total": 2927,
       "totalInScope": 2927,
       "totalDeficit": 2516,
-      "missingThemeCount": 56,
+      "missingThemeCount": 63,
       "levels": [
         {
           "level": "A1",
@@ -456,7 +477,11 @@
           "count": 1080,
           "floor": 900,
           "deficit": 0,
-          "missingThemes": []
+          "missingThemes": [
+            "internet",
+            "religion",
+            "science"
+          ]
         },
         {
           "level": "A2",
@@ -466,7 +491,10 @@
           "deficit": 0,
           "missingThemes": [
             "administration",
-            "politics"
+            "internet",
+            "law",
+            "politics",
+            "religion"
           ]
         },
         {
@@ -480,6 +508,7 @@
             "animals",
             "body",
             "business",
+            "colors",
             "crime",
             "internet",
             "leisure",
@@ -580,7 +609,7 @@
       "total": 3449,
       "totalInScope": 3449,
       "totalDeficit": 3970,
-      "missingThemeCount": 98,
+      "missingThemeCount": 119,
       "levels": [
         {
           "level": "A1",
@@ -591,9 +620,14 @@
           "missingThemes": [
             "activities",
             "arts",
+            "body",
+            "internet",
             "media",
+            "money",
             "navigation",
             "personality",
+            "religion",
+            "science",
             "sports",
             "transport"
           ]
@@ -605,7 +639,9 @@
           "floor": 1200,
           "deficit": 0,
           "missingThemes": [
-            "administration"
+            "administration",
+            "internet",
+            "law"
           ]
         },
         {
@@ -619,6 +655,7 @@
             "animals",
             "business",
             "clothing",
+            "colors",
             "crime",
             "descriptors",
             "internet",
@@ -692,9 +729,12 @@
             "health",
             "housing",
             "leisure",
+            "measurement",
             "numbers",
+            "objects",
             "personality",
             "politics",
+            "religion",
             "shapes",
             "sports",
             "transport"
@@ -712,6 +752,8 @@
             "arts",
             "body",
             "business",
+            "clothing",
+            "colors",
             "communication",
             "crime",
             "education",
@@ -719,19 +761,27 @@
             "environment",
             "family",
             "food",
+            "geography",
             "grammar",
             "health",
+            "housing",
             "internet",
             "law",
+            "measurement",
             "media",
             "money",
+            "nature",
+            "objects",
+            "personality",
             "politics",
             "science",
             "shapes",
+            "shopping",
             "society",
             "sports",
             "transport",
-            "travel"
+            "travel",
+            "weather"
           ]
         }
       ]
@@ -747,22 +797,22 @@
         "C2"
       ],
       "counts": {
-        "A1": 1824,
-        "A2": 3253,
-        "B1": 3881,
-        "B2": 3678,
-        "C1": 2333,
-        "C2": 1139
+        "A1": 1946,
+        "A2": 3466,
+        "B1": 4446,
+        "B2": 4457,
+        "C1": 2670,
+        "C2": 1393
       },
-      "total": 16108,
-      "totalInScope": 16108,
+      "total": 18378,
+      "totalInScope": 18378,
       "totalDeficit": 0,
       "missingThemeCount": 0,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 1824,
+          "count": 1946,
           "floor": 900,
           "deficit": 0,
           "missingThemes": []
@@ -770,7 +820,7 @@
         {
           "level": "A2",
           "inScope": true,
-          "count": 3253,
+          "count": 3466,
           "floor": 1200,
           "deficit": 0,
           "missingThemes": []
@@ -778,7 +828,7 @@
         {
           "level": "B1",
           "inScope": true,
-          "count": 3881,
+          "count": 4446,
           "floor": 1500,
           "deficit": 0,
           "missingThemes": []
@@ -786,7 +836,7 @@
         {
           "level": "B2",
           "inScope": true,
-          "count": 3678,
+          "count": 4457,
           "floor": 1500,
           "deficit": 0,
           "missingThemes": []
@@ -794,7 +844,7 @@
         {
           "level": "C1",
           "inScope": true,
-          "count": 2333,
+          "count": 2670,
           "floor": 1000,
           "deficit": 0,
           "missingThemes": []
@@ -802,7 +852,7 @@
         {
           "level": "C2",
           "inScope": true,
-          "count": 1139,
+          "count": 1393,
           "floor": 800,
           "deficit": 0,
           "missingThemes": []
@@ -828,7 +878,7 @@
       "total": 2498,
       "totalInScope": 2498,
       "totalDeficit": 2681,
-      "missingThemeCount": 55,
+      "missingThemeCount": 64,
       "levels": [
         {
           "level": "A1",
@@ -836,7 +886,13 @@
           "count": 956,
           "floor": 900,
           "deficit": 0,
-          "missingThemes": []
+          "missingThemes": [
+            "body",
+            "internet",
+            "money",
+            "religion",
+            "science"
+          ]
         },
         {
           "level": "A2",
@@ -845,7 +901,10 @@
           "floor": 1200,
           "deficit": 0,
           "missingThemes": [
-            "politics"
+            "internet",
+            "law",
+            "politics",
+            "religion"
           ]
         },
         {
@@ -859,6 +918,7 @@
             "animals",
             "business",
             "clothing",
+            "colors",
             "crime",
             "geography",
             "grammar",
@@ -949,52 +1009,57 @@
         "C2"
       ],
       "counts": {
-        "A1": 1854,
-        "A2": 1418,
-        "B1": 1172,
-        "B2": 731,
-        "C1": 554,
-        "C2": 446
+        "A1": 1894,
+        "A2": 1499,
+        "B1": 1431,
+        "B2": 1284,
+        "C1": 868,
+        "C2": 658
       },
-      "total": 6175,
-      "totalInScope": 6175,
-      "totalDeficit": 1897,
-      "missingThemeCount": 36,
+      "total": 7634,
+      "totalInScope": 7634,
+      "totalDeficit": 559,
+      "missingThemeCount": 30,
       "levels": [
         {
           "level": "A1",
           "inScope": true,
-          "count": 1854,
+          "count": 1894,
           "floor": 900,
           "deficit": 0,
-          "missingThemes": []
+          "missingThemes": [
+            "internet",
+            "science"
+          ]
         },
         {
           "level": "A2",
           "inScope": true,
-          "count": 1418,
+          "count": 1499,
           "floor": 1200,
           "deficit": 0,
-          "missingThemes": []
+          "missingThemes": [
+            "internet"
+          ]
         },
         {
           "level": "B1",
           "inScope": true,
-          "count": 1172,
+          "count": 1431,
           "floor": 1500,
-          "deficit": 328,
+          "deficit": 69,
           "missingThemes": [
+            "colors",
             "navigation"
           ]
         },
         {
           "level": "B2",
           "inScope": true,
-          "count": 731,
+          "count": 1284,
           "floor": 1500,
-          "deficit": 769,
+          "deficit": 216,
           "missingThemes": [
-            "colors",
             "leisure",
             "shapes"
           ]
@@ -1002,51 +1067,42 @@
         {
           "level": "C1",
           "inScope": true,
-          "count": 554,
+          "count": 868,
           "floor": 1000,
-          "deficit": 446,
+          "deficit": 132,
           "missingThemes": [
             "administration",
-            "animals",
             "clothing",
-            "geography",
-            "housing",
             "leisure",
-            "nature",
+            "measurement",
             "numbers",
             "shapes",
-            "sports",
             "transport"
           ]
         },
         {
           "level": "C2",
           "inScope": true,
-          "count": 446,
+          "count": 658,
           "floor": 800,
-          "deficit": 354,
+          "deficit": 142,
           "missingThemes": [
             "administration",
-            "animals",
-            "arts",
             "body",
             "business",
+            "clothing",
             "crime",
-            "education",
-            "emotions",
             "environment",
-            "family",
-            "food",
-            "health",
+            "housing",
             "internet",
-            "media",
-            "money",
+            "measurement",
+            "objects",
             "politics",
             "shapes",
+            "shopping",
             "sports",
             "transport",
-            "travel",
-            "work"
+            "travel"
           ]
         }
       ]
@@ -1068,7 +1124,7 @@
       "total": 1415,
       "totalInScope": 1415,
       "totalDeficit": 698,
-      "missingThemeCount": 17,
+      "missingThemeCount": 24,
       "levels": [
         {
           "level": "A1",
@@ -1078,9 +1134,14 @@
           "deficit": 0,
           "missingThemes": [
             "activities",
+            "body",
+            "internet",
             "leisure",
             "measurement",
+            "money",
             "navigation",
+            "religion",
+            "science",
             "shapes",
             "society"
           ]
@@ -1096,11 +1157,13 @@
             "administration",
             "body",
             "descriptors",
+            "internet",
             "leisure",
             "measurement",
             "navigation",
             "numbers",
             "philosophy",
+            "religion",
             "shapes",
             "time"
           ]
@@ -1160,7 +1223,7 @@
       "total": 4479,
       "totalInScope": 4479,
       "totalDeficit": 2927,
-      "missingThemeCount": 59,
+      "missingThemeCount": 77,
       "levels": [
         {
           "level": "A1",
@@ -1168,7 +1231,12 @@
           "count": 1406,
           "floor": 900,
           "deficit": 0,
-          "missingThemes": []
+          "missingThemes": [
+            "body",
+            "money",
+            "religion",
+            "science"
+          ]
         },
         {
           "level": "A2",
@@ -1184,7 +1252,9 @@
           "count": 1013,
           "floor": 1500,
           "deficit": 487,
-          "missingThemes": []
+          "missingThemes": [
+            "colors"
+          ]
         },
         {
           "level": "B2",
@@ -1226,11 +1296,14 @@
             "health",
             "law",
             "leisure",
+            "measurement",
             "media",
             "money",
             "numbers",
+            "objects",
             "personality",
             "politics",
+            "religion",
             "science",
             "shapes",
             "society",
@@ -1253,22 +1326,32 @@
             "arts",
             "body",
             "business",
+            "clothing",
+            "colors",
             "crime",
             "education",
             "emotions",
             "environment",
             "family",
             "food",
+            "geography",
             "grammar",
             "health",
+            "housing",
             "internet",
+            "measurement",
             "media",
             "money",
+            "nature",
+            "objects",
+            "personality",
             "science",
             "shapes",
+            "shopping",
             "sports",
             "transport",
             "travel",
+            "weather",
             "work"
           ]
         }
@@ -1291,7 +1374,7 @@
       "total": 2853,
       "totalInScope": 2501,
       "totalDeficit": 0,
-      "missingThemeCount": 2,
+      "missingThemeCount": 7,
       "levels": [
         {
           "level": "A1",
@@ -1299,7 +1382,10 @@
           "count": 1164,
           "floor": 900,
           "deficit": 0,
-          "missingThemes": []
+          "missingThemes": [
+            "internet",
+            "religion"
+          ]
         },
         {
           "level": "A2",
@@ -1309,7 +1395,10 @@
           "deficit": 0,
           "missingThemes": [
             "administration",
-            "politics"
+            "internet",
+            "law",
+            "politics",
+            "religion"
           ]
         },
         {
@@ -1365,7 +1454,7 @@
       "total": 2349,
       "totalInScope": 2349,
       "totalDeficit": 2836,
-      "missingThemeCount": 71,
+      "missingThemeCount": 79,
       "levels": [
         {
           "level": "A1",
@@ -1373,7 +1462,13 @@
           "count": 954,
           "floor": 900,
           "deficit": 0,
-          "missingThemes": []
+          "missingThemes": [
+            "body",
+            "internet",
+            "money",
+            "religion",
+            "science"
+          ]
         },
         {
           "level": "A2",
@@ -1382,7 +1477,9 @@
           "floor": 1200,
           "deficit": 0,
           "missingThemes": [
-            "politics"
+            "internet",
+            "politics",
+            "religion"
           ]
         },
         {
@@ -1398,6 +1495,7 @@
             "body",
             "business",
             "clothing",
+            "colors",
             "crime",
             "education",
             "emotions",
@@ -1512,7 +1610,7 @@
       "total": 3660,
       "totalInScope": 3660,
       "totalDeficit": 3599,
-      "missingThemeCount": 83,
+      "missingThemeCount": 102,
       "levels": [
         {
           "level": "A1",
@@ -1522,9 +1620,14 @@
           "deficit": 0,
           "missingThemes": [
             "arts",
+            "body",
+            "internet",
             "measurement",
             "media",
+            "money",
             "personality",
+            "religion",
+            "science",
             "shapes",
             "transport"
           ]
@@ -1540,6 +1643,7 @@
             "body",
             "clothing",
             "colors",
+            "law",
             "personality",
             "politics",
             "science",
@@ -1557,6 +1661,7 @@
             "animals",
             "body",
             "clothing",
+            "colors",
             "crime",
             "internet",
             "law",
@@ -1614,6 +1719,8 @@
             "leisure",
             "media",
             "numbers",
+            "objects",
+            "religion",
             "shapes",
             "sports",
             "transport",
@@ -1633,6 +1740,8 @@
             "arts",
             "body",
             "business",
+            "clothing",
+            "colors",
             "crime",
             "education",
             "emotions",
@@ -1640,15 +1749,23 @@
             "family",
             "food",
             "general",
+            "geography",
             "grammar",
+            "housing",
             "internet",
+            "measurement",
             "media",
             "money",
+            "nature",
+            "objects",
+            "personality",
             "science",
             "shapes",
+            "shopping",
             "sports",
             "transport",
-            "travel"
+            "travel",
+            "weather"
           ]
         }
       ]
@@ -1670,7 +1787,7 @@
       "total": 2172,
       "totalInScope": 2172,
       "totalDeficit": 0,
-      "missingThemeCount": 2,
+      "missingThemeCount": 10,
       "levels": [
         {
           "level": "A1",
@@ -1678,7 +1795,13 @@
           "count": 942,
           "floor": 900,
           "deficit": 0,
-          "missingThemes": []
+          "missingThemes": [
+            "body",
+            "internet",
+            "money",
+            "religion",
+            "science"
+          ]
         },
         {
           "level": "A2",
@@ -1688,7 +1811,10 @@
           "deficit": 0,
           "missingThemes": [
             "administration",
-            "politics"
+            "internet",
+            "law",
+            "politics",
+            "religion"
           ]
         },
         {

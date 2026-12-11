@@ -246,7 +246,13 @@ function vocabularyItem(entry, file, pool) {
   const source = similar.length >= 2 ? similar : candidates;
   if (source.length < 2) return null;
 
-  const picked = shuffle(source, `${entry.id}#vocab:recognize`).slice(0, 2);
+  const picked = [];
+  for (const other of shuffle(source, `${entry.id}#vocab:recognize`)) {
+    if (picked.some((item) => item.definition === other.definition)) continue;
+    picked.push(other);
+    if (picked.length === 2) break;
+  }
+  if (picked.length < 2) return null;
   const options = shuffle(
     [{ value: definition, label: definition }].concat(
       picked.map(function (other) {
