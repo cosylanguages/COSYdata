@@ -14,15 +14,15 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 52439 |
+| Entries scanned | 52785 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 0 |
 | Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 2329 |
-| Strings with many unknown words | 14980 |
-| Sentences above the level length limit | 8 |
+| Strings with above-level content words | 2345 |
+| Strings with many unknown words | 14979 |
+| Sentences above the level length limit | 9 |
 
 ## By language
 
@@ -33,7 +33,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | cv | 654 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | de | 2808 | 0 | 0 | 0 | 0 | 47 | 40 | 0 |
 | el | 3355 | 0 | 0 | 0 | 0 | 37 | 2573 | 0 |
-| en | 17624 | 0 | 0 | 0 | 0 | 1578 | 28 | 1 |
+| en | 17970 | 0 | 0 | 0 | 0 | 1594 | 27 | 2 |
 | es | 2434 | 0 | 0 | 0 | 0 | 136 | 846 | 1 |
 | fr | 6324 | 0 | 0 | 0 | 0 | 82 | 20 | 0 |
 | hy | 1362 | 0 | 0 | 0 | 0 | 5 | 1630 | 0 |
@@ -252,6 +252,7 @@ Limits: A1 14, A2 18, B1 22, B2 28, C1 34, C2 40 words.
 - `br:en-em-zistendan-1:verb (A1, examples)`: En em zistendañ a ran e-pad an dibenn-sizhun ha ne wirian ket ma fosteloù morse.
 - `br:dipitet-1:adjective (A1, definitions)`: Bezañ trist abalamour d'un dra bennak n'eo ket bet ken mat ha ma oa rakwelet.
 - `br:kenderc-hel-1:verb (A1, examples)`: Kendalc'het en deus da labourat goude c'hwec'h eur daoust ma ne oa ket e-tailh.
+- `en:each-other:pronoun (A1, definitions)`: Used when two or more people do the same thing to the other person or people.
 - `en:come-full-circle:idiom (B1, examples)`: Her career came full circle when she returned as university dean to the very department where she began her academic journey thirty years ago.
 - `es:vecino:noun (A1, definitions)`: Una persona que vive cerca, en el mismo edificio o en la casa de al lado.
 - `it:fare-il-pendolare:verb (A1, definitions)`: Viaggiare per una certa distanza tra la propria casa e il posto di lavoro regolarmente.

@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "B1",
-  "count": 2208,
+  "count": 2211,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -7224,6 +7224,54 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:bedding:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "bedding",
+        "emoji": "🛏️",
+        "transcription": "/ˈbed.ɪŋ/",
+        "definition": "Sheets, covers and other things used on a bed."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« bedding » is uncountable, so it is used in the singular only. Example: The hotel provides clean bedding.",
+      "source": {
+        "entry": "en:bedding:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b1/housing/furniture/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=bedding"
+      },
+      "tags": [
+        "housing",
+        "furniture"
       ]
     },
     {
@@ -43736,6 +43784,54 @@
       "tags": [
         "society",
         "culture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:high-street:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "high street",
+        "emoji": "🏬",
+        "transcription": "/haɪ striːt/",
+        "definition": "The main street of a town with many shops."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« high street » has a singular and a plural: « high streets ». Example: The bank is on the high street.",
+      "source": {
+        "entry": "en:high-street:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=high%20street"
+      },
+      "tags": [
+        "shopping",
+        "stores_shops"
       ]
     },
     {
@@ -102710,6 +102806,54 @@
       "tags": [
         "health",
         "medical_care"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:wallpaper:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "wallpaper",
+        "emoji": "🧱",
+        "transcription": "/ˈwɔːlˌpeɪ.pər/",
+        "definition": "Decorative paper used to cover the walls of a room."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« wallpaper » is uncountable, so it is used in the singular only. Example: They chose floral wallpaper for the bedroom.",
+      "source": {
+        "entry": "en:wallpaper:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b1/housing/furniture/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=wallpaper"
+      },
+      "tags": [
+        "housing",
+        "home_fixtures"
       ]
     },
     {

@@ -13,7 +13,7 @@
     ],
     "domain": "general, relocation, spoken, travel, professional, exam",
     "theme": "time",
-    "updated": "2026-12-02",
+    "updated": "2026-12-10",
     "tags": [
       "spoken"
     ],
@@ -169,7 +169,7 @@
     ],
     "domain": "general, relocation, professional, exam",
     "theme": "time",
-    "updated": "2025-01-15",
+    "updated": "2026-12-10",
     "transcription": "/ˈpriː.vi.əs.li/",
     "emoji": "⏪",
     "synonyms": [
@@ -181,7 +181,14 @@
       "subsequently",
       "later"
     ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "collocations": [
+      "previously described",
+      "previously discussed",
+      "previously known",
+      "previously mentioned",
+      "previously thought"
+    ]
   },
   {
     "id": "en:meantime:adverb",
@@ -234,65 +241,6 @@
       "expected"
     ],
     "sub_theme": "general"
-  },
-  {
-    "id": "en:flashback:noun",
-    "word": "flashback",
-    "language": "en",
-    "form": "noun",
-    "level": "B1",
-    "definitions": [
-      "A scene set in a time earlier than the main story."
-    ],
-    "examples": [
-      "The movie used a dramatic flashback to reveal the hero's past."
-    ],
-    "domain": "general",
-    "theme": "arts",
-    "updated": "2026-12-10",
-    "transcription": "/ˈflæʃ.bæk/",
-    "emoji": "⏪",
-    "synonyms": [
-      "retrospect",
-      "reminiscence"
-    ],
-    "antonyms": [
-      "flashforward"
-    ],
-    "sub_theme": "general",
-    "countability": "countable",
-    "plural_form": "flashbacks",
-    "article": "a"
-  },
-  {
-    "id": "en:narrator:noun",
-    "word": "narrator",
-    "language": "en",
-    "form": "noun",
-    "level": "B1",
-    "definitions": [
-      "A person who delivers a commentary accompanying a movie or book."
-    ],
-    "examples": [
-      "The narrator described the historic events that took place during war."
-    ],
-    "domain": "general",
-    "theme": "arts",
-    "updated": "2026-12-10",
-    "transcription": "/nəˈreɪ.tə/",
-    "emoji": "🗣️",
-    "synonyms": [
-      "storyteller",
-      "speaker"
-    ],
-    "no_antonym": true,
-    "transcription_variants": {
-      "us": "/ˈnær.eɪ.t̬ɚ/"
-    },
-    "sub_theme": "general",
-    "countability": "countable",
-    "plural_form": "narrators",
-    "article": "a"
   },
   {
     "id": "en:setting:adverb",
@@ -348,36 +296,6 @@
     ],
     "no_antonym": true,
     "sub_theme": "general"
-  },
-  {
-    "id": "en:climax:noun",
-    "word": "climax",
-    "language": "en",
-    "form": "noun",
-    "level": "B1",
-    "definitions": [
-      "The most intense, exciting, or important point of something; culmination."
-    ],
-    "examples": [
-      "The final battle scene formed the exciting climax of the movie."
-    ],
-    "domain": "general",
-    "theme": "arts",
-    "updated": "2026-12-10",
-    "transcription": "/ˈklaɪ.mæks/",
-    "emoji": "🏔️",
-    "synonyms": [
-      "peak",
-      "pinnacle",
-      "culmination"
-    ],
-    "antonyms": [
-      "anticlimax"
-    ],
-    "sub_theme": "general",
-    "countability": "countable",
-    "plural_form": "climaxes",
-    "article": "a"
   },
   {
     "id": "en:sequence:adverb",
@@ -451,33 +369,6 @@
     ],
     "no_antonym": true,
     "sub_theme": "general"
-  },
-  {
-    "id": "en:hindsight:noun",
-    "word": "hindsight",
-    "language": "en",
-    "form": "noun",
-    "level": "B1",
-    "definitions": [
-      "Understanding of a situation or event only after it has happened."
-    ],
-    "examples": [
-      "In hindsight, we should have reserved our flight tickets much earlier."
-    ],
-    "domain": "general",
-    "theme": "general",
-    "updated": "2026-12-10",
-    "transcription": "/ˈhaɪnd.saɪt/",
-    "emoji": "👁️",
-    "synonyms": [
-      "retrospect",
-      "afterthought"
-    ],
-    "antonyms": [
-      "foresight"
-    ],
-    "sub_theme": "abstract_concepts",
-    "countability": "uncountable"
   },
   {
     "id": "en:in-the-long-term:adverb",
@@ -1545,6 +1436,298 @@
     "related_forms": [
       "to delay"
     ]
+  },
+  {
+    "id": "en:at-times:phrase",
+    "word": "at times",
+    "language": "en",
+    "form": "phrase",
+    "level": "B1",
+    "definitions": [
+      "Sometimes, but not always."
+    ],
+    "examples": [
+      "At times the work is very difficult."
+    ],
+    "domain": "general",
+    "theme": "time",
+    "sub_theme": "frequency_duration",
+    "updated": "2026-12-10",
+    "transcription": "/æt taɪmz/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "adverb",
+    "unit_type": "collocation"
+  },
+  {
+    "id": "en:for-a-while:phrase",
+    "word": "for a while",
+    "language": "en",
+    "form": "phrase",
+    "level": "B1",
+    "definitions": [
+      "For a period of time, usually short."
+    ],
+    "examples": [
+      "We waited for a while outside the shop."
+    ],
+    "domain": "general",
+    "theme": "time",
+    "sub_theme": "frequency_duration",
+    "updated": "2026-12-10",
+    "transcription": "/fɔː ə waɪl/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "adverb",
+    "unit_type": "collocation"
+  },
+  {
+    "id": "en:for-life:phrase",
+    "word": "for life",
+    "language": "en",
+    "form": "phrase",
+    "level": "B1",
+    "definitions": [
+      "For the rest of a person's life."
+    ],
+    "examples": [
+      "The injury left him with a scar for life."
+    ],
+    "domain": "general",
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "updated": "2026-12-10",
+    "transcription": "/fɔː laɪf/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "adverb",
+    "unit_type": "collocation"
+  },
+  {
+    "id": "en:for-long:phrase",
+    "word": "for long",
+    "language": "en",
+    "form": "phrase",
+    "level": "B1",
+    "definitions": [
+      "For a great amount of time."
+    ],
+    "examples": [
+      "They did not stay for long."
+    ],
+    "domain": "general",
+    "theme": "time",
+    "sub_theme": "frequency_duration",
+    "updated": "2026-12-10",
+    "transcription": "/fɔː lɒŋ/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "adverb",
+    "unit_type": "collocation"
+  },
+  {
+    "id": "en:for-some-time:phrase",
+    "word": "for some time",
+    "language": "en",
+    "form": "phrase",
+    "level": "B1",
+    "definitions": [
+      "For a period of time, especially a fairly long one."
+    ],
+    "examples": [
+      "She has lived here for some time."
+    ],
+    "domain": "general",
+    "theme": "time",
+    "sub_theme": "frequency_duration",
+    "updated": "2026-12-10",
+    "transcription": "/fɔː sʌm taɪm/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "adverb",
+    "unit_type": "collocation"
+  },
+  {
+    "id": "en:in-recent-years:phrase",
+    "word": "in recent years",
+    "language": "en",
+    "form": "phrase",
+    "level": "B1",
+    "definitions": [
+      "During the last few years."
+    ],
+    "examples": [
+      "The city has grown in recent years."
+    ],
+    "domain": "general",
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "updated": "2026-12-10",
+    "transcription": "/ɪn ˈriː.sənt jɪəz/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "adverb",
+    "unit_type": "collocation"
+  },
+  {
+    "id": "en:on-a-regular-basis:phrase",
+    "word": "on a regular basis",
+    "language": "en",
+    "form": "phrase",
+    "level": "B1",
+    "definitions": [
+      "Often and at fixed intervals."
+    ],
+    "examples": [
+      "She exercises on a regular basis."
+    ],
+    "domain": "general",
+    "theme": "time",
+    "sub_theme": "frequency_duration",
+    "updated": "2026-12-10",
+    "transcription": "/ɒn ə ˈreɡ.jə.lər ˈbeɪsɪs/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "adverb",
+    "unit_type": "collocation"
+  },
+  {
+    "id": "en:over-time:phrase",
+    "word": "over time",
+    "language": "en",
+    "form": "phrase",
+    "level": "B1",
+    "definitions": [
+      "Gradually, as time passes."
+    ],
+    "examples": [
+      "The paint will fade over time."
+    ],
+    "domain": "general",
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "updated": "2026-12-10",
+    "transcription": "/ˈəʊ.və taɪm/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "adverb",
+    "unit_type": "collocation"
+  },
+  {
+    "id": "en:flashback:noun",
+    "word": "flashback",
+    "language": "en",
+    "form": "noun",
+    "level": "B1",
+    "definitions": [
+      "A scene set in a time earlier than the main story."
+    ],
+    "examples": [
+      "The movie used a dramatic flashback to reveal the hero's past."
+    ],
+    "domain": "general",
+    "theme": "arts",
+    "updated": "2026-12-10",
+    "transcription": "/ˈflæʃ.bæk/",
+    "emoji": "⏪",
+    "synonyms": [
+      "retrospect",
+      "reminiscence"
+    ],
+    "antonyms": [
+      "flashforward"
+    ],
+    "sub_theme": "general",
+    "countability": "countable",
+    "plural_form": "flashbacks",
+    "article": "a"
+  },
+  {
+    "id": "en:narrator:noun",
+    "word": "narrator",
+    "language": "en",
+    "form": "noun",
+    "level": "B1",
+    "definitions": [
+      "A person who delivers a commentary accompanying a movie or book."
+    ],
+    "examples": [
+      "The narrator described the historic events that took place during war."
+    ],
+    "domain": "general",
+    "theme": "arts",
+    "updated": "2026-12-10",
+    "transcription": "/nəˈreɪ.tə/",
+    "emoji": "🗣️",
+    "synonyms": [
+      "storyteller",
+      "speaker"
+    ],
+    "no_antonym": true,
+    "transcription_variants": {
+      "us": "/ˈnær.eɪ.t̬ɚ/"
+    },
+    "sub_theme": "general",
+    "countability": "countable",
+    "plural_form": "narrators",
+    "article": "a"
+  },
+  {
+    "id": "en:climax:noun",
+    "word": "climax",
+    "language": "en",
+    "form": "noun",
+    "level": "B1",
+    "definitions": [
+      "The most intense, exciting, or important point of something; culmination."
+    ],
+    "examples": [
+      "The final battle scene formed the exciting climax of the movie."
+    ],
+    "domain": "general",
+    "theme": "arts",
+    "updated": "2026-12-10",
+    "transcription": "/ˈklaɪ.mæks/",
+    "emoji": "🏔️",
+    "synonyms": [
+      "peak",
+      "pinnacle",
+      "culmination"
+    ],
+    "antonyms": [
+      "anticlimax"
+    ],
+    "sub_theme": "general",
+    "countability": "countable",
+    "plural_form": "climaxes",
+    "article": "a"
+  },
+  {
+    "id": "en:hindsight:noun",
+    "word": "hindsight",
+    "language": "en",
+    "form": "noun",
+    "level": "B1",
+    "definitions": [
+      "Understanding of a situation or event only after it has happened."
+    ],
+    "examples": [
+      "In hindsight, we should have reserved our flight tickets much earlier."
+    ],
+    "domain": "general",
+    "theme": "general",
+    "updated": "2026-12-10",
+    "transcription": "/ˈhaɪnd.saɪt/",
+    "emoji": "👁️",
+    "synonyms": [
+      "retrospect",
+      "afterthought"
+    ],
+    "antonyms": [
+      "foresight"
+    ],
+    "sub_theme": "abstract_concepts",
+    "countability": "uncountable"
   },
   {
     "id": "en:era:noun",

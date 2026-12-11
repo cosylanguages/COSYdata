@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "C1",
-  "count": 702,
+  "count": 705,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -436,6 +436,54 @@
       "tags": [
         "society",
         "social_structures"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:accordance:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "accordance",
+        "emoji": "📜",
+        "transcription": "/əˈkɔː.dəns/",
+        "definition": "Agreement with a rule or standard, used in formal phrases."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« accordance » is uncountable, so it is used in the singular only. Example: The goods were delivered in accordance with the contract.",
+      "source": {
+        "entry": "en:accordance:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/c1/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=accordance"
+      },
+      "tags": [
+        "law",
+        "legal-english"
       ]
     },
     {
@@ -30834,6 +30882,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:terms:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "terms",
+        "emoji": "📋",
+        "transcription": "/tɜːmz/",
+        "definition": "The conditions stated in an agreement."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« terms » is plural only (pluralia tantum). Example: The terms of the contract are fair.",
+      "source": {
+        "entry": "en:terms:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/c1/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=terms"
+      },
+      "tags": [
+        "law",
+        "legal-english"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:the-new-normal:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -33611,6 +33707,53 @@
       "tags": [
         "emotions",
         "negative_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:writings:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "writings",
+        "transcription": "/ˈraɪtɪŋz/",
+        "definition": "books, poems and other works that someone has written"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« writings » is plural only (pluralia tantum). Example: Her later writings are more political.",
+      "source": {
+        "entry": "en:writings:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/c1/arts.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=writings"
+      },
+      "tags": [
+        "arts",
+        "general"
       ]
     },
     {

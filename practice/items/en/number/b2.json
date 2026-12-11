@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "B2",
-  "count": 1450,
+  "count": 1453,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -9366,6 +9366,54 @@
       },
       "tags": [
         "environment",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:case-study:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "case study",
+        "emoji": "📊",
+        "transcription": "/keɪs ˈstʌd.i/",
+        "definition": "A detailed examination of one example."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« case study » has a singular and a plural: « case studies ». Example: The report includes a case study of a small business.",
+      "source": {
+        "entry": "en:case-study:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b2/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=case%20study"
+      },
+      "tags": [
+        "business",
         "general"
       ]
     },
@@ -32826,6 +32874,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:human-being:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "human being",
+        "emoji": "🧑",
+        "transcription": "/ˈhjuː.mən ˈbiːɪŋ/",
+        "definition": "A person, especially considered as a member of the species."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« human being » has a singular and a plural: « human beings ». Example: Every human being deserves respect.",
+      "source": {
+        "entry": "en:human-being:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=human%20being"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:human-rights-violations:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -55407,6 +55503,53 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:ratio:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ratio",
+        "transcription": "/ˈreɪ.ʃi.əʊ/",
+        "definition": "the relationship between two amounts, shown as one number compared with another"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ratio » has a singular and a plural: « ratios ». Example: The ratio of students to teachers is ten to one.",
+      "source": {
+        "entry": "en:ratio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/b2/measurement.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=ratio"
+      },
+      "tags": [
+        "measurement",
+        "general"
       ]
     },
     {
