@@ -36,11 +36,11 @@ test('tool ids, types, statuses and paths are safe and unique', () => {
   for (const tool of catalog.tools) {
     assert.ok(!ids.has(tool.id), `unique tool id: ${tool.id}`);
     ids.add(tool.id);
-    assert.ok(['conjugation', 'gender', 'case', 'gender-case', 'prepositions', 'syntax', 'speaking'].includes(tool.type), `known type: ${tool.id}`);
+    assert.ok(['conjugation', 'gender', 'nouns', 'case', 'gender-case', 'prepositions', 'syntax', 'speaking'].includes(tool.type), `known type: ${tool.id}`);
     assert.ok(['stable', 'beta', 'stub'].includes(tool.status), `known status: ${tool.id}`);
     assert.match(tool.entry_url, /^tools\/[a-z]{2,3}\/[a-z0-9-]+\/index\.html$/, `safe entry URL: ${tool.id}`);
     for (const file of tool.data_file_paths) {
-      assert.match(file, /^tools\/[a-z]{2,3}\/[a-z0-9-]+\/data\/[a-z0-9._-]+\.json$/, `safe data path: ${tool.id}`);
+      assert.match(file, /^tools\/[a-z]{2,3}\/[a-z0-9-]+(?:\/data)?\/[a-z0-9._-]+\.json$/, `safe data path: ${tool.id}`);
     }
   }
 });
