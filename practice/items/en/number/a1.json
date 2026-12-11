@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "A1",
-  "count": 853,
+  "count": 917,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -244,6 +244,54 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:aeroplane:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "aeroplane",
+        "emoji": "✈️",
+        "transcription": "/ˈeə.rə.pleɪn/",
+        "definition": "A flying vehicle with wings (British spelling)."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« aeroplane » has a singular and a plural: « aeroplanes ». Example: The aeroplane landed on time.",
+      "source": {
+        "entry": "en:aeroplane:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=aeroplane"
+      },
+      "tags": [
+        "travel",
+        "general"
       ]
     },
     {
@@ -868,6 +916,53 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:apron:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "apron",
+        "transcription": "/ˈeɪ.prən/",
+        "definition": "A cloth you wear over your clothes to keep them clean."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« apron » has a singular and a plural: « aprons ». Example: She put on an apron before cooking.",
+      "source": {
+        "entry": "en:apron:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/clothing.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=apron"
+      },
+      "tags": [
+        "clothing",
+        "everyday_wear"
       ]
     },
     {
@@ -2792,6 +2887,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:black:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "black",
+        "emoji": "⬛",
+        "transcription": "/blæk/",
+        "definition": "The darkest colour, like the colour of night."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« black » is uncountable, so it is used in the singular only. Example: Black is her favourite colour.",
+      "source": {
+        "entry": "en:black:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=black"
+      },
+      "tags": [
+        "colors",
+        "primary_colors"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:blanket:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -2932,6 +3075,54 @@
       "tags": [
         "health",
         "body_substances"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:blue:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "blue",
+        "emoji": "🟦",
+        "transcription": "/bluː/",
+        "definition": "The colour of a clear sky."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« blue » is uncountable, so it is used in the singular only. Example: Blue is a calm colour.",
+      "source": {
+        "entry": "en:blue:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=blue"
+      },
+      "tags": [
+        "colors",
+        "primary_colors"
       ]
     },
     {
@@ -3368,6 +3559,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:bottom:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "bottom",
+        "transcription": "/ˈbɒt.əm/",
+        "definition": "The lowest part of something."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« bottom » has a singular and a plural: « bottoms ». Example: The key was at the bottom of the bag.",
+      "source": {
+        "entry": "en:bottom:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=bottom"
+      },
+      "tags": [
+        "general",
+        "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:bowl:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -3796,6 +4034,54 @@
       "tags": [
         "family",
         "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:brown:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "brown",
+        "emoji": "🟫",
+        "transcription": "/braʊn/",
+        "definition": "The colour of earth or wood."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« brown » is uncountable, so it is used in the singular only. Example: The leaves turned brown in autumn.",
+      "source": {
+        "entry": "en:brown:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=brown"
+      },
+      "tags": [
+        "colors",
+        "primary_colors"
       ]
     },
     {
@@ -5283,6 +5569,53 @@
       },
       "tags": [
         "animals",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:catch:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "catch",
+        "transcription": "/kætʃ/",
+        "definition": "An act of stopping and holding something that is moving."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« catch » has a singular and a plural: « catches ». Example: The player made a difficult catch.",
+      "source": {
+        "entry": "en:catch:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/actions.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=catch"
+      },
+      "tags": [
+        "actions",
         "general"
       ]
     },
@@ -6824,6 +7157,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:climb:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "climb",
+        "emoji": "🧗",
+        "transcription": "/klaɪm/",
+        "definition": "An act of going up something steep."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« climb » has a singular and a plural: « climbs ». Example: The climb to the top took two hours.",
+      "source": {
+        "entry": "en:climb:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/sports.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=climb"
+      },
+      "tags": [
+        "sports",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:clock:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -7880,6 +8261,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:contest:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "contest",
+        "emoji": "🏆",
+        "transcription": "/ˈkɒn.test/",
+        "definition": "A game or event to find the best person or team."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« contest » has a singular and a plural: « contests ». Example: She won the singing contest.",
+      "source": {
+        "entry": "en:contest:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/activities.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=contest"
+      },
+      "tags": [
+        "activities",
+        "events"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:continent:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -8164,6 +8593,54 @@
       "tags": [
         "leisure",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:cop:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "cop",
+        "emoji": "👮",
+        "transcription": "/kɒp/",
+        "definition": "A police officer."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« cop » has a singular and a plural: « cops ». Example: A cop stopped the car at the lights.",
+      "source": {
+        "entry": "en:cop:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=cop"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
       ]
     },
     {
@@ -8788,6 +9265,54 @@
       "tags": [
         "shopping",
         "money_currency"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:cry:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "cry",
+        "emoji": "😢",
+        "transcription": "/kraɪ/",
+        "definition": "A loud sound made when someone is unhappy or hurt."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« cry » has a singular and a plural: « cries ». Example: We heard a cry from the next room.",
+      "source": {
+        "entry": "en:cry:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=cry"
+      },
+      "tags": [
+        "emotions",
+        "general"
       ]
     },
     {
@@ -9554,6 +10079,54 @@
       },
       "tags": [
         "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:design:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "design",
+        "emoji": "🎨",
+        "transcription": "/dɪˈzaɪn/",
+        "definition": "A plan or drawing that shows how something will look."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« design » has a singular and a plural: « designs ». Example: She showed us the design for the new garden.",
+      "source": {
+        "entry": "en:design:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/arts.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=design"
+      },
+      "tags": [
+        "arts",
         "general"
       ]
     },
@@ -10759,6 +11332,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:east:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "east",
+        "transcription": "/iːst/",
+        "definition": "The direction where the sun comes up."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« east » is uncountable, so it is used in the singular only. Example: The sun rises in the east.",
+      "source": {
+        "entry": "en:east:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/navigation.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=east"
+      },
+      "tags": [
+        "navigation",
+        "cardinal_directions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:eat:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -11575,6 +12195,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:excuse:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "excuse",
+        "transcription": "/ɪkˈskjuːs/",
+        "definition": "A reason you give to explain why you did something wrong."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« excuse » has a singular and a plural: « excuses ». Example: He had a good excuse for being late.",
+      "source": {
+        "entry": "en:excuse:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=excuse"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:eye:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -11715,6 +12382,54 @@
       "tags": [
         "travel",
         "places_destinations"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:fairy:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "fairy",
+        "emoji": "🧚",
+        "transcription": "/ˈfeə.ri/",
+        "definition": "A small magic person with wings in stories."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« fairy » has a singular and a plural: « fairies ». Example: The child drew a fairy with silver wings.",
+      "source": {
+        "entry": "en:fairy:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=fairy"
+      },
+      "tags": [
+        "society",
+        "culture"
       ]
     },
     {
@@ -12055,6 +12770,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:favorite:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "favorite",
+        "transcription": "/ˈfeɪ.vər.ɪt/",
+        "definition": "A person or thing that you like best."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« favorite » has a singular and a plural: « favorites ». Example: This book is my favorite.",
+      "source": {
+        "entry": "en:favorite:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=favorite"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:favourite:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "favourite",
+        "transcription": "/ˈfeɪ.vər.ɪt/",
+        "definition": "A person or thing that you like best."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« favourite » has a singular and a plural: « favourites ». Example: This song is my favourite.",
+      "source": {
+        "entry": "en:favourite:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=favourite"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:feeling:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -12147,6 +12956,53 @@
       "tags": [
         "geography",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:fight:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "fight",
+        "transcription": "/faɪt/",
+        "definition": "A bad argument or a physical battle between people."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« fight » has a singular and a plural: « fights ». Example: The two boys had a fight at school.",
+      "source": {
+        "entry": "en:fight:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/actions.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=fight"
+      },
+      "tags": [
+        "actions",
+        "social_interaction"
       ]
     },
     {
@@ -14071,6 +14927,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:ghost:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ghost",
+        "emoji": "👻",
+        "transcription": "/ɡəʊst/",
+        "definition": "The spirit of a dead person that some people believe they can see."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ghost » has a singular and a plural: « ghosts ». Example: The children told stories about a ghost.",
+      "source": {
+        "entry": "en:ghost:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/religion.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=ghost"
+      },
+      "tags": [
+        "religion",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:giant:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -14594,6 +15498,54 @@
       },
       "tags": [
         "animals",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:gold:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "gold",
+        "emoji": "🪙",
+        "transcription": "/ɡəʊld/",
+        "definition": "A valuable yellow metal used for jewellery and money."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« gold » is uncountable, so it is used in the singular only. Example: The ring is made of gold.",
+      "source": {
+        "entry": "en:gold:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/objects.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=gold"
+      },
+      "tags": [
+        "objects",
         "general"
       ]
     },
@@ -15221,6 +16173,150 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:gray:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "gray",
+        "emoji": "⬜",
+        "transcription": "/ɡreɪ/",
+        "definition": "The colour of clouds on a rainy day."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« gray » is uncountable, so it is used in the singular only. Example: The sky turned gray before the storm.",
+      "source": {
+        "entry": "en:gray:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=gray"
+      },
+      "tags": [
+        "colors",
+        "primary_colors"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:green-colour:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "green",
+        "emoji": "🟩",
+        "transcription": "/ɡriːn/",
+        "definition": "The colour of grass and leaves."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« green » is uncountable, so it is used in the singular only. Example: Green is a restful colour.",
+      "source": {
+        "entry": "en:green-colour:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=green"
+      },
+      "tags": [
+        "colors",
+        "primary_colors"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:grey:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "grey",
+        "emoji": "⬜",
+        "transcription": "/ɡreɪ/",
+        "definition": "The colour of clouds on a rainy day."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« grey » is uncountable, so it is used in the singular only. Example: She wore a grey coat.",
+      "source": {
+        "entry": "en:grey:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=grey"
+      },
+      "tags": [
+        "colors",
+        "primary_colors"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:ground:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -15457,6 +16553,54 @@
       "tags": [
         "health",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:haircut:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "haircut",
+        "emoji": "💇",
+        "transcription": "/ˈheə.kʌt/",
+        "definition": "The act of cutting someone's hair."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« haircut » has a singular and a plural: « haircuts ». Example: He got a short haircut for summer.",
+      "source": {
+        "entry": "en:haircut:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/body.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=haircut"
+      },
+      "tags": [
+        "body",
+        "fitness_hygiene"
       ]
     },
     {
@@ -16085,6 +17229,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:hello:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "hello",
+        "emoji": "👋",
+        "transcription": "/həˈləʊ/",
+        "definition": "A word used when you meet someone or answer the phone."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« hello » has a singular and a plural: « hellos ». Example: She said hello to her neighbour.",
+      "source": {
+        "entry": "en:hello:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=hello"
+      },
+      "tags": [
+        "communication",
+        "greetings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:help:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -16368,6 +17560,53 @@
       },
       "tags": [
         "leisure",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:hold:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "hold",
+        "transcription": "/həʊld/",
+        "definition": "An act of holding something with your hands."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« hold » has a singular and a plural: « holds ». Example: He kept a firm hold on the rope.",
+      "source": {
+        "entry": "en:hold:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/actions.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=hold"
+      },
+      "tags": [
+        "actions",
         "general"
       ]
     },
@@ -16949,6 +18188,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:hurry:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "hurry",
+        "transcription": "/ˈhʌr.i/",
+        "definition": "A need to move quickly."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« hurry » is uncountable, so it is used in the singular only. Example: She left in a hurry.",
+      "source": {
+        "entry": "en:hurry:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/actions.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=hurry"
+      },
+      "tags": [
+        "actions",
+        "physical_movement"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:hurt:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -17429,6 +18715,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:interviewer:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "interviewer",
+        "transcription": "/ˈɪn.tə.vjuː.ə/",
+        "definition": "A person who asks questions at an interview."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« interviewer » has a singular and a plural: « interviewers ». Example: The interviewer asked about her experience.",
+      "source": {
+        "entry": "en:interviewer:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=interviewer"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:island:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -17569,6 +18902,54 @@
       "tags": [
         "clothing",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:jewellery:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "jewellery",
+        "emoji": "💎",
+        "transcription": "/ˈdʒuː.əl.ri/",
+        "definition": "Pretty things you wear, like rings."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« jewellery » is uncountable, so it is used in the singular only. Example: She keeps her jewellery in a box.",
+      "source": {
+        "entry": "en:jewellery:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/clothing.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=jewellery"
+      },
+      "tags": [
+        "clothing",
+        "everyday_wear"
       ]
     },
     {
@@ -19393,6 +20774,53 @@
       "tags": [
         "objects",
         "personal_items"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:lily:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "lily",
+        "transcription": "/ˈlɪl.i/",
+        "definition": "A plant with big white or coloured flowers."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« lily » has a singular and a plural: « lilies ». Example: A white lily grew beside the pond.",
+      "source": {
+        "entry": "en:lily:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/nature.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=lily"
+      },
+      "tags": [
+        "nature",
+        "plants_trees"
       ]
     },
     {
@@ -21508,6 +22936,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:mind:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "mind",
+        "emoji": "🧠",
+        "transcription": "/maɪnd/",
+        "definition": "The part of you that thinks and remembers."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« mind » has a singular and a plural: « minds ». Example: He kept the idea in his mind.",
+      "source": {
+        "entry": "en:mind:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=mind"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:minus:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -21744,6 +23220,54 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:mobile-phone:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "mobile phone",
+        "emoji": "📱",
+        "transcription": "/ˈməʊ.baɪl fəʊn/",
+        "definition": "A phone you can carry with you (British term)."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« mobile phone » has a singular and a plural: « mobile phones ». Example: She called her mother on her mobile phone.",
+      "source": {
+        "entry": "en:mobile-phone:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=mobile%20phone"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {
@@ -22511,6 +24035,53 @@
       "tags": [
         "health",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:move:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "move",
+        "transcription": "/muːv/",
+        "definition": "An action that changes where you are."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« move » has a singular and a plural: « moves ». Example: It was a smart move to leave early.",
+      "source": {
+        "entry": "en:move:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/actions.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=move"
+      },
+      "tags": [
+        "actions",
+        "physical_movement"
       ]
     },
     {
@@ -23667,6 +25238,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:north:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "north",
+        "transcription": "/nɔːθ/",
+        "definition": "The direction at the top of a map."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« north » is uncountable, so it is used in the singular only. Example: The wind comes from the north.",
+      "source": {
+        "entry": "en:north:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/navigation.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=north"
+      },
+      "tags": [
+        "navigation",
+        "cardinal_directions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:nose:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -24191,6 +25809,54 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:opera:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "opera",
+        "emoji": "🎭",
+        "transcription": "/ˈɒp.ər.ə/",
+        "definition": "A play where people sing the words."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« opera » has a singular and a plural: « operas ». Example: We saw an opera at the theatre.",
+      "source": {
+        "entry": "en:opera:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/leisure.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=opera"
+      },
+      "tags": [
+        "leisure",
+        "entertainment_arts"
       ]
     },
     {
@@ -24766,6 +26432,100 @@
       "tags": [
         "education",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:paragraph:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "paragraph",
+        "transcription": "/ˈpær.ə.ɡrɑːf/",
+        "definition": "A short part of a piece of writing."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« paragraph » has a singular and a plural: « paragraphs ». Example: Read the first paragraph of the story.",
+      "source": {
+        "entry": "en:paragraph:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/education.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=paragraph"
+      },
+      "tags": [
+        "education",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:pardon:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "pardon",
+        "transcription": "/ˈpɑː.dən/",
+        "definition": "An act of forgiving someone for something they did."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« pardon » has a singular and a plural: « pardons ». Example: She asked for pardon after the mistake.",
+      "source": {
+        "entry": "en:pardon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=pardon"
+      },
+      "tags": [
+        "communication",
+        "courtesy"
       ]
     },
     {
@@ -25394,6 +27154,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:people:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "people",
+        "emoji": "👥",
+        "transcription": "/ˈpiː.pəl/",
+        "definition": "More than one person."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« people » is plural only (pluralia tantum). For one item, say « a person ». Example: Many people came to the party.",
+      "source": {
+        "entry": "en:people:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=people"
+      },
+      "tags": [
+        "society",
+        "demographics"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:pepper:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -25778,6 +27586,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:picnic:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "picnic",
+        "emoji": "🧺",
+        "transcription": "/ˈpɪk.nɪk/",
+        "definition": "A meal you eat outside."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« picnic » has a singular and a plural: « picnics ». Example: We had a picnic in the park.",
+      "source": {
+        "entry": "en:picnic:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/activities.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=picnic"
+      },
+      "tags": [
+        "activities",
+        "daily_life"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:picture:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -26062,6 +27918,54 @@
       "tags": [
         "work",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:pink:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "pink",
+        "emoji": "🌸",
+        "transcription": "/pɪŋk/",
+        "definition": "A light red colour."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« pink » is uncountable, so it is used in the singular only. Example: The walls were painted pink.",
+      "source": {
+        "entry": "en:pink:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=pink"
+      },
+      "tags": [
+        "colors",
+        "primary_colors"
       ]
     },
     {
@@ -27505,6 +29409,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:purple:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "purple",
+        "emoji": "🟪",
+        "transcription": "/ˈpɜː.pəl/",
+        "definition": "A colour made by mixing red and blue."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« purple » is uncountable, so it is used in the singular only. Example: She chose a purple bag.",
+      "source": {
+        "entry": "en:purple:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=purple"
+      },
+      "tags": [
+        "colors",
+        "primary_colors"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:purse:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -28272,6 +30224,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:red-colour:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "red",
+        "emoji": "🟥",
+        "transcription": "/rɛd/",
+        "definition": "The colour of blood or tomatoes."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« red » is uncountable, so it is used in the singular only. Example: Red is the colour of the stop sign.",
+      "source": {
+        "entry": "en:red-colour:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=red"
+      },
+      "tags": [
+        "colors",
+        "primary_colors"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:refrigerator:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -28508,6 +30508,54 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:ribbon:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ribbon",
+        "emoji": "🎀",
+        "transcription": "/ˈrɪb.ən/",
+        "definition": "A long thin piece of cloth for tying things."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ribbon » has a singular and a plural: « ribbons ». Example: She tied a red ribbon in her hair.",
+      "source": {
+        "entry": "en:ribbon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/clothing.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=ribbon"
+      },
+      "tags": [
+        "clothing",
+        "everyday_wear"
       ]
     },
     {
@@ -28988,6 +31036,54 @@
       "tags": [
         "objects",
         "personal_items"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:rose:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "rose",
+        "emoji": "🌹",
+        "transcription": "/rəʊz/",
+        "definition": "A plant with pretty flowers that smell sweet."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« rose » has a singular and a plural: « roses ». Example: He gave her a red rose.",
+      "source": {
+        "entry": "en:rose:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/nature.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=rose"
+      },
+      "tags": [
+        "nature",
+        "plants_trees"
       ]
     },
     {
@@ -29707,6 +31803,54 @@
       },
       "tags": [
         "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:saw:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "saw",
+        "emoji": "🪚",
+        "transcription": "/sɔː/",
+        "definition": "A tool for cutting wood."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« saw » has a singular and a plural: « saws ». Example: He cut the branch with a saw.",
+      "source": {
+        "entry": "en:saw:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/objects.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=saw"
+      },
+      "tags": [
+        "objects",
         "general"
       ]
     },
@@ -30524,6 +32668,54 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:shake:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "shake",
+        "emoji": "🥤",
+        "transcription": "/ʃeɪk/",
+        "definition": "A drink made from milk and fruit or ice cream."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« shake » has a singular and a plural: « shakes ». Example: He ordered a strawberry shake.",
+      "source": {
+        "entry": "en:shake:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/food.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=shake"
+      },
+      "tags": [
+        "food",
+        "drinks"
       ]
     },
     {
@@ -31392,6 +33584,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:silver:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "silver",
+        "transcription": "/ˈsɪl.və/",
+        "definition": "A valuable grey metal used for jewellery and coins."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« silver » is uncountable, so it is used in the singular only. Example: The spoon is made of silver.",
+      "source": {
+        "entry": "en:silver:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/objects.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=silver"
+      },
+      "tags": [
+        "objects",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:sing:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -32159,6 +34398,101 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:smith:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "smith",
+        "transcription": "/smɪθ/",
+        "definition": "A person who makes things from metal."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« smith » has a singular and a plural: « smiths ». Example: The smith made a horseshoe.",
+      "source": {
+        "entry": "en:smith:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=smith"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:smoking:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "smoking",
+        "emoji": "🚭",
+        "transcription": "/ˈsməʊ.kɪŋ/",
+        "definition": "The activity of using tobacco in cigarettes."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« smoking » is uncountable, so it is used in the singular only. Example: Smoking is bad for your health.",
+      "source": {
+        "entry": "en:smoking:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/health.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=smoking"
+      },
+      "tags": [
+        "health",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:snack:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -32831,6 +35165,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:south:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "south",
+        "transcription": "/saʊθ/",
+        "definition": "The direction at the bottom of a map."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« south » is uncountable, so it is used in the singular only. Example: They drove south for two hours.",
+      "source": {
+        "entry": "en:south:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/navigation.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=south"
+      },
+      "tags": [
+        "navigation",
+        "cardinal_directions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:sparkling-water:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -32875,6 +35256,54 @@
       "tags": [
         "food",
         "meals"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:spell:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "spell",
+        "emoji": "✨",
+        "transcription": "/spel/",
+        "definition": "Words that are believed to have magic power."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« spell » has a singular and a plural: « spells ». Example: The witch said a spell.",
+      "source": {
+        "entry": "en:spell:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/arts.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=spell"
+      },
+      "tags": [
+        "arts",
+        "general"
       ]
     },
     {
@@ -33119,6 +35548,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:spy:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "spy",
+        "emoji": "🕵️",
+        "transcription": "/spaɪ/",
+        "definition": "A person who secretly finds out information."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« spy » has a singular and a plural: « spies ». Example: The spy sent a secret message.",
+      "source": {
+        "entry": "en:spy:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=spy"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:square:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -33259,6 +35736,54 @@
       "tags": [
         "objects",
         "personal_items"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:stand:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "stand",
+        "emoji": "🛍️",
+        "transcription": "/stænd/",
+        "definition": "A small table or structure where things are sold or shown."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« stand » has a singular and a plural: « stands ». Example: She bought a scarf at the stand.",
+      "source": {
+        "entry": "en:stand:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=stand"
+      },
+      "tags": [
+        "shopping",
+        "general"
       ]
     },
     {
@@ -34367,6 +36892,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:sum:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sum",
+        "transcription": "/sʌm/",
+        "definition": "An amount of money."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sum » has a singular and a plural: « sums ». Example: She paid a large sum for the car.",
+      "source": {
+        "entry": "en:sum:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/money.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=sum"
+      },
+      "tags": [
+        "money",
+        "finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:summer:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -34602,6 +37174,54 @@
       },
       "tags": [
         "shopping",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:surf:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "surf",
+        "emoji": "🌊",
+        "transcription": "/sɜːf/",
+        "definition": "The waves of the sea as they break on the shore."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« surf » is uncountable, so it is used in the singular only. Example: The surf was high after the storm.",
+      "source": {
+        "entry": "en:surf:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/nature.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=surf"
+      },
+      "tags": [
+        "nature",
         "general"
       ]
     },
@@ -36143,6 +38763,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:thanks:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "thanks",
+        "emoji": "🙏",
+        "transcription": "/θæŋks/",
+        "definition": "Words that show you are grateful."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« thanks » is plural only (pluralia tantum). For one item, say « a word of thanks ». Example: She said thanks and left.",
+      "source": {
+        "entry": "en:thanks:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=thanks"
+      },
+      "tags": [
+        "communication",
+        "courtesy"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:the-usa:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -36379,6 +39047,53 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:throw:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "throw",
+        "transcription": "/θrəʊ/",
+        "definition": "An act of sending something through the air with your hand."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« throw » has a singular and a plural: « throws ». Example: His throw reached the other side.",
+      "source": {
+        "entry": "en:throw:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/actions.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=throw"
+      },
+      "tags": [
+        "actions",
+        "general"
       ]
     },
     {
@@ -38015,6 +40730,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:try:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "try",
+        "transcription": "/traɪ/",
+        "definition": "An attempt to do something."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« try » has a singular and a plural: « tries ». Example: She had a try at the puzzle.",
+      "source": {
+        "entry": "en:try:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/actions.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=try"
+      },
+      "tags": [
+        "actions",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:twin:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -39215,6 +41977,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:wash:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "wash",
+        "emoji": "🧼",
+        "transcription": "/wɒʃ/",
+        "definition": "An act of cleaning something with water."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« wash » has a singular and a plural: « washes ». Example: The car needs a wash.",
+      "source": {
+        "entry": "en:wash:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=wash"
+      },
+      "tags": [
+        "housing",
+        "chores"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:washing:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -39791,6 +42601,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:west:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "west",
+        "transcription": "/wɛst/",
+        "definition": "The direction where the sun goes down."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« west » is uncountable, so it is used in the singular only. Example: The sun sets in the west.",
+      "source": {
+        "entry": "en:west:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/navigation.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=west"
+      },
+      "tags": [
+        "navigation",
+        "cardinal_directions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:wheelchair:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -39835,6 +42692,54 @@
       "tags": [
         "objects",
         "personal_items"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:white:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "white",
+        "emoji": "⬜",
+        "transcription": "/waɪt/",
+        "definition": "The lightest colour, like the colour of snow."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« white » is uncountable, so it is used in the singular only. Example: White is a popular colour for shirts.",
+      "source": {
+        "entry": "en:white:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=white"
+      },
+      "tags": [
+        "colors",
+        "primary_colors"
       ]
     },
     {
@@ -40559,6 +43464,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:worry:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "worry",
+        "emoji": "😟",
+        "transcription": "/ˈwʌr.i/",
+        "definition": "A feeling of fear about a problem."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« worry » has a singular and a plural: « worries ». Example: Money is a constant worry for him.",
+      "source": {
+        "entry": "en:worry:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=worry"
+      },
+      "tags": [
+        "emotions",
+        "negative_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:write:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -40751,6 +43704,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:yellow:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "yellow",
+        "emoji": "🟨",
+        "transcription": "/ˈjel.əʊ/",
+        "definition": "The colour of the sun or lemons."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« yellow » is uncountable, so it is used in the singular only. Example: The field was full of yellow flowers.",
+      "source": {
+        "entry": "en:yellow:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=yellow"
+      },
+      "tags": [
+        "colors",
+        "primary_colors"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:yesterday:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -40843,6 +43844,54 @@
       "tags": [
         "leisure",
         "sports"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:yoghurt:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "yoghurt",
+        "emoji": "🥣",
+        "transcription": "/ˈjɒɡ.ət/",
+        "definition": "A thick food made from milk (British spelling)."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« yoghurt » is uncountable, so it is used in the singular only. Example: I eat yoghurt with fruit.",
+      "source": {
+        "entry": "en:yoghurt:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/food.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=yoghurt"
+      },
+      "tags": [
+        "food",
+        "meals"
       ]
     },
     {
