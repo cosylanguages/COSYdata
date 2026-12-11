@@ -6,36 +6,36 @@ A term resolves only when its normalized headword matches exactly one entry in t
 or exactly one entry with the same part of speech. Ambiguous terms and terms with no matching entry
 stay in `unresolved_synonyms` / `unresolved_antonyms` rather than being linked to a guess.
 
-- Entries scanned: **55,408**
+- Entries scanned: **55,410**
 - Files changed: **0**
 - Current synonym IDs: **9,466**
-- Current antonym IDs: **7,635**
+- Current antonym IDs: **7,642**
 - Resolved this run: **0** (0 synonyms, 0 antonyms; 0 inflected forms, 0 phrase heads)
-- Still unresolved synonyms: **10,832**
-- Still unresolved antonyms: **3,463**
-- Ambiguous terms: **348**
-- Terms with no matching entry: **13,947**
+- Still unresolved synonyms: **10,831**
+- Still unresolved antonyms: **3,450**
+- Ambiguous terms: **347**
+- Terms with no matching entry: **13,934**
 - Self-references skipped: **0**
-- Entries without synonyms: **46,429**
-- Entries without antonyms: **47,659**
-- Entries without either: **42,980**
+- Entries without synonyms: **46,432**
+- Entries without antonyms: **47,665**
+- Entries without either: **42,987**
 
 | Language | Entries | Synonym IDs now | Antonym IDs now | Unresolved synonyms | Unresolved antonyms | Ambiguous | Missing | Self |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2173 | 0 | 70 | 0 | 4 | 0 | 4 | 0 |
-| br | 606 | 0 | 56 | 0 | 4 | 0 | 4 | 0 |
+| ba | 2174 | 0 | 74 | 0 | 0 | 0 | 0 | 0 |
+| br | 607 | 0 | 58 | 0 | 0 | 0 | 0 | 0 |
 | cv | 677 | 0 | 73 | 0 | 0 | 0 | 0 | 0 |
-| de | 2962 | 48 | 125 | 4 | 2 | 0 | 6 | 0 |
-| el | 3465 | 8 | 171 | 53 | 1 | 0 | 54 | 0 |
-| en | 18394 | 9091 | 5621 | 9782 | 2832 | 339 | 12275 | 0 |
+| de | 2962 | 48 | 125 | 3 | 2 | 0 | 5 | 0 |
+| el | 3465 | 8 | 171 | 53 | 0 | 0 | 53 | 0 |
+| en | 18394 | 9091 | 5622 | 9782 | 2831 | 338 | 12275 | 0 |
 | es | 2505 | 0 | 89 | 0 | 0 | 0 | 0 | 0 |
 | fr | 7660 | 70 | 374 | 91 | 65 | 4 | 152 | 0 |
 | hy | 1416 | 0 | 114 | 0 | 0 | 0 | 0 | 0 |
 | it | 4495 | 245 | 421 | 838 | 393 | 5 | 1226 | 0 |
-| ka | 2856 | 0 | 70 | 0 | 2 | 0 | 2 | 0 |
+| ka | 2856 | 0 | 70 | 0 | 0 | 0 | 0 | 0 |
 | pt | 2349 | 0 | 10 | 0 | 0 | 0 | 0 | 0 |
 | ru | 3677 | 4 | 379 | 64 | 159 | 0 | 223 | 0 |
-| tt | 2173 | 0 | 62 | 0 | 1 | 0 | 1 | 0 |
+| tt | 2173 | 0 | 62 | 0 | 0 | 0 | 0 | 0 |
 
 ## Entries without relations
 
@@ -44,20 +44,20 @@ show where the dictionary has no relation at all, so later editorial work can ta
 
 | Language | Entries | No synonyms | No antonyms | No relations |
 | --- | ---: | ---: | ---: | ---: |
-| ba | 2173 | 2173 | 2099 | 2099 |
-| br | 606 | 606 | 548 | 548 |
+| ba | 2174 | 2174 | 2100 | 2100 |
+| br | 607 | 607 | 549 | 549 |
 | cv | 677 | 677 | 605 | 605 |
-| de | 2962 | 2922 | 2846 | 2831 |
-| el | 3465 | 3421 | 3296 | 3267 |
+| de | 2962 | 2923 | 2846 | 2832 |
+| el | 3465 | 3421 | 3297 | 3268 |
 | en | 18394 | 10221 | 13062 | 8789 |
 | es | 2505 | 2505 | 2416 | 2416 |
 | fr | 7660 | 7572 | 7252 | 7210 |
 | hy | 1416 | 1416 | 1307 | 1307 |
 | it | 4495 | 3904 | 3846 | 3554 |
-| ka | 2856 | 2856 | 2784 | 2784 |
+| ka | 2856 | 2856 | 2786 | 2786 |
 | pt | 2349 | 2349 | 2339 | 2339 |
 | ru | 3677 | 3634 | 3148 | 3120 |
-| tt | 2173 | 2173 | 2111 | 2111 |
+| tt | 2173 | 2173 | 2112 | 2112 |
 
 ## Ambiguous terms left unresolved
 
@@ -74,7 +74,6 @@ show where the dictionary has no relation at all, so later editorial work can ta
 | `en:come-here:phrase` | `go away` | `en:go-away-leave:phrasal_verb`, `en:go-away-holiday:phrasal_verb` |
 | `en:see-you-later:phrase` | `now` | `en:now:adverb`, `en:now:noun` |
 | `en:busy:adjective` | `free` | `en:free:adjective`, `en:free-available:adjective`, `en:free:verb` |
-| `en:easy:adjective` | `hard` | `en:hard:adjective`, `en:hard:adverb`, `en:hard-difficult:adjective` |
 | `en:incorrect:adjective` | `right` | `en:right:adjective`, `en:right:adverb`, `en:right:noun`, `en:right-moral:adjective`, `en:right-entitlement:noun` |
 | `en:kind:adjective` | `mean` | `en:mean:verb`, `en:mean:adjective`, `en:mean-intend:verb`, `en:mean-unpleasant:adjective`, `en:mean:noun` |
 | `en:nice:adjective` | `mean` | `en:mean:verb`, `en:mean:adjective`, `en:mean-intend:verb`, `en:mean-unpleasant:adjective`, `en:mean:noun` |
@@ -263,3 +262,4 @@ show where the dictionary has no relation at all, so later editorial work can ta
 | `en:terrain:noun` | `ground` | `en:ground:noun`, `en:ground-reason:noun`, `en:ground:verb` |
 | `en:rescue:noun` | `free` | `en:free:adjective`, `en:free-available:adjective`, `en:free:verb` |
 | `en:beyond:preposition` | `past` | `en:past:noun`, `en:past:adjective`, `en:past:adverb` |
+| `en:nonsense:adjective` | `sense` | `en:sense:noun`, `en:sense:verb` |

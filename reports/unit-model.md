@@ -8,11 +8,11 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 55408 |
-| Entries with `pos` | 55408 |
+| Entries scanned | 55410 |
+| Entries with `pos` | 55410 |
 | Entries missing `pos` where required | 0 |
 | Entries with `unit_type` | 17398 |
-| Multiword entries missing `unit_type` | 81 |
+| Multiword entries missing `unit_type` | 82 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
@@ -31,8 +31,8 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2173 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| br | 606 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| ba | 2174 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| br | 607 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | cv | 677 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 2962 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | el | 3465 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
@@ -52,11 +52,11 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | --- | ---: |
 | noun | 27664 |
 | verb | 8193 |
-| adjective | 8015 |
+| adjective | 8016 |
 | idiom | 3660 |
 | phrase | 2451 |
 | number | 1605 |
-| adverb | 1100 |
+| adverb | 1101 |
 | determiner | 625 |
 | phrasal_verb | 571 |
 | pronoun | 349 |
@@ -77,6 +77,7 @@ None.
 
 ### 2. `unit_type` missing on multiword units
 
+- `ba:ber-torlo:adjective` (adjective, A2)
 - `cv:kamal-pur:phrase` (phrase, A1)
 - `cv:ucalsa-cyreni:noun` (noun, A1)
 - `en:cd-player:noun` (noun, A1)
@@ -116,7 +117,6 @@ None.
 - `en:mixing-bowl:noun` (noun, B1)
 - `en:air-force:noun` (noun, B1)
 - `en:first-lady:noun` (noun, B1)
-- `en:vice-president:noun` (noun, B1)
 
 ### 3. `pos` / `form` mismatch on single tokens
 

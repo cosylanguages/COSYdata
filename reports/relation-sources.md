@@ -111,3 +111,23 @@ definitions and examples were written for this dataset. The remaining six terms 
 `reports/needs-review/relations-de-2026-12-11.md`: three multiword expressions that need their own
 phrase/idiom entries, one non-idiomatic collocation (`wählen über`), and two literary or rare verbs
 (`lobpreisen`, `sich desinteressieren`) that do not belong at the German B2 ceiling.
+
+## Final relation cleanup (2026-12-11)
+
+The cleanup added two missing units: Breton `asambles` (adverb, “together”) and Bashkir `бер төрлө`
+(adjective, “uniform, monotonous”). `br:e-unan-1:adjective` now links to `asambles`,
+`ba:torlo:adjective` links to `бер төрлө`, and the English `easy` entry links to the existing
+`en:hard-difficult:adjective` alongside `en:difficult:adjective`.
+
+It also removed terms that were invalid or duplicated an existing relation: Breton `prennañ`,
+`trec'hiñ` and `maez-linenn`; Bashkir `елмәйеү` and `насар ризыҡ`; the Georgian and Tatar proposals;
+German `wählen über`; and Greek `μίλα`. The Bashkir typo `һҡлау` was corrected to the existing
+`һаҡлау` unit, and `исраф итеү` now links to it. The affected entries carry `no_antonym: true` only
+where no valid antonym remains.
+
+The remaining unresolved terms are valid editorial backlog, not broken IDs. Current unique counts
+are: English 8,627 synonyms / 2,242 antonyms; Italian 783 / 331; French 91 / 61; Russian 64 / 110;
+Greek 53 / 0; German 3 / 2. Bashkir, Breton, Chuvash, Armenian, Georgian, Spanish, Portuguese and
+Tatar have no unresolved terms. The term-level snapshot is
+`reports/relation-unresolved-archive-2026-12-11.json`; the current list is
+`reports/relation-unresolved.json`.
