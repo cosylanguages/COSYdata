@@ -18,14 +18,15 @@
       }
     },
     "theme": "Achats & Commerces",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🏷️",
-    "antonyms": [
-      "cher"
-    ],
     "sub_theme": "Monnaie et devises",
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:bon-marché:adjective",
+    "antonym_ids": [
+      "fr:cher:adjective"
+    ]
   },
   {
     "id": "fr:cher:adjective",
@@ -46,12 +47,14 @@
       }
     },
     "theme": "Achats & Commerces",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💎",
-    "antonyms": [
-      "bon marché"
-    ],
-    "sub_theme": "Monnaie et devises"
+    "sub_theme": "Monnaie et devises",
+    "pos": "adjective",
+    "sense_group": "fr:cher:adjective",
+    "antonym_ids": [
+      "fr:bon-marche:adjective"
+    ]
   },
   {
     "id": "fr:depenser:verb",
@@ -72,11 +75,8 @@
       }
     },
     "theme": "Achats & Commerces",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "💸",
-    "antonyms": [
-      "économiser"
-    ],
     "sub_theme": "Monnaie et devises",
     "transitivity": "transitive",
     "valency": [
@@ -84,6 +84,11 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:dépenser"
+    ],
+    "pos": "verb",
+    "sense_group": "fr:dépenser:verb",
+    "antonym_ids": [
+      "fr:economiser:verb"
     ]
   },
   {
@@ -105,13 +110,15 @@
       }
     },
     "theme": "Achats & Commerces",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🪙",
     "no_antonym": true,
     "countability": "uncountable",
     "article": "la",
     "gender": "feminine",
-    "sub_theme": "Monnaie et devises"
+    "sub_theme": "Monnaie et devises",
+    "pos": "noun",
+    "sense_group": "fr:monnaie:noun"
   },
   {
     "id": "fr:piece-monnaie:noun",
@@ -132,7 +139,7 @@
       }
     },
     "theme": "Achats & Commerces",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🪙",
     "no_antonym": true,
     "countability": "countable",
@@ -141,9 +148,10 @@
     "plural_form": "pièces",
     "sub_theme": "Monnaie et devises",
     "sense": "coin",
-    "sense_group": "fr:piece",
+    "sense_group": "fr:pièce:noun",
     "sense_index": 2,
-    "sense_label": "pièce de monnaie"
+    "sense_label": "pièce de monnaie",
+    "pos": "noun"
   },
   {
     "id": "fr:caisse-magasin:noun",
@@ -164,7 +172,7 @@
     },
     "theme": "Achats & Commerces",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/kɛs ma.ɡa.zɛ̃/",
     "no_antonym": true,
     "emoji": "🏧",
@@ -173,7 +181,8 @@
     "countability": "countable",
     "plural_form": "caisses magasin",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:caisse-magasin:noun"
   },
   {
     "id": "fr:vendeur-magasin:noun",
@@ -194,7 +203,7 @@
     },
     "theme": "Achats & Commerces",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/vɑ̃.dœʁ ma.ɡa.zɛ̃/",
     "no_antonym": true,
     "emoji": "🧑‍💼",
@@ -203,7 +212,8 @@
     "countability": "countable",
     "plural_form": "vendeurs magasin",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:vendeur-magasin:noun"
   },
   {
     "id": "fr:sac-de-courses:noun",
@@ -224,7 +234,7 @@
     },
     "theme": "Achats & Commerces",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sak də kuʁs/",
     "no_antonym": true,
     "emoji": "🛍️",
@@ -233,7 +243,8 @@
     "countability": "countable",
     "plural_form": "sacs de courses",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:sac-de-courses:noun"
   },
   {
     "id": "fr:acheter-des-choses:phrase",
@@ -254,12 +265,13 @@
     },
     "theme": "Achats & Commerces",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/a.ʃə.te de ʃoz/",
     "no_antonym": true,
     "emoji": "🛍️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:acheter-des-choses:verb"
   },
   {
     "id": "fr:remise-prix:noun",
@@ -280,7 +292,7 @@
     },
     "theme": "Achats & Commerces",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ʁə.miz pʁi/",
     "no_antonym": true,
     "emoji": "🏷️",
@@ -289,7 +301,8 @@
     "countability": "countable",
     "plural_form": "remises prix",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:remise-prix:noun"
   },
   {
     "id": "fr:carte-de-credit-bancaire:noun",
@@ -310,7 +323,7 @@
     },
     "theme": "Achats & Commerces",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/kaʁt də kʁe.di bɑ̃.kɛʁ/",
     "no_antonym": true,
     "emoji": "💳",
@@ -319,7 +332,8 @@
     "countability": "countable",
     "plural_form": "cartes de crédit bancaires",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:carte-de-crédit-bancaire:noun"
   },
   {
     "id": "fr:offre-speciale:noun",
@@ -340,7 +354,7 @@
     },
     "theme": "Achats & Commerces",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɔfʁ spe.sjal/",
     "no_antonym": true,
     "emoji": "🔥",
@@ -349,7 +363,8 @@
     "countability": "countable",
     "plural_form": "offres spéciales",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:offre-spéciale:noun"
   },
   {
     "id": "fr:magasin-de-vetements:noun",
@@ -370,7 +385,7 @@
     },
     "theme": "Achats & Commerces",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ma.ɡa.zɛ̃ də vɛt.mɑ̃/",
     "no_antonym": true,
     "emoji": "👗",
@@ -379,7 +394,8 @@
     "countability": "countable",
     "plural_form": "magasins de vêtements",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:magasin-de-vêtements:noun"
   },
   {
     "id": "fr:prix-fixe:noun",
@@ -400,7 +416,7 @@
     },
     "theme": "Achats & Commerces",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pʁi fiks/",
     "no_antonym": true,
     "emoji": "🏷️",
@@ -409,7 +425,8 @@
     "countability": "countable",
     "plural_form": "prix fixes",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:prix-fixe:noun"
   },
   {
     "id": "fr:panier-de-courses:noun",
@@ -430,7 +447,7 @@
     },
     "theme": "Achats & Commerces",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pa.nje də kuʁs/",
     "no_antonym": true,
     "emoji": "🛒",
@@ -439,7 +456,8 @@
     "countability": "countable",
     "plural_form": "paniers de courses",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:panier-de-courses:noun"
   },
   {
     "id": "fr:combien-ca-coute:phrase",
@@ -453,7 +471,7 @@
     "transcription": "/kɔ̃.bjɛ̃ sa kut/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -465,7 +483,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:combien-ça-coûte:sentence"
   },
   {
     "id": "fr:c-est-combien:phrase",
@@ -479,7 +498,7 @@
     "transcription": "/s‿ɛst kɔ̃.bjɛ̃/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -491,7 +510,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:cest-combien:sentence"
   },
   {
     "id": "fr:euro:noun",
@@ -509,7 +529,7 @@
     "transcription": "/ø.ʁo/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -519,7 +539,9 @@
           "J'ai un euro dans ma poche."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:euro:noun"
   },
   {
     "id": "fr:caisse:noun",
@@ -537,7 +559,7 @@
     "transcription": "/kɛs/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -547,7 +569,9 @@
           "La caisse est à droite."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:caisse:noun"
   },
   {
     "id": "fr:solde:noun",
@@ -565,7 +589,7 @@
     "transcription": "/sɔld/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -575,7 +599,9 @@
           "J'ai acheté cette veste en solde."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:solde:noun"
   },
   {
     "id": "fr:piece-de-monnaie:noun",
@@ -593,7 +619,7 @@
     "transcription": "/pjɛs də mɔ.nɛ/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -605,7 +631,8 @@
       }
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:pièce-de-monnaie:noun"
   },
   {
     "id": "fr:billet-de-banque:noun",
@@ -623,7 +650,7 @@
     "transcription": "/bi.jɛ də bɑ̃k/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -635,6 +662,7 @@
       }
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:billet-de-banque:noun"
   }
 ]

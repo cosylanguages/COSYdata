@@ -19,11 +19,13 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-07",
-    "antonyms": [
+    "updated": "2026-12-11",
+    "emoji": "➡️",
+    "pos": "adverb",
+    "sense_group": "ru:направо:adverb",
+    "unresolved_antonyms": [
       "поверните налево"
-    ],
-    "emoji": "➡️"
+    ]
   },
   {
     "id": "ru:nalevo:adverb",
@@ -45,11 +47,13 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-07",
-    "antonyms": [
+    "updated": "2026-12-11",
+    "emoji": "⬅️",
+    "pos": "adverb",
+    "sense_group": "ru:налево:adverb",
+    "unresolved_antonyms": [
       "поверните направо"
-    ],
-    "emoji": "⬅️"
+    ]
   },
   {
     "id": "ru:sever:noun",
@@ -61,9 +65,6 @@
     "gender": "masculine",
     "countability": "uncountable",
     "emoji": "🧭",
-    "antonyms": [
-      "юг"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -77,8 +78,13 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:север:noun",
+    "antonym_ids": [
+      "ru:yug:noun"
+    ]
   },
   {
     "id": "ru:yug:noun",
@@ -90,9 +96,6 @@
     "gender": "masculine",
     "countability": "uncountable",
     "emoji": "☀️",
-    "antonyms": [
-      "север"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -106,8 +109,13 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:юг:noun",
+    "antonym_ids": [
+      "ru:sever:noun"
+    ]
   },
   {
     "id": "ru:vostok:noun",
@@ -119,9 +127,6 @@
     "gender": "masculine",
     "countability": "uncountable",
     "emoji": "🌅",
-    "antonyms": [
-      "запад"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -135,8 +140,13 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:восток:noun",
+    "antonym_ids": [
+      "ru:zapad:noun"
+    ]
   },
   {
     "id": "ru:zapad:noun",
@@ -148,9 +158,6 @@
     "gender": "masculine",
     "countability": "uncountable",
     "emoji": "🌇",
-    "antonyms": [
-      "восток"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -164,7 +171,12 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:запад:noun",
+    "antonym_ids": [
+      "ru:vostok:noun"
+    ]
   }
 ]

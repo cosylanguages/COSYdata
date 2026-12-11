@@ -17,25 +17,29 @@
       }
     },
     "theme": "crime",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/skæm/",
     "emoji": "⚠️",
     "countability": "countable",
     "plural_form": "scams",
-    "synonyms": [
-      "fraud",
-      "swindle",
-      "cheat"
-    ],
-    "antonyms": [
-      "honest transaction"
-    ],
     "sub_theme": "offenses",
     "derivatives": [
       {
         "term": "scammer",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:scam:noun",
+    "unresolved_synonyms": [
+      "swindle"
+    ],
+    "unresolved_antonyms": [
+      "honest transaction"
+    ],
+    "synonym_ids": [
+      "en:fraud:noun",
+      "en:cheat:verb"
     ]
   },
   {
@@ -46,7 +50,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "crime",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -60,10 +64,6 @@
     "transcription": "/ˈpɪkˌpɒk.ɪt.ɪŋ/",
     "emoji": "🎒",
     "countability": "uncountable",
-    "synonyms": [
-      "purse snatching",
-      "street theft"
-    ],
     "no_antonym": true,
     "tags": [
       "crime",
@@ -79,6 +79,12 @@
         "term": "pickpocket",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:pickpocketing:noun",
+    "unresolved_synonyms": [
+      "purse snatching",
+      "street theft"
     ]
   },
   {
@@ -100,18 +106,20 @@
     },
     "sub_theme": "legal-english",
     "theme": "crime",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsen.təns/",
     "emoji": "⚖️",
-    "synonyms": [
-      "punish",
-      "penalize",
-      "condemn"
-    ],
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:sentence:verb",
+    "synonym_ids": [
+      "en:punish:verb",
+      "en:penalize:verb",
+      "en:condemn:verb"
     ]
   },
   {
@@ -133,14 +141,9 @@
     },
     "sub_theme": "legal-english",
     "theme": "crime",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/əˈpiːl/",
     "emoji": "⚖️",
-    "synonyms": [
-      "petition",
-      "rehearing",
-      "application"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "appeals",
@@ -150,6 +153,15 @@
         "form": "adjective",
         "entry": "en:appealing:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:appeal:noun",
+    "unresolved_synonyms": [
+      "rehearing"
+    ],
+    "synonym_ids": [
+      "en:petition:noun",
+      "en:application:noun"
     ]
   },
   {
@@ -171,18 +183,22 @@
     },
     "sub_theme": "legal-english",
     "theme": "crime",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɪt.nəs/",
     "emoji": "👁️",
-    "synonyms": [
-      "observe",
-      "attest",
-      "testify"
-    ],
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:witness:verb",
+    "unresolved_synonyms": [
+      "attest"
+    ],
+    "synonym_ids": [
+      "en:observe:verb",
+      "en:testify:verb"
     ]
   },
   {
@@ -203,19 +219,11 @@
       }
     },
     "theme": "crime",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈpen.əl.ti/",
     "emoji": "⚠️",
     "countability": "countable",
     "plural_form": "penalties",
-    "synonyms": [
-      "fine",
-      "sanction",
-      "punishment"
-    ],
-    "antonyms": [
-      "reward"
-    ],
     "sub_theme": "legal-english",
     "derivatives": [
       {
@@ -226,6 +234,16 @@
         "term": "penal",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:penalty:noun",
+    "synonym_ids": [
+      "en:fine:noun",
+      "en:sanction:noun",
+      "en:punishment:noun"
+    ],
+    "antonym_ids": [
+      "en:reward:noun"
     ]
   },
   {
@@ -246,7 +264,7 @@
       }
     },
     "theme": "crime",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "plural_form": "prisoners",
     "tags": [
       "spoken"
@@ -259,7 +277,9 @@
     "no_emoji": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:prisoner:noun"
   },
   {
     "id": "en:gun:noun",
@@ -279,7 +299,7 @@
       }
     },
     "theme": "crime",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -289,7 +309,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:gun:noun"
   },
   {
     "id": "en:weapon:noun",
@@ -309,7 +331,7 @@
       }
     },
     "theme": "crime",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -319,7 +341,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:weapon:noun"
   },
   {
     "id": "en:murder:verb",
@@ -340,7 +364,7 @@
     },
     "theme": "crime",
     "sub_theme": "offenses",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɜːdə(ɹ)/",
     "no_emoji": true,
     "no_antonym": true,
@@ -352,7 +376,8 @@
     ],
     "related_forms": [
       "to murder"
-    ]
+    ],
+    "sense_group": "en:murder:verb"
   },
   {
     "id": "en:capture:noun",
@@ -362,7 +387,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "crime",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæp.tʃə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -380,7 +405,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:capture:noun"
   },
   {
     "id": "en:killing:noun",
@@ -390,7 +417,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "crime",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɪl.ɪŋ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -408,7 +435,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:killing:noun"
   },
   {
     "id": "en:outlaw:noun",
@@ -418,7 +447,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "crime",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈaʊt.lɔː/",
     "emoji": "🤠",
     "no_antonym": true,
@@ -436,7 +465,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:outlaw:noun"
   },
   {
     "id": "en:patrol:noun",
@@ -446,7 +477,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "crime",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pəˈtrəʊl/",
     "emoji": "🚓",
     "no_antonym": true,
@@ -464,7 +495,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:patrol:noun"
   },
   {
     "id": "en:sheriff:noun",
@@ -474,7 +507,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "crime",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈʃer.ɪf/",
     "emoji": "🤠",
     "no_antonym": true,
@@ -492,6 +525,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:sheriff:noun"
   }
 ]

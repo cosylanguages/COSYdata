@@ -17,7 +17,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "researchers",
     "transcription": "/rɪˈsɜː.tʃə/",
     "transcription_variants": {
@@ -25,10 +25,6 @@
     },
     "emoji": "🔬",
     "countability": "countable",
-    "synonyms": [
-      "investigator",
-      "scientist"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -37,6 +33,12 @@
         "form": "noun",
         "entry": "en:research:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:researcher:noun",
+    "synonym_ids": [
+      "en:investigator:noun",
+      "en:scientist:noun"
     ]
   },
   {
@@ -67,20 +69,12 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈskʌv.ə/",
     "transcription_variants": {
       "us": "/dɪˈskʌv.ɚ/"
     },
     "emoji": "🔍",
-    "synonyms": [
-      "find",
-      "uncover"
-    ],
-    "antonyms": [
-      "hide",
-      "conceal"
-    ],
     "sub_theme": "teachers-scientists",
     "derivatives": [
       {
@@ -96,6 +90,16 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:discover:verb",
+    "synonym_ids": [
+      "en:find:verb",
+      "en:uncover:verb"
+    ],
+    "antonym_ids": [
+      "en:hide:verb",
+      "en:conceal:verb"
     ]
   },
   {
@@ -126,7 +130,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "discoveries",
     "transcription": "/dɪˈskʌv.ər.i/",
     "transcription_variants": {
@@ -134,10 +138,6 @@
     },
     "emoji": "🔍",
     "countability": "countable",
-    "synonyms": [
-      "finding",
-      "breakthrough"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -150,6 +150,12 @@
         "term": "discoverer",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:discovery:noun",
+    "synonym_ids": [
+      "en:finding:noun",
+      "en:breakthrough:noun"
     ]
   },
   {
@@ -180,13 +186,9 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈvent/",
     "emoji": "💡",
-    "synonyms": [
-      "devise",
-      "create"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -212,6 +214,12 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:invent:verb",
+    "synonym_ids": [
+      "en:devise:verb",
+      "en:create:verb"
     ]
   },
   {
@@ -242,7 +250,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "inventions",
     "tags": [
       "spoken"
@@ -250,10 +258,6 @@
     "transcription": "/ɪnˈven.ʃən/",
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "creation",
-      "innovation"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -271,6 +275,12 @@
         "form": "adjective",
         "entry": "en:inventive:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:invention:noun",
+    "synonym_ids": [
+      "en:creation:noun",
+      "en:innovation:noun"
     ]
   },
   {
@@ -301,7 +311,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "laboratories",
     "transcription": "/ləˈbɒr.ə.tr.i/",
     "transcription_variants": {
@@ -309,12 +319,16 @@
     },
     "emoji": "🧪",
     "countability": "countable",
-    "synonyms": [
-      "lab",
+    "no_antonym": true,
+    "sub_theme": "teachers-scientists",
+    "pos": "noun",
+    "sense_group": "en:laboratory:noun",
+    "unresolved_synonyms": [
       "research facility"
     ],
-    "no_antonym": true,
-    "sub_theme": "teachers-scientists"
+    "synonym_ids": [
+      "en:lab:noun"
+    ]
   },
   {
     "id": "en:theory:noun",
@@ -334,7 +348,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "theories",
     "tags": [
       "spoken"
@@ -345,14 +359,6 @@
     },
     "emoji": "📖",
     "countability": "countable",
-    "synonyms": [
-      "hypothesis",
-      "concept"
-    ],
-    "antonyms": [
-      "fact",
-      "practice"
-    ],
     "sub_theme": "teachers-scientists",
     "derivatives": [
       {
@@ -378,6 +384,16 @@
         "term": "theorist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:theory:noun",
+    "synonym_ids": [
+      "en:hypothesis:noun",
+      "en:concept:noun"
+    ],
+    "antonym_ids": [
+      "en:fact:noun",
+      "en:practice:noun"
     ]
   },
   {
@@ -410,7 +426,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "hypotheses",
     "tags": [
       "spoken"
@@ -421,14 +437,6 @@
       "us": "/haɪˈpɑː.θə.sɪs/"
     },
     "emoji": "💭",
-    "synonyms": [
-      "theory",
-      "premise"
-    ],
-    "antonyms": [
-      "fact",
-      "proof"
-    ],
     "sub_theme": "teachers-scientists",
     "derivatives": [
       {
@@ -445,6 +453,16 @@
         "term": "hypothetically",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:hypothesis:noun",
+    "synonym_ids": [
+      "en:theory:noun",
+      "en:premise:noun"
+    ],
+    "antonym_ids": [
+      "en:fact:noun",
+      "en:proof:noun"
     ]
   },
   {
@@ -454,20 +472,13 @@
     "form": "noun",
     "level": "B1",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "countability": "uncountable",
     "transcription": "/ˈev.ɪ.dəns/",
     "emoji": "🔍",
-    "synonyms": [
-      "proof",
-      "grounds"
-    ],
-    "antonyms": [
-      "disproof"
-    ],
     "transcription_variants": {
       "us": "/ˈev.ə.dəns/"
     },
@@ -519,6 +530,15 @@
       "further evidence",
       "supporting evidence",
       "evidence of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:evidence:noun",
+    "unresolved_antonyms": [
+      "disproof"
+    ],
+    "synonym_ids": [
+      "en:proof:noun",
+      "en:grounds:noun"
     ]
   },
   {
@@ -551,7 +571,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "technologies",
     "transcription": "/tekˈnɒl.ə.dʒi/",
     "transcription_variants": {
@@ -559,10 +579,6 @@
     },
     "emoji": "💻",
     "countability": "countable",
-    "synonyms": [
-      "tech",
-      "machinery"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -578,6 +594,14 @@
         "term": "technologist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:technology:noun",
+    "unresolved_synonyms": [
+      "tech"
+    ],
+    "synonym_ids": [
+      "en:machinery:noun"
     ]
   },
   {
@@ -626,7 +650,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "innovations",
     "tags": [
       "spoken"
@@ -634,13 +658,6 @@
     "transcription": "/ˌɪn.əˈveɪ.ʃən/",
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "novelty",
-      "breakthrough"
-    ],
-    "antonyms": [
-      "stagnation"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -656,6 +673,15 @@
         "term": "innovator",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:innovation:noun",
+    "synonym_ids": [
+      "en:novelty:noun",
+      "en:breakthrough:noun"
+    ],
+    "antonym_ids": [
+      "en:stagnation:noun"
     ]
   },
   {
@@ -665,17 +691,9 @@
     "form": "verb",
     "level": "B1",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈvel.əp/",
     "emoji": "🌱",
-    "synonyms": [
-      "grow",
-      "evolve"
-    ],
-    "antonyms": [
-      "regress",
-      "decline"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -730,6 +748,18 @@
       "develop a theory",
       "develop an approach",
       "develop an argument"
+    ],
+    "pos": "verb",
+    "sense_group": "en:develop:verb",
+    "unresolved_antonyms": [
+      "regress"
+    ],
+    "synonym_ids": [
+      "en:grow:verb",
+      "en:evolve:verb"
+    ],
+    "antonym_ids": [
+      "en:decline:verb"
     ]
   },
   {
@@ -739,23 +769,13 @@
     "form": "noun",
     "level": "B1",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/dɪˈvel.əp.mənt/",
     "emoji": "🌱",
     "countability": "uncountable",
-    "synonyms": [
-      "growth",
-      "evolution",
-      "progress"
-    ],
-    "antonyms": [
-      "regression",
-      "decline",
-      "stagnation"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -809,6 +829,20 @@
       "contribute to the development of",
       "further development",
       "the development of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:development:noun",
+    "unresolved_antonyms": [
+      "regression"
+    ],
+    "synonym_ids": [
+      "en:growth:noun",
+      "en:evolution:noun",
+      "en:progress:noun"
+    ],
+    "antonym_ids": [
+      "en:decline:noun",
+      "en:stagnation:noun"
     ]
   },
   {
@@ -839,20 +873,12 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌɑː.tɪˈfɪʃ.əl/",
     "transcription_variants": {
       "us": "/ˌɑːr.t̬əˈfɪʃ.əl/"
     },
     "emoji": "🤖",
-    "synonyms": [
-      "synthetic",
-      "man-made"
-    ],
-    "antonyms": [
-      "natural",
-      "genuine"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -864,6 +890,18 @@
         "term": "artificially",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:artificial:adjective",
+    "unresolved_synonyms": [
+      "man-made"
+    ],
+    "synonym_ids": [
+      "en:synthetic:adjective"
+    ],
+    "antonym_ids": [
+      "en:natural:adjective",
+      "en:genuine:adjective"
     ]
   },
   {
@@ -906,21 +944,13 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈtel.ɪ.dʒəns/",
     "transcription_variants": {
       "us": "/ɪnˈtel.ə.dʒəns/"
     },
     "emoji": "🧠",
     "countability": "uncountable",
-    "synonyms": [
-      "intellect",
-      "brainpower"
-    ],
-    "antonyms": [
-      "stupidity",
-      "foolishness"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -932,6 +962,18 @@
         "term": "intelligently",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:intelligence:noun",
+    "unresolved_synonyms": [
+      "brainpower"
+    ],
+    "unresolved_antonyms": [
+      "stupidity",
+      "foolishness"
+    ],
+    "synonym_ids": [
+      "en:intellect:noun"
     ]
   },
   {
@@ -962,7 +1004,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "robots",
     "transcription": "/ˈrəʊ.bɒt/",
     "transcription_variants": {
@@ -970,10 +1012,6 @@
     },
     "emoji": "🤖",
     "countability": "countable",
-    "synonyms": [
-      "android",
-      "automaton"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -985,6 +1023,12 @@
         "term": "robotics",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:robot:noun",
+    "unresolved_synonyms": [
+      "android",
+      "automaton"
     ]
   },
   {
@@ -1017,7 +1061,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1027,14 +1071,16 @@
       "us": "/ˈhɑːrd.wer/"
     },
     "emoji": "🖥️",
-    "synonyms": [
-      "machinery",
-      "components"
+    "sub_theme": "it-specialists",
+    "pos": "noun",
+    "sense_group": "en:hardware:noun",
+    "synonym_ids": [
+      "en:machinery:noun",
+      "en:component:noun"
     ],
-    "antonyms": [
-      "software"
-    ],
-    "sub_theme": "it-specialists"
+    "antonym_ids": [
+      "en:software:noun"
+    ]
   },
   {
     "id": "en:digital:adjective",
@@ -1043,16 +1089,9 @@
     "form": "adjective",
     "level": "B1",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɪdʒ.ɪ.təl/",
     "emoji": "📱",
-    "synonyms": [
-      "electronic",
-      "computerized"
-    ],
-    "antonyms": [
-      "analog"
-    ],
     "transcription_variants": {
       "us": "/ˈdɪdʒ.ə.t̬əl/"
     },
@@ -1096,6 +1135,17 @@
       "digital information",
       "digital media",
       "digital technology"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:digital:adjective",
+    "unresolved_synonyms": [
+      "computerized"
+    ],
+    "unresolved_antonyms": [
+      "analog"
+    ],
+    "synonym_ids": [
+      "en:electronic:adjective"
     ]
   },
   {
@@ -1105,17 +1155,9 @@
     "form": "adjective",
     "level": "B1",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈvɜː.tʃu.əl/",
     "emoji": "🥽",
-    "synonyms": [
-      "simulated",
-      "cyber"
-    ],
-    "antonyms": [
-      "real",
-      "actual"
-    ],
     "transcription_variants": {
       "us": "/ˈvɝː.tʃu.əl/"
     },
@@ -1144,6 +1186,16 @@
     },
     "collocations": [
       "virtual community"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:virtual:adjective",
+    "unresolved_synonyms": [
+      "simulated",
+      "cyber"
+    ],
+    "antonym_ids": [
+      "en:real:adjective",
+      "en:actual:adjective"
     ]
   },
   {
@@ -1174,19 +1226,12 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌɔː.təˈmæt.ɪk/",
     "transcription_variants": {
       "us": "/ˌɑː.t̬əˈmæt̬.ɪk/"
     },
     "emoji": "⚡",
-    "synonyms": [
-      "automated",
-      "mechanical"
-    ],
-    "antonyms": [
-      "manual"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1202,6 +1247,17 @@
         "term": "automate",
         "form": "verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:automatic:adjective",
+    "unresolved_synonyms": [
+      "mechanical"
+    ],
+    "synonym_ids": [
+      "en:automated:adjective"
+    ],
+    "antonym_ids": [
+      "en:manual:adjective"
     ]
   },
   {
@@ -1236,7 +1292,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1246,13 +1302,6 @@
     },
     "emoji": "🤖",
     "countability": "uncountable",
-    "synonyms": [
-      "mechanization",
-      "computerization"
-    ],
-    "antonyms": [
-      "manual labor"
-    ],
     "sub_theme": "it-specialists",
     "derivatives": [
       {
@@ -1268,6 +1317,15 @@
         "term": "automatically",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:automation:noun",
+    "unresolved_synonyms": [
+      "mechanization",
+      "computerization"
+    ],
+    "unresolved_antonyms": [
+      "manual labor"
     ]
   },
   {
@@ -1300,7 +1358,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-10-01",
+    "updated": "2026-12-11",
     "plural_form": "breakthroughs",
     "tags": [
       "spoken"
@@ -1308,14 +1366,16 @@
     "transcription": "/ˈbreɪk.θruː/",
     "emoji": "🚀",
     "countability": "countable",
-    "synonyms": [
-      "advance",
-      "discovery"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:breakthrough:noun",
+    "synonym_ids": [
+      "en:advance:noun",
+      "en:discovery:noun"
     ],
-    "antonyms": [
-      "setback"
-    ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:setback:noun"
+    ]
   },
   {
     "id": "en:scientific:adjective",
@@ -1324,16 +1384,9 @@
     "form": "adjective",
     "level": "B1",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌsaɪənˈtɪf.ɪk/",
     "emoji": "🔬",
-    "synonyms": [
-      "empirical",
-      "methodical"
-    ],
-    "antonyms": [
-      "unscientific"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1381,6 +1434,15 @@
       "scientific objectivity",
       "scientific research",
       "scientific theory"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:scientific:adjective",
+    "unresolved_antonyms": [
+      "unscientific"
+    ],
+    "synonym_ids": [
+      "en:empirical:adjective",
+      "en:methodical:adjective"
     ]
   },
   {
@@ -1420,13 +1482,9 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈæn.əl.aɪz/",
     "emoji": "🔍",
-    "synonyms": [
-      "examine",
-      "inspect"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1449,6 +1507,12 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:analyze:verb",
+    "synonym_ids": [
+      "en:examine:verb",
+      "en:inspect:verb"
     ]
   },
   {
@@ -1458,15 +1522,11 @@
     "form": "noun",
     "level": "B1",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "analyses",
     "transcription": "/əˈnæl.ə.sɪs/",
     "emoji": "📊",
     "countability": "countable",
-    "synonyms": [
-      "examination",
-      "inspection"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -1531,6 +1591,12 @@
       "statistical analysis",
       "textual analysis",
       "the analysis of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:analysis:noun",
+    "synonym_ids": [
+      "en:examination:noun",
+      "en:inspection:noun"
     ]
   },
   {
@@ -1554,15 +1620,10 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/əˈstrɒn.ə.mi/",
     "emoji": "🔭",
     "countability": "uncountable",
-    "synonyms": [
-      "stargazing",
-      "astrophysics",
-      "space science"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1575,6 +1636,13 @@
         "term": "astronomical",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:astronomy:noun",
+    "unresolved_synonyms": [
+      "stargazing",
+      "astrophysics",
+      "space science"
     ]
   },
   {
@@ -1608,14 +1676,10 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/baɪˈɒl.ə.dʒi/",
     "emoji": "🔬",
     "countability": "uncountable",
-    "synonyms": [
-      "life science",
-      "natural science"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -1632,6 +1696,12 @@
         "term": "biologically",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:biology:noun",
+    "unresolved_synonyms": [
+      "life science",
+      "natural science"
     ]
   },
   {
@@ -1655,16 +1725,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈkem.ɪ.kəl/",
     "emoji": "🧪",
     "countability": "countable",
     "plural_form": "chemicals",
-    "synonyms": [
-      "substance",
-      "compound",
-      "agent"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -1678,6 +1743,13 @@
         "form": "noun",
         "entry": "en:chemist:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:chemical:noun",
+    "synonym_ids": [
+      "en:substance:noun",
+      "en:compound:noun",
+      "en:agent:noun"
     ]
   },
   {
@@ -1690,19 +1762,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkem.ɪ.kəl/",
     "emoji": "🧪",
     "comparative": "more chemical",
     "superlative": "most chemical",
-    "synonyms": [
-      "synthetic",
-      "compounded"
-    ],
-    "antonyms": [
-      "organic",
-      "natural"
-    ],
     "sub_theme": "teachers-scientists",
     "derivatives": [
       {
@@ -1743,6 +1807,18 @@
     },
     "collocations": [
       "chemical reaction"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:chemical:adjective",
+    "unresolved_synonyms": [
+      "compounded"
+    ],
+    "synonym_ids": [
+      "en:synthetic:adjective"
+    ],
+    "antonym_ids": [
+      "en:organic:adjective",
+      "en:natural:adjective"
     ]
   },
   {
@@ -1755,18 +1831,10 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌiː.vəˈluː.ʃən/",
     "emoji": "🧬",
     "countability": "uncountable",
-    "synonyms": [
-      "development",
-      "adaptation",
-      "progression"
-    ],
-    "antonyms": [
-      "stagnation"
-    ],
     "sub_theme": "teachers-scientists",
     "derivatives": [
       {
@@ -1805,6 +1873,16 @@
     },
     "collocations": [
       "the evolution of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:evolution:noun",
+    "synonym_ids": [
+      "en:development:noun",
+      "en:adaptation:noun",
+      "en:progression:noun"
+    ],
+    "antonym_ids": [
+      "en:stagnation:noun"
     ]
   },
   {
@@ -1840,14 +1918,10 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡræv.ə.ti/",
     "emoji": "🍏",
     "countability": "uncountable",
-    "synonyms": [
-      "gravitational pull",
-      "attraction"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -1861,6 +1935,14 @@
         "form": "verb",
         "entry": "en:gravitate:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:gravity:noun",
+    "unresolved_synonyms": [
+      "gravitational pull"
+    ],
+    "synonym_ids": [
+      "en:attraction:noun"
     ]
   },
   {
@@ -1884,16 +1966,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈmeʒ.ə.mənt/",
     "emoji": "📏",
     "countability": "countable",
     "plural_form": "measurements",
-    "synonyms": [
-      "dimension",
-      "extent",
-      "size"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -1906,6 +1983,13 @@
         "term": "measurable",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:measurement:noun",
+    "synonym_ids": [
+      "en:dimension:noun",
+      "en:extent:noun",
+      "en:size:noun"
     ]
   },
   {
@@ -1929,15 +2013,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɒl.ɪ.kjuːl/",
     "emoji": "⚛️",
     "countability": "countable",
     "plural_form": "molecules",
-    "synonyms": [
-      "particle",
-      "atom cluster"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -1945,6 +2025,14 @@
         "term": "molecular",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:molecule:noun",
+    "unresolved_synonyms": [
+      "atom cluster"
+    ],
+    "synonym_ids": [
+      "en:particle:noun"
     ]
   },
   {
@@ -1969,16 +2057,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈjuː.nɪ.vɜːs/",
     "emoji": "🌌",
     "countability": "countable",
     "plural_form": "universes",
-    "synonyms": [
-      "cosmos",
-      "creation",
-      "firmament"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1990,6 +2073,15 @@
         "term": "universally",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:universe:noun",
+    "unresolved_synonyms": [
+      "firmament"
+    ],
+    "synonym_ids": [
+      "en:cosmos:noun",
+      "en:creation:noun"
     ]
   },
   {
@@ -2011,11 +2103,13 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/baɪˈpedəlɪzəm/",
     "emoji": "🦵",
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:bipedalism:noun"
   },
   {
     "id": "en:caloric-expenditure:noun",
@@ -2036,13 +2130,14 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kəˈlɒrɪk ɛkˈspɛndɪtʃə/",
     "emoji": "🔥",
     "no_antonym": true,
     "countability": "uncountable",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:caloric-expenditure:noun"
   },
   {
     "id": "en:clone:noun",
@@ -2063,18 +2158,20 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/kloʊn/",
     "transcription_variants": {
       "uk": "/kləʊn/"
     },
     "emoji": "🧬",
-    "synonyms": [
-      "knockoff"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "clones"
+    "plural_form": "clones",
+    "pos": "noun",
+    "sense_group": "en:clone:noun",
+    "unresolved_synonyms": [
+      "knockoff"
+    ]
   },
   {
     "id": "en:cloning:noun",
@@ -2095,14 +2192,16 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkloʊnɪŋ/",
     "emoji": "🧬",
-    "synonyms": [
-      "clone"
-    ],
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:cloning:noun",
+    "synonym_ids": [
+      "en:clone:noun"
+    ]
   },
   {
     "id": "en:concrete:adjective",
@@ -2123,7 +2222,7 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒnkriːt/",
     "transcription_variants": {
       "us": "/ˌkɑnˈkrit/"
@@ -2135,7 +2234,9 @@
         "term": "concreteness",
         "form": "noun"
       }
-    ]
+    ],
+    "pos": "adjective",
+    "sense_group": "en:concrete:adjective"
   },
   {
     "id": "en:coordinated:adjective",
@@ -2156,13 +2257,15 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/koʊˈɔrdəneɪtɪd/",
     "emoji": "🤸",
-    "synonyms": [
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:coordinated:adjective",
+    "unresolved_synonyms": [
       "co-ordinated"
-    ],
-    "no_antonym": true
+    ]
   },
   {
     "id": "en:deterioration:noun",
@@ -2183,17 +2286,12 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/dɪˌtɪərɪəˈreɪʃən/",
     "transcription_variants": {
       "us": "/dɪˌtɪr.i.əˈreɪ.ʃən/"
     },
     "emoji": "📉",
-    "synonyms": [
-      "decline in quality",
-      "declension",
-      "worsening"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -2202,6 +2300,13 @@
         "form": "verb",
         "entry": "en:deteriorate:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:deterioration:noun",
+    "unresolved_synonyms": [
+      "decline in quality",
+      "declension",
+      "worsening"
     ]
   },
   {
@@ -2223,15 +2328,17 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/dɛksˈtɛrɪti/",
     "emoji": "🤹",
-    "synonyms": [
+    "no_antonym": true,
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:dexterity:noun",
+    "unresolved_synonyms": [
       "manual dexterity",
       "sleight"
-    ],
-    "no_antonym": true,
-    "countability": "uncountable"
+    ]
   },
   {
     "id": "en:dominance:noun",
@@ -2241,17 +2348,12 @@
     "level": "B1",
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɒmɪnəns/",
     "transcription_variants": {
       "us": "/ˈdɑmɪnəns/"
     },
     "emoji": "👑",
-    "synonyms": [
-      "authority",
-      "authorization",
-      "authorisation"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -2279,6 +2381,15 @@
     },
     "collocations": [
       "male dominance"
+    ],
+    "pos": "noun",
+    "sense_group": "en:dominance:noun",
+    "unresolved_synonyms": [
+      "authorization",
+      "authorisation"
+    ],
+    "synonym_ids": [
+      "en:authority:noun"
     ]
   },
   {
@@ -2300,15 +2411,12 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈeldə/",
     "transcription_variants": {
       "uk": "/ˈɛldə/"
     },
     "emoji": "👴",
-    "synonyms": [
-      "senior"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "elders",
@@ -2317,6 +2425,11 @@
         "term": "eldership",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:elder:noun",
+    "synonym_ids": [
+      "en:senior:noun"
     ]
   },
   {
@@ -2338,14 +2451,15 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌiː.vəˈljuː.ʃən.ri ˈmaɪlˌstoʊn/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "evolutionary milestones",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:evolutionary-milestone:noun"
   },
   {
     "id": "en:grip:verb",
@@ -2366,17 +2480,19 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈgrɪp/",
     "emoji": "✊",
-    "synonyms": [
-      "bobby pin",
-      "hairgrip"
-    ],
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:grip:verb",
+    "unresolved_synonyms": [
+      "bobby pin",
+      "hairgrip"
     ]
   },
   {
@@ -2398,12 +2514,9 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈhændɪdnəs/",
     "emoji": "🤚",
-    "synonyms": [
-      "laterality"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -2411,6 +2524,11 @@
         "term": "handed",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:handedness:noun",
+    "unresolved_synonyms": [
+      "laterality"
     ]
   },
   {
@@ -2432,12 +2550,14 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɒmɪnɪn/",
     "emoji": "🦴",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "hominins"
+    "plural_form": "hominins",
+    "pos": "noun",
+    "sense_group": "en:hominin:noun"
   },
   {
     "id": "en:induce:verb",
@@ -2458,15 +2578,12 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈduːs/",
     "transcription_variants": {
       "uk": "/ɪnˈdjuːs/"
     },
     "emoji": "🧲",
-    "synonyms": [
-      "bring on"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -2487,6 +2604,11 @@
     "valency": [
       "sth",
       "sb to do sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:induce:verb",
+    "synonym_ids": [
+      "en:bring-on:phrasal_verb"
     ]
   },
   {
@@ -2508,17 +2630,20 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.təˈpɜː.sə.nəl ˈkɛm.ɪ.stri/",
     "emoji": "💞",
-    "synonyms": [
-      "chemistry",
-      "alchemy"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:interpersonal-chemistry:noun",
+    "unresolved_synonyms": [
+      "alchemy"
+    ],
+    "synonym_ids": [
+      "en:chemistry:noun"
+    ]
   },
   {
     "id": "en:invertebrate:noun",
@@ -2539,17 +2664,19 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈvəːtɪbrət/",
     "emoji": "🐛",
-    "synonyms": [
+    "countability": "countable",
+    "plural_form": "invertebrates",
+    "pos": "noun",
+    "sense_group": "en:invertebrate:noun",
+    "unresolved_synonyms": [
       "spineless"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "vertebrate"
-    ],
-    "countability": "countable",
-    "plural_form": "invertebrates"
+    ]
   },
   {
     "id": "en:locomotion:noun",
@@ -2570,15 +2697,12 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ləʊ.kəˈməʊ.ʃən/",
     "transcription_variants": {
       "us": "/ˌloʊ.kəˈmoʊ.ʃən/"
     },
     "emoji": "🚶",
-    "synonyms": [
-      "travel"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -2590,6 +2714,11 @@
         "term": "locomotive",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:locomotion:noun",
+    "synonym_ids": [
+      "en:travel:noun"
     ]
   },
   {
@@ -2611,17 +2740,19 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/lɒnˈdʒɛv.ɪ.ti/",
     "transcription_variants": {
       "us": "/lɔnˈdʒɛv.ə.ti/"
     },
     "emoji": "🕰️",
-    "synonyms": [
-      "seniority"
-    ],
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:longevity:noun",
+    "unresolved_synonyms": [
+      "seniority"
+    ]
   },
   {
     "id": "en:neurogenesis:noun",
@@ -2642,11 +2773,13 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌnjʊərəʊˈdʒenəsɪs/",
     "emoji": "🧠",
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:neurogenesis:noun"
   },
   {
     "id": "en:offspring:noun",
@@ -2667,18 +2800,22 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈɒfsprɪŋ/",
     "transcription_variants": {
       "us": "/ˈɔfsprɪŋ/"
     },
     "emoji": "🐣",
-    "synonyms": [
-      "progeny",
-      "issue"
-    ],
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:offspring:noun",
+    "unresolved_synonyms": [
+      "progeny"
+    ],
+    "synonym_ids": [
+      "en:issue:noun"
+    ]
   },
   {
     "id": "en:particulate:adjective",
@@ -2699,13 +2836,15 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/pɑːˈtɪk.jʊ.lɪt/",
     "transcription_variants": {
       "us": "/pɑrˈtɪk.jə.lət/"
     },
     "no_emoji": true,
-    "antonyms": [
+    "pos": "adjective",
+    "sense_group": "en:particulate:adjective",
+    "unresolved_antonyms": [
       "nonparticulate"
     ]
   },
@@ -2728,21 +2867,23 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/plæˈstɪsəti/",
     "emoji": "🧠",
-    "synonyms": [
-      "malleability"
-    ],
-    "antonyms": [
-      "unmalleability"
-    ],
     "countability": "uncountable",
     "derivatives": [
       {
         "term": "plastic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:plasticity:noun",
+    "unresolved_antonyms": [
+      "unmalleability"
+    ],
+    "synonym_ids": [
+      "en:malleability:noun"
     ]
   },
   {
@@ -2753,16 +2894,12 @@
     "level": "B1",
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈprɛʃə/",
     "transcription_variants": {
       "us": "/ˈprɛʃɚ/"
     },
     "emoji": "⏱️",
-    "synonyms": [
-      "pressure level",
-      "force per unit area"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -2786,6 +2923,12 @@
     "collocations": [
       "increased pressure",
       "increasing pressure"
+    ],
+    "pos": "noun",
+    "sense_group": "en:pressure:noun",
+    "unresolved_synonyms": [
+      "pressure level",
+      "force per unit area"
     ]
   },
   {
@@ -2807,7 +2950,7 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈpraɪmeɪt/",
     "emoji": "🐒",
     "no_antonym": true,
@@ -2818,7 +2961,9 @@
         "term": "primateship",
         "form": "noun"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:primate:noun"
   },
   {
     "id": "en:protection:noun",
@@ -2839,7 +2984,7 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/prəˈtɛkʃən/",
     "emoji": "🛡️",
     "no_antonym": true,
@@ -2858,7 +3003,9 @@
         "term": "protector",
         "form": "noun"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:protection:noun"
   },
   {
     "id": "en:retention:noun",
@@ -2879,13 +3026,9 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈtɛnʃən/",
     "emoji": "🧠",
-    "synonyms": [
-      "keeping",
-      "holding"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -2898,6 +3041,12 @@
         "form": "verb",
         "entry": "en:retain:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:retention:noun",
+    "unresolved_synonyms": [
+      "keeping",
+      "holding"
     ]
   },
   {
@@ -2919,13 +3068,15 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɛd.ən.tɛr.i/",
     "transcription_variants": {
       "uk": "/ˈsɛd.ən.tə.ri/"
     },
     "emoji": "🪑",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:sedentary:adjective"
   },
   {
     "id": "en:sense-of-purpose:noun",
@@ -2946,18 +3097,19 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sɛns ɒv ˈpɜː.pəs/",
     "emoji": "🧭",
-    "synonyms": [
-      "purposefulness"
-    ],
-    "antonyms": [
-      "purposelessness"
-    ],
     "countability": "uncountable",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sense-of-purpose:noun",
+    "unresolved_synonyms": [
+      "purposefulness"
+    ],
+    "unresolved_antonyms": [
+      "purposelessness"
+    ]
   },
   {
     "id": "en:sensitivity:noun",
@@ -2978,16 +3130,12 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌsɛn.sɪˈtɪv.ɪ.ti/",
     "transcription_variants": {
       "us": "/ˌsɛn.səˈtɪv.ə.ti/"
     },
     "emoji": "🌡️",
-    "synonyms": [
-      "sensitiveness",
-      "sensibility"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -3001,6 +3149,12 @@
         "form": "adjective",
         "entry": "en:sensitive:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:sensitivity:noun",
+    "unresolved_synonyms": [
+      "sensitiveness",
+      "sensibility"
     ]
   },
   {
@@ -3022,12 +3176,9 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈʃrɪŋkɪdʒ/",
     "emoji": "📉",
-    "synonyms": [
-      "shrinking"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -3035,6 +3186,11 @@
         "term": "shrink",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:shrinkage:noun",
+    "unresolved_synonyms": [
+      "shrinking"
     ]
   },
   {
@@ -3056,21 +3212,12 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɔftnəs/",
     "transcription_variants": {
       "uk": "/ˈsɒftnəs/"
     },
     "emoji": "🪶",
-    "synonyms": [
-      "indistinctness",
-      "blurriness",
-      "fogginess"
-    ],
-    "antonyms": [
-      "distinctness",
-      "sharpness"
-    ],
     "countability": "uncountable",
     "derivatives": [
       {
@@ -3078,6 +3225,17 @@
         "form": "adjective",
         "entry": "en:soft:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:softness:noun",
+    "unresolved_synonyms": [
+      "indistinctness",
+      "blurriness",
+      "fogginess"
+    ],
+    "unresolved_antonyms": [
+      "distinctness",
+      "sharpness"
     ]
   },
   {
@@ -3088,7 +3246,7 @@
     "level": "B1",
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈstrʌktʃə/",
     "transcription_variants": {
       "us": "/ˈstrʌktʃɚ/"
@@ -3123,7 +3281,9 @@
       "existing structure",
       "hierarchical structure",
       "overall structure"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:structure:noun"
   },
   {
     "id": "en:survival:noun",
@@ -3144,17 +3304,12 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/səˈvaɪ.vəl/",
     "transcription_variants": {
       "us": "/sɚˈvaɪ.vəl/"
     },
     "emoji": "🏕️",
-    "synonyms": [
-      "survival of the fittest",
-      "natural selection",
-      "selection"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -3168,6 +3323,15 @@
         "form": "noun",
         "entry": "en:survivor:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:survival:noun",
+    "unresolved_synonyms": [
+      "survival of the fittest",
+      "natural selection"
+    ],
+    "synonym_ids": [
+      "en:selection:noun"
     ]
   },
   {
@@ -3189,12 +3353,14 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/treɪt/",
     "emoji": "🧬",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "traits"
+    "plural_form": "traits",
+    "pos": "noun",
+    "sense_group": "en:trait:noun"
   },
   {
     "id": "en:vocal:adjective",
@@ -3215,20 +3381,22 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈvəʊ.kəl/",
     "transcription_variants": {
       "us": "/ˈvoʊ.kəl/"
     },
     "emoji": "🎤",
-    "antonyms": [
-      "instrumental"
-    ],
     "derivatives": [
       {
         "term": "vocalize",
         "form": "verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:vocal:adjective",
+    "antonym_ids": [
+      "en:instrumental:adjective"
     ]
   },
   {
@@ -3250,14 +3418,9 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/vəʊkəlʌɪˈzeɪʃən/",
     "emoji": "🗣️",
-    "synonyms": [
-      "voice",
-      "vocalisation",
-      "vocalism"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "vocalizations",
@@ -3270,6 +3433,15 @@
         "term": "vocalise",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:vocalization:noun",
+    "unresolved_synonyms": [
+      "vocalisation",
+      "vocalism"
+    ],
+    "synonym_ids": [
+      "en:voice:noun"
     ]
   },
   {
@@ -3291,18 +3463,20 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌvɒljʊˈmetrɪk/",
     "emoji": "📦",
-    "synonyms": [
-      "volumetrical"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
         "term": "volumeter",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:volumetric:adjective",
+    "unresolved_synonyms": [
+      "volumetrical"
     ]
   },
   {
@@ -3329,15 +3503,16 @@
     "sub_theme": "general",
     "transcription": "/speɪs/",
     "emoji": "🚀",
-    "synonyms": [
-      "outer space",
-      "the universe"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
-    "updated": "2026-12-05",
-    "sense_group": "en:space",
-    "sense_index": 3
+    "updated": "2026-12-11",
+    "sense_group": "en:space:noun",
+    "sense_index": 3,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "outer space",
+      "the universe"
+    ]
   },
   {
     "id": "en:insecurity:noun",
@@ -3368,16 +3543,9 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.sɪˈkjʊə.rə.ti/",
     "emoji": "😟",
-    "synonyms": [
-      "anxiety",
-      "self-doubt"
-    ],
-    "antonyms": [
-      "confidence"
-    ],
     "countability": "uncountable",
     "sub_theme": "biology",
     "derivatives": [
@@ -3395,6 +3563,15 @@
         "form": "noun",
         "entry": "en:security:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:insecurity:noun",
+    "synonym_ids": [
+      "en:anxiety:noun",
+      "en:self-doubt:noun"
+    ],
+    "antonym_ids": [
+      "en:confidence:noun"
     ]
   },
   {
@@ -3426,18 +3603,20 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɪlˌpaʊ.ər/",
     "emoji": "🧠",
-    "synonyms": [
-      "determination",
-      "resolve"
-    ],
-    "antonyms": [
+    "countability": "uncountable",
+    "sub_theme": "biology",
+    "pos": "noun",
+    "sense_group": "en:willpower:noun",
+    "unresolved_antonyms": [
       "indecision"
     ],
-    "countability": "uncountable",
-    "sub_theme": "biology"
+    "synonym_ids": [
+      "en:determination:noun",
+      "en:resolve:verb"
+    ]
   },
   {
     "id": "en:atom:noun",
@@ -3457,7 +3636,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "plural_form": "atoms",
     "tags": [
       "spoken"
@@ -3470,7 +3649,9 @@
     "no_emoji": true,
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:atom:noun"
   },
   {
     "id": "en:steel:noun",
@@ -3490,7 +3671,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3498,7 +3679,9 @@
     "no_antonym": true,
     "no_emoji": true,
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:steel:noun"
   },
   {
     "id": "en:lab:noun",
@@ -3518,7 +3701,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3528,7 +3711,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:lab:noun"
   },
   {
     "id": "en:ray:noun",
@@ -3549,14 +3734,15 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/reɪ/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "rays"
+    "plural_form": "rays",
+    "sense_group": "en:ray:noun"
   },
   {
     "id": "en:purify:verb",
@@ -3577,7 +3763,7 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpjʊəɹɪfaɪ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3589,7 +3775,8 @@
     ],
     "related_forms": [
       "to purify"
-    ]
+    ],
+    "sense_group": "en:purify:verb"
   },
   {
     "id": "en:experiment:verb",
@@ -3610,7 +3797,7 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈspɛɹ.ə.mɛnt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3622,7 +3809,8 @@
     ],
     "related_forms": [
       "to experiment"
-    ]
+    ],
+    "sense_group": "en:experiment:verb"
   },
   {
     "id": "en:electron:noun",
@@ -3632,7 +3820,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈlek.trɒn/",
     "emoji": "⚛️",
     "no_antonym": true,
@@ -3650,7 +3838,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:electron:noun"
   },
   {
     "id": "en:nucleus:noun",
@@ -3660,7 +3850,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈnjuː.kli.əs/",
     "emoji": "⚛️",
     "no_antonym": true,
@@ -3678,7 +3868,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:nucleus:noun"
   },
   {
     "id": "en:oxygen:noun",
@@ -3688,7 +3880,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɒk.sɪ.dʒən/",
     "emoji": "🫧",
     "no_antonym": true,
@@ -3704,7 +3896,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:oxygen:noun"
   },
   {
     "id": "en:finding:noun",
@@ -3714,7 +3908,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfaɪn.dɪŋ/",
     "emoji": "🔍",
     "no_antonym": true,
@@ -3732,7 +3926,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:finding:noun"
   },
   {
     "id": "en:genetics:noun",
@@ -3742,7 +3938,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dʒəˈnet.ɪks/",
     "emoji": "🧬",
     "no_antonym": true,
@@ -3758,7 +3954,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:genetics:noun"
   },
   {
     "id": "en:biochemistry:noun",
@@ -3768,7 +3966,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌbaɪ.əʊˈkem.ɪ.stri/",
     "emoji": "🧪",
     "no_antonym": true,
@@ -3784,7 +3982,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:biochemistry:noun"
   },
   {
     "id": "en:geology:noun",
@@ -3794,7 +3994,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dʒiˈɒl.ə.dʒi/",
     "emoji": "🪨",
     "no_antonym": true,
@@ -3810,7 +4010,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:geology:noun"
   },
   {
     "id": "en:moisture:noun",
@@ -3820,7 +4022,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɔɪs.tʃə/",
     "emoji": "💧",
     "no_antonym": true,
@@ -3836,7 +4038,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:moisture:noun"
   },
   {
     "id": "en:tissue:noun",
@@ -3846,7 +4050,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtɪʃ.uː/",
     "emoji": "🧫",
     "no_antonym": true,
@@ -3862,7 +4066,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:tissue:noun"
   },
   {
     "id": "en:compound:noun",
@@ -3872,7 +4078,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒm.paʊnd/",
     "emoji": "🧪",
     "no_antonym": true,
@@ -3890,7 +4096,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:compound:noun"
   },
   {
     "id": "en:orbit:noun",
@@ -3900,7 +4108,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɔː.bɪt/",
     "emoji": "🛰️",
     "no_antonym": true,
@@ -3918,7 +4126,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:orbit:noun"
   },
   {
     "id": "en:steam:noun",
@@ -3928,7 +4138,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/stiːm/",
     "emoji": "♨️",
     "no_antonym": true,
@@ -3944,6 +4154,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:steam:noun"
   }
 ]

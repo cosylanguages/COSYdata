@@ -17,7 +17,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -41,7 +41,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “garbage”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:rubbish:noun"
   },
   {
     "id": "en:garbage:noun",
@@ -61,7 +63,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -88,7 +90,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “rubbish”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:garbage:noun"
   },
   {
     "id": "en:dust:verb",
@@ -113,7 +117,7 @@
     "emoji": "🧹",
     "no_antonym": true,
     "sub_theme": "chores",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "secondary_themes": [
       "housing/chores",
       "general"
@@ -126,7 +130,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:dust:verb"
   },
   {
     "id": "en:iron:verb",
@@ -151,7 +157,7 @@
     "emoji": "👔",
     "no_antonym": true,
     "sub_theme": "chores",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "secondary_themes": [
       "housing/chores",
       "general"
@@ -163,7 +169,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:iron:verb"
   },
   {
     "id": "en:wipe:verb",
@@ -188,7 +196,7 @@
     "emoji": "🧻",
     "no_antonym": true,
     "sub_theme": "chores",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "secondary_themes": [
       "housing/chores",
       "general"
@@ -201,7 +209,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:wipe:verb"
   },
   {
     "id": "en:move-in:verb",
@@ -241,13 +251,15 @@
     "transcription": "/muːv ɪn/",
     "emoji": "📦",
     "no_antonym": true,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
     "valency": [
       "in a place"
-    ]
+    ],
+    "sense_group": "en:move-in:verb",
+    "sense_index": 2
   },
   {
     "id": "en:move-out:verb",
@@ -282,13 +294,15 @@
     "transcription": "/muːv aʊt/",
     "emoji": "🚛",
     "no_antonym": true,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
     "valency": [
       "in a place"
-    ]
+    ],
+    "sense_group": "en:move-out:verb",
+    "sense_index": 2
   },
   {
     "id": "en:tidy-up:verb",
@@ -324,13 +338,14 @@
     "transcription": "/ˈtaɪ.di ʌp/",
     "emoji": "🧹",
     "no_antonym": true,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "verb",
     "transitivity": "transitive",
     "unit_type": "collocation",
     "valency": [
       "sth"
-    ]
+    ],
+    "sense_group": "en:tidy-up:verb"
   },
   {
     "id": "en:sit-on:verb",
@@ -366,13 +381,14 @@
     "transcription": "/sɪt ɒn/",
     "emoji": "🪑",
     "no_antonym": true,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "verb",
     "transitivity": "prepositional",
     "unit_type": "collocation",
     "valency": [
       "on sb/sth"
-    ]
+    ],
+    "sense_group": "en:sit-on:verb"
   },
   {
     "id": "en:put-in:verb",
@@ -412,13 +428,14 @@
     "transcription": "/pʊt ɪn/",
     "emoji": "📥",
     "no_antonym": true,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "verb",
     "transitivity": "transitive",
     "unit_type": "collocation",
     "valency": [
       "sth"
-    ]
+    ],
+    "sense_group": "en:put-in:verb"
   },
   {
     "id": "en:story-floor:noun",
@@ -444,13 +461,9 @@
     "sub_theme": "building_types",
     "transcription": "/ˈstɔː.ri/",
     "emoji": "🏢",
-    "synonyms": [
-      "floor",
-      "level"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "stories",
     "region": [
@@ -463,8 +476,15 @@
     "regional_notes": {
       "UK": "In the UK, the usual word is “storey”."
     },
-    "sense_group": "en:story",
-    "sense_index": 2
+    "sense_group": "en:story:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "floor"
+    ],
+    "synonym_ids": [
+      "en:level:noun"
+    ]
   },
   {
     "id": "en:storey:noun",
@@ -493,13 +513,9 @@
       "us": "/ˈstɔːr.i/"
     },
     "emoji": "🏢",
-    "synonyms": [
-      "floor",
-      "level"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "storeys",
     "region": [
@@ -512,8 +528,15 @@
     "regional_notes": {
       "US": "In the US, the usual word is “story”."
     },
-    "sense_group": "en:storey",
-    "sense_index": 1
+    "sense_group": "en:storey:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "floor"
+    ],
+    "synonym_ids": [
+      "en:level:noun"
+    ]
   },
   {
     "id": "en:floor-level:noun",
@@ -539,17 +562,20 @@
     "sub_theme": "rooms_spaces",
     "transcription": "/flɔːr/",
     "emoji": "🏬",
-    "synonyms": [
-      "level",
-      "story"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "floors",
-    "sense_group": "en:floor",
-    "sense_index": 2
+    "sense_group": "en:floor:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "story"
+    ],
+    "synonym_ids": [
+      "en:level:noun"
+    ]
   },
   {
     "id": "en:bin-bag:noun",
@@ -572,7 +598,7 @@
     },
     "theme": "housing",
     "sub_theme": "chores",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -588,7 +614,8 @@
       "US": "In American English, the usual word is “trash bag”."
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:bin-bag:noun"
   },
   {
     "id": "en:trash-bag:noun",
@@ -611,7 +638,7 @@
     },
     "theme": "housing",
     "sub_theme": "chores",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -627,7 +654,8 @@
       "UK": "In British English, the usual word is “bin bag”."
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:trash-bag:noun"
   },
   {
     "id": "en:washing-up:noun",
@@ -637,7 +665,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌwɒʃ.ɪŋˈʌp/",
     "emoji": "🍽️",
     "no_antonym": true,
@@ -653,7 +681,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:washing-up:noun"
   },
   {
     "id": "en:sitting-room:noun",
@@ -663,7 +693,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪt.ɪŋ ˌruːm/",
     "emoji": "🛋️",
     "no_antonym": true,
@@ -681,6 +711,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:sitting-room:noun"
   }
 ]

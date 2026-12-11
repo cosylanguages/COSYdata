@@ -21,9 +21,11 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:talk:verb",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "es:conversar:verb"
   },
   {
     "id": "es:contar:verb",
@@ -47,7 +49,7 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "concept": "en:tell:verb",
     "transitivity": "ditransitive",
     "valency": [
@@ -59,7 +61,9 @@
     ],
     "related_forms": [
       "COSYtools:es-regimen:contar"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "es:contar:verb"
   },
   {
     "id": "es:adios:interjection",
@@ -83,11 +87,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "es:adiós:interjection"
   },
   {
     "id": "es:bienvenido:interjection",
@@ -111,11 +116,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "es:bienvenido:interjection"
   },
   {
     "id": "es:fiesta:noun",
@@ -136,14 +142,16 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfjes.ta/",
     "emoji": "🎉",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
-    "plural_form": "fiestas"
+    "plural_form": "fiestas",
+    "pos": "noun",
+    "sense_group": "es:fiesta:noun"
   },
   {
     "id": "es:gracias:interjection",
@@ -167,11 +175,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "es:gracias:interjection"
   },
   {
     "id": "es:hola:interjection",
@@ -195,11 +204,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "es:hola:interjection"
   },
   {
     "id": "es:ordenador:noun",
@@ -220,7 +230,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/or.ðe.na.ˈðor/",
     "emoji": "💻",
     "no_antonym": true,
@@ -237,7 +247,9 @@
     ],
     "regional_notes": {
       "LATAM": "En Latinoamérica, la palabra habitual es «computadora»."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "es:ordenador:noun"
   },
   {
     "id": "es:computadora:noun",
@@ -260,7 +272,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
@@ -275,7 +287,9 @@
     ],
     "regional_notes": {
       "ES": "En España, la palabra habitual es «ordenador»."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "es:computadora:noun"
   },
   {
     "id": "es:perdon:interjection",
@@ -299,11 +313,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "es:perdón:interjection"
   },
   {
     "id": "es:por-favor:phrase",
@@ -326,11 +341,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "es:por-favor:interjection"
   },
   {
     "id": "es:regalo:noun",
@@ -353,12 +369,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "el",
     "gender": "masculine",
-    "plural_form": "regalos"
+    "plural_form": "regalos",
+    "pos": "noun",
+    "sense_group": "es:regalo:noun"
   },
   {
     "id": "es:no-estar-de-acuerdo:phrase",
@@ -369,9 +387,6 @@
     "introduced_at": "A1",
     "transcription": "/no esˈtaɾ ðe aˈkweɾðo/",
     "emoji": "🙅",
-    "antonyms": [
-      "estar de acuerdo"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -384,10 +399,14 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "concept": "en:disagree:verb",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "es:no-estar-de-acuerdo:verb",
+    "antonym_ids": [
+      "es:estar-de-acuerdo:verb"
+    ]
   },
   {
     "id": "es:pregunta:noun",
@@ -410,7 +429,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
@@ -423,7 +442,9 @@
     "plural_form": "preguntas",
     "related_forms": [
       "COSYtools:es-regimen:pregunta"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "es:pregunta:noun"
   },
   {
     "id": "es:oh:interjection",
@@ -450,8 +471,9 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "es:oh:interjection"
   },
   {
     "id": "es:ah:interjection",
@@ -478,8 +500,9 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "es:ah:interjection"
   },
   {
     "id": "es:ay:interjection",
@@ -506,8 +529,9 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "es:ay:interjection"
   },
   {
     "id": "es:uy:interjection",
@@ -534,8 +558,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "es:uy:interjection"
   },
   {
     "id": "es:guau:interjection",
@@ -562,8 +587,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "es:guau:interjection"
   },
   {
     "id": "es:bravo:interjection",
@@ -590,8 +616,9 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "es:bravo:interjection"
   },
   {
     "id": "es:television:noun",
@@ -614,11 +641,13 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
-    "plural_form": "televisiones"
+    "plural_form": "televisiones",
+    "pos": "noun",
+    "sense_group": "es:televisión:noun"
   }
 ]

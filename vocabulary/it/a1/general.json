@@ -20,11 +20,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "traslocare"
+    "sense_group": "it:abitare:verb",
+    "antonym_ids": [
+      "it:traslocare:verb"
     ]
   },
   {
@@ -48,10 +49,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
+    "sense_group": "it:accompagnare:verb",
+    "unresolved_antonyms": [
       "abbandonare"
     ]
   },
@@ -77,13 +79,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:adatto:adjective",
+    "unresolved_synonyms": [
       "idoneo a",
       "adeguato a"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "inadatto a",
       "inidoneo a"
     ]
@@ -116,7 +119,9 @@
           "Bello è un aggettivo qualificativo."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:aggettivo:noun"
   },
   {
     "id": "it:aiuto:noun",
@@ -137,7 +142,7 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -147,7 +152,9 @@
     "countability": "countable",
     "plural_form": "aiuti",
     "no_antonym": true,
-    "emoji": "🤝"
+    "emoji": "🤝",
+    "pos": "noun",
+    "sense_group": "it:aiuto:noun"
   },
   {
     "id": "it:amore:noun",
@@ -168,12 +175,9 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/aˈmoː.re/",
     "emoji": "❤️",
-    "antonyms": [
-      "odio"
-    ],
     "article": "l'",
     "gender": "masculine",
     "countability": "countable",
@@ -182,6 +186,11 @@
       "vero amore",
       "per amore",
       "storia d'amore"
+    ],
+    "pos": "noun",
+    "sense_group": "it:amore:noun",
+    "antonym_ids": [
+      "it:odio:noun"
     ]
   },
   {
@@ -204,14 +213,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "l'",
     "countability": "countable",
     "plural_form": "attenzioni",
-    "transcription": "/attenˈtsjone/"
+    "transcription": "/attenˈtsjone/",
+    "pos": "noun",
+    "sense_group": "it:attenzione:noun"
   },
   {
     "id": "it:attraversare:verb",
@@ -232,13 +243,14 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "transitive",
-    "transcription": "/attraverˈsare/"
+    "transcription": "/attraverˈsare/",
+    "sense_group": "it:attraversare:verb"
   },
   {
     "id": "it:avverbio:noun",
@@ -268,7 +280,9 @@
           "Bene è un avverbio di modo."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:avverbio:noun"
   },
   {
     "id": "it:battere:verb",
@@ -291,10 +305,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
+    "sense_group": "it:battere:verb",
+    "unresolved_antonyms": [
       "accarezzare"
     ]
   },
@@ -318,14 +333,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
     "plural_form": "bisogni",
-    "transcription": "/biˈzoɲɲo/"
+    "transcription": "/biˈzoɲɲo/",
+    "pos": "noun",
+    "sense_group": "it:bisogno:noun"
   },
   {
     "id": "it:cognome:noun",
@@ -355,7 +372,9 @@
           "Scrivo il mio cognome sul modulo."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:cognome:noun"
   },
   {
     "id": "it:colore:noun",
@@ -376,14 +395,16 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/koˈloː.re/",
     "emoji": "🎨",
     "no_antonym": true,
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "colori"
+    "plural_form": "colori",
+    "pos": "noun",
+    "sense_group": "it:colore:noun"
   },
   {
     "id": "it:compleanno:noun",
@@ -413,7 +434,9 @@
           "Oggi è il mio compleanno."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:compleanno:noun"
   },
   {
     "id": "it:computer-portatile:noun",
@@ -434,7 +457,7 @@
     },
     "theme": "technology",
     "sub_theme": "devices_hardware",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/komˈpjuter porˈtatile/",
     "emoji": "💻",
     "article": "il",
@@ -443,7 +466,8 @@
     "plural_form": "computer portatili",
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:computer-portatile:noun"
   },
   {
     "id": "it:contento:adjective",
@@ -467,13 +491,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:contento:adjective",
+    "unresolved_synonyms": [
       "felice di",
       "soddisfatto di"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "scontento di",
       "triste per"
     ]
@@ -498,14 +523,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "cure",
-    "transcription": "/ˈkura/"
+    "transcription": "/ˈkura/",
+    "pos": "noun",
+    "sense_group": "it:cura:noun"
   },
   {
     "id": "it:data-di-nascita:noun",
@@ -537,7 +564,8 @@
       }
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:data-di-nascita:noun"
   },
   {
     "id": "it:detestare:verb",
@@ -560,12 +588,13 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "amare",
-      "adorare"
+    "sense_group": "it:detestare:verb",
+    "antonym_ids": [
+      "it:amare:verb",
+      "it:adorare:verb"
     ]
   },
   {
@@ -588,14 +617,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "l'",
     "countability": "countable",
     "plural_form": "entrate",
-    "transcription": "/enˈtrata/"
+    "transcription": "/enˈtrata/",
+    "pos": "noun",
+    "sense_group": "it:entrata:noun"
   },
   {
     "id": "it:eta:noun",
@@ -624,7 +655,9 @@
           "Che età hai?"
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:età:noun"
   },
   {
     "id": "it:fame:noun",
@@ -646,13 +679,15 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "transcription": "/ˈfame/"
+    "transcription": "/ˈfame/",
+    "pos": "noun",
+    "sense_group": "it:fame:noun"
   },
   {
     "id": "it:farsi-la-barba:verb",
@@ -674,13 +709,14 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "collocation",
     "transitivity": "intransitive",
-    "transcription": "/ˈfarsi la ˈbarba/"
+    "transcription": "/ˈfarsi la ˈbarba/",
+    "sense_group": "it:farsi-la-barba:verb"
   },
   {
     "id": "it:femminile:noun",
@@ -697,9 +733,6 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "femminili",
-    "antonyms": [
-      "maschile"
-    ],
     "language": "it",
     "cefr_views": {
       "A1": {
@@ -711,7 +744,12 @@
           "Casa è un sostantivo femminile."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:femminile:noun",
+    "antonym_ids": [
+      "it:maschile:noun"
+    ]
   },
   {
     "id": "it:festa:noun",
@@ -732,14 +770,16 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɛs.ta/",
     "emoji": "🎉",
     "no_antonym": true,
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
-    "plural_form": "feste"
+    "plural_form": "feste",
+    "pos": "noun",
+    "sense_group": "it:festa:noun"
   },
   {
     "id": "it:film:noun",
@@ -761,12 +801,14 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎬",
     "no_antonym": true,
     "article": "il",
     "gender": "masculine",
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "it:film:noun"
   },
   {
     "id": "it:fine:noun",
@@ -788,14 +830,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "fini",
-    "transcription": "/ˈfine/"
+    "transcription": "/ˈfine/",
+    "pos": "noun",
+    "sense_group": "it:fine:noun"
   },
   {
     "id": "it:gente:noun",
@@ -825,7 +869,9 @@
           "C'è molta gente in piazza oggi."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:gente:noun"
   },
   {
     "id": "it:gioco:noun",
@@ -846,14 +892,16 @@
     },
     "theme": "leisure",
     "sub_theme": "games_hobbies",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈdʒɔː.ko/",
     "emoji": "🎲",
     "no_antonym": true,
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "giochi"
+    "plural_form": "giochi",
+    "pos": "noun",
+    "sense_group": "it:gioco:noun"
   },
   {
     "id": "it:gusto:noun",
@@ -875,14 +923,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
     "plural_form": "gusti",
-    "transcription": "/ˈɡusto/"
+    "transcription": "/ˈɡusto/",
+    "pos": "noun",
+    "sense_group": "it:gusto:noun"
   },
   {
     "id": "it:idea:noun",
@@ -903,14 +953,16 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/iˈdɛː.a/",
     "emoji": "💡",
     "no_antonym": true,
     "article": "l'",
     "gender": "feminine",
     "countability": "countable",
-    "plural_form": "idee"
+    "plural_form": "idee",
+    "pos": "noun",
+    "sense_group": "it:idea:noun"
   },
   {
     "id": "it:inadatto:adjective",
@@ -934,13 +986,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:inadatto:adjective",
+    "unresolved_synonyms": [
       "inidoneo a",
       "inadeguato a"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "adatto a",
       "idoneo a"
     ]
@@ -971,7 +1024,7 @@
       }
     },
     "theme": "clothing",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/in.dosˈsaː.re/",
     "emoji": "👔",
     "no_antonym": true,
@@ -979,7 +1032,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "it:indossare:verb"
   },
   {
     "id": "it:inizio:noun",
@@ -1001,14 +1056,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "l'",
     "countability": "countable",
     "plural_form": "inizi",
-    "transcription": "/iˈnit͡sjo/"
+    "transcription": "/iˈnit͡sjo/",
+    "pos": "noun",
+    "sense_group": "it:inizio:noun"
   },
   {
     "id": "it:invito:noun",
@@ -1030,14 +1087,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "l'",
     "countability": "countable",
     "plural_form": "inviti",
-    "transcription": "/iɱ.ˈvi.to/"
+    "transcription": "/iɱ.ˈvi.to/",
+    "pos": "noun",
+    "sense_group": "it:invito:noun"
   },
   {
     "id": "it:lavoro:noun",
@@ -1058,7 +1117,7 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/laˈvoː.ro/",
     "emoji": "💼",
     "no_antonym": true,
@@ -1070,7 +1129,9 @@
       "cercare lavoro",
       "lavoro duro",
       "andare al lavoro"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "it:lavoro:noun"
   },
   {
     "id": "it:luogo-di-nascita:noun",
@@ -1102,7 +1163,8 @@
       }
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:luogo-di-nascita:noun"
   },
   {
     "id": "it:macchina-fotografica:noun",
@@ -1123,7 +1185,7 @@
     },
     "theme": "technology",
     "sub_theme": "devices_hardware",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈmakkina fotoˈɡrafika/",
     "emoji": "📷",
     "article": "la",
@@ -1132,7 +1194,8 @@
     "plural_form": "macchine fotografiche",
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:macchina-fotografica:noun"
   },
   {
     "id": "it:maschile:noun",
@@ -1149,9 +1212,6 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "maschili",
-    "antonyms": [
-      "femminile"
-    ],
     "language": "it",
     "cefr_views": {
       "A1": {
@@ -1163,7 +1223,12 @@
           "Tavolo è un sostantivo maschile."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:maschile:noun",
+    "antonym_ids": [
+      "it:femminile:noun"
+    ]
   },
   {
     "id": "it:musica:noun",
@@ -1184,14 +1249,16 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈmuː.zi.ka/",
     "emoji": "🎵",
     "no_antonym": true,
     "article": "la",
     "gender": "feminine",
     "countability": "uncountable",
-    "partitive": "della"
+    "partitive": "della",
+    "pos": "noun",
+    "sense_group": "it:musica:noun"
   },
   {
     "id": "it:notizia:noun",
@@ -1213,14 +1280,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "notizie",
-    "transcription": "/noˈtitsja/"
+    "transcription": "/noˈtitsja/",
+    "pos": "noun",
+    "sense_group": "it:notizia:noun"
   },
   {
     "id": "it:notizie:noun",
@@ -1241,7 +1310,7 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/noˈtit.tsje/",
     "emoji": "📰",
     "no_antonym": true,
@@ -1249,7 +1318,9 @@
     "gender": "feminine",
     "countability": "pluralia_tantum",
     "singular_workaround": "una notizia",
-    "partitive": "delle"
+    "partitive": "delle",
+    "pos": "noun",
+    "sense_group": "it:notizie:noun"
   },
   {
     "id": "it:noto:adjective",
@@ -1273,13 +1344,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:noto:adjective",
+    "unresolved_synonyms": [
       "famoso per",
       "rinomato per"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "sconosciuto per"
     ]
   },
@@ -1302,14 +1374,16 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈnuː.me.ro/",
     "emoji": "🔢",
     "no_antonym": true,
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "numeri"
+    "plural_form": "numeri",
+    "pos": "noun",
+    "sense_group": "it:numero:noun"
   },
   {
     "id": "it:numero-di-telefono:noun",
@@ -1341,7 +1415,8 @@
       }
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:numero-di-telefono:noun"
   },
   {
     "id": "it:ombrello:noun",
@@ -1369,7 +1444,7 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/omˈbrel.lo/",
     "emoji": "☂️",
     "no_antonym": true,
@@ -1377,7 +1452,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "ombrelli",
-    "sub_theme": "personal_items"
+    "sub_theme": "personal_items",
+    "pos": "noun",
+    "sense_group": "it:ombrello:noun"
   },
   {
     "id": "it:pace:noun",
@@ -1398,16 +1475,18 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈpaː.tʃe/",
     "emoji": "🕊️",
-    "antonyms": [
-      "guerra"
-    ],
     "article": "la",
     "gender": "feminine",
     "countability": "uncountable",
-    "partitive": "della"
+    "partitive": "della",
+    "pos": "noun",
+    "sense_group": "it:pace:noun",
+    "antonym_ids": [
+      "it:guerra:noun"
+    ]
   },
   {
     "id": "it:paura:noun",
@@ -1429,14 +1508,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "paure",
-    "transcription": "/paˈura/"
+    "transcription": "/paˈura/",
+    "pos": "noun",
+    "sense_group": "it:paura:noun"
   },
   {
     "id": "it:persona:noun",
@@ -1466,7 +1547,9 @@
           "Marco è una persona molto gentile."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:persona:noun"
   },
   {
     "id": "it:plurale:noun",
@@ -1483,9 +1566,6 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "plurali",
-    "antonyms": [
-      "singolare"
-    ],
     "language": "it",
     "cefr_views": {
       "A1": {
@@ -1498,7 +1578,12 @@
           "Libri è il plurale di libro."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:plurale:noun",
+    "antonym_ids": [
+      "it:singolare:noun"
+    ]
   },
   {
     "id": "it:posta:noun",
@@ -1528,7 +1613,9 @@
           "Vado alla posta per spedire una lettera."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:posta:noun"
   },
   {
     "id": "it:preposizione:noun",
@@ -1558,7 +1645,9 @@
           "Di è una preposizione semplice."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:preposizione:noun"
   },
   {
     "id": "it:prezzo:noun",
@@ -1579,14 +1668,16 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈprɛt.tso/",
     "emoji": "🏷️",
     "no_antonym": true,
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "prezzi"
+    "plural_form": "prezzi",
+    "pos": "noun",
+    "sense_group": "it:prezzo:noun"
   },
   {
     "id": "it:primo-in:adjective",
@@ -1608,12 +1699,13 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
     "unit_type": "collocation",
-    "transcription": "/ˈprimo in/"
+    "transcription": "/ˈprimo in/",
+    "sense_group": "it:primo-in:adjective"
   },
   {
     "id": "it:primo-per:adjective",
@@ -1635,12 +1727,13 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
     "unit_type": "collocation",
-    "transcription": "/ˈprimo per/"
+    "transcription": "/ˈprimo per/",
+    "sense_group": "it:primo-per:adjective"
   },
   {
     "id": "it:problema:noun",
@@ -1661,16 +1754,18 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/proˈblɛː.ma/",
-    "antonyms": [
-      "soluzione"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "problemi",
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "it:problema:noun",
+    "antonym_ids": [
+      "it:soluzione:noun"
+    ]
   },
   {
     "id": "it:pronome:noun",
@@ -1700,7 +1795,9 @@
           "Io è un pronome personale."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:pronome:noun"
   },
   {
     "id": "it:ragazza:noun",
@@ -1717,9 +1814,6 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "ragazze",
-    "antonyms": [
-      "ragazzo"
-    ],
     "language": "it",
     "cefr_views": {
       "A1": {
@@ -1732,7 +1826,12 @@
           "La ragazza legge un libro in giardino."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:ragazza:noun",
+    "antonym_ids": [
+      "it:ragazzo:noun"
+    ]
   },
   {
     "id": "it:ragazzo:noun",
@@ -1749,9 +1848,6 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "ragazzi",
-    "antonyms": [
-      "ragazza"
-    ],
     "language": "it",
     "cefr_views": {
       "A1": {
@@ -1764,7 +1860,12 @@
           "Quel ragazzo studia italiano a scuola."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:ragazzo:noun",
+    "antonym_ids": [
+      "it:ragazza:noun"
+    ]
   },
   {
     "id": "it:regalare:verb",
@@ -1787,11 +1888,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "vendere"
+    "sense_group": "it:regalare:verb",
+    "antonym_ids": [
+      "it:vendere:verb"
     ]
   },
   {
@@ -1813,14 +1915,16 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/reˈɡaː.lo/",
     "emoji": "🎁",
     "no_antonym": true,
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "regali"
+    "plural_form": "regali",
+    "pos": "noun",
+    "sense_group": "it:regalo:noun"
   },
   {
     "id": "it:salute:noun",
@@ -1841,7 +1945,7 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/saˈluː.te/",
     "emoji": "🩺",
     "no_antonym": true,
@@ -1853,7 +1957,9 @@
       "buona salute",
       "salute mentale",
       "essere in salute"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "it:salute:noun"
   },
   {
     "id": "it:sbagliare:verb",
@@ -1874,13 +1980,14 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "ambitransitive",
-    "transcription": "/zbaʎˈʎare/"
+    "transcription": "/zbaʎˈʎare/",
+    "sense_group": "it:sbagliare:verb"
   },
   {
     "id": "it:singolare:noun",
@@ -1897,9 +2004,6 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "singolari",
-    "antonyms": [
-      "plurale"
-    ],
     "language": "it",
     "cefr_views": {
       "A1": {
@@ -1912,7 +2016,12 @@
           "Libro è una parola al singolare."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:singolare:noun",
+    "antonym_ids": [
+      "it:plurale:noun"
+    ]
   },
   {
     "id": "it:sogno:noun",
@@ -1933,14 +2042,16 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsoɲ.ɲo/",
     "emoji": "💭",
     "no_antonym": true,
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "sogni"
+    "plural_form": "sogni",
+    "pos": "noun",
+    "sense_group": "it:sogno:noun"
   },
   {
     "id": "it:sostantivo:noun",
@@ -1969,7 +2080,9 @@
           "Il sostantivo concorda con l articolo."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:sostantivo:noun"
   },
   {
     "id": "it:sport:noun",
@@ -1990,7 +2103,7 @@
     },
     "theme": "sports",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/spɔrt/",
     "emoji": "⚽",
     "no_antonym": true,
@@ -1999,7 +2112,9 @@
     "countability": "invariable",
     "secondary_themes": [
       "leisure"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "it:sport:noun"
   },
   {
     "id": "it:stare:verb",
@@ -2022,11 +2137,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "andare"
+    "sense_group": "it:stare:verb",
+    "antonym_ids": [
+      "it:andare:verb"
     ]
   },
   {
@@ -2059,7 +2175,8 @@
       }
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:stato-civile:noun"
   },
   {
     "id": "it:strada-modo:noun",
@@ -2080,7 +2197,7 @@
     },
     "theme": "travel",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈstraː.da/",
     "emoji": "🛣️",
     "no_antonym": true,
@@ -2089,9 +2206,10 @@
     "countability": "countable",
     "plural_form": "strade",
     "sense": "way",
-    "sense_group": "it:strada",
+    "sense_group": "it:strada:noun",
     "sense_index": 1,
-    "sense_label": "percorso"
+    "sense_label": "percorso",
+    "pos": "noun"
   },
   {
     "id": "it:tastiera:noun",
@@ -2112,14 +2230,16 @@
     },
     "theme": "technology",
     "sub_theme": "devices_hardware",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/tasˈtjɛra/",
     "emoji": "⌨️",
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "tastiere",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "it:tastiera:noun"
   },
   {
     "id": "it:telefonare:verb",
@@ -2142,11 +2262,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "scrivere"
+    "sense_group": "it:telefonare:verb",
+    "antonym_ids": [
+      "it:scrivere:verb"
     ]
   },
   {
@@ -2171,14 +2292,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
+    "sense_group": "it:tentare:verb",
+    "unresolved_synonyms": [
       "provare a",
       "sforzarsi di"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "desistere da",
       "rinunciare a"
     ]
@@ -2205,15 +2327,18 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "finire di",
-      "completare"
+    "sense_group": "it:terminare:verb",
+    "unresolved_synonyms": [
+      "finire di"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "cominciare a"
+    ],
+    "synonym_ids": [
+      "it:completare:verb"
     ]
   },
   {
@@ -2238,10 +2363,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:togliere:verb"
   },
   {
     "id": "it:ultimo:adjective",
@@ -2265,13 +2391,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:ultimo:adjective",
+    "unresolved_synonyms": [
       "postremo in"
     ],
-    "antonyms": [
-      "primo in"
+    "antonym_ids": [
+      "it:primo-in:adjective"
     ]
   },
   {
@@ -2294,14 +2421,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "l'",
     "countability": "countable",
     "plural_form": "uscite",
-    "transcription": "/uʃˈʃita/"
+    "transcription": "/uʃˈʃita/",
+    "pos": "noun",
+    "sense_group": "it:uscita:noun"
   },
   {
     "id": "it:vacanza:noun",
@@ -2322,14 +2451,16 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/vaˈkan.tsa/",
     "emoji": "🏖️",
     "no_antonym": true,
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
-    "plural_form": "vacanze"
+    "plural_form": "vacanze",
+    "pos": "noun",
+    "sense_group": "it:vacanza:noun"
   },
   {
     "id": "it:verbo:noun",
@@ -2359,7 +2490,9 @@
           "Studiamo la coniugazione del verbo."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:verbo:noun"
   },
   {
     "id": "it:vita:noun",
@@ -2380,16 +2513,18 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈviː.ta/",
     "emoji": "🌱",
-    "antonyms": [
-      "morte"
-    ],
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
-    "plural_form": "vite"
+    "plural_form": "vite",
+    "pos": "noun",
+    "sense_group": "it:vita:noun",
+    "antonym_ids": [
+      "it:morte:noun"
+    ]
   },
   {
     "id": "it:voglia:noun",
@@ -2411,13 +2546,15 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "voglie",
-    "transcription": "/ˈvɔʎʎa/"
+    "transcription": "/ˈvɔʎʎa/",
+    "pos": "noun",
+    "sense_group": "it:voglia:noun"
   }
 ]

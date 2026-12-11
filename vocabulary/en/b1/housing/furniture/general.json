@@ -27,7 +27,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -36,15 +36,6 @@
       "us": "/əˈfɔːr.də.bəl/"
     },
     "emoji": "🪙",
-    "synonyms": [
-      "inexpensive",
-      "reasonably priced",
-      "economical"
-    ],
-    "antonyms": [
-      "unaffordable",
-      "exorbitant"
-    ],
     "sub_theme": "furniture",
     "derivatives": [
       {
@@ -52,6 +43,21 @@
         "form": "verb",
         "entry": "en:afford:verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:affordable:adjective",
+    "unresolved_synonyms": [
+      "inexpensive",
+      "reasonably priced"
+    ],
+    "unresolved_antonyms": [
+      "exorbitant"
+    ],
+    "synonym_ids": [
+      "en:economical:adjective"
+    ],
+    "antonym_ids": [
+      "en:unaffordable:adjective"
     ]
   },
   {
@@ -72,16 +78,20 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/əˈmiː.nə.tiz/",
     "emoji": "🏨",
     "no_antonym": true,
-    "synonyms": [
-      "facilities",
+    "countability": "pluralia_tantum",
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:amenities:noun",
+    "unresolved_synonyms": [
       "comforts"
     ],
-    "countability": "pluralia_tantum",
-    "sub_theme": "furniture"
+    "synonym_ids": [
+      "en:facilities:noun"
+    ]
   },
   {
     "id": "en:commuting:noun",
@@ -101,17 +111,13 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/kəˈmjuː.tɪŋ/",
     "transcription_variants": {
       "us": "/kəˈmjuː.t̬ɪŋ/"
     },
     "emoji": "🚆",
     "countability": "uncountable",
-    "synonyms": [
-      "daily travel",
-      "commuting trip"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "derivatives": [
@@ -120,6 +126,12 @@
         "form": "verb",
         "entry": "en:commute:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:commuting:noun",
+    "unresolved_synonyms": [
+      "daily travel",
+      "commuting trip"
     ]
   },
   {
@@ -130,7 +142,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -145,10 +157,6 @@
     "emoji": "✨",
     "countability": "countable",
     "plural_form": "complimentary upgrades",
-    "synonyms": [
-      "free upgrade",
-      "courtesy upgrade"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -156,7 +164,12 @@
     ],
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:complimentary-upgrade:noun",
+    "unresolved_synonyms": [
+      "free upgrade",
+      "courtesy upgrade"
+    ]
   },
   {
     "id": "en:connecting-time:noun",
@@ -166,7 +179,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -180,10 +193,6 @@
     "transcription": "/kəˈnek.tɪŋ taɪm/",
     "emoji": "⏱️",
     "countability": "uncountable",
-    "synonyms": [
-      "transfer time",
-      "layover duration"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -191,7 +200,12 @@
     ],
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:connecting-time:noun",
+    "unresolved_synonyms": [
+      "transfer time",
+      "layover duration"
+    ]
   },
   {
     "id": "en:estate-agency:noun",
@@ -211,19 +225,20 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈsteɪt ˌeɪ.dʒən.si/",
     "emoji": "🏢",
     "countability": "countable",
     "plural_form": "estate agencies",
-    "synonyms": [
-      "real estate agency",
-      "realty firm"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:estate-agency:noun",
+    "unresolved_synonyms": [
+      "real estate agency",
+      "realty firm"
+    ]
   },
   {
     "id": "en:eviction:noun",
@@ -243,16 +258,11 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "evictions",
     "transcription": "/ɪˈvɪk.ʃən/",
     "emoji": "🚪",
     "countability": "countable",
-    "synonyms": [
-      "expulsion",
-      "removal",
-      "dispossession"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "secondary_themes": [
@@ -263,6 +273,13 @@
         "term": "evict",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:eviction:noun",
+    "unresolved_synonyms": [
+      "expulsion",
+      "removal",
+      "dispossession"
     ]
   },
   {
@@ -283,17 +300,21 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈhaʊ.zɪŋ/",
     "emoji": "🏠",
     "countability": "uncountable",
-    "synonyms": [
-      "accommodation",
-      "residences",
+    "no_antonym": true,
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:housing:noun",
+    "unresolved_synonyms": [
       "lodging"
     ],
-    "no_antonym": true,
-    "sub_theme": "furniture"
+    "synonym_ids": [
+      "en:accommodation:noun",
+      "en:residence:noun"
+    ]
   },
   {
     "id": "en:inspection:noun",
@@ -302,16 +323,11 @@
     "form": "noun",
     "level": "B1",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈspek.ʃən/",
     "emoji": "🔍",
     "countability": "countable",
     "plural_form": "inspections",
-    "synonyms": [
-      "examination",
-      "scrutiny",
-      "audit"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "derivatives": [
@@ -345,6 +361,13 @@
     },
     "collocations": [
       "closer inspection"
+    ],
+    "pos": "noun",
+    "sense_group": "en:inspection:noun",
+    "synonym_ids": [
+      "en:examination:noun",
+      "en:scrutiny:noun",
+      "en:audit:noun"
     ]
   },
   {
@@ -355,7 +378,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -369,10 +392,6 @@
     "transcription": "/ˈleɪˌəʊ.vər taɪm/",
     "emoji": "⏱️",
     "countability": "uncountable",
-    "synonyms": [
-      "connecting wait",
-      "transfer duration"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -380,7 +399,12 @@
     ],
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:layover-time:noun",
+    "unresolved_synonyms": [
+      "connecting wait",
+      "transfer duration"
+    ]
   },
   {
     "id": "en:learner-s-permit:noun",
@@ -400,7 +424,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɜː.nəz ˌpɜː.mɪt/",
     "transcription_variants": {
       "us": "/ˈlɝː.nɚz ˌpɝː.mɪt/"
@@ -408,14 +432,15 @@
     "emoji": "🪪",
     "countability": "countable",
     "plural_form": "learner's permits",
-    "synonyms": [
-      "provisional license",
-      "student driver permit"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:learners-permit:noun",
+    "unresolved_synonyms": [
+      "provisional license",
+      "student driver permit"
+    ]
   },
   {
     "id": "en:lease:noun",
@@ -447,7 +472,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "leases",
     "tags": [
       "spoken"
@@ -455,15 +480,17 @@
     "transcription": "/liːs/",
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "rental agreement",
-      "tenancy"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "secondary_themes": [
       "law/legal_system",
       "money/finance"
+    ],
+    "pos": "noun",
+    "sense_group": "en:lease:noun",
+    "synonym_ids": [
+      "en:rental-agreement:noun",
+      "en:tenancy:noun"
     ]
   },
   {
@@ -474,7 +501,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -489,20 +516,21 @@
     "emoji": "🏠",
     "countability": "countable",
     "plural_form": "long-term lets",
-    "synonyms": [
-      "extended lease",
-      "long-term rental"
-    ],
-    "antonyms": [
-      "short-term let"
-    ],
     "tags": [
       "travel",
       "urban_housing"
     ],
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:long-term-let:noun",
+    "unresolved_synonyms": [
+      "extended lease",
+      "long-term rental"
+    ],
+    "antonym_ids": [
+      "en:short-term-let:noun"
+    ]
   },
   {
     "id": "en:maintenance-issue:noun",
@@ -512,7 +540,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -527,10 +555,6 @@
     "emoji": "🛠️",
     "countability": "countable",
     "plural_form": "maintenance issues",
-    "synonyms": [
-      "technical defect",
-      "mechanical fault"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -538,7 +562,12 @@
     ],
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:maintenance-issue:noun",
+    "unresolved_synonyms": [
+      "technical defect",
+      "mechanical fault"
+    ]
   },
   {
     "id": "en:maintenance:noun",
@@ -558,19 +587,10 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈmeɪn.tən.əns/",
     "emoji": "🔧",
     "countability": "uncountable",
-    "synonyms": [
-      "upkeep",
-      "repairs",
-      "servicing"
-    ],
-    "antonyms": [
-      "neglect",
-      "disrepair"
-    ],
     "sub_theme": "furniture",
     "derivatives": [
       {
@@ -578,6 +598,21 @@
         "form": "verb",
         "entry": "en:maintain:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:maintenance:noun",
+    "unresolved_synonyms": [
+      "upkeep",
+      "servicing"
+    ],
+    "unresolved_antonyms": [
+      "disrepair"
+    ],
+    "synonym_ids": [
+      "en:repairs:noun"
+    ],
+    "antonym_ids": [
+      "en:neglect:noun"
     ]
   },
   {
@@ -588,7 +623,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -603,10 +638,6 @@
     "emoji": "⚙️",
     "countability": "countable",
     "plural_form": "mechanical issues",
-    "synonyms": [
-      "technical fault",
-      "engine trouble"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -614,7 +645,12 @@
     ],
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:mechanical-issue:noun",
+    "unresolved_synonyms": [
+      "technical fault",
+      "engine trouble"
+    ]
   },
   {
     "id": "en:missed-connection:noun",
@@ -624,7 +660,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -639,10 +675,6 @@
     "emoji": "🛫",
     "countability": "countable",
     "plural_form": "missed connections",
-    "synonyms": [
-      "lost flight transfer",
-      "failed connection"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -650,7 +682,12 @@
     ],
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:missed-connection:noun",
+    "unresolved_synonyms": [
+      "lost flight transfer",
+      "failed connection"
+    ]
   },
   {
     "id": "en:neighborhood-safety:noun",
@@ -670,23 +707,24 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈneɪ.bə.hʊd ˈseɪf.ti/",
     "transcription_variants": {
       "us": "/ˈneɪ.bɚ.hʊd ˈseɪf.ti/"
     },
     "emoji": "🛡️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:neighborhood-safety:noun",
+    "unresolved_synonyms": [
       "residential security",
       "area safety"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "neighborhood danger"
-    ],
-    "sub_theme": "furniture",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:neighborhood-watch:noun",
@@ -706,7 +744,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈneɪ.bə.hʊd wɒtʃ/",
     "transcription_variants": {
       "us": "/ˈneɪ.bɚ.hʊd wɑːtʃ/"
@@ -714,14 +752,15 @@
     "emoji": "🔍",
     "countability": "countable",
     "plural_form": "neighborhood watches",
-    "synonyms": [
-      "resident crime watch",
-      "community watch"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:neighborhood-watch:noun",
+    "unresolved_synonyms": [
+      "resident crime watch",
+      "community watch"
+    ]
   },
   {
     "id": "en:noise-complaint:noun",
@@ -741,19 +780,20 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/nɔɪz kəmˈpleɪnt/",
     "emoji": "🔊",
     "countability": "countable",
     "plural_form": "noise complaints",
-    "synonyms": [
-      "sound grievance",
-      "disturbance report"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:noise-complaint:noun",
+    "unresolved_synonyms": [
+      "sound grievance",
+      "disturbance report"
+    ]
   },
   {
     "id": "en:overcrowding:noun",
@@ -773,22 +813,26 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌəʊ.vəˈkraʊ.dɪŋ/",
     "transcription_variants": {
       "us": "/ˌoʊ.vɚˈkraʊ.dɪŋ/"
     },
     "emoji": "👥",
     "countability": "uncountable",
-    "synonyms": [
-      "congestion",
-      "density"
-    ],
-    "antonyms": [
-      "emptiness",
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:overcrowding:noun",
+    "unresolved_antonyms": [
       "sparsity"
     ],
-    "sub_theme": "furniture"
+    "synonym_ids": [
+      "en:congestion:noun",
+      "en:density:noun"
+    ],
+    "antonym_ids": [
+      "en:emptiness:noun"
+    ]
   },
   {
     "id": "en:pest-control:noun",
@@ -808,21 +852,22 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pest kənˈtrəʊl/",
     "transcription_variants": {
       "us": "/pest kənˈtroʊl/"
     },
     "emoji": "🪲",
     "countability": "uncountable",
-    "synonyms": [
-      "extermination",
-      "vermin management"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:pest-control:noun",
+    "unresolved_synonyms": [
+      "extermination",
+      "vermin management"
+    ]
   },
   {
     "id": "en:plumbing:noun",
@@ -842,14 +887,10 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈplʌm.ɪŋ/",
     "emoji": "🚰",
     "countability": "uncountable",
-    "synonyms": [
-      "water system",
-      "pipework"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "derivatives": [
@@ -857,6 +898,12 @@
         "term": "plumb",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:plumbing:noun",
+    "unresolved_synonyms": [
+      "water system",
+      "pipework"
     ]
   },
   {
@@ -867,7 +914,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -882,10 +929,6 @@
     "emoji": "🏠",
     "countability": "countable",
     "plural_form": "property managers",
-    "synonyms": [
-      "building supervisor",
-      "rental manager"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -893,7 +936,12 @@
     ],
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:property-manager:noun",
+    "unresolved_synonyms": [
+      "building supervisor",
+      "rental manager"
+    ]
   },
   {
     "id": "en:property-value:noun",
@@ -913,7 +961,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈprɒp.ə.ti ˌvæl.juː/",
     "transcription_variants": {
       "us": "/ˈprɑː.pɚ.t̬i ˌvæl.juː/"
@@ -921,14 +969,15 @@
     "emoji": "🏡",
     "countability": "countable",
     "plural_form": "property values",
-    "synonyms": [
-      "real estate value",
-      "home value"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:property-value:noun",
+    "unresolved_synonyms": [
+      "real estate value",
+      "home value"
+    ]
   },
   {
     "id": "en:real-estate-agent:noun",
@@ -948,7 +997,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈrɪəl ɪˌsteɪt ˈeɪ.dʒənt/",
     "transcription_variants": {
       "us": "/ˈriː.əl ɪˌsteɪt ˈeɪ.dʒənt/"
@@ -956,14 +1005,15 @@
     "emoji": "🏠",
     "countability": "countable",
     "plural_form": "real estate agents",
-    "synonyms": [
-      "realtor",
-      "property agent"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:real-estate-agent:noun",
+    "unresolved_synonyms": [
+      "realtor",
+      "property agent"
+    ]
   },
   {
     "id": "en:renovation:noun",
@@ -984,16 +1034,11 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌren.əˈveɪ.ʃən/",
     "emoji": "🛠️",
     "countability": "countable",
     "plural_form": "renovations",
-    "synonyms": [
-      "remodeling",
-      "refurbishment",
-      "restoration"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "derivatives": [
@@ -1002,6 +1047,15 @@
         "form": "verb",
         "entry": "en:renovate:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:renovation:noun",
+    "unresolved_synonyms": [
+      "remodeling"
+    ],
+    "synonym_ids": [
+      "en:refurbishment:noun",
+      "en:restoration:noun"
     ]
   },
   {
@@ -1012,7 +1066,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1027,10 +1081,6 @@
     "emoji": "📄",
     "countability": "countable",
     "plural_form": "rental agreements",
-    "synonyms": [
-      "lease contract",
-      "tenancy agreement"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1038,7 +1088,14 @@
     ],
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:rental-agreement:noun",
+    "unresolved_synonyms": [
+      "lease contract"
+    ],
+    "synonym_ids": [
+      "en:tenancy-agreement:noun"
+    ]
   },
   {
     "id": "en:rental-contract:noun",
@@ -1048,7 +1105,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1063,10 +1120,6 @@
     "emoji": "📄",
     "countability": "countable",
     "plural_form": "rental contracts",
-    "synonyms": [
-      "lease agreement",
-      "rental lease"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1074,7 +1127,14 @@
     ],
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:rental-contract:noun",
+    "unresolved_synonyms": [
+      "rental lease"
+    ],
+    "synonym_ids": [
+      "en:lease-agreement:noun"
+    ]
   },
   {
     "id": "en:rental-property:noun",
@@ -1094,19 +1154,20 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈren.təl ˈprɒp.ə.ti/",
     "emoji": "🏡",
     "no_antonym": true,
-    "synonyms": [
-      "leased home",
-      "rental accommodation"
-    ],
     "countability": "countable",
     "plural_form": "rental properties",
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:rental-property:noun",
+    "unresolved_synonyms": [
+      "leased home",
+      "rental accommodation"
+    ]
   },
   {
     "id": "en:security-deposit:noun",
@@ -1126,7 +1187,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sɪˈkjʊə.rə.ti dɪˌpɒz.ɪt/",
     "transcription_variants": {
       "us": "/səˈkjʊr.ə.t̬i dɪˌpɑː.zət/"
@@ -1134,14 +1195,15 @@
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "security deposits",
-    "synonyms": [
-      "rental deposit",
-      "tenancy deposit"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:security-deposit:noun",
+    "unresolved_synonyms": [
+      "rental deposit",
+      "tenancy deposit"
+    ]
   },
   {
     "id": "en:short-term-let:noun",
@@ -1151,7 +1213,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1166,20 +1228,23 @@
     "emoji": "🏡",
     "countability": "countable",
     "plural_form": "short-term lets",
-    "synonyms": [
-      "vacation rental",
-      "temporary lease"
-    ],
-    "antonyms": [
-      "long-term let"
-    ],
     "tags": [
       "travel",
       "urban_housing"
     ],
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:short-term-let:noun",
+    "unresolved_synonyms": [
+      "temporary lease"
+    ],
+    "synonym_ids": [
+      "en:vacation-rental:noun"
+    ],
+    "antonym_ids": [
+      "en:long-term-let:noun"
+    ]
   },
   {
     "id": "en:tenancy-agreement:noun",
@@ -1199,19 +1264,22 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈten.ən.si əˌɡriː.mənt/",
     "emoji": "📄",
     "countability": "countable",
     "plural_form": "tenancy agreements",
-    "synonyms": [
-      "lease contract",
-      "rental agreement"
-    ],
     "no_antonym": true,
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:tenancy-agreement:noun",
+    "unresolved_synonyms": [
+      "lease contract"
+    ],
+    "synonym_ids": [
+      "en:rental-agreement:noun"
+    ]
   },
   {
     "id": "en:transport:noun",
@@ -1220,14 +1288,10 @@
     "form": "noun",
     "level": "B1",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtræn.spɔːt/",
     "emoji": "🚌",
     "countability": "uncountable",
-    "synonyms": [
-      "transit",
-      "transportation"
-    ],
     "no_antonym": true,
     "transcription_variants": {
       "us": "/ˈtræn.spɔːrt/"
@@ -1246,6 +1310,12 @@
     },
     "collocations": [
       "transport system"
+    ],
+    "pos": "noun",
+    "sense_group": "en:transport:noun",
+    "synonym_ids": [
+      "en:transit:noun",
+      "en:transportation:noun"
     ]
   },
   {
@@ -1256,7 +1326,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1270,20 +1340,21 @@
     "transcription": "/ˌʌn.rɪˈzɜːvd ˈsiː.tɪŋ/",
     "emoji": "💺",
     "countability": "uncountable",
-    "synonyms": [
-      "open seating",
-      "general admission seating"
-    ],
-    "antonyms": [
-      "reserved seating"
-    ],
     "tags": [
       "travel",
       "urban_housing"
     ],
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:unreserved-seating:noun",
+    "unresolved_synonyms": [
+      "open seating",
+      "general admission seating"
+    ],
+    "unresolved_antonyms": [
+      "reserved seating"
+    ]
   },
   {
     "id": "en:bedding:noun",
@@ -1294,7 +1365,7 @@
     "domain": "general",
     "theme": "housing",
     "sub_theme": "furniture",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbed.ɪŋ/",
     "emoji": "🛏️",
     "countability": "uncountable",
@@ -1311,7 +1382,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "en:bedding:noun"
   },
   {
     "id": "en:wallpaper:noun",
@@ -1322,7 +1394,7 @@
     "domain": "general",
     "theme": "housing",
     "sub_theme": "home_fixtures",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɔːlˌpeɪ.pər/",
     "emoji": "🧱",
     "countability": "uncountable",
@@ -1339,6 +1411,7 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "en:wallpaper:noun"
   }
 ]

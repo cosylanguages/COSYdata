@@ -25,7 +25,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "sculptures",
     "transcription": "/ˈskʌlp.tʃər/",
     "transcription_variants": {
@@ -34,7 +34,9 @@
     "emoji": "🗿",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:sculpture:noun"
   },
   {
     "id": "en:exhibition:noun",
@@ -66,7 +68,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "exhibitions",
     "tags": [
       "spoken"
@@ -79,9 +81,13 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "sports",
-    "synonyms": [
-      "show",
-      "display"
+    "pos": "noun",
+    "sense_group": "en:exhibition:noun",
+    "unresolved_synonyms": [
+      "show"
+    ],
+    "synonym_ids": [
+      "en:display:noun"
     ]
   },
   {
@@ -91,7 +97,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "performances",
     "tags": [
       "spoken"
@@ -127,7 +133,9 @@
       "improved performance",
       "overall performance",
       "the performance of"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:performance:noun"
   },
   {
     "id": "en:championship:noun",
@@ -155,7 +163,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "championships",
     "tags": [
       "spoken"
@@ -164,7 +172,9 @@
     "emoji": "🏆",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:championship:noun"
   },
   {
     "id": "en:tournament:noun",
@@ -192,7 +202,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "tournaments",
     "tags": [
       "spoken"
@@ -204,7 +214,9 @@
     "emoji": "🏆",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:tournament:noun"
   },
   {
     "id": "en:competition:noun",
@@ -213,7 +225,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "competitions",
     "tags": [
       "spoken"
@@ -226,9 +238,6 @@
       "us": "/ˌkɑːm.pəˈtɪʃ.ən/"
     },
     "sub_theme": "sports",
-    "synonyms": [
-      "contest"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -254,6 +263,11 @@
     },
     "collocations": [
       "increased competition"
+    ],
+    "pos": "noun",
+    "sense_group": "en:competition:noun",
+    "synonym_ids": [
+      "en:contest:noun"
     ]
   },
   {
@@ -282,7 +296,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -299,8 +313,9 @@
     "valency": [
       "sb/sth"
     ],
-    "sense_group": "en:coach-verb",
-    "sense_index": 1
+    "sense_group": "en:coach:verb",
+    "sense_index": 1,
+    "pos": "verb"
   },
   {
     "id": "en:interest:noun",
@@ -330,7 +345,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "interests",
     "transcription": "/ˈɪn.trəst/",
     "transcription_variants": {
@@ -340,13 +355,14 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "sports",
-    "synonyms": [
-      "bank profit"
-    ],
     "sense": "hobby",
     "sense_label": "feeling of interest",
-    "sense_group": "en:interest",
-    "sense_index": 1
+    "sense_group": "en:interest:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "bank profit"
+    ]
   },
   {
     "id": "en:pastime:noun",
@@ -366,7 +382,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "pastimes",
     "transcription": "/ˈpɑːs.taɪm/",
     "transcription_variants": {
@@ -375,7 +391,9 @@
     "emoji": "🎯",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:pastime:noun"
   },
   {
     "id": "en:concert:noun",
@@ -396,7 +414,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "concerts",
     "tags": [
       "spoken"
@@ -408,7 +426,9 @@
     "emoji": "🎤",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:concert:noun"
   },
   {
     "id": "en:gallery:noun",
@@ -430,7 +450,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "galleries",
     "tags": [
       "spoken"
@@ -443,7 +463,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "sports",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:gallery:noun",
+    "unresolved_synonyms": [
       "art museum"
     ]
   },
@@ -466,7 +488,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "bands",
     "tags": [
       "spoken"
@@ -475,7 +497,9 @@
     "emoji": "🎸",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:band:noun"
   },
   {
     "id": "en:musician:noun",
@@ -497,13 +521,15 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "musicians",
     "transcription": "/mjuːˈzɪʃ.ən/",
     "emoji": "🧑‍🎤",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:musician:noun"
   },
   {
     "id": "en:instrument:noun",
@@ -525,7 +551,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "instruments",
     "tags": [
       "spoken"
@@ -535,7 +561,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "sports",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:instrument:noun",
+    "unresolved_synonyms": [
       "musical object"
     ]
   },
@@ -558,7 +586,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -569,7 +597,9 @@
     "emoji": "🎨",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:painting:noun"
   },
   {
     "id": "en:referee:noun",
@@ -589,7 +619,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "referees",
     "tags": [
       "spoken"
@@ -598,7 +628,9 @@
     "emoji": "👨‍⚖️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:referee:noun"
   },
   {
     "id": "en:stadium:noun",
@@ -620,7 +652,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "stadiums",
     "tags": [
       "spoken"
@@ -629,7 +661,9 @@
     "emoji": "🏟️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:stadium:noun"
   },
   {
     "id": "en:equipment:noun",
@@ -651,15 +685,17 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ɪˈkwɪp.mənt/",
     "emoji": "🏋️",
     "no_antonym": true,
     "sub_theme": "sports",
-    "synonyms": [
-      "tools",
-      "gear"
+    "pos": "noun",
+    "sense_group": "en:equipment:noun",
+    "synonym_ids": [
+      "en:gear:noun",
+      "en:tool:noun"
     ]
   },
   {
@@ -682,7 +718,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "puzzles",
     "tags": [
       "spoken"
@@ -691,7 +727,9 @@
     "emoji": "🧩",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:puzzle:noun"
   },
   {
     "id": "en:camping:noun",
@@ -713,7 +751,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -721,7 +759,9 @@
     "emoji": "🏕️",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:camping:noun"
   },
   {
     "id": "en:fishing:noun",
@@ -741,7 +781,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -749,7 +789,9 @@
     "emoji": "🎣",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:fishing:noun"
   },
   {
     "id": "en:hiking:noun",
@@ -769,7 +811,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -777,7 +819,9 @@
     "emoji": "🥾",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:hiking:noun"
   },
   {
     "id": "en:collecting:noun",
@@ -797,12 +841,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/kəˈlek.tɪŋ/",
     "emoji": "🪙",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:collecting:noun"
   },
   {
     "id": "en:collection:noun",
@@ -828,14 +874,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "collections",
     "transcription": "/kəˈlek.ʃən/",
     "emoji": "🪙",
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "sports",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:collection:noun",
+    "unresolved_synonyms": [
       "set of objects"
     ]
   },
@@ -861,7 +909,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈnɪt.ɪŋ/",
     "transcription_variants": {
       "us": "/ˈnɪt̬.ɪŋ/"
@@ -869,7 +917,9 @@
     "emoji": "🧶",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:knitting:noun"
   },
   {
     "id": "en:sewing:noun",
@@ -893,7 +943,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈsəʊ.ɪŋ/",
     "transcription_variants": {
       "us": "/ˈsoʊ.ɪŋ/"
@@ -901,7 +951,9 @@
     "emoji": "🪡",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:sewing:noun"
   },
   {
     "id": "en:woodworking:noun",
@@ -925,7 +977,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈwʊdˌwɜː.kɪŋ/",
     "transcription_variants": {
       "us": "/ˈwʊdˌwɝː.kɪŋ/"
@@ -933,7 +985,9 @@
     "emoji": "🪵",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:woodworking:noun"
   },
   {
     "id": "en:chess:noun",
@@ -959,12 +1013,14 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/tʃes/",
     "emoji": "♟️",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:chess:noun"
   },
   {
     "id": "en:board-game:noun",
@@ -990,7 +1046,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "board games",
     "transcription": "/ˈbɔːd ɡeɪm/",
     "transcription_variants": {
@@ -1001,7 +1057,8 @@
     "no_antonym": true,
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:board-game:noun"
   },
   {
     "id": "en:video-game:noun",
@@ -1025,7 +1082,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "video games",
     "transcription": "/ˈvɪd.i.əʊ ɡeɪm/",
     "transcription_variants": {
@@ -1036,7 +1093,8 @@
     "no_antonym": true,
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:video-game:noun"
   },
   {
     "id": "en:card-game:noun",
@@ -1060,7 +1118,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "card games",
     "transcription": "/ˈkɑːd ɡeɪm/",
     "transcription_variants": {
@@ -1071,7 +1129,8 @@
     "no_antonym": true,
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:card-game:noun"
   },
   {
     "id": "en:karaoke:noun",
@@ -1095,7 +1154,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌkær.iˈəʊ.ki/",
     "transcription_variants": {
       "us": "/ˌker.iˈoʊ.ki/"
@@ -1103,7 +1162,9 @@
     "emoji": "🎤",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:karaoke:noun"
   },
   {
     "id": "en:musical:noun",
@@ -1127,13 +1188,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "musicals",
     "transcription": "/ˈmjuː.zɪ.kəl/",
     "emoji": "🎭",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:musical:noun"
   },
   {
     "id": "en:orchestra:noun",
@@ -1157,7 +1220,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "orchestras",
     "transcription": "/ˈɔː.kɪ.strə/",
     "transcription_variants": {
@@ -1166,7 +1229,9 @@
     "emoji": "🎻",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:orchestra:noun"
   },
   {
     "id": "en:guitar:noun",
@@ -1191,13 +1256,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "guitars",
     "transcription": "/ɡɪˈtɑːr/",
     "emoji": "🎸",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:guitar:noun"
   },
   {
     "id": "en:piano:noun",
@@ -1222,7 +1289,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "pianos",
     "transcription": "/piˈæn.əʊ/",
     "transcription_variants": {
@@ -1231,7 +1298,9 @@
     "emoji": "🎹",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:piano:noun"
   },
   {
     "id": "en:drums:noun",
@@ -1255,13 +1324,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/drʌmz/",
     "emoji": "🥁",
     "singular_workaround": "a drum",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:drums:noun"
   },
   {
     "id": "en:violin:noun",
@@ -1286,13 +1357,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "violins",
     "transcription": "/ˌvaɪəˈlɪn/",
     "emoji": "🎻",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:violin:noun"
   },
   {
     "id": "en:rehearsal:noun",
@@ -1318,7 +1391,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "rehearsals",
     "transcription": "/rɪˈhɜː.səl/",
     "transcription_variants": {
@@ -1328,9 +1401,11 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "sports",
-    "synonyms": [
-      "practice",
-      "preparation"
+    "pos": "noun",
+    "sense_group": "en:rehearsal:noun",
+    "synonym_ids": [
+      "en:practice:noun",
+      "en:preparation:noun"
     ]
   },
   {
@@ -1351,12 +1426,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈdʒɒɡ.ɪŋ/",
     "emoji": "🏃",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:jogging:noun"
   },
   {
     "id": "en:sports-center:noun",
@@ -1376,7 +1453,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈspɔːts ˌsen.tər/",
     "emoji": "🏋️",
     "countability": "countable",
@@ -1384,7 +1461,8 @@
     "no_antonym": true,
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sports-center:noun"
   },
   {
     "id": "en:team-sport:noun",
@@ -1404,7 +1482,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/tiːm spɔːt/",
     "transcription_variants": {
       "us": "/tiːm spɔːrt/"
@@ -1413,12 +1491,13 @@
     "countability": "countable",
     "article": "a",
     "plural_form": "team sports",
-    "antonyms": [
-      "individual sport"
-    ],
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:team-sport:noun",
+    "unresolved_antonyms": [
+      "individual sport"
+    ]
   },
   {
     "id": "en:season-pass:noun",
@@ -1428,7 +1507,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1443,10 +1522,6 @@
     "emoji": "🎟️",
     "countability": "countable",
     "plural_form": "season passes",
-    "synonyms": [
-      "annual pass",
-      "seasonal pass"
-    ],
     "no_antonym": true,
     "tags": [
       "sports_hobbies",
@@ -1454,7 +1529,12 @@
     ],
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:season-pass:noun",
+    "unresolved_synonyms": [
+      "annual pass",
+      "seasonal pass"
+    ]
   },
   {
     "id": "en:base-camp:noun",
@@ -1464,7 +1544,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1479,10 +1559,6 @@
     "emoji": "⛺",
     "countability": "countable",
     "plural_form": "base camps",
-    "synonyms": [
-      "staging area",
-      "main camp"
-    ],
     "no_antonym": true,
     "tags": [
       "sports_hobbies",
@@ -1490,7 +1566,12 @@
     ],
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:base-camp:noun",
+    "unresolved_synonyms": [
+      "staging area",
+      "main camp"
+    ]
   },
   {
     "id": "en:bungee-jumping:noun",
@@ -1510,14 +1591,15 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈbʌn.dʒi ˌdʒʌm.pɪŋ/",
     "emoji": "🪂",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:bungee-jumping:noun"
   },
   {
     "id": "en:camping-gear:noun",
@@ -1537,14 +1619,15 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæm.pɪŋ ɡɪər/",
     "emoji": "⛺",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:camping-gear:noun"
   },
   {
     "id": "en:canoeing:noun",
@@ -1564,12 +1647,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/kəˈnuː.ɪŋ/",
     "emoji": "🛶",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:canoeing:noun"
   },
   {
     "id": "en:diving-instructor:noun",
@@ -1589,7 +1674,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdaɪ.vɪŋ ɪnˌstrʌk.tər/",
     "emoji": "🥽",
     "no_antonym": true,
@@ -1597,7 +1682,8 @@
     "plural_form": "diving instructors",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:diving-instructor:noun"
   },
   {
     "id": "en:fisherman:noun",
@@ -1617,13 +1703,15 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɪʃ.ə.mæn/",
     "emoji": "🎣",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "fishermen",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:fisherman:noun"
   },
   {
     "id": "en:fishing-trip:noun",
@@ -1643,7 +1731,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɪʃ.ɪŋ trɪp/",
     "emoji": "🎣",
     "no_antonym": true,
@@ -1651,7 +1739,8 @@
     "plural_form": "fishing trips",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:fishing-trip:noun"
   },
   {
     "id": "en:golf-course:noun",
@@ -1671,7 +1760,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡɒlf kɔːs/",
     "emoji": "⛳",
     "no_antonym": true,
@@ -1679,7 +1768,8 @@
     "plural_form": "golf courses",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:golf-course:noun"
   },
   {
     "id": "en:helmet:noun",
@@ -1699,13 +1789,15 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈhel.mət/",
     "emoji": "🪖",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "helmets",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:helmet:noun"
   },
   {
     "id": "en:hiking-boots:noun",
@@ -1725,14 +1817,15 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhaɪ.kɪŋ buːts/",
     "emoji": "🥾",
     "no_antonym": true,
     "countability": "pluralia_tantum",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:hiking-boots:noun"
   },
   {
     "id": "en:hiking-trail:noun",
@@ -1752,7 +1845,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhaɪ.kɪŋ treɪl/",
     "emoji": "🥾",
     "no_antonym": true,
@@ -1760,7 +1853,8 @@
     "plural_form": "hiking trails",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:hiking-trail:noun"
   },
   {
     "id": "en:horseback-riding:noun",
@@ -1780,14 +1874,15 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɔːs.bæk ˌraɪ.dɪŋ/",
     "emoji": "🐎",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:horseback-riding:noun"
   },
   {
     "id": "en:ice-skating:noun",
@@ -1807,14 +1902,15 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈaɪs ˌskeɪ.tɪŋ/",
     "emoji": "⛸️",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:ice-skating:noun"
   },
   {
     "id": "en:kayaking:noun",
@@ -1834,12 +1930,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈkaɪ.æk.ɪŋ/",
     "emoji": "🛶",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:kayaking:noun"
   },
   {
     "id": "en:mountain-biking:noun",
@@ -1859,14 +1957,15 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmaʊn.tɪn ˌbaɪ.kɪŋ/",
     "emoji": "🚵",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:mountain-biking:noun"
   },
   {
     "id": "en:paddleboarding:noun",
@@ -1886,12 +1985,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈpæd.əl.bɔː.dɪŋ/",
     "emoji": "🏄",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:paddleboarding:noun"
   },
   {
     "id": "en:rafting:noun",
@@ -1911,12 +2012,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈrɑːf.tɪŋ/",
     "emoji": "🚣",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:rafting:noun"
   },
   {
     "id": "en:rock-climbing:noun",
@@ -1936,14 +2039,15 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈrɒk ˌklaɪ.mɪŋ/",
     "emoji": "🧗",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:rock-climbing:noun"
   },
   {
     "id": "en:running-track:noun",
@@ -1963,7 +2067,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈrʌn.ɪŋ træk/",
     "emoji": "🏃",
     "no_antonym": true,
@@ -1971,7 +2075,8 @@
     "plural_form": "running tracks",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:running-track:noun"
   },
   {
     "id": "en:sailing:noun",
@@ -1991,12 +2096,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈseɪ.lɪŋ/",
     "emoji": "⛵",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:sailing:noun"
   },
   {
     "id": "en:ski-resort:noun",
@@ -2016,7 +2123,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈskiː rɪˌzɔːt/",
     "emoji": "⛷️",
     "no_antonym": true,
@@ -2024,7 +2131,8 @@
     "plural_form": "ski resorts",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:ski-resort:noun"
   },
   {
     "id": "en:skiing:noun",
@@ -2044,12 +2152,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈskiː.ɪŋ/",
     "emoji": "⛷️",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:skiing:noun"
   },
   {
     "id": "en:sleeping-bag:noun",
@@ -2069,7 +2179,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsliː.pɪŋ bæɡ/",
     "emoji": "⛺",
     "no_antonym": true,
@@ -2082,7 +2192,8 @@
       "en:sleep:verb"
     ],
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sleeping-bag:noun"
   },
   {
     "id": "en:snorkeling:noun",
@@ -2102,12 +2213,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈsnɔː.kəl.ɪŋ/",
     "emoji": "🥽",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:snorkeling:noun"
   },
   {
     "id": "en:snowboarding:noun",
@@ -2127,12 +2240,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈsnəʊ.bɔː.dɪŋ/",
     "emoji": "🏂",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:snowboarding:noun"
   },
   {
     "id": "en:surfing:noun",
@@ -2152,12 +2267,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɜː.fɪŋ/",
     "emoji": "🏄",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:surfing:noun"
   },
   {
     "id": "en:tennis-court:noun",
@@ -2177,7 +2294,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈten.ɪs kɔːt/",
     "emoji": "🎾",
     "no_antonym": true,
@@ -2185,7 +2302,8 @@
     "plural_form": "tennis courts",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:tennis-court:noun"
   },
   {
     "id": "en:windsurfing:noun",
@@ -2205,12 +2323,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɪndˌsɜː.fɪŋ/",
     "emoji": "🏄",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:windsurfing:noun"
   },
   {
     "id": "en:zip-lining:noun",
@@ -2230,12 +2350,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈzɪp.laɪ.nɪŋ/",
     "emoji": "🪂",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:zip-lining:noun"
   },
   {
     "id": "en:life-jacket:noun",
@@ -2255,7 +2377,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈlaɪf ˌdʒæk.ɪt/",
     "emoji": "🦺",
     "no_antonym": true,
@@ -2263,7 +2385,8 @@
     "plural_form": "life jackets",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:life-jacket:noun"
   },
   {
     "id": "en:gym-membership:noun",
@@ -2283,7 +2406,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dʒɪm ˈmem.bə.ʃɪp/",
     "emoji": "🏋️",
     "no_antonym": true,
@@ -2291,7 +2414,8 @@
     "plural_form": "gym memberships",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:gym-membership:noun"
   },
   {
     "id": "en:scuba-diving:noun",
@@ -2311,14 +2435,15 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈskuː.bə ˌdaɪ.vɪŋ/",
     "emoji": "🤿",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:scuba-diving:noun"
   },
   {
     "id": "en:court-sport:noun",
@@ -2349,7 +2474,7 @@
     },
     "theme": "leisure",
     "sub_theme": "sports",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kɔːt/",
     "transcription_variants": {
       "us": "/kɔːrt/"
@@ -2359,8 +2484,9 @@
     "plural_form": "courts",
     "countability": "countable",
     "no_antonym": true,
-    "sense_group": "en:court",
-    "sense_index": 1
+    "sense_group": "en:court:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:play-theatre:noun",
@@ -2386,18 +2512,21 @@
     "sub_theme": "entertainment_arts",
     "transcription": "/pleɪ/",
     "emoji": "🎭",
-    "synonyms": [
-      "drama",
-      "show",
-      "performance"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "plays",
-    "sense_group": "en:play-noun",
-    "sense_index": 2
+    "sense_group": "en:play:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "show"
+    ],
+    "synonym_ids": [
+      "en:drama:noun",
+      "en:performance:noun"
+    ]
   },
   {
     "id": "en:break-rest:noun",
@@ -2423,18 +2552,21 @@
     "sub_theme": "general",
     "transcription": "/breɪk/",
     "emoji": "☕",
-    "synonyms": [
-      "pause",
-      "rest",
-      "interval"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "breaks",
-    "sense_group": "en:break-noun",
-    "sense_index": 1
+    "sense_group": "en:break:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "rest"
+    ],
+    "synonym_ids": [
+      "en:pause:noun",
+      "en:interval:noun"
+    ]
   },
   {
     "id": "en:card-playing:noun",
@@ -2460,16 +2592,17 @@
     "sub_theme": "games_hobbies",
     "transcription": "/kɑːd/",
     "emoji": "🃏",
-    "synonyms": [
-      "playing card"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "cards",
-    "sense_group": "en:card",
-    "sense_index": 3
+    "sense_group": "en:card:noun",
+    "sense_index": 3,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "playing card"
+    ]
   },
   {
     "id": "en:show-performance:noun",
@@ -2495,17 +2628,18 @@
     "sub_theme": "entertainment_arts",
     "transcription": "/ʃəʊ/",
     "emoji": "🎭",
-    "synonyms": [
-      "performance",
-      "production"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "shows",
-    "sense_group": "en:show",
-    "sense_index": 2
+    "sense_group": "en:show:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:performance:noun",
+      "en:production:noun"
+    ]
   },
   {
     "id": "en:clown:noun",
@@ -2515,7 +2649,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/klaʊn/",
     "emoji": "🤡",
     "no_antonym": true,
@@ -2533,7 +2667,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:clown:noun"
   },
   {
     "id": "en:disco:noun",
@@ -2543,7 +2679,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɪs.kəʊ/",
     "emoji": "🪩",
     "no_antonym": true,
@@ -2561,7 +2697,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:disco:noun"
   },
   {
     "id": "en:sports-centre:noun",
@@ -2571,7 +2709,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈspɔːts ˌsen.tə/",
     "emoji": "🏟️",
     "no_antonym": true,
@@ -2589,7 +2727,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:sports-centre:noun"
   },
   {
     "id": "en:float:noun",
@@ -2599,7 +2739,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fləʊt/",
     "emoji": "🎉",
     "no_antonym": true,
@@ -2617,6 +2757,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:float:noun"
   }
 ]

@@ -18,12 +18,14 @@
       }
     },
     "theme": "Descriptions & Adjectifs",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💼",
-    "antonyms": [
-      "libre"
-    ],
-    "sub_theme": "Apparence physique"
+    "sub_theme": "Apparence physique",
+    "pos": "adjective",
+    "sense_group": "fr:occupé:adjective",
+    "antonym_ids": [
+      "fr:libre:adjective"
+    ]
   },
   {
     "id": "fr:pratique:adjective",
@@ -51,7 +53,9 @@
     "no_antonym": true,
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Apparence physique",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "fr:pratique:adjective"
   },
   {
     "id": "fr:solution:noun",
@@ -72,17 +76,13 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Qualité et état",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transcription": "/sɔ.ly.sjɔ̃/",
     "emoji": "💡",
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "solutions",
-    "synonyms": [
-      "issue",
-      "réponse"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -96,6 +96,14 @@
     ],
     "related_forms": [
       "COSYtools:fr-genre:solution"
+    ],
+    "pos": "noun",
+    "sense_group": "fr:solution:noun",
+    "unresolved_synonyms": [
+      "issue"
+    ],
+    "synonym_ids": [
+      "fr:reponse:noun"
     ]
   },
   {
@@ -117,12 +125,14 @@
       }
     },
     "theme": "Descriptions & Adjectifs",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🛠️",
-    "antonyms": [
-      "inutile"
-    ],
-    "sub_theme": "Apparence physique"
+    "sub_theme": "Apparence physique",
+    "pos": "adjective",
+    "sense_group": "fr:utile:adjective",
+    "antonym_ids": [
+      "fr:inutile:adjective"
+    ]
   },
   {
     "id": "fr:bon:adjective",
@@ -144,14 +154,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👍",
-    "antonyms": [
-      "mauvais"
-    ],
     "feminine": "bonne",
     "masculine_plural": "bons",
-    "feminine_plural": "bonnes"
+    "feminine_plural": "bonnes",
+    "pos": "adjective",
+    "sense_group": "fr:bon:adjective",
+    "antonym_ids": [
+      "fr:mauvais:adjective"
+    ]
   },
   {
     "id": "fr:mauvais:adjective",
@@ -173,14 +185,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👎",
-    "antonyms": [
-      "bon"
-    ],
     "feminine": "mauvaise",
     "masculine_plural": "mauvais",
-    "feminine_plural": "mauvaises"
+    "feminine_plural": "mauvaises",
+    "pos": "adjective",
+    "sense_group": "fr:mauvais:adjective",
+    "antonym_ids": [
+      "fr:bon:adjective"
+    ]
   },
   {
     "id": "fr:nouveau:adjective",
@@ -202,14 +216,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🆕",
-    "antonyms": [
-      "vieux"
-    ],
     "feminine": "nouvelle",
     "masculine_plural": "nouveaux",
-    "feminine_plural": "nouvelles"
+    "feminine_plural": "nouvelles",
+    "pos": "adjective",
+    "sense_group": "fr:nouveau:adjective",
+    "antonym_ids": [
+      "fr:vieux:adjective"
+    ]
   },
   {
     "id": "fr:vieux:adjective",
@@ -231,15 +247,17 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👴",
-    "antonyms": [
-      "nouveau",
-      "jeune"
-    ],
     "feminine": "vieille",
     "masculine_plural": "vieux",
-    "feminine_plural": "vieilles"
+    "feminine_plural": "vieilles",
+    "pos": "adjective",
+    "sense_group": "fr:vieux:adjective",
+    "antonym_ids": [
+      "fr:nouveau:adjective",
+      "fr:jeune:adjective"
+    ]
   },
   {
     "id": "fr:jeune:adjective",
@@ -261,14 +279,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧒",
-    "antonyms": [
-      "vieux"
-    ],
     "feminine": "jeune",
     "masculine_plural": "jeunes",
-    "feminine_plural": "jeunes"
+    "feminine_plural": "jeunes",
+    "pos": "adjective",
+    "sense_group": "fr:jeune:adjective",
+    "antonym_ids": [
+      "fr:vieux:adjective"
+    ]
   },
   {
     "id": "fr:beau:adjective",
@@ -298,15 +318,17 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "antonyms": [
-      "laid"
-    ],
     "feminine": "belle",
     "feminine_plural": "belles",
     "comparative": "plus beau",
-    "superlative": "le plus beau"
+    "superlative": "le plus beau",
+    "pos": "adjective",
+    "sense_group": "fr:beau:adjective",
+    "antonym_ids": [
+      "fr:laid:adjective"
+    ]
   },
   {
     "id": "fr:laid:adjective",
@@ -328,10 +350,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👹",
-    "antonyms": [
-      "beau"
+    "pos": "adjective",
+    "sense_group": "fr:laid:adjective",
+    "antonym_ids": [
+      "fr:beau:adjective"
     ]
   },
   {
@@ -354,14 +378,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔥",
-    "antonyms": [
-      "froid"
-    ],
     "feminine": "chaude",
     "masculine_plural": "chauds",
-    "feminine_plural": "chaudes"
+    "feminine_plural": "chaudes",
+    "pos": "adjective",
+    "sense_group": "fr:chaud:adjective",
+    "antonym_ids": [
+      "fr:froid:adjective"
+    ]
   },
   {
     "id": "fr:froid:adjective",
@@ -383,10 +409,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "❄️",
-    "antonyms": [
-      "chaud"
+    "pos": "adjective",
+    "sense_group": "fr:froid:adjective",
+    "antonym_ids": [
+      "fr:chaud:adjective"
     ]
   },
   {
@@ -409,10 +437,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👌",
-    "antonyms": [
-      "difficile"
+    "pos": "adjective",
+    "sense_group": "fr:facile:adjective",
+    "antonym_ids": [
+      "fr:difficile:adjective"
     ]
   },
   {
@@ -443,15 +473,17 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧩",
-    "antonyms": [
-      "facile"
-    ],
     "feminine": "difficile",
     "feminine_plural": "difficiles",
     "comparative": "plus difficile",
-    "superlative": "le plus difficile"
+    "superlative": "le plus difficile",
+    "pos": "adjective",
+    "sense_group": "fr:difficile:adjective",
+    "antonym_ids": [
+      "fr:facile:adjective"
+    ]
   },
   {
     "id": "fr:fort:adjective",
@@ -481,15 +513,17 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏋️",
-    "antonyms": [
-      "faible"
-    ],
     "feminine": "forte",
     "feminine_plural": "fortes",
     "comparative": "plus fort",
-    "superlative": "le plus fort"
+    "superlative": "le plus fort",
+    "pos": "adjective",
+    "sense_group": "fr:fort:adjective",
+    "antonym_ids": [
+      "fr:faible:adjective"
+    ]
   },
   {
     "id": "fr:faible:adjective",
@@ -519,10 +553,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🪶",
-    "antonyms": [
-      "fort"
+    "pos": "adjective",
+    "sense_group": "fr:faible:adjective",
+    "antonym_ids": [
+      "fr:fort:adjective"
     ]
   },
   {
@@ -553,15 +589,17 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💰",
-    "antonyms": [
-      "pauvre"
-    ],
     "feminine": "riche",
     "feminine_plural": "riches",
     "comparative": "plus riche",
-    "superlative": "le plus riche"
+    "superlative": "le plus riche",
+    "pos": "adjective",
+    "sense_group": "fr:riche:adjective",
+    "antonym_ids": [
+      "fr:pauvre:adjective"
+    ]
   },
   {
     "id": "fr:pauvre:adjective",
@@ -591,15 +629,17 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧱",
-    "antonyms": [
-      "riche"
-    ],
     "feminine": "pauvre",
     "feminine_plural": "pauvres",
     "comparative": "plus pauvre",
-    "superlative": "le plus pauvre"
+    "superlative": "le plus pauvre",
+    "pos": "adjective",
+    "sense_group": "fr:pauvre:adjective",
+    "antonym_ids": [
+      "fr:riche:adjective"
+    ]
   },
   {
     "id": "fr:propre:adjective",
@@ -621,14 +661,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "antonyms": [
-      "sale"
-    ],
     "feminine": "propre",
     "masculine_plural": "propres",
-    "feminine_plural": "propres"
+    "feminine_plural": "propres",
+    "pos": "adjective",
+    "sense_group": "fr:propre:adjective",
+    "antonym_ids": [
+      "fr:sale:adjective"
+    ]
   },
   {
     "id": "fr:sale:adjective",
@@ -650,10 +692,13 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🧦",
-    "antonyms": [
-      "propre"
+    "pos": "adjective",
+    "sense_group": "fr:sale:adjective",
+    "sense_index": 1,
+    "antonym_ids": [
+      "fr:propre:adjective"
     ]
   },
   {
@@ -676,10 +721,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌕",
-    "antonyms": [
-      "vide"
+    "pos": "adjective",
+    "sense_group": "fr:plein:adjective",
+    "antonym_ids": [
+      "fr:vide:adjective"
     ]
   },
   {
@@ -710,10 +757,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🫙",
-    "antonyms": [
-      "plein"
+    "pos": "adjective",
+    "sense_group": "fr:vide:adjective",
+    "antonym_ids": [
+      "fr:plein:adjective"
     ]
   },
   {
@@ -736,10 +785,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🔓",
-    "antonyms": [
-      "fermé"
+    "pos": "adjective",
+    "sense_group": "fr:ouvert:adjective",
+    "antonym_ids": [
+      "fr:ferme:adjective"
     ]
   },
   {
@@ -770,10 +821,13 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🔒",
-    "antonyms": [
-      "ouvert"
+    "pos": "adjective",
+    "sense_group": "fr:fermé:adjective",
+    "sense_index": 1,
+    "antonym_ids": [
+      "fr:ouvert:adjective"
     ]
   },
   {
@@ -796,10 +850,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌅",
-    "antonyms": [
-      "tardif"
+    "pos": "adjective",
+    "sense_group": "fr:matinal:adjective",
+    "antonym_ids": [
+      "fr:tardif:adjective"
     ]
   },
   {
@@ -822,10 +878,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌙",
-    "antonyms": [
-      "matinal"
+    "pos": "adjective",
+    "sense_group": "fr:tardif:adjective",
+    "antonym_ids": [
+      "fr:matinal:adjective"
     ]
   },
   {
@@ -848,10 +906,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📍",
-    "antonyms": [
-      "lointain"
+    "pos": "adjective",
+    "sense_group": "fr:proche:adjective",
+    "antonym_ids": [
+      "fr:lointain:adjective"
     ]
   },
   {
@@ -874,10 +934,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏔️",
-    "antonyms": [
-      "proche"
+    "pos": "adjective",
+    "sense_group": "fr:lointain:adjective",
+    "antonym_ids": [
+      "fr:proche:adjective"
     ]
   },
   {
@@ -900,10 +962,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "➡️",
-    "antonyms": [
-      "gauche"
+    "pos": "adjective",
+    "sense_group": "fr:droit:adjective",
+    "antonym_ids": [
+      "fr:gauche:adjective"
     ]
   },
   {
@@ -926,10 +990,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⬅️",
-    "antonyms": [
-      "droit"
+    "pos": "adjective",
+    "sense_group": "fr:gauche:adjective",
+    "antonym_ids": [
+      "fr:droit:adjective"
     ]
   },
   {
@@ -952,14 +1018,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🪶",
-    "antonyms": [
-      "lourd"
-    ],
     "feminine": "légère",
     "masculine_plural": "légers",
-    "feminine_plural": "légères"
+    "feminine_plural": "légères",
+    "pos": "adjective",
+    "sense_group": "fr:léger:adjective",
+    "antonym_ids": [
+      "fr:lourd:adjective"
+    ]
   },
   {
     "id": "fr:meme:adjective",
@@ -981,14 +1049,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👯",
-    "antonyms": [
-      "différent"
-    ],
     "feminine": "même",
     "masculine_plural": "mêmes",
-    "feminine_plural": "mêmes"
+    "feminine_plural": "mêmes",
+    "pos": "adjective",
+    "sense_group": "fr:même:adjective",
+    "antonym_ids": [
+      "fr:different:adjective"
+    ]
   },
   {
     "id": "fr:different:adjective",
@@ -1010,14 +1080,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔀",
-    "antonyms": [
-      "même"
-    ],
     "feminine": "différente",
     "masculine_plural": "différents",
-    "feminine_plural": "différentes"
+    "feminine_plural": "différentes",
+    "pos": "adjective",
+    "sense_group": "fr:différent:adjective",
+    "antonym_ids": [
+      "fr:meme:adjective"
+    ]
   },
   {
     "id": "fr:important:adjective",
@@ -1039,12 +1111,14 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⭐",
     "no_antonym": true,
     "feminine": "importante",
     "masculine_plural": "importants",
-    "feminine_plural": "importantes"
+    "feminine_plural": "importantes",
+    "pos": "adjective",
+    "sense_group": "fr:important:adjective"
   },
   {
     "id": "fr:possible:adjective",
@@ -1066,10 +1140,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✅",
-    "antonyms": [
-      "impossible"
+    "pos": "adjective",
+    "sense_group": "fr:possible:adjective",
+    "antonym_ids": [
+      "fr:impossible:adjective"
     ]
   },
   {
@@ -1092,10 +1168,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🪨",
-    "antonyms": [
-      "doux"
+    "pos": "adjective",
+    "sense_group": "fr:dur:adjective",
+    "antonym_ids": [
+      "fr:doux:adjective"
     ]
   },
   {
@@ -1134,14 +1212,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧸",
-    "antonyms": [
-      "dur"
-    ],
     "feminine": "douce",
     "masculine_plural": "doux",
-    "feminine_plural": "douces"
+    "feminine_plural": "douces",
+    "pos": "adjective",
+    "sense_group": "fr:doux:adjective",
+    "antonym_ids": [
+      "fr:dur:adjective"
+    ]
   },
   {
     "id": "fr:sucre:adjective",
@@ -1163,14 +1243,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍬",
-    "antonyms": [
-      "amer"
-    ],
     "feminine": "sucrée",
     "masculine_plural": "sucrés",
-    "feminine_plural": "sucrées"
+    "feminine_plural": "sucrées",
+    "pos": "adjective",
+    "sense_group": "fr:sucré:adjective",
+    "antonym_ids": [
+      "fr:amer:adjective"
+    ]
   },
   {
     "id": "fr:amer:adjective",
@@ -1192,10 +1274,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "☕",
-    "antonyms": [
-      "sucré"
+    "pos": "adjective",
+    "sense_group": "fr:amer:adjective",
+    "antonym_ids": [
+      "fr:sucre:adjective"
     ]
   },
   {
@@ -1218,9 +1302,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😋",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:délicieux:adjective"
   },
   {
     "id": "fr:affame:adjective",
@@ -1242,9 +1328,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤤",
-    "antonyms": [
+    "pos": "adjective",
+    "sense_group": "fr:affamé:adjective",
+    "unresolved_antonyms": [
       "rassasié"
     ]
   },
@@ -1268,9 +1356,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🥤",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:assoiffé:adjective"
   },
   {
     "id": "fr:a-plein-temps:adjective",
@@ -1292,13 +1382,14 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⏰",
-    "antonyms": [
-      "à temps partiel"
-    ],
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:à-plein-temps:adjective",
+    "antonym_ids": [
+      "fr:a-temps-partiel:adjective"
+    ]
   },
   {
     "id": "fr:a-temps-partiel:adjective",
@@ -1320,13 +1411,14 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⏳",
-    "antonyms": [
-      "à plein temps"
-    ],
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:à-temps-partiel:adjective",
+    "antonym_ids": [
+      "fr:a-plein-temps:adjective"
+    ]
   },
   {
     "id": "fr:seul:adjective",
@@ -1348,12 +1440,14 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👤",
     "no_antonym": true,
     "feminine": "seule",
     "masculine_plural": "seuls",
-    "feminine_plural": "seules"
+    "feminine_plural": "seules",
+    "pos": "adjective",
+    "sense_group": "fr:seul:adjective"
   },
   {
     "id": "fr:tiede:adjective",
@@ -1375,9 +1469,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "☀️",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:tiède:adjective"
   },
   {
     "id": "fr:frais:adjective",
@@ -1399,12 +1495,14 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌬️",
     "no_antonym": true,
     "feminine": "fraîche",
     "masculine_plural": "frais",
-    "feminine_plural": "fraîches"
+    "feminine_plural": "fraîches",
+    "pos": "adjective",
+    "sense_group": "fr:frais:adjective"
   },
   {
     "id": "fr:mouille:adjective",
@@ -1426,9 +1524,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚿",
-    "antonyms": [
+    "pos": "adjective",
+    "sense_group": "fr:mouillé:adjective",
+    "antonym_ids": [
       "fr:sec:adjective"
     ]
   },
@@ -1452,9 +1552,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏜️",
-    "antonyms": [
+    "pos": "adjective",
+    "sense_group": "fr:sec:adjective",
+    "antonym_ids": [
       "fr:mouille:adjective"
     ]
   },
@@ -1478,9 +1580,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌫️",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:brumeux:adjective"
   },
   {
     "id": "fr:orageux:adjective",
@@ -1502,9 +1606,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⛈️",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:orageux:adjective"
   },
   {
     "id": "fr:naturel:adjective",
@@ -1526,12 +1632,14 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌱",
     "no_antonym": true,
     "feminine": "naturelle",
     "masculine_plural": "naturels",
-    "feminine_plural": "naturelles"
+    "feminine_plural": "naturelles",
+    "pos": "adjective",
+    "sense_group": "fr:naturel:adjective"
   },
   {
     "id": "fr:mince:adjective",
@@ -1553,10 +1661,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🥬",
-    "antonyms": [
-      "épais"
+    "pos": "adjective",
+    "sense_group": "fr:mince:adjective",
+    "antonym_ids": [
+      "fr:epais:adjective"
     ]
   },
   {
@@ -1579,9 +1689,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌀",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:bouclé:adjective"
   },
   {
     "id": "fr:antipathique:adjective",
@@ -1603,9 +1715,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😠",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:antipathique:adjective"
   },
   {
     "id": "fr:impatient:adjective",
@@ -1627,12 +1741,14 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⌚",
     "no_antonym": true,
     "feminine": "impatiente",
     "masculine_plural": "impatients",
-    "feminine_plural": "impatientes"
+    "feminine_plural": "impatientes",
+    "pos": "adjective",
+    "sense_group": "fr:impatient:adjective"
   },
   {
     "id": "fr:marie:adjective",
@@ -1655,10 +1771,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💍",
-    "antonyms": [
-      "célibataire"
+    "pos": "adjective",
+    "sense_group": "fr:marié:adjective",
+    "antonym_ids": [
+      "fr:celibataire:adjective"
     ]
   },
   {
@@ -1682,10 +1800,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👤",
-    "antonyms": [
-      "marié"
+    "pos": "adjective",
+    "sense_group": "fr:célibataire:adjective",
+    "antonym_ids": [
+      "fr:marie:adjective"
     ]
   },
   {
@@ -1700,7 +1820,7 @@
     "transcription": "/ɛɡ.zakt/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1713,7 +1833,9 @@
     },
     "feminine": "exacte",
     "masculine_plural": "exacts",
-    "feminine_plural": "exactes"
+    "feminine_plural": "exactes",
+    "pos": "adjective",
+    "sense_group": "fr:exact:adjective"
   },
   {
     "id": "fr:gros:adjective",
@@ -1735,10 +1857,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🐘",
-    "antonyms": [
-      "petit"
+    "pos": "adjective",
+    "sense_group": "fr:gros:adjective",
+    "antonym_ids": [
+      "fr:petit:adjective"
     ]
   },
   {
@@ -1761,15 +1885,17 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🐥",
-    "antonyms": [
-      "grand",
-      "gros"
-    ],
     "feminine": "petite",
     "masculine_plural": "petits",
-    "feminine_plural": "petites"
+    "feminine_plural": "petites",
+    "pos": "adjective",
+    "sense_group": "fr:petit:adjective",
+    "antonym_ids": [
+      "fr:grand:adjective",
+      "fr:gros:adjective"
+    ]
   },
   {
     "id": "fr:grand:adjective",
@@ -1791,14 +1917,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🦒",
-    "antonyms": [
-      "petit"
-    ],
     "feminine": "grande",
     "masculine_plural": "grands",
-    "feminine_plural": "grandes"
+    "feminine_plural": "grandes",
+    "pos": "adjective",
+    "sense_group": "fr:grand:adjective",
+    "antonym_ids": [
+      "fr:petit:adjective"
+    ]
   },
   {
     "id": "fr:court:adjective",
@@ -1820,14 +1948,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📏",
-    "antonyms": [
-      "long"
-    ],
     "feminine": "courte",
     "masculine_plural": "courts",
-    "feminine_plural": "courtes"
+    "feminine_plural": "courtes",
+    "pos": "adjective",
+    "sense_group": "fr:court:adjective",
+    "antonym_ids": [
+      "fr:long:adjective"
+    ]
   },
   {
     "id": "fr:long:adjective",
@@ -1849,14 +1979,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🐍",
-    "antonyms": [
-      "court"
-    ],
     "feminine": "longue",
     "masculine_plural": "longs",
-    "feminine_plural": "longues"
+    "feminine_plural": "longues",
+    "pos": "adjective",
+    "sense_group": "fr:long:adjective",
+    "antonym_ids": [
+      "fr:court:adjective"
+    ]
   },
   {
     "id": "fr:rapide:adjective",
@@ -1878,10 +2010,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⚡",
-    "antonyms": [
-      "lent"
+    "pos": "adjective",
+    "sense_group": "fr:rapide:adjective",
+    "antonym_ids": [
+      "fr:lent:adjective"
     ]
   },
   {
@@ -1904,10 +2038,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🐢",
-    "antonyms": [
-      "rapide"
+    "pos": "adjective",
+    "sense_group": "fr:lent:adjective",
+    "antonym_ids": [
+      "fr:rapide:adjective"
     ]
   },
   {
@@ -1946,14 +2082,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏋️",
-    "antonyms": [
-      "léger"
-    ],
     "feminine": "lourde",
     "masculine_plural": "lourds",
-    "feminine_plural": "lourdes"
+    "feminine_plural": "lourdes",
+    "pos": "adjective",
+    "sense_group": "fr:lourd:adjective",
+    "antonym_ids": [
+      "fr:leger:adjective"
+    ]
   },
   {
     "id": "fr:ordinaire:adjective",
@@ -1975,14 +2113,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "antonyms": [
-      "spécial"
-    ],
     "feminine": "ordinaire",
     "masculine_plural": "ordinaires",
-    "feminine_plural": "ordinaires"
+    "feminine_plural": "ordinaires",
+    "pos": "adjective",
+    "sense_group": "fr:ordinaire:adjective",
+    "antonym_ids": [
+      "fr:special:adjective"
+    ]
   },
   {
     "id": "fr:haut:adjective",
@@ -2004,9 +2144,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📈",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:haut:adjective"
   },
   {
     "id": "fr:bas:adjective",
@@ -2028,12 +2170,14 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📉",
     "no_antonym": true,
     "feminine": "basse",
     "masculine_plural": "bas",
-    "feminine_plural": "basses"
+    "feminine_plural": "basses",
+    "pos": "adjective",
+    "sense_group": "fr:bas:adjective"
   },
   {
     "id": "fr:genial:adjective",
@@ -2055,9 +2199,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌟",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:génial:adjective"
   },
   {
     "id": "fr:sympa:adjective",
@@ -2079,9 +2225,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😊",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:sympa:adjective"
   },
   {
     "id": "fr:merveilleux:adjective",
@@ -2103,9 +2251,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:merveilleux:adjective"
   },
   {
     "id": "fr:terrible:adjective",
@@ -2127,9 +2277,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😫",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:terrible:adjective"
   },
   {
     "id": "fr:affreux:adjective",
@@ -2151,9 +2303,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🤮",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:affreux:adjective"
   },
   {
     "id": "fr:incroyable:adjective",
@@ -2175,9 +2329,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😲",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:incroyable:adjective"
   },
   {
     "id": "fr:fantastique:adjective",
@@ -2199,9 +2355,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤩",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:fantastique:adjective"
   },
   {
     "id": "fr:excellent:adjective",
@@ -2223,9 +2381,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:excellent:adjective"
   },
   {
     "id": "fr:parfait:adjective",
@@ -2247,12 +2407,14 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "feminine": "parfaite",
     "masculine_plural": "parfaits",
-    "feminine_plural": "parfaites"
+    "feminine_plural": "parfaites",
+    "pos": "adjective",
+    "sense_group": "fr:parfait:adjective"
   },
   {
     "id": "fr:necessaire:adjective",
@@ -2274,9 +2436,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:nécessaire:adjective"
   },
   {
     "id": "fr:impossible:adjective",
@@ -2298,9 +2462,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:impossible:adjective"
   },
   {
     "id": "fr:rond:adjective",
@@ -2322,9 +2488,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⭕",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:rond:adjective"
   },
   {
     "id": "fr:carre:adjective",
@@ -2346,9 +2514,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⬛",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:carré:adjective"
   },
   {
     "id": "fr:serviable:adjective",
@@ -2370,9 +2540,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🤝",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:serviable:adjective"
   },
   {
     "id": "fr:actif:adjective",
@@ -2394,12 +2566,14 @@
     },
     "theme": "Personnalité",
     "sub_theme": "Traits de personnalité",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏃",
     "no_antonym": true,
     "feminine": "active",
     "masculine_plural": "actifs",
-    "feminine_plural": "actives"
+    "feminine_plural": "actives",
+    "pos": "adjective",
+    "sense_group": "fr:actif:adjective"
   },
   {
     "id": "fr:prudent:adjective",
@@ -2421,9 +2595,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⚠️",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:prudent:adjective"
   },
   {
     "id": "fr:vrai:adjective",
@@ -2445,9 +2621,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💎",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:vrai:adjective"
   },
   {
     "id": "fr:acide:adjective",
@@ -2469,9 +2647,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🍋",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:acide:adjective"
   },
   {
     "id": "fr:triangulaire:adjective",
@@ -2493,9 +2673,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔺",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:triangulaire:adjective"
   },
   {
     "id": "fr:rectangulaire:adjective",
@@ -2517,9 +2699,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "▭",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:rectangulaire:adjective"
   },
   {
     "id": "fr:ovale:adjective",
@@ -2541,9 +2725,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🥚",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:ovale:adjective"
   },
   {
     "id": "fr:prefere:adjective",
@@ -2565,9 +2751,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⭐",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:préféré:adjective"
   },
   {
     "id": "fr:sombre:adjective",
@@ -2589,14 +2777,16 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌑",
-    "antonyms": [
-      "clair"
-    ],
     "feminine": "sombre",
     "masculine_plural": "sombres",
-    "feminine_plural": "sombres"
+    "feminine_plural": "sombres",
+    "pos": "adjective",
+    "sense_group": "fr:sombre:adjective",
+    "antonym_ids": [
+      "fr:clair:adjective"
+    ]
   },
   {
     "id": "fr:lumineux:adjective",
@@ -2618,9 +2808,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💡",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:lumineux:adjective"
   },
   {
     "id": "fr:profond:adjective",
@@ -2642,12 +2834,14 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🕳️",
     "no_antonym": true,
     "feminine": "profonde",
     "masculine_plural": "profonds",
-    "feminine_plural": "profondes"
+    "feminine_plural": "profondes",
+    "pos": "adjective",
+    "sense_group": "fr:profond:adjective"
   },
   {
     "id": "fr:peu-profond:adjective",
@@ -2669,11 +2863,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📏",
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:peu-profond:adjective"
   },
   {
     "id": "fr:lache:adjective",
@@ -2695,9 +2890,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🐭",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:lâche:adjective"
   },
   {
     "id": "fr:large:adjective",
@@ -2719,10 +2916,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "↔️",
-    "antonyms": [
-      "étroit"
+    "pos": "adjective",
+    "sense_group": "fr:large:adjective",
+    "antonym_ids": [
+      "fr:etroit:adjective"
     ]
   },
   {
@@ -2745,10 +2944,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⬇️",
-    "antonyms": [
-      "large"
+    "pos": "adjective",
+    "sense_group": "fr:étroit:adjective",
+    "antonym_ids": [
+      "fr:large:adjective"
     ]
   },
   {
@@ -2772,9 +2973,11 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🧱",
-    "antonyms": [
+    "pos": "adjective",
+    "sense_group": "fr:rugueux:adjective",
+    "unresolved_antonyms": [
       "lisse"
     ]
   },
@@ -2799,10 +3002,12 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📏",
-    "antonyms": [
-      "profond"
+    "pos": "adjective",
+    "sense_group": "fr:superficiel:adjective",
+    "antonym_ids": [
+      "fr:profond:adjective"
     ]
   },
   {
@@ -2831,7 +3036,9 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Qualité et état",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11",
+    "sense_group": "fr:salé:adjective",
+    "sense_index": 2
   },
   {
     "id": "fr:vieil:adjective",
@@ -2859,7 +3066,8 @@
     },
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11",
+    "sense_group": "fr:vieil:adjective"
   },
   {
     "id": "fr:adorable:adjective",
@@ -2875,7 +3083,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "🥰",
     "no_antonym": true,
     "derivatives": [
@@ -2898,7 +3106,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:adorable:adjective"
   },
   {
     "id": "fr:amusant:adjective",
@@ -2914,7 +3123,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "😄",
     "no_antonym": true,
     "derivatives": [
@@ -2937,7 +3146,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:amusant:adjective"
   },
   {
     "id": "fr:charmant:adjective",
@@ -2953,7 +3163,7 @@
     "domain": "Général",
     "theme": "Personnalité",
     "sub_theme": "Traits de personnalité",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "😊",
     "no_antonym": true,
     "derivatives": [
@@ -2976,7 +3186,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:charmant:adjective"
   },
   {
     "id": "fr:commercial:adjective",
@@ -2992,7 +3203,7 @@
     "domain": "Général",
     "theme": "Affaires & Commerce",
     "sub_theme": "Commerce",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "derivatives": [
@@ -3015,7 +3226,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:commercial:adjective"
   },
   {
     "id": "fr:continu:adjective",
@@ -3031,7 +3243,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "derivatives": [
@@ -3054,7 +3266,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:continu:adjective"
   },
   {
     "id": "fr:dynamique:adjective",
@@ -3070,7 +3283,7 @@
     "domain": "Général",
     "theme": "Personnalité",
     "sub_theme": "Traits de personnalité",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "⚡",
     "no_antonym": true,
     "derivatives": [
@@ -3093,7 +3306,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:dynamique:adjective"
   },
   {
     "id": "fr:extraordinaire:adjective",
@@ -3109,7 +3323,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "derivatives": [
@@ -3128,7 +3342,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:extraordinaire:adjective"
   },
   {
     "id": "fr:fin:adjective",
@@ -3144,7 +3359,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Apparence physique",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "thin",
     "sense_label": "fin et délicat",
     "no_emoji": true,
@@ -3169,7 +3384,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:fin:adjective"
   },
   {
     "id": "fr:formidable:adjective",
@@ -3185,7 +3401,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "👏",
     "no_antonym": true,
     "derivatives": [
@@ -3204,7 +3420,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:formidable:adjective"
   },
   {
     "id": "fr:fou:adjective",
@@ -3220,7 +3437,7 @@
     "domain": "Général",
     "theme": "Personnalité",
     "sub_theme": "Traits de personnalité",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "derivatives": [
@@ -3243,7 +3460,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:fou:adjective"
   },
   {
     "id": "fr:general:adjective",
@@ -3259,7 +3477,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "derivatives": [
@@ -3282,7 +3500,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:général:adjective"
   },
   {
     "id": "fr:ideal:adjective",
@@ -3298,7 +3517,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "💎",
     "no_antonym": true,
     "derivatives": [
@@ -3317,7 +3536,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:idéal:adjective"
   },
   {
     "id": "fr:juste:adjective",
@@ -3333,7 +3553,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "derivatives": [
@@ -3356,7 +3576,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:juste:adjective"
   },
   {
     "id": "fr:moyen:adjective",
@@ -3372,7 +3593,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "average",
     "sense_label": "moyen (entre deux extrêmes)",
     "no_emoji": true,
@@ -3387,7 +3608,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:moyen:adjective"
   },
   {
     "id": "fr:neuf:adjective",
@@ -3403,7 +3625,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Qualité et état",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "brand-new",
     "sense_label": "neuf (jamais utilisé)",
     "no_emoji": true,
@@ -3418,7 +3640,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:neuf:adjective"
   },
   {
     "id": "fr:original:adjective",
@@ -3434,7 +3657,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "derivatives": [
@@ -3457,7 +3680,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:original:adjective"
   },
   {
     "id": "fr:sportif:adjective",
@@ -3473,7 +3697,7 @@
     "domain": "Général",
     "theme": "Sports & Loisirs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "⚽",
     "no_antonym": true,
     "derivatives": [
@@ -3492,7 +3716,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:sportif:adjective"
   },
   {
     "id": "fr:super:adjective",
@@ -3508,7 +3733,7 @@
     "domain": "Général, Oral",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "👍",
     "no_antonym": true,
     "cefr_views": {
@@ -3521,7 +3746,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:super:adjective"
   },
   {
     "id": "fr:superbe:adjective",
@@ -3537,7 +3763,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Apparence physique",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "😍",
     "no_antonym": true,
     "cefr_views": {
@@ -3550,7 +3776,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:superbe:adjective"
   },
   {
     "id": "fr:sympathique:adjective",
@@ -3566,7 +3793,7 @@
     "domain": "Général",
     "theme": "Personnalité",
     "sub_theme": "Traits de personnalité",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "😊",
     "no_antonym": true,
     "derivatives": [
@@ -3585,7 +3812,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:sympathique:adjective"
   },
   {
     "id": "fr:tranquille:adjective",
@@ -3601,7 +3829,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "derivatives": [
@@ -3624,7 +3852,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:tranquille:adjective"
   },
   {
     "id": "fr:age:adjective",
@@ -3640,11 +3869,8 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Apparence physique",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "antonyms": [
-      "jeune"
-    ],
     "derivatives": [
       {
         "term": "âge",
@@ -3661,7 +3887,11 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:âgé:adjective",
+    "antonym_ids": [
+      "fr:jeune:adjective"
+    ]
   },
   {
     "id": "fr:enorme:adjective",
@@ -3677,7 +3907,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "🐘",
     "no_antonym": true,
     "derivatives": [
@@ -3696,6 +3926,7 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:énorme:adjective"
   }
 ]

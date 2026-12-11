@@ -27,8 +27,8 @@ const b1Abstract = [
     article: "le",
     countability: "countable",
     plural_form: "développements",
-    synonyms: ["croissance", "progression"],
-    antonyms: ["déclin"]
+    unresolved_synonyms: ["croissance", "progression"],
+    unresolved_antonyms: ["déclin"]
   },
   {
     id: "fr:progres:noun",
@@ -47,8 +47,8 @@ const b1Abstract = [
     gender: "masculine",
     article: "le",
     countability: "uncountable",
-    synonyms: ["amélioration", "avancement"],
-    antonyms: ["régression"]
+    unresolved_synonyms: ["amélioration", "avancement"],
+    unresolved_antonyms: ["régression"]
   },
   {
     id: "fr:solution:noun",
@@ -68,7 +68,7 @@ const b1Abstract = [
     article: "la",
     countability: "countable",
     plural_form: "solutions",
-    synonyms: ["issue", "réponse"],
+    unresolved_synonyms: ["issue", "réponse"],
     no_antonym: true
   }
 ];
@@ -92,7 +92,7 @@ const b1Communication = [
     article: "le",
     countability: "countable",
     plural_form: "débats",
-    synonyms: ["discussion", "délibération"],
+    unresolved_synonyms: ["discussion", "délibération"],
     no_antonym: true
   },
   {
@@ -113,7 +113,7 @@ const b1Communication = [
     article: "l'",
     countability: "countable",
     plural_form: "arguments",
-    synonyms: ["preuve", "raisonnement"],
+    unresolved_synonyms: ["preuve", "raisonnement"],
     no_antonym: true
   }
 ];
@@ -137,8 +137,8 @@ const b1Emotions = [
     article: "l'",
     countability: "countable",
     plural_form: "inquiétudes",
-    synonyms: ["anxiété", "préoccupation"],
-    antonyms: ["sérénité", "calme"]
+    unresolved_synonyms: ["anxiété", "préoccupation"],
+    unresolved_antonyms: ["sérénité", "calme"]
   },
   {
     id: "fr:satisfaction:noun",
@@ -157,8 +157,8 @@ const b1Emotions = [
     gender: "feminine",
     article: "la",
     countability: "uncountable",
-    synonyms: ["contentement", "plaisir"],
-    antonyms: ["insatisfaction", "déception"]
+    unresolved_synonyms: ["contentement", "plaisir"],
+    unresolved_antonyms: ["insatisfaction", "déception"]
   }
 ];
 
@@ -180,7 +180,7 @@ const b1Environment = [
     gender: "feminine",
     article: "la",
     countability: "uncountable",
-    synonyms: ["diversité biologique"],
+    unresolved_synonyms: ["diversité biologique"],
     no_antonym: true
   },
   {
@@ -200,7 +200,7 @@ const b1Environment = [
     gender: "feminine",
     article: "la",
     countability: "uncountable",
-    synonyms: ["viabilité", "pérennité"],
+    unresolved_synonyms: ["viabilité", "pérennité"],
     no_antonym: true
   },
   {
@@ -217,8 +217,8 @@ const b1Environment = [
     updated: "2025-05-20",
     transcription: "/dy.ʁabl/",
     emoji: "🌱",
-    synonyms: ["écologique", "pérenne"],
-    antonyms: ["éphémère"]
+    unresolved_synonyms: ["écologique", "pérenne"],
+    unresolved_antonyms: ["éphémère"]
   }
 ];
 
@@ -237,7 +237,7 @@ const b1Linking = [
     updated: "2025-05-20",
     transcription: "/sə.pɑ̃.dɑ̃/",
     emoji: "🔄",
-    synonyms: ["toutefois", "pourtant"],
+    unresolved_synonyms: ["toutefois", "pourtant"],
     no_antonym: true
   },
   {
@@ -254,7 +254,7 @@ const b1Linking = [
     updated: "2025-05-20",
     transcription: "/ne.ɑ̃.mwɛ̃/",
     emoji: "🔄",
-    synonyms: ["cependant", "malgré tout"],
+    unresolved_synonyms: ["cependant", "malgré tout"],
     no_antonym: true
   }
 ];
@@ -278,8 +278,8 @@ const b1Technology = [
     article: "l'",
     countability: "countable",
     plural_form: "innovations",
-    synonyms: ["nouveauté", "invention"],
-    antonyms: ["stagnation"]
+    unresolved_synonyms: ["nouveauté", "invention"],
+    unresolved_antonyms: ["stagnation"]
   },
   {
     id: "fr:numerique:adjective",
@@ -295,8 +295,8 @@ const b1Technology = [
     updated: "2025-05-20",
     transcription: "/ny.me.ʁik/",
     emoji: "💻",
-    synonyms: ["informatique", "digital"],
-    antonyms: ["analogique"]
+    unresolved_synonyms: ["informatique", "digital"],
+    unresolved_antonyms: ["analogique"]
   },
   {
     id: "fr:cybersecurite:noun",
@@ -315,7 +315,7 @@ const b1Technology = [
     gender: "feminine",
     article: "la",
     countability: "uncountable",
-    synonyms: ["sécurité informatique"],
+    unresolved_synonyms: ["sécurité informatique"],
     no_antonym: true
   }
 ];
@@ -335,7 +335,7 @@ const b1Work = [
     updated: "2025-05-20",
     transcription: "/kɔ.la.bɔ.ʁe/",
     emoji: "🤝",
-    synonyms: ["coopérer", "s'associer"],
+    unresolved_synonyms: ["coopérer", "s'associer"],
     no_antonym: true
   }
 ];
@@ -358,8 +358,8 @@ const b2Communication = [
     gender: "feminine",
     article: "la",
     countability: "uncountable",
-    synonyms: ["conviction", "influence"],
-    antonyms: ["dissuasion"]
+    unresolved_synonyms: ["conviction", "influence"],
+    unresolved_antonyms: ["dissuasion"]
   },
   {
     id: "fr:persuader:verb",
@@ -375,8 +375,8 @@ const b2Communication = [
     updated: "2025-05-20",
     transcription: "/pɛʁ.sɥa.de/",
     emoji: "🗣️",
-    synonyms: ["convaincre", "séduire"],
-    antonyms: ["dissuader"]
+    unresolved_synonyms: ["convaincre", "séduire"],
+    unresolved_antonyms: ["dissuader"]
   }
 ];
 
@@ -398,8 +398,8 @@ const b2Economy = [
     gender: "feminine",
     article: "l'",
     countability: "uncountable",
-    synonyms: ["cherté", "hausse des prix"],
-    antonyms: ["déflation"]
+    unresolved_synonyms: ["cherté", "hausse des prix"],
+    unresolved_antonyms: ["déflation"]
   },
   {
     id: "fr:investissement:noun",
@@ -418,7 +418,7 @@ const b2Economy = [
     gender: "masculine",
     article: "l'",
     countability: "countable",
-    synonyms: ["placement", "financement"],
+    unresolved_synonyms: ["placement", "financement"],
     no_antonym: true
   },
   {
@@ -435,7 +435,7 @@ const b2Economy = [
     updated: "2025-05-20",
     transcription: "/ɛ̃.vɛs.tiʁ/",
     emoji: "💹",
-    synonyms: ["placer", "engager"],
+    unresolved_synonyms: ["placer", "engager"],
     no_antonym: true
   }
 ];
@@ -458,8 +458,8 @@ const b2Society = [
     gender: "feminine",
     article: "la",
     countability: "uncountable",
-    synonyms: ["pluralité", "variété"],
-    antonyms: ["uniformité"]
+    unresolved_synonyms: ["pluralité", "variété"],
+    unresolved_antonyms: ["uniformité"]
   },
   {
     id: "fr:inclusion:noun",
@@ -478,8 +478,8 @@ const b2Society = [
     gender: "feminine",
     article: "l'",
     countability: "uncountable",
-    synonyms: ["intégration"],
-    antonyms: ["exclusion"]
+    unresolved_synonyms: ["intégration"],
+    unresolved_antonyms: ["exclusion"]
   },
   {
     id: "fr:egalite:noun",
@@ -498,8 +498,8 @@ const b2Society = [
     gender: "feminine",
     article: "l'",
     countability: "uncountable",
-    synonyms: ["équité", "parité"],
-    antonyms: ["inégalité"]
+    unresolved_synonyms: ["équité", "parité"],
+    unresolved_antonyms: ["inégalité"]
   }
 ];
 

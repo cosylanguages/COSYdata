@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.agreement",
   "level": "A2",
-  "count": 142,
+  "count": 144,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1311,6 +1311,100 @@
       },
       "tags": [
         "Arts & Culture",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:cuit:adjective#agreement:fs",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A2",
+      "facet": "word.agreement",
+      "format": "choice",
+      "prompt": "Choose the form that agrees.",
+      "stimulus": {
+        "text": "la bâche ___",
+        "transcription": "/kɥi/",
+        "definition": "Qui a été préparé par la chaleur."
+      },
+      "options": [
+        {
+          "value": "cuit",
+          "label": "cuit"
+        },
+        {
+          "value": "cuite",
+          "label": "cuite"
+        },
+        {
+          "value": "cuits",
+          "label": "cuits"
+        },
+        {
+          "value": "cuites",
+          "label": "cuites"
+        }
+      ],
+      "answer": "cuite",
+      "explain": "« la bâche » is feminine singular, so « cuit » becomes « cuite ».",
+      "source": {
+        "entry": "fr:cuit:adjective",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a2/food.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=cuit"
+      },
+      "tags": [
+        "Nourriture & Boissons",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:cuit:adjective#agreement:ms",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A2",
+      "facet": "word.agreement",
+      "format": "choice",
+      "prompt": "Choose the form that agrees.",
+      "stimulus": {
+        "text": "le dentiste ___",
+        "transcription": "/kɥi/",
+        "definition": "Qui a été préparé par la chaleur."
+      },
+      "options": [
+        {
+          "value": "cuit",
+          "label": "cuit"
+        },
+        {
+          "value": "cuite",
+          "label": "cuite"
+        },
+        {
+          "value": "cuits",
+          "label": "cuits"
+        },
+        {
+          "value": "cuites",
+          "label": "cuites"
+        }
+      ],
+      "answer": "cuit",
+      "explain": "« le dentiste » is masculine singular, so « cuit » stays « cuit ».",
+      "source": {
+        "entry": "fr:cuit:adjective",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a2/food.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=cuit"
+      },
+      "tags": [
+        "Nourriture & Boissons",
         "Général"
       ]
     },

@@ -78,10 +78,10 @@ function entriesForLanguage(langDir) {
         if (text && !definitions.includes(text)) definitions.push(text);
       }
     }
-    const synonyms = relationValues(entry.synonyms, byId);
-    const antonyms = relationValues(entry.antonyms, byId);
+    const synonyms = relationValues([...(entry.synonym_ids || []), ...(entry.unresolved_synonyms || [])], byId);
+    const antonyms = relationValues([...(entry.antonym_ids || []), ...(entry.unresolved_antonyms || [])], byId);
     if (definitions.length || synonyms.length || antonyms.length) {
-      entries.push({ id: entry.id, definitions, synonyms, antonyms });
+      entries.push({ id: entry.id, word: entry.word, definitions, synonyms, antonyms });
     }
   }
   return entries.sort((a, b) => a.id.localeCompare(b.id));

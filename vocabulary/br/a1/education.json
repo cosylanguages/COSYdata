@@ -20,12 +20,14 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "al",
     "gender": "masculine",
-    "plural_form": "levrioù"
+    "plural_form": "levrioù",
+    "pos": "noun",
+    "sense_group": "br:levr:noun"
   },
   {
     "id": "br:kaier-1:noun",
@@ -46,14 +48,16 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈkajːɛr/",
     "emoji": "📓",
     "no_antonym": true,
     "gender": "masculine",
     "article": "ar",
     "countability": "countable",
-    "plural_form": "kaieroù"
+    "plural_form": "kaieroù",
+    "pos": "noun",
+    "sense_group": "br:kaier:noun"
   },
   {
     "id": "br:kentel-1:noun",
@@ -74,14 +78,16 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈkẽntɛl/",
     "emoji": "📝",
     "no_antonym": true,
     "gender": "masculine",
     "article": "ar",
     "countability": "countable",
-    "plural_form": "kenteloù"
+    "plural_form": "kenteloù",
+    "pos": "noun",
+    "sense_group": "br:kentel:noun"
   },
   {
     "id": "br:klask-1:verb",
@@ -102,14 +108,16 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈklask/",
     "emoji": "🎯",
     "no_antonym": true,
     "transitivity": "complex_transitive",
     "valency": [
       "to-infinitive"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "br:klask:verb"
   },
   {
     "id": "br:skrivan-1:verb",
@@ -130,15 +138,17 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈskriːvã/",
     "emoji": "✍️",
-    "antonyms": [
-      "lenn"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "br:skrivañ:verb",
+    "antonym_ids": [
+      "br:lenn-1:verb"
     ]
   },
   {
@@ -160,15 +170,17 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɛnː/",
     "emoji": "📖",
-    "antonyms": [
-      "skrivañ"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "br:lenn:verb",
+    "antonym_ids": [
+      "br:skrivan-1:verb"
     ]
   },
   {
@@ -190,14 +202,16 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈseːlɔw/",
     "emoji": "🎧",
     "no_antonym": true,
     "transitivity": "prepositional",
     "valency": [
       "to sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "br:selaou:verb"
   },
   {
     "id": "br:adlavarout-1:verb",
@@ -218,14 +232,16 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/adlaˈvɑːrut/",
     "emoji": "🔁",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "br:adlavarout:verb"
   },
   {
     "id": "br:gouzout-1:verb",
@@ -246,14 +262,16 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡuːzut/",
     "emoji": "🧠",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "br:gouzout:verb"
   },
   {
     "id": "br:kaout-sonj-1:verb",
@@ -274,7 +292,7 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/kɔwt ˈsɔ̃ːʃ/",
     "emoji": "🧠",
     "no_antonym": true,
@@ -283,7 +301,8 @@
     "unit_type": "collocation",
     "valency": [
       "of sb/sth"
-    ]
+    ],
+    "sense_group": "br:kaout-soñj:verb"
   },
   {
     "id": "br:ankounac-haat-1:verb",
@@ -304,14 +323,16 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ãŋkũnaˈɣɑːt/",
     "emoji": "🤔",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "br:ankounachaat:verb"
   },
   {
     "id": "br:deskin-1:verb",
@@ -332,14 +353,16 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈdeskĩ/",
     "emoji": "📚",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "br:deskiñ:verb"
   },
   {
     "id": "br:tremen-1:verb",
@@ -360,11 +383,13 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈtrẽmːɛn/",
     "emoji": "🏔️",
     "no_antonym": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "br:tremen:verb"
   },
   {
     "id": "br:studian-1:verb",
@@ -385,11 +410,13 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/styˈdiːã/",
     "emoji": "📖",
     "no_antonym": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "br:studiañ:verb"
   },
   {
     "id": "br:kelenn-1:verb",
@@ -410,14 +437,16 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈkeːlɛn/",
     "emoji": "👨‍🏫",
     "no_antonym": true,
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "br:kelenn:verb"
   },
   {
     "id": "br:talvout-1:verb",
@@ -438,11 +467,13 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈtalvut/",
     "emoji": "❔",
     "no_antonym": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "br:talvout:verb"
   },
   {
     "id": "br:kenderc-hel-1:verb",
@@ -463,14 +494,16 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/kẽnˈdɛrɣɛl/",
     "emoji": "⏩",
     "no_antonym": true,
     "transitivity": "complex_transitive",
     "valency": [
       "to-infinitive"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "br:kenderchel:verb"
   },
   {
     "id": "br:skol:noun",
@@ -493,11 +526,13 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "an",
     "gender": "feminine",
-    "plural_form": "skolioù"
+    "plural_form": "skolioù",
+    "pos": "noun",
+    "sense_group": "br:skol:noun"
   }
 ]

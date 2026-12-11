@@ -20,12 +20,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "transliteration": "isanmesez"
+    "transliteration": "isanmesez",
+    "sense_group": "tt:исәнмесез:interjection"
   },
   {
     "id": "tt:sau-bulygyz:phrase",
@@ -47,12 +48,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "transliteration": "sau bulygyz"
+    "transliteration": "sau bulygyz",
+    "sense_group": "tt:сау-булыгыз:interjection"
   },
   {
     "id": "tt:rakhmat:noun",
@@ -74,11 +76,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "рәхмәтләр",
-    "transliteration": "rakhmat"
+    "transliteration": "rakhmat",
+    "pos": "noun",
+    "sense_group": "tt:рәхмәт:noun"
   },
   {
     "id": "tt:khaerle-irta:phrase",
@@ -101,12 +105,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "transliteration": "khaerle irta"
+    "transliteration": "khaerle irta",
+    "sense_group": "tt:хәерле-иртә:interjection"
   },
   {
     "id": "tt:dus:noun",
@@ -128,11 +133,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "дуслар",
-    "transliteration": "dus"
+    "transliteration": "dus",
+    "pos": "noun",
+    "sense_group": "tt:дус:noun"
   },
   {
     "id": "tt:bairam:noun",
@@ -154,11 +161,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "бәйрәмнәр",
-    "transliteration": "bayram"
+    "transliteration": "bayram",
+    "pos": "noun",
+    "sense_group": "tt:бәйрәм:noun"
   },
   {
     "id": "tt:soilashu:noun",
@@ -180,11 +189,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "сөйләшүләр",
-    "transliteration": "soylashu"
+    "transliteration": "soylashu",
+    "pos": "noun",
+    "sense_group": "tt:сөйләшү:noun"
   },
   {
     "id": "tt:soylashu:verb",
@@ -206,12 +217,14 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:talk:verb",
     "harmony": "front",
     "transitivity": "intransitive",
     "no_antonym": true,
-    "transliteration": "soylashu"
+    "transliteration": "soylashu",
+    "pos": "verb",
+    "sense_group": "tt:сөйләшү:verb"
   },
   {
     "id": "tt:yazu:verb",
@@ -233,7 +246,7 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:write:verb",
     "harmony": "back",
     "transitivity": "ditransitive",
@@ -245,7 +258,9 @@
       "dative"
     ],
     "no_antonym": true,
-    "transliteration": "yazu"
+    "transliteration": "yazu",
+    "pos": "verb",
+    "sense_group": "tt:язу:verb"
   },
   {
     "id": "tt:kileshu:verb",
@@ -255,9 +270,6 @@
     "level": "A1",
     "introduced_at": "A1",
     "emoji": "🤝",
-    "antonyms": [
-      "килешмәү"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -270,11 +282,16 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:agree:verb",
     "harmony": "front",
     "transitivity": "intransitive",
-    "transliteration": "kileshu"
+    "transliteration": "kileshu",
+    "pos": "verb",
+    "sense_group": "tt:килешү:verb",
+    "antonym_ids": [
+      "tt:kileshmaw:verb"
+    ]
   },
   {
     "id": "tt:kileshmaw:verb",
@@ -284,9 +301,6 @@
     "level": "A1",
     "introduced_at": "A1",
     "emoji": "🙅",
-    "antonyms": [
-      "килешү"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -299,11 +313,16 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:disagree:verb",
     "harmony": "front",
     "transitivity": "intransitive",
-    "transliteration": "kileshmau"
+    "transliteration": "kileshmau",
+    "pos": "verb",
+    "sense_group": "tt:килешмәү:verb",
+    "antonym_ids": [
+      "tt:kileshu:verb"
+    ]
   },
   {
     "id": "tt:akh:interjection",
@@ -329,9 +348,10 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
-    "transliteration": "akh"
+    "transliteration": "akh",
+    "sense_group": "tt:ах:interjection"
   },
   {
     "id": "tt:ay:interjection",
@@ -357,9 +377,11 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
-    "transliteration": "ay"
+    "transliteration": "ay",
+    "sense_group": "tt:ай:interjection",
+    "sense_index": 1
   },
   {
     "id": "tt:uf:interjection",
@@ -385,9 +407,10 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
-    "transliteration": "uf"
+    "transliteration": "uf",
+    "sense_group": "tt:уф:interjection"
   },
   {
     "id": "tt:rakhmat:interjection",
@@ -413,9 +436,10 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
-    "transliteration": "rakhmat"
+    "transliteration": "rakhmat",
+    "sense_group": "tt:рәхмәт:interjection"
   },
   {
     "id": "tt:zhavap:noun",
@@ -437,13 +461,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "җаваплар",
     "pos": "noun",
     "unit_type": "word",
-    "transliteration": "zhavap"
+    "transliteration": "zhavap",
+    "sense_group": "tt:җавап:noun"
   },
   {
     "id": "tt:khikaya:noun",
@@ -465,13 +490,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "хикәяләр",
     "pos": "noun",
     "unit_type": "word",
-    "transliteration": "khikaya"
+    "transliteration": "khikaya",
+    "sense_group": "tt:хикәя:noun"
   },
   {
     "id": "tt:khat:noun",
@@ -493,12 +519,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "хатлар",
     "pos": "noun",
     "unit_type": "word",
-    "transliteration": "khat"
+    "transliteration": "khat",
+    "sense_group": "tt:хат:noun"
   }
 ]

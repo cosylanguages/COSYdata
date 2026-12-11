@@ -20,10 +20,11 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmen.tre/",
     "no_antonym": true,
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "it:mentre:conjunction"
   },
   {
     "id": "it:in:preposition",
@@ -45,7 +46,7 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "emoji": "📥",
     "no_antonym": true,
     "related_forms": [
@@ -57,7 +58,9 @@
       "it:negli-contracte:preposition",
       "it:nelle-contracte:preposition"
     ],
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "preposition",
+    "sense_group": "it:in:preposition"
   },
   {
     "id": "it:su:preposition",
@@ -79,11 +82,8 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🔝",
-    "antonyms": [
-      "sotto"
-    ],
     "related_forms": [
       "it:sul-contracte:preposition",
       "it:sullo-contracte:preposition",
@@ -92,6 +92,11 @@
       "it:sui-contracte:preposition",
       "it:sugli-contracte:preposition",
       "it:sulle-contracte:preposition"
+    ],
+    "pos": "preposition",
+    "sense_group": "it:su:preposition",
+    "antonym_ids": [
+      "it:sotto:preposition"
     ]
   },
   {
@@ -113,11 +118,13 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsot.to/",
     "emoji": "🔻",
-    "antonyms": [
-      "su"
+    "pos": "preposition",
+    "sense_group": "it:sotto:preposition",
+    "antonym_ids": [
+      "it:su:preposition"
     ]
   },
   {
@@ -139,11 +146,13 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/kon/",
     "emoji": "🤝",
-    "antonyms": [
-      "senza"
+    "pos": "preposition",
+    "sense_group": "it:con:preposition",
+    "antonym_ids": [
+      "it:senza:preposition"
     ]
   },
   {
@@ -165,11 +174,13 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsen.tsa/",
     "emoji": "🚫",
-    "antonyms": [
-      "con"
+    "pos": "preposition",
+    "sense_group": "it:senza:preposition",
+    "antonym_ids": [
+      "it:con:preposition"
     ]
   },
   {
@@ -191,11 +202,13 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈpriː.ma/",
     "emoji": "⏮️",
-    "antonyms": [
-      "dopo"
+    "pos": "preposition",
+    "sense_group": "it:prima:preposition",
+    "antonym_ids": [
+      "it:dopo:preposition"
     ]
   },
   {
@@ -217,11 +230,13 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈdoː.po/",
     "emoji": "⏭️",
-    "antonyms": [
-      "prima"
+    "pos": "preposition",
+    "sense_group": "it:dopo:preposition",
+    "antonym_ids": [
+      "it:prima:preposition"
     ]
   },
   {
@@ -244,9 +259,11 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "emoji": "↔️",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "preposition",
+    "sense_group": "it:tra:preposition"
   },
   {
     "id": "it:verso:preposition",
@@ -267,10 +284,12 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈvɛr.so/",
     "emoji": "➡️",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "preposition",
+    "sense_group": "it:verso:preposition"
   },
   {
     "id": "it:da:preposition",
@@ -292,7 +311,7 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⬅️",
     "no_antonym": true,
     "related_forms": [
@@ -305,9 +324,10 @@
       "it:dalle-contracte:preposition"
     ],
     "sense": "origin",
-    "sense_group": "it:da",
+    "sense_group": "it:da:preposition",
     "sense_index": 1,
-    "sense_label": "origine o provenienza"
+    "sense_label": "origine o provenienza",
+    "pos": "preposition"
   },
   {
     "id": "it:per:preposition",
@@ -329,9 +349,11 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🎯",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "preposition",
+    "sense_group": "it:per:preposition"
   },
   {
     "id": "it:riguardo-a:phrase",
@@ -352,12 +374,13 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/riˈgwar.do a/",
     "emoji": "📌",
     "no_antonym": true,
     "pos": "preposition",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:riguardo-a:preposition"
   },
   {
     "id": "it:di:preposition",
@@ -379,7 +402,7 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈdi/",
     "emoji": "✨",
     "no_antonym": true,
@@ -391,7 +414,9 @@
       "it:dei-contracte:preposition",
       "it:degli-contracte:preposition",
       "it:delle-contracte:preposition"
-    ]
+    ],
+    "pos": "preposition",
+    "sense_group": "it:di:preposition"
   },
   {
     "id": "it:fra:preposition",
@@ -413,10 +438,12 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfra/",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "preposition",
+    "sense_group": "it:fra:preposition"
   },
   {
     "id": "it:accanto-a:preposition",
@@ -437,14 +464,15 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/akˈkanto a/",
     "emoji": "👫",
-    "antonyms": [
-      "lontano da"
-    ],
     "pos": "preposition",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:accanto-a:preposition",
+    "unresolved_antonyms": [
+      "lontano da"
+    ]
   },
   {
     "id": "it:davanti-a:preposition",
@@ -465,14 +493,15 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/daˈvanti a/",
     "emoji": "🚶",
-    "antonyms": [
-      "dietro a"
-    ],
     "pos": "preposition",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:davanti-a:preposition",
+    "antonym_ids": [
+      "it:dietro-a:preposition"
+    ]
   },
   {
     "id": "it:dietro-a:preposition",
@@ -493,14 +522,15 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdjɛtro a/",
     "emoji": "🫣",
-    "antonyms": [
-      "davanti a"
-    ],
     "pos": "preposition",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:dietro-a:preposition",
+    "antonym_ids": [
+      "it:davanti-a:preposition"
+    ]
   },
   {
     "id": "it:sopra:preposition",
@@ -521,11 +551,13 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈso.pra/",
     "emoji": "✨",
-    "antonyms": [
-      "sotto"
+    "pos": "preposition",
+    "sense_group": "it:sopra:preposition",
+    "antonym_ids": [
+      "it:sotto:preposition"
     ]
   },
   {
@@ -547,11 +579,13 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈden.tro/",
     "emoji": "✨",
-    "antonyms": [
-      "fuori"
+    "pos": "preposition",
+    "sense_group": "it:dentro:preposition",
+    "antonym_ids": [
+      "it:fuori:preposition"
     ]
   },
   {
@@ -574,11 +608,13 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈfwɔ.ri/",
     "emoji": "✨",
-    "antonyms": [
-      "dentro"
+    "pos": "preposition",
+    "sense_group": "it:fuori:preposition",
+    "antonym_ids": [
+      "it:dentro:preposition"
     ]
   },
   {
@@ -600,10 +636,12 @@
     },
     "theme": "grammar",
     "sub_theme": "prepositions_spatial",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/inˈtor.no/",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "preposition",
+    "sense_group": "it:intorno:preposition"
   },
   {
     "id": "it:a:preposition",
@@ -635,9 +673,11 @@
       "it:alle-contracte:preposition"
     ],
     "language": "it",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a/",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "preposition",
+    "sense_group": "it:a:preposition"
   },
   {
     "id": "it:al-contracte:preposition",
@@ -664,8 +704,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈal/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈal/",
+    "pos": "preposition",
+    "sense_group": "it:al:preposition"
   },
   {
     "id": "it:allo-contracte:preposition",
@@ -692,8 +734,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈal.lo/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈal.lo/",
+    "pos": "preposition",
+    "sense_group": "it:allo:preposition"
   },
   {
     "id": "it:alla-contracte:preposition",
@@ -720,8 +764,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈal.la/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈal.la/",
+    "pos": "preposition",
+    "sense_group": "it:alla:preposition"
   },
   {
     "id": "it:all-contracte:preposition",
@@ -748,9 +794,11 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/all/",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "preposition",
+    "sense_group": "it:all:preposition"
   },
   {
     "id": "it:ai-contracte:preposition",
@@ -777,8 +825,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈa.i/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈa.i/",
+    "pos": "preposition",
+    "sense_group": "it:ai:preposition"
   },
   {
     "id": "it:agli-contracte:preposition",
@@ -805,8 +855,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈaʎ.ʎi/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈaʎ.ʎi/",
+    "pos": "preposition",
+    "sense_group": "it:agli:preposition"
   },
   {
     "id": "it:alle-contracte:preposition",
@@ -833,8 +885,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈal.le/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈal.le/",
+    "pos": "preposition",
+    "sense_group": "it:alle:preposition"
   },
   {
     "id": "it:del-contracte:preposition",
@@ -861,8 +915,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈdel/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈdel/",
+    "pos": "preposition",
+    "sense_group": "it:del:preposition"
   },
   {
     "id": "it:dello-contracte:preposition",
@@ -889,8 +945,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈdel.lo/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈdel.lo/",
+    "pos": "preposition",
+    "sense_group": "it:dello:preposition"
   },
   {
     "id": "it:della-contracte:preposition",
@@ -917,8 +975,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈdel.la/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈdel.la/",
+    "pos": "preposition",
+    "sense_group": "it:della:preposition"
   },
   {
     "id": "it:dell-contracte:preposition",
@@ -945,9 +1005,11 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/dell/",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "preposition",
+    "sense_group": "it:dell:preposition"
   },
   {
     "id": "it:dei-contracte:preposition",
@@ -974,8 +1036,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/dej/"
+    "updated": "2026-12-11",
+    "transcription": "/dej/",
+    "pos": "preposition",
+    "sense_group": "it:dei:preposition"
   },
   {
     "id": "it:degli-contracte:preposition",
@@ -1002,8 +1066,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈdeʎ.ʎi/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈdeʎ.ʎi/",
+    "pos": "preposition",
+    "sense_group": "it:degli:preposition"
   },
   {
     "id": "it:delle-contracte:preposition",
@@ -1030,8 +1096,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈdel.le/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈdel.le/",
+    "pos": "preposition",
+    "sense_group": "it:delle:preposition"
   },
   {
     "id": "it:nel-contracte:preposition",
@@ -1058,8 +1126,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈnel/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈnel/",
+    "pos": "preposition",
+    "sense_group": "it:nel:preposition"
   },
   {
     "id": "it:nello-contracte:preposition",
@@ -1086,8 +1156,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈnel.lo/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈnel.lo/",
+    "pos": "preposition",
+    "sense_group": "it:nello:preposition"
   },
   {
     "id": "it:nella-contracte:preposition",
@@ -1114,8 +1186,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈnel.la/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈnel.la/",
+    "pos": "preposition",
+    "sense_group": "it:nella:preposition"
   },
   {
     "id": "it:nell-contracte:preposition",
@@ -1142,9 +1216,11 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/nell/",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "preposition",
+    "sense_group": "it:nell:preposition"
   },
   {
     "id": "it:nei-contracte:preposition",
@@ -1171,8 +1247,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈnɛ.i/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈnɛ.i/",
+    "pos": "preposition",
+    "sense_group": "it:nei:preposition"
   },
   {
     "id": "it:negli-contracte:preposition",
@@ -1199,8 +1277,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈneʎ.ʎi/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈneʎ.ʎi/",
+    "pos": "preposition",
+    "sense_group": "it:negli:preposition"
   },
   {
     "id": "it:nelle-contracte:preposition",
@@ -1227,8 +1307,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈnel.le/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈnel.le/",
+    "pos": "preposition",
+    "sense_group": "it:nelle:preposition"
   },
   {
     "id": "it:sul-contracte:preposition",
@@ -1255,8 +1337,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈsul/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈsul/",
+    "pos": "preposition",
+    "sense_group": "it:sul:preposition"
   },
   {
     "id": "it:sullo-contracte:preposition",
@@ -1283,8 +1367,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈsul.lo/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈsul.lo/",
+    "pos": "preposition",
+    "sense_group": "it:sullo:preposition"
   },
   {
     "id": "it:sulla-contracte:preposition",
@@ -1311,8 +1397,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈsul.la/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈsul.la/",
+    "pos": "preposition",
+    "sense_group": "it:sulla:preposition"
   },
   {
     "id": "it:sull-contracte:preposition",
@@ -1339,9 +1427,11 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/sull/",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "preposition",
+    "sense_group": "it:sull:preposition"
   },
   {
     "id": "it:sui-contracte:preposition",
@@ -1368,8 +1458,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈsu.i/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈsu.i/",
+    "pos": "preposition",
+    "sense_group": "it:sui:preposition"
   },
   {
     "id": "it:sugli-contracte:preposition",
@@ -1396,8 +1488,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈsuʎ.ʎi/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈsuʎ.ʎi/",
+    "pos": "preposition",
+    "sense_group": "it:sugli:preposition"
   },
   {
     "id": "it:sulle-contracte:preposition",
@@ -1424,8 +1518,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈsul.le/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈsul.le/",
+    "pos": "preposition",
+    "sense_group": "it:sulle:preposition"
   },
   {
     "id": "it:dal-contracte:preposition",
@@ -1452,9 +1548,11 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/dal/",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "preposition",
+    "sense_group": "it:dal:preposition"
   },
   {
     "id": "it:dallo-contracte:preposition",
@@ -1481,8 +1579,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈdal.lo/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈdal.lo/",
+    "pos": "preposition",
+    "sense_group": "it:dallo:preposition"
   },
   {
     "id": "it:dalla-contracte:preposition",
@@ -1509,8 +1609,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈdal.la/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈdal.la/",
+    "pos": "preposition",
+    "sense_group": "it:dalla:preposition"
   },
   {
     "id": "it:dall-contracte:preposition",
@@ -1537,9 +1639,11 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/dall/",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "preposition",
+    "sense_group": "it:dall:preposition"
   },
   {
     "id": "it:dai-contracte:preposition",
@@ -1566,8 +1670,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈda.i/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈda.i/",
+    "pos": "preposition",
+    "sense_group": "it:dai:preposition"
   },
   {
     "id": "it:dagli-contracte:preposition",
@@ -1594,8 +1700,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈdaʎ.ʎi/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈdaʎ.ʎi/",
+    "pos": "preposition",
+    "sense_group": "it:dagli:preposition"
   },
   {
     "id": "it:dalle-contracte:preposition",
@@ -1622,8 +1730,10 @@
     "no_emoji": true,
     "no_antonym": true,
     "language": "it",
-    "updated": "2026-12-08",
-    "transcription": "/ˈdal.le/"
+    "updated": "2026-12-11",
+    "transcription": "/ˈdal.le/",
+    "pos": "preposition",
+    "sense_group": "it:dalle:preposition"
   },
   {
     "id": "it:cosa:pronoun",
@@ -1644,10 +1754,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɔː.za/",
     "no_antonym": true,
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "pronoun",
+    "sense_group": "it:cosa:pronoun"
   },
   {
     "id": "it:chi:pronoun",
@@ -1668,10 +1780,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ki/",
     "emoji": "👤",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "it:chi:pronoun"
   },
   {
     "id": "it:a-chi:pronoun",
@@ -1692,12 +1806,13 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/a ki/",
     "emoji": "👤",
     "no_antonym": true,
     "pos": "pronoun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:a-chi:pronoun"
   },
   {
     "id": "it:dove:pronoun",
@@ -1718,10 +1833,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈdoː.ve/",
     "emoji": "📍",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "it:dove:pronoun"
   },
   {
     "id": "it:quando:adverb",
@@ -1742,10 +1859,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwan.do/",
     "emoji": "⏰",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "it:quando:adverb"
   },
   {
     "id": "it:perche:conjunction",
@@ -1766,12 +1885,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/perˈke/",
     "no_antonym": true,
     "sense": "question",
     "no_emoji": true,
-    "sense_group": "it:perche",
+    "sense_group": "it:perché:conjunction",
     "sense_index": 1,
     "sense_label": "domanda",
     "pos": "conjunction"
@@ -1795,10 +1914,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈkoː.me/",
     "no_antonym": true,
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "adverb",
+    "sense_group": "it:come:adverb"
   },
   {
     "id": "it:quanto:pronoun",
@@ -1819,10 +1940,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwan.to/",
     "emoji": "🔢",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "it:quanto:pronoun"
   },
   {
     "id": "it:quale:pronoun",
@@ -1843,10 +1966,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwaː.le/",
     "no_antonym": true,
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "pronoun",
+    "sense_group": "it:quale:pronoun"
   },
   {
     "id": "it:di-chi:phrase",
@@ -1867,12 +1992,13 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/di ki/",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "it:di-chi:sentence"
   },
   {
     "id": "it:io:pronoun",
@@ -1893,10 +2019,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈi.o/",
     "emoji": "🙋‍♂️",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "it:io:pronoun"
   },
   {
     "id": "it:tu:pronoun",
@@ -1918,10 +2046,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "emoji": "🫵",
     "no_antonym": true,
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "pronoun",
+    "sense_group": "it:tu:pronoun"
   },
   {
     "id": "it:lui:pronoun",
@@ -1942,10 +2072,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/lu.i/",
     "emoji": "👨",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "it:lui:pronoun"
   },
   {
     "id": "it:lei:pronoun",
@@ -1966,10 +2098,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɛ.i/",
     "emoji": "👩",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "it:lei:pronoun"
   },
   {
     "id": "it:noi:pronoun",
@@ -1990,10 +2124,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈnoi/",
     "emoji": "👥",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "it:noi:pronoun"
   },
   {
     "id": "it:voi:pronoun",
@@ -2014,10 +2150,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/vo.i/",
     "emoji": "👥",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "it:voi:pronoun"
   },
   {
     "id": "it:loro:pronoun",
@@ -2038,10 +2176,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈloː.ro/",
     "emoji": "👥",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "it:loro:pronoun"
   },
   {
     "id": "it:questo:pronoun",
@@ -2062,11 +2202,13 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwes.to/",
     "emoji": "👉",
-    "antonyms": [
-      "quello"
+    "pos": "pronoun",
+    "sense_group": "it:questo:pronoun",
+    "antonym_ids": [
+      "it:quello:pronoun"
     ]
   },
   {
@@ -2088,11 +2230,13 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwel.lo/",
     "emoji": "👉",
-    "antonyms": [
-      "questo"
+    "pos": "pronoun",
+    "sense_group": "it:quello:pronoun",
+    "antonym_ids": [
+      "it:questo:pronoun"
     ]
   },
   {
@@ -2114,10 +2258,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈmi.o/",
     "emoji": "🙋",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "it:mio:pronoun"
   },
   {
     "id": "it:tuo:pronoun",
@@ -2138,10 +2284,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈtu.o/",
     "emoji": "🫵",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "it:tuo:pronoun"
   },
   {
     "id": "it:nostro:pronoun",
@@ -2162,10 +2310,12 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈno.stro/",
     "emoji": "👥",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "it:nostro:pronoun"
   },
   {
     "id": "it:qualcosa:pronoun",
@@ -2187,11 +2337,13 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/kwalˈkɔ.za/",
     "emoji": "✨",
-    "antonyms": [
-      "niente"
+    "pos": "pronoun",
+    "sense_group": "it:qualcosa:pronoun",
+    "antonym_ids": [
+      "it:niente:pronoun"
     ]
   },
   {
@@ -2228,7 +2380,8 @@
       }
     },
     "status": "needs_review",
-    "sense_label": "articolo determinativo"
+    "sense_label": "articolo determinativo",
+    "sense_group": "it:il:determiner"
   },
   {
     "id": "it:l-apostrofo:determiner",
@@ -2262,7 +2415,8 @@
         ]
       }
     },
-    "sense_label": "articolo determinativo"
+    "sense_label": "articolo determinativo",
+    "sense_group": "it:l:determiner"
   },
   {
     "id": "it:i:determiner",
@@ -2299,7 +2453,8 @@
       }
     },
     "status": "needs_review",
-    "sense_label": "articolo determinativo"
+    "sense_label": "articolo determinativo",
+    "sense_group": "it:i:determiner"
   },
   {
     "id": "it:le:determiner",
@@ -2336,7 +2491,8 @@
       }
     },
     "status": "needs_review",
-    "sense_label": "articolo determinativo"
+    "sense_label": "articolo determinativo",
+    "sense_group": "it:le:determiner"
   },
   {
     "id": "it:un:determiner",
@@ -2373,7 +2529,9 @@
       }
     },
     "status": "needs_review",
-    "sense_label": "articolo indeterminativo"
+    "sense_label": "articolo indeterminativo",
+    "sense_group": "it:un:determiner",
+    "sense_index": 1
   },
   {
     "id": "it:un-apostrofo:determiner",
@@ -2409,7 +2567,9 @@
         ]
       }
     },
-    "sense_label": "elisione femminile"
+    "sense_label": "elisione femminile",
+    "sense_group": "it:un:determiner",
+    "sense_index": 2
   },
   {
     "id": "it:suo:pronoun",
@@ -2435,7 +2595,9 @@
           "Questo è il suo zaino."
         ]
       }
-    }
+    },
+    "pos": "pronoun",
+    "sense_group": "it:suo:pronoun"
   },
   {
     "id": "it:vostro:pronoun",
@@ -2461,7 +2623,9 @@
           "Dov'è il vostro cane?"
         ]
       }
-    }
+    },
+    "pos": "pronoun",
+    "sense_group": "it:vostro:pronoun"
   },
   {
     "id": "it:che:pronoun",
@@ -2487,7 +2651,9 @@
         ]
       }
     },
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "pronoun",
+    "sense_group": "it:che:pronoun"
   },
   {
     "id": "it:nulla:pronoun",
@@ -2513,7 +2679,9 @@
           "Non c'è nulla da fare."
         ]
       }
-    }
+    },
+    "pos": "pronoun",
+    "sense_group": "it:nulla:pronoun"
   },
   {
     "id": "it:ci:pronoun",
@@ -2539,7 +2707,9 @@
           "Ci vado domani mattina."
         ]
       }
-    }
+    },
+    "pos": "pronoun",
+    "sense_group": "it:ci:pronoun"
   },
   {
     "id": "it:ne:pronoun",
@@ -2566,7 +2736,9 @@
         ]
       }
     },
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "pronoun",
+    "sense_group": "it:ne:pronoun"
   },
   {
     "id": "it:c-e:verb",
@@ -2593,7 +2765,9 @@
         ]
       }
     },
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "it:cè:verb"
   },
   {
     "id": "it:ci-sono:phrase",
@@ -2621,7 +2795,8 @@
       }
     },
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:ci-sono:verb"
   },
   {
     "id": "it:molto:adverb",
@@ -2642,16 +2817,17 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈmol.to/",
     "emoji": "📈",
-    "antonyms": [
-      "poco"
-    ],
     "sense": "degree",
-    "sense_group": "it:molto",
+    "sense_group": "it:molto:adverb",
     "sense_index": 1,
-    "sense_label": "grado o misura"
+    "sense_label": "grado o misura",
+    "pos": "adverb",
+    "antonym_ids": [
+      "it:poco:adverb"
+    ]
   },
   {
     "id": "it:anche:adverb",
@@ -2672,10 +2848,12 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈaŋ.ke/",
     "emoji": "➕",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "it:anche:adverb"
   },
   {
     "id": "it:sempre:adverb",
@@ -2696,11 +2874,13 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsem.pre/",
     "emoji": "♾️",
-    "antonyms": [
-      "mai"
+    "pos": "adverb",
+    "sense_group": "it:sempre:adverb",
+    "antonym_ids": [
+      "it:mai:adverb"
     ]
   },
   {
@@ -2723,10 +2903,12 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🚫",
-    "antonyms": [
-      "sempre"
+    "pos": "adverb",
+    "sense_group": "it:mai:adverb",
+    "antonym_ids": [
+      "it:sempre:adverb"
     ]
   },
   {
@@ -2748,11 +2930,13 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈspes.so/",
     "emoji": "🔄",
-    "antonyms": [
-      "raramente"
+    "pos": "adverb",
+    "sense_group": "it:spesso:adverb",
+    "antonym_ids": [
+      "it:raramente:adverb"
     ]
   },
   {
@@ -2774,12 +2958,13 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/a ˈvol.te/",
     "emoji": "🎲",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:a-volte:adverb"
   },
   {
     "id": "it:qui:adverb",
@@ -2800,11 +2985,13 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/kwi/",
     "emoji": "📍",
-    "antonyms": [
-      "lì"
+    "pos": "adverb",
+    "sense_group": "it:qui:adverb",
+    "antonym_ids": [
+      "it:li:adverb"
     ]
   },
   {
@@ -2827,10 +3014,12 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "👉",
-    "antonyms": [
-      "qui"
+    "pos": "adverb",
+    "sense_group": "it:lì:adverb",
+    "antonym_ids": [
+      "it:qui:adverb"
     ]
   },
   {
@@ -2852,10 +3041,12 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfor.se/",
     "emoji": "🤔",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "it:forse:adverb"
   },
   {
     "id": "it:gia:adverb",
@@ -2876,11 +3067,13 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dʒa/",
     "emoji": "✅",
-    "antonyms": [
-      "ancora"
+    "pos": "adverb",
+    "sense_group": "it:già:adverb",
+    "antonym_ids": [
+      "it:ancora:adverb"
     ]
   },
   {
@@ -2902,11 +3095,13 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/anˈkoː.ra/",
     "emoji": "⏳",
-    "antonyms": [
-      "già"
+    "pos": "adverb",
+    "sense_group": "it:ancora:adverb",
+    "antonym_ids": [
+      "it:gia:adverb"
     ]
   },
   {
@@ -2928,11 +3123,13 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/pju/",
     "emoji": "➕",
-    "antonyms": [
-      "meno"
+    "pos": "adverb",
+    "sense_group": "it:più:adverb",
+    "antonym_ids": [
+      "it:meno:adverb"
     ]
   },
   {
@@ -2954,11 +3151,13 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈmeː.no/",
     "emoji": "➖",
-    "antonyms": [
-      "più"
+    "pos": "adverb",
+    "sense_group": "it:meno:adverb",
+    "antonym_ids": [
+      "it:piu:adverb"
     ]
   },
   {
@@ -2980,10 +3179,12 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ab.basˈtan.tsa/",
     "emoji": "👌",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "it:abbastanza:adverb"
   },
   {
     "id": "it:insieme:adverb",
@@ -3004,10 +3205,12 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/inˈsjɛː.me/",
     "emoji": "👥",
-    "antonyms": [
+    "pos": "adverb",
+    "sense_group": "it:insieme:adverb",
+    "unresolved_antonyms": [
       "separatamente"
     ]
   },
@@ -3042,7 +3245,8 @@
     "updated": "2026-12-11",
     "transcription": "/ˈu.na/",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:una:determiner"
   },
   {
     "id": "it:la:determiner",
@@ -3075,7 +3279,8 @@
     "updated": "2026-12-11",
     "transcription": "/ˈla/",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:la:determiner"
   },
   {
     "id": "it:di-solito:adverb",
@@ -3096,12 +3301,13 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/di soˈlito/",
     "emoji": "🔄",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:di-solito:adverb"
   },
   {
     "id": "it:lo:determiner",
@@ -3134,7 +3340,8 @@
     "updated": "2026-12-11",
     "transcription": "/ˈlo/",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:lo:determiner"
   },
   {
     "id": "it:gli:determiner",
@@ -3167,7 +3374,8 @@
     "updated": "2026-12-11",
     "transcription": "/ˈʎi/",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:gli:determiner"
   },
   {
     "id": "it:quasi:adverb",
@@ -3189,10 +3397,12 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwazi/",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "it:quasi:adverb"
   },
   {
     "id": "it:poi:adverb",
@@ -3212,11 +3422,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/pɔi/",
     "emoji": "➡️",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "it:poi:adverb"
   },
   {
     "id": "it:ma:conjunction",
@@ -3245,11 +3457,12 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🔀",
     "no_antonym": true,
     "sub_theme": "pronouns",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "it:ma:conjunction"
   },
   {
     "id": "it:e:conjunction",
@@ -3270,12 +3483,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "➕",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "status": "needs_review",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "it:e:conjunction"
   },
   {
     "id": "it:o:conjunction",
@@ -3304,12 +3518,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🔀",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "status": "needs_review",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "it:o:conjunction"
   },
   {
     "id": "it:non:adverb",
@@ -3335,7 +3550,9 @@
           "Oggi non piove."
         ]
       }
-    }
+    },
+    "pos": "adverb",
+    "sense_group": "it:non:adverb"
   },
   {
     "id": "it:un-po:adverb",
@@ -3363,7 +3580,8 @@
       }
     },
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:un-po:adverb"
   },
   {
     "id": "it:solo:adverb",
@@ -3389,7 +3607,9 @@
           "Vorrei solo un bicchiere d'acqua."
         ]
       }
-    }
+    },
+    "pos": "adverb",
+    "sense_group": "it:solo:adverb"
   },
   {
     "id": "it:davvero:adverb",
@@ -3415,7 +3635,9 @@
           "Questa città è davvero bellissima."
         ]
       }
-    }
+    },
+    "pos": "adverb",
+    "sense_group": "it:davvero:adverb"
   },
   {
     "id": "it:essere:verb",
@@ -3436,7 +3658,7 @@
     },
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɛs.se.re/",
     "emoji": "👤",
     "no_antonym": true,
@@ -3447,7 +3669,9 @@
     "valency": [
       "adj",
       "sb/sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "it:essere:verb"
   },
   {
     "id": "it:avere:verb",
@@ -3468,7 +3692,7 @@
     },
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/aˈveː.re/",
     "emoji": "🤲",
     "no_antonym": true,
@@ -3483,7 +3707,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "it:avere:verb"
   },
   {
     "id": "it:questo:determiner",
@@ -3514,7 +3740,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:questo:determiner"
   },
   {
     "id": "it:mio:determiner",
@@ -3545,7 +3772,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:mio:determiner"
   },
   {
     "id": "it:quale:determiner",
@@ -3574,7 +3802,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:quale:determiner"
   },
   {
     "id": "it:mia:determiner",
@@ -3605,7 +3834,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:mia:determiner"
   },
   {
     "id": "it:miei:determiner",
@@ -3636,7 +3866,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:miei:determiner"
   },
   {
     "id": "it:mie:determiner",
@@ -3667,7 +3898,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:mie:determiner"
   },
   {
     "id": "it:tuo:determiner",
@@ -3698,7 +3930,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:tuo:determiner"
   },
   {
     "id": "it:tua:determiner",
@@ -3729,7 +3962,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:tua:determiner"
   },
   {
     "id": "it:tuoi:determiner",
@@ -3760,7 +3994,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:tuoi:determiner"
   },
   {
     "id": "it:tue:determiner",
@@ -3791,7 +4026,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:tue:determiner"
   },
   {
     "id": "it:suo:determiner",
@@ -3822,7 +4058,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:suo:determiner"
   },
   {
     "id": "it:sua:determiner",
@@ -3853,7 +4090,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:sua:determiner"
   },
   {
     "id": "it:suoi:determiner",
@@ -3884,7 +4122,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:suoi:determiner"
   },
   {
     "id": "it:sue:determiner",
@@ -3915,7 +4154,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:sue:determiner"
   },
   {
     "id": "it:nostro:determiner",
@@ -3946,7 +4186,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:nostro:determiner"
   },
   {
     "id": "it:nostra:determiner",
@@ -3977,7 +4218,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:nostra:determiner"
   },
   {
     "id": "it:nostri:determiner",
@@ -4008,7 +4250,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:nostri:determiner"
   },
   {
     "id": "it:nostre:determiner",
@@ -4039,7 +4282,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:nostre:determiner"
   },
   {
     "id": "it:vostro:determiner",
@@ -4070,7 +4314,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:vostro:determiner"
   },
   {
     "id": "it:vostra:determiner",
@@ -4101,7 +4346,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:vostra:determiner"
   },
   {
     "id": "it:vostri:determiner",
@@ -4132,7 +4378,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:vostri:determiner"
   },
   {
     "id": "it:vostre:determiner",
@@ -4163,7 +4410,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:vostre:determiner"
   },
   {
     "id": "it:loro:determiner",
@@ -4192,7 +4440,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:loro:determiner"
   },
   {
     "id": "it:questa:determiner",
@@ -4223,7 +4472,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:questa:determiner"
   },
   {
     "id": "it:questi:determiner",
@@ -4254,7 +4504,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:questi:determiner"
   },
   {
     "id": "it:queste:determiner",
@@ -4285,7 +4536,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:queste:determiner"
   },
   {
     "id": "it:quel:determiner",
@@ -4316,7 +4568,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:quel:determiner"
   },
   {
     "id": "it:quello:determiner",
@@ -4347,7 +4600,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:quello:determiner"
   },
   {
     "id": "it:quella:determiner",
@@ -4378,7 +4632,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:quella:determiner"
   },
   {
     "id": "it:quei:determiner",
@@ -4409,7 +4664,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:quei:determiner"
   },
   {
     "id": "it:quegli:determiner",
@@ -4440,7 +4696,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:quegli:determiner"
   },
   {
     "id": "it:quelle:determiner",
@@ -4471,7 +4728,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:quelle:determiner"
   },
   {
     "id": "it:tutto:determiner",
@@ -4502,7 +4760,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:tutto:determiner"
   },
   {
     "id": "it:tutta:determiner",
@@ -4533,7 +4792,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:tutta:determiner"
   },
   {
     "id": "it:tutti:determiner",
@@ -4564,7 +4824,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:tutti:determiner"
   },
   {
     "id": "it:tutte:determiner",
@@ -4595,7 +4856,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:tutte:determiner"
   },
   {
     "id": "it:molto:determiner",
@@ -4626,7 +4888,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:molto:determiner"
   },
   {
     "id": "it:molta:determiner",
@@ -4657,7 +4920,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:molta:determiner"
   },
   {
     "id": "it:molti:determiner",
@@ -4688,7 +4952,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:molti:determiner"
   },
   {
     "id": "it:molte:determiner",
@@ -4719,7 +4984,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:molte:determiner"
   },
   {
     "id": "it:poco:determiner",
@@ -4750,7 +5016,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:poco:determiner"
   },
   {
     "id": "it:poca:determiner",
@@ -4781,7 +5048,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:poca:determiner"
   },
   {
     "id": "it:pochi:determiner",
@@ -4812,7 +5080,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:pochi:determiner"
   },
   {
     "id": "it:poche:determiner",
@@ -4843,7 +5112,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:poche:determiner"
   },
   {
     "id": "it:altro:determiner",
@@ -4874,7 +5144,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:altro:determiner"
   },
   {
     "id": "it:altra:determiner",
@@ -4905,7 +5176,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:altra:determiner"
   },
   {
     "id": "it:altri:determiner",
@@ -4936,7 +5208,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:altri:determiner"
   },
   {
     "id": "it:altre:determiner",
@@ -4967,6 +5240,7 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:altre:determiner"
   }
 ]

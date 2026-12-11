@@ -20,12 +20,14 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Bäcker"
+    "plural_form": "Bäcker",
+    "pos": "noun",
+    "sense_group": "de:bäcker:noun"
   },
   {
     "id": "de:friseur:noun",
@@ -48,12 +50,14 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Friseure"
+    "plural_form": "Friseure",
+    "pos": "noun",
+    "sense_group": "de:friseur:noun"
   },
   {
     "id": "de:praktikum:noun",
@@ -76,12 +80,14 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "das",
     "gender": "neuter",
-    "plural_form": "Praktika"
+    "plural_form": "Praktika",
+    "pos": "noun",
+    "sense_group": "de:praktikum:noun"
   },
   {
     "id": "de:arzt:noun",
@@ -104,12 +110,14 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Ärzte"
+    "plural_form": "Ärzte",
+    "pos": "noun",
+    "sense_group": "de:arzt:noun"
   },
   {
     "id": "de:lehrer:noun",
@@ -132,12 +140,14 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Lehrer"
+    "plural_form": "Lehrer",
+    "pos": "noun",
+    "sense_group": "de:lehrer:noun"
   },
   {
     "id": "de:arbeit:noun",
@@ -160,7 +170,7 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
@@ -170,7 +180,9 @@
       "Arbeit suchen",
       "harte Arbeit",
       "zur Arbeit gehen"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "de:arbeit:noun"
   },
   {
     "id": "de:geld:noun",
@@ -193,7 +205,7 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "uncountable",
     "article": "das",
@@ -202,7 +214,9 @@
       "Geld verdienen",
       "Geld sparen",
       "Geld ausgeben"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "de:geld:noun"
   },
   {
     "id": "de:vollzeit:noun",
@@ -224,14 +238,16 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "⏰",
-    "antonyms": [
-      "Teilzeit"
-    ],
     "article": "die",
     "gender": "feminine",
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "de:vollzeit:noun",
+    "antonym_ids": [
+      "de:teilzeit:noun"
+    ]
   },
   {
     "id": "de:teilzeit:noun",
@@ -253,14 +269,16 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "⏳",
-    "antonyms": [
-      "Vollzeit"
-    ],
     "article": "die",
     "gender": "feminine",
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "de:teilzeit:noun",
+    "antonym_ids": [
+      "de:vollzeit:noun"
+    ]
   },
   {
     "id": "de:koch:noun",
@@ -282,13 +300,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "emoji": "👨‍🍳",
     "no_antonym": true,
     "article": "der",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "Köche"
+    "plural_form": "Köche",
+    "pos": "noun",
+    "sense_group": "de:koch:noun"
   },
   {
     "id": "de:fahrer:noun",
@@ -310,13 +330,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "emoji": "👨‍✈️",
     "no_antonym": true,
     "article": "der",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "Fahrer"
+    "plural_form": "Fahrer",
+    "pos": "noun",
+    "sense_group": "de:fahrer:noun"
   },
   {
     "id": "de:ingenieur:noun",
@@ -338,13 +360,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "emoji": "👷",
     "no_antonym": true,
     "article": "der",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "Ingenieure"
+    "plural_form": "Ingenieure",
+    "pos": "noun",
+    "sense_group": "de:ingenieur:noun"
   },
   {
     "id": "de:student:noun",
@@ -366,13 +390,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "emoji": "🎓",
     "no_antonym": true,
     "article": "der",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "Studenten"
+    "plural_form": "Studenten",
+    "pos": "noun",
+    "sense_group": "de:student:noun"
   },
   {
     "id": "de:verkaeufer:noun",
@@ -394,13 +420,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "emoji": "🧑‍💼",
     "no_antonym": true,
     "article": "der",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "Verkäufer"
+    "plural_form": "Verkäufer",
+    "pos": "noun",
+    "sense_group": "de:verkäufer:noun"
   },
   {
     "id": "de:kellner:noun",
@@ -422,13 +450,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "emoji": "🧑‍🍳",
     "no_antonym": true,
     "article": "der",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "Kellner"
+    "plural_form": "Kellner",
+    "pos": "noun",
+    "sense_group": "de:kellner:noun"
   },
   {
     "id": "de:polizist:noun",
@@ -450,13 +480,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "👮",
     "no_antonym": true,
     "article": "der",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "Polizisten"
+    "plural_form": "Polizisten",
+    "pos": "noun",
+    "sense_group": "de:polizist:noun"
   },
   {
     "id": "de:tippen:verb",
@@ -480,13 +512,15 @@
     },
     "theme": "work",
     "sub_theme": "office_business",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "concept": "en:type:verb",
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "de:tippen:verb"
   },
   {
     "id": "de:lehrerin:noun",
@@ -508,13 +542,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Lehrerinnen"
+    "plural_form": "Lehrerinnen",
+    "pos": "noun",
+    "sense_group": "de:lehrerin:noun"
   },
   {
     "id": "de:aerztin:noun",
@@ -536,13 +572,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Ärztinnen"
+    "plural_form": "Ärztinnen",
+    "pos": "noun",
+    "sense_group": "de:ärztin:noun"
   },
   {
     "id": "de:studentin:noun",
@@ -564,13 +602,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Studentinnen"
+    "plural_form": "Studentinnen",
+    "pos": "noun",
+    "sense_group": "de:studentin:noun"
   },
   {
     "id": "de:verkaeuferin:noun",
@@ -592,13 +632,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Verkäuferinnen"
+    "plural_form": "Verkäuferinnen",
+    "pos": "noun",
+    "sense_group": "de:verkäuferin:noun"
   },
   {
     "id": "de:kellnerin:noun",
@@ -620,13 +662,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Kellnerinnen"
+    "plural_form": "Kellnerinnen",
+    "pos": "noun",
+    "sense_group": "de:kellnerin:noun"
   },
   {
     "id": "de:polizistin:noun",
@@ -648,13 +692,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Polizistinnen"
+    "plural_form": "Polizistinnen",
+    "pos": "noun",
+    "sense_group": "de:polizistin:noun"
   },
   {
     "id": "de:ingenieurin:noun",
@@ -676,13 +722,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Ingenieurinnen"
+    "plural_form": "Ingenieurinnen",
+    "pos": "noun",
+    "sense_group": "de:ingenieurin:noun"
   },
   {
     "id": "de:fahrerin:noun",
@@ -704,13 +752,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Fahrerinnen"
+    "plural_form": "Fahrerinnen",
+    "pos": "noun",
+    "sense_group": "de:fahrerin:noun"
   },
   {
     "id": "de:baeckerin:noun",
@@ -732,13 +782,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Bäckerinnen"
+    "plural_form": "Bäckerinnen",
+    "pos": "noun",
+    "sense_group": "de:bäckerin:noun"
   },
   {
     "id": "de:friseurin:noun",
@@ -760,12 +812,14 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Friseurinnen"
+    "plural_form": "Friseurinnen",
+    "pos": "noun",
+    "sense_group": "de:friseurin:noun"
   }
 ]

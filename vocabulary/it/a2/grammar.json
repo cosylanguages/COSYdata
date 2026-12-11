@@ -25,13 +25,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈpriː.ma/",
     "emoji": "1️⃣",
-    "antonyms": [
-      "dopo"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "it:prima:adverb",
+    "antonym_ids": [
+      "it:dopo:adverb"
+    ]
   },
   {
     "id": "it:infine:adverb",
@@ -51,11 +53,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/inˈfiː.ne/",
     "emoji": "🏁",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "it:infine:adverb"
   },
   {
     "id": "it:perche-causa:conjunction",
@@ -83,13 +87,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/perˈke/",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "sense": "cause",
     "no_emoji": true,
-    "sense_group": "it:perche",
+    "sense_group": "it:perché:conjunction",
     "sense_index": 2,
     "sense_label": "causa",
     "pos": "conjunction"
@@ -121,12 +125,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "status": "needs_review",
     "no_emoji": true,
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "it:se:conjunction"
   },
   {
     "id": "it:anche-se:phrase",
@@ -146,13 +151,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈan.ke se/",
     "emoji": "🔀",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "conjunction",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "it:anche-se:conjunction"
   },
   {
     "id": "it:quindi:adverb",
@@ -180,11 +186,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwin.di/",
     "emoji": "➡️",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "it:quindi:adverb"
   },
   {
     "id": "it:fino-a:phrase",
@@ -204,13 +212,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfiː.no a/",
     "emoji": "🛑",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "preposition",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:fino-a:preposition"
   },
   {
     "id": "it:da-tempo:preposition",
@@ -230,15 +239,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/da/",
     "emoji": "⏳",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "sense": "time",
-    "sense_group": "it:da",
+    "sense_group": "it:da:preposition",
     "sense_index": 2,
-    "sense_label": "tempo"
+    "sense_label": "tempo",
+    "pos": "preposition"
   },
   {
     "id": "it:durante:preposition",
@@ -258,11 +268,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/duˈran.te/",
     "emoji": "⏳",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "preposition",
+    "sense_group": "it:durante:preposition"
   },
   {
     "id": "it:presto-a-breve:adverb",
@@ -290,17 +302,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈprɛs.to/",
     "emoji": "⏩",
-    "antonyms": [
-      "tardi"
-    ],
     "sub_theme": "pronouns",
     "sense": "soon",
-    "sense_group": "it:presto",
+    "sense_group": "it:presto:adverb",
     "sense_index": 2,
-    "sense_label": "tra poco"
+    "sense_label": "tra poco",
+    "pos": "adverb",
+    "antonym_ids": [
+      "it:tardi:adverb"
+    ]
   },
   {
     "id": "it:alcuni:determiner",
@@ -331,7 +344,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:alcuni:determiner"
   },
   {
     "id": "it:alcune:determiner",
@@ -362,7 +376,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:alcune:determiner"
   },
   {
     "id": "it:qualche:determiner",
@@ -391,7 +406,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:qualche:determiner"
   },
   {
     "id": "it:nessun:determiner",
@@ -422,7 +438,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:nessun:determiner"
   },
   {
     "id": "it:nessuna:determiner",
@@ -453,7 +470,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:nessuna:determiner"
   },
   {
     "id": "it:ogni:determiner",
@@ -482,7 +500,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:ogni:determiner"
   },
   {
     "id": "it:quali:determiner",
@@ -512,7 +531,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:quali:determiner"
   },
   {
     "id": "it:quanto:determiner",
@@ -543,7 +563,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:quanto:determiner"
   },
   {
     "id": "it:quanta:determiner",
@@ -574,7 +595,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:quanta:determiner"
   },
   {
     "id": "it:quanti:determiner",
@@ -605,7 +627,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:quanti:determiner"
   },
   {
     "id": "it:quante:determiner",
@@ -636,7 +659,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:quante:determiner"
   },
   {
     "id": "it:mica:particle",
@@ -664,7 +688,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:mica:particle"
   },
   {
     "id": "it:nemmeno:particle",
@@ -692,7 +717,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:nemmeno:particle"
   },
   {
     "id": "it:neppure:particle",
@@ -720,7 +746,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:neppure:particle"
   },
   {
     "id": "it:neanche:particle",
@@ -748,7 +775,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:neanche:particle"
   },
   {
     "id": "it:pure:particle",
@@ -776,7 +804,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:pure:particle"
   },
   {
     "id": "it:ecco:particle",
@@ -804,7 +833,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:ecco:particle"
   },
   {
     "id": "it:si:particle",
@@ -833,7 +863,8 @@
     "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "it:si:particle"
   },
   {
     "id": "it:non:particle",
@@ -862,7 +893,8 @@
     "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "it:non:particle"
   },
   {
     "id": "it:ci:particle",
@@ -890,7 +922,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:ci:particle"
   },
   {
     "id": "it:ne:particle",
@@ -919,7 +952,8 @@
     "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "it:ne:particle"
   },
   {
     "id": "it:manco:particle",
@@ -947,7 +981,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:manco:particle"
   },
   {
     "id": "it:punto:particle",
@@ -975,7 +1010,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:punto:particle"
   },
   {
     "id": "it:tanto:particle",
@@ -1003,6 +1039,7 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:tanto:particle"
   }
 ]

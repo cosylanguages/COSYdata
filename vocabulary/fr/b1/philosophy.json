@@ -18,7 +18,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/a.vœ.ɡlə.mɑ̃/",
     "no_emoji": true,
     "no_antonym": true,
@@ -39,7 +39,9 @@
         "term": "aveugler",
         "form": "verb"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:aveuglement:noun"
   },
   {
     "id": "fr:certitude:noun",
@@ -60,7 +62,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sɛʁ.ti.tyd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -85,7 +87,9 @@
         "term": "incertitude",
         "form": "noun"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:certitude:noun"
   },
   {
     "id": "fr:doute:noun",
@@ -106,7 +110,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transcription": "/dut/",
     "no_emoji": true,
     "no_antonym": true,
@@ -127,7 +131,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-genre:doute"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:doute:noun"
   },
   {
     "id": "fr:education:noun",
@@ -148,7 +154,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/e.dy.ka.sjɔ̃/",
     "no_emoji": true,
     "no_antonym": true,
@@ -168,7 +174,9 @@
         "term": "éducateur",
         "form": "noun"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:éducation:noun"
   },
   {
     "id": "fr:philosophie:noun",
@@ -189,7 +197,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fi.lɔ.zɔ.fi/",
     "no_emoji": true,
     "no_antonym": true,
@@ -210,7 +218,9 @@
         "term": "philosopher",
         "form": "verb"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:philosophie:noun"
   },
   {
     "id": "fr:vertige:noun",
@@ -231,7 +241,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/vɛʁ.tiʒ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -244,7 +254,9 @@
         "term": "vertigineux",
         "form": "adjective"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:vertige:noun"
   },
   {
     "id": "fr:vide:noun",
@@ -265,7 +277,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/vid/",
     "no_emoji": true,
     "no_antonym": true,
@@ -278,7 +290,9 @@
         "term": "vider",
         "form": "verb"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:vide:noun"
   },
   {
     "id": "fr:moral:adjective",
@@ -302,16 +316,9 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Éthique et morale",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/mɔ.ʁal/",
     "emoji": "⚖️",
-    "synonyms": [
-      "éthique",
-      "vertueux"
-    ],
-    "antonyms": [
-      "immoral"
-    ],
     "derivatives": [
       {
         "term": "morale",
@@ -331,6 +338,15 @@
         "term": "moraliser",
         "form": "verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "fr:moral:adjective",
+    "synonym_ids": [
+      "fr:ethique:adjective",
+      "fr:vertueux:adjective"
+    ],
+    "antonym_ids": [
+      "fr:immoral:adjective"
     ]
   },
   {
@@ -352,20 +368,13 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Éthique et morale",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/mɔ.ʁal/",
     "emoji": "📖",
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "morales",
-    "synonyms": [
-      "éthique",
-      "déontologie"
-    ],
-    "antonyms": [
-      "immoralité"
-    ],
     "derivatives": [
       {
         "term": "moral",
@@ -381,6 +390,15 @@
         "form": "noun",
         "entry": "fr:moralite:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "fr:morale:noun",
+    "unresolved_antonyms": [
+      "immoralité"
+    ],
+    "synonym_ids": [
+      "fr:ethique:noun",
+      "fr:deontologie:noun"
     ]
   },
   {
@@ -405,21 +423,23 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Éthique et morale",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/e.tik/",
     "emoji": "⚖️",
-    "synonyms": [
-      "moral",
-      "équitable"
-    ],
-    "antonyms": [
-      "immoral"
-    ],
     "derivatives": [
       {
         "term": "éthiquement",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "fr:éthique:adjective",
+    "synonym_ids": [
+      "fr:moral:adjective",
+      "fr:equitable:adjective"
+    ],
+    "antonym_ids": [
+      "fr:immoral:adjective"
     ]
   },
   {
@@ -441,22 +461,26 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Éthique et morale",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/e.tik/",
     "emoji": "💡",
     "gender": "feminine",
     "article": "l'",
     "countability": "uncountable",
-    "synonyms": [
-      "philosophie morale",
-      "déontologie"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
         "term": "éthiquement",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "fr:éthique:noun",
+    "unresolved_synonyms": [
+      "philosophie morale"
+    ],
+    "synonym_ids": [
+      "fr:deontologie:noun"
     ]
   },
   {
@@ -486,7 +510,8 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Général",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:existence:noun"
   },
   {
     "id": "fr:sagesse:noun",
@@ -514,6 +539,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Général",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:sagesse:noun"
   }
 ]

@@ -20,12 +20,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👋",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "br:demat:interjection"
   },
   {
     "id": "br:kenavo:interjection",
@@ -48,12 +49,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👋",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "br:kenavo:interjection"
   },
   {
     "id": "br:trugarez:interjection",
@@ -76,12 +78,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🙏",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "br:trugarez:interjection"
   },
   {
     "id": "br:noz-vat:phrase",
@@ -103,13 +106,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌙",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "br:noz-vat:interjection"
   },
   {
     "id": "br:a-du-bezan-1:phrase",
@@ -120,9 +124,6 @@
     "introduced_at": "A1",
     "transcription": "/a ˈdyː ˈbeːzɑ̃/",
     "emoji": "🤝",
-    "antonyms": [
-      "discontentiñ"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -135,11 +136,14 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:agree:verb",
     "pos": "verb",
     "unit_type": "collocation",
-    "no_antonym": true
+    "sense_group": "br:a-du-bezañ:verb",
+    "antonym_ids": [
+      "br:discontentin-1:verb"
+    ]
   },
   {
     "id": "br:discontentin-1:verb",
@@ -150,9 +154,6 @@
     "introduced_at": "A1",
     "transcription": "/disˌkɔ̃ntɛ̃nˈtĩ/",
     "emoji": "🙅",
-    "antonyms": [
-      "a-du bezañ"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -165,13 +166,18 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:disagree:verb",
     "transitivity": "prepositional",
     "valency": [
       "about sb/sth"
     ],
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "br:discontentiñ:verb",
+    "antonym_ids": [
+      "br:a-du-bezan-1:phrase"
+    ]
   },
   {
     "id": "br:o:interjection",
@@ -198,9 +204,10 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "br:o:interjection"
   },
   {
     "id": "br:a:interjection",
@@ -227,9 +234,10 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "br:a:interjection"
   },
   {
     "id": "br:aiou:interjection",
@@ -256,8 +264,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "br:aiou:interjection"
   },
   {
     "id": "br:yezh:noun",
@@ -279,7 +288,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🗣️",
     "no_antonym": true,
     "status": "needs_review",
@@ -289,6 +298,8 @@
     "plural_form": "yezhoù",
     "secondary_themes": [
       "education"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "br:yezh:noun"
   }
 ]

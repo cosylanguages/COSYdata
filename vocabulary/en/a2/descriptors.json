@@ -6,15 +6,12 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈsɪŋ.ɡəl/",
     "emoji": "👤",
-    "antonyms": [
-      "married"
-    ],
     "comparative": "more single",
     "superlative": "most single",
     "sub_theme": "general",
@@ -37,6 +34,11 @@
       "single issue",
       "single source",
       "single variable"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:single:adjective",
+    "antonym_ids": [
+      "en:married:adjective"
     ]
   },
   {
@@ -46,14 +48,11 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ləʊ/",
-    "antonyms": [
-      "high"
-    ],
     "emoji": "⬇️",
     "transcription_variants": {
       "us": "/loʊ/"
@@ -85,6 +84,11 @@
       "low turnover",
       "low unemployment",
       "lower frequency"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:low:adjective",
+    "antonym_ids": [
+      "en:high:adjective"
     ]
   },
   {
@@ -105,18 +109,20 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈemp.ti/",
-    "antonyms": [
-      "full"
-    ],
     "emoji": "📭",
     "comparative": "emptier",
     "superlative": "emptiest",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:empty:adjective",
+    "antonym_ids": [
+      "en:full:adjective"
+    ]
   },
   {
     "id": "en:closed:adjective",
@@ -136,7 +142,7 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -144,15 +150,17 @@
     "transcription_variants": {
       "us": "/kloʊzd/"
     },
-    "antonyms": [
-      "open"
-    ],
     "emoji": "🔒",
     "comparative": "more closed",
     "superlative": "most closed",
     "sub_theme": "general",
-    "synonyms": [
+    "pos": "adjective",
+    "sense_group": "en:closed:adjective",
+    "synonym_ids": [
       "en:shut:adjective"
+    ],
+    "unresolved_antonyms": [
+      "open"
     ]
   },
   {
@@ -162,16 +170,12 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈsɪm.pəl/",
     "emoji": "🟢",
-    "antonyms": [
-      "complex",
-      "difficult"
-    ],
     "comparative": "simpler",
     "superlative": "simplest",
     "sub_theme": "general",
@@ -188,6 +192,42 @@
     },
     "collocations": [
       "simple majority"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:simple:adjective",
+    "antonym_ids": [
+      "en:complex:adjective",
+      "en:difficult:adjective"
+    ]
+  },
+  {
+    "id": "en:tasteless:adjective",
+    "word": "tasteless",
+    "language": "en",
+    "form": "adjective",
+    "level": "A2",
+    "introduced_at": "A2",
+    "transcription": "/ˈteɪstləs/",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "lacking flavor"
+        ],
+        "examples": [
+          "The soup was bland and tasteless."
+        ]
+      }
+    },
+    "theme": "descriptors",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "comparative": "more tasteless",
+    "superlative": "most tasteless",
+    "pos": "adjective",
+    "sense_group": "en:tasteless:adjective",
+    "antonym_ids": [
+      "en:tasty:adjective"
     ]
   },
   {
@@ -208,18 +248,20 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/wiːk/",
     "emoji": "🥀",
-    "antonyms": [
-      "strong"
-    ],
     "comparative": "weaker",
     "superlative": "weakest",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:weak:adjective",
+    "antonym_ids": [
+      "en:strong:adjective"
+    ]
   },
   {
     "id": "en:heavy:adjective",
@@ -228,15 +270,12 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈhev.i/",
     "emoji": "🏋️",
-    "antonyms": [
-      "light"
-    ],
     "comparative": "heavier",
     "superlative": "heaviest",
     "sub_theme": "general",
@@ -270,6 +309,11 @@
       "heavy sentence",
       "heavy blow",
       "heavy industry"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:heavy:adjective",
+    "unresolved_antonyms": [
+      "light"
     ]
   },
   {
@@ -290,18 +334,20 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/laʊd/",
     "emoji": "🔊",
-    "antonyms": [
-      "quiet"
-    ],
     "comparative": "louder",
     "superlative": "loudest",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:loud:adjective",
+    "antonym_ids": [
+      "en:quiet:adjective"
+    ]
   },
   {
     "id": "en:crowded:adjective",
@@ -323,20 +369,24 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈkraʊ.dɪd/",
     "emoji": "👥",
-    "antonyms": [
-      "empty",
-      "deserted"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "packed",
-      "busy"
+    "pos": "adjective",
+    "sense_group": "en:crowded:adjective",
+    "unresolved_synonyms": [
+      "packed"
+    ],
+    "synonym_ids": [
+      "en:busy:adjective"
+    ],
+    "antonym_ids": [
+      "en:empty:adjective",
+      "en:deserted:adjective"
     ]
   },
   {
@@ -359,17 +409,19 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈpiːs.fəl/",
     "emoji": "🕊️",
-    "antonyms": [
-      "noisy",
-      "chaotic"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:peaceful:adjective",
+    "antonym_ids": [
+      "en:noisy:adjective",
+      "en:chaotic:adjective"
+    ]
   },
   {
     "id": "en:convenient:adjective",
@@ -390,18 +442,20 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/kənˈviː.ni.ənt/",
     "emoji": "👍",
-    "antonyms": [
-      "inconvenient"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
+    "pos": "adjective",
+    "sense_group": "en:convenient:adjective",
+    "unresolved_synonyms": [
       "conveniently located"
+    ],
+    "antonym_ids": [
+      "en:inconvenient:adjective"
     ]
   },
   {
@@ -430,16 +484,18 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˌɪn.kənˈviː.ni.ənt/",
     "emoji": "👎",
-    "antonyms": [
-      "convenient"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:inconvenient:adjective",
+    "antonym_ids": [
+      "en:convenient:adjective"
+    ]
   },
   {
     "id": "en:reasonable:adjective",
@@ -460,19 +516,21 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈriː.zən.ə.bəl/",
     "emoji": "👌",
-    "antonyms": [
-      "unreasonable"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "sensible",
-      "fair"
+    "pos": "adjective",
+    "sense_group": "en:reasonable:adjective",
+    "synonym_ids": [
+      "en:sensible:adjective",
+      "en:fair:adjective"
+    ],
+    "antonym_ids": [
+      "en:unreasonable:adjective"
     ]
   },
   {
@@ -493,16 +551,18 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ʌnˈriː.zən.ə.bəl/",
     "emoji": "🚫",
-    "antonyms": [
-      "reasonable"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:unreasonable:adjective",
+    "antonym_ids": [
+      "en:reasonable:adjective"
+    ]
   },
   {
     "id": "en:suitable:adjective",
@@ -524,18 +584,20 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsuː.tə.bəl/",
     "transcription_variants": {
       "us": "/ˈsuː.t̬ə.bəl/"
     },
     "emoji": "👌",
-    "antonyms": [
-      "unsuitable"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "appropriate"
+    "pos": "adjective",
+    "sense_group": "en:suitable:adjective",
+    "synonym_ids": [
+      "en:appropriate:adjective"
+    ],
+    "antonym_ids": [
+      "en:unsuitable:adjective"
     ]
   },
   {
@@ -556,16 +618,18 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈsuː.tə.bəl/",
     "transcription_variants": {
       "us": "/ʌnˈsuː.t̬ə.bəl/"
     },
     "emoji": "❌",
-    "antonyms": [
-      "suitable"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:unsuitable:adjective",
+    "antonym_ids": [
+      "en:suitable:adjective"
+    ]
   },
   {
     "id": "en:available:adjective",
@@ -574,17 +638,10 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/əˈveɪ.lə.bəl/",
     "emoji": "🟢",
-    "antonyms": [
-      "unavailable"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "free",
-      "ready"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -603,6 +660,17 @@
       "available information",
       "available resources",
       "readily available"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:available:adjective",
+    "unresolved_synonyms": [
+      "free"
+    ],
+    "synonym_ids": [
+      "en:ready:adjective"
+    ],
+    "antonym_ids": [
+      "en:unavailable:adjective"
     ]
   },
   {
@@ -623,13 +691,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌʌn.əˈveɪ.lə.bəl/",
     "emoji": "🔴",
-    "antonyms": [
-      "available"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:unavailable:adjective",
+    "antonym_ids": [
+      "en:available:adjective"
+    ]
   },
   {
     "id": "en:necessary:adjective",
@@ -638,23 +708,16 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈnes.ə.sr.i/",
     "emoji": "❗",
-    "antonyms": [
-      "unnecessary"
-    ],
     "transcription_variants": {
       "us": "/ˈnes.ə.ser.i/"
     },
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "essential",
-      "needed"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -671,6 +734,17 @@
       "if necessary",
       "necessary information",
       "it is necessary to"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:necessary:adjective",
+    "unresolved_synonyms": [
+      "needed"
+    ],
+    "synonym_ids": [
+      "en:essential:adjective"
+    ],
+    "antonym_ids": [
+      "en:unnecessary:adjective"
     ]
   },
   {
@@ -701,7 +775,7 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -710,12 +784,14 @@
       "us": "/ʌnˈnes.ə.ser.i/"
     },
     "emoji": "🚫",
-    "antonyms": [
-      "necessary"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
+    "pos": "adjective",
+    "sense_group": "en:unnecessary:adjective",
+    "unresolved_synonyms": [
       "not needed"
+    ],
+    "antonym_ids": [
+      "en:necessary:adjective"
     ]
   },
   {
@@ -725,25 +801,16 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈkɒm.ən/",
     "emoji": "👥",
-    "antonyms": [
-      "rare",
-      "unusual"
-    ],
     "transcription_variants": {
       "us": "/ˈkɑː.mən/"
     },
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "usual",
-      "frequent",
-      "shared by all"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -772,6 +839,19 @@
       "common usage",
       "increasingly common",
       "the most common"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:common:adjective",
+    "unresolved_synonyms": [
+      "shared by all"
+    ],
+    "synonym_ids": [
+      "en:usual:adjective",
+      "en:frequent:adjective"
+    ],
+    "antonym_ids": [
+      "en:rare:adjective",
+      "en:unusual:adjective"
     ]
   },
   {
@@ -794,7 +874,7 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -803,13 +883,15 @@
       "us": "/rer/"
     },
     "emoji": "💎",
-    "antonyms": [
-      "common"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "uncommon",
-      "unusual"
+    "pos": "adjective",
+    "sense_group": "en:rare:adjective",
+    "synonym_ids": [
+      "en:uncommon:adjective",
+      "en:unusual:adjective"
+    ],
+    "antonym_ids": [
+      "en:common:adjective"
     ]
   },
   {
@@ -842,20 +924,22 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ʌnˈjuː.ʒu.əl/",
     "emoji": "🦄",
-    "antonyms": [
-      "usual",
-      "common"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "strange",
-      "uncommon"
+    "pos": "adjective",
+    "sense_group": "en:unusual:adjective",
+    "synonym_ids": [
+      "en:strange:adjective",
+      "en:uncommon:adjective"
+    ],
+    "antonym_ids": [
+      "en:usual:adjective",
+      "en:common:adjective"
     ]
   },
   {
@@ -865,19 +949,13 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈtɪp.ɪ.kəl/",
     "emoji": "📋",
-    "antonyms": [
-      "unusual"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "normal"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -892,6 +970,14 @@
     },
     "collocations": [
       "typical example"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:typical:adjective",
+    "synonym_ids": [
+      "en:normal:adjective"
+    ],
+    "antonym_ids": [
+      "en:unusual:adjective"
     ]
   },
   {
@@ -901,24 +987,16 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈɔː.dən.ri/",
     "emoji": "📋",
-    "antonyms": [
-      "extraordinary",
-      "special"
-    ],
     "transcription_variants": {
       "us": "/ˈɔːr.dən.er.i/"
     },
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "normal",
-      "common"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -933,6 +1011,16 @@
     },
     "collocations": [
       "ordinary people"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:ordinary:adjective",
+    "synonym_ids": [
+      "en:normal:adjective",
+      "en:common:adjective"
+    ],
+    "antonym_ids": [
+      "en:extraordinary:adjective",
+      "en:special:adjective"
     ]
   },
   {
@@ -942,19 +1030,13 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈpræk.tɪ.kəl/",
     "emoji": "🛠️",
-    "antonyms": [
-      "impractical"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "useful"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -972,6 +1054,14 @@
       "practical difficulties",
       "practical issue",
       "practical significance"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:practical:adjective",
+    "synonym_ids": [
+      "en:useful:adjective"
+    ],
+    "antonym_ids": [
+      "en:impractical:adjective"
     ]
   },
   {
@@ -992,13 +1082,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɪmˈpræk.tɪ.kəl/",
     "emoji": "🚫",
-    "antonyms": [
-      "practical"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:impractical:adjective",
+    "antonym_ids": [
+      "en:practical:adjective"
+    ]
   },
   {
     "id": "en:successful:adjective",
@@ -1007,16 +1099,10 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/səkˈses.fəl/",
     "emoji": "🏆",
-    "antonyms": [
-      "unsuccessful"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "effective"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -1031,6 +1117,14 @@
     },
     "collocations": [
       "successful implementation"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:successful:adjective",
+    "synonym_ids": [
+      "en:effective:adjective"
+    ],
+    "antonym_ids": [
+      "en:unsuccessful:adjective"
     ]
   },
   {
@@ -1051,13 +1145,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌʌn.səkˈses.fəl/",
     "emoji": "❌",
-    "antonyms": [
-      "successful"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:unsuccessful:adjective",
+    "antonym_ids": [
+      "en:successful:adjective"
+    ]
   },
   {
     "id": "en:efficient:adjective",
@@ -1078,16 +1174,18 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈfɪʃ.ənt/",
     "emoji": "⚡",
-    "antonyms": [
-      "inefficient"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "effective",
-      "productive"
+    "pos": "adjective",
+    "sense_group": "en:efficient:adjective",
+    "synonym_ids": [
+      "en:effective:adjective",
+      "en:productive:adjective"
+    ],
+    "antonym_ids": [
+      "en:inefficient:adjective"
     ]
   },
   {
@@ -1097,12 +1195,9 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈfek.tɪv/",
     "emoji": "🎯",
-    "antonyms": [
-      "ineffective"
-    ],
     "transcription_variants": {
       "us": "/əˈfek.tɪv/"
     },
@@ -1138,6 +1233,11 @@
       "effective policy",
       "effective treatment",
       "the effectiveness of"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:effective:adjective",
+    "antonym_ids": [
+      "en:ineffective:adjective"
     ]
   },
   {
@@ -1159,19 +1259,21 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈstres.fəl/",
     "emoji": "😫",
-    "antonyms": [
-      "relaxing",
-      "calm"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "difficult"
+    "pos": "adjective",
+    "sense_group": "en:stressful:adjective",
+    "synonym_ids": [
+      "en:difficult:adjective"
+    ],
+    "antonym_ids": [
+      "en:relaxing:adjective",
+      "en:calm:adjective"
     ]
   },
   {
@@ -1194,7 +1296,7 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1203,14 +1305,16 @@
       "us": "/ɪɡˈzɑː.stɪd/"
     },
     "emoji": "😮‍💨",
-    "antonyms": [
-      "energetic",
-      "rested"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
+    "pos": "adjective",
+    "sense_group": "en:exhausted:adjective",
+    "unresolved_synonyms": [
       "very tired",
       "worn out"
+    ],
+    "antonym_ids": [
+      "en:energetic:adjective",
+      "en:rested:adjective"
     ]
   },
   {
@@ -1231,7 +1335,7 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1240,10 +1344,12 @@
       "us": "/ɪɡˈzɑː.stɪŋ/"
     },
     "emoji": "🏋️",
-    "antonyms": [
-      "relaxing"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:exhausting:adjective",
+    "antonym_ids": [
+      "en:relaxing:adjective"
+    ]
   },
   {
     "id": "en:fascinating:adjective",
@@ -1263,16 +1369,18 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfæs.ən.eɪ.tɪŋ/",
     "transcription_variants": {
       "us": "/ˈfæs.ən.eɪ.t̬ɪŋ/"
     },
     "emoji": "🧐",
-    "antonyms": [
-      "boring"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:fascinating:adjective",
+    "antonym_ids": [
+      "en:boring:adjective"
+    ]
   },
   {
     "id": "en:amazing:adjective",
@@ -1293,20 +1401,22 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/əˈmeɪ.zɪŋ/",
     "emoji": "🤩",
-    "antonyms": [
-      "ordinary",
-      "awful"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "wonderful",
-      "fantastic"
+    "pos": "adjective",
+    "sense_group": "en:amazing:adjective",
+    "synonym_ids": [
+      "en:wonderful:adjective",
+      "en:fantastic:adjective"
+    ],
+    "antonym_ids": [
+      "en:ordinary:adjective",
+      "en:awful:adjective"
     ]
   },
   {
@@ -1327,17 +1437,19 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪnˈkred.ə.bəl/",
     "emoji": "✨",
-    "antonyms": [
-      "believable",
-      "ordinary"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:incredible:adjective",
+    "antonym_ids": [
+      "en:ordinary:adjective",
+      "en:believable:adjective"
+    ]
   },
   {
     "id": "en:disgusting:adjective",
@@ -1357,14 +1469,16 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dɪsˈɡʌs.tɪŋ/",
     "emoji": "🤢",
-    "antonyms": [
-      "delicious",
-      "delightful"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:disgusting:adjective",
+    "antonym_ids": [
+      "en:delicious:adjective",
+      "en:delightful:adjective"
+    ]
   },
   {
     "id": "en:awful:adjective",
@@ -1385,7 +1499,7 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1394,14 +1508,19 @@
       "us": "/ˈɑː.fəl/"
     },
     "emoji": "🤮",
-    "antonyms": [
-      "wonderful",
-      "great"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "terrible",
+    "pos": "adjective",
+    "sense_group": "en:awful:adjective",
+    "unresolved_synonyms": [
       "very bad"
+    ],
+    "synonym_ids": [
+      "en:terrible:adjective"
+    ],
+    "antonym_ids": [
+      "en:delightful:adjective",
+      "en:great:adjective",
+      "en:wonderful:adjective"
     ]
   },
   {
@@ -1422,17 +1541,19 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈbrɪl.i.ənt/",
     "emoji": "🌟",
-    "antonyms": [
-      "terrible",
-      "dull"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "genius",
-      "superb"
+    "pos": "adjective",
+    "sense_group": "en:brilliant:adjective",
+    "synonym_ids": [
+      "en:genius:noun",
+      "en:superb:adjective"
+    ],
+    "antonym_ids": [
+      "en:terrible:adjective",
+      "en:dull:adjective"
     ]
   },
   {
@@ -1454,20 +1575,22 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/fænˈtæs.tɪk/",
     "emoji": "🎉",
-    "antonyms": [
-      "terrible",
-      "awful"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "excellent",
-      "great"
+    "pos": "adjective",
+    "sense_group": "en:fantastic:adjective",
+    "synonym_ids": [
+      "en:excellent:adjective",
+      "en:great:adjective"
+    ],
+    "antonym_ids": [
+      "en:terrible:adjective",
+      "en:awful:adjective"
     ]
   },
   {
@@ -1493,19 +1616,23 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈsaɪ.tɪŋ/",
     "transcription_variants": {
       "us": "/ɪkˈsaɪ.t̬ɪŋ/"
     },
     "emoji": "🤩",
-    "antonyms": [
-      "boring"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "thrilling",
-      "interesting"
+    "pos": "adjective",
+    "sense_group": "en:exciting:adjective",
+    "unresolved_synonyms": [
+      "thrilling"
+    ],
+    "synonym_ids": [
+      "en:interesting:adjective"
+    ],
+    "antonym_ids": [
+      "en:boring:adjective"
     ]
   },
   {
@@ -1530,16 +1657,18 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌdɪs.əˈpɔɪn.tɪŋ/",
     "transcription_variants": {
       "us": "/ˌdɪs.əˈpɔɪn.t̬ɪŋ/"
     },
     "emoji": "😞",
-    "antonyms": [
-      "satisfying"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:disappointing:adjective",
+    "antonym_ids": [
+      "en:satisfying:adjective"
+    ]
   },
   {
     "id": "en:impressive:adjective",
@@ -1573,13 +1702,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɪmˈpres.ɪv/",
     "emoji": "👏",
-    "antonyms": [
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:impressive:adjective",
+    "unresolved_antonyms": [
       "unimpressive"
-    ],
-    "sub_theme": "physical_appearance"
+    ]
   },
   {
     "id": "en:surprising:adjective",
@@ -1613,17 +1744,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/səˈpraɪ.zɪŋ/",
     "transcription_variants": {
       "us": "/sɚˈpraɪ.zɪŋ/"
     },
     "emoji": "😯",
-    "antonyms": [
-      "expected",
-      "ordinary"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:surprising:adjective",
+    "antonym_ids": [
+      "en:expected:adjective",
+      "en:ordinary:adjective"
+    ]
   },
   {
     "id": "en:embarrassing:adjective",
@@ -1647,11 +1780,13 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɪmˈbær.ə.sɪŋ/",
     "emoji": "😳",
     "no_antonym": true,
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:embarrassing:adjective"
   },
   {
     "id": "en:annoying:adjective",
@@ -1675,13 +1810,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əˈnɔɪ.ɪŋ/",
     "emoji": "😒",
-    "antonyms": [
-      "pleasant"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:annoying:adjective",
+    "antonym_ids": [
+      "en:pleasant:adjective"
+    ]
   },
   {
     "id": "en:relaxing:adjective",
@@ -1705,13 +1842,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈlæk.sɪŋ/",
     "emoji": "🛋️",
-    "antonyms": [
-      "stressful"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:relaxing:adjective",
+    "antonym_ids": [
+      "en:stressful:adjective"
+    ]
   },
   {
     "id": "en:valuable:adjective",
@@ -1724,17 +1863,10 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈvæl.ju.ə.bəl/",
     "emoji": "💎",
-    "antonyms": [
-      "worthless"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "precious",
-      "expensive"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -1751,6 +1883,15 @@
     "collocations": [
       "valuable information",
       "valuable resources"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:valuable:adjective",
+    "synonym_ids": [
+      "en:precious:adjective",
+      "en:expensive:adjective"
+    ],
+    "antonym_ids": [
+      "en:worthless:adjective"
     ]
   },
   {
@@ -1777,19 +1918,21 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɜːθ.ləs/",
     "transcription_variants": {
       "us": "/ˈwɝːθ.ləs/"
     },
     "emoji": "🗑️",
-    "antonyms": [
-      "valuable"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "cheap",
-      "useless"
+    "pos": "adjective",
+    "sense_group": "en:worthless:adjective",
+    "synonym_ids": [
+      "en:cheap:adjective",
+      "en:useless:adjective"
+    ],
+    "antonym_ids": [
+      "en:valuable:adjective"
     ]
   },
   {
@@ -1803,13 +1946,9 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈflek.sə.bəl/",
     "emoji": "🤸",
-    "antonyms": [
-      "inflexible",
-      "rigid"
-    ],
     "sub_theme": "physical_appearance",
     "introduced_at": "A2",
     "cefr_views": {
@@ -1825,6 +1964,12 @@
     },
     "collocations": [
       "flexible approach"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:flexible:adjective",
+    "antonym_ids": [
+      "en:rigid:adjective",
+      "en:inflexible:adjective"
     ]
   },
   {
@@ -1838,13 +1983,9 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒm.pleks/",
     "emoji": "🧩",
-    "antonyms": [
-      "simple",
-      "straightforward"
-    ],
     "transcription_variants": {
       "us": "/kəmˈpleks/"
     },
@@ -1884,6 +2025,12 @@
       "complex structure",
       "complex system",
       "increasingly complex"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:complex:adjective",
+    "antonym_ids": [
+      "en:simple:adjective",
+      "en:straightforward:adjective"
     ]
   },
   {
@@ -1918,17 +2065,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌstreɪtˈfɔː.wəd/",
     "transcription_variants": {
       "us": "/ˌstreɪtˈfɔːr.wɚd/"
     },
     "emoji": "➡️",
-    "antonyms": [
-      "complicated",
-      "complex"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:straightforward:adjective",
+    "antonym_ids": [
+      "en:complicated:adjective",
+      "en:complex:adjective"
+    ]
   },
   {
     "id": "en:obvious:adjective",
@@ -1941,13 +2090,9 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɒb.vi.əs/",
     "emoji": "💡",
-    "antonyms": [
-      "unclear",
-      "hidden"
-    ],
     "transcription_variants": {
       "us": "/ˈɑːb.vi.əs/"
     },
@@ -1978,6 +2123,12 @@
       "obvious example",
       "obvious point",
       "obvious reason"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:obvious:adjective",
+    "antonym_ids": [
+      "en:unclear:adjective",
+      "en:hidden:adjective"
     ]
   },
   {
@@ -2003,20 +2154,22 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈklɪər/",
     "transcription_variants": {
       "us": "/ʌnˈklɪr/"
     },
     "emoji": "🌫️",
-    "antonyms": [
-      "clear",
-      "obvious"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "confusing",
-      "vague"
+    "pos": "adjective",
+    "sense_group": "en:unclear:adjective",
+    "synonym_ids": [
+      "en:confusing:adjective",
+      "en:vague:adjective"
+    ],
+    "antonym_ids": [
+      "en:clear:adjective",
+      "en:obvious:adjective"
     ]
   },
   {
@@ -2043,17 +2196,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/streɪndʒ/",
     "emoji": "👽",
-    "antonyms": [
-      "normal",
-      "familiar"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "unusual",
-      "odd"
+    "pos": "adjective",
+    "sense_group": "en:strange:adjective",
+    "synonym_ids": [
+      "en:unusual:adjective",
+      "en:odd:adjective"
+    ],
+    "antonym_ids": [
+      "en:normal:adjective",
+      "en:familiar:adjective"
     ]
   },
   {
@@ -2078,16 +2233,18 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/wɪəd/",
     "transcription_variants": {
       "us": "/wɪrd/"
     },
     "emoji": "🤪",
-    "antonyms": [
-      "normal"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:weird:adjective",
+    "antonym_ids": [
+      "en:normal:adjective"
+    ]
   },
   {
     "id": "en:particular:adjective",
@@ -2100,12 +2257,9 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pəˈtɪk.jə.lər/",
     "emoji": "🎯",
-    "antonyms": [
-      "general"
-    ],
     "transcription_variants": {
       "us": "/pɚˈtɪk.jə.lɚ/"
     },
@@ -2129,6 +2283,11 @@
       "particular focus",
       "particular individual",
       "particular meaning"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:particular:adjective",
+    "antonym_ids": [
+      "en:general:adjective"
     ]
   },
   {
@@ -2142,12 +2301,9 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/spəˈsɪf.ɪk/",
     "emoji": "🎯",
-    "antonyms": [
-      "general"
-    ],
     "sub_theme": "physical_appearance",
     "introduced_at": "A2",
     "cefr_views": {
@@ -2185,6 +2341,11 @@
       "specific reference",
       "specific sense",
       "specific type"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:specific:adjective",
+    "antonym_ids": [
+      "en:general:adjective"
     ]
   },
   {
@@ -2210,17 +2371,21 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈstriːm/",
     "emoji": "💥",
-    "antonyms": [
-      "moderate",
-      "mild"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "very high",
-      "intense"
+    "pos": "adjective",
+    "sense_group": "en:extreme:adjective",
+    "unresolved_synonyms": [
+      "very high"
+    ],
+    "synonym_ids": [
+      "en:intense:adjective"
+    ],
+    "antonym_ids": [
+      "en:moderate:adjective",
+      "en:mild:adjective"
     ]
   },
   {
@@ -2255,16 +2420,18 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɒd.ər.ət/",
     "transcription_variants": {
       "us": "/ˈmɑː.dɚ.ət/"
     },
     "emoji": "⚖️",
-    "antonyms": [
-      "extreme"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:moderate:adjective",
+    "antonym_ids": [
+      "en:extreme:adjective"
+    ]
   },
   {
     "id": "en:sufficient:adjective",
@@ -2277,12 +2444,9 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/səˈfɪʃ.ənt/",
     "emoji": "✅",
-    "antonyms": [
-      "insufficient"
-    ],
     "sub_theme": "physical_appearance",
     "introduced_at": "A2",
     "cefr_views": {
@@ -2311,6 +2475,11 @@
       "sufficient evidence",
       "sufficient information",
       "sufficient resources"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:sufficient:adjective",
+    "antonym_ids": [
+      "en:insufficient:adjective"
     ]
   },
   {
@@ -2324,7 +2493,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/əˈdɪʃ.ən.əl/",
     "emoji": "➕",
     "no_antonym": true,
@@ -2346,7 +2515,9 @@
       "additional problem",
       "additional resources",
       "additional support"
-    ]
+    ],
+    "pos": "adjective",
+    "sense_group": "en:additional:adjective"
   },
   {
     "id": "en:essential:adjective",
@@ -2359,13 +2530,9 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈsen.ʃəl/",
     "emoji": "❗",
-    "antonyms": [
-      "unnecessary",
-      "inessential"
-    ],
     "sub_theme": "physical_appearance",
     "introduced_at": "A2",
     "cefr_views": {
@@ -2385,6 +2552,12 @@
       "essential function",
       "essential information",
       "essential role"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:essential:adjective",
+    "antonym_ids": [
+      "en:unnecessary:adjective",
+      "en:inessential:adjective"
     ]
   },
   {
@@ -2394,13 +2567,9 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒn.stənt/",
     "emoji": "🔄",
-    "antonyms": [
-      "variable",
-      "temporary"
-    ],
     "sub_theme": "physical_appearance",
     "introduced_at": "A2",
     "cefr_views": {
@@ -2415,6 +2584,12 @@
     },
     "collocations": [
       "constant rate"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:constant:adjective",
+    "antonym_ids": [
+      "en:variable:adjective",
+      "en:temporary:adjective"
     ]
   },
   {
@@ -2424,16 +2599,10 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/feər/",
     "emoji": "⚖️",
-    "antonyms": [
-      "unfair"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "just"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -2448,6 +2617,14 @@
     },
     "collocations": [
       "fair treatment"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:fair:adjective",
+    "synonym_ids": [
+      "en:just:adverb"
+    ],
+    "antonym_ids": [
+      "en:unfair:adjective"
     ]
   },
   {
@@ -2468,14 +2645,16 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɔː.mər/",
     "emoji": "⏳",
-    "antonyms": [
-      "current",
-      "latter"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:former:adjective",
+    "antonym_ids": [
+      "en:current:adjective",
+      "en:latter:adjective"
+    ]
   },
   {
     "id": "en:negative:adjective",
@@ -2484,17 +2663,10 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈneɡ.ə.tɪv/",
     "emoji": "➖",
-    "antonyms": [
-      "positive"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "bad",
-      "harmful"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -2521,6 +2693,15 @@
       "negative stereotype",
       "negative value",
       "negative view"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:negative:adjective",
+    "synonym_ids": [
+      "en:bad:adjective",
+      "en:harmful:adjective"
+    ],
+    "antonym_ids": [
+      "en:positive:adjective"
     ]
   },
   {
@@ -2530,17 +2711,10 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/əˈfɪʃ.əl/",
     "emoji": "📜",
-    "antonyms": [
-      "unofficial"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "formal",
-      "authorized"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -2556,6 +2730,17 @@
     },
     "collocations": [
       "official statistics"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:official:adjective",
+    "unresolved_synonyms": [
+      "authorized"
+    ],
+    "synonym_ids": [
+      "en:formal:adjective"
+    ],
+    "antonym_ids": [
+      "en:unofficial:adjective"
     ]
   },
   {
@@ -2586,16 +2771,18 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɜː.mə.nənt/",
     "emoji": "🏛️",
-    "antonyms": [
-      "temporary"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "constant",
-      "forever"
+    "pos": "adjective",
+    "sense_group": "en:permanent:adjective",
+    "synonym_ids": [
+      "en:constant:adjective",
+      "en:forever:adverb"
+    ],
+    "antonym_ids": [
+      "en:temporary:adjective"
     ]
   },
   {
@@ -2605,17 +2792,10 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɒz.ə.tɪv/",
     "emoji": "➕",
-    "antonyms": [
-      "negative"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "hopeful",
-      "good"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -2646,6 +2826,15 @@
       "positive result",
       "positive value",
       "positive view"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:positive:adjective",
+    "synonym_ids": [
+      "en:hopeful:adjective",
+      "en:good:adjective"
+    ],
+    "antonym_ids": [
+      "en:negative:adjective"
     ]
   },
   {
@@ -2655,12 +2844,9 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɒs.ə.bəl/",
     "emoji": "✅",
-    "antonyms": [
-      "impossible"
-    ],
     "sub_theme": "physical_appearance",
     "introduced_at": "A2",
     "cefr_views": {
@@ -2682,6 +2868,11 @@
       "possible source",
       "it is possible to",
       "it may be possible to"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:possible:adjective",
+    "antonym_ids": [
+      "en:impossible:adjective"
     ]
   },
   {
@@ -2703,16 +2894,18 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈreɡ.jə.lər/",
     "emoji": "🔄",
-    "antonyms": [
-      "irregular"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "usual",
-      "normal"
+    "pos": "adjective",
+    "sense_group": "en:regular:adjective",
+    "synonym_ids": [
+      "en:usual:adjective",
+      "en:normal:adjective"
+    ],
+    "antonym_ids": [
+      "en:irregular:adjective"
     ]
   },
   {
@@ -2741,13 +2934,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈrɪdʒ.ɪd/",
     "emoji": "🧱",
-    "antonyms": [
-      "flexible"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:rigid:adjective",
+    "antonym_ids": [
+      "en:flexible:adjective"
+    ]
   },
   {
     "id": "en:separate:adjective",
@@ -2756,13 +2951,9 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsep.ər.ət/",
     "emoji": "✂️",
-    "antonyms": [
-      "connected",
-      "joint"
-    ],
     "sub_theme": "physical_appearance",
     "introduced_at": "A2",
     "cefr_views": {
@@ -2777,6 +2968,12 @@
     },
     "collocations": [
       "separate entity"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:separate:adjective",
+    "antonym_ids": [
+      "en:connected:adjective",
+      "en:joint:noun"
     ]
   },
   {
@@ -2797,14 +2994,16 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɒl.ɪd/",
     "emoji": "🧊",
-    "antonyms": [
-      "liquid",
-      "hollow"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:solid:adjective",
+    "antonym_ids": [
+      "en:liquid:noun",
+      "en:hollow:adjective"
+    ]
   },
   {
     "id": "en:spare:adjective",
@@ -2824,11 +3023,13 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/speər/",
     "emoji": "🔑",
     "no_antonym": true,
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:spare:adjective"
   },
   {
     "id": "en:temporary:adjective",
@@ -2858,15 +3059,17 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈtem.pər.ər.i/",
     "emoji": "⏳",
-    "antonyms": [
-      "permanent"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "short-term"
+    "pos": "adjective",
+    "sense_group": "en:temporary:adjective",
+    "synonym_ids": [
+      "en:short-term:adjective"
+    ],
+    "antonym_ids": [
+      "en:permanent:adjective"
     ]
   },
   {
@@ -2887,14 +3090,16 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈnəʊn/",
-    "antonyms": [
-      "known",
-      "famous"
-    ],
     "sub_theme": "physical_appearance",
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "adjective",
+    "sense_group": "en:unknown:adjective",
+    "antonym_ids": [
+      "en:known:adjective",
+      "en:famous:adjective"
+    ]
   },
   {
     "id": "en:unpopular:adjective",
@@ -2915,15 +3120,17 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈpɒp.jə.lər/",
     "emoji": "👎",
-    "antonyms": [
-      "popular"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
+    "pos": "adjective",
+    "sense_group": "en:unpopular:adjective",
+    "unresolved_synonyms": [
       "disliked"
+    ],
+    "antonym_ids": [
+      "en:popular:adjective"
     ]
   },
   {
@@ -2933,14 +3140,11 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈveə.ri.əs/",
     "emoji": "🎨",
     "no_antonym": true,
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "different types"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -2956,6 +3160,11 @@
     },
     "collocations": [
       "various aspects"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:various:adjective",
+    "unresolved_synonyms": [
+      "different types"
     ]
   },
   {
@@ -2977,11 +3186,13 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/wɜːθ/",
     "emoji": "💰",
     "no_antonym": true,
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:worth:adjective"
   },
   {
     "id": "en:deep:adjective",
@@ -2990,18 +3201,12 @@
     "form": "adjective",
     "level": "A2",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/diːp/",
     "emoji": "🌊",
-    "antonyms": [
-      "shallow"
-    ],
     "comparative": "deeper",
     "superlative": "deepest",
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "bottomless"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -3035,6 +3240,14 @@
       "deep trouble",
       "deep crisis",
       "deep understanding of"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:deep:adjective",
+    "unresolved_synonyms": [
+      "bottomless"
+    ],
+    "antonym_ids": [
+      "en:shallow:adjective"
     ]
   },
   {
@@ -3055,7 +3268,7 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌek.strə ˈlɑːdʒ/",
     "transcription_variants": {
       "us": "/ˌek.strə ˈlɑːrdʒ/"
@@ -3064,7 +3277,8 @@
     "no_antonym": true,
     "sub_theme": "physical_appearance",
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:extra-large:adjective"
   },
   {
     "id": "en:brand-new:adjective",
@@ -3084,15 +3298,16 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/brænd njuː/",
     "emoji": "✨",
-    "antonyms": [
-      "second-hand"
-    ],
     "sub_theme": "physical_appearance",
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:brand-new:adjective",
+    "antonym_ids": [
+      "en:second-hand:adjective"
+    ]
   },
   {
     "id": "en:delayed:adjective",
@@ -3112,13 +3327,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈleɪd/",
     "emoji": "⏳",
-    "antonyms": [
-      "punctual"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:delayed:adjective",
+    "antonym_ids": [
+      "en:punctual:adjective"
+    ]
   },
   {
     "id": "en:handmade:adjective",
@@ -3138,13 +3355,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌhændˈmeɪd/",
     "emoji": "🧵",
-    "antonyms": [
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:handmade:adjective",
+    "unresolved_antonyms": [
       "machine-made"
-    ],
-    "sub_theme": "physical_appearance"
+    ]
   },
   {
     "id": "en:hidden:adjective",
@@ -3164,13 +3383,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɪd.ən/",
     "emoji": "🙈",
-    "antonyms": [
-      "visible"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:hidden:adjective",
+    "antonym_ids": [
+      "en:visible:adjective"
+    ]
   },
   {
     "id": "en:low-cost:adjective",
@@ -3190,13 +3411,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ləʊ kɒst/",
     "emoji": "🏷️",
-    "antonyms": [
-      "expensive"
-    ],
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:low-cost:adjective",
+    "antonym_ids": [
+      "en:expensive:adjective"
+    ]
   },
   {
     "id": "en:tax-free:adjective",
@@ -3216,13 +3439,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/tæks friː/",
     "emoji": "🏷️",
-    "antonyms": [
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:tax-free:adjective",
+    "unresolved_antonyms": [
       "taxed"
-    ],
-    "sub_theme": "physical_appearance"
+    ]
   },
   {
     "id": "en:self-service:adjective",
@@ -3242,13 +3467,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌselfˈsɜː.vɪs/",
     "emoji": "🛎️",
-    "antonyms": [
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "en:self-service:adjective",
+    "unresolved_antonyms": [
       "full-service"
-    ],
-    "sub_theme": "physical_appearance"
+    ]
   },
   {
     "id": "en:better:adjective",
@@ -3270,19 +3497,21 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈbet.ər/",
     "transcription_variants": {
       "us": "/ˈbet.ɚ/"
     },
     "emoji": "📈",
-    "antonyms": [
-      "worse"
-    ],
     "sub_theme": "physical_appearance",
-    "synonyms": [
-      "superior",
-      "improved"
+    "pos": "adjective",
+    "sense_group": "en:better:adjective",
+    "synonym_ids": [
+      "en:superior:adjective",
+      "en:improved:adjective"
+    ],
+    "antonym_ids": [
+      "en:worse:adjective"
     ]
   },
   {
@@ -3307,12 +3536,14 @@
     "transcription": "/əˈdʒʌstɪd/",
     "emoji": "🔧",
     "no_antonym": true,
-    "synonyms": [
+    "sub_theme": "quality_condition",
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:adjusted:adjective",
+    "unresolved_synonyms": [
       "adapted",
       "tuned"
-    ],
-    "sub_theme": "quality_condition",
-    "updated": "2026-12-07"
+    ]
   },
   {
     "id": "en:tend:verb",
@@ -3322,7 +3553,7 @@
     "level": "A2",
     "transcription": "/tend/",
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "📈",
     "no_antonym": true,
     "sub_theme": "physical_appearance",
@@ -3346,7 +3577,9 @@
       "tend to do",
       "tend to",
       "tend to be"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:tend:verb"
   },
   {
     "id": "en:awake:adjective",
@@ -3366,16 +3599,18 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/əˈweɪk/",
     "no_emoji": true,
-    "antonyms": [
-      "asleep"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:awake:adjective",
+    "antonym_ids": [
+      "en:asleep:adjective"
+    ]
   },
   {
     "id": "en:dear:adjective",
@@ -3386,7 +3621,7 @@
     "introduced_at": "A2",
     "sense": "loved",
     "sense_label": "much loved",
-    "sense_group": "en:dear-adjective",
+    "sense_group": "en:dear:adjective",
     "sense_index": 1,
     "cefr_views": {
       "A2": {
@@ -3399,7 +3634,7 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3409,7 +3644,8 @@
     },
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective"
   },
   {
     "id": "en:final:adjective",
@@ -3419,18 +3655,15 @@
     "level": "A2",
     "sense": "last",
     "sense_label": "last in a series",
-    "sense_group": "en:final-adjective",
+    "sense_group": "en:final:adjective",
     "sense_index": 1,
     "theme": "descriptors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈfaɪ.nəl/",
     "no_emoji": true,
-    "antonyms": [
-      "first"
-    ],
     "sub_theme": "general",
     "introduced_at": "A2",
     "cefr_views": {
@@ -3458,6 +3691,10 @@
       "final stage",
       "final step",
       "final version"
+    ],
+    "pos": "adjective",
+    "antonym_ids": [
+      "en:first:adjective"
     ]
   },
   {
@@ -3469,7 +3706,7 @@
     "introduced_at": "A2",
     "sense": "angry",
     "sense_label": "very angry",
-    "sense_group": "en:mad-adjective",
+    "sense_group": "en:mad:adjective",
     "sense_index": 1,
     "cefr_views": {
       "A2": {
@@ -3482,14 +3719,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/mæd/",
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective"
   },
   {
     "id": "en:style:noun",
@@ -3510,14 +3748,15 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/staɪl/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "styles"
+    "plural_form": "styles",
+    "sense_group": "en:style:noun"
   },
   {
     "id": "en:in-danger:phrase",
@@ -3528,7 +3767,7 @@
     "domain": "general",
     "theme": "descriptors",
     "sub_theme": "quality_condition",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ˈdeɪn.dʒər/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3544,7 +3783,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:in-danger:adverb"
   },
   {
     "id": "en:based:adjective",
@@ -3555,7 +3795,7 @@
     "domain": "general",
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/beɪst/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3574,7 +3814,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:based:adjective"
   },
   {
     "id": "en:adult:adjective",
@@ -3592,10 +3833,7 @@
     "theme": "descriptors",
     "sub_theme": "general",
     "emoji": "🧑",
-    "antonyms": [
-      "childish"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3606,7 +3844,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:adult:adjective",
+    "antonym_ids": [
+      "en:childish:adjective"
+    ]
   },
   {
     "id": "en:all-right:adjective",
@@ -3621,10 +3863,7 @@
     "theme": "descriptors",
     "sub_theme": "quality_condition",
     "emoji": "👌",
-    "antonyms": [
-      "terrible"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3635,7 +3874,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:all-right:adjective",
+    "antonym_ids": [
+      "en:terrible:adjective"
+    ]
   },
   {
     "id": "en:average:adjective",
@@ -3653,10 +3896,7 @@
     "theme": "descriptors",
     "sub_theme": "general",
     "emoji": "📊",
-    "antonyms": [
-      "exceptional"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3667,7 +3907,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:average:adjective",
+    "antonym_ids": [
+      "en:exceptional:adjective"
+    ]
   },
   {
     "id": "en:bottom:adjective",
@@ -3685,10 +3929,7 @@
     "theme": "descriptors",
     "sub_theme": "size_dimension",
     "emoji": "⬇️",
-    "antonyms": [
-      "top"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3699,7 +3940,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:bottom:adjective",
+    "antonym_ids": [
+      "en:top:adjective"
+    ]
   },
   {
     "id": "en:everyday:adjective",
@@ -3714,10 +3959,7 @@
     "theme": "descriptors",
     "sub_theme": "general",
     "emoji": "👟",
-    "antonyms": [
-      "special"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3728,7 +3970,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:everyday:adjective",
+    "antonym_ids": [
+      "en:special:adjective"
+    ]
   },
   {
     "id": "en:expert:adjective",
@@ -3744,7 +3990,7 @@
     "sub_theme": "general",
     "emoji": "🧠",
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3755,7 +4001,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:expert:adjective"
   },
   {
     "id": "en:female:adjective",
@@ -3770,10 +4017,7 @@
     "theme": "descriptors",
     "sub_theme": "general",
     "emoji": "♀️",
-    "antonyms": [
-      "male"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3784,7 +4028,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:female:adjective",
+    "antonym_ids": [
+      "en:male:adjective"
+    ]
   },
   {
     "id": "en:further:adjective",
@@ -3803,7 +4051,7 @@
     "sub_theme": "general",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3814,7 +4062,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:further:adjective"
   },
   {
     "id": "en:individual:adjective",
@@ -3832,10 +4081,7 @@
     "theme": "descriptors",
     "sub_theme": "general",
     "emoji": "👤",
-    "antonyms": [
-      "collective"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3846,7 +4092,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:individual:adjective",
+    "antonym_ids": [
+      "en:collective:noun"
+    ]
   },
   {
     "id": "en:inside:adjective",
@@ -3861,10 +4111,7 @@
     "theme": "descriptors",
     "sub_theme": "general",
     "emoji": "📥",
-    "antonyms": [
-      "outside"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3875,7 +4122,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:inside:adjective",
+    "antonym_ids": [
+      "en:outside:adjective"
+    ]
   },
   {
     "id": "en:major:adjective",
@@ -3893,13 +4144,9 @@
     "theme": "descriptors",
     "sub_theme": "general",
     "emoji": "❗",
-    "antonyms": [
-      "minor"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "register": "neutral",
     "no_emoji": true,
-    "no_antonym": true,
     "collocations": [
       "major role",
       "major change",
@@ -3920,7 +4167,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:major:adjective",
+    "antonym_ids": [
+      "en:minor:adjective"
+    ]
   },
   {
     "id": "en:male:adjective",
@@ -3935,10 +4186,7 @@
     "theme": "descriptors",
     "sub_theme": "general",
     "emoji": "♂️",
-    "antonyms": [
-      "female"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3949,7 +4197,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:male:adjective",
+    "antonym_ids": [
+      "en:female:adjective"
+    ]
   },
   {
     "id": "en:middle:adjective",
@@ -3965,7 +4217,7 @@
     "sub_theme": "size_dimension",
     "emoji": "↔️",
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3976,7 +4228,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:middle:adjective"
   },
   {
     "id": "en:outside:adjective",
@@ -3991,10 +4244,7 @@
     "theme": "descriptors",
     "sub_theme": "general",
     "emoji": "📤",
-    "antonyms": [
-      "inside"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -4005,7 +4255,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:outside:adjective",
+    "antonym_ids": [
+      "en:inside:adjective"
+    ]
   },
   {
     "id": "en:top:adjective",
@@ -4023,10 +4277,7 @@
     "theme": "descriptors",
     "sub_theme": "size_dimension",
     "emoji": "⬆️",
-    "antonyms": [
-      "bottom"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -4037,7 +4288,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:top:adjective",
+    "antonym_ids": [
+      "en:bottom:adjective"
+    ]
   },
   {
     "id": "en:whole:adjective",
@@ -4055,10 +4310,7 @@
     "theme": "descriptors",
     "sub_theme": "size_dimension",
     "emoji": "💯",
-    "antonyms": [
-      "partial"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -4069,7 +4321,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:whole:adjective",
+    "antonym_ids": [
+      "en:partial:adjective"
+    ]
   },
   {
     "id": "en:worse:adjective",
@@ -4087,10 +4343,7 @@
     "theme": "descriptors",
     "sub_theme": "quality_condition",
     "emoji": "👎",
-    "antonyms": [
-      "better"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -4101,7 +4354,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:worse:adjective",
+    "antonym_ids": [
+      "en:better:adjective"
+    ]
   },
   {
     "id": "en:worst:adjective",
@@ -4119,10 +4376,7 @@
     "theme": "descriptors",
     "sub_theme": "quality_condition",
     "emoji": "💔",
-    "antonyms": [
-      "best"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -4133,7 +4387,11 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:worst:adjective",
+    "antonym_ids": [
+      "en:best:adjective"
+    ]
   },
   {
     "id": "en:damaged:adjective",
@@ -4148,10 +4406,7 @@
     "theme": "descriptors",
     "sub_theme": "quality_condition",
     "emoji": "🚗",
-    "antonyms": [
-      "undamaged"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "comparative": "more damaged",
     "superlative": "most damaged",
     "cefr_views": {
@@ -4164,6 +4419,10 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:damaged:adjective",
+    "unresolved_antonyms": [
+      "undamaged"
+    ]
   }
 ]

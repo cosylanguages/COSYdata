@@ -3,7 +3,7 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:ranshe:adverb",
     "word": "раньше",
@@ -21,13 +21,15 @@
       }
     },
     "theme": "grammar",
-    "sub_theme": "adverbs"
+    "sub_theme": "adverbs",
+    "pos": "adverb",
+    "sense_group": "ru:раньше:adverb"
   },
   {
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:dolgo:adverb",
     "word": "долго",
@@ -45,13 +47,15 @@
       }
     },
     "theme": "grammar",
-    "sub_theme": "adverbs"
+    "sub_theme": "adverbs",
+    "pos": "adverb",
+    "sense_group": "ru:долго:adverb"
   },
   {
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:poslezavtra:adverb",
     "word": "послезавтра",
@@ -69,13 +73,15 @@
       }
     },
     "theme": "grammar",
-    "sub_theme": "adverbs"
+    "sub_theme": "adverbs",
+    "pos": "adverb",
+    "sense_group": "ru:послезавтра:adverb"
   },
   {
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:srochno:adverb",
     "word": "срочно",
@@ -93,7 +99,9 @@
       }
     },
     "theme": "grammar",
-    "sub_theme": "adverbs"
+    "sub_theme": "adverbs",
+    "pos": "adverb",
+    "sense_group": "ru:срочно:adverb"
   },
   {
     "id": "ru:snachala:adverb",
@@ -102,9 +110,6 @@
     "theme": "grammar",
     "transliteration": "snachala",
     "emoji": "1️⃣",
-    "antonyms": [
-      "потом"
-    ],
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -118,8 +123,13 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
-    "sub_theme": "adverbs"
+    "updated": "2026-12-11",
+    "sub_theme": "adverbs",
+    "pos": "adverb",
+    "sense_group": "ru:сначала:adverb",
+    "antonym_ids": [
+      "ru:potom:adverb"
+    ]
   },
   {
     "id": "ru:nakonets:adverb",
@@ -142,8 +152,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
-    "sub_theme": "adverbs"
+    "updated": "2026-12-11",
+    "sub_theme": "adverbs",
+    "pos": "adverb",
+    "sense_group": "ru:наконец:adverb"
   },
   {
     "id": "ru:no:conjunction",
@@ -166,9 +178,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "conjunctions_connectors",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "ru:но:conjunction"
   },
   {
     "id": "ru:i:conjunction",
@@ -191,9 +204,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "conjunctions_connectors",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "ru:и:conjunction"
   },
   {
     "id": "ru:ili:conjunction",
@@ -216,9 +230,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "conjunctions_connectors",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "ru:или:conjunction"
   },
   {
     "id": "ru:esli:conjunction",
@@ -240,10 +255,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "conjunctions_connectors",
     "no_emoji": true,
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "ru:если:conjunction"
   },
   {
     "id": "ru:poetomu:adverb",
@@ -266,8 +282,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
-    "sub_theme": "adverbs"
+    "updated": "2026-12-11",
+    "sub_theme": "adverbs",
+    "pos": "adverb",
+    "sense_group": "ru:поэтому:adverb"
   },
   {
     "id": "ru:poka:conjunction",
@@ -290,11 +308,12 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "conjunctions_connectors",
     "sense": "while",
     "sense_label": "Пока, до тех пор",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "ru:пока:conjunction"
   },
   {
     "id": "ru:do-tekh-por-poka:phrase",
@@ -317,10 +336,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "conjunctions_connectors",
     "pos": "conjunction",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "ru:до-тех-пор-пока:conjunction"
   },
   {
     "id": "ru:s-tekh-por-kak:phrase",
@@ -343,10 +363,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "conjunctions_connectors",
     "pos": "conjunction",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "ru:с-тех-пор-как:conjunction"
   },
   {
     "id": "ru:vo-vremya:preposition",
@@ -369,10 +390,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "general",
     "pos": "preposition",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:во-время:preposition"
   },
   {
     "id": "ru:skoro:adverb",
@@ -381,9 +403,6 @@
     "theme": "grammar",
     "transliteration": "skoro",
     "emoji": "⏩",
-    "antonyms": [
-      "позже"
-    ],
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -397,8 +416,13 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
-    "sub_theme": "adverbs"
+    "updated": "2026-12-11",
+    "sub_theme": "adverbs",
+    "pos": "adverb",
+    "sense_group": "ru:скоро:adverb",
+    "antonym_ids": [
+      "ru:pozje:adverb"
+    ]
   },
   {
     "id": "ru:dolzhenstvovat:verb",
@@ -409,9 +433,6 @@
     "introduced_at": "A2",
     "transliteration": "dolzhenstvovat",
     "emoji": "❗",
-    "antonyms": [
-      "no_antonym"
-    ],
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -424,13 +445,16 @@
     },
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "concept": "en:must:verb",
     "aspect": "imperfective",
     "related_forms": [
       "COSYtools:ru-spryazhenie:долженствовать"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ru:долженствовать:verb",
+    "no_antonym": true
   },
   {
     "id": "ru:tot:determiner",
@@ -462,7 +486,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:тот:determiner"
   },
   {
     "id": "ru:ves:determiner",
@@ -494,7 +519,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:весь:determiner"
   },
   {
     "id": "ru:nikakoi:determiner",
@@ -526,7 +552,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:никакой:determiner"
   },
   {
     "id": "ru:kazhdyi:determiner",
@@ -558,7 +585,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:каждый:determiner"
   },
   {
     "id": "ru:neskolko:determiner",
@@ -588,7 +616,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:несколько:determiner"
   },
   {
     "id": "ru:nekotorye:determiner",
@@ -619,7 +648,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:некоторые:determiner"
   },
   {
     "id": "ru:chei:determiner",
@@ -651,7 +681,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:чей:determiner"
   },
   {
     "id": "ru:chya:determiner",
@@ -683,7 +714,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:чья:determiner"
   },
   {
     "id": "ru:chyo:determiner",
@@ -715,7 +747,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:чьё:determiner"
   },
   {
     "id": "ru:chi:determiner",
@@ -746,7 +779,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:чьи:determiner"
   },
   {
     "id": "ru:kazhdaya:determiner",
@@ -778,7 +812,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:каждая:determiner"
   },
   {
     "id": "ru:kazhdoe:determiner",
@@ -810,7 +845,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:каждое:determiner"
   },
   {
     "id": "ru:kazhdye:determiner",
@@ -841,7 +877,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:каждые:determiner"
   },
   {
     "id": "ru:nikakaya:determiner",
@@ -873,7 +910,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:никакая:determiner"
   },
   {
     "id": "ru:nikakoe:determiner",
@@ -905,7 +943,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:никакое:determiner"
   },
   {
     "id": "ru:nikakie:determiner",
@@ -936,7 +975,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:никакие:determiner"
   },
   {
     "id": "ru:chyu:determiner",
@@ -968,7 +1008,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:чью:determiner"
   },
   {
     "id": "ru:kazhduyu:determiner",
@@ -1000,7 +1041,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:каждую:determiner"
   },
   {
     "id": "ru:imenno:particle",
@@ -1028,7 +1070,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:именно:particle"
   },
   {
     "id": "ru:razve:particle",
@@ -1056,7 +1099,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:разве:particle"
   },
   {
     "id": "ru:neuzheli:particle",
@@ -1084,7 +1128,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:неужели:particle"
   },
   {
     "id": "ru:pust:particle",
@@ -1112,7 +1157,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:пусть:particle"
   },
   {
     "id": "ru:uzh:particle",
@@ -1140,7 +1186,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:уж:particle"
   },
   {
     "id": "ru:vsyo:particle",
@@ -1168,7 +1215,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:всё:particle"
   },
   {
     "id": "ru:vsyo-taki:particle",
@@ -1196,7 +1244,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:всё-таки:particle"
   },
   {
     "id": "ru:pryamo:particle",
@@ -1224,7 +1273,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:прямо:particle"
   },
   {
     "id": "ru:tochno:particle",
@@ -1252,7 +1302,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:точно:particle"
   },
   {
     "id": "ru:opredelenno:particle",
@@ -1280,7 +1331,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:определённо:particle"
   },
   {
     "id": "ru:budto:particle",
@@ -1308,7 +1360,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:будто:particle"
   },
   {
     "id": "ru:vrode:particle",
@@ -1336,7 +1389,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:вроде:particle"
   },
   {
     "id": "ru:slovno:particle",
@@ -1364,7 +1418,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:словно:particle"
   },
   {
     "id": "ru:nu:particle",
@@ -1392,7 +1447,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:ну:particle"
   },
   {
     "id": "ru:kak:particle",
@@ -1420,7 +1476,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:как:particle"
   },
   {
     "id": "ru:eto:particle",
@@ -1448,7 +1505,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:это:particle"
   },
   {
     "id": "ru:da:particle",
@@ -1476,6 +1534,7 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:да:particle"
   }
 ]

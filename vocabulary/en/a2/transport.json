@@ -23,20 +23,23 @@
     "sub_theme": "general",
     "transcription": "/kəʊtʃ/",
     "emoji": "🚌",
-    "synonyms": [
-      "bus",
-      "intercity bus"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "coaches",
     "region": [
       "UK"
     ],
-    "sense_group": "en:coach-noun",
-    "sense_index": 1
+    "sense_group": "en:coach:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "intercity bus"
+    ],
+    "synonym_ids": [
+      "en:bus:noun"
+    ]
   },
   {
     "id": "en:petrol:noun",
@@ -59,12 +62,9 @@
     "sub_theme": "general",
     "transcription": "/ˈpet.rəl/",
     "emoji": "⛽",
-    "synonyms": [
-      "fuel"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "region": [
       "UK"
     ],
@@ -74,7 +74,12 @@
     ],
     "regional_notes": {
       "US": "In American English, the usual word is “gasoline”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:petrol:noun",
+    "synonym_ids": [
+      "en:fuel:noun"
+    ]
   },
   {
     "id": "en:gasoline:noun",
@@ -97,12 +102,9 @@
     "sub_theme": "general",
     "transcription": "/ˈɡæs.ə.liːn/",
     "emoji": "⛽",
-    "synonyms": [
-      "fuel"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "region": [
       "US"
     ],
@@ -112,7 +114,12 @@
     ],
     "regional_notes": {
       "UK": "In British English, the usual word is “petrol”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:gasoline:noun",
+    "synonym_ids": [
+      "en:fuel:noun"
+    ]
   },
   {
     "id": "en:motorway:noun",
@@ -135,7 +142,7 @@
     },
     "theme": "travel",
     "sub_theme": "vehicles_transportation",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -149,7 +156,9 @@
     ],
     "regional_notes": {
       "US": "In American English, the usual word is “freeway”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:motorway:noun"
   },
   {
     "id": "en:freeway:noun",
@@ -172,7 +181,7 @@
     },
     "theme": "travel",
     "sub_theme": "vehicles_transportation",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -186,7 +195,9 @@
     ],
     "regional_notes": {
       "UK": "In British English, the usual word is “motorway”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:freeway:noun"
   },
   {
     "id": "en:windscreen:noun",
@@ -209,7 +220,7 @@
     },
     "theme": "transport",
     "sub_theme": "general",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -223,7 +234,9 @@
     ],
     "regional_notes": {
       "US": "In American English, the usual word is “windshield”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:windscreen:noun"
   },
   {
     "id": "en:windshield:noun",
@@ -246,7 +259,7 @@
     },
     "theme": "transport",
     "sub_theme": "general",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -260,7 +273,9 @@
     ],
     "regional_notes": {
       "UK": "In British English, the usual word is “windscreen”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:windshield:noun"
   },
   {
     "id": "en:number-plate:noun",
@@ -283,7 +298,7 @@
     },
     "theme": "transport",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -299,7 +314,8 @@
       "US": "In American English, the usual word is “license plate”."
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:number-plate:noun"
   },
   {
     "id": "en:license-plate:noun",
@@ -322,7 +338,7 @@
     },
     "theme": "transport",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -338,7 +354,8 @@
       "UK": "In British English, the usual word is “number plate”."
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:license-plate:noun"
   },
   {
     "id": "en:land:verb",
@@ -359,7 +376,7 @@
     },
     "theme": "transport",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/lænd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -368,7 +385,8 @@
     "transitivity": "ambitransitive",
     "related_forms": [
       "to land"
-    ]
+    ],
+    "sense_group": "en:land:verb"
   },
   {
     "id": "en:escalator:noun",
@@ -378,7 +396,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈes.kə.leɪ.tə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -396,7 +414,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:escalator:noun"
   },
   {
     "id": "en:spaceship:noun",
@@ -406,7 +426,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈspeɪs.ʃɪp/",
     "emoji": "🚀",
     "no_antonym": true,
@@ -424,7 +444,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:spaceship:noun"
   },
   {
     "id": "en:driving-licence:noun",
@@ -434,7 +456,7 @@
     "level": "A2",
     "domain": "general, travel",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdraɪ.vɪŋ ˌlaɪ.səns/",
     "emoji": "🪪",
     "no_antonym": true,
@@ -462,7 +484,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:driving-licence:noun"
   },
   {
     "id": "en:brake:noun",
@@ -472,7 +496,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/breɪk/",
     "emoji": "🛑",
     "no_antonym": true,
@@ -490,7 +514,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:brake:noun"
   },
   {
     "id": "en:express-train:noun",
@@ -500,7 +526,7 @@
     "level": "A2",
     "domain": "general, travel",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈspres/",
     "emoji": "🚄",
     "no_antonym": true,
@@ -518,7 +544,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:express:noun"
   },
   {
     "id": "en:track:noun",
@@ -528,7 +556,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/træk/",
     "emoji": "🛤️",
     "no_antonym": true,
@@ -546,6 +574,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:track:noun"
   }
 ]

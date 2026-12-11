@@ -19,22 +19,27 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈli.be.ro arˈbi.trjo/",
     "emoji": "💡",
     "gender": "masculine",
     "article": "il",
     "countability": "uncountable",
-    "synonyms": [
-      "volontà",
-      "autonomia"
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "it:libero-arbitrio:noun",
+    "unresolved_synonyms": [
+      "volontà"
     ],
-    "antonyms": [
-      "determinismo",
+    "unresolved_antonyms": [
       "fatalismo"
     ],
-    "pos": "noun",
-    "unit_type": "compound"
+    "synonym_ids": [
+      "it:autonomia:noun"
+    ],
+    "antonym_ids": [
+      "it:determinismo:noun"
+    ]
   },
   {
     "id": "it:coscienza:noun",
@@ -56,19 +61,12 @@
     },
     "theme": "philosophy",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/koʃˈʃɛn.tsa/",
     "emoji": "💡",
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "synonyms": [
-      "consapevolezza",
-      "lucidità"
-    ],
-    "antonyms": [
-      "inconscienza"
-    ],
     "derivatives": [
       {
         "term": "cosciente",
@@ -78,6 +76,17 @@
         "term": "coscientemente",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:coscienza:noun",
+    "unresolved_synonyms": [
+      "lucidità"
+    ],
+    "unresolved_antonyms": [
+      "inconscienza"
+    ],
+    "synonym_ids": [
+      "it:consapevolezza:noun"
     ]
   },
   {
@@ -100,19 +109,20 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/re.spon.sa.bi.liˈta moˈra.le/",
     "emoji": "⚖️",
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "synonyms": [
-      "dovere etico",
-      "imputabilità"
-    ],
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:responsabilità-morale:noun",
+    "unresolved_synonyms": [
+      "dovere etico",
+      "imputabilità"
+    ]
   },
   {
     "id": "it:logica:noun",
@@ -134,19 +144,12 @@
     },
     "theme": "philosophy",
     "sub_theme": "logic",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɔ.dʒi.ka/",
     "emoji": "🧠",
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "synonyms": [
-      "ragionamento",
-      "razionalità"
-    ],
-    "antonyms": [
-      "illogicità"
-    ],
     "derivatives": [
       {
         "term": "logico",
@@ -157,6 +160,15 @@
         "term": "logicamente",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:logica:noun",
+    "unresolved_synonyms": [
+      "ragionamento",
+      "razionalità"
+    ],
+    "unresolved_antonyms": [
+      "illogicità"
     ]
   },
   {
@@ -179,19 +191,20 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɛn.so ˈdel.la ˈvi.ta/",
     "gender": "masculine",
     "article": "il",
     "countability": "uncountable",
-    "synonyms": [
-      "scopo esistenziale",
-      "ragione d'essere"
-    ],
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:senso-della-vita:noun",
+    "unresolved_synonyms": [
+      "scopo esistenziale",
+      "ragione d'essere"
+    ]
   },
   {
     "id": "it:identita-personale:noun",
@@ -213,19 +226,20 @@
     },
     "theme": "philosophy",
     "sub_theme": "ontology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/i.den.tiˈta per.soˈna.le/",
     "emoji": "👤",
     "gender": "feminine",
     "article": "l'",
     "countability": "uncountable",
-    "synonyms": [
-      "individualità",
-      "singolarità"
-    ],
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:identità-personale:noun",
+    "unresolved_synonyms": [
+      "individualità",
+      "singolarità"
+    ]
   },
   {
     "id": "it:moralita:noun",
@@ -247,19 +261,12 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/mo.ra.liˈta/",
     "emoji": "⚖️",
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "synonyms": [
-      "morale",
-      "virtù"
-    ],
-    "antonyms": [
-      "immoralità"
-    ],
     "derivatives": [
       {
         "term": "morale",
@@ -270,6 +277,17 @@
         "term": "moralmente",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:moralità:noun",
+    "unresolved_synonyms": [
+      "virtù"
+    ],
+    "unresolved_antonyms": [
+      "immoralità"
+    ],
+    "synonym_ids": [
+      "it:morale:adjective"
     ]
   },
   {
@@ -292,16 +310,12 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈɛ.ti.ka/",
     "emoji": "💡",
     "gender": "feminine",
     "article": "l'",
     "countability": "uncountable",
-    "synonyms": [
-      "filosofia morale",
-      "deontologia"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -313,6 +327,14 @@
         "term": "eticamente",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:etica:noun",
+    "unresolved_synonyms": [
+      "filosofia morale"
+    ],
+    "synonym_ids": [
+      "it:deontologia:noun"
     ]
   },
   {
@@ -335,20 +357,12 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/de.ter.miˈni.smo/",
     "no_emoji": true,
     "gender": "masculine",
     "article": "il",
     "countability": "uncountable",
-    "synonyms": [
-      "causalità",
-      "fatalismo"
-    ],
-    "antonyms": [
-      "libero arbitrio",
-      "indeterminismo"
-    ],
     "derivatives": [
       {
         "term": "deterministico",
@@ -362,6 +376,20 @@
         "term": "determinare",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:determinismo:noun",
+    "unresolved_synonyms": [
+      "fatalismo"
+    ],
+    "unresolved_antonyms": [
+      "indeterminismo"
+    ],
+    "synonym_ids": [
+      "it:causalita:noun"
+    ],
+    "antonym_ids": [
+      "it:libero-arbitrio:noun"
     ]
   }
 ]

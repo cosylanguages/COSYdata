@@ -18,20 +18,13 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Technologies de communication",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/i.nɔ.va.sjɔ̃/",
     "emoji": "💡",
     "gender": "feminine",
     "article": "l'",
     "countability": "countable",
     "plural_form": "innovations",
-    "synonyms": [
-      "nouveauté",
-      "invention"
-    ],
-    "antonyms": [
-      "stagnation"
-    ],
     "derivatives": [
       {
         "term": "innover",
@@ -45,6 +38,15 @@
         "term": "innovateur",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "fr:innovation:noun",
+    "unresolved_antonyms": [
+      "stagnation"
+    ],
+    "synonym_ids": [
+      "fr:nouveaute:noun",
+      "fr:invention:noun"
     ]
   },
   {
@@ -69,16 +71,9 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Technologies de communication",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ny.me.ʁik/",
     "emoji": "💻",
-    "synonyms": [
-      "informatique",
-      "digital"
-    ],
-    "antonyms": [
-      "analogique"
-    ],
     "derivatives": [
       {
         "term": "numériser",
@@ -92,6 +87,15 @@
         "term": "numériquement",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "fr:numérique:adjective",
+    "synonym_ids": [
+      "fr:informatique:adjective",
+      "fr:digital:adjective"
+    ],
+    "antonym_ids": [
+      "fr:analogique:adjective"
     ]
   },
   {
@@ -113,16 +117,18 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Cybersécurité",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/si.bɛʁ.se.ky.ʁi.te/",
     "emoji": "🔒",
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "fr:cybersécurité:noun",
+    "unresolved_synonyms": [
       "sécurité informatique"
-    ],
-    "no_antonym": true
+    ]
   },
   {
     "id": "fr:intelligence-artificielle:noun",
@@ -146,12 +152,13 @@
         ]
       }
     },
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "pos": "noun",
     "unit_type": "compound",
     "no_antonym": true,
     "gender": "feminine",
-    "article": "l'"
+    "article": "l'",
+    "sense_group": "fr:intelligence-artificielle:noun"
   },
   {
     "id": "fr:technologie:noun",
@@ -173,13 +180,15 @@
       }
     },
     "theme": "Technologie & Médias",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
     "plural_form": "technologies",
-    "sub_theme": "Général"
+    "sub_theme": "Général",
+    "pos": "noun",
+    "sense_group": "fr:technologie:noun"
   },
   {
     "id": "fr:logiciel:noun",
@@ -201,13 +210,15 @@
       }
     },
     "theme": "Technologie & Médias",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
     "plural_form": "logiciels",
-    "sub_theme": "Général"
+    "sub_theme": "Général",
+    "pos": "noun",
+    "sense_group": "fr:logiciel:noun"
   },
   {
     "id": "fr:donnees:noun",
@@ -229,12 +240,14 @@
       }
     },
     "theme": "Technologie & Médias",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "pluralia_tantum",
     "article": "les",
     "gender": "feminine",
-    "sub_theme": "Général"
+    "sub_theme": "Général",
+    "pos": "noun",
+    "sense_group": "fr:données:noun"
   },
   {
     "id": "fr:appareil:noun",
@@ -256,7 +269,7 @@
       }
     },
     "theme": "Technologie & Médias",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "l'",
@@ -265,7 +278,9 @@
     "sub_theme": "Général",
     "related_forms": [
       "COSYtools:fr-genre:appareil"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:appareil:noun"
   },
   {
     "id": "fr:panne:noun",
@@ -287,13 +302,15 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "pannes",
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "fr:panne:noun"
   },
   {
     "id": "fr:robotique:noun",
@@ -321,7 +338,8 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:robotique:noun"
   },
   {
     "id": "fr:high-tech:adjective",
@@ -337,7 +355,7 @@
     "domain": "Général",
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "cefr_views": {
@@ -350,7 +368,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "fr:high-tech:adjective"
   },
   {
     "id": "fr:interactif:adjective",
@@ -366,7 +385,7 @@
     "domain": "Général",
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "cefr_views": {
@@ -379,7 +398,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "fr:interactif:adjective"
   },
   {
     "id": "fr:technologique:adjective",
@@ -395,7 +415,7 @@
     "domain": "Général",
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "cefr_views": {
@@ -408,7 +428,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "fr:technologique:adjective"
   },
   {
     "id": "fr:telephonique:adjective",
@@ -424,7 +445,7 @@
     "domain": "Général",
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "cefr_views": {
@@ -437,7 +458,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "fr:téléphonique:adjective"
   },
   {
     "id": "fr:electronique:adjective",
@@ -453,7 +475,7 @@
     "domain": "Général",
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "cefr_views": {
@@ -466,6 +488,7 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "fr:électronique:adjective"
   }
 ]

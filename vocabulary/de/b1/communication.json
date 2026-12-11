@@ -1,5 +1,40 @@
 [
   {
+    "id": "de:abraten:verb",
+    "word": "abraten",
+    "language": "de",
+    "form": "verb",
+    "level": "B1",
+    "introduced_at": "B1",
+    "transcription": "/ˈapˌʁaːtn̩/",
+    "cefr_views": {
+      "B1": {
+        "definitions": [
+          "Jemandem sagen, dass er etwas nicht tun soll."
+        ],
+        "examples": [
+          "Ich möchte dir von dem Kauf abraten."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "transitivity": "prepositional",
+    "valency": [
+      "sb",
+      "from sth"
+    ],
+    "governs_case": "dative",
+    "separable": true,
+    "pos": "verb",
+    "sense_group": "de:abraten:verb",
+    "antonym_ids": [
+      "de:befuerworten:verb"
+    ]
+  },
+  {
     "id": "de:auf-jeden-fall:phrase",
     "word": "auf jeden Fall",
     "language": "de",
@@ -20,10 +55,11 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "de:auf-jeden-fall:adverb"
   },
   {
     "id": "de:auf-keinen-fall:phrase",
@@ -46,10 +82,42 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "de:auf-keinen-fall:adverb"
+  },
+  {
+    "id": "de:beglueckwuenschen:verb",
+    "word": "beglückwünschen",
+    "language": "de",
+    "form": "verb",
+    "level": "B1",
+    "introduced_at": "B1",
+    "transcription": "/bəˈɡlʏkˌvʏnʃn̩/",
+    "cefr_views": {
+      "B1": {
+        "definitions": [
+          "Jemandem zu einem Erfolg gute Wünsche sagen."
+        ],
+        "examples": [
+          "Wir beglückwünschen sie zum neuen Job."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "courtesy",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "transitivity": "transitive",
+    "valency": [
+      "sb"
+    ],
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "de:beglückwünschen:verb",
+    "no_antonym": true
   },
   {
     "id": "de:hals-und-beinbruch:idiom",
@@ -70,12 +138,44 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transcription": "/hals ʊnt ˈbaɪnbʁʊx/",
     "unit_type": "idiom",
     "pos": "interjection",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "de:hals-und-beinbruch:interjection"
+  },
+  {
+    "id": "de:plaudern:verb",
+    "word": "plaudern",
+    "language": "de",
+    "form": "verb",
+    "level": "B1",
+    "introduced_at": "B1",
+    "transcription": "/ˈplaʊ̯dɐn/",
+    "cefr_views": {
+      "B1": {
+        "definitions": [
+          "Sich locker und freundlich unterhalten."
+        ],
+        "examples": [
+          "Wir plaudern bei einem Kaffee."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "transitivity": "prepositional",
+    "valency": [
+      "with sb"
+    ],
+    "governs_case": "dative",
+    "pos": "verb",
+    "sense_group": "de:plaudern:verb",
+    "no_antonym": true
   }
 ]

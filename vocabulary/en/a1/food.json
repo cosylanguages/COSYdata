@@ -18,7 +18,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "desserts",
     "tags": [
       "spoken"
@@ -29,12 +29,14 @@
     },
     "emoji": "🍰",
     "countability": "countable",
-    "antonyms": [
-      "starter"
-    ],
     "sub_theme": "meals",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:dessert:noun",
+    "unresolved_synonyms": [
       "sweet dish"
+    ],
+    "antonym_ids": [
+      "en:starter:noun"
     ]
   },
   {
@@ -59,7 +61,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "cafes",
     "transcription": "/ˈkæf.eɪ/",
     "transcription_variants": {
@@ -68,11 +70,14 @@
     "no_antonym": true,
     "emoji": "☕",
     "countability": "countable",
-    "synonyms": [
-      "cafe"
-    ],
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:café:noun",
+    "sense_index": 1,
+    "synonym_ids": [
+      "en:cafe-places:noun"
+    ]
   },
   {
     "id": "en:cook:noun",
@@ -92,7 +97,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "cooks",
     "tags": [
       "spoken"
@@ -105,7 +110,9 @@
     "sub_theme": "general",
     "related_forms": [
       "to cook"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:cook:noun"
   },
   {
     "id": "en:waiter:noun",
@@ -125,7 +132,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "waiters",
     "tags": [
       "spoken"
@@ -138,7 +145,9 @@
     "emoji": "👨‍🍳",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:waiter:noun"
   },
   {
     "id": "en:ice:noun",
@@ -158,7 +167,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -166,7 +175,9 @@
     "no_antonym": true,
     "emoji": "🧊",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:ice:noun"
   },
   {
     "id": "en:cake:noun",
@@ -186,7 +197,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "cakes",
     "tags": [
       "spoken"
@@ -196,7 +207,9 @@
     "emoji": "🎂",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cake:noun"
   },
   {
     "id": "en:water:noun",
@@ -216,7 +229,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -236,7 +249,9 @@
       "drink water",
       "boiling water",
       "fresh water"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:water:noun"
   },
   {
     "id": "en:salt:noun",
@@ -256,7 +271,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -267,7 +282,9 @@
     },
     "no_antonym": true,
     "emoji": "🧂",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:salt:noun"
   },
   {
     "id": "en:orange:noun",
@@ -287,7 +304,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "plural_form": "oranges",
     "tags": [
       "spoken"
@@ -300,7 +317,9 @@
     "emoji": "🍊",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:orange:noun"
   },
   {
     "id": "en:food:noun",
@@ -320,7 +339,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -333,7 +352,9 @@
       "fast food",
       "fresh food",
       "cook food"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:food:noun"
   },
   {
     "id": "en:bill:noun",
@@ -369,7 +390,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "bills",
     "tags": [
       "spoken"
@@ -390,10 +411,11 @@
     "regional_notes": {
       "US": "In the US, the usual word is “check”."
     },
-    "sense_group": "en:bill",
+    "sense_group": "en:bill:noun",
     "sense_index": 1,
     "sense": "invoice",
-    "sense_label": "invoice or amount owed"
+    "sense_label": "invoice or amount owed",
+    "pos": "noun"
   },
   {
     "id": "en:order:noun",
@@ -402,7 +424,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "food",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "orders",
     "tags": [
       "spoken"
@@ -418,7 +440,7 @@
     "sub_theme": "general",
     "sense": "restaurant-request",
     "sense_label": "request for food or drink",
-    "sense_group": "en:order",
+    "sense_group": "en:order:noun",
     "sense_index": 1,
     "introduced_at": "A1",
     "cefr_views": {
@@ -441,7 +463,8 @@
     },
     "collocations": [
       "established order"
-    ]
+    ],
+    "pos": "noun"
   },
   {
     "id": "en:drink:noun",
@@ -461,7 +484,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "plural_form": "drinks",
     "tags": [
       "spoken"
@@ -474,7 +497,9 @@
     "sub_theme": "general",
     "related_forms": [
       "to drink"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:drink:noun"
   },
   {
     "id": "en:drank:verb",
@@ -494,7 +519,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/dræŋk/",
     "no_antonym": true,
     "emoji": "🥤",
@@ -508,7 +533,8 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "sense_group": "en:drank:verb"
   },
   {
     "id": "en:eaten:verb",
@@ -528,7 +554,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈiː.tən/",
     "no_antonym": true,
     "emoji": "🍽️",
@@ -542,7 +568,8 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "sense_group": "en:eaten:verb"
   },
   {
     "id": "en:breakfast:noun",
@@ -562,7 +589,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "breakfasts",
     "tags": [
       "spoken"
@@ -572,7 +599,9 @@
     "emoji": "🍳",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:breakfast:noun"
   },
   {
     "id": "en:lunch:noun",
@@ -592,7 +621,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "lunches",
     "tags": [
       "spoken"
@@ -602,7 +631,9 @@
     "emoji": "🥪",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:lunch:noun"
   },
   {
     "id": "en:dinner:noun",
@@ -622,7 +653,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "dinners",
     "tags": [
       "spoken"
@@ -635,7 +666,9 @@
     "emoji": "🍽️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:dinner:noun"
   },
   {
     "id": "en:meal:noun",
@@ -655,7 +688,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "meals",
     "tags": [
       "spoken"
@@ -668,7 +701,9 @@
     "emoji": "🍱",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:meal:noun"
   },
   {
     "id": "en:snack:noun",
@@ -688,7 +723,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "snacks",
     "tags": [
       "spoken"
@@ -698,7 +733,9 @@
     "emoji": "🍿",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:snack:noun"
   },
   {
     "id": "en:bread:noun",
@@ -718,7 +755,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -726,7 +763,9 @@
     "transcription": "/bred/",
     "no_antonym": true,
     "emoji": "🍞",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:bread:noun"
   },
   {
     "id": "en:butter:noun",
@@ -746,7 +785,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -757,7 +796,9 @@
     },
     "no_antonym": true,
     "emoji": "🧈",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:butter:noun"
   },
   {
     "id": "en:cheese:noun",
@@ -777,7 +818,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -785,7 +826,9 @@
     "transcription": "/tʃiːz/",
     "no_antonym": true,
     "emoji": "🧀",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cheese:noun"
   },
   {
     "id": "en:egg:noun",
@@ -805,7 +848,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "eggs",
     "tags": [
       "spoken"
@@ -815,7 +858,9 @@
     "emoji": "🥚",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:egg:noun"
   },
   {
     "id": "en:milk:noun",
@@ -835,7 +880,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -843,7 +888,9 @@
     "transcription": "/mɪlk/",
     "no_antonym": true,
     "emoji": "🥛",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:milk:noun"
   },
   {
     "id": "en:rice:noun",
@@ -863,7 +910,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -871,7 +918,9 @@
     "transcription": "/raɪs/",
     "no_antonym": true,
     "emoji": "🍚",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:rice:noun"
   },
   {
     "id": "en:pasta:noun",
@@ -891,7 +940,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -902,7 +951,9 @@
     "no_antonym": true,
     "emoji": "🍝",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:pasta:noun"
   },
   {
     "id": "en:soup:noun",
@@ -922,7 +973,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -930,7 +981,9 @@
     "no_antonym": true,
     "emoji": "🥣",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:soup:noun"
   },
   {
     "id": "en:salad:noun",
@@ -950,7 +1003,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "salads",
     "tags": [
       "spoken"
@@ -960,7 +1013,9 @@
     "emoji": "🥗",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:salad:noun"
   },
   {
     "id": "en:sandwich:noun",
@@ -980,7 +1035,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "sandwiches",
     "tags": [
       "spoken"
@@ -993,7 +1048,9 @@
     "emoji": "🥪",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:sandwich:noun"
   },
   {
     "id": "en:meat:noun",
@@ -1013,7 +1070,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1021,7 +1078,9 @@
     "transcription": "/miːt/",
     "no_antonym": true,
     "emoji": "🥩",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:meat:noun"
   },
   {
     "id": "en:beef:noun",
@@ -1049,7 +1108,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1057,7 +1116,9 @@
     "transcription": "/biːf/",
     "no_antonym": true,
     "emoji": "🥩",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:beef:noun"
   },
   {
     "id": "en:pork:noun",
@@ -1077,7 +1138,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/pɔːk/",
     "transcription_variants": {
@@ -1085,7 +1146,9 @@
     },
     "no_antonym": true,
     "emoji": "🥩",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:pork:noun"
   },
   {
     "id": "en:fruit:noun",
@@ -1105,7 +1168,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1113,7 +1176,9 @@
     "no_antonym": true,
     "emoji": "🍎",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:fruit:noun"
   },
   {
     "id": "en:apple:noun",
@@ -1133,7 +1198,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "apples",
     "tags": [
       "spoken"
@@ -1143,7 +1208,9 @@
     "emoji": "🍎",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:apple:noun"
   },
   {
     "id": "en:banana:noun",
@@ -1163,7 +1230,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "bananas",
     "tags": [
       "spoken"
@@ -1176,7 +1243,9 @@
     "emoji": "🍌",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:banana:noun"
   },
   {
     "id": "en:lemon:noun",
@@ -1196,7 +1265,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "lemons",
     "tags": [
       "spoken"
@@ -1206,7 +1275,9 @@
     "emoji": "🍋",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:lemon:noun"
   },
   {
     "id": "en:grape:noun",
@@ -1226,7 +1297,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "grapes",
     "tags": [
       "spoken"
@@ -1236,7 +1307,9 @@
     "emoji": "🍇",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:grape:noun"
   },
   {
     "id": "en:strawberry:noun",
@@ -1256,7 +1329,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "strawberries",
     "tags": [
       "spoken"
@@ -1269,7 +1342,9 @@
     "emoji": "🍓",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:strawberry:noun"
   },
   {
     "id": "en:vegetable:noun",
@@ -1289,7 +1364,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "vegetables",
     "tags": [
       "spoken"
@@ -1299,7 +1374,9 @@
     "emoji": "🥕",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:vegetable:noun"
   },
   {
     "id": "en:potato:noun",
@@ -1319,7 +1396,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "potatoes",
     "tags": [
       "spoken"
@@ -1332,7 +1409,9 @@
     "emoji": "🥔",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:potato:noun"
   },
   {
     "id": "en:tomato:noun",
@@ -1352,7 +1431,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "tomatoes",
     "tags": [
       "spoken"
@@ -1365,7 +1444,9 @@
     "emoji": "🍅",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:tomato:noun"
   },
   {
     "id": "en:onion:noun",
@@ -1385,7 +1466,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "onions",
     "tags": [
       "spoken"
@@ -1395,7 +1476,9 @@
     "emoji": "🧅",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:onion:noun"
   },
   {
     "id": "en:carrot:noun",
@@ -1415,7 +1498,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "carrots",
     "tags": [
       "spoken"
@@ -1428,7 +1511,9 @@
     "emoji": "🥕",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:carrot:noun"
   },
   {
     "id": "en:sugar:noun",
@@ -1448,7 +1533,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1459,7 +1544,9 @@
     },
     "no_antonym": true,
     "emoji": "🍬",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:sugar:noun"
   },
   {
     "id": "en:pepper:noun",
@@ -1479,7 +1566,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1490,7 +1577,9 @@
     "no_antonym": true,
     "emoji": "🫑",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:pepper:noun"
   },
   {
     "id": "en:oil:noun",
@@ -1518,7 +1607,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1526,7 +1615,9 @@
     "no_antonym": true,
     "emoji": "🫗",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:oil:noun"
   },
   {
     "id": "en:juice:noun",
@@ -1546,7 +1637,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1554,7 +1645,9 @@
     "no_antonym": true,
     "emoji": "🧃",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:juice:noun"
   },
   {
     "id": "en:tea:noun",
@@ -1574,7 +1667,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1582,7 +1675,9 @@
     "transcription": "/tiː/",
     "no_antonym": true,
     "emoji": "🍵",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:tea:noun"
   },
   {
     "id": "en:coffee:noun",
@@ -1602,7 +1697,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1613,7 +1708,9 @@
     },
     "no_antonym": true,
     "emoji": "☕",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:coffee:noun"
   },
   {
     "id": "en:wine:noun",
@@ -1633,7 +1730,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1641,7 +1738,9 @@
     "transcription": "/waɪn/",
     "no_antonym": true,
     "emoji": "🍷",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:wine:noun"
   },
   {
     "id": "en:beer:noun",
@@ -1661,7 +1760,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1672,7 +1771,9 @@
     },
     "no_antonym": true,
     "emoji": "🍺",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:beer:noun"
   },
   {
     "id": "en:biscuit:noun",
@@ -1692,7 +1793,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "biscuits",
     "transcription": "/ˈbɪs.kɪt/",
     "no_antonym": true,
@@ -1709,7 +1810,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “cookie”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:biscuit:noun"
   },
   {
     "id": "en:cookie:noun",
@@ -1729,7 +1832,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "cookies",
     "tags": [
       "spoken"
@@ -1749,7 +1852,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “biscuit”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:cookie:noun"
   },
   {
     "id": "en:chocolate:noun",
@@ -1769,7 +1874,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1780,7 +1885,9 @@
     "no_antonym": true,
     "emoji": "🍫",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:chocolate:noun"
   },
   {
     "id": "en:cream:noun",
@@ -1800,12 +1907,14 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/kriːm/",
     "no_antonym": true,
     "emoji": "🥛",
     "countability": "uncountable",
-    "sub_theme": "meals"
+    "sub_theme": "meals",
+    "pos": "noun",
+    "sense_group": "en:cream:noun"
   },
   {
     "id": "en:delicious:adjective",
@@ -1825,18 +1934,20 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/dɪˈlɪʃ.əs/",
     "emoji": "😋",
-    "antonyms": [
-      "disgusting"
-    ],
     "comparative": "more delicious",
     "superlative": "most delicious",
-    "sub_theme": "meals"
+    "sub_theme": "meals",
+    "pos": "adjective",
+    "sense_group": "en:delicious:adjective",
+    "antonym_ids": [
+      "en:disgusting:adjective"
+    ]
   },
   {
     "id": "en:tasty:adjective",
@@ -1856,15 +1967,17 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈteɪ.sti/",
     "emoji": "😋",
-    "antonyms": [
-      "tasteless"
-    ],
     "comparative": "tastier",
     "superlative": "tastiest",
-    "sub_theme": "meals"
+    "sub_theme": "meals",
+    "pos": "adjective",
+    "sense_group": "en:tasty:adjective",
+    "antonym_ids": [
+      "en:tasteless:adjective"
+    ]
   },
   {
     "id": "en:sweet:noun",
@@ -1884,17 +1997,13 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "sweets",
     "tags": [
       "spoken"
     ],
     "transcription": "/swiːt/",
     "emoji": "🍬",
-    "antonyms": [
-      "sour",
-      "salty"
-    ],
     "countability": "countable",
     "article": "a",
     "sub_theme": "general",
@@ -1907,7 +2016,13 @@
     ],
     "regional_notes": {
       "US": "In American English, the usual word is “candy”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:sweet:noun",
+    "antonym_ids": [
+      "en:sour:adjective",
+      "en:salty:adjective"
+    ]
   },
   {
     "id": "en:salty:adjective",
@@ -1927,17 +2042,18 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɒl.ti/",
     "transcription_variants": {
       "us": "/ˈsɑːl.t̬i/"
     },
     "emoji": "🧂",
-    "antonyms": [
-      "sweet"
-    ],
     "sub_theme": "meals",
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:salty:adjective",
+    "antonym_ids": [
+      "en:sweet:noun"
+    ]
   },
   {
     "id": "en:sour:adjective",
@@ -1957,7 +2073,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1966,11 +2082,12 @@
       "us": "/saʊr/"
     },
     "emoji": "🍋",
-    "antonyms": [
-      "sweet"
-    ],
     "sub_theme": "general",
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:sour:adjective",
+    "antonym_ids": [
+      "en:sweet:noun"
+    ]
   },
   {
     "id": "en:spicy:adjective",
@@ -2012,21 +2129,23 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈspaɪ.si/",
     "emoji": "🌶️",
-    "antonyms": [
-      "mild"
-    ],
     "comparative": "spicier",
     "superlative": "spiciest",
     "sub_theme": "meals",
-    "synonyms": [
-      "hot",
-      "seasoned"
+    "pos": "adjective",
+    "sense_group": "en:spicy:adjective",
+    "synonym_ids": [
+      "en:hot:adjective",
+      "en:seasoned:adjective"
+    ],
+    "antonym_ids": [
+      "en:mild:adjective"
     ]
   },
   {
@@ -2047,7 +2166,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "restaurants",
     "tags": [
       "spoken"
@@ -2060,7 +2179,9 @@
     "emoji": "🍽️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:restaurant:noun"
   },
   {
     "id": "en:menu:noun",
@@ -2080,7 +2201,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "menus",
     "tags": [
       "spoken"
@@ -2090,7 +2211,9 @@
     "emoji": "📜",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:menu:noun"
   },
   {
     "id": "en:recipe:noun",
@@ -2122,7 +2245,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "recipes",
     "tags": [
       "spoken"
@@ -2136,7 +2259,9 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "general",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:recipe:noun",
+    "unresolved_synonyms": [
       "cooking instructions"
     ]
   },
@@ -2163,7 +2288,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "sodas",
     "transcription": "/ˈsəʊ.də/",
     "transcription_variants": {
@@ -2183,7 +2308,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “fizzy drink”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:soda:noun"
   },
   {
     "id": "en:pizza:noun",
@@ -2207,14 +2334,16 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "pizzas",
     "transcription": "/ˈpiːt.sə/",
     "no_antonym": true,
     "emoji": "🍕",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:pizza:noun"
   },
   {
     "id": "en:ice-cream:noun",
@@ -2238,7 +2367,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌaɪs ˈkriːm/",
     "transcription_variants": {
       "us": "/ˈaɪs ˌkriːm/"
@@ -2248,7 +2377,8 @@
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:ice-cream:noun"
   },
   {
     "id": "en:garlic:noun",
@@ -2273,7 +2403,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡɑː.lɪk/",
     "transcription_variants": {
       "us": "/ˈɡɑːr.lɪk/"
@@ -2281,7 +2411,9 @@
     "no_antonym": true,
     "emoji": "🧄",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:garlic:noun"
   },
   {
     "id": "en:cucumber:noun",
@@ -2306,7 +2438,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "cucumbers",
     "transcription": "/ˈkjuː.kʌm.bə/",
     "transcription_variants": {
@@ -2316,7 +2448,9 @@
     "emoji": "🥒",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cucumber:noun"
   },
   {
     "id": "en:coke:noun",
@@ -2336,7 +2470,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "cokes",
     "tags": [
       "spoken"
@@ -2349,7 +2483,9 @@
     "emoji": "🥤",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "meals"
+    "sub_theme": "meals",
+    "pos": "noun",
+    "sense_group": "en:coke:noun"
   },
   {
     "id": "en:hamburger:noun",
@@ -2369,7 +2505,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "hamburgers",
     "tags": [
       "spoken"
@@ -2382,7 +2518,9 @@
     "emoji": "🍔",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "meals"
+    "sub_theme": "meals",
+    "pos": "noun",
+    "sense_group": "en:hamburger:noun"
   },
   {
     "id": "en:yogurt:noun",
@@ -2391,7 +2529,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "food",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈjɒɡ.ət/",
     "transcription_variants": {
       "us": "/ˈjoʊ.ɡɚt/"
@@ -2399,9 +2537,6 @@
     "emoji": "🥣",
     "no_antonym": true,
     "countability": "uncountable",
-    "synonyms": [
-      "yoghurt"
-    ],
     "sub_theme": "meals",
     "introduced_at": "A1",
     "cefr_views": {
@@ -2433,7 +2568,12 @@
     "variant_type": "spelling",
     "regional_notes": {
       "UK": "In the UK, the spelling is “yoghurt”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:yogurt:noun",
+    "synonym_ids": [
+      "en:yoghurt:noun"
+    ]
   },
   {
     "id": "en:bar:noun",
@@ -2467,7 +2607,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/bɑː/",
     "transcription_variants": {
       "us": "/bɑːr/"
@@ -2475,7 +2615,9 @@
     "emoji": "🍸",
     "no_antonym": true,
     "article": "a",
-    "sub_theme": "meals"
+    "sub_theme": "meals",
+    "pos": "noun",
+    "sense_group": "en:bar:noun"
   },
   {
     "id": "en:burger:noun",
@@ -2499,7 +2641,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈbɜː.ɡə/",
     "transcription_variants": {
       "us": "/ˈbɝː.ɡɚ/"
@@ -2507,7 +2649,9 @@
     "emoji": "🍔",
     "no_antonym": true,
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:burger:noun"
   },
   {
     "id": "en:chips:noun",
@@ -2534,7 +2678,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/tʃɪps/",
     "emoji": "🍟",
     "no_antonym": true,
@@ -2542,7 +2686,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “french fries”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:chips:noun"
   },
   {
     "id": "en:cola:noun",
@@ -2563,14 +2709,16 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkəʊ.lə/",
     "transcription_variants": {
       "us": "/ˈkoʊ.lə/"
     },
     "emoji": "🥤",
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cola:noun"
   },
   {
     "id": "en:honey:noun",
@@ -2599,11 +2747,13 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈhʌn.i/",
     "emoji": "🍯",
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:honey:noun"
   },
   {
     "id": "en:no-meat:phrase",
@@ -2623,7 +2773,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/nəʊ miːt/",
     "transcription_variants": {
       "us": "/noʊ miːt/"
@@ -2632,7 +2782,8 @@
     "no_antonym": true,
     "sub_theme": "meals",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:no-meat:noun"
   },
   {
     "id": "en:no-sugar:phrase",
@@ -2652,7 +2803,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/nəʊ ˈʃʊɡ.ə/",
     "transcription_variants": {
       "us": "/noʊ ˈʃʊɡ.ɚ/"
@@ -2661,7 +2812,8 @@
     "no_antonym": true,
     "sub_theme": "meals",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:no-sugar:noun"
   },
   {
     "id": "en:noodles:noun",
@@ -2682,11 +2834,13 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈnuː.dəlz/",
     "emoji": "🍜",
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:noodles:noun"
   },
   {
     "id": "en:soft-drink:noun",
@@ -2697,9 +2851,6 @@
     "introduced_at": "A1",
     "countability": "countable",
     "plural_form": "soft drinks",
-    "antonyms": [
-      "alcoholic drink"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2711,7 +2862,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌsɒft ˈdrɪŋk/",
     "transcription_variants": {
       "us": "/ˌsɑːft ˈdrɪŋk/"
@@ -2720,7 +2871,11 @@
     "article": "a",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:soft-drink:noun",
+    "unresolved_antonyms": [
+      "alcoholic drink"
+    ]
   },
   {
     "id": "en:sparkling-water:noun",
@@ -2730,9 +2885,6 @@
     "level": "A1",
     "introduced_at": "A1",
     "countability": "uncountable",
-    "antonyms": [
-      "still water"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2756,7 +2908,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈspɑː.klɪŋ ˈwɔː.tə/",
     "transcription_variants": {
       "us": "/ˈspɑːr.klɪŋ ˈwɑː.t̬ɚ/"
@@ -2764,7 +2916,11 @@
     "emoji": "🫧",
     "sub_theme": "meals",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sparkling-water:noun",
+    "antonym_ids": [
+      "en:still-water:noun"
+    ]
   },
   {
     "id": "en:still-water:noun",
@@ -2774,9 +2930,6 @@
     "level": "A1",
     "introduced_at": "A1",
     "countability": "uncountable",
-    "antonyms": [
-      "sparkling water"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2788,7 +2941,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/stɪl ˈwɔː.tə/",
     "transcription_variants": {
       "us": "/stɪl ˈwɑː.t̬ɚ/"
@@ -2796,7 +2949,11 @@
     "emoji": "💧",
     "sub_theme": "meals",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:still-water:noun",
+    "antonym_ids": [
+      "en:sparkling-water:noun"
+    ]
   },
   {
     "id": "en:to-go:phrase",
@@ -2824,7 +2981,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tuː ˈɡəʊ/",
     "transcription_variants": {
       "us": "/tuː ˈɡoʊ/"
@@ -2833,7 +2990,8 @@
     "no_antonym": true,
     "sub_theme": "meals",
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:to-go:adjective"
   },
   {
     "id": "en:fresh:adjective",
@@ -2865,21 +3023,25 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/freʃ/",
     "emoji": "🥗",
-    "antonyms": [
-      "stale"
-    ],
     "comparative": "fresher",
     "superlative": "freshest",
     "sub_theme": "meals",
-    "synonyms": [
-      "new",
+    "pos": "adjective",
+    "sense_group": "en:fresh:adjective",
+    "unresolved_synonyms": [
       "recently picked"
+    ],
+    "synonym_ids": [
+      "en:new:adjective"
+    ],
+    "antonym_ids": [
+      "en:stale:adjective"
     ]
   },
   {
@@ -2910,7 +3072,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2921,7 +3083,9 @@
     "emoji": "🥣",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "meals"
+    "sub_theme": "meals",
+    "pos": "noun",
+    "sense_group": "en:cereal:noun"
   },
   {
     "id": "en:flour:noun",
@@ -2963,7 +3127,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2974,7 +3138,9 @@
     "emoji": "🌾",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "meals"
+    "sub_theme": "meals",
+    "pos": "noun",
+    "sense_group": "en:flour:noun"
   },
   {
     "id": "en:check:noun",
@@ -3006,7 +3172,7 @@
     "regional_equivalents": [
       "en:bill:noun"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "sense": "restaurant-bill",
     "sense_label": "restaurant bill",
@@ -3014,8 +3180,9 @@
     "regional_notes": {
       "UK": "In the UK, the usual word is “bill”."
     },
-    "sense_group": "en:check",
-    "sense_index": 1
+    "sense_group": "en:check:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:fizzy-drink:noun",
@@ -3047,14 +3214,15 @@
     "regional_equivalents": [
       "en:soda:noun"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “soda”."
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:fizzy-drink:noun"
   },
   {
     "id": "en:eat:noun",
@@ -3074,7 +3242,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3085,7 +3253,9 @@
     "sub_theme": "general",
     "related_forms": [
       "to eat"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:eat:noun"
   },
   {
     "id": "en:french-fries:noun",
@@ -3125,13 +3295,14 @@
     "theme": "food",
     "sub_theme": "snacks_sweets",
     "concept": "food.snacks_sweets.french-fries",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “chips”."
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:french-fries:noun"
   },
   {
     "id": "en:takeaway:noun",
@@ -3174,10 +3345,12 @@
     "theme": "food",
     "sub_theme": "meals",
     "concept": "food.meals.takeaway",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "regional_notes": {
       "US": "In the US, the usual word is “takeout”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:takeaway:noun"
   },
   {
     "id": "en:taste:noun",
@@ -3197,7 +3370,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3206,7 +3379,9 @@
     "plural_form": "tastes",
     "no_antonym": true,
     "emoji": "👅",
-    "sub_theme": "meals"
+    "sub_theme": "meals",
+    "pos": "noun",
+    "sense_group": "en:taste:noun"
   },
   {
     "id": "en:cup:noun",
@@ -3226,7 +3401,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "cups",
     "tags": [
       "spoken"
@@ -3236,7 +3411,9 @@
     "emoji": "☕",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "drinks"
+    "sub_theme": "drinks",
+    "pos": "noun",
+    "sense_group": "en:cup:noun"
   },
   {
     "id": "en:order:verb",
@@ -3273,7 +3450,7 @@
     "theme": "food",
     "sub_theme": "meals",
     "concept": "food.meals.order",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "related_forms": [
       "to order"
     ],
@@ -3284,8 +3461,9 @@
       "sth",
       "sb to do sth"
     ],
-    "sense_group": "en:order-verb",
-    "sense_index": 1
+    "sense_group": "en:order:verb",
+    "sense_index": 1,
+    "pos": "verb"
   },
   {
     "id": "en:for-lunch:phrase",
@@ -3296,7 +3474,7 @@
     "domain": "general",
     "theme": "food",
     "sub_theme": "meals",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fɔː lʌntʃ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3312,7 +3490,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:for-lunch:adverb"
   },
   {
     "id": "en:yoghurt:noun",
@@ -3322,7 +3501,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "food",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈjɒɡ.ət/",
     "emoji": "🥣",
     "no_antonym": true,
@@ -3348,7 +3527,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:yoghurt:noun"
   },
   {
     "id": "en:shake:noun",
@@ -3358,7 +3539,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "food",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ʃeɪk/",
     "emoji": "🥤",
     "no_antonym": true,
@@ -3376,6 +3557,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:shake:noun"
   }
 ]

@@ -17,19 +17,21 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈæn.drə.ɡɒdʒ.i/",
     "transcription_variants": {
       "us": "/ˈæn.drə.ɡɑː.dʒi/"
     },
     "emoji": "🧑‍🏫",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "teachers-scientists",
+    "pos": "noun",
+    "sense_group": "en:andragogy:noun",
+    "unresolved_synonyms": [
       "adult education",
       "adult learning"
-    ],
-    "no_antonym": true,
-    "sub_theme": "teachers-scientists"
+    ]
   },
   {
     "id": "en:constructivist:adjective",
@@ -49,21 +51,25 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/kənˈstrʌk.tɪ.vɪst/",
     "transcription_variants": {
       "us": "/kənˈstrʌk.tə.vɪst/"
     },
     "emoji": "🏗️",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:constructivist:adjective",
+    "unresolved_synonyms": [
       "experiential",
       "discovery-based"
     ],
-    "antonyms": [
-      "didactic",
+    "unresolved_antonyms": [
       "instructivist"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:didactic:adjective"
+    ]
   },
   {
     "id": "en:differentiated:adjective",
@@ -83,22 +89,26 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌdɪf.əˈren.ʃi.eɪ.tɪd/",
     "transcription_variants": {
       "us": "/ˌdɪf.əˈren.ʃi.eɪ.t̬ɪd/"
     },
     "emoji": "🔀",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:differentiated:adjective",
+    "unresolved_synonyms": [
       "individualized",
       "tailored",
       "adapted"
     ],
-    "antonyms": [
-      "standardized",
-      "uniform"
+    "unresolved_antonyms": [
+      "standardized"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:uniform:adjective"
+    ]
   },
   {
     "id": "en:instruction:noun",
@@ -130,15 +140,10 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈstrʌk.ʃən/",
     "emoji": "📖",
     "countability": "uncountable",
-    "synonyms": [
-      "pedagogy",
-      "teaching",
-      "tuition"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -150,6 +155,13 @@
         "term": "instructional",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:instruction:noun",
+    "synonym_ids": [
+      "en:pedagogy:noun",
+      "en:teaching:noun",
+      "en:tuition:noun"
     ]
   },
   {
@@ -178,17 +190,12 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌep.ɪˈstiː.mɪk/",
     "transcription_variants": {
       "us": "/ˌep.əˈstem.ɪk/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "cognitive",
-      "epistemological",
-      "intellectual"
-    ],
     "no_antonym": true,
     "sub_theme": "academic-english",
     "derivatives": [
@@ -201,6 +208,13 @@
         "form": "noun",
         "entry": "en:epistemology:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:epistemic:adjective",
+    "synonym_ids": [
+      "en:cognitive:adjective",
+      "en:epistemological:adjective",
+      "en:intellectual:adjective"
     ]
   },
   {
@@ -221,21 +235,12 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɔː.mə.tɪv/",
     "transcription_variants": {
       "us": "/ˈfɔːr.mə.t̬ɪv/"
     },
     "emoji": "📝",
-    "synonyms": [
-      "developmental",
-      "molding",
-      "instructional"
-    ],
-    "antonyms": [
-      "summative",
-      "final"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -243,6 +248,17 @@
         "form": "verb",
         "entry": "en:form:verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:formative:adjective",
+    "unresolved_synonyms": [
+      "developmental",
+      "molding",
+      "instructional"
+    ],
+    "antonym_ids": [
+      "en:summative:adjective",
+      "en:final:adjective"
     ]
   },
   {
@@ -265,20 +281,24 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌmet.ə.kɒɡˈnɪʃ.ən/",
     "transcription_variants": {
       "us": "/ˌmet.ə.kɑːɡˈnɪʃ.ən/"
     },
     "emoji": "🧠",
     "countability": "uncountable",
-    "synonyms": [
-      "self-reflection",
-      "self-awareness",
+    "no_antonym": true,
+    "sub_theme": "teachers-scientists",
+    "pos": "noun",
+    "sense_group": "en:metacognition:noun",
+    "unresolved_synonyms": [
       "cognitive monitoring"
     ],
-    "no_antonym": true,
-    "sub_theme": "teachers-scientists"
+    "synonym_ids": [
+      "en:self-reflection:noun",
+      "en:self-awareness:noun"
+    ]
   },
   {
     "id": "en:rote:noun",
@@ -298,23 +318,29 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/rəʊt/",
     "transcription_variants": {
       "us": "/roʊt/"
     },
     "emoji": "🔄",
     "countability": "uncountable",
-    "synonyms": [
-      "memorization",
-      "repetition",
-      "routine"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:rote:noun",
+    "unresolved_synonyms": [
+      "memorization"
     ],
-    "antonyms": [
-      "critical thinking",
+    "unresolved_antonyms": [
       "meaningful learning"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:repetition:noun",
+      "en:routine:noun"
+    ],
+    "antonym_ids": [
+      "en:critical-thinking:noun"
+    ]
   },
   {
     "id": "en:scaffolding:noun",
@@ -336,14 +362,10 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈskæf.əl.dɪŋ/",
     "emoji": "🪜",
     "countability": "uncountable",
-    "synonyms": [
-      "guided support",
-      "instructional framing"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -351,6 +373,12 @@
         "term": "scaffold",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:scaffolding:noun",
+    "unresolved_synonyms": [
+      "guided support",
+      "instructional framing"
     ]
   },
   {
@@ -371,23 +399,29 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌselfˈreɡ.jə.leɪ.tɪd/",
     "transcription_variants": {
       "us": "/ˌselfˈreɡ.jə.leɪ.t̬ɪd/"
     },
     "emoji": "🎯",
     "countability": "uncountable",
-    "synonyms": [
-      "self-directed",
-      "autonomous",
-      "independent"
+    "sub_theme": "teachers-scientists",
+    "pos": "noun",
+    "sense_group": "en:self-regulated:noun",
+    "unresolved_synonyms": [
+      "self-directed"
     ],
-    "antonyms": [
-      "externally guided",
-      "dependent"
+    "unresolved_antonyms": [
+      "externally guided"
     ],
-    "sub_theme": "teachers-scientists"
+    "synonym_ids": [
+      "en:autonomous:adjective",
+      "en:independent:adjective"
+    ],
+    "antonym_ids": [
+      "en:dependent:noun"
+    ]
   },
   {
     "id": "en:socratic:noun",
@@ -407,20 +441,22 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/səˈkræt.ɪk/",
     "transcription_variants": {
       "us": "/səˈkræt̬.ɪk/"
     },
     "emoji": "🏛️",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:socratic:noun",
+    "unresolved_synonyms": [
       "dialogical",
       "interrogative",
       "inquiry-based"
-    ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:summative:adjective",
@@ -440,27 +476,31 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈsʌm.ə.tɪv/",
     "transcription_variants": {
       "us": "/ˈsʌm.ə.t̬ɪv/"
     },
     "emoji": "💯",
-    "synonyms": [
-      "evaluative",
-      "cumulative",
-      "final"
-    ],
-    "antonyms": [
-      "formative",
-      "ongoing"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "summation",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:summative:adjective",
+    "unresolved_synonyms": [
+      "evaluative",
+      "cumulative"
+    ],
+    "synonym_ids": [
+      "en:final:adjective"
+    ],
+    "antonym_ids": [
+      "en:formative:adjective",
+      "en:ongoing:adjective"
     ]
   },
   {
@@ -470,18 +510,9 @@
     "form": "adjective",
     "level": "C1",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/trænsˈfɜː.rə.bəl/",
     "emoji": "🔄",
-    "synonyms": [
-      "adaptable",
-      "versatile",
-      "portable"
-    ],
-    "antonyms": [
-      "non-transferable",
-      "domain-specific"
-    ],
     "transcription_variants": {
       "us": "/trænsˈfɝː.ə.bəl/"
     },
@@ -505,6 +536,17 @@
     },
     "collocations": [
       "transferable skill"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:transferable:adjective",
+    "unresolved_antonyms": [
+      "non-transferable",
+      "domain-specific"
+    ],
+    "synonym_ids": [
+      "en:adaptable:adjective",
+      "en:versatile:adjective",
+      "en:portable:noun"
     ]
   },
   {
@@ -516,13 +558,9 @@
     "theme": "education",
     "emoji": "🏛️",
     "countability": "countable",
-    "synonyms": [
-      "certifying agency",
-      "licensing authority"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˌkred.ɪˈteɪ.ʃən ˌbɒd.i/",
     "transcription_variants": {
       "us": "/əˌkred.əˈteɪ.ʃən ˌbɑː.di/"
@@ -539,7 +577,12 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:accreditation-body:noun",
+    "unresolved_synonyms": [
+      "certifying agency",
+      "licensing authority"
+    ]
   },
   {
     "id": "en:holistic-admissions:noun",
@@ -550,15 +593,8 @@
     "theme": "education",
     "emoji": "📋",
     "countability": "pluralia_tantum",
-    "synonyms": [
-      "comprehensive admissions",
-      "whole-person evaluation"
-    ],
-    "antonyms": [
-      "score-based admissions"
-    ],
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/həʊˈlɪs.tɪk ədˈmɪʃ.ənz/",
     "transcription_variants": {
       "us": "/hoʊˈlɪs.tɪk ədˈmɪʃ.ənz/"
@@ -575,7 +611,15 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:holistic-admissions:noun",
+    "unresolved_synonyms": [
+      "comprehensive admissions",
+      "whole-person evaluation"
+    ],
+    "unresolved_antonyms": [
+      "score-based admissions"
+    ]
   },
   {
     "id": "en:professional-credential-recognition:noun",
@@ -586,13 +630,9 @@
     "theme": "education",
     "emoji": "📜",
     "countability": "uncountable",
-    "synonyms": [
-      "qualification recognition",
-      "foreign credential evaluation"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prəˈfeʃ.ən.əl krɪˈden.ʃəl ˌrek.əɡˈnɪʃ.ən/",
     "cefr_views": {
       "C1": {
@@ -606,7 +646,12 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:professional-credential-recognition:noun",
+    "unresolved_synonyms": [
+      "qualification recognition",
+      "foreign credential evaluation"
+    ]
   },
   {
     "id": "en:review:noun",
@@ -626,20 +671,22 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/rɪˈvjuː/",
     "emoji": "🔍",
     "countability": "countable",
-    "synonyms": [
-      "evaluation",
-      "assessment",
-      "appraisal"
-    ],
     "no_antonym": true,
-    "sub_theme": "teachers-scientists"
+    "sub_theme": "teachers-scientists",
+    "pos": "noun",
+    "sense_group": "en:review:noun",
+    "synonym_ids": [
+      "en:evaluation:noun",
+      "en:assessment:noun",
+      "en:appraisal:noun"
+    ]
   },
   {
     "id": "en:delineate:verb",
@@ -667,19 +714,9 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈlɪn.i.eɪt/",
     "emoji": "✏️",
-    "synonyms": [
-      "outline",
-      "depict",
-      "specify"
-    ],
-    "antonyms": [
-      "confuse",
-      "distort",
-      "obfuscate"
-    ],
     "sub_theme": "learning_activities",
     "derivatives": [
       {
@@ -694,6 +731,20 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:delineate:verb",
+    "unresolved_antonyms": [
+      "distort"
+    ],
+    "synonym_ids": [
+      "en:outline:verb",
+      "en:depict:verb",
+      "en:specify:verb"
+    ],
+    "antonym_ids": [
+      "en:confuse:verb",
+      "en:obfuscate:verb"
     ]
   },
   {
@@ -714,23 +765,13 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/dɪˈstɪŋk.ʃən/",
     "no_emoji": true,
     "countability": "countable",
-    "synonyms": [
-      "differentiation",
-      "demarcation",
-      "nuance"
-    ],
-    "antonyms": [
-      "similarity",
-      "resemblance",
-      "equivalence"
-    ],
     "sub_theme": "academic-english",
     "derivatives": [
       {
@@ -738,6 +779,22 @@
         "form": "verb",
         "entry": "en:distinguish:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:distinction:noun",
+    "unresolved_synonyms": [
+      "demarcation"
+    ],
+    "unresolved_antonyms": [
+      "resemblance",
+      "equivalence"
+    ],
+    "synonym_ids": [
+      "en:differentiation:noun",
+      "en:nuance:noun"
+    ],
+    "antonym_ids": [
+      "en:similarity:noun"
     ]
   },
   {
@@ -747,17 +804,12 @@
     "form": "adjective",
     "level": "C1",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˌmeθ.ə.dəˈlɒdʒ.ɪ.kəl/",
     "no_emoji": true,
-    "synonyms": [
-      "procedural",
-      "systematic",
-      "analytical"
-    ],
     "no_antonym": true,
     "transcription_variants": {
       "us": "/ˌmeθ.ə.dəˈlɑː.dʒɪ.kəl/"
@@ -785,6 +837,15 @@
       "methodological approach",
       "methodological issue",
       "methodological problem"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:methodological:adjective",
+    "unresolved_synonyms": [
+      "procedural"
+    ],
+    "synonym_ids": [
+      "en:systematic:adjective",
+      "en:analytical:adjective"
     ]
   },
   {
@@ -807,16 +868,12 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɪˌpɪs.tɪ.məˈlɒdʒ.ɪ.kəl/",
     "transcription_variants": {
       "us": "/ɪˌpɪs.tə.məˈlɑː.dʒɪ.kəl/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "philosophical",
-      "theoretical"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -829,6 +886,14 @@
         "form": "noun",
         "entry": "en:epistemology:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:epistemological:adjective",
+    "unresolved_synonyms": [
+      "philosophical"
+    ],
+    "synonym_ids": [
+      "en:theoretical:adjective"
     ]
   },
   {
@@ -857,16 +922,12 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌɒn.təˈlɒdʒ.ɪ.kəl/",
     "transcription_variants": {
       "us": "/ˌɑːn.t̬əˈlɑː.dʒɪ.kəl/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "existential",
-      "metaphysical"
-    ],
     "no_antonym": true,
     "sub_theme": "learning_activities",
     "derivatives": [
@@ -875,6 +936,14 @@
         "form": "noun",
         "entry": "en:ontology:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:ontological:adjective",
+    "unresolved_synonyms": [
+      "metaphysical"
+    ],
+    "synonym_ids": [
+      "en:existential:adjective"
     ]
   },
   {
@@ -895,23 +964,29 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌəʊ.vərˈɑː.tʃɪŋ/",
     "transcription_variants": {
       "us": "/ˌoʊ.vɚˈɑːr.tʃɪŋ/"
     },
     "emoji": "🌈",
-    "synonyms": [
-      "comprehensive",
+    "sub_theme": "learning_activities",
+    "pos": "adjective",
+    "sense_group": "en:overarching:adjective",
+    "unresolved_synonyms": [
       "all-encompassing",
       "overriding"
     ],
-    "antonyms": [
-      "subordinate",
-      "localized",
-      "narrow"
+    "unresolved_antonyms": [
+      "localized"
     ],
-    "sub_theme": "learning_activities"
+    "synonym_ids": [
+      "en:comprehensive:adjective"
+    ],
+    "antonym_ids": [
+      "en:subordinate:noun",
+      "en:narrow:adjective"
+    ]
   },
   {
     "id": "en:theme:noun",
@@ -920,18 +995,13 @@
     "form": "noun",
     "level": "C1",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/θiːm/",
     "emoji": "🎭",
     "countability": "countable",
-    "synonyms": [
-      "motif",
-      "subject",
-      "topic"
-    ],
     "no_antonym": true,
     "sub_theme": "learning_activities",
     "derivatives": [
@@ -954,6 +1024,15 @@
     "collocations": [
       "major theme",
       "recurrent theme"
+    ],
+    "pos": "noun",
+    "sense_group": "en:theme:noun",
+    "unresolved_synonyms": [
+      "subject"
+    ],
+    "synonym_ids": [
+      "en:motif:noun",
+      "en:topic:noun"
     ]
   },
   {
@@ -986,7 +1065,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -996,13 +1075,17 @@
     },
     "emoji": "💬",
     "countability": "uncountable",
-    "synonyms": [
-      "dialogue",
-      "exposition",
-      "dissertation"
-    ],
     "no_antonym": true,
-    "sub_theme": "learning_activities"
+    "sub_theme": "learning_activities",
+    "pos": "noun",
+    "sense_group": "en:discourse:noun",
+    "unresolved_synonyms": [
+      "exposition"
+    ],
+    "synonym_ids": [
+      "en:dialogue:noun",
+      "en:dissertation:noun"
+    ]
   },
   {
     "id": "en:seminal:adjective",
@@ -1011,19 +1094,9 @@
     "form": "adjective",
     "level": "C1",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsem.ɪ.nəl/",
     "emoji": "🌱",
-    "synonyms": [
-      "influential",
-      "pivotal",
-      "groundbreaking"
-    ],
-    "antonyms": [
-      "derivative",
-      "inconsequential",
-      "unoriginal"
-    ],
     "transcription_variants": {
       "us": "/ˈsem.ə.nəl/"
     },
@@ -1052,6 +1125,22 @@
     "collocations": [
       "seminal study",
       "seminal work"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:seminal:adjective",
+    "unresolved_synonyms": [
+      "influential"
+    ],
+    "unresolved_antonyms": [
+      "unoriginal"
+    ],
+    "synonym_ids": [
+      "en:pivotal:adjective",
+      "en:groundbreaking:adjective"
+    ],
+    "antonym_ids": [
+      "en:derivative:noun",
+      "en:inconsequential:adjective"
     ]
   },
   {
@@ -1072,22 +1161,12 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/kəˈnɒn.ɪ.kəl/",
     "transcription_variants": {
       "us": "/kəˈnɑː.nɪ.kəl/"
     },
     "emoji": "📚",
-    "synonyms": [
-      "authoritative",
-      "accepted",
-      "orthodox"
-    ],
-    "antonyms": [
-      "unorthodox",
-      "nonstandard",
-      "heretical"
-    ],
     "sub_theme": "learning_activities",
     "derivatives": [
       {
@@ -1095,6 +1174,20 @@
         "form": "noun",
         "entry": "en:canon:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:canonical:adjective",
+    "unresolved_synonyms": [
+      "authoritative",
+      "accepted",
+      "orthodox"
+    ],
+    "unresolved_antonyms": [
+      "nonstandard",
+      "heretical"
+    ],
+    "antonym_ids": [
+      "en:unorthodox:adjective"
     ]
   },
   {
@@ -1115,24 +1208,26 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/kəˈrɒb.ə.reɪ.tɪŋ/",
     "transcription_variants": {
       "us": "/kəˈrɑː.bə.reɪ.t̬ɪŋ/"
     },
     "emoji": "✅",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "learning_activities",
+    "pos": "noun",
+    "sense_group": "en:corroborating:noun",
+    "unresolved_synonyms": [
       "substantiating",
       "supporting",
       "confirming"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "contradicting",
       "refuting",
       "disproving"
-    ],
-    "sub_theme": "learning_activities"
+    ]
   },
   {
     "id": "en:counterintuitive:adjective",
@@ -1152,23 +1247,27 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌkaʊn.tər.ɪnˈtʃuː.ɪ.tɪv/",
     "transcription_variants": {
       "us": "/ˌkaʊn.t̬ɚ.ɪnˈtuː.ɪ.t̬ɪv/"
     },
     "emoji": "🤯",
-    "synonyms": [
-      "paradoxical",
-      "unexpected",
+    "sub_theme": "learning_activities",
+    "pos": "adjective",
+    "sense_group": "en:counterintuitive:adjective",
+    "unresolved_synonyms": [
       "illogical"
     ],
-    "antonyms": [
-      "intuitive",
-      "expected",
-      "logical"
+    "synonym_ids": [
+      "en:paradoxical:adjective",
+      "en:unexpected:adjective"
     ],
-    "sub_theme": "learning_activities"
+    "antonym_ids": [
+      "en:intuitive:adjective",
+      "en:expected:adjective",
+      "en:logical:adjective"
+    ]
   },
   {
     "id": "en:methodologically:noun",
@@ -1188,19 +1287,21 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌmeθ.ə.dəˈlɒdʒ.ɪ.kli/",
     "transcription_variants": {
       "us": "/ˌmeθ.ə.dəˈlɑː.dʒɪ.kli/"
     },
     "no_emoji": true,
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "learning_activities",
+    "pos": "noun",
+    "sense_group": "en:methodologically:noun",
+    "unresolved_synonyms": [
       "systematically",
       "procedurally"
-    ],
-    "no_antonym": true,
-    "sub_theme": "learning_activities"
+    ]
   },
   {
     "id": "en:tacit:adjective",
@@ -1209,19 +1310,9 @@
     "form": "adjective",
     "level": "C1",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtæs.ɪt/",
     "emoji": "🤫",
-    "synonyms": [
-      "implicit",
-      "unspoken",
-      "unexpressed"
-    ],
-    "antonyms": [
-      "explicit",
-      "express",
-      "stated"
-    ],
     "sub_theme": "learning_activities",
     "introduced_at": "C1",
     "cefr_views": {
@@ -1246,6 +1337,22 @@
     },
     "collocations": [
       "tacit knowledge"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:tacit:adjective",
+    "unresolved_synonyms": [
+      "unexpressed"
+    ],
+    "unresolved_antonyms": [
+      "express",
+      "stated"
+    ],
+    "synonym_ids": [
+      "en:implicit:adjective",
+      "en:unspoken:adjective"
+    ],
+    "antonym_ids": [
+      "en:explicit:adjective"
     ]
   },
   {
@@ -1270,25 +1377,28 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌæn.ɪkˈdəʊ.təl/",
     "transcription_variants": {
       "us": "/ˌæn.ɪkˈdoʊ.t̬əl/"
     },
     "emoji": "🗣️",
-    "synonyms": [
-      "unverified",
-      "informal",
-      "subjective"
-    ],
-    "antonyms": [
-      "empirical",
-      "systematic",
-      "scientific"
-    ],
     "sub_theme": "learning_activities",
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:anecdotal:adjective",
+    "unresolved_synonyms": [
+      "unverified"
+    ],
+    "synonym_ids": [
+      "en:informal:adjective",
+      "en:subjective:adjective"
+    ],
+    "antonym_ids": [
+      "en:empirical:adjective",
+      "en:systematic:adjective",
+      "en:scientific:adjective"
+    ]
   },
   {
     "id": "en:longitudinal-study:noun",
@@ -1312,21 +1422,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌlɒŋ.ɡɪˈtjuː.dɪ.nəl ˈstʌd.i/",
     "transcription_variants": {
       "us": "/ˌlɑːn.dʒəˈtuː.də.nəl ˈstʌd.i/"
     },
     "emoji": "⏳",
     "countability": "countable",
-    "synonyms": [
-      "long-term study",
-      "prospective study"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:longitudinal-study:noun",
+    "unresolved_synonyms": [
+      "long-term study",
+      "prospective study"
+    ]
   },
   {
     "id": "en:cross-sectional-study:noun",
@@ -1350,21 +1461,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌkrɒs.sek.ʃən.əl ˈstʌd.i/",
     "transcription_variants": {
       "us": "/ˌkrɑːs.sek.ʃən.əl ˈstʌd.i/"
     },
     "emoji": "📊",
     "countability": "countable",
-    "synonyms": [
-      "observational study",
-      "prevalence study"
-    ],
     "no_antonym": true,
     "sub_theme": "learning_activities",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cross-sectional-study:noun",
+    "unresolved_synonyms": [
+      "observational study",
+      "prevalence study"
+    ]
   },
   {
     "id": "en:sample-size:noun",
@@ -1388,21 +1500,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɑːm.pəl saɪz/",
     "transcription_variants": {
       "us": "/ˈsæm.pəl saɪz/"
     },
     "emoji": "👥",
     "countability": "countable",
-    "synonyms": [
-      "sample count",
-      "cohort size"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sample-size:noun",
+    "unresolved_synonyms": [
+      "sample count",
+      "cohort size"
+    ]
   },
   {
     "id": "en:statistically-significant:adjective",
@@ -1426,23 +1539,28 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/stəˈtɪs.tɪ.kli sɪɡˈnɪf.ɪ.kənt/",
     "transcription_variants": {
       "us": "/stəˈtɪs.tɪ.kli sɪɡˈnɪf.ə.kənt/"
     },
     "emoji": "📈",
-    "synonyms": [
-      "meaningful",
-      "statistically valid"
-    ],
-    "antonyms": [
-      "statistically insignificant",
-      "negligible"
-    ],
     "sub_theme": "teachers-scientists",
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:statistically-significant:adjective",
+    "unresolved_synonyms": [
+      "statistically valid"
+    ],
+    "unresolved_antonyms": [
+      "statistically insignificant"
+    ],
+    "synonym_ids": [
+      "en:meaningful:adjective"
+    ],
+    "antonym_ids": [
+      "en:negligible:adjective"
+    ]
   },
   {
     "id": "en:margin-of-error:noun",
@@ -1466,7 +1584,7 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "margins of error",
     "transcription": "/ˈmɑː.dʒɪn əv ˈer.ər/",
     "transcription_variants": {
@@ -1474,14 +1592,15 @@
     },
     "emoji": "🎯",
     "countability": "countable",
-    "synonyms": [
-      "confidence interval",
-      "error margin"
-    ],
     "no_antonym": true,
     "sub_theme": "learning_activities",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:margin-of-error:noun",
+    "unresolved_synonyms": [
+      "confidence interval",
+      "error margin"
+    ]
   },
   {
     "id": "en:discredit:verb",
@@ -1505,23 +1624,27 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dɪsˈkred.ɪt/",
     "emoji": "❌",
-    "synonyms": [
-      "disrepute",
-      "dishonor",
-      "disgrace"
-    ],
-    "antonyms": [
-      "repute",
-      "prestige",
-      "honor"
-    ],
     "sub_theme": "learning_activities",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:discredit:verb",
+    "unresolved_synonyms": [
+      "disrepute",
+      "dishonor"
+    ],
+    "synonym_ids": [
+      "en:disgrace:noun"
+    ],
+    "antonym_ids": [
+      "en:repute:verb",
+      "en:prestige:noun",
+      "en:honor:verb"
     ]
   },
   {
@@ -1546,21 +1669,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/θɪəˈret.ɪ.kəl ˈfreɪm.wɜːk/",
     "transcription_variants": {
       "us": "/ˌθiː.əˈret̬.ɪ.kəl ˈfreɪm.wɝːk/"
     },
     "emoji": "📐",
     "countability": "countable",
-    "synonyms": [
-      "conceptual framework",
-      "theoretical model"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:theoretical-framework:noun",
+    "unresolved_synonyms": [
+      "conceptual framework",
+      "theoretical model"
+    ]
   },
   {
     "id": "en:abstract-reasoning:noun",
@@ -1584,20 +1708,21 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈæb.strækt ˈriː.zən.ɪŋ/",
     "emoji": "🧠",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "learning_activities",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:abstract-reasoning:noun",
+    "unresolved_synonyms": [
       "conceptual thinking",
       "analytical reasoning"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "concrete thinking"
-    ],
-    "sub_theme": "learning_activities",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:reductionist:noun",
@@ -1621,19 +1746,21 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈdʌk.ʃən.ɪst/",
     "no_emoji": true,
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "learning_activities",
+    "pos": "noun",
+    "sense_group": "en:reductionist:noun",
+    "unresolved_synonyms": [
       "simplistic",
       "oversimplified"
     ],
-    "antonyms": [
-      "holistic",
-      "comprehensive"
-    ],
-    "sub_theme": "learning_activities"
+    "antonym_ids": [
+      "en:holistic:adjective",
+      "en:comprehensive:adjective"
+    ]
   },
   {
     "id": "en:deterministic:adjective",
@@ -1657,24 +1784,29 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/dɪˌtɜː.mɪˈnɪs.tɪk/",
     "transcription_variants": {
       "us": "/dɪˌtɝː.mɪˈnɪs.tɪk/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "predetermined",
-      "inevitable"
-    ],
-    "antonyms": [
-      "probabilistic",
-      "nondeterministic",
-      "random"
-    ],
     "sub_theme": "learning_activities",
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:deterministic:adjective",
+    "unresolved_synonyms": [
+      "predetermined"
+    ],
+    "unresolved_antonyms": [
+      "probabilistic",
+      "nondeterministic"
+    ],
+    "synonym_ids": [
+      "en:inevitable:adjective"
+    ],
+    "antonym_ids": [
+      "en:random:adjective"
+    ]
   },
   {
     "id": "en:multidimensional:noun",
@@ -1698,20 +1830,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌmʌl.ti.daɪˈmen.ʃən.əl/",
     "emoji": "📦",
     "countability": "uncountable",
-    "synonyms": [
-      "complex",
-      "nuanced",
-      "manifold"
+    "sub_theme": "learning_activities",
+    "pos": "noun",
+    "sense_group": "en:multidimensional:noun",
+    "unresolved_antonyms": [
+      "unidimensional"
     ],
-    "antonyms": [
-      "unidimensional",
-      "simple"
+    "synonym_ids": [
+      "en:complex:adjective",
+      "en:nuanced:adjective",
+      "en:manifold:adjective"
     ],
-    "sub_theme": "learning_activities"
+    "antonym_ids": [
+      "en:simple:adjective"
+    ]
   },
   {
     "id": "en:cross-cutting:noun",
@@ -1735,20 +1871,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkrɒs.kʌt.ɪŋ/",
     "transcription_variants": {
       "us": "/ˈkrɑːs.kʌt̬.ɪŋ/"
     },
     "emoji": "✂️",
     "countability": "uncountable",
-    "synonyms": [
-      "overarching",
-      "interdisciplinary",
+    "no_antonym": true,
+    "sub_theme": "learning_activities",
+    "pos": "noun",
+    "sense_group": "en:cross-cutting:noun",
+    "unresolved_synonyms": [
       "transversal"
     ],
-    "no_antonym": true,
-    "sub_theme": "learning_activities"
+    "synonym_ids": [
+      "en:overarching:adjective",
+      "en:interdisciplinary:adjective"
+    ]
   },
   {
     "id": "en:aforementioned:adjective",
@@ -1769,18 +1909,20 @@
         ]
       }
     },
-    "synonyms": [
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "sub_theme": "learning_activities",
+    "pos": "adjective",
+    "sense_group": "en:aforementioned:adjective",
+    "unresolved_synonyms": [
       "aforesaid",
       "foregoing",
       "previously mentioned"
     ],
-    "updated": "2026-11-29",
-    "no_emoji": true,
-    "antonyms": [
-      "subsequent",
-      "following"
-    ],
-    "sub_theme": "learning_activities"
+    "antonym_ids": [
+      "en:subsequent:adjective",
+      "en:following:adjective"
+    ]
   },
   {
     "id": "en:anecdotal-evidence:noun",
@@ -1801,20 +1943,23 @@
         ]
       }
     },
-    "synonyms": [
-      "unverified reports",
-      "informal observations"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🗣️",
-    "antonyms": [
-      "empirical evidence",
-      "scientific data"
-    ],
     "countability": "uncountable",
     "sub_theme": "learning_activities",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:anecdotal-evidence:noun",
+    "unresolved_synonyms": [
+      "unverified reports",
+      "informal observations"
+    ],
+    "unresolved_antonyms": [
+      "scientific data"
+    ],
+    "antonym_ids": [
+      "en:empirical-evidence:noun"
+    ]
   },
   {
     "id": "en:baseline:noun",
@@ -1835,16 +1980,20 @@
         ]
       }
     },
-    "synonyms": [
-      "benchmark",
-      "standard",
-      "starting point"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "📊",
     "no_antonym": true,
     "countability": "countable",
-    "sub_theme": "learning_activities"
+    "sub_theme": "learning_activities",
+    "pos": "noun",
+    "sense_group": "en:baseline:noun",
+    "unresolved_synonyms": [
+      "starting point"
+    ],
+    "synonym_ids": [
+      "en:benchmark:noun",
+      "en:standard:noun"
+    ]
   },
   {
     "id": "en:causality:noun",
@@ -1865,11 +2014,7 @@
         ]
       }
     },
-    "synonyms": [
-      "causation",
-      "cause-and-effect relationship"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🔗",
     "no_antonym": true,
     "countability": "uncountable",
@@ -1879,6 +2024,14 @@
         "term": "causal",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:causality:noun",
+    "unresolved_synonyms": [
+      "cause-and-effect relationship"
+    ],
+    "synonym_ids": [
+      "en:causation:noun"
     ]
   },
   {
@@ -1900,17 +2053,18 @@
         ]
       }
     },
-    "synonyms": [
-      "comparison group",
-      "benchmark cohort"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🔬",
     "no_antonym": true,
     "countability": "countable",
     "sub_theme": "teachers-scientists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:control-group:noun",
+    "unresolved_synonyms": [
+      "comparison group",
+      "benchmark cohort"
+    ]
   },
   {
     "id": "en:corollary:noun",
@@ -1931,20 +2085,24 @@
         ]
       }
     },
-    "synonyms": [
-      "consequence",
-      "result",
-      "outcome"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "📐",
-    "antonyms": [
-      "precursor",
-      "antecedent",
-      "cause"
-    ],
     "countability": "countable",
-    "sub_theme": "learning_activities"
+    "sub_theme": "learning_activities",
+    "pos": "noun",
+    "sense_group": "en:corollary:noun",
+    "unresolved_antonyms": [
+      "precursor",
+      "antecedent"
+    ],
+    "synonym_ids": [
+      "en:consequence:noun",
+      "en:result:noun",
+      "en:outcome:noun"
+    ],
+    "antonym_ids": [
+      "en:cause:noun"
+    ]
   },
   {
     "id": "en:extrapolation:noun",
@@ -1965,12 +2123,7 @@
         ]
       }
     },
-    "synonyms": [
-      "projection",
-      "estimation",
-      "inference"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "📈",
     "no_antonym": true,
     "countability": "countable",
@@ -1981,6 +2134,13 @@
         "form": "verb",
         "entry": "en:extrapolate:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:extrapolation:noun",
+    "synonym_ids": [
+      "en:projection:noun",
+      "en:estimation:noun",
+      "en:inference:noun"
     ]
   },
   {
@@ -2002,17 +2162,19 @@
         ]
       }
     },
-    "synonyms": [
+    "updated": "2026-12-11",
+    "emoji": "🔬",
+    "countability": "uncountable",
+    "sub_theme": "teachers-scientists",
+    "pos": "noun",
+    "sense_group": "en:falsifiability:noun",
+    "unresolved_synonyms": [
       "testability",
       "refutability"
     ],
-    "updated": "2026-11-29",
-    "emoji": "🔬",
-    "antonyms": [
+    "unresolved_antonyms": [
       "unfalsifiability"
-    ],
-    "countability": "uncountable",
-    "sub_theme": "teachers-scientists"
+    ]
   },
   {
     "id": "en:heuristic:adjective",
@@ -2043,15 +2205,19 @@
         ]
       }
     },
-    "synonyms": [
-      "problem-solving",
-      "exploratory",
-      "empirical"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "💡",
     "no_antonym": true,
-    "sub_theme": "learning_activities"
+    "sub_theme": "learning_activities",
+    "pos": "adjective",
+    "sense_group": "en:heuristic:adjective",
+    "unresolved_synonyms": [
+      "problem-solving",
+      "exploratory"
+    ],
+    "synonym_ids": [
+      "en:empirical:adjective"
+    ]
   },
   {
     "id": "en:induction:noun",
@@ -2072,15 +2238,8 @@
         ]
       }
     },
-    "synonyms": [
-      "inductive reasoning",
-      "generalization"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🧠",
-    "antonyms": [
-      "deduction"
-    ],
     "countability": "uncountable",
     "sub_theme": "learning_activities",
     "derivatives": [
@@ -2093,6 +2252,17 @@
         "term": "induct",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:induction:noun",
+    "unresolved_synonyms": [
+      "inductive reasoning"
+    ],
+    "synonym_ids": [
+      "en:generalization:noun"
+    ],
+    "antonym_ids": [
+      "en:deduction:noun"
     ]
   },
   {
@@ -2114,11 +2284,7 @@
         ]
       }
     },
-    "synonyms": [
-      "linguistic meaning",
-      "interpretation"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗣️",
     "no_antonym": true,
     "countability": "pluralia_tantum",
@@ -2133,6 +2299,14 @@
         "term": "semanticist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:semantics:noun",
+    "unresolved_synonyms": [
+      "linguistic meaning"
+    ],
+    "synonym_ids": [
+      "en:interpretation:noun"
     ]
   },
   {
@@ -2154,12 +2328,7 @@
         ]
       }
     },
-    "synonyms": [
-      "sentence structure",
-      "grammar rules",
-      "coding rules"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "💻",
     "no_antonym": true,
     "countability": "uncountable",
@@ -2174,6 +2343,13 @@
         "term": "syntactical",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:syntax:noun",
+    "unresolved_synonyms": [
+      "sentence structure",
+      "grammar rules",
+      "coding rules"
     ]
   },
   {
@@ -2195,16 +2371,18 @@
         ]
       }
     },
-    "synonyms": [
-      "path",
-      "course",
-      "route"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "📈",
     "no_antonym": true,
     "countability": "countable",
-    "sub_theme": "learning_activities"
+    "sub_theme": "learning_activities",
+    "pos": "noun",
+    "sense_group": "en:trajectory:noun",
+    "synonym_ids": [
+      "en:path:noun",
+      "en:course:noun",
+      "en:route:noun"
+    ]
   },
   {
     "id": "en:verbatim:adverb",
@@ -2225,18 +2403,24 @@
         ]
       }
     },
-    "synonyms": [
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "sub_theme": "learning_activities",
+    "pos": "adverb",
+    "sense_group": "en:verbatim:adverb",
+    "unresolved_synonyms": [
       "word-for-word",
-      "exactly",
       "literally"
     ],
-    "updated": "2026-11-29",
-    "no_emoji": true,
-    "antonyms": [
-      "paraphrased",
-      "loosely"
+    "unresolved_antonyms": [
+      "paraphrased"
     ],
-    "sub_theme": "learning_activities"
+    "synonym_ids": [
+      "en:exactly:adverb"
+    ],
+    "antonym_ids": [
+      "en:loosely:adverb"
+    ]
   },
   {
     "id": "en:feasibility:noun",
@@ -2247,17 +2431,8 @@
     "theme": "education",
     "emoji": "📊",
     "countability": "uncountable",
-    "synonyms": [
-      "practicability",
-      "viability",
-      "workability"
-    ],
-    "antonyms": [
-      "infeasibility",
-      "unworkability"
-    ],
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌfiː.zəˈbɪl.ə.ti/",
     "transcription_variants": {
       "us": "/ˌfiː.zəˈbɪl.ə.t̬i/"
@@ -2279,6 +2454,19 @@
         "form": "adjective",
         "entry": "en:feasible:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:feasibility:noun",
+    "unresolved_synonyms": [
+      "practicability",
+      "workability"
+    ],
+    "unresolved_antonyms": [
+      "infeasibility",
+      "unworkability"
+    ],
+    "synonym_ids": [
+      "en:viability:noun"
     ]
   },
   {
@@ -2290,17 +2478,8 @@
     "theme": "education",
     "emoji": "🌱",
     "countability": "uncountable",
-    "synonyms": [
-      "feasibility",
-      "sustainability",
-      "practicability"
-    ],
-    "antonyms": [
-      "infeasibility",
-      "unviability"
-    ],
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌvaɪ.əˈbɪl.ə.ti/",
     "transcription_variants": {
       "us": "/ˌvaɪ.əˈbɪl.ə.t̬i/"
@@ -2322,6 +2501,19 @@
         "form": "adjective",
         "entry": "en:viable:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:viability:noun",
+    "unresolved_synonyms": [
+      "practicability"
+    ],
+    "unresolved_antonyms": [
+      "infeasibility",
+      "unviability"
+    ],
+    "synonym_ids": [
+      "en:feasibility:noun",
+      "en:sustainability:noun"
     ]
   },
   {
@@ -2336,7 +2528,7 @@
     "transcription_variants": {
       "us": "/ˈkɑːn.strʌkt/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2349,12 +2541,14 @@
     },
     "emoji": "🧩",
     "countability": "countable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "academic-english",
+    "pos": "noun",
+    "sense_group": "en:construct:noun",
+    "unresolved_synonyms": [
       "theoretical concept",
       "conceptual framework"
-    ],
-    "no_antonym": true,
-    "sub_theme": "academic-english"
+    ]
   },
   {
     "id": "en:impermanence:noun",
@@ -2368,7 +2562,7 @@
     "transcription_variants": {
       "us": "/ɪmˈpɝː.mə.nəns/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2381,20 +2575,24 @@
     },
     "emoji": "⌛",
     "countability": "uncountable",
-    "synonyms": [
-      "transience",
-      "ephemerality",
-      "temporariness"
-    ],
-    "antonyms": [
-      "permanence"
-    ],
     "sub_theme": "academic-english",
     "derivatives": [
       {
         "term": "impermanent",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:impermanence:noun",
+    "unresolved_synonyms": [
+      "ephemerality",
+      "temporariness"
+    ],
+    "synonym_ids": [
+      "en:transience:noun"
+    ],
+    "antonym_ids": [
+      "en:permanence:noun"
     ]
   },
   {
@@ -2409,7 +2607,7 @@
     "transcription_variants": {
       "us": "/ˈpɝː.mə.nəns/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2422,14 +2620,6 @@
     },
     "emoji": "🏛️",
     "countability": "uncountable",
-    "synonyms": [
-      "durability",
-      "perpetuity",
-      "stability"
-    ],
-    "antonyms": [
-      "impermanence"
-    ],
     "sub_theme": "academic-english",
     "derivatives": [
       {
@@ -2437,6 +2627,16 @@
         "form": "adjective",
         "entry": "en:permanent:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:permanence:noun",
+    "unresolved_synonyms": [
+      "durability",
+      "perpetuity",
+      "stability"
+    ],
+    "antonym_ids": [
+      "en:impermanence:noun"
     ]
   },
   {
@@ -2451,7 +2651,7 @@
     "transcription_variants": {
       "us": "/tækˈsɑː.nə.mi/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2464,10 +2664,6 @@
     },
     "emoji": "📂",
     "countability": "countable",
-    "synonyms": [
-      "classification system",
-      "categorization"
-    ],
     "no_antonym": true,
     "sub_theme": "academic-english",
     "derivatives": [
@@ -2483,6 +2679,12 @@
         "term": "taxonomist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:taxonomy:noun",
+    "unresolved_synonyms": [
+      "classification system",
+      "categorization"
     ]
   },
   {
@@ -2497,7 +2699,7 @@
     "transcription_variants": {
       "us": "/ʌnˈfoʊl.dɪŋ/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2510,11 +2712,6 @@
     },
     "emoji": "📜",
     "countability": "uncountable",
-    "synonyms": [
-      "development",
-      "evolution",
-      "revelation"
-    ],
     "no_antonym": true,
     "sub_theme": "academic-english",
     "derivatives": [
@@ -2522,6 +2719,13 @@
         "term": "unfold",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:unfolding:noun",
+    "synonym_ids": [
+      "en:development:noun",
+      "en:evolution:noun",
+      "en:revelation:noun"
     ]
   },
   {
@@ -2533,7 +2737,7 @@
     "introduced_at": "C1",
     "theme": "education",
     "transcription": "/ðiːz ˈfaɪn.dɪŋz səˈdʒest/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2545,14 +2749,15 @@
       }
     },
     "emoji": "📊",
-    "synonyms": [
-      "results indicate that",
-      "data implies that"
-    ],
     "no_antonym": true,
     "sub_theme": "academic-english",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:these-findings-suggest:sentence",
+    "unresolved_synonyms": [
+      "results indicate that",
+      "data implies that"
+    ]
   },
   {
     "id": "en:evidence-based-practice:noun",
@@ -2566,7 +2771,7 @@
     "transcription_variants": {
       "us": "/ˈev.ə.dəns beɪst ˈpræk.tɪs/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2579,14 +2784,15 @@
     },
     "emoji": "📋",
     "countability": "countable",
-    "synonyms": [
-      "empirically supported practice",
-      "proven method"
-    ],
     "no_antonym": true,
     "sub_theme": "academic-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:evidence-based-practice:noun",
+    "unresolved_synonyms": [
+      "empirically supported practice",
+      "proven method"
+    ]
   },
   {
     "word": "intertextuality",
@@ -2611,14 +2817,16 @@
         ]
       }
     },
-    "synonyms": [
-      "textual cross-reference",
-      "intertextual relation"
-    ],
     "no_antonym": true,
     "id": "en:intertextuality:noun",
     "language": "en",
-    "updated": "2026-11-29"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:intertextuality:noun",
+    "unresolved_synonyms": [
+      "textual cross-reference",
+      "intertextual relation"
+    ]
   },
   {
     "id": "en:class:verb",
@@ -2639,7 +2847,7 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/klɑ(ː)s/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2651,7 +2859,8 @@
     ],
     "related_forms": [
       "to class"
-    ]
+    ],
+    "sense_group": "en:class:verb"
   },
   {
     "id": "en:ground:verb",
@@ -2672,7 +2881,7 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡɹaʊnd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2684,7 +2893,8 @@
     ],
     "related_forms": [
       "to ground"
-    ]
+    ],
+    "sense_group": "en:ground:verb"
   },
   {
     "id": "en:a-steep-learning-curve:idiom",
@@ -2700,7 +2910,7 @@
     "register": "neutral",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2711,7 +2921,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:a-steep-learning-curve:noun"
   },
   {
     "id": "en:rack-your-brain:idiom",
@@ -2727,7 +2938,7 @@
     "register": "neutral",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "cefr_views": {
       "C1": {
@@ -2739,7 +2950,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:rack-your-brain:verb"
   },
   {
     "id": "en:intensive:adjective",
@@ -2754,10 +2966,7 @@
     "theme": "education",
     "sub_theme": "general",
     "emoji": "⏱️",
-    "antonyms": [
-      "superficial"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2768,7 +2977,11 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:intensive:adjective",
+    "antonym_ids": [
+      "en:superficial:adjective"
+    ]
   },
   {
     "id": "en:intermediate:adjective",
@@ -2783,10 +2996,7 @@
     "theme": "education",
     "sub_theme": "general",
     "emoji": "📶",
-    "antonyms": [
-      "advanced"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2797,7 +3007,11 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:intermediate:adjective",
+    "antonym_ids": [
+      "en:advanced:adjective"
+    ]
   },
   {
     "id": "en:oral:adjective",
@@ -2815,10 +3029,7 @@
     "theme": "education",
     "sub_theme": "general",
     "emoji": "🗣️",
-    "antonyms": [
-      "written"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2829,7 +3040,11 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:oral:adjective",
+    "unresolved_antonyms": [
+      "written"
+    ]
   },
   {
     "id": "en:knowledgeable:adjective",
@@ -2844,10 +3059,7 @@
     "theme": "education",
     "sub_theme": "general",
     "emoji": "🎓",
-    "antonyms": [
-      "ignorant"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "comparative": "more knowledgeable",
     "superlative": "most knowledgeable",
     "cefr_views": {
@@ -2860,7 +3072,11 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:knowledgeable:adjective",
+    "antonym_ids": [
+      "en:ignorant:adjective"
+    ]
   },
   {
     "id": "en:tertiary:adjective",
@@ -2875,10 +3091,7 @@
     "theme": "education",
     "sub_theme": "general",
     "emoji": "🎓",
-    "antonyms": [
-      "primary"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2889,7 +3102,11 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:tertiary:adjective",
+    "antonym_ids": [
+      "en:primary:adjective"
+    ]
   },
   {
     "id": "en:well-educated:adjective",
@@ -2904,10 +3121,7 @@
     "theme": "education",
     "sub_theme": "general",
     "emoji": "🎓",
-    "antonyms": [
-      "uneducated"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "comparative": "better educated",
     "superlative": "best educated",
     "cefr_views": {
@@ -2920,6 +3134,10 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:well-educated:adjective",
+    "unresolved_antonyms": [
+      "uneducated"
+    ]
   }
 ]

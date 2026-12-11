@@ -17,21 +17,22 @@
       }
     },
     "theme": "weather",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kəʊld snæp/",
     "emoji": "🥶",
-    "antonyms": [
-      "heatwave"
-    ],
-    "synonyms": [
-      "cold spell",
-      "sudden freeze"
-    ],
     "countability": "countable",
     "plural_form": "cold snaps",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cold-snap:noun",
+    "unresolved_synonyms": [
+      "cold spell",
+      "sudden freeze"
+    ],
+    "antonym_ids": [
+      "en:heatwave:noun"
+    ]
   },
   {
     "id": "en:downpour:noun",
@@ -51,17 +52,19 @@
       }
     },
     "theme": "weather",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈdaʊn.pɔːr/",
     "emoji": "🌧️",
     "no_antonym": true,
-    "synonyms": [
-      "cloudburst",
-      "heavy rain"
-    ],
     "countability": "countable",
     "plural_form": "downpours",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:downpour:noun",
+    "unresolved_synonyms": [
+      "cloudburst",
+      "heavy rain"
+    ]
   },
   {
     "id": "en:humidity-level:noun",
@@ -81,19 +84,20 @@
       }
     },
     "theme": "weather",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/hjuːˈmɪd.ə.ti ˈlev.əl/",
     "emoji": "💧",
     "no_antonym": true,
-    "synonyms": [
-      "air moisture",
-      "humidity rating"
-    ],
     "countability": "countable",
     "plural_form": "humidity levels",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:humidity-level:noun",
+    "unresolved_synonyms": [
+      "air moisture",
+      "humidity rating"
+    ]
   },
   {
     "id": "en:monsoon-season:noun",
@@ -113,21 +117,22 @@
       }
     },
     "theme": "weather",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/mɒnˈsuːn ˈsiː.zən/",
     "emoji": "🌧️",
-    "antonyms": [
-      "dry season"
-    ],
-    "synonyms": [
-      "rainy period",
-      "monsoon period"
-    ],
     "countability": "countable",
     "plural_form": "monsoon seasons",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:monsoon-season:noun",
+    "unresolved_synonyms": [
+      "rainy period",
+      "monsoon period"
+    ],
+    "antonym_ids": [
+      "en:dry-season:noun"
+    ]
   },
   {
     "id": "en:extreme-weather:noun",
@@ -147,23 +152,24 @@
       }
     },
     "theme": "weather",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈstriːm ˈweð.ər/",
     "transcription_variants": {
       "us": "/ɪkˈstriːm ˈweð.ɚ/"
     },
     "emoji": "🌩️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:extreme-weather:noun",
+    "unresolved_synonyms": [
       "severe weather",
       "harsh weather"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "mild weather"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:wind-chill:noun",
@@ -173,7 +179,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "weather",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -187,10 +193,6 @@
     "transcription": "/wɪnd tʃɪl/",
     "emoji": "❄️",
     "countability": "uncountable",
-    "synonyms": [
-      "apparent cold temperature",
-      "wind cooling factor"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -198,7 +200,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:wind-chill:noun",
+    "unresolved_synonyms": [
+      "apparent cold temperature",
+      "wind cooling factor"
+    ]
   },
   {
     "id": "en:cool:verb",
@@ -219,7 +226,7 @@
     },
     "theme": "weather",
     "sub_theme": "temperature_climate",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kʲeul/",
     "no_emoji": true,
     "no_antonym": true,
@@ -231,7 +238,8 @@
     ],
     "related_forms": [
       "to cool"
-    ]
+    ],
+    "sense_group": "en:cool:verb"
   },
   {
     "id": "en:warm:verb",
@@ -252,7 +260,7 @@
     },
     "theme": "weather",
     "sub_theme": "temperature_climate",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/wɔːm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -264,7 +272,8 @@
     ],
     "related_forms": [
       "to warm"
-    ]
+    ],
+    "sense_group": "en:warm:verb"
   },
   {
     "id": "en:rainfall:noun",
@@ -274,7 +283,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "weather",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈreɪn.fɔːl/",
     "emoji": "🌧️",
     "no_antonym": true,
@@ -290,7 +299,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:rainfall:noun"
   },
   {
     "id": "en:snowstorm:noun",
@@ -300,7 +311,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "weather",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsnəʊ.stɔːm/",
     "emoji": "🌨️",
     "no_antonym": true,
@@ -318,7 +329,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:snowstorm:noun"
   },
   {
     "id": "en:tornado:noun",
@@ -328,7 +341,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "weather",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/tɔːˈneɪ.dəʊ/",
     "emoji": "🌪️",
     "no_antonym": true,
@@ -346,6 +359,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:tornado:noun"
   }
 ]

@@ -18,16 +18,9 @@
     },
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/əˈbʌn.dəns/",
     "emoji": "🌾",
-    "synonyms": [
-      "copiousness",
-      "teemingness"
-    ],
-    "antonyms": [
-      "scarcity"
-    ],
     "countability": "uncountable",
     "derivatives": [
       {
@@ -38,6 +31,15 @@
         "term": "abound",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:abundance:noun",
+    "unresolved_synonyms": [
+      "copiousness",
+      "teemingness"
+    ],
+    "antonym_ids": [
+      "en:scarcity:noun"
     ]
   },
   {
@@ -59,12 +61,9 @@
     },
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæp.ɪ.tə.lɪst/",
     "emoji": "💼",
-    "synonyms": [
-      "capitalistic"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -78,6 +77,11 @@
       "capitalist society",
       "capitalist system",
       "capitalist world"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:capitalist:adjective",
+    "unresolved_synonyms": [
+      "capitalistic"
     ]
   },
   {
@@ -99,7 +103,7 @@
     },
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈɒlɪˌgɑːk/",
     "transcription_variants": {
       "us": "/ˈɑləgɑrk/"
@@ -113,7 +117,9 @@
         "term": "oligarchic",
         "form": "adjective"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:oligarch:noun"
   },
   {
     "id": "en:budget-planning:noun",
@@ -133,18 +139,21 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈbʌdʒ.ɪt ˌplæn.ɪŋ/",
     "emoji": "📊",
     "countability": "uncountable",
-    "synonyms": [
-      "financial planning",
-      "budgeting"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:budget-planning:noun",
+    "unresolved_synonyms": [
+      "financial planning"
+    ],
+    "synonym_ids": [
+      "en:budgeting:noun"
+    ]
   },
   {
     "id": "en:credit-history:noun",
@@ -164,18 +173,19 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkred.ɪt ˌhɪs.tər.i/",
     "emoji": "📜",
     "countability": "uncountable",
-    "synonyms": [
-      "credit record",
-      "financial record"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:credit-history:noun",
+    "unresolved_synonyms": [
+      "credit record",
+      "financial record"
+    ]
   },
   {
     "id": "en:credit-score:noun",
@@ -195,19 +205,22 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkred.ɪt skɔːr/",
     "emoji": "🔢",
     "countability": "countable",
     "plural_form": "credit scores",
-    "synonyms": [
-      "credit rating",
-      "financial rating"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:credit-score:noun",
+    "unresolved_synonyms": [
+      "financial rating"
+    ],
+    "synonym_ids": [
+      "en:credit-rating:noun"
+    ]
   },
   {
     "id": "en:current-account:noun",
@@ -227,7 +240,7 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌr.ənt əˌkaʊnt/",
     "transcription_variants": {
       "us": "/ˈkɝː.ənt əˌkaʊnt/"
@@ -235,14 +248,17 @@
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "current accounts",
-    "synonyms": [
-      "checking account",
-      "bank account"
-    ],
     "no_antonym": true,
     "sub_theme": "banking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:current-account:noun",
+    "unresolved_synonyms": [
+      "checking account"
+    ],
+    "synonym_ids": [
+      "en:bank-account:noun"
+    ]
   },
   {
     "id": "en:customs-fee:noun",
@@ -262,19 +278,20 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌs.təmz fiː/",
     "emoji": "📦",
     "countability": "countable",
     "plural_form": "customs fees",
-    "synonyms": [
-      "import duty",
-      "tariffs"
-    ],
     "no_antonym": true,
     "sub_theme": "banking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:customs-fee:noun",
+    "unresolved_synonyms": [
+      "import duty",
+      "tariffs"
+    ]
   },
   {
     "id": "en:direct-debit:noun",
@@ -294,7 +311,7 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/daɪˌrekt ˈdeb.ɪt/",
     "transcription_variants": {
       "us": "/dəˌrekt ˈdeb.ɪt/"
@@ -302,14 +319,15 @@
     "emoji": "🏦",
     "countability": "countable",
     "plural_form": "direct debits",
-    "synonyms": [
-      "automatic payment",
-      "standing authorization"
-    ],
     "no_antonym": true,
     "sub_theme": "banking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:direct-debit:noun",
+    "unresolved_synonyms": [
+      "automatic payment",
+      "standing authorization"
+    ]
   },
   {
     "id": "en:down-payment:noun",
@@ -329,19 +347,22 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdaʊn ˌpeɪ.mənt/",
     "emoji": "🏠",
     "countability": "countable",
     "plural_form": "down payments",
-    "synonyms": [
-      "deposit",
-      "initial payment"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:down-payment:noun",
+    "unresolved_synonyms": [
+      "initial payment"
+    ],
+    "synonym_ids": [
+      "en:deposit:noun"
+    ]
   },
   {
     "id": "en:household-budget:noun",
@@ -361,7 +382,7 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhaʊs.həʊld ˈbʌdʒ.ɪt/",
     "transcription_variants": {
       "us": "/ˈhaʊs.hoʊld ˈbʌdʒ.ɪt/"
@@ -369,14 +390,15 @@
     "emoji": "📊",
     "countability": "countable",
     "plural_form": "household budgets",
-    "synonyms": [
-      "family budget",
-      "domestic budget"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:household-budget:noun",
+    "unresolved_synonyms": [
+      "family budget",
+      "domestic budget"
+    ]
   },
   {
     "id": "en:income-tax:noun",
@@ -396,18 +418,19 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn.kʌm tæks/",
     "emoji": "📑",
     "countability": "uncountable",
-    "synonyms": [
-      "personal tax",
-      "earnings tax"
-    ],
     "no_antonym": true,
     "sub_theme": "banking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:income-tax:noun",
+    "unresolved_synonyms": [
+      "personal tax",
+      "earnings tax"
+    ]
   },
   {
     "id": "en:installment:noun",
@@ -427,7 +450,7 @@
       }
     },
     "theme": "money",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈstɔːl.mənt/",
     "transcription_variants": {
       "us": "/ɪnˈstɑːl.mənt/"
@@ -435,10 +458,6 @@
     "emoji": "💵",
     "countability": "countable",
     "plural_form": "installments",
-    "synonyms": [
-      "partial payment",
-      "monthly payment"
-    ],
     "no_antonym": true,
     "sub_theme": "payments",
     "derivatives": [
@@ -451,6 +470,14 @@
         "term": "installation",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:installment:noun",
+    "unresolved_synonyms": [
+      "partial payment"
+    ],
+    "synonym_ids": [
+      "en:monthly-payment:noun"
     ]
   },
   {
@@ -471,7 +498,7 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈstɔːl.mənt plæn/",
     "transcription_variants": {
       "us": "/ɪnˈstɑːl.mənt plæn/"
@@ -479,14 +506,15 @@
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "installment plans",
-    "synonyms": [
-      "payment plan",
-      "credit plan"
-    ],
     "no_antonym": true,
     "sub_theme": "payments",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:installment-plan:noun",
+    "unresolved_synonyms": [
+      "payment plan",
+      "credit plan"
+    ]
   },
   {
     "id": "en:insurance-policy:noun",
@@ -506,7 +534,7 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈʃʊə.rəns ˌpɒl.ə.si/",
     "transcription_variants": {
       "us": "/ɪnˈʃʊr.əns ˌpɑː.lə.si/"
@@ -514,14 +542,15 @@
     "emoji": "📄",
     "countability": "countable",
     "plural_form": "insurance policies",
-    "synonyms": [
-      "insurance contract",
-      "coverage policy"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:insurance-policy:noun",
+    "unresolved_synonyms": [
+      "insurance contract",
+      "coverage policy"
+    ]
   },
   {
     "id": "en:joint-account:noun",
@@ -541,19 +570,20 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dʒɔɪnt əˈkaʊnt/",
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "joint accounts",
-    "synonyms": [
-      "shared account",
-      "joint bank account"
-    ],
     "no_antonym": true,
     "sub_theme": "banking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:joint-account:noun",
+    "unresolved_synonyms": [
+      "shared account",
+      "joint bank account"
+    ]
   },
   {
     "id": "en:layaway:noun",
@@ -573,16 +603,18 @@
       }
     },
     "theme": "money",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈleɪ.ə.weɪ/",
     "emoji": "🛍️",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "finance",
+    "pos": "noun",
+    "sense_group": "en:layaway:noun",
+    "unresolved_synonyms": [
       "deposit reserve plan",
       "installment reserve"
-    ],
-    "no_antonym": true,
-    "sub_theme": "finance"
+    ]
   },
   {
     "id": "en:life-insurance:noun",
@@ -602,21 +634,22 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈlaɪf ɪnˌʃʊə.rəns/",
     "transcription_variants": {
       "us": "/ˈlaɪf ɪnˌʃʊr.əns/"
     },
     "emoji": "🛡️",
     "countability": "uncountable",
-    "synonyms": [
-      "life assurance",
-      "term life coverage"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:life-insurance:noun",
+    "unresolved_synonyms": [
+      "life assurance",
+      "term life coverage"
+    ]
   },
   {
     "id": "en:loan-application:noun",
@@ -636,7 +669,7 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ləʊn ˌæp.lɪˈkeɪ.ʃən/",
     "transcription_variants": {
       "us": "/loʊn ˌæp.ləˈkeɪ.ʃən/"
@@ -644,14 +677,15 @@
     "emoji": "📄",
     "countability": "countable",
     "plural_form": "loan applications",
-    "synonyms": [
-      "credit application",
-      "mortgage application"
-    ],
     "no_antonym": true,
     "sub_theme": "banking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:loan-application:noun",
+    "unresolved_synonyms": [
+      "credit application",
+      "mortgage application"
+    ]
   },
   {
     "id": "en:monthly-payment:noun",
@@ -671,19 +705,20 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmʌnθ.li ˈpeɪ.mənt/",
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "monthly payments",
-    "synonyms": [
-      "monthly installment",
-      "recurring payment"
-    ],
     "no_antonym": true,
     "sub_theme": "payments",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:monthly-payment:noun",
+    "unresolved_synonyms": [
+      "monthly installment",
+      "recurring payment"
+    ]
   },
   {
     "id": "en:tax-refund:noun",
@@ -703,19 +738,20 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tæks ˈriː.fʌnd/",
     "emoji": "💵",
     "countability": "countable",
     "plural_form": "tax refunds",
-    "synonyms": [
-      "tax rebate",
-      "tax reimbursement"
-    ],
     "no_antonym": true,
     "sub_theme": "banking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:tax-refund:noun",
+    "unresolved_synonyms": [
+      "tax rebate",
+      "tax reimbursement"
+    ]
   },
   {
     "id": "en:tax-return:noun",
@@ -736,7 +772,7 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tæks rɪˈtɜːn/",
     "transcription_variants": {
       "us": "/tæks rɪˈtɝːn/"
@@ -744,14 +780,15 @@
     "emoji": "📑",
     "countability": "countable",
     "plural_form": "tax returns",
-    "synonyms": [
-      "tax declaration",
-      "tax filing"
-    ],
     "no_antonym": true,
     "sub_theme": "banking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:tax-return:noun",
+    "unresolved_synonyms": [
+      "tax declaration",
+      "tax filing"
+    ]
   },
   {
     "id": "en:transaction:noun",
@@ -771,15 +808,11 @@
       }
     },
     "theme": "money",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/trænˈzæk.ʃən/",
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "transactions",
-    "synonyms": [
-      "financial transfer",
-      "payment deal"
-    ],
     "no_antonym": true,
     "sub_theme": "banking",
     "derivatives": [
@@ -791,6 +824,12 @@
         "term": "transactional",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:transaction:noun",
+    "unresolved_synonyms": [
+      "financial transfer",
+      "payment deal"
     ]
   },
   {
@@ -811,7 +850,7 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈwaɪər ˈtræn.sfɜːr/",
     "transcription_variants": {
       "us": "/ˈwaɪr ˈtræn.sfɝː/"
@@ -819,14 +858,15 @@
     "emoji": "💸",
     "countability": "countable",
     "plural_form": "wire transfers",
-    "synonyms": [
-      "electronic bank transfer",
-      "bank wire"
-    ],
     "no_antonym": true,
     "sub_theme": "banking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:wire-transfer:noun",
+    "unresolved_synonyms": [
+      "electronic bank transfer",
+      "bank wire"
+    ]
   },
   {
     "id": "en:capital-money:noun",
@@ -852,14 +892,9 @@
     "sub_theme": "finance",
     "transcription": "/ˈkæp.ɪ.təl/",
     "emoji": "💰",
-    "synonyms": [
-      "funds",
-      "finance",
-      "investment"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "capitalist",
@@ -870,8 +905,14 @@
         "form": "verb"
       }
     ],
-    "sense_group": "en:capital",
-    "sense_index": 2
+    "sense_group": "en:capital:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:finance:noun",
+      "en:investment:noun",
+      "en:fund:noun"
+    ]
   },
   {
     "id": "en:interest-money:noun",
@@ -897,13 +938,9 @@
     "sub_theme": "banking",
     "transcription": "/ˈɪn.trəst/",
     "emoji": "🏦",
-    "synonyms": [
-      "charge",
-      "return"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "interesting",
@@ -911,7 +948,7 @@
         "entry": "en:interesting:adjective"
       }
     ],
-    "sense_group": "en:interest",
+    "sense_group": "en:interest:noun",
     "sense_index": 2,
     "collocations": [
       "increased interest",
@@ -920,6 +957,13 @@
       "conflicting interests",
       "individual interests",
       "interested in"
+    ],
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "charge"
+    ],
+    "synonym_ids": [
+      "en:return:noun"
     ]
   },
   {
@@ -941,12 +985,14 @@
     },
     "theme": "money",
     "sub_theme": "banking",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/wɪðˈdrɔːəl/",
     "emoji": "💸",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "withdrawals"
+    "plural_form": "withdrawals",
+    "pos": "noun",
+    "sense_group": "en:withdrawal:noun"
   },
   {
     "id": "en:repay:verb",
@@ -967,7 +1013,7 @@
     },
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɹiˈpeɪ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -979,7 +1025,8 @@
     ],
     "related_forms": [
       "to repay"
-    ]
+    ],
+    "sense_group": "en:repay:verb"
   },
   {
     "id": "en:bill:verb",
@@ -1000,7 +1047,7 @@
     },
     "theme": "money",
     "sub_theme": "payments",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbɪʊ̯/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1013,7 +1060,8 @@
     ],
     "related_forms": [
       "to bill"
-    ]
+    ],
+    "sense_group": "en:bill:verb"
   },
   {
     "id": "en:finance:verb",
@@ -1034,7 +1082,7 @@
     },
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fɪˈnæns/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1046,7 +1094,8 @@
     ],
     "related_forms": [
       "to finance"
-    ]
+    ],
+    "sense_group": "en:finance:verb"
   },
   {
     "id": "en:fund:verb",
@@ -1067,7 +1116,7 @@
     },
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfʌnd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1079,7 +1128,8 @@
     ],
     "related_forms": [
       "to fund"
-    ]
+    ],
+    "sense_group": "en:fund:verb"
   },
   {
     "id": "en:tax:verb",
@@ -1100,7 +1150,7 @@
     },
     "theme": "money",
     "sub_theme": "payments",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/tæks/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1112,7 +1162,8 @@
     ],
     "related_forms": [
       "to tax"
-    ]
+    ],
+    "sense_group": "en:tax:verb"
   },
   {
     "id": "en:tip:verb",
@@ -1133,7 +1184,7 @@
     },
     "theme": "money",
     "sub_theme": "payments",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/təp/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1145,7 +1196,8 @@
     ],
     "related_forms": [
       "to tip"
-    ]
+    ],
+    "sense_group": "en:tip:verb"
   },
   {
     "id": "en:for-free:phrase",
@@ -1156,7 +1208,7 @@
     "domain": "general",
     "theme": "money",
     "sub_theme": "payments",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fɔː friː/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1172,7 +1224,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "en:for-free:adverb"
   },
   {
     "id": "en:cashpoint:noun",
@@ -1182,7 +1235,7 @@
     "level": "B1",
     "domain": "general, travel",
     "theme": "money",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæʃ.pɔɪnt/",
     "emoji": "🏧",
     "no_antonym": true,
@@ -1200,7 +1253,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:cashpoint:noun"
   },
   {
     "id": "en:pocket-money:noun",
@@ -1210,7 +1265,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "money",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɒk.ɪt ˌmʌn.i/",
     "emoji": "💰",
     "no_antonym": true,
@@ -1226,6 +1281,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:pocket-money:noun"
   }
 ]

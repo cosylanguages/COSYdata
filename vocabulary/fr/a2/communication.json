@@ -19,7 +19,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📧",
     "no_antonym": true,
     "countability": "countable",
@@ -35,7 +35,9 @@
     ],
     "regional_notes": {
       "QC": "Au Québec, le mot courant est « courriel »."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:e-mail:noun"
   },
   {
     "id": "fr:telephone-portable:noun",
@@ -57,7 +59,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📱",
     "no_antonym": true,
     "countability": "countable",
@@ -75,7 +77,8 @@
       "fr:cellulaire:noun"
     ],
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:téléphone-portable:noun"
   },
   {
     "id": "fr:message:noun",
@@ -97,7 +100,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "countability": "countable",
@@ -106,7 +109,9 @@
     "plural_form": "messages",
     "related_forms": [
       "COSYtools:fr-genre:message"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:message:noun"
   },
   {
     "id": "fr:envoyer:verb",
@@ -128,17 +133,19 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📤",
-    "antonyms": [
-      "recevoir"
-    ],
     "related_forms": [
       "COSYtools:fr-conjugeur:envoyer"
     ],
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "fr:envoyer:verb",
+    "antonym_ids": [
+      "fr:recevoir:verb"
     ]
   },
   {
@@ -161,7 +168,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌐",
     "no_antonym": true,
     "countability": "countable",
@@ -169,7 +176,8 @@
     "gender": "masculine",
     "plural_form": "réseaux sociaux",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:réseau-social:noun"
   },
   {
     "id": "fr:expliquer:verb",
@@ -191,7 +199,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗣️",
     "no_antonym": true,
     "related_forms": [
@@ -201,7 +209,9 @@
     "valency": [
       "sth to sb",
       "that-clause"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:expliquer:verb"
   },
   {
     "id": "fr:decrire:verb",
@@ -223,7 +233,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "📝",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -232,7 +242,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:décrire"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:décrire:verb"
   },
   {
     "id": "fr:comparer:verb",
@@ -254,7 +266,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⚖️",
     "no_antonym": true,
     "related_forms": [
@@ -263,7 +275,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:comparer:verb"
   },
   {
     "id": "fr:promettre:verb",
@@ -285,7 +299,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🤝",
     "no_antonym": true,
     "transitivity": "ditransitive",
@@ -295,7 +309,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:promettre"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:promettre:verb"
   },
   {
     "id": "fr:rencontrer:verb",
@@ -317,7 +333,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🤝",
     "no_antonym": true,
     "related_forms": [
@@ -326,7 +342,9 @@
     "transitivity": "transitive",
     "valency": [
       "sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:rencontrer:verb"
   },
   {
     "id": "fr:presenter:verb",
@@ -348,7 +366,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗣️",
     "no_antonym": true,
     "related_forms": [
@@ -357,7 +375,9 @@
     "transitivity": "ditransitive",
     "valency": [
       "sb sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:présenter:verb"
   },
   {
     "id": "fr:croire:verb",
@@ -379,11 +399,8 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🤝",
-    "antonyms": [
-      "douter"
-    ],
     "related_forms": [
       "COSYtools:fr-conjugeur:croire"
     ],
@@ -391,6 +408,11 @@
     "valency": [
       "sth",
       "that-clause"
+    ],
+    "pos": "verb",
+    "sense_group": "fr:croire:verb",
+    "antonym_ids": [
+      "fr:douter:verb"
     ]
   },
   {
@@ -413,15 +435,17 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🤔",
-    "antonyms": [
-      "croire"
-    ],
     "related_forms": [
       "COSYtools:fr-conjugeur:douter"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "fr:douter:verb",
+    "antonym_ids": [
+      "fr:croire:verb"
+    ]
   },
   {
     "id": "fr:se-plaindre:verb",
@@ -443,7 +467,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗣️",
     "no_antonym": true,
     "related_forms": [
@@ -451,7 +475,8 @@
     ],
     "pos": "verb",
     "transitivity": "intransitive",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:se-plaindre:verb"
   },
   {
     "id": "fr:s-excuser:verb",
@@ -473,13 +498,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🙏",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:fr-conjugeur:s'excuser"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "fr:sexcuser:verb"
   },
   {
     "id": "fr:remercier:verb",
@@ -501,7 +528,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🙏",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -510,7 +537,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:remercier"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:remercier:verb"
   },
   {
     "id": "fr:feliciter:verb",
@@ -532,7 +561,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🎉",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -541,7 +570,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:féliciter"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:féliciter:verb"
   },
   {
     "id": "fr:saluer:verb",
@@ -563,7 +594,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "👋",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -572,7 +603,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:saluer"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:saluer:verb"
   },
   {
     "id": "fr:salut:noun",
@@ -593,7 +626,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sa.ly/",
     "no_emoji": true,
     "no_antonym": true,
@@ -602,7 +635,9 @@
     "article": "le",
     "plural_form": "saluts",
     "sense": "salute",
-    "sense_label": "salutation"
+    "sense_label": "salutation",
+    "pos": "noun",
+    "sense_group": "fr:salut:noun"
   },
   {
     "id": "fr:internet:noun",
@@ -634,7 +669,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🌐",
     "no_antonym": true,
     "countability": "uncountable",
@@ -642,7 +677,9 @@
     "gender": "masculine",
     "related_forms": [
       "COSYtools:fr-genre:internet"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:internet:noun"
   },
   {
     "id": "fr:site-web:noun",
@@ -674,7 +711,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌐",
     "no_antonym": true,
     "countability": "countable",
@@ -682,7 +719,8 @@
     "gender": "masculine",
     "plural_form": "sites web",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:site-web:noun"
   },
   {
     "id": "fr:mot-de-passe:noun",
@@ -714,7 +752,7 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Cybersécurité",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🔑",
     "no_antonym": true,
     "countability": "countable",
@@ -722,7 +760,8 @@
     "gender": "masculine",
     "plural_form": "mots de passe",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:mot-de-passe:noun"
   },
   {
     "id": "fr:ecran:noun",
@@ -744,7 +783,7 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Technologies de communication",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🖥️",
     "no_antonym": true,
     "countability": "countable",
@@ -753,7 +792,9 @@
     "plural_form": "écrans",
     "related_forms": [
       "COSYtools:fr-genre:écran"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:écran:noun"
   },
   {
     "id": "fr:batterie:noun",
@@ -775,13 +816,15 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Technologies de communication",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🔋",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
-    "plural_form": "batteries"
+    "plural_form": "batteries",
+    "pos": "noun",
+    "sense_group": "fr:batterie:noun"
   },
   {
     "id": "fr:charger:verb",
@@ -803,7 +846,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🔌",
     "no_antonym": true,
     "related_forms": [
@@ -812,7 +855,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:charger:verb"
   },
   {
     "id": "fr:application:noun",
@@ -834,13 +879,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📲",
     "no_antonym": true,
     "countability": "countable",
     "article": "l'",
     "gender": "feminine",
-    "plural_form": "applications"
+    "plural_form": "applications",
+    "pos": "noun",
+    "sense_group": "fr:application:noun"
   },
   {
     "id": "fr:video:noun",
@@ -862,13 +909,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📹",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
-    "plural_form": "vidéos"
+    "plural_form": "vidéos",
+    "pos": "noun",
+    "sense_group": "fr:vidéo:noun"
   },
   {
     "id": "fr:appareil-photo:noun",
@@ -890,7 +939,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📷",
     "no_antonym": true,
     "countability": "countable",
@@ -898,7 +947,8 @@
     "gender": "masculine",
     "plural_form": "appareils photo",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:appareil-photo:noun"
   },
   {
     "id": "fr:telecharger:verb",
@@ -920,7 +970,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "📥",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -929,7 +979,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:télécharger"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:télécharger:verb"
   },
   {
     "id": "fr:imprimer:verb",
@@ -951,7 +1003,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🖨️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -960,7 +1012,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:imprimer"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:imprimer:verb"
   },
   {
     "id": "fr:fichier:noun",
@@ -982,13 +1036,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📁",
     "no_antonym": true,
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
-    "plural_form": "fichiers"
+    "plural_form": "fichiers",
+    "pos": "noun",
+    "sense_group": "fr:fichier:noun"
   },
   {
     "id": "fr:allumer:verb",
@@ -1018,17 +1074,19 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💡",
-    "antonyms": [
-      "éteindre"
-    ],
     "related_forms": [
       "COSYtools:fr-conjugeur:allumer"
     ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "fr:allumer:verb",
+    "antonym_ids": [
+      "fr:eteindre:verb"
     ]
   },
   {
@@ -1051,17 +1109,19 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🔌",
-    "antonyms": [
-      "allumer"
-    ],
     "related_forms": [
       "COSYtools:fr-conjugeur:éteindre"
     ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "fr:éteindre:verb",
+    "antonym_ids": [
+      "fr:allumer:verb"
     ]
   },
   {
@@ -1090,14 +1150,16 @@
     "no_antonym": true,
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:contacter"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:contacter:verb"
   },
   {
     "id": "fr:se-deconnecter:verb",
@@ -1125,13 +1187,14 @@
     "no_antonym": true,
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
     "related_forms": [
       "COSYtools:fr-conjugeur:se déconnecter"
-    ]
+    ],
+    "sense_group": "fr:se-déconnecter:verb"
   },
   {
     "id": "fr:coup-de-fil:idiom",
@@ -1152,13 +1215,14 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ku d‿fil/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "noun",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:coup-de-fil:noun"
   },
   {
     "id": "fr:mot-a-mot:idiom",
@@ -1179,13 +1243,14 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/mo.t‿a mo/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:mot-à-mot:adverb"
   },
   {
     "id": "fr:coup-de-main:idiom",
@@ -1206,13 +1271,14 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ku d(ə) mɛ̃/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "noun",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:coup-de-main:noun"
   },
   {
     "id": "fr:a-peu-pres:idiom",
@@ -1233,13 +1299,14 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a pø pʁɛ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:à-peu-près:adverb"
   },
   {
     "id": "fr:jeter-un-coup-d-oeil:idiom",
@@ -1260,14 +1327,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ʒə.te œ̃ ku d‿œj/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:jeter-un-coup-dœil:verb"
   },
   {
     "id": "fr:rendre-service:idiom",
@@ -1288,14 +1356,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ʁɑ̃.dʁə sɛʁ.vis/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:rendre-service:verb"
   },
   {
     "id": "fr:perdre-son-temps:idiom",
@@ -1316,14 +1385,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pɛʁ.dʁə sɔ̃ tɑ̃/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:perdre-son-temps:verb"
   },
   {
     "id": "fr:avoir-du-mal-a:idiom",
@@ -1344,14 +1414,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a.vwaʁ dy mal a/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:avoir-du-mal-à:verb"
   },
   {
     "id": "fr:s-en-aller:idiom",
@@ -1372,14 +1443,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/s‿ɑ̃.n‿a.le/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:sen-aller:verb"
   },
   {
     "id": "fr:se-rendre-compte:idiom",
@@ -1400,14 +1472,16 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/sə ʁɑ̃.dʁə kɔ̃t/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-rendre-compte:verb",
+    "sense_index": 1
   },
   {
     "id": "fr:en-avoir-marre-de:idiom",
@@ -1428,14 +1502,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
     "register": "neutral",
-    "transcription": "/ɑ̃.n‿a.vwaʁ maʁ də/"
+    "transcription": "/ɑ̃.n‿a.vwaʁ maʁ də/",
+    "sense_group": "fr:en-avoir-marre-de:verb"
   },
   {
     "id": "fr:en-avoir-assez:idiom",
@@ -1456,14 +1531,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɑ̃.n‿a.vwaʁ.a.se/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:en-avoir-assez:verb"
   },
   {
     "id": "fr:mettre-la-table:idiom",
@@ -1484,14 +1560,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/mɛtʁ la tabl/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:mettre-la-table:verb"
   },
   {
     "id": "fr:debarrasser-la-table:idiom",
@@ -1512,14 +1589,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/de.ba.ʁa.se la tabl/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:débarrasser-la-table:verb"
   },
   {
     "id": "fr:pas-mal-de:idiom",
@@ -1549,7 +1627,8 @@
     "register": "neutral",
     "morphology": {
       "determiner_type": "quantifier"
-    }
+    },
+    "sense_group": "fr:pas-mal-de:determiner"
   },
   {
     "id": "fr:n-importe-quoi:idiom",
@@ -1570,13 +1649,14 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/n‿ɛ̃.pɔʁ.tə kwa/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "pronoun",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:nimporte-quoi:pronoun"
   },
   {
     "id": "fr:n-importe-quand:idiom",
@@ -1597,13 +1677,14 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/nɛ̃.pɔʁ.tə.kɑ̃/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:nimporte-quand:adverb"
   },
   {
     "id": "fr:n-importe-ou:idiom",
@@ -1624,13 +1705,14 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/nɛ̃.pɔʁ.t‿u/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:nimporte-où:adverb"
   },
   {
     "id": "fr:n-importe-qui:idiom",
@@ -1651,13 +1733,14 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/n‿ɛ̃.pɔʁt ki/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "pronoun",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:nimporte-qui:pronoun"
   },
   {
     "id": "fr:prendre-des-notes:idiom",
@@ -1678,14 +1761,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pʁɑ̃dʁ de nɔt/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:prendre-des-notes:verb"
   },
   {
     "id": "fr:se-poser-des-questions:idiom",
@@ -1706,14 +1790,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sə po.ze de kɛs.tjɔ̃/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-poser-des-questions:verb"
   },
   {
     "id": "fr:tomber-bien:idiom",
@@ -1734,14 +1819,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/tɔ̃.be bjɛ̃/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:tomber-bien:verb"
   },
   {
     "id": "fr:tomber-mal:idiom",
@@ -1762,14 +1848,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/tɔ̃.be mal/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:tomber-mal:verb"
   },
   {
     "id": "fr:avoir-l-habitude-de:idiom",
@@ -1790,14 +1877,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a.vwaʁ l‿a.bi.tyd də/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:avoir-lhabitude-de:verb"
   },
   {
     "id": "fr:se-mettre-a:idiom",
@@ -1818,14 +1906,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/sə mɛtʁ a/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-mettre-à:verb"
   },
   {
     "id": "fr:arriver-a:idiom",
@@ -1846,14 +1935,16 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a.ʁi.ve a/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:arriver-à:verb",
+    "sense_index": 2
   },
   {
     "id": "fr:finir-par:idiom",
@@ -1874,14 +1965,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fi.niʁ paʁ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:finir-par:verb"
   },
   {
     "id": "fr:s-occuper-de:idiom",
@@ -1902,14 +1994,16 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/s‿ɔ.ky.pe də/",
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
     "register": "neutral",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "fr:soccuper-de:verb",
+    "sense_index": 2
   },
   {
     "id": "fr:se-souvenir-de:idiom",
@@ -1930,7 +2024,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transcription": "/sə su.v(ə).niʁ də/",
     "emoji": "💬",
     "no_antonym": true,
@@ -1940,7 +2034,8 @@
     "register": "neutral",
     "related_forms": [
       "COSYtools:fr-conjugeur:se souvenir"
-    ]
+    ],
+    "sense_group": "fr:se-souvenir-de:verb"
   },
   {
     "id": "fr:s-interesser-a:idiom",
@@ -1961,14 +2056,16 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sɛ̃.te.ʁe.se a/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:sintéresser-à:verb",
+    "sense_index": 1
   },
   {
     "id": "fr:profiter-de:idiom",
@@ -1989,14 +2086,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pʁɔ.fi.te də/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:profiter-de:verb"
   },
   {
     "id": "fr:se-tromper:idiom",
@@ -2017,14 +2115,16 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sə tʁɔ̃.pe/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-tromper:verb",
+    "sense_index": 2
   },
   {
     "id": "fr:se-debrouiller:idiom",
@@ -2045,14 +2145,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sə de.bʁu.je/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-débrouiller:verb"
   },
   {
     "id": "fr:se-passer-de:idiom",
@@ -2073,14 +2174,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sə pa.se də/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-passer-de:verb"
   },
   {
     "id": "fr:prendre-soin-de:idiom",
@@ -2101,14 +2203,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pʁɑ̃.dʁə swɛ̃ də/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:prendre-soin-de:verb"
   },
   {
     "id": "fr:faire-un-effort:idiom",
@@ -2129,14 +2232,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ œ̃ e.fɔʁ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-un-effort:verb"
   },
   {
     "id": "fr:faire-de-son-mieux:idiom",
@@ -2157,14 +2261,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ də sɔ̃ mjø/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-de-son-mieux:verb"
   },
   {
     "id": "fr:dire-du-bien-de:idiom",
@@ -2185,14 +2290,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/diʁ dy bjɛ̃ də/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:dire-du-bien-de:verb"
   },
   {
     "id": "fr:dire-du-mal-de:idiom",
@@ -2213,14 +2319,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/diʁ dy mal də/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:dire-du-mal-de:verb"
   },
   {
     "id": "fr:se-mettre-en-colere:idiom",
@@ -2241,14 +2348,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sə mɛ.tʁ‿ɑ̃ kɔ.lɛʁ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-mettre-en-colère:verb"
   },
   {
     "id": "fr:se-sentir-a-l-aise:idiom",
@@ -2269,14 +2377,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/sə sɑ̃.tiʁ a l‿ɛz/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-sentir-à-laise:verb"
   },
   {
     "id": "fr:se-sentir-mal-a-l-aise:idiom",
@@ -2297,14 +2406,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/sə sɑ̃.tiʁ mal a l‿ɛz/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-sentir-mal-à-laise:verb"
   },
   {
     "id": "fr:faire-un-choix:idiom",
@@ -2325,14 +2435,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ œ̃ ʃwa/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-un-choix:verb"
   },
   {
     "id": "fr:faire-rire:idiom",
@@ -2353,14 +2464,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ ʁiʁ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-rire:verb"
   },
   {
     "id": "fr:faire-une-pause:idiom",
@@ -2381,14 +2493,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɛ.ʁ‿yn poz/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-une-pause:verb"
   },
   {
     "id": "fr:avoir-l-impression:idiom",
@@ -2409,14 +2522,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a.vwaʁ l‿ɛ̃.pʁɛ.sjɔ̃/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:avoir-limpression:verb"
   },
   {
     "id": "fr:mettre-au-courant:idiom",
@@ -2437,7 +2551,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/mɛ.tʁ‿o ku.ʁɑ̃/",
     "emoji": "💬",
     "no_antonym": true,
@@ -2447,7 +2561,8 @@
     "register": "neutral",
     "valency": [
       "sb"
-    ]
+    ],
+    "sense_group": "fr:mettre-au-courant:verb"
   },
   {
     "id": "fr:donner-son-avis:idiom",
@@ -2468,14 +2583,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/dɔ.ne sɔ̃ a.vi/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:donner-son-avis:verb"
   },
   {
     "id": "fr:changer-d-avis:idiom",
@@ -2496,14 +2612,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ʃɑ̃.ʒe d‿a.vi/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:changer-davis:verb"
   },
   {
     "id": "fr:faire-une-promenade:idiom",
@@ -2524,14 +2641,15 @@
     },
     "theme": "Activités",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ yn pʁɔm.nad/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-une-promenade:verb"
   },
   {
     "id": "fr:faire-un-voyage:idiom",
@@ -2552,14 +2670,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ œ̃ vwa.jaʒ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-un-voyage:verb"
   },
   {
     "id": "fr:prendre-un-verre:idiom",
@@ -2580,14 +2699,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pʁɑ̃.dʁ‿œ̃ vɛʁ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:prendre-un-verre:verb"
   },
   {
     "id": "fr:prendre-l-air:idiom",
@@ -2608,14 +2728,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/pʁɑ̃dʁ l‿ɛʁ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:prendre-lair:verb"
   },
   {
     "id": "fr:mettre-de-cote:idiom",
@@ -2636,14 +2757,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/mɛtʁ də ko.te/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:mettre-de-côté:verb"
   },
   {
     "id": "fr:faire-plaisir:idiom",
@@ -2664,14 +2786,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ plɛ.ziʁ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-plaisir:verb"
   },
   {
     "id": "fr:faire-peur:idiom",
@@ -2692,14 +2815,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ pœʁ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-peur:verb"
   },
   {
     "id": "fr:faire-confiance:idiom",
@@ -2720,14 +2844,16 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ kɔ̃.fjɑ̃s/",
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
     "register": "neutral",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "fr:faire-confiance:verb",
+    "sense_index": 1
   },
   {
     "id": "fr:se-depecher:idiom",
@@ -2748,14 +2874,16 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sə de.pe.ʃe/",
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
     "register": "neutral",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "fr:se-dépêcher:verb",
+    "sense_index": 1
   },
   {
     "id": "fr:s-habituer-a:idiom",
@@ -2776,14 +2904,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/s‿a.bi.tɥe a/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:shabituer-à:verb"
   },
   {
     "id": "fr:s-inquieter-de:idiom",
@@ -2804,14 +2933,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/s‿ɛ̃.kje.te də/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:sinquiéter-de:verb"
   },
   {
     "id": "fr:se-rejouir-de:idiom",
@@ -2832,14 +2962,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/sə ʁe.ʒwiʁ də/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-réjouir-de:verb"
   },
   {
     "id": "fr:s-excuser-de:idiom",
@@ -2860,14 +2991,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/s‿ɛks.ky.ze də/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:sexcuser-de:verb"
   },
   {
     "id": "fr:se-moquer-de:idiom",
@@ -2888,14 +3020,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
     "register": "neutral",
-    "transcription": "/sə mɔ.ke də/"
+    "transcription": "/sə mɔ.ke də/",
+    "sense_group": "fr:se-moquer-de:verb"
   },
   {
     "id": "fr:se-plaindre-de:idiom",
@@ -2916,14 +3049,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
     "register": "neutral",
-    "transcription": "/sə plɛ̃dʁ də/"
+    "transcription": "/sə plɛ̃dʁ də/",
+    "sense_group": "fr:se-plaindre-de:verb"
   },
   {
     "id": "fr:s-etonner-de:idiom",
@@ -2944,14 +3078,16 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/s‿e.tɔ.ne də/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:sétonner-de:verb",
+    "sense_index": 1
   },
   {
     "id": "fr:s-attendre-a:idiom",
@@ -2972,14 +3108,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/s‿a.tɑ̃dʁ a/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:sattendre-à:verb"
   },
   {
     "id": "fr:se-decider-a:idiom",
@@ -3000,14 +3137,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/sə de.si.de a/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-décider-à:verb"
   },
   {
     "id": "fr:s-adapter-a:idiom",
@@ -3028,14 +3166,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/s‿a.dap.te a/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:sadapter-à:verb"
   },
   {
     "id": "fr:se-concentrer-sur:idiom",
@@ -3056,14 +3195,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
     "register": "neutral",
-    "transcription": "/sə kɔ̃.sɑ̃.tʁe syʁ/"
+    "transcription": "/sə kɔ̃.sɑ̃.tʁe syʁ/",
+    "sense_group": "fr:se-concentrer-sur:verb"
   },
   {
     "id": "fr:se-reposer:idiom",
@@ -3084,14 +3224,16 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sə ʁə.po.ze/",
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
     "register": "neutral",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "fr:se-reposer:verb",
+    "sense_index": 1
   },
   {
     "id": "fr:prendre-la-fuite:idiom",
@@ -3112,14 +3254,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pʁɑ̃.dʁə la fɥit/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:prendre-la-fuite:verb"
   },
   {
     "id": "fr:donner-un-coup-de-peigne:idiom",
@@ -3140,14 +3283,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/dɔ.ne œ̃ ku də pɛɲ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:donner-un-coup-de-peigne:verb"
   },
   {
     "id": "fr:passer-un-coup-de-balai:idiom",
@@ -3168,14 +3312,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pa.se œ̃ ku də ba.lɛ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:passer-un-coup-de-balai:verb"
   },
   {
     "id": "fr:faire-de-la-peine:idiom",
@@ -3196,14 +3341,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ də la pɛn/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-de-la-peine:verb"
   },
   {
     "id": "fr:prendre-des-risques:idiom",
@@ -3224,14 +3370,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pʁɑ̃dʁ de ʁisk/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:prendre-des-risques:verb"
   },
   {
     "id": "fr:s-en-sortir:idiom",
@@ -3252,14 +3399,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/s‿ɑ̃ sɔʁ.tiʁ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:sen-sortir:verb"
   },
   {
     "id": "fr:travailler-dur:idiom",
@@ -3280,14 +3428,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/tʁa.va.je dyʁ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:travailler-dur:verb"
   },
   {
     "id": "fr:faire-une-erreur:idiom",
@@ -3308,14 +3457,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ yn e.ʁœʁ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-une-erreur:verb"
   },
   {
     "id": "fr:prendre-du-poids:idiom",
@@ -3336,14 +3486,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pʁɑ̃dʁ dy pwa/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:prendre-du-poids:verb"
   },
   {
     "id": "fr:perdre-du-poids:idiom",
@@ -3364,14 +3515,16 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/pɛʁdʁ dy pwa/",
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
     "register": "neutral",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "fr:perdre-du-poids:verb",
+    "sense_index": 2
   },
   {
     "id": "fr:faire-un-compliment:idiom",
@@ -3392,14 +3545,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ œ̃ kɔ̃.pli.mɑ̃/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-un-compliment:verb"
   },
   {
     "id": "fr:tourner-en-rond:idiom",
@@ -3420,14 +3574,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/tuʁ.ne ɑ̃ ʁɔ̃/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:tourner-en-rond:verb"
   },
   {
     "id": "fr:perdre-la-memoire:idiom",
@@ -3448,14 +3603,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pɛʁdʁ la me.mwaʁ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:perdre-la-mémoire:verb"
   },
   {
     "id": "fr:reprendre-son-souffle:idiom",
@@ -3476,14 +3632,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ʁə.pʁɑ̃dʁ sɔ̃ sufl/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:reprendre-son-souffle:verb"
   },
   {
     "id": "fr:se-serrer-la-main:idiom",
@@ -3504,14 +3661,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sə se.ʁe la mɛ̃/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-serrer-la-main:verb"
   },
   {
     "id": "fr:faire-de-la-pub:idiom",
@@ -3532,14 +3690,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ də la pyb/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:faire-de-la-pub:verb"
   },
   {
     "id": "fr:avoir-le-vertige:idiom",
@@ -3560,14 +3719,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/a.vwaʁ lə vɛʁ.tiʒ/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:avoir-le-vertige:verb"
   },
   {
     "id": "fr:se-faire-des-amis:idiom",
@@ -3588,14 +3748,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sə fɛʁ de.z‿a.mi/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:se-faire-des-amis:verb"
   },
   {
     "id": "fr:prendre-un-rendez-vous:idiom",
@@ -3616,14 +3777,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pʁɑ̃dʁ œ̃ ʁɑ̃.de.vu/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:prendre-un-rendez-vous:verb"
   },
   {
     "id": "fr:celebrer:verb",
@@ -3645,7 +3807,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🎉",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3654,7 +3816,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:célébrer"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:célébrer:verb"
   },
   {
     "id": "fr:bien-sur:phrase",
@@ -3676,12 +3840,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👍",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:bien-sûr:interjection"
   },
   {
     "id": "fr:au-fait:phrase",
@@ -3703,11 +3868,12 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:au-fait:adverb"
   },
   {
     "id": "fr:par-exemple:phrase",
@@ -3729,11 +3895,12 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💡",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:par-exemple:adverb"
   },
   {
     "id": "fr:en-fait:phrase",
@@ -3755,11 +3922,12 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💡",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:en-fait:adverb"
   },
   {
     "id": "fr:au-moins:phrase",
@@ -3781,11 +3949,12 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📊",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:au-moins:adverb"
   },
   {
     "id": "fr:en-general:phrase",
@@ -3807,11 +3976,12 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌐",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:en-général:adverb"
   },
   {
     "id": "fr:pas-de-probleme:phrase",
@@ -3833,12 +4003,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👌",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "fr:pas-de-problème:interjection"
   },
   {
     "id": "fr:ca-ne-fait-rien:phrase",
@@ -3860,11 +4031,12 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🤷",
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:ça-ne-fait-rien:sentence"
   },
   {
     "id": "fr:bonne-chance:phrase",
@@ -3886,12 +4058,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍀",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:bonne-chance:interjection"
   },
   {
     "id": "fr:felicitations:interjection",
@@ -3914,12 +4087,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🎉",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:félicitations:interjection"
   },
   {
     "id": "fr:prends-soin-de-toi:phrase",
@@ -3941,12 +4115,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "❤️",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "fr:prends-soin-de-toi:interjection"
   },
   {
     "id": "fr:a-bientot:phrase",
@@ -3968,12 +4143,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👋",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:à-bientôt:interjection"
   },
   {
     "id": "fr:bonne-journee:phrase",
@@ -3995,12 +4171,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "☀️",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:bonne-journée:interjection"
   },
   {
     "id": "fr:qu-est-ce-qui-ne-va-pas:phrase",
@@ -4022,11 +4199,12 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:quest-ce-qui-ne-va-pas:sentence"
   },
   {
     "id": "fr:pas-de-souci:phrase",
@@ -4048,12 +4226,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😌",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "fr:pas-de-souci:interjection"
   },
   {
     "id": "fr:artiste:noun",
@@ -4082,7 +4261,9 @@
     "theme": "Arts & Culture",
     "sub_theme": "Général",
     "gender": "masculine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:artiste:noun"
   },
   {
     "id": "fr:chef:noun",
@@ -4111,7 +4292,9 @@
     "theme": "Communication",
     "sub_theme": "Salutations",
     "gender": "masculine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:chef:noun"
   },
   {
     "id": "fr:infirmier:noun",
@@ -4150,10 +4333,12 @@
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
     "gender": "masculine",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:fr-genre:infirmier"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:infirmier:noun"
   },
   {
     "id": "fr:crepe:noun",
@@ -4182,7 +4367,9 @@
     "theme": "Communication",
     "sub_theme": "Salutations",
     "gender": "feminine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:crêpe:noun"
   },
   {
     "id": "fr:fondue:noun",
@@ -4211,7 +4398,9 @@
     "theme": "Communication",
     "sub_theme": "Salutations",
     "gender": "feminine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:fondue:noun"
   },
   {
     "id": "fr:tigre:noun",
@@ -4240,7 +4429,9 @@
     "theme": "Animaux",
     "sub_theme": "Général",
     "gender": "masculine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:tigre:noun"
   },
   {
     "id": "fr:cuisine-locale:noun",
@@ -4268,9 +4459,10 @@
     "theme": "Communication",
     "sub_theme": "Salutations",
     "gender": "feminine",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:cuisine-locale:noun"
   },
   {
     "id": "fr:pret-hypothecaire:noun",
@@ -4299,9 +4491,10 @@
     "theme": "Affaires & Commerce",
     "sub_theme": "Général",
     "gender": "masculine",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:prêt-hypothécaire:noun"
   },
   {
     "id": "fr:facture:noun",
@@ -4330,7 +4523,9 @@
     "theme": "Affaires & Commerce",
     "sub_theme": "Général",
     "gender": "feminine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:facture:noun"
   },
   {
     "id": "fr:dette:noun",
@@ -4359,7 +4554,9 @@
     "theme": "Affaires & Commerce",
     "sub_theme": "Général",
     "gender": "feminine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:dette:noun"
   },
   {
     "id": "fr:compte:noun",
@@ -4388,10 +4585,12 @@
     "theme": "Argent & Finance",
     "sub_theme": "Banque",
     "gender": "masculine",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:fr-genre:compte"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:compte:noun"
   },
   {
     "id": "fr:budget:noun",
@@ -4420,7 +4619,9 @@
     "theme": "Affaires & Commerce",
     "sub_theme": "Général",
     "gender": "masculine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:budget:noun"
   },
   {
     "id": "fr:vitamine:noun",
@@ -4449,7 +4650,9 @@
     "theme": "Communication",
     "sub_theme": "Salutations",
     "gender": "feminine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:vitamine:noun"
   },
   {
     "id": "fr:soutien:noun",
@@ -4478,7 +4681,9 @@
     "theme": "Communication",
     "sub_theme": "Salutations",
     "gender": "masculine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:soutien:noun"
   },
   {
     "id": "fr:confiance:noun",
@@ -4513,11 +4718,13 @@
     "no_antonym": true,
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "feminine",
     "related_forms": [
       "COSYtools:fr-genre:confiance"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:confiance:noun"
   },
   {
     "id": "fr:compromis:noun",
@@ -4546,7 +4753,9 @@
     "theme": "Communication",
     "sub_theme": "Salutations",
     "gender": "masculine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:compromis:noun"
   },
   {
     "id": "fr:communaute:noun",
@@ -4582,8 +4791,10 @@
     "no_antonym": true,
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
-    "gender": "feminine"
+    "updated": "2026-12-11",
+    "gender": "feminine",
+    "pos": "noun",
+    "sense_group": "fr:communauté:noun"
   },
   {
     "id": "fr:contact:noun",
@@ -4605,13 +4816,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "gender": "masculine",
     "article": "le",
     "countability": "countable",
     "plural_form": "contacts",
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "fr:contact:noun"
   },
   {
     "id": "fr:conseil:noun",
@@ -4634,7 +4847,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "le",
@@ -4647,7 +4860,9 @@
     "plural_form": "conseils",
     "related_forms": [
       "COSYtools:fr-genre:conseil"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:conseil:noun"
   },
   {
     "id": "fr:cellulaire:noun",
@@ -4670,7 +4885,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "le",
@@ -4685,7 +4900,9 @@
     ],
     "regional_notes": {
       "FR": "En France, le mot courant est « téléphone portable »."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:cellulaire:noun"
   },
   {
     "id": "fr:ouf:interjection",
@@ -4712,8 +4929,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-07",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "fr:ouf:interjection"
   },
   {
     "id": "fr:zut:interjection",
@@ -4740,8 +4958,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-07",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "fr:zut:interjection"
   },
   {
     "id": "fr:chut:interjection",
@@ -4768,8 +4987,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-07",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "fr:chut:interjection"
   },
   {
     "id": "fr:allons-y:phrase",
@@ -4799,7 +5019,8 @@
       "spoken",
       "suggestion"
     ],
-    "updated": "2026-12-11"
+    "updated": "2026-12-11",
+    "sense_group": "fr:allons-y:verb"
   },
   {
     "id": "fr:il-pleut-des-cordes:idiom",
@@ -4809,7 +5030,7 @@
     "language": "fr",
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général, Oral",
@@ -4826,7 +5047,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:il-pleut-des-cordes:sentence"
   },
   {
     "id": "fr:en-un-clin-d-oeil:idiom",
@@ -4836,7 +5058,7 @@
     "language": "fr",
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général, Oral",
@@ -4853,7 +5075,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:en-un-clin-dœil:adverb"
   },
   {
     "id": "fr:avoir-un-chat-dans-la-gorge:idiom",
@@ -4863,7 +5086,7 @@
     "language": "fr",
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général, Oral",
@@ -4881,7 +5104,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:avoir-un-chat-dans-la-gorge:verb"
   },
   {
     "id": "fr:quand-les-poules-auront-des-dents:idiom",
@@ -4891,7 +5115,7 @@
     "language": "fr",
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général, Oral",
@@ -4908,7 +5132,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:quand-les-poules-auront-des-dents:sentence"
   },
   {
     "id": "fr:il-n-y-a-pas-un-chat:idiom",
@@ -4918,7 +5143,7 @@
     "language": "fr",
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général, Oral",
@@ -4935,7 +5160,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:il-ny-a-pas-un-chat:sentence"
   },
   {
     "id": "fr:ca-marche:phrase",
@@ -4946,7 +5172,7 @@
     "transcription": "/sa maʁʃ/",
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général",
@@ -4963,7 +5189,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:ça-marche:interjection"
   },
   {
     "id": "fr:ca-roule:phrase",
@@ -4974,7 +5201,7 @@
     "transcription": "/sa ʁul/",
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général, Oral",
@@ -4991,7 +5218,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:ça-roule:interjection"
   },
   {
     "id": "fr:c-est-dommage:phrase",
@@ -5002,7 +5230,7 @@
     "transcription": "/sɛ dɔ.maʒ/",
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général",
@@ -5019,7 +5247,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:cest-dommage:sentence"
   },
   {
     "id": "fr:tant-pis:phrase",
@@ -5030,7 +5259,7 @@
     "transcription": "/tɑ̃ pi/",
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général",
@@ -5047,7 +5276,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:tant-pis:interjection"
   },
   {
     "id": "fr:tant-mieux:phrase",
@@ -5058,7 +5288,7 @@
     "transcription": "/tɑ̃ mjø/",
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général",
@@ -5075,7 +5305,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:tant-mieux:interjection"
   },
   {
     "id": "fr:pas-mal:phrase",
@@ -5086,7 +5317,7 @@
     "transcription": "/pa mal/",
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général, Oral",
@@ -5103,7 +5334,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:pas-mal:adverb"
   },
   {
     "id": "fr:a-plus:phrase",
@@ -5114,7 +5346,7 @@
     "transcription": "/a plys/",
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général, Oral",
@@ -5131,7 +5363,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:à-plus:interjection"
   },
   {
     "id": "fr:a-toute:phrase",
@@ -5142,7 +5375,7 @@
     "transcription": "/a tut/",
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général, Oral",
@@ -5159,7 +5392,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:à-toute:interjection"
   },
   {
     "id": "fr:bon-courage:phrase",
@@ -5170,7 +5404,7 @@
     "transcription": "/bɔ̃ ku.ʁaʒ/",
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général",
@@ -5187,7 +5421,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:bon-courage:interjection"
   },
   {
     "id": "fr:ca-fait-plaisir:phrase",
@@ -5198,7 +5433,7 @@
     "transcription": "/sa fɛ plɛ.ziʁ/",
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général",
@@ -5215,7 +5450,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:ça-fait-plaisir:sentence"
   },
   {
     "id": "fr:je-vous-en-prie:phrase",
@@ -5226,7 +5462,7 @@
     "transcription": "/ʒə vu zɑ̃ pʁi/",
     "theme": "Communication",
     "sub_theme": "Expressions sociales",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général",
@@ -5243,7 +5479,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:je-vous-en-prie:interjection"
   },
   {
     "id": "fr:il-n-y-a-pas-de-quoi:phrase",
@@ -5254,7 +5491,7 @@
     "transcription": "/il nja pa də kwa/",
     "theme": "Communication",
     "sub_theme": "Expressions sociales",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général",
@@ -5271,7 +5508,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:il-ny-a-pas-de-quoi:interjection"
   },
   {
     "id": "fr:enchante-de-faire-votre-connaissance:phrase",
@@ -5282,7 +5520,7 @@
     "transcription": "/ɑ̃.ʃɑ̃.te də fɛʁ vɔtʁ kɔ.nɛ.sɑ̃s/",
     "theme": "Communication",
     "sub_theme": "Expressions sociales",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général",
@@ -5299,6 +5537,7 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "fr:enchanté-de-faire-votre-connaissance:interjection"
   }
 ]

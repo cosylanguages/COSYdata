@@ -25,7 +25,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "supermarkets",
     "tags": [
       "spoken"
@@ -38,7 +38,9 @@
     "emoji": "🛒",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:supermarket:noun"
   },
   {
     "id": "en:receipt:noun",
@@ -66,7 +68,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "receipts",
     "tags": [
       "spoken"
@@ -76,7 +78,9 @@
     "emoji": "🧾",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:receipt:noun"
   },
   {
     "id": "en:card:noun",
@@ -104,7 +108,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "cards",
     "tags": [
       "spoken"
@@ -120,8 +124,9 @@
     "sub_theme": "money_currency",
     "sense": "bank-card",
     "sense_label": "bank payment card",
-    "sense_group": "en:card",
-    "sense_index": 1
+    "sense_group": "en:card:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:cash:noun",
@@ -149,17 +154,19 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/kæʃ/",
     "emoji": "💵",
-    "antonyms": [
-      "card"
-    ],
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cash:noun",
+    "unresolved_antonyms": [
+      "card"
+    ]
   },
   {
     "id": "en:coin:noun",
@@ -187,7 +194,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "coins",
     "tags": [
       "spoken"
@@ -197,7 +204,9 @@
     "emoji": "🪙",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:coin:noun"
   },
   {
     "id": "en:note:noun",
@@ -217,7 +226,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "notes",
     "transcription": "/nəʊt/",
     "transcription_variants": {
@@ -240,8 +249,9 @@
     "regional_notes": {
       "US": "In American English, the usual word is “bill”."
     },
-    "sense_group": "en:note",
-    "sense_index": 1
+    "sense_group": "en:note:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:bill-money:noun",
@@ -261,7 +271,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "bills",
     "transcription": "/bɪl/",
     "no_antonym": true,
@@ -281,8 +291,9 @@
     "regional_notes": {
       "UK": "In British English, the usual word is “note”."
     },
-    "sense_group": "en:bill",
-    "sense_index": 2
+    "sense_group": "en:bill:noun",
+    "sense_index": 2,
+    "pos": "noun"
   },
   {
     "id": "en:bank:noun",
@@ -304,7 +315,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "banks",
     "tags": [
       "spoken"
@@ -319,8 +330,9 @@
       "travel",
       "work"
     ],
-    "sense_group": "en:bank",
-    "sense_index": 1
+    "sense_group": "en:bank:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:price:noun",
@@ -340,7 +352,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "prices",
     "tags": [
       "spoken"
@@ -350,7 +362,9 @@
     "emoji": "🏷️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:price:noun"
   },
   {
     "id": "en:cost:noun",
@@ -359,7 +373,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "shopping",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "costs",
     "tags": [
       "spoken"
@@ -386,7 +400,9 @@
     },
     "collocations": [
       "rising cost"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:cost:noun"
   },
   {
     "id": "en:cheap:adjective",
@@ -406,20 +422,22 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/tʃiːp/",
     "emoji": "🏷️",
-    "antonyms": [
-      "expensive"
-    ],
     "comparative": "cheaper",
     "superlative": "cheapest",
     "sub_theme": "transactions_pricing",
     "secondary_themes": [
       "descriptors"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:cheap:adjective",
+    "antonym_ids": [
+      "en:expensive:adjective"
     ]
   },
   {
@@ -440,20 +458,22 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪkˈspen.sɪv/",
     "emoji": "💎",
-    "antonyms": [
-      "cheap"
-    ],
     "comparative": "expensiver",
     "superlative": "expensivest",
     "sub_theme": "transactions_pricing",
     "secondary_themes": [
       "descriptors"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:expensive:adjective",
+    "antonym_ids": [
+      "en:cheap:adjective"
     ]
   },
   {
@@ -474,21 +494,23 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "buys",
     "tags": [
       "spoken"
     ],
     "transcription": "/baɪ/",
     "emoji": "🛒",
-    "antonyms": [
-      "sell"
-    ],
     "countability": "countable",
     "article": "a",
     "sub_theme": "general",
     "related_forms": [
       "to buy"
+    ],
+    "pos": "noun",
+    "sense_group": "en:buy:noun",
+    "antonym_ids": [
+      "en:sell:verb"
     ]
   },
   {
@@ -518,17 +540,19 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "💸",
-    "antonyms": [
-      "save"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "noun",
+    "sense_group": "en:spend:noun",
+    "antonym_ids": [
+      "en:save:verb"
+    ]
   },
   {
     "id": "en:shopping:noun",
@@ -556,7 +580,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -567,7 +591,9 @@
     "no_antonym": true,
     "emoji": "🛒",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:shopping:noun"
   },
   {
     "id": "en:store:noun",
@@ -587,7 +613,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "plural_form": "stores",
     "tags": [
       "spoken"
@@ -613,8 +639,9 @@
     "regional_notes": {
       "UK": "In the UK, the usual word is “shop”."
     },
-    "sense_group": "en:store-noun",
-    "sense_index": 1
+    "sense_group": "en:store:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:market:noun",
@@ -650,7 +677,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "markets",
     "tags": [
       "spoken"
@@ -666,8 +693,9 @@
     "sub_theme": "general",
     "sense": "place",
     "sense_label": "place to buy and sell",
-    "sense_group": "en:market",
-    "sense_index": 1
+    "sense_group": "en:market:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:credit-card:noun",
@@ -692,7 +720,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "credit cards",
     "transcription": "/ˈkred.ɪt ˌkɑːd/",
     "transcription_variants": {
@@ -703,11 +731,12 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "money_currency",
-    "synonyms": [
-      "payment card"
-    ],
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:credit-card:noun",
+    "unresolved_synonyms": [
+      "payment card"
+    ]
   },
   {
     "id": "en:discount:noun",
@@ -735,7 +764,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -745,7 +774,9 @@
     "plural_form": "discounts",
     "no_antonym": true,
     "article": "a",
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:discount:noun"
   },
   {
     "id": "en:sale:noun",
@@ -773,7 +804,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -783,7 +814,9 @@
     "plural_form": "sales",
     "no_antonym": true,
     "article": "a",
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:sale:noun"
   },
   {
     "id": "en:dollar:noun",
@@ -810,7 +843,9 @@
     "no_antonym": true,
     "theme": "shopping",
     "sub_theme": "money_currency",
-    "updated": "2026-11-29"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:dollar:noun"
   },
   {
     "id": "en:euro:noun",
@@ -837,7 +872,9 @@
     "no_antonym": true,
     "theme": "shopping",
     "sub_theme": "money_currency",
-    "updated": "2026-11-29"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:euro:noun"
   },
   {
     "id": "en:banknote:noun",
@@ -874,11 +911,13 @@
     "region": [
       "UK"
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "secondary_themes": [
       "objects"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:banknote:noun"
   },
   {
     "id": "en:stand:noun",
@@ -888,7 +927,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "shopping",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/stænd/",
     "emoji": "🛍️",
     "no_antonym": true,
@@ -906,6 +945,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:stand:noun"
   }
 ]

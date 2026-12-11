@@ -17,19 +17,20 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈtem.prə.tʃər skeɪl/",
     "emoji": "🌡️",
     "no_antonym": true,
-    "synonyms": [
-      "temperature system",
-      "thermal scale"
-    ],
     "countability": "countable",
     "plural_form": "temperature scales",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:temperature-scale:noun",
+    "unresolved_synonyms": [
+      "temperature system",
+      "thermal scale"
+    ]
   },
   {
     "id": "en:capacity:noun",
@@ -38,14 +39,10 @@
     "form": "noun",
     "level": "B1",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kəˈpæs.ə.ti/",
     "emoji": "📊",
     "no_antonym": true,
-    "synonyms": [
-      "volume",
-      "maximum limit"
-    ],
     "countability": "countable",
     "plural_form": "capacities",
     "sub_theme": "general",
@@ -80,6 +77,14 @@
     },
     "collocations": [
       "limited capacity"
+    ],
+    "pos": "noun",
+    "sense_group": "en:capacity:noun",
+    "unresolved_synonyms": [
+      "maximum limit"
+    ],
+    "synonym_ids": [
+      "en:volume:noun"
     ]
   },
   {
@@ -110,7 +115,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "figures",
     "tags": [
       "spoken"
@@ -121,11 +126,6 @@
     },
     "emoji": "📊",
     "countability": "countable",
-    "synonyms": [
-      "number",
-      "digit",
-      "statistic"
-    ],
     "no_antonym": true,
     "sub_theme": "units_scales",
     "derivatives": [
@@ -137,8 +137,16 @@
     ],
     "sense": "number",
     "sense_label": "number or statistic",
-    "sense_group": "en:figure",
-    "sense_index": 3
+    "sense_group": "en:figure:noun",
+    "sense_index": 3,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "digit"
+    ],
+    "synonym_ids": [
+      "en:number:noun",
+      "en:statistic:noun"
+    ]
   },
   {
     "id": "en:increase:verb",
@@ -147,21 +155,12 @@
     "form": "verb",
     "level": "B1",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪnˈkriːs/",
     "emoji": "📈",
-    "synonyms": [
-      "rise",
-      "grow",
-      "climb"
-    ],
-    "antonyms": [
-      "decrease",
-      "decline"
-    ],
     "sub_theme": "units_scales",
     "derivatives": [
       {
@@ -204,6 +203,17 @@
       "increase awareness",
       "increase dramatically",
       "increase likelihood"
+    ],
+    "pos": "verb",
+    "sense_group": "en:increase:verb",
+    "synonym_ids": [
+      "en:rise:verb",
+      "en:grow:verb",
+      "en:climb:verb"
+    ],
+    "antonym_ids": [
+      "en:decrease:verb",
+      "en:decline:verb"
     ]
   },
   {
@@ -225,21 +235,12 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/dɪˈklaɪn/",
     "emoji": "📉",
-    "synonyms": [
-      "decrease",
-      "fall",
-      "drop"
-    ],
-    "antonyms": [
-      "increase",
-      "rise"
-    ],
     "sub_theme": "units_scales",
     "transitivity": "transitive",
     "valency": [
@@ -250,7 +251,17 @@
     "past_participle": "declined",
     "present_participle": "declining",
     "pos": "verb",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:decline:verb",
+    "synonym_ids": [
+      "en:decrease:verb",
+      "en:fall:verb",
+      "en:drop:verb"
+    ],
+    "antonym_ids": [
+      "en:increase:verb",
+      "en:rise:verb"
+    ]
   },
   {
     "id": "en:overall:noun",
@@ -270,7 +281,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -280,12 +291,16 @@
     },
     "emoji": "🌐",
     "countability": "uncountable",
-    "synonyms": [
-      "total",
+    "no_antonym": true,
+    "sub_theme": "units_scales",
+    "pos": "noun",
+    "sense_group": "en:overall:noun",
+    "unresolved_synonyms": [
       "general picture"
     ],
-    "no_antonym": true,
-    "sub_theme": "units_scales"
+    "synonym_ids": [
+      "en:total:noun"
+    ]
   },
   {
     "id": "en:statistics:noun",
@@ -305,15 +320,10 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/stəˈtɪs.tɪks/",
     "emoji": "📊",
-    "synonyms": [
-      "data",
-      "figures",
-      "numbers"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -334,6 +344,15 @@
         "term": "statistically",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:statistics:noun",
+    "unresolved_synonyms": [
+      "figures"
+    ],
+    "synonym_ids": [
+      "en:data:noun",
+      "en:number:noun"
     ]
   },
   {
@@ -343,16 +362,11 @@
     "form": "noun",
     "level": "B1",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "surveys",
     "transcription": "/ˈsɜː.veɪ/",
     "emoji": "📋",
     "countability": "countable",
-    "synonyms": [
-      "poll",
-      "questionnaire",
-      "study"
-    ],
     "no_antonym": true,
     "transcription_variants": {
       "us": "/ˈsɝː.veɪ/"
@@ -378,6 +392,13 @@
     },
     "collocations": [
       "survey data"
+    ],
+    "pos": "noun",
+    "sense_group": "en:survey:noun",
+    "synonym_ids": [
+      "en:poll:noun",
+      "en:questionnaire:noun",
+      "en:study:noun"
     ]
   },
   {
@@ -398,7 +419,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "polls",
     "transcription": "/pəʊl/",
     "transcription_variants": {
@@ -406,11 +427,6 @@
     },
     "emoji": "🗳️",
     "countability": "countable",
-    "synonyms": [
-      "survey",
-      "ballot",
-      "opinion poll"
-    ],
     "no_antonym": true,
     "sub_theme": "units_scales",
     "derivatives": [
@@ -418,6 +434,13 @@
         "term": "pollster",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:poll:noun",
+    "synonym_ids": [
+      "en:survey:noun",
+      "en:ballot:noun",
+      "en:opinion-poll:noun"
     ]
   },
   {
@@ -427,16 +450,11 @@
     "form": "noun",
     "level": "B1",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "proportions",
     "transcription": "/prəˈpɔː.ʃən/",
     "emoji": "🍕",
     "countability": "countable",
-    "synonyms": [
-      "share",
-      "percentage",
-      "ratio"
-    ],
     "no_antonym": true,
     "transcription_variants": {
       "us": "/prəˈpɔːr.ʃən/"
@@ -466,6 +484,13 @@
     "collocations": [
       "increasing proportion of",
       "the proportion of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:proportion:noun",
+    "synonym_ids": [
+      "en:share:noun",
+      "en:percentage:noun",
+      "en:ratio:noun"
     ]
   },
   {
@@ -486,7 +511,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "charts",
     "transcription": "/tʃɑːt/",
     "transcription_variants": {
@@ -494,13 +519,17 @@
     },
     "emoji": "📊",
     "countability": "countable",
-    "synonyms": [
-      "graph",
-      "diagram",
+    "no_antonym": true,
+    "sub_theme": "units_scales",
+    "pos": "noun",
+    "sense_group": "en:chart:noun",
+    "unresolved_synonyms": [
       "table"
     ],
-    "no_antonym": true,
-    "sub_theme": "units_scales"
+    "synonym_ids": [
+      "en:graph:noun",
+      "en:diagram:noun"
+    ]
   },
   {
     "id": "en:graph:noun",
@@ -532,7 +561,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "graphs",
     "transcription": "/ɡrɑːf/",
     "transcription_variants": {
@@ -540,11 +569,6 @@
     },
     "emoji": "📈",
     "countability": "countable",
-    "synonyms": [
-      "chart",
-      "diagram",
-      "plot"
-    ],
     "no_antonym": true,
     "sub_theme": "units_scales",
     "derivatives": [
@@ -556,6 +580,13 @@
         "term": "graphically",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:graph:noun",
+    "synonym_ids": [
+      "en:chart:noun",
+      "en:diagram:noun",
+      "en:plot:noun"
     ]
   },
   {
@@ -588,16 +619,11 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "diagrams",
     "transcription": "/ˈdaɪ.ə.ɡræm/",
     "emoji": "🖼️",
     "countability": "countable",
-    "synonyms": [
-      "chart",
-      "illustration",
-      "figure"
-    ],
     "no_antonym": true,
     "sub_theme": "units_scales",
     "derivatives": [
@@ -605,6 +631,15 @@
         "term": "diagrammatic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:diagram:noun",
+    "unresolved_synonyms": [
+      "figure"
+    ],
+    "synonym_ids": [
+      "en:chart:noun",
+      "en:illustration:noun"
     ]
   },
   {
@@ -637,25 +672,29 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/piːk/",
     "emoji": "🏔️",
-    "synonyms": [
-      "high point",
-      "pinnacle",
-      "apex"
-    ],
-    "antonyms": [
-      "trough",
-      "low point"
-    ],
     "sub_theme": "units_scales",
     "transitivity": "ambitransitive",
     "valency": [
       "at sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:peak:verb",
+    "unresolved_synonyms": [
+      "high point",
+      "apex"
+    ],
+    "unresolved_antonyms": [
+      "trough",
+      "low point"
+    ],
+    "synonym_ids": [
+      "en:pinnacle:noun"
     ]
   },
   {
@@ -676,21 +715,12 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈsted.i/",
     "emoji": "⚖️",
-    "synonyms": [
-      "constant",
-      "consistent",
-      "stable"
-    ],
-    "antonyms": [
-      "unsteady",
-      "erratic"
-    ],
     "sub_theme": "units_scales",
     "derivatives": [
       {
@@ -703,7 +733,17 @@
       }
     ],
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:steady:adjective",
+    "synonym_ids": [
+      "en:constant:adjective",
+      "en:consistent:adjective",
+      "en:stable:adjective"
+    ],
+    "antonym_ids": [
+      "en:unsteady:adjective",
+      "en:erratic:adjective"
+    ]
   },
   {
     "id": "en:according:noun",
@@ -723,18 +763,20 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əˈkɔː.dɪŋ/",
     "transcription_variants": {
       "us": "/əˈkɔːr.dɪŋ/"
     },
     "emoji": "📖",
     "countability": "uncountable",
-    "synonyms": [
-      "as stated by"
-    ],
     "no_antonym": true,
-    "sub_theme": "units_scales"
+    "sub_theme": "units_scales",
+    "pos": "noun",
+    "sense_group": "en:according:noun",
+    "unresolved_synonyms": [
+      "as stated by"
+    ]
   },
   {
     "id": "en:shows:noun",
@@ -754,20 +796,24 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ʃəʊz/",
     "transcription_variants": {
       "us": "/ʃoʊz/"
     },
     "emoji": "📺",
-    "synonyms": [
-      "displays",
+    "no_antonym": true,
+    "sub_theme": "units_scales",
+    "pos": "noun",
+    "sense_group": "en:shows:noun",
+    "unresolved_synonyms": [
       "demonstrates",
       "indicates"
     ],
-    "no_antonym": true,
-    "sub_theme": "units_scales"
+    "synonym_ids": [
+      "en:display:noun"
+    ]
   },
   {
     "id": "en:findings:noun",
@@ -787,15 +833,10 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ˈfaɪn.dɪŋz/",
     "emoji": "🔍",
-    "synonyms": [
-      "results",
-      "conclusions",
-      "data"
-    ],
     "no_antonym": true,
     "sub_theme": "academic-english",
     "derivatives": [
@@ -803,6 +844,13 @@
         "term": "finding",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:findings:noun",
+    "synonym_ids": [
+      "en:data:noun",
+      "en:result:noun",
+      "en:conclusion:noun"
     ]
   },
   {
@@ -828,28 +876,31 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sɜːdʒ/",
     "transcription_variants": {
       "us": "/sɝːdʒ/"
     },
     "emoji": "⚡",
-    "synonyms": [
-      "soar",
-      "gush",
-      "spike"
-    ],
-    "antonyms": [
-      "plummet",
-      "drop"
-    ],
     "sub_theme": "units_scales",
     "transitivity": "intransitive",
     "past_tense": "surged",
     "past_participle": "surged",
     "present_participle": "surging",
     "pos": "verb",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:surge:verb",
+    "unresolved_synonyms": [
+      "spike"
+    ],
+    "synonym_ids": [
+      "en:soar:verb",
+      "en:gush:verb"
+    ],
+    "antonym_ids": [
+      "en:plummet:verb",
+      "en:drop:verb"
+    ]
   },
   {
     "id": "en:plummet:verb",
@@ -873,22 +924,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈplʌm.ɪt/",
     "emoji": "📉",
-    "synonyms": [
-      "plunge",
-      "dive",
-      "tumble"
-    ],
-    "antonyms": [
-      "surge",
-      "soar"
-    ],
     "sub_theme": "units_scales",
     "transitivity": "ambitransitive",
     "valency": [
       "to sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:plummet:verb",
+    "synonym_ids": [
+      "en:plunge:verb",
+      "en:dive:verb",
+      "en:tumble:verb"
+    ],
+    "antonym_ids": [
+      "en:surge:verb",
+      "en:soar:verb"
     ]
   },
   {
@@ -902,18 +955,9 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/drəˈmæt.ɪk/",
     "emoji": "💥",
-    "synonyms": [
-      "sharp",
-      "striking",
-      "marked"
-    ],
-    "antonyms": [
-      "slight",
-      "modest"
-    ],
     "transcription_variants": {
       "us": "/drəˈmæt̬.ɪk/"
     },
@@ -933,6 +977,19 @@
       "dramatic change",
       "dramatic effect",
       "dramatic increase"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:dramatic:adjective",
+    "unresolved_synonyms": [
+      "marked"
+    ],
+    "synonym_ids": [
+      "en:sharp:adjective",
+      "en:striking:adjective"
+    ],
+    "antonym_ids": [
+      "en:slight:adjective",
+      "en:modest:adjective"
     ]
   },
   {
@@ -957,19 +1014,23 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡrædʒ.u.əl/",
     "emoji": "📈",
-    "synonyms": [
-      "steady",
-      "step-by-step",
-      "slow"
+    "sub_theme": "units_scales",
+    "pos": "adjective",
+    "sense_group": "en:gradual:adjective",
+    "unresolved_synonyms": [
+      "step-by-step"
     ],
-    "antonyms": [
-      "sudden",
-      "dramatic"
+    "synonym_ids": [
+      "en:steady:adjective",
+      "en:slow:adjective"
     ],
-    "sub_theme": "units_scales"
+    "antonym_ids": [
+      "en:sudden:adjective",
+      "en:dramatic:adjective"
+    ]
   },
   {
     "id": "en:slight:adjective",
@@ -993,19 +1054,21 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/slaɪt/",
     "emoji": "🤏",
-    "synonyms": [
-      "minor",
-      "small",
-      "marginal"
+    "sub_theme": "units_scales",
+    "pos": "adjective",
+    "sense_group": "en:slight:adjective",
+    "synonym_ids": [
+      "en:minor:adjective",
+      "en:small:adjective",
+      "en:marginal:adjective"
     ],
-    "antonyms": [
-      "significant",
-      "dramatic"
-    ],
-    "sub_theme": "units_scales"
+    "antonym_ids": [
+      "en:significant:adjective",
+      "en:dramatic:adjective"
+    ]
   },
   {
     "id": "en:rapid:adjective",
@@ -1018,18 +1081,9 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈræp.ɪd/",
     "emoji": "⚡",
-    "synonyms": [
-      "fast",
-      "quick",
-      "swift"
-    ],
-    "antonyms": [
-      "slow",
-      "gradual"
-    ],
     "sub_theme": "units_scales",
     "introduced_at": "B1",
     "cefr_views": {
@@ -1044,6 +1098,17 @@
     },
     "collocations": [
       "rapid expansion"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:rapid:adjective",
+    "synonym_ids": [
+      "en:fast:adjective",
+      "en:quick:adjective",
+      "en:swift:adjective"
+    ],
+    "antonym_ids": [
+      "en:slow:adjective",
+      "en:gradual:adjective"
     ]
   },
   {
@@ -1068,18 +1133,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/trænˈzɪʃ.ən/",
     "emoji": "🔄",
-    "synonyms": [
-      "change",
-      "shift",
-      "convert"
-    ],
     "no_antonym": true,
     "sub_theme": "units_scales",
     "countability": "countable",
-    "plural_form": "transitions"
+    "plural_form": "transitions",
+    "pos": "noun",
+    "sense_group": "en:transition:noun",
+    "unresolved_synonyms": [
+      "change"
+    ],
+    "synonym_ids": [
+      "en:shift:noun",
+      "en:convert:verb"
+    ]
   },
   {
     "id": "en:modernize:verb",
@@ -1103,20 +1172,12 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɒd.ən.aɪz/",
     "transcription_variants": {
       "us": "/ˈmɑː.dɚ.naɪz/"
     },
     "emoji": "✨",
-    "synonyms": [
-      "update",
-      "upgrade",
-      "refurbish"
-    ],
-    "antonyms": [
-      "outdate"
-    ],
     "sub_theme": "units_scales",
     "derivatives": [
       {
@@ -1127,6 +1188,16 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:modernize:verb",
+    "unresolved_antonyms": [
+      "outdate"
+    ],
+    "synonym_ids": [
+      "en:update:verb",
+      "en:upgrade:verb",
+      "en:refurbish:verb"
     ]
   },
   {
@@ -1151,21 +1222,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɒn ˈæv.ər.ɪdʒ/",
     "transcription_variants": {
       "us": "/ɑːn ˈæv.ɚ.ɪdʒ/"
     },
     "emoji": "📊",
-    "synonyms": [
-      "typically",
-      "normally",
-      "usually"
-    ],
     "no_antonym": true,
     "sub_theme": "units_scales",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:on-average:adverb",
+    "synonym_ids": [
+      "en:typically:adverb",
+      "en:normally:adverb",
+      "en:usually:adverb"
+    ]
   },
   {
     "id": "en:a-significant-number:phrase",
@@ -1189,22 +1261,23 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ə sɪɡˈnɪf.ɪ.kənt ˈnʌm.bə/",
     "transcription_variants": {
       "us": "/ə sɪɡˈnɪf.ə.kənt ˈnʌm.bɚ/"
     },
     "emoji": "🔢",
-    "synonyms": [
+    "sub_theme": "units_scales",
+    "pos": "noun",
+    "unit_type": "collocation",
+    "sense_group": "en:a-significant-number:noun",
+    "unresolved_synonyms": [
       "a large proportion",
       "a considerable amount"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "a negligible number"
-    ],
-    "sub_theme": "units_scales",
-    "pos": "noun",
-    "unit_type": "collocation"
+    ]
   },
   {
     "id": "en:a-small-percentage:phrase",
@@ -1228,23 +1301,28 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ə smɔːl pəˈsen.tɪdʒ/",
     "transcription_variants": {
       "us": "/ə smɑːl pɚˈsen.t̬ɪdʒ/"
     },
     "emoji": "%",
-    "synonyms": [
-      "a minority",
-      "a fraction"
-    ],
-    "antonyms": [
-      "a large percentage",
-      "the majority"
-    ],
     "sub_theme": "units_scales",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:a-small-percentage:noun",
+    "unresolved_synonyms": [
+      "a fraction"
+    ],
+    "unresolved_antonyms": [
+      "a large percentage"
+    ],
+    "synonym_ids": [
+      "en:a-minority:phrase"
+    ],
+    "antonym_ids": [
+      "en:the-majority:phrase"
+    ]
   },
   {
     "id": "en:the-majority:phrase",
@@ -1268,23 +1346,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ðə məˈdʒɒr.ə.ti/",
     "transcription_variants": {
       "us": "/ðə məˈdʒɔːr.ə.t̬i/"
     },
     "emoji": "👥",
-    "synonyms": [
+    "sub_theme": "units_scales",
+    "pos": "noun",
+    "unit_type": "collocation",
+    "sense_group": "en:the-majority:noun",
+    "unresolved_synonyms": [
       "most",
       "the lion's share",
       "bulk"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "the minority"
-    ],
-    "sub_theme": "units_scales",
-    "pos": "noun",
-    "unit_type": "collocation"
+    ]
   },
   {
     "id": "en:a-minority:phrase",
@@ -1308,22 +1387,23 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ə maɪˈnɒr.ə.ti/",
     "transcription_variants": {
       "us": "/ə maɪˈnɔːr.ə.t̬i/"
     },
     "emoji": "👤",
-    "synonyms": [
+    "sub_theme": "units_scales",
+    "pos": "noun",
+    "unit_type": "collocation",
+    "sense_group": "en:a-minority:noun",
+    "unresolved_synonyms": [
       "a small proportion",
       "a fraction"
     ],
-    "antonyms": [
-      "the majority"
-    ],
-    "sub_theme": "units_scales",
-    "pos": "noun",
-    "unit_type": "collocation"
+    "antonym_ids": [
+      "en:the-majority:phrase"
+    ]
   },
   {
     "id": "en:statistics-show:phrase",
@@ -1347,20 +1427,21 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/stəˈtɪs.tɪks ʃəʊ/",
     "transcription_variants": {
       "us": "/stəˈtɪs.tɪks ʃoʊ/"
     },
     "emoji": "📊",
-    "synonyms": [
-      "data indicates",
-      "figures demonstrate"
-    ],
     "no_antonym": true,
     "sub_theme": "units_scales",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:statistics-show:sentence",
+    "unresolved_synonyms": [
+      "data indicates",
+      "figures demonstrate"
+    ]
   },
   {
     "id": "en:data-suggests:phrase",
@@ -1384,20 +1465,21 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdeɪ.tə səˈdʒests/",
     "transcription_variants": {
       "us": "/ˈdeɪ.t̬ə səˈdʒests/"
     },
     "emoji": "📊",
-    "synonyms": [
-      "evidence indicates",
-      "figures imply"
-    ],
     "no_antonym": true,
     "sub_theme": "units_scales",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:data-suggests:sentence",
+    "unresolved_synonyms": [
+      "evidence indicates",
+      "figures imply"
+    ]
   },
   {
     "id": "en:according-to-a-survey:phrase",
@@ -1421,20 +1503,21 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˈkɔː.dɪŋ tuː ə ˈsɜː.veɪ/",
     "transcription_variants": {
       "us": "/əˈkɔːr.dɪŋ tuː ə ˈsɝː.veɪ/"
     },
     "emoji": "📋",
-    "synonyms": [
-      "per polling data",
-      "as surveyed"
-    ],
     "no_antonym": true,
     "sub_theme": "units_scales",
     "pos": "preposition",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:according-to-a-survey:preposition",
+    "unresolved_synonyms": [
+      "per polling data",
+      "as surveyed"
+    ]
   },
   {
     "id": "en:it-is-estimated-that:phrase",
@@ -1458,20 +1541,21 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɪt ɪz ˈes.tɪ.meɪ.tɪd ðæt/",
     "transcription_variants": {
       "us": "/ɪt ɪz ˈes.tə.meɪ.t̬ɪd ðæt/"
     },
     "emoji": "🧮",
-    "synonyms": [
-      "roughly calculated that",
-      "approximated that"
-    ],
     "no_antonym": true,
     "sub_theme": "units_scales",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:it-is-estimated-that:sentence",
+    "unresolved_synonyms": [
+      "roughly calculated that",
+      "approximated that"
+    ]
   },
   {
     "id": "en:nearly-half:phrase",
@@ -1501,17 +1585,18 @@
       "us": "/ˈnɪr.li hæf/"
     },
     "emoji": "🌓",
-    "synonyms": [
-      "almost 50%",
-      "close to half"
-    ],
     "no_antonym": true,
     "sub_theme": "units_scales",
     "pos": "determiner",
     "unit_type": "collocation",
     "morphology": {
       "determiner_type": "quantifier"
-    }
+    },
+    "sense_group": "en:nearly-half:determiner",
+    "unresolved_synonyms": [
+      "almost 50%",
+      "close to half"
+    ]
   },
   {
     "id": "en:more-than-half:phrase",
@@ -1541,19 +1626,22 @@
       "us": "/mɔːr ðæn hæf/"
     },
     "emoji": "🌖",
-    "synonyms": [
-      "over 50%",
-      "the majority"
-    ],
-    "antonyms": [
-      "less than half"
-    ],
     "sub_theme": "units_scales",
     "pos": "determiner",
     "unit_type": "collocation",
     "morphology": {
       "determiner_type": "quantifier"
-    }
+    },
+    "sense_group": "en:more-than-half:determiner",
+    "unresolved_synonyms": [
+      "over 50%"
+    ],
+    "unresolved_antonyms": [
+      "less than half"
+    ],
+    "synonym_ids": [
+      "en:the-majority:phrase"
+    ]
   },
   {
     "id": "en:less-than-a-quarter:phrase",
@@ -1583,19 +1671,20 @@
       "us": "/les ðæn ə ˈkwɔːr.t̬ɚ/"
     },
     "emoji": "🌘",
-    "synonyms": [
-      "under 25%",
-      "a small minority"
-    ],
-    "antonyms": [
-      "more than a quarter"
-    ],
     "sub_theme": "units_scales",
     "pos": "determiner",
     "unit_type": "collocation",
     "morphology": {
       "determiner_type": "quantifier"
-    }
+    },
+    "sense_group": "en:less-than-a-quarter:determiner",
+    "unresolved_synonyms": [
+      "under 25%",
+      "a small minority"
+    ],
+    "unresolved_antonyms": [
+      "more than a quarter"
+    ]
   },
   {
     "id": "en:double-the-amount:phrase",
@@ -1619,19 +1708,20 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdʌb.əl ðə əˈmaʊnt/",
     "emoji": "✖️",
-    "synonyms": [
+    "sub_theme": "units_scales",
+    "pos": "noun",
+    "unit_type": "collocation",
+    "sense_group": "en:double-the-amount:noun",
+    "unresolved_synonyms": [
       "twice as much",
       "twofold"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "half the amount"
-    ],
-    "sub_theme": "units_scales",
-    "pos": "noun",
-    "unit_type": "collocation"
+    ]
   },
   {
     "id": "en:a-sharp-increase:phrase",
@@ -1655,23 +1745,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ə ʃɑːp ˈɪn.kriːs/",
     "transcription_variants": {
       "us": "/ə ʃɑːrp ˈɪn.kriːs/"
     },
     "emoji": "📈",
-    "synonyms": [
+    "sub_theme": "units_scales",
+    "pos": "noun",
+    "unit_type": "collocation",
+    "sense_group": "en:a-sharp-increase:noun",
+    "unresolved_synonyms": [
       "a surge",
       "a steep rise"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "a sharp decrease",
       "a plummet"
-    ],
-    "sub_theme": "units_scales",
-    "pos": "noun",
-    "unit_type": "collocation"
+    ]
   },
   {
     "id": "en:a-slight-decrease:phrase",
@@ -1695,19 +1786,20 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ə slaɪt ˈdiː.kriːs/",
     "emoji": "📉",
-    "synonyms": [
+    "sub_theme": "units_scales",
+    "pos": "noun",
+    "unit_type": "collocation",
+    "sense_group": "en:a-slight-decrease:noun",
+    "unresolved_synonyms": [
       "a minor drop",
       "a marginal decline"
     ],
-    "antonyms": [
-      "a sharp increase"
-    ],
-    "sub_theme": "units_scales",
-    "pos": "noun",
-    "unit_type": "collocation"
+    "antonym_ids": [
+      "en:a-sharp-increase:phrase"
+    ]
   },
   {
     "id": "en:a-steady-rise:phrase",
@@ -1731,19 +1823,20 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ə ˈsted.i raɪz/",
     "emoji": "📈",
-    "synonyms": [
+    "sub_theme": "units_scales",
+    "pos": "noun",
+    "unit_type": "collocation",
+    "sense_group": "en:a-steady-rise:noun",
+    "unresolved_synonyms": [
       "gradual growth",
       "consistent increase"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "a steady fall"
-    ],
-    "sub_theme": "units_scales",
-    "pos": "noun",
-    "unit_type": "collocation"
+    ]
   },
   {
     "id": "en:average:verb",
@@ -1764,7 +1857,7 @@
     },
     "theme": "measurement",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈæv.ɚ.ɪd͡ʒ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1776,7 +1869,8 @@
     ],
     "related_forms": [
       "to average"
-    ]
+    ],
+    "sense_group": "en:average:verb"
   },
   {
     "id": "en:diameter:noun",
@@ -1786,7 +1880,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/daɪˈæm.ɪ.tə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1804,7 +1898,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:diameter:noun"
   },
   {
     "id": "en:count:noun",
@@ -1814,7 +1910,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kaʊnt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1832,7 +1928,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:count:noun"
   },
   {
     "id": "en:measure:noun",
@@ -1842,7 +1940,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmeʒ.ə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1860,7 +1958,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:measure:noun"
   },
   {
     "id": "en:pace:noun",
@@ -1870,7 +1970,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/peɪs/",
     "emoji": "⏱️",
     "no_antonym": true,
@@ -1888,7 +1988,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:pace:noun"
   },
   {
     "id": "en:reach:noun",
@@ -1898,7 +2000,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/riːtʃ/",
     "emoji": "📏",
     "no_antonym": true,
@@ -1914,6 +2016,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:reach:noun"
   }
 ]

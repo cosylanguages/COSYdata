@@ -17,20 +17,22 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌəʊ.vəˈbʊkt/",
     "emoji": "🎟️",
     "no_antonym": true,
-    "synonyms": [
-      "oversold",
-      "fully reserved"
-    ],
     "sub_theme": "transit_booking",
     "derivatives": [
       {
         "term": "overbook",
         "form": "verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:overbooked:adjective",
+    "unresolved_synonyms": [
+      "oversold",
+      "fully reserved"
     ]
   },
   {
@@ -51,16 +53,20 @@
       }
     },
     "theme": "travel",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈstænd.baɪ/",
     "emoji": "⏳",
     "no_antonym": true,
-    "synonyms": [
-      "waiting list",
+    "countability": "uncountable",
+    "sub_theme": "transit_booking",
+    "pos": "noun",
+    "sense_group": "en:standby:noun",
+    "unresolved_synonyms": [
       "reserve status"
     ],
-    "countability": "uncountable",
-    "sub_theme": "transit_booking"
+    "synonym_ids": [
+      "en:waiting-list:noun"
+    ]
   },
   {
     "id": "en:turbulence:noun",
@@ -80,14 +86,10 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈtɜː.bjə.ləns/",
     "emoji": "☁️",
     "no_antonym": true,
-    "synonyms": [
-      "bumpiness",
-      "rough air"
-    ],
     "countability": "uncountable",
     "sub_theme": "transit_booking",
     "derivatives": [
@@ -95,6 +97,12 @@
         "term": "turbulent",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:turbulence:noun",
+    "unresolved_synonyms": [
+      "bumpiness",
+      "rough air"
     ]
   },
   {
@@ -115,19 +123,20 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈtræn.zɪt ˈviː.zə/",
     "emoji": "🛂",
     "no_antonym": true,
-    "synonyms": [
-      "transfer visa",
-      "layover permit"
-    ],
     "countability": "countable",
     "plural_form": "transit visas",
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:transit-visa:noun",
+    "unresolved_synonyms": [
+      "transfer visa",
+      "layover permit"
+    ]
   },
   {
     "id": "en:visa-application:noun",
@@ -147,19 +156,20 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈviː.zə ˌæp.lɪˈkeɪ.ʃən/",
     "emoji": "📄",
     "no_antonym": true,
-    "synonyms": [
-      "visa form",
-      "entry request"
-    ],
     "countability": "countable",
     "plural_form": "visa applications",
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:visa-application:noun",
+    "unresolved_synonyms": [
+      "visa form",
+      "entry request"
+    ]
   },
   {
     "id": "en:mileage:noun",
@@ -179,14 +189,10 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈmaɪ.lɪdʒ/",
     "emoji": "🚗",
     "no_antonym": true,
-    "synonyms": [
-      "distance covered",
-      "fuel economy"
-    ],
     "countability": "uncountable",
     "sub_theme": "vehicles_transportation",
     "derivatives": [
@@ -195,6 +201,12 @@
         "form": "noun",
         "entry": "en:mile:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:mileage:noun",
+    "unresolved_synonyms": [
+      "distance covered",
+      "fuel economy"
     ]
   },
   {
@@ -215,20 +227,23 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/piːk ˈaʊəz/",
     "emoji": "⏰",
-    "antonyms": [
-      "off-peak hours"
-    ],
-    "synonyms": [
-      "rush hour",
-      "busy periods"
-    ],
     "countability": "pluralia_tantum",
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:peak-hours:noun",
+    "unresolved_synonyms": [
+      "busy periods"
+    ],
+    "unresolved_antonyms": [
+      "off-peak hours"
+    ],
+    "synonym_ids": [
+      "en:rush-hour:noun"
+    ]
   },
   {
     "id": "en:alternative-route:noun",
@@ -238,7 +253,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -253,10 +268,6 @@
     "emoji": "🗺️",
     "countability": "countable",
     "plural_form": "alternative routes",
-    "synonyms": [
-      "detour",
-      "bypass"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -264,7 +275,14 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:alternative-route:noun",
+    "unresolved_synonyms": [
+      "detour"
+    ],
+    "synonym_ids": [
+      "en:bypass:verb"
+    ]
   },
   {
     "id": "en:bike-lane:noun",
@@ -284,19 +302,20 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈbaɪk leɪn/",
     "emoji": "🚲",
     "countability": "countable",
     "plural_form": "bike lanes",
-    "synonyms": [
-      "cycle lane",
-      "bikelane"
-    ],
     "no_antonym": true,
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:bike-lane:noun",
+    "unresolved_synonyms": [
+      "cycle lane",
+      "bikelane"
+    ]
   },
   {
     "id": "en:boarding-priority:noun",
@@ -306,7 +325,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -320,10 +339,6 @@
     "transcription": "/ˈbɔː.dɪŋ praɪˈɒr.ə.ti/",
     "emoji": "✈️",
     "countability": "uncountable",
-    "synonyms": [
-      "priority boarding",
-      "early boarding"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -331,7 +346,14 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:boarding-priority:noun",
+    "unresolved_synonyms": [
+      "early boarding"
+    ],
+    "synonym_ids": [
+      "en:priority-boarding:noun"
+    ]
   },
   {
     "id": "en:breakdown-assistance:noun",
@@ -341,7 +363,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -355,10 +377,6 @@
     "transcription": "/ˈbreɪk.daʊn əˈsɪs.təns/",
     "emoji": "🛠️",
     "countability": "uncountable",
-    "synonyms": [
-      "roadside assistance",
-      "towing service"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -366,7 +384,14 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:breakdown-assistance:noun",
+    "unresolved_synonyms": [
+      "towing service"
+    ],
+    "synonym_ids": [
+      "en:roadside-assistance:noun"
+    ]
   },
   {
     "id": "en:breakdown:noun",
@@ -386,19 +411,21 @@
       }
     },
     "theme": "travel",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈbreɪk.daʊn/",
     "emoji": "🚗",
     "countability": "countable",
     "plural_form": "breakdowns",
-    "synonyms": [
-      "failure",
-      "malfunction"
-    ],
-    "antonyms": [
+    "sub_theme": "transit_booking",
+    "pos": "noun",
+    "sense_group": "en:breakdown:noun",
+    "unresolved_antonyms": [
       "smooth operation"
     ],
-    "sub_theme": "transit_booking"
+    "synonym_ids": [
+      "en:failure:noun",
+      "en:malfunction:verb"
+    ]
   },
   {
     "id": "en:budget-carrier:noun",
@@ -408,7 +435,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -423,20 +450,21 @@
     "emoji": "✈️",
     "countability": "countable",
     "plural_form": "budget carriers",
-    "synonyms": [
-      "low-cost airline",
-      "discount carrier"
-    ],
-    "antonyms": [
-      "legacy carrier"
-    ],
     "tags": [
       "travel",
       "urban_housing"
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:budget-carrier:noun",
+    "unresolved_synonyms": [
+      "low-cost airline",
+      "discount carrier"
+    ],
+    "antonym_ids": [
+      "en:legacy-carrier:noun"
+    ]
   },
   {
     "id": "en:checked-in-luggage:noun",
@@ -446,7 +474,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -460,20 +488,21 @@
     "transcription": "/tʃekt ɪn ˈlʌɡ.ɪdʒ/",
     "emoji": "🧳",
     "countability": "uncountable",
-    "synonyms": [
-      "hold baggage",
-      "checked luggage"
-    ],
-    "antonyms": [
-      "hand luggage"
-    ],
     "tags": [
       "travel",
       "urban_housing"
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:checked-in-luggage:noun",
+    "unresolved_synonyms": [
+      "hold baggage",
+      "checked luggage"
+    ],
+    "antonym_ids": [
+      "en:hand-luggage:noun"
+    ]
   },
   {
     "id": "en:commute-time:noun",
@@ -493,19 +522,20 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kəˈmjuːt taɪm/",
     "emoji": "⏱️",
     "countability": "countable",
     "plural_form": "commute times",
-    "synonyms": [
-      "travel duration",
-      "commuting duration"
-    ],
     "no_antonym": true,
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:commute-time:noun",
+    "unresolved_synonyms": [
+      "travel duration",
+      "commuting duration"
+    ]
   },
   {
     "id": "en:commute:verb",
@@ -525,13 +555,9 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kəˈmjuːt/",
     "emoji": "🚆",
-    "synonyms": [
-      "travel to work",
-      "shuttle"
-    ],
     "no_antonym": true,
     "sub_theme": "transit_booking",
     "derivatives": [
@@ -545,6 +571,12 @@
     "valency": [
       "to a place",
       "from a place"
+    ],
+    "pos": "verb",
+    "sense_group": "en:commute:verb",
+    "unresolved_synonyms": [
+      "travel to work",
+      "shuttle"
     ]
   },
   {
@@ -555,7 +587,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -570,10 +602,6 @@
     "emoji": "🛎️",
     "countability": "countable",
     "plural_form": "concierge services",
-    "synonyms": [
-      "guest assistance service",
-      "hotel desk service"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -581,7 +609,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:concierge-service:noun",
+    "unresolved_synonyms": [
+      "guest assistance service",
+      "hotel desk service"
+    ]
   },
   {
     "id": "en:conductor:noun",
@@ -591,7 +624,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -606,10 +639,6 @@
     "emoji": "🚆",
     "countability": "countable",
     "plural_form": "conductors",
-    "synonyms": [
-      "ticket inspector",
-      "rail official"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -625,6 +654,14 @@
         "term": "conduction",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:conductor:noun",
+    "unresolved_synonyms": [
+      "rail official"
+    ],
+    "synonym_ids": [
+      "en:ticket-inspector:noun"
     ]
   },
   {
@@ -635,7 +672,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -650,10 +687,6 @@
     "emoji": "📦",
     "countability": "countable",
     "plural_form": "courier services",
-    "synonyms": [
-      "express delivery",
-      "parcel dispatch service"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -661,7 +694,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:courier-service:noun",
+    "unresolved_synonyms": [
+      "express delivery",
+      "parcel dispatch service"
+    ]
   },
   {
     "id": "en:driving-test:noun",
@@ -681,19 +719,20 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdraɪ.vɪŋ test/",
     "emoji": "🚗",
     "countability": "countable",
     "plural_form": "driving tests",
-    "synonyms": [
-      "driving examination",
-      "road test"
-    ],
     "no_antonym": true,
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:driving-test:noun",
+    "unresolved_synonyms": [
+      "driving examination",
+      "road test"
+    ]
   },
   {
     "id": "en:e-gate:noun",
@@ -703,7 +742,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -718,16 +757,18 @@
     "emoji": "🚪",
     "countability": "countable",
     "plural_form": "e-gates",
-    "synonyms": [
-      "automated passport gate",
-      "biometric barrier"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
       "urban_housing"
     ],
-    "sub_theme": "transit_booking"
+    "sub_theme": "transit_booking",
+    "pos": "noun",
+    "sense_group": "en:e-gate:noun",
+    "unresolved_synonyms": [
+      "automated passport gate",
+      "biometric barrier"
+    ]
   },
   {
     "id": "en:emergency-landing:noun",
@@ -737,7 +778,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -752,10 +793,6 @@
     "emoji": "🛬",
     "countability": "countable",
     "plural_form": "emergency landings",
-    "synonyms": [
-      "unscheduled landing",
-      "forced landing"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -763,7 +800,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:emergency-landing:noun",
+    "unresolved_synonyms": [
+      "unscheduled landing",
+      "forced landing"
+    ]
   },
   {
     "id": "en:excess-mileage:noun",
@@ -773,7 +815,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -787,10 +829,6 @@
     "transcription": "/ɪkˈses ˈmaɪ.lɪdʒ/",
     "emoji": "🚘",
     "countability": "uncountable",
-    "synonyms": [
-      "extra distance fee",
-      "surplus mileage"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -798,7 +836,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:excess-mileage:noun",
+    "unresolved_synonyms": [
+      "extra distance fee",
+      "surplus mileage"
+    ]
   },
   {
     "id": "en:expiration:noun",
@@ -818,20 +861,13 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌek.spɪˈreɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌek.spəˈreɪ.ʃən/"
     },
     "emoji": "⌛",
     "countability": "uncountable",
-    "synonyms": [
-      "expiry",
-      "termination"
-    ],
-    "antonyms": [
-      "commencement"
-    ],
     "sub_theme": "transit_booking",
     "derivatives": [
       {
@@ -843,6 +879,15 @@
         "term": "expired",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:expiration:noun",
+    "unresolved_synonyms": [
+      "expiry",
+      "termination"
+    ],
+    "unresolved_antonyms": [
+      "commencement"
     ]
   },
   {
@@ -853,7 +898,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -868,20 +913,21 @@
     "emoji": "📅",
     "countability": "countable",
     "plural_form": "fixed itineraries",
-    "synonyms": [
-      "rigid schedule",
-      "set itinerary"
-    ],
-    "antonyms": [
-      "flexible itinerary"
-    ],
     "tags": [
       "travel",
       "urban_housing"
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:fixed-itinerary:noun",
+    "unresolved_synonyms": [
+      "rigid schedule",
+      "set itinerary"
+    ],
+    "antonym_ids": [
+      "en:flexible-itinerary:noun"
+    ]
   },
   {
     "id": "en:flexible-itinerary:noun",
@@ -891,7 +937,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -906,20 +952,21 @@
     "emoji": "🗓️",
     "countability": "countable",
     "plural_form": "flexible itineraries",
-    "synonyms": [
-      "adaptable schedule",
-      "open schedule"
-    ],
-    "antonyms": [
-      "fixed itinerary"
-    ],
     "tags": [
       "travel",
       "urban_housing"
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:flexible-itinerary:noun",
+    "unresolved_synonyms": [
+      "adaptable schedule",
+      "open schedule"
+    ],
+    "antonym_ids": [
+      "en:fixed-itinerary:noun"
+    ]
   },
   {
     "id": "en:frequent-flyer:noun",
@@ -929,7 +976,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -944,10 +991,6 @@
     "emoji": "✈️",
     "countability": "countable",
     "plural_form": "frequent flyers",
-    "synonyms": [
-      "regular air traveler",
-      "airline member"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -955,7 +998,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:frequent-flyer:noun",
+    "unresolved_synonyms": [
+      "regular air traveler",
+      "airline member"
+    ]
   },
   {
     "id": "en:interrail:noun",
@@ -965,7 +1013,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -979,16 +1027,18 @@
     "transcription": "/ˈɪn.tə.reɪl/",
     "emoji": "🚆",
     "countability": "uncountable",
-    "synonyms": [
-      "European rail pass",
-      "train travel pass"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
       "urban_housing"
     ],
-    "sub_theme": "transit_booking"
+    "sub_theme": "transit_booking",
+    "pos": "noun",
+    "sense_group": "en:interrail:noun",
+    "unresolved_synonyms": [
+      "European rail pass",
+      "train travel pass"
+    ]
   },
   {
     "id": "en:overhead-compartment:noun",
@@ -998,7 +1048,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1013,10 +1063,6 @@
     "emoji": "🧳",
     "countability": "countable",
     "plural_form": "overhead compartments",
-    "synonyms": [
-      "overhead bin",
-      "luggage compartment"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1024,7 +1070,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:overhead-compartment:noun",
+    "unresolved_synonyms": [
+      "overhead bin",
+      "luggage compartment"
+    ]
   },
   {
     "id": "en:oversized-baggage:noun",
@@ -1034,7 +1085,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1048,10 +1099,6 @@
     "transcription": "/ˌəʊ.vəˈsaɪzd ˈbæɡ.ɪdʒ/",
     "emoji": "🧳",
     "countability": "uncountable",
-    "synonyms": [
-      "out-of-gauge luggage",
-      "oversized luggage"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1059,7 +1106,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:oversized-baggage:noun",
+    "unresolved_synonyms": [
+      "out-of-gauge luggage",
+      "oversized luggage"
+    ]
   },
   {
     "id": "en:personalized-service:noun",
@@ -1069,7 +1121,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1083,10 +1135,6 @@
     "transcription": "/ˈpɜː.sən.əl.aɪzd ˈsɜː.vɪs/",
     "emoji": "🛎️",
     "countability": "uncountable",
-    "synonyms": [
-      "tailored service",
-      "customized care"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1094,7 +1142,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:personalized-service:noun",
+    "unresolved_synonyms": [
+      "tailored service",
+      "customized care"
+    ]
   },
   {
     "id": "en:pre-boarding:noun",
@@ -1104,7 +1157,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1118,16 +1171,20 @@
     "transcription": "/priː ˈbɔː.dɪŋ/",
     "emoji": "✈️",
     "countability": "uncountable",
-    "synonyms": [
-      "early boarding",
-      "priority boarding"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
       "urban_housing"
     ],
-    "sub_theme": "transit_booking"
+    "sub_theme": "transit_booking",
+    "pos": "noun",
+    "sense_group": "en:pre-boarding:noun",
+    "unresolved_synonyms": [
+      "early boarding"
+    ],
+    "synonym_ids": [
+      "en:priority-boarding:noun"
+    ]
   },
   {
     "id": "en:prohibited-items:noun",
@@ -1137,7 +1194,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1151,10 +1208,6 @@
     "transcription": "/prəˈhɪb.ɪ.tɪd ˈaɪ.təmz/",
     "emoji": "🛃",
     "countability": "pluralia_tantum",
-    "synonyms": [
-      "banned goods",
-      "contraband"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1162,7 +1215,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:prohibited-items:noun",
+    "unresolved_synonyms": [
+      "banned goods",
+      "contraband"
+    ]
   },
   {
     "id": "en:public-transit-system:noun",
@@ -1174,13 +1232,9 @@
     "emoji": "🚆",
     "countability": "countable",
     "plural_form": "public transit systems",
-    "synonyms": [
-      "public transport network",
-      "mass transit system"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpʌb.lɪk ˈtræn.zɪt ˈsɪs.təm/",
     "cefr_views": {
       "B1": {
@@ -1194,7 +1248,12 @@
     },
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:public-transit-system:noun",
+    "unresolved_synonyms": [
+      "public transport network",
+      "mass transit system"
+    ]
   },
   {
     "id": "en:rebooking-fee:noun",
@@ -1204,7 +1263,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1219,10 +1278,6 @@
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "rebooking fees",
-    "synonyms": [
-      "alteration fee",
-      "change charge"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1230,7 +1285,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:rebooking-fee:noun",
+    "unresolved_synonyms": [
+      "alteration fee",
+      "change charge"
+    ]
   },
   {
     "id": "en:registration:noun",
@@ -1250,17 +1310,13 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌredʒ.ɪˈstreɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌredʒ.əˈstreɪ.ʃən/"
     },
     "emoji": "📋",
     "no_antonym": true,
-    "synonyms": [
-      "enrollment",
-      "listing"
-    ],
     "countability": "uncountable",
     "sub_theme": "transit_booking",
     "derivatives": [
@@ -1269,6 +1325,14 @@
         "form": "verb",
         "entry": "en:register:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:registration:noun",
+    "unresolved_synonyms": [
+      "listing"
+    ],
+    "synonym_ids": [
+      "en:enrollment:noun"
     ]
   },
   {
@@ -1279,7 +1343,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1293,10 +1357,6 @@
     "transcription": "/rɪˈstrɪk.tɪd ˈaɪ.təmz/",
     "emoji": "🛃",
     "countability": "pluralia_tantum",
-    "synonyms": [
-      "controlled goods",
-      "limited items"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1304,7 +1364,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:restricted-items:noun",
+    "unresolved_synonyms": [
+      "controlled goods",
+      "limited items"
+    ]
   },
   {
     "id": "en:ride-sharing:noun",
@@ -1324,19 +1389,21 @@
       }
     },
     "theme": "travel",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈraɪdˌʃeə.rɪŋ/",
     "transcription_variants": {
       "us": "/ˈraɪdˌʃer.ɪŋ/"
     },
     "emoji": "🚗",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "transit_booking",
+    "pos": "noun",
+    "sense_group": "en:ride-sharing:noun",
+    "unresolved_synonyms": [
       "car-hailing",
       "app-based transit"
-    ],
-    "no_antonym": true,
-    "sub_theme": "transit_booking"
+    ]
   },
   {
     "id": "en:roadside-assistance:noun",
@@ -1356,21 +1423,22 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈrəʊd.saɪd əˈsɪs.təns/",
     "transcription_variants": {
       "us": "/ˈroʊd.saɪd əˈsɪs.təns/"
     },
     "emoji": "🚙",
     "countability": "uncountable",
-    "synonyms": [
-      "breakdown cover",
-      "towing service"
-    ],
     "no_antonym": true,
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:roadside-assistance:noun",
+    "unresolved_synonyms": [
+      "breakdown cover",
+      "towing service"
+    ]
   },
   {
     "id": "en:route-planning:noun",
@@ -1380,7 +1448,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1394,10 +1462,6 @@
     "transcription": "/ruːt ˈplæn.ɪŋ/",
     "emoji": "🗺️",
     "countability": "uncountable",
-    "synonyms": [
-      "navigation planning",
-      "itinerary mapping"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1405,7 +1469,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:route-planning:noun",
+    "unresolved_synonyms": [
+      "navigation planning",
+      "itinerary mapping"
+    ]
   },
   {
     "id": "en:service-disruption:noun",
@@ -1415,7 +1484,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1430,10 +1499,6 @@
     "emoji": "🚆",
     "countability": "countable",
     "plural_form": "service disruptions",
-    "synonyms": [
-      "transit interruption",
-      "service outage"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1441,7 +1506,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:service-disruption:noun",
+    "unresolved_synonyms": [
+      "transit interruption",
+      "service outage"
+    ]
   },
   {
     "id": "en:sleeper-train:noun",
@@ -1451,7 +1521,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1466,10 +1536,6 @@
     "emoji": "🚆",
     "countability": "countable",
     "plural_form": "sleeper trains",
-    "synonyms": [
-      "overnight train",
-      "night train"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1477,7 +1543,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sleeper-train:noun",
+    "unresolved_synonyms": [
+      "overnight train",
+      "night train"
+    ]
   },
   {
     "id": "en:special-meal-request:noun",
@@ -1487,7 +1558,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1502,10 +1573,6 @@
     "emoji": "🍱",
     "countability": "countable",
     "plural_form": "special meal requests",
-    "synonyms": [
-      "dietary request",
-      "airline meal preference"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1513,7 +1580,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:special-meal-request:noun",
+    "unresolved_synonyms": [
+      "dietary request",
+      "airline meal preference"
+    ]
   },
   {
     "id": "en:standby-list:noun",
@@ -1523,7 +1595,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1538,10 +1610,6 @@
     "emoji": "✈️",
     "countability": "countable",
     "plural_form": "standby lists",
-    "synonyms": [
-      "waiting list",
-      "standby queue"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1549,7 +1617,14 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:standby-list:noun",
+    "unresolved_synonyms": [
+      "standby queue"
+    ],
+    "synonym_ids": [
+      "en:waiting-list:noun"
+    ]
   },
   {
     "id": "en:stopover:noun",
@@ -1559,7 +1634,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1574,16 +1649,18 @@
     "emoji": "🛬",
     "countability": "countable",
     "plural_form": "stopovers",
-    "synonyms": [
-      "layover break",
-      "transit stay"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
       "urban_housing"
     ],
-    "sub_theme": "transit_booking"
+    "sub_theme": "transit_booking",
+    "pos": "noun",
+    "sense_group": "en:stopover:noun",
+    "unresolved_synonyms": [
+      "layover break",
+      "transit stay"
+    ]
   },
   {
     "id": "en:technical-delay:noun",
@@ -1593,7 +1670,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1608,10 +1685,6 @@
     "emoji": "⚙️",
     "countability": "countable",
     "plural_form": "technical delays",
-    "synonyms": [
-      "mechanical delay",
-      "system malfunction delay"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1619,7 +1692,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:technical-delay:noun",
+    "unresolved_synonyms": [
+      "mechanical delay",
+      "system malfunction delay"
+    ]
   },
   {
     "id": "en:toll:noun",
@@ -1639,7 +1717,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/təʊl/",
     "transcription_variants": {
       "us": "/toʊl/"
@@ -1647,12 +1725,14 @@
     "emoji": "🛣️",
     "countability": "countable",
     "plural_form": "tolls",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "transit_booking",
+    "pos": "noun",
+    "sense_group": "en:toll:noun",
+    "unresolved_synonyms": [
       "highway fee",
       "road charge"
-    ],
-    "no_antonym": true,
-    "sub_theme": "transit_booking"
+    ]
   },
   {
     "id": "en:transit:noun",
@@ -1662,11 +1742,6 @@
     "level": "B1",
     "introduced_at": "A2",
     "countability": "uncountable",
-    "synonyms": [
-      "passage",
-      "transportation",
-      "transfer"
-    ],
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1690,7 +1765,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈtræn.zɪt/",
     "emoji": "🛄",
     "no_antonym": true,
@@ -1705,6 +1780,13 @@
         "form": "adjective",
         "entry": "en:transitional:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:transit:noun",
+    "synonym_ids": [
+      "en:passage:noun",
+      "en:transportation:noun",
+      "en:transfer:noun"
     ]
   },
   {
@@ -1715,7 +1797,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1730,10 +1812,6 @@
     "emoji": "🎫",
     "countability": "countable",
     "plural_form": "upgrade vouchers",
-    "synonyms": [
-      "flight upgrade pass",
-      "room upgrade certificate"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1741,7 +1819,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:upgrade-voucher:noun",
+    "unresolved_synonyms": [
+      "flight upgrade pass",
+      "room upgrade certificate"
+    ]
   },
   {
     "id": "en:vehicle-registration:noun",
@@ -1761,21 +1844,22 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈvɪə.kəl ˌredʒ.ɪˈstreɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˈviː.ə.kəl ˌredʒ.əˈstreɪ.ʃən/"
     },
     "emoji": "🚘",
     "countability": "uncountable",
-    "synonyms": [
-      "car registration",
-      "auto title registration"
-    ],
     "no_antonym": true,
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:vehicle-registration:noun",
+    "unresolved_synonyms": [
+      "car registration",
+      "auto title registration"
+    ]
   },
   {
     "id": "en:weather-delay:noun",
@@ -1785,7 +1869,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1800,10 +1884,6 @@
     "emoji": "🌫️",
     "countability": "countable",
     "plural_form": "weather delays",
-    "synonyms": [
-      "meteorological delay",
-      "storm delay"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1811,7 +1891,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:weather-delay:noun",
+    "unresolved_synonyms": [
+      "meteorological delay",
+      "storm delay"
+    ]
   },
   {
     "id": "en:room-mix-up:noun",
@@ -1821,7 +1906,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1836,10 +1921,6 @@
     "emoji": "🏨",
     "countability": "countable",
     "plural_form": "room mix-ups",
-    "synonyms": [
-      "reservation confusion",
-      "booking error"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1847,7 +1928,12 @@
     ],
     "sub_theme": "transit_booking",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:room-mix-up:noun",
+    "unresolved_synonyms": [
+      "reservation confusion",
+      "booking error"
+    ]
   },
   {
     "id": "en:concierge:noun",
@@ -1867,17 +1953,19 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/kɒn.siˈeəʒ/",
     "emoji": "🛎️",
     "no_antonym": true,
-    "synonyms": [
-      "hotel assistant",
-      "guest manager"
-    ],
     "countability": "countable",
     "plural_form": "concierges",
-    "sub_theme": "places_destinations"
+    "sub_theme": "places_destinations",
+    "pos": "noun",
+    "sense_group": "en:concierge:noun",
+    "unresolved_synonyms": [
+      "hotel assistant",
+      "guest manager"
+    ]
   },
   {
     "id": "en:downgrade:verb",
@@ -1897,20 +1985,24 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌdaʊnˈɡreɪd/",
     "emoji": "📉",
-    "antonyms": [
-      "upgrade"
-    ],
-    "synonyms": [
-      "demote",
-      "lower"
-    ],
     "sub_theme": "places_destinations",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:downgrade:verb",
+    "unresolved_synonyms": [
+      "demote"
+    ],
+    "synonym_ids": [
+      "en:lower:verb"
+    ],
+    "antonym_ids": [
+      "en:upgrade:verb"
     ]
   },
   {
@@ -1931,16 +2023,9 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈveɪ.kən.si/",
     "emoji": "🔑",
-    "antonyms": [
-      "occupancy"
-    ],
-    "synonyms": [
-      "empty room",
-      "available space"
-    ],
     "countability": "countable",
     "plural_form": "vacancies",
     "sub_theme": "places_destinations",
@@ -1949,6 +2034,15 @@
         "term": "vacant",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:vacancy:noun",
+    "unresolved_synonyms": [
+      "empty room",
+      "available space"
+    ],
+    "unresolved_antonyms": [
+      "occupancy"
     ]
   },
   {
@@ -1969,19 +2063,20 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌpæn.əˈræm.ɪk vjuː/",
     "emoji": "🌅",
     "no_antonym": true,
-    "synonyms": [
-      "sweeping view",
-      "scenic panorama"
-    ],
     "countability": "countable",
     "plural_form": "panoramic views",
     "sub_theme": "places_destinations",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:panoramic-view:noun",
+    "unresolved_synonyms": [
+      "sweeping view",
+      "scenic panorama"
+    ]
   },
   {
     "id": "en:off-season:noun",
@@ -2001,18 +2096,20 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈɒfˌsiː.zən/",
     "emoji": "🍂",
-    "antonyms": [
-      "peak season"
-    ],
-    "synonyms": [
+    "countability": "uncountable",
+    "sub_theme": "places_destinations",
+    "pos": "noun",
+    "sense_group": "en:off-season:noun",
+    "unresolved_synonyms": [
       "low season",
       "quiet season"
     ],
-    "countability": "uncountable",
-    "sub_theme": "places_destinations"
+    "antonym_ids": [
+      "en:peak-season:noun"
+    ]
   },
   {
     "id": "en:tour-operator:noun",
@@ -2032,19 +2129,20 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tʊər ˈɒp.ər.eɪ.tər/",
     "emoji": "🧳",
     "no_antonym": true,
-    "synonyms": [
-      "travel provider",
-      "tour provider"
-    ],
     "countability": "countable",
     "plural_form": "tour operators",
     "sub_theme": "places_destinations",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:tour-operator:noun",
+    "unresolved_synonyms": [
+      "travel provider",
+      "tour provider"
+    ]
   },
   {
     "id": "en:wander:verb",
@@ -2064,16 +2162,9 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɒn.dər/",
     "emoji": "🚶",
-    "antonyms": [
-      "stay put"
-    ],
-    "synonyms": [
-      "roam",
-      "stroll"
-    ],
     "sub_theme": "places_destinations",
     "derivatives": [
       {
@@ -2085,7 +2176,18 @@
         "form": "noun"
       }
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:wander:verb",
+    "unresolved_synonyms": [
+      "roam"
+    ],
+    "unresolved_antonyms": [
+      "stay put"
+    ],
+    "synonym_ids": [
+      "en:stroll:verb"
+    ]
   },
   {
     "id": "en:peak-season:noun",
@@ -2105,20 +2207,21 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/piːk ˈsiː.zən/",
     "emoji": "🏖️",
-    "antonyms": [
-      "off-season"
-    ],
-    "synonyms": [
-      "high season",
-      "tourist season"
-    ],
     "countability": "uncountable",
     "sub_theme": "places_destinations",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:peak-season:noun",
+    "unresolved_synonyms": [
+      "high season",
+      "tourist season"
+    ],
+    "antonym_ids": [
+      "en:off-season:noun"
+    ]
   },
   {
     "id": "en:invite-over:verb",
@@ -2138,16 +2241,12 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈvaɪt ˈəʊ.vər/",
     "transcription_variants": {
       "us": "/ɪnˈvaɪt ˈoʊ.vɚ/"
     },
     "emoji": "🏡",
-    "synonyms": [
-      "host",
-      "entertain"
-    ],
     "no_antonym": true,
     "sub_theme": "vacation_lodging",
     "pos": "verb",
@@ -2155,6 +2254,11 @@
     "unit_type": "collocation",
     "valency": [
       "sb"
+    ],
+    "sense_group": "en:invite-over:verb",
+    "synonym_ids": [
+      "en:host:verb",
+      "en:entertain:verb"
     ]
   },
   {
@@ -2175,26 +2279,29 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈset.əl ɪn/",
     "transcription_variants": {
       "us": "/ˈset̬.əl ɪn/"
     },
     "emoji": "🏡",
-    "synonyms": [
-      "acclimate",
-      "adjust",
-      "nest"
-    ],
-    "antonyms": [
-      "uproot"
-    ],
     "sub_theme": "vacation_lodging",
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
     "valency": [
       "in a place"
+    ],
+    "sense_group": "en:settle-in:verb",
+    "unresolved_synonyms": [
+      "acclimate"
+    ],
+    "unresolved_antonyms": [
+      "uproot"
+    ],
+    "synonym_ids": [
+      "en:adjust:verb",
+      "en:nest:noun"
     ]
   },
   {
@@ -2219,15 +2326,15 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "vehicles_transportation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "pos": "verb",
     "unit_type": "phrasal_verb",
     "transitivity": "intransitive",
     "separable": false,
     "sense": "depart",
     "sense_label": "leave the ground",
-    "sense_group": "en:take-off-phrasal-verb",
-    "sense_index": 1
+    "sense_group": "en:take-off:verb",
+    "sense_index": 2
   },
   {
     "id": "en:transportation:noun",
@@ -2247,7 +2354,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2258,7 +2365,9 @@
     "no_emoji": true,
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "vehicles_transportation"
+    "sub_theme": "vehicles_transportation",
+    "pos": "noun",
+    "sense_group": "en:transportation:noun"
   },
   {
     "id": "en:van:noun",
@@ -2278,7 +2387,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2288,7 +2397,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "vehicles_transportation"
+    "sub_theme": "vehicles_transportation",
+    "pos": "noun",
+    "sense_group": "en:van:noun"
   },
   {
     "id": "en:trail:noun",
@@ -2309,14 +2420,15 @@
     },
     "theme": "travel",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/treɪl/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "trails"
+    "plural_form": "trails",
+    "sense_group": "en:trail:noun"
   },
   {
     "id": "en:hiker:noun",
@@ -2337,14 +2449,15 @@
     },
     "theme": "travel",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈhaɪkər/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "hikers"
+    "plural_form": "hikers",
+    "sense_group": "en:hiker:noun"
   },
   {
     "id": "en:rental:noun",
@@ -2365,14 +2478,15 @@
     },
     "theme": "travel",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈrentəl/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "rentals"
+    "plural_form": "rentals",
+    "sense_group": "en:rental:noun"
   },
   {
     "id": "en:tour:verb",
@@ -2393,7 +2507,7 @@
     },
     "theme": "travel",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/tʊə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2405,7 +2519,8 @@
     ],
     "related_forms": [
       "to tour"
-    ]
+    ],
+    "sense_group": "en:tour:verb"
   },
   {
     "id": "en:in-the-middle-of-nowhere:idiom",
@@ -2416,7 +2531,7 @@
     "domain": "general, spoken",
     "theme": "travel",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
@@ -2433,7 +2548,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "en:in-the-middle-of-nowhere:adverb"
   },
   {
     "id": "en:check-in-desk:noun",
@@ -2443,7 +2559,7 @@
     "level": "B1",
     "domain": "general, travel",
     "theme": "travel",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtʃek.ɪn ˌdesk/",
     "emoji": "🛎️",
     "no_antonym": true,
@@ -2461,7 +2577,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:check-in-desk:noun"
   },
   {
     "id": "en:exploration:noun",
@@ -2471,7 +2589,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "travel",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌek.spləˈreɪ.ʃən/",
     "emoji": "🧭",
     "no_antonym": true,
@@ -2489,7 +2607,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:exploration:noun"
   },
   {
     "id": "en:check-in-counter:noun",
@@ -2499,7 +2619,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "travel",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtʃek.ɪn ˌkaʊn.tə/",
     "emoji": "🛎️",
     "no_antonym": true,
@@ -2517,7 +2637,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:check-in-counter:noun"
   },
   {
     "id": "en:public-transport:noun",
@@ -2527,7 +2649,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "travel",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌpʌb.lɪk ˈtræn.spɔːt/",
     "emoji": "🚌",
     "no_antonym": true,
@@ -2545,7 +2667,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "en:public-transport:noun"
   },
   {
     "id": "en:safari:noun",
@@ -2555,7 +2678,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "travel",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/səˈfɑː.ri/",
     "emoji": "🦁",
     "no_antonym": true,
@@ -2573,7 +2696,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:safari:noun"
   },
   {
     "id": "en:signpost:noun",
@@ -2583,7 +2708,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "travel",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsaɪn.pəʊst/",
     "emoji": "🪧",
     "no_antonym": true,
@@ -2601,7 +2726,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:signpost:noun"
   },
   {
     "id": "en:harbour:noun",
@@ -2611,7 +2738,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "travel",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɑː.bə/",
     "emoji": "⚓",
     "no_antonym": true,
@@ -2629,7 +2756,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:harbour:noun"
   },
   {
     "id": "en:stay:noun",
@@ -2639,7 +2768,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "travel",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/steɪ/",
     "emoji": "🏨",
     "no_antonym": true,
@@ -2657,6 +2786,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:stay:noun"
   }
 ]

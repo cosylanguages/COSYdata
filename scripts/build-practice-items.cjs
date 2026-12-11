@@ -226,15 +226,21 @@ function vocabularyItem(entry, file, pool) {
 
   const lowerWord = word.toLowerCase();
   const synonyms = new Set(
-    (Array.isArray(entry.synonyms) ? entry.synonyms : []).map((value) => String(value).toLowerCase())
+    [
+      ...(Array.isArray(entry.synonym_ids) ? entry.synonym_ids : []),
+      ...(Array.isArray(entry.unresolved_synonyms) ? entry.unresolved_synonyms : [])
+    ].map((value) => String(value).toLowerCase())
   );
   const candidates = pool.filter(function (other) {
     if (other.entry.id === entry.id) return false;
     if (other.definition === definition) return false;
     const otherWord = String(other.entry.word || '').trim().toLowerCase();
     if (otherWord === lowerWord || synonyms.has(otherWord)) return false;
-    if (Array.isArray(other.entry.synonyms)) {
-      for (const value of other.entry.synonyms) {
+    if (Array.isArray(other.entry.synonym_ids) || Array.isArray(other.entry.unresolved_synonyms)) {
+      for (const value of [
+        ...(other.entry.synonym_ids || []),
+        ...(other.entry.unresolved_synonyms || [])
+      ]) {
         if (String(value).toLowerCase() === lowerWord) return false;
       }
     }

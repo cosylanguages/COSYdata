@@ -18,7 +18,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -27,14 +27,17 @@
       "us": "/ˈev.ə.dəns/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "proof",
-      "substantiation"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "preposition",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:in-light-of-evidence:preposition",
+    "unresolved_synonyms": [
+      "substantiation"
+    ],
+    "synonym_ids": [
+      "en:proof:noun"
+    ]
   },
   {
     "id": "en:upon-closer-analysis:phrase",
@@ -55,17 +58,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˈnæl.ə.sɪs/",
     "no_emoji": true,
-    "synonyms": [
-      "examination",
-      "evaluation"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:upon-closer-analysis:adverb",
+    "synonym_ids": [
+      "en:examination:noun",
+      "en:evaluation:noun"
+    ]
   },
   {
     "id": "en:in-point-of-fact:phrase",
@@ -86,20 +90,23 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/fækt/",
     "no_emoji": true,
-    "synonyms": [
-      "reality",
-      "truth"
-    ],
-    "antonyms": [
-      "fiction",
-      "falsehood"
-    ],
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:in-point-of-fact:adverb",
+    "unresolved_antonyms": [
+      "falsehood"
+    ],
+    "synonym_ids": [
+      "en:reality:noun",
+      "en:truth:noun"
+    ],
+    "antonym_ids": [
+      "en:fiction:noun"
+    ]
   },
   {
     "id": "en:scholars-contend-that:phrase",
@@ -120,20 +127,23 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kənˈtend/",
     "no_emoji": true,
-    "synonyms": [
-      "assert",
-      "maintain"
-    ],
-    "antonyms": [
-      "concede",
-      "yield"
-    ],
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:scholars-contend-that:sentence",
+    "unresolved_antonyms": [
+      "yield"
+    ],
+    "synonym_ids": [
+      "en:assert:verb",
+      "en:maintain:verb"
+    ],
+    "antonym_ids": [
+      "en:concede:verb"
+    ]
   },
   {
     "id": "en:for-one-thing:phrase",
@@ -154,20 +164,21 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/wʌn/",
     "no_emoji": true,
-    "synonyms": [
-      "single",
-      "individual"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:for-one-thing:adverb",
+    "unresolved_synonyms": [
+      "single",
+      "individual"
+    ]
   },
   {
     "id": "en:inasmuch:conjunction",
@@ -188,16 +199,19 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.æzˈmʌtʃ/",
     "no_emoji": true,
-    "synonyms": [
-      "insofar as",
-      "since"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "en:inasmuch:conjunction",
+    "unresolved_synonyms": [
+      "since"
+    ],
+    "synonym_ids": [
+      "en:insofar-as:conjunction"
+    ]
   },
   {
     "id": "en:as-a-final-point:phrase",
@@ -218,20 +232,25 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfaɪ.nəl/",
     "no_emoji": true,
-    "synonyms": [
-      "ultimate",
-      "concluding"
-    ],
-    "antonyms": [
-      "initial",
-      "first"
-    ],
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:as-a-final-point:adverb",
+    "unresolved_synonyms": [
+      "concluding"
+    ],
+    "unresolved_antonyms": [
+      "initial"
+    ],
+    "synonym_ids": [
+      "en:ultimate:adjective"
+    ],
+    "antonym_ids": [
+      "en:first:adverb"
+    ]
   },
   {
     "id": "en:for-all-intents-and-purposes:phrase",
@@ -252,17 +271,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈtents/",
     "no_emoji": true,
-    "synonyms": [
-      "purposes",
-      "aims"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:for-all-intents-and-purposes:adverb",
+    "unresolved_synonyms": [
+      "purposes",
+      "aims"
+    ]
   },
   {
     "id": "en:for-practical-purposes:phrase",
@@ -283,20 +303,21 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɜː.pə.sɪz/",
     "transcription_variants": {
       "us": "/ˈpɝː.pə.sɪz/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "objectives",
-      "intents"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:for-practical-purposes:adverb",
+    "unresolved_synonyms": [
+      "objectives",
+      "intents"
+    ]
   },
   {
     "id": "en:ipso-facto:phrase",
@@ -317,19 +338,20 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪp.səʊ/",
     "transcription_variants": {
       "us": "/ˈɪp.soʊ/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "by that very fact"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:ipso-facto:adverb",
+    "unresolved_synonyms": [
+      "by that very fact"
+    ]
   },
   {
     "id": "en:a-fortiori:phrase",
@@ -350,19 +372,20 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌfɔː.tiˈɔː.raɪ/",
     "transcription_variants": {
       "us": "/ˌfɔːr.t̬iˈɔː.raɪ/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "with stronger reason"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:a-fortiori:adverb",
+    "unresolved_synonyms": [
+      "with stronger reason"
+    ]
   },
   {
     "id": "en:it-can-be-argued-that:phrase",
@@ -383,23 +406,26 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɑːɡ.juːd/",
     "transcription_variants": {
       "us": "/ˈɑːrɡ.juːd/"
     },
     "no_emoji": true,
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "sentence",
+    "unit_type": "sentence",
+    "sense_group": "en:it-can-be-argued-that:sentence",
+    "unresolved_synonyms": [
       "asserted",
       "reasoned"
     ],
-    "antonyms": [
-      "accepted",
-      "granted"
+    "unresolved_antonyms": [
+      "accepted"
     ],
-    "sub_theme": "general",
-    "pos": "sentence",
-    "unit_type": "sentence"
+    "antonym_ids": [
+      "en:granted:adverb"
+    ]
   },
   {
     "id": "en:it-might-be-noted-that:phrase",
@@ -420,20 +446,23 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/maɪt/",
     "no_emoji": true,
-    "synonyms": [
-      "could",
-      "may"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:it-might-be-noted-that:sentence",
+    "unresolved_synonyms": [
+      "may"
+    ],
+    "synonym_ids": [
+      "en:could:verb"
+    ]
   },
   {
     "id": "en:in-the-final-analysis:phrase",
@@ -458,18 +487,19 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ðə final analysis/",
     "no_emoji": true,
-    "synonyms": [
-      "ultimately",
-      "at the end of the day",
-      "all things considered"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:in-the-final-analysis:adverb",
+    "synonym_ids": [
+      "en:ultimately:adverb",
+      "en:at-the-end-of-the-day:idiom",
+      "en:all-things-considered:phrase"
+    ]
   },
   {
     "id": "en:when-it-comes-right-down-to-it:phrase",
@@ -494,18 +524,21 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/when ɪt comes raɪt down tə ɪt/",
     "no_emoji": true,
-    "synonyms": [
-      "fundamentally",
-      "essentially",
-      "at bottom"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:when-it-comes-right-down-to-it:sentence",
+    "unresolved_synonyms": [
+      "at bottom"
+    ],
+    "synonym_ids": [
+      "en:fundamentally:adverb",
+      "en:essentially:adverb"
+    ]
   },
   {
     "id": "en:if-truth-be-told:phrase",
@@ -530,18 +563,21 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪf truːθ biː told/",
     "no_emoji": true,
-    "synonyms": [
-      "frankly",
-      "to be honest",
-      "truthfully"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:if-truth-be-told:sentence",
+    "unresolved_synonyms": [
+      "frankly",
+      "truthfully"
+    ],
+    "synonym_ids": [
+      "en:to-be-honest:phrase"
+    ]
   },
   {
     "id": "en:if-the-truth-were-known:phrase",
@@ -566,17 +602,18 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪf ðə truːθ were known/",
     "no_emoji": true,
-    "synonyms": [
-      "in reality",
-      "if revealed"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:if-the-truth-were-known:sentence",
+    "unresolved_synonyms": [
+      "in reality",
+      "if revealed"
+    ]
   },
   {
     "id": "en:to-be-scrupulously-fair:phrase",
@@ -601,19 +638,20 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tə biː scrupulously fair/",
     "no_emoji": true,
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "verb",
+    "unit_type": "collocation",
+    "sense_group": "en:to-be-scrupulously-fair:verb",
+    "unresolved_synonyms": [
       "impartially",
       "to do full justice to the point"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "to be biased"
-    ],
-    "sub_theme": "general",
-    "pos": "verb",
-    "unit_type": "collocation"
+    ]
   },
   {
     "id": "en:to-be-perfectly-frank:phrase",
@@ -638,20 +676,23 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tə biː perfectly frank/",
     "no_emoji": true,
-    "synonyms": [
-      "candor-wise",
-      "bluntly speaking",
-      "openly"
-    ],
-    "antonyms": [
-      "deceitfully"
-    ],
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:to-be-perfectly-frank:sentence",
+    "unresolved_synonyms": [
+      "candor-wise",
+      "bluntly speaking"
+    ],
+    "unresolved_antonyms": [
+      "deceitfully"
+    ],
+    "synonym_ids": [
+      "en:openly:adverb"
+    ]
   },
   {
     "id": "en:in-no-uncertain-terms:phrase",
@@ -676,21 +717,24 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn no uncertain terms/",
     "no_emoji": true,
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adverb",
+    "unit_type": "collocation",
+    "sense_group": "en:in-no-uncertain-terms:adverb",
+    "unresolved_synonyms": [
       "unequivocally",
-      "categorically",
       "explicitly"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "ambiguously",
       "vaguely"
     ],
-    "sub_theme": "general",
-    "pos": "adverb",
-    "unit_type": "collocation"
+    "synonym_ids": [
+      "en:categorically:adverb"
+    ]
   },
   {
     "id": "en:without-equivocation:phrase",
@@ -715,21 +759,24 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɪˈðaʊt equivocation/",
     "no_emoji": true,
-    "synonyms": [
-      "unambiguously",
-      "directly",
+    "sub_theme": "general",
+    "pos": "adverb",
+    "unit_type": "collocation",
+    "sense_group": "en:without-equivocation:adverb",
+    "unresolved_synonyms": [
       "plainly"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "equivocally",
       "evasively"
     ],
-    "sub_theme": "general",
-    "pos": "adverb",
-    "unit_type": "collocation"
+    "synonym_ids": [
+      "en:unambiguously:adverb",
+      "en:directly:adverb"
+    ]
   },
   {
     "id": "en:unreservedly:adverb",
@@ -754,22 +801,28 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˌʌn.rɪˈzɜː.vɪd.li/",
     "transcription_variants": {
       "us": "/ˌʌn.rɪˈzɝː.vɪd.li/"
     },
     "no_emoji": true,
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:unreservedly:adverb",
+    "unresolved_synonyms": [
       "wholeheartedly",
-      "without reservation",
-      "fully"
+      "without reservation"
     ],
-    "antonyms": [
-      "reservedly",
-      "partially"
+    "unresolved_antonyms": [
+      "reservedly"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:fully:adverb"
+    ],
+    "antonym_ids": [
+      "en:partially:adverb"
+    ]
   },
   {
     "id": "en:categorically:adverb",
@@ -794,22 +847,26 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˌkæt.əˈɡɒr.ɪ.kəl.i/",
     "transcription_variants": {
       "us": "/ˌkæt̬.əˈɡɔːr.ɪ.kəl.i/"
     },
     "no_emoji": true,
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:categorically:adverb",
+    "unresolved_synonyms": [
       "unconditionally",
-      "flatly",
-      "emphatically"
+      "flatly"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "tentatively",
       "qualifiedly"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:emphatically:adverb"
+    ]
   },
   {
     "id": "en:emphatically:adverb",
@@ -834,22 +891,24 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ɪmˈfæt.ɪ.kəl.i/",
     "transcription_variants": {
       "us": "/ɪmˈfæt̬.ɪ.kəl.i/"
     },
     "no_emoji": true,
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:emphatically:adverb",
+    "unresolved_synonyms": [
       "forcefully",
       "vigorously",
       "resolutely"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "mildly",
       "hesitantly"
-    ],
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:unambiguously:adverb",
@@ -874,19 +933,23 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˌʌn.æmˈbɪɡ.ju.əs.li/",
     "no_emoji": true,
-    "synonyms": [
-      "clearly",
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:unambiguously:adverb",
+    "unresolved_synonyms": [
       "explicitly",
       "unmistakably"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "ambiguously",
       "equivocally"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:clearly:adverb"
+    ]
   },
   {
     "id": "en:incontrovertibly:adverb",
@@ -911,22 +974,26 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.kɒn.trəˈvɜː.tə.bli/",
     "transcription_variants": {
       "us": "/ˌɪn.kɑːn.trəˈvɝː.t̬ə.bli/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "indisputably",
-      "irrefutably",
-      "undeniably"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:incontrovertibly:adverb",
+    "unresolved_synonyms": [
+      "irrefutably"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "refutably",
       "questionably"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:indisputably:adverb",
+      "en:undeniably:adverb"
+    ]
   },
   {
     "id": "en:indisputably:adverb",
@@ -951,21 +1018,27 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.dɪˈspjuː.tə.bli/",
     "transcription_variants": {
       "us": "/ˌɪn.dɪˈspjuː.t̬ə.bli/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "beyond argument",
-      "incontrovertibly"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:indisputably:adverb",
+    "unresolved_synonyms": [
+      "beyond argument"
     ],
-    "antonyms": [
-      "arguably",
+    "unresolved_antonyms": [
       "disputably"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:incontrovertibly:adverb"
+    ],
+    "antonym_ids": [
+      "en:arguably:adverb"
+    ]
   },
   {
     "id": "en:self-evidently:adverb",
@@ -990,22 +1063,26 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˌselfˈev.ɪ.dənt.li/",
     "transcription_variants": {
       "us": "/ˌselfˈev.ə.dənt.li/"
     },
     "no_emoji": true,
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:self-evidently:adverb",
+    "unresolved_synonyms": [
       "manifestly",
-      "obviously",
       "patently"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "obscurely",
       "non-obviously"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:obviously:adverb"
+    ]
   },
   {
     "id": "en:axiomatically:adverb",
@@ -1030,20 +1107,24 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˌæk.si.əˈmæt.ɪ.kəl.i/",
     "transcription_variants": {
       "us": "/ˌæk.si.əˈmæt̬.ɪ.kəl.i/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "fundamentally",
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:axiomatically:adverb",
+    "unresolved_synonyms": [
       "as a matter of course"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "debatably"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:fundamentally:adverb"
+    ]
   },
   {
     "id": "en:by-any-reasonable-measure:phrase",
@@ -1068,17 +1149,18 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/baɪ ˈen.i reasonable measure/",
     "no_emoji": true,
-    "synonyms": [
-      "objectively speaking",
-      "fairly judged"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:by-any-reasonable-measure:adverb",
+    "unresolved_synonyms": [
+      "objectively speaking",
+      "fairly judged"
+    ]
   },
   {
     "id": "en:on-any-reading-of-the-situation:phrase",
@@ -1103,20 +1185,21 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɒn ˈen.i reading əv ðə situation/",
     "transcription_variants": {
       "us": "/ɑːn ˈen.i reading əv ðə situation/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "under any interpretation",
-      "however viewed"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:on-any-reading-of-the-situation:adverb",
+    "unresolved_synonyms": [
+      "under any interpretation",
+      "however viewed"
+    ]
   },
   {
     "id": "en:however-one-chooses-to-frame-it:phrase",
@@ -1141,17 +1224,18 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/however wʌn chooses tə frame ɪt/",
     "no_emoji": true,
-    "synonyms": [
-      "regardless of perspective",
-      "no matter how framed"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:however-one-chooses-to-frame-it:sentence",
+    "unresolved_synonyms": [
+      "regardless of perspective",
+      "no matter how framed"
+    ]
   },
   {
     "id": "en:by-the-same-logic:phrase",
@@ -1176,19 +1260,22 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/baɪ ðə same logic/",
     "no_emoji": true,
-    "synonyms": [
-      "correspondingly",
-      "analogously"
-    ],
-    "antonyms": [
-      "by contrary logic"
-    ],
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:by-the-same-logic:adverb",
+    "unresolved_synonyms": [
+      "analogously"
+    ],
+    "unresolved_antonyms": [
+      "by contrary logic"
+    ],
+    "synonym_ids": [
+      "en:correspondingly:adverb"
+    ]
   },
   {
     "id": "en:to-take-that-a-step-further:phrase",
@@ -1213,17 +1300,18 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tə take ðæt ə step further/",
     "no_emoji": true,
-    "synonyms": [
-      "pushing the argument",
-      "elaborating"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:to-take-that-a-step-further:verb",
+    "unresolved_synonyms": [
+      "pushing the argument",
+      "elaborating"
+    ]
   },
   {
     "id": "en:if-we-accept-that-premise:phrase",
@@ -1248,17 +1336,18 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪf wi əkˈsept ðæt premise/",
     "no_emoji": true,
-    "synonyms": [
-      "granted that assumption",
-      "given that starting point"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:if-we-accept-that-premise:sentence",
+    "unresolved_synonyms": [
+      "granted that assumption",
+      "given that starting point"
+    ]
   },
   {
     "id": "en:granting-that-for-the-sake-of-argument:phrase",
@@ -1283,20 +1372,21 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/granting ðæt fər ðə sake əv ˈɑːɡ.jə.mənt/",
     "transcription_variants": {
       "us": "/granting ðæt fɚ ðə sake əv ˈɑːrɡ.jə.mənt/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "hypothetically conceding",
-      "for argument's sake"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:granting-that-for-the-sake-of-argument:sentence",
+    "unresolved_synonyms": [
+      "hypothetically conceding",
+      "for argument's sake"
+    ]
   },
   {
     "id": "en:even-granting-the-best-case-scenario:phrase",
@@ -1321,18 +1411,19 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/even granting ðə best-case scenario/",
     "no_emoji": true,
-    "synonyms": [
-      "under the most optimistic assumptions"
-    ],
-    "antonyms": [
-      "under worst-case assumptions"
-    ],
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:even-granting-the-best-case-scenario:sentence",
+    "unresolved_synonyms": [
+      "under the most optimistic assumptions"
+    ],
+    "unresolved_antonyms": [
+      "under worst-case assumptions"
+    ]
   },
   {
     "id": "en:even-in-the-most-charitable-reading:phrase",
@@ -1357,19 +1448,22 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/even ɪn ðə most charitable reading/",
     "no_emoji": true,
-    "synonyms": [
-      "at best",
-      "giving maximum benefit of doubt"
-    ],
-    "antonyms": [
-      "in the most hostile reading"
-    ],
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:even-in-the-most-charitable-reading:sentence",
+    "unresolved_synonyms": [
+      "giving maximum benefit of doubt"
+    ],
+    "unresolved_antonyms": [
+      "in the most hostile reading"
+    ],
+    "synonym_ids": [
+      "en:at-best:phrase"
+    ]
   },
   {
     "id": "en:to-steelman-the-opposing-view:phrase",
@@ -1394,18 +1488,19 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tə steelman ðə opposing view/",
     "no_emoji": true,
-    "synonyms": [
-      "presenting the strongest counterargument"
-    ],
-    "antonyms": [
-      "to strawman the opposing view"
-    ],
     "sub_theme": "general",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:to-steelman-the-opposing-view:verb",
+    "unresolved_synonyms": [
+      "presenting the strongest counterargument"
+    ],
+    "unresolved_antonyms": [
+      "to strawman the opposing view"
+    ]
   },
   {
     "id": "en:to-pass-over-in-silence:phrase",
@@ -1430,23 +1525,24 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tə pass ˈəʊ.vər ɪn silence/",
     "transcription_variants": {
       "us": "/tə pass ˈoʊ.vɚ ɪn silence/"
     },
     "no_emoji": true,
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "verb",
+    "unit_type": "collocation",
+    "sense_group": "en:to-pass-over-in-silence:verb",
+    "unresolved_synonyms": [
       "omitting deliberately",
       "leaving unmentioned"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "highlighting explicitly",
       "stressing"
-    ],
-    "sub_theme": "general",
-    "pos": "verb",
-    "unit_type": "collocation"
+    ]
   },
   {
     "id": "en:without-belaboring-the-point-further:phrase",
@@ -1471,19 +1567,20 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɪˈðaʊt belaboring ðə pɔɪnt further/",
     "no_emoji": true,
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adverb",
+    "unit_type": "collocation",
+    "sense_group": "en:without-belaboring-the-point-further:adverb",
+    "unresolved_synonyms": [
       "succinctly",
       "without dwelling on it"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "belaboring the point"
-    ],
-    "sub_theme": "general",
-    "pos": "adverb",
-    "unit_type": "collocation"
+    ]
   },
   {
     "id": "en:suffice-it-to-say:phrase",
@@ -1508,17 +1605,20 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/suffice ɪt tə seɪ/",
     "no_emoji": true,
-    "synonyms": [
-      "in short",
-      "it is enough to say"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:suffice-it-to-say:sentence",
+    "unresolved_synonyms": [
+      "it is enough to say"
+    ],
+    "synonym_ids": [
+      "en:in-short:phrase"
+    ]
   },
   {
     "id": "en:needless-to-say-at-this-juncture:phrase",
@@ -1543,17 +1643,18 @@
       "spoken",
       "mastery"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/needless tə seɪ æt ðɪs juncture/",
     "no_emoji": true,
-    "synonyms": [
-      "self-evidently at this point",
-      "as expected"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:needless-to-say-at-this-juncture:adverb",
+    "unresolved_synonyms": [
+      "self-evidently at this point",
+      "as expected"
+    ]
   },
   {
     "id": "en:specially:adverb",
@@ -1574,14 +1675,11 @@
     },
     "theme": "grammar",
     "sub_theme": "adverbs",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈspeʃ.əl.i/",
     "emoji": "🎁",
     "tags": [
       "confusion-pair"
-    ],
-    "antonyms": [
-      "generally"
     ],
     "derivatives": [
       {
@@ -1598,6 +1696,11 @@
         "form": "noun",
         "entry": "en:specialist:noun"
       }
+    ],
+    "pos": "adverb",
+    "sense_group": "en:specially:adverb",
+    "antonym_ids": [
+      "en:generally:adverb"
     ]
   }
 ]

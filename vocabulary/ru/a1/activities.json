@@ -1,5 +1,37 @@
 [
   {
+    "id": "ru:vykhodnoy:noun",
+    "word": "выходной",
+    "language": "ru",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "vykhodnoy",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "День, свободный от работы."
+        ],
+        "examples": [
+          "В выходной мы гуляем в парке."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "ru:выходной:noun",
+    "antonym_ids": [
+      "ru:budnii-den:noun"
+    ],
+    "gender": "masculine",
+    "countability": "countable",
+    "plural_form": "выходные",
+    "animacy": "inanimate"
+  },
+  {
     "id": "ru:privychka:noun",
     "word": "привычка",
     "form": "noun",
@@ -23,9 +55,11 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "daily_life",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:привычка:noun"
   },
   {
     "id": "ru:rasporyadok:noun",
@@ -51,9 +85,11 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "daily_life",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:распорядок:noun"
   },
   {
     "id": "ru:vykhodnye:noun",
@@ -64,9 +100,6 @@
     "gender": "plural",
     "countability": "pluralia_tantum",
     "emoji": "🎉",
-    "antonyms": [
-      "будни"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -80,8 +113,13 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "daily_life",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:выходные:noun",
+    "antonym_ids": [
+      "ru:budni:noun"
+    ]
   }
 ]

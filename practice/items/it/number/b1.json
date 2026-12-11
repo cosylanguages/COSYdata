@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "B1",
-  "count": 459,
+  "count": 463,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -11757,6 +11757,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:nemico:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "nemico",
+        "transcription": "/neˈmi.ko/",
+        "definition": "Persona che si oppone a un'altra."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« nemico » has a singular and a plural: « nemici ». Example: Il nemico avanzava verso il confine.",
+      "source": {
+        "entry": "it:nemico:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=nemico"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:networking:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -12183,6 +12230,53 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:odio:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "odio",
+        "transcription": "/ˈɔ.djo/",
+        "definition": "Sentimento di forte avversione."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« odio » is uncountable, so it is used in the singular only. Example: L'odio divide le persone.",
+      "source": {
+        "entry": "it:odio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=odio"
+      },
+      "tags": [
+        "emotions",
+        "general"
       ]
     },
     {
@@ -17155,6 +17249,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:schiavitu:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "schiavitù",
+        "transcription": "/skja.viˈtu/",
+        "definition": "Condizione di chi è privato della libertà."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« schiavitù » is uncountable, so it is used in the singular only. Example: La schiavitù è stata abolita.",
+      "source": {
+        "entry": "it:schiavitu:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=schiavit%C3%B9"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:scienziato:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -19344,6 +19485,53 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:straniero:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "straniero",
+        "transcription": "/straˈnjɛ.ro/",
+        "definition": "Persona proveniente da un altro paese."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« straniero » has a singular and a plural: « stranieri ». Example: Lo straniero chiese indicazioni.",
+      "source": {
+        "entry": "it:straniero:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=straniero"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {

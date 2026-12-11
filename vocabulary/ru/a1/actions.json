@@ -1,5 +1,71 @@
 [
   {
+    "id": "ru:zasypat:verb",
+    "word": "засыпать",
+    "language": "ru",
+    "form": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "zasypat",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Погружаться в сон."
+        ],
+        "examples": [
+          "Ребёнок засыпает сразу после сказки."
+        ]
+      }
+    },
+    "theme": "actions",
+    "sub_theme": "daily_routines",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "verb",
+    "sense_group": "ru:засыпать:verb",
+    "antonym_ids": [
+      "ru:prosypatsya:verb"
+    ],
+    "transitivity": "intransitive",
+    "aspect": "imperfective",
+    "related_forms": [
+      "COSYtools:ru-spryazhenie:засыпать"
+    ]
+  },
+  {
+    "id": "ru:molchat:verb",
+    "word": "молчать",
+    "language": "ru",
+    "form": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "molchat",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Не произносить ни звука."
+        ],
+        "examples": [
+          "Он молчал весь вечер."
+        ]
+      }
+    },
+    "theme": "actions",
+    "sub_theme": "social_interaction",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "verb",
+    "sense_group": "ru:молчать:verb",
+    "antonym_ids": [
+      "ru:govorit:verb"
+    ],
+    "transitivity": "intransitive",
+    "aspect": "imperfective",
+    "related_forms": [
+      "COSYtools:ru-spryazhenie:молчать"
+    ]
+  },
+  {
     "id": "ru:poseshchat:verb",
     "word": "посещать",
     "form": "verb",
@@ -21,13 +87,15 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:посещать:verb"
   },
   {
     "id": "ru:priglashat:verb",
@@ -51,13 +119,15 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:приглашать:verb"
   },
   {
     "id": "ru:prinyat:verb",
@@ -67,9 +137,6 @@
     "sub_theme": "general",
     "transliteration": "prinyat",
     "emoji": "🎁",
-    "antonyms": [
-      "отклонить"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -83,13 +150,18 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:принять:verb",
+    "unresolved_antonyms": [
+      "отклонить"
+    ]
   },
   {
     "id": "ru:vybirat:verb",
@@ -113,7 +185,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:выбирать"
     ],
@@ -122,7 +194,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:выбирать:verb"
   },
   {
     "id": "ru:khotel-by:phrase",
@@ -146,17 +220,18 @@
     "sub_theme": "general",
     "translation_of": "en:would-like:verb",
     "concept": "actions.daily_life.would_like",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:хотел-бы:verb"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:otmechat:verb",
     "word": "отмечать",
@@ -183,13 +258,15 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:отмечать:verb"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:poprobovat:verb",
     "word": "попробовать",
@@ -216,7 +293,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:попробовать:verb"
   },
   {
     "id": "ru:delat:verb",
@@ -240,7 +319,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:sdelat:verb",
       "COSYtools:ru-spryazhenie:делать"
@@ -281,7 +360,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:делать:verb"
   },
   {
     "id": "ru:sdelat:verb",
@@ -305,7 +386,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:delat:verb",
       "COSYtools:ru-spryazhenie:сделать"
@@ -315,7 +396,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:сделать:verb"
   },
   {
     "id": "ru:idti:verb",
@@ -339,7 +422,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "prepositions": [
       {
         "preposition": "в",
@@ -356,7 +439,9 @@
     ],
     "motion_type": "unidirectional",
     "aspect": "imperfective",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ru:идти:verb"
   },
   {
     "id": "ru:poiti:verb",
@@ -380,12 +465,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:idti:verb"
     ],
     "transitivity": "intransitive",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:пойти:verb"
   },
   {
     "id": "ru:prikhodit:verb",
@@ -397,9 +484,6 @@
     "sub_theme": "physical_movement",
     "transliteration": "prikhodit",
     "emoji": "🚶‍♀️",
-    "antonyms": [
-      "уходить"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -411,13 +495,18 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:priiti:verb",
       "COSYtools:ru-spryazhenie:приходить"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:приходить:verb",
+    "antonym_ids": [
+      "ru:ukhodit:verb"
+    ]
   },
   {
     "id": "ru:priiti:verb",
@@ -429,9 +518,6 @@
     "sub_theme": "physical_movement",
     "transliteration": "priyti",
     "emoji": "🏁",
-    "antonyms": [
-      "уйти"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -443,12 +529,17 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:prikhodit:verb"
     ],
     "transitivity": "intransitive",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:прийти:verb",
+    "unresolved_antonyms": [
+      "уйти"
+    ]
   },
   {
     "id": "ru:khotet:verb",
@@ -472,7 +563,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:хотеть"
     ],
@@ -482,7 +573,9 @@
       "to-infinitive"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:хотеть:verb"
   },
   {
     "id": "ru:moch:verb",
@@ -506,12 +599,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:мочь"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:мочь:verb"
   },
   {
     "id": "ru:znat:verb",
@@ -535,7 +630,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:знать"
     ],
@@ -544,7 +639,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:знать:verb"
   },
   {
     "id": "ru:videt:verb",
@@ -568,7 +665,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:uvidet:verb",
       "COSYtools:ru-spryazhenie:видеть"
@@ -578,7 +675,9 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:видеть:verb"
   },
   {
     "id": "ru:uvidet:verb",
@@ -602,7 +701,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:videt:verb",
       "COSYtools:ru-spryazhenie:увидеть"
@@ -612,7 +711,9 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:увидеть:verb"
   },
   {
     "id": "ru:govorit:verb",
@@ -624,9 +725,6 @@
     "sub_theme": "social_interaction",
     "transliteration": "govorit",
     "emoji": "🗣️",
-    "antonyms": [
-      "молчать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -638,7 +736,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "prepositions": [
       {
         "preposition": "с",
@@ -654,7 +752,12 @@
       "COSYtools:ru-spryazhenie:говорить"
     ],
     "transitivity": "ambitransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:говорить:verb",
+    "antonym_ids": [
+      "ru:molchat:verb"
+    ]
   },
   {
     "id": "ru:skazat:verb",
@@ -678,7 +781,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:govorit:verb",
       "COSYtools:ru-spryazhenie:сказать"
@@ -691,7 +794,9 @@
       "accusative",
       "dative"
     ],
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:сказать:verb"
   },
   {
     "id": "ru:est:verb",
@@ -715,13 +820,15 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:syest:verb",
       "COSYtools:ru-spryazhenie:есть"
     ],
     "transitivity": "ambitransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:есть:verb"
   },
   {
     "id": "ru:syest:verb",
@@ -745,7 +852,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:est:verb",
       "COSYtools:ru-spryazhenie:съесть"
@@ -755,7 +862,10 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:съесть:verb",
+    "sense_index": 1
   },
   {
     "id": "ru:pit:verb",
@@ -779,7 +889,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:vypit:verb",
       "COSYtools:ru-spryazhenie:пить"
@@ -789,7 +899,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:пить:verb"
   },
   {
     "id": "ru:vypit:verb",
@@ -813,7 +925,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:pit:verb",
       "COSYtools:ru-spryazhenie:выпить"
@@ -823,7 +935,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:выпить:verb"
   },
   {
     "id": "ru:spat:verb",
@@ -835,9 +949,6 @@
     "sub_theme": "daily_routines",
     "transliteration": "spat",
     "emoji": "😴",
-    "antonyms": [
-      "бодрствовать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -849,12 +960,17 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:спать"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:спать:verb",
+    "antonym_ids": [
+      "ru:bodrstvovat:verb"
+    ]
   },
   {
     "id": "ru:zhit:verb",
@@ -878,12 +994,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:жить"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:жить:verb"
   },
   {
     "id": "ru:rabotat:verb",
@@ -895,9 +1013,6 @@
     "sub_theme": "daily_routines",
     "transliteration": "rabotat",
     "emoji": "💼",
-    "antonyms": [
-      "отдыхать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -909,12 +1024,17 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:работать"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:работать:verb",
+    "antonym_ids": [
+      "ru:otdykhat:verb"
+    ]
   },
   {
     "id": "ru:uchitsya:verb",
@@ -938,9 +1058,11 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:учиться:verb"
   },
   {
     "id": "ru:chitat:verb",
@@ -964,7 +1086,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:prochitat:verb",
       "COSYtools:ru-spryazhenie:читать"
@@ -1000,7 +1122,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:читать:verb"
   },
   {
     "id": "ru:prochitat:verb",
@@ -1024,7 +1148,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:chitat:verb",
       "COSYtools:ru-spryazhenie:прочитать"
@@ -1034,7 +1158,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:прочитать:verb"
   },
   {
     "id": "ru:pisat:verb",
@@ -1058,7 +1184,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "derivations": [
       {
         "term": "записать",
@@ -1084,7 +1210,9 @@
       "COSYtools:ru-spryazhenie:писать"
     ],
     "transitivity": "ambitransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:писать:verb"
   },
   {
     "id": "ru:napisat:verb",
@@ -1108,7 +1236,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:pisat:verb",
       "COSYtools:ru-spryazhenie:написать"
@@ -1118,7 +1246,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:написать:verb"
   },
   {
     "id": "ru:slushat:verb",
@@ -1142,7 +1272,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "prepositions": [
       {
         "preposition": "в",
@@ -1157,7 +1287,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:слушать:verb"
   },
   {
     "id": "ru:poslushat:verb",
@@ -1181,7 +1313,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:послушать"
     ],
@@ -1190,7 +1322,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:послушать:verb"
   },
   {
     "id": "ru:smotret:verb",
@@ -1214,7 +1348,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "prepositions": [
       {
         "preposition": "на",
@@ -1255,7 +1389,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:смотреть:verb"
   },
   {
     "id": "ru:posmotret:verb",
@@ -1279,7 +1415,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:посмотреть"
     ],
@@ -1288,7 +1424,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:посмотреть:verb"
   },
   {
     "id": "ru:ponimat:verb",
@@ -1312,7 +1450,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:ponyat:verb",
       "COSYtools:ru-spryazhenie:понимать"
@@ -1322,7 +1460,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:понимать:verb"
   },
   {
     "id": "ru:ponyat:verb",
@@ -1346,7 +1486,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:ponimat:verb",
       "COSYtools:ru-spryazhenie:понять"
@@ -1356,7 +1496,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:понять:verb"
   },
   {
     "id": "ru:dumat:verb",
@@ -1380,7 +1522,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "prepositions": [
       {
         "preposition": "о",
@@ -1418,7 +1560,9 @@
       }
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:думать:verb"
   },
   {
     "id": "ru:podumat:verb",
@@ -1442,13 +1586,15 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:dumat:verb",
       "COSYtools:ru-spryazhenie:подумать"
     ],
     "transitivity": "intransitive",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:подумать:verb"
   },
   {
     "id": "ru:lyubit:verb",
@@ -1460,9 +1606,6 @@
     "sub_theme": "positive_feelings",
     "transliteration": "lyubit",
     "emoji": "❤️",
-    "antonyms": [
-      "ненавидеть"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1474,7 +1617,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:любить"
     ],
@@ -1483,7 +1626,12 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:любить:verb",
+    "antonym_ids": [
+      "ru:nenavidet:verb"
+    ]
   },
   {
     "id": "ru:nravitsya:verb",
@@ -1507,9 +1655,11 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:нравиться:verb"
   },
   {
     "id": "ru:pokupat:verb",
@@ -1521,9 +1671,6 @@
     "sub_theme": "daily_routines",
     "transliteration": "pokupat",
     "emoji": "🛒",
-    "antonyms": [
-      "продавать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1535,7 +1682,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:kupit:verb",
       "COSYtools:ru-spryazhenie:покупать"
@@ -1545,7 +1692,12 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:покупать:verb",
+    "antonym_ids": [
+      "ru:prodavat:verb"
+    ]
   },
   {
     "id": "ru:kupit:verb",
@@ -1557,9 +1709,6 @@
     "sub_theme": "daily_routines",
     "transliteration": "kupit",
     "emoji": "🛍️",
-    "antonyms": [
-      "продать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1571,7 +1720,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "ru:pokupat:verb",
       "COSYtools:ru-spryazhenie:купить"
@@ -1581,7 +1730,12 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:купить:verb",
+    "antonym_ids": [
+      "ru:prodat:verb"
+    ]
   },
   {
     "id": "ru:prodavat:verb",
@@ -1593,9 +1747,6 @@
     "sub_theme": "daily_routines",
     "transliteration": "prodavat",
     "emoji": "🏷️",
-    "antonyms": [
-      "покупать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1607,7 +1758,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:продавать"
     ],
@@ -1616,7 +1767,12 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:продавать:verb",
+    "antonym_ids": [
+      "ru:pokupat:verb"
+    ]
   },
   {
     "id": "ru:prodat:verb",
@@ -1628,9 +1784,6 @@
     "sub_theme": "daily_routines",
     "transliteration": "prodat",
     "emoji": "💰",
-    "antonyms": [
-      "купить"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1642,7 +1795,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:продать"
     ],
@@ -1651,7 +1804,12 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:продать:verb",
+    "antonym_ids": [
+      "ru:kupit:verb"
+    ]
   },
   {
     "id": "ru:platit:verb",
@@ -1675,7 +1833,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:платить"
     ],
@@ -1690,7 +1848,9 @@
     "valency": [
       "for sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "ru:платить:verb"
   },
   {
     "id": "ru:otkryvat:verb",
@@ -1702,9 +1862,6 @@
     "sub_theme": "physical_actions",
     "transliteration": "otkryvat",
     "emoji": "🔓",
-    "antonyms": [
-      "закрывать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1716,7 +1873,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:открывать"
     ],
@@ -1726,7 +1883,12 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "ru:открывать:verb",
+    "antonym_ids": [
+      "ru:zakryvat:verb"
+    ]
   },
   {
     "id": "ru:zakryvat:verb",
@@ -1738,9 +1900,6 @@
     "sub_theme": "physical_actions",
     "transliteration": "zakryvat",
     "emoji": "🔒",
-    "antonyms": [
-      "открывать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1752,7 +1911,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:закрывать"
     ],
@@ -1762,7 +1921,12 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "ru:закрывать:verb",
+    "antonym_ids": [
+      "ru:otkryvat:verb"
+    ]
   },
   {
     "id": "ru:davat:verb",
@@ -1774,9 +1938,6 @@
     "sub_theme": "physical_actions",
     "transliteration": "davat",
     "emoji": "🤲",
-    "antonyms": [
-      "брать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1788,7 +1949,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:давать"
     ],
@@ -1806,6 +1967,11 @@
     "governs_case": [
       "accusative",
       "dative"
+    ],
+    "pos": "verb",
+    "sense_group": "ru:давать:verb",
+    "antonym_ids": [
+      "ru:brat:verb"
     ]
   },
   {
@@ -1818,9 +1984,6 @@
     "sub_theme": "physical_actions",
     "transliteration": "brat",
     "emoji": "🖐️",
-    "antonyms": [
-      "давать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1832,7 +1995,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:брать"
     ],
@@ -1847,7 +2010,12 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "ru:брать:verb",
+    "antonym_ids": [
+      "ru:davat:verb"
+    ]
   },
   {
     "id": "ru:khodit:verb",
@@ -1871,13 +2039,15 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:ходить"
     ],
     "motion_type": "multidirectional",
     "aspect": "imperfective",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ru:ходить:verb"
   },
   {
     "id": "ru:begat:verb",
@@ -1901,13 +2071,15 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:бегать"
     ],
     "motion_type": "multidirectional",
     "aspect": "imperfective",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ru:бегать:verb"
   },
   {
     "id": "ru:ostanavlivatsya:verb",
@@ -1931,9 +2103,11 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:останавливаться:verb"
   },
   {
     "id": "ru:ostanovitsya:verb",
@@ -1957,9 +2131,11 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:остановиться:verb"
   },
   {
     "id": "ru:nachinat:verb",
@@ -1971,9 +2147,6 @@
     "sub_theme": "general",
     "transliteration": "nachinat",
     "emoji": "▶️",
-    "antonyms": [
-      "заканчивать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1985,7 +2158,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:начинать"
     ],
@@ -1995,7 +2168,12 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "ru:начинать:verb",
+    "antonym_ids": [
+      "ru:zakanchivat:verb"
+    ]
   },
   {
     "id": "ru:zakanchivat:verb",
@@ -2007,9 +2185,6 @@
     "sub_theme": "general",
     "transliteration": "zakanchivat",
     "emoji": "⏹️",
-    "antonyms": [
-      "начинать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2021,7 +2196,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:заканчивать"
     ],
@@ -2031,7 +2206,12 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "ru:заканчивать:verb",
+    "antonym_ids": [
+      "ru:nachinat:verb"
+    ]
   },
   {
     "id": "ru:igrat:verb",
@@ -2055,7 +2235,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:играть"
     ],
@@ -2064,7 +2244,9 @@
       "in sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:играть:verb"
   },
   {
     "id": "ru:pet:verb",
@@ -2088,7 +2270,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:петь"
     ],
@@ -2097,7 +2279,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:петь:verb"
   },
   {
     "id": "ru:tantsevat:verb",
@@ -2121,12 +2305,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:танцевать"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:танцевать:verb"
   },
   {
     "id": "ru:zhdat:verb",
@@ -2150,7 +2336,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:ждать"
     ],
@@ -2160,7 +2346,9 @@
     "valency": [
       "sb/sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "ru:ждать:verb"
   },
   {
     "id": "ru:iskat:verb",
@@ -2192,7 +2380,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:искать"
     ],
@@ -2204,7 +2392,9 @@
     "valency": [
       "sb/sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "ru:искать:verb"
   },
   {
     "id": "ru:nahodit:verb",
@@ -2216,9 +2406,6 @@
     "sub_theme": "mental_cognition",
     "transliteration": "nakhodit",
     "emoji": "🔎",
-    "antonyms": [
-      "терять"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2230,7 +2417,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:находить"
     ],
@@ -2239,7 +2426,12 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:находить:verb",
+    "antonym_ids": [
+      "ru:teryat:verb"
+    ]
   },
   {
     "id": "ru:naiti:verb",
@@ -2251,9 +2443,6 @@
     "sub_theme": "mental_cognition",
     "transliteration": "nayti",
     "emoji": "🎯",
-    "antonyms": [
-      "потерять"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2265,13 +2454,18 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:найти:verb",
+    "antonym_ids": [
+      "ru:poteryat:verb"
+    ]
   },
   {
     "id": "ru:sprashivat:verb",
@@ -2282,9 +2476,6 @@
     "theme": "actions",
     "sub_theme": "social_interaction",
     "transliteration": "sprashivat",
-    "antonyms": [
-      "отвечать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2296,7 +2487,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "prepositions": [
       {
         "preposition": "о",
@@ -2316,6 +2507,11 @@
     "governs_case": [
       "accusative",
       "prepositional"
+    ],
+    "pos": "verb",
+    "sense_group": "ru:спрашивать:verb",
+    "antonym_ids": [
+      "ru:otvechat:verb"
     ]
   },
   {
@@ -2328,9 +2524,6 @@
     "sub_theme": "social_interaction",
     "transliteration": "otvechat",
     "emoji": "💬",
-    "antonyms": [
-      "спрашивать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2342,7 +2535,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "prepositions": [
       {
         "preposition": "на",
@@ -2354,7 +2547,12 @@
     ],
     "aspect": "imperfective",
     "aspect_pair": "ответить",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ru:отвечать:verb",
+    "antonym_ids": [
+      "ru:sprashivat:verb"
+    ]
   },
   {
     "id": "ru:pomogat:verb",
@@ -2378,13 +2576,15 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:помогать"
     ],
     "aspect": "imperfective",
     "aspect_pair": "помочь",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ru:помогать:verb"
   },
   {
     "id": "ru:pomnit:verb",
@@ -2396,9 +2596,6 @@
     "sub_theme": "mental_cognition",
     "transliteration": "pomnit",
     "emoji": "🧠",
-    "antonyms": [
-      "забывать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2410,7 +2607,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:помнить"
     ],
@@ -2419,7 +2616,12 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:помнить:verb",
+    "antonym_ids": [
+      "ru:zabyvat:verb"
+    ]
   },
   {
     "id": "ru:zabyvat:verb",
@@ -2431,9 +2633,6 @@
     "sub_theme": "mental_cognition",
     "transliteration": "zabyvat",
     "emoji": "🤷",
-    "antonyms": [
-      "помнить"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2445,7 +2644,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:забывать"
     ],
@@ -2455,7 +2654,12 @@
     "valency": [
       "sb/sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "ru:забывать:verb",
+    "antonym_ids": [
+      "ru:pomnit:verb"
+    ]
   },
   {
     "id": "ru:chuvstvovat:verb",
@@ -2479,7 +2683,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:чувствовать"
     ],
@@ -2489,7 +2693,9 @@
       "sb adj"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:чувствовать:verb"
   },
   {
     "id": "ru:priezzhat:verb",
@@ -2501,9 +2707,6 @@
     "sub_theme": "physical_movement",
     "transliteration": "priezzhat",
     "emoji": "🚆",
-    "antonyms": [
-      "уезжать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2515,9 +2718,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:приезжать:verb",
+    "antonym_ids": [
+      "ru:uezzhat:verb"
+    ]
   },
   {
     "id": "ru:priekhat:verb",
@@ -2529,9 +2737,6 @@
     "sub_theme": "physical_movement",
     "transliteration": "priekhat",
     "emoji": "🚗",
-    "antonyms": [
-      "уехать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2543,9 +2748,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:приехать:verb",
+    "antonym_ids": [
+      "ru:uekhat:verb"
+    ]
   },
   {
     "id": "ru:uezzhat:verb",
@@ -2557,9 +2767,6 @@
     "sub_theme": "physical_movement",
     "transliteration": "uezzhat",
     "emoji": "🛫",
-    "antonyms": [
-      "приезжать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2571,9 +2778,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:уезжать:verb",
+    "antonym_ids": [
+      "ru:priezzhat:verb"
+    ]
   },
   {
     "id": "ru:uekhat:verb",
@@ -2585,9 +2797,6 @@
     "sub_theme": "physical_movement",
     "transliteration": "uekhat",
     "emoji": "🧳",
-    "antonyms": [
-      "приехать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2599,9 +2808,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:уехать:verb",
+    "antonym_ids": [
+      "ru:priekhat:verb"
+    ]
   },
   {
     "id": "ru:vkhodit:verb",
@@ -2613,9 +2827,6 @@
     "sub_theme": "physical_movement",
     "transliteration": "vkhodit",
     "emoji": "🚪",
-    "antonyms": [
-      "выходить"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2627,9 +2838,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:входить:verb",
+    "antonym_ids": [
+      "ru:vykhodit:verb"
+    ]
   },
   {
     "id": "ru:voiti:verb",
@@ -2641,9 +2857,6 @@
     "sub_theme": "physical_movement",
     "transliteration": "voyti",
     "emoji": "🚪",
-    "antonyms": [
-      "выйти"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2655,9 +2868,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:войти:verb",
+    "antonym_ids": [
+      "ru:vyiti:verb"
+    ]
   },
   {
     "id": "ru:vykhodit:verb",
@@ -2669,9 +2887,6 @@
     "sub_theme": "physical_movement",
     "transliteration": "vykhodit",
     "emoji": "🚪",
-    "antonyms": [
-      "входить"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2683,12 +2898,17 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:выходить"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:выходить:verb",
+    "antonym_ids": [
+      "ru:vkhodit:verb"
+    ]
   },
   {
     "id": "ru:vyiti:verb",
@@ -2700,9 +2920,6 @@
     "sub_theme": "physical_movement",
     "transliteration": "vyyti",
     "emoji": "🚶‍♂️",
-    "antonyms": [
-      "войти"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2714,9 +2931,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:выйти:verb",
+    "antonym_ids": [
+      "ru:voiti:verb"
+    ]
   },
   {
     "id": "ru:stoyat:verb",
@@ -2728,9 +2950,6 @@
     "sub_theme": "physical_actions",
     "transliteration": "stoyat",
     "emoji": "🧍",
-    "antonyms": [
-      "сидеть"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2742,12 +2961,17 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:стоять"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:стоять:verb",
+    "antonym_ids": [
+      "ru:sidet:verb"
+    ]
   },
   {
     "id": "ru:sidet:verb",
@@ -2759,9 +2983,6 @@
     "sub_theme": "physical_actions",
     "transliteration": "sidet",
     "emoji": "🪑",
-    "antonyms": [
-      "стоять"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2773,9 +2994,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:сидеть:verb",
+    "antonym_ids": [
+      "ru:stoyat:verb"
+    ]
   },
   {
     "id": "ru:padat:verb",
@@ -2799,13 +3025,15 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:падать"
     ],
     "aspect": "imperfective",
     "aspect_pair": "упасть",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ru:падать:verb"
   },
   {
     "id": "ru:prinosit:verb",
@@ -2829,13 +3057,15 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:приносить:verb"
   },
   {
     "id": "ru:nesti:verb",
@@ -2859,7 +3089,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:нести"
     ],
@@ -2869,7 +3099,9 @@
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "ru:нести:verb"
   },
   {
     "id": "ru:gotovit:verb",
@@ -2893,7 +3125,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:готовить"
     ],
@@ -2902,7 +3134,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:готовить:verb"
   },
   {
     "id": "ru:chistit:verb",
@@ -2926,7 +3160,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:чистить"
     ],
@@ -2935,7 +3169,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:чистить:verb"
   },
   {
     "id": "ru:myt:verb",
@@ -2959,7 +3195,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:мыть"
     ],
@@ -2968,7 +3204,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:мыть:verb"
   },
   {
     "id": "ru:vodit:verb",
@@ -2992,13 +3230,15 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:водить:verb"
   },
   {
     "id": "ru:letat:verb",
@@ -3022,13 +3262,15 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:летать"
     ],
     "motion_type": "multidirectional",
     "aspect": "imperfective",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ru:летать:verb"
   },
   {
     "id": "ru:plavat:verb",
@@ -3052,13 +3294,15 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:плавать"
     ],
     "motion_type": "multidirectional",
     "aspect": "imperfective",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ru:плавать:verb"
   },
   {
     "id": "ru:smeyatsya:verb",
@@ -3070,9 +3314,6 @@
     "sub_theme": "positive_feelings",
     "transliteration": "smeyatsya",
     "emoji": "😄",
-    "antonyms": [
-      "плакать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -3084,12 +3325,17 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:смеяться"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:смеяться:verb",
+    "antonym_ids": [
+      "ru:plakat:verb"
+    ]
   },
   {
     "id": "ru:plakat:verb",
@@ -3101,9 +3347,6 @@
     "sub_theme": "negative_feelings",
     "transliteration": "plakat",
     "emoji": "😭",
-    "antonyms": [
-      "смеяться"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -3115,12 +3358,17 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:плакать"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:плакать:verb",
+    "antonym_ids": [
+      "ru:smeyatsya:verb"
+    ]
   },
   {
     "id": "ru:menyat:verb",
@@ -3144,7 +3392,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:менять"
     ],
@@ -3153,7 +3401,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:менять:verb"
   },
   {
     "id": "ru:uchit:verb",
@@ -3177,7 +3427,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:учить"
     ],
@@ -3187,7 +3437,9 @@
       "sb to do sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:учить:verb"
   },
   {
     "id": "ru:klast:verb",
@@ -3209,7 +3461,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📥",
     "no_antonym": true,
     "related_forms": [
@@ -3220,7 +3472,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:класть:verb"
   },
   {
     "id": "ru:ispolzovat:verb",
@@ -3242,7 +3496,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🛠️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3250,7 +3504,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "biaspectual"
+    "aspect": "biaspectual",
+    "pos": "verb",
+    "sense_group": "ru:использовать:verb"
   },
   {
     "id": "ru:probovat:verb",
@@ -3272,7 +3528,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🎯",
     "no_antonym": true,
     "related_forms": [
@@ -3283,7 +3539,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:пробовать:verb"
   },
   {
     "id": "ru:pokazyvat:verb",
@@ -3305,7 +3563,7 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📽️",
     "no_antonym": true,
     "related_forms": [
@@ -3319,7 +3577,9 @@
       "accusative",
       "dative"
     ],
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:показывать:verb"
   },
   {
     "id": "ru:khranit:verb",
@@ -3341,7 +3601,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📦",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3349,7 +3609,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:хранить:verb"
   },
   {
     "id": "ru:teryat:verb",
@@ -3371,11 +3633,8 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📉",
-    "antonyms": [
-      "побеждать"
-    ],
     "related_forms": [
       "COSYtools:ru-spryazhenie:терять"
     ],
@@ -3389,7 +3648,12 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:терять:verb",
+    "antonym_ids": [
+      "ru:pobezhdat:verb"
+    ]
   },
   {
     "id": "ru:rasskazyvat:verb",
@@ -3411,7 +3675,7 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗣️",
     "no_antonym": true,
     "related_forms": [
@@ -3425,7 +3689,9 @@
       "accusative",
       "dative"
     ],
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:рассказывать:verb"
   },
   {
     "id": "ru:razgovarivat:verb",
@@ -3447,11 +3713,13 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:разговаривать:verb"
   },
   {
     "id": "ru:gulyat:verb",
@@ -3473,14 +3741,16 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🚶",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:ru-spryazhenie:гулять"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:гулять:verb"
   },
   {
     "id": "ru:ukhodit:verb",
@@ -3502,11 +3772,13 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🚪",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:уходить:verb"
   },
   {
     "id": "ru:dvigatsya:verb",
@@ -3528,11 +3800,13 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📦",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:двигаться:verb"
   },
   {
     "id": "ru:vozvrashchatsya:verb",
@@ -3554,11 +3828,13 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🔙",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:возвращаться:verb"
   },
   {
     "id": "ru:tratit:verb",
@@ -3580,7 +3856,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💸",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3588,7 +3864,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:тратить:verb"
   },
   {
     "id": "ru:nuzhdatsya:verb",
@@ -3610,14 +3888,16 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🆘",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:ru-spryazhenie:нуждаться"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:нуждаться:verb"
   },
   {
     "id": "ru:nenavidet:verb",
@@ -3639,7 +3919,7 @@
     },
     "theme": "emotions",
     "sub_theme": "negative_feelings",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😡",
     "no_antonym": true,
     "related_forms": [
@@ -3650,7 +3930,9 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:ненавидеть:verb"
   },
   {
     "id": "ru:naslazhdatsya:verb",
@@ -3672,11 +3954,13 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😊",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:наслаждаться:verb"
   },
   {
     "id": "ru:slyshat:verb",
@@ -3698,7 +3982,7 @@
     },
     "theme": "actions",
     "sub_theme": "mental_cognition",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👂",
     "no_antonym": true,
     "related_forms": [
@@ -3709,7 +3993,9 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:слышать:verb"
   },
   {
     "id": "ru:ostanavlivat:verb",
@@ -3731,7 +4017,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🛑",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3739,7 +4025,9 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:останавливать:verb"
   },
   {
     "id": "ru:dobavlyat:verb",
@@ -3761,7 +4049,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "➕",
     "no_antonym": true,
     "related_forms": [
@@ -3772,7 +4060,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:добавлять:verb"
   },
   {
     "id": "ru:pobezhdat:verb",
@@ -3794,17 +4084,19 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🏆",
-    "antonyms": [
-      "терять"
-    ],
     "transitivity": "prepositional",
     "valency": [
       "in sth"
     ],
     "governs_case": "prepositional",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:побеждать:verb",
+    "antonym_ids": [
+      "ru:teryat:verb"
+    ]
   },
   {
     "id": "ru:umirat:verb",
@@ -3826,13 +4118,15 @@
     },
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⚰️",
-    "antonyms": [
-      "жить"
-    ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:умирать:verb",
+    "antonym_ids": [
+      "ru:zhit:verb"
+    ]
   },
   {
     "id": "ru:posylat:verb",
@@ -3854,7 +4148,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✉️",
     "no_antonym": true,
     "transitivity": "ditransitive",
@@ -3865,7 +4159,9 @@
       "accusative",
       "dative"
     ],
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:посылать:verb"
   },
   {
     "id": "ru:prokhodit:verb",
@@ -3887,11 +4183,13 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🏔️",
     "no_antonym": true,
     "transitivity": "ambitransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:проходить:verb"
   },
   {
     "id": "ru:tyanut:verb",
@@ -3913,17 +4211,19 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🚜",
-    "antonyms": [
-      "толкать"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:тянуть:verb",
+    "antonym_ids": [
+      "ru:tolkat:verb"
+    ]
   },
   {
     "id": "ru:tolkat:verb",
@@ -3945,17 +4245,19 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🛒",
-    "antonyms": [
-      "тянуть"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:толкать:verb",
+    "antonym_ids": [
+      "ru:tyanut:verb"
+    ]
   },
   {
     "id": "ru:ulybatsya:verb",
@@ -3977,16 +4279,18 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😊",
-    "antonyms": [
-      "плакать"
-    ],
     "related_forms": [
       "COSYtools:ru-spryazhenie:улыбаться"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:улыбаться:verb",
+    "antonym_ids": [
+      "ru:plakat:verb"
+    ]
   },
   {
     "id": "ru:prygat:verb",
@@ -4008,14 +4312,16 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🦘",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:ru-spryazhenie:прыгать"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:прыгать:verb"
   },
   {
     "id": "ru:prepodavat:verb",
@@ -4037,7 +4343,7 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👨‍🏫",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -4045,7 +4351,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:преподавать:verb"
   },
   {
     "id": "ru:ezdit-na-rabotu:verb",
@@ -4067,13 +4375,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🚆",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "sense_group": "ru:ездить-на-работу:verb"
   },
   {
     "id": "ru:snimat:verb",
@@ -4095,7 +4404,7 @@
     },
     "theme": "housing",
     "sub_theme": "daily_life",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🏠",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -4103,7 +4412,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:снимать:verb"
   },
   {
     "id": "ru:trenirovatsya:verb",
@@ -4125,11 +4436,13 @@
     },
     "theme": "sports",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🏋️",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:тренироваться:verb"
   },
   {
     "id": "ru:naveshchat:verb",
@@ -4151,7 +4464,7 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🏘️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -4159,7 +4472,9 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:навещать:verb"
   },
   {
     "id": "ru:bronirovat:verb",
@@ -4181,7 +4496,7 @@
     },
     "theme": "travel",
     "sub_theme": "transit_booking",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📖",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -4189,7 +4504,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:бронировать:verb"
   },
   {
     "id": "ru:sobirat-veshchi:verb",
@@ -4211,7 +4528,7 @@
     },
     "theme": "travel",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🎒",
     "no_antonym": true,
     "pos": "verb",
@@ -4221,7 +4538,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "sense_group": "ru:собирать-вещи:verb"
   },
   {
     "id": "ru:skuchat:verb",
@@ -4243,11 +4561,13 @@
     },
     "theme": "emotions",
     "sub_theme": "negative_feelings",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😢",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:скучать:verb"
   },
   {
     "id": "ru:zakazyvat:verb",
@@ -4269,7 +4589,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📦",
     "no_antonym": true,
     "related_forms": [
@@ -4280,7 +4600,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:заказывать:verb"
   },
   {
     "id": "ru:znachit:verb",
@@ -4302,11 +4624,13 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "❔",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:значить:verb"
   },
   {
     "id": "ru:nosit:verb",
@@ -4330,14 +4654,16 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "motion_type": "multidirectional",
     "aspect": "imperfective",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "ru:носить:verb"
   },
   {
     "id": "ru:puteshestvovat:verb",
@@ -4361,12 +4687,14 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:путешествовать"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:путешествовать:verb"
   },
   {
     "id": "ru:risovat:verb",
@@ -4390,7 +4718,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:рисовать"
     ],
@@ -4399,7 +4727,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:рисовать:verb"
   },
   {
     "id": "ru:fotografirovat:verb",
@@ -4423,13 +4753,15 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:фотографировать:verb"
   },
   {
     "id": "ru:prosypatsya:verb",
@@ -4439,9 +4771,6 @@
     "sub_theme": "daily_routines",
     "transliteration": "prosypatsya",
     "emoji": "⏰",
-    "antonyms": [
-      "засыпать"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -4455,9 +4784,14 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:просыпаться:verb",
+    "antonym_ids": [
+      "ru:zasypat:verb"
+    ]
   },
   {
     "id": "ru:vstavat:verb",
@@ -4467,9 +4801,6 @@
     "sub_theme": "daily_routines",
     "transliteration": "vstavat",
     "emoji": "🌅",
-    "antonyms": [
-      "ложиться"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -4483,12 +4814,17 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:вставать"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:вставать:verb",
+    "antonym_ids": [
+      "ru:lozhitsya:verb"
+    ]
   },
   {
     "id": "ru:zvonit:verb",
@@ -4512,12 +4848,14 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:ru-spryazhenie:звонить"
     ],
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:звонить:verb"
   },
   {
     "id": "ru:povernut:verb",
@@ -4541,9 +4879,11 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "aspect": "perfective"
+    "aspect": "perfective",
+    "pos": "verb",
+    "sense_group": "ru:повернуть:verb"
   },
   {
     "id": "ru:prikhoditsya:verb",
@@ -4567,11 +4907,13 @@
     "sub_theme": "general",
     "translation_of": "en:have-to:verb",
     "concept": "actions.daily_life.have_to",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "intransitive",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:приходиться:verb"
   },
   {
     "id": "ru:boyatsya:verb",
@@ -4595,7 +4937,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "verb",
     "classification": "irregular",
     "group": "1st_conj",
@@ -4608,6 +4950,7 @@
     "governs_case": "genitive",
     "related_forms": [
       "ru:strakh:noun"
-    ]
+    ],
+    "sense_group": "ru:бояться:verb"
   }
 ]

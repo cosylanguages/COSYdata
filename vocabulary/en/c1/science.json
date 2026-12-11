@@ -27,7 +27,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -37,11 +37,6 @@
       "us": "/ˈriː.sɝːtʃ/"
     },
     "emoji": "🔬",
-    "synonyms": [
-      "investigation",
-      "inquiry",
-      "study"
-    ],
     "no_antonym": true,
     "sub_theme": "academic-english",
     "derivatives": [
@@ -65,6 +60,13 @@
       "research purposes",
       "research topic",
       "scholarly research"
+    ],
+    "pos": "noun",
+    "sense_group": "en:research:noun",
+    "synonym_ids": [
+      "en:investigation:noun",
+      "en:inquiry:noun",
+      "en:study:noun"
     ]
   },
   {
@@ -85,20 +87,23 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈnjʊə.rəl/",
     "transcription_variants": {
       "us": "/ˈnʊr.əl/"
     },
     "emoji": "🧠",
-    "synonyms": [
-      "neurological",
-      "nervous-system"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:neural:adjective",
+    "unresolved_synonyms": [
+      "nervous-system"
+    ],
+    "synonym_ids": [
+      "en:neurological:adjective"
+    ]
   },
   {
     "id": "en:bioethics:noun",
@@ -118,7 +123,7 @@
       }
     },
     "theme": "science",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ˌbaɪ.əʊˈeθ.ɪks/",
     "transcription_variants": {
@@ -126,12 +131,14 @@
     },
     "emoji": "⚖️",
     "singular_workaround": "bioethic",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:bioethics:noun",
+    "unresolved_synonyms": [
       "medical ethics",
       "life-science ethics"
-    ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:computational:adjective",
@@ -151,17 +158,12 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌkɒm.pjəˈteɪ.ʃən.əl/",
     "transcription_variants": {
       "us": "/ˌkɑːm.pjəˈteɪ.ʃən.əl/"
     },
     "emoji": "💻",
-    "synonyms": [
-      "algorithmic",
-      "digital",
-      "quantitative"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -169,6 +171,13 @@
         "term": "computation",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:computational:adjective",
+    "synonym_ids": [
+      "en:algorithmic:adjective",
+      "en:digital:adjective",
+      "en:quantitative:adjective"
     ]
   },
   {
@@ -189,19 +198,21 @@
       }
     },
     "theme": "science",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈdʒiː.nəʊm/",
     "transcription_variants": {
       "us": "/ˈdʒiː.noʊm/"
     },
     "emoji": "🧬",
     "countability": "countable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "teachers-scientists",
+    "pos": "noun",
+    "sense_group": "en:genome:noun",
+    "unresolved_synonyms": [
       "genetic code",
       "DNA profile"
-    ],
-    "no_antonym": true,
-    "sub_theme": "teachers-scientists"
+    ]
   },
   {
     "id": "en:neuroscience:noun",
@@ -221,17 +232,13 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈnjʊə.rəʊˌsaɪ.əns/",
     "transcription_variants": {
       "us": "/ˈnʊr.oʊˌsaɪ.əns/"
     },
     "emoji": "🧠",
     "countability": "uncountable",
-    "synonyms": [
-      "brain science",
-      "neurobiology"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -239,6 +246,12 @@
         "term": "neuroscientist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:neuroscience:noun",
+    "unresolved_synonyms": [
+      "brain science",
+      "neurobiology"
     ]
   },
   {
@@ -259,17 +272,13 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈpjuː.tɪŋ/",
     "transcription_variants": {
       "us": "/kəmˈpjuː.t̬ɪŋ/"
     },
     "emoji": "💻",
     "countability": "uncountable",
-    "synonyms": [
-      "computation",
-      "data processing"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -282,6 +291,12 @@
         "term": "compute",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:computing:noun",
+    "unresolved_synonyms": [
+      "computation",
+      "data processing"
     ]
   },
   {
@@ -302,22 +317,24 @@
       }
     },
     "theme": "science",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌrep.lɪ.kəˈbɪl.ə.ti/",
     "transcription_variants": {
       "us": "/ˌrep.lɪ.kəˈbɪl.ə.t̬i/"
     },
     "emoji": "🔄",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "academic-english",
+    "pos": "noun",
+    "sense_group": "en:replicability:noun",
+    "unresolved_synonyms": [
       "reproducibility",
       "repeatability"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "irreproducibility",
       "unreliability"
-    ],
-    "sub_theme": "academic-english"
+    ]
   },
   {
     "id": "en:singularity:noun",
@@ -337,7 +354,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -347,10 +364,6 @@
     },
     "emoji": "🤖",
     "countability": "countable",
-    "synonyms": [
-      "technological singularity",
-      "uniqueness"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -358,6 +371,12 @@
         "term": "singular",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:singularity:noun",
+    "unresolved_synonyms": [
+      "technological singularity",
+      "uniqueness"
     ]
   },
   {
@@ -378,22 +397,12 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈspek.jə.lə.tɪv/",
     "transcription_variants": {
       "us": "/ˈspek.jə.lə.t̬ɪv/"
     },
     "emoji": "💭",
-    "synonyms": [
-      "conjectural",
-      "hypothetical",
-      "theoretical"
-    ],
-    "antonyms": [
-      "proven",
-      "empirical",
-      "established"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -405,6 +414,22 @@
         "term": "speculativeness",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:speculative:adjective",
+    "unresolved_synonyms": [
+      "conjectural"
+    ],
+    "unresolved_antonyms": [
+      "proven",
+      "established"
+    ],
+    "synonym_ids": [
+      "en:hypothetical:adjective",
+      "en:theoretical:adjective"
+    ],
+    "antonym_ids": [
+      "en:empirical:adjective"
     ]
   },
   {
@@ -435,20 +460,11 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "syntheses",
     "countability": "countable",
     "transcription": "/ˈsɪn.θə.sɪs/",
     "emoji": "🧪",
-    "synonyms": [
-      "amalgamation",
-      "integration",
-      "fusion"
-    ],
-    "antonyms": [
-      "analysis",
-      "decomposition"
-    ],
     "sub_theme": "academic-english",
     "derivatives": [
       {
@@ -468,6 +484,19 @@
         "term": "synthetical",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:synthesis:noun",
+    "unresolved_synonyms": [
+      "amalgamation"
+    ],
+    "synonym_ids": [
+      "en:integration:noun",
+      "en:fusion:noun"
+    ],
+    "antonym_ids": [
+      "en:analysis:noun",
+      "en:decomposition:noun"
     ]
   },
   {
@@ -488,19 +517,9 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪn.θə.saɪz/",
     "emoji": "🧪",
-    "synonyms": [
-      "amalgamate",
-      "integrate",
-      "combine"
-    ],
-    "antonyms": [
-      "analyze",
-      "dissect",
-      "deconstruct"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -520,6 +539,20 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:synthesize:verb",
+    "unresolved_synonyms": [
+      "amalgamate"
+    ],
+    "synonym_ids": [
+      "en:integrate:verb",
+      "en:combine:verb"
+    ],
+    "antonym_ids": [
+      "en:analyze:verb",
+      "en:dissect:verb",
+      "en:deconstruct:verb"
     ]
   },
   {
@@ -550,15 +583,11 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ˈfɪz.ɪks/",
     "emoji": "⚛️",
     "singular_workaround": "branch of physics",
-    "synonyms": [
-      "natural science",
-      "physical science"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -571,6 +600,12 @@
         "term": "physicist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:physics:noun",
+    "unresolved_synonyms": [
+      "natural science",
+      "physical science"
     ]
   },
   {
@@ -591,17 +626,20 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/trænzˈleɪ.ʃən.əl/",
     "emoji": "🔄",
-    "synonyms": [
-      "applied",
-      "clinical"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:translational:adjective",
+    "unresolved_synonyms": [
+      "applied"
+    ],
+    "synonym_ids": [
+      "en:clinical:adjective"
+    ]
   },
   {
     "id": "en:paradigm-shift:noun",
@@ -626,18 +664,19 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpær.ə.daɪm ʃɪft/",
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "conceptual revolution",
-      "fundamental change"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:paradigm-shift:noun",
+    "unresolved_synonyms": [
+      "conceptual revolution",
+      "fundamental change"
+    ]
   },
   {
     "id": "en:disruptive-technology:noun",
@@ -661,23 +700,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dɪsˈrʌp.tɪv tekˈnɒl.ə.dʒi/",
     "transcription_variants": {
       "us": "/dɪsˈrʌp.tɪv tekˈnɑː.lə.dʒi/"
     },
     "emoji": "🚀",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:disruptive-technology:noun",
+    "unresolved_synonyms": [
       "breakthrough technology",
       "game-changing tech"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "sustaining technology"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:emergent-technology:noun",
@@ -701,24 +741,25 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/iˈmɜː.dʒənt tekˈnɒl.ə.dʒi/",
     "transcription_variants": {
       "us": "/iˈmɝː.dʒənt tekˈnɑː.lə.dʒi/"
     },
     "emoji": "🤖",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:emergent-technology:noun",
+    "unresolved_synonyms": [
       "frontier tech",
       "nascent technology"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "obsolete tech",
       "legacy tech"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:exponential-growth:noun",
@@ -742,24 +783,27 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌek.spəˈnen.ʃəl ɡrəʊθ/",
     "transcription_variants": {
       "us": "/ˌek.spoʊˈnen.ʃəl ɡroʊθ/"
     },
     "emoji": "📈",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:exponential-growth:noun",
+    "unresolved_synonyms": [
       "rapid proliferation",
       "compounding growth"
     ],
-    "antonyms": [
-      "linear growth",
-      "decline"
+    "unresolved_antonyms": [
+      "linear growth"
     ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:decline:noun"
+    ]
   },
   {
     "id": "en:unintended-consequences:noun",
@@ -783,7 +827,7 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ˌʌn.ɪnˈten.dɪd ˈkɒn.sɪ.kwən.sɪz/",
     "transcription_variants": {
@@ -791,14 +835,17 @@
     },
     "emoji": "💥",
     "singular_workaround": "unintended consequence",
-    "synonyms": [
-      "side effects",
-      "unforeseen fallout"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:unintended-consequences:noun",
+    "unresolved_synonyms": [
+      "unforeseen fallout"
+    ],
+    "synonym_ids": [
+      "en:side-effects:noun"
+    ]
   },
   {
     "id": "en:existential-risk:noun",
@@ -822,18 +869,19 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌeɡ.zɪˈsten.ʃəl rɪsk/",
     "emoji": "⚠️",
     "countability": "countable",
-    "synonyms": [
-      "extinction risk",
-      "catastrophic risk"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:existential-risk:noun",
+    "unresolved_synonyms": [
+      "extinction risk",
+      "catastrophic risk"
+    ]
   },
   {
     "id": "en:algorithmic-accountability:noun",
@@ -857,23 +905,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˌæl.ɡəˈrɪð.mɪk əˌkaʊn.təˈbɪl.ə.ti/",
     "transcription_variants": {
       "us": "/ˌæl.ɡəˈrɪð.mɪk əˌkaʊn.t̬əˈbɪl.ə.t̬i/"
     },
     "emoji": "🤖",
-    "synonyms": [
+    "sub_theme": "it-specialists",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:algorithmic-accountability:noun",
+    "unresolved_synonyms": [
       "algorithmic transparency",
       "AI oversight"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "algorithmic opacity"
-    ],
-    "sub_theme": "it-specialists",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:data-sovereignty:noun",
@@ -897,21 +946,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdeɪ.tə ˈsɒv.rɪn.ti/",
     "transcription_variants": {
       "us": "/ˈdeɪ.t̬ə ˈsɑːv.rən.ti/"
     },
     "emoji": "🔒",
     "countability": "uncountable",
-    "synonyms": [
-      "information governance",
-      "data autonomy"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:data-sovereignty:noun",
+    "unresolved_synonyms": [
+      "information governance",
+      "data autonomy"
+    ]
   },
   {
     "id": "en:digital-ethics:noun",
@@ -935,7 +985,7 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ˈdɪdʒ.ɪ.təl ˈeθ.ɪks/",
     "transcription_variants": {
@@ -943,14 +993,15 @@
     },
     "emoji": "💻",
     "singular_workaround": "digital ethic",
-    "synonyms": [
-      "cyberethics",
-      "tech ethics"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:digital-ethics:noun",
+    "unresolved_synonyms": [
+      "cyberethics",
+      "tech ethics"
+    ]
   },
   {
     "id": "en:technological-determinism:noun",
@@ -974,20 +1025,21 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌtek.nəˈlɒdʒ.ɪ.kəl dɪˈtɜː.mɪ.nɪ.zəm/",
     "transcription_variants": {
       "us": "/ˌtek.nəˈlɑː.dʒɪ.kəl dɪˈtɝː.mɪ.nɪ.zəm/"
     },
     "no_emoji": true,
     "countability": "uncountable",
-    "synonyms": [
-      "tech-driven evolution"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:technological-determinism:noun",
+    "unresolved_synonyms": [
+      "tech-driven evolution"
+    ]
   },
   {
     "id": "en:biohacking:noun",
@@ -1011,19 +1063,21 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈbaɪ.əʊˌhæk.ɪŋ/",
     "transcription_variants": {
       "us": "/ˈbaɪ.oʊˌhæk.ɪŋ/"
     },
     "emoji": "🧬",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:biohacking:noun",
+    "unresolved_synonyms": [
       "DIY biology",
       "biological enhancement"
-    ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:gene-editing:noun",
@@ -1047,18 +1101,19 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈdʒiːn ˌed.ɪ.tɪŋ/",
     "emoji": "🧬",
     "countability": "uncountable",
-    "synonyms": [
-      "genome editing",
-      "genetic modification"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:gene-editing:noun",
+    "unresolved_synonyms": [
+      "genome editing",
+      "genetic modification"
+    ]
   },
   {
     "id": "en:synthetic-biology:noun",
@@ -1082,21 +1137,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sɪnˈθet.ɪk baɪˈɒl.ə.dʒi/",
     "transcription_variants": {
       "us": "/sɪnˈθet̬.ɪk baɪˈɑː.lə.dʒi/"
     },
     "emoji": "🧪",
     "countability": "uncountable",
-    "synonyms": [
-      "engineering biology",
-      "synbio"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:synthetic-biology:noun",
+    "unresolved_synonyms": [
+      "engineering biology",
+      "synbio"
+    ]
   },
   {
     "id": "en:precision-medicine:noun",
@@ -1120,21 +1176,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prɪˈsɪʒ.ən ˈmed.ɪ.sən/",
     "transcription_variants": {
       "us": "/prɪˈsɪʒ.ən ˈmed.ə.sən/"
     },
     "emoji": "🩺",
     "countability": "uncountable",
-    "synonyms": [
-      "personalized medicine",
-      "targeted therapy"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:precision-medicine:noun",
+    "unresolved_synonyms": [
+      "personalized medicine",
+      "targeted therapy"
+    ]
   },
   {
     "id": "en:quantum-leap:noun",
@@ -1158,23 +1215,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwɒn.təm liːp/",
     "transcription_variants": {
       "us": "/ˈkwɑːn.t̬əm liːp/"
     },
     "emoji": "⚛️",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:quantum-leap:noun",
+    "unresolved_synonyms": [
       "major breakthrough",
       "dramatic advance"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "incremental step"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:scalable-solution:noun",
@@ -1198,18 +1256,19 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈskeɪ.lə.bəl səˈluː.ʃən/",
     "emoji": "📈",
     "countability": "countable",
-    "synonyms": [
-      "expandable framework",
-      "adaptable system"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:scalable-solution:noun",
+    "unresolved_synonyms": [
+      "expandable framework",
+      "adaptable system"
+    ]
   },
   {
     "id": "en:minimum-viable-product:noun",
@@ -1233,21 +1292,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɪn.ɪ.məm ˈvaɪ.ə.bəl ˈprɒd.ʌkt/",
     "transcription_variants": {
       "us": "/ˈmɪn.ə.məm ˈvaɪ.ə.bəl ˈprɑː.dʌkt/"
     },
     "emoji": "📦",
     "countability": "countable",
-    "synonyms": [
-      "MVP",
-      "baseline prototype"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:minimum-viable-product:noun",
+    "unresolved_synonyms": [
+      "MVP",
+      "baseline prototype"
+    ]
   },
   {
     "id": "en:iterative-process:noun",
@@ -1271,21 +1331,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "countable",
     "transcription": "/ˈɪt.ər.ə.tɪv ˈprəʊ.ses/",
     "transcription_variants": {
       "us": "/ˈɪt̬.ə.reɪ.t̬ɪv ˈprɑː.ses/"
     },
     "emoji": "🔄",
-    "synonyms": [
-      "cyclical development",
-      "step-by-step refinement"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:iterative-process:noun",
+    "unresolved_synonyms": [
+      "cyclical development",
+      "step-by-step refinement"
+    ]
   },
   {
     "id": "en:first-mover-advantage:noun",
@@ -1309,23 +1370,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌfɜːst ˈmuː.vər ədˈvɑːn.tɪdʒ/",
     "transcription_variants": {
       "us": "/ˌfɝːst ˈmuː.vɚ ədˈvæn.t̬ɪdʒ/"
     },
     "emoji": "🥇",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:first-mover-advantage:noun",
+    "unresolved_synonyms": [
       "early adopter advantage",
       "pioneer edge"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "latecomer disadvantage"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:algorithmic:adjective",
@@ -1346,12 +1408,7 @@
         ]
       }
     },
-    "synonyms": [
-      "computational",
-      "procedural",
-      "systematic"
-    ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "emoji": "💻",
     "no_antonym": true,
     "sub_theme": "general",
@@ -1361,6 +1418,15 @@
         "form": "noun",
         "entry": "en:algorithm:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:algorithmic:adjective",
+    "unresolved_synonyms": [
+      "procedural"
+    ],
+    "synonym_ids": [
+      "en:computational:adjective",
+      "en:systematic:adjective"
     ]
   },
   {
@@ -1382,17 +1448,18 @@
         ]
       }
     },
-    "synonyms": [
-      "Pearson r",
-      "statistical correlation measure"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "📈",
     "no_antonym": true,
     "countability": "countable",
     "sub_theme": "teachers-scientists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:correlation-coefficient:noun",
+    "unresolved_synonyms": [
+      "Pearson r",
+      "statistical correlation measure"
+    ]
   },
   {
     "id": "en:crispr:noun",
@@ -1413,15 +1480,17 @@
         ]
       }
     },
-    "synonyms": [
-      "gene-editing system",
-      "molecular scissors"
-    ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "emoji": "🧬",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:crispr:noun",
+    "unresolved_synonyms": [
+      "gene-editing system",
+      "molecular scissors"
+    ]
   },
   {
     "id": "en:hypothesis-testing:noun",
@@ -1442,17 +1511,18 @@
         ]
       }
     },
-    "synonyms": [
-      "statistical testing",
-      "significance testing"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🧪",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "teachers-scientists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:hypothesis-testing:noun",
+    "unresolved_synonyms": [
+      "statistical testing",
+      "significance testing"
+    ]
   },
   {
     "id": "en:neural-network:noun",
@@ -1486,17 +1556,18 @@
         ]
       }
     },
-    "synonyms": [
-      "artificial neural net",
-      "deep learning network"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🧠",
     "no_antonym": true,
     "countability": "countable",
     "sub_theme": "it-specialists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:neural-network:noun",
+    "unresolved_synonyms": [
+      "artificial neural net",
+      "deep learning network"
+    ]
   },
   {
     "id": "en:placebo-effect:noun",
@@ -1517,17 +1588,18 @@
         ]
       }
     },
-    "synonyms": [
-      "psychosomatic response",
-      "placebo response"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "💊",
     "no_antonym": true,
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:placebo-effect:noun",
+    "unresolved_synonyms": [
+      "psychosomatic response",
+      "placebo response"
+    ]
   },
   {
     "id": "en:scientific-consensus:noun",
@@ -1548,20 +1620,23 @@
         ]
       }
     },
-    "synonyms": [
-      "expert agreement",
-      "scientific agreement"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🧪",
-    "antonyms": [
-      "scientific dispute",
-      "dissent"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:scientific-consensus:noun",
+    "unresolved_synonyms": [
+      "expert agreement",
+      "scientific agreement"
+    ],
+    "unresolved_antonyms": [
+      "scientific dispute"
+    ],
+    "antonym_ids": [
+      "en:dissent:noun"
+    ]
   },
   {
     "id": "en:allele:noun",
@@ -1582,15 +1657,12 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈæl.iːl/",
     "transcription_variants": {
       "us": "/əˈliːl/"
     },
     "emoji": "🧬",
-    "synonyms": [
-      "allelomorph"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "alleles",
@@ -1599,6 +1671,11 @@
         "term": "allelic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:allele:noun",
+    "unresolved_synonyms": [
+      "allelomorph"
     ]
   },
   {
@@ -1620,14 +1697,15 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɛljələr ˌrɛplɪˈkeɪʃən/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "cellular replications",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cellular-replication:noun"
   },
   {
     "id": "en:cooperative:adjective",
@@ -1648,15 +1726,12 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/kəʊˈɒpərətɪv/",
     "transcription_variants": {
       "us": "/koʊˈɑpərətɪv/"
     },
     "emoji": "🤝",
-    "antonyms": [
-      "uncooperative"
-    ],
     "derivatives": [
       {
         "term": "cooperativeness",
@@ -1667,6 +1742,11 @@
         "form": "verb",
         "entry": "en:cooperate:verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:cooperative:adjective",
+    "unresolved_antonyms": [
+      "uncooperative"
     ]
   },
   {
@@ -1688,11 +1768,13 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌɛpɪdʒəˈnɛtɪks/",
     "emoji": "🧬",
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:epigenetics:noun"
   },
   {
     "id": "en:foraging:noun",
@@ -1713,12 +1795,9 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɔrɪdʒɪŋ/",
     "emoji": "🌿",
-    "synonyms": [
-      "forage"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -1726,6 +1805,11 @@
         "term": "forage",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:foraging:noun",
+    "unresolved_synonyms": [
+      "forage"
     ]
   },
   {
@@ -1747,7 +1831,7 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/mjuˈteɪʃən/",
     "emoji": "🧬",
     "no_antonym": true,
@@ -1762,7 +1846,9 @@
         "term": "mutational",
         "form": "adjective"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:mutation:noun"
   },
   {
     "id": "en:neural-firing:noun",
@@ -1783,13 +1869,14 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈnʊrəl ˈfaɪ.ər.ɪŋ/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "uncountable",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:neural-firing:noun"
   },
   {
     "id": "en:post-reproductive:adjective",
@@ -1810,10 +1897,12 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/pəʊst ˌriːprəˈdʌktɪv/",
     "emoji": "⏳",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:post-reproductive:adjective"
   },
   {
     "id": "en:recessive:adjective",
@@ -1834,13 +1923,15 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈsɛsɪv/",
     "emoji": "🧬",
-    "synonyms": [
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:recessive:adjective",
+    "unresolved_synonyms": [
       "recessive allele"
-    ],
-    "no_antonym": true
+    ]
   },
   {
     "id": "en:sociobiology:noun",
@@ -1861,7 +1952,7 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌsəʊ.si.əʊ.baɪˈɒ.lə.dʒi/",
     "transcription_variants": {
       "us": "/ˌsoʊ.si.oʊˌbaɪˈɑ.lɑ.dʒi/"
@@ -1878,7 +1969,9 @@
         "term": "sociobiologic",
         "form": "adjective"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:sociobiology:noun"
   },
   {
     "id": "en:wean:verb",
@@ -1899,12 +1992,9 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈwiːn/",
     "emoji": "🍼",
-    "synonyms": [
-      "ablactate"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -1915,6 +2005,11 @@
     "transitivity": "transitive",
     "valency": [
       "sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:wean:verb",
+    "unresolved_synonyms": [
+      "ablactate"
     ]
   },
   {
@@ -1943,20 +2038,10 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɪs.ən.əns/",
     "emoji": "⚡",
     "countability": "uncountable",
-    "synonyms": [
-      "discord",
-      "incongruity",
-      "discrepancy"
-    ],
-    "antonyms": [
-      "consonance",
-      "harmony",
-      "accord"
-    ],
     "sub_theme": "biology",
     "derivatives": [
       {
@@ -1967,6 +2052,20 @@
         "term": "dissonate",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:dissonance:noun",
+    "unresolved_antonyms": [
+      "accord"
+    ],
+    "synonym_ids": [
+      "en:discord:noun",
+      "en:incongruity:noun",
+      "en:discrepancy:noun"
+    ],
+    "antonym_ids": [
+      "en:consonance:noun",
+      "en:harmony:noun"
     ]
   },
   {
@@ -1987,22 +2086,13 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌkɒn.fəˈmeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌkɑːn.fɚˈmeɪ.ʃən/"
     },
     "emoji": "✅",
     "countability": "uncountable",
-    "synonyms": [
-      "corroboration",
-      "verification",
-      "substantiation"
-    ],
-    "antonyms": [
-      "refutation",
-      "invalidation"
-    ],
     "sub_theme": "biology",
     "derivatives": [
       {
@@ -2010,6 +2100,21 @@
         "form": "verb",
         "entry": "en:confirm:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:confirmation:noun",
+    "unresolved_synonyms": [
+      "corroboration",
+      "substantiation"
+    ],
+    "unresolved_antonyms": [
+      "invalidation"
+    ],
+    "synonym_ids": [
+      "en:verification:noun"
+    ],
+    "antonym_ids": [
+      "en:refutation:noun"
     ]
   },
   {
@@ -2030,22 +2135,28 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌiː.ɡəʊˈsen.trɪk/",
     "transcription_variants": {
       "us": "/ˌiː.ɡoʊˈsen.trɪk/"
     },
     "emoji": "🪞",
-    "synonyms": [
-      "self-centered",
-      "narcissistic",
-      "egotistical"
+    "sub_theme": "biology",
+    "pos": "adjective",
+    "sense_group": "en:egocentric:adjective",
+    "unresolved_synonyms": [
+      "self-centered"
     ],
-    "antonyms": [
-      "altruistic",
+    "unresolved_antonyms": [
       "selfless"
     ],
-    "sub_theme": "biology"
+    "synonym_ids": [
+      "en:narcissistic:adjective",
+      "en:egotistical:adjective"
+    ],
+    "antonym_ids": [
+      "en:altruistic:adjective"
+    ]
   },
   {
     "id": "en:extrinsic:adjective",
@@ -2065,20 +2176,26 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ekˈstrɪn.zɪk/",
     "emoji": "🎁",
-    "synonyms": [
-      "external",
-      "extraneous",
+    "sub_theme": "biology",
+    "pos": "adjective",
+    "sense_group": "en:extrinsic:adjective",
+    "unresolved_synonyms": [
       "adventitious"
     ],
-    "antonyms": [
-      "intrinsic",
-      "inherent",
+    "unresolved_antonyms": [
       "innate"
     ],
-    "sub_theme": "biology"
+    "synonym_ids": [
+      "en:external:adjective",
+      "en:extraneous:adjective"
+    ],
+    "antonym_ids": [
+      "en:intrinsic:adjective",
+      "en:inherent:adjective"
+    ]
   },
   {
     "id": "en:intrinsic:adjective",
@@ -2098,22 +2215,28 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈstrɪn.zɪk/",
     "emoji": "💖",
-    "synonyms": [
-      "inherent",
-      "innate",
-      "immanent"
-    ],
-    "antonyms": [
-      "extrinsic",
-      "acquired",
-      "external"
-    ],
     "sub_theme": "biology",
     "collocations": [
       "intrinsic value"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:intrinsic:adjective",
+    "unresolved_synonyms": [
+      "innate"
+    ],
+    "unresolved_antonyms": [
+      "acquired"
+    ],
+    "synonym_ids": [
+      "en:inherent:adjective",
+      "en:immanent:adjective"
+    ],
+    "antonym_ids": [
+      "en:extrinsic:adjective",
+      "en:external:adjective"
     ]
   },
   {
@@ -2134,22 +2257,24 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈɡruːp.θɪŋk/",
     "emoji": "👥",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "biology",
+    "pos": "noun",
+    "sense_group": "en:groupthink:noun",
+    "unresolved_synonyms": [
       "uncritical conformity",
       "consensus seeking"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "independent thinking",
       "critical dissent"
-    ],
-    "sub_theme": "biology"
+    ]
   },
   {
     "id": "en:introspection:noun",
@@ -2169,27 +2294,31 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˌɪn.trəˈspek.ʃən/",
     "emoji": "🧘",
     "countability": "uncountable",
-    "synonyms": [
-      "self-reflection",
-      "contemplation",
-      "soul-searching"
-    ],
-    "antonyms": [
-      "extrospection"
-    ],
     "sub_theme": "biology",
     "derivatives": [
       {
         "term": "introspect",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:introspection:noun",
+    "unresolved_synonyms": [
+      "contemplation",
+      "soul-searching"
+    ],
+    "unresolved_antonyms": [
+      "extrospection"
+    ],
+    "synonym_ids": [
+      "en:self-reflection:noun"
     ]
   },
   {
@@ -2210,7 +2339,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "neuroses",
     "transcription": "/njʊəˈrəʊ.sɪs/",
     "transcription_variants": {
@@ -2218,19 +2347,21 @@
     },
     "emoji": "🌀",
     "countability": "countable",
-    "synonyms": [
-      "psychoneurosis",
-      "mental distress"
-    ],
-    "antonyms": [
-      "psychological stability"
-    ],
     "sub_theme": "biology",
     "derivatives": [
       {
         "term": "neurotic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:neurosis:noun",
+    "unresolved_synonyms": [
+      "psychoneurosis",
+      "mental distress"
+    ],
+    "unresolved_antonyms": [
+      "psychological stability"
     ]
   },
   {
@@ -2251,15 +2382,10 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsaɪ.ki/",
     "emoji": "🧠",
     "countability": "countable",
-    "synonyms": [
-      "mind",
-      "soul",
-      "subconscious"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "derivatives": [
@@ -2271,6 +2397,13 @@
         "term": "psychical",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:psyche:noun",
+    "synonym_ids": [
+      "en:mind:noun",
+      "en:soul:noun",
+      "en:subconscious:adjective"
     ]
   },
   {
@@ -2291,17 +2424,13 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˌræʃ.ən.əl.aɪˈzeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌræʃ.ən.əl.əˈzeɪ.ʃən/"
     },
     "emoji": "💭",
     "countability": "countable",
-    "synonyms": [
-      "justification",
-      "excuse-making"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "derivatives": [
@@ -2324,7 +2453,15 @@
     ],
     "regional_notes": {
       "UK": "In the UK, the spelling is “rationalisation”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:rationalization:noun",
+    "unresolved_synonyms": [
+      "excuse-making"
+    ],
+    "synonym_ids": [
+      "en:justification:noun"
+    ]
   },
   {
     "id": "en:rationalisation:noun",
@@ -2344,17 +2481,13 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˌræʃ.ən.əl.aɪˈzeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌræʃ.ən.əl.əˈzeɪ.ʃən/"
     },
     "emoji": "💭",
     "countability": "countable",
-    "synonyms": [
-      "justification",
-      "excuse-making"
-    ],
     "no_antonym": true,
     "region": [
       "UK"
@@ -2377,7 +2510,15 @@
     ],
     "regional_notes": {
       "US": "In the US, the spelling is “rationalization”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:rationalisation:noun",
+    "unresolved_synonyms": [
+      "excuse-making"
+    ],
+    "synonym_ids": [
+      "en:justification:noun"
+    ]
   },
   {
     "id": "en:repression:noun",
@@ -2407,19 +2548,10 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈpreʃ.ən/",
     "emoji": "🤐",
     "countability": "uncountable",
-    "synonyms": [
-      "suppression",
-      "inhibition",
-      "sublimation"
-    ],
-    "antonyms": [
-      "expression",
-      "liberation"
-    ],
     "sub_theme": "biology",
     "derivatives": [
       {
@@ -2427,6 +2559,19 @@
         "form": "verb",
         "entry": "en:repress:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:repression:noun",
+    "unresolved_synonyms": [
+      "inhibition"
+    ],
+    "synonym_ids": [
+      "en:suppression:noun",
+      "en:sublimation:noun"
+    ],
+    "antonym_ids": [
+      "en:expression:noun",
+      "en:liberation:noun"
     ]
   },
   {
@@ -2447,7 +2592,7 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2457,10 +2602,6 @@
     },
     "emoji": "🌟",
     "countability": "uncountable",
-    "synonyms": [
-      "self-fulfillment",
-      "personal realization"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "region": [
@@ -2472,7 +2613,13 @@
     ],
     "regional_notes": {
       "UK": "In the UK, the spelling is “self-actualisation”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:self-actualization:noun",
+    "unresolved_synonyms": [
+      "self-fulfillment",
+      "personal realization"
+    ]
   },
   {
     "id": "en:self-actualisation:noun",
@@ -2492,17 +2639,13 @@
       }
     },
     "theme": "science",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌself.æk.tʃu.əl.aɪˈzeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌself.æk.tʃu.əl.əˈzeɪ.ʃən/"
     },
     "emoji": "🌟",
     "countability": "uncountable",
-    "synonyms": [
-      "self-fulfillment",
-      "personal realization"
-    ],
     "no_antonym": true,
     "region": [
       "UK"
@@ -2514,7 +2657,13 @@
     ],
     "regional_notes": {
       "US": "In the US, the spelling is “self-actualization”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:self-actualisation:noun",
+    "unresolved_synonyms": [
+      "self-fulfillment",
+      "personal realization"
+    ]
   },
   {
     "id": "en:subliminal:adjective",
@@ -2534,23 +2683,27 @@
       }
     },
     "theme": "science",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌsʌbˈlɪm.ɪ.nəl/",
     "transcription_variants": {
       "us": "/ˌsʌbˈlɪm.ə.nəl/"
     },
     "emoji": "🤫",
-    "synonyms": [
-      "subconscious",
-      "unconscious",
-      "imperceptible"
+    "sub_theme": "biology",
+    "pos": "adjective",
+    "sense_group": "en:subliminal:adjective",
+    "unresolved_antonyms": [
+      "supraliminal"
     ],
-    "antonyms": [
-      "supraliminal",
-      "conscious",
-      "explicit"
+    "synonym_ids": [
+      "en:subconscious:adjective",
+      "en:unconscious:adjective",
+      "en:imperceptible:adjective"
     ],
-    "sub_theme": "biology"
+    "antonym_ids": [
+      "en:conscious:adjective",
+      "en:explicit:adjective"
+    ]
   },
   {
     "id": "en:cognitive-bias:noun",
@@ -2584,24 +2737,27 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "countable",
     "transcription": "/ˈkɒɡ.nɪ.tɪv ˈbaɪ.əs/",
     "transcription_variants": {
       "us": "/ˈkɑːɡ.nə.t̬ɪv ˈbaɪ.əs/"
     },
     "emoji": "🧠",
-    "synonyms": [
+    "sub_theme": "biology",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:cognitive-bias:noun",
+    "unresolved_synonyms": [
       "mental bias",
       "perceptual distortion"
     ],
-    "antonyms": [
-      "objectivity",
+    "unresolved_antonyms": [
       "impartiality"
     ],
-    "sub_theme": "biology",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:objectivity:noun"
+    ]
   },
   {
     "id": "en:anchoring-bias:noun",
@@ -2635,21 +2791,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "countable",
     "transcription": "/ˈæŋ.kər.ɪŋ ˈbaɪ.əs/",
     "transcription_variants": {
       "us": "/ˈæŋ.kɚ.ɪŋ ˈbaɪ.əs/"
     },
     "emoji": "⚓",
-    "synonyms": [
-      "focalism",
-      "anchoring effect"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:anchoring-bias:noun",
+    "unresolved_synonyms": [
+      "focalism",
+      "anchoring effect"
+    ]
   },
   {
     "id": "en:availability-heuristic:noun",
@@ -2683,21 +2840,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˌveɪ.ləˈbɪl.ə.ti hjuəˈrɪs.tɪk/",
     "transcription_variants": {
       "us": "/əˌveɪ.ləˈbɪl.ə.t̬i hjʊˈrɪs.tɪk/"
     },
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "availability bias",
-      "salience bias"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:availability-heuristic:noun",
+    "unresolved_synonyms": [
+      "availability bias",
+      "salience bias"
+    ]
   },
   {
     "id": "en:herd-mentality:noun",
@@ -2721,24 +2879,29 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/hɜːd menˈtæl.ə.ti/",
     "transcription_variants": {
       "us": "/hɝːd menˈtæl.ə.t̬i/"
     },
     "emoji": "🐑",
     "countability": "uncountable",
-    "synonyms": [
-      "groupthink",
-      "mob mentality"
-    ],
-    "antonyms": [
-      "individualism",
-      "independent thought"
-    ],
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:herd-mentality:noun",
+    "unresolved_synonyms": [
+      "mob mentality"
+    ],
+    "unresolved_antonyms": [
+      "independent thought"
+    ],
+    "synonym_ids": [
+      "en:groupthink:noun"
+    ],
+    "antonym_ids": [
+      "en:individualism:noun"
+    ]
   },
   {
     "id": "en:bystander-effect:noun",
@@ -2762,21 +2925,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈbaɪˌstæn.dər ɪˌfekt/",
     "transcription_variants": {
       "us": "/ˈbaɪˌstæn.dɚ əˌfekt/"
     },
     "emoji": "👥",
     "countability": "uncountable",
-    "synonyms": [
-      "bystander apathy",
-      "diffusion of responsibility"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:bystander-effect:noun",
+    "unresolved_synonyms": [
+      "bystander apathy",
+      "diffusion of responsibility"
+    ]
   },
   {
     "id": "en:learned-helplessness:noun",
@@ -2800,24 +2964,27 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/lɜːnd ˈhelp.ləs.nəs/",
     "transcription_variants": {
       "us": "/lɝːnd ˈhelp.ləs.nəs/"
     },
     "emoji": "⛓️",
-    "synonyms": [
+    "sub_theme": "biology",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:learned-helplessness:noun",
+    "unresolved_synonyms": [
       "passive resignation",
       "conditioned powerlessness"
     ],
-    "antonyms": [
-      "agency",
-      "empowerment"
+    "unresolved_antonyms": [
+      "agency"
     ],
-    "sub_theme": "biology",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:empowerment:noun"
+    ]
   },
   {
     "id": "en:motivated-reasoning:noun",
@@ -2841,23 +3008,26 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈməʊ.tɪ.veɪ.tɪd ˈriː.zən.ɪŋ/",
     "transcription_variants": {
       "us": "/ˈmoʊ.t̬ə.veɪ.t̬ɪd ˈriː.zən.ɪŋ/"
     },
     "emoji": "💭",
     "countability": "uncountable",
-    "synonyms": [
-      "biased reasoning",
-      "rationalization"
-    ],
-    "antonyms": [
-      "objective analysis"
-    ],
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:motivated-reasoning:noun",
+    "unresolved_synonyms": [
+      "biased reasoning"
+    ],
+    "unresolved_antonyms": [
+      "objective analysis"
+    ],
+    "synonym_ids": [
+      "en:rationalization:noun"
+    ]
   },
   {
     "id": "en:in-group-bias:noun",
@@ -2891,20 +3061,23 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "countable",
     "transcription": "/ˈɪn.ɡruːp ˈbaɪ.əs/",
     "emoji": "👥",
-    "synonyms": [
-      "ethnocentrism",
-      "favoritism"
-    ],
-    "antonyms": [
-      "out-group bias"
-    ],
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:in-group-bias:noun",
+    "unresolved_synonyms": [
+      "favoritism"
+    ],
+    "synonym_ids": [
+      "en:ethnocentrism:noun"
+    ],
+    "antonym_ids": [
+      "en:out-group-bias:noun"
+    ]
   },
   {
     "id": "en:out-group-bias:noun",
@@ -2928,20 +3101,23 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "countable",
     "transcription": "/ˈaʊt.ɡruːp ˈbaɪ.əs/",
     "emoji": "👤",
-    "synonyms": [
-      "out-group prejudice",
-      "xenophobia"
-    ],
-    "antonyms": [
-      "in-group bias"
-    ],
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:out-group-bias:noun",
+    "unresolved_synonyms": [
+      "out-group prejudice"
+    ],
+    "synonym_ids": [
+      "en:xenophobia:noun"
+    ],
+    "antonym_ids": [
+      "en:in-group-bias:noun"
+    ]
   },
   {
     "id": "en:halo-effect:noun",
@@ -2975,23 +3151,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈheɪ.ləʊ ɪˌfekt/",
     "transcription_variants": {
       "us": "/ˈheɪ.loʊ əˌfekt/"
     },
     "emoji": "😇",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "biology",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:halo-effect:noun",
+    "unresolved_synonyms": [
       "cognitive halo",
       "first-impression bias"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "horn effect"
-    ],
-    "sub_theme": "biology",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:negativity-bias:noun",
@@ -3025,23 +3202,26 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "countable",
     "transcription": "/ˌneɡ.əˈtɪv.ə.ti ˈbaɪ.əs/",
     "transcription_variants": {
       "us": "/ˌneɡ.əˈt̬ɪv.ə.t̬i ˈbaɪ.əs/"
     },
     "emoji": "🌧️",
-    "synonyms": [
-      "pessimistic bias"
-    ],
-    "antonyms": [
-      "positivity bias",
-      "optimism bias"
-    ],
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:negativity-bias:noun",
+    "unresolved_synonyms": [
+      "pessimistic bias"
+    ],
+    "unresolved_antonyms": [
+      "positivity bias"
+    ],
+    "antonym_ids": [
+      "en:optimism-bias:noun"
+    ]
   },
   {
     "id": "en:sunk-cost-fallacy:noun",
@@ -3075,21 +3255,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sʌŋk kɒst ˈfæl.ə.si/",
     "transcription_variants": {
       "us": "/sʌŋk kɑːst ˈfæl.ə.si/"
     },
     "emoji": "💸",
     "countability": "countable",
-    "synonyms": [
-      "escalation of commitment",
-      "concorde fallacy"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sunk-cost-fallacy:noun",
+    "unresolved_synonyms": [
+      "escalation of commitment",
+      "concorde fallacy"
+    ]
   },
   {
     "id": "en:survivorship-bias:noun",
@@ -3123,21 +3304,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "countable",
     "transcription": "/səˈvaɪ.və.ʃɪp ˈbaɪ.əs/",
     "transcription_variants": {
       "us": "/sɚˈvaɪ.vɚ.ʃɪp ˈbaɪ.əs/"
     },
     "emoji": "✈️",
-    "synonyms": [
-      "survival bias",
-      "selection distortion"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:survivorship-bias:noun",
+    "unresolved_synonyms": [
+      "survival bias",
+      "selection distortion"
+    ]
   },
   {
     "id": "en:impostor-syndrome:noun",
@@ -3161,23 +3343,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪmˈpɒs.tər ˈsɪn.drəʊm/",
     "transcription_variants": {
       "us": "/ɪmˈpɑː.stɚ ˈsɪn.droʊm/"
     },
     "emoji": "🎭",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "biology",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:impostor-syndrome:noun",
+    "unresolved_synonyms": [
       "perceived fraudulence",
       "imposter phenomenon"
     ],
-    "antonyms": [
-      "self-confidence"
-    ],
-    "sub_theme": "biology",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:self-confidence:noun"
+    ]
   },
   {
     "id": "en:emotional-regulation:noun",
@@ -3201,23 +3384,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈməʊ.ʃən.əl ˌreɡ.jəˈleɪ.ʃən/",
     "transcription_variants": {
       "us": "/ɪˈmoʊ.ʃən.əl ˌreɡ.jəˈleɪ.ʃən/"
     },
     "emoji": "🧘",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "biology",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:emotional-regulation:noun",
+    "unresolved_synonyms": [
       "affect regulation",
       "emotional control"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "emotional dysregulation"
-    ],
-    "sub_theme": "biology",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:intrinsic-motivation:noun",
@@ -3241,23 +3425,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈstrɪn.zɪk ˌməʊ.tɪˈveɪ.ʃən/",
     "transcription_variants": {
       "us": "/ɪnˈstrɪn.zɪk ˌmoʊ.t̬əˈveɪ.ʃən/"
     },
     "emoji": "💖",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "biology",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:intrinsic-motivation:noun",
+    "unresolved_synonyms": [
       "internal drive",
       "autotelic motivation"
     ],
-    "antonyms": [
-      "extrinsic motivation"
-    ],
-    "sub_theme": "biology",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:extrinsic-motivation:noun"
+    ]
   },
   {
     "id": "en:extrinsic-motivation:noun",
@@ -3281,23 +3466,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ekˈstrɪn.zɪk ˌməʊ.tɪˈveɪ.ʃən/",
     "transcription_variants": {
       "us": "/ekˈstrɪn.zɪk ˌmoʊ.t̬əˈveɪ.ʃən/"
     },
     "emoji": "🎁",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "biology",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:extrinsic-motivation:noun",
+    "unresolved_synonyms": [
       "external incentive",
       "instrumental motivation"
     ],
-    "antonyms": [
-      "intrinsic motivation"
-    ],
-    "sub_theme": "biology",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:intrinsic-motivation:noun"
+    ]
   },
   {
     "id": "en:locus-of-control:noun",
@@ -3321,21 +3507,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈləʊ.kəs əv kənˈtrəʊl/",
     "transcription_variants": {
       "us": "/ˈloʊ.kəs əv kənˈtroʊl/"
     },
     "emoji": "🎯",
     "countability": "uncountable",
-    "synonyms": [
-      "attributional focus",
-      "control orientation"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:locus-of-control:noun",
+    "unresolved_synonyms": [
+      "attributional focus",
+      "control orientation"
+    ]
   },
   {
     "id": "en:desensitization:noun",
@@ -3356,16 +3543,8 @@
         ]
       }
     },
-    "synonyms": [
-      "habituation",
-      "numbing",
-      "insensitivity"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🛡️",
-    "antonyms": [
-      "sensitization"
-    ],
     "countability": "uncountable",
     "sub_theme": "biology",
     "derivatives": [
@@ -3377,6 +3556,18 @@
         "term": "desensitize",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:desensitization:noun",
+    "unresolved_synonyms": [
+      "numbing",
+      "insensitivity"
+    ],
+    "unresolved_antonyms": [
+      "sensitization"
+    ],
+    "synonym_ids": [
+      "en:habituation:noun"
     ]
   },
   {
@@ -3398,17 +3589,8 @@
         ]
       }
     },
-    "synonyms": [
-      "detachment",
-      "disconnection",
-      "separation"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🧠",
-    "antonyms": [
-      "association",
-      "integration"
-    ],
     "countability": "uncountable",
     "sub_theme": "biology",
     "derivatives": [
@@ -3416,6 +3598,19 @@
         "term": "dissociate",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:dissociation:noun",
+    "unresolved_synonyms": [
+      "disconnection"
+    ],
+    "synonym_ids": [
+      "en:detachment:noun",
+      "en:separation:noun"
+    ],
+    "antonym_ids": [
+      "en:association:noun",
+      "en:integration:noun"
     ]
   },
   {
@@ -3437,16 +3632,8 @@
         ]
       }
     },
-    "synonyms": [
-      "acclimatization",
-      "adaptation",
-      "desensitization"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🔄",
-    "antonyms": [
-      "sensitization"
-    ],
     "countability": "uncountable",
     "sub_theme": "biology",
     "derivatives": [
@@ -3455,6 +3642,18 @@
         "form": "verb",
         "entry": "en:habituate:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:habituation:noun",
+    "unresolved_synonyms": [
+      "acclimatization"
+    ],
+    "unresolved_antonyms": [
+      "sensitization"
+    ],
+    "synonym_ids": [
+      "en:adaptation:noun",
+      "en:desensitization:noun"
     ]
   },
   {
@@ -3476,19 +3675,23 @@
         ]
       }
     },
-    "synonyms": [
+    "updated": "2026-12-11",
+    "emoji": "👁️",
+    "countability": "uncountable",
+    "sub_theme": "biology",
+    "pos": "noun",
+    "sense_group": "en:hypervigilance:noun",
+    "unresolved_synonyms": [
       "excessive alertness",
       "over-alertness"
     ],
-    "updated": "2026-12-08",
-    "emoji": "👁️",
-    "antonyms": [
+    "unresolved_antonyms": [
       "inattention",
-      "calmness",
       "unawareness"
     ],
-    "countability": "uncountable",
-    "sub_theme": "biology"
+    "antonym_ids": [
+      "en:calmness:noun"
+    ]
   },
   {
     "id": "en:narcissism:noun",
@@ -3509,18 +3712,8 @@
         ]
       }
     },
-    "synonyms": [
-      "self-centeredness",
-      "egotism",
-      "vanity"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🪞",
-    "antonyms": [
-      "humility",
-      "modesty",
-      "selflessness"
-    ],
     "countability": "uncountable",
     "sub_theme": "biology",
     "derivatives": [
@@ -3537,6 +3730,18 @@
         "term": "narcist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:narcissism:noun",
+    "unresolved_synonyms": [
+      "self-centeredness",
+      "egotism",
+      "vanity"
+    ],
+    "unresolved_antonyms": [
+      "humility",
+      "modesty",
+      "selflessness"
     ]
   },
   {
@@ -3568,12 +3773,7 @@
         ]
       }
     },
-    "synonyms": [
-      "channeling",
-      "refinement",
-      "redirection"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🎨",
     "no_antonym": true,
     "countability": "uncountable",
@@ -3584,6 +3784,13 @@
         "form": "verb",
         "entry": "en:sublimate:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:sublimation:noun",
+    "unresolved_synonyms": [
+      "channeling",
+      "refinement",
+      "redirection"
     ]
   },
   {
@@ -3605,17 +3812,20 @@
         ]
       }
     },
-    "synonyms": [
-      "secondary traumatic stress",
-      "compassion fatigue"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🧠",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:vicarious-trauma:noun",
+    "unresolved_synonyms": [
+      "secondary traumatic stress"
+    ],
+    "synonym_ids": [
+      "en:compassion-fatigue:noun"
+    ]
   },
   {
     "id": "en:attunement:noun",
@@ -3629,7 +3839,7 @@
     "transcription_variants": {
       "us": "/əˈtuːn.mənt/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3642,16 +3852,20 @@
     },
     "emoji": "🧠",
     "countability": "uncountable",
-    "synonyms": [
-      "harmony",
-      "receptivity",
-      "empathy"
+    "sub_theme": "biology",
+    "pos": "noun",
+    "sense_group": "en:attunement:noun",
+    "unresolved_synonyms": [
+      "receptivity"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "misalignment",
       "inattentiveness"
     ],
-    "sub_theme": "biology"
+    "synonym_ids": [
+      "en:harmony:noun",
+      "en:empathy:noun"
+    ]
   },
   {
     "id": "en:existential-angst:noun",
@@ -3662,7 +3876,7 @@
     "introduced_at": "C1",
     "theme": "science",
     "transcription": "/ˌeɡ.zɪˈsten.ʃəl æŋkst/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3675,16 +3889,19 @@
     },
     "emoji": "🌫️",
     "countability": "uncountable",
-    "synonyms": [
-      "existential dread",
-      "angst"
-    ],
-    "antonyms": [
-      "inner peace"
-    ],
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:existential-angst:noun",
+    "unresolved_synonyms": [
+      "angst"
+    ],
+    "synonym_ids": [
+      "en:existential-dread:noun"
+    ],
+    "antonym_ids": [
+      "en:inner-peace:noun"
+    ]
   },
   {
     "id": "en:graceful-adaptation:noun",
@@ -3698,7 +3915,7 @@
     "transcription_variants": {
       "us": "/ɡreɪs.fəl ˌæd.əpˈteɪ.ʃən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3711,16 +3928,17 @@
     },
     "emoji": "🌱",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "biology",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:graceful-adaptation:noun",
+    "unresolved_synonyms": [
       "smooth adjustment",
       "resilient adaptation"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "rigid resistance"
-    ],
-    "sub_theme": "biology",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:psychological-resilience:noun",
@@ -3734,7 +3952,7 @@
     "transcription_variants": {
       "us": "/ˌsaɪ.kəˈlɑː.dʒɪ.kəl rɪˈzɪl.jəns/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3747,17 +3965,20 @@
     },
     "emoji": "🌱",
     "countability": "uncountable",
-    "synonyms": [
-      "mental toughness",
-      "resilience",
-      "hardiness"
-    ],
-    "antonyms": [
-      "psychological vulnerability"
-    ],
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:psychological-resilience:noun",
+    "unresolved_synonyms": [
+      "mental toughness",
+      "hardiness"
+    ],
+    "unresolved_antonyms": [
+      "psychological vulnerability"
+    ],
+    "synonym_ids": [
+      "en:resilience:noun"
+    ]
   },
   {
     "id": "en:post-traumatic-growth:noun",
@@ -3771,7 +3992,7 @@
     "transcription_variants": {
       "us": "/poʊst trəˈmæt.ɪk ɡroʊθ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3784,14 +4005,15 @@
     },
     "emoji": "🌱",
     "countability": "uncountable",
-    "synonyms": [
-      "adversity-induced growth",
-      "trauma recovery growth"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:post-traumatic-growth:noun",
+    "unresolved_synonyms": [
+      "adversity-induced growth",
+      "trauma recovery growth"
+    ]
   },
   {
     "id": "en:secondary-trauma:noun",
@@ -3805,7 +4027,7 @@
     "transcription_variants": {
       "us": "/ˈsek.ən.der.i ˈtrɑː.mə/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3818,14 +4040,17 @@
     },
     "emoji": "💔",
     "countability": "uncountable",
-    "synonyms": [
-      "vicarious traumatization",
-      "compassion fatigue"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:secondary-trauma:noun",
+    "unresolved_synonyms": [
+      "vicarious traumatization"
+    ],
+    "synonym_ids": [
+      "en:compassion-fatigue:noun"
+    ]
   },
   {
     "id": "en:navigating-mortality-with-acceptance:phrase",
@@ -3839,7 +4064,7 @@
     "transcription_variants": {
       "us": "/ˈnæv.ə.ɡeɪ.t̬ɪŋ mɔːrˈtæl.ə.t̬i wɪð əkˈsep.təns/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3851,13 +4076,14 @@
       }
     },
     "emoji": "🕊️",
-    "synonyms": [
-      "facing mortality with equanimity"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:navigating-mortality-with-acceptance:verb",
+    "unresolved_synonyms": [
+      "facing mortality with equanimity"
+    ]
   },
   {
     "id": "en:resilience-through-change:phrase",
@@ -3871,7 +4097,7 @@
     "transcription_variants": {
       "us": "/rɪˈzɪl.jəns θruː tʃeɪndʒ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3883,13 +4109,14 @@
       }
     },
     "emoji": "🌱",
-    "synonyms": [
-      "adaptability during transition"
-    ],
     "no_antonym": true,
     "sub_theme": "biology",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:resilience-through-change:noun",
+    "unresolved_synonyms": [
+      "adaptability during transition"
+    ]
   },
   {
     "id": "en:dissect:verb",
@@ -3910,7 +4137,7 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈsɛkt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3922,7 +4149,8 @@
     ],
     "related_forms": [
       "to dissect"
-    ]
+    ],
+    "sense_group": "en:dissect:verb"
   },
   {
     "id": "en:fuse:verb",
@@ -3943,7 +4171,7 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fjuːz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3955,7 +4183,8 @@
     ],
     "related_forms": [
       "to fuse"
-    ]
+    ],
+    "sense_group": "en:fuse:verb"
   },
   {
     "id": "en:inhibit:verb",
@@ -3976,7 +4205,7 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈhɪbɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3988,7 +4217,8 @@
     ],
     "related_forms": [
       "to inhibit"
-    ]
+    ],
+    "sense_group": "en:inhibit:verb"
   },
   {
     "id": "en:neutralise:verb",
@@ -4010,7 +4240,7 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈnjuːtɹəlaɪz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4022,7 +4252,8 @@
     ],
     "related_forms": [
       "to neutralise"
-    ]
+    ],
+    "sense_group": "en:neutralise:verb"
   },
   {
     "id": "en:neutralize:verb",
@@ -4044,7 +4275,7 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈnjuːtɹəlaɪz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4056,7 +4287,8 @@
     ],
     "related_forms": [
       "to neutralize"
-    ]
+    ],
+    "sense_group": "en:neutralize:verb"
   },
   {
     "id": "en:pioneer:verb",
@@ -4077,7 +4309,7 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌpaɪ.əˈnɪə(ɹ)/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4089,7 +4321,8 @@
     ],
     "related_forms": [
       "to pioneer"
-    ]
+    ],
+    "sense_group": "en:pioneer:verb"
   },
   {
     "id": "en:specimen:noun",
@@ -4099,7 +4332,7 @@
     "level": "C1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈspes.ɪ.mən/",
     "emoji": "🧪",
     "no_antonym": true,
@@ -4117,7 +4350,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:specimen:noun"
   },
   {
     "id": "en:parasite:noun",
@@ -4127,7 +4362,7 @@
     "level": "C1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpær.ə.saɪt/",
     "emoji": "🦠",
     "no_antonym": true,
@@ -4145,7 +4380,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:parasite:noun"
   },
   {
     "id": "en:pendulum:noun",
@@ -4155,7 +4392,7 @@
     "level": "C1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpen.djə.ləm/",
     "emoji": "🕰️",
     "no_antonym": true,
@@ -4173,7 +4410,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:pendulum:noun"
   },
   {
     "id": "en:dissection:noun",
@@ -4183,7 +4422,7 @@
     "level": "C1",
     "domain": "general, exam",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/daɪˈsek.ʃən/",
     "emoji": "🔬",
     "no_antonym": true,
@@ -4201,7 +4440,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:dissection:noun"
   },
   {
     "id": "en:dig:noun",
@@ -4211,7 +4452,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "science",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dɪɡ/",
     "emoji": "⛏️",
     "no_antonym": true,
@@ -4231,6 +4472,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:dig:noun"
   }
 ]

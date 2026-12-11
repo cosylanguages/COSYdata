@@ -25,15 +25,12 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/əˈɡriː/",
     "emoji": "🤝",
-    "antonyms": [
-      "disagree"
-    ],
     "past_tense": "agreed",
     "past_participle": "agreed",
     "present_participle": "agreeing",
@@ -52,6 +49,11 @@
     "transitivity": "prepositional",
     "valency": [
       "with sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:agree:verb",
+    "antonym_ids": [
+      "en:disagree:verb"
     ]
   },
   {
@@ -80,7 +82,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -118,7 +120,9 @@
     "transitivity": "intransitive",
     "valency": [
       "to sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:apologize:verb"
   },
   {
     "id": "en:argue:verb",
@@ -127,15 +131,12 @@
     "form": "verb",
     "level": "A1",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈɑːɡ.juː/",
     "emoji": "🗣️",
-    "antonyms": [
-      "agree"
-    ],
     "transcription_variants": {
       "us": "/ˈɑːrɡ.juː/"
     },
@@ -188,6 +189,11 @@
       "argue that",
       "it could be argued that",
       "it has been argued that"
+    ],
+    "pos": "verb",
+    "sense_group": "en:argue:verb",
+    "antonym_ids": [
+      "en:agree:verb"
     ]
   },
   {
@@ -216,7 +222,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -225,9 +231,6 @@
       "us": "/ˈbɑːr.oʊ/"
     },
     "emoji": "🤲",
-    "antonyms": [
-      "lend"
-    ],
     "past_tense": "borrowed",
     "past_participle": "borrowed",
     "present_participle": "borrowing",
@@ -247,6 +250,11 @@
     "valency": [
       "sth",
       "sth from sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:borrow:verb",
+    "antonym_ids": [
+      "en:lend:verb"
     ]
   },
   {
@@ -271,14 +279,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/brʌʃ tiːθ/",
     "no_antonym": true,
     "emoji": "🪥",
     "countability": "uncountable",
     "sub_theme": "daily_routines",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:brush-teeth:noun"
   },
   {
     "id": "en:build:verb",
@@ -310,15 +319,12 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/bɪld/",
     "emoji": "🏗️",
-    "antonyms": [
-      "destroy"
-    ],
     "past_tense": "built",
     "past_participle": "built",
     "present_participle": "building",
@@ -333,6 +339,10 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "sense_group": "en:build:verb",
+    "antonym_ids": [
+      "en:destroy:verb"
     ]
   },
   {
@@ -342,7 +352,7 @@
     "form": "verb",
     "level": "A1",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -385,7 +395,9 @@
     },
     "collocations": [
       "carry information"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:carry:verb"
   },
   {
     "id": "en:catch:verb",
@@ -394,13 +406,9 @@
     "form": "verb",
     "level": "A1",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kætʃ/",
     "emoji": "🤾",
-    "antonyms": [
-      "throw",
-      "drop"
-    ],
     "past_tense": "caught",
     "past_participle": "caught",
     "present_participle": "catching",
@@ -443,6 +451,12 @@
       "catch fire",
       "catch your breath",
       "catch someone by surprise"
+    ],
+    "pos": "verb",
+    "sense_group": "en:catch:verb",
+    "antonym_ids": [
+      "en:throw:verb",
+      "en:drop:verb"
     ]
   },
   {
@@ -463,7 +477,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -484,8 +498,9 @@
     "valency": [
       "sth"
     ],
-    "sense_group": "en:check-verb",
-    "sense_index": 1
+    "sense_group": "en:check:verb",
+    "sense_index": 1,
+    "pos": "verb"
   },
   {
     "id": "en:clean-the-house:noun",
@@ -509,14 +524,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kliːn ðə haʊs/",
     "no_antonym": true,
     "emoji": "🧹",
     "countability": "uncountable",
     "sub_theme": "daily_routines",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:clean-the-house:noun"
   },
   {
     "id": "en:climb:verb",
@@ -536,7 +552,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/klaɪm/",
     "no_antonym": true,
     "emoji": "🧗",
@@ -551,7 +567,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:climb:verb"
   },
   {
     "id": "en:comb:verb",
@@ -571,7 +589,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -592,7 +610,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:comb:verb"
   },
   {
     "id": "en:come-home:noun",
@@ -616,19 +636,20 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kʌm həʊm/",
     "transcription_variants": {
       "us": "/kʌm hoʊm/"
     },
     "emoji": "🏠",
-    "antonyms": [
-      "leave home"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:come-home:noun",
+    "unresolved_antonyms": [
+      "leave home"
+    ]
   },
   {
     "id": "en:cook-dinner:noun",
@@ -652,7 +673,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kʊk ˈdɪn.ə/",
     "transcription_variants": {
       "us": "/kʊk ˈdɪn.ɚ/"
@@ -662,7 +683,8 @@
     "countability": "uncountable",
     "sub_theme": "daily_routines",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:cook-dinner:noun"
   },
   {
     "id": "en:count:verb",
@@ -682,7 +704,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -700,7 +722,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:count:verb"
   },
   {
     "id": "en:crawl:verb",
@@ -728,7 +752,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/krɔːl/",
     "transcription_variants": {
       "us": "/krɑːl/"
@@ -743,7 +767,9 @@
     "related_forms": [
       "to crawl"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:crawl:verb"
   },
   {
     "id": "en:cry:verb",
@@ -763,15 +789,12 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/kraɪ/",
     "emoji": "😭",
-    "antonyms": [
-      "laugh"
-    ],
     "past_tense": "cried",
     "past_participle": "cried",
     "present_participle": "crying",
@@ -780,7 +803,12 @@
     "related_forms": [
       "to cry"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:cry:verb",
+    "antonym_ids": [
+      "en:laugh:verb"
+    ]
   },
   {
     "id": "en:dance:verb",
@@ -809,11 +837,13 @@
     "theme": "activities",
     "sub_theme": "hobbies",
     "concept": "activities.hobbies.dance",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "related_forms": [
       "to dance"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:dance:verb"
   },
   {
     "id": "en:disagree:verb",
@@ -841,15 +871,12 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˌdɪs.əˈɡriː/",
     "emoji": "🙅",
-    "antonyms": [
-      "agree"
-    ],
     "past_tense": "disagreed",
     "past_participle": "disagreed",
     "present_participle": "disagreeing",
@@ -868,6 +895,11 @@
     "valency": [
       "with sb",
       "on sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:disagree:verb",
+    "antonym_ids": [
+      "en:agree:verb"
     ]
   },
   {
@@ -896,7 +928,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/daɪv/",
     "no_antonym": true,
     "emoji": "🤿",
@@ -912,7 +944,9 @@
     "transitivity": "intransitive",
     "valency": [
       "into sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:dive:verb"
   },
   {
     "id": "en:do-homework:noun",
@@ -936,7 +970,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/də ˈhəʊm.wɜːk/",
     "transcription_variants": {
       "us": "/də ˈhoʊm.wɝːk/"
@@ -946,7 +980,8 @@
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:do-homework:noun"
   },
   {
     "id": "en:do-the-laundry:noun",
@@ -970,7 +1005,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/duː ðə ˈlɔːn.dri/",
     "transcription_variants": {
       "us": "/duː ðə ˈlɑːn.dri/"
@@ -980,7 +1015,8 @@
     "countability": "uncountable",
     "sub_theme": "daily_routines",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:do-the-laundry:noun"
   },
   {
     "id": "en:do-the-shopping:noun",
@@ -1004,7 +1040,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/duː ðə ˈʃɒp.ɪŋ/",
     "transcription_variants": {
       "us": "/duː ðə ˈʃɑː.pɪŋ/"
@@ -1014,7 +1050,8 @@
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:do-the-shopping:noun"
   },
   {
     "id": "en:dress:verb",
@@ -1034,15 +1071,12 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/dres/",
     "emoji": "👗",
-    "antonyms": [
-      "undress"
-    ],
     "past_tense": "dressed",
     "past_participle": "dressed",
     "present_participle": "dressing",
@@ -1054,6 +1088,11 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:dress:verb",
+    "antonym_ids": [
+      "en:undress:verb"
     ]
   },
   {
@@ -1082,7 +1121,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1091,10 +1130,6 @@
       "us": "/drɑːp/"
     },
     "emoji": "💧",
-    "antonyms": [
-      "pick up",
-      "hold"
-    ],
     "past_tense": "dropped",
     "past_participle": "dropped",
     "present_participle": "dropping",
@@ -1109,8 +1144,15 @@
     "valency": [
       "sth"
     ],
-    "sense_group": "en:drop-verb",
-    "sense_index": 1
+    "sense_group": "en:drop:verb",
+    "sense_index": 1,
+    "pos": "verb",
+    "unresolved_antonyms": [
+      "hold"
+    ],
+    "antonym_ids": [
+      "en:pick-up:verb"
+    ]
   },
   {
     "id": "en:fly:verb",
@@ -1130,7 +1172,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1146,7 +1188,9 @@
       "COSYtools:en-irregular-verbs:fly",
       "to fly"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:fly:verb"
   },
   {
     "id": "en:forgive:verb",
@@ -1176,7 +1220,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1185,9 +1229,6 @@
       "us": "/fɚˈɡɪv/"
     },
     "emoji": "🤝",
-    "antonyms": [
-      "blame"
-    ],
     "past_tense": "forgave",
     "past_participle": "forgiven",
     "present_participle": "forgiving",
@@ -1197,13 +1238,18 @@
       "COSYtools:en-irregular-verbs:forgive",
       "to forgive"
     ],
-    "synonyms": [
-      "pardon"
-    ],
     "transitivity": "ditransitive",
     "valency": [
       "sb",
       "sb for sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:forgive:verb",
+    "synonym_ids": [
+      "en:pardon:verb"
+    ],
+    "antonym_ids": [
+      "en:blame:verb"
     ]
   },
   {
@@ -1228,16 +1274,17 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡet drest/",
     "emoji": "👔",
-    "antonyms": [
-      "undress"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:get-dressed:noun",
+    "antonym_ids": [
+      "en:undress:verb"
+    ]
   },
   {
     "id": "en:go-to-bed:noun",
@@ -1261,19 +1308,20 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡəʊ tuː bed/",
     "transcription_variants": {
       "us": "/ɡoʊ tuː bed/"
     },
     "emoji": "🛏️",
-    "antonyms": [
-      "get up"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:go-to-bed:noun",
+    "antonym_ids": [
+      "en:get-up:verb"
+    ]
   },
   {
     "id": "en:go-to-school:noun",
@@ -1297,19 +1345,20 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡəʊ tuː skuːl/",
     "transcription_variants": {
       "us": "/ɡoʊ tuː skuːl/"
     },
     "emoji": "🏫",
-    "antonyms": [
-      "come home"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:go-to-school:noun",
+    "antonym_ids": [
+      "en:come-home:noun"
+    ]
   },
   {
     "id": "en:go-to-work:noun",
@@ -1333,19 +1382,20 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡəʊ tuː wɜːk/",
     "transcription_variants": {
       "us": "/ɡoʊ tuː wɝːk/"
     },
     "emoji": "💼",
-    "antonyms": [
-      "come home"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:go-to-work:noun",
+    "antonym_ids": [
+      "en:come-home:noun"
+    ]
   },
   {
     "id": "en:guess:verb",
@@ -1377,7 +1427,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1389,15 +1439,17 @@
     "present_participle": "guessing",
     "is_irregular": false,
     "sub_theme": "general",
-    "synonyms": [
-      "estimate"
-    ],
     "related_forms": [
       "to guess"
     ],
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:guess:verb",
+    "synonym_ids": [
+      "en:estimate:verb"
     ]
   },
   {
@@ -1422,14 +1474,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/hæv ˈbrek.fəst/",
     "no_antonym": true,
     "emoji": "🍳",
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:have-breakfast:noun"
   },
   {
     "id": "en:have-dinner:noun",
@@ -1453,7 +1506,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/hæv ˈdɪn.ə/",
     "transcription_variants": {
       "us": "/hæv ˈdɪn.ɚ/"
@@ -1463,7 +1516,8 @@
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:have-dinner:noun"
   },
   {
     "id": "en:have-lunch:noun",
@@ -1487,14 +1541,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/hæv lʌntʃ/",
     "no_antonym": true,
     "emoji": "🥪",
     "countability": "uncountable",
     "sub_theme": "daily_routines",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:have-lunch:noun"
   },
   {
     "id": "en:hold:verb",
@@ -1503,15 +1558,12 @@
     "form": "verb",
     "level": "A1",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/həʊld/",
     "emoji": "🤲",
-    "antonyms": [
-      "drop"
-    ],
     "transcription_variants": {
       "us": "/hoʊld/"
     },
@@ -1526,7 +1578,7 @@
     ],
     "sense": "carry",
     "sense_label": "carry in your hands",
-    "sense_group": "en:hold",
+    "sense_group": "en:hold:verb",
     "sense_index": 1,
     "transitivity": "transitive",
     "valency": [
@@ -1546,6 +1598,10 @@
     "collocations": [
       "hold a conference",
       "held that"
+    ],
+    "pos": "verb",
+    "antonym_ids": [
+      "en:drop:verb"
     ]
   },
   {
@@ -1566,7 +1622,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1584,7 +1640,9 @@
     "transitivity": "transitive",
     "valency": [
       "sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:hug:verb"
   },
   {
     "id": "en:in:preposition",
@@ -1604,16 +1662,18 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪn/",
-    "antonyms": [
-      "out"
-    ],
     "emoji": "📥",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "preposition",
+    "sense_group": "en:in:preposition",
+    "antonym_ids": [
+      "en:out:preposition"
+    ]
   },
   {
     "id": "en:jump:verb",
@@ -1633,7 +1693,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1648,7 +1708,9 @@
     "related_forms": [
       "to jump"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:jump:verb"
   },
   {
     "id": "en:kick:verb",
@@ -1668,7 +1730,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kɪk/",
     "no_antonym": true,
     "emoji": "⚽",
@@ -1683,7 +1745,9 @@
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:kick:verb"
   },
   {
     "id": "en:kiss:verb",
@@ -1711,7 +1775,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1729,7 +1793,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:kiss:verb"
   },
   {
     "id": "en:laugh:verb",
@@ -1749,7 +1815,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1758,9 +1824,6 @@
       "us": "/læf/"
     },
     "emoji": "😂",
-    "antonyms": [
-      "cry"
-    ],
     "past_tense": "laughed",
     "past_participle": "laughed",
     "present_participle": "laughing",
@@ -1779,6 +1842,11 @@
     "transitivity": "intransitive",
     "valency": [
       "at sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:laugh:verb",
+    "antonym_ids": [
+      "en:cry:verb"
     ]
   },
   {
@@ -1810,14 +1878,11 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "🤲",
-    "antonyms": [
-      "borrow"
-    ],
     "past_tense": "lent",
     "past_participle": "lent",
     "present_participle": "lending",
@@ -1827,14 +1892,19 @@
       "COSYtools:en-irregular-verbs:lend",
       "to lend"
     ],
-    "synonyms": [
-      "give"
-    ],
     "status": "needs_review",
     "transitivity": "ditransitive",
     "valency": [
       "sb sth",
       "sth to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:lend:verb",
+    "synonym_ids": [
+      "en:give:verb"
+    ],
+    "antonym_ids": [
+      "en:borrow:verb"
     ]
   },
   {
@@ -1863,12 +1933,9 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/lɪft/",
     "emoji": "🏋️",
-    "antonyms": [
-      "lower"
-    ],
     "past_tense": "lifted",
     "past_participle": "lifted",
     "present_participle": "lifting",
@@ -1880,6 +1947,11 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:lift:verb",
+    "antonym_ids": [
+      "en:lower:verb"
     ]
   },
   {
@@ -1889,7 +1961,7 @@
     "form": "verb",
     "level": "A1",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmeʒ.ə/",
     "no_antonym": true,
     "emoji": "📏",
@@ -1901,9 +1973,6 @@
     "present_participle": "measuring",
     "is_irregular": false,
     "sub_theme": "daily_routines",
-    "synonyms": [
-      "calculate"
-    ],
     "related_forms": [
       "to measure"
     ],
@@ -1947,6 +2016,11 @@
     "collocations": [
       "a measure of",
       "is a measure of"
+    ],
+    "pos": "verb",
+    "sense_group": "en:measure:verb",
+    "synonym_ids": [
+      "en:calculate:verb"
     ]
   },
   {
@@ -1975,12 +2049,9 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/mɪks/",
     "emoji": "🥣",
-    "antonyms": [
-      "separate"
-    ],
     "past_tense": "mixed",
     "past_participle": "mixed",
     "present_participle": "mixing",
@@ -1993,6 +2064,11 @@
     "valency": [
       "sth",
       "sth with sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:mix:verb",
+    "antonym_ids": [
+      "en:separate:verb"
     ]
   },
   {
@@ -2021,12 +2097,9 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pæk/",
     "emoji": "🧳",
-    "antonyms": [
-      "unpack"
-    ],
     "past_tense": "packed",
     "past_participle": "packed",
     "present_participle": "packing",
@@ -2038,6 +2111,11 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:pack:verb",
+    "antonym_ids": [
+      "en:unpack:verb"
     ]
   },
   {
@@ -2066,12 +2144,9 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/plʌɡ/",
     "emoji": "🔌",
-    "antonyms": [
-      "unplug"
-    ],
     "past_tense": "plugged",
     "past_participle": "plugged",
     "present_participle": "plugging",
@@ -2083,6 +2158,11 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:plug:verb",
+    "antonym_ids": [
+      "en:unplug:verb"
     ]
   },
   {
@@ -2092,7 +2172,7 @@
     "form": "verb",
     "level": "A1",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2119,7 +2199,7 @@
     "valency": [
       "at sb/sth"
     ],
-    "sense_group": "en:point-verb",
+    "sense_group": "en:point:verb",
     "sense_index": 1,
     "introduced_at": "A1",
     "cefr_views": {
@@ -2134,7 +2214,8 @@
     },
     "collocations": [
       "at that point"
-    ]
+    ],
+    "pos": "verb"
   },
   {
     "id": "en:pull:verb",
@@ -2154,12 +2235,9 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pʊl/",
     "emoji": "🦯",
-    "antonyms": [
-      "push"
-    ],
     "past_tense": "pulled",
     "past_participle": "pulled",
     "present_participle": "pulling",
@@ -2171,6 +2249,11 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:pull:verb",
+    "antonym_ids": [
+      "en:push:verb"
     ]
   },
   {
@@ -2191,12 +2274,9 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pʊʃ/",
     "emoji": "🖐️",
-    "antonyms": [
-      "pull"
-    ],
     "past_tense": "pushed",
     "past_participle": "pushed",
     "present_participle": "pushing",
@@ -2208,6 +2288,11 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:push:verb",
+    "antonym_ids": [
+      "en:pull:verb"
     ]
   },
   {
@@ -2228,15 +2313,12 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/rʌn/",
     "emoji": "🏃",
-    "antonyms": [
-      "walk"
-    ],
     "past_tense": "ran",
     "past_participle": "run",
     "present_participle": "running",
@@ -2248,9 +2330,13 @@
     ],
     "sense": "move-fast",
     "sense_label": "move fast",
-    "sense_group": "en:run-verb",
+    "sense_group": "en:run:verb",
     "sense_index": 1,
-    "transitivity": "ambitransitive"
+    "transitivity": "ambitransitive",
+    "pos": "verb",
+    "antonym_ids": [
+      "en:walk:verb"
+    ]
   },
   {
     "id": "en:save:verb",
@@ -2259,16 +2345,12 @@
     "form": "verb",
     "level": "A1",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/seɪv/",
     "emoji": "🏦",
-    "antonyms": [
-      "spend",
-      "waste"
-    ],
     "past_tense": "saved",
     "past_participle": "saved",
     "present_participle": "saving",
@@ -2319,6 +2401,12 @@
       "save your strength",
       "save face",
       "save a penalty"
+    ],
+    "pos": "verb",
+    "sense_group": "en:save:verb",
+    "antonym_ids": [
+      "en:spend:verb",
+      "en:waste:verb"
     ]
   },
   {
@@ -2328,7 +2416,7 @@
     "form": "verb",
     "level": "A1",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2378,7 +2466,9 @@
     },
     "collocations": [
       "share information"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:share:verb"
   },
   {
     "id": "en:shave:verb",
@@ -2398,7 +2488,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ʃeɪv/",
     "no_antonym": true,
     "emoji": "🪒",
@@ -2414,7 +2504,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:shave:verb"
   },
   {
     "id": "en:shop:verb",
@@ -2434,7 +2526,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2452,7 +2544,9 @@
     "related_forms": [
       "to shop"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:shop:verb"
   },
   {
     "id": "en:shout:verb",
@@ -2482,15 +2576,12 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ʃaʊt/",
     "emoji": "📢",
-    "antonyms": [
-      "whisper"
-    ],
     "past_tense": "shouted",
     "past_participle": "shouted",
     "present_participle": "shouting",
@@ -2509,6 +2600,11 @@
     "transitivity": "ambitransitive",
     "valency": [
       "at sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:shout:verb",
+    "antonym_ids": [
+      "en:whisper:verb"
     ]
   },
   {
@@ -2529,15 +2625,12 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/smaɪl/",
     "emoji": "😊",
-    "antonyms": [
-      "frown"
-    ],
     "past_tense": "smiled",
     "past_participle": "smiled",
     "present_participle": "smiling",
@@ -2556,6 +2649,11 @@
     "transitivity": "intransitive",
     "valency": [
       "at sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:smile:verb",
+    "unresolved_antonyms": [
+      "frown"
     ]
   },
   {
@@ -2566,14 +2664,11 @@
     "level": "A1",
     "transcription": "/spend/",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "💸",
-    "antonyms": [
-      "save"
-    ],
     "past_tense": "spent",
     "past_participle": "spent",
     "present_participle": "spending",
@@ -2625,6 +2720,11 @@
       "spend years",
       "spend a semester",
       "spend your childhood"
+    ],
+    "pos": "verb",
+    "sense_group": "en:spend:verb",
+    "antonym_ids": [
+      "en:save:verb"
     ]
   },
   {
@@ -2645,7 +2745,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2661,7 +2761,9 @@
       "COSYtools:en-irregular-verbs:swim",
       "to swim"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:swim:verb"
   },
   {
     "id": "en:switch:verb",
@@ -2689,7 +2791,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/swɪtʃ/",
     "no_antonym": true,
     "emoji": "🎛️",
@@ -2704,7 +2806,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:switch:verb"
   },
   {
     "id": "en:take-a-nap:noun",
@@ -2728,14 +2832,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/teɪk eɪ næp/",
     "no_antonym": true,
     "emoji": "😴",
     "countability": "uncountable",
     "sub_theme": "daily_routines",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:take-a-nap:noun"
   },
   {
     "id": "en:take-a-shower:noun",
@@ -2759,7 +2864,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/teɪk eɪ ʃaʊə/",
     "transcription_variants": {
       "us": "/teɪk eɪ ˈʃaʊ.ɚ/"
@@ -2769,7 +2874,8 @@
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:take-a-shower:noun"
   },
   {
     "id": "en:take-out-the-trash:phrase",
@@ -2793,13 +2899,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/teɪk aʊt ðə træʃ/",
     "no_antonym": true,
     "emoji": "🗑️",
     "sub_theme": "daily_routines",
     "pos": "verb",
-    "unit_type": "expression"
+    "unit_type": "expression",
+    "sense_group": "en:take-out-the-trash:verb"
   },
   {
     "id": "en:throw:verb",
@@ -2819,15 +2926,12 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/θrəʊ/",
     "transcription_variants": {
       "us": "/θroʊ/"
     },
     "emoji": "🤾",
-    "antonyms": [
-      "catch"
-    ],
     "past_tense": "threw",
     "past_participle": "thrown",
     "present_participle": "throwing",
@@ -2841,6 +2945,11 @@
     "valency": [
       "sth",
       "sth to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:throw:verb",
+    "antonym_ids": [
+      "en:catch:verb"
     ]
   },
   {
@@ -2869,7 +2978,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2887,7 +2996,9 @@
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:touch:verb"
   },
   {
     "id": "en:undress:verb",
@@ -2907,12 +3018,9 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈdres/",
     "emoji": "🥼",
-    "antonyms": [
-      "dress"
-    ],
     "past_tense": "undressed",
     "past_participle": "undressed",
     "present_participle": "undressing",
@@ -2921,7 +3029,12 @@
     "related_forms": [
       "to undress"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:undress:verb",
+    "antonym_ids": [
+      "en:dress:verb"
+    ]
   },
   {
     "id": "en:unpack:verb",
@@ -2941,12 +3054,9 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈpæk/",
     "emoji": "🧳",
-    "antonyms": [
-      "pack"
-    ],
     "past_tense": "unpacked",
     "past_participle": "unpacked",
     "present_participle": "unpacking",
@@ -2958,6 +3068,11 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:unpack:verb",
+    "antonym_ids": [
+      "en:pack:verb"
     ]
   },
   {
@@ -2978,7 +3093,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2987,9 +3102,6 @@
       "us": "/wɑːk/"
     },
     "emoji": "🚶",
-    "antonyms": [
-      "run"
-    ],
     "past_tense": "walked",
     "past_participle": "walked",
     "present_participle": "walking",
@@ -3001,6 +3113,11 @@
     "transitivity": "intransitive",
     "valency": [
       "to a place"
+    ],
+    "pos": "verb",
+    "sense_group": "en:walk:verb",
+    "antonym_ids": [
+      "en:run:verb"
     ]
   },
   {
@@ -3025,7 +3142,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɔːk ðə dɒɡ/",
     "transcription_variants": {
       "us": "/wɑːk ðə dɑːɡ/"
@@ -3035,7 +3152,8 @@
     "countability": "uncountable",
     "sub_theme": "daily_routines",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:walk-the-dog:noun"
   },
   {
     "id": "en:wash-the-dishes:noun",
@@ -3059,7 +3177,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɒʃ ðə ˈdɪʃ.ɪz/",
     "transcription_variants": {
       "us": "/wɑːʃ ðə ˈdɪʃ.ɪz/"
@@ -3069,7 +3187,8 @@
     "countability": "uncountable",
     "sub_theme": "daily_routines",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:wash-the-dishes:noun"
   },
   {
     "id": "en:watch-tv:noun",
@@ -3093,7 +3212,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɒtʃ ˌtiːˈviː/",
     "transcription_variants": {
       "us": "/wɑːtʃ ˌtiːˈviː/"
@@ -3103,7 +3222,8 @@
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:watch-tv:noun"
   },
   {
     "id": "en:weigh:verb",
@@ -3131,7 +3251,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/weɪ/",
     "no_antonym": true,
     "emoji": "⚖️",
@@ -3146,7 +3266,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:weigh:verb"
   },
   {
     "id": "en:whisper:verb",
@@ -3176,7 +3298,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3185,9 +3307,6 @@
       "us": "/ˈwɪs.pɚ/"
     },
     "emoji": "🤫",
-    "antonyms": [
-      "shout"
-    ],
     "past_tense": "whispered",
     "past_participle": "whispered",
     "present_participle": "whispering",
@@ -3200,6 +3319,11 @@
     "valency": [
       "sth",
       "to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:whisper:verb",
+    "antonym_ids": [
+      "en:shout:verb"
     ]
   },
   {
@@ -3210,7 +3334,7 @@
     "level": "A1",
     "domain": "general, travel",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɪk.nɪk/",
     "emoji": "🧺",
     "no_antonym": true,
@@ -3228,7 +3352,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:picnic:noun"
   },
   {
     "id": "en:contest:noun",
@@ -3238,7 +3364,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "competition",
     "sense_label": "competition",
     "transcription": "/ˈkɒn.test/",
@@ -3258,6 +3384,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:contest:noun"
   }
 ]

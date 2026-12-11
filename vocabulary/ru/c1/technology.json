@@ -27,16 +27,12 @@
     },
     "theme": "technology",
     "sub_theme": "artificial_intelligence",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "algoritm",
     "emoji": "💻",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "алгоритмы",
-    "synonyms": [
-      "программа",
-      "порядок действий"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -48,7 +44,15 @@
         "form": "noun"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:алгоритм:noun",
+    "unresolved_synonyms": [
+      "порядок действий"
+    ],
+    "synonym_ids": [
+      "ru:programma:noun"
+    ]
   },
   {
     "id": "ru:mashinnoe-obuchenie:noun",
@@ -70,18 +74,19 @@
     },
     "theme": "technology",
     "sub_theme": "artificial_intelligence",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "mashinnoe obuchenie",
     "emoji": "🤖",
     "gender": "neuter",
     "countability": "uncountable",
-    "synonyms": [
-      "автоматическое обучение"
-    ],
     "no_antonym": true,
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:машинное-обучение:noun",
+    "unresolved_synonyms": [
+      "автоматическое обучение"
+    ]
   },
   {
     "id": "ru:chat-bot:noun",
@@ -103,17 +108,19 @@
     },
     "theme": "technology",
     "sub_theme": "artificial_intelligence",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "chat-bot",
     "emoji": "💬",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "чат-боты",
-    "synonyms": [
-      "виртуальный ассистент"
-    ],
     "no_antonym": true,
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:чат-бот:noun",
+    "unresolved_synonyms": [
+      "виртуальный ассистент"
+    ]
   },
   {
     "id": "ru:avtomatizatsiya:noun",
@@ -143,18 +150,11 @@
     },
     "theme": "technology",
     "sub_theme": "artificial_intelligence",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "avtomatizatsiya",
     "emoji": "⚙️",
     "gender": "feminine",
     "countability": "uncountable",
-    "synonyms": [
-      "роботизация",
-      "механизация"
-    ],
-    "antonyms": [
-      "ручной труд"
-    ],
     "derivatives": [
       {
         "term": "автоматизировать",
@@ -169,7 +169,16 @@
         "form": "adverb"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:автоматизация:noun",
+    "unresolved_synonyms": [
+      "роботизация",
+      "механизация"
+    ],
+    "unresolved_antonyms": [
+      "ручной труд"
+    ]
   },
   {
     "id": "ru:prompt:noun",
@@ -192,17 +201,19 @@
     },
     "theme": "technology",
     "sub_theme": "artificial_intelligence",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⌨️",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "промпты",
-    "synonyms": [
+    "no_antonym": true,
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:промпт:noun",
+    "unresolved_synonyms": [
       "текстовый запрос",
       "входная инструкция"
-    ],
-    "no_antonym": true,
-    "animacy": "inanimate"
+    ]
   },
   {
     "id": "ru:parolnaya-zashchita:noun",
@@ -224,18 +235,19 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "parolnaya zashchita",
     "emoji": "🔑",
     "gender": "feminine",
     "countability": "uncountable",
-    "synonyms": [
-      "защита паролем"
-    ],
     "no_antonym": true,
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:парольная-защита:noun",
+    "unresolved_synonyms": [
+      "защита паролем"
+    ]
   },
   {
     "id": "ru:shifrovanie:noun",
@@ -257,18 +269,11 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "shifrovanie",
     "emoji": "🔒",
     "gender": "neuter",
     "countability": "uncountable",
-    "synonyms": [
-      "кодирование",
-      "криптография"
-    ],
-    "antonyms": [
-      "расшифровка"
-    ],
     "derivatives": [
       {
         "term": "шифровать",
@@ -283,7 +288,16 @@
         "form": "noun"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:шифрование:noun",
+    "unresolved_synonyms": [
+      "кодирование",
+      "криптография"
+    ],
+    "unresolved_antonyms": [
+      "расшифровка"
+    ]
   },
   {
     "id": "ru:fishing:noun",
@@ -305,16 +319,18 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "fishing",
     "emoji": "🎣",
     "gender": "masculine",
     "countability": "uncountable",
-    "synonyms": [
-      "сетевое мошенничество"
-    ],
     "no_antonym": true,
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:фишинг:noun",
+    "unresolved_synonyms": [
+      "сетевое мошенничество"
+    ]
   },
   {
     "id": "ru:vredonosnoe-po:noun",
@@ -336,19 +352,20 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "vredonosnoe PO",
     "emoji": "🦠",
     "gender": "neuter",
     "countability": "uncountable",
-    "synonyms": [
-      "малварь",
-      "компьютерный вирус"
-    ],
     "no_antonym": true,
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:вредоносное-по:noun",
+    "unresolved_synonyms": [
+      "малварь",
+      "компьютерный вирус"
+    ]
   },
   {
     "id": "ru:brandmauer:noun",
@@ -370,18 +387,20 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "brandmauer",
     "emoji": "🛡️",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "брандмауэры",
-    "synonyms": [
+    "no_antonym": true,
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:брандмауэр:noun",
+    "unresolved_synonyms": [
       "межсетевой экран",
       "фаервол"
-    ],
-    "no_antonym": true,
-    "animacy": "inanimate"
+    ]
   },
   {
     "id": "ru:tsifrovaya-konfidentsialnost:noun",
@@ -403,19 +422,20 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "tsifrovaya konfidentsialnost",
     "emoji": "🕵️",
     "gender": "feminine",
     "countability": "uncountable",
-    "synonyms": [
-      "приватность в сети"
-    ],
-    "antonyms": [
-      "цифровая слежка"
-    ],
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:цифровая-конфиденциальность:noun",
+    "unresolved_synonyms": [
+      "приватность в сети"
+    ],
+    "unresolved_antonyms": [
+      "цифровая слежка"
+    ]
   }
 ]

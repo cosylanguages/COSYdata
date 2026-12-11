@@ -40,7 +40,7 @@ const completeEntry = {
   register: 'neutral',
   sense: 'reveal',
   sense_label: 'reveal a secret',
-  sense_group: 'en:spill-the-beans',
+  sense_group: 'en:spill-the-beans:idiom',
   sense_index: 1,
 };
 
@@ -131,8 +131,8 @@ test('flags a polysemy group without sense_group and sense_index', () => {
 
 test('flags a cross-form sense group without sense_index', () => {
   const results = findingsFor([
-    { ...base, id: 'en:dead-end:idiom', word: 'dead end', form: 'idiom', pos: 'noun', unit_type: 'idiom', sense: 'situation', sense_label: 'hopeless situation', sense_group: 'en:dead-end' },
-    { ...base, id: 'en:dead-end:noun', word: 'dead end', sense: 'road', sense_label: 'road with no exit', sense_group: 'en:dead-end' },
+    { ...base, id: 'en:dead-end:idiom', word: 'dead end', form: 'idiom', pos: 'noun', unit_type: 'idiom', sense: 'situation', sense_label: 'hopeless situation', sense_group: 'en:dead-end:noun' },
+    { ...base, id: 'en:dead-end:noun', word: 'dead end', sense: 'road', sense_label: 'road with no exit', sense_group: 'en:dead-end:noun' },
   ]);
   assert.equal(results.senseGroupMissing.length, 1);
   assert.deepEqual(results.senseGroupMissing[0].ids, ['en:dead-end:idiom', 'en:dead-end:noun']);

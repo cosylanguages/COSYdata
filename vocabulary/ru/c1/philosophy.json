@@ -19,15 +19,11 @@
     },
     "theme": "philosophy",
     "sub_theme": "epistemology",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "epistemologiya",
     "no_emoji": true,
     "gender": "feminine",
     "countability": "uncountable",
-    "synonyms": [
-      "гносеология",
-      "теория познания"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -40,7 +36,13 @@
         "form": "noun"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:эпистемология:noun",
+    "unresolved_synonyms": [
+      "гносеология",
+      "теория познания"
+    ]
   },
   {
     "id": "ru:epistemologicheskiy:adjective",
@@ -62,12 +64,9 @@
     },
     "theme": "philosophy",
     "sub_theme": "epistemology",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "epistemologicheskii",
     "no_emoji": true,
-    "synonyms": [
-      "гносеологический"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -84,7 +83,12 @@
     "neuter": "эпистемологическое",
     "plural_form": "эпистемологические",
     "comparative": "более эпистемологический",
-    "superlative": "самый эпистемологический"
+    "superlative": "самый эпистемологический",
+    "pos": "adjective",
+    "sense_group": "ru:эпистемологический:adjective",
+    "unresolved_synonyms": [
+      "гносеологический"
+    ]
   },
   {
     "id": "ru:ontologiya:noun",
@@ -114,15 +118,11 @@
     },
     "theme": "philosophy",
     "sub_theme": "ontology",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "ontologiya",
     "emoji": "🌌",
     "gender": "feminine",
     "countability": "uncountable",
-    "synonyms": [
-      "учение о бытии",
-      "метафизика"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -134,7 +134,13 @@
         "form": "noun"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:онтология:noun",
+    "unresolved_synonyms": [
+      "учение о бытии",
+      "метафизика"
+    ]
   },
   {
     "id": "ru:deontologiya:noun",
@@ -156,18 +162,11 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "deontologiya",
     "no_emoji": true,
     "gender": "feminine",
     "countability": "uncountable",
-    "synonyms": [
-      "этика долга"
-    ],
-    "antonyms": [
-      "консеквенциализм",
-      "утилитаризм"
-    ],
     "derivatives": [
       {
         "term": "деонтологический",
@@ -179,7 +178,18 @@
         "form": "noun"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:деонтология:noun",
+    "unresolved_synonyms": [
+      "этика долга"
+    ],
+    "unresolved_antonyms": [
+      "консеквенциализм"
+    ],
+    "antonym_ids": [
+      "ru:utilitarizm:noun"
+    ]
   },
   {
     "id": "ru:deontologicheskiy:adjective",
@@ -201,16 +211,9 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "deontologicheskii",
     "no_emoji": true,
-    "synonyms": [
-      "нормативный",
-      "этический"
-    ],
-    "antonyms": [
-      "телеологический"
-    ],
     "derivatives": [
       {
         "term": "деонтология",
@@ -226,7 +229,18 @@
     "neuter": "деонтологическое",
     "plural_form": "деонтологические",
     "comparative": "более деонтологический",
-    "superlative": "самый деонтологический"
+    "superlative": "самый деонтологический",
+    "pos": "adjective",
+    "sense_group": "ru:деонтологический:adjective",
+    "unresolved_synonyms": [
+      "этический"
+    ],
+    "unresolved_antonyms": [
+      "телеологический"
+    ],
+    "synonym_ids": [
+      "ru:normativnyy:adjective"
+    ]
   },
   {
     "id": "ru:ekzistentsializm:noun",
@@ -248,14 +262,11 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "ekzistentsializm",
     "emoji": "🤔",
     "gender": "masculine",
     "countability": "uncountable",
-    "synonyms": [
-      "философия существования"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -267,7 +278,12 @@
         "form": "adjective"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:экзистенциализм:noun",
+    "unresolved_synonyms": [
+      "философия существования"
+    ]
   },
   {
     "id": "ru:empirizm:noun",
@@ -289,18 +305,11 @@
     },
     "theme": "philosophy",
     "sub_theme": "epistemology",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "empirizm",
     "emoji": "👁️",
     "gender": "masculine",
     "countability": "uncountable",
-    "synonyms": [
-      "опытное познание"
-    ],
-    "antonyms": [
-      "рационализм",
-      "догматизм"
-    ],
     "derivatives": [
       {
         "term": "эмпирический",
@@ -315,7 +324,16 @@
         "form": "adverb"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:эмпиризм:noun",
+    "unresolved_synonyms": [
+      "опытное познание"
+    ],
+    "unresolved_antonyms": [
+      "рационализм",
+      "догматизм"
+    ]
   },
   {
     "id": "ru:utilitarizm:noun",
@@ -337,15 +355,11 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "utilitarizm",
     "emoji": "⚖️",
     "gender": "masculine",
     "countability": "uncountable",
-    "synonyms": [
-      "консеквенциализм",
-      "прагматизм"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -357,7 +371,13 @@
         "form": "noun"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:утилитаризм:noun",
+    "unresolved_synonyms": [
+      "консеквенциализм",
+      "прагматизм"
+    ]
   },
   {
     "id": "ru:logicheskaya-oshibka:noun",
@@ -379,22 +399,23 @@
     },
     "theme": "philosophy",
     "sub_theme": "logic",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "logicheskaya oshibka",
     "emoji": "❌",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "логические ошибки",
-    "synonyms": [
+    "pos": "noun",
+    "animacy": "inanimate",
+    "unit_type": "compound",
+    "sense_group": "ru:логическая-ошибка:noun",
+    "unresolved_synonyms": [
       "софизм",
       "паралогизм"
     ],
-    "antonyms": [
-      "доказательство"
-    ],
-    "pos": "noun",
-    "animacy": "inanimate",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "ru:dokazatelstvo:noun"
+    ]
   },
   {
     "id": "ru:dialektika:noun",
@@ -424,15 +445,11 @@
     },
     "theme": "philosophy",
     "sub_theme": "logic",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "dialektika",
     "emoji": "🗣️",
     "gender": "feminine",
     "countability": "uncountable",
-    "synonyms": [
-      "аргументация",
-      "диалог"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -454,6 +471,12 @@
         "entry": "ru:dialektizirovat:verb"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:диалектика:noun",
+    "unresolved_synonyms": [
+      "аргументация",
+      "диалог"
+    ]
   }
 ]

@@ -18,10 +18,12 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkriːpi/",
     "emoji": "😱",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:creepy:adjective"
   },
   {
     "id": "en:labyrinth:noun",
@@ -42,15 +44,17 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈlæb.ə.rɪnθ/",
     "emoji": "🌀",
-    "synonyms": [
-      "maze"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "labyrinths"
+    "plural_form": "labyrinths",
+    "pos": "noun",
+    "sense_group": "en:labyrinth:noun",
+    "unresolved_synonyms": [
+      "maze"
+    ]
   },
   {
     "id": "en:tickle:verb",
@@ -71,14 +75,16 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈtɪkəl/",
     "emoji": "😂",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:tickle:verb"
   },
   {
     "id": "en:software:noun",
@@ -100,7 +106,7 @@
       }
     },
     "theme": "science",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -110,14 +116,18 @@
       "us": "/ˈsɑːft.wer/"
     },
     "emoji": "💻",
-    "synonyms": [
-      "program",
-      "application"
+    "sub_theme": "it-specialists",
+    "pos": "noun",
+    "sense_group": "en:software:noun",
+    "unresolved_synonyms": [
+      "program"
     ],
-    "antonyms": [
-      "hardware"
+    "synonym_ids": [
+      "en:application:noun"
     ],
-    "sub_theme": "it-specialists"
+    "antonym_ids": [
+      "en:hardware:noun"
+    ]
   },
   {
     "id": "en:clone:verb",
@@ -138,7 +148,7 @@
     },
     "theme": "science",
     "sub_theme": "biology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kloʊn/",
     "no_emoji": true,
     "no_antonym": true,
@@ -150,7 +160,8 @@
     ],
     "related_forms": [
       "to clone"
-    ]
+    ],
+    "sense_group": "en:clone:verb"
   },
   {
     "id": "en:research:verb",
@@ -171,7 +182,7 @@
     },
     "theme": "science",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɹiˌsɝt͡ʃ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -187,7 +198,8 @@
     ],
     "collocations": [
       "research on"
-    ]
+    ],
+    "sense_group": "en:research:verb"
   },
   {
     "id": "en:human:adjective",
@@ -203,7 +215,7 @@
     "sub_theme": "biology",
     "emoji": "🧑",
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -214,6 +226,7 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:human:adjective"
   }
 ]

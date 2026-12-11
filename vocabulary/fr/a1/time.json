@@ -18,14 +18,16 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/su.v(ə).niʁ/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "article": "le",
-    "plural_form": "souvenirs"
+    "plural_form": "souvenirs",
+    "pos": "noun",
+    "sense_group": "fr:souvenir:noun"
   },
   {
     "id": "fr:aujourd-hui:adverb",
@@ -47,11 +49,13 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📅",
-    "antonyms": [
-      "hier",
-      "demain"
+    "pos": "adverb",
+    "sense_group": "fr:aujourdhui:adverb",
+    "antonym_ids": [
+      "fr:hier:adverb",
+      "fr:demain:adverb"
     ]
   },
   {
@@ -74,11 +78,13 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⏩",
-    "antonyms": [
-      "hier",
-      "aujourd'hui"
+    "pos": "adverb",
+    "sense_group": "fr:demain:adverb",
+    "antonym_ids": [
+      "fr:hier:adverb",
+      "fr:aujourd-hui:adverb"
     ]
   },
   {
@@ -101,11 +107,13 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⏪",
-    "antonyms": [
-      "demain",
-      "aujourd'hui"
+    "pos": "adverb",
+    "sense_group": "fr:hier:adverb",
+    "antonym_ids": [
+      "fr:demain:adverb",
+      "fr:aujourd-hui:adverb"
     ]
   },
   {
@@ -128,9 +136,11 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⏱️",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "fr:maintenant:adverb"
   },
   {
     "id": "fr:plus-tard:adverb",
@@ -152,13 +162,14 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⏳",
-    "antonyms": [
-      "plus tôt"
-    ],
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:plus-tard:adverb",
+    "unresolved_antonyms": [
+      "plus tôt"
+    ]
   },
   {
     "id": "fr:matin:noun",
@@ -180,17 +191,19 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🌅",
-    "antonyms": [
-      "soir"
-    ],
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
     "plural_form": "matins",
     "related_forms": [
       "COSYtools:fr-genre:matin"
+    ],
+    "pos": "noun",
+    "sense_group": "fr:matin:noun",
+    "antonym_ids": [
+      "fr:soir:noun"
     ]
   },
   {
@@ -213,7 +226,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🏙️",
     "no_antonym": true,
     "countability": "countable",
@@ -222,7 +235,9 @@
     "plural_form": "après-midis",
     "related_forms": [
       "COSYtools:fr-genre:après-midi"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:après-midi:noun"
   },
   {
     "id": "fr:soir:noun",
@@ -244,17 +259,19 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🌆",
-    "antonyms": [
-      "matin"
-    ],
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
     "plural_form": "soirs",
     "related_forms": [
       "COSYtools:fr-genre:soir"
+    ],
+    "pos": "noun",
+    "sense_group": "fr:soir:noun",
+    "antonym_ids": [
+      "fr:matin:noun"
     ]
   },
   {
@@ -277,17 +294,19 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🌙",
-    "antonyms": [
-      "jour"
-    ],
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
     "plural_form": "nuits",
     "related_forms": [
       "COSYtools:fr-genre:nuit"
+    ],
+    "pos": "noun",
+    "sense_group": "fr:nuit:noun",
+    "antonym_ids": [
+      "fr:jour:noun"
     ]
   },
   {
@@ -310,7 +329,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -319,7 +338,9 @@
     "plural_form": "semaines",
     "related_forms": [
       "COSYtools:fr-genre:semaine"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:semaine:noun"
   },
   {
     "id": "fr:mois:noun",
@@ -341,7 +362,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -350,7 +371,9 @@
     "plural_form": "mois",
     "related_forms": [
       "COSYtools:fr-genre:mois"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:mois:noun"
   },
   {
     "id": "fr:annee:noun",
@@ -372,7 +395,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🎆",
     "no_antonym": true,
     "countability": "countable",
@@ -381,7 +404,9 @@
     "plural_form": "années",
     "related_forms": [
       "COSYtools:fr-genre:année"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:année:noun"
   },
   {
     "id": "fr:heure:noun",
@@ -403,7 +428,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "⏰",
     "no_antonym": true,
     "countability": "countable",
@@ -412,7 +437,9 @@
     "plural_form": "heures",
     "related_forms": [
       "COSYtools:fr-genre:heure"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:heure:noun"
   },
   {
     "id": "fr:minute:noun",
@@ -434,7 +461,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "⏱️",
     "no_antonym": true,
     "countability": "countable",
@@ -443,7 +470,9 @@
     "plural_form": "minutes",
     "related_forms": [
       "COSYtools:fr-genre:minute"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:minute:noun"
   },
   {
     "id": "fr:jour:noun",
@@ -465,17 +494,19 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "☀️",
-    "antonyms": [
-      "nuit"
-    ],
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
     "plural_form": "jours",
     "related_forms": [
       "COSYtools:fr-genre:jour"
+    ],
+    "pos": "noun",
+    "sense_group": "fr:jour:noun",
+    "antonym_ids": [
+      "fr:nuit:noun"
     ]
   },
   {
@@ -498,11 +529,12 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🔁",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:chaque-jour:adverb"
   },
   {
     "id": "fr:temps:noun",
@@ -524,7 +556,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "⏱️",
     "no_antonym": true,
     "gender": "masculine",
@@ -538,7 +570,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-genre:temps"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:temps:noun"
   },
   {
     "id": "fr:seconde:noun",
@@ -560,7 +594,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "⏱️",
     "no_antonym": true,
     "gender": "feminine",
@@ -569,7 +603,9 @@
     "plural_form": "secondes",
     "related_forms": [
       "COSYtools:fr-genre:seconde"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:seconde:noun"
   },
   {
     "id": "fr:matinee:noun",
@@ -591,13 +627,15 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌅",
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "matinées"
+    "plural_form": "matinées",
+    "pos": "noun",
+    "sense_group": "fr:matinée:noun"
   },
   {
     "id": "fr:soiree:noun",
@@ -619,13 +657,15 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌆",
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "soirées"
+    "plural_form": "soirées",
+    "pos": "noun",
+    "sense_group": "fr:soirée:noun"
   },
   {
     "id": "fr:minuit:noun",
@@ -647,13 +687,15 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🕛",
     "no_antonym": true,
     "gender": "masculine",
     "article": "le",
     "countability": "uncountable",
-    "partitive": "du"
+    "partitive": "du",
+    "pos": "noun",
+    "sense_group": "fr:minuit:noun"
   },
   {
     "id": "fr:midi:noun",
@@ -675,13 +717,15 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🕛",
     "no_antonym": true,
     "gender": "masculine",
     "article": "le",
     "countability": "uncountable",
-    "partitive": "du"
+    "partitive": "du",
+    "pos": "noun",
+    "sense_group": "fr:midi:noun"
   },
   {
     "id": "fr:aujourd-hui-time:noun",
@@ -699,7 +743,7 @@
     "no_emoji": true,
     "no_antonym": true,
     "partitive": "de l'",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -709,7 +753,9 @@
           "Aujourd'hui, il fait beau."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:aujourdhui:noun"
   },
   {
     "id": "fr:demain-time:noun",
@@ -727,7 +773,7 @@
     "no_emoji": true,
     "no_antonym": true,
     "partitive": "du",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -737,7 +783,9 @@
           "Demain, je vais à Paris."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:demain:noun"
   },
   {
     "id": "fr:seconde-temps:noun",
@@ -761,13 +809,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "secondes de temps",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:seconde-de-temps:noun"
   },
   {
     "id": "fr:heure-temps:noun",
@@ -791,13 +840,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "article": "l'",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "heures du jour",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:heure-du-jour:noun"
   },
   {
     "id": "fr:journee-travail:noun",
@@ -821,13 +871,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "journées de travail",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:journée-de-travail:noun"
   },
   {
     "id": "fr:matinee-calme:noun",
@@ -851,13 +902,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "matinées calmes",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:matinée-calme:noun"
   },
   {
     "id": "fr:soiree-fete:noun",
@@ -881,13 +933,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "soirées de fête",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:soirée-de-fête:noun"
   },
   {
     "id": "fr:siecle-dernier:noun",
@@ -911,13 +964,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "article": "le",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "siècles derniers",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:siècle-dernier:noun"
   },
   {
     "id": "fr:moment-present:noun",
@@ -941,13 +995,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "article": "le",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "moments présents",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:moment-présent:noun"
   },
   {
     "id": "fr:instant-court:noun",
@@ -971,13 +1026,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "article": "l'",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "instants courts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:instant-court:noun"
   },
   {
     "id": "fr:avenir-proche:noun",
@@ -1001,13 +1057,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "article": "l'",
     "gender": "masculine",
     "countability": "uncountable",
     "partitive": "de l'",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:avenir-proche:noun"
   },
   {
     "id": "fr:passe-historique:noun",
@@ -1031,13 +1088,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "article": "le",
     "gender": "masculine",
     "countability": "uncountable",
     "partitive": "du",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:passé-historique:noun"
   },
   {
     "id": "fr:present-actuel:noun",
@@ -1061,13 +1119,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "article": "le",
     "gender": "masculine",
     "countability": "uncountable",
     "partitive": "du",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:présent-actuel:noun"
   },
   {
     "id": "fr:matin-tot:noun",
@@ -1091,13 +1150,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "article": "le",
     "gender": "masculine",
     "countability": "uncountable",
     "partitive": "du",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:matin-tôt:noun"
   },
   {
     "id": "fr:soir-tard:noun",
@@ -1121,13 +1181,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "article": "le",
     "gender": "masculine",
     "countability": "uncountable",
     "partitive": "du",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:soir-tard:noun"
   },
   {
     "id": "fr:nuit-noire:noun",
@@ -1151,13 +1212,14 @@
     "sub_theme": "Général",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "nuits noires",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:nuit-noire:noun"
   },
   {
     "id": "fr:anniversaire:noun",
@@ -1175,7 +1237,7 @@
     "transcription": "/a.ni.vɛʁ.sɛʁ/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1188,7 +1250,9 @@
     },
     "related_forms": [
       "COSYtools:fr-genre:anniversaire"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:anniversaire:noun"
   },
   {
     "id": "fr:lundi:noun",
@@ -1210,7 +1274,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "📅",
     "no_antonym": true,
     "countability": "countable",
@@ -1219,7 +1283,9 @@
     "plural_form": "lundis",
     "related_forms": [
       "COSYtools:fr-genre:lundi"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:lundi:noun"
   },
   {
     "id": "fr:mardi:noun",
@@ -1241,7 +1307,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1250,7 +1316,9 @@
     "plural_form": "mardis",
     "related_forms": [
       "COSYtools:fr-genre:mardi"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:mardi:noun"
   },
   {
     "id": "fr:mercredi:noun",
@@ -1272,7 +1340,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1281,7 +1349,9 @@
     "plural_form": "mercredis",
     "related_forms": [
       "COSYtools:fr-genre:mercredi"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:mercredi:noun"
   },
   {
     "id": "fr:jeudi:noun",
@@ -1303,7 +1373,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1312,7 +1382,9 @@
     "plural_form": "jeudis",
     "related_forms": [
       "COSYtools:fr-genre:jeudi"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:jeudi:noun"
   },
   {
     "id": "fr:vendredi:noun",
@@ -1334,7 +1406,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1343,7 +1415,9 @@
     "plural_form": "vendredis",
     "related_forms": [
       "COSYtools:fr-genre:vendredi"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:vendredi:noun"
   },
   {
     "id": "fr:samedi:noun",
@@ -1365,7 +1439,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1374,7 +1448,9 @@
     "plural_form": "samedis",
     "related_forms": [
       "COSYtools:fr-genre:samedi"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:samedi:noun"
   },
   {
     "id": "fr:dimanche:noun",
@@ -1396,7 +1472,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1405,7 +1481,9 @@
     "plural_form": "dimanches",
     "related_forms": [
       "COSYtools:fr-genre:dimanche"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:dimanche:noun"
   },
   {
     "id": "fr:janvier:noun",
@@ -1427,7 +1505,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1436,7 +1514,9 @@
     "plural_form": "janviers",
     "related_forms": [
       "COSYtools:fr-genre:janvier"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:janvier:noun"
   },
   {
     "id": "fr:fevrier:noun",
@@ -1458,7 +1538,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1467,7 +1547,9 @@
     "plural_form": "févriers",
     "related_forms": [
       "COSYtools:fr-genre:février"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:février:noun"
   },
   {
     "id": "fr:mars:noun",
@@ -1489,7 +1571,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1498,7 +1580,9 @@
     "plural_form": "mars",
     "related_forms": [
       "COSYtools:fr-genre:mars"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:mars:noun"
   },
   {
     "id": "fr:avril:noun",
@@ -1520,7 +1604,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1529,7 +1613,9 @@
     "plural_form": "avrils",
     "related_forms": [
       "COSYtools:fr-genre:avril"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:avril:noun"
   },
   {
     "id": "fr:mai:noun",
@@ -1551,7 +1637,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1560,7 +1646,9 @@
     "plural_form": "mais",
     "related_forms": [
       "COSYtools:fr-genre:mai"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:mai:noun"
   },
   {
     "id": "fr:juin:noun",
@@ -1582,7 +1670,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1591,7 +1679,9 @@
     "plural_form": "juins",
     "related_forms": [
       "COSYtools:fr-genre:juin"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:juin:noun"
   },
   {
     "id": "fr:juillet:noun",
@@ -1613,7 +1703,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1622,7 +1712,9 @@
     "plural_form": "juillets",
     "related_forms": [
       "COSYtools:fr-genre:juillet"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:juillet:noun"
   },
   {
     "id": "fr:aout:noun",
@@ -1644,7 +1736,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1653,7 +1745,9 @@
     "plural_form": "aoûts",
     "related_forms": [
       "COSYtools:fr-genre:août"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:août:noun"
   },
   {
     "id": "fr:septembre:noun",
@@ -1675,7 +1769,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1684,7 +1778,9 @@
     "plural_form": "septembres",
     "related_forms": [
       "COSYtools:fr-genre:septembre"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:septembre:noun"
   },
   {
     "id": "fr:octobre:noun",
@@ -1706,7 +1802,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1715,7 +1811,9 @@
     "plural_form": "octobres",
     "related_forms": [
       "COSYtools:fr-genre:octobre"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:octobre:noun"
   },
   {
     "id": "fr:novembre:noun",
@@ -1737,7 +1835,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1746,7 +1844,9 @@
     "plural_form": "novembres",
     "related_forms": [
       "COSYtools:fr-genre:novembre"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:novembre:noun"
   },
   {
     "id": "fr:decembre:noun",
@@ -1768,7 +1868,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
@@ -1777,7 +1877,9 @@
     "plural_form": "décembres",
     "related_forms": [
       "COSYtools:fr-genre:décembre"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:décembre:noun"
   },
   {
     "id": "fr:printemps:noun",
@@ -1799,7 +1901,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🌱",
     "no_antonym": true,
     "countability": "countable",
@@ -1808,7 +1910,9 @@
     "plural_form": "printemps",
     "related_forms": [
       "COSYtools:fr-genre:printemps"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:printemps:noun"
   },
   {
     "id": "fr:ete:noun",
@@ -1830,7 +1934,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "☀️",
     "no_antonym": true,
     "countability": "countable",
@@ -1839,7 +1943,9 @@
     "plural_form": "étés",
     "related_forms": [
       "COSYtools:fr-genre:été"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:été:noun"
   },
   {
     "id": "fr:automne:noun",
@@ -1861,7 +1967,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🍂",
     "no_antonym": true,
     "countability": "countable",
@@ -1870,7 +1976,9 @@
     "plural_form": "automnes",
     "related_forms": [
       "COSYtools:fr-genre:automne"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:automne:noun"
   },
   {
     "id": "fr:hiver:noun",
@@ -1892,7 +2000,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Jours, mois et saisons",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "❄️",
     "no_antonym": true,
     "countability": "countable",
@@ -1901,7 +2009,9 @@
     "plural_form": "hivers",
     "related_forms": [
       "COSYtools:fr-genre:hiver"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:hiver:noun"
   },
   {
     "id": "fr:moment:noun",
@@ -1923,13 +2033,15 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
-    "plural_form": "moments"
+    "plural_form": "moments",
+    "pos": "noun",
+    "sense_group": "fr:moment:noun"
   },
   {
     "id": "fr:fois:noun",
@@ -1951,13 +2063,15 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Fréquence et durée",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
-    "plural_form": "fois"
+    "plural_form": "fois",
+    "pos": "noun",
+    "sense_group": "fr:fois:noun"
   },
   {
     "id": "fr:journee:noun",
@@ -1979,13 +2093,15 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
-    "plural_form": "journées"
+    "plural_form": "journées",
+    "pos": "noun",
+    "sense_group": "fr:journée:noun"
   },
   {
     "id": "fr:age:noun",
@@ -2008,7 +2124,7 @@
     },
     "theme": "Temps & Calendrier",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "gender": "masculine",
     "article": "l'",
@@ -2017,6 +2133,7 @@
     "no_emoji": true,
     "related_forms": [
       "COSYtools:fr-genre:âge"
-    ]
+    ],
+    "sense_group": "fr:âge:noun"
   }
 ]

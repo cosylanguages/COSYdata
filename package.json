@@ -27,7 +27,7 @@
     "backfill:form-themes": "node scripts/backfill-form-themes.cjs",
     "fix:theme-mismatches": "node scripts/fix-theme-mismatches.cjs",
     "sync:shared-themes": "node scripts/sync-shared-themes.cjs",
-    "validate": "node scripts/validate.cjs && node scripts/check-language-folders.cjs && node scripts/validate-theme-normalisation.cjs && node scripts/validate-theme-taxonomy-sync.cjs && node scripts/check-crosswalk-themes.cjs && node scripts/validate-confusion-pairs.cjs && node scripts/quality-audit.cjs --check && node scripts/audit-unit-model.cjs --check && node scripts/audit-valency.cjs --check && node scripts/check-no-cross-repo-assets.cjs && node scripts/check-emoji-assets.cjs && node scripts/sync-ecosystem-assets.cjs --check && node scripts/sync-cosytools-catalog.cjs --check && node scripts/build-pages.cjs --check && node scripts/build-pwa.cjs --check && node scripts/build-relations.cjs --check && node scripts/build-conjugation-registry.mjs --check && node scripts/build-quality-report.cjs --check && node scripts/build-definition-index.js --check && node scripts/build-exports.cjs --check && node scripts/validate-practice.cjs && node scripts/build-practice-items.cjs --check && node --test tests/no-a0-content.test.mjs",
+    "validate": "node scripts/validate.cjs && node scripts/check-language-folders.cjs && node scripts/validate-theme-normalisation.cjs && node scripts/validate-theme-taxonomy-sync.cjs && node scripts/check-crosswalk-themes.cjs && node scripts/validate-confusion-pairs.cjs && node scripts/quality-audit.cjs --check && node scripts/audit-unit-model.cjs --check && node scripts/audit-valency.cjs --check && node scripts/check-no-cross-repo-assets.cjs && node scripts/check-emoji-assets.cjs && node scripts/sync-ecosystem-assets.cjs --check && node scripts/sync-cosytools-catalog.cjs --check && node scripts/build-pages.cjs --check && node scripts/build-pwa.cjs --check && node scripts/build-relations.cjs --check && node scripts/split-relations.cjs --check && node scripts/build-conjugation-registry.mjs --check && node scripts/build-quality-report.cjs --check && node scripts/build-definition-index.js --check && node scripts/build-exports.cjs --check && node scripts/validate-practice.cjs && node scripts/build-practice-items.cjs --check && node --test tests/no-a0-content.test.mjs",
     "quality": "node scripts/quality-audit.cjs --check",
     "quality:update-baseline": "node scripts/quality-audit.cjs --update-baseline",
     "check:language-folders": "node scripts/check-language-folders.cjs",
@@ -86,7 +86,13 @@
     "test:pwa": "node --test tests/pwa.test.mjs",
     "check:practice": "node scripts/validate-practice.cjs && node scripts/build-practice-items.cjs --check",
     "test:practice": "node --test tests/practice.test.mjs",
-    "build:practice": "node scripts/build-practice-items.cjs"
+    "build:practice": "node scripts/build-practice-items.cjs",
+    "normalize:sense-groups": "node scripts/normalize-sense-groups.cjs",
+    "check:sense-groups": "node scripts/normalize-sense-groups.cjs --check",
+    "split:relations": "node scripts/split-relations.cjs",
+    "check:split-relations": "node scripts/split-relations.cjs --check",
+    "resolve:relations": "node scripts/resolve-relations.cjs",
+    "check:resolve-relations": "node scripts/resolve-relations.cjs --check"
   },
   "devDependencies": {
     "ajv": "^8.17.1",

@@ -17,7 +17,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˈpəʊst.kəʊd/",
     "transcription_variants": {
       "us": "/ˈpoʊst.koʊd/"
@@ -36,7 +36,9 @@
     ],
     "regional_notes": {
       "US": "In the US, the usual word is “zip code”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:postcode:noun"
   },
   {
     "id": "en:place-of-birth:noun",
@@ -56,7 +58,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pleɪs əv bɜːθ/",
     "transcription_variants": {
       "us": "/pleɪs əv bɝːθ/"
@@ -67,7 +69,8 @@
     "plural_form": "places of birth",
     "sub_theme": "demographics",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:place-of-birth:noun"
   },
   {
     "id": "en:generation:noun",
@@ -76,7 +79,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "generations",
     "tags": [
       "spoken"
@@ -86,9 +89,6 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "culture",
-    "synonyms": [
-      "age group"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -115,6 +115,11 @@
     "collocations": [
       "next generation",
       "younger generation"
+    ],
+    "pos": "noun",
+    "sense_group": "en:generation:noun",
+    "unresolved_synonyms": [
+      "age group"
     ]
   },
   {
@@ -124,13 +129,10 @@
     "form": "noun",
     "level": "A2",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpʌb.lɪk/",
     "emoji": "👥",
     "countability": "uncountable",
-    "antonyms": [
-      "private"
-    ],
     "sub_theme": "culture",
     "introduced_at": "A2",
     "cefr_views": {
@@ -153,6 +155,11 @@
     },
     "collocations": [
       "wider public"
+    ],
+    "pos": "noun",
+    "sense_group": "en:public:noun",
+    "antonym_ids": [
+      "en:private:adjective"
     ]
   },
   {
@@ -173,7 +180,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "festivals",
     "tags": [
       "spoken"
@@ -185,7 +192,9 @@
     "emoji": "🎉",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:festival:noun"
   },
   {
     "id": "en:celebration:noun",
@@ -205,13 +214,15 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "celebrations",
     "transcription": "/ˌsel.əˈbreɪ.ʃən/",
     "emoji": "🥳",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:celebration:noun"
   },
   {
     "id": "en:ceremony:noun",
@@ -233,7 +244,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "ceremonies",
     "transcription": "/ˈser.ɪ.mə.ni/",
     "transcription_variants": {
@@ -243,7 +254,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "culture",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:ceremony:noun",
+    "unresolved_synonyms": [
       "formal event"
     ]
   },
@@ -267,7 +280,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "weddings",
     "tags": [
       "spoken"
@@ -277,7 +290,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "culture",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:wedding:noun",
+    "unresolved_synonyms": [
       "marriage ceremony"
     ]
   },
@@ -299,7 +314,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "funerals",
     "transcription": "/ˈfjuː.nər.əl/",
     "transcription_variants": {
@@ -308,7 +323,9 @@
     "emoji": "⚰️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:funeral:noun"
   },
   {
     "id": "en:religion:noun",
@@ -328,13 +345,15 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "religions",
     "transcription": "/rɪˈlɪdʒ.ən/",
     "emoji": "🛐",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:religion:noun"
   },
   {
     "id": "en:religious:adjective",
@@ -343,13 +362,9 @@
     "form": "adjective",
     "level": "A2",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈlɪdʒ.əs/",
     "emoji": "🛐",
-    "antonyms": [
-      "secular",
-      "non-religious"
-    ],
     "sub_theme": "culture",
     "introduced_at": "A2",
     "cefr_views": {
@@ -370,6 +385,14 @@
       "religious identity",
       "religious movement",
       "religious practice"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:religious:adjective",
+    "unresolved_antonyms": [
+      "non-religious"
+    ],
+    "antonym_ids": [
+      "en:secular:adjective"
     ]
   },
   {
@@ -390,7 +413,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "costumes",
     "transcription": "/ˈkɒs.tjuːm/",
     "transcription_variants": {
@@ -399,7 +422,9 @@
     "emoji": "🎭",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:costume:noun"
   },
   {
     "id": "en:parade:noun",
@@ -419,13 +444,15 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "parades",
     "transcription": "/pəˈreɪd/",
     "emoji": "🪅",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:parade:noun"
   },
   {
     "id": "en:fireworks:noun",
@@ -445,7 +472,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ˈfaɪə.wɜːks/",
     "transcription_variants": {
@@ -454,7 +481,9 @@
     "emoji": "🎆",
     "singular_workaround": "a firework",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:fireworks:noun"
   },
   {
     "id": "en:decoration:noun",
@@ -474,7 +503,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "decorations",
     "tags": [
       "spoken"
@@ -486,7 +515,9 @@
     "emoji": "🎀",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:decoration:noun"
   },
   {
     "id": "en:ornament:noun",
@@ -506,7 +537,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "ornaments",
     "transcription": "/ˈɔː.nə.mənt/",
     "transcription_variants": {
@@ -515,7 +546,9 @@
     "emoji": "🔮",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:ornament:noun"
   },
   {
     "id": "en:exchange:noun",
@@ -537,7 +570,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "exchanges",
     "tags": [
       "spoken"
@@ -546,7 +579,9 @@
     "emoji": "🔄",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:exchange:noun"
   },
   {
     "id": "en:belief:noun",
@@ -576,7 +611,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "beliefs",
     "tags": [
       "spoken"
@@ -584,14 +619,18 @@
     "transcription": "/bɪˈliːf/",
     "emoji": "🙏",
     "countability": "countable",
-    "antonyms": [
-      "disbelief",
-      "doubt"
-    ],
     "sub_theme": "culture",
-    "synonyms": [
-      "faith",
-      "conviction"
+    "pos": "noun",
+    "sense_group": "en:belief:noun",
+    "unresolved_antonyms": [
+      "disbelief"
+    ],
+    "synonym_ids": [
+      "en:faith:noun",
+      "en:conviction:noun"
+    ],
+    "antonym_ids": [
+      "en:doubt:noun"
     ]
   },
   {
@@ -614,7 +653,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/fəʊk/",
     "transcription_variants": {
       "us": "/foʊk/"
@@ -622,7 +661,9 @@
     "emoji": "🪕",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:folk:noun"
   },
   {
     "id": "en:tale:noun",
@@ -642,13 +683,15 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "tales",
     "transcription": "/teɪl/",
     "emoji": "📖",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:tale:noun"
   },
   {
     "id": "en:legend:noun",
@@ -670,16 +713,18 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "legends",
     "transcription": "/ˈledʒ.ənd/",
     "emoji": "🗡️",
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "culture",
-    "synonyms": [
-      "myth",
-      "tale"
+    "pos": "noun",
+    "sense_group": "en:legend:noun",
+    "synonym_ids": [
+      "en:myth:noun",
+      "en:tale:noun"
     ]
   },
   {
@@ -700,16 +745,18 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "myths",
     "transcription": "/mɪθ/",
     "emoji": "🦄",
     "countability": "countable",
-    "antonyms": [
-      "fact",
-      "truth"
-    ],
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:myth:noun",
+    "antonym_ids": [
+      "en:fact:noun",
+      "en:truth:noun"
+    ]
   },
   {
     "id": "en:heritage:noun",
@@ -741,7 +788,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -753,9 +800,11 @@
     "countability": "uncountable",
     "no_antonym": true,
     "sub_theme": "culture",
-    "synonyms": [
-      "legacy",
-      "tradition"
+    "pos": "noun",
+    "sense_group": "en:heritage:noun",
+    "synonym_ids": [
+      "en:legacy:noun",
+      "en:tradition:noun"
     ]
   },
   {
@@ -776,13 +825,15 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/kɑːdz/",
     "emoji": "🃏",
     "countability": "pluralia_tantum",
     "singular_workaround": "a playing card",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:cards:noun"
   },
   {
     "id": "en:mosque:noun",
@@ -802,7 +853,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/mɒsk/",
     "transcription_variants": {
       "us": "/mɑːsk/"
@@ -811,7 +862,9 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "mosques",
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:mosque:noun"
   },
   {
     "id": "en:temple:noun",
@@ -831,13 +884,15 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈtem.pəl/",
     "emoji": "🛕",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "temples",
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:temple:noun"
   },
   {
     "id": "en:donation:noun",
@@ -857,7 +912,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dəʊˈneɪ.ʃən/",
     "transcription_variants": {
       "us": "/doʊˈneɪ.ʃən/"
@@ -867,7 +922,9 @@
     "article": "a",
     "plural_form": "donations",
     "no_antonym": true,
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:donation:noun"
   },
   {
     "id": "en:street-food-culture:noun",
@@ -877,7 +934,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "society",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -891,10 +948,6 @@
     "transcription": "/striːt fuːd ˈkʌl.tʃər/",
     "emoji": "🍢",
     "countability": "uncountable",
-    "synonyms": [
-      "food stall culture",
-      "sidewalk dining"
-    ],
     "no_antonym": true,
     "tags": [
       "culture",
@@ -902,7 +955,12 @@
     ],
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:street-food-culture:noun",
+    "unresolved_synonyms": [
+      "food stall culture",
+      "sidewalk dining"
+    ]
   },
   {
     "id": "en:food-festival:noun",
@@ -912,7 +970,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "society",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -927,10 +985,6 @@
     "emoji": "🎪",
     "countability": "countable",
     "plural_form": "food festivals",
-    "synonyms": [
-      "culinary festival",
-      "gastronomy fair"
-    ],
     "no_antonym": true,
     "tags": [
       "culture",
@@ -938,7 +992,12 @@
     ],
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:food-festival:noun",
+    "unresolved_synonyms": [
+      "culinary festival",
+      "gastronomy fair"
+    ]
   },
   {
     "id": "en:art-gallery:noun",
@@ -960,7 +1019,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɑːt ˌɡæl.ər.i/",
     "emoji": "🖼️",
     "no_antonym": true,
@@ -968,7 +1027,8 @@
     "plural_form": "art galleries",
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:art-gallery:noun"
   },
   {
     "id": "en:folk-dance:noun",
@@ -988,7 +1048,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfəʊk dɑːns/",
     "emoji": "💃",
     "no_antonym": true,
@@ -996,7 +1056,8 @@
     "plural_form": "folk dances",
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:folk-dance:noun"
   },
   {
     "id": "en:historical-site:noun",
@@ -1016,7 +1077,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/hɪˈstɒr.ɪ.kəl saɪt/",
     "emoji": "🏛️",
     "no_antonym": true,
@@ -1024,7 +1085,8 @@
     "plural_form": "historical sites",
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:historical-site:noun"
   },
   {
     "id": "en:local-festival:noun",
@@ -1044,7 +1106,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈləʊ.kəl ˈfes.tɪ.vəl/",
     "emoji": "🎉",
     "no_antonym": true,
@@ -1052,7 +1114,8 @@
     "plural_form": "local festivals",
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:local-festival:noun"
   },
   {
     "id": "en:ruins:noun",
@@ -1072,12 +1135,14 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈruː.ɪnz/",
     "emoji": "🏛️",
     "no_antonym": true,
     "countability": "pluralia_tantum",
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:ruins:noun"
   },
   {
     "id": "en:traditional-costume:noun",
@@ -1097,7 +1162,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/trəˈdɪʃ.ən.əl ˈkɒs.tʃuːm/",
     "emoji": "👘",
     "no_antonym": true,
@@ -1105,7 +1170,8 @@
     "plural_form": "traditional costumes",
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:traditional-costume:noun"
   },
   {
     "id": "en:street-performer:noun",
@@ -1125,7 +1191,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/striːt pəˈfɔː.mər/",
     "emoji": "🎸",
     "no_antonym": true,
@@ -1133,7 +1199,8 @@
     "plural_form": "street performers",
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:street-performer:noun"
   },
   {
     "id": "en:live-music:noun",
@@ -1153,14 +1220,15 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/laɪv ˈmjuː.zɪk/",
     "emoji": "🎶",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:live-music:noun"
   },
   {
     "id": "en:official-language:noun",
@@ -1180,7 +1248,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˈfɪʃ.əl ˈlæŋ.ɡwɪdʒ/",
     "emoji": "🗣️",
     "no_antonym": true,
@@ -1188,7 +1256,8 @@
     "plural_form": "official languages",
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:official-language:noun"
   },
   {
     "id": "en:king:noun",
@@ -1208,7 +1277,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "plural_form": "kings",
     "tags": [
       "spoken"
@@ -1218,7 +1287,9 @@
     "no_emoji": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "social_structures"
+    "sub_theme": "social_structures",
+    "pos": "noun",
+    "sense_group": "en:king:noun"
   },
   {
     "id": "en:queen:noun",
@@ -1238,7 +1309,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "plural_form": "queens",
     "tags": [
       "spoken"
@@ -1248,7 +1319,9 @@
     "no_emoji": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "social_structures"
+    "sub_theme": "social_structures",
+    "pos": "noun",
+    "sense_group": "en:queen:noun"
   },
   {
     "id": "en:crown:noun",
@@ -1268,7 +1341,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "plural_form": "crowns",
     "tags": [
       "spoken"
@@ -1278,7 +1351,9 @@
     "emoji": "👑",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "social_structures"
+    "sub_theme": "social_structures",
+    "pos": "noun",
+    "sense_group": "en:crown:noun"
   },
   {
     "id": "en:lord:noun",
@@ -1289,7 +1364,7 @@
     "introduced_at": "A2",
     "sense": "rank",
     "sense_label": "man of high rank",
-    "sense_group": "en:lord-noun",
+    "sense_group": "en:lord:noun",
     "sense_index": 1,
     "cefr_views": {
       "A2": {
@@ -1302,7 +1377,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1315,7 +1390,8 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun"
   },
   {
     "id": "en:death:noun",
@@ -1335,7 +1411,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1345,7 +1421,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:death:noun"
   },
   {
     "id": "en:slave:noun",
@@ -1355,7 +1433,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/sleɪv/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1373,6 +1451,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:slave:noun"
   }
 ]

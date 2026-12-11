@@ -11,7 +11,7 @@
     "transcription_variants": {
       "us": "/ˌæk.tʃuˈer.i.əl əˈses.mənt/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -24,14 +24,15 @@
     },
     "emoji": "📊",
     "countability": "countable",
-    "synonyms": [
-      "risk calculation",
-      "statistical evaluation"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:actuarial-assessment:noun",
+    "unresolved_synonyms": [
+      "risk calculation",
+      "statistical evaluation"
+    ]
   },
   {
     "id": "en:advance-healthcare-directive:noun",
@@ -42,13 +43,9 @@
     "theme": "law",
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "living will",
-      "medical power of attorney"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ədˈvɑːns ˈhelθ.keər dɪˈrek.tɪv/",
     "transcription_variants": {
       "us": "/ədˈvæns ˈhelθ.ker dɪˈrek.tɪv/"
@@ -65,7 +62,12 @@
     },
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:advance-healthcare-directive:noun",
+    "unresolved_synonyms": [
+      "living will",
+      "medical power of attorney"
+    ]
   },
   {
     "id": "en:affidavit:noun",
@@ -76,13 +78,9 @@
     "theme": "law",
     "emoji": "📄",
     "countability": "countable",
-    "synonyms": [
-      "sworn statement",
-      "notarized declaration"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌæf.ɪˈdeɪ.vɪt/",
     "transcription_variants": {
       "us": "/ˌæf.əˈdeɪ.vɪt/"
@@ -98,7 +96,13 @@
         ]
       }
     },
-    "sub_theme": "legal-english"
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:affidavit:noun",
+    "unresolved_synonyms": [
+      "sworn statement",
+      "notarized declaration"
+    ]
   },
   {
     "id": "en:annul:verb",
@@ -119,18 +123,8 @@
         ]
       }
     },
-    "synonyms": [
-      "nullify",
-      "invalidate",
-      "repeal"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "⚖️",
-    "antonyms": [
-      "validate",
-      "enforce",
-      "ratify"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -141,6 +135,20 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:annul:verb",
+    "unresolved_synonyms": [
+      "repeal"
+    ],
+    "synonym_ids": [
+      "en:nullify:verb",
+      "en:invalidate:verb"
+    ],
+    "antonym_ids": [
+      "en:validate:verb",
+      "en:enforce:verb",
+      "en:ratify:verb"
     ]
   },
   {
@@ -151,7 +159,7 @@
     "level": "C1",
     "introduced_at": "C1",
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -165,16 +173,18 @@
     "transcription": "/əˈpɒs.tiːl/",
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "legal authentication",
-      "official certification"
-    ],
     "no_antonym": true,
     "tags": [
       "legal_specialization",
       "travel"
     ],
-    "sub_theme": "legal-english"
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:apostille:noun",
+    "unresolved_synonyms": [
+      "legal authentication",
+      "official certification"
+    ]
   },
   {
     "id": "en:appeal-court:noun",
@@ -185,13 +195,9 @@
     "theme": "law",
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "appellate court",
-      "court of appeal"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˈpiːl kɔːt/",
     "transcription_variants": {
       "us": "/əˈpiːl kɔːrt/"
@@ -208,7 +214,14 @@
     },
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:appeal-court:noun",
+    "unresolved_synonyms": [
+      "court of appeal"
+    ],
+    "synonym_ids": [
+      "en:appellate-court:noun"
+    ]
   },
   {
     "id": "en:appellate-court:noun",
@@ -222,7 +235,7 @@
     "transcription_variants": {
       "us": "/əˈpel.ət kɔːrt/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -235,14 +248,15 @@
     },
     "emoji": "🏛️",
     "countability": "countable",
-    "synonyms": [
-      "appeals court",
-      "court of appeal"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:appellate-court:noun",
+    "unresolved_synonyms": [
+      "appeals court",
+      "court of appeal"
+    ]
   },
   {
     "id": "en:arbitration:noun",
@@ -263,7 +277,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -273,11 +287,6 @@
     },
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "mediation",
-      "adjudication",
-      "conciliation"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -290,6 +299,15 @@
         "term": "arbitrational",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:arbitration:noun",
+    "unresolved_synonyms": [
+      "conciliation"
+    ],
+    "synonym_ids": [
+      "en:mediation:noun",
+      "en:adjudication:noun"
     ]
   },
   {
@@ -304,7 +322,7 @@
     "transcription_variants": {
       "us": "/ˌɑːr.bəˈtreɪ.ʃən klɑːz/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -317,14 +335,15 @@
     },
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "dispute resolution clause",
-      "arbitral provision"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:arbitration-clause:noun",
+    "unresolved_synonyms": [
+      "dispute resolution clause",
+      "arbitral provision"
+    ]
   },
   {
     "id": "en:beneficiary-designation:noun",
@@ -338,7 +357,7 @@
     "transcription_variants": {
       "us": "/ˌben.əˈfɪʃ.i.er.i ˌdez.ɪɡˈneɪ.ʃən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -351,14 +370,15 @@
     },
     "emoji": "📄",
     "countability": "countable",
-    "synonyms": [
-      "payee nomination",
-      "recipient designation"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:beneficiary-designation:noun",
+    "unresolved_synonyms": [
+      "payee nomination",
+      "recipient designation"
+    ]
   },
   {
     "id": "en:bilateral-agreement:noun",
@@ -372,7 +392,7 @@
     "transcription_variants": {
       "us": "/baɪˈlæt̬.ɚ.əl əˈɡriː.mənt/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -385,14 +405,15 @@
     },
     "emoji": "🤝",
     "countability": "countable",
-    "synonyms": [
-      "reciprocal accord",
-      "pact"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:bilateral-agreement:noun",
+    "unresolved_synonyms": [
+      "reciprocal accord",
+      "pact"
+    ]
   },
   {
     "id": "en:breach:noun",
@@ -413,20 +434,26 @@
         ]
       }
     },
-    "synonyms": [
-      "violation",
-      "infringement",
+    "updated": "2026-12-11",
+    "emoji": "💥",
+    "countability": "countable",
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:breach:noun",
+    "unresolved_synonyms": [
       "infraction"
     ],
-    "updated": "2026-11-29",
-    "emoji": "💥",
-    "antonyms": [
-      "compliance",
-      "fulfillment",
+    "unresolved_antonyms": [
       "observance"
     ],
-    "countability": "countable",
-    "sub_theme": "legal-english"
+    "synonym_ids": [
+      "en:violation:noun",
+      "en:infringement:noun"
+    ],
+    "antonym_ids": [
+      "en:compliance:noun",
+      "en:fulfillment:noun"
+    ]
   },
   {
     "id": "en:breach-of-contract:noun",
@@ -440,7 +467,7 @@
     "transcription_variants": {
       "us": "/briːtʃ əv ˈkɑːn.trækt/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -454,14 +481,15 @@
     "emoji": "📜",
     "countability": "countable",
     "plural_form": "breaches of contract",
-    "synonyms": [
-      "contractual violation",
-      "non-performance"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:breach-of-contract:noun",
+    "unresolved_synonyms": [
+      "contractual violation",
+      "non-performance"
+    ]
   },
   {
     "id": "en:cease-and-desist:phrase",
@@ -472,7 +500,7 @@
     "introduced_at": "C1",
     "theme": "law",
     "transcription": "/siːs ænd dɪˈzɪst/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -484,14 +512,15 @@
       }
     },
     "emoji": "🛑",
-    "synonyms": [
-      "halt and refrain",
-      "stop order"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:cease-and-desist:noun",
+    "unresolved_synonyms": [
+      "halt and refrain",
+      "stop order"
+    ]
   },
   {
     "id": "en:class-action:noun",
@@ -505,7 +534,7 @@
     "transcription_variants": {
       "us": "/klæs ˈæk.ʃən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -518,14 +547,15 @@
     },
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "group lawsuit",
-      "representative action"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:class-action:noun",
+    "unresolved_synonyms": [
+      "group lawsuit",
+      "representative action"
+    ]
   },
   {
     "id": "en:clause:noun",
@@ -546,12 +576,7 @@
         ]
       }
     },
-    "synonyms": [
-      "provision",
-      "section",
-      "stipulation"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "📜",
     "no_antonym": true,
     "countability": "countable",
@@ -561,6 +586,13 @@
         "term": "clausal",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:clause:noun",
+    "synonym_ids": [
+      "en:provision:noun",
+      "en:section:noun",
+      "en:stipulation:noun"
     ]
   },
   {
@@ -575,7 +607,7 @@
     "transcription_variants": {
       "us": "/ˌkɑːn.stəˈtuː.ʃən.əl ˈtʃæl.ɪndʒ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -588,14 +620,15 @@
     },
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "constitutional appeal",
-      "judicial challenge"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:constitutional-challenge:noun",
+    "unresolved_synonyms": [
+      "constitutional appeal",
+      "judicial challenge"
+    ]
   },
   {
     "id": "en:culpability:noun",
@@ -615,22 +648,13 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌkʌl.pəˈbɪl.ə.ti/",
     "transcription_variants": {
       "us": "/ˌkʌl.pəˈbɪl.ə.t̬i/"
     },
     "no_emoji": true,
     "countability": "uncountable",
-    "synonyms": [
-      "blameworthiness",
-      "guilt",
-      "accountability"
-    ],
-    "antonyms": [
-      "innocence",
-      "blamelessness"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -638,6 +662,19 @@
         "form": "adjective",
         "entry": "en:culpable:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:culpability:noun",
+    "unresolved_synonyms": [
+      "blameworthiness"
+    ],
+    "unresolved_antonyms": [
+      "innocence",
+      "blamelessness"
+    ],
+    "synonym_ids": [
+      "en:guilt:noun",
+      "en:accountability:noun"
     ]
   },
   {
@@ -649,7 +686,7 @@
     "introduced_at": "C1",
     "theme": "law",
     "transcription": "/ˈkʌs.tə.di əˈreɪndʒ.mənt/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -662,14 +699,15 @@
     },
     "emoji": "👨‍👩‍👧",
     "countability": "countable",
-    "synonyms": [
-      "parenting plan",
-      "guardianship order"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:custody-arrangement:noun",
+    "unresolved_synonyms": [
+      "parenting plan",
+      "guardianship order"
+    ]
   },
   {
     "id": "en:de-jure:adjective",
@@ -690,20 +728,23 @@
         ]
       }
     },
-    "synonyms": [
-      "lawful",
-      "legal",
-      "rightful"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "antonyms": [
-      "de facto",
-      "unlawful"
-    ],
     "sub_theme": "general",
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:de-jure:adjective",
+    "unresolved_synonyms": [
+      "lawful",
+      "rightful"
+    ],
+    "synonym_ids": [
+      "en:legal:adjective"
+    ],
+    "antonym_ids": [
+      "en:de-facto:phrase",
+      "en:unlawful:adjective"
+    ]
   },
   {
     "id": "en:defamation:noun",
@@ -714,7 +755,7 @@
     "introduced_at": "C1",
     "theme": "law",
     "transcription": "/ˌdef.əˈmeɪ.ʃən/",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -727,20 +768,22 @@
     },
     "emoji": "🗣️",
     "countability": "uncountable",
-    "synonyms": [
-      "slander",
-      "libel",
-      "calumny"
-    ],
-    "antonyms": [
-      "commendation"
-    ],
     "sub_theme": "legal-english",
     "derivatives": [
       {
         "term": "defame",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:defamation:noun",
+    "unresolved_synonyms": [
+      "slander",
+      "libel",
+      "calumny"
+    ],
+    "unresolved_antonyms": [
+      "commendation"
     ]
   },
   {
@@ -755,7 +798,7 @@
     "transcription_variants": {
       "us": "/ˌdiː.pɔːrˈteɪ.ʃən ˈhɪr.ɪŋ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -768,14 +811,15 @@
     },
     "emoji": "🏛️",
     "countability": "countable",
-    "synonyms": [
-      "removal proceeding",
-      "expulsion hearing"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:deportation-hearing:noun",
+    "unresolved_synonyms": [
+      "removal proceeding",
+      "expulsion hearing"
+    ]
   },
   {
     "id": "en:double-taxation-agreement:noun",
@@ -785,7 +829,7 @@
     "level": "C1",
     "introduced_at": "C1",
     "theme": "law",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -799,10 +843,6 @@
     "transcription": "/ˈdʌb.əl tækˈseɪ.ʃən əˈɡriː.mənt/",
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "tax treaty",
-      "bilateral tax covenant"
-    ],
     "no_antonym": true,
     "tags": [
       "legal_specialization",
@@ -810,7 +850,12 @@
     ],
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:double-taxation-agreement:noun",
+    "unresolved_synonyms": [
+      "tax treaty",
+      "bilateral tax covenant"
+    ]
   },
   {
     "id": "en:espionage:noun",
@@ -831,16 +876,20 @@
         ]
       }
     },
-    "synonyms": [
-      "spying",
-      "intelligence gathering",
-      "surveillance"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🕵️",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:espionage:noun",
+    "unresolved_synonyms": [
+      "spying",
+      "intelligence gathering"
+    ],
+    "synonym_ids": [
+      "en:surveillance:noun"
+    ]
   },
   {
     "id": "en:estate-distribution:noun",
@@ -854,7 +903,7 @@
     "transcription_variants": {
       "us": "/ɪˈsteɪt ˌdɪs.trəˈbjuː.ʃən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -867,14 +916,15 @@
     },
     "emoji": "📜",
     "countability": "uncountable",
-    "synonyms": [
-      "asset disbursement",
-      "probate settlement"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:estate-distribution:noun",
+    "unresolved_synonyms": [
+      "asset disbursement",
+      "probate settlement"
+    ]
   },
   {
     "id": "en:ex-officio:adjective",
@@ -888,7 +938,7 @@
     "transcription_variants": {
       "us": "/ˌeks əˈfɪʃ.i.oʊ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -900,14 +950,15 @@
       }
     },
     "emoji": "👔",
-    "synonyms": [
-      "by virtue of position",
-      "automatic member"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:ex-officio:adjective",
+    "unresolved_synonyms": [
+      "by virtue of position",
+      "automatic member"
+    ]
   },
   {
     "id": "en:fiduciary-duty:noun",
@@ -921,7 +972,7 @@
     "transcription_variants": {
       "us": "/fɪˈduː.ʃi.er.i ˈduː.t̬i/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -934,14 +985,15 @@
     },
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "trustee obligation",
-      "duty of loyalty"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:fiduciary-duty:noun",
+    "unresolved_synonyms": [
+      "trustee obligation",
+      "duty of loyalty"
+    ]
   },
   {
     "id": "en:force-majeure:noun",
@@ -955,7 +1007,7 @@
     "transcription_variants": {
       "us": "/ˌfɔːrs mɑːˈʒɝː/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -968,14 +1020,15 @@
     },
     "emoji": "🌪️",
     "countability": "uncountable",
-    "synonyms": [
-      "unforeseeable circumstances",
-      "act of God"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:force-majeure:noun",
+    "unresolved_synonyms": [
+      "unforeseeable circumstances",
+      "act of God"
+    ]
   },
   {
     "id": "en:grievance:noun",
@@ -986,16 +1039,8 @@
     "theme": "law",
     "emoji": "📣",
     "countability": "countable",
-    "synonyms": [
-      "complaint",
-      "objection",
-      "dispute"
-    ],
-    "antonyms": [
-      "commendation"
-    ],
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡriː.vəns/",
     "cefr_views": {
       "C1": {
@@ -1007,7 +1052,17 @@
         ]
       }
     },
-    "sub_theme": "legal-english"
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:grievance:noun",
+    "unresolved_antonyms": [
+      "commendation"
+    ],
+    "synonym_ids": [
+      "en:complaint:noun",
+      "en:objection:noun",
+      "en:dispute:noun"
+    ]
   },
   {
     "id": "en:guardianship-proceedings:noun",
@@ -1021,7 +1076,7 @@
     "transcription_variants": {
       "us": "/ˈɡɑːr.di.ən.ʃɪp prəˈsiː.dɪŋz/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1034,14 +1089,15 @@
     },
     "emoji": "⚖️",
     "countability": "pluralia_tantum",
-    "synonyms": [
-      "custody hearings",
-      "conservatorship process"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:guardianship-proceedings:noun",
+    "unresolved_synonyms": [
+      "custody hearings",
+      "conservatorship process"
+    ]
   },
   {
     "id": "en:healthcare-proxy:noun",
@@ -1061,21 +1117,22 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhelθ.keər ˈprɒk.si/",
     "transcription_variants": {
       "us": "/ˈhelθ.ker ˈprɑːk.si/"
     },
     "emoji": "📄",
     "countability": "countable",
-    "synonyms": [
-      "medical power of attorney",
-      "health proxy"
-    ],
     "no_antonym": true,
     "sub_theme": "legal_system",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:healthcare-proxy:noun",
+    "unresolved_synonyms": [
+      "medical power of attorney",
+      "health proxy"
+    ]
   },
   {
     "id": "en:indemnity:noun",
@@ -1089,7 +1146,7 @@
     "transcription_variants": {
       "us": "/ɪnˈdem.nə.t̬i/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1102,11 +1159,6 @@
     },
     "emoji": "🛡️",
     "countability": "uncountable",
-    "synonyms": [
-      "compensation",
-      "reimbursement",
-      "guarantee"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -1115,6 +1167,13 @@
         "form": "verb",
         "entry": "en:indemnify:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:indemnity:noun",
+    "synonym_ids": [
+      "en:compensation:noun",
+      "en:reimbursement:noun",
+      "en:guarantee:noun"
     ]
   },
   {
@@ -1136,28 +1195,34 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪnˈdaɪt.mənt/",
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "arraignment",
-      "accusation",
-      "charge"
-    ],
-    "antonyms": [
-      "exoneration",
-      "acquittal"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "indict",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:indictment:noun",
+    "unresolved_synonyms": [
+      "charge"
+    ],
+    "unresolved_antonyms": [
+      "exoneration"
+    ],
+    "synonym_ids": [
+      "en:arraignment:noun",
+      "en:accusation:noun"
+    ],
+    "antonym_ids": [
+      "en:acquittal:noun"
     ]
   },
   {
@@ -1179,12 +1244,7 @@
         ]
       }
     },
-    "synonyms": [
-      "penetrate",
-      "permeate",
-      "subvert"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🕵️",
     "no_antonym": true,
     "sub_theme": "general",
@@ -1201,6 +1261,13 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:infiltrate:verb",
+    "synonym_ids": [
+      "en:penetrate:verb",
+      "en:permeate:verb",
+      "en:subvert:verb"
     ]
   },
   {
@@ -1222,18 +1289,8 @@
         ]
       }
     },
-    "synonyms": [
-      "violate",
-      "transgress",
-      "encroach"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🚫",
-    "antonyms": [
-      "comply",
-      "respect",
-      "uphold"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1245,6 +1302,18 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:infringe:verb",
+    "synonym_ids": [
+      "en:violate:verb",
+      "en:transgress:verb",
+      "en:encroach:verb"
+    ],
+    "antonym_ids": [
+      "en:comply:verb",
+      "en:respect:verb",
+      "en:uphold:verb"
     ]
   },
   {
@@ -1259,7 +1328,7 @@
     "transcription_variants": {
       "us": "/ˌɪn.t̬əlˈek.tʃu.əl ˈprɑː.pɚ.t̬i ɪnˈfrɪndʒ.mənt/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1272,14 +1341,15 @@
     },
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "copyright violation",
-      "patent breach"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:intellectual-property-infringement:noun",
+    "unresolved_synonyms": [
+      "copyright violation",
+      "patent breach"
+    ]
   },
   {
     "word": "interlocutory injunction",
@@ -1304,16 +1374,17 @@
         ]
       }
     },
-    "synonyms": [
-      "temporary injunction",
-      "preliminary order"
-    ],
     "no_antonym": true,
     "id": "en:interlocutory-injunction:noun",
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:interlocutory-injunction:noun",
+    "unresolved_synonyms": [
+      "temporary injunction",
+      "preliminary order"
+    ]
   },
   {
     "id": "en:invalidate:verb",
@@ -1334,18 +1405,8 @@
         ]
       }
     },
-    "synonyms": [
-      "nullify",
-      "annul",
-      "void"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "❌",
-    "antonyms": [
-      "validate",
-      "ratify",
-      "confirm"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1360,6 +1421,18 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:invalidate:verb",
+    "synonym_ids": [
+      "en:nullify:verb",
+      "en:annul:verb",
+      "en:void:noun"
+    ],
+    "antonym_ids": [
+      "en:validate:verb",
+      "en:ratify:verb",
+      "en:confirm:verb"
     ]
   },
   {
@@ -1390,7 +1463,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1400,11 +1473,6 @@
     },
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "legal philosophy",
-      "legal science",
-      "law"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1416,6 +1484,15 @@
         "term": "jurist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:jurisprudence:noun",
+    "unresolved_synonyms": [
+      "legal philosophy",
+      "legal science"
+    ],
+    "synonym_ids": [
+      "en:law:noun"
     ]
   },
   {
@@ -1426,7 +1503,7 @@
     "level": "C1",
     "introduced_at": "C1",
     "theme": "law",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1440,10 +1517,6 @@
     "transcription": "/ˈliː.ɡəl ˌdʒʊə.rɪsˈdɪk.ʃən/",
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "judicial authority",
-      "legal domain"
-    ],
     "no_antonym": true,
     "tags": [
       "legal_specialization",
@@ -1451,7 +1524,12 @@
     ],
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:legal-jurisdiction:noun",
+    "unresolved_synonyms": [
+      "judicial authority",
+      "legal domain"
+    ]
   },
   {
     "id": "en:liability-waiver:noun",
@@ -1465,7 +1543,7 @@
     "transcription_variants": {
       "us": "/ˌlaɪ.əˈbɪl.ə.t̬i ˈweɪ.vɚ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1478,14 +1556,15 @@
     },
     "emoji": "📄",
     "countability": "countable",
-    "synonyms": [
-      "release of liability",
-      "disclaimer form"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:liability-waiver:noun",
+    "unresolved_synonyms": [
+      "release of liability",
+      "disclaimer form"
+    ]
   },
   {
     "id": "en:licence:noun",
@@ -1506,7 +1585,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈlaɪ.səns/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1522,7 +1601,9 @@
     "variant_type": "spelling",
     "regional_notes": {
       "US": "In American English, the noun is spelt “license”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:licence:noun"
   },
   {
     "id": "en:litigious:adjective",
@@ -1543,21 +1624,12 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/lɪˈtɪdʒ.əs/",
     "transcription_variants": {
       "us": "/ləˈtɪdʒ.əs/"
     },
     "emoji": "⚖️",
-    "synonyms": [
-      "combative",
-      "contentious",
-      "quarrelsome"
-    ],
-    "antonyms": [
-      "conciliatory",
-      "acquiescent"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1569,6 +1641,19 @@
         "term": "litigiousness",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:litigious:adjective",
+    "unresolved_synonyms": [
+      "combative",
+      "quarrelsome"
+    ],
+    "unresolved_antonyms": [
+      "conciliatory",
+      "acquiescent"
+    ],
+    "synonym_ids": [
+      "en:contentious:adjective"
     ]
   },
   {
@@ -1590,20 +1675,22 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌmælˈfiː.zəns/",
     "emoji": "💼",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:malfeasance:noun",
+    "unresolved_synonyms": [
       "misconduct",
       "wrongdoing",
       "impropriety"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "probity",
       "uprightness"
-    ],
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:mandatory-sentencing:noun",
@@ -1614,15 +1701,8 @@
     "theme": "law",
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "compulsory sentencing",
-      "statutory penalties"
-    ],
-    "antonyms": [
-      "discretionary sentencing"
-    ],
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmæn.də.tər.i ˈsen.tən.sɪŋ/",
     "transcription_variants": {
       "us": "/ˈmæn.də.tɔːr.i ˈsen.tən.sɪŋ/"
@@ -1639,7 +1719,15 @@
     },
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:mandatory-sentencing:noun",
+    "unresolved_synonyms": [
+      "compulsory sentencing",
+      "statutory penalties"
+    ],
+    "unresolved_antonyms": [
+      "discretionary sentencing"
+    ]
   },
   {
     "id": "en:mitigating:noun",
@@ -1659,22 +1747,24 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɪt.ɪ.ɡeɪ.tɪŋ/",
     "transcription_variants": {
       "us": "/ˈmɪt̬.ə.ɡeɪ.t̬ɪŋ/"
     },
     "emoji": "🛡️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:mitigating:noun",
+    "unresolved_synonyms": [
       "extenuating",
       "mollifying",
       "alleviating"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "aggravating"
-    ],
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:modus-operandi:noun",
@@ -1695,18 +1785,19 @@
         ]
       }
     },
-    "synonyms": [
-      "method of operation",
-      "standard procedure"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "📋",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "modi operandi",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:modus-operandi:noun",
+    "unresolved_synonyms": [
+      "method of operation",
+      "standard procedure"
+    ]
   },
   {
     "id": "en:non-compete-clause:noun",
@@ -1720,7 +1811,7 @@
     "transcription_variants": {
       "us": "/nɑːn kəmˈpiːt klɑːz/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1733,14 +1824,15 @@
     },
     "emoji": "📝",
     "countability": "countable",
-    "synonyms": [
-      "restrictive covenant",
-      "covenant not to compete"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:non-compete-clause:noun",
+    "unresolved_synonyms": [
+      "restrictive covenant",
+      "covenant not to compete"
+    ]
   },
   {
     "id": "en:null-and-void:phrase",
@@ -1751,7 +1843,7 @@
     "introduced_at": "C1",
     "theme": "law",
     "transcription": "/nʌl ænd vɔɪd/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1763,17 +1855,20 @@
       }
     },
     "emoji": "🚫",
-    "synonyms": [
-      "invalid",
-      "void",
-      "inoperative"
-    ],
-    "antonyms": [
-      "legally binding"
-    ],
     "sub_theme": "legal-english",
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:null-and-void:adjective",
+    "unresolved_synonyms": [
+      "inoperative"
+    ],
+    "unresolved_antonyms": [
+      "legally binding"
+    ],
+    "synonym_ids": [
+      "en:invalid:adjective",
+      "en:void:noun"
+    ]
   },
   {
     "id": "en:nullify:verb",
@@ -1795,18 +1890,8 @@
         ]
       }
     },
-    "synonyms": [
-      "invalidate",
-      "annul",
-      "void"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "❌",
-    "antonyms": [
-      "validate",
-      "ratify",
-      "enforce"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1821,6 +1906,18 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:nullify:verb",
+    "synonym_ids": [
+      "en:invalidate:verb",
+      "en:annul:verb",
+      "en:void:noun"
+    ],
+    "antonym_ids": [
+      "en:validate:verb",
+      "en:ratify:verb",
+      "en:enforce:verb"
     ]
   },
   {
@@ -1832,15 +1929,8 @@
     "theme": "law",
     "emoji": "🔓",
     "countability": "uncountable",
-    "synonyms": [
-      "conditional release",
-      "early release"
-    ],
-    "antonyms": [
-      "imprisonment"
-    ],
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/pəˈrəʊl/",
     "transcription_variants": {
       "us": "/pəˈroʊl/"
@@ -1855,7 +1945,16 @@
         ]
       }
     },
-    "sub_theme": "legal-english"
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:parole:noun",
+    "unresolved_synonyms": [
+      "conditional release",
+      "early release"
+    ],
+    "antonym_ids": [
+      "en:imprisonment:noun"
+    ]
   },
   {
     "id": "en:plea-bargain:noun",
@@ -1869,7 +1968,7 @@
     "transcription_variants": {
       "us": "/pliː ˈbɑːr.ɡɪn/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1882,14 +1981,15 @@
     },
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "plea agreement",
-      "negotiated settlement"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:plea-bargain:noun",
+    "unresolved_synonyms": [
+      "plea agreement",
+      "negotiated settlement"
+    ]
   },
   {
     "id": "en:precedent-setting-ruling:noun",
@@ -1903,7 +2003,7 @@
     "transcription_variants": {
       "us": "/ˈpres.ə.dənt ˌset.ɪŋ ˈruː.lɪŋ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1916,14 +2016,15 @@
     },
     "emoji": "👨‍⚖️",
     "countability": "countable",
-    "synonyms": [
-      "landmark decision",
-      "benchmark ruling"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:precedent-setting-ruling:noun",
+    "unresolved_synonyms": [
+      "landmark decision",
+      "benchmark ruling"
+    ]
   },
   {
     "id": "en:probate:noun",
@@ -1937,7 +2038,7 @@
     "transcription_variants": {
       "us": "/ˈproʊ.beɪt/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1950,12 +2051,14 @@
     },
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:probate:noun",
+    "unresolved_synonyms": [
       "estate validation",
       "will administration"
-    ],
-    "no_antonym": true,
-    "sub_theme": "legal-english"
+    ]
   },
   {
     "id": "en:provision:noun",
@@ -1976,12 +2079,7 @@
         ]
       }
     },
-    "synonyms": [
-      "stipulation",
-      "clause",
-      "requirement"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "📜",
     "no_antonym": true,
     "countability": "countable",
@@ -1996,6 +2094,13 @@
         "term": "provisionary",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:provision:noun",
+    "synonym_ids": [
+      "en:stipulation:noun",
+      "en:clause:noun",
+      "en:requirement:noun"
     ]
   },
   {
@@ -2010,7 +2115,7 @@
     "transcription_variants": {
       "us": "/ˌkwaː.zi ˈliː.ɡəl/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2022,12 +2127,14 @@
       }
     },
     "emoji": "⚖️",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "legal-english",
+    "pos": "adjective",
+    "sense_group": "en:quasi-legal:adjective",
+    "unresolved_synonyms": [
       "semi-official",
       "pseudo-legal"
-    ],
-    "no_antonym": true,
-    "sub_theme": "legal-english"
+    ]
   },
   {
     "id": "en:receivership:noun",
@@ -2041,7 +2148,7 @@
     "transcription_variants": {
       "us": "/rɪˈsiː.vɚ.ʃɪp/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2054,10 +2161,6 @@
     },
     "emoji": "💼",
     "countability": "uncountable",
-    "synonyms": [
-      "custodianship",
-      "insolvency administration"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -2065,6 +2168,12 @@
         "term": "receiver",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:receivership:noun",
+    "unresolved_synonyms": [
+      "custodianship",
+      "insolvency administration"
     ]
   },
   {
@@ -2079,7 +2188,7 @@
     "transcription_variants": {
       "us": "/ˌreɡ.jə.lə.tɔːr.i kəmˈplaɪ.əns/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2092,16 +2201,17 @@
     },
     "emoji": "📋",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:regulatory-compliance:noun",
+    "unresolved_synonyms": [
       "statutory adherence",
       "legal conformity"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "non-compliance"
-    ],
-    "sub_theme": "legal-english",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:repatriation:noun",
@@ -2111,7 +2221,7 @@
     "level": "C1",
     "introduced_at": "C1",
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2125,10 +2235,6 @@
     "transcription": "/riːˌpæt.riˈeɪ.ʃən/",
     "emoji": "✈️",
     "countability": "uncountable",
-    "synonyms": [
-      "return journey",
-      "deportation/return"
-    ],
     "no_antonym": true,
     "tags": [
       "legal_specialization",
@@ -2140,6 +2246,12 @@
         "term": "repatriate",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:repatriation:noun",
+    "unresolved_synonyms": [
+      "return journey",
+      "deportation/return"
     ]
   },
   {
@@ -2165,16 +2277,17 @@
         ]
       }
     },
-    "synonyms": [
-      "adjudicated matter",
-      "final judgment"
-    ],
     "no_antonym": true,
     "id": "en:res-judicata:noun",
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:res-judicata:noun",
+    "unresolved_synonyms": [
+      "adjudicated matter",
+      "final judgment"
+    ]
   },
   {
     "id": "en:restorative:noun",
@@ -2194,23 +2307,27 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈstɔː.rə.tɪv/",
     "transcription_variants": {
       "us": "/rɪˈstɔːr.ə.t̬ɪv/"
     },
     "emoji": "🩹",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:restorative:noun",
+    "unresolved_synonyms": [
       "rehabilitative",
       "reparative",
       "curative"
     ],
-    "antonyms": [
-      "retributive",
-      "punitive"
+    "unresolved_antonyms": [
+      "retributive"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:punitive:adjective"
+    ]
   },
   {
     "id": "en:revoke:verb",
@@ -2231,22 +2348,24 @@
         ]
       }
     },
-    "synonyms": [
-      "rescind",
-      "cancel",
-      "annul"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🚫",
-    "antonyms": [
-      "grant",
-      "issue",
-      "ratify"
-    ],
     "sub_theme": "general",
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:revoke:verb",
+    "synonym_ids": [
+      "en:rescind:verb",
+      "en:cancel:verb",
+      "en:annul:verb"
+    ],
+    "antonym_ids": [
+      "en:grant:verb",
+      "en:issue-release:verb",
+      "en:ratify:verb"
     ]
   },
   {
@@ -2258,14 +2377,9 @@
     "theme": "law",
     "emoji": "👨‍⚖️",
     "countability": "countable",
-    "synonyms": [
-      "judicial decision",
-      "verdict",
-      "adjudication"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈruː.lɪŋ/",
     "cefr_views": {
       "C1": {
@@ -2283,6 +2397,15 @@
         "term": "rule",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:ruling:noun",
+    "unresolved_synonyms": [
+      "judicial decision"
+    ],
+    "synonym_ids": [
+      "en:verdict:noun",
+      "en:adjudication:noun"
     ]
   },
   {
@@ -2304,18 +2427,8 @@
         ]
       }
     },
-    "synonyms": [
-      "subversion",
-      "incitement",
-      "insurrection"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "📢",
-    "antonyms": [
-      "loyalty",
-      "allegiance",
-      "patriotism"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "derivatives": [
@@ -2323,6 +2436,20 @@
         "term": "seditious",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:sedition:noun",
+    "unresolved_synonyms": [
+      "incitement"
+    ],
+    "synonym_ids": [
+      "en:subversion:noun",
+      "en:insurrection:noun"
+    ],
+    "antonym_ids": [
+      "en:loyalty:noun",
+      "en:allegiance:noun",
+      "en:patriotism:noun"
     ]
   },
   {
@@ -2344,15 +2471,19 @@
         ]
       }
     },
-    "synonyms": [
-      "judgment",
-      "punishment pronouncement"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "⚖️",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "legal-english"
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:sentencing:noun",
+    "unresolved_synonyms": [
+      "punishment pronouncement"
+    ],
+    "synonym_ids": [
+      "en:judgment:noun"
+    ]
   },
   {
     "id": "en:settlement-negotiation:noun",
@@ -2366,7 +2497,7 @@
     "transcription_variants": {
       "us": "/ˈset.əl.mənt nɪˌɡoʊ.ʃiˈeɪ.ʃən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2379,14 +2510,15 @@
     },
     "emoji": "🤝",
     "countability": "countable",
-    "synonyms": [
-      "out-of-court discussion",
-      "compromise talks"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:settlement-negotiation:noun",
+    "unresolved_synonyms": [
+      "out-of-court discussion",
+      "compromise talks"
+    ]
   },
   {
     "id": "en:statute:noun",
@@ -2407,20 +2539,24 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈstætʃ.uːt/",
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "ordinance",
+    "no_antonym": true,
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:statute:noun",
+    "unresolved_synonyms": [
       "enactment",
       "decree"
     ],
-    "no_antonym": true,
-    "sub_theme": "legal-english"
+    "synonym_ids": [
+      "en:ordinance:noun"
+    ]
   },
   {
     "id": "en:statute-of-limitations:noun",
@@ -2432,13 +2568,9 @@
     "emoji": "⏳",
     "countability": "countable",
     "plural_form": "statutes of limitations",
-    "synonyms": [
-      "legal time limit",
-      "prescriptive period"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈstætʃ.uːt əv ˌlɪm.ɪˈteɪ.ʃənz/",
     "transcription_variants": {
       "us": "/ˈstætʃ.uːt əv ˌlɪm.əˈteɪ.ʃənz/"
@@ -2455,7 +2587,12 @@
     },
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:statute-of-limitations:noun",
+    "unresolved_synonyms": [
+      "legal time limit",
+      "prescriptive period"
+    ]
   },
   {
     "id": "en:statutory-obligation:noun",
@@ -2469,7 +2606,7 @@
     "transcription_variants": {
       "us": "/ˈstætʃ.u.tɔːr.i ˌɑː.bləˈɡeɪ.ʃən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2482,14 +2619,15 @@
     },
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "legal duty",
-      "statutory duty"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:statutory-obligation:noun",
+    "unresolved_synonyms": [
+      "legal duty",
+      "statutory duty"
+    ]
   },
   {
     "id": "en:tort:noun",
@@ -2509,19 +2647,21 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/tɔːt/",
     "transcription_variants": {
       "us": "/tɔːrt/"
     },
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:tort:noun",
+    "unresolved_synonyms": [
       "civil wrong",
       "actionable wrong"
-    ],
-    "no_antonym": true,
-    "sub_theme": "legal-english"
+    ]
   },
   {
     "id": "en:transgress:verb",
@@ -2542,18 +2682,8 @@
         ]
       }
     },
-    "synonyms": [
-      "violate",
-      "infringe",
-      "contravene"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🚷",
-    "antonyms": [
-      "obey",
-      "comply",
-      "observe"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -2568,6 +2698,18 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:transgress:verb",
+    "synonym_ids": [
+      "en:violate:verb",
+      "en:infringe:verb",
+      "en:contravene:verb"
+    ],
+    "antonym_ids": [
+      "en:obey:verb",
+      "en:comply:verb",
+      "en:observe:verb"
     ]
   },
   {
@@ -2589,18 +2731,8 @@
         ]
       }
     },
-    "synonyms": [
-      "betrayal",
-      "sedition",
-      "disloyalty"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "⚖️",
-    "antonyms": [
-      "loyalty",
-      "patriotism",
-      "allegiance"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "derivatives": [
@@ -2612,6 +2744,20 @@
         "term": "treasonous",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:treason:noun",
+    "unresolved_synonyms": [
+      "disloyalty"
+    ],
+    "synonym_ids": [
+      "en:betrayal:noun",
+      "en:sedition:noun"
+    ],
+    "antonym_ids": [
+      "en:loyalty:noun",
+      "en:patriotism:noun",
+      "en:allegiance:noun"
     ]
   },
   {
@@ -2633,17 +2779,8 @@
         ]
       }
     },
-    "synonyms": [
-      "intrude",
-      "encroach",
-      "infringe"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🚫",
-    "antonyms": [
-      "withdraw",
-      "vacate"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -2654,6 +2791,19 @@
     "transitivity": "prepositional",
     "valency": [
       "on sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:trespass:verb",
+    "unresolved_antonyms": [
+      "vacate"
+    ],
+    "synonym_ids": [
+      "en:intrude:verb",
+      "en:encroach:verb",
+      "en:infringe:verb"
+    ],
+    "antonym_ids": [
+      "en:withdraw:verb"
     ]
   },
   {
@@ -2665,13 +2815,9 @@
     "theme": "law",
     "emoji": "🏛️",
     "countability": "countable",
-    "synonyms": [
-      "special court",
-      "arbitration board"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/traɪˈbjuː.nəl/",
     "cefr_views": {
       "C1": {
@@ -2683,7 +2829,13 @@
         ]
       }
     },
-    "sub_theme": "legal-english"
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:tribunal:noun",
+    "unresolved_synonyms": [
+      "special court",
+      "arbitration board"
+    ]
   },
   {
     "id": "en:unconstitutional:adjective",
@@ -2703,22 +2855,28 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌʌn.kɒn.stɪˈtjuː.ʃən.əl/",
     "transcription_variants": {
       "us": "/ˌʌn.kɑːn.stəˈtuː.ʃən.əl/"
     },
     "emoji": "🚫",
-    "synonyms": [
-      "unlawful",
-      "illegal",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:unconstitutional:adjective",
+    "unresolved_synonyms": [
       "unstatutory"
     ],
-    "antonyms": [
-      "constitutional",
+    "unresolved_antonyms": [
       "lawful"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:unlawful:adjective",
+      "en:illegal:adjective"
+    ],
+    "antonym_ids": [
+      "en:constitutional:adjective"
+    ]
   },
   {
     "id": "en:vested:noun",
@@ -2738,20 +2896,26 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈves.tɪd/",
     "emoji": "🔒",
     "countability": "uncountable",
-    "synonyms": [
-      "entrenched",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:vested:noun",
+    "unresolved_synonyms": [
       "established",
       "secured"
     ],
-    "antonyms": [
-      "unvested",
-      "contingent"
+    "unresolved_antonyms": [
+      "unvested"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:entrenched:adjective"
+    ],
+    "antonym_ids": [
+      "en:contingent:adjective"
+    ]
   },
   {
     "id": "en:violate:verb",
@@ -2772,18 +2936,8 @@
         ]
       }
     },
-    "synonyms": [
-      "infringe",
-      "transgress",
-      "breach"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🚫",
-    "antonyms": [
-      "comply",
-      "obey",
-      "respect"
-    ],
     "sub_theme": "legal-english",
     "derivatives": [
       {
@@ -2807,6 +2961,18 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:violate:verb",
+    "synonym_ids": [
+      "en:infringe:verb",
+      "en:transgress:verb",
+      "en:breach:verb"
+    ],
+    "antonym_ids": [
+      "en:comply:verb",
+      "en:obey:verb",
+      "en:respect:verb"
     ]
   },
   {
@@ -2821,7 +2987,7 @@
     "transcription_variants": {
       "us": "/ˈwɪs.əlˌbloʊ.ɚ prəˈtek.ʃən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2834,14 +3000,15 @@
     },
     "emoji": "🛡️",
     "countability": "uncountable",
-    "synonyms": [
-      "informant protection",
-      "retaliation safeguard"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:whistleblower-protection:noun",
+    "unresolved_synonyms": [
+      "informant protection",
+      "retaliation safeguard"
+    ]
   },
   {
     "id": "en:zoning-regulation:noun",
@@ -2852,13 +3019,9 @@
     "theme": "law",
     "emoji": "📐",
     "countability": "countable",
-    "synonyms": [
-      "land-use law",
-      "building ordinance"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈzəʊ.nɪŋ ˌreɡ.jəˈleɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˈzoʊ.nɪŋ ˌreɡ.jəˈleɪ.ʃən/"
@@ -2875,7 +3038,12 @@
     },
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:zoning-regulation:noun",
+    "unresolved_synonyms": [
+      "land-use law",
+      "building ordinance"
+    ]
   },
   {
     "id": "en:bribe:verb",
@@ -2896,7 +3064,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/bɹaɪb/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2908,7 +3076,8 @@
     ],
     "related_forms": [
       "to bribe"
-    ]
+    ],
+    "sense_group": "en:bribe:verb"
   },
   {
     "id": "en:detain:verb",
@@ -2929,7 +3098,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈteɪn/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2941,7 +3110,8 @@
     ],
     "related_forms": [
       "to detain"
-    ]
+    ],
+    "sense_group": "en:detain:verb"
   },
   {
     "id": "en:implicate:verb",
@@ -2962,7 +3132,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪmplɪkət/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2974,7 +3144,8 @@
     ],
     "related_forms": [
       "to implicate"
-    ]
+    ],
+    "sense_group": "en:implicate:verb"
   },
   {
     "id": "en:uphold:verb",
@@ -2995,7 +3166,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌʌpˈhəʊld/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3007,7 +3178,8 @@
     ],
     "related_forms": [
       "to uphold"
-    ]
+    ],
+    "sense_group": "en:uphold:verb"
   },
   {
     "id": "en:warrant:verb",
@@ -3028,7 +3200,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɒɹənt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3040,7 +3212,8 @@
     ],
     "related_forms": [
       "to warrant"
-    ]
+    ],
+    "sense_group": "en:warrant:verb"
   },
   {
     "id": "en:breach:verb",
@@ -3061,7 +3234,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbɹiːt͡ʃ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3073,7 +3246,8 @@
     ],
     "related_forms": [
       "to breach"
-    ]
+    ],
+    "sense_group": "en:breach:verb"
   },
   {
     "id": "en:consent:verb",
@@ -3094,7 +3268,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kənˈsɛnt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3106,7 +3280,8 @@
     ],
     "related_forms": [
       "to consent"
-    ]
+    ],
+    "sense_group": "en:consent:verb"
   },
   {
     "id": "en:in-connection-with:phrase",
@@ -3117,7 +3292,7 @@
     "domain": "general",
     "theme": "law",
     "sub_theme": "legal_system",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn kəˈnek.ʃən wɪð/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3133,7 +3308,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:in-connection-with:preposition"
   },
   {
     "id": "en:accordance:noun",
@@ -3144,7 +3320,7 @@
     "domain": "general",
     "theme": "law",
     "sub_theme": "legal-english",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/əˈkɔː.dəns/",
     "emoji": "📜",
     "countability": "uncountable",
@@ -3161,7 +3337,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:accordance:noun"
   },
   {
     "id": "en:terms:noun",
@@ -3172,7 +3349,7 @@
     "domain": "general",
     "theme": "law",
     "sub_theme": "legal-english",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/tɜːmz/",
     "emoji": "📋",
     "countability": "pluralia_tantum",
@@ -3189,7 +3366,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:terms:noun"
   },
   {
     "id": "en:possessor:noun",
@@ -3199,7 +3377,7 @@
     "level": "C1",
     "domain": "general, exam",
     "theme": "law",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pəˈzes.ə/",
     "emoji": "🔑",
     "no_antonym": true,
@@ -3217,7 +3395,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:possessor:noun"
   },
   {
     "id": "en:charter:noun",
@@ -3227,7 +3407,7 @@
     "level": "C1",
     "domain": "general, exam",
     "theme": "law",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈt͡ʃɑːtə/",
     "emoji": "📜",
     "no_antonym": true,
@@ -3247,6 +3427,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:charter:noun"
   }
 ]

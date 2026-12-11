@@ -17,19 +17,9 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌæn.θrə.pəˈdʒen.ɪk/",
     "emoji": "🏭",
-    "synonyms": [
-      "human-caused",
-      "man-made",
-      "synthetic"
-    ],
-    "antonyms": [
-      "natural",
-      "organic",
-      "wild"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -40,6 +30,20 @@
         "term": "anthropogeny",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:anthropogenic:adjective",
+    "unresolved_synonyms": [
+      "human-caused",
+      "man-made"
+    ],
+    "synonym_ids": [
+      "en:synthetic:adjective"
+    ],
+    "antonym_ids": [
+      "en:natural:adjective",
+      "en:organic:adjective",
+      "en:wild:adjective"
     ]
   },
   {
@@ -60,20 +64,24 @@
       }
     },
     "theme": "environment",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈbaɪ.əʊ.sfɪər/",
     "transcription_variants": {
       "us": "/ˈbaɪ.oʊ.sfɪr/"
     },
     "emoji": "🌍",
     "countability": "uncountable",
-    "synonyms": [
-      "ecosphere",
-      "living world",
-      "environment"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:biosphere:noun",
+    "unresolved_synonyms": [
+      "ecosphere",
+      "living world"
+    ],
+    "synonym_ids": [
+      "en:environment:noun"
+    ]
   },
   {
     "id": "en:sequestration:noun",
@@ -93,25 +101,27 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌsiː.kwesˈtreɪ.ʃən/",
     "emoji": "🌲",
     "countability": "uncountable",
-    "synonyms": [
-      "isolation",
-      "capture",
-      "storage"
-    ],
-    "antonyms": [
-      "release",
-      "emission"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "sequester",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:sequestration:noun",
+    "synonym_ids": [
+      "en:isolation:noun",
+      "en:capture:noun",
+      "en:storage:noun"
+    ],
+    "antonym_ids": [
+      "en:release:noun",
+      "en:emission:noun"
     ]
   },
   {
@@ -132,26 +142,30 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌdeɡ.rəˈdeɪ.ʃən/",
     "emoji": "📉",
     "countability": "uncountable",
-    "synonyms": [
-      "deterioration",
-      "decline",
-      "impairment"
-    ],
-    "antonyms": [
-      "restoration",
-      "enhancement",
-      "regeneration"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "degrade",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:degradation:noun",
+    "unresolved_antonyms": [
+      "enhancement"
+    ],
+    "synonym_ids": [
+      "en:deterioration:noun",
+      "en:decline:noun",
+      "en:impairment:noun"
+    ],
+    "antonym_ids": [
+      "en:restoration:noun",
+      "en:regeneration:noun"
     ]
   },
   {
@@ -182,21 +196,12 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈplæn.ɪ.tər.i/",
     "transcription_variants": {
       "us": "/ˈplæn.ə.ter.i/"
     },
     "emoji": "🪐",
-    "synonyms": [
-      "global",
-      "terrestrial",
-      "worldwide"
-    ],
-    "antonyms": [
-      "local",
-      "regional"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -204,6 +209,19 @@
         "form": "noun",
         "entry": "en:planet:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:planetary:adjective",
+    "unresolved_synonyms": [
+      "terrestrial"
+    ],
+    "synonym_ids": [
+      "en:global:adjective",
+      "en:worldwide:adjective"
+    ],
+    "antonym_ids": [
+      "en:local:adjective",
+      "en:regional:adjective"
     ]
   },
   {
@@ -224,22 +242,26 @@
       }
     },
     "theme": "environment",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈdʒen.ər.ə.tɪv/",
     "transcription_variants": {
       "us": "/rɪˈdʒen.ɚ.ə.t̬ɪv/"
     },
     "emoji": "🔄",
-    "synonyms": [
-      "restorative",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:regenerative:adjective",
+    "unresolved_synonyms": [
       "renewing",
       "reconstructive"
     ],
-    "antonyms": [
-      "degenerative",
-      "destructive"
+    "synonym_ids": [
+      "en:restorative:noun"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:degenerative:adjective",
+      "en:destructive:adjective"
+    ]
   },
   {
     "id": "en:agriculture:noun",
@@ -259,18 +281,13 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈæɡ.rɪ.kʌl.tʃər/",
     "transcription_variants": {
       "us": "/ˈæɡ.rə.kʌl.tʃɚ/"
     },
     "emoji": "🌾",
     "countability": "uncountable",
-    "synonyms": [
-      "farming",
-      "agronomy",
-      "husbandry"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -278,6 +295,15 @@
         "term": "agriculturist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:agriculture:noun",
+    "unresolved_synonyms": [
+      "agronomy",
+      "husbandry"
+    ],
+    "synonym_ids": [
+      "en:farming:noun"
     ]
   },
   {
@@ -302,7 +328,7 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ˈplæn.ɪ.tər.i ˈbaʊn.dər.iz/",
     "transcription_variants": {
@@ -310,14 +336,15 @@
     },
     "emoji": "🌐",
     "singular_workaround": "planetary boundary",
-    "synonyms": [
-      "ecological limits",
-      "environmental thresholds"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:planetary-boundaries:noun",
+    "unresolved_synonyms": [
+      "ecological limits",
+      "environmental thresholds"
+    ]
   },
   {
     "id": "en:tipping-point:noun",
@@ -341,19 +368,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈtɪp.ɪŋ pɔɪnt/",
     "emoji": "⚠️",
     "countability": "countable",
-    "synonyms": [
-      "threshold",
-      "critical point",
-      "point of no return"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:tipping-point:noun",
+    "unresolved_synonyms": [
+      "critical point",
+      "point of no return"
+    ],
+    "synonym_ids": [
+      "en:threshold:noun"
+    ]
   },
   {
     "id": "en:irreversible-damage:noun",
@@ -377,23 +407,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪr.ɪˈvɜː.sə.bəl ˈdæm.ɪdʒ/",
     "transcription_variants": {
       "us": "/ˌɪr.əˈvɝː.sə.bəl ˈdæm.ɪdʒ/"
     },
     "emoji": "💥",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:irreversible-damage:noun",
+    "unresolved_synonyms": [
       "permanent harm",
       "irreparable destruction"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "remediable damage"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:ecological-collapse:noun",
@@ -417,21 +448,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌiː.kəˈlɒdʒ.ɪ.kəl kəˈlæps/",
     "transcription_variants": {
       "us": "/ˌiː.kəˈlɑː.dʒɪ.kəl kəˈlæps/"
     },
     "emoji": "🍂",
     "countability": "uncountable",
-    "synonyms": [
-      "ecosystem breakdown",
-      "environmental devastation"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:ecological-collapse:noun",
+    "unresolved_synonyms": [
+      "ecosystem breakdown",
+      "environmental devastation"
+    ]
   },
   {
     "id": "en:climate-migration:noun",
@@ -455,18 +487,19 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈklaɪ.mət maɪˈɡreɪ.ʃən/",
     "emoji": "🧳",
     "countability": "uncountable",
-    "synonyms": [
-      "environmental displacement",
-      "climate displacement"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:climate-migration:noun",
+    "unresolved_synonyms": [
+      "environmental displacement",
+      "climate displacement"
+    ]
   },
   {
     "id": "en:environmental-justice:noun",
@@ -490,23 +523,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˌvaɪ.rən.men.təl ˈdʒʌs.tɪs/",
     "transcription_variants": {
       "us": "/ɪnˌvaɪ.rən.men.t̬əl ˈdʒʌs.tɪs/"
     },
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:environmental-justice:noun",
+    "unresolved_synonyms": [
       "eco-justice",
       "environmental equity"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "environmental injustice"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:intergenerational-equity:noun",
@@ -530,21 +564,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.tə.dʒen.əˈreɪ.ʃən.əl ˈek.wɪ.ti/",
     "transcription_variants": {
       "us": "/ˌɪn.t̬ɚ.dʒen.əˈreɪ.ʃən.əl ˈek.wə.t̬i/"
     },
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "intergenerational fairness",
-      "future-generations equity"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:intergenerational-equity:noun",
+    "unresolved_synonyms": [
+      "intergenerational fairness",
+      "future-generations equity"
+    ]
   },
   {
     "id": "en:resource-scarcity:noun",
@@ -568,23 +603,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈzɔːs ˈskeə.sə.ti/",
     "transcription_variants": {
       "us": "/ˈriː.sɔːrs ˈsker.sə.t̬i/"
     },
     "emoji": "⚠️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:resource-scarcity:noun",
+    "unresolved_synonyms": [
       "resource shortage",
       "dearth of resources"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "resource abundance"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:sustainable-consumption:noun",
@@ -608,20 +644,21 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/səˈsteɪ.nə.bəl kənˈsʌmp.ʃən/",
     "emoji": "🛒",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:sustainable-consumption:noun",
+    "unresolved_synonyms": [
       "eco-friendly consumption",
       "responsible consumption"
     ],
-    "antonyms": [
-      "overconsumption"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:overconsumption:noun"
+    ]
   },
   {
     "id": "en:degrowth:noun",
@@ -645,22 +682,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/diːˈɡrəʊθ/",
     "transcription_variants": {
       "us": "/diːˈɡroʊθ/"
     },
     "emoji": "📉",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:degrowth:noun",
+    "unresolved_synonyms": [
       "economic contraction",
       "downscaling"
     ],
-    "antonyms": [
-      "growth",
-      "expansion"
-    ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:growth:noun",
+      "en:expansion:noun"
+    ]
   },
   {
     "id": "en:post-growth-economy:noun",
@@ -684,23 +723,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pəʊst ɡrəʊθ iˈkɒn.ə.mi/",
     "transcription_variants": {
       "us": "/poʊst ɡroʊθ iˈkɑː.nə.mi/"
     },
     "emoji": "🌱",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:post-growth-economy:noun",
+    "unresolved_synonyms": [
       "steady-state economy",
       "steady economy"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "growth economy"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:circular-design:noun",
@@ -724,23 +764,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɜː.kjə.lər dɪˈzaɪn/",
     "transcription_variants": {
       "us": "/ˈsɝː.kjə.lɚ dɪˈzaɪn/"
     },
     "emoji": "♻️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:circular-design:noun",
+    "unresolved_synonyms": [
       "cradle-to-cradle design",
       "sustainable design"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "linear design"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:regenerative-agriculture:noun",
@@ -764,23 +805,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈdʒen.ər.ə.tɪv ˈæɡ.rɪ.kʌl.tʃər/",
     "transcription_variants": {
       "us": "/rɪˈdʒen.ɚ.ə.t̬ɪv ˈæɡ.rə.kʌl.tʃɚ/"
     },
     "emoji": "🌾",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:regenerative-agriculture:noun",
+    "unresolved_synonyms": [
       "restorative farming",
       "eco-farming"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "industrial agriculture"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:carbon-sequestration:noun",
@@ -804,23 +846,26 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌkɑː.bən ˌsiː.kwesˈtreɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌkɑːr.bən ˌsiː.kwesˈtreɪ.ʃən/"
     },
     "emoji": "🌲",
     "countability": "uncountable",
-    "synonyms": [
-      "carbon capture",
-      "CO2 storage"
-    ],
-    "antonyms": [
-      "carbon emission"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:carbon-sequestration:noun",
+    "unresolved_synonyms": [
+      "CO2 storage"
+    ],
+    "unresolved_antonyms": [
+      "carbon emission"
+    ],
+    "synonym_ids": [
+      "en:carbon-capture:noun"
+    ]
   },
   {
     "id": "en:climate-denialism:noun",
@@ -844,20 +889,21 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈklaɪ.mət dɪˈnaɪ.ə.lɪ.zəm/",
     "emoji": "🙈",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:climate-denialism:noun",
+    "unresolved_synonyms": [
       "climate change denial",
       "climate skepticism"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "climate acceptance"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:systemic-change:noun",
@@ -881,21 +927,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sɪˈstem.ɪk tʃeɪndʒ/",
     "emoji": "🔄",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:systemic-change:noun",
+    "unresolved_synonyms": [
       "structural transformation",
       "deep reform"
     ],
-    "antonyms": [
-      "incremental change",
-      "status quo"
+    "unresolved_antonyms": [
+      "incremental change"
     ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:status-quo:phrase"
+    ]
   },
   {
     "id": "en:policy-inertia:noun",
@@ -919,23 +968,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɒl.ə.si ɪˈnɜː.ʃə/",
     "transcription_variants": {
       "us": "/ˈpɑː.lə.si ɪˈnɝː.ʃə/"
     },
     "emoji": "🛑",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:policy-inertia:noun",
+    "unresolved_synonyms": [
       "bureaucratic stagnation",
       "regulatory gridlock"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "policy agility"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:collective-action-problem:noun",
@@ -959,21 +1009,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kəˈlek.tɪv ˈæk.ʃən ˈprɒb.ləm/",
     "transcription_variants": {
       "us": "/kəˈlek.tɪv ˈæk.ʃən ˈprɑː.bləm/"
     },
     "emoji": "👥",
     "countability": "countable",
-    "synonyms": [
-      "free-rider problem",
-      "social dilemma"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:collective-action-problem:noun",
+    "unresolved_synonyms": [
+      "free-rider problem",
+      "social dilemma"
+    ]
   },
   {
     "id": "en:tragedy-of-the-commons:noun",
@@ -997,21 +1048,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˈtrætʃ.ə.di əv ðə ˈkɒm.ənz/",
     "transcription_variants": {
       "us": "/ˈtrætʃ.ə.di əv ðə ˈkɑː.mənz/"
     },
     "emoji": "🌾",
-    "synonyms": [
-      "common-resource depletion",
-      "shared-resource overuse"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:tragedy-of-the-commons:noun",
+    "unresolved_synonyms": [
+      "common-resource depletion",
+      "shared-resource overuse"
+    ]
   },
   {
     "id": "en:biodegradable:adjective",
@@ -1032,18 +1084,24 @@
         ]
       }
     },
-    "synonyms": [
-      "decomposable",
-      "compostable",
-      "eco-friendly"
-    ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "emoji": "🌱",
-    "antonyms": [
-      "non-biodegradable",
-      "persistent"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:biodegradable:adjective",
+    "unresolved_synonyms": [
+      "decomposable"
     ],
-    "sub_theme": "general"
+    "unresolved_antonyms": [
+      "non-biodegradable"
+    ],
+    "synonym_ids": [
+      "en:compostable:adjective",
+      "en:eco-friendly:adjective"
+    ],
+    "antonym_ids": [
+      "en:persistent:adjective"
+    ]
   },
   {
     "id": "en:carbon-capture:noun",
@@ -1064,17 +1122,20 @@
         ]
       }
     },
-    "synonyms": [
-      "carbon sequestration",
-      "CO2 trapping"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🏭",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:carbon-capture:noun",
+    "unresolved_synonyms": [
+      "CO2 trapping"
+    ],
+    "synonym_ids": [
+      "en:carbon-sequestration:noun"
+    ]
   },
   {
     "id": "en:carbon-offsetting:noun",
@@ -1095,17 +1156,18 @@
         ]
       }
     },
-    "synonyms": [
-      "carbon neutralization",
-      "emissions balancing"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🌳",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:carbon-offsetting:noun",
+    "unresolved_synonyms": [
+      "carbon neutralization",
+      "emissions balancing"
+    ]
   },
   {
     "id": "en:geoengineering:noun",
@@ -1126,15 +1188,17 @@
         ]
       }
     },
-    "synonyms": [
-      "climate engineering",
-      "environmental modification"
-    ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "emoji": "🌍",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:geoengineering:noun",
+    "unresolved_synonyms": [
+      "climate engineering",
+      "environmental modification"
+    ]
   },
   {
     "id": "en:renewable-resource:noun",
@@ -1155,20 +1219,21 @@
         ]
       }
     },
-    "synonyms": [
-      "sustainable energy",
-      "replenishable resource"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "☀️",
-    "antonyms": [
-      "non-renewable resource",
-      "finite resource"
-    ],
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:renewable-resource:noun",
+    "unresolved_synonyms": [
+      "sustainable energy",
+      "replenishable resource"
+    ],
+    "unresolved_antonyms": [
+      "non-renewable resource",
+      "finite resource"
+    ]
   },
   {
     "id": "en:water-security:noun",
@@ -1189,17 +1254,18 @@
         ]
       }
     },
-    "synonyms": [
-      "water supply safety",
-      "hydrological security"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "💧",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:water-security:noun",
+    "unresolved_synonyms": [
+      "water supply safety",
+      "hydrological security"
+    ]
   },
   {
     "id": "en:carbon-neutral:adjective",
@@ -1220,18 +1286,20 @@
         ]
       }
     },
-    "synonyms": [
+    "updated": "2026-12-11",
+    "emoji": "🌱",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:carbon-neutral:adjective",
+    "unresolved_synonyms": [
       "net-zero",
       "carbon-free",
       "climate-neutral"
     ],
-    "updated": "2025-01-15",
-    "emoji": "🌱",
-    "antonyms": [
+    "unresolved_antonyms": [
       "carbon-intensive",
       "polluting"
-    ],
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:environmental-impact-assessment:noun",
@@ -1242,13 +1310,9 @@
     "theme": "environment",
     "emoji": "🌱",
     "countability": "countable",
-    "synonyms": [
-      "eco-assessment",
-      "environmental audit"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˌvaɪ.rənˈmen.təl ˈɪm.pækt əˈses.mənt/",
     "cefr_views": {
       "C1": {
@@ -1262,7 +1326,12 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:environmental-impact-assessment:noun",
+    "unresolved_synonyms": [
+      "eco-assessment",
+      "environmental audit"
+    ]
   },
   {
     "id": "en:degrade:verb",
@@ -1283,7 +1352,7 @@
     },
     "theme": "environment",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈɡɹæɪd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1295,7 +1364,8 @@
     ],
     "related_forms": [
       "to degrade"
-    ]
+    ],
+    "sense_group": "en:degrade:verb"
   },
   {
     "id": "en:dispose:verb",
@@ -1316,7 +1386,7 @@
     },
     "theme": "environment",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dɪsˈpoʊz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1329,7 +1399,8 @@
     "related_forms": [
       "COSYtools:en-verb-prep:dispose",
       "to dispose"
-    ]
+    ],
+    "sense_group": "en:dispose:verb"
   },
   {
     "id": "en:landscape:verb",
@@ -1350,7 +1421,7 @@
     },
     "theme": "environment",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈlan(d)skeɪp/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1362,7 +1433,8 @@
     ],
     "related_forms": [
       "to landscape"
-    ]
+    ],
+    "sense_group": "en:landscape:verb"
   },
   {
     "id": "en:damaging:adjective",
@@ -1377,10 +1449,7 @@
     "theme": "environment",
     "sub_theme": "pollution",
     "emoji": "💥",
-    "antonyms": [
-      "harmless"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1391,7 +1460,11 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:damaging:adjective",
+    "antonym_ids": [
+      "en:harmless:adjective"
+    ]
   },
   {
     "id": "en:destructive:adjective",
@@ -1406,10 +1479,7 @@
     "theme": "environment",
     "sub_theme": "general",
     "emoji": "🌪️",
-    "antonyms": [
-      "constructive"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1420,7 +1490,11 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:destructive:adjective",
+    "unresolved_antonyms": [
+      "constructive"
+    ]
   },
   {
     "id": "en:burning:adjective",
@@ -1435,10 +1509,7 @@
     "theme": "environment",
     "sub_theme": "general",
     "emoji": "🔥",
-    "antonyms": [
-      "minor"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1449,7 +1520,11 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:burning:adjective",
+    "antonym_ids": [
+      "en:minor:adjective"
+    ]
   },
   {
     "id": "en:scarce:adjective",
@@ -1464,10 +1539,7 @@
     "theme": "environment",
     "sub_theme": "general",
     "emoji": "🏜️",
-    "antonyms": [
-      "plentiful"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "comparative": "scarcer",
     "superlative": "scarcest",
     "cefr_views": {
@@ -1480,7 +1552,11 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:scarce:adjective",
+    "unresolved_antonyms": [
+      "plentiful"
+    ]
   },
   {
     "id": "en:unspoiled:adjective",
@@ -1495,10 +1571,7 @@
     "theme": "environment",
     "sub_theme": "general",
     "emoji": "🏞️",
-    "antonyms": [
-      "spoiled"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "comparative": "more unspoiled",
     "superlative": "most unspoiled",
     "cefr_views": {
@@ -1511,6 +1584,10 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:unspoiled:adjective",
+    "unresolved_antonyms": [
+      "spoiled"
+    ]
   }
 ]

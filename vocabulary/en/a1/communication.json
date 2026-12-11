@@ -18,7 +18,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -28,14 +28,16 @@
     },
     "emoji": "❤️",
     "sub_theme": "greetings",
-    "antonyms": [
-      "dislike"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sb/sth",
       "gerund",
       "to-infinitive"
+    ],
+    "pos": "verb",
+    "sense_group": "en:prefer:verb",
+    "antonym_ids": [
+      "en:dislike:verb"
     ]
   },
   {
@@ -60,7 +62,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "profiles",
     "transcription": "/ˈprəʊ.faɪl/",
     "transcription_variants": {
@@ -69,7 +71,9 @@
     "emoji": "👤",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "greetings"
+    "sub_theme": "greetings",
+    "pos": "noun",
+    "sense_group": "en:profile:noun"
   },
   {
     "id": "en:repeat:verb",
@@ -89,7 +93,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈpiːt/",
     "emoji": "🔁",
     "no_antonym": true,
@@ -100,7 +104,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:repeat:verb"
   },
   {
     "id": "en:no:interjection",
@@ -121,7 +127,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -130,13 +136,14 @@
       "us": "/noʊ/"
     },
     "emoji": "❌",
-    "antonyms": [
-      "yes"
-    ],
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:no:interjection",
+    "antonym_ids": [
+      "en:yes:interjection"
+    ]
   },
   {
     "id": "en:fine:adjective",
@@ -156,17 +163,18 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/faɪn/",
     "emoji": "👍",
-    "antonyms": [
-      "bad"
-    ],
     "sub_theme": "general",
     "sense": "feeling-well",
     "sense_label": "feeling well",
-    "sense_group": "en:fine",
-    "sense_index": 1
+    "sense_group": "en:fine:adjective",
+    "sense_index": 1,
+    "pos": "adjective",
+    "antonym_ids": [
+      "en:bad:adjective"
+    ]
   },
   {
     "id": "en:like:verb",
@@ -175,16 +183,12 @@
     "form": "verb",
     "level": "A1",
     "theme": "communication",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/laɪk/",
     "emoji": "❤️",
-    "antonyms": [
-      "dislike",
-      "hate"
-    ],
     "past_tense": "liked",
     "past_participle": "liked",
     "present_participle": "liking",
@@ -220,6 +224,12 @@
       "it is likely that",
       "like this",
       "or something like that"
+    ],
+    "pos": "verb",
+    "sense_group": "en:like:verb",
+    "antonym_ids": [
+      "en:dislike:verb",
+      "en:hate:verb"
     ]
   },
   {
@@ -240,14 +250,16 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/miː/",
     "no_antonym": true,
     "emoji": "👤",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "pronoun",
+    "sense_group": "en:me:pronoun"
   },
   {
     "id": "en:hello:interjection",
@@ -268,7 +280,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -277,13 +289,14 @@
       "us": "/heˈloʊ/"
     },
     "emoji": "👋",
-    "antonyms": [
-      "goodbye"
-    ],
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:hello:interjection",
+    "antonym_ids": [
+      "en:goodbye:interjection"
+    ]
   },
   {
     "id": "en:hi:interjection",
@@ -304,20 +317,21 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/haɪ/",
     "emoji": "👋",
-    "antonyms": [
-      "goodbye",
-      "bye"
-    ],
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "en:hi:interjection",
+    "antonym_ids": [
+      "en:goodbye:interjection",
+      "en:bye:interjection"
+    ]
   },
   {
     "id": "en:goodbye:interjection",
@@ -338,20 +352,21 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɡʊdˈbaɪ/",
     "emoji": "👋",
-    "antonyms": [
-      "hello",
-      "hi"
-    ],
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:goodbye:interjection",
+    "antonym_ids": [
+      "en:hello:interjection",
+      "en:hi:interjection"
+    ]
   },
   {
     "id": "en:bye:interjection",
@@ -372,20 +387,21 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/baɪ/",
     "emoji": "👋",
-    "antonyms": [
-      "hello",
-      "hi"
-    ],
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "en:bye:interjection",
+    "antonym_ids": [
+      "en:hello:interjection",
+      "en:hi:interjection"
+    ]
   },
   {
     "id": "en:good-morning:phrase",
@@ -405,7 +421,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -414,14 +430,15 @@
       "us": "/ˈmɔːr.nɪŋ/"
     },
     "emoji": "🌅",
-    "antonyms": [
-      "evening",
-      "night"
-    ],
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:good-morning:interjection",
+    "antonym_ids": [
+      "en:evening:noun",
+      "en:night:noun"
+    ]
   },
   {
     "id": "en:good-afternoon:phrase",
@@ -441,7 +458,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -450,13 +467,14 @@
       "us": "/ˌæf.tɚˈnuːn/"
     },
     "emoji": "☀️",
-    "antonyms": [
-      "morning"
-    ],
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:good-afternoon:interjection",
+    "antonym_ids": [
+      "en:morning:noun"
+    ]
   },
   {
     "id": "en:good-evening:phrase",
@@ -476,19 +494,20 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈiːv.nɪŋ/",
     "emoji": "🌆",
-    "antonyms": [
-      "morning"
-    ],
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:good-evening:interjection",
+    "antonym_ids": [
+      "en:morning:noun"
+    ]
   },
   {
     "id": "en:good-night:phrase",
@@ -508,19 +527,20 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/naɪt/",
     "emoji": "🌙",
-    "antonyms": [
-      "day"
-    ],
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:good-night:interjection",
+    "antonym_ids": [
+      "en:day:noun"
+    ]
   },
   {
     "id": "en:please:interjection",
@@ -541,7 +561,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -551,7 +571,8 @@
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:please:interjection"
   },
   {
     "id": "en:thank:verb",
@@ -571,7 +592,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -583,7 +604,9 @@
     "valency": [
       "sb",
       "sb for sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:thank:verb"
   },
   {
     "id": "en:sorry:interjection",
@@ -604,7 +627,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -617,7 +640,8 @@
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:sorry:interjection"
   },
   {
     "id": "en:excuse:verb",
@@ -645,7 +669,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈskjuːz/",
     "no_antonym": true,
     "emoji": "🙋",
@@ -653,7 +677,9 @@
     "transitivity": "transitive",
     "valency": [
       "sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:excuse:verb"
   },
   {
     "id": "en:yes:interjection",
@@ -674,19 +700,20 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/jes/",
     "emoji": "✅",
-    "antonyms": [
-      "no"
-    ],
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:yes:interjection",
+    "antonym_ids": [
+      "en:no:interjection"
+    ]
   },
   {
     "id": "en:don-t:verb",
@@ -706,7 +733,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dəʊnt/",
     "transcription_variants": {
       "us": "/doʊnt/"
@@ -717,7 +744,9 @@
     "transitivity": "complex_transitive",
     "valency": [
       "bare infinitive"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:dont:verb"
   },
   {
     "id": "en:understand:verb",
@@ -726,15 +755,12 @@
     "form": "verb",
     "level": "A1",
     "theme": "communication",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˌʌn.dəˈstænd/",
     "emoji": "💡",
-    "antonyms": [
-      "misunderstand"
-    ],
     "transcription_variants": {
       "us": "/ˌʌn.dɚˈstænd/"
     },
@@ -766,6 +792,11 @@
     },
     "collocations": [
       "it is important to understand"
+    ],
+    "pos": "verb",
+    "sense_group": "en:understand:verb",
+    "antonym_ids": [
+      "en:misunderstand:verb"
     ]
   },
   {
@@ -790,14 +821,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/siː juː suːn/",
     "no_antonym": true,
     "emoji": "👋",
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:see-you-soon:interjection"
   },
   {
     "id": "en:how-are-you:phrase",
@@ -810,7 +842,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/haʊ ɑː juː/",
     "no_antonym": true,
     "transcription_variants": {
@@ -830,7 +862,8 @@
           "Hello friend, how are you today?"
         ]
       }
-    }
+    },
+    "sense_group": "en:how-are-you:sentence"
   },
   {
     "id": "en:i-m-fine:phrase",
@@ -854,13 +887,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌaɪˈem faɪn/",
     "no_antonym": true,
     "emoji": "👍",
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:im-fine:sentence"
   },
   {
     "id": "en:i-m-good:phrase",
@@ -884,13 +918,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌaɪˈem ɡʊd/",
     "no_antonym": true,
     "emoji": "👍",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:im-good:sentence"
   },
   {
     "id": "en:i-m-okay:phrase",
@@ -914,7 +949,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌaɪˈem ˌəʊˈkeɪ/",
     "transcription_variants": {
       "us": "/ˌaɪˈem ˌoʊˈkeɪ/"
@@ -923,7 +958,8 @@
     "emoji": "👌",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:im-okay:sentence"
   },
   {
     "id": "en:not-bad:phrase",
@@ -947,7 +983,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/nɒt bæd/",
     "transcription_variants": {
       "us": "/nɑːt bæd/"
@@ -956,7 +992,8 @@
     "emoji": "👍",
     "sub_theme": "general",
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:not-bad:adjective"
   },
   {
     "id": "en:and-you:phrase",
@@ -980,13 +1017,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ænd juː/",
     "no_antonym": true,
     "sub_theme": "general",
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:and-you:sentence"
   },
   {
     "id": "en:nice-to-meet-you-too:phrase",
@@ -1010,14 +1048,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/naɪs tuː miːt juː tuː/",
     "no_antonym": true,
     "emoji": "🤝",
     "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:nice-to-meet-you-too:interjection"
   },
   {
     "id": "en:thank-you:phrase",
@@ -1041,14 +1080,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈθæŋk juː/",
     "no_antonym": true,
     "emoji": "🙏",
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:thank-you:interjection"
   },
   {
     "id": "en:thank-you-very-much:phrase",
@@ -1072,14 +1112,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/θæŋk juː ˈver.i mʌtʃ/",
     "no_antonym": true,
     "emoji": "🙏",
     "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:thank-you-very-much:interjection"
   },
   {
     "id": "en:you-re-welcome:phrase",
@@ -1103,7 +1144,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/jɔː ˈwel.kəm/",
     "transcription_variants": {
       "us": "/jʊr ˈwel.kəm/"
@@ -1113,7 +1154,8 @@
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:youre-welcome:interjection"
   },
   {
     "id": "en:i-m-sorry:phrase",
@@ -1137,7 +1179,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌaɪˈem ˈsɒr.i/",
     "transcription_variants": {
       "us": "/ˌaɪˈem ˈsɔːr.i/"
@@ -1147,7 +1189,8 @@
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:im-sorry:interjection"
   },
   {
     "id": "en:that-s-okay:phrase",
@@ -1171,7 +1214,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ðæt ˌəʊˈkeɪ/",
     "transcription_variants": {
       "us": "/ðæt ˌoʊˈkeɪ/"
@@ -1180,7 +1223,8 @@
     "emoji": "👌",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:thats-okay:sentence"
   },
   {
     "id": "en:okay:interjection",
@@ -1205,7 +1249,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˌəʊˈkeɪ/",
     "transcription_variants": {
       "us": "/ˌoʊˈkeɪ/"
@@ -1219,7 +1263,8 @@
     "spelling_variants": {
       "UK": "ok",
       "US": "ok"
-    }
+    },
+    "sense_group": "en:okay:interjection"
   },
   {
     "id": "en:take-care:phrase",
@@ -1243,7 +1288,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/teɪk keə/",
     "transcription_variants": {
       "us": "/teɪk ker/"
@@ -1253,7 +1298,8 @@
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "en:take-care:interjection"
   },
   {
     "id": "en:have-a-nice-day:phrase",
@@ -1277,14 +1323,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/hæv ə naɪs deɪ/",
     "no_antonym": true,
     "emoji": "☀️",
     "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:have-a-nice-day:interjection"
   },
   {
     "id": "en:have-a-good-day:phrase",
@@ -1308,14 +1355,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/hæv ə ɡʊd deɪ/",
     "no_antonym": true,
     "emoji": "☀️",
     "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:have-a-good-day:interjection"
   },
   {
     "id": "en:see-you-tomorrow:phrase",
@@ -1339,7 +1387,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/siː juː təˈmɒr.əʊ/",
     "transcription_variants": {
       "us": "/siː juː təˈmɔːr.oʊ/"
@@ -1349,7 +1397,8 @@
     "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:see-you-tomorrow:interjection"
   },
   {
     "id": "en:how-much:pronoun",
@@ -1373,13 +1422,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/haʊ mʌtʃ/",
     "no_antonym": true,
     "emoji": "💰",
     "sub_theme": "general",
     "pos": "pronoun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:how-much:pronoun"
   },
   {
     "id": "en:how-many:pronoun",
@@ -1403,13 +1453,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/haʊ ˈmen.i/",
     "no_antonym": true,
     "emoji": "🔢",
     "sub_theme": "general",
     "pos": "pronoun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:how-many:pronoun"
   },
   {
     "id": "en:how-old:pronoun",
@@ -1433,7 +1484,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/haʊ əʊld/",
     "transcription_variants": {
       "us": "/haʊ oʊld/"
@@ -1442,7 +1493,8 @@
     "emoji": "🎂",
     "sub_theme": "general",
     "pos": "pronoun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:how-old:pronoun"
   },
   {
     "id": "en:how-far:pronoun",
@@ -1466,7 +1518,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/haʊ fɑː/",
     "transcription_variants": {
       "us": "/haʊ fɑːr/"
@@ -1475,7 +1527,8 @@
     "emoji": "📏",
     "sub_theme": "general",
     "pos": "pronoun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:how-far:pronoun"
   },
   {
     "id": "en:how-long:pronoun",
@@ -1499,7 +1552,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/haʊ lɒŋ/",
     "transcription_variants": {
       "us": "/haʊ lɑːŋ/"
@@ -1508,7 +1561,8 @@
     "emoji": "⏱️",
     "sub_theme": "general",
     "pos": "pronoun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:how-long:pronoun"
   },
   {
     "id": "en:how-often:pronoun",
@@ -1532,7 +1586,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/haʊ ˈɒf.ən/",
     "transcription_variants": {
       "us": "/haʊ ˈɑːf.ən/"
@@ -1541,7 +1595,8 @@
     "emoji": "🔄",
     "sub_theme": "general",
     "pos": "pronoun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:how-often:pronoun"
   },
   {
     "id": "en:what-s-your-name:phrase",
@@ -1565,7 +1620,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɒts jɔː neɪm/",
     "transcription_variants": {
       "us": "/wɑːts jʊr neɪm/"
@@ -1574,7 +1629,8 @@
     "sub_theme": "social_expressions",
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:whats-your-name:sentence"
   },
   {
     "id": "en:my-name-is:phrase",
@@ -1598,13 +1654,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/maɪ neɪm s/",
     "no_antonym": true,
     "emoji": "🏷️",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:my-name-is:sentence"
   },
   {
     "id": "en:how-old-are-you:phrase",
@@ -1628,7 +1685,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/haʊ əʊld ɑː juː/",
     "transcription_variants": {
       "us": "/haʊ oʊld ɑːr juː/"
@@ -1637,7 +1694,8 @@
     "emoji": "🎂",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:how-old-are-you:sentence"
   },
   {
     "id": "en:i-am-years-old:phrase",
@@ -1661,7 +1719,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/aɪ ˌeɪˈem jɪəz əʊld/",
     "transcription_variants": {
       "us": "/aɪ ˌeɪˈem jɪrz oʊld/"
@@ -1670,7 +1728,8 @@
     "emoji": "🎂",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:i-am-years-old:sentence"
   },
   {
     "id": "en:where-are-you-from:phrase",
@@ -1694,7 +1753,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/weər ɑː juː frɒm/",
     "transcription_variants": {
       "us": "/wer ɑːr juː frʌm/"
@@ -1703,7 +1762,8 @@
     "emoji": "🌍",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:where-are-you-from:sentence"
   },
   {
     "id": "en:i-m-from:phrase",
@@ -1727,7 +1787,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/aɪm frɒm/",
     "transcription_variants": {
       "us": "/aɪm frʌm/"
@@ -1736,7 +1796,8 @@
     "emoji": "📍",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:im-from:sentence"
   },
   {
     "id": "en:where-do-you-live:phrase",
@@ -1760,7 +1821,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/weə də juː lɪv/",
     "transcription_variants": {
       "us": "/wer də juː lɪv/"
@@ -1769,7 +1830,8 @@
     "emoji": "🏠",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:where-do-you-live:sentence"
   },
   {
     "id": "en:i-live-in:phrase",
@@ -1793,13 +1855,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/aɪ lɪv ɪn/",
     "no_antonym": true,
     "emoji": "🏠",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:i-live-in:sentence"
   },
   {
     "id": "en:what-do-you-do:phrase",
@@ -1823,7 +1886,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɒt də juː də/",
     "transcription_variants": {
       "us": "/wɑːt də juː də/"
@@ -1832,7 +1895,8 @@
     "emoji": "💼",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:what-do-you-do:sentence"
   },
   {
     "id": "en:i-m-a-teacher:phrase",
@@ -1856,7 +1920,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌaɪˈem eɪ ˈtiː.tʃə/",
     "transcription_variants": {
       "us": "/ˌaɪˈem eɪ ˈtiː.tʃɚ/"
@@ -1865,7 +1929,8 @@
     "emoji": "👩‍🏫",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:im-a-teacher:sentence"
   },
   {
     "id": "en:do-you-speak-english:phrase",
@@ -1889,13 +1954,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/də juː spiːk ˈɪŋ.ɡlɪʃ/",
     "no_antonym": true,
     "emoji": "🗣️",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:do-you-speak-english:sentence"
   },
   {
     "id": "en:i-don-t-understand:phrase",
@@ -1919,7 +1985,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/aɪ dəʊnt ˌʌn.dəˈstænd/",
     "transcription_variants": {
       "us": "/aɪ doʊnt ˌʌn.dɚˈstænd/"
@@ -1928,7 +1994,8 @@
     "emoji": "🤷",
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:i-dont-understand:sentence"
   },
   {
     "id": "en:can-you-repeat-that-please:phrase",
@@ -1952,13 +2019,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kæn juː rɪˈpiːt ðæt pliːz/",
     "no_antonym": true,
     "emoji": "🔁",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:can-you-repeat-that-please:sentence"
   },
   {
     "id": "en:can-you-speak-slowly-please:phrase",
@@ -1982,7 +2050,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kæn juː spiːk ˈsləʊ.li pliːz/",
     "transcription_variants": {
       "us": "/kæn juː spiːk ˈsloʊ.li pliːz/"
@@ -1991,7 +2059,8 @@
     "emoji": "🐢",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:can-you-speak-slowly-please:sentence"
   },
   {
     "id": "en:how-do-you-say-in-english:phrase",
@@ -2015,13 +2084,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/haʊ də juː seɪ ɪn ˈɪŋ.ɡlɪʃ/",
     "no_antonym": true,
     "sub_theme": "social_expressions",
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:how-do-you-say-in-english:sentence"
   },
   {
     "id": "en:what-does-mean:phrase",
@@ -2045,7 +2115,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɒt dʌz miːn/",
     "transcription_variants": {
       "us": "/wɑːt dʌz miːn/"
@@ -2054,7 +2124,8 @@
     "emoji": "💡",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:what-does-mean:sentence"
   },
   {
     "id": "en:i-don-t-know:phrase",
@@ -2078,7 +2149,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/aɪ dəʊnt nəʊ/",
     "transcription_variants": {
       "us": "/aɪ doʊnt noʊ/"
@@ -2087,7 +2158,8 @@
     "emoji": "🤷",
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:i-dont-know:sentence"
   },
   {
     "id": "en:i-think-so:phrase",
@@ -2111,7 +2183,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/aɪ θɪŋk səʊ/",
     "transcription_variants": {
       "us": "/aɪ θɪŋk soʊ/"
@@ -2120,7 +2192,8 @@
     "emoji": "💭",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:i-think-so:sentence"
   },
   {
     "id": "en:i-m-not-sure:phrase",
@@ -2144,7 +2217,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌaɪˈem nɒt ʃɔː/",
     "transcription_variants": {
       "us": "/ˌaɪˈem nɑːt ʃʊr/"
@@ -2153,7 +2226,8 @@
     "emoji": "🤷",
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:im-not-sure:sentence"
   },
   {
     "id": "en:can-i-help-you:phrase",
@@ -2177,13 +2251,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kæn aɪ help juː/",
     "no_antonym": true,
     "emoji": "🤝",
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:can-i-help-you:sentence"
   },
   {
     "id": "en:i-need-help:phrase",
@@ -2207,13 +2282,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/aɪ niːd help/",
     "no_antonym": true,
     "emoji": "🆘",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:i-need-help:sentence"
   },
   {
     "id": "en:what-time-is-it:phrase",
@@ -2237,7 +2313,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɒt taɪm s ɪt/",
     "transcription_variants": {
       "us": "/wɑːt taɪm s ɪt/"
@@ -2246,7 +2322,8 @@
     "emoji": "⌚",
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:what-time-is-it:sentence"
   },
   {
     "id": "en:how-much-is-it:phrase",
@@ -2270,13 +2347,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/haʊ mʌtʃ s ɪt/",
     "no_antonym": true,
     "emoji": "💰",
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:how-much-is-it:sentence"
   },
   {
     "id": "en:can-i-have:phrase",
@@ -2300,13 +2378,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kæn aɪ hæv/",
     "no_antonym": true,
     "emoji": "🤲",
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:can-i-have:sentence"
   },
   {
     "id": "en:i-d-like:phrase",
@@ -2330,13 +2409,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪd laɪk/",
     "no_antonym": true,
     "emoji": "💭",
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:id-like:sentence"
   },
   {
     "id": "en:i-want:phrase",
@@ -2360,7 +2440,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/aɪ wɒnt/",
     "transcription_variants": {
       "us": "/aɪ wɑːnt/"
@@ -2369,7 +2449,8 @@
     "emoji": "🙋",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:i-want:sentence"
   },
   {
     "id": "en:is-it-okay:phrase",
@@ -2393,7 +2474,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/s ɪt ˌəʊˈkeɪ/",
     "transcription_variants": {
       "us": "/s ɪt ˌoʊˈkeɪ/"
@@ -2402,7 +2483,8 @@
     "sub_theme": "social_expressions",
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:is-it-okay:sentence"
   },
   {
     "id": "en:let-s-go:phrase",
@@ -2426,7 +2508,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/let ɡəʊ/",
     "transcription_variants": {
       "us": "/let ɡoʊ/"
@@ -2435,7 +2517,8 @@
     "emoji": "🚶➡️",
     "sub_theme": "general",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:lets-go:verb"
   },
   {
     "id": "en:wait-a-minute:phrase",
@@ -2459,13 +2542,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/weɪt eɪ ˈmɪn.ɪt/",
     "no_antonym": true,
     "emoji": "⏱️",
     "sub_theme": "general",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:wait-a-minute:verb"
   },
   {
     "id": "en:hurry-up:phrase",
@@ -2489,7 +2573,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhʌr.i ʌp/",
     "transcription_variants": {
       "us": "/ˈhɝː.i ʌp/"
@@ -2498,7 +2582,8 @@
     "emoji": "⚡",
     "sub_theme": "general",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:hurry-up:verb"
   },
   {
     "id": "en:be-careful:phrase",
@@ -2522,7 +2607,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/bi ˈkeə.fəl/",
     "transcription_variants": {
       "us": "/bi ˈker.fəl/"
@@ -2531,7 +2616,8 @@
     "emoji": "⚠️",
     "sub_theme": "general",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:be-careful:verb"
   },
   {
     "id": "en:look-out:phrase",
@@ -2555,13 +2641,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/lʊk aʊt/",
     "no_antonym": true,
     "emoji": "👀",
     "sub_theme": "general",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:look-out:verb"
   },
   {
     "id": "en:watch-out:phrase",
@@ -2585,7 +2672,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɒtʃ aʊt/",
     "transcription_variants": {
       "us": "/wɑːtʃ aʊt/"
@@ -2594,7 +2681,8 @@
     "emoji": "⚠️",
     "sub_theme": "general",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:watch-out:verb"
   },
   {
     "id": "en:come-here:phrase",
@@ -2618,18 +2706,19 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kʌm hɪə/",
     "transcription_variants": {
       "us": "/kʌm hɪr/"
     },
     "emoji": "👇",
-    "antonyms": [
-      "go away"
-    ],
     "sub_theme": "social_expressions",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:come-here:verb",
+    "unresolved_antonyms": [
+      "go away"
+    ]
   },
   {
     "id": "en:listen-carefully:phrase",
@@ -2653,7 +2742,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɪs.ən ˈkeə.fəl.i/",
     "transcription_variants": {
       "us": "/ˈlɪs.ən ˈker.fəl.i/"
@@ -2662,7 +2751,8 @@
     "emoji": "👂",
     "sub_theme": "social_expressions",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:listen-carefully:verb"
   },
   {
     "id": "en:look-at-me:phrase",
@@ -2686,13 +2776,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/lʊk ət miː/",
     "no_antonym": true,
     "emoji": "👀",
     "sub_theme": "social_expressions",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:look-at-me:verb"
   },
   {
     "id": "en:let-me-see:phrase",
@@ -2716,13 +2807,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/let miː siː/",
     "no_antonym": true,
     "emoji": "🔍",
     "sub_theme": "general",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:let-me-see:verb"
   },
   {
     "id": "en:i-agree:phrase",
@@ -2746,15 +2838,16 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/aɪ əˈɡriː/",
     "emoji": "🤝",
-    "antonyms": [
-      "I disagree"
-    ],
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:i-agree:sentence",
+    "antonym_ids": [
+      "en:i-disagree:phrase"
+    ]
   },
   {
     "id": "en:i-disagree:phrase",
@@ -2778,15 +2871,16 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/aɪ ˌdɪs.əˈɡriː/",
     "emoji": "🙅",
-    "antonyms": [
-      "I agree"
-    ],
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:i-disagree:sentence",
+    "antonym_ids": [
+      "en:i-agree:phrase"
+    ]
   },
   {
     "id": "en:that-s-right:phrase",
@@ -2810,18 +2904,19 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌɔːl ˈraɪt/",
     "transcription_variants": {
       "us": "/ˌɑːl ˈraɪt/"
     },
     "emoji": "✅",
-    "antonyms": [
-      "that's wrong"
-    ],
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:thats-right:sentence",
+    "antonym_ids": [
+      "en:that-s-wrong:phrase"
+    ]
   },
   {
     "id": "en:that-s-wrong:phrase",
@@ -2845,18 +2940,19 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ðæt rɒŋ/",
     "transcription_variants": {
       "us": "/ðæt rɑːŋ/"
     },
     "emoji": "❌",
-    "antonyms": [
-      "that's right"
-    ],
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:thats-wrong:sentence",
+    "antonym_ids": [
+      "en:that-s-right:phrase"
+    ]
   },
   {
     "id": "en:well-done:phrase",
@@ -2880,14 +2976,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌwel ˈdʌn/",
     "no_antonym": true,
     "emoji": "👏",
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:well-done:interjection"
   },
   {
     "id": "en:don-t-worry:phrase",
@@ -2911,7 +3008,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dəʊnt ˈwʌr.i/",
     "transcription_variants": {
       "us": "/doʊnt ˈwɝː.i/"
@@ -2920,7 +3017,8 @@
     "emoji": "😌",
     "sub_theme": "social_expressions",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:dont-worry:verb"
   },
   {
     "id": "en:it-s-okay:phrase",
@@ -2944,7 +3042,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪts ˌəʊˈkeɪ/",
     "transcription_variants": {
       "us": "/ɪts ˌoʊˈkeɪ/"
@@ -2953,7 +3051,8 @@
     "emoji": "👌",
     "sub_theme": "social_expressions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:its-okay:sentence"
   },
   {
     "id": "en:take-your-time:phrase",
@@ -2977,7 +3076,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/teɪk jɔː taɪm/",
     "transcription_variants": {
       "us": "/teɪk jʊr taɪm/"
@@ -2987,7 +3086,8 @@
     "sub_theme": "social_expressions",
     "pos": "verb",
     "unit_type": "collocation",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "sense_group": "en:take-your-time:verb"
   },
   {
     "id": "en:one-moment-please:phrase",
@@ -3011,7 +3111,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wʌn ˈməʊ.mənt pliːz/",
     "transcription_variants": {
       "us": "/wʌn ˈmoʊ.mənt pliːz/"
@@ -3021,7 +3121,8 @@
     "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:one-moment-please:interjection"
   },
   {
     "id": "en:just-a-minute:phrase",
@@ -3045,14 +3146,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dʒʌst eɪ ˈmɪn.ɪt/",
     "no_antonym": true,
     "emoji": "⏱️",
     "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:just-a-minute:interjection"
   },
   {
     "id": "en:good-job:phrase",
@@ -3077,19 +3179,20 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡʊd dʒɒb/",
     "transcription_variants": {
       "us": "/ɡʊd dʒɑːb/"
     },
     "emoji": "👏",
     "sub_theme": "social_expressions",
-    "antonyms": [
-      "bad"
-    ],
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "en:good-job:interjection",
+    "antonym_ids": [
+      "en:bad:adjective"
+    ]
   },
   {
     "id": "en:see-you:phrase",
@@ -3114,13 +3217,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/siː juː/",
     "no_antonym": true,
     "emoji": "👋",
     "sub_theme": "general",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:see-you:verb"
   },
   {
     "id": "en:nice-to-meet-you:phrase",
@@ -3145,14 +3249,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌnaɪs tə ˈmiːt juː/",
     "no_antonym": true,
     "emoji": "🤝",
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:nice-to-meet-you:interjection"
   },
   {
     "id": "en:of-course:phrase",
@@ -3177,7 +3282,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əv kɔːs/",
     "transcription_variants": {
       "us": "/əv kɔːrs/"
@@ -3187,7 +3292,8 @@
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:of-course:interjection"
   },
   {
     "id": "en:no-problem:phrase",
@@ -3212,19 +3318,20 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/nəʊ ˈprɒb.ləm/",
     "transcription_variants": {
       "us": "/noʊ ˈprɑː.bləm/"
     },
     "emoji": "👌",
     "sub_theme": "general",
-    "antonyms": [
-      "yes"
-    ],
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "en:no-problem:interjection",
+    "antonym_ids": [
+      "en:yes:interjection"
+    ]
   },
   {
     "id": "en:good-luck:phrase",
@@ -3249,17 +3356,18 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡʊd lʌk/",
     "no_antonym": true,
     "emoji": "🍀",
     "sub_theme": "general",
-    "synonyms": [
-      "en:luck:noun"
-    ],
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:good-luck:interjection",
+    "synonym_ids": [
+      "en:luck:noun"
+    ]
   },
   {
     "id": "en:see-you-later:phrase",
@@ -3284,20 +3392,21 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/siː juː ˈleɪ.tə/",
     "transcription_variants": {
       "us": "/siː juː ˈleɪ.t̬ɚ/"
     },
     "emoji": "👋",
     "sub_theme": "general",
-    "antonyms": [
-      "now",
-      "sooner"
-    ],
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:see-you-later:interjection",
+    "unresolved_antonyms": [
+      "now",
+      "sooner"
+    ]
   },
   {
     "id": "en:happy-birthday:phrase",
@@ -3322,7 +3431,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhæp.i ˈbɜːθ.deɪ/",
     "transcription_variants": {
       "us": "/ˈhæp.i ˈbɝːθ.deɪ/"
@@ -3332,7 +3441,8 @@
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:happy-birthday:interjection"
   },
   {
     "id": "en:congratulations:interjection",
@@ -3353,7 +3463,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3363,7 +3473,8 @@
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:congratulations:interjection"
   },
   {
     "id": "en:welcome:interjection",
@@ -3384,7 +3495,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3394,7 +3505,8 @@
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:welcome:interjection"
   },
   {
     "id": "en:call-911:phrase",
@@ -3414,7 +3526,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kɔːl naɪn wʌn wʌn/",
     "transcription_variants": {
       "us": "/kɑːl naɪn wʌn wʌn/"
@@ -3423,7 +3535,8 @@
     "no_antonym": true,
     "sub_theme": "social_expressions",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:call-911:verb"
   },
   {
     "id": "en:call-the-police:phrase",
@@ -3443,7 +3556,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kɔːl ðə pəˈliːs/",
     "transcription_variants": {
       "us": "/kɑːl ðə pəˈliːs/"
@@ -3452,7 +3565,8 @@
     "no_antonym": true,
     "sub_theme": "social_expressions",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:call-the-police:verb"
   },
   {
     "id": "en:are-there:phrase",
@@ -3472,7 +3586,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɑːðɛə/",
     "transcription_variants": {
       "us": "/ɑːr ðɛr/"
@@ -3481,7 +3595,8 @@
     "sub_theme": "social_expressions",
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:are-there:sentence"
   },
   {
     "id": "en:is-there:phrase",
@@ -3501,7 +3616,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪz ðɛə/",
     "transcription_variants": {
       "us": "/ɪz ðɛr/"
@@ -3510,7 +3625,8 @@
     "sub_theme": "social_expressions",
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:is-there:sentence"
   },
   {
     "id": "en:one-ticket:phrase",
@@ -3530,13 +3646,14 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/wʌn ˈtɪk.ɪt/",
     "emoji": "🎟️",
     "no_antonym": true,
     "sub_theme": "social_expressions",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:one-ticket:noun"
   },
   {
     "id": "en:please-repeat:phrase",
@@ -3556,13 +3673,14 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pliːz rɪˈpiːt/",
     "emoji": "🔁",
     "no_antonym": true,
     "sub_theme": "social_expressions",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:please-repeat:verb"
   },
   {
     "id": "en:cheers:interjection",
@@ -3583,7 +3701,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3596,7 +3714,8 @@
     "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "en:cheers:interjection"
   },
   {
     "id": "en:thanks:interjection",
@@ -3605,7 +3724,7 @@
     "form": "interjection",
     "level": "A1",
     "theme": "communication",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3630,7 +3749,8 @@
     },
     "collocations": [
       "thanks to"
-    ]
+    ],
+    "sense_group": "en:thanks:interjection"
   },
   {
     "id": "en:hug:noun",
@@ -3658,7 +3778,9 @@
     "theme": "communication",
     "sub_theme": "social_expressions",
     "concept": "communication.social_expressions.hug",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:hug:noun"
   },
   {
     "id": "en:kiss:noun",
@@ -3686,7 +3808,9 @@
     "theme": "communication",
     "sub_theme": "social_expressions",
     "concept": "communication.social_expressions.kiss",
-    "updated": "2026-11-29"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:kiss:noun"
   },
   {
     "id": "en:talk:noun",
@@ -3717,7 +3841,9 @@
     "theme": "communication",
     "sub_theme": "social_expressions",
     "concept": "communication.social_expressions.talk",
-    "updated": "2026-11-29"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:talk:noun"
   },
   {
     "id": "en:wish:verb",
@@ -3743,7 +3869,7 @@
     "theme": "communication",
     "sub_theme": "courtesy",
     "concept": "communication.courtesy.wish",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "related_forms": [
       "to wish"
     ],
@@ -3752,7 +3878,9 @@
       "sth",
       "to-infinitive",
       "that-clause"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:wish:verb"
   },
   {
     "id": "en:come-in:phrasal_verb",
@@ -3776,17 +3904,18 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kʌm ɪn/",
     "emoji": "🚪",
-    "antonyms": [
-      "go out"
-    ],
     "sub_theme": "general",
     "pos": "verb",
     "unit_type": "phrasal_verb",
     "transitivity": "intransitive",
-    "separable": false
+    "separable": false,
+    "sense_group": "en:come-in:verb",
+    "antonym_ids": [
+      "en:go-out:verb"
+    ]
   },
   {
     "id": "en:oh:interjection",
@@ -3813,8 +3942,9 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-05",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "en:oh:interjection"
   },
   {
     "id": "en:ah:interjection",
@@ -3841,8 +3971,9 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-05",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "en:ah:interjection"
   },
   {
     "id": "en:ouch:interjection",
@@ -3869,8 +4000,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-05",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "en:ouch:interjection"
   },
   {
     "id": "en:hey:interjection",
@@ -3897,8 +4029,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-07",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "en:hey:interjection"
   },
   {
     "id": "en:wow:interjection",
@@ -3925,8 +4058,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-05",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "en:wow:interjection"
   },
   {
     "id": "en:oops:interjection",
@@ -3953,8 +4087,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-05",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "en:oops:interjection"
   },
   {
     "id": "en:shh:interjection",
@@ -3981,8 +4116,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-05",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "en:shh:interjection"
   },
   {
     "id": "en:name:verb",
@@ -4003,7 +4139,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/neɪm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4015,7 +4151,8 @@
     ],
     "related_forms": [
       "to name"
-    ]
+    ],
+    "sense_group": "en:name:verb"
   },
   {
     "id": "en:telephone:verb",
@@ -4036,7 +4173,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtɛlɪˌfəʊn/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4048,7 +4185,8 @@
     ],
     "related_forms": [
       "to telephone"
-    ]
+    ],
+    "sense_group": "en:telephone:verb"
   },
   {
     "id": "en:welcome:verb",
@@ -4069,7 +4207,7 @@
     },
     "theme": "communication",
     "sub_theme": "courtesy",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɛl.kəm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4081,7 +4219,8 @@
     ],
     "related_forms": [
       "to welcome"
-    ]
+    ],
+    "sense_group": "en:welcome:verb"
   },
   {
     "id": "en:guess-what:phrase",
@@ -4092,7 +4231,7 @@
     "domain": "general",
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡes wɒt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4109,7 +4248,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:guess-what:interjection"
   },
   {
     "id": "en:oh-no:phrase",
@@ -4120,7 +4260,7 @@
     "domain": "general",
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/oʊ nəʊ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4137,7 +4277,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:oh-no:interjection"
   },
   {
     "id": "en:oh-yes:phrase",
@@ -4148,7 +4289,7 @@
     "domain": "general",
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/oʊ jes/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4165,7 +4306,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:oh-yes:interjection"
   },
   {
     "id": "en:welcome-to:phrase",
@@ -4176,7 +4318,7 @@
     "domain": "general",
     "theme": "communication",
     "sub_theme": "courtesy",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈwel.kəm tuː/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4193,7 +4335,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:welcome-to:interjection"
   },
   {
     "id": "en:would-you-like:phrase",
@@ -4204,7 +4347,7 @@
     "domain": "general",
     "theme": "communication",
     "sub_theme": "courtesy",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/wʊd juː laɪk/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4221,7 +4364,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:would-you-like:sentence"
   },
   {
     "id": "en:excuse:noun",
@@ -4231,7 +4375,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "communication",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "reason",
     "sense_label": "reason given",
     "transcription": "/ɪkˈskjuːs/",
@@ -4251,7 +4395,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:excuse:noun"
   },
   {
     "id": "en:hello:noun",
@@ -4261,7 +4407,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "communication",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/həˈləʊ/",
     "emoji": "👋",
     "no_antonym": true,
@@ -4279,7 +4425,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:hello:noun"
   },
   {
     "id": "en:miss:noun",
@@ -4289,7 +4437,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "communication",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/mɪs/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4307,7 +4455,9 @@
         "usage_note": "Used especially in British English and in schools."
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:miss:noun"
   },
   {
     "id": "en:pardon:noun",
@@ -4317,7 +4467,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "communication",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɑː.dən/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4335,7 +4485,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:pardon:noun"
   },
   {
     "id": "en:thanks:noun",
@@ -4345,7 +4497,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "communication",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/θæŋks/",
     "emoji": "🙏",
     "no_antonym": true,
@@ -4362,6 +4514,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:thanks:noun"
   }
 ]

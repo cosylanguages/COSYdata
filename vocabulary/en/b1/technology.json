@@ -39,7 +39,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "algorithms",
     "tags": [
       "spoken"
@@ -47,11 +47,6 @@
     "transcription": "/ˈæl.ɡə.rɪ.ðəm/",
     "emoji": "🔢",
     "countability": "countable",
-    "synonyms": [
-      "procedure",
-      "rule set",
-      "computation formula"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "derivatives": [
@@ -60,6 +55,15 @@
         "form": "adjective",
         "entry": "en:algorithmic:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:algorithm:noun",
+    "unresolved_synonyms": [
+      "rule set",
+      "computation formula"
+    ],
+    "synonym_ids": [
+      "en:procedure:noun"
     ]
   },
   {
@@ -102,7 +106,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "networks",
     "tags": [
       "spoken"
@@ -113,11 +117,6 @@
     },
     "emoji": "🌐",
     "countability": "countable",
-    "synonyms": [
-      "system",
-      "grid",
-      "web"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "derivatives": [
@@ -126,6 +125,15 @@
         "form": "noun",
         "entry": "en:networking:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:network:noun",
+    "unresolved_synonyms": [
+      "grid",
+      "web"
+    ],
+    "synonym_ids": [
+      "en:system:noun"
     ]
   },
   {
@@ -156,7 +164,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-10-01",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -166,14 +174,16 @@
     },
     "emoji": "🔒",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cybersecurity:noun",
+    "unresolved_synonyms": [
       "digital security",
       "IT security"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "cyber vulnerability"
-    ],
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:privacy:noun",
@@ -205,7 +215,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -215,15 +225,6 @@
     },
     "emoji": "🔒",
     "countability": "uncountable",
-    "synonyms": [
-      "confidentiality",
-      "secrecy",
-      "seclusion"
-    ],
-    "antonyms": [
-      "publicity",
-      "exposure"
-    ],
     "sub_theme": "it-specialists",
     "derivatives": [
       {
@@ -235,6 +236,17 @@
         "term": "privately",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:privacy:noun",
+    "unresolved_synonyms": [
+      "confidentiality",
+      "secrecy",
+      "seclusion"
+    ],
+    "antonym_ids": [
+      "en:publicity:noun",
+      "en:exposure:noun"
     ]
   },
   {
@@ -255,14 +267,10 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈhæk.ɪŋ/",
     "emoji": "💻",
     "countability": "uncountable",
-    "synonyms": [
-      "unauthorized access",
-      "cybercrime"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "derivatives": [
@@ -275,6 +283,14 @@
         "form": "noun",
         "entry": "en:hacker:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:hacking:noun",
+    "unresolved_synonyms": [
+      "unauthorized access"
+    ],
+    "synonym_ids": [
+      "en:cybercrime:noun"
     ]
   },
   {
@@ -295,7 +311,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "hackers",
     "tags": [
       "spoken"
@@ -306,10 +322,6 @@
     },
     "emoji": "👨‍💻",
     "countability": "countable",
-    "synonyms": [
-      "cyber intruder",
-      "prowler"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "derivatives": [
@@ -322,6 +334,12 @@
         "form": "noun",
         "entry": "en:hacking:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:hacker:noun",
+    "unresolved_synonyms": [
+      "cyber intruder",
+      "prowler"
     ]
   },
   {
@@ -352,7 +370,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "viruses",
     "tags": [
       "spoken"
@@ -363,11 +381,6 @@
       "us": "/ˈvaɪ.rəs/"
     },
     "emoji": "🦠",
-    "synonyms": [
-      "malware",
-      "bug",
-      "infection"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "derivatives": [
@@ -379,8 +392,16 @@
     ],
     "sense": "computer",
     "sense_label": "computer virus",
-    "sense_group": "en:virus",
-    "sense_index": 2
+    "sense_group": "en:virus:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "bug"
+    ],
+    "synonym_ids": [
+      "en:malware:noun",
+      "en:infection:noun"
+    ]
   },
   {
     "id": "en:malware:noun",
@@ -410,20 +431,22 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-26",
+    "updated": "2026-12-11",
     "transcription": "/ˈmæl.weə/",
     "transcription_variants": {
       "us": "/ˈmæl.wer/"
     },
     "emoji": "🦠",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "it-specialists",
+    "pos": "noun",
+    "sense_group": "en:malware:noun",
+    "unresolved_synonyms": [
       "malicious software",
       "spyware",
       "virus"
-    ],
-    "no_antonym": true,
-    "sub_theme": "it-specialists"
+    ]
   },
   {
     "id": "en:storage:noun",
@@ -443,7 +466,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -453,10 +476,6 @@
     },
     "emoji": "📦",
     "countability": "uncountable",
-    "synonyms": [
-      "memory capacity",
-      "repository"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "derivatives": [
@@ -470,6 +489,12 @@
         "form": "noun",
         "entry": "en:store:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:storage:noun",
+    "unresolved_synonyms": [
+      "memory capacity",
+      "repository"
     ]
   },
   {
@@ -502,17 +527,13 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈstriː.mɪŋ/",
     "emoji": "🎬",
     "countability": "uncountable",
-    "synonyms": [
-      "live transmission",
-      "online broadcasting"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -525,6 +546,12 @@
         "form": "noun",
         "entry": "en:stream:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:streaming:noun",
+    "unresolved_synonyms": [
+      "live transmission",
+      "online broadcasting"
     ]
   },
   {
@@ -545,7 +572,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -555,12 +582,16 @@
     },
     "emoji": "🛒",
     "countability": "uncountable",
-    "synonyms": [
-      "online shopping",
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:e-commerce:noun",
+    "unresolved_synonyms": [
       "internet trade"
     ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:online-shopping:noun"
+    ]
   },
   {
     "id": "en:detox:noun",
@@ -580,18 +611,13 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈdiː.tɒks/",
     "transcription_variants": {
       "us": "/ˈdiː.tɑːks/"
     },
     "emoji": "🧘",
     "countability": "uncountable",
-    "synonyms": [
-      "break",
-      "cleansing",
-      "decontamination"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -600,6 +626,15 @@
         "form": "noun",
         "entry": "en:detoxification:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:detox:noun",
+    "unresolved_synonyms": [
+      "cleansing",
+      "decontamination"
+    ],
+    "synonym_ids": [
+      "en:break-rest:noun"
     ]
   },
   {
@@ -620,7 +655,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "influencers",
     "tags": [
       "spoken"
@@ -631,10 +666,6 @@
     },
     "emoji": "📱",
     "countability": "countable",
-    "synonyms": [
-      "content creator",
-      "tastemaker"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -648,6 +679,14 @@
         "form": "noun",
         "entry": "en:influence:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:influencer:noun",
+    "unresolved_synonyms": [
+      "tastemaker"
+    ],
+    "synonym_ids": [
+      "en:content-creator:noun"
     ]
   },
   {
@@ -668,7 +707,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -677,10 +716,6 @@
       "us": "/ˈvaɪ.rəl/"
     },
     "emoji": "🔥",
-    "synonyms": [
-      "wildly popular",
-      "fast-spreading"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -692,6 +727,12 @@
         "term": "virally",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:viral:adjective",
+    "unresolved_synonyms": [
+      "wildly popular",
+      "fast-spreading"
     ]
   },
   {
@@ -724,7 +765,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -734,11 +775,6 @@
     },
     "emoji": "📄",
     "countability": "uncountable",
-    "synonyms": [
-      "material",
-      "media",
-      "substance"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -754,6 +790,13 @@
     ],
     "collocations": [
       "the content of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:content:noun",
+    "synonym_ids": [
+      "en:material:noun",
+      "en:media:noun",
+      "en:substance:noun"
     ]
   },
   {
@@ -774,7 +817,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "notifications",
     "tags": [
       "spoken"
@@ -785,11 +828,6 @@
     },
     "emoji": "🔔",
     "countability": "countable",
-    "synonyms": [
-      "alert",
-      "alert message",
-      "reminder"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -798,6 +836,15 @@
         "form": "verb",
         "entry": "en:notify:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:notification:noun",
+    "unresolved_synonyms": [
+      "alert",
+      "alert message"
+    ],
+    "synonym_ids": [
+      "en:reminder:noun"
     ]
   },
   {
@@ -818,7 +865,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "subscriptions",
     "tags": [
       "spoken"
@@ -826,10 +873,6 @@
     "transcription": "/səbˈskrɪp.ʃən/",
     "emoji": "💳",
     "countability": "countable",
-    "synonyms": [
-      "membership",
-      "service plan"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -843,6 +886,14 @@
         "form": "noun",
         "entry": "en:subscriber:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:subscription:noun",
+    "unresolved_synonyms": [
+      "service plan"
+    ],
+    "synonym_ids": [
+      "en:membership:noun"
     ]
   },
   {
@@ -863,7 +914,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "interfaces",
     "transcription": "/ˈɪn.tə.feɪs/",
     "transcription_variants": {
@@ -871,13 +922,17 @@
     },
     "emoji": "🖥️",
     "countability": "countable",
-    "synonyms": [
-      "UI",
-      "user environment",
-      "front end"
-    ],
     "no_antonym": true,
-    "sub_theme": "it-specialists"
+    "sub_theme": "it-specialists",
+    "pos": "noun",
+    "sense_group": "en:interface:noun",
+    "unresolved_synonyms": [
+      "UI",
+      "user environment"
+    ],
+    "synonym_ids": [
+      "en:front-end:noun"
+    ]
   },
   {
     "id": "en:user-friendly:adjective",
@@ -897,22 +952,26 @@
       }
     },
     "theme": "technology",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌjuː.zəˈfrend.li/",
     "transcription_variants": {
       "us": "/ˌjuː.zɚˈfrend.li/"
     },
     "emoji": "👍",
-    "synonyms": [
-      "intuitive",
-      "easy to use",
-      "accessible"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:user-friendly:adjective",
+    "unresolved_synonyms": [
+      "easy to use"
     ],
-    "antonyms": [
-      "unfriendly",
-      "complicated"
+    "synonym_ids": [
+      "en:intuitive:adjective",
+      "en:accessible:adjective"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:unfriendly:adjective",
+      "en:complicated:adjective"
+    ]
   },
   {
     "id": "en:compatibility:noun",
@@ -932,7 +991,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -942,20 +1001,24 @@
     },
     "emoji": "🧩",
     "countability": "uncountable",
-    "synonyms": [
-      "interoperability",
-      "harmony",
-      "suitability"
-    ],
-    "antonyms": [
-      "incompatibility"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "compatible",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:compatibility:noun",
+    "unresolved_synonyms": [
+      "interoperability",
+      "suitability"
+    ],
+    "synonym_ids": [
+      "en:harmony:noun"
+    ],
+    "antonym_ids": [
+      "en:incompatibility:noun"
     ]
   },
   {
@@ -990,21 +1053,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌɑː.tɪˈfɪʃ.əl ɪnˈtel.ɪ.dʒəns/",
     "transcription_variants": {
       "us": "/ˌɑːr.t̬əˈfɪʃ.əl ɪnˈtel.ə.dʒəns/"
     },
     "emoji": "🤖",
     "countability": "uncountable",
-    "synonyms": [
-      "AI",
-      "machine intelligence"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:artificial-intelligence:noun",
+    "unresolved_synonyms": [
+      "AI",
+      "machine intelligence"
+    ]
   },
   {
     "id": "en:database:noun",
@@ -1038,7 +1102,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "databases",
     "transcription": "/ˈdeɪ.tə.beɪs/",
     "transcription_variants": {
@@ -1046,13 +1110,15 @@
     },
     "emoji": "🗄️",
     "countability": "countable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "academic-english",
+    "pos": "noun",
+    "sense_group": "en:database:noun",
+    "unresolved_synonyms": [
       "data bank",
       "repository",
       "registry"
-    ],
-    "no_antonym": true,
-    "sub_theme": "academic-english"
+    ]
   },
   {
     "id": "en:encryption:noun",
@@ -1086,19 +1152,10 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈkrɪp.ʃən/",
     "emoji": "🔐",
     "countability": "uncountable",
-    "synonyms": [
-      "encoding",
-      "scrambling",
-      "ciphering"
-    ],
-    "antonyms": [
-      "decryption",
-      "decoding"
-    ],
     "sub_theme": "it-specialists",
     "derivatives": [
       {
@@ -1109,6 +1166,17 @@
         "term": "encrypted",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:encryption:noun",
+    "unresolved_synonyms": [
+      "encoding",
+      "scrambling",
+      "ciphering"
+    ],
+    "unresolved_antonyms": [
+      "decryption",
+      "decoding"
     ]
   },
   {
@@ -1133,21 +1201,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/klaʊd ˈstɔː.rɪdʒ/",
     "transcription_variants": {
       "us": "/klaʊd ˈstɔːr.ɪdʒ/"
     },
     "emoji": "☁️",
     "countability": "uncountable",
-    "synonyms": [
-      "online backup",
-      "remote storage"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cloud-storage:noun",
+    "unresolved_synonyms": [
+      "online backup",
+      "remote storage"
+    ]
   },
   {
     "id": "en:virtual-reality:noun",
@@ -1183,23 +1252,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌvɜː.tʃu.əl riˈæl.ə.ti/",
     "transcription_variants": {
       "us": "/ˌvɝː.tʃu.əl riˈæl.ə.t̬i/"
     },
     "emoji": "🥽",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:virtual-reality:noun",
+    "unresolved_synonyms": [
       "VR",
       "simulated environment"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "actual reality"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:augmented-reality:noun",
@@ -1223,21 +1293,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɔːɡˌmen.tɪd riˈæl.ə.ti/",
     "transcription_variants": {
       "us": "/ɑːɡˌmen.t̬ɪd riˈæl.ə.t̬i/"
     },
     "emoji": "📱",
     "countability": "uncountable",
-    "synonyms": [
-      "AR",
-      "enhanced reality"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:augmented-reality:noun",
+    "unresolved_synonyms": [
+      "AR",
+      "enhanced reality"
+    ]
   },
   {
     "id": "en:upgrade:noun",
@@ -1261,20 +1332,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "upgrades",
     "transcription": "/ˈʌp.ɡreɪd/",
     "emoji": "⬆️",
     "countability": "countable",
-    "synonyms": [
-      "update",
-      "improvement",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:upgrade:noun",
+    "unresolved_synonyms": [
       "enhancement"
     ],
-    "antonyms": [
-      "downgrade"
+    "synonym_ids": [
+      "en:update:noun",
+      "en:improvement:noun"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:downgrade:verb"
+    ]
   },
   {
     "id": "en:outdated:noun",
@@ -1298,23 +1373,29 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "transcription": "/ˌaʊtˈdeɪ.tɪd/",
     "transcription_variants": {
       "us": "/ˌaʊtˈdeɪ.t̬ɪd/"
     },
     "emoji": "⌛",
     "countability": "uncountable",
-    "synonyms": [
-      "obsolete",
-      "out of date",
-      "old-fashioned"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:outdated:noun",
+    "unresolved_synonyms": [
+      "out of date"
     ],
-    "antonyms": [
-      "up-to-date",
-      "modern"
+    "unresolved_antonyms": [
+      "up-to-date"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:obsolete:adjective",
+      "en:old-fashioned:adjective"
+    ],
+    "antonym_ids": [
+      "en:modern:adjective"
+    ]
   },
   {
     "id": "en:compatible:adjective",
@@ -1338,19 +1419,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈpæt.ə.bəl/",
     "emoji": "🧩",
-    "synonyms": [
-      "interoperable",
-      "well-matched",
-      "adaptable"
-    ],
-    "antonyms": [
-      "incompatible"
-    ],
     "sub_theme": "general",
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:compatible:adjective",
+    "unresolved_synonyms": [
+      "interoperable",
+      "well-matched"
+    ],
+    "synonym_ids": [
+      "en:adaptable:adjective"
+    ],
+    "antonym_ids": [
+      "en:incompatible:adjective"
+    ]
   },
   {
     "id": "en:malfunction:verb",
@@ -1374,19 +1458,21 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌmælˈfʌŋk.ʃən/",
     "emoji": "⚠️",
-    "synonyms": [
-      "fault",
-      "glitch",
-      "breakdown"
-    ],
-    "antonyms": [
+    "sub_theme": "general",
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:malfunction:verb",
+    "unresolved_antonyms": [
       "proper functioning"
     ],
-    "sub_theme": "general",
-    "transitivity": "intransitive"
+    "synonym_ids": [
+      "en:fault:noun",
+      "en:glitch:noun",
+      "en:breakdown:noun"
+    ]
   },
   {
     "id": "en:glitch:noun",
@@ -1410,16 +1496,11 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "glitches",
     "transcription": "/ɡlɪtʃ/",
     "emoji": "👾",
     "countability": "countable",
-    "synonyms": [
-      "bug",
-      "malfunction",
-      "snag"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1427,6 +1508,15 @@
         "term": "glitchy",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:glitch:noun",
+    "unresolved_synonyms": [
+      "bug",
+      "snag"
+    ],
+    "synonym_ids": [
+      "en:malfunction:verb"
     ]
   },
   {
@@ -1451,18 +1541,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "backups",
     "transcription": "/ˈbæk.ʌp/",
     "emoji": "💾",
     "countability": "countable",
-    "synonyms": [
-      "copy",
-      "archival copy",
-      "contingency"
-    ],
     "no_antonym": true,
-    "sub_theme": "it-specialists"
+    "sub_theme": "it-specialists",
+    "pos": "noun",
+    "sense_group": "en:backup:noun",
+    "unresolved_synonyms": [
+      "archival copy"
+    ],
+    "synonym_ids": [
+      "en:copy:noun",
+      "en:contingency:noun"
+    ]
   },
   {
     "id": "en:sync:verb",
@@ -1486,16 +1580,9 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sɪŋk/",
     "emoji": "🔄",
-    "synonyms": [
-      "synchronization",
-      "harmonization"
-    ],
-    "antonyms": [
-      "desync"
-    ],
     "sub_theme": "it-specialists",
     "derivatives": [
       {
@@ -1506,6 +1593,15 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:sync:verb",
+    "unresolved_synonyms": [
+      "synchronization",
+      "harmonization"
+    ],
+    "unresolved_antonyms": [
+      "desync"
     ]
   },
   {
@@ -1530,7 +1626,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "streaming services",
     "transcription": "/ˈstriː.mɪŋ ˌsɜː.vɪs/",
     "transcription_variants": {
@@ -1538,13 +1634,14 @@
     },
     "emoji": "🎬",
     "countability": "countable",
-    "synonyms": [
-      "online media platform"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:streaming-service:noun",
+    "unresolved_synonyms": [
+      "online media platform"
+    ]
   },
   {
     "id": "en:trending:noun",
@@ -1568,20 +1665,26 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈtren.dɪŋ/",
     "emoji": "🔥",
     "countability": "uncountable",
-    "synonyms": [
-      "popular",
-      "viral",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:trending:noun",
+    "unresolved_synonyms": [
       "in vogue"
     ],
-    "antonyms": [
-      "unpopular",
+    "unresolved_antonyms": [
       "out of style"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:popular:adjective",
+      "en:viral:adjective"
+    ],
+    "antonym_ids": [
+      "en:unpopular:adjective"
+    ]
   },
   {
     "id": "en:feed:noun",
@@ -1605,18 +1708,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "feeds",
     "transcription": "/fiːd/",
     "emoji": "📱",
     "countability": "countable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:feed:noun",
+    "unresolved_synonyms": [
       "timeline",
-      "stream",
       "newsfeed"
     ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:stream:noun"
+    ]
   },
   {
     "id": "en:digital-detox:noun",
@@ -1640,21 +1747,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌdɪdʒ.ɪ.təl ˈdiː.tɒks/",
     "transcription_variants": {
       "us": "/ˌdɪdʒ.ə.t̬əl ˈdiː.tɑːks/"
     },
     "emoji": "📵",
     "countability": "uncountable",
-    "synonyms": [
-      "tech break",
-      "screen detox"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:digital-detox:noun",
+    "unresolved_synonyms": [
+      "tech break",
+      "screen detox"
+    ]
   },
   {
     "id": "en:screen-time:noun",
@@ -1678,17 +1786,18 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈskriːn taɪm/",
     "emoji": "📱",
     "countability": "uncountable",
-    "synonyms": [
-      "device usage time"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:screen-time:noun",
+    "unresolved_synonyms": [
+      "device usage time"
+    ]
   },
   {
     "id": "en:fake-news:noun",
@@ -1712,25 +1821,30 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˌfeɪk ˈnjuːz/",
     "transcription_variants": {
       "us": "/ˌfeɪk ˈnuːz/"
     },
     "emoji": "📰",
-    "synonyms": [
-      "disinformation",
-      "misinformation",
-      "hoax"
-    ],
-    "antonyms": [
-      "verified news",
-      "truth"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:fake-news:noun",
+    "unresolved_synonyms": [
+      "hoax"
+    ],
+    "unresolved_antonyms": [
+      "verified news"
+    ],
+    "synonym_ids": [
+      "en:disinformation:noun",
+      "en:misinformation:noun"
+    ],
+    "antonym_ids": [
+      "en:truth:noun"
+    ]
   },
   {
     "id": "en:antivirus:noun",
@@ -1750,7 +1864,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌæn.tiˈvaɪə.rəs/",
     "transcription_variants": {
       "us": "/ˌæn.tiˈvaɪ.rəs/"
@@ -1758,10 +1872,6 @@
     "emoji": "🛡️",
     "countability": "countable",
     "plural_form": "antiviruses",
-    "synonyms": [
-      "anti-malware",
-      "security software"
-    ],
     "no_antonym": true,
     "sub_theme": "devices_hardware",
     "derivatives": [
@@ -1769,6 +1879,12 @@
         "term": "virus",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:antivirus:noun",
+    "unresolved_synonyms": [
+      "anti-malware",
+      "security software"
     ]
   },
   {
@@ -1789,7 +1905,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfæk.tər.i ˌriː.set/",
     "transcription_variants": {
       "us": "/ˈfæk.tɚ.i ˌriː.set/"
@@ -1797,14 +1913,15 @@
     "emoji": "📱",
     "countability": "countable",
     "plural_form": "factory resets",
-    "synonyms": [
-      "master reset",
-      "system restore"
-    ],
     "no_antonym": true,
     "sub_theme": "devices_hardware",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:factory-reset:noun",
+    "unresolved_synonyms": [
+      "master reset",
+      "system restore"
+    ]
   },
   {
     "id": "en:online-privacy:noun",
@@ -1824,23 +1941,26 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌɒn.laɪn ˈprɪv.ə.si/",
     "transcription_variants": {
       "us": "/ˌɑːn.laɪn ˈpraɪ.və.si/"
     },
     "emoji": "🔒",
     "countability": "uncountable",
-    "synonyms": [
-      "digital privacy",
-      "internet security"
-    ],
-    "antonyms": [
-      "digital exposure"
-    ],
     "sub_theme": "cybersecurity",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:online-privacy:noun",
+    "unresolved_synonyms": [
+      "internet security"
+    ],
+    "unresolved_antonyms": [
+      "digital exposure"
+    ],
+    "synonym_ids": [
+      "en:digital-privacy:noun"
+    ]
   },
   {
     "id": "en:personal-data:noun",
@@ -1860,21 +1980,22 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɜː.sən.əl ˈdeɪ.tə/",
     "transcription_variants": {
       "us": "/ˈpɝː.sən.əl ˈdeɪ.t̬ə/"
     },
     "emoji": "🪪",
     "countability": "uncountable",
-    "synonyms": [
-      "private information",
-      "personal details"
-    ],
     "no_antonym": true,
     "sub_theme": "cybersecurity",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:personal-data:noun",
+    "unresolved_synonyms": [
+      "private information",
+      "personal details"
+    ]
   },
   {
     "id": "en:social-media-platform:noun",
@@ -1894,7 +2015,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsəʊ.ʃəl ˈmiː.di.ə ˈplæt.fɔːm/",
     "transcription_variants": {
       "us": "/ˈsoʊ.ʃəl ˈmiː.di.ə ˈplæt.fɔːrm/"
@@ -1902,14 +2023,15 @@
     "emoji": "📱",
     "countability": "countable",
     "plural_form": "social media platforms",
-    "synonyms": [
-      "online network",
-      "social site"
-    ],
     "no_antonym": true,
     "sub_theme": "communication_tech",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:social-media-platform:noun",
+    "unresolved_synonyms": [
+      "online network",
+      "social site"
+    ]
   },
   {
     "id": "en:social-network:noun",
@@ -1929,7 +2051,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsəʊ.ʃəl ˈnet.wɜːk/",
     "transcription_variants": {
       "us": "/ˈsoʊ.ʃəl ˈnet.wɝːk/"
@@ -1937,14 +2059,17 @@
     "emoji": "👥",
     "countability": "countable",
     "plural_form": "social networks",
-    "synonyms": [
-      "social circle",
-      "friendship network"
-    ],
     "no_antonym": true,
     "sub_theme": "communication_tech",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:social-network:noun",
+    "unresolved_synonyms": [
+      "friendship network"
+    ],
+    "synonym_ids": [
+      "en:social-circle:noun"
+    ]
   },
   {
     "id": "en:spreadsheet:noun",
@@ -1964,17 +2089,21 @@
       }
     },
     "theme": "technology",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈspred.ʃiːt/",
     "emoji": "📊",
     "countability": "countable",
     "plural_form": "spreadsheets",
-    "synonyms": [
-      "worksheet",
+    "no_antonym": true,
+    "sub_theme": "it-specialists",
+    "pos": "noun",
+    "sense_group": "en:spreadsheet:noun",
+    "unresolved_synonyms": [
       "data table"
     ],
-    "no_antonym": true,
-    "sub_theme": "it-specialists"
+    "synonym_ids": [
+      "en:worksheet:noun"
+    ]
   },
   {
     "id": "en:technical-support:noun",
@@ -1994,21 +2123,22 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈtek.nɪ.kəl səˈpɔːt/",
     "transcription_variants": {
       "us": "/ˈtek.nɪ.kəl səˈpɔːrt/"
     },
     "emoji": "💻",
     "countability": "uncountable",
-    "synonyms": [
-      "tech support",
-      "IT helpdesk"
-    ],
     "no_antonym": true,
     "sub_theme": "communication_tech",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:technical-support:noun",
+    "unresolved_synonyms": [
+      "tech support",
+      "IT helpdesk"
+    ]
   },
   {
     "id": "en:affiliate-link:noun",
@@ -2018,7 +2148,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "technology",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2033,10 +2163,6 @@
     "emoji": "🔗",
     "countability": "countable",
     "plural_form": "affiliate links",
-    "synonyms": [
-      "referral link",
-      "tracking URL"
-    ],
     "no_antonym": true,
     "tags": [
       "technology",
@@ -2044,7 +2170,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:affiliate-link:noun",
+    "unresolved_synonyms": [
+      "referral link",
+      "tracking URL"
+    ]
   },
   {
     "id": "en:vpn:noun",
@@ -2054,7 +2185,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "technology",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2069,16 +2200,20 @@
     "emoji": "🔒",
     "countability": "countable",
     "plural_form": "vpns",
-    "synonyms": [
-      "virtual private network",
-      "encrypted connection"
-    ],
     "no_antonym": true,
     "tags": [
       "technology",
       "travel"
     ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:vpn:noun",
+    "unresolved_synonyms": [
+      "encrypted connection"
+    ],
+    "synonym_ids": [
+      "en:virtual-private-network:noun"
+    ]
   },
   {
     "id": "en:cloud-backup:noun",
@@ -2088,7 +2223,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2103,10 +2238,6 @@
     "emoji": "☁️",
     "countability": "countable",
     "plural_form": "cloud backups",
-    "synonyms": [
-      "online backup",
-      "remote storage"
-    ],
     "no_antonym": true,
     "tags": [
       "technology",
@@ -2114,7 +2245,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cloud-backup:noun",
+    "unresolved_synonyms": [
+      "online backup",
+      "remote storage"
+    ]
   },
   {
     "id": "en:contactless-entry:noun",
@@ -2124,7 +2260,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2138,10 +2274,6 @@
     "transcription": "/ˈkɒn.tækt.ləs ˈen.tri/",
     "emoji": "📲",
     "countability": "uncountable",
-    "synonyms": [
-      "keyless access",
-      "digital gate entry"
-    ],
     "no_antonym": true,
     "tags": [
       "technology",
@@ -2149,7 +2281,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:contactless-entry:noun",
+    "unresolved_synonyms": [
+      "keyless access",
+      "digital gate entry"
+    ]
   },
   {
     "id": "en:dashcam:noun",
@@ -2159,7 +2296,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "technology",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2174,16 +2311,18 @@
     "emoji": "📹",
     "countability": "countable",
     "plural_form": "dashcams",
-    "synonyms": [
-      "dashboard camera",
-      "car camera"
-    ],
     "no_antonym": true,
     "tags": [
       "technology",
       "travel"
     ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:dashcam:noun",
+    "unresolved_synonyms": [
+      "dashboard camera",
+      "car camera"
+    ]
   },
   {
     "id": "en:digital-wallet:noun",
@@ -2193,7 +2332,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2208,10 +2347,6 @@
     "emoji": "📲",
     "countability": "countable",
     "plural_form": "digital wallets",
-    "synonyms": [
-      "e-wallet",
-      "electronic wallet"
-    ],
     "no_antonym": true,
     "tags": [
       "technology",
@@ -2219,7 +2354,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:digital-wallet:noun",
+    "unresolved_synonyms": [
+      "e-wallet",
+      "electronic wallet"
+    ]
   },
   {
     "id": "en:public-wi-fi-risk:noun",
@@ -2229,7 +2369,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2244,10 +2384,6 @@
     "emoji": "📶",
     "countability": "countable",
     "plural_form": "public wi-fi risks",
-    "synonyms": [
-      "open network risk",
-      "wireless security hazard"
-    ],
     "no_antonym": true,
     "tags": [
       "technology",
@@ -2255,7 +2391,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:public-wi-fi-risk:noun",
+    "unresolved_synonyms": [
+      "open network risk",
+      "wireless security hazard"
+    ]
   },
   {
     "id": "en:roaming:noun",
@@ -2275,14 +2416,10 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈrəʊ.mɪŋ/",
     "emoji": "📶",
     "no_antonym": true,
-    "synonyms": [
-      "data roaming",
-      "network roaming"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "derivatives": [
@@ -2290,6 +2427,12 @@
         "term": "roam",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:roaming:noun",
+    "unresolved_synonyms": [
+      "data roaming",
+      "network roaming"
     ]
   },
   {
@@ -2310,14 +2453,10 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈvəʊl.tɪdʒ/",
     "emoji": "⚡",
     "no_antonym": true,
-    "synonyms": [
-      "electric potential",
-      "electrical voltage"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "derivatives": [
@@ -2329,6 +2468,12 @@
         "term": "voltaic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:voltage:noun",
+    "unresolved_synonyms": [
+      "electric potential",
+      "electrical voltage"
     ]
   },
   {
@@ -2350,12 +2495,14 @@
     },
     "theme": "technology",
     "sub_theme": "devices_hardware",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ækˌsɛl.əˈrɑ.mə.tɚ/",
     "emoji": "📈",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "accelerometers"
+    "plural_form": "accelerometers",
+    "pos": "noun",
+    "sense_group": "en:accelerometer:noun"
   },
   {
     "id": "en:digital-distraction:noun",
@@ -2376,13 +2523,14 @@
     },
     "theme": "technology",
     "sub_theme": "artificial_intelligence",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɪdʒɪtəl dɪsˈtræk.ʃən/",
     "emoji": "📱",
     "no_antonym": true,
     "countability": "uncountable",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:digital-distraction:noun"
   },
   {
     "id": "en:node:noun",
@@ -2403,7 +2551,7 @@
     },
     "theme": "technology",
     "sub_theme": "artificial_intelligence",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/nəʊd/",
     "transcription_variants": {
       "us": "/noʊd/"
@@ -2411,7 +2559,9 @@
     "emoji": "🕸️",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "nodes"
+    "plural_form": "nodes",
+    "pos": "noun",
+    "sense_group": "en:node:noun"
   },
   {
     "id": "en:program-software:noun",
@@ -2437,17 +2587,18 @@
     "sub_theme": "general",
     "transcription": "/ˈprəʊ.ɡræm/",
     "emoji": "💻",
-    "synonyms": [
-      "software",
-      "application"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "programs",
-    "sense_group": "en:program",
-    "sense_index": 2
+    "sense_group": "en:program:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:software:noun",
+      "en:application:noun"
+    ]
   },
   {
     "word": "front end",
@@ -2470,16 +2621,17 @@
         ]
       }
     },
-    "synonyms": [
-      "client side",
-      "user interface"
-    ],
     "no_antonym": true,
     "id": "en:front-end:noun",
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:front-end:noun",
+    "unresolved_synonyms": [
+      "client side",
+      "user interface"
+    ]
   },
   {
     "word": "back end",
@@ -2502,16 +2654,17 @@
         ]
       }
     },
-    "synonyms": [
-      "server side",
-      "data layer"
-    ],
     "no_antonym": true,
     "id": "en:back-end:noun",
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:back-end:noun",
+    "unresolved_synonyms": [
+      "server side",
+      "data layer"
+    ]
   },
   {
     "word": "source code",
@@ -2536,16 +2689,17 @@
         ]
       }
     },
-    "synonyms": [
-      "codebase",
-      "program text"
-    ],
     "no_antonym": true,
     "id": "en:source-code:noun",
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:source-code:noun",
+    "unresolved_synonyms": [
+      "codebase",
+      "program text"
+    ]
   },
   {
     "id": "en:host:verb",
@@ -2566,17 +2720,12 @@
     },
     "sub_theme": "it-specialists",
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/həʊst/",
     "transcription_variants": {
       "us": "/hoʊst/"
     },
     "emoji": "🖥️",
-    "synonyms": [
-      "house",
-      "store",
-      "run"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -2587,6 +2736,13 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:host:verb",
+    "synonym_ids": [
+      "en:house:verb",
+      "en:store-keep:verb",
+      "en:run:verb"
     ]
   },
   {
@@ -2620,18 +2776,20 @@
     },
     "sub_theme": "it-specialists",
     "theme": "technology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈliːs/",
     "emoji": "🚀",
-    "synonyms": [
-      "deploy",
-      "launch",
-      "publish"
-    ],
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:release:verb",
+    "synonym_ids": [
+      "en:deploy:verb",
+      "en:launch:verb",
+      "en:publish:verb"
     ]
   },
   {
@@ -2653,17 +2811,12 @@
     },
     "sub_theme": "it-specialists",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈprəʊ.ses/",
     "transcription_variants": {
       "us": "/ˈprɑː.ses/"
     },
     "emoji": "⚙️",
-    "synonyms": [
-      "compute",
-      "handle",
-      "execute"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -2682,6 +2835,13 @@
     "collocations": [
       "process data",
       "process information"
+    ],
+    "pos": "verb",
+    "sense_group": "en:process:verb",
+    "synonym_ids": [
+      "en:compute:verb",
+      "en:handle:verb",
+      "en:execute:verb"
     ]
   },
   {
@@ -2702,19 +2862,11 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.kənˈviː.ni.əns/",
     "emoji": "😣",
     "countability": "countable",
     "plural_form": "inconveniences",
-    "synonyms": [
-      "hassle",
-      "disruption",
-      "bother"
-    ],
-    "antonyms": [
-      "convenience"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -2726,6 +2878,18 @@
         "term": "inconveniently",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:inconvenience:noun",
+    "unresolved_synonyms": [
+      "hassle"
+    ],
+    "synonym_ids": [
+      "en:disruption:noun",
+      "en:bother:noun"
+    ],
+    "antonym_ids": [
+      "en:convenience:noun"
     ]
   },
   {
@@ -2749,13 +2913,9 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈtræk.ɪŋ/",
     "emoji": "📍",
-    "synonyms": [
-      "monitoring",
-      "tracing"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "general",
@@ -2764,6 +2924,12 @@
         "term": "track",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:tracking:noun",
+    "unresolved_synonyms": [
+      "monitoring",
+      "tracing"
     ]
   },
   {
@@ -2785,12 +2951,13 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈɔːtəmeɪtɪd/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:automated:adjective"
   },
   {
     "id": "en:technological:adjective",
@@ -2811,7 +2978,7 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌteknəˈlɒdʒɪkəl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2823,7 +2990,8 @@
       "technological development",
       "technological innovation",
       "technological progress"
-    ]
+    ],
+    "sense_group": "en:technological:adjective"
   },
   {
     "id": "en:dial:verb",
@@ -2844,7 +3012,7 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdaɪ.əl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2856,7 +3024,8 @@
     ],
     "related_forms": [
       "to dial"
-    ]
+    ],
+    "sense_group": "en:dial:verb"
   },
   {
     "id": "en:disable:verb",
@@ -2877,7 +3046,7 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dɪzˈeɪbəl/<ref:{{R:Jespersen:1909-1949",
     "no_emoji": true,
     "no_antonym": true,
@@ -2889,7 +3058,8 @@
     ],
     "related_forms": [
       "to disable"
-    ]
+    ],
+    "sense_group": "en:disable:verb"
   },
   {
     "id": "en:format:verb",
@@ -2910,7 +3080,7 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɔːɹ.mæt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2925,7 +3095,8 @@
     ],
     "collocations": [
       "standard format"
-    ]
+    ],
+    "sense_group": "en:format:verb"
   },
   {
     "id": "en:illuminate:verb",
@@ -2946,7 +3117,7 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈl(j)umɪneɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2958,7 +3129,8 @@
     ],
     "related_forms": [
       "to illuminate"
-    ]
+    ],
+    "sense_group": "en:illuminate:verb"
   },
   {
     "id": "en:access:verb",
@@ -2979,7 +3151,7 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈæksɛs/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2994,7 +3166,8 @@
     ],
     "collocations": [
       "access to"
-    ]
+    ],
+    "sense_group": "en:access:verb"
   },
   {
     "id": "en:key:verb",
@@ -3015,7 +3188,7 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ki/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3027,7 +3200,8 @@
     ],
     "related_forms": [
       "to key"
-    ]
+    ],
+    "sense_group": "en:key:verb"
   },
   {
     "id": "en:program:verb",
@@ -3048,7 +3222,7 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɹəʊ̯ˌɡɹæm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3060,7 +3234,8 @@
     ],
     "related_forms": [
       "to program"
-    ]
+    ],
+    "sense_group": "en:program:verb"
   },
   {
     "id": "en:programme:verb",
@@ -3082,7 +3257,7 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɹoʊˌɡɹæm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3094,7 +3269,8 @@
     ],
     "related_forms": [
       "to programme"
-    ]
+    ],
+    "sense_group": "en:programme:verb"
   },
   {
     "id": "en:service:verb",
@@ -3115,7 +3291,7 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɜː.vɪs/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3127,7 +3303,8 @@
     ],
     "related_forms": [
       "to service"
-    ]
+    ],
+    "sense_group": "en:service:verb"
   },
   {
     "id": "en:stream:verb",
@@ -3148,7 +3325,7 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈstɾiːm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3160,7 +3337,8 @@
     ],
     "related_forms": [
       "to stream"
-    ]
+    ],
+    "sense_group": "en:stream:verb"
   },
   {
     "id": "en:scroll:verb",
@@ -3181,7 +3359,7 @@
     },
     "theme": "technology",
     "sub_theme": "communication_tech",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/skrəʊl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3190,7 +3368,8 @@
     "transitivity": "ambitransitive",
     "valency": [
       "through sth"
-    ]
+    ],
+    "sense_group": "en:scroll:verb"
   },
   {
     "id": "en:swipe:verb",
@@ -3211,13 +3390,14 @@
     },
     "theme": "technology",
     "sub_theme": "devices_hardware",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/swaɪp/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "sense_group": "en:swipe:verb"
   },
   {
     "id": "en:unsubscribe:verb",
@@ -3238,18 +3418,18 @@
     },
     "theme": "internet",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌʌn.səbˈskraɪb/",
     "no_emoji": true,
-    "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive",
     "valency": [
       "from sth"
     ],
-    "antonyms": [
-      "subscribe"
+    "sense_group": "en:unsubscribe:verb",
+    "antonym_ids": [
+      "en:subscribe:verb"
     ]
   },
   {
@@ -3260,7 +3440,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌlaʊdˈspiː.kə/",
     "emoji": "🔊",
     "no_antonym": true,
@@ -3278,7 +3458,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:loudspeaker:noun"
   },
   {
     "id": "en:webcam:noun",
@@ -3288,7 +3470,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈweb.kæm/",
     "emoji": "📷",
     "no_antonym": true,
@@ -3306,7 +3488,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:webcam:noun"
   },
   {
     "id": "en:avatar:noun",
@@ -3316,7 +3500,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈæv.ə.tɑː/",
     "emoji": "👤",
     "no_antonym": true,
@@ -3334,7 +3518,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:avatar:noun"
   },
   {
     "id": "en:emoji:noun",
@@ -3344,7 +3530,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈməʊ.dʒi/",
     "emoji": "😀",
     "no_antonym": true,
@@ -3362,7 +3548,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:emoji:noun"
   },
   {
     "id": "en:drone:noun",
@@ -3372,7 +3560,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/drəʊn/",
     "emoji": "🚁",
     "no_antonym": true,
@@ -3390,7 +3578,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:drone:noun"
   },
   {
     "id": "en:dashboard:noun",
@@ -3400,7 +3590,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdæʃ.bɔːd/",
     "emoji": "📊",
     "no_antonym": true,
@@ -3418,7 +3608,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:dashboard:noun"
   },
   {
     "id": "en:qr-code:noun",
@@ -3428,7 +3620,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌkjuːˈɑː ˌkəʊd/",
     "emoji": "🔳",
     "no_antonym": true,
@@ -3446,7 +3638,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:qr-code:noun"
   },
   {
     "id": "en:smartwatch:noun",
@@ -3456,7 +3650,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsmɑːt.wɒtʃ/",
     "emoji": "⌚",
     "no_antonym": true,
@@ -3474,7 +3668,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:smartwatch:noun"
   },
   {
     "id": "en:server:noun",
@@ -3484,7 +3680,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɜː.və/",
     "emoji": "🖥️",
     "no_antonym": true,
@@ -3502,7 +3698,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:server:noun"
   },
   {
     "id": "en:bot:noun",
@@ -3512,7 +3710,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/bɒt/",
     "emoji": "🤖",
     "no_antonym": true,
@@ -3530,7 +3728,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:bot:noun"
   },
   {
     "id": "en:gif:noun",
@@ -3540,7 +3740,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡɪf/",
     "emoji": "🖼️",
     "no_antonym": true,
@@ -3558,7 +3758,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:gif:noun"
   },
   {
     "id": "en:cd-rom:noun",
@@ -3568,7 +3770,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌsiː.diːˈrɒm/",
     "emoji": "💿",
     "no_antonym": true,
@@ -3586,7 +3788,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:cd-rom:noun"
   },
   {
     "id": "en:graphics:noun",
@@ -3596,7 +3800,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡræf.ɪks/",
     "emoji": "🖼️",
     "no_antonym": true,
@@ -3613,7 +3817,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:graphics:noun"
   },
   {
     "id": "en:message-board:noun",
@@ -3623,7 +3829,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmes.ɪdʒ ˌbɔːd/",
     "emoji": "💬",
     "no_antonym": true,
@@ -3641,7 +3847,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:message-board:noun"
   },
   {
     "id": "en:modem:noun",
@@ -3651,7 +3859,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈməʊ.dem/",
     "emoji": "📶",
     "no_antonym": true,
@@ -3669,7 +3877,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:modem:noun"
   },
   {
     "id": "en:social-networking:noun",
@@ -3679,7 +3889,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌsəʊ.ʃəl ˈnet.wɜː.kɪŋ/",
     "emoji": "👥",
     "no_antonym": true,
@@ -3695,7 +3905,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:social-networking:noun"
   },
   {
     "id": "en:telecommunications:noun",
@@ -3705,7 +3917,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌtel.ɪ.kəˌmjuː.nɪˈkeɪ.ʃənz/",
     "emoji": "📡",
     "no_antonym": true,
@@ -3721,7 +3933,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:telecommunications:noun"
   },
   {
     "id": "en:dial:noun",
@@ -3731,7 +3945,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdaɪ.əl/",
     "emoji": "🎛️",
     "no_antonym": true,
@@ -3749,7 +3963,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:dial:noun"
   },
   {
     "id": "en:fax:noun",
@@ -3759,7 +3975,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fæks/",
     "emoji": "📠",
     "no_antonym": true,
@@ -3777,7 +3993,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:fax:noun"
   },
   {
     "id": "en:plug:noun",
@@ -3787,7 +4005,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/plʌɡ/",
     "emoji": "🔌",
     "no_antonym": true,
@@ -3805,7 +4023,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:plug:noun"
   },
   {
     "id": "en:pump:noun",
@@ -3815,7 +4035,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pʌmp/",
     "emoji": "⛽",
     "no_antonym": true,
@@ -3833,7 +4053,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:pump:noun"
   },
   {
     "id": "en:switch:noun",
@@ -3843,7 +4065,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "technology",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/swɪtʃ/",
     "emoji": "🔌",
     "no_antonym": true,
@@ -3861,6 +4083,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:switch:noun"
   }
 ]

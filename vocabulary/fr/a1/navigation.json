@@ -18,14 +18,16 @@
       }
     },
     "theme": "Navigation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏙️",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
     "plural_form": "places",
-    "sub_theme": "Points cardinaux"
+    "sub_theme": "Points cardinaux",
+    "pos": "noun",
+    "sense_group": "fr:place:noun"
   },
   {
     "id": "fr:a-cote-de:preposition",
@@ -39,7 +41,7 @@
     "transcription": "/a ko.te də/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -51,7 +53,8 @@
       }
     },
     "pos": "preposition",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:à-côté-de:preposition"
   },
   {
     "id": "fr:tournez-a-droite:phrase",
@@ -72,14 +75,15 @@
     },
     "theme": "Navigation",
     "sub_theme": "Demander et donner des directions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/tuʁ.ne a dʁwat/",
-    "antonyms": [
-      "tournez à gauche"
-    ],
     "emoji": "➡️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:tournez-à-droite:verb",
+    "antonym_ids": [
+      "fr:tournez-a-gauche:phrase"
+    ]
   },
   {
     "id": "fr:tournez-a-gauche:phrase",
@@ -100,14 +104,15 @@
     },
     "theme": "Navigation",
     "sub_theme": "Demander et donner des directions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/tuʁ.ne a ɡoʃ/",
-    "antonyms": [
-      "tournez à droite"
-    ],
     "emoji": "⬅️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:tournez-à-gauche:verb",
+    "antonym_ids": [
+      "fr:tournez-a-droite:phrase"
+    ]
   },
   {
     "id": "fr:allez-tout-droit:phrase",
@@ -128,12 +133,13 @@
     },
     "theme": "Navigation",
     "sub_theme": "Demander et donner des directions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a.le tu dʁwa/",
     "no_antonym": true,
     "emoji": "⬆️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:allez-tout-droit:verb"
   },
   {
     "id": "fr:au-coin-de-la-rue:phrase",
@@ -154,12 +160,13 @@
     },
     "theme": "Navigation",
     "sub_theme": "Demander et donner des directions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/o kwɛ̃ də la ʁy/",
     "no_antonym": true,
     "emoji": "📍",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:au-coin-de-la-rue:adverb"
   },
   {
     "id": "fr:rue-principale:noun",
@@ -180,7 +187,7 @@
     },
     "theme": "Navigation",
     "sub_theme": "Demander et donner des directions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ʁy pʁɛ̃.si.pal/",
     "no_antonym": true,
     "emoji": "🛣️",
@@ -189,7 +196,8 @@
     "countability": "countable",
     "plural_form": "rues principales",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:rue-principale:noun"
   },
   {
     "id": "fr:arret-de-bus:noun",
@@ -210,7 +218,7 @@
     },
     "theme": "Navigation",
     "sub_theme": "Demander et donner des directions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a.ʁɛ də bys/",
     "no_antonym": true,
     "emoji": "🚏",
@@ -219,7 +227,8 @@
     "countability": "countable",
     "plural_form": "arrêts de bus",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:arrêt-de-bus:noun"
   },
   {
     "id": "fr:passage-pieton:noun",
@@ -240,7 +249,7 @@
     },
     "theme": "Navigation",
     "sub_theme": "Demander et donner des directions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/pa.saʒ pje.tɔ̃/",
     "no_antonym": true,
     "emoji": "🚶",
@@ -249,7 +258,8 @@
     "countability": "countable",
     "plural_form": "passages piétons",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:passage-piéton:noun"
   },
   {
     "id": "fr:place-centrale:noun",
@@ -270,7 +280,7 @@
     },
     "theme": "Navigation",
     "sub_theme": "Demander et donner des directions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/plas sɑ̃.tʁal/",
     "no_antonym": true,
     "emoji": "🏛️",
@@ -279,7 +289,8 @@
     "countability": "countable",
     "plural_form": "places centrales",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:place-centrale:noun"
   },
   {
     "id": "fr:carrefour-routier:noun",
@@ -300,7 +311,7 @@
     },
     "theme": "Navigation",
     "sub_theme": "Demander et donner des directions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/kaʁ.fuʁ ʁu.tje/",
     "no_antonym": true,
     "emoji": "✖️",
@@ -309,7 +320,8 @@
     "countability": "countable",
     "plural_form": "carrefours routiers",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:carrefour-routier:noun"
   },
   {
     "id": "fr:feu-trico:noun",
@@ -330,7 +342,7 @@
     },
     "theme": "Navigation",
     "sub_theme": "Demander et donner des directions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/fø tʁi.kɔ.lɔʁ/",
     "no_antonym": true,
     "emoji": "🚦",
@@ -339,7 +351,8 @@
     "countability": "countable",
     "plural_form": "feux tricolores",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:feu-tricolore:noun"
   },
   {
     "id": "fr:droite:noun",
@@ -363,11 +376,13 @@
     "sub_theme": "Demander et donner des directions",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "article": "la",
     "gender": "feminine",
     "countability": "uncountable",
-    "partitive": "de la"
+    "partitive": "de la",
+    "pos": "noun",
+    "sense_group": "fr:droite:noun"
   },
   {
     "id": "fr:est:noun",
@@ -396,14 +411,16 @@
       }
     },
     "theme": "Navigation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧭",
-    "antonyms": [
-      "ouest"
-    ],
     "countability": "uncountable",
     "article": "l'",
     "gender": "masculine",
-    "sub_theme": "Demander et donner des directions"
+    "sub_theme": "Demander et donner des directions",
+    "pos": "noun",
+    "sense_group": "fr:est:noun",
+    "antonym_ids": [
+      "fr:ouest:noun"
+    ]
   }
 ]

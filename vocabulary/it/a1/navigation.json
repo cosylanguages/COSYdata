@@ -10,9 +10,6 @@
     "transcription": "/ˈdjɛ.tro/",
     "emoji": "🔙",
     "updated": "2026-12-11",
-    "antonyms": [
-      "davanti"
-    ],
     "language": "it",
     "cefr_views": {
       "A1": {
@@ -25,7 +22,12 @@
           "La macchina è parcheggiata dietro la casa."
         ]
       }
-    }
+    },
+    "pos": "preposition",
+    "sense_group": "it:dietro:preposition",
+    "antonym_ids": [
+      "it:davanti:adverb"
+    ]
   },
   {
     "id": "it:davanti:adverb",
@@ -38,9 +40,6 @@
     "transcription": "/daˈvan.ti/",
     "emoji": "🔜",
     "updated": "2026-12-11",
-    "antonyms": [
-      "dietro"
-    ],
     "language": "it",
     "cefr_views": {
       "A1": {
@@ -53,7 +52,12 @@
           "Ci vediamo davanti al bar."
         ]
       }
-    }
+    },
+    "pos": "adverb",
+    "sense_group": "it:davanti:adverb",
+    "antonym_ids": [
+      "it:dietro:preposition"
+    ]
   },
   {
     "id": "it:accanto:adverb",
@@ -79,7 +83,9 @@
           "Siediti accanto a me."
         ]
       }
-    }
+    },
+    "pos": "adverb",
+    "sense_group": "it:accanto:adverb"
   },
   {
     "id": "it:girare-a-destra:phrase",
@@ -100,14 +106,15 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dʒiˈra.re a ˈdɛs.tra/",
-    "antonyms": [
-      "girare a sinistra"
-    ],
     "emoji": "➡️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:girare-a-destra:verb",
+    "antonym_ids": [
+      "it:girare-a-sinistra:phrase"
+    ]
   },
   {
     "id": "it:girare-a-sinistra:phrase",
@@ -128,14 +135,15 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dʒiˈra.re a siˈnis.tra/",
-    "antonyms": [
-      "girare a destra"
-    ],
     "emoji": "⬅️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:girare-a-sinistra:verb",
+    "antonym_ids": [
+      "it:girare-a-destra:phrase"
+    ]
   },
   {
     "id": "it:andare-dritto:phrase",
@@ -156,12 +164,13 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/anˈda.re ˈdrit.to/",
     "no_antonym": true,
     "emoji": "⬆️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:andare-dritto:verb"
   },
   {
     "id": "it:all-angolo:phrase",
@@ -182,13 +191,14 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/alˈlaŋ.ɡo.lo/",
     "no_antonym": true,
     "emoji": "📍",
     "pos": "adverb",
     "unit_type": "collocation",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:allangolo:adverb"
   },
   {
     "id": "it:strada-principale:noun",
@@ -209,7 +219,7 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈstra.da prin.tʃiˈpa.le/",
     "no_antonym": true,
     "emoji": "🛣️",
@@ -218,7 +228,8 @@
     "countability": "countable",
     "plural_form": "strade principali",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:strada-principale:noun"
   },
   {
     "id": "it:viale:noun",
@@ -239,14 +250,16 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈvja.le/",
     "no_antonym": true,
     "emoji": "🌳",
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "viali"
+    "plural_form": "viali",
+    "pos": "noun",
+    "sense_group": "it:viale:noun"
   },
   {
     "id": "it:piazza-centrale:noun",
@@ -267,7 +280,7 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈpjat.tsa tʃenˈtra.le/",
     "no_antonym": true,
     "emoji": "🏛️",
@@ -276,7 +289,8 @@
     "countability": "countable",
     "plural_form": "piazze centrali",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:piazza-centrale:noun"
   },
   {
     "id": "it:fermata:noun",
@@ -297,14 +311,16 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ferˈma.ta/",
     "no_antonym": true,
     "emoji": "🚏",
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "fermate"
+    "plural_form": "fermate",
+    "pos": "noun",
+    "sense_group": "it:fermata:noun"
   },
   {
     "id": "it:passaggio:noun",
@@ -325,14 +341,16 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/pasˈsad.dʒo/",
     "no_antonym": true,
     "emoji": "🚶",
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "passaggi"
+    "plural_form": "passaggi",
+    "pos": "noun",
+    "sense_group": "it:passaggio:noun"
   },
   {
     "id": "it:percorso:noun",
@@ -353,13 +371,15 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/perˈkor.so/",
     "no_antonym": true,
     "emoji": "🗺️",
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "percorsi"
+    "plural_form": "percorsi",
+    "pos": "noun",
+    "sense_group": "it:percorso:noun"
   }
 ]

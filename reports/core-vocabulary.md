@@ -8,16 +8,16 @@ The slot list holds 84 beginner meanings. A slot counts as covered when any acce
 
 | Language | Entries | Missing slots |
 | --- | ---: | --- |
-| `de` | 2927 | none |
-| `el` | 3449 | none |
-| `en` | 18378 | none |
-| `es` | 2498 | none |
-| `fr` | 7634 | none |
-| `it` | 4479 | none |
+| `de` | 2962 | none |
+| `el` | 3465 | none |
+| `en` | 18394 | none |
+| `es` | 2505 | none |
+| `fr` | 7660 | none |
+| `it` | 4495 | none |
 | `pt` | 2349 | none |
-| `ru` | 3660 | none |
-| `ka` | 2853 | none |
-| `hy` | 1415 | none |
+| `ru` | 3677 | none |
+| `ka` | 2856 | none |
+| `hy` | 1416 | none |
 
 ## Level at which each slot is first covered
 

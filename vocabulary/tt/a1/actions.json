@@ -20,12 +20,13 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:would-like:verb",
     "concept": "actions.daily_life.would_like",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "sentence",
     "unit_type": "sentence",
-    "transliteration": "telar idem"
+    "transliteration": "telar idem",
+    "sense_group": "tt:теләр-идем:sentence"
   },
   {
     "id": "tt:satyp-alu:verb",
@@ -47,7 +48,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -56,7 +57,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "satyp alu"
+    "transliteration": "satyp alu",
+    "sense_group": "tt:сатып-алу:verb"
   },
   {
     "id": "tt:bulu:verb",
@@ -78,14 +80,17 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "copular",
     "valency": [
       "sb"
     ],
     "governs_case": "nominative",
-    "transliteration": "bulu"
+    "transliteration": "bulu",
+    "pos": "verb",
+    "sense_group": "tt:булу:verb",
+    "sense_index": 1
   },
   {
     "id": "tt:iya-bulu:verb",
@@ -107,7 +112,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -116,7 +121,8 @@
       "to sth"
     ],
     "governs_case": "dative",
-    "transliteration": "iya bulu"
+    "transliteration": "iya bulu",
+    "sense_group": "tt:ия-булу:verb"
   },
   {
     "id": "tt:toyu:verb",
@@ -138,14 +144,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "ambitransitive",
     "valency": [
       "sb",
       "adj"
     ],
-    "transliteration": "toyu"
+    "transliteration": "toyu",
+    "pos": "verb",
+    "sense_group": "tt:тою:verb"
   },
   {
     "id": "tt:biru:verb",
@@ -167,10 +175,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "алу"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
@@ -179,7 +184,12 @@
       "accusative",
       "dative"
     ],
-    "transliteration": "biru"
+    "transliteration": "biru",
+    "pos": "verb",
+    "sense_group": "tt:бирү:verb",
+    "antonym_ids": [
+      "tt:alu:verb"
+    ]
   },
   {
     "id": "tt:alu:verb",
@@ -201,16 +211,18 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "бирү"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "alu"
+    "transliteration": "alu",
+    "pos": "verb",
+    "sense_group": "tt:алу:verb",
+    "antonym_ids": [
+      "tt:biru:verb"
+    ]
   },
   {
     "id": "tt:salu:verb",
@@ -232,14 +244,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "salu"
+    "transliteration": "salu",
+    "pos": "verb",
+    "sense_group": "tt:салу:verb"
   },
   {
     "id": "tt:eshlau:verb",
@@ -261,10 +275,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "eshlau"
+    "transliteration": "eshlau",
+    "pos": "verb",
+    "sense_group": "tt:эшләү:verb"
   },
   {
     "id": "tt:kullanu:verb",
@@ -286,14 +302,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "kullanu"
+    "transliteration": "kullanu",
+    "pos": "verb",
+    "sense_group": "tt:куллану:verb"
   },
   {
     "id": "tt:achu:verb",
@@ -323,16 +341,18 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "ябу"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "achu"
+    "transliteration": "achu",
+    "pos": "verb",
+    "sense_group": "tt:ачу:verb",
+    "antonym_ids": [
+      "tt:yabu:verb"
+    ]
   },
   {
     "id": "tt:yabu:verb",
@@ -354,16 +374,18 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "ачу"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "yabu"
+    "transliteration": "yabu",
+    "pos": "verb",
+    "sense_group": "tt:ябу:verb",
+    "antonym_ids": [
+      "tt:achu:verb"
+    ]
   },
   {
     "id": "tt:bashlau:verb",
@@ -385,12 +407,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "тәмамлау"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "ambitransitive",
-    "transliteration": "bashlau"
+    "transliteration": "bashlau",
+    "pos": "verb",
+    "sense_group": "tt:башлау:verb",
+    "antonym_ids": [
+      "tt:tamamlau:verb"
+    ]
   },
   {
     "id": "tt:tamamlau:verb",
@@ -420,16 +444,18 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "башлау"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tamamlau"
+    "transliteration": "tamamlau",
+    "pos": "verb",
+    "sense_group": "tt:тәмамлау:verb",
+    "antonym_ids": [
+      "tt:bashlau:verb"
+    ]
   },
   {
     "id": "tt:yardam-itu:verb",
@@ -451,7 +477,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -460,7 +486,8 @@
       "to sb"
     ],
     "governs_case": "dative",
-    "transliteration": "yardam itu"
+    "transliteration": "yardam itu",
+    "sense_group": "tt:ярдәм-итү:verb"
   },
   {
     "id": "tt:tyryshu:verb",
@@ -482,10 +509,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "tyryshu"
+    "transliteration": "tyryshu",
+    "pos": "verb",
+    "sense_group": "tt:тырышу:verb"
   },
   {
     "id": "tt:kursatu:verb",
@@ -507,7 +536,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "ditransitive",
     "valency": [
@@ -517,7 +546,9 @@
       "accusative",
       "dative"
     ],
-    "transliteration": "kursatu"
+    "transliteration": "kursatu",
+    "pos": "verb",
+    "sense_group": "tt:күрсәтү:verb"
   },
   {
     "id": "tt:tabu:verb",
@@ -539,14 +570,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tabu"
+    "transliteration": "tabu",
+    "pos": "verb",
+    "sense_group": "tt:табу:verb"
   },
   {
     "id": "tt:saklau:verb",
@@ -576,14 +609,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "saklau"
+    "transliteration": "saklau",
+    "pos": "verb",
+    "sense_group": "tt:саклау:verb"
   },
   {
     "id": "tt:yugaltu:verb",
@@ -605,16 +640,18 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "җиңү"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "yugaltu"
+    "transliteration": "yugaltu",
+    "pos": "verb",
+    "sense_group": "tt:югалту:verb",
+    "antonym_ids": [
+      "tt:zhingu:verb"
+    ]
   },
   {
     "id": "tt:kisu:verb",
@@ -636,14 +673,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "kisu"
+    "transliteration": "kisu",
+    "pos": "verb",
+    "sense_group": "tt:кисү:verb"
   },
   {
     "id": "tt:boru:verb",
@@ -665,10 +704,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "ambitransitive",
-    "transliteration": "boru"
+    "transliteration": "boru",
+    "pos": "verb",
+    "sense_group": "tt:бору:verb"
   },
   {
     "id": "tt:kiteru:verb",
@@ -690,14 +731,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "kiteru"
+    "transliteration": "kiteru",
+    "pos": "verb",
+    "sense_group": "tt:китерү:verb"
   },
   {
     "id": "tt:aitu:verb",
@@ -719,14 +762,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "aytu"
+    "transliteration": "aytu",
+    "pos": "verb",
+    "sense_group": "tt:әйтү:verb"
   },
   {
     "id": "tt:soilau:verb",
@@ -748,14 +793,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "prepositional",
     "valency": [
       "about sb/sth"
     ],
     "governs_case": "nominative",
-    "transliteration": "soylau"
+    "transliteration": "soylau",
+    "pos": "verb",
+    "sense_group": "tt:сөйләү:verb"
   },
   {
     "id": "tt:sorau:verb",
@@ -776,7 +823,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -784,7 +831,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "sorau"
+    "transliteration": "sorau",
+    "pos": "verb",
+    "sense_group": "tt:сорау:verb"
   },
   {
     "id": "tt:shaltyratu:verb",
@@ -806,14 +855,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "prepositional",
     "valency": [
       "to sb"
     ],
     "governs_case": "dative",
-    "transliteration": "shaltyratu"
+    "transliteration": "shaltyratu",
+    "pos": "verb",
+    "sense_group": "tt:шалтырату:verb"
   },
   {
     "id": "tt:yazyu:verb",
@@ -835,16 +886,18 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "уку"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "yazyu"
+    "transliteration": "yazyu",
+    "pos": "verb",
+    "sense_group": "tt:языу:verb",
+    "antonym_ids": [
+      "tt:uku:verb"
+    ]
   },
   {
     "id": "tt:uku:verb",
@@ -866,16 +919,18 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "языу"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "uku"
+    "transliteration": "uku",
+    "pos": "verb",
+    "sense_group": "tt:уку:verb",
+    "antonym_ids": [
+      "tt:yazyu:verb"
+    ]
   },
   {
     "id": "tt:tynglau:verb",
@@ -897,14 +952,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tynglau"
+    "transliteration": "tynglau",
+    "pos": "verb",
+    "sense_group": "tt:тыңлау:verb"
   },
   {
     "id": "tt:zhavap-biru:verb",
@@ -926,7 +983,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -935,7 +992,8 @@
       "to sth"
     ],
     "governs_case": "dative",
-    "transliteration": "zhavap biru"
+    "transliteration": "zhavap biru",
+    "sense_group": "tt:җавап-бирү:verb"
   },
   {
     "id": "tt:kabatlau:verb",
@@ -957,10 +1015,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "kabatlau"
+    "transliteration": "kabatlau",
+    "pos": "verb",
+    "sense_group": "tt:кабатлау:verb"
   },
   {
     "id": "tt:baru:verb",
@@ -982,10 +1042,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "baru"
+    "transliteration": "baru",
+    "pos": "verb",
+    "sense_group": "tt:бару:verb"
   },
   {
     "id": "tt:kilu:verb",
@@ -1007,12 +1069,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "бару"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "transliteration": "kilu"
+    "transliteration": "kilu",
+    "pos": "verb",
+    "sense_group": "tt:килү:verb",
+    "antonym_ids": [
+      "tt:baru:verb"
+    ]
   },
   {
     "id": "tt:zhayau-ioru:verb",
@@ -1034,12 +1098,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "zhayau yoru"
+    "transliteration": "zhayau yoru",
+    "sense_group": "tt:җәяү-йөрү:verb"
   },
   {
     "id": "tt:mashina-iortu:verb",
@@ -1061,7 +1126,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -1070,7 +1135,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "mashina yortu"
+    "transliteration": "mashina yortu",
+    "sense_group": "tt:машина-йөртү:verb"
   },
   {
     "id": "tt:ochu:verb",
@@ -1092,10 +1158,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "ochu"
+    "transliteration": "ochu",
+    "pos": "verb",
+    "sense_group": "tt:очу:verb"
   },
   {
     "id": "tt:kilep-zhitu:verb",
@@ -1117,12 +1185,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "kilep zhitu"
+    "transliteration": "kilep zhitu",
+    "sense_group": "tt:килеп-җитү:verb"
   },
   {
     "id": "tt:kitu:verb",
@@ -1144,10 +1213,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "kitu"
+    "transliteration": "kitu",
+    "pos": "verb",
+    "sense_group": "tt:китү:verb"
   },
   {
     "id": "tt:kuchu:verb",
@@ -1169,10 +1240,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "kuchu"
+    "transliteration": "kuchu",
+    "pos": "verb",
+    "sense_group": "tt:күчү:verb"
   },
   {
     "id": "tt:kaitu:verb",
@@ -1194,10 +1267,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "kaytu"
+    "transliteration": "kaytu",
+    "pos": "verb",
+    "sense_group": "tt:кайту:verb"
   },
   {
     "id": "tt:sayakhat-itu:verb",
@@ -1219,12 +1294,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "sayakhat itu"
+    "transliteration": "sayakhat itu",
+    "sense_group": "tt:сәяхәт-итү:verb"
   },
   {
     "id": "tt:ashau:verb",
@@ -1246,16 +1322,18 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "эчү"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "ashau"
+    "transliteration": "ashau",
+    "pos": "verb",
+    "sense_group": "tt:ашау:verb",
+    "antonym_ids": [
+      "tt:echu:verb"
+    ]
   },
   {
     "id": "tt:echu:verb",
@@ -1277,16 +1355,18 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "ашау"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "echu"
+    "transliteration": "echu",
+    "pos": "verb",
+    "sense_group": "tt:эчү:verb",
+    "antonym_ids": [
+      "tt:ashau:verb"
+    ]
   },
   {
     "id": "tt:ioklau:verb",
@@ -1308,12 +1388,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "уяну"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "transliteration": "yoklau"
+    "transliteration": "yoklau",
+    "pos": "verb",
+    "sense_group": "tt:йоклау:verb",
+    "antonym_ids": [
+      "tt:uyanu:verb"
+    ]
   },
   {
     "id": "tt:ash-pesheru:verb",
@@ -1335,7 +1417,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -1344,7 +1426,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "ash pesheru"
+    "transliteration": "ash pesheru",
+    "sense_group": "tt:аш-пешерү:verb"
   },
   {
     "id": "tt:tazartu:verb",
@@ -1366,14 +1449,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tazartu"
+    "transliteration": "tazartu",
+    "pos": "verb",
+    "sense_group": "tt:тазарту:verb"
   },
   {
     "id": "tt:kiyu:verb",
@@ -1395,14 +1480,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "kiyu"
+    "transliteration": "kiyu",
+    "pos": "verb",
+    "sense_group": "tt:кию:verb"
   },
   {
     "id": "tt:yuu:verb",
@@ -1424,14 +1511,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "yuu"
+    "transliteration": "yuu",
+    "pos": "verb",
+    "sense_group": "tt:юу:verb"
   },
   {
     "id": "tt:totonu:verb",
@@ -1453,14 +1542,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "totonu"
+    "transliteration": "totonu",
+    "pos": "verb",
+    "sense_group": "tt:тотону:verb"
   },
   {
     "id": "tt:yashau:verb",
@@ -1482,12 +1573,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "үлү"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "transliteration": "yashau"
+    "transliteration": "yashau",
+    "pos": "verb",
+    "sense_group": "tt:яшәү:verb",
+    "antonym_ids": [
+      "tt:ulu:verb"
+    ]
   },
   {
     "id": "tt:uilau:verb",
@@ -1509,10 +1602,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "uylau"
+    "transliteration": "uylau",
+    "pos": "verb",
+    "sense_group": "tt:уйлау:verb"
   },
   {
     "id": "tt:belu:verb",
@@ -1534,14 +1629,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "belu"
+    "transliteration": "belu",
+    "pos": "verb",
+    "sense_group": "tt:белү:verb"
   },
   {
     "id": "tt:telau:verb",
@@ -1563,14 +1660,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "telau"
+    "transliteration": "telau",
+    "pos": "verb",
+    "sense_group": "tt:теләү:verb"
   },
   {
     "id": "tt:kirak-bulu:verb",
@@ -1592,7 +1691,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -1602,7 +1701,8 @@
     ],
     "governs_case": "dative",
     "concept": "en:need:verb",
-    "transliteration": "kirak bulu"
+    "transliteration": "kirak bulu",
+    "sense_group": "tt:кирәк-булу:verb"
   },
   {
     "id": "tt:oshatu:verb",
@@ -1624,14 +1724,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "prepositional",
     "valency": [
       "to sb"
     ],
     "governs_case": "dative",
-    "transliteration": "oshatu"
+    "transliteration": "oshatu",
+    "pos": "verb",
+    "sense_group": "tt:ошату:verb"
   },
   {
     "id": "tt:yaratu:verb",
@@ -1653,14 +1755,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "yaratu"
+    "transliteration": "yaratu",
+    "pos": "verb",
+    "sense_group": "tt:ярату:verb"
   },
   {
     "id": "tt:nafrat-itu:verb",
@@ -1682,7 +1786,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -1691,7 +1795,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "nafrat itu"
+    "transliteration": "nafrat itu",
+    "sense_group": "tt:нәфрәт-итү:verb"
   },
   {
     "id": "tt:omet-itu:verb",
@@ -1713,12 +1818,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "omet itu"
+    "transliteration": "omet itu",
+    "sense_group": "tt:өмет-итү:verb"
   },
   {
     "id": "tt:khaterlau:verb",
@@ -1740,14 +1846,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "khaterlau"
+    "transliteration": "khaterlau",
+    "pos": "verb",
+    "sense_group": "tt:хәтерләү:verb"
   },
   {
     "id": "tt:onytu:verb",
@@ -1769,14 +1877,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "onytu"
+    "transliteration": "onytu",
+    "pos": "verb",
+    "sense_group": "tt:оныту:verb"
   },
   {
     "id": "tt:anglau:verb",
@@ -1798,14 +1908,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "anglau"
+    "transliteration": "anglau",
+    "pos": "verb",
+    "sense_group": "tt:аңлау:verb"
   },
   {
     "id": "tt:karar-itu:verb",
@@ -1827,12 +1939,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "karar itu"
+    "transliteration": "karar itu",
+    "sense_group": "tt:карар-итү:verb"
   },
   {
     "id": "tt:lazzat-alu:verb",
@@ -1854,7 +1967,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -1863,7 +1976,8 @@
       "from sb/sth"
     ],
     "governs_case": "ablative",
-    "transliteration": "lazzat alu"
+    "transliteration": "lazzat alu",
+    "sense_group": "tt:ләззәт-алу:verb"
   },
   {
     "id": "tt:kuru:verb",
@@ -1885,14 +1999,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "kuru"
+    "transliteration": "kuru",
+    "pos": "verb",
+    "sense_group": "tt:күрү:verb"
   },
   {
     "id": "tt:ishetu:verb",
@@ -1914,14 +2030,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "ishetu"
+    "transliteration": "ishetu",
+    "pos": "verb",
+    "sense_group": "tt:ишетү:verb"
   },
   {
     "id": "tt:uyanu:verb",
@@ -1943,12 +2061,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "йоклау"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "transliteration": "uyanu"
+    "transliteration": "uyanu",
+    "pos": "verb",
+    "sense_group": "tt:уяну:verb",
+    "antonym_ids": [
+      "tt:ioklau:verb"
+    ]
   },
   {
     "id": "tt:karau:verb",
@@ -1970,14 +2090,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "karau"
+    "transliteration": "karau",
+    "pos": "verb",
+    "sense_group": "tt:карау:verb"
   },
   {
     "id": "tt:iogeru:verb",
@@ -1999,10 +2121,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "yogeru"
+    "transliteration": "yogeru",
+    "pos": "verb",
+    "sense_group": "tt:йөгерү:verb"
   },
   {
     "id": "tt:utyru:verb",
@@ -2024,12 +2148,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "тору"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "transliteration": "utyru"
+    "transliteration": "utyru",
+    "pos": "verb",
+    "sense_group": "tt:утыру:verb",
+    "antonym_ids": [
+      "tt:toru:verb"
+    ]
   },
   {
     "id": "tt:toru:verb",
@@ -2051,16 +2177,17 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "утыру"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
     "sense": "stand",
-    "sense_group": "tt:toru",
+    "sense_group": "tt:тору:verb",
     "sense_index": 1,
     "sense_label": "аяк өстендә тору",
-    "transliteration": "toru"
+    "transliteration": "toru",
+    "pos": "verb",
+    "antonym_ids": [
+      "tt:utyru:verb"
+    ]
   },
   {
     "id": "tt:ochrashu:verb",
@@ -2082,10 +2209,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "ochrashu"
+    "transliteration": "ochrashu",
+    "pos": "verb",
+    "sense_group": "tt:очрашу:verb"
   },
   {
     "id": "tt:oiranu:verb",
@@ -2107,14 +2236,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "oyranu"
+    "transliteration": "oyranu",
+    "pos": "verb",
+    "sense_group": "tt:өйрәнү:verb"
   },
   {
     "id": "tt:uzgartu:verb",
@@ -2144,14 +2275,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "uzgartu"
+    "transliteration": "uzgartu",
+    "pos": "verb",
+    "sense_group": "tt:үзгәртү:verb"
   },
   {
     "id": "tt:tuktau:verb",
@@ -2173,10 +2306,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "ambitransitive",
-    "transliteration": "tuktau"
+    "transliteration": "tuktau",
+    "pos": "verb",
+    "sense_group": "tt:туктау:verb"
   },
   {
     "id": "tt:ostau:verb",
@@ -2198,14 +2333,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "ostau"
+    "transliteration": "ostau",
+    "pos": "verb",
+    "sense_group": "tt:өстәү:verb"
   },
   {
     "id": "tt:zhingu:verb",
@@ -2235,12 +2372,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "югалту"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "transliteration": "zhingu"
+    "transliteration": "zhingu",
+    "pos": "verb",
+    "sense_group": "tt:җиңү:verb",
+    "antonym_ids": [
+      "tt:yugaltu:verb"
+    ]
   },
   {
     "id": "tt:kotu:verb",
@@ -2262,14 +2401,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sb"
     ],
     "governs_case": "accusative",
-    "transliteration": "kotu"
+    "transliteration": "kotu",
+    "pos": "verb",
+    "sense_group": "tt:көтү:verb"
   },
   {
     "id": "tt:ulu:verb",
@@ -2291,12 +2432,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "яшәү"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "transliteration": "ulu"
+    "transliteration": "ulu",
+    "pos": "verb",
+    "sense_group": "tt:үлү:verb",
+    "antonym_ids": [
+      "tt:yashau:verb"
+    ]
   },
   {
     "id": "tt:zhibaru:verb",
@@ -2318,14 +2461,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "zhibaru"
+    "transliteration": "zhibaru",
+    "pos": "verb",
+    "sense_group": "tt:җибәрү:verb"
   },
   {
     "id": "tt:kalu:verb",
@@ -2347,10 +2492,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "kalu"
+    "transliteration": "kalu",
+    "pos": "verb",
+    "sense_group": "tt:калу:verb"
   },
   {
     "id": "tt:egylu:verb",
@@ -2372,10 +2519,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "egylu"
+    "transliteration": "egylu",
+    "pos": "verb",
+    "sense_group": "tt:егылу:verb"
   },
   {
     "id": "tt:utu:verb",
@@ -2397,10 +2546,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "ambitransitive",
-    "transliteration": "utu"
+    "transliteration": "utu",
+    "pos": "verb",
+    "sense_group": "tt:үтү:verb"
   },
   {
     "id": "tt:satu:verb",
@@ -2422,16 +2573,18 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "сатып алу"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "satu"
+    "transliteration": "satu",
+    "pos": "verb",
+    "sense_group": "tt:сату:verb",
+    "antonym_ids": [
+      "tt:satyp-alu:verb"
+    ]
   },
   {
     "id": "tt:tartu:verb",
@@ -2453,16 +2606,18 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "этәрү"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tartu"
+    "transliteration": "tartu",
+    "pos": "verb",
+    "sense_group": "tt:тарту:verb",
+    "antonym_ids": [
+      "tt:etaru:verb"
+    ]
   },
   {
     "id": "tt:etaru:verb",
@@ -2484,16 +2639,18 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "тарту"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "etaru"
+    "transliteration": "etaru",
+    "pos": "verb",
+    "sense_group": "tt:этәрү:verb",
+    "antonym_ids": [
+      "tt:tartu:verb"
+    ]
   },
   {
     "id": "tt:tashu:verb",
@@ -2515,14 +2672,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tashu"
+    "transliteration": "tashu",
+    "pos": "verb",
+    "sense_group": "tt:ташу:verb"
   },
   {
     "id": "tt:synu:verb",
@@ -2544,10 +2703,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "ambitransitive",
-    "transliteration": "synu"
+    "transliteration": "synu",
+    "pos": "verb",
+    "sense_group": "tt:сыну:verb"
   },
   {
     "id": "tt:riza-bulu:verb",
@@ -2569,12 +2730,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "riza bulu"
+    "transliteration": "riza bulu",
+    "sense_group": "tt:риза-булу:verb"
   },
   {
     "id": "tt:rasem-yasau:verb",
@@ -2596,7 +2758,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -2605,7 +2767,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "rasem yasau"
+    "transliteration": "rasem yasau",
+    "sense_group": "tt:рәсем-ясау:verb"
   },
   {
     "id": "tt:buleshu:verb",
@@ -2627,7 +2790,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2638,7 +2801,9 @@
       "accusative",
       "instrumental"
     ],
-    "transliteration": "buleshu"
+    "transliteration": "buleshu",
+    "pos": "verb",
+    "sense_group": "tt:бүлешү:verb"
   },
   {
     "id": "tt:elmayu:verb",
@@ -2660,12 +2825,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "елау"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "transliteration": "elmayu"
+    "transliteration": "elmayu",
+    "pos": "verb",
+    "sense_group": "tt:елмаю:verb",
+    "antonym_ids": [
+      "tt:elau:verb"
+    ]
   },
   {
     "id": "tt:elau:verb",
@@ -2687,12 +2854,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "елмаю"
-    ],
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
-    "transliteration": "elau"
+    "transliteration": "elau",
+    "pos": "verb",
+    "sense_group": "tt:елау:verb",
+    "antonym_ids": [
+      "tt:elmayu:verb"
+    ]
   },
   {
     "id": "tt:biyu:verb",
@@ -2714,10 +2883,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "biyu"
+    "transliteration": "biyu",
+    "pos": "verb",
+    "sense_group": "tt:бию:verb"
   },
   {
     "id": "tt:zhyrlau:verb",
@@ -2739,10 +2910,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "ambitransitive",
-    "transliteration": "zhyrlau"
+    "transliteration": "zhyrlau",
+    "pos": "verb",
+    "sense_group": "tt:җырлау:verb"
   },
   {
     "id": "tt:sikeru:verb",
@@ -2764,10 +2937,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "sikeru"
+    "transliteration": "sikeru",
+    "pos": "verb",
+    "sense_group": "tt:сикерү:verb"
   },
   {
     "id": "tt:iozu:verb",
@@ -2797,10 +2972,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "yozu"
+    "transliteration": "yozu",
+    "pos": "verb",
+    "sense_group": "tt:йөзү:verb"
   },
   {
     "id": "tt:ukytu:verb",
@@ -2822,14 +2999,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "ukytu"
+    "transliteration": "ukytu",
+    "pos": "verb",
+    "sense_group": "tt:укыту:verb"
   },
   {
     "id": "tt:eshka-ioru:verb",
@@ -2851,12 +3030,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "eshka yoru"
+    "transliteration": "eshka yoru",
+    "sense_group": "tt:эшкә-йөрү:verb"
   },
   {
     "id": "tt:urnashu:verb",
@@ -2878,14 +3058,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "prepositional",
     "valency": [
       "in a place"
     ],
     "governs_case": "dative",
-    "transliteration": "urnashu"
+    "transliteration": "urnashu",
+    "pos": "verb",
+    "sense_group": "tt:урнашу:verb"
   },
   {
     "id": "tt:kunegular-yasau:verb",
@@ -2907,7 +3089,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -2916,7 +3098,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "kunegular yasau"
+    "transliteration": "kunegular yasau",
+    "sense_group": "tt:күнегүләр-ясау:verb"
   },
   {
     "id": "tt:toru-1:verb",
@@ -2938,14 +3121,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
     "sense": "cost",
     "sense_label": "бәя тору",
-    "sense_group": "tt:toru",
+    "sense_group": "tt:тору:verb",
     "sense_index": 2,
-    "transliteration": "toru"
+    "transliteration": "toru",
+    "pos": "verb"
   },
   {
     "id": "tt:chakyru:verb",
@@ -2967,14 +3151,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sb"
     ],
     "governs_case": "accusative",
-    "transliteration": "chakyru"
+    "transliteration": "chakyru",
+    "pos": "verb",
+    "sense_group": "tt:чакыру:verb"
   },
   {
     "id": "tt:irtange-ashny-ashau:verb",
@@ -2996,7 +3182,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3005,7 +3191,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "irtange ashny ashau"
+    "transliteration": "irtange ashny ashau",
+    "sense_group": "tt:иртәнге-ашны-ашау:verb"
   },
   {
     "id": "tt:ioklarga-yatu:verb",
@@ -3027,12 +3214,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "yoklarga yatu"
+    "transliteration": "yoklarga yatu",
+    "sense_group": "tt:йокларга-яту:verb"
   },
   {
     "id": "tt:tiksheru:verb",
@@ -3062,14 +3250,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tiksheru"
+    "transliteration": "tiksheru",
+    "pos": "verb",
+    "sense_group": "tt:тикшерү:verb"
   },
   {
     "id": "tt:takdim-itu:verb",
@@ -3099,7 +3289,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3108,7 +3298,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "takdim itu"
+    "transliteration": "takdim itu",
+    "sense_group": "tt:тәкъдим-итү:verb"
   },
   {
     "id": "tt:katnashu:verb",
@@ -3138,10 +3329,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "katnashu"
+    "transliteration": "katnashu",
+    "pos": "verb",
+    "sense_group": "tt:катнашу:verb"
   },
   {
     "id": "tt:idara-itu:verb",
@@ -3163,7 +3356,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -3172,7 +3365,8 @@
       "with sb"
     ],
     "governs_case": "instrumental",
-    "transliteration": "idara itu"
+    "transliteration": "idara itu",
+    "sense_group": "tt:идарә-итү:verb"
   },
   {
     "id": "tt:tulau-alu:verb",
@@ -3194,7 +3388,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3203,7 +3397,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tulau alu"
+    "transliteration": "tulau alu",
+    "sense_group": "tt:түләү-алу:verb"
   },
   {
     "id": "tt:buldyra-alu:verb",
@@ -3225,7 +3420,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3234,7 +3429,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "buldyra alu"
+    "transliteration": "buldyra alu",
+    "sense_group": "tt:булдыра-алу:verb"
   },
   {
     "id": "tt:burychly-bulu:verb",
@@ -3256,7 +3452,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -3265,7 +3461,8 @@
       "to sb"
     ],
     "governs_case": "dative",
-    "transliteration": "burychly bulu"
+    "transliteration": "burychly bulu",
+    "sense_group": "tt:бурычлы-булу:verb"
   },
   {
     "id": "tt:eshlap-alu:verb",
@@ -3287,7 +3484,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3296,7 +3493,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "eshlap alu"
+    "transliteration": "eshlap alu",
+    "sense_group": "tt:эшләп-алу:verb"
   },
   {
     "id": "tt:bairam-itu:verb",
@@ -3318,7 +3516,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3327,7 +3525,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "bayram itu"
+    "transliteration": "bayram itu",
+    "sense_group": "tt:бәйрәм-итү:verb"
   },
   {
     "id": "tt:avyrtu:verb",
@@ -3349,10 +3548,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "avyrtu"
+    "transliteration": "avyrtu",
+    "pos": "verb",
+    "sense_group": "tt:авырту:verb"
   },
   {
     "id": "tt:yal-itu:verb",
@@ -3374,12 +3575,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "yal itu"
+    "transliteration": "yal itu",
+    "sense_group": "tt:ял-итү:verb"
   },
   {
     "id": "tt:savygu:verb",
@@ -3401,10 +3603,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "savygu"
+    "transliteration": "savygu",
+    "pos": "verb",
+    "sense_group": "tt:савыгу:verb"
   },
   {
     "id": "tt:zakaz-biru:verb",
@@ -3426,7 +3630,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3435,7 +3639,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "zakaz biru"
+    "transliteration": "zakaz biru",
+    "sense_group": "tt:заказ-бирү:verb"
   },
   {
     "id": "tt:zhyyu:verb",
@@ -3457,14 +3662,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "zhyyu"
+    "transliteration": "zhyyu",
+    "pos": "verb",
+    "sense_group": "tt:җыю:verb"
   },
   {
     "id": "tt:beteru:verb",
@@ -3486,14 +3693,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "beteru"
+    "transliteration": "beteru",
+    "pos": "verb",
+    "sense_group": "tt:бетерү:verb"
   },
   {
     "id": "tt:sagynu:verb",
@@ -3515,14 +3724,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sb"
     ],
     "governs_case": "accusative",
-    "transliteration": "sagynu"
+    "transliteration": "sagynu",
+    "pos": "verb",
+    "sense_group": "tt:сагыну:verb"
   },
   {
     "id": "tt:anglatu:verb",
@@ -3552,7 +3763,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -3560,10 +3771,11 @@
     ],
     "governs_case": "accusative",
     "sense": "explain",
-    "sense_group": "tt:anglatu",
+    "sense_group": "tt:аңлату:verb",
     "sense_index": 1,
     "sense_label": "аңлату",
-    "transliteration": "anglatu"
+    "transliteration": "anglatu",
+    "pos": "verb"
   },
   {
     "id": "tt:rakhmat-aitu:verb",
@@ -3585,12 +3797,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "rakhmat aytu"
+    "transliteration": "rakhmat aytu",
+    "sense_group": "tt:рәхмәт-әйтү:verb"
   },
   {
     "id": "tt:tanyshtyru:verb",
@@ -3612,7 +3825,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "complex_transitive",
     "valency": [
@@ -3622,7 +3835,9 @@
       "accusative",
       "dative"
     ],
-    "transliteration": "tanyshtyru"
+    "transliteration": "tanyshtyru",
+    "pos": "verb",
+    "sense_group": "tt:таныштыру:verb"
   },
   {
     "id": "tt:tozatu:verb",
@@ -3652,14 +3867,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tozatu"
+    "transliteration": "tozatu",
+    "pos": "verb",
+    "sense_group": "tt:төзәтү:verb"
   },
   {
     "id": "tt:toelu:verb",
@@ -3681,10 +3898,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "toelu"
+    "transliteration": "toelu",
+    "pos": "verb",
+    "sense_group": "tt:тоелу:verb"
   },
   {
     "id": "tt:anglatu-1:verb",
@@ -3706,14 +3925,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
     "sense": "mean",
     "sense_label": "мәгънә белдерү",
-    "sense_group": "tt:anglatu",
+    "sense_group": "tt:аңлату:verb",
     "sense_index": 2,
-    "transliteration": "anglatu"
+    "transliteration": "anglatu",
+    "pos": "verb"
   },
   {
     "id": "tt:iyaru:verb",
@@ -3735,14 +3955,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "prepositional",
     "valency": [
       "to sb"
     ],
     "governs_case": "dative",
-    "transliteration": "iyaru"
+    "transliteration": "iyaru",
+    "pos": "verb",
+    "sense_group": "tt:иярү:verb"
   },
   {
     "id": "tt:davam-itu:verb",
@@ -3764,7 +3986,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3773,7 +3995,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "davam itu"
+    "transliteration": "davam itu",
+    "sense_group": "tt:дәвам-итү:verb"
   },
   {
     "id": "tt:usu:verb",
@@ -3803,10 +4026,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "usu"
+    "transliteration": "usu",
+    "pos": "verb",
+    "sense_group": "tt:үсү:verb"
   },
   {
     "id": "tt:uz-echena-alu:verb",
@@ -3828,7 +4053,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3837,7 +4062,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "uz echena alu"
+    "transliteration": "uz echena alu",
+    "sense_group": "tt:үз-эченә-алу:verb"
   },
   {
     "id": "tt:sailau:verb",
@@ -3867,14 +4093,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "saylau"
+    "transliteration": "saylau",
+    "pos": "verb",
+    "sense_group": "tt:сайлау:verb"
   },
   {
     "id": "tt:tozu:verb",
@@ -3904,14 +4132,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tozu"
+    "transliteration": "tozu",
+    "pos": "verb",
+    "sense_group": "tt:төзү:verb"
   },
   {
     "id": "tt:yasau:verb",
@@ -3934,7 +4164,7 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:make:verb",
     "concept": "actions.daily_life.make",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -3942,7 +4172,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "yasau"
+    "transliteration": "yasau",
+    "pos": "verb",
+    "sense_group": "tt:ясау:verb"
   },
   {
     "id": "tt:tiesh-bulu:verb",
@@ -3965,7 +4197,7 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:must:verb",
     "concept": "actions.daily_life.must",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -3974,7 +4206,8 @@
     "valency": [
       "to-infinitive"
     ],
-    "transliteration": "tiesh bulu"
+    "transliteration": "tiesh bulu",
+    "sense_group": "tt:тиеш-булу:verb"
   },
   {
     "id": "tt:buldyru:verb",
@@ -3996,7 +4229,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:can:verb",
     "harmony": "back",
     "transitivity": "complex_transitive",
@@ -4004,7 +4237,9 @@
       "to-infinitive"
     ],
     "no_antonym": true,
-    "transliteration": "buldyru"
+    "transliteration": "buldyru",
+    "pos": "verb",
+    "sense_group": "tt:булдыру:verb"
   },
   {
     "id": "tt:utkaru:verb",
@@ -4026,7 +4261,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:spend:verb",
     "harmony": "front",
     "transitivity": "transitive",
@@ -4035,7 +4270,9 @@
     ],
     "governs_case": "accusative",
     "no_antonym": true,
-    "transliteration": "utkaru"
+    "transliteration": "utkaru",
+    "pos": "verb",
+    "sense_group": "tt:үткәрү:verb"
   },
   {
     "id": "tt:pesheru:verb",
@@ -4057,7 +4294,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4065,7 +4302,8 @@
     "valency": [
       "sth"
     ],
-    "transliteration": "pesheru"
+    "transliteration": "pesheru",
+    "sense_group": "tt:пешерү:verb"
   },
   {
     "id": "tt:betu:verb",
@@ -4087,12 +4325,13 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive",
-    "transliteration": "betu"
+    "transliteration": "betu",
+    "sense_group": "tt:бетү:verb"
   },
   {
     "id": "tt:totu:verb",
@@ -4114,7 +4353,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4122,7 +4361,8 @@
     "valency": [
       "sth"
     ],
-    "transliteration": "totu"
+    "transliteration": "totu",
+    "sense_group": "tt:тоту:verb"
   },
   {
     "id": "tt:toshu:verb",
@@ -4144,12 +4384,13 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive",
-    "transliteration": "toshu"
+    "transliteration": "toshu",
+    "sense_group": "tt:төшү:verb"
   },
   {
     "id": "tt:menu:verb",
@@ -4171,12 +4412,13 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive",
-    "transliteration": "menu"
+    "transliteration": "menu",
+    "sense_group": "tt:менү:verb"
   },
   {
     "id": "tt:ezlau:verb",
@@ -4198,7 +4440,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4206,7 +4448,8 @@
     "valency": [
       "sth"
     ],
-    "transliteration": "ezlau"
+    "transliteration": "ezlau",
+    "sense_group": "tt:эзләү:verb"
   },
   {
     "id": "tt:tanyshu:verb",
@@ -4228,12 +4471,13 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive",
-    "transliteration": "tanyshu"
+    "transliteration": "tanyshu",
+    "sense_group": "tt:танышу:verb"
   },
   {
     "id": "tt:yatu:verb",
@@ -4255,12 +4499,13 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive",
-    "transliteration": "yatu"
+    "transliteration": "yatu",
+    "sense_group": "tt:яту:verb"
   },
   {
     "id": "tt:borylu:verb",
@@ -4282,12 +4527,13 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive",
-    "transliteration": "borylu"
+    "transliteration": "borylu",
+    "sense_group": "tt:борылу:verb"
   },
   {
     "id": "tt:yoru:verb",
@@ -4309,12 +4555,13 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive",
-    "transliteration": "yoru"
+    "transliteration": "yoru",
+    "sense_group": "tt:йөрү:verb"
   },
   {
     "id": "tt:itu:verb",
@@ -4336,7 +4583,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4344,6 +4591,7 @@
     "valency": [
       "sth"
     ],
-    "transliteration": "itu"
+    "transliteration": "itu",
+    "sense_group": "tt:итү:verb"
   }
 ]

@@ -20,13 +20,15 @@
     },
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "copular",
     "valency": [
       "adj",
       "in a place"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "pt:estar:verb"
   },
   {
     "id": "pt:eu:pronoun",
@@ -48,9 +50,11 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🙋‍♂️",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "pt:eu:pronoun"
   },
   {
     "id": "pt:tu:pronoun",
@@ -72,9 +76,11 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🫵",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "pt:tu:pronoun"
   },
   {
     "id": "pt:ele:pronoun",
@@ -96,9 +102,11 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "👨",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "pt:ele:pronoun"
   },
   {
     "id": "pt:ela:pronoun",
@@ -120,9 +128,11 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "👩",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "pt:ela:pronoun"
   },
   {
     "id": "pt:nos:pronoun",
@@ -144,9 +154,11 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "👥",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "pt:nós:pronoun"
   },
   {
     "id": "pt:eles:pronoun",
@@ -168,9 +180,11 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "👥",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "pt:eles:pronoun"
   },
   {
     "id": "pt:meu:pronoun",
@@ -192,9 +206,11 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "👤",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "pt:meu:pronoun"
   },
   {
     "id": "pt:teu:pronoun",
@@ -216,9 +232,11 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "👤",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "pt:teu:pronoun"
   },
   {
     "id": "pt:e:conjunction",
@@ -240,11 +258,12 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "conjunction",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "pt:e:conjunction"
   },
   {
     "id": "pt:mas:conjunction",
@@ -266,11 +285,12 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "conjunction",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "pt:mas:conjunction"
   },
   {
     "id": "pt:sempre:adverb",
@@ -292,10 +312,12 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🔄",
-    "antonyms": [
-      "nunca"
+    "pos": "adverb",
+    "sense_group": "pt:sempre:adverb",
+    "antonym_ids": [
+      "pt:nunca:adverb"
     ]
   },
   {
@@ -318,10 +340,12 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🚫",
-    "antonyms": [
-      "sempre"
+    "pos": "adverb",
+    "sense_group": "pt:nunca:adverb",
+    "antonym_ids": [
+      "pt:sempre:adverb"
     ]
   },
   {
@@ -344,9 +368,11 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🌐",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "pt:on-line:adverb"
   },
   {
     "id": "pt:ser:verb",
@@ -368,14 +394,16 @@
     },
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "👉",
     "no_antonym": true,
     "transitivity": "copular",
     "valency": [
       "adj",
       "sb/sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "pt:ser:verb"
   },
   {
     "id": "pt:ter:verb",
@@ -397,7 +425,7 @@
     },
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "👉",
     "no_antonym": true,
     "collocations": [
@@ -408,7 +436,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "pt:ter:verb"
   },
   {
     "id": "pt:poder:verb",
@@ -432,10 +462,12 @@
     "sub_theme": "auxiliaries_modals",
     "translation_of": "en:can:verb",
     "concept": "actions.daily_life.can",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "ambitransitive"
+    "transitivity": "ambitransitive",
+    "pos": "verb",
+    "sense_group": "pt:poder:verb"
   },
   {
     "id": "pt:o:article",
@@ -466,7 +498,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:o:determiner"
   },
   {
     "id": "pt:a:article",
@@ -497,7 +530,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:a:determiner"
   },
   {
     "id": "pt:os:article",
@@ -528,7 +562,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:os:determiner"
   },
   {
     "id": "pt:as:article",
@@ -559,7 +594,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:as:determiner"
   },
   {
     "id": "pt:um:article",
@@ -590,7 +626,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:um:determiner"
   },
   {
     "id": "pt:uma:article",
@@ -621,7 +658,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:uma:determiner"
   },
   {
     "id": "pt:uns:article",
@@ -652,7 +690,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:uns:determiner"
   },
   {
     "id": "pt:umas:article",
@@ -683,7 +722,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:umas:determiner"
   },
   {
     "id": "pt:este:determiner",
@@ -714,7 +754,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:este:determiner"
   },
   {
     "id": "pt:esta:determiner",
@@ -745,7 +786,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:esta:determiner"
   },
   {
     "id": "pt:estes:determiner",
@@ -776,7 +818,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:estes:determiner"
   },
   {
     "id": "pt:estas:determiner",
@@ -807,7 +850,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:estas:determiner"
   },
   {
     "id": "pt:esse:determiner",
@@ -838,7 +882,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:esse:determiner"
   },
   {
     "id": "pt:essa:determiner",
@@ -869,7 +914,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:essa:determiner"
   },
   {
     "id": "pt:esses:determiner",
@@ -900,7 +946,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:esses:determiner"
   },
   {
     "id": "pt:essas:determiner",
@@ -931,7 +978,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:essas:determiner"
   },
   {
     "id": "pt:isto:pronoun",
@@ -955,9 +1003,10 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:isto:pronoun"
   },
   {
     "id": "pt:isso:pronoun",
@@ -981,9 +1030,10 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:isso:pronoun"
   },
   {
     "id": "pt:ou:conjunction",
@@ -1007,9 +1057,10 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:ou:conjunction"
   },
   {
     "id": "pt:haver:verb",
@@ -1031,10 +1082,12 @@
     },
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
-    "transitivity": "impersonal"
+    "transitivity": "impersonal",
+    "pos": "verb",
+    "sense_group": "pt:haver:verb"
   },
   {
     "id": "pt:meu:determiner",
@@ -1065,7 +1118,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:meu:determiner"
   },
   {
     "id": "pt:todo:determiner",
@@ -1096,7 +1150,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:todo:determiner"
   },
   {
     "id": "pt:qual:determiner",
@@ -1125,7 +1180,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:qual:determiner"
   },
   {
     "id": "pt:minha:determiner",
@@ -1156,7 +1212,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:minha:determiner"
   },
   {
     "id": "pt:meus:determiner",
@@ -1187,7 +1244,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:meus:determiner"
   },
   {
     "id": "pt:minhas:determiner",
@@ -1218,7 +1276,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:minhas:determiner"
   },
   {
     "id": "pt:teu:determiner",
@@ -1249,7 +1308,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:teu:determiner"
   },
   {
     "id": "pt:tua:determiner",
@@ -1280,7 +1340,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:tua:determiner"
   },
   {
     "id": "pt:teus:determiner",
@@ -1311,7 +1372,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:teus:determiner"
   },
   {
     "id": "pt:tuas:determiner",
@@ -1342,7 +1404,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:tuas:determiner"
   },
   {
     "id": "pt:seu:determiner",
@@ -1373,7 +1436,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:seu:determiner"
   },
   {
     "id": "pt:sua:determiner",
@@ -1404,7 +1468,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:sua:determiner"
   },
   {
     "id": "pt:seus:determiner",
@@ -1435,7 +1500,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:seus:determiner"
   },
   {
     "id": "pt:suas:determiner",
@@ -1466,7 +1532,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:suas:determiner"
   },
   {
     "id": "pt:nosso:determiner",
@@ -1497,7 +1564,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:nosso:determiner"
   },
   {
     "id": "pt:nossa:determiner",
@@ -1528,7 +1596,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:nossa:determiner"
   },
   {
     "id": "pt:nossos:determiner",
@@ -1559,7 +1628,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:nossos:determiner"
   },
   {
     "id": "pt:nossas:determiner",
@@ -1590,7 +1660,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:nossas:determiner"
   },
   {
     "id": "pt:vosso:determiner",
@@ -1621,7 +1692,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:vosso:determiner"
   },
   {
     "id": "pt:vossa:determiner",
@@ -1652,7 +1724,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:vossa:determiner"
   },
   {
     "id": "pt:vossos:determiner",
@@ -1683,7 +1756,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:vossos:determiner"
   },
   {
     "id": "pt:vossas:determiner",
@@ -1714,7 +1788,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:vossas:determiner"
   },
   {
     "id": "pt:toda:determiner",
@@ -1745,7 +1820,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:toda:determiner"
   },
   {
     "id": "pt:todos:determiner",
@@ -1776,7 +1852,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:todos:determiner"
   },
   {
     "id": "pt:todas:determiner",
@@ -1807,7 +1884,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:todas:determiner"
   },
   {
     "id": "pt:muito:determiner",
@@ -1838,7 +1916,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:muito:determiner"
   },
   {
     "id": "pt:muita:determiner",
@@ -1869,7 +1948,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:muita:determiner"
   },
   {
     "id": "pt:muitos:determiner",
@@ -1900,7 +1980,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:muitos:determiner"
   },
   {
     "id": "pt:muitas:determiner",
@@ -1931,7 +2012,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:muitas:determiner"
   },
   {
     "id": "pt:pouco:determiner",
@@ -1962,7 +2044,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:pouco:determiner"
   },
   {
     "id": "pt:pouca:determiner",
@@ -1993,7 +2076,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:pouca:determiner"
   },
   {
     "id": "pt:poucos:determiner",
@@ -2024,7 +2108,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:poucos:determiner"
   },
   {
     "id": "pt:poucas:determiner",
@@ -2055,7 +2140,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:poucas:determiner"
   },
   {
     "id": "pt:outro:determiner",
@@ -2086,7 +2172,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:outro:determiner"
   },
   {
     "id": "pt:outra:determiner",
@@ -2117,7 +2204,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:outra:determiner"
   },
   {
     "id": "pt:outros:determiner",
@@ -2148,7 +2236,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:outros:determiner"
   },
   {
     "id": "pt:outras:determiner",
@@ -2179,6 +2268,7 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "pt:outras:determiner"
   }
 ]

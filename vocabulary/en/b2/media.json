@@ -18,19 +18,23 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:acclaimed:noun",
+    "unresolved_synonyms": [
       "praised",
-      "lauded",
-      "celebrated"
+      "lauded"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "criticized",
       "panned"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:celebrated:adjective"
+    ]
   },
   {
     "id": "en:biased:noun",
@@ -51,19 +55,25 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:biased:noun",
+    "unresolved_synonyms": [
       "prejudiced",
-      "one-sided",
       "slant"
     ],
-    "antonyms": [
-      "unbiased",
-      "impartial"
+    "unresolved_antonyms": [
+      "unbiased"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:impartial:adjective"
+    ],
+    "synonym_ids": [
+      "en:one-sided:adjective"
+    ]
   },
   {
     "id": "en:tabloid:noun",
@@ -83,21 +93,25 @@
       }
     },
     "theme": "media",
-    "updated": "2025-10-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈtæb.lɔɪd/",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "sensationalist paper",
-      "rag"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:tabloid:noun",
+    "unresolved_synonyms": [
+      "sensationalist paper"
     ],
-    "antonyms": [
-      "broadsheet"
+    "synonym_ids": [
+      "en:rag:noun"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:broadsheet:noun"
+    ]
   },
   {
     "id": "en:broadsheet:noun",
@@ -117,21 +131,25 @@
       }
     },
     "theme": "media",
-    "updated": "2025-10-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈbrɔːd.ʃiːt/",
     "transcription_variants": {
       "us": "/ˈbrɑːd.ʃiːt/"
     },
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "quality newspaper",
-      "journal"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:broadsheet:noun",
+    "unresolved_synonyms": [
+      "quality newspaper"
     ],
-    "antonyms": [
-      "tabloid"
+    "synonym_ids": [
+      "en:journal:noun"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:tabloid:noun"
+    ]
   },
   {
     "id": "en:editorial:noun",
@@ -152,13 +170,9 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "opinion piece",
-      "leader"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -170,6 +184,12 @@
         "term": "editorialize",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:editorial:noun",
+    "synonym_ids": [
+      "en:opinion-piece:noun",
+      "en:leader:noun"
     ]
   },
   {
@@ -191,18 +211,22 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "dominant culture",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:mainstream:noun",
+    "unresolved_synonyms": [
       "prevailing trend"
     ],
-    "antonyms": [
-      "subculture",
-      "underground"
+    "synonym_ids": [
+      "en:dominant-culture:noun"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:subculture:noun",
+      "en:underground:noun"
+    ]
   },
   {
     "id": "en:subculture:noun",
@@ -223,20 +247,22 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "📰",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:subculture:noun",
+    "unresolved_synonyms": [
       "underground scene",
       "counterculture"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "mainstream culture"
-    ],
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:avant-garde:noun",
@@ -265,18 +291,22 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:avant-garde:noun",
+    "unresolved_synonyms": [
       "experimental art",
       "pioneer movement"
     ],
-    "antonyms": [
-      "traditionalism",
-      "orthodoxy"
+    "unresolved_antonyms": [
+      "traditionalism"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:orthodoxy:noun"
+    ]
   },
   {
     "id": "en:contemporary:adjective",
@@ -297,17 +327,8 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "📰",
-    "synonyms": [
-      "modern",
-      "current",
-      "present-day"
-    ],
-    "antonyms": [
-      "historical",
-      "ancient"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -325,6 +346,19 @@
       "contemporary life",
       "contemporary society",
       "contemporary world"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:contemporary:adjective",
+    "unresolved_synonyms": [
+      "present-day"
+    ],
+    "synonym_ids": [
+      "en:modern:adjective",
+      "en:current:adjective"
+    ],
+    "antonym_ids": [
+      "en:historical:adjective",
+      "en:ancient:adjective"
     ]
   },
   {
@@ -358,15 +392,11 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "📰",
-    "synonyms": [
-      "artistic",
-      "visual appeal"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -378,6 +408,14 @@
         "term": "aesthetics",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:aesthetic:adjective",
+    "unresolved_synonyms": [
+      "visual appeal"
+    ],
+    "synonym_ids": [
+      "en:artistic:adjective"
     ]
   },
   {
@@ -399,14 +437,9 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "uncountable",
-    "synonyms": [
-      "representation",
-      "allegory",
-      "imagery"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -414,6 +447,13 @@
         "term": "symbolist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:symbolism:noun",
+    "synonym_ids": [
+      "en:representation:noun",
+      "en:allegory:noun",
+      "en:imagery:noun"
     ]
   },
   {
@@ -435,17 +475,12 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "analogy",
-      "figure of speech",
-      "trope"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -457,6 +492,13 @@
         "term": "metaphorical",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:metaphor:noun",
+    "synonym_ids": [
+      "en:analogy:noun",
+      "en:figure-of-speech:noun",
+      "en:trope:noun"
     ]
   },
   {
@@ -478,14 +520,9 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "parable",
-      "fable",
-      "symbolic story"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -506,6 +543,15 @@
         "term": "allegorize",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:allegory:noun",
+    "unresolved_synonyms": [
+      "fable",
+      "symbolic story"
+    ],
+    "synonym_ids": [
+      "en:parable:noun"
     ]
   },
   {
@@ -527,21 +573,25 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "central character",
-      "hero",
-      "lead"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:protagonist:noun",
+    "unresolved_synonyms": [
+      "central character"
     ],
-    "antonyms": [
-      "antagonist"
+    "synonym_ids": [
+      "en:hero:noun",
+      "en:lead:noun"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:antagonist:noun"
+    ]
   },
   {
     "id": "en:antagonist:noun",
@@ -562,20 +612,12 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "adversary",
-      "villain",
-      "opponent"
-    ],
-    "antonyms": [
-      "protagonist"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -586,6 +628,16 @@
         "term": "antagonistic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:antagonist:noun",
+    "synonym_ids": [
+      "en:adversary:noun",
+      "en:villain:noun",
+      "en:opponent:noun"
+    ],
+    "antonym_ids": [
+      "en:protagonist:noun"
     ]
   },
   {
@@ -607,16 +659,9 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "uncountable",
-    "synonyms": [
-      "monetization",
-      "commodification"
-    ],
-    "antonyms": [
-      "de-commercialization"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -637,7 +682,16 @@
     ],
     "regional_notes": {
       "UK": "In the UK, the spelling is “commercialisation”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:commercialization:noun",
+    "unresolved_antonyms": [
+      "de-commercialization"
+    ],
+    "synonym_ids": [
+      "en:monetization:noun",
+      "en:commodification:noun"
+    ]
   },
   {
     "id": "en:commercialisation:noun",
@@ -658,16 +712,9 @@
       }
     },
     "theme": "media",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "monetization",
-      "commodification"
-    ],
-    "antonyms": [
-      "de-commercialization"
-    ],
     "region": [
       "UK"
     ],
@@ -688,7 +735,16 @@
     ],
     "regional_notes": {
       "US": "In the US, the spelling is “commercialization”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:commercialisation:noun",
+    "unresolved_antonyms": [
+      "de-commercialization"
+    ],
+    "synonym_ids": [
+      "en:monetization:noun",
+      "en:commodification:noun"
+    ]
   },
   {
     "id": "en:mainstream-media:noun",
@@ -712,21 +768,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmeɪn.striːm ˈmiː.di.ə/",
     "emoji": "📰",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:mainstream-media:noun",
+    "unresolved_synonyms": [
       "legacy media",
       "mass media"
     ],
-    "antonyms": [
-      "alternative media",
+    "unresolved_antonyms": [
       "independent media"
     ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:alternative-media:noun"
+    ]
   },
   {
     "id": "en:alternative-media:noun",
@@ -750,23 +809,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɒlˈtɜː.nə.tɪv ˈmiː.di.ə/",
     "transcription_variants": {
       "us": "/ɑːlˈtɝː.nə.t̬ɪv ˈmiː.di.ə/"
     },
     "emoji": "📰",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:alternative-media:noun",
+    "unresolved_synonyms": [
       "indie media",
       "underground press"
     ],
-    "antonyms": [
-      "mainstream media"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:mainstream-media:noun"
+    ]
   },
   {
     "id": "en:tabloid-press:noun",
@@ -790,21 +850,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "countable",
     "transcription": "/ˈtæb.lɔɪd pres/",
     "emoji": "📰",
-    "synonyms": [
-      "yellow journalism",
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:tabloid-press:noun",
+    "unresolved_synonyms": [
       "sensationalist press"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "broadsheet press",
       "quality press"
     ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "synonym_ids": [
+      "en:yellow-journalism:idiom"
+    ]
   },
   {
     "id": "en:credible-source:noun",
@@ -828,21 +891,22 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkred.ə.bəl sɔːs/",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:credible-source:noun",
+    "unresolved_synonyms": [
       "reliable source",
       "authoritative source"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "unreliable source",
       "dubious source"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:primary-source:noun",
@@ -866,20 +930,21 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpraɪ.mər.i sɔːs/",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "academic-english",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:primary-source:noun",
+    "unresolved_synonyms": [
       "first-hand account",
       "original record"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "secondary source"
-    ],
-    "sub_theme": "academic-english",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:fact-checking:noun",
@@ -904,17 +969,21 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "verification",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:fact-checking:noun",
+    "unresolved_synonyms": [
       "truth-verification"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "misinformation spreading"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:verification:noun"
+    ]
   },
   {
     "id": "en:clickbait:noun",
@@ -938,18 +1007,20 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2025-10-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈklɪk.beɪt/",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:clickbait:noun",
+    "unresolved_synonyms": [
       "sensational headline",
       "teaser headline"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "informative headline"
-    ],
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:echo-chamber:noun",
@@ -973,24 +1044,27 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈek.əʊ ˌtʃeɪm.bər/",
     "transcription_variants": {
       "us": "/ˈek.oʊ ˌtʃeɪm.bɚ/"
     },
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "filter bubble",
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:echo-chamber:noun",
+    "unresolved_synonyms": [
       "ideological bubble"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "open forum",
       "diverse debate"
     ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "synonym_ids": [
+      "en:filter-bubble:noun"
+    ]
   },
   {
     "id": "en:filter-bubble:noun",
@@ -1014,23 +1088,26 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɪl.tər ˈbʌb.əl/",
     "transcription_variants": {
       "us": "/ˈfɪl.tɝ ˈbʌb.əl/"
     },
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "echo chamber",
-      "algorithm bubble"
-    ],
-    "antonyms": [
-      "unfiltered feed"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:filter-bubble:noun",
+    "unresolved_synonyms": [
+      "algorithm bubble"
+    ],
+    "unresolved_antonyms": [
+      "unfiltered feed"
+    ],
+    "synonym_ids": [
+      "en:echo-chamber:noun"
+    ]
   },
   {
     "id": "en:public-opinion:noun",
@@ -1054,18 +1131,19 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpʌb.lɪk əˈpɪn.jən/",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "popular sentiment",
-      "public view"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:public-opinion:noun",
+    "unresolved_synonyms": [
+      "popular sentiment",
+      "public view"
+    ]
   },
   {
     "id": "en:opinion-poll:noun",
@@ -1089,18 +1167,21 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˈpɪn.jən pəʊl/",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "survey",
-      "voter poll"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:opinion-poll:noun",
+    "unresolved_synonyms": [
+      "voter poll"
+    ],
+    "synonym_ids": [
+      "en:survey:noun"
+    ]
   },
   {
     "id": "en:approval-rating:noun",
@@ -1124,20 +1205,21 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˈpruːvl ˈreɪ.tɪŋ/",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:approval-rating:noun",
+    "unresolved_synonyms": [
       "popularity rating",
       "satisfaction score"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "disapproval rating"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:grassroots-movement:noun",
@@ -1162,19 +1244,20 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:grassroots-movement:noun",
+    "unresolved_synonyms": [
       "bottom-up initiative",
       "populist movement"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "top-down movement"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:social-movement:noun",
@@ -1198,18 +1281,21 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsəʊ.ʃəl ˈmuːv.mənt/",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "campaign",
-      "popular crusade"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:social-movement:noun",
+    "unresolved_synonyms": [
+      "popular crusade"
+    ],
+    "synonym_ids": [
+      "en:campaign:noun"
+    ]
   },
   {
     "id": "en:backlash:noun",
@@ -1234,18 +1320,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "adverse reaction",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:backlash:noun",
+    "unresolved_synonyms": [
       "counter-response"
     ],
-    "antonyms": [
-      "endorsement",
+    "unresolved_antonyms": [
       "support"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:adverse-reaction:noun"
+    ],
+    "antonym_ids": [
+      "en:endorsement:noun"
+    ]
   },
   {
     "id": "en:boycott:noun",
@@ -1270,19 +1362,25 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "ban",
-      "embargo",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:boycott:noun",
+    "unresolved_synonyms": [
       "protest rejection"
     ],
-    "antonyms": [
-      "patronage",
+    "unresolved_antonyms": [
       "support"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:ban:noun",
+      "en:embargo:noun"
+    ],
+    "antonym_ids": [
+      "en:patronage:noun"
+    ]
   },
   {
     "id": "en:viral-trend:noun",
@@ -1307,17 +1405,20 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "internet phenomenon",
-      "trending topic"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:viral-trend:noun",
+    "unresolved_synonyms": [
+      "internet phenomenon"
+    ],
+    "synonym_ids": [
+      "en:trending-topic:noun"
+    ]
   },
   {
     "id": "en:cancel-culture:noun",
@@ -1341,23 +1442,26 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæn.səl ˈkʌl.tʃər/",
     "transcription_variants": {
       "us": "/ˈkæn.səl ˈkʌl.tʃɚ/"
     },
     "emoji": "📰",
     "countability": "uncountable",
-    "synonyms": [
-      "call-out culture",
-      "public shaming"
-    ],
-    "antonyms": [
-      "forgiveness culture"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cancel-culture:noun",
+    "unresolved_synonyms": [
+      "public shaming"
+    ],
+    "unresolved_antonyms": [
+      "forgiveness culture"
+    ],
+    "synonym_ids": [
+      "en:call-out-culture:noun"
+    ]
   },
   {
     "id": "en:call-out-culture:noun",
@@ -1381,23 +1485,26 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɔːl.aʊt ˈkʌl.tʃər/",
     "transcription_variants": {
       "us": "/ˈkɔːl.aʊt ˈkʌl.tʃɚ/"
     },
     "emoji": "📰",
     "countability": "uncountable",
-    "synonyms": [
-      "public shaming",
-      "cancel culture"
-    ],
-    "antonyms": [
-      "private resolution"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:call-out-culture:noun",
+    "unresolved_synonyms": [
+      "public shaming"
+    ],
+    "unresolved_antonyms": [
+      "private resolution"
+    ],
+    "synonym_ids": [
+      "en:cancel-culture:noun"
+    ]
   },
   {
     "id": "en:freedom-of-speech:noun",
@@ -1421,21 +1528,22 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈfriː.dəm ɒv spiːtʃ/",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:freedom-of-speech:noun",
+    "unresolved_synonyms": [
       "free expression",
       "free speech"
     ],
-    "antonyms": [
-      "censorship",
-      "suppression"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:censorship:noun",
+      "en:suppression:noun"
+    ]
   },
   {
     "id": "en:hate-speech:noun",
@@ -1459,20 +1567,21 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/heɪt spiːtʃ/",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:hate-speech:noun",
+    "unresolved_synonyms": [
       "incitement",
       "abusive language"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "respectful discourse"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:provocative:adjective",
@@ -1495,16 +1604,9 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/prəˈvɒk.ə.tɪv/",
     "emoji": "📰",
-    "synonyms": [
-      "stimulating",
-      "controversial"
-    ],
-    "antonyms": [
-      "uninspiring"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1516,6 +1618,15 @@
         "form": "verb",
         "entry": "en:provoke:verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:provocative:adjective",
+    "unresolved_antonyms": [
+      "uninspiring"
+    ],
+    "synonym_ids": [
+      "en:stimulating:adjective",
+      "en:controversial:adjective"
     ]
   },
   {
@@ -1527,13 +1638,9 @@
     "theme": "media",
     "emoji": "👣",
     "countability": "countable",
-    "synonyms": [
-      "online presence",
-      "digital trail"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌdɪdʒ.ɪ.təl ˈfʊt.prɪnt/",
     "transcription_variants": {
       "us": "/ˌdɪdʒ.ət̬.əl ˈfʊt.prɪnt/"
@@ -1550,7 +1657,12 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:digital-footprint:noun",
+    "unresolved_synonyms": [
+      "online presence",
+      "digital trail"
+    ]
   },
   {
     "id": "en:online-reputation:noun",
@@ -1561,13 +1673,9 @@
     "theme": "media",
     "emoji": "🌐",
     "countability": "countable",
-    "synonyms": [
-      "digital brand",
-      "web standing"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɒn.laɪn ˌrep.jəˈteɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˈɑːn.laɪn ˌrep.jəˈteɪ.ʃən/"
@@ -1584,7 +1692,12 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:online-reputation:noun",
+    "unresolved_synonyms": [
+      "digital brand",
+      "web standing"
+    ]
   },
   {
     "id": "en:viral-content:noun",
@@ -1595,13 +1708,9 @@
     "theme": "media",
     "emoji": "📲",
     "countability": "uncountable",
-    "synonyms": [
-      "trending media",
-      "viral posts"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈvaɪ.rəl ˈkɒn.tent/",
     "transcription_variants": {
       "us": "/ˈvaɪ.rəl ˈkɑːn.tent/"
@@ -1618,7 +1727,12 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:viral-content:noun",
+    "unresolved_synonyms": [
+      "trending media",
+      "viral posts"
+    ]
   },
   {
     "id": "en:correspondent:noun",
@@ -1628,7 +1742,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "media",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -1642,10 +1756,6 @@
     "transcription": "/ˌkɒr.ɪˈspɒn.dənt/",
     "emoji": "🎙️",
     "countability": "countable",
-    "synonyms": [
-      "foreign reporter",
-      "news journalist"
-    ],
     "no_antonym": true,
     "tags": [
       "media",
@@ -1658,6 +1768,12 @@
         "form": "verb",
         "entry": "en:correspond:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:correspondent:noun",
+    "unresolved_synonyms": [
+      "foreign reporter",
+      "news journalist"
     ]
   },
   {
@@ -1668,7 +1784,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "media",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -1682,10 +1798,6 @@
     "transcription": "/kraʊd sɔːst ˌɪn.fəˈmeɪ.ʃən/",
     "emoji": "🌐",
     "countability": "uncountable",
-    "synonyms": [
-      "community data",
-      "user-generated content"
-    ],
     "no_antonym": true,
     "tags": [
       "media",
@@ -1693,7 +1805,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:crowd-sourced-information:noun",
+    "unresolved_synonyms": [
+      "community data",
+      "user-generated content"
+    ]
   },
   {
     "id": "en:food-critic:noun",
@@ -1703,7 +1820,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "media",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -1717,10 +1834,6 @@
     "transcription": "/fuːd ˈkrɪt.ɪk/",
     "emoji": "🖊️",
     "countability": "countable",
-    "synonyms": [
-      "restaurant reviewer",
-      "culinary reviewer"
-    ],
     "no_antonym": true,
     "tags": [
       "media",
@@ -1728,7 +1841,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:food-critic:noun",
+    "unresolved_synonyms": [
+      "restaurant reviewer",
+      "culinary reviewer"
+    ]
   },
   {
     "id": "en:foreign-correspondent:noun",
@@ -1738,7 +1856,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "media",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -1752,10 +1870,6 @@
     "transcription": "/ˈfɒr.ən ˌkɒr.ɪˈspɒn.dənt/",
     "emoji": "🎙️",
     "countability": "countable",
-    "synonyms": [
-      "overseas reporter",
-      "international journalist"
-    ],
     "no_antonym": true,
     "tags": [
       "media",
@@ -1763,7 +1877,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:foreign-correspondent:noun",
+    "unresolved_synonyms": [
+      "overseas reporter",
+      "international journalist"
+    ]
   },
   {
     "id": "en:opinion-piece:noun",
@@ -1773,7 +1892,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "media",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -1787,10 +1906,6 @@
     "transcription": "/əˈpɪn.jən piːs/",
     "emoji": "📰",
     "countability": "countable",
-    "synonyms": [
-      "editorial",
-      "commentary"
-    ],
     "no_antonym": true,
     "tags": [
       "media",
@@ -1798,7 +1913,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:opinion-piece:noun",
+    "synonym_ids": [
+      "en:editorial:noun",
+      "en:commentary:noun"
+    ]
   },
   {
     "id": "en:crave:verb",
@@ -1819,14 +1939,9 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kreɪv/",
     "no_emoji": true,
-    "synonyms": [
-      "hunger",
-      "thirst",
-      "starve"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -1838,6 +1953,13 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:crave:verb",
+    "synonym_ids": [
+      "en:hunger:noun",
+      "en:thirst:verb",
+      "en:starve:verb"
     ]
   },
   {
@@ -1859,7 +1981,7 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/drɪp fid/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1867,7 +1989,9 @@
     "valency": [
       "sth",
       "sth to sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:drip-feed:verb"
   },
   {
     "id": "en:flee:verb",
@@ -1888,13 +2012,9 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfliː/",
     "no_emoji": true,
-    "synonyms": [
-      "fly",
-      "take flight"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -1911,6 +2031,14 @@
     "valency": [
       "sth",
       "from sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:flee:verb",
+    "unresolved_synonyms": [
+      "take flight"
+    ],
+    "synonym_ids": [
+      "en:fly:verb"
     ]
   },
   {
@@ -1932,14 +2060,9 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪntəˈrʌpʃən/",
     "no_emoji": true,
-    "synonyms": [
-      "break",
-      "disruption",
-      "gap"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "interruptions",
@@ -1949,6 +2072,13 @@
         "form": "verb",
         "entry": "en:interrupt:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:interruption:noun",
+    "synonym_ids": [
+      "en:break-rest:noun",
+      "en:disruption:noun",
+      "en:gap:noun"
     ]
   },
   {
@@ -1970,14 +2100,15 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈmidiə sɛnˈseɪʃənəˌlɪzəm/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "media sensationalisms",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:media-sensationalism:noun"
   },
   {
     "id": "en:nourish:verb",
@@ -1998,16 +2129,12 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈnʌr.ɪʃ/",
     "transcription_variants": {
       "us": "/ˈnɝ.ɪʃ/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "nurture",
-      "sustain"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -2022,6 +2149,12 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:nourish:verb",
+    "synonym_ids": [
+      "en:nurture:verb",
+      "en:sustain:verb"
     ]
   },
   {
@@ -2043,14 +2176,9 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈfæntəm/",
     "no_emoji": true,
-    "synonyms": [
-      "apparition",
-      "phantasm",
-      "phantasma"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "phantoms",
@@ -2059,6 +2187,13 @@
         "term": "phantasmal",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:phantom:noun",
+    "unresolved_synonyms": [
+      "apparition",
+      "phantasm",
+      "phantasma"
     ]
   },
   {
@@ -2080,14 +2215,9 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈkleɪm/",
     "no_emoji": true,
-    "synonyms": [
-      "reform",
-      "regenerate",
-      "rectify"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -2098,6 +2228,15 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:reclaim:verb",
+    "unresolved_synonyms": [
+      "regenerate"
+    ],
+    "synonym_ids": [
+      "en:reform:verb",
+      "en:rectify:verb"
     ]
   },
   {
@@ -2119,18 +2258,20 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɒlɪtəri/",
     "transcription_variants": {
       "us": "/ˈsɑlɪˌtɛri/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "solitary confinement"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "solitaries"
+    "plural_form": "solitaries",
+    "pos": "noun",
+    "sense_group": "en:solitary:noun",
+    "unresolved_synonyms": [
+      "solitary confinement"
+    ]
   },
   {
     "id": "en:issue-release:verb",
@@ -2153,13 +2294,9 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪs.juː/",
     "emoji": "📢",
-    "synonyms": [
-      "release",
-      "publish"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -2171,8 +2308,13 @@
     "valency": [
       "sth"
     ],
-    "sense_group": "en:issue-verb",
-    "sense_index": 1
+    "sense_group": "en:issue:verb",
+    "sense_index": 1,
+    "pos": "verb",
+    "synonym_ids": [
+      "en:release:verb",
+      "en:publish:verb"
+    ]
   },
   {
     "id": "en:caption:verb",
@@ -2193,7 +2335,7 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæp.ʃən/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2205,7 +2347,8 @@
     ],
     "related_forms": [
       "to caption"
-    ]
+    ],
+    "sense_group": "en:caption:verb"
   },
   {
     "id": "en:edit:verb",
@@ -2226,7 +2369,7 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɛdɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2238,7 +2381,8 @@
     ],
     "related_forms": [
       "to edit"
-    ]
+    ],
+    "sense_group": "en:edit:verb"
   },
   {
     "id": "en:popularise:verb",
@@ -2260,7 +2404,7 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɒp.jə.lə.raɪz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2272,7 +2416,8 @@
     ],
     "related_forms": [
       "to popularise"
-    ]
+    ],
+    "sense_group": "en:popularise:verb"
   },
   {
     "id": "en:popularize:verb",
@@ -2294,7 +2439,7 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɒp.jə.lə.raɪz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2306,7 +2451,8 @@
     ],
     "related_forms": [
       "to popularize"
-    ]
+    ],
+    "sense_group": "en:popularize:verb"
   },
   {
     "id": "en:preview:verb",
@@ -2327,7 +2473,7 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɹiːvjuː/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2339,7 +2485,8 @@
     ],
     "related_forms": [
       "to preview"
-    ]
+    ],
+    "sense_group": "en:preview:verb"
   },
   {
     "id": "en:publicise:verb",
@@ -2361,7 +2508,7 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpʌblɪ(ˌ)saɪz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2373,7 +2520,8 @@
     ],
     "related_forms": [
       "to publicise"
-    ]
+    ],
+    "sense_group": "en:publicise:verb"
   },
   {
     "id": "en:publicize:verb",
@@ -2395,7 +2543,7 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpʌblɪˌsaɪz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2407,7 +2555,8 @@
     ],
     "related_forms": [
       "to publicize"
-    ]
+    ],
+    "sense_group": "en:publicize:verb"
   },
   {
     "id": "en:livestream:verb",
@@ -2428,7 +2577,7 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈlaɪv.striːm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2437,7 +2586,8 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "sense_group": "en:livestream:verb"
   },
   {
     "id": "en:fact-check:verb",
@@ -2458,7 +2608,7 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfækt.tʃek/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2467,7 +2617,8 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "sense_group": "en:fact-check:verb"
   },
   {
     "id": "en:booklet:noun",
@@ -2477,7 +2628,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbʊk.lət/",
     "emoji": "📘",
     "no_antonym": true,
@@ -2495,7 +2646,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:booklet:noun"
   },
   {
     "id": "en:broadcaster:noun",
@@ -2505,7 +2658,7 @@
     "level": "B2",
     "domain": "general, professional",
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbrɔːd.kɑː.stə/",
     "emoji": "📡",
     "no_antonym": true,
@@ -2523,7 +2676,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:broadcaster:noun"
   },
   {
     "id": "en:meme:noun",
@@ -2533,7 +2688,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/miːm/",
     "emoji": "😂",
     "no_antonym": true,
@@ -2551,7 +2706,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:meme:noun"
   },
   {
     "id": "en:paywall:noun",
@@ -2561,7 +2718,7 @@
     "level": "B2",
     "domain": "general, professional",
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpeɪ.wɔːl/",
     "emoji": "🔒",
     "no_antonym": true,
@@ -2579,7 +2736,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:paywall:noun"
   },
   {
     "id": "en:caption:noun",
@@ -2589,7 +2748,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæp.ʃən/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2607,7 +2766,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:caption:noun"
   },
   {
     "id": "en:edit:noun",
@@ -2617,7 +2778,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈed.ɪt/",
     "emoji": "✂️",
     "no_antonym": true,
@@ -2635,7 +2796,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:edit:noun"
   },
   {
     "id": "en:digest:noun",
@@ -2645,7 +2808,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdaɪ.dʒest/",
     "emoji": "📰",
     "no_antonym": true,
@@ -2663,7 +2826,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:digest:noun"
   },
   {
     "id": "en:footnote:noun",
@@ -2673,7 +2838,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfʊt.nəʊt/",
     "emoji": "📄",
     "no_antonym": true,
@@ -2691,7 +2856,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:footnote:noun"
   },
   {
     "id": "en:newscaster:noun",
@@ -2701,7 +2868,7 @@
     "level": "B2",
     "domain": "general, professional",
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈnjuːz.kɑː.stə/",
     "emoji": "📺",
     "no_antonym": true,
@@ -2719,7 +2886,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:newscaster:noun"
   },
   {
     "id": "en:obituary:noun",
@@ -2729,7 +2898,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/əˈbɪtʃ.u.ər.i/",
     "emoji": "📰",
     "no_antonym": true,
@@ -2747,7 +2916,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:obituary:noun"
   },
   {
     "id": "en:presenter:noun",
@@ -2757,7 +2928,7 @@
     "level": "B2",
     "domain": "general, professional",
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/prɪˈzen.tə/",
     "emoji": "📺",
     "no_antonym": true,
@@ -2775,7 +2946,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:presenter:noun"
   },
   {
     "id": "en:highlight:noun",
@@ -2785,7 +2958,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "media",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈhaɪ.laɪt/",
     "emoji": "✨",
     "no_antonym": true,
@@ -2805,6 +2978,8 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:highlight:noun"
   }
 ]

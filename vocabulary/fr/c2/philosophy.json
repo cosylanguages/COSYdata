@@ -18,22 +18,24 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Épistémologie",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fe.nɔ.me.nɔ.lɔ.ʒi/",
     "emoji": "👁️",
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "synonyms": [
-      "analyse du vécu",
-      "étude des phénomènes"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
         "term": "phénoménologique",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "fr:phénoménologie:noun",
+    "unresolved_synonyms": [
+      "analyse du vécu",
+      "étude des phénomènes"
     ]
   },
   {
@@ -55,22 +57,24 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Épistémologie",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sɔ.lip.sism/",
     "emoji": "👤",
     "gender": "masculine",
     "article": "le",
     "countability": "uncountable",
-    "synonyms": [
-      "subjectivisme extrême",
-      "égocentrisme ontologique"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
         "term": "solipsiste",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "fr:solipsisme:noun",
+    "unresolved_synonyms": [
+      "subjectivisme extrême",
+      "égocentrisme ontologique"
     ]
   },
   {
@@ -92,19 +96,21 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/dja.lɛk.tik/",
     "no_emoji": true,
-    "synonyms": [
-      "dialogique",
-      "argumentatif"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
         "term": "dialectiquement",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "fr:dialectique:adjective",
+    "unresolved_synonyms": [
+      "dialogique",
+      "argumentatif"
     ]
   },
   {
@@ -126,17 +132,19 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɛʁ.me.nø.tik/",
     "no_emoji": true,
     "gender": "feminine",
     "article": "l'",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "fr:herméneutique:noun",
+    "unresolved_synonyms": [
       "exégèse",
       "interprétation textuelle"
-    ],
-    "no_antonym": true
+    ]
   },
   {
     "id": "fr:imperatif-categorique:noun",
@@ -157,22 +165,23 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Éthique et morale",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ɛ̃.pe.ʁa.tif ka.te.ɡɔ.ʁik/",
     "no_emoji": true,
     "gender": "masculine",
     "article": "l'",
     "countability": "countable",
     "plural_form": "impératifs catégoriques",
-    "synonyms": [
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "fr:impératif-catégorique:noun",
+    "unresolved_synonyms": [
       "devoir absolu",
       "loi morale inconditionnelle"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "impératif hypothétique"
-    ],
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "fr:raisonnement-par-l-absurde:noun",
@@ -193,20 +202,21 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ʁɛ.zɔn.mɑ̃ paʁ lap.syʁd/",
     "no_emoji": true,
     "gender": "masculine",
     "article": "le",
     "countability": "countable",
     "plural_form": "raisonnements par l'absurde",
-    "synonyms": [
-      "réduction à l'absurde",
-      "preuve par la contradiction"
-    ],
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:raisonnement-par-labsurde:noun",
+    "unresolved_synonyms": [
+      "réduction à l'absurde",
+      "preuve par la contradiction"
+    ]
   },
   {
     "id": "fr:apodictique:adjective",
@@ -227,17 +237,9 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Épistémologie",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/a.pɔ.dik.tik/",
     "no_emoji": true,
-    "synonyms": [
-      "irréfutable",
-      "indiscutable"
-    ],
-    "antonyms": [
-      "douteux",
-      "conjectural"
-    ],
     "derivatives": [
       {
         "term": "apodicticité",
@@ -247,6 +249,18 @@
         "term": "apodictiquement",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "fr:apodictique:adjective",
+    "unresolved_antonyms": [
+      "douteux"
+    ],
+    "synonym_ids": [
+      "fr:irrefutable:adjective",
+      "fr:indiscutable:adjective"
+    ],
+    "antonym_ids": [
+      "fr:conjectural:adjective"
     ]
   },
   {
@@ -269,18 +283,20 @@
     "theme": "Philosophie",
     "sub_theme": "Ontologie",
     "plural_form": "noumènes",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/nu.mɛn/",
     "no_emoji": true,
     "gender": "masculine",
     "article": "le",
     "countability": "countable",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "fr:noumène:noun",
+    "unresolved_synonyms": [
       "chose en soi",
       "réalité inintelligible"
     ],
-    "antonyms": [
-      "phénomène"
+    "antonym_ids": [
+      "fr:phenomene:noun"
     ]
   },
   {
@@ -306,7 +322,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "axiomes",
@@ -315,7 +331,8 @@
         "term": "axiomatique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:axiome:noun"
   },
   {
     "id": "fr:inference:noun",
@@ -340,7 +357,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "inférences",
@@ -349,7 +366,8 @@
         "term": "inférentiel",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:inférence:noun"
   },
   {
     "id": "fr:isomorphisme:noun",
@@ -374,7 +392,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "isomorphismes",
@@ -383,7 +401,8 @@
         "term": "isomorphe",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:isomorphisme:noun"
   },
   {
     "id": "fr:metonymie:noun",
@@ -408,7 +427,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "métonymies",
@@ -417,7 +436,8 @@
         "term": "métonymique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:métonymie:noun"
   },
   {
     "id": "fr:refutabilite:noun",
@@ -442,7 +462,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Épistémologie",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -450,7 +470,8 @@
         "term": "réfutable",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:réfutabilité:noun"
   },
   {
     "id": "fr:syllogisme:noun",
@@ -475,7 +496,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "syllogismes",
@@ -484,7 +505,8 @@
         "term": "syllogistique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:syllogisme:noun"
   },
   {
     "id": "fr:synecdoque:noun",
@@ -509,7 +531,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "synecdoques",
@@ -518,7 +540,8 @@
         "term": "synecdochique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:synecdoque:noun"
   },
   {
     "id": "fr:axiomatisation:noun",
@@ -543,7 +566,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "axiomatisations",
@@ -552,7 +575,8 @@
         "term": "axiomatique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:axiomatisation:noun"
   },
   {
     "id": "fr:diachronie:noun",
@@ -577,7 +601,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Épistémologie",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -585,7 +609,8 @@
         "term": "diachronique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:diachronie:noun"
   },
   {
     "id": "fr:synchronie:noun",
@@ -610,7 +635,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Épistémologie",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -618,7 +643,8 @@
         "term": "synchronique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:synchronie:noun"
   },
   {
     "id": "fr:semiotique:noun",
@@ -643,9 +669,10 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Épistémologie",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
-    "no_emoji": true
+    "no_emoji": true,
+    "sense_group": "fr:sémiotique:noun"
   },
   {
     "id": "fr:holisme:noun",
@@ -670,7 +697,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Épistémologie",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -678,7 +705,8 @@
         "term": "holistique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:holisme:noun"
   },
   {
     "id": "fr:idiosyncrasie:noun",
@@ -703,7 +731,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Épistémologie",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "idiosyncrasies",
@@ -712,7 +740,8 @@
         "term": "idiosyncrasique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:idiosyncrasie:noun"
   },
   {
     "id": "fr:monolithisme:noun",
@@ -737,7 +766,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Épistémologie",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -745,7 +774,8 @@
         "term": "monolithique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:monolithisme:noun"
   },
   {
     "id": "fr:tautologie:noun",
@@ -770,7 +800,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "tautologies",
@@ -779,7 +809,8 @@
         "term": "tautologique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:tautologie:noun"
   },
   {
     "id": "fr:paradigme:noun",
@@ -804,7 +835,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Épistémologie",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "paradigmes",
@@ -813,7 +844,8 @@
         "term": "paradigmatique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:paradigme:noun"
   },
   {
     "id": "fr:arguer:verb",
@@ -836,7 +868,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -851,7 +883,8 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:arguer"
-    ]
+    ],
+    "sense_group": "fr:arguer:verb"
   },
   {
     "id": "fr:conjecturer:verb",
@@ -874,7 +907,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -889,7 +922,8 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:conjecturer"
-    ]
+    ],
+    "sense_group": "fr:conjecturer:verb"
   },
   {
     "id": "fr:equivaloir:verb",
@@ -912,7 +946,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "prepositional",
@@ -928,7 +962,8 @@
     "related_forms": [
       "COSYtools:fr-conjugeur:équivaloir",
       "COSYtools:fr-regime:équivaloir"
-    ]
+    ],
+    "sense_group": "fr:équivaloir:verb"
   },
   {
     "id": "fr:acception:noun",
@@ -953,10 +988,11 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "plural_form": "acceptions"
+    "plural_form": "acceptions",
+    "sense_group": "fr:acception:noun"
   },
   {
     "id": "fr:apodicticite:noun",
@@ -981,7 +1017,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -989,7 +1025,8 @@
         "term": "apodictique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:apodicticité:noun"
   },
   {
     "id": "fr:apostasie:noun",
@@ -1014,10 +1051,11 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "plural_form": "apostasies"
+    "plural_form": "apostasies",
+    "sense_group": "fr:apostasie:noun"
   },
   {
     "id": "fr:bivalence:noun",
@@ -1042,9 +1080,10 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
-    "no_emoji": true
+    "no_emoji": true,
+    "sense_group": "fr:bivalence:noun"
   },
   {
     "id": "fr:categorisation:noun",
@@ -1069,7 +1108,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "catégorisations",
@@ -1078,7 +1117,8 @@
         "term": "catégoriser",
         "form": "verb"
       }
-    ]
+    ],
+    "sense_group": "fr:catégorisation:noun"
   },
   {
     "id": "fr:causalite:noun",
@@ -1103,7 +1143,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1111,7 +1151,8 @@
         "term": "causal",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:causalité:noun"
   },
   {
     "id": "fr:circularite:noun",
@@ -1136,7 +1177,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1144,7 +1185,8 @@
         "term": "circulaire",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:circularité:noun"
   },
   {
     "id": "fr:conceptualisation:noun",
@@ -1169,7 +1211,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "conceptualisations",
@@ -1178,7 +1220,8 @@
         "term": "conceptualiser",
         "form": "verb"
       }
-    ]
+    ],
+    "sense_group": "fr:conceptualisation:noun"
   },
   {
     "id": "fr:connotation:noun",
@@ -1203,10 +1246,11 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "plural_form": "connotations"
+    "plural_form": "connotations",
+    "sense_group": "fr:connotation:noun"
   },
   {
     "id": "fr:denotation:noun",
@@ -1231,10 +1275,11 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "plural_form": "dénotations"
+    "plural_form": "dénotations",
+    "sense_group": "fr:dénotation:noun"
   },
   {
     "id": "fr:discursivite:noun",
@@ -1259,7 +1304,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1267,7 +1312,8 @@
         "term": "discursif",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:discursivité:noun"
   },
   {
     "id": "fr:dogmatisme:noun",
@@ -1292,7 +1338,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1300,7 +1346,8 @@
         "term": "dogmatique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:dogmatisme:noun"
   },
   {
     "id": "fr:dualisme:noun",
@@ -1325,7 +1372,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "dualismes",
@@ -1334,7 +1381,8 @@
         "term": "dualiste",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:dualisme:noun"
   },
   {
     "id": "fr:enonciation:noun",
@@ -1359,7 +1407,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "énonciations",
@@ -1368,7 +1416,8 @@
         "term": "énoncer",
         "form": "verb"
       }
-    ]
+    ],
+    "sense_group": "fr:énonciation:noun"
   },
   {
     "id": "fr:essentialisme:noun",
@@ -1393,7 +1442,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1401,7 +1450,8 @@
         "term": "essentiel",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:essentialisme:noun"
   },
   {
     "id": "fr:etymologie:noun",
@@ -1426,10 +1476,11 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "plural_form": "étymologies"
+    "plural_form": "étymologies",
+    "sense_group": "fr:étymologie:noun"
   },
   {
     "id": "fr:falsifiabilite:noun",
@@ -1454,7 +1505,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1462,7 +1513,8 @@
         "term": "falsifiable",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:falsifiabilité:noun"
   },
   {
     "id": "fr:formalisme:noun",
@@ -1487,7 +1539,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "formalismes",
@@ -1496,7 +1548,8 @@
         "term": "formel",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:formalisme:noun"
   },
   {
     "id": "fr:immanence:noun",
@@ -1521,7 +1574,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1529,7 +1582,8 @@
         "term": "immanent",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:immanence:noun"
   },
   {
     "id": "fr:monisme:noun",
@@ -1554,7 +1608,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "monismes",
@@ -1563,7 +1617,8 @@
         "term": "moniste",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:monisme:noun"
   },
   {
     "id": "fr:paralogisme:noun",
@@ -1588,10 +1643,11 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "plural_form": "paralogismes"
+    "plural_form": "paralogismes",
+    "sense_group": "fr:paralogisme:noun"
   },
   {
     "id": "fr:postulat:noun",
@@ -1616,7 +1672,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "postulats",
@@ -1625,7 +1681,8 @@
         "term": "postuler",
         "form": "verb"
       }
-    ]
+    ],
+    "sense_group": "fr:postulat:noun"
   },
   {
     "id": "fr:presuppose:noun",
@@ -1650,7 +1707,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "présupposés",
@@ -1659,7 +1716,8 @@
         "term": "présupposer",
         "form": "verb"
       }
-    ]
+    ],
+    "sense_group": "fr:présupposé:noun"
   },
   {
     "id": "fr:materialisme:noun",
@@ -1684,7 +1742,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1692,7 +1750,8 @@
         "term": "matérialiste",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:matérialisme:noun"
   },
   {
     "id": "fr:relativisme:noun",
@@ -1717,7 +1776,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1725,7 +1784,8 @@
         "term": "relatif",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:relativisme:noun"
   },
   {
     "id": "fr:scepticisme:noun",
@@ -1750,7 +1810,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1758,7 +1818,8 @@
         "term": "sceptique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:scepticisme:noun"
   },
   {
     "id": "fr:structuralisme:noun",
@@ -1783,7 +1844,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1791,7 +1852,8 @@
         "term": "structural",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:structuralisme:noun"
   },
   {
     "id": "fr:transcendance:noun",
@@ -1816,7 +1878,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1824,7 +1886,8 @@
         "term": "transcendant",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:transcendance:noun"
   },
   {
     "id": "fr:universalite:noun",
@@ -1849,7 +1912,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "derivatives": [
@@ -1857,7 +1920,8 @@
         "term": "universel",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:universalité:noun"
   },
   {
     "id": "fr:theoreme:noun",
@@ -1882,7 +1946,7 @@
     },
     "theme": "Philosophie",
     "sub_theme": "Logique",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "plural_form": "théorèmes",
@@ -1891,6 +1955,7 @@
         "term": "théorique",
         "form": "adjective"
       }
-    ]
+    ],
+    "sense_group": "fr:théorème:noun"
   }
 ]

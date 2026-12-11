@@ -17,7 +17,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "walks",
     "tags": [
       "spoken"
@@ -27,14 +27,16 @@
       "us": "/wɑːk/"
     },
     "emoji": "🚶",
-    "antonyms": [
-      "run"
-    ],
     "countability": "countable",
     "article": "a",
     "sub_theme": "general",
     "related_forms": [
       "to walk"
+    ],
+    "pos": "noun",
+    "sense_group": "en:walk:noun",
+    "unresolved_antonyms": [
+      "run"
     ]
   },
   {
@@ -55,7 +57,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -64,11 +66,13 @@
       "us": "/hɪr/"
     },
     "emoji": "📍",
-    "antonyms": [
-      "there"
-    ],
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:here:noun",
+    "unresolved_antonyms": [
+      "there"
+    ]
   },
   {
     "id": "en:post:noun",
@@ -88,7 +92,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -112,8 +116,9 @@
     "regional_notes": {
       "US": "In the US, the usual word is “mail”."
     },
-    "sense_group": "en:post",
-    "sense_index": 1
+    "sense_group": "en:post:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:train:noun",
@@ -133,7 +138,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "trains",
     "tags": [
       "spoken"
@@ -143,7 +148,9 @@
     "emoji": "🚆",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:train:noun"
   },
   {
     "id": "en:trip:noun",
@@ -171,7 +178,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "trips",
     "tags": [
       "spoken"
@@ -181,7 +188,9 @@
     "emoji": "🧳",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:trip:noun"
   },
   {
     "id": "en:journey:noun",
@@ -209,7 +218,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "journeys",
     "tags": [
       "spoken"
@@ -222,7 +231,9 @@
     "emoji": "🧳",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:journey:noun"
   },
   {
     "id": "en:airport:noun",
@@ -250,7 +261,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "airports",
     "tags": [
       "spoken"
@@ -263,7 +274,9 @@
     "emoji": "✈️",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:airport:noun"
   },
   {
     "id": "en:hotel:noun",
@@ -291,7 +304,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "hotels",
     "tags": [
       "spoken"
@@ -304,7 +317,9 @@
     "emoji": "🏨",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:hotel:noun"
   },
   {
     "id": "en:left:noun",
@@ -333,17 +348,19 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "⬅️",
-    "antonyms": [
-      "right"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "noun",
+    "sense_group": "en:left:noun",
+    "unresolved_antonyms": [
+      "right"
+    ]
   },
   {
     "id": "en:right:noun",
@@ -365,14 +382,11 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/raɪt/",
-    "antonyms": [
-      "left"
-    ],
     "emoji": "➡️",
     "countability": "uncountable",
     "sub_theme": "general",
@@ -380,8 +394,12 @@
       "right (correct)",
       "right (direction)"
     ],
-    "sense_group": "en:right-noun",
-    "sense_index": 1
+    "sense_group": "en:right:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "antonym_ids": [
+      "en:left:noun"
+    ]
   },
   {
     "id": "en:corner:noun",
@@ -409,7 +427,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "corners",
     "tags": [
       "spoken"
@@ -425,7 +443,9 @@
     "sub_theme": "general",
     "secondary_themes": [
       "navigation"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:corner:noun"
   },
   {
     "id": "en:town:noun",
@@ -445,7 +465,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "towns",
     "tags": [
       "spoken"
@@ -455,7 +475,9 @@
     "emoji": "🏙️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:town:noun"
   },
   {
     "id": "en:village:noun",
@@ -475,7 +497,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "villages",
     "tags": [
       "spoken"
@@ -485,7 +507,9 @@
     "emoji": "🏡",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:village:noun"
   },
   {
     "id": "en:street:noun",
@@ -505,7 +529,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "streets",
     "tags": [
       "spoken"
@@ -515,7 +539,9 @@
     "emoji": "🛣️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:street:noun"
   },
   {
     "id": "en:road:noun",
@@ -535,7 +561,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "roads",
     "tags": [
       "spoken"
@@ -548,7 +574,9 @@
     "emoji": "🛣️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:road:noun"
   },
   {
     "id": "en:museum:noun",
@@ -576,7 +604,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "museums",
     "tags": [
       "spoken"
@@ -586,7 +614,9 @@
     "emoji": "🏛️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:museum:noun"
   },
   {
     "id": "en:church:noun",
@@ -614,7 +644,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "churches",
     "tags": [
       "spoken"
@@ -627,7 +657,9 @@
     "emoji": "⛪",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:church:noun"
   },
   {
     "id": "en:station:noun",
@@ -655,7 +687,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "stations",
     "tags": [
       "spoken"
@@ -665,7 +697,9 @@
     "emoji": "🚉",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:station:noun"
   },
   {
     "id": "en:bus:noun",
@@ -685,7 +719,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "buses",
     "tags": [
       "spoken"
@@ -695,7 +729,9 @@
     "emoji": "🚌",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:bus:noun"
   },
   {
     "id": "en:stop:noun",
@@ -715,7 +751,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "stops",
     "tags": [
       "spoken"
@@ -728,7 +764,9 @@
     "emoji": "🛑",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:stop:noun"
   },
   {
     "id": "en:car:noun",
@@ -748,7 +786,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "plural_form": "cars",
     "tags": [
       "spoken"
@@ -766,7 +804,9 @@
       "drive a car",
       "park a car",
       "a fast car"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:car:noun"
   },
   {
     "id": "en:plane:noun",
@@ -786,7 +826,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "planes",
     "tags": [
       "spoken"
@@ -797,13 +837,14 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "general",
-    "synonyms": [
-      "en:airplane:noun"
-    ],
     "sense": "aircraft",
     "sense_label": "flying vehicle",
-    "sense_group": "en:plane",
-    "sense_index": 1
+    "sense_group": "en:plane:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:airplane:noun"
+    ]
   },
   {
     "id": "en:airplane:noun",
@@ -812,7 +853,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "travel",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "airplanes",
     "tags": [
       "spoken"
@@ -826,9 +867,6 @@
     },
     "article": "an",
     "sub_theme": "general",
-    "synonyms": [
-      "en:plane:noun"
-    ],
     "introduced_at": "A1",
     "cefr_views": {
       "A1": {
@@ -849,7 +887,12 @@
     "variant_type": "spelling",
     "regional_notes": {
       "UK": "In the UK, the usual word is “aeroplane”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:airplane:noun",
+    "synonym_ids": [
+      "en:plane:noun"
+    ]
   },
   {
     "id": "en:bicycle:noun",
@@ -869,7 +912,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "bicycles",
     "tags": [
       "spoken"
@@ -882,7 +925,9 @@
     "emoji": "🚲",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:bicycle:noun"
   },
   {
     "id": "en:bike:noun",
@@ -902,7 +947,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "bikes",
     "tags": [
       "spoken"
@@ -912,7 +957,9 @@
     "emoji": "🚲",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:bike:noun"
   },
   {
     "id": "en:taxi:noun",
@@ -932,7 +979,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "taxis",
     "tags": [
       "spoken"
@@ -942,7 +989,9 @@
     "emoji": "🚕",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:taxi:noun"
   },
   {
     "id": "en:boat:noun",
@@ -962,7 +1011,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "plural_form": "boats",
     "tags": [
       "spoken"
@@ -975,7 +1024,9 @@
     "emoji": "⛵",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:boat:noun"
   },
   {
     "id": "en:ship:noun",
@@ -995,7 +1046,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "plural_form": "ships",
     "tags": [
       "spoken"
@@ -1008,8 +1059,9 @@
     "sub_theme": "general",
     "sense": "boat",
     "sense_label": "large boat",
-    "sense_group": "en:ship-noun",
-    "sense_index": 1
+    "sense_group": "en:ship:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:ticket:noun",
@@ -1037,7 +1089,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "tickets",
     "tags": [
       "spoken"
@@ -1050,7 +1102,9 @@
     "sub_theme": "general",
     "secondary_themes": [
       "shopping"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:ticket:noun"
   },
   {
     "id": "en:travel:noun",
@@ -1070,7 +1124,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1081,7 +1135,9 @@
     "sub_theme": "general",
     "related_forms": [
       "to travel"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:travel:noun"
   },
   {
     "id": "en:drive:noun",
@@ -1101,7 +1157,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "drives",
     "tags": [
       "spoken"
@@ -1111,7 +1167,9 @@
     "emoji": "🚗",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:drive:noun"
   },
   {
     "id": "en:fly:noun",
@@ -1131,7 +1189,7 @@
       }
     },
     "theme": "animals",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "flies",
     "tags": [
       "spoken"
@@ -1141,7 +1199,9 @@
     "emoji": "✈️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "insects"
+    "sub_theme": "insects",
+    "pos": "noun",
+    "sense_group": "en:fly:noun"
   },
   {
     "id": "en:ride:noun",
@@ -1161,7 +1221,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "rides",
     "tags": [
       "spoken"
@@ -1171,7 +1231,9 @@
     "emoji": "🚴",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:ride:noun"
   },
   {
     "id": "en:post-office:noun",
@@ -1195,7 +1257,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "post offices",
     "transcription": "/ˈpəʊst ˌɒf.ɪs/",
     "transcription_variants": {
@@ -1207,7 +1269,8 @@
     "article": "a",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:post-office:noun"
   },
   {
     "id": "en:police-station:noun",
@@ -1231,7 +1294,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "police stations",
     "transcription": "/pəˈliːs ˌsteɪ.ʃən/",
     "no_antonym": true,
@@ -1240,7 +1303,8 @@
     "article": "a",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:police-station:noun"
   },
   {
     "id": "en:bus-stop:noun",
@@ -1264,7 +1328,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "bus stops",
     "transcription": "/ˈbʌs ˌstɒp/",
     "transcription_variants": {
@@ -1276,7 +1340,8 @@
     "article": "a",
     "sub_theme": "places_destinations",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:bus-stop:noun"
   },
   {
     "id": "en:bridge:noun",
@@ -1304,7 +1369,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "bridges",
     "tags": [
       "spoken"
@@ -1314,7 +1379,9 @@
     "emoji": "🌉",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:bridge:noun"
   },
   {
     "id": "en:tram:noun",
@@ -1346,14 +1413,16 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/træm/",
     "emoji": "🚊",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "trams",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:tram:noun"
   },
   {
     "id": "en:way:noun",
@@ -1362,7 +1431,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "travel",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/weɪ/",
     "emoji": "🛣️",
     "no_antonym": true,
@@ -1372,7 +1441,7 @@
     "sub_theme": "places_destinations",
     "sense": "route",
     "sense_label": "path or route",
-    "sense_group": "en:way",
+    "sense_group": "en:way:noun",
     "sense_index": 1,
     "introduced_at": "A1",
     "cefr_views": {
@@ -1411,7 +1480,8 @@
       "the way that",
       "the way in which",
       "way in which"
-    ]
+    ],
+    "pos": "noun"
   },
   {
     "id": "en:cab:noun",
@@ -1445,12 +1515,14 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/kæb/",
     "emoji": "🚕",
     "no_antonym": true,
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cab:noun"
   },
   {
     "id": "en:on-foot:phrase",
@@ -1470,7 +1542,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɒn fʊt/",
     "transcription_variants": {
       "us": "/ɑːn fʊt/"
@@ -1479,7 +1551,8 @@
     "no_antonym": true,
     "sub_theme": "places_destinations",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:on-foot:adverb"
   },
   {
     "id": "en:leave:noun",
@@ -1503,14 +1576,16 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/liːv/",
     "emoji": "🛫",
-    "antonyms": [
-      "arrive"
-    ],
     "countability": "uncountable",
-    "sub_theme": "places_destinations"
+    "sub_theme": "places_destinations",
+    "pos": "noun",
+    "sense_group": "en:leave:noun",
+    "antonym_ids": [
+      "en:arrive:verb"
+    ]
   },
   {
     "id": "en:motorbike:noun",
@@ -1534,7 +1609,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "motorbikes",
     "transcription": "/ˈməʊ.tə.baɪk/",
     "transcription_variants": {
@@ -1544,7 +1619,9 @@
     "emoji": "🏍️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "places_destinations"
+    "sub_theme": "places_destinations",
+    "pos": "noun",
+    "sense_group": "en:motorbike:noun"
   },
   {
     "id": "en:truck:noun",
@@ -1569,7 +1646,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "trucks",
     "transcription": "/trʌk/",
     "no_antonym": true,
@@ -1583,13 +1660,15 @@
     "regional_equivalents": [
       "en:lorry:noun"
     ],
-    "synonyms": [
-      "lorry"
-    ],
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “lorry”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:truck:noun",
+    "synonym_ids": [
+      "en:lorry:noun"
+    ]
   },
   {
     "id": "en:traffic-light:noun",
@@ -1613,7 +1692,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "traffic lights",
     "transcription": "/ˈtræf.ɪk ˌlaɪt/",
     "no_antonym": true,
@@ -1622,7 +1701,8 @@
     "article": "a",
     "sub_theme": "places_destinations",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:traffic-light:noun"
   },
   {
     "id": "en:factory:noun",
@@ -1650,7 +1730,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1666,7 +1746,9 @@
     "sub_theme": "places_destinations",
     "secondary_themes": [
       "work"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:factory:noun"
   },
   {
     "id": "en:passport:noun",
@@ -1696,7 +1778,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1709,7 +1791,9 @@
     "plural_form": "passports",
     "no_antonym": true,
     "article": "a",
-    "sub_theme": "places_destinations"
+    "sub_theme": "places_destinations",
+    "pos": "noun",
+    "sense_group": "en:passport:noun"
   },
   {
     "id": "en:train-station:noun",
@@ -1729,7 +1813,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1741,7 +1825,8 @@
     "article": "a",
     "sub_theme": "places_destinations",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:train-station:noun"
   },
   {
     "id": "en:pharmacy:noun",
@@ -1789,11 +1874,13 @@
     "secondary_themes": [
       "health"
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “chemist”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:pharmacy:noun"
   },
   {
     "id": "en:subway:noun",
@@ -1838,11 +1925,13 @@
     "regional_equivalents": [
       "en:underground:noun"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “underground”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:subway:noun"
   },
   {
     "id": "en:motorcycle:noun",
@@ -1869,7 +1958,9 @@
     "no_antonym": true,
     "theme": "travel",
     "sub_theme": "vehicles_transportation",
-    "updated": "2026-11-29"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:motorcycle:noun"
   },
   {
     "id": "en:mail:noun",
@@ -1899,12 +1990,14 @@
     "regional_equivalents": [
       "en:post:noun"
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “post”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:mail:noun"
   },
   {
     "id": "en:lorry:noun",
@@ -1936,12 +2029,14 @@
     "regional_equivalents": [
       "en:truck:noun"
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “truck”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:lorry:noun"
   },
   {
     "id": "en:underground:noun",
@@ -1985,11 +2080,13 @@
     "theme": "travel",
     "sub_theme": "vehicles_transportation",
     "concept": "travel.vehicles_transportation.underground",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “subway”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:underground:noun"
   },
   {
     "id": "en:park:verb",
@@ -2009,7 +2106,7 @@
       }
     },
     "theme": "travel",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2026,7 +2123,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:park:verb"
   },
   {
     "id": "en:visit:noun",
@@ -2054,7 +2153,9 @@
     "theme": "travel",
     "sub_theme": "vacation_lodging",
     "concept": "travel.vacation_lodging.visit",
-    "updated": "2026-11-29"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:visit:noun"
   },
   {
     "id": "en:drive:verb",
@@ -2090,7 +2191,7 @@
     "theme": "travel",
     "sub_theme": "vehicles_transportation",
     "concept": "travel.vehicles_transportation.drive",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "related_forms": [
       "to drive"
     ],
@@ -2098,7 +2199,9 @@
     "valency": [
       "sth",
       "to a place"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:drive:verb"
   },
   {
     "id": "en:ride:verb",
@@ -2126,7 +2229,7 @@
     "theme": "travel",
     "sub_theme": "vehicles_transportation",
     "concept": "travel.vehicles_transportation.ride",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "related_forms": [
       "to ride"
     ],
@@ -2134,7 +2237,9 @@
     "valency": [
       "sth",
       "to a place"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:ride:verb"
   },
   {
     "id": "en:book:verb",
@@ -2168,7 +2273,7 @@
     "theme": "travel",
     "sub_theme": "transit_booking",
     "concept": "travel.transit_booking.book",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "related_forms": [
       "to book"
     ],
@@ -2178,8 +2283,9 @@
     "valency": [
       "sth"
     ],
-    "sense_group": "en:book-verb",
-    "sense_index": 1
+    "sense_group": "en:book:verb",
+    "sense_index": 1,
+    "pos": "verb"
   },
   {
     "id": "en:on-the-beach:phrase",
@@ -2190,7 +2296,7 @@
     "domain": "general",
     "theme": "travel",
     "sub_theme": "places_destinations",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɒn ðə biːtʃ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2206,7 +2312,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:on-the-beach:adverb"
   },
   {
     "id": "en:aeroplane:noun",
@@ -2216,7 +2323,7 @@
     "level": "A1",
     "domain": "general, travel",
     "theme": "travel",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈeə.rə.pleɪn/",
     "emoji": "✈️",
     "no_antonym": true,
@@ -2244,6 +2351,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:aeroplane:noun"
   }
 ]

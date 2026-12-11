@@ -91,8 +91,10 @@ export interface VocabEntry {
   transcription_variants?: Record<string, string>;
   valency?: string[];
   emoji?: string;
-  synonyms?: string[];
-  antonyms?: string[];
+  synonym_ids?: string[];
+  unresolved_synonyms?: string[];
+  antonym_ids?: string[];
+  unresolved_antonyms?: string[];
   see_also?: string[];
   concept?: string;
   translation_of?: string;

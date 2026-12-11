@@ -46,6 +46,7 @@ function cleanRelations(list) {
 
 function build() {
   const { entries } = readEntries(VOCABULARY_DIR);
+  const byId = new Map(entries.map(({ entry }) => [entry.id, entry]));
   const langs = new Map();
 
   for (const { entry } of entries) {
@@ -53,8 +54,12 @@ function build() {
     const word = normaliseWord(entry.word);
     if (!lang || !word) continue;
 
-    const antonyms = cleanRelations(entry.antonyms);
-    const synonyms = cleanRelations(entry.synonyms);
+    const relationValues = (ids, unresolved) => [
+      ...(Array.isArray(ids) ? ids.map((id) => byId.get(id)?.word).filter(Boolean) : []),
+      ...(Array.isArray(unresolved) ? unresolved : [])
+    ];
+    const antonyms = cleanRelations(relationValues(entry.antonym_ids, entry.unresolved_antonyms));
+    const synonyms = cleanRelations(relationValues(entry.synonym_ids, entry.unresolved_synonyms));
     if (!antonyms.length && !synonyms.length) continue;
 
     if (!langs.has(lang)) langs.set(lang, new Map());

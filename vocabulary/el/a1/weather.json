@@ -24,8 +24,10 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "el:ήλιος:noun"
   },
   {
     "id": "el:feggari:noun",
@@ -52,8 +54,10 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "el:φεγγάρι:noun"
   },
   {
     "id": "el:vrochi:noun",
@@ -79,8 +83,10 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "el:βροχή:noun"
   },
   {
     "id": "el:chioni:noun",
@@ -106,8 +112,10 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "el:χιόνι:noun"
   },
   {
     "id": "el:anemos:noun",
@@ -142,8 +150,10 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "el:άνεμος:noun"
   },
   {
     "id": "el:synnefo:noun",
@@ -186,8 +196,10 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "el:σύννεφο:noun"
   },
   {
     "id": "el:kairos:noun",
@@ -213,13 +225,15 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "collocations": [
       "καλός καιρός",
       "άσχημος καιρός",
       "πρόγνωση καιρού"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "el:καιρός:noun"
   },
   {
     "id": "el:vrocheros:adjective",
@@ -241,10 +255,12 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌧️",
-    "antonyms": [
-      "ηλιόλουστος"
+    "pos": "adjective",
+    "sense_group": "el:βροχερός:adjective",
+    "antonym_ids": [
+      "el:ilioloystos:adjective"
     ]
   },
   {
@@ -267,9 +283,11 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍃",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:δροσερός:adjective"
   },
   {
     "id": "el:ilioloystos:adjective",
@@ -291,10 +309,12 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "☀️",
-    "antonyms": [
-      "βροχερός"
+    "pos": "adjective",
+    "sense_group": "el:ηλιόλουστος:adjective",
+    "antonym_ids": [
+      "el:vrocheros:adjective"
     ]
   }
 ]

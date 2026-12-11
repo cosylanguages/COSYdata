@@ -25,17 +25,21 @@
       }
     },
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/kənˈtent/",
     "emoji": "😊",
-    "antonyms": [
-      "unhappy",
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:content:adjective",
+    "unresolved_antonyms": [
       "discontented"
     ],
-    "sub_theme": "positive_feelings"
+    "antonym_ids": [
+      "en:unhappy:adjective"
+    ]
   },
   {
     "id": "en:motivation:noun",
@@ -74,7 +78,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -84,10 +88,12 @@
     },
     "emoji": "🔥",
     "countability": "uncountable",
-    "antonyms": [
+    "sub_theme": "positive_feelings",
+    "pos": "noun",
+    "sense_group": "en:motivation:noun",
+    "unresolved_antonyms": [
       "demotivation"
-    ],
-    "sub_theme": "positive_feelings"
+    ]
   },
   {
     "id": "en:sympathize:verb",
@@ -115,7 +121,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪm.pə.θaɪz/",
     "emoji": "🤝",
     "no_antonym": true,
@@ -123,7 +129,9 @@
     "transitivity": "prepositional",
     "valency": [
       "with sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:sympathize:verb"
   },
   {
     "id": "en:disappointment:noun",
@@ -153,20 +161,24 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "disappointments",
     "transcription": "/ˌdɪs.əˈpɔɪnt.mənt/",
     "emoji": "😞",
     "countability": "countable",
-    "antonyms": [
-      "satisfaction",
-      "pleasure"
-    ],
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "letdown",
-      "dismay",
-      "dissatisfaction"
+    "pos": "noun",
+    "sense_group": "en:disappointment:noun",
+    "unresolved_synonyms": [
+      "letdown"
+    ],
+    "synonym_ids": [
+      "en:dismay:noun",
+      "en:dissatisfaction:noun"
+    ],
+    "antonym_ids": [
+      "en:satisfaction:noun",
+      "en:pleasure:noun"
     ]
   },
   {
@@ -189,15 +201,17 @@
       }
     },
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪm.pə.θi/",
     "emoji": "🤝",
     "countability": "uncountable",
     "no_antonym": true,
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "compassion",
-      "care"
+    "pos": "noun",
+    "sense_group": "en:sympathy:noun",
+    "synonym_ids": [
+      "en:compassion:noun",
+      "en:care:noun"
     ]
   },
   {
@@ -220,7 +234,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈɡret/",
     "emoji": "😔",
     "no_antonym": true,
@@ -230,7 +244,9 @@
       "sth",
       "gerund",
       "that-clause"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:regret:verb"
   },
   {
     "id": "en:admire:verb",
@@ -252,19 +268,21 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ədˈmaɪər/",
     "transcription_variants": {
       "us": "/ədˈmaɪr/"
     },
     "emoji": "👏",
-    "antonyms": [
-      "despise"
-    ],
     "sub_theme": "positive_feelings",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:admire:verb",
+    "antonym_ids": [
+      "en:despise:verb"
     ]
   },
   {
@@ -285,17 +303,19 @@
       }
     },
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌæd.mɪˈreɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌæd.məˈreɪ.ʃən/"
     },
     "emoji": "👏",
     "countability": "uncountable",
-    "antonyms": [
-      "contempt"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "noun",
+    "sense_group": "en:admiration:noun",
+    "antonym_ids": [
+      "en:contempt:noun"
+    ]
   },
   {
     "id": "en:disappoint:verb",
@@ -315,17 +335,19 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌdɪs.əˈpɔɪnt/",
     "emoji": "😞",
-    "antonyms": [
-      "please",
-      "satisfy"
-    ],
     "sub_theme": "positive_feelings",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:disappoint:verb",
+    "antonym_ids": [
+      "en:please:verb",
+      "en:satisfy:verb"
     ]
   },
   {
@@ -335,22 +357,16 @@
     "form": "verb",
     "level": "A2",
     "theme": "emotions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪnˈkʌr.ɪdʒ/",
     "emoji": "👏",
-    "antonyms": [
-      "discourage"
-    ],
     "transcription_variants": {
       "us": "/ɪnˈkɝː.ɪdʒ/"
     },
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "support"
-    ],
     "transitivity": "complex_transitive",
     "valency": [
       "sb",
@@ -370,6 +386,14 @@
     },
     "collocations": [
       "encourage the development of"
+    ],
+    "pos": "verb",
+    "sense_group": "en:encourage:verb",
+    "unresolved_synonyms": [
+      "support"
+    ],
+    "antonym_ids": [
+      "en:discourage:verb"
     ]
   },
   {
@@ -390,17 +414,19 @@
       }
     },
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈkʌr.ɪdʒ.mənt/",
     "transcription_variants": {
       "us": "/ɪnˈkɝː.ɪdʒ.mənt/"
     },
     "emoji": "👏",
     "countability": "uncountable",
-    "antonyms": [
+    "sub_theme": "positive_feelings",
+    "pos": "noun",
+    "sense_group": "en:encouragement:noun",
+    "unresolved_antonyms": [
       "discouragement"
-    ],
-    "sub_theme": "positive_feelings"
+    ]
   },
   {
     "id": "en:motivate:verb",
@@ -430,20 +456,24 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈməʊ.tɪ.veɪt/",
     "transcription_variants": {
       "us": "/ˈmoʊ.t̬ə.veɪt/"
     },
     "emoji": "🔥",
-    "antonyms": [
-      "discourage",
-      "demotivate"
-    ],
     "sub_theme": "positive_feelings",
     "transitivity": "complex_transitive",
     "valency": [
       "sb to do sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:motivate:verb",
+    "unresolved_antonyms": [
+      "demotivate"
+    ],
+    "antonym_ids": [
+      "en:discourage:verb"
     ]
   },
   {
@@ -464,19 +494,21 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈspaɪər/",
     "transcription_variants": {
       "us": "/ɪnˈspaɪr/"
     },
     "emoji": "✨",
-    "antonyms": [
-      "discourage"
-    ],
     "sub_theme": "positive_feelings",
     "transitivity": "complex_transitive",
     "valency": [
       "sb to do sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:inspire:verb",
+    "antonym_ids": [
+      "en:discourage:verb"
     ]
   },
   {
@@ -497,7 +529,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "inspirations",
     "transcription": "/ˌɪn.spɪˈreɪ.ʃən/",
     "transcription_variants": {
@@ -506,7 +538,9 @@
     "emoji": "✨",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "noun",
+    "sense_group": "en:inspiration:noun"
   },
   {
     "id": "en:comfort:verb",
@@ -526,19 +560,21 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌm.fət/",
     "transcription_variants": {
       "us": "/ˈkʌm.fɚt/"
     },
     "emoji": "🤗",
-    "antonyms": [
-      "discomfort"
-    ],
     "sub_theme": "positive_feelings",
     "transitivity": "transitive",
     "valency": [
       "sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:comfort:verb",
+    "antonym_ids": [
+      "en:discomfort:noun"
     ]
   },
   {
@@ -559,7 +595,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -568,11 +604,13 @@
       "us": "/ˌoʊ.vɚˈwelmd/"
     },
     "emoji": "🤯",
-    "antonyms": [
-      "calm",
-      "relaxed"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:overwhelmed:adjective",
+    "antonym_ids": [
+      "en:calm:adjective",
+      "en:relaxed:adjective"
+    ]
   },
   {
     "id": "en:determined:adjective",
@@ -581,16 +619,12 @@
     "form": "adjective",
     "level": "A2",
     "theme": "emotions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/dɪˈtɜː.mɪnd/",
     "emoji": "😤",
-    "antonyms": [
-      "undecided",
-      "hesitant"
-    ],
     "transcription_variants": {
       "us": "/dɪˈtɝː.mɪnd/"
     },
@@ -618,6 +652,14 @@
     },
     "collocations": [
       "determined by"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:determined:adjective",
+    "unresolved_antonyms": [
+      "undecided"
+    ],
+    "antonym_ids": [
+      "en:hesitant:adjective"
     ]
   },
   {
@@ -640,7 +682,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -649,13 +691,15 @@
       "us": "/ˌɑːp.təˈmɪs.tɪk/"
     },
     "emoji": "🌞",
-    "antonyms": [
-      "pessimistic"
-    ],
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "positive",
-      "hopeful"
+    "pos": "adjective",
+    "sense_group": "en:optimistic:adjective",
+    "synonym_ids": [
+      "en:positive:adjective",
+      "en:hopeful:adjective"
+    ],
+    "antonym_ids": [
+      "en:pessimistic:adjective"
     ]
   },
   {
@@ -678,7 +722,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -687,13 +731,15 @@
       "us": "/ˌpes.əˈmɪs.tɪk/"
     },
     "emoji": "🌧️",
-    "antonyms": [
-      "optimistic"
-    ],
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "negative",
-      "hopeless"
+    "pos": "adjective",
+    "sense_group": "en:pessimistic:adjective",
+    "synonym_ids": [
+      "en:negative:adjective",
+      "en:hopeless:adjective"
+    ],
+    "antonym_ids": [
+      "en:optimistic:adjective"
     ]
   },
   {
@@ -716,7 +762,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -725,10 +771,12 @@
       "us": "/ɪnˌθuː.ziˈæs.tɪk/"
     },
     "emoji": "🙌",
-    "antonyms": [
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:enthusiastic:adjective",
+    "unresolved_antonyms": [
       "unenthusiastic"
-    ],
-    "sub_theme": "positive_feelings"
+    ]
   },
   {
     "id": "en:satisfied:adjective",
@@ -750,7 +798,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -759,11 +807,13 @@
       "us": "/ˈsæt̬.əs.faɪd/"
     },
     "emoji": "😊",
-    "antonyms": [
-      "dissatisfied",
-      "unsatisfied"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:satisfied:adjective",
+    "antonym_ids": [
+      "en:dissatisfied:adjective",
+      "en:unsatisfied:adjective"
+    ]
   },
   {
     "id": "en:hesitate:verb",
@@ -785,18 +835,20 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhez.ɪ.teɪt/",
     "emoji": "⏸️",
     "no_antonym": true,
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "pause",
-      "delay"
-    ],
     "transitivity": "intransitive",
     "valency": [
       "to sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:hesitate:verb",
+    "synonym_ids": [
+      "en:pause:verb",
+      "en:delay:verb"
     ]
   },
   {
@@ -807,7 +859,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -820,20 +872,22 @@
     },
     "transcription": "/ˈhæŋ.ɡri/",
     "emoji": "😠",
-    "synonyms": [
-      "irritable from hunger",
-      "crabby"
-    ],
-    "antonyms": [
-      "satisfied"
-    ],
     "tags": [
       "emotions",
       "informal",
       "slang",
       "travel"
     ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:hangry:adjective",
+    "unresolved_synonyms": [
+      "irritable from hunger",
+      "crabby"
+    ],
+    "antonym_ids": [
+      "en:satisfied:adjective"
+    ]
   },
   {
     "id": "en:excitement:noun",
@@ -855,17 +909,21 @@
       }
     },
     "theme": "emotions",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈsaɪt.mənt/",
     "emoji": "😃",
-    "antonyms": [
-      "boredom"
-    ],
     "countability": "uncountable",
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "thrill",
-      "delight"
+    "pos": "noun",
+    "sense_group": "en:excitement:noun",
+    "unresolved_synonyms": [
+      "thrill"
+    ],
+    "synonym_ids": [
+      "en:delight:noun"
+    ],
+    "antonym_ids": [
+      "en:boredom:noun"
     ]
   },
   {
@@ -875,7 +933,7 @@
     "form": "verb",
     "level": "A2",
     "theme": "emotions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fiːl/",
     "emoji": "😊",
     "no_antonym": true,
@@ -905,7 +963,9 @@
     },
     "collocations": [
       "feel good"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:feel:verb"
   },
   {
     "id": "en:emotional:adjective",
@@ -917,11 +977,8 @@
     "transcription": "/ɪˈmoʊʃənl/",
     "emoji": "🥺",
     "no_antonym": true,
-    "synonyms": [
-      "feeling-based"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -937,6 +994,11 @@
       "emotional impact",
       "emotional reaction",
       "emotional response"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:emotional:adjective",
+    "unresolved_synonyms": [
+      "feeling-based"
     ]
   },
   {
@@ -961,12 +1023,14 @@
     "transcription": "/pliːzd/",
     "emoji": "😊",
     "no_antonym": true,
-    "synonyms": [
-      "happy",
-      "satisfied"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:pleased:adjective",
+    "synonym_ids": [
+      "en:happy:adjective",
+      "en:satisfied:adjective"
+    ]
   },
   {
     "id": "en:stressed:adjective",
@@ -990,11 +1054,13 @@
     "transcription": "/strɛst/",
     "emoji": "😫",
     "no_antonym": true,
-    "synonyms": [
-      "worried"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:stressed:adjective",
+    "synonym_ids": [
+      "en:worried:adjective"
+    ]
   },
   {
     "id": "en:unlucky:adjective",
@@ -1017,11 +1083,13 @@
     "transcription": "/ʌnˈlʌki/",
     "emoji": "😿",
     "no_antonym": true,
-    "synonyms": [
-      "unfortunate"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:unlucky:adjective",
+    "synonym_ids": [
+      "en:unfortunate:adjective"
+    ]
   },
   {
     "id": "en:affectionate:adjective",
@@ -1045,12 +1113,16 @@
     "transcription": "/əˈfekʃənət/",
     "emoji": "🥰",
     "no_antonym": true,
-    "synonyms": [
-      "loving",
-      "warm"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:affectionate:adjective",
+    "unresolved_synonyms": [
+      "loving"
+    ],
+    "synonym_ids": [
+      "en:warm:adjective"
+    ]
   },
   {
     "id": "en:alarmed:adjective",
@@ -1074,12 +1146,14 @@
     "transcription": "/əˈlɑːmd/",
     "emoji": "😨",
     "no_antonym": true,
-    "synonyms": [
-      "frightened",
-      "scared"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:alarmed:adjective",
+    "synonym_ids": [
+      "en:frightened:adjective",
+      "en:scared:adjective"
+    ]
   },
   {
     "id": "en:alert:adjective",
@@ -1103,12 +1177,16 @@
     "transcription": "/əˈlɜːt/",
     "emoji": "🔔",
     "no_antonym": true,
-    "synonyms": [
-      "watchful",
-      "vigilant"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:alert:adjective",
+    "unresolved_synonyms": [
+      "watchful"
+    ],
+    "synonym_ids": [
+      "en:vigilant:adjective"
+    ]
   },
   {
     "id": "en:awesome:adjective",
@@ -1132,12 +1210,14 @@
     "transcription": "/ˈɔːsəm/",
     "emoji": "😎",
     "no_antonym": true,
-    "synonyms": [
-      "amazing",
-      "wonderful"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:awesome:adjective",
+    "synonym_ids": [
+      "en:amazing:adjective",
+      "en:wonderful:adjective"
+    ]
   },
   {
     "id": "en:awkward:adjective",
@@ -1161,12 +1241,14 @@
     "transcription": "/ˈɔːkwəd/",
     "emoji": "😅",
     "no_antonym": true,
-    "synonyms": [
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:awkward:adjective",
+    "unresolved_synonyms": [
       "clumsy",
       "uneasy"
-    ],
-    "sub_theme": "general",
-    "updated": "2026-12-07"
+    ]
   },
   {
     "id": "en:lucky:adjective",
@@ -1188,14 +1270,16 @@
     },
     "transcription": "/ˈləki/",
     "emoji": "🍀",
-    "antonyms": [
-      "unlucky"
-    ],
-    "synonyms": [
-      "fortunate"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:lucky:adjective",
+    "synonym_ids": [
+      "en:fortunate:adjective"
+    ],
+    "antonym_ids": [
+      "en:unlucky:adjective"
+    ]
   },
   {
     "id": "en:joy:noun",
@@ -1219,15 +1303,17 @@
     "transcription": "/dʒɔɪ/",
     "emoji": "😃",
     "no_antonym": true,
-    "synonyms": [
-      "happiness",
-      "delight"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "joys",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:joy:noun",
+    "synonym_ids": [
+      "en:happiness:noun",
+      "en:delight:noun"
+    ]
   },
   {
     "id": "en:sorrow:noun",
@@ -1251,15 +1337,17 @@
     "transcription": "/ˈsɒrəʊ/",
     "emoji": "😢",
     "no_antonym": true,
-    "synonyms": [
-      "grief",
-      "sadness"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "sorrows",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:sorrow:noun",
+    "synonym_ids": [
+      "en:grief:noun",
+      "en:sadness:noun"
+    ]
   },
   {
     "id": "en:anger:noun",
@@ -1283,14 +1371,18 @@
     "transcription": "/ˈæŋɡə/",
     "emoji": "😡",
     "no_antonym": true,
-    "synonyms": [
-      "rage",
-      "fury"
-    ],
     "countability": "uncountable",
     "article": "an",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:anger:noun",
+    "unresolved_synonyms": [
+      "fury"
+    ],
+    "synonym_ids": [
+      "en:rage:noun"
+    ]
   },
   {
     "id": "en:concern:noun",
@@ -1302,15 +1394,11 @@
     "transcription": "/kənˈsɜːn/",
     "emoji": "😟",
     "no_antonym": true,
-    "synonyms": [
-      "worry",
-      "anxiety"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "concerns",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -1325,6 +1413,12 @@
     },
     "collocations": [
       "major concern"
+    ],
+    "pos": "noun",
+    "sense_group": "en:concern:noun",
+    "synonym_ids": [
+      "en:worry:noun",
+      "en:anxiety:noun"
     ]
   },
   {
@@ -1349,15 +1443,19 @@
     "transcription": "/kənˈfjuːʒn/",
     "emoji": "😵",
     "no_antonym": true,
-    "synonyms": [
-      "muddle",
-      "doubt"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "confusions",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:confusion:noun",
+    "unresolved_synonyms": [
+      "muddle"
+    ],
+    "synonym_ids": [
+      "en:doubt:noun"
+    ]
   },
   {
     "id": "en:delight:noun",
@@ -1381,15 +1479,17 @@
     "transcription": "/dɪˈlaɪt/",
     "emoji": "😃",
     "no_antonym": true,
-    "synonyms": [
-      "joy",
-      "pleasure"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "delights",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:delight:noun",
+    "synonym_ids": [
+      "en:joy:noun",
+      "en:pleasure:noun"
+    ]
   },
   {
     "id": "en:desire:noun",
@@ -1413,15 +1513,17 @@
     "transcription": "/dɪˈzaɪə/",
     "emoji": "✨",
     "no_antonym": true,
-    "synonyms": [
-      "want",
-      "wish"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "desires",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:desire:noun",
+    "synonym_ids": [
+      "en:want:noun",
+      "en:wish:noun"
+    ]
   },
   {
     "id": "en:glory:noun",
@@ -1445,15 +1547,17 @@
     "transcription": "/ˈɡlɔːri/",
     "emoji": "✨",
     "no_antonym": true,
-    "synonyms": [
-      "fame",
-      "honor"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "glories",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:glory:noun",
+    "synonym_ids": [
+      "en:fame:noun",
+      "en:honor:noun"
+    ]
   },
   {
     "id": "en:honor:noun",
@@ -1477,15 +1581,17 @@
     "transcription": "/ˈɒnə/",
     "emoji": "🎖️",
     "no_antonym": true,
-    "synonyms": [
-      "respect",
-      "glory"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "honors",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:honor:noun",
+    "synonym_ids": [
+      "en:respect:noun",
+      "en:glory:noun"
+    ]
   },
   {
     "id": "en:hunger:noun",
@@ -1509,15 +1615,17 @@
     "transcription": "/ˈhʌŋɡə/",
     "emoji": "🍕",
     "no_antonym": true,
-    "synonyms": [
-      "appetite",
-      "need"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "hungers",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:hunger:noun",
+    "synonym_ids": [
+      "en:appetite:noun",
+      "en:need:noun"
+    ]
   },
   {
     "id": "en:laughter:noun",
@@ -1541,15 +1649,19 @@
     "transcription": "/ˈlɑːftə/",
     "emoji": "😂",
     "no_antonym": true,
-    "synonyms": [
-      "giggling",
-      "joy"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "laughters",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:laughter:noun",
+    "unresolved_synonyms": [
+      "giggling"
+    ],
+    "synonym_ids": [
+      "en:joy:noun"
+    ]
   },
   {
     "id": "en:burden:noun",
@@ -1573,15 +1685,17 @@
     "transcription": "/ˈbɜːdn/",
     "emoji": "🎒",
     "no_antonym": true,
-    "synonyms": [
-      "load",
-      "strain"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "burdens",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:burden:noun",
+    "synonym_ids": [
+      "en:load:noun",
+      "en:strain:noun"
+    ]
   },
   {
     "id": "en:calmness:noun",
@@ -1604,14 +1718,16 @@
     "transcription": "/ˈkɑːmnəs/",
     "emoji": "🧘",
     "no_antonym": true,
-    "synonyms": [
-      "peace",
-      "serenity"
-    ],
     "countability": "uncountable",
     "article": "a",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:calmness:noun",
+    "synonym_ids": [
+      "en:peace:noun",
+      "en:serenity:noun"
+    ]
   },
   {
     "id": "en:appreciate:verb",
@@ -1634,17 +1750,19 @@
     "transcription": "/əˈpriːʃieɪt/",
     "emoji": "🙏",
     "no_antonym": true,
-    "synonyms": [
-      "value",
-      "enjoy"
-    ],
     "past_tense": "appreciated",
     "past_participle": "appreciated",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:appreciate:verb",
+    "synonym_ids": [
+      "en:value:verb",
+      "en:enjoy:verb"
     ]
   },
   {
@@ -1669,14 +1787,16 @@
     "transcription": "/əˈvɔɪd/",
     "emoji": "🚫",
     "no_antonym": true,
-    "synonyms": [
-      "keep away from"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:avoid:verb",
+    "unresolved_synonyms": [
+      "keep away from"
     ]
   },
   {
@@ -1700,16 +1820,18 @@
     "transcription": "/ɪkˈsaɪt/",
     "emoji": "🤩",
     "no_antonym": true,
-    "synonyms": [
-      "exciting"
-    ],
     "past_tense": "excited",
     "past_participle": "excited",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:excite:verb",
+    "synonym_ids": [
+      "en:exciting:adjective"
     ]
   },
   {
@@ -1733,14 +1855,16 @@
     "transcription": "/ɪmˈprɛs/",
     "emoji": "✨",
     "no_antonym": true,
-    "synonyms": [
-      "amaze"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:impress:verb",
+    "synonym_ids": [
+      "en:amaze:verb"
     ]
   },
   {
@@ -1765,15 +1889,17 @@
     "transcription": "/əˈnɔɪ/",
     "emoji": "😠",
     "no_antonym": true,
-    "synonyms": [
-      "irritate",
-      "bother"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:annoy:verb",
+    "synonym_ids": [
+      "en:irritate:verb",
+      "en:bother:verb"
     ]
   },
   {
@@ -1798,15 +1924,19 @@
     "transcription": "/bles/",
     "emoji": "✨",
     "no_antonym": true,
-    "synonyms": [
-      "sanctify",
-      "favor"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:bless:verb",
+    "unresolved_synonyms": [
+      "sanctify"
+    ],
+    "synonym_ids": [
+      "en:favor:noun"
     ]
   },
   {
@@ -1829,16 +1959,18 @@
     },
     "transcription": "/dɪsˈlaɪk/",
     "emoji": "👎",
-    "antonyms": [
-      "prefer"
-    ],
     "past_tense": "disliked",
     "past_participle": "disliked",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:dislike:verb",
+    "antonym_ids": [
+      "en:prefer:verb"
     ]
   },
   {
@@ -1860,14 +1992,16 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɛkwɪˈlɪbrɪəm/",
     "emoji": "⚖️",
-    "synonyms": [
-      "chemical equilibrium"
-    ],
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:equilibrium:noun",
+    "unresolved_synonyms": [
+      "chemical equilibrium"
+    ]
   },
   {
     "id": "en:self-reliance:noun",
@@ -1888,16 +2022,20 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɛlf rɪˈlaɪəns/",
     "no_emoji": true,
-    "synonyms": [
-      "autonomy",
-      "self-direction",
+    "no_antonym": true,
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:self-reliance:noun",
+    "unresolved_synonyms": [
       "self-sufficiency"
     ],
-    "no_antonym": true,
-    "countability": "uncountable"
+    "synonym_ids": [
+      "en:autonomy:noun",
+      "en:self-direction:noun"
+    ]
   },
   {
     "id": "en:mind:verb",
@@ -1906,7 +2044,7 @@
     "form": "verb",
     "level": "A2",
     "theme": "emotions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/maɪnd/",
     "emoji": "🧠",
     "no_antonym": true,
@@ -1931,7 +2069,9 @@
     },
     "collocations": [
       "have in mind"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:mind:verb"
   },
   {
     "id": "en:calm-down:phrasal_verb",
@@ -1955,13 +2095,9 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kɑːm daʊn/",
     "emoji": "🧘",
-    "antonyms": [
-      "get angry",
-      "panic"
-    ],
     "sub_theme": "positive_feelings",
     "pos": "verb",
     "unit_type": "phrasal_verb",
@@ -1970,7 +2106,15 @@
       "sb"
     ],
     "separable": true,
-    "object_position": "either"
+    "object_position": "either",
+    "sense_group": "en:calm-down:verb",
+    "sense_index": 2,
+    "unresolved_antonyms": [
+      "get angry"
+    ],
+    "antonym_ids": [
+      "en:panic:verb"
+    ]
   },
   {
     "id": "en:comfortable:adjective",
@@ -2000,7 +2144,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2009,13 +2153,15 @@
       "us": "/ˈkʌm.fɚ.t̬ə.bəl/"
     },
     "emoji": "🛋️",
-    "antonyms": [
-      "uncomfortable"
-    ],
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "relaxed",
-      "cozy"
+    "pos": "adjective",
+    "sense_group": "en:comfortable:adjective",
+    "synonym_ids": [
+      "en:relaxed:adjective",
+      "en:cozy:adjective"
+    ],
+    "antonym_ids": [
+      "en:uncomfortable:adjective"
     ]
   },
   {
@@ -2037,7 +2183,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2046,13 +2192,15 @@
       "us": "/ʌnˈkʌm.fɚ.t̬ə.bəl/"
     },
     "emoji": "🪨",
-    "antonyms": [
-      "comfortable"
-    ],
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "awkward",
-      "painful"
+    "pos": "adjective",
+    "sense_group": "en:uncomfortable:adjective",
+    "synonym_ids": [
+      "en:awkward:adjective",
+      "en:painful:adjective"
+    ],
+    "antonym_ids": [
+      "en:comfortable:adjective"
     ]
   },
   {
@@ -2083,7 +2231,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2092,11 +2240,13 @@
       "us": "/ˈfrʌs.treɪ.t̬ɪd/"
     },
     "emoji": "😤",
-    "antonyms": [
-      "satisfied",
-      "content"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:frustrated:adjective",
+    "antonym_ids": [
+      "en:satisfied:adjective",
+      "en:content:adjective"
+    ]
   },
   {
     "id": "en:disappointed:adjective",
@@ -2117,7 +2267,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2126,14 +2276,16 @@
       "us": "/ˌdɪs.əˈpɔɪn.t̬ɪd/"
     },
     "emoji": "😞",
-    "antonyms": [
-      "satisfied",
-      "pleased"
-    ],
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "sad",
-      "let down"
+    "pos": "adjective",
+    "sense_group": "en:disappointed:adjective",
+    "synonym_ids": [
+      "en:sad:adjective",
+      "en:let-down:verb"
+    ],
+    "antonym_ids": [
+      "en:satisfied:adjective",
+      "en:pleased:adjective"
     ]
   },
   {
@@ -2156,17 +2308,19 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪmˈbær.əst/",
     "emoji": "😳",
-    "antonyms": [
-      "confident",
-      "proud"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:embarrassed:adjective",
+    "antonym_ids": [
+      "en:confident:adjective",
+      "en:proud:adjective"
+    ]
   },
   {
     "id": "en:ashamed:adjective",
@@ -2188,16 +2342,18 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/əˈʃeɪmd/",
     "emoji": "😳",
-    "antonyms": [
-      "proud"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:ashamed:adjective",
+    "antonym_ids": [
+      "en:proud:adjective"
+    ]
   },
   {
     "id": "en:grateful:adjective",
@@ -2219,16 +2375,18 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈɡreɪt.fəl/",
     "emoji": "🙏",
-    "antonyms": [
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:grateful:adjective",
+    "unresolved_antonyms": [
       "ungrateful"
-    ],
-    "sub_theme": "positive_feelings"
+    ]
   },
   {
     "id": "en:thankful:adjective",
@@ -2248,16 +2406,18 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈθæŋk.fəl/",
     "emoji": "🙏",
-    "antonyms": [
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:thankful:adjective",
+    "unresolved_antonyms": [
       "ungrateful"
-    ],
-    "sub_theme": "positive_feelings"
+    ]
   },
   {
     "id": "en:relieved:adjective",
@@ -2287,17 +2447,19 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/rɪˈliːvd/",
     "emoji": "😮‍💨",
-    "antonyms": [
-      "anxious",
-      "worried"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:relieved:adjective",
+    "antonym_ids": [
+      "en:anxious:adjective",
+      "en:worried:adjective"
+    ]
   },
   {
     "id": "en:envious:adjective",
@@ -2319,11 +2481,13 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈen.vi.əs/",
     "emoji": "😒",
     "no_antonym": true,
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:envious:adjective"
   },
   {
     "id": "en:amazed:adjective",
@@ -2345,7 +2509,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2353,9 +2517,13 @@
     "emoji": "😲",
     "no_antonym": true,
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "astonished",
+    "pos": "adjective",
+    "sense_group": "en:amazed:adjective",
+    "unresolved_synonyms": [
       "stunned"
+    ],
+    "synonym_ids": [
+      "en:astonished:adjective"
     ]
   },
   {
@@ -2378,7 +2546,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əˈstɒn.ɪʃt/",
     "transcription_variants": {
       "us": "/əˈstɑː.nɪʃt/"
@@ -2386,9 +2554,13 @@
     "emoji": "😲",
     "no_antonym": true,
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "amazed",
+    "pos": "adjective",
+    "sense_group": "en:astonished:adjective",
+    "unresolved_synonyms": [
       "stunned"
+    ],
+    "synonym_ids": [
+      "en:amazed:adjective"
     ]
   },
   {
@@ -2419,14 +2591,16 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ʃɒkt/",
     "transcription_variants": {
       "us": "/ʃɑːkt/"
     },
     "emoji": "😲",
     "no_antonym": true,
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:shocked:adjective"
   },
   {
     "id": "en:delighted:adjective",
@@ -2448,7 +2622,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2457,11 +2631,13 @@
       "us": "/dɪˈlaɪ.t̬ɪd/"
     },
     "emoji": "🥳",
-    "antonyms": [
-      "miserable",
-      "disappointed"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:delighted:adjective",
+    "antonym_ids": [
+      "en:miserable:adjective",
+      "en:disappointed:adjective"
+    ]
   },
   {
     "id": "en:thrilled:adjective",
@@ -2481,17 +2657,19 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/θrɪld/",
     "emoji": "🤩",
-    "antonyms": [
-      "disappointed",
-      "bored"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:thrilled:adjective",
+    "antonym_ids": [
+      "en:disappointed:adjective",
+      "en:bored:adjective"
+    ]
   },
   {
     "id": "en:upset:adjective",
@@ -2513,17 +2691,19 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ʌpˈset/",
     "emoji": "😭",
-    "antonyms": [
-      "happy",
-      "calm"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:upset:adjective",
+    "antonym_ids": [
+      "en:happy:adjective",
+      "en:calm:adjective"
+    ]
   },
   {
     "id": "en:annoyed:adjective",
@@ -2543,17 +2723,19 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/əˈnɔɪd/",
     "emoji": "😒",
-    "antonyms": [
-      "pleased",
-      "calm"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:annoyed:adjective",
+    "antonym_ids": [
+      "en:pleased:adjective",
+      "en:calm:adjective"
+    ]
   },
   {
     "id": "en:irritated:adjective",
@@ -2573,7 +2755,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2582,11 +2764,13 @@
       "us": "/ˈɪr.ə.teɪ.t̬ɪd/"
     },
     "emoji": "😤",
-    "antonyms": [
-      "calm",
-      "pleased"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:irritated:adjective",
+    "antonym_ids": [
+      "en:calm:adjective",
+      "en:pleased:adjective"
+    ]
   },
   {
     "id": "en:homesick:adjective",
@@ -2606,7 +2790,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2616,7 +2800,9 @@
     },
     "emoji": "🏠",
     "no_antonym": true,
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:homesick:adjective"
   },
   {
     "id": "en:lonely:adjective",
@@ -2638,7 +2824,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2648,7 +2834,9 @@
     },
     "emoji": "🥺",
     "no_antonym": true,
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:lonely:adjective"
   },
   {
     "id": "en:hopeful:adjective",
@@ -2668,7 +2856,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2677,10 +2865,12 @@
       "us": "/ˈhoʊp.fəl/"
     },
     "emoji": "🤞",
-    "antonyms": [
-      "hopeless"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:hopeful:adjective",
+    "antonym_ids": [
+      "en:hopeless:adjective"
+    ]
   },
   {
     "id": "en:anxious:adjective",
@@ -2702,17 +2892,19 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈæŋk.ʃəs/",
     "emoji": "😰",
-    "antonyms": [
-      "calm",
-      "relaxed"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:anxious:adjective",
+    "antonym_ids": [
+      "en:calm:adjective",
+      "en:relaxed:adjective"
+    ]
   },
   {
     "id": "en:amused:adjective",
@@ -2738,16 +2930,20 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əˈmjuːzd/",
     "emoji": "😄",
-    "antonyms": [
-      "bored"
-    ],
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "entertained",
-      "pleased"
+    "pos": "adjective",
+    "sense_group": "en:amused:adjective",
+    "unresolved_synonyms": [
+      "entertained"
+    ],
+    "synonym_ids": [
+      "en:pleased:adjective"
+    ],
+    "antonym_ids": [
+      "en:bored:adjective"
     ]
   },
   {
@@ -2774,19 +2970,21 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfjʊə.ri.əs/",
     "transcription_variants": {
       "us": "/ˈfjʊr.i.əs/"
     },
     "emoji": "🤬",
-    "antonyms": [
-      "calm"
-    ],
     "sub_theme": "positive_feelings",
-    "synonyms": [
+    "pos": "adjective",
+    "sense_group": "en:furious:adjective",
+    "unresolved_synonyms": [
       "very angry",
       "livid"
+    ],
+    "antonym_ids": [
+      "en:calm:adjective"
     ]
   },
   {
@@ -2813,17 +3011,21 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈter.ə.faɪd/",
     "emoji": "😱",
-    "antonyms": [
-      "calm",
-      "fearless"
-    ],
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "very scared",
-      "frightened"
+    "pos": "adjective",
+    "sense_group": "en:terrified:adjective",
+    "unresolved_synonyms": [
+      "very scared"
+    ],
+    "synonym_ids": [
+      "en:frightened:adjective"
+    ],
+    "antonym_ids": [
+      "en:calm:adjective",
+      "en:fearless:adjective"
     ]
   },
   {
@@ -2849,20 +3051,22 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌen.əˈdʒet.ɪk/",
     "transcription_variants": {
       "us": "/ˌen.ɚˈdʒet me.ɪk/"
     },
     "emoji": "⚡",
-    "antonyms": [
-      "tired",
-      "lethargic"
-    ],
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "active",
-      "lively"
+    "pos": "adjective",
+    "sense_group": "en:energetic:adjective",
+    "synonym_ids": [
+      "en:active:adjective",
+      "en:lively:adjective"
+    ],
+    "antonym_ids": [
+      "en:tired:adjective",
+      "en:lethargic:adjective"
     ]
   },
   {
@@ -2876,13 +3080,9 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈməʊ.tɪ.veɪ.tɪd/",
     "emoji": "🔥",
-    "antonyms": [
-      "unmotivated",
-      "demotivated"
-    ],
     "transcription_variants": {
       "us": "/ˈmoʊ.t̬ə.veɪ.t̬ɪd/"
     },
@@ -2912,6 +3112,14 @@
     },
     "collocations": [
       "politically motivated"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:motivated:adjective",
+    "unresolved_antonyms": [
+      "demotivated"
+    ],
+    "antonym_ids": [
+      "en:unmotivated:adjective"
     ]
   },
   {
@@ -2946,14 +3154,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈprest/",
     "emoji": "😞",
-    "antonyms": [
-      "cheerful",
-      "happy"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:depressed:adjective",
+    "antonym_ids": [
+      "en:cheerful:adjective",
+      "en:happy:adjective"
+    ]
   },
   {
     "id": "en:miserable:adjective",
@@ -2979,17 +3189,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɪz.ər.ə.bəl/",
     "transcription_variants": {
       "us": "/ˈmɪz.ɚ.ə.bəl/"
     },
     "emoji": "😩",
-    "antonyms": [
-      "happy",
-      "cheerful"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:miserable:adjective",
+    "antonym_ids": [
+      "en:happy:adjective",
+      "en:cheerful:adjective"
+    ]
   },
   {
     "id": "en:in-a-good-mood:adjective",
@@ -3013,17 +3225,18 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ə ɡʊd muːd/",
     "emoji": "😊",
-    "antonyms": [
-      "in a bad mood"
-    ],
     "sub_theme": "positive_feelings",
     "pos": "adjective",
     "unit_type": "collocation",
-    "synonyms": [
+    "sense_group": "en:in-a-good-mood:adjective",
+    "unresolved_synonyms": [
       "feeling happy"
+    ],
+    "antonym_ids": [
+      "en:in-a-bad-mood:adjective"
     ]
   },
   {
@@ -3048,15 +3261,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ə bæd muːd/",
     "emoji": "😡",
-    "antonyms": [
-      "in a good mood"
-    ],
     "sub_theme": "positive_feelings",
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:in-a-bad-mood:adjective",
+    "antonym_ids": [
+      "en:in-a-good-mood:adjective"
+    ]
   },
   {
     "id": "en:cheer-up:phrasal_verb",
@@ -3080,7 +3294,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tʃɪər ʌp/",
     "transcription_variants": {
       "us": "/tʃɪr ʌp/"
@@ -3095,7 +3309,8 @@
       "sb"
     ],
     "separable": true,
-    "object_position": "either"
+    "object_position": "either",
+    "sense_group": "en:cheer-up:verb"
   },
   {
     "id": "en:disgusted:adjective",
@@ -3115,14 +3330,16 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dɪsˈɡʌs.tɪd/",
     "emoji": "🤢",
-    "antonyms": [
-      "pleased",
-      "delighted"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:disgusted:adjective",
+    "antonym_ids": [
+      "en:pleased:adjective",
+      "en:delighted:adjective"
+    ]
   },
   {
     "id": "en:fear:noun",
@@ -3154,17 +3371,19 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/fɪər/",
     "emoji": "😨",
     "countability": "uncountable",
-    "antonyms": [
-      "courage"
-    ],
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "dread",
-      "anxiety"
+    "pos": "noun",
+    "sense_group": "en:fear:noun",
+    "synonym_ids": [
+      "en:dread:verb",
+      "en:anxiety:noun"
+    ],
+    "antonym_ids": [
+      "en:courage:noun"
     ]
   },
   {
@@ -3185,13 +3404,15 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɪmˈprest/",
     "emoji": "👏",
-    "antonyms": [
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:impressed:adjective",
+    "unresolved_antonyms": [
       "unimpressed"
-    ],
-    "sub_theme": "positive_feelings"
+    ]
   },
   {
     "id": "en:unsatisfied:adjective",
@@ -3211,13 +3432,15 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈsæt.ɪs.faɪd/",
     "emoji": "😒",
-    "antonyms": [
-      "satisfied"
-    ],
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:unsatisfied:adjective",
+    "antonym_ids": [
+      "en:satisfied:adjective"
+    ]
   },
   {
     "id": "en:feel-like:phrasal_verb",
@@ -3241,7 +3464,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/fiːl laɪk/",
     "emoji": "💭",
     "no_antonym": true,
@@ -3253,7 +3476,8 @@
       "sth",
       "gerund"
     ],
-    "separable": false
+    "separable": false,
+    "sense_group": "en:feel-like:verb"
   },
   {
     "id": "en:get-upset:phrase",
@@ -3277,18 +3501,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡet ʌpˈset/",
     "emoji": "😭",
-    "antonyms": [
-      "calm down"
-    ],
     "sub_theme": "positive_feelings",
     "pos": "verb",
     "unit_type": "collocation",
     "transitivity": "prepositional",
     "valency": [
       "about sb/sth"
+    ],
+    "sense_group": "en:get-upset:verb",
+    "unresolved_antonyms": [
+      "calm down"
     ]
   },
   {
@@ -3309,7 +3534,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3320,7 +3545,9 @@
     "no_emoji": true,
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:pleasure:noun"
   },
   {
     "id": "en:pity:noun",
@@ -3340,7 +3567,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3351,7 +3578,9 @@
     "no_emoji": true,
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:pity:noun"
   },
   {
     "id": "en:satisfy:verb",
@@ -3372,7 +3601,7 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsætɪsfaɪ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3384,7 +3613,8 @@
     ],
     "related_forms": [
       "to satisfy"
-    ]
+    ],
+    "sense_group": "en:satisfy:verb"
   },
   {
     "id": "en:terrify:verb",
@@ -3405,7 +3635,7 @@
     },
     "theme": "emotions",
     "sub_theme": "negative_feelings",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtɛɹɪfaɪ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3417,7 +3647,8 @@
     ],
     "related_forms": [
       "to terrify"
-    ]
+    ],
+    "sense_group": "en:terrify:verb"
   },
   {
     "id": "en:please:verb",
@@ -3438,7 +3669,7 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pliːz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3450,7 +3681,8 @@
     ],
     "related_forms": [
       "to please"
-    ]
+    ],
+    "sense_group": "en:please:verb"
   },
   {
     "id": "en:surprise:verb",
@@ -3460,7 +3692,7 @@
     "level": "A2",
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/sə(ː)ˈpɹaɪ̯z/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3486,7 +3718,8 @@
     },
     "collocations": [
       "it is not surprising that"
-    ]
+    ],
+    "sense_group": "en:surprise:verb"
   },
   {
     "id": "en:amusement:noun",
@@ -3496,7 +3729,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "emotions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/əˈmjuːz.mənt/",
     "emoji": "😄",
     "no_antonym": true,
@@ -3512,7 +3745,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:amusement:noun"
   },
   {
     "id": "en:dislike:noun",
@@ -3522,7 +3757,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "emotions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dɪsˈlaɪk/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3540,6 +3775,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:dislike:noun"
   }
 ]

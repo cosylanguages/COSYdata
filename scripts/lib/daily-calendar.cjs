@@ -140,6 +140,22 @@ const LEVELS_ALL = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const RELATED_LEVELS = new Set(['B1', 'B2', 'C1', 'C2']);
 const RELATION_PLACEHOLDERS = new Set(['no_antonym', 'no_synonym', 'no_antonyms', 'no_synonyms']);
 
+let relationWords = null;
+function relationWord(id) {
+  if (!relationWords) {
+    relationWords = new Map();
+    const base = path.join(root, 'vocabulary');
+    for (const lang of fs.readdirSync(base)) {
+      const dir = path.join(base, lang);
+      if (!fs.statSync(dir).isDirectory() || lang.startsWith('_')) continue;
+      for (const file of vocabFiles(lang)) {
+        for (const entry of entriesOf(file.file)) relationWords.set(entry.id, entry.word);
+      }
+    }
+  }
+  return relationWords.get(id) || '';
+}
+
 // Dictionary relations shown under the card. Antonyms are useful at every level; derivatives and
 // synonyms only once the learner is at B1 or above, where the curriculum starts word families.
 function relatedCardFields(e, level, maxRelations = 4) {
@@ -153,10 +169,14 @@ function relatedCardFields(e, level, maxRelations = 4) {
     .filter((x) => x && !RELATION_PLACEHOLDERS.has(x.toLowerCase()))
     .filter((x, i, all) => all.findIndex((y) => y.toLowerCase() === x.toLowerCase()) === i)
     .slice(0, maxRelations);
-  const antonyms = clean(e.antonyms);
+  const relationValues = (ids, unresolved) => [
+    ...(Array.isArray(ids) ? ids.map(relationWord).filter(Boolean) : []),
+    ...(Array.isArray(unresolved) ? unresolved : [])
+  ];
+  const antonyms = clean(relationValues(e.antonym_ids, e.unresolved_antonyms));
   if (antonyms.length) out.antonyms = antonyms;
   if (RELATED_LEVELS.has(String(level || e.level || '').toUpperCase())) {
-    const synonyms = clean(e.synonyms);
+    const synonyms = clean(relationValues(e.synonym_ids, e.unresolved_synonyms));
     if (synonyms.length) out.synonyms = synonyms;
     const derivatives = (Array.isArray(e.derivatives) ? e.derivatives : [])
       .map((d) => {

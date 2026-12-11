@@ -18,12 +18,14 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈɑrknəmˌɛsiz/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "archnemeses"
+    "plural_form": "archnemeses",
+    "pos": "noun",
+    "sense_group": "en:archnemesis:noun"
   },
   {
     "id": "en:captivity:noun",
@@ -44,17 +46,21 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/kæpˈtɪvɪti/",
     "no_emoji": true,
-    "synonyms": [
-      "imprisonment",
+    "no_antonym": true,
+    "countability": "countable",
+    "plural_form": "captivities",
+    "pos": "noun",
+    "sense_group": "en:captivity:noun",
+    "unresolved_synonyms": [
       "incarceration",
       "immurement"
     ],
-    "no_antonym": true,
-    "countability": "countable",
-    "plural_form": "captivities"
+    "synonym_ids": [
+      "en:imprisonment:noun"
+    ]
   },
   {
     "id": "en:coincidence:noun",
@@ -75,7 +81,7 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/kəʊˈɪnsɪdəns/",
     "transcription_variants": {
       "us": "/koʊˈɪnsɪdəns/"
@@ -83,7 +89,9 @@
     "emoji": "🎲",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "coincidences"
+    "plural_form": "coincidences",
+    "pos": "noun",
+    "sense_group": "en:coincidence:noun"
   },
   {
     "id": "en:companion:noun",
@@ -104,12 +112,14 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈpæn.jən/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "companions"
+    "plural_form": "companions",
+    "pos": "noun",
+    "sense_group": "en:companion:noun"
   },
   {
     "id": "en:connoisseur:noun",
@@ -130,18 +140,20 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌkɑnəˈsɝ/",
     "transcription_variants": {
       "uk": "/ˌkɒnəˈsɜː/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "cognoscente"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "connoisseurs"
+    "plural_form": "connoisseurs",
+    "pos": "noun",
+    "sense_group": "en:connoisseur:noun",
+    "unresolved_synonyms": [
+      "cognoscente"
+    ]
   },
   {
     "id": "en:counterfeit:adjective",
@@ -162,14 +174,16 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈkaʊn.tɚˌfɪt/",
     "no_emoji": true,
-    "synonyms": [
-      "forge",
-      "fake"
-    ],
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:counterfeit:adjective",
+    "synonym_ids": [
+      "en:forge:verb",
+      "en:fake:adjective"
+    ]
   },
   {
     "id": "en:culinary:adjective",
@@ -190,13 +204,15 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌlɪnəri/",
     "transcription_variants": {
       "us": "/ˈkʌlɪˌnɛri/"
     },
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:culinary:adjective"
   },
   {
     "id": "en:dandelion:noun",
@@ -217,18 +233,20 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈdæn.dəˌlaɪ.ən/",
     "transcription_variants": {
       "uk": "/ˈdæn.dɪˌlaɪ.ən/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "blowball"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "dandelions"
+    "plural_form": "dandelions",
+    "pos": "noun",
+    "sense_group": "en:dandelion:noun",
+    "unresolved_synonyms": [
+      "blowball"
+    ]
   },
   {
     "id": "en:domesticated:adjective",
@@ -249,15 +267,19 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dəˈmɛstəˌkeɪtəd/",
     "no_emoji": true,
-    "synonyms": [
-      "domesticate",
-      "cultivate",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:domesticated:adjective",
+    "unresolved_synonyms": [
       "naturalize"
     ],
-    "no_antonym": true
+    "synonym_ids": [
+      "en:domesticate:verb",
+      "en:cultivate:verb"
+    ]
   },
   {
     "id": "en:enchantment:noun",
@@ -278,18 +300,20 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈtʃænt.mənt/",
     "transcription_variants": {
       "uk": "/ɪnˈtʃɑːnt.mənt/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "bewitchment"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "enchantments"
+    "plural_form": "enchantments",
+    "pos": "noun",
+    "sense_group": "en:enchantment:noun",
+    "unresolved_synonyms": [
+      "bewitchment"
+    ]
   },
   {
     "id": "en:extravagance:noun",
@@ -310,17 +334,19 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈstrævəgənts/",
     "no_emoji": true,
-    "synonyms": [
+    "no_antonym": true,
+    "countability": "countable",
+    "plural_form": "extravagances",
+    "pos": "noun",
+    "sense_group": "en:extravagance:noun",
+    "unresolved_synonyms": [
       "prodigality",
       "lavishness",
       "highlife"
-    ],
-    "no_antonym": true,
-    "countability": "countable",
-    "plural_form": "extravagances"
+    ]
   },
   {
     "id": "en:fidelity:noun",
@@ -341,7 +367,7 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɪˈdɛlɪti/",
     "transcription_variants": {
       "us": "/fɪˈdɛləti/"
@@ -349,7 +375,9 @@
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "fidelities"
+    "plural_form": "fidelities",
+    "pos": "noun",
+    "sense_group": "en:fidelity:noun"
   },
   {
     "id": "en:fortunate:adjective",
@@ -370,16 +398,18 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɔː.tʃə.nɪt/",
     "transcription_variants": {
       "us": "/ˈfɔr.tʃə.nɪt/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "golden"
-    ],
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:fortunate:adjective",
+    "synonym_ids": [
+      "en:golden:adjective"
+    ]
   },
   {
     "id": "en:gourmet:noun",
@@ -400,20 +430,22 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/gʊrˈmeɪ/",
     "transcription_variants": {
       "uk": "/ˈgʊəmeɪ/"
     },
     "no_emoji": true,
-    "synonyms": [
+    "no_antonym": true,
+    "countability": "countable",
+    "plural_form": "gourmets",
+    "pos": "noun",
+    "sense_group": "en:gourmet:noun",
+    "unresolved_synonyms": [
       "epicure",
       "gastronome",
       "bon vivant"
-    ],
-    "no_antonym": true,
-    "countability": "countable",
-    "plural_form": "gourmets"
+    ]
   },
   {
     "id": "en:leprechaun:noun",
@@ -434,7 +466,7 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɛprəkɔːn/",
     "transcription_variants": {
       "us": "/ˈlɛprəˌkɔn/"
@@ -442,7 +474,9 @@
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "leprechauns"
+    "plural_form": "leprechauns",
+    "pos": "noun",
+    "sense_group": "en:leprechaun:noun"
   },
   {
     "id": "en:menagerie:noun",
@@ -463,7 +497,7 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/məˈnædʒərɪ/",
     "transcription_variants": {
       "us": "/məˈnædʒəri/"
@@ -471,7 +505,9 @@
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "menageries"
+    "plural_form": "menageries",
+    "pos": "noun",
+    "sense_group": "en:menagerie:noun"
   },
   {
     "id": "en:metamorphosis:noun",
@@ -492,7 +528,7 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌmɛtəˈmɔːfəsɪs/",
     "transcription_variants": {
       "us": "/ˌmɛtəˈmorfəsɪs/"
@@ -500,7 +536,9 @@
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "metamorphoses"
+    "plural_form": "metamorphoses",
+    "pos": "noun",
+    "sense_group": "en:metamorphosis:noun"
   },
   {
     "id": "en:mortal:noun",
@@ -521,20 +559,22 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɔː.təl/",
     "transcription_variants": {
       "us": "/ˈmɔr.təl/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "person",
-      "individual",
-      "someone"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "mortals"
+    "plural_form": "mortals",
+    "pos": "noun",
+    "sense_group": "en:mortal:noun",
+    "synonym_ids": [
+      "en:person:noun",
+      "en:individual:noun",
+      "en:someone:pronoun"
+    ]
   },
   {
     "id": "en:naivety:noun",
@@ -555,18 +595,20 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/nɑːˈiːvti/",
     "no_emoji": true,
-    "synonyms": [
+    "countability": "countable",
+    "plural_form": "naiveties",
+    "pos": "noun",
+    "sense_group": "en:naivety:noun",
+    "unresolved_synonyms": [
       "naivete",
       "naiveness"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "sophistication"
-    ],
-    "countability": "countable",
-    "plural_form": "naiveties"
+    ]
   },
   {
     "id": "en:peril:noun",
@@ -587,15 +629,17 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɛrɪl/",
     "no_emoji": true,
-    "synonyms": [
-      "riskiness"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "perils"
+    "plural_form": "perils",
+    "pos": "noun",
+    "sense_group": "en:peril:noun",
+    "unresolved_synonyms": [
+      "riskiness"
+    ]
   },
   {
     "id": "en:scavenge:verb",
@@ -616,16 +660,18 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈskæv.ɪndʒ/",
     "no_emoji": true,
-    "synonyms": [
-      "salvage"
-    ],
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:scavenge:verb",
+    "synonym_ids": [
+      "en:salvage:verb"
     ]
   },
   {
@@ -647,20 +693,22 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɔr.sə.ri/",
     "transcription_variants": {
       "uk": "/ˈsɔː.sə.ri/"
     },
     "no_emoji": true,
-    "synonyms": [
+    "no_antonym": true,
+    "countability": "countable",
+    "plural_form": "sorceries",
+    "pos": "noun",
+    "sense_group": "en:sorcery:noun",
+    "unresolved_synonyms": [
       "black magic",
       "black art",
       "necromancy"
-    ],
-    "no_antonym": true,
-    "countability": "countable",
-    "plural_form": "sorceries"
+    ]
   },
   {
     "id": "en:spellbound:adjective",
@@ -681,15 +729,19 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈspɛlˌbaʊnd/",
     "no_emoji": true,
-    "synonyms": [
-      "fascinated",
-      "hypnotized",
-      "hypnotised"
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:spellbound:adjective",
+    "unresolved_synonyms": [
+      "hypnotized"
     ],
-    "no_antonym": true
+    "synonym_ids": [
+      "en:fascinated:adjective",
+      "en:hypnotised:adjective"
+    ]
   },
   {
     "id": "en:spotless:adjective",
@@ -710,15 +762,17 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/spɑtlɪs/",
     "no_emoji": true,
-    "synonyms": [
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:spotless:adjective",
+    "unresolved_synonyms": [
       "immaculate",
       "speckless",
       "spick-and-span"
-    ],
-    "no_antonym": true
+    ]
   },
   {
     "id": "en:superstition:noun",
@@ -739,18 +793,20 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌsjuː.pərˈstɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌsju.pɚˈstɪ.ʃən/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "superstitious notion"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "superstitions"
+    "plural_form": "superstitions",
+    "pos": "noun",
+    "sense_group": "en:superstition:noun",
+    "unresolved_synonyms": [
+      "superstitious notion"
+    ]
   },
   {
     "id": "en:unfortunate:adjective",
@@ -771,14 +827,16 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈfɔː.tʃə.nɪt/",
     "transcription_variants": {
       "us": "/ʌnˈfɔr.tʃə.nɪt/"
     },
     "no_emoji": true,
-    "antonyms": [
-      "fortunate"
+    "pos": "adjective",
+    "sense_group": "en:unfortunate:adjective",
+    "antonym_ids": [
+      "en:fortunate:adjective"
     ]
   },
   {
@@ -800,12 +858,14 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/vˈɪləni/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "villainies"
+    "plural_form": "villainies",
+    "pos": "noun",
+    "sense_group": "en:villainy:noun"
   },
   {
     "id": "en:vow:noun",
@@ -826,12 +886,14 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/vaʊ/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "vows"
+    "plural_form": "vows",
+    "pos": "noun",
+    "sense_group": "en:vow:noun"
   },
   {
     "id": "en:wishful:adjective",
@@ -852,13 +914,15 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɪʃfəl/",
     "no_emoji": true,
-    "synonyms": [
+    "pos": "adjective",
+    "sense_group": "en:wishful:adjective",
+    "unresolved_synonyms": [
       "desirous"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "undesirous"
     ]
   },
@@ -886,17 +950,20 @@
     "sub_theme": "general",
     "transcription": "/pleɪ/",
     "emoji": "🎸",
-    "synonyms": [
-      "perform",
-      "make music"
-    ],
     "no_antonym": true,
-    "updated": "2026-12-05",
-    "sense_group": "en:play-verb",
+    "updated": "2026-12-11",
+    "sense_group": "en:play:verb",
     "sense_index": 2,
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "unresolved_synonyms": [
+      "make music"
+    ],
+    "synonym_ids": [
+      "en:perform:verb"
     ]
   },
   {
@@ -918,7 +985,7 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/staː(ɹ)/",
     "no_emoji": true,
     "no_antonym": true,
@@ -927,7 +994,8 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to star"
-    ]
+    ],
+    "sense_group": "en:star:verb"
   },
   {
     "id": "en:composer:noun",
@@ -937,7 +1005,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "arts",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈpəʊ.zə/",
     "emoji": "🎼",
     "no_antonym": true,
@@ -955,7 +1023,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:composer:noun"
   },
   {
     "id": "en:symphony:noun",
@@ -965,7 +1035,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "arts",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪm.fə.ni/",
     "emoji": "🎼",
     "no_antonym": true,
@@ -983,7 +1053,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:symphony:noun"
   },
   {
     "id": "en:classical-music:noun",
@@ -993,7 +1065,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "arts",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌklæs.ɪ.kəl ˈmjuː.zɪk/",
     "emoji": "🎻",
     "no_antonym": true,
@@ -1009,7 +1081,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:classical-music:noun"
   },
   {
     "id": "en:hip-hop:noun",
@@ -1019,7 +1093,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "arts",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɪp ˌhɒp/",
     "emoji": "🎤",
     "no_antonym": true,
@@ -1035,7 +1109,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:hip-hop:noun"
   },
   {
     "id": "en:rap:noun",
@@ -1045,7 +1121,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "arts",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ræp/",
     "emoji": "🎤",
     "no_antonym": true,
@@ -1061,6 +1137,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:rap:noun"
   }
 ]

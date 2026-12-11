@@ -17,7 +17,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "CVs",
     "tags": [
       "spoken"
@@ -26,7 +26,9 @@
     "emoji": "📄",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:cv:noun"
   },
   {
     "id": "en:accountant:noun",
@@ -48,7 +50,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/əˈkaʊn.tənt/",
     "transcription_variants": {
       "us": "/əˈkaʊn.t̬ənt/"
@@ -57,7 +59,9 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "accountants",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:accountant:noun"
   },
   {
     "id": "en:achieve:verb",
@@ -66,16 +70,11 @@
     "form": "verb",
     "level": "A2",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/əˈtʃiːv/",
     "emoji": "🎯",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "succeed",
-      "reach",
-      "accomplish"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -106,6 +105,13 @@
     "collocations": [
       "achieve an objective",
       "achieve an outcome"
+    ],
+    "pos": "verb",
+    "sense_group": "en:achieve:verb",
+    "synonym_ids": [
+      "en:succeed:verb",
+      "en:reach:verb",
+      "en:accomplish:verb"
     ]
   },
   {
@@ -115,7 +121,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "applications",
     "tags": [
       "spoken"
@@ -143,7 +149,9 @@
     },
     "collocations": [
       "the application of"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:application:noun"
   },
   {
     "id": "en:apply:verb",
@@ -152,7 +160,7 @@
     "form": "verb",
     "level": "A2",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -162,9 +170,6 @@
     "sub_theme": "professions_jobs",
     "related_forms": [
       "COSYtools:en-verb-prep:apply"
-    ],
-    "synonyms": [
-      "request"
     ],
     "transitivity": "prepositional",
     "valency": [
@@ -188,6 +193,11 @@
       "apply a method",
       "apply the theory",
       "can be applied to"
+    ],
+    "pos": "verb",
+    "sense_group": "en:apply:verb",
+    "synonym_ids": [
+      "en:request:verb"
     ]
   },
   {
@@ -218,18 +228,20 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˈreɪndʒ/",
     "emoji": "📅",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "plan",
-      "organize"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:arrange:verb",
+    "synonym_ids": [
+      "en:plan:verb",
+      "en:organize:verb"
     ]
   },
   {
@@ -254,14 +266,17 @@
     "transcription": "/əˈsɪstənt/",
     "emoji": "🤝",
     "no_antonym": true,
-    "synonyms": [
-      "deputy",
+    "sub_theme": "professions_jobs",
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "unit_type": "word",
+    "sense_group": "en:assistant:adjective",
+    "unresolved_synonyms": [
       "supporting"
     ],
-    "sub_theme": "professions_jobs",
-    "updated": "2026-12-07",
-    "pos": "adjective",
-    "unit_type": "word"
+    "synonym_ids": [
+      "en:deputy:noun"
+    ]
   },
   {
     "id": "en:attend:verb",
@@ -272,11 +287,8 @@
     "theme": "work",
     "transcription": "/əˈtɛnd/",
     "emoji": "📅",
-    "antonyms": [
-      "miss"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -294,6 +306,11 @@
     },
     "collocations": [
       "attend a conference"
+    ],
+    "pos": "verb",
+    "sense_group": "en:attend:verb",
+    "antonym_ids": [
+      "en:miss:verb"
     ]
   },
   {
@@ -318,14 +335,16 @@
     "transcription": "/ˈbeɪkə/",
     "emoji": "🍞",
     "no_antonym": true,
-    "synonyms": [
-      "cook"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "bakers",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:baker:noun",
+    "synonym_ids": [
+      "en:cook:noun"
+    ]
   },
   {
     "id": "en:bartender:noun",
@@ -345,13 +364,15 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈbɑːˌten.dər/",
     "emoji": "🍹",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "bartenders",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:bartender:noun"
   },
   {
     "id": "en:become:verb",
@@ -362,14 +383,11 @@
     "theme": "work",
     "transcription": "/bɪˈkəm/",
     "emoji": "✨",
-    "antonyms": [
-      "remain"
-    ],
     "is_irregular": true,
     "past_tense": "became",
     "past_participle": "become",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transitivity": "copular",
     "valency": [
       "adj",
@@ -401,6 +419,11 @@
       "become widespread",
       "become a source of",
       "become the focus of"
+    ],
+    "pos": "verb",
+    "sense_group": "en:become:verb",
+    "antonym_ids": [
+      "en:remain:verb"
     ]
   },
   {
@@ -421,13 +444,15 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈbɪz.nɪsˌpɜː.sən/",
     "emoji": "💼",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "businesspeople",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:businessperson:noun"
   },
   {
     "id": "en:captain:noun",
@@ -447,13 +472,15 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæp.tɪn/",
     "emoji": "👨‍✈️",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "captains",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:captain:noun"
   },
   {
     "id": "en:career:noun",
@@ -462,7 +489,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "careers",
     "tags": [
       "spoken"
@@ -489,7 +516,9 @@
     },
     "collocations": [
       "career opportunity"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:career:noun"
   },
   {
     "id": "en:chairman:noun",
@@ -509,7 +538,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -522,7 +551,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:chairman:noun"
   },
   {
     "id": "en:client:noun",
@@ -552,16 +583,18 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈklaɪ.ənt/",
     "emoji": "💼",
     "countability": "countable",
     "plural_form": "clients",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "customer",
-      "buyer"
+    "pos": "noun",
+    "sense_group": "en:client:noun",
+    "synonym_ids": [
+      "en:customer:noun",
+      "en:buyer:noun"
     ]
   },
   {
@@ -594,7 +627,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "contracts",
     "tags": [
       "spoken"
@@ -606,7 +639,9 @@
     "emoji": "📄",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:contract:noun"
   },
   {
     "id": "en:coworker:noun",
@@ -626,7 +661,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "coworkers",
     "transcription": "/ˈkəʊˌwɜː.kər/",
     "transcription_variants": {
@@ -635,7 +670,9 @@
     "emoji": "👔",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:coworker:noun"
   },
   {
     "id": "en:customer-support:noun",
@@ -655,14 +692,15 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌs.tə.mər səˈpɔːt/",
     "emoji": "🎧",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:customer-support:noun"
   },
   {
     "id": "en:dancer:noun",
@@ -682,7 +720,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -695,7 +733,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:dancer:noun"
   },
   {
     "id": "en:day-off:noun",
@@ -715,7 +755,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/deɪ ɒf/",
     "emoji": "🛋️",
     "no_antonym": true,
@@ -723,7 +763,8 @@
     "plural_form": "days off",
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:day-off:noun"
   },
   {
     "id": "en:deadline:noun",
@@ -745,7 +786,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "deadlines",
     "tags": [
       "spoken"
@@ -754,7 +795,9 @@
     "emoji": "⏰",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:deadline:noun"
   },
   {
     "id": "en:duty:noun",
@@ -784,7 +827,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "duties",
     "transcription": "/ˈdʒuː.ti/",
     "transcription_variants": {
@@ -794,9 +837,11 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "responsibility",
-      "task"
+    "pos": "noun",
+    "sense_group": "en:duty:noun",
+    "synonym_ids": [
+      "en:responsibility:noun",
+      "en:task:noun"
     ]
   },
   {
@@ -819,13 +864,15 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ɪˌlekˈtrɪʃ.ən/",
     "emoji": "⚡",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "electricians",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:electrician:noun"
   },
   {
     "id": "en:employed:adjective",
@@ -845,13 +892,15 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ɪmˈplɔɪd/",
     "emoji": "💼",
-    "antonyms": [
-      "unemployed"
-    ],
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "adjective",
+    "sense_group": "en:employed:adjective",
+    "antonym_ids": [
+      "en:unemployed:adjective"
+    ]
   },
   {
     "id": "en:employer:noun",
@@ -873,7 +922,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "employers",
     "tags": [
       "spoken"
@@ -884,11 +933,13 @@
     },
     "emoji": "👨‍💼",
     "countability": "countable",
-    "antonyms": [
-      "employee",
-      "worker"
-    ],
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:employer:noun",
+    "antonym_ids": [
+      "en:employee:noun",
+      "en:worker:noun"
+    ]
   },
   {
     "id": "en:experience:noun",
@@ -897,16 +948,13 @@
     "form": "noun",
     "level": "A2",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪkˈspɪə.ri.əns/",
     "emoji": "🌟",
     "countability": "uncountable",
-    "antonyms": [
-      "inexperience"
-    ],
     "transcription_variants": {
       "us": "/ɪkˈspɪr.i.əns/"
     },
@@ -925,6 +973,11 @@
     },
     "collocations": [
       "individual experience"
+    ],
+    "pos": "noun",
+    "sense_group": "en:experience:noun",
+    "unresolved_antonyms": [
+      "inexperience"
     ]
   },
   {
@@ -937,15 +990,11 @@
     "transcription": "/ˈekspɜːt/",
     "emoji": "🎓",
     "no_antonym": true,
-    "synonyms": [
-      "specialist",
-      "authority"
-    ],
     "countability": "countable",
     "article": "an",
     "plural_form": "experts",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -960,6 +1009,12 @@
     },
     "collocations": [
       "expert opinion"
+    ],
+    "pos": "noun",
+    "sense_group": "en:expert:noun",
+    "synonym_ids": [
+      "en:specialist:noun",
+      "en:authority:noun"
     ]
   },
   {
@@ -980,16 +1035,18 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/faɪəd/",
     "transcription_variants": {
       "us": "/faɪərd/"
     },
     "emoji": "❌",
-    "antonyms": [
+    "sub_theme": "professions_jobs",
+    "pos": "adjective",
+    "sense_group": "en:fired:adjective",
+    "unresolved_antonyms": [
       "hired"
-    ],
-    "sub_theme": "professions_jobs"
+    ]
   },
   {
     "id": "en:full-time:adjective",
@@ -1011,11 +1068,13 @@
     },
     "transcription": "/ˈfʊlˌtaɪm/",
     "emoji": "⏰",
-    "antonyms": [
-      "part-time"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:full-time:adjective",
+    "antonym_ids": [
+      "en:part-time:adjective"
+    ]
   },
   {
     "id": "en:full-time-job:noun",
@@ -1035,17 +1094,18 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/fʊl taɪm dʒɒb/",
     "emoji": "💼",
-    "antonyms": [
-      "part-time job"
-    ],
     "countability": "countable",
     "plural_form": "full-time jobs",
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:full-time-job:noun",
+    "antonym_ids": [
+      "en:part-time-job:noun"
+    ]
   },
   {
     "id": "en:handler:noun",
@@ -1069,15 +1129,17 @@
     "transcription": "/ˈhændlə/",
     "emoji": "🐕",
     "no_antonym": true,
-    "synonyms": [
-      "trainer",
-      "operator"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "handlers",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:handler:noun",
+    "synonym_ids": [
+      "en:trainer:noun",
+      "en:operator:noun"
+    ]
   },
   {
     "id": "en:have-breakfast:verb",
@@ -1100,17 +1162,18 @@
     "transcription": "/hæv ˈbrɛkfəst/",
     "emoji": "🍳",
     "no_antonym": true,
-    "synonyms": [
-      "skip breakfast"
-    ],
     "is_irregular": true,
     "past_tense": "had breakfast",
     "past_participle": "had breakfast",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "verb",
     "transitivity": "intransitive",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:have-breakfast:verb",
+    "unresolved_synonyms": [
+      "skip breakfast"
+    ]
   },
   {
     "id": "en:historian:noun",
@@ -1134,15 +1197,19 @@
     "transcription": "/hɪˈstɔːriən/",
     "emoji": "📜",
     "no_antonym": true,
-    "synonyms": [
-      "scholar",
-      "chronicler"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "historians",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:historian:noun",
+    "unresolved_synonyms": [
+      "chronicler"
+    ],
+    "synonym_ids": [
+      "en:scholar:noun"
+    ]
   },
   {
     "id": "en:illustrator:noun",
@@ -1166,15 +1233,17 @@
     "transcription": "/ˈɪləstreɪtə/",
     "emoji": "🎨",
     "no_antonym": true,
-    "synonyms": [
-      "artist",
-      "drawer"
-    ],
     "countability": "countable",
     "article": "an",
     "plural_form": "illustrators",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:illustrator:noun",
+    "synonym_ids": [
+      "en:artist:noun",
+      "en:drawer:noun"
+    ]
   },
   {
     "id": "en:income:noun",
@@ -1183,7 +1252,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "incomes",
     "tags": [
       "spoken"
@@ -1191,14 +1260,7 @@
     "transcription": "/ˈɪn.kʌm/",
     "emoji": "💵",
     "countability": "countable",
-    "antonyms": [
-      "expense"
-    ],
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "earnings",
-      "salary"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -1214,6 +1276,15 @@
     "collocations": [
       "middle income",
       "total income"
+    ],
+    "pos": "noun",
+    "sense_group": "en:income:noun",
+    "synonym_ids": [
+      "en:earnings:noun",
+      "en:salary:noun"
+    ],
+    "antonym_ids": [
+      "en:expense:noun"
     ]
   },
   {
@@ -1234,7 +1305,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "internships",
     "tags": [
       "spoken"
@@ -1246,7 +1317,9 @@
     "emoji": "🎓",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:internship:noun"
   },
   {
     "id": "en:interview:verb",
@@ -1266,7 +1339,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1280,7 +1353,9 @@
     "transitivity": "transitive",
     "valency": [
       "sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:interview:verb"
   },
   {
     "id": "en:invalid:adjective",
@@ -1300,13 +1375,15 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈvæl.ɪd/",
     "emoji": "🚫",
-    "antonyms": [
-      "valid"
-    ],
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "adjective",
+    "sense_group": "en:invalid:adjective",
+    "antonym_ids": [
+      "en:valid:adjective"
+    ]
   },
   {
     "id": "en:involve:verb",
@@ -1315,14 +1392,11 @@
     "form": "verb",
     "level": "A2",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈvɒlv/",
     "emoji": "⚙️",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "include"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth",
@@ -1353,6 +1427,11 @@
     },
     "collocations": [
       "involved in"
+    ],
+    "pos": "verb",
+    "sense_group": "en:involve:verb",
+    "synonym_ids": [
+      "en:include:verb"
     ]
   },
   {
@@ -1377,15 +1456,19 @@
     "transcription": "/ˈkiːpə/",
     "emoji": "🔑",
     "no_antonym": true,
-    "synonyms": [
-      "warden",
-      "guardian"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "keepers",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:keeper:noun",
+    "unresolved_synonyms": [
+      "warden"
+    ],
+    "synonym_ids": [
+      "en:guardian:noun"
+    ]
   },
   {
     "id": "en:librarian:noun",
@@ -1409,14 +1492,16 @@
     "transcription": "/laɪˈbreəriən/",
     "emoji": "📚",
     "no_antonym": true,
-    "synonyms": [
-      "library manager"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "librarians",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:librarian:noun",
+    "unresolved_synonyms": [
+      "library manager"
+    ]
   },
   {
     "id": "en:lie:verb",
@@ -1439,20 +1524,22 @@
     },
     "transcription": "/laɪ/",
     "emoji": "🛌",
-    "antonyms": [
-      "stand"
-    ],
-    "synonyms": [
-      "recline"
-    ],
     "is_irregular": true,
     "past_tense": "lay",
     "past_participle": "lain",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
     "valency": [
       "to a place"
+    ],
+    "pos": "verb",
+    "sense_group": "en:lie:verb",
+    "unresolved_synonyms": [
+      "recline"
+    ],
+    "antonym_ids": [
+      "en:stand:verb"
     ]
   },
   {
@@ -1473,13 +1560,15 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈlaɪf.ɡɑːd/",
     "emoji": "🏊",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "lifeguards",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:lifeguard:noun"
   },
   {
     "id": "en:lunch-break:noun",
@@ -1499,7 +1588,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/lʌntʃ breɪk/",
     "emoji": "🥪",
     "no_antonym": true,
@@ -1507,7 +1596,8 @@
     "plural_form": "lunch breaks",
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:lunch-break:noun"
   },
   {
     "id": "en:mailman:noun",
@@ -1531,7 +1621,7 @@
     },
     "theme": "work",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -1545,7 +1635,9 @@
     ],
     "regional_notes": {
       "UK": "In British English, the usual word is “postman”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:mailman:noun"
   },
   {
     "id": "en:manage:verb",
@@ -1554,13 +1646,10 @@
     "form": "verb",
     "level": "A2",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmæn.ɪdʒ/",
     "emoji": "📊",
     "sub_theme": "professions_jobs",
-    "antonyms": [
-      "follow"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth",
@@ -1589,6 +1678,11 @@
     },
     "collocations": [
       "manage to do"
+    ],
+    "pos": "verb",
+    "sense_group": "en:manage:verb",
+    "antonym_ids": [
+      "en:follow:verb"
     ]
   },
   {
@@ -1611,7 +1705,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "occupations",
     "tags": [
       "spoken"
@@ -1623,7 +1717,9 @@
     "emoji": "👔",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:occupation:noun"
   },
   {
     "id": "en:organize:verb",
@@ -1655,12 +1751,9 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɔː.ɡən.aɪz/",
     "emoji": "📋",
-    "antonyms": [
-      "disorganize"
-    ],
     "sub_theme": "professions_jobs",
     "transitivity": "transitive",
     "valency": [
@@ -1675,7 +1768,12 @@
     "variant_type": "spelling",
     "regional_notes": {
       "UK": "In the UK, the spelling is “organise”."
-    }
+    },
+    "pos": "verb",
+    "sense_group": "en:organize:verb",
+    "unresolved_antonyms": [
+      "disorganize"
+    ]
   },
   {
     "id": "en:overtime:noun",
@@ -1697,7 +1795,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1709,7 +1807,9 @@
     "countability": "uncountable",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:overtime:noun",
+    "unresolved_synonyms": [
       "extra hours"
     ]
   },
@@ -1733,11 +1833,13 @@
     },
     "transcription": "/ˈpɑrtˈtaɪm/",
     "emoji": "⏳",
-    "antonyms": [
-      "full-time"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:part-time:adjective",
+    "antonym_ids": [
+      "en:full-time:adjective"
+    ]
   },
   {
     "id": "en:part-time-job:noun",
@@ -1757,20 +1859,21 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌpɑːt.taɪm ˈdʒɒb/",
     "transcription_variants": {
       "us": "/ˌpɑːrt.taɪm ˈdʒɑːb/"
     },
     "emoji": "💼",
-    "antonyms": [
-      "full-time job"
-    ],
     "countability": "countable",
     "plural_form": "part-time jobs",
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:part-time-job:noun",
+    "antonym_ids": [
+      "en:full-time-job:noun"
+    ]
   },
   {
     "id": "en:permit:verb",
@@ -1798,17 +1901,19 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pəˈmɪt/",
     "emoji": "🔓",
-    "antonyms": [
-      "forbid"
-    ],
     "sub_theme": "professions_jobs",
     "transitivity": "complex_transitive",
     "valency": [
       "sth",
       "sb to do sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:permit:verb",
+    "antonym_ids": [
+      "en:forbid:verb"
     ]
   },
   {
@@ -1831,7 +1936,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɑː.mə.sɪst/",
     "transcription_variants": {
       "us": "/ˈfɑːr.mə.sɪst/"
@@ -1840,7 +1945,9 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "pharmacists",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:pharmacist:noun"
   },
   {
     "id": "en:photographer:noun",
@@ -1862,13 +1969,15 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/fəˈtɒɡ.rə.fər/",
     "emoji": "📷",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "photographers",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:photographer:noun"
   },
   {
     "id": "en:plumber:noun",
@@ -1890,7 +1999,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈplʌm.ə/",
     "transcription_variants": {
       "us": "/ˈplʌm.ɚ/"
@@ -1899,7 +2008,9 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "plumbers",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:plumber:noun"
   },
   {
     "id": "en:politician:noun",
@@ -1923,14 +2034,16 @@
     "transcription": "/ˌpɒləˈtɪʃn/",
     "emoji": "🏛️",
     "no_antonym": true,
-    "synonyms": [
-      "official"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "politicians",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:politician:noun",
+    "synonym_ids": [
+      "en:official:noun"
+    ]
   },
   {
     "id": "en:postman:noun",
@@ -1953,7 +2066,7 @@
     },
     "theme": "work",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -1967,7 +2080,9 @@
     ],
     "regional_notes": {
       "US": "In American English, the usual word is “mailman”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:postman:noun"
   },
   {
     "id": "en:presentation:noun",
@@ -1980,7 +2095,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "presentations",
     "transcription": "/ˌprez.ənˈteɪ.ʃən/",
     "emoji": "📊",
@@ -2002,7 +2117,9 @@
     },
     "collocations": [
       "oral presentation"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:presentation:noun"
   },
   {
     "id": "en:produce:verb",
@@ -2023,18 +2140,20 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prəˈdjuːs/",
     "emoji": "🏭",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "make",
-      "create"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:produce:verb",
+    "synonym_ids": [
+      "en:make:verb",
+      "en:create:verb"
     ]
   },
   {
@@ -2056,16 +2175,18 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "professions",
     "transcription": "/prəˈfeʃ.ən/",
     "emoji": "👔",
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "job",
-      "career"
+    "pos": "noun",
+    "sense_group": "en:profession:noun",
+    "synonym_ids": [
+      "en:job:noun",
+      "en:career:noun"
     ]
   },
   {
@@ -2075,16 +2196,10 @@
     "form": "verb",
     "level": "A2",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/prəˈməʊt/",
     "emoji": "📈",
-    "antonyms": [
-      "demote"
-    ],
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "advance"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
@@ -2104,6 +2219,14 @@
     "collocations": [
       "promote equality",
       "promote the development of"
+    ],
+    "pos": "verb",
+    "sense_group": "en:promote:verb",
+    "unresolved_antonyms": [
+      "demote"
+    ],
+    "synonym_ids": [
+      "en:advance:verb"
     ]
   },
   {
@@ -2126,7 +2249,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "promotions",
     "tags": [
       "spoken"
@@ -2137,10 +2260,12 @@
     },
     "emoji": "📈",
     "countability": "countable",
-    "antonyms": [
-      "demotion"
-    ],
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:promotion:noun",
+    "antonym_ids": [
+      "en:demotion:noun"
+    ]
   },
   {
     "id": "en:provide:verb",
@@ -2149,15 +2274,11 @@
     "form": "verb",
     "level": "A2",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/prəˈvaɪd/",
     "emoji": "🤲",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "give",
-      "supply"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth",
@@ -2205,6 +2326,12 @@
       "provide an indication of",
       "provide an opportunity",
       "provide an overview of"
+    ],
+    "pos": "verb",
+    "sense_group": "en:provide:verb",
+    "synonym_ids": [
+      "en:give:verb",
+      "en:supply:verb"
     ]
   },
   {
@@ -2237,7 +2364,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "qualifications",
     "tags": [
       "spoken"
@@ -2250,9 +2377,13 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "degree",
-      "diploma"
+    "pos": "noun",
+    "sense_group": "en:qualification:noun",
+    "unresolved_synonyms": [
+      "degree"
+    ],
+    "synonym_ids": [
+      "en:diploma:noun"
     ]
   },
   {
@@ -2273,7 +2404,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2287,7 +2418,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:quit:verb"
   },
   {
     "id": "en:resign:verb",
@@ -2308,7 +2441,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2316,13 +2449,15 @@
     "emoji": "📄",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "quit",
-      "leave"
-    ],
     "transitivity": "intransitive",
     "valency": [
       "from sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:resign:verb",
+    "synonym_ids": [
+      "en:quit:verb",
+      "en:leave:verb"
     ]
   },
   {
@@ -2332,14 +2467,11 @@
     "form": "noun",
     "level": "A2",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "responsibilities",
     "transcription": "/rɪˌspɒn.səˈbɪl.ə.ti/",
     "emoji": "📋",
     "countability": "countable",
-    "antonyms": [
-      "irresponsibility"
-    ],
     "transcription_variants": {
       "us": "/rɪˌspɑːn.səˈbɪl.ə.t̬i/"
     },
@@ -2382,6 +2514,11 @@
     },
     "collocations": [
       "individual responsibility"
+    ],
+    "pos": "noun",
+    "sense_group": "en:responsibility:noun",
+    "unresolved_antonyms": [
+      "irresponsibility"
     ]
   },
   {
@@ -2412,7 +2549,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "resumes",
     "tags": [
       "spoken"
@@ -2424,7 +2561,9 @@
     "emoji": "📄",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:resume:noun"
   },
   {
     "id": "en:retire:verb",
@@ -2445,7 +2584,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2456,12 +2595,14 @@
     "emoji": "🌅",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "stop working"
-    ],
     "transitivity": "intransitive",
     "valency": [
       "from sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:retire:verb",
+    "unresolved_synonyms": [
+      "stop working"
     ]
   },
   {
@@ -2482,13 +2623,15 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈtaɪəd/",
     "emoji": "👴",
-    "antonyms": [
-      "employed"
-    ],
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "adjective",
+    "sense_group": "en:retired:adjective",
+    "antonym_ids": [
+      "en:employed:adjective"
+    ]
   },
   {
     "id": "en:retirement:noun",
@@ -2516,7 +2659,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "retirements",
     "tags": [
       "spoken"
@@ -2528,7 +2671,9 @@
     "emoji": "🌅",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:retirement:noun"
   },
   {
     "id": "en:security-guard:noun",
@@ -2548,7 +2693,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sɪˈkjʊə.rə.ti ɡɑːd/",
     "emoji": "👮",
     "no_antonym": true,
@@ -2556,7 +2701,8 @@
     "plural_form": "security guards",
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:security-guard:noun"
   },
   {
     "id": "en:sick-leave:noun",
@@ -2580,14 +2726,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪk liːv/",
     "emoji": "🤒",
     "countability": "uncountable",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sick-leave:noun"
   },
   {
     "id": "en:staff:noun",
@@ -2608,7 +2755,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/stɑːf/",
     "transcription_variants": {
       "us": "/stæf/"
@@ -2617,9 +2764,11 @@
     "countability": "uncountable",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "employees",
-      "workers"
+    "pos": "noun",
+    "sense_group": "en:staff:noun",
+    "synonym_ids": [
+      "en:employee:noun",
+      "en:worker:noun"
     ]
   },
   {
@@ -2640,7 +2789,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/straɪk/",
     "emoji": "🪧",
     "countability": "countable",
@@ -2649,8 +2798,9 @@
     "sub_theme": "professions_jobs",
     "sense": "protest",
     "sense_label": "refusal to work",
-    "sense_group": "en:strike-noun",
-    "sense_index": 1
+    "sense_group": "en:strike:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:submit:verb",
@@ -2670,16 +2820,18 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/səbˈmɪt/",
     "emoji": "📥",
-    "antonyms": [
-      "withdraw"
-    ],
     "sub_theme": "professions_jobs",
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:submit:verb",
+    "antonym_ids": [
+      "en:withdraw:verb"
     ]
   },
   {
@@ -2689,17 +2841,10 @@
     "form": "verb",
     "level": "A2",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/səkˈsiːd/",
     "emoji": "🏆",
-    "antonyms": [
-      "fail"
-    ],
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "win",
-      "do well"
-    ],
     "transitivity": "transitive",
     "valency": [
       "in sth"
@@ -2718,6 +2863,17 @@
     },
     "collocations": [
       "succeed in doing"
+    ],
+    "pos": "verb",
+    "sense_group": "en:succeed:verb",
+    "unresolved_synonyms": [
+      "do well"
+    ],
+    "synonym_ids": [
+      "en:win:verb"
+    ],
+    "antonym_ids": [
+      "en:fail:verb"
     ]
   },
   {
@@ -2740,7 +2896,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "tasks",
     "tags": [
       "spoken"
@@ -2752,7 +2908,9 @@
     "emoji": "📋",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:task:noun"
   },
   {
     "id": "en:training:noun",
@@ -2788,7 +2946,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2796,7 +2954,9 @@
     "emoji": "🏋️",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:training:noun"
   },
   {
     "id": "en:translator:noun",
@@ -2818,7 +2978,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/trænsˈleɪ.tə/",
     "transcription_variants": {
       "us": "/trænsˈleɪ.t̬ɚ/"
@@ -2827,7 +2987,9 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "translators",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:translator:noun"
   },
   {
     "id": "en:unemployed:adjective",
@@ -2847,13 +3009,15 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌʌn.ɪmˈplɔɪd/",
     "emoji": "🏚️",
-    "antonyms": [
-      "employed"
-    ],
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "adjective",
+    "sense_group": "en:unemployed:adjective",
+    "antonym_ids": [
+      "en:employed:adjective"
+    ]
   },
   {
     "id": "en:unemployment:noun",
@@ -2881,17 +3045,19 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˌʌn.ɪmˈplɔɪ.mənt/",
     "emoji": "📉",
     "countability": "uncountable",
-    "antonyms": [
-      "employment"
-    ],
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:unemployment:noun",
+    "antonym_ids": [
+      "en:employment:noun"
+    ]
   },
   {
     "id": "en:unready:adjective",
@@ -2913,14 +3079,16 @@
     },
     "transcription": "/ʌnˈrɛdi/",
     "emoji": "⏳",
-    "antonyms": [
-      "ready"
-    ],
-    "synonyms": [
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:unready:adjective",
+    "unresolved_synonyms": [
       "not prepared"
     ],
-    "sub_theme": "general",
-    "updated": "2026-12-07"
+    "antonym_ids": [
+      "en:ready:adjective"
+    ]
   },
   {
     "id": "en:vacation-days:noun",
@@ -2944,7 +3112,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/veɪˈkeɪ.ʃən deɪz/",
     "emoji": "🏖️",
@@ -2952,7 +3120,8 @@
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:vacation-days:noun"
   },
   {
     "id": "en:wage:noun",
@@ -2973,7 +3142,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "wages",
     "tags": [
       "spoken"
@@ -2983,9 +3152,11 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "professions_jobs",
-    "synonyms": [
-      "salary",
-      "pay"
+    "pos": "noun",
+    "sense_group": "en:wage:noun",
+    "synonym_ids": [
+      "en:salary:noun",
+      "en:pay:noun"
     ]
   },
   {
@@ -3006,7 +3177,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɜː.kɪŋ ˌaʊəz/",
     "transcription_variants": {
       "us": "/ˈwɝː.kɪŋ ˌaʊɚz/"
@@ -3017,7 +3188,8 @@
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:working-hours:noun"
   },
   {
     "id": "en:workshop:noun",
@@ -3037,7 +3209,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "workshops",
     "transcription": "/ˈwɜːk.ʃɒp/",
     "transcription_variants": {
@@ -3046,7 +3218,9 @@
     "emoji": "🛠️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:workshop:noun"
   },
   {
     "id": "en:farm:verb",
@@ -3067,7 +3241,7 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɑːm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3079,7 +3253,8 @@
     ],
     "related_forms": [
       "to farm"
-    ]
+    ],
+    "sense_group": "en:farm:verb"
   },
   {
     "id": "en:as-part-of:phrase",
@@ -3090,7 +3265,7 @@
     "domain": "general",
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/æz pɑːt ɒv/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3106,7 +3281,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:as-part-of:preposition"
   },
   {
     "id": "en:agent:noun",
@@ -3116,7 +3292,7 @@
     "level": "A2",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈeɪ.dʒənt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3134,7 +3310,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:agent:noun"
   },
   {
     "id": "en:barber:noun",
@@ -3144,7 +3322,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbɑː.bə/",
     "emoji": "💈",
     "no_antonym": true,
@@ -3162,7 +3340,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:barber:noun"
   },
   {
     "id": "en:headteacher:noun",
@@ -3172,7 +3352,7 @@
     "level": "A2",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌhedˈtiː.tʃə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3190,7 +3370,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:headteacher:noun"
   },
   {
     "id": "en:hunter:noun",
@@ -3200,7 +3382,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈhʌn.tə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3218,7 +3400,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:hunter:noun"
   },
   {
     "id": "en:maker:noun",
@@ -3228,7 +3412,7 @@
     "level": "A2",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmeɪ.kə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3246,7 +3430,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:maker:noun"
   },
   {
     "id": "en:policewoman:noun",
@@ -3256,7 +3442,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pəˈliːs.wʊm.ən/",
     "emoji": "👮‍♀️",
     "no_antonym": true,
@@ -3274,7 +3460,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:policewoman:noun"
   },
   {
     "id": "en:labour:noun",
@@ -3284,7 +3472,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈleɪ.bə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3310,7 +3498,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:labour:noun"
   },
   {
     "id": "en:brainstorm:noun",
@@ -3320,7 +3510,7 @@
     "level": "A2",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbreɪn.stɔːm/",
     "emoji": "💡",
     "no_antonym": true,
@@ -3338,7 +3528,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:brainstorm:noun"
   },
   {
     "id": "en:repair:noun",
@@ -3348,7 +3540,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈpeə/",
     "emoji": "🔧",
     "no_antonym": true,
@@ -3366,6 +3558,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:repair:noun"
   }
 ]

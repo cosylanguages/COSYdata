@@ -17,16 +17,18 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˌaʊtˈsaɪd/",
     "emoji": "🏞️",
-    "antonyms": [
-      "inside"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:outside:adverb",
+    "antonym_ids": [
+      "en:inside:adverb"
+    ]
   },
   {
     "id": "en:between:preposition",
@@ -46,14 +48,16 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/bɪˈtwiːn/",
     "no_antonym": true,
     "emoji": "↔️",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "preposition",
+    "sense_group": "en:between:preposition"
   },
   {
     "id": "en:forward:adverb",
@@ -81,15 +85,12 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɔː.wəd/",
     "transcription_variants": {
       "us": "/ˈfɔːr.wɚd/"
     },
     "emoji": "⏩",
-    "antonyms": [
-      "backward"
-    ],
     "sub_theme": "asking_giving_directions",
     "region": [
       "US"
@@ -100,7 +101,12 @@
     "variant_type": "spelling",
     "regional_notes": {
       "UK": "In British English, “forwards” is also used."
-    }
+    },
+    "pos": "adverb",
+    "sense_group": "en:forward:adverb",
+    "antonym_ids": [
+      "en:backward:adverb"
+    ]
   },
   {
     "id": "en:north:adverb",
@@ -120,16 +126,18 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/nɔːθ/",
     "transcription_variants": {
       "us": "/nɔːrθ/"
     },
     "emoji": "⬆️",
-    "antonyms": [
-      "south"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:north:adverb",
+    "antonym_ids": [
+      "en:south:adverb"
+    ]
   },
   {
     "id": "en:south:adverb",
@@ -149,13 +157,15 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/saʊθ/",
     "emoji": "⬇️",
-    "antonyms": [
-      "north"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:south:adverb",
+    "antonym_ids": [
+      "en:north:adverb"
+    ]
   },
   {
     "id": "en:east:adverb",
@@ -175,13 +185,15 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/iːst/",
     "emoji": "➡️",
-    "antonyms": [
-      "west"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:east:adverb",
+    "antonym_ids": [
+      "en:west:adverb"
+    ]
   },
   {
     "id": "en:west:adverb",
@@ -202,13 +214,15 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "emoji": "⬅️",
-    "antonyms": [
-      "east"
-    ],
     "sub_theme": "general",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "adverb",
+    "sense_group": "en:west:adverb",
+    "antonym_ids": [
+      "en:east:adverb"
+    ]
   },
   {
     "id": "en:left:adverb",
@@ -229,16 +243,18 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "⬅️",
-    "antonyms": [
-      "right"
-    ],
     "sub_theme": "general",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "adverb",
+    "sense_group": "en:left:adverb",
+    "antonym_ids": [
+      "en:right:adverb"
+    ]
   },
   {
     "id": "en:right:adverb",
@@ -258,14 +274,11 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/raɪt/",
-    "antonyms": [
-      "left"
-    ],
     "emoji": "➡️",
     "sub_theme": "general",
     "related_forms": [
@@ -274,8 +287,12 @@
     ],
     "sense": "direction",
     "sense_label": "towards the right side",
-    "sense_group": "en:right-adverb",
-    "sense_index": 1
+    "sense_group": "en:right:adverb",
+    "sense_index": 1,
+    "pos": "adverb",
+    "antonym_ids": [
+      "en:left:adverb"
+    ]
   },
   {
     "id": "en:straight:adjective",
@@ -303,21 +320,23 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/streɪt/",
     "emoji": "⬆️",
-    "antonyms": [
-      "curved",
-      "crooked"
-    ],
     "comparative": "more straight",
     "superlative": "most straight",
     "sub_theme": "general",
     "related_forms": [
       "straight on"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:straight:adjective",
+    "antonym_ids": [
+      "en:curved:adjective",
+      "en:crooked:adjective"
     ]
   },
   {
@@ -346,13 +365,15 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əˈhed/",
     "emoji": "⬆️",
-    "antonyms": [
-      "behind"
-    ],
-    "sub_theme": "asking_giving_directions"
+    "sub_theme": "asking_giving_directions",
+    "pos": "adverb",
+    "sense_group": "en:ahead:adverb",
+    "antonym_ids": [
+      "en:behind:preposition"
+    ]
   },
   {
     "id": "en:backward:adverb",
@@ -372,15 +393,12 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈbæk.wəd/",
     "transcription_variants": {
       "us": "/ˈbæk.wɚd/"
     },
     "emoji": "⏪",
-    "antonyms": [
-      "forward"
-    ],
     "sub_theme": "asking_giving_directions",
     "region": [
       "US"
@@ -391,7 +409,12 @@
     "variant_type": "spelling",
     "regional_notes": {
       "UK": "In British English, “backwards” is also used."
-    }
+    },
+    "pos": "adverb",
+    "sense_group": "en:backward:adverb",
+    "antonym_ids": [
+      "en:forward:adverb"
+    ]
   },
   {
     "id": "en:inside:adverb",
@@ -411,7 +434,7 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -420,10 +443,12 @@
       "us": "/ˈɪn.saɪd/"
     },
     "emoji": "🏠",
-    "antonyms": [
-      "outside"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:inside:adverb",
+    "antonym_ids": [
+      "en:outside:adverb"
+    ]
   },
   {
     "id": "en:indoors:adverb",
@@ -451,16 +476,18 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪnˈdɔːz/",
     "transcription_variants": {
       "us": "/ˌɪnˈdɔːrz/"
     },
     "emoji": "🏠",
-    "antonyms": [
-      "outdoors"
-    ],
-    "sub_theme": "asking_giving_directions"
+    "sub_theme": "asking_giving_directions",
+    "pos": "adverb",
+    "sense_group": "en:indoors:adverb",
+    "antonym_ids": [
+      "en:outdoors:adverb"
+    ]
   },
   {
     "id": "en:outdoors:adverb",
@@ -488,16 +515,18 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌaʊtˈdɔːz/",
     "transcription_variants": {
       "us": "/ˌaʊtˈdɔːrz/"
     },
     "emoji": "🏞️",
-    "antonyms": [
-      "indoors"
-    ],
-    "sub_theme": "asking_giving_directions"
+    "sub_theme": "asking_giving_directions",
+    "pos": "adverb",
+    "sense_group": "en:outdoors:adverb",
+    "antonym_ids": [
+      "en:indoors:adverb"
+    ]
   },
   {
     "id": "en:above:preposition",
@@ -517,17 +546,19 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/əˈbʌv/",
     "emoji": "⬆️",
-    "antonyms": [
-      "below",
-      "under"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "preposition",
+    "sense_group": "en:above:preposition",
+    "antonym_ids": [
+      "en:below:preposition",
+      "en:under:preposition"
+    ]
   },
   {
     "id": "en:below:preposition",
@@ -547,7 +578,7 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -556,10 +587,12 @@
       "us": "/bɪˈloʊ/"
     },
     "emoji": "⬇️",
-    "antonyms": [
-      "above"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "preposition",
+    "sense_group": "en:below:preposition",
+    "antonym_ids": [
+      "en:above:preposition"
+    ]
   },
   {
     "id": "en:beside:adverb",
@@ -587,11 +620,13 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/bɪˈsaɪd/",
     "no_antonym": true,
     "emoji": "🧍‍♂️🧍‍♀️",
-    "sub_theme": "asking_giving_directions"
+    "sub_theme": "asking_giving_directions",
+    "pos": "adverb",
+    "sense_group": "en:beside:adverb"
   },
   {
     "id": "en:among:adverb",
@@ -619,11 +654,13 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əˈmʌŋ/",
     "no_antonym": true,
     "emoji": "👥",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:among:adverb"
   },
   {
     "id": "en:everywhere:adverb",
@@ -651,7 +688,7 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -660,10 +697,12 @@
       "us": "/ˈev.ri.wer/"
     },
     "emoji": "🌐",
-    "antonyms": [
-      "nowhere"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:everywhere:adverb",
+    "antonym_ids": [
+      "en:nowhere:adverb"
+    ]
   },
   {
     "id": "en:somewhere:adverb",
@@ -691,7 +730,7 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -700,10 +739,12 @@
       "us": "/ˈsʌm.wer/"
     },
     "emoji": "📍",
-    "antonyms": [
-      "nowhere"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:somewhere:adverb",
+    "antonym_ids": [
+      "en:nowhere:adverb"
+    ]
   },
   {
     "id": "en:nowhere:adverb",
@@ -731,7 +772,7 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -740,10 +781,12 @@
       "us": "/ˈnoʊ.wer/"
     },
     "emoji": "🚫",
-    "antonyms": [
-      "everywhere"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:nowhere:adverb",
+    "antonym_ids": [
+      "en:everywhere:adverb"
+    ]
   },
   {
     "id": "en:anywhere:adverb",
@@ -771,14 +814,16 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈen.i.weə/",
     "transcription_variants": {
       "us": "/ˈen.i.wer/"
     },
     "no_antonym": true,
     "emoji": "📍",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:anywhere:adverb"
   },
   {
     "id": "en:top:adverb",
@@ -806,7 +851,7 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -815,14 +860,15 @@
       "us": "/tɑːp/"
     },
     "emoji": "🔝",
-    "antonyms": [
-      "bottom"
-    ],
     "sub_theme": "general",
     "sense": "highest",
     "sense_label": "at the highest position",
-    "sense_group": "en:top-adverb",
-    "sense_index": 1
+    "sense_group": "en:top:adverb",
+    "sense_index": 1,
+    "pos": "adverb",
+    "antonym_ids": [
+      "en:bottom:adverb"
+    ]
   },
   {
     "id": "en:bottom:adverb",
@@ -831,15 +877,12 @@
     "form": "adverb",
     "level": "A1",
     "theme": "navigation",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈbɒt.əm/",
     "emoji": "⬇️",
-    "antonyms": [
-      "top"
-    ],
     "transcription_variants": {
       "us": "/ˈbɑː.t̬əm/"
     },
@@ -865,6 +908,11 @@
     },
     "collocations": [
       "at the bottom of"
+    ],
+    "pos": "adverb",
+    "sense_group": "en:bottom:adverb",
+    "antonym_ids": [
+      "en:top:adverb"
     ]
   },
   {
@@ -893,7 +941,7 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˈsen.tə/",
     "transcription_variants": {
       "us": "/ˈsen.t̬ɚ/"
@@ -916,7 +964,9 @@
     "variant_type": "spelling",
     "regional_notes": {
       "US": "In the US, the spelling is “center”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:centre:noun"
   },
   {
     "id": "en:center:noun",
@@ -936,7 +986,7 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -959,7 +1009,9 @@
     "variant_type": "spelling",
     "regional_notes": {
       "UK": "In the UK, the spelling is “centre”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:center:noun"
   },
   {
     "id": "en:edge:adverb",
@@ -987,11 +1039,13 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/edʒ/",
     "no_antonym": true,
     "emoji": "🔲",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:edge:adverb"
   },
   {
     "id": "en:where-is:phrase",
@@ -1015,7 +1069,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/weə s/",
     "transcription_variants": {
       "us": "/wer s/"
@@ -1024,7 +1078,8 @@
     "sub_theme": "asking_giving_directions",
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:where-is:sentence"
   },
   {
     "id": "en:how-do-i-get-to:phrase",
@@ -1048,13 +1103,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/haʊ də aɪ ɡet tuː/",
     "no_antonym": true,
     "emoji": "🗺️",
     "sub_theme": "asking_giving_directions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:how-do-i-get-to:sentence"
   },
   {
     "id": "en:turn-left:phrase",
@@ -1078,18 +1134,19 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tɜːn left/",
     "transcription_variants": {
       "us": "/tɝːn left/"
     },
     "emoji": "↩️",
-    "antonyms": [
-      "turn right"
-    ],
     "sub_theme": "asking_giving_directions",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:turn-left:verb",
+    "antonym_ids": [
+      "en:turn-right:phrase"
+    ]
   },
   {
     "id": "en:turn-right:phrase",
@@ -1113,18 +1170,19 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tɜːn raɪt/",
     "transcription_variants": {
       "us": "/tɝːn raɪt/"
     },
     "emoji": "↪️",
-    "antonyms": [
-      "turn left"
-    ],
     "sub_theme": "asking_giving_directions",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:turn-right:verb",
+    "antonym_ids": [
+      "en:turn-left:phrase"
+    ]
   },
   {
     "id": "en:go-straight:phrase",
@@ -1148,7 +1206,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡəʊ streɪt/",
     "transcription_variants": {
       "us": "/ɡoʊ streɪt/"
@@ -1157,7 +1215,8 @@
     "emoji": "⬆️",
     "sub_theme": "asking_giving_directions",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:go-straight:verb"
   },
   {
     "id": "en:it-s-near:phrase",
@@ -1181,18 +1240,19 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪts nɪə/",
     "transcription_variants": {
       "us": "/ɪts nɪr/"
     },
     "emoji": "📍",
-    "antonyms": [
-      "it's far"
-    ],
     "sub_theme": "asking_giving_directions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:its-near:sentence",
+    "antonym_ids": [
+      "en:it-s-far:phrase"
+    ]
   },
   {
     "id": "en:it-s-far:phrase",
@@ -1216,18 +1276,19 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪts fɑː/",
     "transcription_variants": {
       "us": "/ɪts fɑːr/"
     },
     "emoji": "🗺️",
-    "antonyms": [
-      "it's near"
-    ],
     "sub_theme": "asking_giving_directions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:its-far:sentence",
+    "antonym_ids": [
+      "en:it-s-near:phrase"
+    ]
   },
   {
     "id": "en:excuse-me:phrase",
@@ -1251,14 +1312,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈskjuːz miː/",
     "no_antonym": true,
     "emoji": "🙋",
     "sub_theme": "general",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:excuse-me:interjection"
   },
   {
     "id": "en:can-you-help-me:phrase",
@@ -1282,13 +1344,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kæn juː help miː/",
     "no_antonym": true,
     "emoji": "🤝",
     "sub_theme": "general",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:can-you-help-me:sentence"
   },
   {
     "id": "en:i-m-lost:phrase",
@@ -1312,7 +1375,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌaɪˈem lɒst/",
     "transcription_variants": {
       "us": "/ˌaɪˈem lɑːst/"
@@ -1321,7 +1384,8 @@
     "emoji": "🗺️",
     "sub_theme": "asking_giving_directions",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:im-lost:sentence"
   },
   {
     "id": "en:straight-ahead:phrase",
@@ -1345,13 +1409,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/streɪt əˈhed/",
     "no_antonym": true,
     "emoji": "⬆️",
     "sub_theme": "asking_giving_directions",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:straight-ahead:adverb"
   },
   {
     "id": "en:opposite:preposition",
@@ -1375,14 +1440,16 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈɒp.ə.zɪt/",
     "transcription_variants": {
       "us": "/ˈɑː.pə.zɪt/"
     },
     "no_antonym": true,
     "emoji": "🔃",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "preposition",
+    "sense_group": "en:opposite:preposition"
   },
   {
     "id": "en:east:noun",
@@ -1392,14 +1459,11 @@
     "level": "A1",
     "domain": "general, travel",
     "theme": "navigation",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "direction",
     "sense_label": "compass direction",
     "transcription": "/iːst/",
     "no_emoji": true,
-    "antonyms": [
-      "west"
-    ],
     "countability": "uncountable",
     "sub_theme": "cardinal_directions",
     "cefr_views": {
@@ -1412,7 +1476,12 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:east:noun",
+    "antonym_ids": [
+      "en:west:noun"
+    ]
   },
   {
     "id": "en:north:noun",
@@ -1422,14 +1491,11 @@
     "level": "A1",
     "domain": "general, travel",
     "theme": "navigation",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "direction",
     "sense_label": "compass direction",
     "transcription": "/nɔːθ/",
     "no_emoji": true,
-    "antonyms": [
-      "south"
-    ],
     "countability": "uncountable",
     "sub_theme": "cardinal_directions",
     "cefr_views": {
@@ -1442,7 +1508,12 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:north:noun",
+    "antonym_ids": [
+      "en:south:noun"
+    ]
   },
   {
     "id": "en:south:noun",
@@ -1452,14 +1523,11 @@
     "level": "A1",
     "domain": "general, travel",
     "theme": "navigation",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "direction",
     "sense_label": "compass direction",
     "transcription": "/saʊθ/",
     "no_emoji": true,
-    "antonyms": [
-      "north"
-    ],
     "countability": "uncountable",
     "sub_theme": "cardinal_directions",
     "cefr_views": {
@@ -1472,7 +1540,12 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:south:noun",
+    "antonym_ids": [
+      "en:north:noun"
+    ]
   },
   {
     "id": "en:west:noun",
@@ -1482,14 +1555,11 @@
     "level": "A1",
     "domain": "general, travel",
     "theme": "navigation",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "direction",
     "sense_label": "compass direction",
     "transcription": "/wɛst/",
     "no_emoji": true,
-    "antonyms": [
-      "east"
-    ],
     "countability": "uncountable",
     "sub_theme": "cardinal_directions",
     "cefr_views": {
@@ -1502,6 +1572,11 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:west:noun",
+    "antonym_ids": [
+      "en:east:noun"
+    ]
   }
 ]

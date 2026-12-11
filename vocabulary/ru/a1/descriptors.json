@@ -25,14 +25,16 @@
     "no_antonym": true,
     "theme": "descriptors",
     "sub_theme": "physical_appearance",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "здоровые",
     "short_forms": {
       "masculine": "здоров",
       "feminine": "здорова",
       "neuter": "здорово",
       "plural": "здоровы"
-    }
+    },
+    "pos": "adjective",
+    "sense_group": "ru:здоровый:adjective"
   },
   {
     "id": "ru:horoshyi:adjective",
@@ -44,9 +46,6 @@
     "sub_theme": "general",
     "transliteration": "khoroshii",
     "emoji": "👍",
-    "antonyms": [
-      "плохой"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -58,7 +57,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "хорошая",
     "neuter": "хорошее",
     "plural_form": "хорошие",
@@ -69,7 +68,12 @@
       "plural": "хороши"
     },
     "comparative": "более хороший",
-    "superlative": "самый хороший"
+    "superlative": "самый хороший",
+    "pos": "adjective",
+    "sense_group": "ru:хороший:adjective",
+    "antonym_ids": [
+      "ru:plokhoi:adjective"
+    ]
   },
   {
     "id": "ru:plokhoi:adjective",
@@ -81,9 +85,6 @@
     "sub_theme": "general",
     "transliteration": "plokhoi",
     "emoji": "👎",
-    "antonyms": [
-      "хороший"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -95,7 +96,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "плохая",
     "neuter": "плохое",
     "plural_form": "плохие",
@@ -106,7 +107,12 @@
       "plural": "плохи"
     },
     "comparative": "более плохой",
-    "superlative": "самый плохой"
+    "superlative": "самый плохой",
+    "pos": "adjective",
+    "sense_group": "ru:плохой:adjective",
+    "antonym_ids": [
+      "ru:horoshyi:adjective"
+    ]
   },
   {
     "id": "ru:novyi:adjective",
@@ -118,9 +124,6 @@
     "sub_theme": "general",
     "transliteration": "novyi",
     "emoji": "🆕",
-    "antonyms": [
-      "старый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -132,7 +135,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "новая",
     "neuter": "новое",
     "plural_form": "новые",
@@ -143,7 +146,12 @@
       "plural": "новы"
     },
     "comparative": "более новый",
-    "superlative": "самый новый"
+    "superlative": "самый новый",
+    "pos": "adjective",
+    "sense_group": "ru:новый:adjective",
+    "antonym_ids": [
+      "ru:staryi:adjective"
+    ]
   },
   {
     "id": "ru:staryi:adjective",
@@ -155,10 +163,6 @@
     "sub_theme": "general",
     "transliteration": "staryi",
     "emoji": "🏚️",
-    "antonyms": [
-      "новый",
-      "молодой"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -170,7 +174,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "старая",
     "neuter": "старое",
     "plural_form": "старые",
@@ -181,7 +185,13 @@
       "plural": "стары"
     },
     "comparative": "более старый",
-    "superlative": "самый старый"
+    "superlative": "самый старый",
+    "pos": "adjective",
+    "sense_group": "ru:старый:adjective",
+    "antonym_ids": [
+      "ru:novyi:adjective",
+      "ru:molodoi:adjective"
+    ]
   },
   {
     "id": "ru:molodoi:adjective",
@@ -193,9 +203,6 @@
     "sub_theme": "general",
     "transliteration": "molodoi",
     "emoji": "🧑",
-    "antonyms": [
-      "старый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -207,7 +214,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "молодая",
     "neuter": "молодое",
     "plural_form": "молодые",
@@ -218,7 +225,12 @@
       "plural": "молоды"
     },
     "comparative": "более молодой",
-    "superlative": "самый молодой"
+    "superlative": "самый молодой",
+    "pos": "adjective",
+    "sense_group": "ru:молодой:adjective",
+    "antonym_ids": [
+      "ru:staryi:adjective"
+    ]
   },
   {
     "id": "ru:krasivyi:adjective",
@@ -230,9 +242,6 @@
     "sub_theme": "general",
     "transliteration": "krasivyi",
     "emoji": "✨",
-    "antonyms": [
-      "некрасивый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -252,7 +261,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "красивая",
     "neuter": "красивое",
     "comparative": "более красивый",
@@ -263,7 +272,12 @@
       "feminine": "красива",
       "neuter": "красиво",
       "plural": "красивы"
-    }
+    },
+    "pos": "adjective",
+    "sense_group": "ru:красивый:adjective",
+    "antonym_ids": [
+      "ru:nekrasivyi:adjective"
+    ]
   },
   {
     "id": "ru:nekrasivyi:adjective",
@@ -275,9 +289,6 @@
     "sub_theme": "general",
     "transliteration": "nekrasivyi",
     "emoji": "🏚️",
-    "antonyms": [
-      "красивый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -289,7 +300,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "некрасивая",
     "neuter": "некрасивое",
     "plural_form": "некрасивые",
@@ -300,7 +311,12 @@
       "plural": "некрасивы"
     },
     "comparative": "более некрасивый",
-    "superlative": "самый некрасивый"
+    "superlative": "самый некрасивый",
+    "pos": "adjective",
+    "sense_group": "ru:некрасивый:adjective",
+    "antonym_ids": [
+      "ru:krasivyi:adjective"
+    ]
   },
   {
     "id": "ru:goryachyi:adjective",
@@ -312,9 +328,6 @@
     "sub_theme": "general",
     "transliteration": "goryachii",
     "emoji": "🔥",
-    "antonyms": [
-      "холодный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -326,7 +339,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "горячая",
     "neuter": "горячее",
     "plural_form": "горячие",
@@ -337,7 +350,12 @@
       "plural": "горячи"
     },
     "comparative": "более горячий",
-    "superlative": "самый горячий"
+    "superlative": "самый горячий",
+    "pos": "adjective",
+    "sense_group": "ru:горячий:adjective",
+    "antonym_ids": [
+      "ru:kholodnyi:adjective"
+    ]
   },
   {
     "id": "ru:kholodnyi:adjective",
@@ -349,9 +367,6 @@
     "sub_theme": "general",
     "transliteration": "kholodnyi",
     "emoji": "❄️",
-    "antonyms": [
-      "горячий"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -363,7 +378,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "холодная",
     "neuter": "холодное",
     "plural_form": "холодные",
@@ -374,7 +389,12 @@
       "plural": "холодны"
     },
     "comparative": "более холодный",
-    "superlative": "самый холодный"
+    "superlative": "самый холодный",
+    "pos": "adjective",
+    "sense_group": "ru:холодный:adjective",
+    "antonym_ids": [
+      "ru:goryachyi:adjective"
+    ]
   },
   {
     "id": "ru:lyogkyi:adjective",
@@ -386,10 +406,6 @@
     "sub_theme": "general",
     "transliteration": "lyogkii",
     "emoji": "🪶",
-    "antonyms": [
-      "тяжёлый",
-      "трудный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -401,7 +417,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "лёгкая",
     "neuter": "лёгкое",
     "plural_form": "лёгкие",
@@ -412,7 +428,13 @@
       "plural": "легки"
     },
     "comparative": "более лёгкий",
-    "superlative": "самый лёгкий"
+    "superlative": "самый лёгкий",
+    "pos": "adjective",
+    "sense_group": "ru:лёгкий:adjective",
+    "antonym_ids": [
+      "ru:tyazholyi:adjective",
+      "ru:trudnyi:adjective"
+    ]
   },
   {
     "id": "ru:trudnyi:adjective",
@@ -424,9 +446,6 @@
     "sub_theme": "general",
     "transliteration": "trudnyi",
     "emoji": "🧩",
-    "antonyms": [
-      "лёгкий"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -446,7 +465,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "трудная",
     "neuter": "трудное",
     "comparative": "более трудный",
@@ -457,7 +476,12 @@
       "feminine": "трудна",
       "neuter": "трудно",
       "plural": "трудны"
-    }
+    },
+    "pos": "adjective",
+    "sense_group": "ru:трудный:adjective",
+    "antonym_ids": [
+      "ru:lyogkyi:adjective"
+    ]
   },
   {
     "id": "ru:silnyi:adjective",
@@ -469,9 +493,6 @@
     "sub_theme": "general",
     "transliteration": "silnyi",
     "emoji": "💥",
-    "antonyms": [
-      "слабый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -491,7 +512,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "сильная",
     "neuter": "сильное",
     "plural_form": "сильные",
@@ -502,7 +523,12 @@
       "plural": "сильны"
     },
     "comparative": "более сильный",
-    "superlative": "самый сильный"
+    "superlative": "самый сильный",
+    "pos": "adjective",
+    "sense_group": "ru:сильный:adjective",
+    "antonym_ids": [
+      "ru:slabyi:adjective"
+    ]
   },
   {
     "id": "ru:slabyi:adjective",
@@ -514,9 +540,6 @@
     "sub_theme": "general",
     "transliteration": "slabyi",
     "emoji": "🥀",
-    "antonyms": [
-      "сильный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -528,7 +551,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "слабая",
     "neuter": "слабое",
     "plural_form": "слабые",
@@ -539,7 +562,12 @@
       "plural": "слабы"
     },
     "comparative": "более слабый",
-    "superlative": "самый слабый"
+    "superlative": "самый слабый",
+    "pos": "adjective",
+    "sense_group": "ru:слабый:adjective",
+    "antonym_ids": [
+      "ru:silnyi:adjective"
+    ]
   },
   {
     "id": "ru:bogatyi:adjective",
@@ -551,9 +579,6 @@
     "sub_theme": "general",
     "transliteration": "bogatyi",
     "emoji": "💎",
-    "antonyms": [
-      "бедный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -573,7 +598,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "богатая",
     "neuter": "богатое",
     "comparative": "более богатый",
@@ -584,7 +609,12 @@
       "feminine": "богата",
       "neuter": "богато",
       "plural": "богаты"
-    }
+    },
+    "pos": "adjective",
+    "sense_group": "ru:богатый:adjective",
+    "antonym_ids": [
+      "ru:bednyi:adjective"
+    ]
   },
   {
     "id": "ru:bednyi:adjective",
@@ -596,9 +626,6 @@
     "sub_theme": "general",
     "transliteration": "bednyi",
     "emoji": "🛖",
-    "antonyms": [
-      "богатый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -618,7 +645,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "бедная",
     "neuter": "бедное",
     "comparative": "более бедный",
@@ -629,7 +656,12 @@
       "feminine": "бедна",
       "neuter": "бедно",
       "plural": "бедны"
-    }
+    },
+    "pos": "adjective",
+    "sense_group": "ru:бедный:adjective",
+    "antonym_ids": [
+      "ru:bogatyi:adjective"
+    ]
   },
   {
     "id": "ru:chistyi:adjective",
@@ -641,9 +673,6 @@
     "sub_theme": "general",
     "transliteration": "chistyi",
     "emoji": "✨",
-    "antonyms": [
-      "грязный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -655,7 +684,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "чистая",
     "neuter": "чистое",
     "plural_form": "чистые",
@@ -666,7 +695,12 @@
       "plural": "чисты"
     },
     "comparative": "более чистый",
-    "superlative": "самый чистый"
+    "superlative": "самый чистый",
+    "pos": "adjective",
+    "sense_group": "ru:чистый:adjective",
+    "antonym_ids": [
+      "ru:gryaznyi:adjective"
+    ]
   },
   {
     "id": "ru:gryaznyi:adjective",
@@ -678,9 +712,6 @@
     "sub_theme": "general",
     "transliteration": "gryaznyi",
     "emoji": "🪰",
-    "antonyms": [
-      "чистый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -692,7 +723,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "грязная",
     "neuter": "грязное",
     "plural_form": "грязные",
@@ -703,7 +734,12 @@
       "plural": "грязны"
     },
     "comparative": "более грязный",
-    "superlative": "самый грязный"
+    "superlative": "самый грязный",
+    "pos": "adjective",
+    "sense_group": "ru:грязный:adjective",
+    "antonym_ids": [
+      "ru:chistyi:adjective"
+    ]
   },
   {
     "id": "ru:polnyi:adjective",
@@ -715,9 +751,6 @@
     "sub_theme": "general",
     "transliteration": "polnyi",
     "emoji": "🫗",
-    "antonyms": [
-      "пустой"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -729,7 +762,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "полная",
     "neuter": "полное",
     "plural_form": "полные",
@@ -740,7 +773,12 @@
       "plural": "полны"
     },
     "comparative": "более полный",
-    "superlative": "самый полный"
+    "superlative": "самый полный",
+    "pos": "adjective",
+    "sense_group": "ru:полный:adjective",
+    "antonym_ids": [
+      "ru:pustoi:adjective"
+    ]
   },
   {
     "id": "ru:pustoi:adjective",
@@ -752,9 +790,6 @@
     "sub_theme": "general",
     "transliteration": "pustoi",
     "emoji": "🫙",
-    "antonyms": [
-      "полный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -766,7 +801,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "пустая",
     "neuter": "пустое",
     "plural_form": "пустые",
@@ -777,7 +812,12 @@
       "plural": "пусты"
     },
     "comparative": "более пустой",
-    "superlative": "самый пустой"
+    "superlative": "самый пустой",
+    "pos": "adjective",
+    "sense_group": "ru:пустой:adjective",
+    "antonym_ids": [
+      "ru:polnyi:adjective"
+    ]
   },
   {
     "id": "ru:otkrytyi:adjective",
@@ -789,9 +829,6 @@
     "sub_theme": "general",
     "transliteration": "otkrytyi",
     "emoji": "🔓",
-    "antonyms": [
-      "закрытый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -803,7 +840,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "открытая",
     "neuter": "открытое",
     "plural_form": "открытые",
@@ -814,7 +851,12 @@
       "plural": "открыты"
     },
     "comparative": "более открытый",
-    "superlative": "самый открытый"
+    "superlative": "самый открытый",
+    "pos": "adjective",
+    "sense_group": "ru:открытый:adjective",
+    "antonym_ids": [
+      "ru:zakrytyi:adjective"
+    ]
   },
   {
     "id": "ru:zakrytyi:adjective",
@@ -826,9 +868,6 @@
     "sub_theme": "general",
     "transliteration": "zakrytyi",
     "emoji": "🔒",
-    "antonyms": [
-      "открытый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -840,7 +879,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "закрытая",
     "neuter": "закрытое",
     "plural_form": "закрытые",
@@ -851,7 +890,12 @@
       "plural": "закрыты"
     },
     "comparative": "более закрытый",
-    "superlative": "самый закрытый"
+    "superlative": "самый закрытый",
+    "pos": "adjective",
+    "sense_group": "ru:закрытый:adjective",
+    "antonym_ids": [
+      "ru:otkrytyi:adjective"
+    ]
   },
   {
     "id": "ru:rannyi:adjective",
@@ -863,9 +907,6 @@
     "sub_theme": "general",
     "transliteration": "rannii",
     "emoji": "🌅",
-    "antonyms": [
-      "поздний"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -877,12 +918,17 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "ранняя",
     "neuter": "раннее",
     "plural_form": "ранние",
     "comparative": "более ранний",
-    "superlative": "самый ранний"
+    "superlative": "самый ранний",
+    "pos": "adjective",
+    "sense_group": "ru:ранний:adjective",
+    "antonym_ids": [
+      "ru:pozdnyi:adjective"
+    ]
   },
   {
     "id": "ru:pozdnyi:adjective",
@@ -894,9 +940,6 @@
     "sub_theme": "general",
     "transliteration": "pozdnii",
     "emoji": "🌙",
-    "antonyms": [
-      "ранний"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -908,7 +951,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "поздняя",
     "neuter": "позднее",
     "plural_form": "поздние",
@@ -918,7 +961,12 @@
       "plural": "поздни"
     },
     "comparative": "более поздний",
-    "superlative": "самый поздний"
+    "superlative": "самый поздний",
+    "pos": "adjective",
+    "sense_group": "ru:поздний:adjective",
+    "antonym_ids": [
+      "ru:rannyi:adjective"
+    ]
   },
   {
     "id": "ru:blizkyi:adjective",
@@ -930,9 +978,6 @@
     "sub_theme": "general",
     "transliteration": "blizkii",
     "emoji": "📍",
-    "antonyms": [
-      "далёкий"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -944,7 +989,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "близкая",
     "neuter": "близкое",
     "plural_form": "близкие",
@@ -955,7 +1000,12 @@
       "plural": "близки"
     },
     "comparative": "более близкий",
-    "superlative": "самый близкий"
+    "superlative": "самый близкий",
+    "pos": "adjective",
+    "sense_group": "ru:близкий:adjective",
+    "antonym_ids": [
+      "ru:dalyokyi:adjective"
+    ]
   },
   {
     "id": "ru:dalyokyi:adjective",
@@ -967,9 +1017,6 @@
     "sub_theme": "general",
     "transliteration": "dalyokii",
     "emoji": "🗺️",
-    "antonyms": [
-      "близкий"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -981,7 +1028,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "далёкая",
     "neuter": "далёкое",
     "plural_form": "далёкие",
@@ -992,7 +1039,12 @@
       "plural": "далёки"
     },
     "comparative": "более далёкий",
-    "superlative": "самый далёкий"
+    "superlative": "самый далёкий",
+    "pos": "adjective",
+    "sense_group": "ru:далёкий:adjective",
+    "antonym_ids": [
+      "ru:blizkyi:adjective"
+    ]
   },
   {
     "id": "ru:pravyi:adjective",
@@ -1004,9 +1056,6 @@
     "sub_theme": "general",
     "transliteration": "pravyi",
     "emoji": "➡️",
-    "antonyms": [
-      "левый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1018,7 +1067,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "правая",
     "neuter": "правое",
     "plural_form": "правые",
@@ -1029,7 +1078,12 @@
       "plural": "правы"
     },
     "comparative": "более правый",
-    "superlative": "самый правый"
+    "superlative": "самый правый",
+    "pos": "adjective",
+    "sense_group": "ru:правый:adjective",
+    "antonym_ids": [
+      "ru:levyi:adjective"
+    ]
   },
   {
     "id": "ru:levyi:adjective",
@@ -1041,9 +1095,6 @@
     "sub_theme": "general",
     "transliteration": "levyi",
     "emoji": "⬅️",
-    "antonyms": [
-      "правый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1055,7 +1106,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "левая",
     "neuter": "левое",
     "plural_form": "левые",
@@ -1066,7 +1117,12 @@
       "plural": "левы"
     },
     "comparative": "более левый",
-    "superlative": "самый левый"
+    "superlative": "самый левый",
+    "pos": "adjective",
+    "sense_group": "ru:левый:adjective",
+    "antonym_ids": [
+      "ru:pravyi:adjective"
+    ]
   },
   {
     "id": "ru:odnakovyi:adjective",
@@ -1078,9 +1134,6 @@
     "sub_theme": "general",
     "transliteration": "odinakovyi",
     "emoji": "👯",
-    "antonyms": [
-      "разный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1092,7 +1145,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "одинаковая",
     "neuter": "одинаковое",
     "plural_form": "одинаковые",
@@ -1103,7 +1156,12 @@
       "plural": "одинаковы"
     },
     "comparative": "более одинаковый",
-    "superlative": "самый одинаковый"
+    "superlative": "самый одинаковый",
+    "pos": "adjective",
+    "sense_group": "ru:одинаковый:adjective",
+    "antonym_ids": [
+      "ru:raznyi:adjective"
+    ]
   },
   {
     "id": "ru:raznyi:adjective",
@@ -1115,9 +1173,6 @@
     "sub_theme": "general",
     "transliteration": "raznyi",
     "emoji": "🔀",
-    "antonyms": [
-      "одинаковый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1129,7 +1184,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "разная",
     "neuter": "разное",
     "plural_form": "разные",
@@ -1140,7 +1195,12 @@
       "plural": "разны"
     },
     "comparative": "более разный",
-    "superlative": "самый разный"
+    "superlative": "самый разный",
+    "pos": "adjective",
+    "sense_group": "ru:разный:adjective",
+    "antonym_ids": [
+      "ru:odnakovyi:adjective"
+    ]
   },
   {
     "id": "ru:vazhnyi:adjective",
@@ -1164,7 +1224,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "важная",
     "neuter": "важное",
     "plural_form": "важные",
@@ -1175,7 +1235,9 @@
       "plural": "важны"
     },
     "comparative": "более важный",
-    "superlative": "самый важный"
+    "superlative": "самый важный",
+    "pos": "adjective",
+    "sense_group": "ru:важный:adjective"
   },
   {
     "id": "ru:vozmozhnyi:adjective",
@@ -1187,9 +1249,6 @@
     "sub_theme": "general",
     "transliteration": "vozmozhnyi",
     "emoji": "✔️",
-    "antonyms": [
-      "невозможный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1201,7 +1260,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "возможная",
     "neuter": "возможное",
     "plural_form": "возможные",
@@ -1212,7 +1271,12 @@
       "plural": "возможны"
     },
     "comparative": "более возможный",
-    "superlative": "самый возможный"
+    "superlative": "самый возможный",
+    "pos": "adjective",
+    "sense_group": "ru:возможный:adjective",
+    "antonym_ids": [
+      "ru:nevozmozhnyy:adjective"
+    ]
   },
   {
     "id": "ru:tvjordyi:adjective",
@@ -1224,9 +1288,6 @@
     "sub_theme": "general",
     "transliteration": "tvyordyi",
     "emoji": "🪨",
-    "antonyms": [
-      "мягкий"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1238,7 +1299,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "твёрдая",
     "neuter": "твёрдое",
     "plural_form": "твёрдые",
@@ -1249,7 +1310,12 @@
       "plural": "твёрды"
     },
     "comparative": "более твёрдый",
-    "superlative": "самый твёрдый"
+    "superlative": "самый твёрдый",
+    "pos": "adjective",
+    "sense_group": "ru:твёрдый:adjective",
+    "antonym_ids": [
+      "ru:myagkyi:adjective"
+    ]
   },
   {
     "id": "ru:myagkyi:adjective",
@@ -1261,9 +1327,6 @@
     "sub_theme": "general",
     "transliteration": "myagkii",
     "emoji": "🧸",
-    "antonyms": [
-      "твёрдый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1275,7 +1338,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "мягкая",
     "neuter": "мягкое",
     "plural_form": "мягкие",
@@ -1286,7 +1349,12 @@
       "plural": "мягки"
     },
     "comparative": "более мягкий",
-    "superlative": "самый мягкий"
+    "superlative": "самый мягкий",
+    "pos": "adjective",
+    "sense_group": "ru:мягкий:adjective",
+    "antonym_ids": [
+      "ru:tvjordyi:adjective"
+    ]
   },
   {
     "id": "ru:sladkyi:adjective",
@@ -1298,9 +1366,6 @@
     "sub_theme": "general",
     "transliteration": "sladkii",
     "emoji": "🍬",
-    "antonyms": [
-      "горький"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1312,7 +1377,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "сладкая",
     "neuter": "сладкое",
     "plural_form": "сладкие",
@@ -1323,7 +1388,12 @@
       "plural": "сладки"
     },
     "comparative": "более сладкий",
-    "superlative": "самый сладкий"
+    "superlative": "самый сладкий",
+    "pos": "adjective",
+    "sense_group": "ru:сладкий:adjective",
+    "antonym_ids": [
+      "ru:gorkyi:adjective"
+    ]
   },
   {
     "id": "ru:gorkyi:adjective",
@@ -1335,9 +1405,6 @@
     "sub_theme": "general",
     "transliteration": "gorkii",
     "emoji": "☕",
-    "antonyms": [
-      "сладкий"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1349,7 +1416,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "горькая",
     "neuter": "горькое",
     "plural_form": "горькие",
@@ -1360,7 +1427,12 @@
       "plural": "горьки"
     },
     "comparative": "более горький",
-    "superlative": "самый горький"
+    "superlative": "самый горький",
+    "pos": "adjective",
+    "sense_group": "ru:горький:adjective",
+    "antonym_ids": [
+      "ru:sladkyi:adjective"
+    ]
   },
   {
     "id": "ru:vkusnyi:adjective",
@@ -1372,9 +1444,6 @@
     "sub_theme": "general",
     "transliteration": "vkusnyi",
     "emoji": "😋",
-    "antonyms": [
-      "невкусный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1386,7 +1455,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "вкусная",
     "neuter": "вкусное",
     "plural_form": "вкусные",
@@ -1397,7 +1466,12 @@
       "plural": "вкусны"
     },
     "comparative": "более вкусный",
-    "superlative": "самый вкусный"
+    "superlative": "самый вкусный",
+    "pos": "adjective",
+    "sense_group": "ru:вкусный:adjective",
+    "unresolved_antonyms": [
+      "невкусный"
+    ]
   },
   {
     "id": "ru:golodnyi:adjective",
@@ -1409,9 +1483,6 @@
     "sub_theme": "general",
     "transliteration": "golodnyi",
     "emoji": "🍕",
-    "antonyms": [
-      "сытый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1423,7 +1494,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "голодная",
     "neuter": "голодное",
     "plural_form": "голодные",
@@ -1434,7 +1505,12 @@
       "plural": "голодны"
     },
     "comparative": "более голодный",
-    "superlative": "самый голодный"
+    "superlative": "самый голодный",
+    "pos": "adjective",
+    "sense_group": "ru:голодный:adjective",
+    "unresolved_antonyms": [
+      "сытый"
+    ]
   },
   {
     "id": "ru:zhazhduyushchyi:adjective",
@@ -1458,12 +1534,14 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "жаждущая",
     "neuter": "жаждущее",
     "plural_form": "жаждущие",
     "comparative": "более жаждущий",
-    "superlative": "самый жаждущий"
+    "superlative": "самый жаждущий",
+    "pos": "adjective",
+    "sense_group": "ru:жаждущий:adjective"
   },
   {
     "id": "ru:onlayn:adjective",
@@ -1485,14 +1563,16 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌐",
     "no_antonym": true,
     "feminine": "онлайн",
     "neuter": "онлайн",
     "plural_form": "онлайн",
     "comparative": "более онлайн",
-    "superlative": "самый онлайн"
+    "superlative": "самый онлайн",
+    "pos": "adjective",
+    "sense_group": "ru:онлайн:adjective"
   },
   {
     "id": "ru:sportivnyy:adjective",
@@ -1514,7 +1594,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "feminine": "спортивная",
@@ -1527,13 +1607,15 @@
       "plural": "спортивны"
     },
     "comparative": "более спортивный",
-    "superlative": "самый спортивный"
+    "superlative": "самый спортивный",
+    "pos": "adjective",
+    "sense_group": "ru:спортивный:adjective"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:sredniy:adjective",
     "word": "средний",
@@ -1561,7 +1643,9 @@
       "plural": "средни"
     },
     "comparative": "более средний",
-    "superlative": "самый средний"
+    "superlative": "самый средний",
+    "pos": "adjective",
+    "sense_group": "ru:средний:adjective"
   },
   {
     "id": "ru:bolshoi:adjective",
@@ -1573,9 +1657,6 @@
     "sub_theme": "general",
     "transliteration": "bolshoi",
     "emoji": "🐘",
-    "antonyms": [
-      "маленький"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1587,7 +1668,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "большая",
     "neuter": "большое",
     "plural_form": "большие",
@@ -1598,7 +1679,12 @@
       "plural": "велики"
     },
     "comparative": "более большой",
-    "superlative": "самый большой"
+    "superlative": "самый большой",
+    "pos": "adjective",
+    "sense_group": "ru:большой:adjective",
+    "antonym_ids": [
+      "ru:malenkyi:adjective"
+    ]
   },
   {
     "id": "ru:malenkyi:adjective",
@@ -1610,9 +1696,6 @@
     "sub_theme": "general",
     "transliteration": "malenkii",
     "emoji": "🐭",
-    "antonyms": [
-      "большой"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1624,7 +1707,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "маленькая",
     "neuter": "маленькое",
     "plural_form": "маленькие",
@@ -1635,7 +1718,12 @@
       "plural": "малы"
     },
     "comparative": "более маленький",
-    "superlative": "самый маленький"
+    "superlative": "самый маленький",
+    "pos": "adjective",
+    "sense_group": "ru:маленький:adjective",
+    "antonym_ids": [
+      "ru:bolshoi:adjective"
+    ]
   },
   {
     "id": "ru:vysokyi:adjective",
@@ -1647,9 +1735,6 @@
     "sub_theme": "general",
     "transliteration": "vysokii",
     "emoji": "🦒",
-    "antonyms": [
-      "низкий"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1661,7 +1746,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "высокая",
     "neuter": "высокое",
     "plural_form": "высокие",
@@ -1672,7 +1757,12 @@
       "plural": "высоки"
     },
     "comparative": "более высокий",
-    "superlative": "самый высокий"
+    "superlative": "самый высокий",
+    "pos": "adjective",
+    "sense_group": "ru:высокий:adjective",
+    "antonym_ids": [
+      "ru:nizkiy:adjective"
+    ]
   },
   {
     "id": "ru:korotkyi:adjective",
@@ -1684,9 +1774,6 @@
     "sub_theme": "general",
     "transliteration": "korotkii",
     "emoji": "📏",
-    "antonyms": [
-      "длинный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1698,7 +1785,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "короткая",
     "neuter": "короткое",
     "plural_form": "короткие",
@@ -1709,7 +1796,12 @@
       "plural": "коротки"
     },
     "comparative": "более короткий",
-    "superlative": "самый короткий"
+    "superlative": "самый короткий",
+    "pos": "adjective",
+    "sense_group": "ru:короткий:adjective",
+    "antonym_ids": [
+      "ru:dlinnyi:adjective"
+    ]
   },
   {
     "id": "ru:dlinnyi:adjective",
@@ -1721,9 +1813,6 @@
     "sub_theme": "general",
     "transliteration": "dlinnyi",
     "emoji": "📐",
-    "antonyms": [
-      "короткий"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1735,7 +1824,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "длинная",
     "neuter": "длинное",
     "plural_form": "длинные",
@@ -1746,7 +1835,12 @@
       "plural": "длинны"
     },
     "comparative": "более длинный",
-    "superlative": "самый длинный"
+    "superlative": "самый длинный",
+    "pos": "adjective",
+    "sense_group": "ru:длинный:adjective",
+    "antonym_ids": [
+      "ru:korotkyi:adjective"
+    ]
   },
   {
     "id": "ru:bystryi:adjective",
@@ -1758,9 +1852,6 @@
     "sub_theme": "general",
     "transliteration": "bystryi",
     "emoji": "⚡",
-    "antonyms": [
-      "медленный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1772,7 +1863,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "быстрая",
     "neuter": "быстрое",
     "plural_form": "быстрые",
@@ -1783,7 +1874,12 @@
       "plural": "быстры"
     },
     "comparative": "более быстрый",
-    "superlative": "самый быстрый"
+    "superlative": "самый быстрый",
+    "pos": "adjective",
+    "sense_group": "ru:быстрый:adjective",
+    "antonym_ids": [
+      "ru:medlennyi:adjective"
+    ]
   },
   {
     "id": "ru:medlennyi:adjective",
@@ -1795,9 +1891,6 @@
     "sub_theme": "general",
     "transliteration": "medlennyi",
     "emoji": "🐢",
-    "antonyms": [
-      "быстрый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1809,7 +1902,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "медленная",
     "neuter": "медленное",
     "plural_form": "медленные",
@@ -1820,7 +1913,12 @@
       "plural": "медленны"
     },
     "comparative": "более медленный",
-    "superlative": "самый медленный"
+    "superlative": "самый медленный",
+    "pos": "adjective",
+    "sense_group": "ru:медленный:adjective",
+    "antonym_ids": [
+      "ru:bystryi:adjective"
+    ]
   },
   {
     "id": "ru:tyazholyi:adjective",
@@ -1832,9 +1930,6 @@
     "sub_theme": "general",
     "transliteration": "tyazhyolyi",
     "emoji": "🏋️",
-    "antonyms": [
-      "лёгкий"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1846,7 +1941,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "тяжёлая",
     "neuter": "тяжёлое",
     "plural_form": "тяжёлые",
@@ -1857,7 +1952,12 @@
       "plural": "тяжелы"
     },
     "comparative": "более тяжёлый",
-    "superlative": "самый тяжёлый"
+    "superlative": "самый тяжёлый",
+    "pos": "adjective",
+    "sense_group": "ru:тяжёлый:adjective",
+    "antonym_ids": [
+      "ru:lyogkyi:adjective"
+    ]
   },
   {
     "id": "ru:zanyatoy:adjective",
@@ -1879,7 +1979,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🏃",
     "no_antonym": true,
     "feminine": "занятая",
@@ -1892,7 +1992,9 @@
       "feminine": "занята",
       "neuter": "занято",
       "plural": "заняты"
-    }
+    },
+    "pos": "adjective",
+    "sense_group": "ru:занятой:adjective"
   },
   {
     "id": "ru:krupnyy:adjective",
@@ -1914,7 +2016,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📏",
     "no_antonym": true,
     "feminine": "крупная",
@@ -1927,7 +2029,9 @@
       "plural": "крупны"
     },
     "comparative": "более крупный",
-    "superlative": "самый крупный"
+    "superlative": "самый крупный",
+    "pos": "adjective",
+    "sense_group": "ru:крупный:adjective"
   },
   {
     "id": "ru:nebolshoy:adjective",
@@ -1949,7 +2053,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📏",
     "no_antonym": true,
     "feminine": "небольшая",
@@ -1962,7 +2066,9 @@
       "plural": "невелики"
     },
     "comparative": "более небольшой",
-    "superlative": "самый небольшой"
+    "superlative": "самый небольшой",
+    "pos": "adjective",
+    "sense_group": "ru:небольшой:adjective"
   },
   {
     "id": "ru:nizkiy:adjective",
@@ -1984,7 +2090,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📉",
     "no_antonym": true,
     "feminine": "низкая",
@@ -1997,7 +2103,9 @@
       "plural": "низки"
     },
     "comparative": "более низкий",
-    "superlative": "самый низкий"
+    "superlative": "самый низкий",
+    "pos": "adjective",
+    "sense_group": "ru:низкий:adjective"
   },
   {
     "id": "ru:velikolepnyy:adjective",
@@ -2019,7 +2127,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌟",
     "no_antonym": true,
     "feminine": "великолепная",
@@ -2032,7 +2140,9 @@
       "plural": "великолепны"
     },
     "comparative": "более великолепный",
-    "superlative": "самый великолепный"
+    "superlative": "самый великолепный",
+    "pos": "adjective",
+    "sense_group": "ru:великолепный:adjective"
   },
   {
     "id": "ru:priyatnyy:adjective",
@@ -2054,7 +2164,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😊",
     "no_antonym": true,
     "feminine": "приятная",
@@ -2067,7 +2177,9 @@
       "plural": "приятны"
     },
     "comparative": "более приятный",
-    "superlative": "самый приятный"
+    "superlative": "самый приятный",
+    "pos": "adjective",
+    "sense_group": "ru:приятный:adjective"
   },
   {
     "id": "ru:zamechatelnyy:adjective",
@@ -2089,7 +2201,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "feminine": "замечательная",
@@ -2102,7 +2214,9 @@
       "plural": "замечательны"
     },
     "comparative": "более замечательный",
-    "superlative": "самый замечательный"
+    "superlative": "самый замечательный",
+    "pos": "adjective",
+    "sense_group": "ru:замечательный:adjective"
   },
   {
     "id": "ru:uzhasnyy:adjective",
@@ -2124,7 +2238,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😫",
     "no_antonym": true,
     "feminine": "ужасная",
@@ -2137,7 +2251,9 @@
       "plural": "ужасны"
     },
     "comparative": "более ужасный",
-    "superlative": "самый ужасный"
+    "superlative": "самый ужасный",
+    "pos": "adjective",
+    "sense_group": "ru:ужасный:adjective"
   },
   {
     "id": "ru:udivitelnyy:adjective",
@@ -2159,7 +2275,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😲",
     "no_antonym": true,
     "feminine": "удивительная",
@@ -2172,7 +2288,9 @@
       "plural": "удивительны"
     },
     "comparative": "более удивительный",
-    "superlative": "самый удивительный"
+    "superlative": "самый удивительный",
+    "pos": "adjective",
+    "sense_group": "ru:удивительный:adjective"
   },
   {
     "id": "ru:fantasticheskiy:adjective",
@@ -2194,14 +2312,16 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🤩",
     "no_antonym": true,
     "feminine": "фантастическая",
     "neuter": "фантастическое",
     "plural_form": "фантастические",
     "comparative": "более фантастический",
-    "superlative": "самый фантастический"
+    "superlative": "самый фантастический",
+    "pos": "adjective",
+    "sense_group": "ru:фантастический:adjective"
   },
   {
     "id": "ru:drugoy:adjective",
@@ -2223,14 +2343,16 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "↔️",
     "no_antonym": true,
     "feminine": "другая",
     "neuter": "другое",
     "plural_form": "другие",
     "comparative": "более другой",
-    "superlative": "самый другой"
+    "superlative": "самый другой",
+    "pos": "adjective",
+    "sense_group": "ru:другой:adjective"
   },
   {
     "id": "ru:gromkiy:adjective",
@@ -2252,7 +2374,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🔊",
     "no_antonym": true,
     "feminine": "громкая",
@@ -2265,7 +2387,9 @@
       "plural": "громки"
     },
     "comparative": "более громкий",
-    "superlative": "самый громкий"
+    "superlative": "самый громкий",
+    "pos": "adjective",
+    "sense_group": "ru:громкий:adjective"
   },
   {
     "id": "ru:simpatichnyy:adjective",
@@ -2287,7 +2411,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "feminine": "симпатичная",
@@ -2300,7 +2424,9 @@
       "plural": "симпатичны"
     },
     "comparative": "более симпатичный",
-    "superlative": "самый симпатичный"
+    "superlative": "самый симпатичный",
+    "pos": "adjective",
+    "sense_group": "ru:симпатичный:adjective"
   },
   {
     "id": "ru:otlichnyy:adjective",
@@ -2322,7 +2448,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "feminine": "отличная",
@@ -2335,7 +2461,9 @@
       "plural": "отличны"
     },
     "comparative": "более отличный",
-    "superlative": "самый отличный"
+    "superlative": "самый отличный",
+    "pos": "adjective",
+    "sense_group": "ru:отличный:adjective"
   },
   {
     "id": "ru:idealnyy:adjective",
@@ -2357,7 +2485,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "feminine": "идеальная",
@@ -2370,7 +2498,9 @@
       "plural": "идеальны"
     },
     "comparative": "более идеальный",
-    "superlative": "самый идеальный"
+    "superlative": "самый идеальный",
+    "pos": "adjective",
+    "sense_group": "ru:идеальный:adjective"
   },
   {
     "id": "ru:vernyy:adjective",
@@ -2392,7 +2522,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "feminine": "верная",
@@ -2405,7 +2535,9 @@
       "plural": "верны"
     },
     "comparative": "более верный",
-    "superlative": "самый верный"
+    "superlative": "самый верный",
+    "pos": "adjective",
+    "sense_group": "ru:верный:adjective"
   },
   {
     "id": "ru:nepravilnyi:adjective",
@@ -2415,9 +2547,6 @@
     "sub_theme": "general",
     "transliteration": "nepravilnyi",
     "emoji": "❌",
-    "antonyms": [
-      "правильный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2431,7 +2560,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "неправильная",
     "neuter": "неправильное",
     "plural_form": "неправильные",
@@ -2442,7 +2571,12 @@
       "plural": "неправильны"
     },
     "comparative": "более неправильный",
-    "superlative": "самый неправильный"
+    "superlative": "самый неправильный",
+    "pos": "adjective",
+    "sense_group": "ru:неправильный:adjective",
+    "antonym_ids": [
+      "ru:pravilnyi:adjective"
+    ]
   },
   {
     "id": "ru:pravilnyi:adjective",
@@ -2452,9 +2586,6 @@
     "sub_theme": "general",
     "transliteration": "pravilnyi",
     "emoji": "✅",
-    "antonyms": [
-      "неправильный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2468,7 +2599,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "правильная",
     "neuter": "правильное",
     "plural_form": "правильные",
@@ -2479,7 +2610,12 @@
       "plural": "правильны"
     },
     "comparative": "более правильный",
-    "superlative": "самый правильный"
+    "superlative": "самый правильный",
+    "pos": "adjective",
+    "sense_group": "ru:правильный:adjective",
+    "antonym_ids": [
+      "ru:nepravilnyi:adjective"
+    ]
   },
   {
     "id": "ru:besplatnyi:adjective",
@@ -2507,14 +2643,16 @@
     "no_antonym": true,
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "бесплатные",
     "short_forms": {
       "masculine": "бесплатен",
       "feminine": "бесплатна",
       "neuter": "бесплатно",
       "plural": "бесплатны"
-    }
+    },
+    "pos": "adjective",
+    "sense_group": "ru:бесплатный:adjective"
   },
   {
     "id": "ru:dorogoi:adjective",
@@ -2524,9 +2662,6 @@
     "sub_theme": "general",
     "transliteration": "dorogoi",
     "emoji": "💎",
-    "antonyms": [
-      "дешёвый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2540,7 +2675,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "дорогая",
     "neuter": "дорогое",
     "plural_form": "дорогие",
@@ -2551,7 +2686,12 @@
       "plural": "дороги"
     },
     "comparative": "более дорогой",
-    "superlative": "самый дорогой"
+    "superlative": "самый дорогой",
+    "pos": "adjective",
+    "sense_group": "ru:дорогой:adjective",
+    "antonym_ids": [
+      "ru:deshyovyi:adjective"
+    ]
   },
   {
     "id": "ru:deshyovyi:adjective",
@@ -2561,9 +2701,6 @@
     "sub_theme": "general",
     "transliteration": "deshyovyi",
     "emoji": "🏷️",
-    "antonyms": [
-      "дорогой"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2577,7 +2714,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "дешёвая",
     "neuter": "дешёвое",
     "comparative": "более дешёвый",
@@ -2588,6 +2725,11 @@
       "feminine": "дешева",
       "neuter": "дёшево",
       "plural": "дёшевы"
-    }
+    },
+    "pos": "adjective",
+    "sense_group": "ru:дешёвый:adjective",
+    "antonym_ids": [
+      "ru:dorogoi:adjective"
+    ]
   }
 ]

@@ -283,17 +283,17 @@ for (const cItem of cosylangEntries) {
 
     // Synonyms
     if (cItem.synonyms && Array.isArray(cItem.synonyms) && cItem.synonyms.length > 0) {
-      if (!target.synonyms || target.synonyms.length === 0) {
-        target.synonyms = cItem.synonyms;
+      if (!target.unresolved_synonyms || target.unresolved_synonyms.length === 0) {
+        target.unresolved_synonyms = cItem.synonyms;
         modified = true;
       }
     }
 
     // Antonyms
     if (cItem.antonyms && Array.isArray(cItem.antonyms) && cItem.antonyms.length > 0) {
-      if ((!target.antonyms || target.antonyms.length === 0) && target.no_antonym) {
+      if ((!target.unresolved_antonyms || target.unresolved_antonyms.length === 0) && target.no_antonym) {
         delete target.no_antonym;
-        target.antonyms = cItem.antonyms.slice(0, 2);
+        target.unresolved_antonyms = cItem.antonyms.slice(0, 2);
         modified = true;
       }
     }
@@ -404,13 +404,13 @@ for (const cItem of cosylangEntries) {
     }
 
     if (cItem.antonyms && Array.isArray(cItem.antonyms) && cItem.antonyms.length > 0) {
-      newItem.antonyms = cItem.antonyms.slice(0, 2);
+      newItem.unresolved_antonyms = cItem.antonyms.slice(0, 2);
     } else {
       newItem.no_antonym = true;
     }
 
     if (cItem.synonyms && Array.isArray(cItem.synonyms) && cItem.synonyms.length > 0) {
-      newItem.synonyms = cItem.synonyms.slice(0, 3);
+      newItem.unresolved_synonyms = cItem.synonyms.slice(0, 3);
     }
 
     if (form === "noun") {

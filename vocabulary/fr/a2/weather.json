@@ -18,14 +18,16 @@
       }
     },
     "theme": "Météo & Climat",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌡️",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
     "plural_form": "températures",
-    "sub_theme": "Précipitations et ciel"
+    "sub_theme": "Précipitations et ciel",
+    "pos": "noun",
+    "sense_group": "fr:température:noun"
   },
   {
     "id": "fr:orage:noun",
@@ -46,7 +48,7 @@
       }
     },
     "theme": "Météo & Climat",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🌩️",
     "no_antonym": true,
     "countability": "countable",
@@ -56,7 +58,9 @@
     "sub_theme": "Précipitations et ciel",
     "related_forms": [
       "COSYtools:fr-genre:orage"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:orage:noun"
   },
   {
     "id": "fr:brouillard:noun",
@@ -77,7 +81,7 @@
       }
     },
     "theme": "Météo & Climat",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🌫️",
     "no_antonym": true,
     "countability": "uncountable",
@@ -86,7 +90,9 @@
     "sub_theme": "Précipitations et ciel",
     "related_forms": [
       "COSYtools:fr-genre:brouillard"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:brouillard:noun"
   },
   {
     "id": "fr:glace-meteo:noun",
@@ -107,7 +113,7 @@
       }
     },
     "theme": "Météo & Climat",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🧊",
     "no_antonym": true,
     "countability": "uncountable",
@@ -115,12 +121,13 @@
     "gender": "feminine",
     "sub_theme": "Précipitations et ciel",
     "sense": "ice",
-    "sense_group": "fr:glace",
+    "sense_group": "fr:glace:noun",
     "sense_index": 2,
     "sense_label": "eau gelée",
     "related_forms": [
       "COSYtools:fr-genre:glace"
-    ]
+    ],
+    "pos": "noun"
   },
   {
     "id": "fr:ensoleille:adjective",
@@ -141,12 +148,14 @@
       }
     },
     "theme": "Météo & Climat",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "☀️",
-    "antonyms": [
-      "nuageux"
-    ],
-    "sub_theme": "Précipitations et ciel"
+    "sub_theme": "Précipitations et ciel",
+    "pos": "adjective",
+    "sense_group": "fr:ensoleillé:adjective",
+    "antonym_ids": [
+      "fr:nuageux:adjective"
+    ]
   },
   {
     "id": "fr:nuageux:adjective",
@@ -167,12 +176,14 @@
       }
     },
     "theme": "Météo & Climat",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "☁️",
-    "antonyms": [
-      "ensoleillé"
-    ],
-    "sub_theme": "Précipitations et ciel"
+    "sub_theme": "Précipitations et ciel",
+    "pos": "adjective",
+    "sense_group": "fr:nuageux:adjective",
+    "antonym_ids": [
+      "fr:ensoleille:adjective"
+    ]
   },
   {
     "id": "fr:pluvieux:adjective",
@@ -193,12 +204,14 @@
       }
     },
     "theme": "Météo & Climat",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌧️",
-    "antonyms": [
-      "sec"
-    ],
-    "sub_theme": "Précipitations et ciel"
+    "sub_theme": "Précipitations et ciel",
+    "pos": "adjective",
+    "sense_group": "fr:pluvieux:adjective",
+    "antonym_ids": [
+      "fr:sec:adjective"
+    ]
   },
   {
     "id": "fr:degre:noun",
@@ -219,14 +232,16 @@
       }
     },
     "theme": "Météo & Climat",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌡️",
     "no_antonym": true,
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
     "plural_form": "degrés",
-    "sub_theme": "Précipitations et ciel"
+    "sub_theme": "Précipitations et ciel",
+    "pos": "noun",
+    "sense_group": "fr:degré:noun"
   },
   {
     "id": "fr:tonnerre:noun",
@@ -247,7 +262,7 @@
       }
     },
     "theme": "Météo & Climat",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🌩️",
     "no_antonym": true,
     "countability": "uncountable",
@@ -256,7 +271,9 @@
     "sub_theme": "Précipitations et ciel",
     "related_forms": [
       "COSYtools:fr-genre:tonnerre"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:tonnerre:noun"
   },
   {
     "id": "fr:eclair:noun",
@@ -277,7 +294,7 @@
       }
     },
     "theme": "Météo & Climat",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "⚡",
     "no_antonym": true,
     "countability": "countable",
@@ -287,7 +304,9 @@
     "sub_theme": "Précipitations et ciel",
     "related_forms": [
       "COSYtools:fr-genre:éclair"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:éclair:noun"
   },
   {
     "id": "fr:humidite:noun",
@@ -308,13 +327,15 @@
       }
     },
     "theme": "Météo & Climat",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💧",
     "no_antonym": true,
     "countability": "uncountable",
     "article": "l'",
     "gender": "feminine",
-    "sub_theme": "Précipitations et ciel"
+    "sub_theme": "Précipitations et ciel",
+    "pos": "noun",
+    "sense_group": "fr:humidité:noun"
   },
   {
     "id": "fr:averse:noun",
@@ -343,7 +364,8 @@
     },
     "theme": "Météo & Climat",
     "sub_theme": "Précipitations et ciel",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:averse:noun"
   },
   {
     "id": "fr:brise:noun",
@@ -372,7 +394,8 @@
     },
     "theme": "Météo & Climat",
     "sub_theme": "Précipitations et ciel",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:brise:noun"
   },
   {
     "id": "fr:thermometre:noun",
@@ -401,7 +424,8 @@
     },
     "theme": "Météo & Climat",
     "sub_theme": "Précipitations et ciel",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:thermomètre:noun"
   },
   {
     "id": "fr:grele:noun",
@@ -429,7 +453,8 @@
     },
     "theme": "Météo & Climat",
     "sub_theme": "Précipitations et ciel",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:grêle:noun"
   },
   {
     "id": "fr:verglas:noun",
@@ -457,7 +482,8 @@
     },
     "theme": "Météo & Climat",
     "sub_theme": "Précipitations et ciel",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:verglas:noun"
   },
   {
     "id": "fr:ouragan:noun",
@@ -486,7 +512,8 @@
     },
     "theme": "Météo & Climat",
     "sub_theme": "Précipitations et ciel",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:ouragan:noun"
   },
   {
     "id": "fr:rosee:noun",
@@ -514,7 +541,8 @@
     },
     "theme": "Météo & Climat",
     "sub_theme": "Précipitations et ciel",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:rosée:noun"
   },
   {
     "id": "fr:prevision:noun",
@@ -543,6 +571,7 @@
     },
     "theme": "Météo & Climat",
     "sub_theme": "Précipitations et ciel",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:prévision:noun"
   }
 ]

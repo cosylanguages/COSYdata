@@ -23,24 +23,25 @@
     "sub_theme": "events",
     "transcription": "/həʊld/",
     "emoji": "📅",
-    "synonyms": [
-      "organize",
-      "host",
-      "stage"
-    ],
     "no_antonym": true,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "holder",
         "form": "noun"
       }
     ],
-    "sense_group": "en:hold",
+    "sense_group": "en:hold:verb",
     "sense_index": 2,
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "synonym_ids": [
+      "en:organize:verb",
+      "en:host:verb",
+      "en:stage:verb"
     ]
   },
   {
@@ -61,7 +62,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌl.tʃər.əl ɪˈvent/",
     "transcription_variants": {
       "us": "/ˈkʌl.tʃɚ.əl ɪˈvent/"
@@ -69,14 +70,15 @@
     "emoji": "🎭",
     "countability": "countable",
     "plural_form": "cultural events",
-    "synonyms": [
-      "heritage festival",
-      "cultural festival"
-    ],
     "no_antonym": true,
     "sub_theme": "events",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cultural-event:noun",
+    "unresolved_synonyms": [
+      "heritage festival",
+      "cultural festival"
+    ]
   },
   {
     "id": "en:wellness-retreat:noun",
@@ -86,7 +88,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -101,10 +103,6 @@
     "emoji": "🧘‍♀️",
     "countability": "countable",
     "plural_form": "wellness retreats",
-    "synonyms": [
-      "health spa getaway",
-      "relaxation retreat"
-    ],
     "no_antonym": true,
     "tags": [
       "lifestyle",
@@ -112,7 +110,12 @@
     ],
     "sub_theme": "daily_life",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:wellness-retreat:noun",
+    "unresolved_synonyms": [
+      "health spa getaway",
+      "relaxation retreat"
+    ]
   },
   {
     "id": "en:dive-bar:noun",
@@ -122,7 +125,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -137,10 +140,6 @@
     "emoji": "🍺",
     "countability": "countable",
     "plural_form": "dive bars",
-    "synonyms": [
-      "cheap tavern",
-      "neighborhood pub"
-    ],
     "no_antonym": true,
     "tags": [
       "informal",
@@ -149,7 +148,12 @@
     ],
     "sub_theme": "daily_life",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:dive-bar:noun",
+    "unresolved_synonyms": [
+      "cheap tavern",
+      "neighborhood pub"
+    ]
   },
   {
     "id": "en:jet-setter:noun",
@@ -159,7 +163,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -174,17 +178,19 @@
     "emoji": "✈️",
     "countability": "countable",
     "plural_form": "jet-setters",
-    "synonyms": [
-      "frequent traveler",
-      "high-flyer"
-    ],
     "no_antonym": true,
     "tags": [
       "informal",
       "lifestyle",
       "travel"
     ],
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:jet-setter:noun",
+    "unresolved_synonyms": [
+      "frequent traveler",
+      "high-flyer"
+    ]
   },
   {
     "id": "en:final-match:noun",
@@ -195,7 +201,7 @@
     "introduced_at": "B1",
     "sense": "last-match",
     "sense_label": "last match in a competition",
-    "sense_group": "en:final-noun",
+    "sense_group": "en:final:noun",
     "sense_index": 1,
     "cefr_views": {
       "B1": {
@@ -212,7 +218,7 @@
     "transcription": "/ˈfaɪ.nəl/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
@@ -238,7 +244,7 @@
     },
     "theme": "activities",
     "sub_theme": "hobbies",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɛ.dɪˌteɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -247,7 +253,8 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to meditate"
-    ]
+    ],
+    "sense_group": "en:meditate:verb"
   },
   {
     "id": "en:sunbathe:verb",
@@ -268,7 +275,7 @@
     },
     "theme": "activities",
     "sub_theme": "hobbies",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsʌnbeɪð/",
     "no_emoji": true,
     "no_antonym": true,
@@ -277,6 +284,7 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to sunbathe"
-    ]
+    ],
+    "sense_group": "en:sunbathe:verb"
   }
 ]

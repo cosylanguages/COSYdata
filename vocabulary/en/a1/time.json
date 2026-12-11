@@ -6,7 +6,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "time",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -17,7 +17,7 @@
     "sub_theme": "general",
     "sense": "duration",
     "sense_label": "time measured in hours",
-    "sense_group": "en:time",
+    "sense_group": "en:time:noun",
     "sense_index": 1,
     "introduced_at": "A1",
     "cefr_views": {
@@ -47,7 +47,8 @@
       "hard time",
       "prime time",
       "while at the same time"
-    ]
+    ],
+    "pos": "noun"
   },
   {
     "id": "en:second:noun",
@@ -67,7 +68,7 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "seconds",
     "tags": [
       "spoken"
@@ -77,7 +78,9 @@
     "emoji": "⏱️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:second:noun"
   },
   {
     "id": "en:to:preposition",
@@ -86,15 +89,12 @@
     "form": "preposition",
     "level": "A1",
     "theme": "time",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/tuː/",
     "emoji": "➡️",
-    "antonyms": [
-      "from"
-    ],
     "sub_theme": "general",
     "introduced_at": "A1",
     "cefr_views": {
@@ -111,6 +111,11 @@
       "increasingly linked to",
       "increasingly linked with",
       "randomly assigned to"
+    ],
+    "pos": "preposition",
+    "sense_group": "en:to:preposition",
+    "antonym_ids": [
+      "en:from:preposition"
     ]
   },
   {
@@ -120,16 +125,13 @@
     "form": "noun",
     "level": "A1",
     "theme": "time",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "days",
     "tags": [
       "spoken"
     ],
     "transcription": "/deɪ/",
     "emoji": "☀️",
-    "antonyms": [
-      "night"
-    ],
     "countability": "countable",
     "article": "a",
     "sub_theme": "general",
@@ -149,6 +151,11 @@
       "that day",
       "the next day",
       "these days"
+    ],
+    "pos": "noun",
+    "sense_group": "en:day:noun",
+    "antonym_ids": [
+      "en:night:noun"
     ]
   },
   {
@@ -158,16 +165,13 @@
     "form": "noun",
     "level": "A1",
     "theme": "time",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "falls",
     "tags": [
       "spoken"
     ],
     "transcription": "/fɔːl/",
     "emoji": "🍂",
-    "antonyms": [
-      "spring"
-    ],
     "countability": "countable",
     "transcription_variants": {
       "us": "/fɑːl/"
@@ -205,6 +209,11 @@
     },
     "collocations": [
       "fall off"
+    ],
+    "pos": "noun",
+    "sense_group": "en:fall:noun",
+    "unresolved_antonyms": [
+      "spring"
     ]
   },
   {
@@ -225,17 +234,19 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/naʊ/",
     "emoji": "⏱️",
-    "antonyms": [
-      "then"
-    ],
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:now:noun",
+    "antonym_ids": [
+      "en:then:noun"
+    ]
   },
   {
     "id": "en:then:noun",
@@ -255,17 +266,19 @@
       }
     },
     "theme": "time",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ðen/",
     "emoji": "⏳",
-    "antonyms": [
-      "now"
-    ],
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:then:noun",
+    "antonym_ids": [
+      "en:now:noun"
+    ]
   },
   {
     "id": "en:today:noun",
@@ -285,7 +298,7 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -293,7 +306,9 @@
     "no_antonym": true,
     "emoji": "📅",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:today:noun"
   },
   {
     "id": "en:tomorrow:noun",
@@ -313,7 +328,7 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -322,11 +337,13 @@
       "us": "/təˈmɔːr.oʊ/"
     },
     "emoji": "📅➡️",
-    "antonyms": [
-      "yesterday"
-    ],
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:tomorrow:noun",
+    "antonym_ids": [
+      "en:yesterday:noun"
+    ]
   },
   {
     "id": "en:yesterday:noun",
@@ -346,7 +363,7 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -355,11 +372,13 @@
       "us": "/ˈjes.tɚ.deɪ/"
     },
     "emoji": "📅⬅️",
-    "antonyms": [
-      "tomorrow"
-    ],
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:yesterday:noun",
+    "antonym_ids": [
+      "en:tomorrow:noun"
+    ]
   },
   {
     "id": "en:past:noun",
@@ -379,17 +398,19 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/pɑːst/",
     "transcription_variants": {
       "us": "/pæst/"
     },
     "emoji": "📜",
-    "antonyms": [
-      "future"
-    ],
     "countability": "uncountable",
-    "sub_theme": "days_months_seasons"
+    "sub_theme": "days_months_seasons",
+    "pos": "noun",
+    "sense_group": "en:past:noun",
+    "antonym_ids": [
+      "en:future:noun"
+    ]
   },
   {
     "id": "en:later:noun",
@@ -409,7 +430,7 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -418,12 +439,14 @@
       "us": "/ˈleɪ.t̬ɚ/"
     },
     "emoji": "⏰",
-    "antonyms": [
+    "countability": "uncountable",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:later:noun",
+    "unresolved_antonyms": [
       "earlier",
       "sooner"
-    ],
-    "countability": "uncountable",
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:soon:adverb",
@@ -443,19 +466,21 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken",
       "classroom"
     ],
     "transcription": "/suːn/",
     "emoji": "⏱️",
-    "antonyms": [
-      "later"
-    ],
     "sub_theme": "frequency_duration",
     "comparative": "sooner",
-    "superlative": "soonest"
+    "superlative": "soonest",
+    "pos": "adverb",
+    "sense_group": "en:soon:adverb",
+    "antonym_ids": [
+      "en:later:adverb"
+    ]
   },
   {
     "id": "en:birthday:noun",
@@ -475,7 +500,7 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "birthdays",
     "transcription": "/ˈbɜːθ.deɪ/",
     "transcription_variants": {
@@ -485,7 +510,9 @@
     "emoji": "🎂",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:birthday:noun"
   },
   {
     "id": "en:holiday:noun",
@@ -513,7 +540,7 @@
       }
     },
     "theme": "time",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "holidays",
     "tags": [
       "spoken"
@@ -536,7 +563,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “vacation”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:holiday:noun"
   },
   {
     "id": "en:morning:noun",
@@ -545,17 +574,13 @@
     "form": "noun",
     "level": "A1",
     "theme": "time",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "mornings",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈmɔː.nɪŋ/",
     "emoji": "🌅",
-    "antonyms": [
-      "evening",
-      "night"
-    ],
     "countability": "countable",
     "transcription_variants": {
       "us": "/ˈmɔːr.nɪŋ/"
@@ -575,6 +600,12 @@
     },
     "collocations": [
       "this morning"
+    ],
+    "pos": "noun",
+    "sense_group": "en:morning:noun",
+    "antonym_ids": [
+      "en:evening:noun",
+      "en:night:noun"
     ]
   },
   {
@@ -595,7 +626,7 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "afternoons",
     "tags": [
       "spoken"
@@ -605,12 +636,14 @@
       "us": "/ˌæf.tɚˈnuːn/"
     },
     "emoji": "☀️",
-    "antonyms": [
-      "morning"
-    ],
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:afternoon:noun",
+    "antonym_ids": [
+      "en:morning:noun"
+    ]
   },
   {
     "id": "en:evening:noun",
@@ -630,19 +663,21 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "evenings",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈiːv.nɪŋ/",
     "emoji": "🌆",
-    "antonyms": [
-      "morning"
-    ],
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:evening:noun",
+    "antonym_ids": [
+      "en:morning:noun"
+    ]
   },
   {
     "id": "en:night:noun",
@@ -662,19 +697,21 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "nights",
     "tags": [
       "spoken"
     ],
     "transcription": "/naɪt/",
     "emoji": "🌙",
-    "antonyms": [
-      "day"
-    ],
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:night:noun",
+    "antonym_ids": [
+      "en:day:noun"
+    ]
   },
   {
     "id": "en:weekend:noun",
@@ -702,7 +739,7 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "weekends",
     "tags": [
       "spoken"
@@ -715,7 +752,9 @@
     "emoji": "🗓️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:weekend:noun"
   },
   {
     "id": "en:early:adjective",
@@ -724,15 +763,12 @@
     "form": "adjective",
     "level": "A1",
     "theme": "time",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈɜː.li/",
     "emoji": "🌅",
-    "antonyms": [
-      "late"
-    ],
     "transcription_variants": {
       "us": "/ˈɝː.li/"
     },
@@ -764,6 +800,11 @@
     "collocations": [
       "early decades",
       "early study"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:early:adjective",
+    "antonym_ids": [
+      "en:late:adjective"
     ]
   },
   {
@@ -784,20 +825,22 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/leɪt/",
     "emoji": "🌇",
-    "antonyms": [
-      "early"
-    ],
     "comparative": "later",
     "superlative": "latest",
     "sub_theme": "days_months_seasons",
     "secondary_themes": [
       "descriptors"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:late:adjective",
+    "antonym_ids": [
+      "en:early:adjective"
     ]
   },
   {
@@ -826,7 +869,7 @@
       }
     },
     "theme": "time",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/deɪt/",
     "no_antonym": true,
     "emoji": "📅",
@@ -841,7 +884,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:date:verb"
   },
   {
     "id": "en:hour:noun",
@@ -850,7 +895,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "time",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "hours",
     "tags": [
       "spoken"
@@ -886,7 +931,9 @@
     "collocations": [
       "half an hour",
       "hours a day"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:hour:noun"
   },
   {
     "id": "en:noon:noun",
@@ -914,17 +961,19 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/nuːn/",
     "emoji": "☀️",
-    "antonyms": [
-      "midnight"
-    ],
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:noon:noun",
+    "antonym_ids": [
+      "en:midnight:noun"
+    ]
   },
   {
     "id": "en:midnight:noun",
@@ -944,17 +993,19 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈmɪd.naɪt/",
     "emoji": "🌕",
-    "antonyms": [
-      "noon"
-    ],
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:midnight:noun",
+    "antonym_ids": [
+      "en:noon:noun"
+    ]
   },
   {
     "id": "en:week:noun",
@@ -974,7 +1025,7 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "weeks",
     "tags": [
       "spoken"
@@ -984,7 +1035,9 @@
     "emoji": "🗓️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:week:noun"
   },
   {
     "id": "en:month:noun",
@@ -1004,7 +1057,7 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "months",
     "tags": [
       "spoken"
@@ -1014,7 +1067,9 @@
     "emoji": "📅",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:month:noun"
   },
   {
     "id": "en:year:noun",
@@ -1023,7 +1078,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "time",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "years",
     "tags": [
       "spoken"
@@ -1054,7 +1109,9 @@
       "years ago",
       "years later",
       "years old"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:year:noun"
   },
   {
     "id": "en:minute:noun",
@@ -1063,7 +1120,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "time",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "minutes",
     "tags": [
       "spoken"
@@ -1087,7 +1144,9 @@
     },
     "collocations": [
       "in a minute"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:minute:noun"
   },
   {
     "id": "en:o-clock:noun",
@@ -1107,7 +1166,7 @@
       }
     },
     "theme": "time",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1118,7 +1177,9 @@
     "no_antonym": true,
     "emoji": "🕒",
     "countability": "uncountable",
-    "sub_theme": "days_months_seasons"
+    "sub_theme": "days_months_seasons",
+    "pos": "noun",
+    "sense_group": "en:oclock:noun"
   },
   {
     "id": "en:quarter:noun",
@@ -1150,7 +1211,7 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "quarters",
     "tags": [
       "spoken"
@@ -1164,7 +1225,9 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "general",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:quarter:noun",
+    "unresolved_synonyms": [
       "divided by four"
     ]
   },
@@ -1190,7 +1253,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/hɑːf pɑːst/",
     "transcription_variants": {
       "us": "/hæf pæst/"
@@ -1200,7 +1263,8 @@
     "countability": "uncountable",
     "sub_theme": "days_months_seasons",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:half-past:noun"
   },
   {
     "id": "en:every-day:noun",
@@ -1224,14 +1288,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈev.ri deɪ/",
     "no_antonym": true,
     "emoji": "📅",
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:every-day:noun"
   },
   {
     "id": "en:ago:noun",
@@ -1255,17 +1320,19 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/əˈɡəʊ/",
     "transcription_variants": {
       "us": "/əˈɡoʊ/"
     },
     "emoji": "⏪",
-    "antonyms": [
-      "from now"
-    ],
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:ago:noun",
+    "unresolved_antonyms": [
+      "from now"
+    ]
   },
   {
     "id": "en:o-clock:adverb",
@@ -1285,14 +1352,16 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/əˈklɒk/",
     "transcription_variants": {
       "us": "/əˈklɑːk/"
     },
     "emoji": "⏰",
     "no_antonym": true,
-    "sub_theme": "days_months_seasons"
+    "sub_theme": "days_months_seasons",
+    "pos": "adverb",
+    "sense_group": "en:oclock:adverb"
   },
   {
     "id": "en:quarter-past:phrase",
@@ -1312,7 +1381,7 @@
       }
     },
     "theme": "time",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwɔː.tə pɑːst/",
     "transcription_variants": {
       "us": "/ˈkwɔːr.t̬ɚ pæst/"
@@ -1321,7 +1390,8 @@
     "no_antonym": true,
     "sub_theme": "days_months_seasons",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:quarter-past:noun"
   },
   {
     "id": "en:quarter-to:phrase",
@@ -1341,7 +1411,7 @@
       }
     },
     "theme": "time",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwɔː.tə tuː/",
     "transcription_variants": {
       "us": "/ˈkwɔːr.t̬ɚ tuː/"
@@ -1350,7 +1420,8 @@
     "no_antonym": true,
     "sub_theme": "days_months_seasons",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:quarter-to:noun"
   },
   {
     "id": "en:weekday:noun",
@@ -1370,7 +1441,7 @@
       }
     },
     "theme": "time",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1378,13 +1449,15 @@
     "emoji": "📅",
     "countability": "countable",
     "plural_form": "weekdays",
-    "antonyms": [
-      "weekend"
-    ],
     "article": "a",
     "sub_theme": "days_months_seasons",
     "secondary_themes": [
       "activities"
+    ],
+    "pos": "noun",
+    "sense_group": "en:weekday:noun",
+    "antonym_ids": [
+      "en:weekend:noun"
     ]
   },
   {
@@ -1416,14 +1489,15 @@
     "theme": "time",
     "sub_theme": "time_periods",
     "concept": "time.time_periods.start",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "related_forms": [
       "to start"
     ],
     "sense": "beginning",
     "sense_label": "beginning",
-    "sense_group": "en:start-noun",
-    "sense_index": 1
+    "sense_group": "en:start:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:end:noun",
@@ -1440,10 +1514,10 @@
     "theme": "time",
     "sub_theme": "time_periods",
     "concept": "time.time_periods.end",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "final-part",
     "sense_label": "final part",
-    "sense_group": "en:end",
+    "sense_group": "en:end:noun",
     "sense_index": 1,
     "introduced_at": "A1",
     "cefr_views": {
@@ -1460,7 +1534,8 @@
       "end with",
       "at the end",
       "the other end of the spectrum"
-    ]
+    ],
+    "pos": "noun"
   },
   {
     "id": "en:monday:noun",
@@ -1482,10 +1557,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "📅",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:monday:noun"
   },
   {
     "id": "en:tuesday:noun",
@@ -1507,10 +1584,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:tuesday:noun"
   },
   {
     "id": "en:wednesday:noun",
@@ -1532,10 +1611,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:wednesday:noun"
   },
   {
     "id": "en:thursday:noun",
@@ -1557,10 +1638,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:thursday:noun"
   },
   {
     "id": "en:friday:noun",
@@ -1582,10 +1665,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:friday:noun"
   },
   {
     "id": "en:saturday:noun",
@@ -1607,10 +1692,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:saturday:noun"
   },
   {
     "id": "en:sunday:noun",
@@ -1632,10 +1719,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "☀️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:sunday:noun"
   },
   {
     "id": "en:january:noun",
@@ -1657,10 +1746,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:january:noun"
   },
   {
     "id": "en:february:noun",
@@ -1682,10 +1773,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:february:noun"
   },
   {
     "id": "en:march:noun",
@@ -1707,10 +1800,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:march:noun"
   },
   {
     "id": "en:april:noun",
@@ -1732,10 +1827,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:april:noun"
   },
   {
     "id": "en:may:noun",
@@ -1746,7 +1843,7 @@
     "transcription": "/meɪ/",
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "invariable",
@@ -1763,7 +1860,9 @@
     },
     "collocations": [
       "may well"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:may:noun"
   },
   {
     "id": "en:june:noun",
@@ -1785,10 +1884,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:june:noun"
   },
   {
     "id": "en:july:noun",
@@ -1810,10 +1911,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:july:noun"
   },
   {
     "id": "en:august:noun",
@@ -1835,10 +1938,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:august:noun"
   },
   {
     "id": "en:september:noun",
@@ -1860,10 +1965,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:september:noun"
   },
   {
     "id": "en:october:noun",
@@ -1885,10 +1992,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:october:noun"
   },
   {
     "id": "en:november:noun",
@@ -1910,10 +2019,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:november:noun"
   },
   {
     "id": "en:december:noun",
@@ -1935,10 +2046,12 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "en:december:noun"
   },
   {
     "id": "en:spring:noun",
@@ -1962,14 +2075,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🌱",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
     "plural_form": "springs",
-    "sense_group": "en:spring",
-    "sense_index": 1
+    "sense_group": "en:spring:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:summer:noun",
@@ -1991,12 +2105,14 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "☀️",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "plural_form": "summers"
+    "plural_form": "summers",
+    "pos": "noun",
+    "sense_group": "en:summer:noun"
   },
   {
     "id": "en:autumn:noun",
@@ -2018,7 +2134,7 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "emoji": "🍂",
     "no_antonym": true,
     "countability": "countable",
@@ -2033,7 +2149,9 @@
     ],
     "regional_notes": {
       "US": "In the US, the usual word is “fall”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:autumn:noun"
   },
   {
     "id": "en:winter:noun",
@@ -2055,12 +2173,14 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "❄️",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "plural_form": "winters"
+    "plural_form": "winters",
+    "pos": "noun",
+    "sense_group": "en:winter:noun"
   },
   {
     "id": "en:at-the-beginning-of:phrase",
@@ -2071,7 +2191,7 @@
     "domain": "general",
     "theme": "time",
     "sub_theme": "time_periods",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/æt ðə bɪˈɡɪn.ɪŋ ɒv/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2087,7 +2207,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:at-the-beginning-of:preposition"
   },
   {
     "id": "en:at-the-end:phrase",
@@ -2098,7 +2219,7 @@
     "domain": "general",
     "theme": "time",
     "sub_theme": "time_periods",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/æt ðə ɛnd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2114,7 +2235,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:at-the-end:adverb"
   },
   {
     "id": "en:at-the-weekend:phrase",
@@ -2125,7 +2247,7 @@
     "domain": "general",
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/æt ðə ˌwiːkˈend/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2141,7 +2263,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:at-the-weekend:adverb"
   },
   {
     "id": "en:for-a-long-time:phrase",
@@ -2152,7 +2275,7 @@
     "domain": "general",
     "theme": "time",
     "sub_theme": "frequency_duration",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fɔː ə lɒŋ taɪm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2168,7 +2291,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:for-a-long-time:adverb"
   },
   {
     "id": "en:for-a-moment:phrase",
@@ -2179,7 +2303,7 @@
     "domain": "general",
     "theme": "time",
     "sub_theme": "frequency_duration",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fɔː ə ˈməʊ.mənt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2195,7 +2319,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:for-a-moment:adverb"
   },
   {
     "id": "en:for-many-years:phrase",
@@ -2206,7 +2331,7 @@
     "domain": "general",
     "theme": "time",
     "sub_theme": "time_periods",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fɔː ˈmeni jɪəz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2222,7 +2347,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:for-many-years:adverb"
   },
   {
     "id": "en:for-the-first-time:phrase",
@@ -2233,7 +2359,7 @@
     "domain": "general",
     "theme": "time",
     "sub_theme": "frequency_duration",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fɔː ðə fɜːst taɪm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2249,7 +2375,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:for-the-first-time:adverb"
   },
   {
     "id": "en:in-april:phrase",
@@ -2260,7 +2387,7 @@
     "domain": "general",
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ˈeɪ.prəl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2276,7 +2403,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:in-april:adverb"
   },
   {
     "id": "en:in-summer:phrase",
@@ -2287,7 +2415,7 @@
     "domain": "general",
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ˈsʌm.ə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2303,7 +2431,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:in-summer:adverb"
   },
   {
     "id": "en:in-the-morning:phrase",
@@ -2314,7 +2443,7 @@
     "domain": "general",
     "theme": "time",
     "sub_theme": "time_periods",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ðə ˈmɔː.nɪŋ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2330,7 +2459,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:in-the-morning:adverb"
   },
   {
     "id": "en:in-the-summer:phrase",
@@ -2341,7 +2471,7 @@
     "domain": "general",
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ðə ˈsʌm.ə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2357,7 +2487,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:in-the-summer:adverb"
   },
   {
     "id": "en:on-monday:phrase",
@@ -2368,7 +2499,7 @@
     "domain": "general",
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɒn ˈmʌn.deɪ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2384,7 +2515,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:on-monday:adverb"
   },
   {
     "id": "en:next:adjective",
@@ -2399,10 +2531,7 @@
     "theme": "time",
     "sub_theme": "time_periods",
     "emoji": "➡️",
-    "antonyms": [
-      "previous"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2413,7 +2542,11 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:next:adjective",
+    "antonym_ids": [
+      "en:previous:adjective"
+    ]
   },
   {
     "id": "en:past:adjective",
@@ -2431,10 +2564,7 @@
     "theme": "time",
     "sub_theme": "time_periods",
     "emoji": "🕰️",
-    "antonyms": [
-      "future"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2445,6 +2575,10 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:past:adjective",
+    "antonym_ids": [
+      "en:future:adjective"
+    ]
   }
 ]

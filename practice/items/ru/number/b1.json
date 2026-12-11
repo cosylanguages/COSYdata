@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "B1",
-  "count": 234,
+  "count": 236,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -6608,6 +6608,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:rabstvo:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "рабство",
+        "definition": "Состояние полной зависимости."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« рабство » is uncountable, so it is used in the singular only. Example: Рабство запрещено законом.",
+      "source": {
+        "entry": "ru:rabstvo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%80%D0%B0%D0%B1%D1%81%D1%82%D0%B2%D0%BE"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:rassvet:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -9992,6 +10038,52 @@
       "tags": [
         "weather",
         "seasons_atmosphere"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:vrazhda:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "вражда",
+        "definition": "Длительная неприязнь между людьми."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« вражда » is uncountable, so it is used in the singular only. Example: Их вражда длилась много лет.",
+      "source": {
+        "entry": "ru:vrazhda:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D1%80%D0%B0%D0%B6%D0%B4%D0%B0"
+      },
+      "tags": [
+        "society",
+        "social_structures"
       ]
     },
     {

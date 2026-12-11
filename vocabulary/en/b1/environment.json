@@ -29,7 +29,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "fuels",
     "transcription": "/ˈfjʊə.əl/",
     "transcription_variants": {
@@ -37,12 +37,14 @@
     },
     "emoji": "⛽",
     "countability": "countable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:fuel:noun",
+    "unresolved_synonyms": [
       "combustible",
       "energy source"
-    ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:awareness:noun",
@@ -84,7 +86,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -94,15 +96,6 @@
       "us": "/əˈwer.nəs/"
     },
     "emoji": "📢",
-    "synonyms": [
-      "consciousness",
-      "understanding",
-      "mindfulness"
-    ],
-    "antonyms": [
-      "ignorance",
-      "unawareness"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -117,6 +110,19 @@
       "growing awareness",
       "increased awareness",
       "increasing awareness"
+    ],
+    "pos": "noun",
+    "sense_group": "en:awareness:noun",
+    "unresolved_antonyms": [
+      "unawareness"
+    ],
+    "synonym_ids": [
+      "en:consciousness:noun",
+      "en:understanding:noun",
+      "en:mindfulness:noun"
+    ],
+    "antonym_ids": [
+      "en:ignorance:noun"
     ]
   },
   {
@@ -145,7 +151,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "ecosystems",
     "tags": [
       "spoken"
@@ -156,13 +162,15 @@
     },
     "emoji": "🏞️",
     "countability": "countable",
-    "synonyms": [
-      "environment",
-      "biosphere",
-      "habitat"
-    ],
     "no_antonym": true,
-    "sub_theme": "teachers-scientists"
+    "sub_theme": "teachers-scientists",
+    "pos": "noun",
+    "sense_group": "en:ecosystem:noun",
+    "synonym_ids": [
+      "en:environment:noun",
+      "en:biosphere:noun",
+      "en:habitat:noun"
+    ]
   },
   {
     "id": "en:sustainability:noun",
@@ -207,7 +215,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -217,17 +225,6 @@
     },
     "emoji": "🌱",
     "countability": "uncountable",
-    "synonyms": [
-      "durability",
-      "viability",
-      "eco-friendliness",
-      "viable",
-      "durable"
-    ],
-    "antonyms": [
-      "unsustainability",
-      "unsustainable"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -244,6 +241,23 @@
         "form": "verb",
         "entry": "en:sustain:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:sustainability:noun",
+    "unresolved_synonyms": [
+      "durability",
+      "eco-friendliness",
+      "durable"
+    ],
+    "unresolved_antonyms": [
+      "unsustainability"
+    ],
+    "synonym_ids": [
+      "en:viability:noun",
+      "en:viable:adjective"
+    ],
+    "antonym_ids": [
+      "en:unsustainable:adjective"
     ]
   },
   {
@@ -264,7 +278,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -273,14 +287,6 @@
       "us": "/rɪˈnuː.ə.bəl/"
     },
     "emoji": "♻️",
-    "synonyms": [
-      "sustainable",
-      "inexhaustible"
-    ],
-    "antonyms": [
-      "non-renewable",
-      "finite"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -292,6 +298,18 @@
         "form": "verb",
         "entry": "en:renew:verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:renewable:adjective",
+    "unresolved_synonyms": [
+      "inexhaustible"
+    ],
+    "synonym_ids": [
+      "en:sustainable:adjective"
+    ],
+    "antonym_ids": [
+      "en:non-renewable:adjective",
+      "en:finite:adjective"
     ]
   },
   {
@@ -322,7 +340,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "resources",
     "transcription": "/rɪˈzɔːs/",
     "transcription_variants": {
@@ -330,11 +348,6 @@
     },
     "emoji": "📦",
     "countability": "countable",
-    "synonyms": [
-      "asset",
-      "supply",
-      "source"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -351,6 +364,13 @@
     "collocations": [
       "limited resources",
       "scarce resources"
+    ],
+    "pos": "noun",
+    "sense_group": "en:resource:noun",
+    "synonym_ids": [
+      "en:asset:noun",
+      "en:supply:noun",
+      "en:source:noun"
     ]
   },
   {
@@ -379,17 +399,13 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɑː.bən/",
     "transcription_variants": {
       "us": "/ˈkɑːr.bən/"
     },
     "emoji": "⚛️",
     "countability": "uncountable",
-    "synonyms": [
-      "carbon dioxide",
-      "CO2"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -401,6 +417,14 @@
         "term": "carbonic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:carbon:noun",
+    "unresolved_synonyms": [
+      "CO2"
+    ],
+    "synonym_ids": [
+      "en:carbon-dioxide:noun"
     ]
   },
   {
@@ -422,18 +446,13 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "countability": "pluralia_tantum",
     "transcription": "/iˈmɪʃ.ənz/",
     "emoji": "💨",
-    "synonyms": [
-      "discharge",
-      "exhaust",
-      "gases"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -446,6 +465,15 @@
         "form": "noun",
         "entry": "en:emission:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:emissions:noun",
+    "unresolved_synonyms": [
+      "gases"
+    ],
+    "synonym_ids": [
+      "en:discharge:noun",
+      "en:exhaust:noun"
     ]
   },
   {
@@ -466,17 +494,21 @@
       }
     },
     "theme": "environment",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "greenhouses",
     "transcription": "/ˈɡriːn.haʊs/",
     "emoji": "🏡",
     "countability": "countable",
-    "synonyms": [
-      "glasshouse",
-      "conservatory"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:greenhouse:noun",
+    "unresolved_synonyms": [
+      "glasshouse"
+    ],
+    "synonym_ids": [
+      "en:conservatory:noun"
+    ]
   },
   {
     "id": "en:deforestation:noun",
@@ -496,7 +528,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -506,14 +538,6 @@
     },
     "emoji": "🪓",
     "countability": "uncountable",
-    "synonyms": [
-      "forest clearance",
-      "tree-clearing"
-    ],
-    "antonyms": [
-      "afforestation",
-      "reforestation"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -525,6 +549,16 @@
         "form": "noun",
         "entry": "en:forest:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:deforestation:noun",
+    "unresolved_synonyms": [
+      "forest clearance",
+      "tree-clearing"
+    ],
+    "unresolved_antonyms": [
+      "afforestation",
+      "reforestation"
     ]
   },
   {
@@ -567,7 +601,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -577,14 +611,6 @@
     },
     "emoji": "🛡️",
     "countability": "uncountable",
-    "synonyms": [
-      "preservation",
-      "protection"
-    ],
-    "antonyms": [
-      "destruction",
-      "waste"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -596,6 +622,16 @@
         "term": "conservationist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:conservation:noun",
+    "synonym_ids": [
+      "en:preservation:noun",
+      "en:protection:noun"
+    ],
+    "antonym_ids": [
+      "en:destruction:noun",
+      "en:waste:noun"
     ]
   },
   {
@@ -616,21 +652,12 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prɪˈzɜːv/",
     "transcription_variants": {
       "us": "/prɪˈzɝːv/"
     },
     "emoji": "🛡️",
-    "synonyms": [
-      "protect",
-      "conserve",
-      "maintain"
-    ],
-    "antonyms": [
-      "destroy",
-      "damage"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -654,6 +681,17 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:preserve:verb",
+    "synonym_ids": [
+      "en:protect:verb",
+      "en:conserve:verb",
+      "en:maintain:verb"
+    ],
+    "antonym_ids": [
+      "en:destroy:verb",
+      "en:damage:verb"
     ]
   },
   {
@@ -693,7 +731,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -703,10 +741,6 @@
     },
     "emoji": "🌿",
     "countability": "uncountable",
-    "synonyms": [
-      "ecological diversity",
-      "species variety"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -714,6 +748,12 @@
         "term": "biodiverse",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:biodiversity:noun",
+    "unresolved_synonyms": [
+      "ecological diversity",
+      "species variety"
     ]
   },
   {
@@ -734,21 +774,12 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪkˈstɪŋkt/",
     "emoji": "🦴",
-    "synonyms": [
-      "died out",
-      "vanished",
-      "wiped out"
-    ],
-    "antonyms": [
-      "extant",
-      "surviving"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -756,6 +787,17 @@
         "form": "noun",
         "entry": "en:extinction:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:extinct:adjective",
+    "unresolved_synonyms": [
+      "died out",
+      "vanished",
+      "wiped out"
+    ],
+    "unresolved_antonyms": [
+      "extant",
+      "surviving"
     ]
   },
   {
@@ -784,7 +826,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "crises",
     "tags": [
       "spoken"
@@ -792,15 +834,6 @@
     "transcription": "/ˈkraɪ.sɪs/",
     "emoji": "⚠️",
     "countability": "countable",
-    "synonyms": [
-      "emergency",
-      "predicament",
-      "catastrophe"
-    ],
-    "antonyms": [
-      "stability",
-      "peace"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -808,6 +841,19 @@
         "form": "adjective",
         "entry": "en:critical:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:crisis:noun",
+    "unresolved_antonyms": [
+      "stability"
+    ],
+    "synonym_ids": [
+      "en:emergency:noun",
+      "en:predicament:noun",
+      "en:catastrophe:noun"
+    ],
+    "antonym_ids": [
+      "en:peace:noun"
     ]
   },
   {
@@ -828,21 +874,12 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˌriːˈjuːz/",
     "emoji": "♻️",
-    "synonyms": [
-      "recycle",
-      "repurpose",
-      "reclaim"
-    ],
-    "antonyms": [
-      "discard",
-      "throw away"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -853,6 +890,19 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:reuse:verb",
+    "unresolved_synonyms": [
+      "repurpose"
+    ],
+    "synonym_ids": [
+      "en:recycle:verb",
+      "en:reclaim:verb"
+    ],
+    "antonym_ids": [
+      "en:discard:verb",
+      "en:throw-away:verb"
     ]
   },
   {
@@ -883,7 +933,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -892,15 +942,6 @@
       "us": "/rɪˈduːs/"
     },
     "emoji": "📉",
-    "synonyms": [
-      "decrease",
-      "cut down",
-      "diminish"
-    ],
-    "antonyms": [
-      "increase",
-      "expand"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -930,6 +971,19 @@
       "reduce emissions",
       "reduce stress",
       "reduce the likelihood"
+    ],
+    "pos": "verb",
+    "sense_group": "en:reduce:verb",
+    "unresolved_synonyms": [
+      "cut down"
+    ],
+    "synonym_ids": [
+      "en:decrease:verb",
+      "en:diminish:verb"
+    ],
+    "antonym_ids": [
+      "en:increase:verb",
+      "en:expand:verb"
     ]
   },
   {
@@ -950,15 +1004,11 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "panels",
     "transcription": "/ˈpæn.əl/",
     "emoji": "☀️",
     "countability": "countable",
-    "synonyms": [
-      "board",
-      "solar panel"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -966,6 +1016,14 @@
         "term": "panelist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:panel:noun",
+    "unresolved_synonyms": [
+      "board"
+    ],
+    "synonym_ids": [
+      "en:solar-panel:noun"
     ]
   },
   {
@@ -986,7 +1044,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "turbines",
     "transcription": "/ˈtɜː.baɪn/",
     "transcription_variants": {
@@ -994,12 +1052,16 @@
     },
     "emoji": "💨",
     "countability": "countable",
-    "synonyms": [
-      "generator",
-      "wind turbine"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:turbine:noun",
+    "unresolved_synonyms": [
+      "generator"
+    ],
+    "synonym_ids": [
+      "en:wind-turbine:noun"
+    ]
   },
   {
     "id": "en:contaminate:verb",
@@ -1019,21 +1081,12 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kənˈtæm.ɪ.neɪt/",
     "transcription_variants": {
       "us": "/kənˈtæm.ə.neɪt/"
     },
     "emoji": "☣️",
-    "synonyms": [
-      "pollute",
-      "taint",
-      "defile"
-    ],
-    "antonyms": [
-      "purify",
-      "cleanse"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1053,6 +1106,21 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:contaminate:verb",
+    "unresolved_synonyms": [
+      "taint",
+      "defile"
+    ],
+    "unresolved_antonyms": [
+      "cleanse"
+    ],
+    "synonym_ids": [
+      "en:pollute:verb"
+    ],
+    "antonym_ids": [
+      "en:purify:verb"
     ]
   },
   {
@@ -1073,7 +1141,7 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1082,16 +1150,20 @@
       "us": "/ˈiː.koʊˌfrend.li/"
     },
     "emoji": "🌱",
-    "synonyms": [
-      "environmentally friendly",
-      "green",
-      "sustainable"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:eco-friendly:adjective",
+    "unresolved_antonyms": [
+      "polluting"
     ],
-    "antonyms": [
-      "polluting",
-      "harmful"
+    "synonym_ids": [
+      "en:environmentally-friendly:noun",
+      "en:green:adjective",
+      "en:sustainable:adjective"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:harmful:adjective"
+    ]
   },
   {
     "id": "en:footprint:noun",
@@ -1111,18 +1183,20 @@
       }
     },
     "theme": "environment",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "footprints",
     "transcription": "/ˈfʊt.prɪnt/",
     "emoji": "👣",
     "countability": "countable",
-    "synonyms": [
-      "impact",
-      "track",
-      "mark"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:footprint:noun",
+    "synonym_ids": [
+      "en:impact:noun",
+      "en:track:noun",
+      "en:mark:noun"
+    ]
   },
   {
     "id": "en:carbon-footprint:noun",
@@ -1156,7 +1230,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "carbon footprints",
     "transcription": "/ˌkɑː.bən ˈfʊt.prɪnt/",
     "transcription_variants": {
@@ -1164,14 +1238,15 @@
     },
     "emoji": "👣",
     "countability": "countable",
-    "synonyms": [
-      "environmental impact",
-      "carbon output"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:carbon-footprint:noun",
+    "unresolved_synonyms": [
+      "environmental impact",
+      "carbon output"
+    ]
   },
   {
     "id": "en:greenhouse-gas:noun",
@@ -1195,19 +1270,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "greenhouse gases",
     "countability": "countable",
     "transcription": "/ˈɡriːn.haʊs ɡæs/",
     "emoji": "💨",
-    "synonyms": [
-      "carbon emissions",
-      "pollutant gas"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:greenhouse-gas:noun",
+    "unresolved_synonyms": [
+      "pollutant gas"
+    ],
+    "synonym_ids": [
+      "en:carbon-emissions:noun"
+    ]
   },
   {
     "id": "en:fossil-fuel:noun",
@@ -1231,7 +1309,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "fossil fuels",
     "transcription": "/ˈfɒs.əl ˌfjʊəl/",
     "transcription_variants": {
@@ -1239,16 +1317,17 @@
     },
     "emoji": "🛢️",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:fossil-fuel:noun",
+    "unresolved_synonyms": [
       "hydrocarbon",
       "non-renewable energy"
     ],
-    "antonyms": [
-      "renewable energy"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:renewable-energy:noun"
+    ]
   },
   {
     "id": "en:renewable-energy:noun",
@@ -1282,23 +1361,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈnjuː.ə.bəl ˈen.ə.dʒi/",
     "transcription_variants": {
       "us": "/rɪˈnuː.ə.bəl ˈen.ɚ.dʒi/"
     },
     "emoji": "☀️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:renewable-energy:noun",
+    "unresolved_synonyms": [
       "clean energy",
       "green energy"
     ],
-    "antonyms": [
-      "fossil fuels"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:fossil-fuel:noun"
+    ]
   },
   {
     "id": "en:solar-power:noun",
@@ -1334,21 +1414,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌsəʊ.lə ˈpaʊ.ə/",
     "transcription_variants": {
       "us": "/ˌsoʊ.lɚ ˈpaʊ.ɚ/"
     },
     "emoji": "☀️",
     "countability": "uncountable",
-    "synonyms": [
-      "solar energy",
-      "sun power"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:solar-power:noun",
+    "unresolved_synonyms": [
+      "sun power"
+    ],
+    "synonym_ids": [
+      "en:solar-energy:noun"
+    ]
   },
   {
     "id": "en:wind-power:noun",
@@ -1372,21 +1455,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɪnd ˈpaʊ.ə/",
     "transcription_variants": {
       "us": "/wɪnd ˈpaʊ.ɚ/"
     },
     "emoji": "💨",
     "countability": "uncountable",
-    "synonyms": [
-      "wind energy",
-      "aeolian power"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:wind-power:noun",
+    "unresolved_synonyms": [
+      "wind energy",
+      "aeolian power"
+    ]
   },
   {
     "id": "en:endangered-species:noun",
@@ -1410,23 +1494,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "invariable",
     "transcription": "/ɪnˈdeɪn.dʒəd ˈspiː.ʃiːz/",
     "transcription_variants": {
       "us": "/ɪnˈdeɪn.dʒɚd ˈspiː.ʃiːz/"
     },
     "emoji": "⚠️",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:endangered-species:noun",
+    "unresolved_synonyms": [
       "threatened species",
       "at-risk species"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "thriving species"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:extinction:noun",
@@ -1450,18 +1535,10 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈstɪŋk.ʃən/",
     "emoji": "🦴",
     "countability": "uncountable",
-    "synonyms": [
-      "dying out",
-      "annihilation"
-    ],
-    "antonyms": [
-      "survival",
-      "continuation"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1473,6 +1550,18 @@
         "term": "extinguish",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:extinction:noun",
+    "unresolved_synonyms": [
+      "dying out",
+      "annihilation"
+    ],
+    "unresolved_antonyms": [
+      "continuation"
+    ],
+    "antonym_ids": [
+      "en:survival:noun"
     ]
   },
   {
@@ -1497,22 +1586,13 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/kənˌtæm.ɪˈneɪ.ʃən/",
     "transcription_variants": {
       "us": "/kənˌtæm.əˈneɪ.ʃən/"
     },
     "emoji": "☣️",
     "countability": "uncountable",
-    "synonyms": [
-      "pollution",
-      "tainting",
-      "defilement"
-    ],
-    "antonyms": [
-      "purification",
-      "cleanliness"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1528,6 +1608,19 @@
         "term": "contaminated",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:contamination:noun",
+    "unresolved_synonyms": [
+      "tainting",
+      "defilement"
+    ],
+    "unresolved_antonyms": [
+      "purification",
+      "cleanliness"
+    ],
+    "synonym_ids": [
+      "en:pollution:noun"
     ]
   },
   {
@@ -1552,19 +1645,20 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "sea levels",
     "transcription": "/ˈsiː ˌlev.əl/",
     "emoji": "🌊",
     "countability": "countable",
-    "synonyms": [
-      "ocean level",
-      "water level"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sea-level:noun",
+    "unresolved_synonyms": [
+      "ocean level",
+      "water level"
+    ]
   },
   {
     "id": "en:ice-caps:noun",
@@ -1588,18 +1682,21 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ˈaɪs kæps/",
     "emoji": "🧊",
-    "synonyms": [
-      "polar ice",
-      "glaciers"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:ice-caps:noun",
+    "unresolved_synonyms": [
+      "polar ice"
+    ],
+    "synonym_ids": [
+      "en:glacier:noun"
+    ]
   },
   {
     "id": "en:climate-crisis:noun",
@@ -1623,19 +1720,20 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "climate crises",
     "countability": "countable",
     "transcription": "/ˈklaɪ.mət ˌkraɪ.sɪs/",
     "emoji": "🌍",
-    "synonyms": [
-      "climate emergency",
-      "global warming crisis"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:climate-crisis:noun",
+    "unresolved_synonyms": [
+      "climate emergency",
+      "global warming crisis"
+    ]
   },
   {
     "id": "en:environmentally-friendly:noun",
@@ -1659,24 +1757,25 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˌvaɪ.rən.men.təl.i ˈfrend.li/",
     "transcription_variants": {
       "us": "/ɪnˌvaɪ.rən.men.t̬əl.i ˈfrend.li/"
     },
     "emoji": "🌱",
     "countability": "uncountable",
-    "synonyms": [
-      "eco-friendly",
-      "green",
-      "sustainable"
-    ],
-    "antonyms": [
-      "environmentally harmful"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:environmentally-friendly:noun",
+    "unresolved_antonyms": [
+      "environmentally harmful"
+    ],
+    "synonym_ids": [
+      "en:eco-friendly:adjective",
+      "en:green-colour:noun",
+      "en:sustainable:adjective"
+    ]
   },
   {
     "id": "en:single-use-plastic:noun",
@@ -1700,20 +1799,21 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌsɪŋ.ɡəl juːs ˈplæs.tɪk/",
     "emoji": "🥤",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:single-use-plastic:noun",
+    "unresolved_synonyms": [
       "disposable plastic",
       "throwaway plastic"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "reusable plastic"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:carbon-neutral:noun",
@@ -1737,21 +1837,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌkɑː.bən ˈnjuː.trəl/",
     "transcription_variants": {
       "us": "/ˌkɑːr.bən ˈnuː.trəl/"
     },
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "net-zero",
-      "climate-neutral"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:carbon-neutral:noun",
+    "unresolved_synonyms": [
+      "net-zero",
+      "climate-neutral"
+    ]
   },
   {
     "id": "en:compost:noun",
@@ -1775,18 +1876,13 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒm.pɒst/",
     "transcription_variants": {
       "us": "/ˈkɑːm.poʊst/"
     },
     "emoji": "🌱",
     "countability": "uncountable",
-    "synonyms": [
-      "fertilizer",
-      "humus",
-      "mulch"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1795,6 +1891,13 @@
         "form": "adjective",
         "entry": "en:compostable:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:compost:noun",
+    "unresolved_synonyms": [
+      "fertilizer",
+      "humus",
+      "mulch"
     ]
   },
   {
@@ -1819,23 +1922,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɔːˈɡæn.ɪk ˈfɑː.mɪŋ/",
     "transcription_variants": {
       "us": "/ɔːrˈɡæn.ɪk ˈfɑːr.mɪŋ/"
     },
     "emoji": "🌾",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:organic-farming:noun",
+    "unresolved_synonyms": [
       "eco-farming",
       "sustainable agriculture"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "conventional farming"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:awareness-campaign:noun",
@@ -1859,7 +1963,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "awareness campaigns",
     "transcription": "/əˈweə.nəs kæmˌpeɪn/",
     "transcription_variants": {
@@ -1867,14 +1971,15 @@
     },
     "emoji": "📢",
     "countability": "countable",
-    "synonyms": [
-      "publicity campaign",
-      "information drive"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:awareness-campaign:noun",
+    "unresolved_synonyms": [
+      "publicity campaign",
+      "information drive"
+    ]
   },
   {
     "id": "en:emission:noun",
@@ -1897,16 +2002,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈmɪʃ.ən/",
     "emoji": "🏭",
     "countability": "countable",
     "plural_form": "emissions",
-    "synonyms": [
-      "discharge",
-      "release",
-      "leakage"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1914,6 +2014,15 @@
         "term": "emit",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:emission:noun",
+    "unresolved_synonyms": [
+      "leakage"
+    ],
+    "synonym_ids": [
+      "en:discharge:noun",
+      "en:release:noun"
     ]
   },
   {
@@ -1934,23 +2043,24 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/eər ˈkwɒl.ə.ti/",
     "transcription_variants": {
       "us": "/er ˈkwɑː.lə.t̬i/"
     },
     "emoji": "🌬️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "pollution",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:air-quality:noun",
+    "unresolved_synonyms": [
       "air cleanliness",
       "atmospheric purity"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "air pollution"
-    ],
-    "sub_theme": "pollution",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:littering:noun",
@@ -1970,21 +2080,13 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɪt.ər.ɪŋ/",
     "transcription_variants": {
       "us": "/ˈlɪt̬.ɚ.ɪŋ/"
     },
     "emoji": "🗑️",
     "countability": "uncountable",
-    "synonyms": [
-      "rubbish dropping",
-      "trash dumping"
-    ],
-    "antonyms": [
-      "recycling",
-      "proper disposal"
-    ],
     "sub_theme": "pollution",
     "derivatives": [
       {
@@ -1996,6 +2098,18 @@
         "form": "noun",
         "entry": "en:litter:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:littering:noun",
+    "unresolved_synonyms": [
+      "rubbish dropping",
+      "trash dumping"
+    ],
+    "unresolved_antonyms": [
+      "proper disposal"
+    ],
+    "antonym_ids": [
+      "en:recycling:noun"
     ]
   },
   {
@@ -2006,7 +2120,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2021,20 +2135,21 @@
     "emoji": "🌵",
     "countability": "countable",
     "plural_form": "arid climates",
-    "synonyms": [
-      "dry climate",
-      "desert climate"
-    ],
-    "antonyms": [
-      "humid climate"
-    ],
     "tags": [
       "environment",
       "travel"
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:arid-climate:noun",
+    "unresolved_synonyms": [
+      "dry climate",
+      "desert climate"
+    ],
+    "unresolved_antonyms": [
+      "humid climate"
+    ]
   },
   {
     "id": "en:severe-weather-alert:noun",
@@ -2044,7 +2159,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2059,10 +2174,6 @@
     "emoji": "⚠️",
     "countability": "countable",
     "plural_form": "severe weather alerts",
-    "synonyms": [
-      "storm warning",
-      "weather alert"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2070,7 +2181,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:severe-weather-alert:noun",
+    "unresolved_synonyms": [
+      "storm warning",
+      "weather alert"
+    ]
   },
   {
     "id": "en:temperate-climate:noun",
@@ -2080,7 +2196,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2095,20 +2211,21 @@
     "emoji": "🌤️",
     "countability": "countable",
     "plural_form": "temperate climates",
-    "synonyms": [
-      "mild climate",
-      "moderate climate"
-    ],
-    "antonyms": [
-      "extreme climate"
-    ],
     "tags": [
       "environment",
       "travel"
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:temperate-climate:noun",
+    "unresolved_synonyms": [
+      "mild climate",
+      "moderate climate"
+    ],
+    "unresolved_antonyms": [
+      "extreme climate"
+    ]
   },
   {
     "id": "en:terrain-difficulty:noun",
@@ -2118,7 +2235,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2132,10 +2249,6 @@
     "transcription": "/təˈreɪn ˈdɪf.ɪ.kəl.ti/",
     "emoji": "⛰️",
     "countability": "uncountable",
-    "synonyms": [
-      "trail difficulty",
-      "path challenge rating"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2143,7 +2256,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:terrain-difficulty:noun",
+    "unresolved_synonyms": [
+      "trail difficulty",
+      "path challenge rating"
+    ]
   },
   {
     "id": "en:topographic-map:noun",
@@ -2153,7 +2271,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2168,10 +2286,6 @@
     "emoji": "🗺️",
     "countability": "countable",
     "plural_form": "topographic maps",
-    "synonyms": [
-      "contour map",
-      "terrain map"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2179,7 +2293,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:topographic-map:noun",
+    "unresolved_synonyms": [
+      "contour map",
+      "terrain map"
+    ]
   },
   {
     "id": "en:trailhead:noun",
@@ -2189,7 +2308,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2204,10 +2323,6 @@
     "emoji": "🥾",
     "countability": "countable",
     "plural_form": "trailheads",
-    "synonyms": [
-      "trail start",
-      "path origin"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2219,6 +2334,12 @@
         "term": "trail",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:trailhead:noun",
+    "unresolved_synonyms": [
+      "trail start",
+      "path origin"
     ]
   },
   {
@@ -2229,7 +2350,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2244,20 +2365,21 @@
     "emoji": "🌴",
     "countability": "countable",
     "plural_form": "tropical climates",
-    "synonyms": [
-      "equatorial climate",
-      "warm climate"
-    ],
-    "antonyms": [
-      "frigid climate"
-    ],
     "tags": [
       "environment",
       "travel"
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:tropical-climate:noun",
+    "unresolved_synonyms": [
+      "equatorial climate",
+      "warm climate"
+    ],
+    "unresolved_antonyms": [
+      "frigid climate"
+    ]
   },
   {
     "id": "en:uv-index:noun",
@@ -2267,7 +2389,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2282,10 +2404,6 @@
     "emoji": "☀️",
     "countability": "countable",
     "plural_form": "uv indices",
-    "synonyms": [
-      "ultraviolet index",
-      "solar radiation level"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2293,7 +2411,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:uv-index:noun",
+    "unresolved_synonyms": [
+      "ultraviolet index",
+      "solar radiation level"
+    ]
   },
   {
     "id": "en:wildlife-sanctuary:noun",
@@ -2303,7 +2426,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2318,10 +2441,6 @@
     "emoji": "🐘",
     "countability": "countable",
     "plural_form": "wildlife sanctuaries",
-    "synonyms": [
-      "animal reserve",
-      "nature sanctuary"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2329,7 +2448,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:wildlife-sanctuary:noun",
+    "unresolved_synonyms": [
+      "animal reserve",
+      "nature sanctuary"
+    ]
   },
   {
     "id": "en:zero-waste:adjective",
@@ -2339,7 +2463,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2352,18 +2476,20 @@
     },
     "transcription": "/ˈzɪə.rəʊ weɪst/",
     "emoji": "♻️",
-    "synonyms": [
-      "trash-free",
-      "sustainable-waste"
-    ],
-    "antonyms": [
-      "wasteful"
-    ],
     "tags": [
       "environment",
       "travel"
     ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:zero-waste:adjective",
+    "unresolved_synonyms": [
+      "trash-free",
+      "sustainable-waste"
+    ],
+    "antonym_ids": [
+      "en:wasteful:adjective"
+    ]
   },
   {
     "id": "en:climate-pattern:noun",
@@ -2373,7 +2499,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2388,10 +2514,6 @@
     "emoji": "🌤️",
     "countability": "countable",
     "plural_form": "climate patterns",
-    "synonyms": [
-      "weather trend",
-      "meteorological pattern"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2399,7 +2521,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:climate-pattern:noun",
+    "unresolved_synonyms": [
+      "weather trend",
+      "meteorological pattern"
+    ]
   },
   {
     "id": "en:compostable:adjective",
@@ -2409,7 +2536,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2422,13 +2549,6 @@
     },
     "transcription": "/kɒmˈpɒs.tə.bəl/",
     "emoji": "♻️",
-    "synonyms": [
-      "biodegradable",
-      "organic-decomposable"
-    ],
-    "antonyms": [
-      "non-decomposable"
-    ],
     "tags": [
       "environment",
       "travel"
@@ -2448,6 +2568,17 @@
         "term": "compost",
         "form": "verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:compostable:adjective",
+    "unresolved_synonyms": [
+      "organic-decomposable"
+    ],
+    "unresolved_antonyms": [
+      "non-decomposable"
+    ],
+    "synonym_ids": [
+      "en:biodegradable:adjective"
     ]
   },
   {
@@ -2458,7 +2589,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2473,10 +2604,6 @@
     "emoji": "🏞️",
     "countability": "countable",
     "plural_form": "conservation areas",
-    "synonyms": [
-      "protected nature reserve",
-      "wildlife sanctuary"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2484,7 +2611,14 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:conservation-area:noun",
+    "unresolved_synonyms": [
+      "protected nature reserve"
+    ],
+    "synonym_ids": [
+      "en:wildlife-sanctuary:noun"
+    ]
   },
   {
     "id": "en:eco-lodge:noun",
@@ -2494,7 +2628,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2509,16 +2643,20 @@
     "emoji": "🌿",
     "countability": "countable",
     "plural_form": "eco-lodges",
-    "synonyms": [
-      "sustainable lodge",
-      "green hotel"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
       "travel"
     ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:eco-lodge:noun",
+    "unresolved_synonyms": [
+      "sustainable lodge"
+    ],
+    "synonym_ids": [
+      "en:green-hotel:noun"
+    ]
   },
   {
     "id": "en:elevation-gain:noun",
@@ -2528,7 +2666,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2542,10 +2680,6 @@
     "transcription": "/ˌel.ɪˈveɪ.ʃən ɡeɪn/",
     "emoji": "⛰️",
     "countability": "uncountable",
-    "synonyms": [
-      "vertical climb",
-      "ascent total"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2553,7 +2687,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:elevation-gain:noun",
+    "unresolved_synonyms": [
+      "vertical climb",
+      "ascent total"
+    ]
   },
   {
     "id": "en:flash-flood:noun",
@@ -2563,7 +2702,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2578,10 +2717,6 @@
     "emoji": "🌊",
     "countability": "countable",
     "plural_form": "flash floods",
-    "synonyms": [
-      "sudden flood",
-      "torrential flood"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2589,7 +2724,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:flash-flood:noun",
+    "unresolved_synonyms": [
+      "sudden flood",
+      "torrential flood"
+    ]
   },
   {
     "id": "en:food-waste:noun",
@@ -2599,7 +2739,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2613,10 +2753,6 @@
     "transcription": "/fuːd weɪst/",
     "emoji": "🗑️",
     "countability": "uncountable",
-    "synonyms": [
-      "uneaten food",
-      "kitchen waste"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2624,7 +2760,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:food-waste:noun",
+    "unresolved_synonyms": [
+      "uneaten food",
+      "kitchen waste"
+    ]
   },
   {
     "id": "en:leave-no-trace:phrase",
@@ -2634,7 +2775,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2647,10 +2788,6 @@
     },
     "transcription": "/liːv nəʊ treɪs/",
     "emoji": "🌿",
-    "synonyms": [
-      "pack it out",
-      "preserve nature"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2658,7 +2795,12 @@
     ],
     "sub_theme": "general",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:leave-no-trace:verb",
+    "unresolved_synonyms": [
+      "pack it out",
+      "preserve nature"
+    ]
   },
   {
     "id": "en:low-impact-travel:noun",
@@ -2668,7 +2810,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2682,10 +2824,6 @@
     "transcription": "/ləʊ ˈɪm.pækt ˈtræv.əl/",
     "emoji": "🚲",
     "countability": "uncountable",
-    "synonyms": [
-      "eco-friendly travel",
-      "sustainable tourism"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2693,7 +2831,14 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:low-impact-travel:noun",
+    "unresolved_synonyms": [
+      "eco-friendly travel"
+    ],
+    "synonym_ids": [
+      "en:sustainable-tourism:noun"
+    ]
   },
   {
     "id": "en:minimal-impact:noun",
@@ -2703,7 +2848,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2717,10 +2862,6 @@
     "transcription": "/ˈmɪn.ɪ.məl ˈɪm.pækt/",
     "emoji": "🍃",
     "countability": "uncountable",
-    "synonyms": [
-      "low disruption",
-      "negligible footprint"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2728,7 +2869,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:minimal-impact:noun",
+    "unresolved_synonyms": [
+      "low disruption",
+      "negligible footprint"
+    ]
   },
   {
     "id": "en:national-park-ranger:noun",
@@ -2738,7 +2884,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2753,10 +2899,6 @@
     "emoji": "🤠",
     "countability": "countable",
     "plural_form": "national park rangers",
-    "synonyms": [
-      "park ranger",
-      "forest warden"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2764,7 +2906,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:national-park-ranger:noun",
+    "unresolved_synonyms": [
+      "park ranger",
+      "forest warden"
+    ]
   },
   {
     "id": "en:off-grid:adjective",
@@ -2774,7 +2921,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2787,18 +2934,20 @@
     },
     "transcription": "/ˌɒfˈɡrɪd/",
     "emoji": "🔋",
-    "synonyms": [
-      "self-sustaining",
-      "unplugged"
-    ],
-    "antonyms": [
-      "grid-connected"
-    ],
     "tags": [
       "environment",
       "travel"
     ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:off-grid:adjective",
+    "unresolved_synonyms": [
+      "self-sustaining",
+      "unplugged"
+    ],
+    "unresolved_antonyms": [
+      "grid-connected"
+    ]
   },
   {
     "id": "en:ozone-layer:noun",
@@ -2808,7 +2957,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2822,10 +2971,6 @@
     "transcription": "/ˈəʊ.zəʊn ˌleɪ.ər/",
     "emoji": "🌍",
     "countability": "uncountable",
-    "synonyms": [
-      "stratospheric shield",
-      "UV protection layer"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2833,7 +2978,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:ozone-layer:noun",
+    "unresolved_synonyms": [
+      "stratospheric shield",
+      "UV protection layer"
+    ]
   },
   {
     "id": "en:plastic-free-travel:noun",
@@ -2843,7 +2993,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2857,10 +3007,6 @@
     "transcription": "/ˈplæs.tɪk friː ˈtræv.əl/",
     "emoji": "🥤",
     "countability": "uncountable",
-    "synonyms": [
-      "zero-plastic travel",
-      "eco-friendly travel"
-    ],
     "no_antonym": true,
     "tags": [
       "environment",
@@ -2868,7 +3014,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:plastic-free-travel:noun",
+    "unresolved_synonyms": [
+      "zero-plastic travel",
+      "eco-friendly travel"
+    ]
   },
   {
     "id": "en:altitude:noun",
@@ -2888,14 +3039,10 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈæl.tɪ.tʃuːd/",
     "emoji": "🏔️",
     "no_antonym": true,
-    "synonyms": [
-      "height",
-      "elevation"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "derivatives": [
@@ -2903,6 +3050,12 @@
         "term": "altitudinal",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:altitude:noun",
+    "synonym_ids": [
+      "en:height:noun",
+      "en:elevation:noun"
     ]
   },
   {
@@ -2923,14 +3076,10 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkəʊst.laɪn/",
     "emoji": "🏖️",
     "no_antonym": true,
-    "synonyms": [
-      "shoreline",
-      "seacoast"
-    ],
     "countability": "countable",
     "plural_form": "coastlines",
     "sub_theme": "general",
@@ -2944,6 +3093,12 @@
         "term": "coastal",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:coastline:noun",
+    "unresolved_synonyms": [
+      "shoreline",
+      "seacoast"
     ]
   },
   {
@@ -2964,19 +3119,20 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒr.əl riːf/",
     "emoji": "🪸",
     "no_antonym": true,
-    "synonyms": [
-      "barrier reef",
-      "marine reef"
-    ],
     "countability": "countable",
     "plural_form": "coral reefs",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:coral-reef:noun",
+    "unresolved_synonyms": [
+      "barrier reef",
+      "marine reef"
+    ]
   },
   {
     "id": "en:dam:noun",
@@ -2996,17 +3152,19 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/dæm/",
     "emoji": "🌊",
     "no_antonym": true,
-    "synonyms": [
-      "reservoir barrier",
-      "water dam"
-    ],
     "countability": "countable",
     "plural_form": "dams",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:dam:noun",
+    "unresolved_synonyms": [
+      "reservoir barrier",
+      "water dam"
+    ]
   },
   {
     "id": "en:glacier:noun",
@@ -3038,14 +3196,10 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡlæs.i.ər/",
     "emoji": "🧊",
     "no_antonym": true,
-    "synonyms": [
-      "ice sheet",
-      "ice mass"
-    ],
     "countability": "countable",
     "plural_form": "glaciers",
     "sub_theme": "general",
@@ -3054,6 +3208,12 @@
         "term": "glacial",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:glacier:noun",
+    "unresolved_synonyms": [
+      "ice sheet",
+      "ice mass"
     ]
   },
   {
@@ -3074,16 +3234,9 @@
       }
     },
     "theme": "environment",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/weɪst/",
     "emoji": "🗑️",
-    "synonyms": [
-      "squander",
-      "misuse"
-    ],
-    "antonyms": [
-      "save"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -3099,6 +3252,17 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:waste:verb",
+    "unresolved_synonyms": [
+      "misuse"
+    ],
+    "synonym_ids": [
+      "en:squander:verb"
+    ],
+    "antonym_ids": [
+      "en:save:verb"
     ]
   },
   {
@@ -3122,16 +3286,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/faɪər/",
     "emoji": "🔥",
     "countability": "countable",
     "plural_form": "fires",
-    "synonyms": [
-      "blaze",
-      "flame",
-      "conflagration"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -3142,8 +3301,16 @@
     ],
     "sense": "burning",
     "sense_label": "burning",
-    "sense_group": "en:fire-noun",
-    "sense_index": 1
+    "sense_group": "en:fire:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "conflagration"
+    ],
+    "synonym_ids": [
+      "en:blaze:noun",
+      "en:flame:noun"
+    ]
   },
   {
     "id": "en:anti-waste:adjective",
@@ -3164,10 +3331,12 @@
     },
     "theme": "environment",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈænti ˈweɪst/",
     "emoji": "♻️",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:anti-waste:adjective"
   },
   {
     "id": "en:environmental-priming:noun",
@@ -3188,13 +3357,14 @@
     },
     "theme": "environment",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˌvaɪ.rənˈmɛn.təl ˈpraɪmɪŋ/",
     "emoji": "🌿",
     "no_antonym": true,
     "countability": "uncountable",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:environmental-priming:noun"
   },
   {
     "id": "en:greenery:noun",
@@ -3215,12 +3385,9 @@
     },
     "theme": "environment",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈgriːnəri/",
     "emoji": "🌿",
-    "synonyms": [
-      "verdure"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -3228,6 +3395,11 @@
         "term": "green",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:greenery:noun",
+    "unresolved_synonyms": [
+      "verdure"
     ]
   },
   {
@@ -3249,7 +3421,7 @@
     },
     "theme": "environment",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈtɛrɪˌtɔri/",
     "transcription_variants": {
       "uk": "/ˈtɛrɪtəri/"
@@ -3263,7 +3435,9 @@
         "term": "territorial",
         "form": "adjective"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:territory:noun"
   },
   {
     "id": "en:devastate:verb",
@@ -3284,7 +3458,7 @@
     },
     "theme": "environment",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɛv.ə.steɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3296,7 +3470,8 @@
     ],
     "related_forms": [
       "to devastate"
-    ]
+    ],
+    "sense_group": "en:devastate:verb"
   },
   {
     "id": "en:endanger:verb",
@@ -3317,7 +3492,7 @@
     },
     "theme": "environment",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɛnˈdeɪndʒə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3329,7 +3504,8 @@
     ],
     "related_forms": [
       "to endanger"
-    ]
+    ],
+    "sense_group": "en:endanger:verb"
   },
   {
     "id": "en:flood:verb",
@@ -3350,7 +3526,7 @@
     },
     "theme": "environment",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/flʊd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3362,7 +3538,8 @@
     ],
     "related_forms": [
       "to flood"
-    ]
+    ],
+    "sense_group": "en:flood:verb"
   },
   {
     "id": "en:pollutant:noun",
@@ -3372,7 +3549,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "environment",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pəˈluː.tənt/",
     "emoji": "🏭",
     "no_antonym": true,
@@ -3390,7 +3567,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:pollutant:noun"
   },
   {
     "id": "en:trash:noun",
@@ -3400,7 +3579,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "environment",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/træʃ/",
     "emoji": "🗑️",
     "no_antonym": true,
@@ -3416,7 +3595,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:trash:noun"
   },
   {
     "id": "en:dump:noun",
@@ -3426,7 +3607,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "environment",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dʌmp/",
     "emoji": "🗑️",
     "no_antonym": true,
@@ -3444,7 +3625,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:dump:noun"
   },
   {
     "id": "en:refuse:noun",
@@ -3454,7 +3637,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "environment",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈref.juːs/",
     "emoji": "🗑️",
     "no_antonym": true,
@@ -3470,6 +3653,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:refuse:noun"
   }
 ]

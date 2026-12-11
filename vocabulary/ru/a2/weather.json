@@ -3,7 +3,7 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:moroz:noun",
     "word": "мороз",
@@ -25,13 +25,15 @@
     "sub_theme": "precipitation_sky",
     "countability": "countable",
     "plural_form": "морозы",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:мороз:noun"
   },
   {
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:zhara:noun",
     "word": "жара",
@@ -52,13 +54,15 @@
     "theme": "weather",
     "sub_theme": "precipitation_sky",
     "countability": "invariable",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:жара:noun"
   },
   {
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:zamorozki:noun",
     "word": "заморозки",
@@ -80,13 +84,15 @@
     "sub_theme": "precipitation_sky",
     "countability": "countable",
     "plural_form": "заморозков",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:заморозки:noun"
   },
   {
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:ottepel:noun",
     "word": "оттепель",
@@ -108,7 +114,9 @@
     "sub_theme": "precipitation_sky",
     "countability": "countable",
     "plural_form": "оттепели",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:оттепель:noun"
   },
   {
     "id": "ru:temperatura-vozdukha:noun",
@@ -133,11 +141,12 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:температура-воздуха:noun"
   },
   {
     "id": "ru:burya:noun",
@@ -163,9 +172,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:буря:noun"
   },
   {
     "id": "ru:tuman:noun",
@@ -190,9 +201,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:туман:noun"
   },
   {
     "id": "ru:lyod:noun",
@@ -217,9 +230,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:лёд:noun"
   },
   {
     "id": "ru:solnechnyi:adjective",
@@ -228,9 +243,6 @@
     "theme": "weather",
     "transliteration": "solnechnyi",
     "emoji": "☀️",
-    "antonyms": [
-      "пасмурный"
-    ],
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -244,7 +256,7 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
     "feminine": "солнечная",
     "neuter": "солнечное",
@@ -256,7 +268,12 @@
       "plural": "солнечны"
     },
     "comparative": "более солнечный",
-    "superlative": "самый солнечный"
+    "superlative": "самый солнечный",
+    "pos": "adjective",
+    "sense_group": "ru:солнечный:adjective",
+    "unresolved_antonyms": [
+      "пасмурный"
+    ]
   },
   {
     "id": "ru:oblachnyi:adjective",
@@ -265,9 +282,6 @@
     "theme": "weather",
     "transliteration": "oblachnyi",
     "emoji": "⛅",
-    "antonyms": [
-      "ясный"
-    ],
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -281,7 +295,7 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
     "feminine": "облачная",
     "neuter": "облачное",
@@ -293,7 +307,12 @@
       "plural": "облачны"
     },
     "comparative": "более облачный",
-    "superlative": "самый облачный"
+    "superlative": "самый облачный",
+    "pos": "adjective",
+    "sense_group": "ru:облачный:adjective",
+    "antonym_ids": [
+      "ru:yasnyi:adjective"
+    ]
   },
   {
     "id": "ru:dozhdlivyi:adjective",
@@ -302,9 +321,6 @@
     "theme": "weather",
     "transliteration": "dozhdlivyi",
     "emoji": "🌧️",
-    "antonyms": [
-      "сухой"
-    ],
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -318,7 +334,7 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
     "feminine": "дождливая",
     "neuter": "дождливое",
@@ -330,7 +346,12 @@
       "plural": "дождливы"
     },
     "comparative": "более дождливый",
-    "superlative": "самый дождливый"
+    "superlative": "самый дождливый",
+    "pos": "adjective",
+    "sense_group": "ru:дождливый:adjective",
+    "antonym_ids": [
+      "ru:sukhoy:adjective"
+    ]
   },
   {
     "id": "ru:gradus:noun",
@@ -356,9 +377,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:градус:noun"
   },
   {
     "id": "ru:grom:noun",
@@ -383,9 +406,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:гром:noun"
   },
   {
     "id": "ru:molniya:noun",
@@ -411,9 +436,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:молния:noun"
   },
   {
     "id": "ru:vlazhnost:noun",
@@ -438,9 +465,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:влажность:noun"
   },
   {
     "id": "ru:klimat:noun",
@@ -466,9 +495,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:климат:noun"
   },
   {
     "id": "ru:okruzhayushchaya-sreda:noun",
@@ -501,11 +532,12 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:окружающая-среда:noun"
   },
   {
     "id": "ru:ostrov:noun",
@@ -531,9 +563,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:остров:noun"
   },
   {
     "id": "ru:ozero:noun",
@@ -559,8 +593,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "precipitation_sky",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:озеро:noun"
   }
 ]

@@ -17,7 +17,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "countries",
     "tags": [
       "spoken"
@@ -30,7 +30,9 @@
     "sub_theme": "general",
     "collocations": [
       "industrialized country"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:country:noun"
   },
   {
     "id": "en:america:noun",
@@ -50,13 +52,15 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/əˈmer.ɪ.kə/",
     "no_antonym": true,
     "emoji": "🇺🇸",
     "countability": "invariable",
     "sub_theme": "landscape_features",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:america:noun",
+    "synonym_ids": [
       "en:united-states:noun"
     ]
   },
@@ -78,12 +82,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪŋ.ɡlənd/",
     "no_antonym": true,
     "emoji": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:england:noun"
   },
   {
     "id": "en:capital:noun",
@@ -119,7 +125,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "capitals",
     "transcription": "/ˈkæp.ɪ.təl/",
     "transcription_variants": {
@@ -132,8 +138,9 @@
     "sub_theme": "general",
     "sense": "city",
     "sense_label": "most important city",
-    "sense_group": "en:capital",
-    "sense_index": 1
+    "sense_group": "en:capital:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:continent:noun",
@@ -165,7 +172,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "continents",
     "transcription": "/ˈkɒn.tɪ.nənt/",
     "transcription_variants": {
@@ -176,7 +183,9 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "landscape_features",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:continent:noun",
+    "unresolved_synonyms": [
       "landmass"
     ]
   },
@@ -198,7 +207,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈjʊə.rəp/",
     "transcription_variants": {
       "us": "/ˈjʊr.əp/"
@@ -206,7 +215,9 @@
     "no_antonym": true,
     "emoji": "🇪🇺",
     "countability": "invariable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:europe:noun"
   },
   {
     "id": "en:asia:noun",
@@ -226,12 +237,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈeɪ.ʒə/",
     "no_antonym": true,
     "emoji": "🌏",
     "countability": "invariable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:asia:noun"
   },
   {
     "id": "en:africa:noun",
@@ -251,12 +264,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈæf.rɪ.kə/",
     "no_antonym": true,
     "emoji": "🌍",
     "countability": "invariable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:africa:noun"
   },
   {
     "id": "en:australia:noun",
@@ -276,7 +291,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ɒsˈtreɪ.li.ə/",
     "transcription_variants": {
       "us": "/ɑːˈstreɪl.jə/"
@@ -284,7 +299,9 @@
     "no_antonym": true,
     "emoji": "🇦🇺",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:australia:noun"
   },
   {
     "id": "en:scotland:noun",
@@ -304,7 +321,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˈskɒt.lənd/",
     "transcription_variants": {
       "us": "/ˈskɑːt.lənd/"
@@ -312,7 +329,9 @@
     "no_antonym": true,
     "emoji": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:scotland:noun"
   },
   {
     "id": "en:wales:noun",
@@ -332,12 +351,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "countability": "invariable",
     "transcription": "/weɪlz/",
     "no_antonym": true,
     "emoji": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:wales:noun"
   },
   {
     "id": "en:ireland:noun",
@@ -357,7 +378,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˈaɪə.lənd/",
     "transcription_variants": {
       "us": "/ˈaɪr.lənd/"
@@ -365,7 +386,9 @@
     "no_antonym": true,
     "emoji": "🇮🇪",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:ireland:noun"
   },
   {
     "id": "en:france:noun",
@@ -385,7 +408,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/frɑːns/",
     "transcription_variants": {
       "us": "/fræns/"
@@ -393,7 +416,9 @@
     "no_antonym": true,
     "emoji": "🇫🇷",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:france:noun"
   },
   {
     "id": "en:germany:noun",
@@ -413,7 +438,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˈdʒɜː.mə.ni/",
     "transcription_variants": {
       "us": "/ˈdʒɝː.mə.ni/"
@@ -421,7 +446,9 @@
     "no_antonym": true,
     "emoji": "🇩🇪",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:germany:noun"
   },
   {
     "id": "en:spain:noun",
@@ -441,12 +468,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/speɪn/",
     "no_antonym": true,
     "emoji": "🇪🇸",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:spain:noun"
   },
   {
     "id": "en:italy:noun",
@@ -466,7 +495,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪt.əl.i/",
     "transcription_variants": {
       "us": "/ˈɪt̬.əl.i/"
@@ -474,7 +503,9 @@
     "no_antonym": true,
     "emoji": "🇮🇹",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:italy:noun"
   },
   {
     "id": "en:portugal:noun",
@@ -494,7 +525,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɔː.tʃə.ɡəl/",
     "transcription_variants": {
       "us": "/ˈpɔːr.tʃə.ɡəl/"
@@ -502,7 +533,9 @@
     "no_antonym": true,
     "emoji": "🇵🇹",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:portugal:noun"
   },
   {
     "id": "en:russia:noun",
@@ -522,12 +555,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˈrʌʃ.ə/",
     "no_antonym": true,
     "emoji": "🇷🇺",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:russia:noun"
   },
   {
     "id": "en:china:noun",
@@ -547,12 +582,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˈtʃaɪ.nə/",
     "no_antonym": true,
     "emoji": "🇨🇳",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:china:noun"
   },
   {
     "id": "en:japan:noun",
@@ -572,12 +609,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/dʒəˈpæn/",
     "no_antonym": true,
     "emoji": "🇯🇵",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:japan:noun"
   },
   {
     "id": "en:india:noun",
@@ -597,12 +636,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn.di.ə/",
     "no_antonym": true,
     "emoji": "🇮🇳",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:india:noun"
   },
   {
     "id": "en:canada:noun",
@@ -622,12 +663,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæn.ə.də/",
     "no_antonym": true,
     "emoji": "🇨🇦",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:canada:noun"
   },
   {
     "id": "en:mexico:noun",
@@ -647,7 +690,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˈmek.sɪ.kəʊ/",
     "transcription_variants": {
       "us": "/ˈmek.sɪ.koʊ/"
@@ -655,7 +698,9 @@
     "no_antonym": true,
     "emoji": "🇲🇽",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:mexico:noun"
   },
   {
     "id": "en:brazil:noun",
@@ -675,12 +720,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/brəˈzɪl/",
     "no_antonym": true,
     "emoji": "🇧🇷",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:brazil:noun"
   },
   {
     "id": "en:egypt:noun",
@@ -700,12 +747,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˈiː.dʒɪpt/",
     "no_antonym": true,
     "emoji": "🇪🇬",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:egypt:noun"
   },
   {
     "id": "en:city:noun",
@@ -733,7 +782,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "cities",
     "tags": [
       "spoken"
@@ -749,7 +798,9 @@
     "sub_theme": "general",
     "collocations": [
       "city centre"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:city:noun"
   },
   {
     "id": "en:border:noun",
@@ -777,7 +828,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "borders",
     "tags": [
       "spoken"
@@ -790,7 +841,9 @@
     "emoji": "🚧",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "landscape_features"
+    "sub_theme": "landscape_features",
+    "pos": "noun",
+    "sense_group": "en:border:noun"
   },
   {
     "id": "en:flag:noun",
@@ -810,14 +863,16 @@
       }
     },
     "theme": "geography",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "flags",
     "transcription": "/flæɡ/",
     "no_antonym": true,
     "emoji": "🚩",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "landscape_features"
+    "sub_theme": "landscape_features",
+    "pos": "noun",
+    "sense_group": "en:flag:noun"
   },
   {
     "id": "en:field:noun",
@@ -849,7 +904,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fiːld/",
     "emoji": "🌾",
     "no_antonym": true,
@@ -859,12 +914,13 @@
     "sub_theme": "general",
     "sense": "land",
     "sense_label": "area of land",
-    "sense_group": "en:field",
+    "sense_group": "en:field:noun",
     "sense_index": 1,
     "collocations": [
       "field research",
       "in the field of"
-    ]
+    ],
+    "pos": "noun"
   },
   {
     "id": "en:ground:noun",
@@ -892,18 +948,19 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡraʊnd/",
     "emoji": "🌱",
-    "antonyms": [
-      "sky"
-    ],
     "countability": "uncountable",
     "sub_theme": "landscape_features",
     "sense": "earth",
     "sense_label": "surface of the earth",
-    "sense_group": "en:ground",
-    "sense_index": 1
+    "sense_group": "en:ground:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "antonym_ids": [
+      "en:sky:noun"
+    ]
   },
   {
     "id": "en:the-usa:noun",
@@ -923,7 +980,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -933,7 +990,8 @@
     "countability": "invariable",
     "sub_theme": "nationalities_languages",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:the-usa:noun"
   },
   {
     "id": "en:nation:noun",
@@ -961,7 +1019,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "nations",
     "transcription": "/ˈneɪ.ʃən/",
     "no_antonym": true,
@@ -971,7 +1029,9 @@
     "sub_theme": "general",
     "collocations": [
       "industrialized nation"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:nation:noun"
   },
   {
     "id": "en:nationality:noun",
@@ -991,7 +1051,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "nationalities",
     "tags": [
       "spoken"
@@ -1004,7 +1064,9 @@
     "emoji": "🆔",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:nationality:noun"
   },
   {
     "id": "en:language:noun",
@@ -1046,7 +1108,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "languages",
     "tags": [
       "spoken"
@@ -1057,9 +1119,11 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "general",
-    "synonyms": [
-      "speech",
-      "tongue"
+    "pos": "noun",
+    "sense_group": "en:language:noun",
+    "synonym_ids": [
+      "en:speech:noun",
+      "en:tongue:noun"
     ]
   },
   {
@@ -1080,7 +1144,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1088,7 +1152,9 @@
     "no_antonym": true,
     "emoji": "🇬🇧",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:english:noun"
   },
   {
     "id": "en:french:noun",
@@ -1108,7 +1174,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1116,7 +1182,9 @@
     "no_antonym": true,
     "emoji": "🇫🇷",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:french:noun"
   },
   {
     "id": "en:spanish:noun",
@@ -1136,7 +1204,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1144,7 +1212,9 @@
     "no_antonym": true,
     "emoji": "🇪🇸",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:spanish:noun"
   },
   {
     "id": "en:german:noun",
@@ -1164,7 +1234,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "plural_form": "germans",
     "tags": [
       "spoken"
@@ -1177,7 +1247,9 @@
     "emoji": "🇩🇪",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:german:noun"
   },
   {
     "id": "en:italian:noun",
@@ -1197,7 +1269,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "italians",
     "tags": [
       "spoken"
@@ -1207,7 +1279,9 @@
     "emoji": "🇮🇹",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:italian:noun"
   },
   {
     "id": "en:chinese:noun",
@@ -1227,7 +1301,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1235,7 +1309,9 @@
     "no_antonym": true,
     "emoji": "🇨🇳",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:chinese:noun"
   },
   {
     "id": "en:japanese:noun",
@@ -1255,7 +1331,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1263,7 +1339,9 @@
     "no_antonym": true,
     "emoji": "🇯🇵",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:japanese:noun"
   },
   {
     "id": "en:russian:noun",
@@ -1283,7 +1361,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "plural_form": "russians",
     "tags": [
       "spoken"
@@ -1293,7 +1371,9 @@
     "emoji": "🇷🇺",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:russian:noun"
   },
   {
     "id": "en:arabic:noun",
@@ -1313,7 +1393,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1324,7 +1404,9 @@
     "no_antonym": true,
     "emoji": "🇸🇦",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:arabic:noun"
   },
   {
     "id": "en:american:noun",
@@ -1344,7 +1426,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "plural_form": "americans",
     "tags": [
       "spoken"
@@ -1354,7 +1436,9 @@
     "emoji": "🇺🇸",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:american:noun"
   },
   {
     "id": "en:britain:noun",
@@ -1374,12 +1458,14 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈbrɪt.ən/",
     "no_antonym": true,
     "emoji": "🇬🇧",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:britain:noun"
   },
   {
     "id": "en:british:adjective",
@@ -1399,7 +1485,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1411,7 +1497,8 @@
     "emoji": "🇬🇧",
     "sub_theme": "nationalities_languages",
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:british:adjective"
   },
   {
     "id": "en:portuguese:noun",
@@ -1435,7 +1522,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˌpɔː.tʃəˈɡiːz/",
     "transcription_variants": {
       "us": "/ˌpɔːr.tʃəˈɡiːz/"
@@ -1443,7 +1530,9 @@
     "no_antonym": true,
     "emoji": "🇵🇹",
     "countability": "invariable",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:portuguese:noun"
   },
   {
     "id": "en:canadian:noun",
@@ -1467,14 +1556,16 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "plural_form": "canadians",
     "transcription": "/kəˈneɪ.di.ən/",
     "no_antonym": true,
     "emoji": "🇨🇦",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:canadian:noun"
   },
   {
     "id": "en:australian:noun",
@@ -1498,7 +1589,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "plural_form": "australians",
     "transcription": "/ɒsˈtreɪ.li.ən/",
     "transcription_variants": {
@@ -1508,7 +1599,9 @@
     "emoji": "🇦🇺",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "nationalities_languages"
+    "sub_theme": "nationalities_languages",
+    "pos": "noun",
+    "sense_group": "en:australian:noun"
   },
   {
     "id": "en:united-kingdom:noun",
@@ -1528,7 +1621,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1538,7 +1631,8 @@
     "no_antonym": true,
     "sub_theme": "nationalities_languages",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:united-kingdom:noun"
   },
   {
     "id": "en:united-states:noun",
@@ -1558,7 +1652,7 @@
       }
     },
     "theme": "geography",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1567,11 +1661,12 @@
     "countability": "invariable",
     "no_antonym": true,
     "sub_theme": "nationalities_languages",
-    "synonyms": [
-      "en:america:noun"
-    ],
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:united-states:noun",
+    "synonym_ids": [
+      "en:america:noun"
+    ]
   },
   {
     "id": "en:polish:adjective",
@@ -1593,10 +1688,11 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "emoji": "🇵🇱",
     "no_antonym": true,
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:polish:adjective"
   },
   {
     "id": "en:ukrainian:adjective",
@@ -1618,10 +1714,11 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "emoji": "🇺🇦",
     "no_antonym": true,
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:ukrainian:adjective"
   },
   {
     "id": "en:irish:adjective",
@@ -1643,10 +1740,11 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "emoji": "🇮🇪",
     "no_antonym": true,
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:irish:adjective"
   },
   {
     "id": "en:swedish:adjective",
@@ -1668,10 +1766,11 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "emoji": "🇸🇪",
     "no_antonym": true,
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:swedish:adjective"
   },
   {
     "id": "en:norwegian:adjective",
@@ -1693,10 +1792,11 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "emoji": "🇳🇴",
     "no_antonym": true,
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:norwegian:adjective"
   },
   {
     "id": "en:danish:adjective",
@@ -1718,10 +1818,11 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "emoji": "🇩🇰",
     "no_antonym": true,
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:danish:adjective"
   },
   {
     "id": "en:finnish:adjective",
@@ -1743,10 +1844,11 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "emoji": "🇫🇮",
     "no_antonym": true,
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:finnish:adjective"
   },
   {
     "id": "en:belgian:adjective",
@@ -1768,10 +1870,11 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "emoji": "🇧🇪",
     "no_antonym": true,
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:belgian:adjective"
   },
   {
     "id": "en:dutch:adjective",
@@ -1793,10 +1896,11 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "emoji": "🇳🇱",
     "no_antonym": true,
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:dutch:adjective"
   },
   {
     "id": "en:pole-1:noun",
@@ -1819,7 +1923,7 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "article": "a",
     "countability": "countable",
@@ -1827,7 +1931,7 @@
     "pos": "noun",
     "sense": "person",
     "sense_label": "person from Poland",
-    "sense_group": "en:pole",
+    "sense_group": "en:pole:noun",
     "sense_index": 1
   },
   {
@@ -1851,12 +1955,13 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "article": "a",
     "countability": "countable",
     "plural_form": "Ukrainians",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:ukrainian:noun"
   },
   {
     "id": "en:irishman:noun",
@@ -1879,12 +1984,13 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "article": "an",
     "countability": "countable",
     "plural_form": "Irishmen",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:irishman:noun"
   },
   {
     "id": "en:swede:noun",
@@ -1907,12 +2013,13 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "article": "a",
     "countability": "countable",
     "plural_form": "Swedes",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:swede:noun"
   },
   {
     "id": "en:norwegian:noun",
@@ -1935,12 +2042,13 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "article": "a",
     "countability": "countable",
     "plural_form": "Norwegians",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:norwegian:noun"
   },
   {
     "id": "en:dane:noun",
@@ -1963,12 +2071,13 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "article": "a",
     "countability": "countable",
     "plural_form": "Danes",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:dane:noun"
   },
   {
     "id": "en:finn:noun",
@@ -1991,12 +2100,13 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "article": "a",
     "countability": "countable",
     "plural_form": "Finns",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:finn:noun"
   },
   {
     "id": "en:belgian:noun",
@@ -2019,12 +2129,13 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "article": "a",
     "countability": "countable",
     "plural_form": "Belgians",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:belgian:noun"
   },
   {
     "id": "en:dutchman:noun",
@@ -2047,12 +2158,13 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "article": "a",
     "countability": "countable",
     "plural_form": "Dutchmen",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:dutchman:noun"
   },
   {
     "id": "en:irishwoman:noun",
@@ -2075,12 +2187,13 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "article": "an",
     "countability": "countable",
     "plural_form": "Irishwomen",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:irishwoman:noun"
   },
   {
     "id": "en:dutchwoman:noun",
@@ -2103,12 +2216,13 @@
     },
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "article": "a",
     "countability": "countable",
     "plural_form": "Dutchwomen",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:dutchwoman:noun"
   },
   {
     "id": "en:town-centre:noun",
@@ -2119,7 +2233,7 @@
     "domain": "general",
     "theme": "geography",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "town centres",
     "transcription": "/taʊn ˈsen.tə/",
     "emoji": "🏙️",
@@ -2137,7 +2251,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:town-centre:noun"
   },
   {
     "id": "en:around-the-world:phrase",
@@ -2148,7 +2263,7 @@
     "domain": "general",
     "theme": "geography",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/əˈraʊnd ðə wɜːld/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2164,7 +2279,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:around-the-world:adverb"
   },
   {
     "id": "en:in-the-centre:phrase",
@@ -2175,7 +2291,7 @@
     "domain": "general",
     "theme": "geography",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ðə ˈsen.tə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2191,7 +2307,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:in-the-centre:adverb"
   },
   {
     "id": "en:in-the-country:phrase",
@@ -2202,7 +2319,7 @@
     "domain": "general",
     "theme": "geography",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ðə ˈkʌn.tri/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2218,7 +2335,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:in-the-country:adverb"
   },
   {
     "id": "en:in-the-north:phrase",
@@ -2229,7 +2347,7 @@
     "domain": "general",
     "theme": "geography",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ðə nɔːθ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2245,7 +2363,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:in-the-north:adverb"
   },
   {
     "id": "en:in-the-street:phrase",
@@ -2256,7 +2375,7 @@
     "domain": "general",
     "theme": "geography",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ðə striːt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2272,7 +2391,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:in-the-street:adverb"
   },
   {
     "id": "en:in-town:phrase",
@@ -2283,7 +2403,7 @@
     "domain": "general",
     "theme": "geography",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn taʊn/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2299,7 +2419,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:in-town:adverb"
   },
   {
     "id": "en:east:adjective",
@@ -2314,10 +2435,7 @@
     "theme": "geography",
     "sub_theme": "general",
     "emoji": "🧭",
-    "antonyms": [
-      "west"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2328,7 +2446,11 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:east:adjective",
+    "antonym_ids": [
+      "en:west:adjective"
+    ]
   },
   {
     "id": "en:north:adjective",
@@ -2343,10 +2465,7 @@
     "theme": "geography",
     "sub_theme": "general",
     "emoji": "🧭",
-    "antonyms": [
-      "south"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2357,7 +2476,11 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:north:adjective",
+    "antonym_ids": [
+      "en:south:adjective"
+    ]
   },
   {
     "id": "en:south:adjective",
@@ -2372,10 +2495,7 @@
     "theme": "geography",
     "sub_theme": "general",
     "emoji": "🧭",
-    "antonyms": [
-      "north"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2386,7 +2506,11 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:south:adjective",
+    "antonym_ids": [
+      "en:north:adjective"
+    ]
   },
   {
     "id": "en:west:adjective",
@@ -2401,10 +2525,7 @@
     "theme": "geography",
     "sub_theme": "general",
     "emoji": "🧭",
-    "antonyms": [
-      "east"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2415,6 +2536,10 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:west:adjective",
+    "antonym_ids": [
+      "en:east:adjective"
+    ]
   }
 ]

@@ -17,7 +17,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪmˈplɔɪ.mənt ˈkɒn.trækt/",
     "transcription_variants": {
       "us": "/ɪmˈplɔɪ.mənt ˈkɑːn.trækt/"
@@ -25,14 +25,15 @@
     "emoji": "📄",
     "countability": "countable",
     "plural_form": "employment contracts",
-    "synonyms": [
-      "job contract",
-      "work agreement"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:employment-contract:noun",
+    "unresolved_synonyms": [
+      "job contract",
+      "work agreement"
+    ]
   },
   {
     "id": "en:suspect:noun",
@@ -52,18 +53,9 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/səˈspekt/",
     "emoji": "🔍",
-    "synonyms": [
-      "distrust",
-      "doubt",
-      "surmise"
-    ],
-    "antonyms": [
-      "trust",
-      "believe"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -78,7 +70,20 @@
       }
     ],
     "countability": "countable",
-    "plural_form": "suspects"
+    "plural_form": "suspects",
+    "pos": "noun",
+    "sense_group": "en:suspect:noun",
+    "unresolved_synonyms": [
+      "distrust"
+    ],
+    "synonym_ids": [
+      "en:doubt:noun",
+      "en:surmise:verb"
+    ],
+    "antonym_ids": [
+      "en:trust:noun",
+      "en:believe:verb"
+    ]
   },
   {
     "id": "en:verdict:noun",
@@ -106,7 +111,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "verdicts",
     "tags": [
       "spoken"
@@ -117,13 +122,15 @@
     },
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "decision",
-      "ruling",
-      "judgment"
-    ],
     "no_antonym": true,
-    "sub_theme": "legal-english"
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:verdict:noun",
+    "synonym_ids": [
+      "en:decision:noun",
+      "en:ruling:noun",
+      "en:judgment:noun"
+    ]
   },
   {
     "id": "en:offence:noun",
@@ -143,16 +150,11 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "offences",
     "transcription": "/əˈfens/",
     "emoji": "🚨",
     "countability": "countable",
-    "synonyms": [
-      "crime",
-      "misdeed",
-      "transgression"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -171,6 +173,15 @@
     ],
     "collocations": [
       "criminal offence"
+    ],
+    "pos": "noun",
+    "sense_group": "en:offence:noun",
+    "unresolved_synonyms": [
+      "misdeed",
+      "transgression"
+    ],
+    "synonym_ids": [
+      "en:crime:noun"
     ]
   },
   {
@@ -191,16 +202,11 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "offenses",
     "transcription": "/əˈfens/",
     "emoji": "🚨",
     "countability": "countable",
-    "synonyms": [
-      "crime",
-      "misdeed",
-      "transgression"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -216,6 +222,15 @@
         "term": "offensively",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:offense:noun",
+    "unresolved_synonyms": [
+      "misdeed",
+      "transgression"
+    ],
+    "synonym_ids": [
+      "en:crime:noun"
     ]
   },
   {
@@ -255,16 +270,11 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "trials",
     "transcription": "/ˈtraɪ.əl/",
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "hearing",
-      "court case",
-      "proceeding"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -273,6 +283,15 @@
         "form": "verb",
         "entry": "en:try:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:trial:noun",
+    "unresolved_synonyms": [
+      "court case",
+      "proceeding"
+    ],
+    "synonym_ids": [
+      "en:hearing:noun"
     ]
   },
   {
@@ -305,7 +324,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "courts",
     "tags": [
       "spoken"
@@ -316,10 +335,6 @@
     },
     "emoji": "🏛️",
     "countability": "countable",
-    "synonyms": [
-      "tribunal",
-      "courtroom"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -328,8 +343,15 @@
         "form": "adjective"
       }
     ],
-    "sense_group": "en:court",
-    "sense_index": 2
+    "sense_group": "en:court:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "courtroom"
+    ],
+    "synonym_ids": [
+      "en:tribunal:noun"
+    ]
   },
   {
     "id": "en:jury:noun",
@@ -361,7 +383,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "juries",
     "transcription": "/ˈdʒʊə.ri/",
     "transcription_variants": {
@@ -369,10 +391,6 @@
     },
     "emoji": "👥",
     "countability": "countable",
-    "synonyms": [
-      "panel",
-      "jurors"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -380,6 +398,12 @@
         "term": "juror",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:jury:noun",
+    "synonym_ids": [
+      "en:panel:noun",
+      "en:juror:noun"
     ]
   },
   {
@@ -412,21 +436,12 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈɡɪl.ti/",
     "emoji": "⚖️",
-    "synonyms": [
-      "culpable",
-      "at fault",
-      "blameworthy"
-    ],
-    "antonyms": [
-      "innocent",
-      "blameless"
-    ],
     "sub_theme": "legal-english",
     "derivatives": [
       {
@@ -438,6 +453,21 @@
         "term": "guiltily",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:guilty:adjective",
+    "unresolved_synonyms": [
+      "at fault",
+      "blameworthy"
+    ],
+    "unresolved_antonyms": [
+      "blameless"
+    ],
+    "synonym_ids": [
+      "en:culpable:adjective"
+    ],
+    "antonym_ids": [
+      "en:innocent:adjective"
     ]
   },
   {
@@ -468,18 +498,9 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn.ə.sənt/",
     "emoji": "🕊️",
-    "synonyms": [
-      "guiltless",
-      "blameless",
-      "cleared"
-    ],
-    "antonyms": [
-      "guilty",
-      "culpable"
-    ],
     "sub_theme": "legal-english",
     "derivatives": [
       {
@@ -490,6 +511,17 @@
         "term": "innocently",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:innocent:adjective",
+    "unresolved_synonyms": [
+      "guiltless",
+      "blameless",
+      "cleared"
+    ],
+    "antonym_ids": [
+      "en:guilty:adjective",
+      "en:culpable:adjective"
     ]
   },
   {
@@ -520,21 +552,12 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈves.tɪ.ɡeɪt/",
     "transcription_variants": {
       "us": "/ɪnˈves.tə.ɡeɪt/"
     },
     "emoji": "🔍",
-    "synonyms": [
-      "examine",
-      "inquire into",
-      "explore"
-    ],
-    "antonyms": [
-      "ignore",
-      "overlook"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -554,6 +577,19 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:investigate:verb",
+    "unresolved_synonyms": [
+      "inquire into"
+    ],
+    "synonym_ids": [
+      "en:examine:verb",
+      "en:explore:verb"
+    ],
+    "antonym_ids": [
+      "en:ignore:verb",
+      "en:overlook:verb"
     ]
   },
   {
@@ -586,7 +622,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "investigations",
     "transcription": "/ɪnˌves.tɪˈɡeɪ.ʃən/",
     "transcription_variants": {
@@ -594,11 +630,6 @@
     },
     "emoji": "🔍",
     "countability": "countable",
-    "synonyms": [
-      "inquiry",
-      "examination",
-      "probe"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -618,6 +649,13 @@
     ],
     "collocations": [
       "further investigation"
+    ],
+    "pos": "noun",
+    "sense_group": "en:investigation:noun",
+    "synonym_ids": [
+      "en:inquiry:noun",
+      "en:examination:noun",
+      "en:probe:noun"
     ]
   },
   {
@@ -650,16 +688,11 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "detectives",
     "transcription": "/dɪˈtek.tɪv/",
     "emoji": "🕵️",
     "countability": "countable",
-    "synonyms": [
-      "investigator",
-      "sleuth",
-      "inspector"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -671,6 +704,15 @@
         "term": "detection",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:detective:noun",
+    "unresolved_synonyms": [
+      "sleuth"
+    ],
+    "synonym_ids": [
+      "en:investigator:noun",
+      "en:inspector:noun"
     ]
   },
   {
@@ -691,22 +733,13 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/frɔːd/",
     "transcription_variants": {
       "us": "/frɑːd/"
     },
     "emoji": "💳",
     "countability": "uncountable",
-    "synonyms": [
-      "deceit",
-      "scam",
-      "swindle"
-    ],
-    "antonyms": [
-      "honesty",
-      "integrity"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -718,6 +751,19 @@
         "term": "fraudulently",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:fraud:noun",
+    "unresolved_synonyms": [
+      "swindle"
+    ],
+    "synonym_ids": [
+      "en:deceit:noun",
+      "en:scam:noun"
+    ],
+    "antonym_ids": [
+      "en:honesty:noun",
+      "en:integrity:noun"
     ]
   },
   {
@@ -738,7 +784,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -748,11 +794,6 @@
     },
     "emoji": "💵",
     "countability": "uncountable",
-    "synonyms": [
-      "corruption",
-      "payoff",
-      "graft"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -764,6 +805,15 @@
         "term": "bribe",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:bribery:noun",
+    "unresolved_synonyms": [
+      "payoff"
+    ],
+    "synonym_ids": [
+      "en:corruption:noun",
+      "en:graft:noun"
     ]
   },
   {
@@ -784,22 +834,13 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/kəˈrʌp.ʃən/",
     "emoji": "☣️",
     "countability": "uncountable",
-    "synonyms": [
-      "dishonesty",
-      "graft",
-      "fraud"
-    ],
-    "antonyms": [
-      "honesty",
-      "integrity"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -815,6 +856,17 @@
         "term": "corruptible",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:corruption:noun",
+    "synonym_ids": [
+      "en:dishonesty:noun",
+      "en:graft:noun",
+      "en:fraud:noun"
+    ],
+    "antonym_ids": [
+      "en:honesty:noun",
+      "en:integrity:noun"
     ]
   },
   {
@@ -835,7 +887,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "lawsuits",
     "tags": [
       "spoken"
@@ -846,13 +898,17 @@
     },
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "legal action",
-      "litigation",
-      "suit"
-    ],
     "no_antonym": true,
-    "sub_theme": "legal-english"
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:lawsuit:noun",
+    "unresolved_synonyms": [
+      "legal action"
+    ],
+    "synonym_ids": [
+      "en:litigation:noun",
+      "en:suit:noun"
+    ]
   },
   {
     "id": "en:enforce:verb",
@@ -882,21 +938,12 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈfɔːs/",
     "transcription_variants": {
       "us": "/ɪnˈfɔːrs/"
     },
     "emoji": "👮",
-    "synonyms": [
-      "implement",
-      "apply",
-      "impose"
-    ],
-    "antonyms": [
-      "ignore",
-      "repeal"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -907,6 +954,19 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:enforce:verb",
+    "unresolved_antonyms": [
+      "repeal"
+    ],
+    "synonym_ids": [
+      "en:implement:verb",
+      "en:apply:verb",
+      "en:impose:verb"
+    ],
+    "antonym_ids": [
+      "en:ignore:verb"
     ]
   },
   {
@@ -942,22 +1002,24 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/bæn/",
     "emoji": "🚫",
-    "synonyms": [
-      "prohibit",
-      "forbid",
-      "outlaw"
-    ],
-    "antonyms": [
-      "permit",
-      "allow"
-    ],
     "sub_theme": "general",
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:ban:verb",
+    "synonym_ids": [
+      "en:prohibit:verb",
+      "en:forbid:verb",
+      "en:outlaw:noun"
+    ],
+    "antonym_ids": [
+      "en:permit:verb",
+      "en:allow:verb"
     ]
   },
   {
@@ -981,21 +1043,23 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/bæn/",
     "emoji": "🚫",
     "countability": "countable",
     "plural_form": "bans",
-    "synonyms": [
-      "prohibition",
-      "embargo",
-      "veto"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:ban:noun",
+    "synonym_ids": [
+      "en:prohibition:noun",
+      "en:embargo:noun",
+      "en:veto:noun"
     ],
-    "antonyms": [
-      "permission",
-      "allowance"
-    ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:permission:noun",
+      "en:allowance:noun"
+    ]
   },
   {
     "id": "en:deceive:verb",
@@ -1018,18 +1082,9 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈsiːv/",
     "emoji": "🦊",
-    "synonyms": [
-      "mislead",
-      "trick",
-      "dupe"
-    ],
-    "antonyms": [
-      "be honest",
-      "disclose"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1050,6 +1105,21 @@
     "transitivity": "transitive",
     "valency": [
       "sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:deceive:verb",
+    "unresolved_synonyms": [
+      "dupe"
+    ],
+    "unresolved_antonyms": [
+      "be honest"
+    ],
+    "synonym_ids": [
+      "en:mislead:verb",
+      "en:trick:verb"
+    ],
+    "antonym_ids": [
+      "en:disclose:verb"
     ]
   },
   {
@@ -1083,18 +1153,9 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prəˈhɪb.ɪt/",
     "emoji": "🚫",
-    "synonyms": [
-      "ban",
-      "forbid",
-      "disallow"
-    ],
-    "antonyms": [
-      "allow",
-      "permit"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1114,6 +1175,19 @@
     "valency": [
       "sth",
       "sb from gerund"
+    ],
+    "pos": "verb",
+    "sense_group": "en:prohibit:verb",
+    "unresolved_synonyms": [
+      "disallow"
+    ],
+    "synonym_ids": [
+      "en:ban:verb",
+      "en:forbid:verb"
+    ],
+    "antonym_ids": [
+      "en:allow:verb",
+      "en:permit:verb"
     ]
   },
   {
@@ -1137,20 +1211,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/səˈspɪʃ.ən/",
     "emoji": "🕵️",
     "countability": "countable",
     "plural_form": "suspicions",
-    "synonyms": [
-      "doubt",
-      "mistrust",
-      "skepticism"
-    ],
-    "antonyms": [
-      "trust",
-      "confidence"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1162,6 +1227,19 @@
         "term": "suspiciously",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:suspicion:noun",
+    "unresolved_synonyms": [
+      "mistrust"
+    ],
+    "synonym_ids": [
+      "en:doubt:noun",
+      "en:skepticism:noun"
+    ],
+    "antonym_ids": [
+      "en:trust:noun",
+      "en:confidence:noun"
     ]
   },
   {
@@ -1195,20 +1273,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/θret/",
     "emoji": "⚠️",
     "countability": "countable",
     "plural_form": "threats",
-    "synonyms": [
-      "danger",
-      "hazard",
-      "menace"
-    ],
-    "antonyms": [
-      "safety",
-      "protection"
-    ],
     "sub_theme": "it-specialists",
     "derivatives": [
       {
@@ -1228,6 +1297,19 @@
     "collocations": [
       "external threat",
       "perceived threat"
+    ],
+    "pos": "noun",
+    "sense_group": "en:threat:noun",
+    "unresolved_synonyms": [
+      "menace"
+    ],
+    "synonym_ids": [
+      "en:danger:noun",
+      "en:hazard:noun"
+    ],
+    "antonym_ids": [
+      "en:safety:noun",
+      "en:protection:noun"
     ]
   },
   {
@@ -1251,18 +1333,9 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈθret.ən/",
     "emoji": "⚡",
-    "synonyms": [
-      "intimidate",
-      "endanger",
-      "menace"
-    ],
-    "antonyms": [
-      "protect",
-      "reassure"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1283,6 +1356,19 @@
     "valency": [
       "sb",
       "to-infinitive"
+    ],
+    "pos": "verb",
+    "sense_group": "en:threaten:verb",
+    "unresolved_synonyms": [
+      "menace"
+    ],
+    "synonym_ids": [
+      "en:intimidate:verb",
+      "en:endanger:verb"
+    ],
+    "antonym_ids": [
+      "en:protect:verb",
+      "en:reassure:verb"
     ]
   },
   {
@@ -1309,12 +1395,8 @@
     "sub_theme": "general",
     "transcription": "/breɪk/",
     "emoji": "🚫",
-    "synonyms": [
-      "violate",
-      "disobey"
-    ],
     "no_antonym": true,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "breaker",
@@ -1325,11 +1407,18 @@
         "form": "adjective"
       }
     ],
-    "sense_group": "en:break",
+    "sense_group": "en:break:verb",
     "sense_index": 2,
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "unresolved_synonyms": [
+      "disobey"
+    ],
+    "synonym_ids": [
+      "en:violate:verb"
     ]
   },
   {
@@ -1356,17 +1445,12 @@
     "sub_theme": "court_procedures",
     "transcription": "/keɪs/",
     "emoji": "⚖️",
-    "synonyms": [
-      "lawsuit",
-      "trial",
-      "action"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "cases",
-    "sense_group": "en:case",
+    "sense_group": "en:case:noun",
     "sense_index": 3,
     "collocations": [
       "the case",
@@ -1375,6 +1459,12 @@
       "in this case",
       "this is the case",
       "this is not the case"
+    ],
+    "pos": "noun",
+    "synonym_ids": [
+      "en:lawsuit:noun",
+      "en:trial:noun",
+      "en:action:noun"
     ]
   },
   {
@@ -1395,7 +1485,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈliː.ɡəl ˈdɒk.jə.mənt/",
     "transcription_variants": {
       "us": "/ˈliː.ɡəl ˈdɑː.kjə.mənt/"
@@ -1403,14 +1493,15 @@
     "emoji": "📜",
     "countability": "countable",
     "plural_form": "legal documents",
-    "synonyms": [
-      "official document",
-      "legal paper"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:legal-document:noun",
+    "unresolved_synonyms": [
+      "official document",
+      "legal paper"
+    ]
   },
   {
     "id": "en:workers-rights:noun",
@@ -1430,7 +1521,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɜː.kəz raɪts/",
     "transcription_variants": {
       "us": "/ˈwɝː.kɚz raɪts/"
@@ -1438,14 +1529,15 @@
     "emoji": "⚖️",
     "countability": "pluralia_tantum",
     "singular_workaround": "a worker's right",
-    "synonyms": [
-      "labor rights",
-      "employee entitlements"
-    ],
     "no_antonym": true,
     "sub_theme": "legal_system",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:workers-rights:noun",
+    "unresolved_synonyms": [
+      "labor rights",
+      "employee entitlements"
+    ]
   },
   {
     "id": "en:consumer-rights:noun",
@@ -1465,7 +1557,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kənˈsjuː.mər raɪts/",
     "transcription_variants": {
       "us": "/kənˈsuː.mɚ raɪts/"
@@ -1473,14 +1565,15 @@
     "emoji": "⚖️",
     "countability": "pluralia_tantum",
     "singular_workaround": "a consumer right",
-    "synonyms": [
-      "buyer protections",
-      "purchaser rights"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:consumer-rights:noun",
+    "unresolved_synonyms": [
+      "buyer protections",
+      "purchaser rights"
+    ]
   },
   {
     "id": "en:refund-policy:noun",
@@ -1500,7 +1593,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈriː.fʌnd ˌpɒl.ə.si/",
     "transcription_variants": {
       "us": "/ˈriː.fʌnd ˌpɑː.lə.si/"
@@ -1508,14 +1601,17 @@
     "emoji": "💵",
     "countability": "countable",
     "plural_form": "refund policies",
-    "synonyms": [
-      "return policy",
-      "reimbursement policy"
-    ],
     "no_antonym": true,
     "sub_theme": "rights",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:refund-policy:noun",
+    "unresolved_synonyms": [
+      "reimbursement policy"
+    ],
+    "synonym_ids": [
+      "en:return-policy:noun"
+    ]
   },
   {
     "id": "en:warranty-period:noun",
@@ -1535,7 +1631,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɒr.ən.ti ˌpɪə.ri.əd/",
     "transcription_variants": {
       "us": "/ˈwɔːr.ən.ti ˌpɪr.i.əd/"
@@ -1543,14 +1639,15 @@
     "emoji": "📜",
     "countability": "countable",
     "plural_form": "warranty periods",
-    "synonyms": [
-      "guarantee period",
-      "coverage duration"
-    ],
     "no_antonym": true,
     "sub_theme": "rights",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:warranty-period:noun",
+    "unresolved_synonyms": [
+      "guarantee period",
+      "coverage duration"
+    ]
   },
   {
     "id": "en:commit:verb",
@@ -1571,7 +1668,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kəˈmɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1587,7 +1684,8 @@
     "collocations": [
       "commit a crime",
       "commit an offence"
-    ]
+    ],
+    "sense_group": "en:commit:verb"
   },
   {
     "id": "en:pardon:verb",
@@ -1608,7 +1706,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɑːdn̩/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1620,7 +1718,8 @@
     ],
     "related_forms": [
       "to pardon"
-    ]
+    ],
+    "sense_group": "en:pardon:verb"
   },
   {
     "id": "en:punish:verb",
@@ -1641,7 +1740,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpʌnɪʃ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1653,7 +1752,8 @@
     ],
     "related_forms": [
       "to punish"
-    ]
+    ],
+    "sense_group": "en:punish:verb"
   },
   {
     "id": "en:seize:verb",
@@ -1674,7 +1774,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsiːz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1686,7 +1786,8 @@
     ],
     "related_forms": [
       "to seize"
-    ]
+    ],
+    "sense_group": "en:seize:verb"
   },
   {
     "id": "en:bar:verb",
@@ -1707,7 +1808,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/bɑː/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1719,7 +1820,8 @@
     ],
     "related_forms": [
       "to bar"
-    ]
+    ],
+    "sense_group": "en:bar:verb"
   },
   {
     "id": "en:grant:verb",
@@ -1740,7 +1842,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡɹɑːnt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1752,7 +1854,8 @@
     ],
     "related_forms": [
       "to grant"
-    ]
+    ],
+    "sense_group": "en:grant:verb"
   },
   {
     "id": "en:guard:verb",
@@ -1773,7 +1876,7 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡɑːd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1785,7 +1888,8 @@
     ],
     "related_forms": [
       "to guard"
-    ]
+    ],
+    "sense_group": "en:guard:verb"
   },
   {
     "id": "en:forbidden:adjective",
@@ -1800,10 +1904,7 @@
     "theme": "law",
     "sub_theme": "general",
     "emoji": "🚫",
-    "antonyms": [
-      "permitted"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1814,7 +1915,11 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "en:forbidden:adjective",
+    "antonym_ids": [
+      "en:permitted:adjective"
+    ]
   },
   {
     "id": "en:permitted:adjective",
@@ -1829,10 +1934,7 @@
     "theme": "law",
     "sub_theme": "general",
     "emoji": "✅",
-    "antonyms": [
-      "prohibited"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1843,7 +1945,11 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "en:permitted:adjective",
+    "antonym_ids": [
+      "en:prohibited:adjective"
+    ]
   },
   {
     "id": "en:prohibited:adjective",
@@ -1858,10 +1964,7 @@
     "theme": "law",
     "sub_theme": "general",
     "emoji": "🚫",
-    "antonyms": [
-      "permitted"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1872,6 +1975,10 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "en:prohibited:adjective",
+    "antonym_ids": [
+      "en:permitted:adjective"
+    ]
   }
 ]

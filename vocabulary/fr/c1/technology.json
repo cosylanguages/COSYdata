@@ -27,22 +27,24 @@
     "theme": "Technologie & Médias",
     "sub_theme": "Intelligence artificielle",
     "plural_form": "algorithmes",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/al.ɡɔ.ʁitm/",
     "emoji": "💻",
     "gender": "masculine",
     "article": "l'",
     "countability": "countable",
-    "synonyms": [
-      "procédure",
-      "programme"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
         "term": "algorithmique",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "fr:algorithme:noun",
+    "synonym_ids": [
+      "fr:procedure:noun",
+      "fr:programme:noun"
     ]
   },
   {
@@ -64,18 +66,19 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Intelligence artificielle",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/a.pʁɛ̃.ti.saʒ o.tɔ.ma.tik/",
     "emoji": "🤖",
     "gender": "masculine",
     "article": "l'",
     "countability": "uncountable",
-    "synonyms": [
-      "apprentissage machine"
-    ],
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:apprentissage-automatique:noun",
+    "unresolved_synonyms": [
+      "apprentissage machine"
+    ]
   },
   {
     "id": "fr:agent-conversationnel:noun",
@@ -96,20 +99,21 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Intelligence artificielle",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/a.ʒɑ̃ kɔ̃.vɛʁ.sa.sjɔ.nɛl/",
     "emoji": "💬",
     "gender": "masculine",
     "article": "l'",
     "countability": "countable",
     "plural_form": "agents conversationnels",
-    "synonyms": [
-      "chatbot",
-      "assistant virtuel"
-    ],
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:agent-conversationnel:noun",
+    "unresolved_synonyms": [
+      "chatbot",
+      "assistant virtuel"
+    ]
   },
   {
     "id": "fr:automatisation:noun",
@@ -130,19 +134,12 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Intelligence artificielle",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/o.tɔ.ma.ti.za.sjɔ̃/",
     "emoji": "⚙️",
     "gender": "feminine",
     "article": "l'",
     "countability": "uncountable",
-    "synonyms": [
-      "robotisation",
-      "informatisation"
-    ],
-    "antonyms": [
-      "travail manuel"
-    ],
     "derivatives": [
       {
         "term": "automatiser",
@@ -161,6 +158,15 @@
         "form": "noun",
         "entry": "fr:automate:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "fr:automatisation:noun",
+    "unresolved_synonyms": [
+      "robotisation",
+      "informatisation"
+    ],
+    "unresolved_antonyms": [
+      "travail manuel"
     ]
   },
   {
@@ -183,15 +189,12 @@
     "theme": "Technologie & Médias",
     "sub_theme": "Intelligence artificielle",
     "plural_form": "invites",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɛ̃.vit/",
     "emoji": "⌨️",
     "gender": "feminine",
     "article": "l'",
     "countability": "countable",
-    "synonyms": [
-      "prompt"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -204,6 +207,12 @@
         "form": "noun",
         "entry": "fr:invitation:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "fr:invite:noun",
+    "sense_index": 2,
+    "synonym_ids": [
+      "fr:prompt:adjective"
     ]
   },
   {
@@ -225,18 +234,19 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Cybersécurité",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/pʁɔ.tɛk.sjɔ̃ paʁ mo də pas/",
     "emoji": "🔑",
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "synonyms": [
-      "sécurisation par mot de passe"
-    ],
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:protection-par-mot-de-passe:noun",
+    "unresolved_synonyms": [
+      "sécurisation par mot de passe"
+    ]
   },
   {
     "id": "fr:chiffrement:noun",
@@ -257,19 +267,12 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Cybersécurité",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ʃi.fʁə.mɑ̃/",
     "emoji": "🔒",
     "gender": "masculine",
     "article": "le",
     "countability": "uncountable",
-    "synonyms": [
-      "cryptage",
-      "codage"
-    ],
-    "antonyms": [
-      "déchiffrement"
-    ],
     "derivatives": [
       {
         "term": "chiffrer",
@@ -283,6 +286,15 @@
         "term": "chiffre",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "fr:chiffrement:noun",
+    "unresolved_synonyms": [
+      "cryptage",
+      "codage"
+    ],
+    "unresolved_antonyms": [
+      "déchiffrement"
     ]
   },
   {
@@ -304,15 +316,12 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Cybersécurité",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/a.məs.nɑʒ/",
     "emoji": "🎣",
     "gender": "masculine",
     "article": "l'",
     "countability": "uncountable",
-    "synonyms": [
-      "phishing"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -323,6 +332,11 @@
         "term": "hameçon",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "fr:hameçonnage:noun",
+    "unresolved_synonyms": [
+      "phishing"
     ]
   },
   {
@@ -344,20 +358,21 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Cybersécurité",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/lɔ.ʒi.sjɛl mal.vɛ.jɑ̃/",
     "emoji": "🦠",
     "gender": "masculine",
     "article": "le",
     "countability": "countable",
     "plural_form": "logiciels malveillants",
-    "synonyms": [
-      "malware",
-      "virus informatique"
-    ],
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:logiciel-malveillant:noun",
+    "unresolved_synonyms": [
+      "malware",
+      "virus informatique"
+    ]
   },
   {
     "id": "fr:pare-feu:noun",
@@ -378,16 +393,18 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Cybersécurité",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/paʁ.fø/",
     "emoji": "🛡️",
     "gender": "masculine",
     "article": "le",
     "countability": "invariable",
-    "synonyms": [
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "fr:pare-feu:noun",
+    "unresolved_synonyms": [
       "firewall"
-    ],
-    "no_antonym": true
+    ]
   },
   {
     "id": "fr:confidentialite-numerique:noun",
@@ -408,20 +425,21 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Cybersécurité",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/kɔ̃.fi.dɑ̃.sja.li.te ny.me.ʁik/",
     "emoji": "🕵️",
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "synonyms": [
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "fr:confidentialité-numérique:noun",
+    "unresolved_synonyms": [
       "vie privée en ligne"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "surveillance numérique"
-    ],
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "fr:rouage:noun",
@@ -443,13 +461,15 @@
     },
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "gender": "masculine",
     "article": "le",
     "countability": "countable",
     "plural_form": "rouages",
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "fr:rouage:noun"
   },
   {
     "id": "fr:analogique:adjective",
@@ -465,7 +485,7 @@
     "domain": "Général",
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "cefr_views": {
@@ -478,7 +498,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "fr:analogique:adjective"
   },
   {
     "id": "fr:filaire:adjective",
@@ -494,7 +515,7 @@
     "domain": "Général",
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "cefr_views": {
@@ -507,7 +528,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "fr:filaire:adjective"
   },
   {
     "id": "fr:hertzien:adjective",
@@ -523,7 +545,7 @@
     "domain": "Général",
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "cefr_views": {
@@ -536,7 +558,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "fr:hertzien:adjective"
   },
   {
     "id": "fr:portatif:adjective",
@@ -552,7 +575,7 @@
     "domain": "Général",
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "cefr_views": {
@@ -565,7 +588,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "fr:portatif:adjective"
   },
   {
     "id": "fr:technophile:adjective",
@@ -581,7 +605,7 @@
     "domain": "Général",
     "theme": "Technologie & Médias",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "cefr_views": {
@@ -594,6 +618,7 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "fr:technophile:adjective"
   }
 ]

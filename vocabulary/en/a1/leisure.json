@@ -17,7 +17,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "parks",
     "tags": [
       "spoken"
@@ -30,7 +30,9 @@
     "emoji": "🏞️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:park:noun"
   },
   {
     "id": "en:zoo:noun",
@@ -50,7 +52,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "zoos",
     "tags": [
       "spoken"
@@ -60,7 +62,9 @@
     "emoji": "🦁",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:zoo:noun"
   },
   {
     "id": "en:cinema:noun",
@@ -80,7 +84,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "cinemas",
     "tags": [
       "spoken"
@@ -103,7 +107,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “movie theater”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:cinema:noun"
   },
   {
     "id": "en:theatre:noun",
@@ -131,7 +137,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "theatres",
     "transcription": "/ˈθɪə.tə/",
     "transcription_variants": {
@@ -151,7 +157,9 @@
     "variant_type": "spelling",
     "regional_notes": {
       "US": "In the US, the spelling is “theater”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:theatre:noun"
   },
   {
     "id": "en:theater:noun",
@@ -179,7 +187,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "theaters",
     "tags": [
       "spoken"
@@ -202,7 +210,9 @@
     "variant_type": "spelling",
     "regional_notes": {
       "UK": "In the UK, the spelling is “theatre”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:theater:noun"
   },
   {
     "id": "en:movie-theater:noun",
@@ -226,7 +236,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "movie theaters",
     "transcription": "/ˈmuː.vi ˌθɪə.tə/",
     "transcription_variants": {
@@ -248,7 +258,8 @@
       "UK": "In the UK, the usual word is “cinema”."
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:movie-theater:noun"
   },
   {
     "id": "en:pool:noun",
@@ -272,14 +283,16 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "pools",
     "transcription": "/puːl/",
     "no_antonym": true,
     "emoji": "🏊",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:pool:noun"
   },
   {
     "id": "en:swimming-pool:noun",
@@ -303,7 +316,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "swimming pools",
     "transcription": "/ˈswɪm.ɪŋ ˌpuːl/",
     "no_antonym": true,
@@ -312,7 +325,8 @@
     "article": "a",
     "sub_theme": "places_destinations",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:swimming-pool:noun"
   },
   {
     "id": "en:playground:noun",
@@ -337,14 +351,16 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "playgrounds",
     "transcription": "/ˈpleɪ.ɡraʊnd/",
     "no_antonym": true,
     "emoji": "🛝",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:playground:noun"
   },
   {
     "id": "en:lose:verb",
@@ -364,15 +380,12 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/luːz/",
     "emoji": "💔",
-    "antonyms": [
-      "win"
-    ],
     "past_tense": "lost",
     "past_participle": "lost",
     "present_participle": "losing",
@@ -403,6 +416,11 @@
       "lose your voice",
       "lose blood",
       "lose your balance"
+    ],
+    "pos": "verb",
+    "sense_group": "en:lose:verb",
+    "antonym_ids": [
+      "en:win:verb"
     ]
   },
   {
@@ -424,15 +442,12 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/pleɪ/",
     "emoji": "🎮",
-    "antonyms": [
-      "work"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "related_forms": [
@@ -440,11 +455,15 @@
     ],
     "sense": "fun-activity",
     "sense_label": "activity for fun",
-    "sense_group": "en:play-noun",
+    "sense_group": "en:play:noun",
     "sense_index": 1,
     "collocations": [
       "play a key role in",
       "play an important role"
+    ],
+    "pos": "noun",
+    "unresolved_antonyms": [
+      "work"
     ]
   },
   {
@@ -473,7 +492,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "vacations",
     "tags": [
       "spoken"
@@ -493,7 +512,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “holiday”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:vacation:noun"
   },
   {
     "id": "en:score:verb",
@@ -521,7 +542,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -545,7 +566,9 @@
     ],
     "collocations": [
       "average score"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:score:verb"
   },
   {
     "id": "en:game:noun",
@@ -565,7 +588,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "games",
     "tags": [
       "spoken"
@@ -575,7 +598,9 @@
     "emoji": "🎮",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:game:noun"
   },
   {
     "id": "en:party:noun",
@@ -595,7 +620,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "parties",
     "transcription": "/ˈpɑː.ti/",
     "transcription_variants": {
@@ -609,7 +634,9 @@
     "collocations": [
       "party leader",
       "ruling party"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:party:noun"
   },
   {
     "id": "en:paint:noun",
@@ -629,12 +656,14 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/peɪnt/",
     "no_antonym": true,
     "emoji": "🎨",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:paint:noun"
   },
   {
     "id": "en:sport:noun",
@@ -654,7 +683,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "sports",
     "tags": [
       "spoken"
@@ -667,7 +696,9 @@
     "emoji": "⚽",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:sport:noun"
   },
   {
     "id": "en:football:noun",
@@ -687,7 +718,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -711,7 +742,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “soccer”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:football:noun"
   },
   {
     "id": "en:soccer:noun",
@@ -739,7 +772,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -760,7 +793,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “football”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:soccer:noun"
   },
   {
     "id": "en:basketball:noun",
@@ -780,7 +815,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -791,7 +826,9 @@
     "no_antonym": true,
     "emoji": "🏀",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:basketball:noun"
   },
   {
     "id": "en:tennis:noun",
@@ -811,7 +848,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -819,7 +856,9 @@
     "transcription": "/ˈten.ɪs/",
     "no_antonym": true,
     "emoji": "🎾",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:tennis:noun"
   },
   {
     "id": "en:swimming:noun",
@@ -839,7 +878,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -847,7 +886,9 @@
     "no_antonym": true,
     "emoji": "🏊",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:swimming:noun"
   },
   {
     "id": "en:running:noun",
@@ -875,7 +916,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -883,7 +924,9 @@
     "no_antonym": true,
     "emoji": "🏃",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:running:noun"
   },
   {
     "id": "en:player:noun",
@@ -903,7 +946,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "players",
     "tags": [
       "spoken"
@@ -916,7 +959,9 @@
     "emoji": "🏃",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:player:noun"
   },
   {
     "id": "en:win:verb",
@@ -936,15 +981,12 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/wɪn/",
     "emoji": "🏆",
-    "antonyms": [
-      "lose"
-    ],
     "past_tense": "won",
     "past_participle": "won",
     "present_participle": "winning",
@@ -957,6 +999,11 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:win:verb",
+    "antonym_ids": [
+      "en:lose:verb"
     ]
   },
   {
@@ -977,7 +1024,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "songs",
     "transcription": "/sɒŋ/",
     "transcription_variants": {
@@ -987,7 +1034,9 @@
     "emoji": "🎵",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:song:noun"
   },
   {
     "id": "en:sing:noun",
@@ -1007,7 +1056,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1018,7 +1067,9 @@
     "sub_theme": "general",
     "related_forms": [
       "to sing"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:sing:noun"
   },
   {
     "id": "en:dance:noun",
@@ -1038,7 +1089,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "dances",
     "tags": [
       "spoken"
@@ -1054,7 +1105,9 @@
     "sub_theme": "general",
     "related_forms": [
       "to dance"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:dance:noun"
   },
   {
     "id": "en:dancing:noun",
@@ -1074,7 +1127,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1085,7 +1138,9 @@
     "no_antonym": true,
     "emoji": "💃",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:dancing:noun"
   },
   {
     "id": "en:reading:noun",
@@ -1105,7 +1160,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1113,7 +1168,9 @@
     "no_antonym": true,
     "emoji": "📖",
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:reading:noun"
   },
   {
     "id": "en:movie:noun",
@@ -1133,7 +1190,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "movies",
     "transcription": "/ˈmuː.vi/",
     "no_antonym": true,
@@ -1150,7 +1207,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “film”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:movie:noun"
   },
   {
     "id": "en:film:noun",
@@ -1170,7 +1229,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "films",
     "transcription": "/fɪlm/",
     "no_antonym": true,
@@ -1187,7 +1246,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “movie”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:film:noun"
   },
   {
     "id": "en:photography:noun",
@@ -1215,7 +1276,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1226,7 +1287,9 @@
     "no_antonym": true,
     "emoji": "📷",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:photography:noun"
   },
   {
     "id": "en:gardening:noun",
@@ -1246,7 +1309,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1257,7 +1320,9 @@
     "no_antonym": true,
     "emoji": "🪴",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:gardening:noun"
   },
   {
     "id": "en:cooking:noun",
@@ -1277,7 +1342,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1285,7 +1350,9 @@
     "no_antonym": true,
     "emoji": "🍳",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cooking:noun"
   },
   {
     "id": "en:hobby:noun",
@@ -1305,7 +1372,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "hobbies",
     "tags": [
       "spoken"
@@ -1318,7 +1385,9 @@
     "emoji": "🎨",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:hobby:noun"
   },
   {
     "id": "en:fun:noun",
@@ -1338,14 +1407,16 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/fʌn/",
     "emoji": "🎉",
-    "antonyms": [
-      "boredom"
-    ],
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:fun:noun",
+    "antonym_ids": [
+      "en:boredom:noun"
+    ]
   },
   {
     "id": "en:singing:noun",
@@ -1369,12 +1440,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪŋ.ɪŋ/",
     "no_antonym": true,
     "emoji": "🎤",
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:singing:noun"
   },
   {
     "id": "en:traveling:noun",
@@ -1398,7 +1471,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˈtræv.əl.ɪŋ/",
     "no_antonym": true,
     "emoji": "🧳",
@@ -1413,7 +1486,9 @@
     "variant_type": "spelling",
     "regional_notes": {
       "UK": "In the UK, the spelling is “travelling”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:traveling:noun"
   },
   {
     "id": "en:gaming:noun",
@@ -1437,12 +1512,14 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡeɪ.mɪŋ/",
     "no_antonym": true,
     "emoji": "🎮",
     "countability": "uncountable",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:gaming:noun"
   },
   {
     "id": "en:race:noun",
@@ -1466,14 +1543,16 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "races",
     "transcription": "/reɪs/",
     "no_antonym": true,
     "emoji": "🏁",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:race:noun"
   },
   {
     "id": "en:gym:noun",
@@ -1503,7 +1582,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1514,7 +1593,9 @@
     "no_antonym": true,
     "article": "a",
     "sub_theme": "sports",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:gym:noun",
+    "unresolved_synonyms": [
       "fitness center"
     ]
   },
@@ -1548,7 +1629,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1559,7 +1640,9 @@
     "emoji": "🏐",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "sports"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:volleyball:noun"
   },
   {
     "id": "en:yoga:noun",
@@ -1591,7 +1674,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1603,7 +1686,9 @@
     "countability": "uncountable",
     "no_antonym": true,
     "sub_theme": "sports",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:yoga:noun",
+    "unresolved_synonyms": [
       "stretching exercise"
     ]
   },
@@ -1638,7 +1723,9 @@
     "no_antonym": true,
     "theme": "leisure",
     "sub_theme": "sports",
-    "updated": "2026-11-29"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:cycling:noun"
   },
   {
     "id": "en:baseball:noun",
@@ -1664,7 +1751,9 @@
     "no_antonym": true,
     "theme": "leisure",
     "sub_theme": "sports",
-    "updated": "2026-11-29"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:baseball:noun"
   },
   {
     "id": "en:travelling:noun",
@@ -1694,12 +1783,14 @@
     "regional_equivalents": [
       "en:traveling:noun"
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "variant_type": "spelling",
     "regional_notes": {
       "US": "In the US, the spelling is “traveling”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:travelling:noun"
   },
   {
     "id": "en:sing:verb",
@@ -1720,7 +1811,7 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/sɪŋ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1730,7 +1821,8 @@
     "past_tense": "sang",
     "past_participle": "sung",
     "present_participle": "singing",
-    "is_irregular": true
+    "is_irregular": true,
+    "sense_group": "en:sing:verb"
   },
   {
     "id": "en:opera:noun",
@@ -1740,7 +1832,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɒp.ər.ə/",
     "emoji": "🎭",
     "no_antonym": true,
@@ -1758,6 +1850,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:opera:noun"
   }
 ]

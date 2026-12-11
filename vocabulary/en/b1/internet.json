@@ -17,7 +17,7 @@
       }
     },
     "theme": "internet",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tɜːmz ɒv ˈsɜː.vɪs/",
     "transcription_variants": {
       "us": "/tɝːmz ʌv ˈsɝː.vɪs/"
@@ -25,14 +25,15 @@
     "emoji": "📱",
     "countability": "pluralia_tantum",
     "singular_workaround": "a service term",
-    "synonyms": [
-      "service rules",
-      "user agreement"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:terms-of-service:noun",
+    "unresolved_synonyms": [
+      "service rules",
+      "user agreement"
+    ]
   },
   {
     "id": "en:page-website:noun",
@@ -58,17 +59,20 @@
     "sub_theme": "web_social_media",
     "transcription": "/peɪdʒ/",
     "emoji": "🌐",
-    "synonyms": [
-      "web page",
-      "site page"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "pages",
-    "sense_group": "en:page",
-    "sense_index": 2
+    "sense_group": "en:page:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "site page"
+    ],
+    "synonym_ids": [
+      "en:web-page:noun"
+    ]
   },
   {
     "id": "en:cloud-computing:noun",
@@ -94,13 +98,9 @@
     "sub_theme": "general",
     "transcription": "/klaʊd/",
     "emoji": "☁️",
-    "synonyms": [
-      "cloud storage",
-      "cloud computing"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "cloudy",
@@ -108,8 +108,15 @@
         "entry": "en:cloudy:adjective"
       }
     ],
-    "sense_group": "en:cloud",
-    "sense_index": 2
+    "sense_group": "en:cloud:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "cloud computing"
+    ],
+    "synonym_ids": [
+      "en:cloud-storage:noun"
+    ]
   },
   {
     "id": "en:browse:verb",
@@ -130,7 +137,7 @@
     },
     "theme": "internet",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/braʊz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -139,7 +146,8 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "sense_group": "en:browse:verb"
   },
   {
     "id": "en:blog:noun",
@@ -149,7 +157,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "internet",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/blɒɡ/",
     "emoji": "💻",
     "no_antonym": true,
@@ -167,7 +175,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:blog:noun"
   },
   {
     "id": "en:blogger:noun",
@@ -177,7 +187,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "internet",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈblɒɡ.ə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -195,6 +205,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:blogger:noun"
   }
 ]

@@ -17,17 +17,13 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/keər/",
     "transcription_variants": {
       "us": "/ker/"
     },
     "emoji": "🏥",
     "countability": "uncountable",
-    "synonyms": [
-      "medical treatment",
-      "health services"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -41,6 +37,12 @@
         "form": "adjective",
         "entry": "en:careless:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:care:noun",
+    "unresolved_synonyms": [
+      "medical treatment",
+      "health services"
     ]
   },
   {
@@ -63,7 +65,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -73,21 +75,25 @@
     },
     "emoji": "🏥",
     "countability": "uncountable",
-    "synonyms": [
-      "recovery",
-      "recuperation",
-      "rehab"
-    ],
-    "antonyms": [
-      "relapse",
-      "deterioration"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "rehabilitate",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:rehabilitation:noun",
+    "unresolved_synonyms": [
+      "rehab"
+    ],
+    "synonym_ids": [
+      "en:recovery:noun",
+      "en:recuperation:noun"
+    ],
+    "antonym_ids": [
+      "en:relapse:noun",
+      "en:deterioration:noun"
     ]
   },
   {
@@ -122,7 +128,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-10-01",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -132,16 +138,20 @@
     },
     "emoji": "😫",
     "countability": "uncountable",
-    "synonyms": [
-      "exhaustion",
-      "collapse",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:burnout:noun",
+    "unresolved_synonyms": [
       "prostration"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "vigorousness",
       "rejuvenation"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:exhaustion:noun",
+      "en:collapse:noun"
+    ]
   },
   {
     "id": "en:chronic:adjective",
@@ -171,27 +181,31 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkrɒn.ɪk/",
     "transcription_variants": {
       "us": "/ˈkrɑː.nɪk/"
     },
     "emoji": "⏳",
-    "synonyms": [
-      "persistent",
-      "long-standing",
-      "lingering"
-    ],
-    "antonyms": [
-      "acute",
-      "temporary"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "chronically",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:chronic:adjective",
+    "unresolved_synonyms": [
+      "long-standing",
+      "lingering"
+    ],
+    "synonym_ids": [
+      "en:persistent:adjective"
+    ],
+    "antonym_ids": [
+      "en:acute:adjective",
+      "en:temporary:adjective"
     ]
   },
   {
@@ -212,7 +226,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "prognoses",
     "tags": [
       "spoken"
@@ -223,11 +237,6 @@
       "us": "/prɑːɡˈnoʊ.sɪs/"
     },
     "emoji": "📋",
-    "synonyms": [
-      "forecast",
-      "medical outlook",
-      "prediction"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -239,6 +248,15 @@
         "term": "prognosticate",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:prognosis:noun",
+    "unresolved_synonyms": [
+      "medical outlook"
+    ],
+    "synonym_ids": [
+      "en:forecast:noun",
+      "en:prediction:noun"
     ]
   },
   {
@@ -259,17 +277,13 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌep.ɪ.diː.miˈɒl.ə.dʒi/",
     "transcription_variants": {
       "us": "/ˌep.ə.diː.miˈɑː.lə.dʒi/"
     },
     "emoji": "🔬",
     "countability": "uncountable",
-    "synonyms": [
-      "disease surveillance",
-      "public health science"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -286,6 +300,12 @@
         "term": "epidemiologist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:epidemiology:noun",
+    "unresolved_synonyms": [
+      "disease surveillance",
+      "public health science"
     ]
   },
   {
@@ -306,17 +326,13 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈspɒns/",
     "transcription_variants": {
       "us": "/rɪˈspɑːns/"
     },
     "emoji": "💬",
     "countability": "countable",
-    "synonyms": [
-      "health intervention",
-      "outbreak response"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -343,6 +359,12 @@
     "plural_form": "responses",
     "collocations": [
       "individual response"
+    ],
+    "pos": "noun",
+    "sense_group": "en:response:noun",
+    "unresolved_synonyms": [
+      "health intervention",
+      "outbreak response"
     ]
   },
   {
@@ -365,21 +387,12 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/prɪˈven.tɪv/",
     "transcription_variants": {
       "us": "/prɪˈven.t̬ɪv/"
     },
     "emoji": "🛡️",
-    "synonyms": [
-      "prophylactic",
-      "precautionary",
-      "preventative"
-    ],
-    "antonyms": [
-      "curative",
-      "reactive"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -392,6 +405,19 @@
         "form": "noun",
         "entry": "en:prevention:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:preventive:adjective",
+    "unresolved_synonyms": [
+      "precautionary",
+      "preventative"
+    ],
+    "unresolved_antonyms": [
+      "curative",
+      "reactive"
+    ],
+    "synonym_ids": [
+      "en:prophylactic:adjective"
     ]
   },
   {
@@ -412,7 +438,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -421,15 +447,6 @@
       "us": "/hoʊˈlɪs.tɪk/"
     },
     "emoji": "🧘",
-    "synonyms": [
-      "comprehensive",
-      "integrative",
-      "all-inclusive"
-    ],
-    "antonyms": [
-      "segmented",
-      "fragmented"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -443,6 +460,19 @@
     ],
     "collocations": [
       "holistic approach"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:holistic:adjective",
+    "unresolved_synonyms": [
+      "integrative"
+    ],
+    "unresolved_antonyms": [
+      "segmented",
+      "fragmented"
+    ],
+    "synonym_ids": [
+      "en:comprehensive:adjective",
+      "en:all-inclusive:adjective"
     ]
   },
   {
@@ -463,21 +493,23 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌəʊ.və.prɪˈskraɪb/",
     "transcription_variants": {
       "us": "/ˌoʊ.vɚ.prɪˈskraɪb/"
     },
     "emoji": "💊",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:overprescribe:noun",
+    "unresolved_synonyms": [
       "excessive medication",
       "over-medication"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "underprescribe"
-    ],
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:malpractice:noun",
@@ -497,19 +529,21 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌmælˈpræk.tɪs/",
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:malpractice:noun",
+    "unresolved_synonyms": [
       "medical negligence",
       "misconduct"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "duty of care",
       "proper practice"
-    ],
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:healthcare:noun",
@@ -529,19 +563,21 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈhelθ.keər/",
     "transcription_variants": {
       "us": "/ˈhelθ.ker/"
     },
     "emoji": "🏥",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:healthcare:noun",
+    "unresolved_synonyms": [
       "medical care",
       "health system"
-    ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:expectancy:noun",
@@ -561,14 +597,10 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈspek.tən.si/",
     "emoji": "⏳",
     "countability": "uncountable",
-    "synonyms": [
-      "anticipated lifespan",
-      "projected age"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -581,6 +613,12 @@
         "term": "expectant",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:expectancy:noun",
+    "unresolved_synonyms": [
+      "anticipated lifespan",
+      "projected age"
     ]
   },
   {
@@ -602,27 +640,28 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈpæl.i.ə.tɪv keər/",
     "transcription_variants": {
       "us": "/ˈpæl.i.ə.t̬ɪv ker/"
     },
     "emoji": "🕊️",
     "countability": "uncountable",
-    "synonyms": [
-      "hospice care",
-      "end-of-life care",
-      "comfort care"
-    ],
-    "antonyms": [
-      "curative care"
-    ],
     "sub_theme": "general",
     "unit_type": "compound",
     "pos": "noun",
     "tags": [
       "spoken",
       "upper-intermediate"
+    ],
+    "sense_group": "en:palliative-care:noun",
+    "unresolved_synonyms": [
+      "hospice care",
+      "end-of-life care",
+      "comfort care"
+    ],
+    "unresolved_antonyms": [
+      "curative care"
     ]
   },
   {
@@ -647,21 +686,22 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/həʊˈlɪs.tɪk helθ/",
     "transcription_variants": {
       "us": "/hoʊˈlɪs.tɪk helθ/"
     },
     "emoji": "🧘",
     "countability": "uncountable",
-    "synonyms": [
-      "integrative wellness",
-      "whole-person care"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:holistic-health:noun",
+    "unresolved_synonyms": [
+      "integrative wellness",
+      "whole-person care"
+    ]
   },
   {
     "id": "en:preventive-care:noun",
@@ -685,23 +725,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prɪˈven.tɪv keər/",
     "transcription_variants": {
       "us": "/prɪˈven.t̬ɪv ker/"
     },
     "emoji": "🛡️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:preventive-care:noun",
+    "unresolved_synonyms": [
       "prophylactic care",
       "preventative medicine"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "reactive treatment"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:chronic-condition:noun",
@@ -725,23 +766,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkrɒn.ɪk kənˈdɪʃ.ən/",
     "transcription_variants": {
       "us": "/ˈkrɑː.nɪk kənˈdɪʃ.ən/"
     },
     "emoji": "⏳",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:chronic-condition:noun",
+    "unresolved_synonyms": [
       "persistent illness",
       "long-term ailment"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "acute condition"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:underlying-condition:noun",
@@ -765,21 +807,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌʌn.dəˈlaɪ.ɪŋ kənˈdɪʃ.ən/",
     "transcription_variants": {
       "us": "/ˌʌn.dɚˈlaɪ.ɪŋ kənˈdɪʃ.ən/"
     },
     "emoji": "🔍",
     "countability": "countable",
-    "synonyms": [
-      "pre-existing condition",
-      "latent illness"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:underlying-condition:noun",
+    "unresolved_synonyms": [
+      "latent illness"
+    ],
+    "synonym_ids": [
+      "en:pre-existing-condition:noun"
+    ]
   },
   {
     "id": "en:mental-health-awareness:noun",
@@ -803,21 +848,22 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˈmen.təl helθ əˈweə.nəs/",
     "transcription_variants": {
       "us": "/ˈmen.t̬əl helθ əˈwer.nəs/"
     },
     "emoji": "🧠",
-    "synonyms": [
-      "psychological literacy",
-      "mental wellness education"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:mental-health-awareness:noun",
+    "unresolved_synonyms": [
+      "psychological literacy",
+      "mental wellness education"
+    ]
   },
   {
     "id": "en:coping-strategy:noun",
@@ -841,21 +887,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkəʊ.pɪŋ stræt.ə.dʒi/",
     "transcription_variants": {
       "us": "/ˈkoʊ.pɪŋ stræt̬.ə.dʒi/"
     },
     "emoji": "🧘",
     "countability": "countable",
-    "synonyms": [
-      "coping mechanism",
-      "stress management tool"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:coping-strategy:noun",
+    "unresolved_synonyms": [
+      "stress management tool"
+    ],
+    "synonym_ids": [
+      "en:coping-mechanism:noun"
+    ]
   },
   {
     "id": "en:therapy-session:noun",
@@ -879,18 +928,19 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈθer.ə.pi ˌseʃ.ən/",
     "emoji": "🛋️",
     "countability": "countable",
-    "synonyms": [
-      "counseling session",
-      "psychotherapy appointment"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:therapy-session:noun",
+    "unresolved_synonyms": [
+      "counseling session",
+      "psychotherapy appointment"
+    ]
   },
   {
     "id": "en:cognitive-behavioral-therapy:noun",
@@ -914,21 +964,22 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒɡ.nə.tɪv bɪˈheɪ.vjər.əl ˈθer.ə.pi/",
     "transcription_variants": {
       "us": "/ˈkɑːɡ.nə.t̬ɪv bɪˈheɪ.vjɚ.əl ˈθer.ə.pi/"
     },
     "emoji": "🧠",
     "countability": "uncountable",
-    "synonyms": [
-      "CBT",
-      "talk therapy"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cognitive-behavioral-therapy:noun",
+    "unresolved_synonyms": [
+      "CBT",
+      "talk therapy"
+    ]
   },
   {
     "id": "en:medication:noun",
@@ -952,18 +1003,13 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌmed.ɪˈkeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌmed.əˈkeɪ.ʃən/"
     },
     "emoji": "💊",
     "countability": "uncountable",
-    "synonyms": [
-      "pharmaceuticals",
-      "prescription drugs",
-      "medicine"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -975,6 +1021,15 @@
         "term": "medicinal",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:medication:noun",
+    "unresolved_synonyms": [
+      "pharmaceuticals",
+      "prescription drugs"
+    ],
+    "synonym_ids": [
+      "en:medicine:noun"
     ]
   },
   {
@@ -999,17 +1054,13 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈdəʊ.sɪdʒ/",
     "transcription_variants": {
       "us": "/ˈdoʊ.sɪdʒ/"
     },
     "emoji": "💊",
     "countability": "countable",
-    "synonyms": [
-      "posology",
-      "prescribed amount"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1017,6 +1068,12 @@
         "term": "dose",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:dosage:noun",
+    "unresolved_synonyms": [
+      "posology",
+      "prescribed amount"
     ]
   },
   {
@@ -1041,20 +1098,21 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/saɪd ɪˈfekts/",
     "emoji": "⚠️",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:side-effects:noun",
+    "unresolved_synonyms": [
       "adverse reactions",
       "secondary effects"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "intended effect"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:alternative-treatment:noun",
@@ -1078,23 +1136,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɔːlˈtɜː.nə.tɪv ˈtriːt.mənt/",
     "transcription_variants": {
       "us": "/ɑːlˈtɝː.nə.t̬ɪv ˈtriːt.mənt/"
     },
     "emoji": "🌿",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:alternative-treatment:noun",
+    "unresolved_synonyms": [
       "complementary therapy",
       "holistic remedy"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "conventional treatment"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:clinical-trial:noun",
@@ -1118,18 +1177,19 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈklɪn.ɪ.kəl traɪ.əl/",
     "emoji": "🧪",
     "countability": "countable",
-    "synonyms": [
-      "medical study",
-      "drug trial"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:clinical-trial:noun",
+    "unresolved_synonyms": [
+      "medical study",
+      "drug trial"
+    ]
   },
   {
     "id": "en:life-expectancy:noun",
@@ -1155,18 +1215,19 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/laɪf ɪkˈspek.tən.si/",
     "emoji": "⏳",
     "countability": "uncountable",
-    "synonyms": [
-      "average lifespan",
-      "longevity projection"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:life-expectancy:noun",
+    "unresolved_synonyms": [
+      "average lifespan",
+      "longevity projection"
+    ]
   },
   {
     "id": "en:quality-of-life:noun",
@@ -1190,21 +1251,22 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwɒl.ə.ti əv laɪf/",
     "transcription_variants": {
       "us": "/ˈkwɑː.lə.t̬i əv laɪf/"
     },
     "emoji": "✨",
     "countability": "uncountable",
-    "synonyms": [
-      "well-being",
-      "standard of living"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:quality-of-life:noun",
+    "synonym_ids": [
+      "en:well-being:noun",
+      "en:standard-of-living:noun"
+    ]
   },
   {
     "id": "en:terminal-illness:noun",
@@ -1228,23 +1290,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˈtɜː.mɪ.nəl ˈɪl.nəs/",
     "transcription_variants": {
       "us": "/ˈtɝː.mə.nəl ˈɪl.nəs/"
     },
     "emoji": "🏥",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:terminal-illness:noun",
+    "unresolved_synonyms": [
       "incurable disease",
       "fatal illness"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "curable condition"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:public-health-crisis:noun",
@@ -1268,21 +1331,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "public health crises",
     "countability": "countable",
     "transcription": "/ˈpʌb.lɪk helθ ˈkraɪ.sɪs/",
     "emoji": "🚨",
-    "synonyms": [
-      "epidemic",
-      "health emergency"
-    ],
-    "antonyms": [
-      "health stability"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:public-health-crisis:noun",
+    "unresolved_synonyms": [
+      "health emergency"
+    ],
+    "unresolved_antonyms": [
+      "health stability"
+    ],
+    "synonym_ids": [
+      "en:epidemic:noun"
+    ]
   },
   {
     "id": "en:healthcare-disparity:noun",
@@ -1306,23 +1372,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhelθ.keər dɪˈspær.ə.ti/",
     "transcription_variants": {
       "us": "/ˈhelθ.ker dɪˈspær.ə.t̬i/"
     },
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:healthcare-disparity:noun",
+    "unresolved_synonyms": [
       "health inequality",
       "medical gap"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "healthcare equity"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:access-to-healthcare:noun",
@@ -1346,23 +1413,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈæk.ses tuː ˈhelθ.keər/",
     "transcription_variants": {
       "us": "/ˈæk.ses tuː ˈhelθ.ker/"
     },
     "emoji": "🔓",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:access-to-healthcare:noun",
+    "unresolved_synonyms": [
       "medical accessibility",
       "healthcare availability"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "healthcare exclusion"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:health-insurance:noun",
@@ -1386,21 +1454,22 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/helθ ɪnˈʃɔː.rəns/",
     "transcription_variants": {
       "us": "/helθ ɪnˈʃʊr.əns/"
     },
     "emoji": "💳",
     "countability": "uncountable",
-    "synonyms": [
-      "medical coverage",
-      "health plan"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:health-insurance:noun",
+    "unresolved_synonyms": [
+      "medical coverage",
+      "health plan"
+    ]
   },
   {
     "id": "en:preventable-disease:noun",
@@ -1424,23 +1493,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prɪˈven.tə.bəl dɪˈziːz/",
     "transcription_variants": {
       "us": "/prɪˈven.t̬ə.bəl dɪˈziːz/"
     },
     "emoji": "🛡️",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:preventable-disease:noun",
+    "unresolved_synonyms": [
       "avoidable illness",
       "prophylactically avoidable disease"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "unpreventable disease"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:lifestyle-related-illness:noun",
@@ -1464,21 +1534,22 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˈlaɪf.staɪl rɪˌleɪ.tɪd ˈɪl.nəs/",
     "transcription_variants": {
       "us": "/ˈlaɪf.staɪl rɪˌleɪ.t̬ɪd ˈɪl.nəs/"
     },
     "emoji": "🏥",
-    "synonyms": [
-      "non-communicable disease",
-      "lifestyle disease"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:lifestyle-related-illness:noun",
+    "unresolved_synonyms": [
+      "non-communicable disease",
+      "lifestyle disease"
+    ]
   },
   {
     "id": "en:contagious:adjective",
@@ -1501,16 +1572,9 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/kənˈteɪ.dʒəs/",
     "emoji": "😷",
-    "synonyms": [
-      "infectious",
-      "transmissible"
-    ],
-    "antonyms": [
-      "non-contagious"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1521,6 +1585,17 @@
         "term": "contagiously",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:contagious:adjective",
+    "unresolved_synonyms": [
+      "transmissible"
+    ],
+    "unresolved_antonyms": [
+      "non-contagious"
+    ],
+    "synonym_ids": [
+      "en:infectious:adjective"
     ]
   },
   {
@@ -1544,16 +1619,9 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈtɪə.ri.ə.reɪt/",
     "emoji": "📉",
-    "synonyms": [
-      "worsen",
-      "decline"
-    ],
-    "antonyms": [
-      "improve"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1562,7 +1630,16 @@
         "entry": "en:deterioration:noun"
       }
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:deteriorate:verb",
+    "synonym_ids": [
+      "en:worsen:verb",
+      "en:decline:verb"
+    ],
+    "antonym_ids": [
+      "en:improve:verb"
+    ]
   },
   {
     "id": "en:mortality-rate:noun",
@@ -1585,18 +1662,19 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/mɔːˈtæl.ə.ti reɪt/",
     "emoji": "📊",
-    "synonyms": [
-      "death rate",
-      "fatality rate"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:mortality-rate:noun",
+    "unresolved_synonyms": [
+      "death rate",
+      "fatality rate"
+    ]
   },
   {
     "id": "en:chronic-condition-management:noun",
@@ -1616,21 +1694,22 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkrɒn.ɪk kənˈdɪʃ.ən ˈmæn.ɪdʒ.mənt/",
     "transcription_variants": {
       "us": "/ˈkrɑː.nɪk kənˈdɪʃ.ən ˈmæn.ədʒ.mənt/"
     },
     "emoji": "🩺",
     "countability": "uncountable",
-    "synonyms": [
-      "disease management",
-      "long-term health care"
-    ],
     "no_antonym": true,
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:chronic-condition-management:noun",
+    "unresolved_synonyms": [
+      "disease management",
+      "long-term health care"
+    ]
   },
   {
     "id": "en:copay:noun",
@@ -1650,19 +1729,21 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈkəʊ.peɪ/",
     "transcription_variants": {
       "us": "/ˈkoʊ.peɪ/"
     },
     "emoji": "💳",
     "countability": "countable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "medical_care",
+    "pos": "noun",
+    "sense_group": "en:copay:noun",
+    "unresolved_synonyms": [
       "copayment",
       "out-of-pocket fee"
-    ],
-    "no_antonym": true,
-    "sub_theme": "medical_care"
+    ]
   },
   {
     "id": "en:deductible:noun",
@@ -1682,16 +1763,18 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈdʌk.tə.bəl/",
     "emoji": "💵",
     "countability": "countable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "medical_care",
+    "pos": "noun",
+    "sense_group": "en:deductible:noun",
+    "unresolved_synonyms": [
       "excess fee",
       "out-of-pocket threshold"
-    ],
-    "no_antonym": true,
-    "sub_theme": "medical_care"
+    ]
   },
   {
     "id": "en:long-term-care-insurance:noun",
@@ -1711,21 +1794,22 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌlɒŋ.tɜːm ˈkeər ɪnˌʃʊə.rəns/",
     "transcription_variants": {
       "us": "/ˌlɑːŋ.tɝːm ˈker ɪnˌʃʊr.əns/"
     },
     "emoji": "🏥",
     "countability": "uncountable",
-    "synonyms": [
-      "eldercare coverage",
-      "nursing coverage"
-    ],
     "no_antonym": true,
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:long-term-care-insurance:noun",
+    "unresolved_synonyms": [
+      "eldercare coverage",
+      "nursing coverage"
+    ]
   },
   {
     "id": "en:mobility-aid:noun",
@@ -1745,21 +1829,22 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/məʊˈbɪl.ə.ti eɪd/",
     "transcription_variants": {
       "us": "/moʊˈbɪl.ə.t̬i eɪd/"
     },
     "emoji": "👩‍🦽",
     "countability": "countable",
-    "synonyms": [
-      "walking aid",
-      "mobility device"
-    ],
     "no_antonym": true,
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:mobility-aid:noun",
+    "unresolved_synonyms": [
+      "walking aid",
+      "mobility device"
+    ]
   },
   {
     "id": "en:pre-existing-condition:noun",
@@ -1779,17 +1864,18 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌpriː.ɪɡˌzɪs.tɪŋ kənˈdɪʃ.ən/",
     "emoji": "🩺",
     "countability": "countable",
-    "synonyms": [
-      "prior medical condition"
-    ],
     "no_antonym": true,
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:pre-existing-condition:noun",
+    "unresolved_synonyms": [
+      "prior medical condition"
+    ]
   },
   {
     "id": "en:prescription-management:noun",
@@ -1809,21 +1895,22 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prɪˈskrɪp.ʃən ˈmæn.ɪdʒ.mənt/",
     "transcription_variants": {
       "us": "/prɪˈskrɪp.ʃən ˈmæn.ədʒ.mənt/"
     },
     "emoji": "💊",
     "countability": "uncountable",
-    "synonyms": [
-      "medication management",
-      "pharmacy tracking"
-    ],
     "no_antonym": true,
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:prescription-management:noun",
+    "unresolved_synonyms": [
+      "medication management",
+      "pharmacy tracking"
+    ]
   },
   {
     "id": "en:screening:noun",
@@ -1843,14 +1930,10 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈskriː.nɪŋ/",
     "emoji": "🩺",
     "countability": "countable",
-    "synonyms": [
-      "health test",
-      "checkup examination"
-    ],
     "no_antonym": true,
     "sub_theme": "medical_care",
     "derivatives": [
@@ -1858,6 +1941,12 @@
         "term": "screen",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:screening:noun",
+    "unresolved_synonyms": [
+      "health test",
+      "checkup examination"
     ]
   },
   {
@@ -1869,15 +1958,8 @@
     "theme": "health",
     "emoji": "🏥",
     "countability": "uncountable",
-    "synonyms": [
-      "healthcare availability",
-      "medical service access"
-    ],
-    "antonyms": [
-      "care barrier"
-    ],
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈæk.ses tuː keər/",
     "transcription_variants": {
       "us": "/ˈæk.ses tuː ker/"
@@ -1894,7 +1976,15 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:access-to-care:noun",
+    "unresolved_synonyms": [
+      "healthcare availability",
+      "medical service access"
+    ],
+    "unresolved_antonyms": [
+      "care barrier"
+    ]
   },
   {
     "id": "en:health-literacy:noun",
@@ -1905,15 +1995,8 @@
     "theme": "health",
     "emoji": "🩺",
     "countability": "uncountable",
-    "synonyms": [
-      "medical understanding",
-      "health knowledge"
-    ],
-    "antonyms": [
-      "health illiteracy"
-    ],
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhelθ ˈlɪt.ər.ə.si/",
     "transcription_variants": {
       "us": "/ˈhelθ ˈlɪt̬.ɚ.ə.si/"
@@ -1930,7 +2013,15 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:health-literacy:noun",
+    "unresolved_synonyms": [
+      "medical understanding",
+      "health knowledge"
+    ],
+    "unresolved_antonyms": [
+      "health illiteracy"
+    ]
   },
   {
     "id": "en:isolation-period:noun",
@@ -1941,13 +2032,9 @@
     "theme": "health",
     "emoji": "😷",
     "countability": "countable",
-    "synonyms": [
-      "quarantine period",
-      "confinement timeframe"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌaɪ.səˈleɪ.ʃən ˌpɪə.ri.əd/",
     "transcription_variants": {
       "us": "/ˌaɪ.səˈleɪ.ʃən ˌpɪr.i.əd/"
@@ -1964,7 +2051,14 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:isolation-period:noun",
+    "unresolved_synonyms": [
+      "confinement timeframe"
+    ],
+    "synonym_ids": [
+      "en:quarantine-period:noun"
+    ]
   },
   {
     "id": "en:mental-health-stigma:noun",
@@ -1975,15 +2069,8 @@
     "theme": "health",
     "emoji": "🧠",
     "countability": "uncountable",
-    "synonyms": [
-      "psychological bias",
-      "mental illness prejudice"
-    ],
-    "antonyms": [
-      "mental health acceptance"
-    ],
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmen.təl helθ ˈstɪɡ.mə/",
     "transcription_variants": {
       "us": "/ˈmen.t̬əl helθ ˈstɪɡ.mə/"
@@ -2000,7 +2087,15 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:mental-health-stigma:noun",
+    "unresolved_synonyms": [
+      "psychological bias",
+      "mental illness prejudice"
+    ],
+    "unresolved_antonyms": [
+      "mental health acceptance"
+    ]
   },
   {
     "id": "en:ptsd:noun",
@@ -2011,13 +2106,9 @@
     "theme": "health",
     "emoji": "🧠",
     "countability": "uncountable",
-    "synonyms": [
-      "post-traumatic stress disorder",
-      "trauma syndrome"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌpiː.tiː.esˈdiː/",
     "cefr_views": {
       "B2": {
@@ -2029,7 +2120,13 @@
         ]
       }
     },
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:ptsd:noun",
+    "unresolved_synonyms": [
+      "post-traumatic stress disorder",
+      "trauma syndrome"
+    ]
   },
   {
     "id": "en:telehealth:noun",
@@ -2040,15 +2137,8 @@
     "theme": "health",
     "emoji": "📱",
     "countability": "uncountable",
-    "synonyms": [
-      "telemedicine",
-      "digital healthcare"
-    ],
-    "antonyms": [
-      "in-person medical care"
-    ],
     "language": "en",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈtel.i.helθ/",
     "cefr_views": {
       "B2": {
@@ -2060,7 +2150,18 @@
         ]
       }
     },
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:telehealth:noun",
+    "unresolved_synonyms": [
+      "digital healthcare"
+    ],
+    "unresolved_antonyms": [
+      "in-person medical care"
+    ],
+    "synonym_ids": [
+      "en:telemedicine:noun"
+    ]
   },
   {
     "id": "en:holistic-wellness:noun",
@@ -2074,7 +2175,7 @@
     "transcription_variants": {
       "us": "/hoʊˈlɪs.tɪk ˈwel.nəs/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2087,14 +2188,15 @@
     },
     "emoji": "🧘",
     "countability": "uncountable",
-    "synonyms": [
-      "overall well-being",
-      "integrative health"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:holistic-wellness:noun",
+    "unresolved_synonyms": [
+      "overall well-being",
+      "integrative health"
+    ]
   },
   {
     "id": "en:preventative-screening:noun",
@@ -2108,7 +2210,7 @@
     "transcription_variants": {
       "us": "/prɪˈven.t̬ə.t̬ɪv ˈskriː.nɪŋ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2121,14 +2223,15 @@
     },
     "emoji": "🔍",
     "countability": "countable",
-    "synonyms": [
-      "preventive checkup",
-      "health screening"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:preventative-screening:noun",
+    "unresolved_synonyms": [
+      "preventive checkup",
+      "health screening"
+    ]
   },
   {
     "id": "en:relapse:noun",
@@ -2139,7 +2242,7 @@
     "introduced_at": "B2",
     "theme": "health",
     "transcription": "/ˈriː.læps/",
-    "updated": "2025-10-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2152,16 +2255,20 @@
     },
     "emoji": "📉",
     "countability": "countable",
-    "synonyms": [
-      "recurrence",
-      "setback",
-      "deterioration"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:relapse:noun",
+    "unresolved_synonyms": [
+      "recurrence"
     ],
-    "antonyms": [
-      "remission",
-      "recovery"
+    "synonym_ids": [
+      "en:setback:noun",
+      "en:deterioration:noun"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:remission:noun",
+      "en:recovery:noun"
+    ]
   },
   {
     "id": "en:telemedicine:noun",
@@ -2175,7 +2282,7 @@
     "transcription_variants": {
       "us": "/ˌtel.əˈmed.ə.sən/"
     },
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2188,13 +2295,17 @@
     },
     "emoji": "💻",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:telemedicine:noun",
+    "unresolved_synonyms": [
       "remote care",
-      "telehealth",
       "e-health"
     ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:telehealth:noun"
+    ]
   },
   {
     "id": "en:acclimatization-schedule:noun",
@@ -2204,7 +2315,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2218,10 +2329,6 @@
     "transcription": "/əˌklaɪ.mə.taɪˈzeɪ.ʃən ˈʃed.juːl/",
     "emoji": "🗓️",
     "countability": "countable",
-    "synonyms": [
-      "adaptation timetable",
-      "altitude schedule"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2229,7 +2336,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:acclimatization-schedule:noun",
+    "unresolved_synonyms": [
+      "adaptation timetable",
+      "altitude schedule"
+    ]
   },
   {
     "id": "en:altitude-acclimatization:noun",
@@ -2239,7 +2351,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2253,10 +2365,6 @@
     "transcription": "/ˈæl.tɪ.tʃuːd əˌklaɪ.mə.taɪˈzeɪ.ʃən/",
     "emoji": "🏔️",
     "countability": "uncountable",
-    "synonyms": [
-      "elevation adaptation",
-      "mountain acclimatization"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2264,7 +2372,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:altitude-acclimatization:noun",
+    "unresolved_synonyms": [
+      "elevation adaptation",
+      "mountain acclimatization"
+    ]
   },
   {
     "id": "en:altitude-sickness-prevention:noun",
@@ -2274,7 +2387,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2288,10 +2401,6 @@
     "transcription": "/ˈæl.tɪ.tʃuːd ˈsɪk.nəs prɪˈven.ʃən/",
     "emoji": "💊",
     "countability": "uncountable",
-    "synonyms": [
-      "mountain sickness precaution",
-      "elevation illness prevention"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2299,7 +2408,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:altitude-sickness-prevention:noun",
+    "unresolved_synonyms": [
+      "mountain sickness precaution",
+      "elevation illness prevention"
+    ]
   },
   {
     "id": "en:brace-position:noun",
@@ -2309,7 +2423,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2323,10 +2437,6 @@
     "transcription": "/breɪs pəˈzɪʃ.ən/",
     "emoji": "🧘",
     "countability": "countable",
-    "synonyms": [
-      "impact posture",
-      "emergency posture"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2334,7 +2444,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:brace-position:noun",
+    "unresolved_synonyms": [
+      "impact posture",
+      "emergency posture"
+    ]
   },
   {
     "id": "en:emergency-evacuation:noun",
@@ -2344,7 +2459,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2358,10 +2473,6 @@
     "transcription": "/ɪˈmɜː.dʒən.si ɪˌvæk.juˈeɪ.ʃən/",
     "emoji": "🚨",
     "countability": "countable",
-    "synonyms": [
-      "urgent clearance",
-      "disaster evacuation"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2369,7 +2480,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:emergency-evacuation:noun",
+    "unresolved_synonyms": [
+      "urgent clearance",
+      "disaster evacuation"
+    ]
   },
   {
     "id": "en:emergency-medical-evacuation:noun",
@@ -2379,7 +2495,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2393,10 +2509,6 @@
     "transcription": "/ɪˈmɜː.dʒən.si ˈmed.ɪ.kəl ɪˌvæk.juˈeɪ.ʃən/",
     "emoji": "🚁",
     "countability": "countable",
-    "synonyms": [
-      "medevac",
-      "medical air transport"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2404,7 +2516,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:emergency-medical-evacuation:noun",
+    "unresolved_synonyms": [
+      "medevac",
+      "medical air transport"
+    ]
   },
   {
     "id": "en:frostbite:noun",
@@ -2414,7 +2531,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2428,16 +2545,18 @@
     "transcription": "/ˈfrɒst.baɪt/",
     "emoji": "❄️",
     "countability": "uncountable",
-    "synonyms": [
-      "cold injury",
-      "tissue freezing"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
       "travel"
     ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:frostbite:noun",
+    "unresolved_synonyms": [
+      "cold injury",
+      "tissue freezing"
+    ]
   },
   {
     "id": "en:heat-exhaustion:noun",
@@ -2447,7 +2566,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2461,10 +2580,6 @@
     "transcription": "/hiːt ɪɡˈzɔːs.tʃən/",
     "emoji": "☀️",
     "countability": "uncountable",
-    "synonyms": [
-      "heat prostration",
-      "overheating"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2472,7 +2587,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:heat-exhaustion:noun",
+    "unresolved_synonyms": [
+      "heat prostration",
+      "overheating"
+    ]
   },
   {
     "id": "en:hypothermia:noun",
@@ -2482,7 +2602,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2496,10 +2616,6 @@
     "transcription": "/ˌhaɪ.pəʊˈθɜː.mi.ə/",
     "emoji": "🥶",
     "countability": "uncountable",
-    "synonyms": [
-      "severe chill",
-      "body temperature drop"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2511,6 +2627,12 @@
         "term": "hypothermic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:hypothermia:noun",
+    "unresolved_synonyms": [
+      "severe chill",
+      "body temperature drop"
     ]
   },
   {
@@ -2521,7 +2643,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2535,10 +2657,6 @@
     "transcription": "/ˌaɪ.səlˈeɪ.ʃən rɪˈkwaɪə.mənt/",
     "emoji": "🏠",
     "countability": "countable",
-    "synonyms": [
-      "quarantine mandate",
-      "confinement rule"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2546,7 +2664,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:isolation-requirement:noun",
+    "unresolved_synonyms": [
+      "quarantine mandate",
+      "confinement rule"
+    ]
   },
   {
     "id": "en:jet-lag-recovery:noun",
@@ -2556,7 +2679,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2570,10 +2693,6 @@
     "transcription": "/ˈdʒet læɡ rɪˈkʌv.ər.i/",
     "emoji": "☀️",
     "countability": "uncountable",
-    "synonyms": [
-      "circadian adjustment",
-      "travel recovery"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2581,7 +2700,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:jet-lag-recovery:noun",
+    "unresolved_synonyms": [
+      "circadian adjustment",
+      "travel recovery"
+    ]
   },
   {
     "id": "en:pharmacy-prescription-transfer:noun",
@@ -2591,7 +2715,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2605,10 +2729,6 @@
     "transcription": "/ˈfɑː.mə.si prɪˈskrɪp.ʃən ˈtræns.fɜːr/",
     "emoji": "💊",
     "countability": "countable",
-    "synonyms": [
-      "prescription transfer",
-      "drug record transfer"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2616,7 +2736,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:pharmacy-prescription-transfer:noun",
+    "unresolved_synonyms": [
+      "prescription transfer",
+      "drug record transfer"
+    ]
   },
   {
     "id": "en:public-health-advisory:noun",
@@ -2626,7 +2751,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2640,10 +2765,6 @@
     "transcription": "/ˈpʌb.lɪk helθ ədˈvaɪ.zər.i/",
     "emoji": "📢",
     "countability": "countable",
-    "synonyms": [
-      "health alert",
-      "medical notice"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2651,7 +2772,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:public-health-advisory:noun",
+    "unresolved_synonyms": [
+      "health alert",
+      "medical notice"
+    ]
   },
   {
     "id": "en:quarantine-period:noun",
@@ -2661,7 +2787,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2675,10 +2801,6 @@
     "transcription": "/ˈkwɒr.ən.tiːn ˈpɪə.ri.əd/",
     "emoji": "🏠",
     "countability": "countable",
-    "synonyms": [
-      "isolation duration",
-      "quarantine term"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2686,7 +2808,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:quarantine-period:noun",
+    "unresolved_synonyms": [
+      "isolation duration",
+      "quarantine term"
+    ]
   },
   {
     "id": "en:hearing-impaired:adjective",
@@ -2706,19 +2833,22 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɪə.rɪŋ ɪmˈpeəd/",
     "emoji": "👂",
-    "antonyms": [
-      "hearing"
-    ],
-    "synonyms": [
-      "hard of hearing",
-      "deaf"
-    ],
     "sub_theme": "general",
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:hearing-impaired:adjective",
+    "unresolved_synonyms": [
+      "hard of hearing"
+    ],
+    "synonym_ids": [
+      "en:deaf:adjective"
+    ],
+    "antonym_ids": [
+      "en:hearing:noun"
+    ]
   },
   {
     "id": "en:visually-impaired:adjective",
@@ -2738,19 +2868,20 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈvɪʒ.u.ə.li ɪmˈpeəd/",
     "emoji": "🦯",
-    "antonyms": [
-      "sighted"
-    ],
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adjective",
+    "unit_type": "compound",
+    "sense_group": "en:visually-impaired:adjective",
+    "unresolved_synonyms": [
       "sight impaired",
       "partially sighted"
     ],
-    "sub_theme": "general",
-    "pos": "adjective",
-    "unit_type": "compound"
+    "unresolved_antonyms": [
+      "sighted"
+    ]
   },
   {
     "id": "en:hallucination:noun",
@@ -2771,7 +2902,7 @@
     },
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/həˌluːsɪˈneɪʃən/",
     "emoji": "🌀",
     "no_antonym": true,
@@ -2782,7 +2913,9 @@
         "term": "hallucinate",
         "form": "verb"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:hallucination:noun"
   },
   {
     "id": "en:healing:noun",
@@ -2803,12 +2936,9 @@
     },
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈhiːlɪŋ/",
     "no_emoji": true,
-    "synonyms": [
-      "heal"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "healings",
@@ -2818,6 +2948,11 @@
         "form": "verb",
         "entry": "en:heal:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:healing:noun",
+    "synonym_ids": [
+      "en:heal:verb"
     ]
   },
   {
@@ -2839,20 +2974,24 @@
     },
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈflæmətəri/",
     "emoji": "🔥",
-    "synonyms": [
-      "incendiary",
-      "incitive",
-      "instigative"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
         "term": "inflame",
         "form": "verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:inflammatory:adjective",
+    "unresolved_synonyms": [
+      "incitive",
+      "instigative"
+    ],
+    "synonym_ids": [
+      "en:incendiary:adjective"
     ]
   },
   {
@@ -2874,10 +3013,12 @@
     },
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌɒŋkoʊˈdʒɛnɪk/",
     "emoji": "🧬",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:oncogenic:adjective"
   },
   {
     "id": "en:pathological:adjective",
@@ -2898,7 +3039,7 @@
     },
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌpæθ.əˈlɑdʒ.ɪ.kəl/",
     "transcription_variants": {
       "uk": "/ˌpæθ.əˈlɒdʒ.ɪ.kəl/"
@@ -2911,7 +3052,9 @@
         "form": "noun",
         "entry": "en:pathology:noun"
       }
-    ]
+    ],
+    "pos": "adjective",
+    "sense_group": "en:pathological:adjective"
   },
   {
     "id": "en:preventive-medicine:noun",
@@ -2935,14 +3078,15 @@
     "emoji": "🛡️💊",
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-07",
-    "synonyms": [
-      "prophylactic healthcare",
-      "preventative care"
-    ],
+    "updated": "2026-12-11",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:preventive-medicine:noun",
+    "unresolved_synonyms": [
+      "prophylactic healthcare",
+      "preventative care"
+    ]
   },
   {
     "id": "en:universal-healthcare:noun",
@@ -2966,10 +3110,11 @@
     "emoji": "🏥",
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:universal-healthcare:noun"
   },
   {
     "id": "en:anxiety-disorder:noun",
@@ -2989,21 +3134,22 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/æŋˈzaɪ.ə.ti dɪsˌɔː.də/",
     "transcription_variants": {
       "us": "/æŋˈzaɪ.ə.t̬i dɪsˌɔːr.dɚ/"
     },
     "emoji": "😟",
     "countability": "countable",
-    "synonyms": [
-      "panic condition",
-      "generalized anxiety"
-    ],
     "no_antonym": true,
     "sub_theme": "illness_symptoms",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:anxiety-disorder:noun",
+    "unresolved_synonyms": [
+      "panic condition",
+      "generalized anxiety"
+    ]
   },
   {
     "id": "en:holistic-medicine:noun",
@@ -3014,15 +3160,8 @@
     "theme": "health",
     "emoji": "🌿",
     "countability": "uncountable",
-    "synonyms": [
-      "integrative medicine",
-      "alternative therapy"
-    ],
-    "antonyms": [
-      "conventional medicine"
-    ],
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/həʊˈlɪs.tɪk ˈmed.ɪ.sən/",
     "transcription_variants": {
       "us": "/hoʊˈlɪs.tɪk ˈmed.ə.sən/"
@@ -3039,7 +3178,17 @@
     },
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:holistic-medicine:noun",
+    "unresolved_synonyms": [
+      "alternative therapy"
+    ],
+    "unresolved_antonyms": [
+      "conventional medicine"
+    ],
+    "synonym_ids": [
+      "en:integrative-medicine:noun"
+    ]
   },
   {
     "id": "en:navigating-an-unfamiliar-healthcare-bureaucracy:phrase",
@@ -3049,13 +3198,9 @@
     "introduced_at": "B2",
     "theme": "health",
     "emoji": "🏥",
-    "synonyms": [
-      "managing foreign medical systems",
-      "foreign healthcare administration"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈnæv.ɪ.ɡeɪ.tɪŋ æn ˌʌn.fəˈmɪl.i.ər ˈhelθ.keər bjʊəˈrɒk.rə.si/",
     "cefr_views": {
       "B2": {
@@ -3069,7 +3214,12 @@
     },
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:navigating-an-unfamiliar-healthcare-bureaucracy:noun",
+    "unresolved_synonyms": [
+      "managing foreign medical systems",
+      "foreign healthcare administration"
+    ]
   },
   {
     "id": "en:adverse-reaction:noun",
@@ -3083,7 +3233,7 @@
     "transcription_variants": {
       "us": "/ædˈvɝːs riˈæk.ʃən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -3096,15 +3246,18 @@
     },
     "emoji": "⚠️",
     "countability": "countable",
-    "synonyms": [
-      "side effect",
-      "negative response",
-      "untoward effect"
-    ],
     "no_antonym": true,
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:adverse-reaction:noun",
+    "unresolved_synonyms": [
+      "negative response",
+      "untoward effect"
+    ],
+    "synonym_ids": [
+      "en:side-effect:noun"
+    ]
   },
   {
     "id": "en:geriatric-care:noun",
@@ -3118,7 +3271,7 @@
     "transcription_variants": {
       "us": "/ˌdʒer.iˈæt.rɪk ker/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -3131,14 +3284,15 @@
     },
     "emoji": "👵",
     "countability": "uncountable",
-    "synonyms": [
-      "elderly care",
-      "eldercare"
-    ],
     "no_antonym": true,
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:geriatric-care:noun",
+    "unresolved_synonyms": [
+      "elderly care",
+      "eldercare"
+    ]
   },
   {
     "id": "en:neurological:adjective",
@@ -3152,7 +3306,7 @@
     "transcription_variants": {
       "us": "/ˌnʊr.əˈlɑː.dʒɪ.kəl/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -3164,10 +3318,6 @@
       }
     },
     "emoji": "🧠",
-    "synonyms": [
-      "neural",
-      "nervous-system"
-    ],
     "no_antonym": true,
     "sub_theme": "medical_care",
     "derivatives": [
@@ -3175,6 +3325,14 @@
         "term": "neurology",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:neurological:adjective",
+    "unresolved_synonyms": [
+      "nervous-system"
+    ],
+    "synonym_ids": [
+      "en:neural:adjective"
     ]
   },
   {
@@ -3189,7 +3347,7 @@
     "transcription_variants": {
       "us": "/ˌɑː.kjəˈpeɪ.ʃən.əl ˈθer.ə.pi/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -3202,14 +3360,15 @@
     },
     "emoji": "🏥",
     "countability": "uncountable",
-    "synonyms": [
-      "rehabilitative therapy",
-      "OT"
-    ],
     "no_antonym": true,
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:occupational-therapy:noun",
+    "unresolved_synonyms": [
+      "rehabilitative therapy",
+      "OT"
+    ]
   },
   {
     "id": "en:pediatric-specialist:noun",
@@ -3220,7 +3379,7 @@
     "introduced_at": "B2",
     "theme": "health",
     "transcription": "/ˌpiː.diˈæt.rɪk ˈspeʃ.əl.ɪst/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -3233,14 +3392,17 @@
     },
     "emoji": "👶",
     "countability": "countable",
-    "synonyms": [
-      "pediatrician",
-      "child health specialist"
-    ],
     "no_antonym": true,
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:pediatric-specialist:noun",
+    "unresolved_synonyms": [
+      "child health specialist"
+    ],
+    "synonym_ids": [
+      "en:pediatrician:noun"
+    ]
   },
   {
     "id": "en:physiological:adjective",
@@ -3254,7 +3416,7 @@
     "transcription_variants": {
       "us": "/ˌfɪz.i.əˈlɑː.dʒɪ.kəl/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -3266,14 +3428,6 @@
       }
     },
     "emoji": "🫀",
-    "synonyms": [
-      "bodily",
-      "anatomical",
-      "biological"
-    ],
-    "antonyms": [
-      "psychological"
-    ],
     "sub_theme": "medical_care",
     "derivatives": [
       {
@@ -3284,6 +3438,18 @@
         "term": "physiology",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:physiological:adjective",
+    "unresolved_synonyms": [
+      "bodily"
+    ],
+    "synonym_ids": [
+      "en:anatomical:adjective",
+      "en:biological:adjective"
+    ],
+    "antonym_ids": [
+      "en:psychological:adjective"
     ]
   },
   {
@@ -3294,7 +3460,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -3308,20 +3474,21 @@
     "transcription": "/ˈɪnˌpeɪ.ʃənt ˈtriːt.mənt/",
     "emoji": "🏥",
     "countability": "uncountable",
-    "synonyms": [
-      "hospital care",
-      "admitted treatment"
-    ],
-    "antonyms": [
-      "outpatient treatment"
-    ],
     "tags": [
       "medical_specialization",
       "travel"
     ],
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:inpatient-treatment:noun",
+    "unresolved_synonyms": [
+      "hospital care",
+      "admitted treatment"
+    ],
+    "antonym_ids": [
+      "en:outpatient-treatment:noun"
+    ]
   },
   {
     "id": "en:outpatient-treatment:noun",
@@ -3331,7 +3498,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -3345,20 +3512,21 @@
     "transcription": "/ˈaʊtˌpeɪ.ʃənt ˈtriːt.mənt/",
     "emoji": "🏥",
     "countability": "uncountable",
-    "synonyms": [
-      "ambulatory care",
-      "clinic treatment"
-    ],
-    "antonyms": [
-      "inpatient treatment"
-    ],
     "tags": [
       "medical_specialization",
       "travel"
     ],
     "sub_theme": "medical_care",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:outpatient-treatment:noun",
+    "unresolved_synonyms": [
+      "ambulatory care",
+      "clinic treatment"
+    ],
+    "antonym_ids": [
+      "en:inpatient-treatment:noun"
+    ]
   },
   {
     "id": "en:psychological:adjective",
@@ -3379,12 +3547,13 @@
     },
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌsaɪkəˈlɒdʒɪkəl/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:psychological:adjective"
   },
   {
     "id": "en:bacterial:adjective",
@@ -3405,12 +3574,13 @@
     },
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/bækˈtɪəriəl/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:bacterial:adjective"
   },
   {
     "id": "en:antibiotic:noun",
@@ -3431,14 +3601,15 @@
     },
     "theme": "health",
     "sub_theme": "medical_care",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌæntibaɪˈɒtɪk/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "antibiotics"
+    "plural_form": "antibiotics",
+    "sense_group": "en:antibiotic:noun"
   },
   {
     "id": "en:fatigue:noun",
@@ -3459,13 +3630,14 @@
     },
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fəˈtiːɡ/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "sense_group": "en:fatigue:noun"
   },
   {
     "id": "en:stroke-medical:noun",
@@ -3476,7 +3648,7 @@
     "introduced_at": "B2",
     "sense": "medical",
     "sense_label": "medical event",
-    "sense_group": "en:stroke-noun",
+    "sense_group": "en:stroke:noun",
     "sense_index": 1,
     "cefr_views": {
       "B2": {
@@ -3499,7 +3671,7 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3515,7 +3687,7 @@
     "introduced_at": "B2",
     "sense": "lose-consciousness",
     "sense_label": "lose consciousness",
-    "sense_group": "en:faint-verb",
+    "sense_group": "en:faint:verb",
     "sense_index": 1,
     "cefr_views": {
       "B2": {
@@ -3532,7 +3704,7 @@
     "transcription": "/feɪnt/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive"
@@ -3555,21 +3727,22 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/əˌlɜː.dʒɪk rɪˈspɒns/",
     "transcription_variants": {
       "us": "/əˌlɝː.dʒɪk rɪˈspɑːns/"
     },
     "countability": "countable",
-    "synonyms": [
-      "health intervention",
-      "outbreak response"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
     "unit_type": "compound",
-    "no_emoji": true
+    "no_emoji": true,
+    "sense_group": "en:allergic-response:noun",
+    "unresolved_synonyms": [
+      "health intervention",
+      "outbreak response"
+    ]
   },
   {
     "id": "en:ache:verb",
@@ -3590,7 +3763,7 @@
     },
     "theme": "health",
     "sub_theme": "illness_symptoms",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/eɪk/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3599,7 +3772,8 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to ache"
-    ]
+    ],
+    "sense_group": "en:ache:verb"
   },
   {
     "id": "en:hospitalise:verb",
@@ -3621,7 +3795,7 @@
     },
     "theme": "health",
     "sub_theme": "medical_care",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɒspɪtəˌlaɪz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3633,7 +3807,8 @@
     ],
     "related_forms": [
       "to hospitalise"
-    ]
+    ],
+    "sense_group": "en:hospitalise:verb"
   },
   {
     "id": "en:hospitalize:verb",
@@ -3655,7 +3830,7 @@
     },
     "theme": "health",
     "sub_theme": "medical_care",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɒspɪtəˌlaɪz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3667,7 +3842,8 @@
     ],
     "related_forms": [
       "to hospitalize"
-    ]
+    ],
+    "sense_group": "en:hospitalize:verb"
   },
   {
     "id": "en:prescribe:verb",
@@ -3688,7 +3864,7 @@
     },
     "theme": "health",
     "sub_theme": "medical_care",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌpɹiːˈskɹaɪb/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3700,7 +3876,8 @@
     ],
     "related_forms": [
       "to prescribe"
-    ]
+    ],
+    "sense_group": "en:prescribe:verb"
   },
   {
     "id": "en:relieve:verb",
@@ -3721,7 +3898,7 @@
     },
     "theme": "health",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɹɪˈliv/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3733,7 +3910,8 @@
     ],
     "related_forms": [
       "to relieve"
-    ]
+    ],
+    "sense_group": "en:relieve:verb"
   },
   {
     "id": "en:revive:verb",
@@ -3754,7 +3932,7 @@
     },
     "theme": "health",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɹəˈvaɪ̯v/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3766,7 +3944,8 @@
     ],
     "related_forms": [
       "to revive"
-    ]
+    ],
+    "sense_group": "en:revive:verb"
   },
   {
     "id": "en:starve:verb",
@@ -3787,7 +3966,7 @@
     },
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/stɑːv/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3799,7 +3978,8 @@
     ],
     "related_forms": [
       "to starve"
-    ]
+    ],
+    "sense_group": "en:starve:verb"
   },
   {
     "id": "en:vaccinate:verb",
@@ -3820,7 +4000,7 @@
     },
     "theme": "health",
     "sub_theme": "medical_care",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈvæksɪneɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3832,7 +4012,8 @@
     ],
     "related_forms": [
       "to vaccinate"
-    ]
+    ],
+    "sense_group": "en:vaccinate:verb"
   },
   {
     "id": "en:cure:verb",
@@ -3853,7 +4034,7 @@
     },
     "theme": "health",
     "sub_theme": "medical_care",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kɜː/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3865,7 +4046,8 @@
     ],
     "related_forms": [
       "to cure"
-    ]
+    ],
+    "sense_group": "en:cure:verb"
   },
   {
     "id": "en:screen:verb",
@@ -3886,7 +4068,7 @@
     },
     "theme": "health",
     "sub_theme": "medical_care",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈskɹiːn/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3898,7 +4080,8 @@
     ],
     "related_forms": [
       "to screen"
-    ]
+    ],
+    "sense_group": "en:screen:verb"
   },
   {
     "id": "en:strain:verb",
@@ -3919,7 +4102,7 @@
     },
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/stɹeɪn/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3931,7 +4114,8 @@
     ],
     "related_forms": [
       "to strain"
-    ]
+    ],
+    "sense_group": "en:strain:verb"
   },
   {
     "id": "en:wound:verb",
@@ -3952,7 +4136,7 @@
     },
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈwuːnd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3964,7 +4148,8 @@
     ],
     "related_forms": [
       "to wound"
-    ]
+    ],
+    "sense_group": "en:wound:verb"
   },
   {
     "id": "en:bulk-up:phrasal_verb",
@@ -3985,14 +4170,15 @@
     },
     "theme": "health",
     "sub_theme": "fitness_hygiene",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/bʌlk ʌp/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "phrasal_verb",
     "transitivity": "intransitive",
-    "separable": false
+    "separable": false,
+    "sense_group": "en:bulk-up:verb"
   },
   {
     "id": "en:as-fit-as-a-fiddle:idiom",
@@ -4008,7 +4194,7 @@
     "register": "neutral",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -4019,7 +4205,8 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "sense_group": "en:as-fit-as-a-fiddle:adjective"
   },
   {
     "id": "en:feel-like-a-million-dollars:idiom",
@@ -4035,7 +4222,7 @@
     "register": "informal",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transitivity": "prepositional",
     "valency": [
       "like sth"
@@ -4050,7 +4237,8 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "sense_group": "en:feel-like-a-million-dollars:verb"
   },
   {
     "id": "en:addict:noun",
@@ -4060,7 +4248,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈæd.ɪkt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4082,7 +4270,9 @@
         "usage_note": "Can be offensive when used about a person; use “person with an addiction” in formal writing."
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:addict:noun"
   },
   {
     "id": "en:artery:noun",
@@ -4092,7 +4282,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɑː.tər.i/",
     "emoji": "🩸",
     "no_antonym": true,
@@ -4110,7 +4300,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:artery:noun"
   },
   {
     "id": "en:blindness:noun",
@@ -4120,7 +4312,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈblaɪnd.nəs/",
     "emoji": "🦯",
     "no_antonym": true,
@@ -4136,7 +4328,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:blindness:noun"
   },
   {
     "id": "en:bloodstream:noun",
@@ -4146,7 +4340,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈblʌd.striːm/",
     "emoji": "🩸",
     "no_antonym": true,
@@ -4162,7 +4356,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:bloodstream:noun"
   },
   {
     "id": "en:booster:noun",
@@ -4172,7 +4368,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbuː.stə/",
     "emoji": "💉",
     "no_antonym": true,
@@ -4190,7 +4386,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:booster:noun"
   },
   {
     "id": "en:discharge:noun",
@@ -4200,7 +4398,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɪs.tʃɑːdʒ/",
     "emoji": "🏥",
     "no_antonym": true,
@@ -4218,7 +4416,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:discharge:noun"
   },
   {
     "id": "en:variant:noun",
@@ -4228,7 +4428,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈveə.ri.ənt/",
     "emoji": "🦠",
     "no_antonym": true,
@@ -4246,7 +4446,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:variant:noun"
   },
   {
     "id": "en:chemotherapy:noun",
@@ -4256,7 +4458,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌkiː.məʊˈθer.ə.pi/",
     "emoji": "💊",
     "no_antonym": true,
@@ -4272,7 +4474,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:chemotherapy:noun"
   },
   {
     "id": "en:complexion:noun",
@@ -4282,7 +4486,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈplek.ʃən/",
     "emoji": "🙂",
     "no_antonym": true,
@@ -4300,7 +4504,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:complexion:noun"
   },
   {
     "id": "en:coma:noun",
@@ -4310,7 +4516,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkəʊ.mə/",
     "emoji": "😴",
     "no_antonym": true,
@@ -4328,7 +4534,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:coma:noun"
   },
   {
     "id": "en:dose:noun",
@@ -4338,7 +4546,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dəʊs/",
     "emoji": "💊",
     "no_antonym": true,
@@ -4356,7 +4564,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:dose:noun"
   },
   {
     "id": "en:exhaustion:noun",
@@ -4366,7 +4576,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪɡˈzɔːs.tʃən/",
     "emoji": "😴",
     "no_antonym": true,
@@ -4382,7 +4592,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:exhaustion:noun"
   },
   {
     "id": "en:eyebrow:noun",
@@ -4392,7 +4604,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈaɪ.braʊ/",
     "emoji": "🤨",
     "no_antonym": true,
@@ -4410,7 +4622,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:eyebrow:noun"
   },
   {
     "id": "en:eyelash:noun",
@@ -4420,7 +4634,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈaɪ.læʃ/",
     "emoji": "👁️",
     "no_antonym": true,
@@ -4438,7 +4652,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:eyelash:noun"
   },
   {
     "id": "en:eyelid:noun",
@@ -4448,7 +4664,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈaɪ.lɪd/",
     "emoji": "👁️",
     "no_antonym": true,
@@ -4466,7 +4682,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:eyelid:noun"
   },
   {
     "id": "en:fingernail:noun",
@@ -4476,7 +4694,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɪŋ.ɡə.neɪl/",
     "emoji": "💅",
     "no_antonym": true,
@@ -4494,7 +4712,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:fingernail:noun"
   },
   {
     "id": "en:gum:noun",
@@ -4504,7 +4724,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡʌm/",
     "emoji": "🦷",
     "no_antonym": true,
@@ -4520,7 +4740,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:gum:noun"
   },
   {
     "id": "en:inflammation:noun",
@@ -4530,7 +4752,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.fləˈmeɪ.ʃən/",
     "emoji": "🩹",
     "no_antonym": true,
@@ -4548,7 +4770,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:inflammation:noun"
   },
   {
     "id": "en:influenza:noun",
@@ -4558,7 +4782,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.fluˈen.zə/",
     "emoji": "🤒",
     "no_antonym": true,
@@ -4574,7 +4798,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:influenza:noun"
   },
   {
     "id": "en:limb:noun",
@@ -4584,7 +4810,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/lɪm/",
     "emoji": "🦵",
     "no_antonym": true,
@@ -4602,7 +4828,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:limb:noun"
   },
   {
     "id": "en:madness:noun",
@@ -4612,7 +4840,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmæd.nəs/",
     "emoji": "🧠",
     "no_antonym": true,
@@ -4628,7 +4856,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:madness:noun"
   },
   {
     "id": "en:malaria:noun",
@@ -4638,7 +4868,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/məˈleə.ri.ə/",
     "emoji": "🦟",
     "no_antonym": true,
@@ -4654,7 +4884,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:malaria:noun"
   },
   {
     "id": "en:massage:noun",
@@ -4664,7 +4896,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmæs.ɑːʒ/",
     "emoji": "💆",
     "no_antonym": true,
@@ -4682,7 +4914,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:massage:noun"
   },
   {
     "id": "en:alcoholism:noun",
@@ -4692,7 +4926,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈæl.kə.hɒl.ɪ.zəm/",
     "emoji": "🍷",
     "no_antonym": true,
@@ -4708,7 +4942,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:alcoholism:noun"
   },
   {
     "id": "en:compress:noun",
@@ -4718,7 +4954,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈpres/",
     "emoji": "🩹",
     "no_antonym": true,
@@ -4736,7 +4972,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:compress:noun"
   },
   {
     "id": "en:diphtheria:noun",
@@ -4746,7 +4984,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dɪfˈθɪə.ri.ə/",
     "emoji": "🤒",
     "no_antonym": true,
@@ -4762,7 +5000,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:diphtheria:noun"
   },
   {
     "id": "en:nostril:noun",
@@ -4772,7 +5012,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈnɒs.trəl/",
     "emoji": "👃",
     "no_antonym": true,
@@ -4790,7 +5030,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:nostril:noun"
   },
   {
     "id": "en:ointment:noun",
@@ -4800,7 +5042,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɔɪnt.mənt/",
     "emoji": "🧴",
     "no_antonym": true,
@@ -4818,7 +5060,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:ointment:noun"
   },
   {
     "id": "en:penicillin:noun",
@@ -4828,7 +5072,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌpen.ɪˈsɪl.ɪn/",
     "emoji": "💊",
     "no_antonym": true,
@@ -4844,7 +5088,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:penicillin:noun"
   },
   {
     "id": "en:perspiration:noun",
@@ -4854,7 +5100,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌpɜː.spəˈreɪ.ʃən/",
     "emoji": "💦",
     "no_antonym": true,
@@ -4870,7 +5116,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:perspiration:noun"
   },
   {
     "id": "en:pneumonia:noun",
@@ -4880,7 +5128,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/njuːˈməʊ.ni.ə/",
     "emoji": "🫁",
     "no_antonym": true,
@@ -4896,7 +5144,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:pneumonia:noun"
   },
   {
     "id": "en:bulimia:noun",
@@ -4906,7 +5156,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/buˈlɪm.i.ə/",
     "emoji": "🍽️",
     "no_antonym": true,
@@ -4922,7 +5172,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:bulimia:noun"
   },
   {
     "id": "en:gasp:noun",
@@ -4932,7 +5184,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡɑːsp/",
     "emoji": "😮",
     "no_antonym": true,
@@ -4950,7 +5202,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:gasp:noun"
   },
   {
     "id": "en:guts:noun",
@@ -4960,7 +5214,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡʌts/",
     "emoji": "🫀",
     "no_antonym": true,
@@ -4977,7 +5231,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:guts:noun"
   },
   {
     "id": "en:handicap:noun",
@@ -4987,7 +5243,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈhæn.dɪ.kæp/",
     "emoji": "♿",
     "no_antonym": true,
@@ -5005,7 +5261,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:handicap:noun"
   },
   {
     "id": "en:malady:noun",
@@ -5015,7 +5273,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmæl.ə.di/",
     "emoji": "🤒",
     "no_antonym": true,
@@ -5033,7 +5291,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:malady:noun"
   },
   {
     "id": "en:polio:noun",
@@ -5043,7 +5303,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpəʊ.li.əʊ/",
     "emoji": "💉",
     "no_antonym": true,
@@ -5059,7 +5319,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:polio:noun"
   },
   {
     "id": "en:alcoholic:noun",
@@ -5069,7 +5331,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌæl.kəˈhɒl.ɪk/",
     "emoji": "🍷",
     "no_antonym": true,
@@ -5089,7 +5351,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:alcoholic:noun"
   },
   {
     "id": "en:fat:noun",
@@ -5099,7 +5363,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fæt/",
     "emoji": "🧈",
     "no_antonym": true,
@@ -5117,7 +5381,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:fat:noun"
   },
   {
     "id": "en:plague:noun",
@@ -5127,7 +5393,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/plɛɡ/",
     "emoji": "🦠",
     "no_antonym": true,
@@ -5147,7 +5413,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:plague:noun"
   },
   {
     "id": "en:snore:noun",
@@ -5157,7 +5425,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/snɔː/",
     "emoji": "😴",
     "no_antonym": true,
@@ -5177,7 +5445,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:snore:noun"
   },
   {
     "id": "en:soak:noun",
@@ -5187,7 +5457,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/soʊk/",
     "emoji": "🛁",
     "no_antonym": true,
@@ -5207,7 +5477,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:soak:noun"
   },
   {
     "id": "en:stagger:noun",
@@ -5217,7 +5489,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈstæɡə/",
     "emoji": "🚶",
     "no_antonym": true,
@@ -5237,7 +5509,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:stagger:noun"
   },
   {
     "id": "en:thirst:noun",
@@ -5247,7 +5521,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/θɜːst/",
     "emoji": "💧",
     "no_antonym": true,
@@ -5265,7 +5539,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:thirst:noun"
   },
   {
     "id": "en:yawn:noun",
@@ -5275,7 +5551,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/jɔn/",
     "emoji": "🥱",
     "no_antonym": true,
@@ -5295,6 +5571,8 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:yawn:noun"
   }
 ]

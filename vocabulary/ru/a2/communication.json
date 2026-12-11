@@ -19,7 +19,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -28,7 +28,9 @@
     "plural_form": "звонки",
     "no_antonym": true,
     "emoji": "📞",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:звонок:noun"
   },
   {
     "id": "ru:otvet:noun",
@@ -50,7 +52,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -59,7 +61,9 @@
     "plural_form": "ответы",
     "no_antonym": true,
     "emoji": "💬",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:ответ:noun"
   },
   {
     "id": "ru:zadat-vopros:phrase",
@@ -81,11 +85,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:задать-вопрос:verb"
   },
   {
     "id": "ru:govorit-po-russki:phrase",
@@ -107,11 +112,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "emoji": "🗣️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:говорить-по-русски:verb"
   },
   {
     "id": "ru:pisat-pismo:phrase",
@@ -133,11 +139,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "emoji": "✍️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:писать-письмо:verb"
   },
   {
     "id": "ru:chitat-knigu:phrase",
@@ -159,11 +166,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "emoji": "📖",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:читать-книгу:verb"
   },
   {
     "id": "ru:elektronnaya-pochta:noun",
@@ -189,10 +197,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:электронная-почта:noun"
   },
   {
     "id": "ru:mobilnyi-telefon:noun",
@@ -219,10 +228,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:мобильный-телефон:noun"
   },
   {
     "id": "ru:otpravlyat:verb",
@@ -232,9 +242,6 @@
     "sub_theme": "communication_tech",
     "transliteration": "otpravlyat",
     "emoji": "📤",
-    "antonyms": [
-      "получать"
-    ],
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -248,7 +255,7 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
@@ -257,7 +264,12 @@
       "accusative",
       "dative"
     ],
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:отправлять:verb",
+    "antonym_ids": [
+      "ru:poluchat:verb"
+    ]
   },
   {
     "id": "ru:ekran:noun",
@@ -284,8 +296,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:экран:noun"
   },
   {
     "id": "ru:batareya:noun",
@@ -312,8 +326,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:батарея:noun"
   },
   {
     "id": "ru:zaryazhat:verb",
@@ -337,13 +353,15 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:заряжать:verb"
   },
   {
     "id": "ru:prilozheniye:noun",
@@ -370,8 +388,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:приложение:noun"
   },
   {
     "id": "ru:video:noun",
@@ -397,8 +417,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:видео:noun"
   },
   {
     "id": "ru:fotoapparat:noun",
@@ -425,8 +447,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:фотоаппарат:noun"
   },
   {
     "id": "ru:sotsialnaya-set:noun",
@@ -453,10 +477,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:социальная-сеть:noun"
   },
   {
     "id": "ru:skachivat:verb",
@@ -466,9 +491,6 @@
     "sub_theme": "communication_tech",
     "transliteration": "skachivat",
     "emoji": "📥",
-    "antonyms": [
-      "загружать"
-    ],
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -482,13 +504,18 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:скачивать:verb",
+    "unresolved_antonyms": [
+      "загружать"
+    ]
   },
   {
     "id": "ru:pechatat:verb",
@@ -512,13 +539,15 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:печатать:verb"
   },
   {
     "id": "ru:fail:noun",
@@ -545,8 +574,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:файл:noun"
   },
   {
     "id": "ru:sokhranyat:verb",
@@ -556,9 +587,6 @@
     "sub_theme": "general",
     "transliteration": "sokhranyat",
     "emoji": "💾",
-    "antonyms": [
-      "удалять"
-    ],
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -572,13 +600,18 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:сохранять:verb",
+    "unresolved_antonyms": [
+      "удалять"
+    ]
   },
   {
     "id": "ru:svyazyvat-sya:verb",
@@ -606,8 +639,10 @@
     "no_antonym": true,
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
-    "transitivity": "intransitive"
+    "updated": "2026-12-11",
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ru:связываться:verb"
   },
   {
     "id": "ru:vykhodit-iz-sistemy:verb",
@@ -635,10 +670,11 @@
     "no_antonym": true,
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "verb",
     "transitivity": "intransitive",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:выходить-из-системы:verb"
   },
   {
     "id": "ru:shito-kryto:adverb",
@@ -659,13 +695,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "pos": "adverb",
     "unit_type": "idiom",
     "register": "informal",
-    "transliteration": "shito-kryto"
+    "transliteration": "shito-kryto",
+    "sense_group": "ru:шито-крыто:adverb"
   },
   {
     "id": "ru:chas-pik:idiom",
@@ -686,13 +723,14 @@
     },
     "theme": "time",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "noun",
     "register": "neutral",
-    "transliteration": "chas pik"
+    "transliteration": "chas pik",
+    "sense_group": "ru:час-пик:noun"
   },
   {
     "id": "ru:yasno-kak-den:idiom",
@@ -713,13 +751,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adjective",
     "register": "neutral",
-    "transliteration": "yasno kak den'"
+    "transliteration": "yasno kak den'",
+    "sense_group": "ru:ясно-как-день:adjective"
   },
   {
     "id": "ru:schitat-dni:idiom",
@@ -740,20 +779,21 @@
     },
     "theme": "time",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
     "register": "neutral",
-    "transliteration": "schitat' dni"
+    "transliteration": "schitat' dni",
+    "sense_group": "ru:считать-дни:verb"
   },
   {
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:proshlym-letom:phrase",
     "word": "прошлым летом",
@@ -773,13 +813,14 @@
     "theme": "time",
     "sub_theme": "time_periods",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:прошлым-летом:adverb"
   },
   {
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:v-proshlyy-raz:phrase",
     "word": "в прошлый раз",
@@ -799,13 +840,14 @@
     "theme": "time",
     "sub_theme": "general",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-прошлый-раз:adverb"
   },
   {
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:na-vsyu-nedelyu:phrase",
     "word": "на всю неделю",
@@ -825,13 +867,14 @@
     "theme": "time",
     "sub_theme": "frequency_duration",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:на-всю-неделю:adverb"
   },
   {
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:kommunalnye-platezhi:phrase",
     "word": "коммунальные платежи",
@@ -851,7 +894,8 @@
     "theme": "money",
     "sub_theme": "payments",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:коммунальные-платежи:noun"
   },
   {
     "id": "ru:konechno:adverb",
@@ -875,7 +919,9 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "ru:конечно:adverb"
   },
   {
     "id": "ru:kstati:adverb",
@@ -899,7 +945,9 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "ru:кстати:adverb"
   },
   {
     "id": "ru:naprimer:adverb",
@@ -923,7 +971,9 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "ru:например:adverb"
   },
   {
     "id": "ru:na-samom-dele:phrase",
@@ -947,9 +997,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:на-самом-деле:adverb"
   },
   {
     "id": "ru:po-krainei-mere:phrase",
@@ -973,9 +1024,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:по-крайней-мере:adverb"
   },
   {
     "id": "ru:v-obshchem:phrase",
@@ -999,9 +1051,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-общем:adverb"
   },
   {
     "id": "ru:bez-problem:phrase",
@@ -1025,10 +1078,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "ru:без-проблем:interjection"
   },
   {
     "id": "ru:nevazhno:adverb",
@@ -1052,7 +1106,9 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "ru:неважно:adverb"
   },
   {
     "id": "ru:udachi:interjection",
@@ -1077,10 +1133,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ru:удачи:interjection"
   },
   {
     "id": "ru:beregi-sebya:phrase",
@@ -1104,9 +1161,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:береги-себя:verb"
   },
   {
     "id": "ru:do-skorogo:phrase",
@@ -1130,10 +1188,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "ru:до-скорого:interjection"
   },
   {
     "id": "ru:khoroshego-dnya:phrase",
@@ -1157,10 +1216,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ru:хорошего-дня:interjection"
   },
   {
     "id": "ru:chto-ne-tak:phrase",
@@ -1183,10 +1243,11 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:что-не-так:sentence"
   },
   {
     "id": "ru:ne-perezhivai:phrase",
@@ -1210,9 +1271,10 @@
     "language": "ru",
     "level": "A2",
     "introduced_at": "A2",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:не-переживай:verb"
   },
   {
     "id": "ru:khudozhnik:noun",
@@ -1240,8 +1302,10 @@
     "no_antonym": true,
     "theme": "work",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-07",
-    "animacy": "animate"
+    "updated": "2026-12-11",
+    "animacy": "animate",
+    "pos": "noun",
+    "sense_group": "ru:художник:noun"
   },
   {
     "id": "ru:mors:noun",
@@ -1268,9 +1332,11 @@
     "no_antonym": true,
     "theme": "food",
     "sub_theme": "drinks",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "animacy": "inanimate",
-    "gender": "masculine"
+    "gender": "masculine",
+    "pos": "noun",
+    "sense_group": "ru:морс:noun"
   },
   {
     "id": "ru:kinoteatr:noun",
@@ -1298,8 +1364,10 @@
     "no_antonym": true,
     "theme": "leisure",
     "sub_theme": "places_destinations",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:кинотеатр:noun"
   },
   {
     "id": "ru:tigr:noun",
@@ -1327,8 +1395,10 @@
     "no_antonym": true,
     "theme": "animals",
     "sub_theme": "general",
-    "updated": "2026-12-07",
-    "animacy": "animate"
+    "updated": "2026-12-11",
+    "animacy": "animate",
+    "pos": "noun",
+    "sense_group": "ru:тигр:noun"
   },
   {
     "id": "ru:mestnaya-kukhnya:noun",
@@ -1355,10 +1425,11 @@
     "no_antonym": true,
     "theme": "food",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:местная-кухня:noun"
   },
   {
     "id": "ru:ipoteka:noun",
@@ -1386,8 +1457,10 @@
     "no_antonym": true,
     "theme": "money",
     "sub_theme": "banking",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:ипотека:noun"
   },
   {
     "id": "ru:kredit:noun",
@@ -1415,8 +1488,10 @@
     "no_antonym": true,
     "theme": "money",
     "sub_theme": "banking",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:кредит:noun"
   },
   {
     "id": "ru:dolg:noun",
@@ -1444,8 +1519,10 @@
     "no_antonym": true,
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:долг:noun"
   },
   {
     "id": "ru:bankovskii-schet:noun",
@@ -1473,10 +1550,11 @@
     "no_antonym": true,
     "theme": "money",
     "sub_theme": "banking",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:банковский-счёт:noun"
   },
   {
     "id": "ru:byudzhet:noun",
@@ -1504,8 +1582,10 @@
     "no_antonym": true,
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:бюджет:noun"
   },
   {
     "id": "ru:lishnii-ves:noun",
@@ -1532,10 +1612,11 @@
     "no_antonym": true,
     "theme": "health",
     "sub_theme": "conditions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:лишний-вес:noun"
   },
   {
     "id": "ru:vitamin:noun",
@@ -1563,8 +1644,10 @@
     "no_antonym": true,
     "theme": "health",
     "sub_theme": "body_substances",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:витамин:noun"
   },
   {
     "id": "ru:podderzhka:noun",
@@ -1591,8 +1674,10 @@
     "no_antonym": true,
     "theme": "society",
     "sub_theme": "community",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:поддержка:noun"
   },
   {
     "id": "ru:doverie:noun",
@@ -1627,8 +1712,10 @@
     "no_antonym": true,
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:доверие:noun"
   },
   {
     "id": "ru:kompromiss:noun",
@@ -1656,8 +1743,10 @@
     "no_antonym": true,
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:компромисс:noun"
   },
   {
     "id": "ru:soobshchestvo:noun",
@@ -1693,8 +1782,10 @@
     "no_antonym": true,
     "theme": "society",
     "sub_theme": "community",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:сообщество:noun"
   },
   {
     "id": "ru:bityy-chas:phrase",
@@ -1716,11 +1807,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:битый-час:adverb"
   },
   {
     "id": "ru:master-na-vse-ruki:phrase",
@@ -1742,11 +1834,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:мастер-на-все-руки:noun"
   },
   {
     "id": "ru:veshat-nos:phrase",
@@ -1768,11 +1861,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:вешать-нос:verb"
   },
   {
     "id": "ru:kak-s-gusya-voda:phrase",
@@ -1794,11 +1888,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:как-с-гуся-вода:adverb"
   },
   {
     "id": "ru:delat-iz-mukhi-slona:phrase",
@@ -1820,11 +1915,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:делать-из-мухи-слона:verb"
   },
   {
     "id": "ru:vodit-za-nos:phrase",
@@ -1846,11 +1942,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:водить-за-нос:verb"
   },
   {
     "id": "ru:umyvat-ruki:phrase",
@@ -1872,11 +1969,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:умывать-руки:verb"
   },
   {
     "id": "ru:zadirat-nos:phrase",
@@ -1898,11 +1996,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:задирать-нос:verb"
   },
   {
     "id": "ru:zub-na-zub-ne-popadaet:phrase",
@@ -1924,11 +2023,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:зуб-на-зуб-не-попадает:sentence"
   },
   {
     "id": "ru:zhdat-u-morya-pogody:phrase",
@@ -1950,11 +2050,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:ждать-у-моря-погоды:verb"
   },
   {
     "id": "ru:vyletet-iz-golovy:phrase",
@@ -1976,11 +2077,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:вылететь-из-головы:verb"
   },
   {
     "id": "ru:derzhat-yazyk-za-zubami:phrase",
@@ -2002,11 +2104,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:держать-язык-за-зубами:verb"
   },
   {
     "id": "ru:plevat-v-potolok:phrase",
@@ -2028,11 +2131,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:плевать-в-потолок:verb"
   },
   {
     "id": "ru:sidet-slozha-ruki:phrase",
@@ -2054,11 +2158,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:сидеть-сложа-руки:verb"
   },
   {
     "id": "ru:bit-baklushi:phrase",
@@ -2080,11 +2185,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:бить-баклуши:verb"
   },
   {
     "id": "ru:ne-v-svoey-tarelke:phrase",
@@ -2106,11 +2212,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:не-в-своей-тарелке:adjective"
   },
   {
     "id": "ru:legok-na-pomine:phrase",
@@ -2132,11 +2239,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:лёгок-на-помине:adjective"
   },
   {
     "id": "ru:ni-pukha-ni-pera:phrase",
@@ -2158,12 +2266,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "ru:ни-пуха-ни-пера:interjection"
   },
   {
     "id": "ru:dusha-v-dushu:phrase",
@@ -2185,11 +2294,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:душа-в-душу:adverb"
   },
   {
     "id": "ru:ruka-ob-ruku:phrase",
@@ -2211,11 +2321,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:рука-об-руку:adverb"
   },
   {
     "id": "ru:rukoy-podat:phrase",
@@ -2237,11 +2348,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:рукой-подать:adverb"
   },
   {
     "id": "ru:glazom-ne-morgnut:phrase",
@@ -2263,11 +2375,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:глазом-не-моргнуть:verb"
   },
   {
     "id": "ru:kak-koshka-s-sobakoy:phrase",
@@ -2289,11 +2402,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:как-кошка-с-собакой:adverb"
   },
   {
     "id": "ru:zolotye-ruki:phrase",
@@ -2315,11 +2429,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:золотые-руки:noun"
   },
   {
     "id": "ru:na-shirokuyu-nogu:phrase",
@@ -2341,11 +2456,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:на-широкую-ногу:adverb"
   },
   {
     "id": "ru:so-vsekh-nog:phrase",
@@ -2367,11 +2483,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:со-всех-ног:adverb"
   },
   {
     "id": "ru:den-i-noch:phrase",
@@ -2393,11 +2510,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:день-и-ночь:adverb"
   },
   {
     "id": "ru:v-kontse-kontsov:phrase",
@@ -2419,11 +2537,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-конце-концов:adverb"
   },
   {
     "id": "ru:s-glazu-na-glaz:phrase",
@@ -2445,11 +2564,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:с-глазу-на-глаз:adverb"
   },
   {
     "id": "ru:ni-svet-ni-zarya:phrase",
@@ -2471,11 +2591,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:ни-свет-ни-заря:adverb"
   },
   {
     "id": "ru:khot-prud-prudi:phrase",
@@ -2497,11 +2618,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:хоть-пруд-пруди:adverb"
   },
   {
     "id": "ru:kverkhu-nogami:phrase",
@@ -2523,11 +2645,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:кверху-ногами:adverb"
   },
   {
     "id": "ru:pod-bokom:phrase",
@@ -2549,11 +2672,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:под-боком:adverb"
   },
   {
     "id": "ru:vzyat-sebya-v-ruki:phrase",
@@ -2575,11 +2699,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:взять-себя-в-руки:verb"
   },
   {
     "id": "ru:podat-ruku-pomoshchi:phrase",
@@ -2601,11 +2726,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:подать-руку-помощи:verb"
   },
   {
     "id": "ru:derzhat-v-ume:phrase",
@@ -2627,11 +2753,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:держать-в-уме:verb"
   },
   {
     "id": "ru:glyadet-v-oba:phrase",
@@ -2653,11 +2780,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:глядеть-в-оба:verb"
   },
   {
     "id": "ru:kak-sneg-na-golovu:phrase",
@@ -2679,11 +2807,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:как-снег-на-голову:adverb"
   },
   {
     "id": "ru:na-svezhuyu-golovu:phrase",
@@ -2705,11 +2834,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:на-свежую-голову:adverb"
   },
   {
     "id": "ru:v-dvukh-shagakh:phrase",
@@ -2731,11 +2861,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-двух-шагах:adverb"
   },
   {
     "id": "ru:kak-po-maslu:phrase",
@@ -2757,11 +2888,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:как-по-маслу:adverb"
   },
   {
     "id": "ru:palchiki-oblizhesh:phrase",
@@ -2783,11 +2915,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:пальчики-оближешь:sentence"
   },
   {
     "id": "ru:s-nog-na-golovu:phrase",
@@ -2809,11 +2942,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:с-ног-на-голову:adverb"
   },
   {
     "id": "ru:vremya-letit:phrase",
@@ -2835,11 +2969,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:время-летит:sentence"
   },
   {
     "id": "ru:kak-ni-v-chem-ne-byvalo:phrase",
@@ -2861,11 +2996,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:как-ни-в-чём-не-бывало:adverb"
   },
   {
     "id": "ru:prinimat-blizko-k-serdtsu:phrase",
@@ -2887,11 +3023,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:принимать-близко-к-сердцу:verb"
   },
   {
     "id": "ru:ot-a-do-ya:phrase",
@@ -2913,11 +3050,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:от-а-до-я:adverb"
   },
   {
     "id": "ru:na-vse-sto:phrase",
@@ -2939,11 +3077,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:на-все-сто:adverb"
   },
   {
     "id": "ru:v-samom-dele:phrase",
@@ -2965,11 +3104,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-самом-деле:adverb"
   },
   {
     "id": "ru:iz-ruk-von-plokho:phrase",
@@ -2991,11 +3131,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:из-рук-вон-плохо:adverb"
   },
   {
     "id": "ru:schitat-voronov:phrase",
@@ -3017,11 +3158,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:считать-воронов:verb"
   },
   {
     "id": "ru:vstrechat-po-odezhke:phrase",
@@ -3043,11 +3185,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:встречать-по-одёжке:verb"
   },
   {
     "id": "ru:po-dusham:phrase",
@@ -3069,11 +3212,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:по-душам:adverb"
   },
   {
     "id": "ru:ot-vsego-serdtsa:phrase",
@@ -3095,11 +3239,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:от-всего-сердца:adverb"
   },
   {
     "id": "ru:zasuchiv-rukava:phrase",
@@ -3121,11 +3266,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:засучив-рукава:adverb"
   },
   {
     "id": "ru:spustya-rukava:phrase",
@@ -3147,11 +3293,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:спустя-рукава:adverb"
   },
   {
     "id": "ru:ni-to-ni-se:phrase",
@@ -3173,11 +3320,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:ни-то-ни-сё:noun"
   },
   {
     "id": "ru:v-mgnovenie-oka:phrase",
@@ -3199,11 +3347,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-мгновение-ока:adverb"
   },
   {
     "id": "ru:kak-svoi-pyat-paltsev:phrase",
@@ -3225,11 +3374,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:как-свои-пять-пальцев:adverb"
   },
   {
     "id": "ru:znat-nazubok:phrase",
@@ -3251,11 +3401,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:знать-назубок:verb"
   },
   {
     "id": "ru:khodit-peshkom:phrase",
@@ -3277,11 +3428,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:ходить-пешком:verb"
   },
   {
     "id": "ru:vzyat-slovo:phrase",
@@ -3303,11 +3455,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:взять-слово:verb"
   },
   {
     "id": "ru:dat-slovo:phrase",
@@ -3329,11 +3482,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:дать-слово:verb"
   },
   {
     "id": "ru:derzhat-slovo:phrase",
@@ -3355,11 +3509,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:держать-слово:verb"
   },
   {
     "id": "ru:narushit-slovo:phrase",
@@ -3381,11 +3536,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:нарушить-слово:verb"
   },
   {
     "id": "ru:ni-ryba-ni-myaso:phrase",
@@ -3407,11 +3563,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:ни-рыба-ни-мясо:noun"
   },
   {
     "id": "ru:v-tsentre-vnimaniya:phrase",
@@ -3433,11 +3590,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-центре-внимания:adjective"
   },
   {
     "id": "ru:v-obshchem-i-tselom:phrase",
@@ -3459,11 +3617,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-общем-и-целом:adverb"
   },
   {
     "id": "ru:den-za-dnem:phrase",
@@ -3485,11 +3644,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:день-за-днём:adverb"
   },
   {
     "id": "ru:vremya-ot-vremeni:phrase",
@@ -3511,11 +3671,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:время-от-времени:adverb"
   },
   {
     "id": "ru:s-minuty-na-minutu:phrase",
@@ -3537,11 +3698,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:с-минуты-на-минуту:adverb"
   },
   {
     "id": "ru:odnim-slovom:phrase",
@@ -3563,11 +3725,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:одним-словом:adverb"
   },
   {
     "id": "ru:koroche-govorya:phrase",
@@ -3589,11 +3752,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:короче-говоря:adverb"
   },
   {
     "id": "ru:chestno-govorya:phrase",
@@ -3615,11 +3779,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:честно-говоря:adverb"
   },
   {
     "id": "ru:sudya-po-vsemu:phrase",
@@ -3641,11 +3806,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:судя-по-всему:adverb"
   },
   {
     "id": "ru:samo-soboy-razumeetsya:phrase",
@@ -3667,11 +3833,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:само-собой-разумеется:sentence"
   },
   {
     "id": "ru:tak-ili-inache:phrase",
@@ -3693,11 +3860,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:так-или-иначе:adverb"
   },
   {
     "id": "ru:kak-pravilo:phrase",
@@ -3719,11 +3887,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:как-правило:adverb"
   },
   {
     "id": "ru:na-vsyakiy-sluchay:phrase",
@@ -3745,11 +3914,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:на-всякий-случай:adverb"
   },
   {
     "id": "ru:ni-pri-chem:phrase",
@@ -3771,11 +3941,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:ни-при-чём:adjective"
   },
   {
     "id": "ru:ni-v-koem-sluchae:phrase",
@@ -3797,11 +3968,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:ни-в-коем-случае:adverb"
   },
   {
     "id": "ru:rano-ili-pozdno:phrase",
@@ -3823,11 +3995,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:рано-или-поздно:adverb"
   },
   {
     "id": "ru:shag-za-shagom:phrase",
@@ -3849,11 +4022,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:шаг-за-шагом:adverb"
   },
   {
     "id": "ru:so-dnya-na-den:phrase",
@@ -3875,11 +4049,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:со-дня-на-день:adverb"
   },
   {
     "id": "ru:raz-i-navsegda:phrase",
@@ -3901,11 +4076,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:раз-и-навсегда:adverb"
   },
   {
     "id": "ru:v-samyy-raz:phrase",
@@ -3927,11 +4103,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-самый-раз:adjective"
   },
   {
     "id": "ru:v-svoyu-ochered:phrase",
@@ -3953,11 +4130,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-свою-очередь:adverb"
   },
   {
     "id": "ru:na-pervyy-vzglyad:phrase",
@@ -3979,11 +4157,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:на-первый-взгляд:adverb"
   },
   {
     "id": "ru:v-osnovnom:phrase",
@@ -4005,11 +4184,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-основном:adverb"
   },
   {
     "id": "ru:do-sikh-por:phrase",
@@ -4031,11 +4211,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:до-сих-пор:adverb"
   },
   {
     "id": "ru:s-tekh-por:phrase",
@@ -4057,11 +4238,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:с-тех-пор:adverb"
   },
   {
     "id": "ru:tem-vremenem:phrase",
@@ -4083,11 +4265,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:тем-временем:adverb"
   },
   {
     "id": "ru:v-pervuyu-ochered:phrase",
@@ -4109,11 +4292,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-первую-очередь:adverb"
   },
   {
     "id": "ru:v-luchshem-sluchae:phrase",
@@ -4135,11 +4319,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-лучшем-случае:adverb"
   },
   {
     "id": "ru:v-khudshem-sluchae:phrase",
@@ -4161,11 +4346,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:в-худшем-случае:adverb"
   },
   {
     "id": "ru:ne-za-gorami:phrase",
@@ -4187,11 +4373,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:не-за-горами:adjective"
   },
   {
     "id": "ru:po-plechu:phrase",
@@ -4213,11 +4400,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:по-плечу:adjective"
   },
   {
     "id": "ru:po-dushe:phrase",
@@ -4239,11 +4427,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:по-душе:adjective"
   },
   {
     "id": "ru:po-vkusu:phrase",
@@ -4265,11 +4454,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:по-вкусу:adjective"
   },
   {
     "id": "ru:po-privychke:phrase",
@@ -4291,11 +4481,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:по-привычке:adverb"
   },
   {
     "id": "ru:po-oshibke:phrase",
@@ -4317,11 +4508,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:по-ошибке:adverb"
   },
   {
     "id": "ru:po-ocheredi:phrase",
@@ -4343,11 +4535,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:по-очереди:adverb"
   },
   {
     "id": "ru:s-odnoy-storony:phrase",
@@ -4369,11 +4562,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:с-одной-стороны:adverb"
   },
   {
     "id": "ru:k-schastyu:phrase",
@@ -4395,11 +4589,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:к-счастью:adverb"
   },
   {
     "id": "ru:k-sozhaleniyu:phrase",
@@ -4421,11 +4616,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:к-сожалению:adverb"
   },
   {
     "id": "ru:k-udivleniyu:phrase",
@@ -4447,11 +4643,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:к-удивлению:adverb"
   },
   {
     "id": "ru:cherez-den:phrase",
@@ -4473,11 +4670,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:через-день:adverb"
   },
   {
     "id": "ru:tselyy-den:phrase",
@@ -4499,11 +4697,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:целый-день:adverb"
   },
   {
     "id": "ru:izo-dnya-v-den:phrase",
@@ -4525,11 +4724,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:изо-дня-в-день:adverb"
   },
   {
     "id": "ru:odin-na-odin:phrase",
@@ -4551,11 +4751,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:один-на-один:adverb"
   },
   {
     "id": "ru:litsom-k-litsu:phrase",
@@ -4577,11 +4778,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:лицом-к-лицу:adverb"
   },
   {
     "id": "ru:plechom-k-plechu:phrase",
@@ -4603,11 +4805,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:плечом-к-плечу:adverb"
   },
   {
     "id": "ru:bok-o-bok:phrase",
@@ -4629,11 +4832,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:бок-о-бок:adverb"
   },
   {
     "id": "ru:slovo-v-slovo:phrase",
@@ -4655,11 +4859,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:слово-в-слово:adverb"
   },
   {
     "id": "ru:noga-v-nogu:phrase",
@@ -4681,11 +4886,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:нога-в-ногу:adverb"
   },
   {
     "id": "ru:s-utra-do-vechera:phrase",
@@ -4707,11 +4913,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:с-утра-до-вечера:adverb"
   },
   {
     "id": "ru:ot-korki-do-korki:phrase",
@@ -4733,11 +4940,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:от-корки-до-корки:adverb"
   },
   {
     "id": "ru:s-nulya:phrase",
@@ -4759,11 +4967,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:с-нуля:adverb"
   },
   {
     "id": "ru:s-chistoy-sovestyu:phrase",
@@ -4785,11 +4994,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:с-чистой-совестью:adverb"
   },
   {
     "id": "ru:v-zdorovom-tele-zdorovyy-dukh:phrase",
@@ -4811,11 +5021,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:в-здоровом-теле-здоровый-дух:sentence"
   },
   {
     "id": "ru:net-khuda-bez-dobra:phrase",
@@ -4837,11 +5048,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:нет-худа-без-добра:sentence"
   },
   {
     "id": "ru:vsemu-svoe-vremya:phrase",
@@ -4863,11 +5075,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:всему-своё-время:sentence"
   },
   {
     "id": "ru:pozhivem-uvidim:phrase",
@@ -4889,11 +5102,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:поживём-увидим:sentence"
   },
   {
     "id": "ru:povtorenie-mat-ucheniya:phrase",
@@ -4915,11 +5129,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:повторение-мать-учения:sentence"
   },
   {
     "id": "ru:vek-zhivi-vek-uchis:phrase",
@@ -4941,11 +5156,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:век-живи-век-учись:sentence"
   },
   {
     "id": "ru:luchshe-pozdno-chem-nikogda:proverb",
@@ -4967,12 +5183,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
     "unit_type": "proverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ru:лучше-поздно-чем-никогда:sentence"
   },
   {
     "id": "ru:tishe-edesh-dalshe-budesh:phrase",
@@ -4994,11 +5211,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:тише-едешь-дальше-будешь:sentence"
   },
   {
     "id": "ru:bez-truda-ne-vylovish-i-rybku-iz-pruda:phrase",
@@ -5020,11 +5238,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:без-труда-не-выловишь-и-рыбку-из-пруда:sentence"
   },
   {
     "id": "ru:sem-raz-otmer-odin-raz-otrezh:phrase",
@@ -5046,11 +5265,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:семь-раз-отмерь-один-раз-отрежь:sentence"
   },
   {
     "id": "ru:ne-imey-sto-rubley-a-imey-sto-druzey:phrase",
@@ -5072,11 +5292,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:не-имей-сто-рублей-а-имей-сто-друзей:sentence"
   },
   {
     "id": "ru:staryy-drug-luchshe-novykh-dvukh:phrase",
@@ -5098,11 +5319,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:старый-друг-лучше-новых-двух:sentence"
   },
   {
     "id": "ru:druzya-poznayutsya-v-bede:phrase",
@@ -5124,11 +5346,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:друзья-познаются-в-беде:sentence"
   },
   {
     "id": "ru:odin-v-pole-ne-voin:phrase",
@@ -5150,11 +5373,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:один-в-поле-не-воин:sentence"
   },
   {
     "id": "ru:yabloko-ot-yabloni-nedaleko-padaet:phrase",
@@ -5176,11 +5400,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:яблоко-от-яблони-недалеко-падает:sentence"
   },
   {
     "id": "ru:shila-v-meshke-ne-utaish:phrase",
@@ -5202,11 +5427,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:шила-в-мешке-не-утаишь:sentence"
   },
   {
     "id": "ru:sytyy-golodnogo-ne-razumeet:phrase",
@@ -5228,11 +5454,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:сытый-голодного-не-разумеет:sentence"
   },
   {
     "id": "ru:darenomu-konyu-v-zuby-ne-smotryat:phrase",
@@ -5254,11 +5481,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:дарёному-коню-в-зубы-не-смотрят:sentence"
   },
   {
     "id": "ru:volkov-boyatsya-v-les-ne-khodit:phrase",
@@ -5280,11 +5508,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:волков-бояться-в-лес-не-ходить:sentence"
   },
   {
     "id": "ru:tsyplyat-po-oseni-schitayut:proverb",
@@ -5306,12 +5535,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
     "unit_type": "proverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ru:цыплят-по-осени-считают:sentence"
   },
   {
     "id": "ru:delu-vremya-potekhe-chas:phrase",
@@ -5333,11 +5563,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:делу-время-потехе-час:sentence"
   },
   {
     "id": "ru:kuy-zhelezo-poka-goryacho:phrase",
@@ -5359,11 +5590,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:куй-железо-пока-горячо:sentence"
   },
   {
     "id": "ru:pervyy-blin-komom:phrase",
@@ -5385,11 +5617,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:первый-блин-комом:sentence"
   },
   {
     "id": "ru:chto-poseesh-to-i-pozhnesh:phrase",
@@ -5411,11 +5644,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:что-посеешь-то-и-пожнёшь:sentence"
   },
   {
     "id": "ru:net-dyma-bez-ognya:phrase",
@@ -5437,11 +5671,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:нет-дыма-без-огня:sentence"
   },
   {
     "id": "ru:sobaka-laet-karavan-idet:phrase",
@@ -5463,11 +5698,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "ru:собака-лает-караван-идёт:sentence"
   },
   {
     "id": "ru:derzhat-ukho-vostro:phrase",
@@ -5489,11 +5725,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:держать-ухо-востро:verb"
   },
   {
     "id": "ru:vitat-v-oblakakh:phrase",
@@ -5515,11 +5752,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:витать-в-облаках:verb"
   },
   {
     "id": "ru:bit-v-tochku:phrase",
@@ -5541,11 +5779,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:бить-в-точку:verb"
   },
   {
     "id": "ru:kanut-v-letu:phrase",
@@ -5567,11 +5806,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:кануть-в-лету:verb"
   },
   {
     "id": "ru:derzhat-v-ezhovykh-rukavitsakh:phrase",
@@ -5593,11 +5833,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:держать-в-ежовых-рукавицах:verb"
   },
   {
     "id": "ru:tyanut-kota-za-khvost:phrase",
@@ -5619,11 +5860,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:тянуть-кота-за-хвост:verb"
   },
   {
     "id": "ru:lit-slezy:phrase",
@@ -5645,11 +5887,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:лить-слёзы:verb"
   },
   {
     "id": "ru:namotat-na-us:phrase",
@@ -5671,11 +5914,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:намотать-на-ус:verb"
   },
   {
     "id": "ru:ukh:interjection",
@@ -5702,8 +5946,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-07",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "ru:ух:interjection"
   },
   {
     "id": "ru:fu:interjection",
@@ -5730,8 +5975,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-07",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "ru:фу:interjection"
   },
   {
     "id": "ru:ogo:interjection",
@@ -5758,8 +6004,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-07",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "ru:ого:interjection"
   },
   {
     "id": "ru:pod-klyuch:idiom",
@@ -5780,13 +6027,14 @@
     },
     "theme": "housing",
     "sub_theme": "building_types",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "unit_type": "idiom",
     "pos": "adverb",
     "register": "neutral",
     "transliteration": "pod klyuch",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "ru:под-ключ:adverb"
   },
   {
     "id": "ru:davay:phrase",
@@ -5819,6 +6067,7 @@
       "spoken",
       "suggestion"
     ],
-    "updated": "2026-12-11"
+    "updated": "2026-12-11",
+    "sense_group": "ru:давай:verb"
   }
 ]

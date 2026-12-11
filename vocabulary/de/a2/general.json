@@ -21,13 +21,14 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "basieren auf"
-    ],
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "de:abhängen:verb",
+    "synonym_ids": [
+      "de:basieren:verb"
+    ]
   },
   {
     "id": "de:anfang:noun",
@@ -50,12 +51,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Anfänge"
+    "plural_form": "Anfänge",
+    "pos": "noun",
+    "sense_group": "de:anfang:noun"
   },
   {
     "id": "de:aufregen:verb",
@@ -79,14 +82,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "sich ärgern über"
+    "sense_group": "de:aufregen:verb",
+    "synonym_ids": [
+      "de:aergern:verb"
     ],
-    "antonyms": [
-      "sich beruhigen"
+    "antonym_ids": [
+      "de:beruhigen:verb"
     ]
   },
   {
@@ -111,15 +115,16 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
-      "fasziniert von",
-      "entzückt von"
+    "sense_group": "de:begeistert:adjective",
+    "antonym_ids": [
+      "de:gelangweilt:adjective",
+      "de:enttaeuscht:adjective"
     ],
-    "antonyms": [
-      "enttäuscht von",
-      "gelangweilt"
+    "synonym_ids": [
+      "de:fasziniert:adjective",
+      "de:entzueckt:adjective"
     ]
   },
   {
@@ -144,16 +149,48 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "reklamieren",
-      "klagen über"
-    ],
-    "antonyms": [
+    "sense_group": "de:beschweren:verb",
+    "unresolved_antonyms": [
       "lobpreisen"
+    ],
+    "synonym_ids": [
+      "de:klagen:verb",
+      "de:reklamieren:verb"
     ]
+  },
+  {
+    "id": "de:besitzen:verb",
+    "word": "besitzen",
+    "language": "de",
+    "form": "verb",
+    "level": "A2",
+    "introduced_at": "A2",
+    "transcription": "/bəˈzɪt͡sn̩/",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Etwas als Eigentum haben."
+        ],
+        "examples": [
+          "Sie besitzt ein kleines Haus."
+        ]
+      }
+    },
+    "theme": "general",
+    "sub_theme": "common_things",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ],
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "de:besitzen:verb",
+    "no_antonym": true
   },
   {
     "id": "de:bitte:noun",
@@ -175,14 +212,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "die",
     "countability": "countable",
     "plural_form": "Bitten",
-    "transcription": "/ˈbɪtə/"
+    "transcription": "/ˈbɪtə/",
+    "pos": "noun",
+    "sense_group": "de:bitte:noun"
   },
   {
     "id": "de:ding:noun",
@@ -205,12 +244,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "das",
     "gender": "neuter",
-    "plural_form": "Dinge"
+    "plural_form": "Dinge",
+    "pos": "noun",
+    "sense_group": "de:ding:noun"
   },
   {
     "id": "de:eifersuechtig:adjective",
@@ -234,14 +275,15 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
-      "neidisch auf"
+    "sense_group": "de:eifersüchtig:adjective",
+    "synonym_ids": [
+      "de:neidisch:adjective"
     ],
-    "antonyms": [
-      "gönnend",
-      "vertrauensvoll"
+    "antonym_ids": [
+      "de:goennend:adjective",
+      "de:vertrauensvoll:adjective"
     ]
   },
   {
@@ -265,12 +307,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Erfolge"
+    "plural_form": "Erfolge",
+    "pos": "noun",
+    "sense_group": "de:erfolg:noun"
   },
   {
     "id": "de:erkundigen:verb",
@@ -294,14 +338,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "nachfragen",
-      "sich informieren über"
-    ],
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "de:erkundigen:verb",
+    "synonym_ids": [
+      "de:nachfragen:verb",
+      "de:informieren:verb"
+    ]
   },
   {
     "id": "de:gewoehnen:verb",
@@ -325,13 +370,14 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "sich anpassen"
-    ],
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "de:gewöhnen:verb",
+    "synonym_ids": [
+      "de:anpassen:verb"
+    ]
   },
   {
     "id": "de:interessiert:adjective",
@@ -355,15 +401,16 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
-      "aufmerksam",
-      "neugierig"
+    "sense_group": "de:interessiert:adjective",
+    "synonym_ids": [
+      "de:aufmerksam:adjective",
+      "de:neugierig:adjective"
     ],
-    "antonyms": [
-      "desinteressiert",
-      "gleichgültig"
+    "antonym_ids": [
+      "de:desinteressiert:adjective",
+      "de:gleichgueltig:adjective"
     ]
   },
   {
@@ -388,14 +435,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "fokussieren auf"
+    "sense_group": "de:konzentrieren:verb",
+    "synonym_ids": [
+      "de:fokussieren:verb"
     ],
-    "antonyms": [
-      "sich ablenken"
+    "antonym_ids": [
+      "de:ablenken:verb"
     ]
   },
   {
@@ -419,12 +467,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Lagen"
+    "plural_form": "Lagen",
+    "pos": "noun",
+    "sense_group": "de:lage:noun"
   },
   {
     "id": "de:neidisch:adjective",
@@ -448,14 +498,15 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
-      "eifersüchtig auf",
-      "missgünstig"
+    "sense_group": "de:neidisch:adjective",
+    "synonym_ids": [
+      "de:eifersuechtig:adjective",
+      "de:missguenstig:adjective"
     ],
-    "antonyms": [
-      "gönnend"
+    "antonym_ids": [
+      "de:goennend:adjective"
     ]
   },
   {
@@ -479,12 +530,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "das",
     "gender": "neuter",
-    "plural_form": "Objekte"
+    "plural_form": "Objekte",
+    "pos": "noun",
+    "sense_group": "de:objekt:noun"
   },
   {
     "id": "de:position:noun",
@@ -507,12 +560,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Positionen"
+    "plural_form": "Positionen",
+    "pos": "noun",
+    "sense_group": "de:position:noun"
   },
   {
     "id": "de:problem:noun",
@@ -535,7 +590,7 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "das",
@@ -545,7 +600,9 @@
       "ein ernstes Problem",
       "ein Problem haben"
     ],
-    "plural_form": "Probleme"
+    "plural_form": "Probleme",
+    "pos": "noun",
+    "sense_group": "de:problem:noun"
   },
   {
     "id": "de:protestieren:verb",
@@ -569,14 +626,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "demonstrieren gegen"
+    "sense_group": "de:protestieren:verb",
+    "synonym_ids": [
+      "de:demonstrieren:verb"
     ],
-    "antonyms": [
-      "befürworten"
+    "antonym_ids": [
+      "de:befuerworten:verb"
     ]
   },
   {
@@ -601,14 +659,15 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
-      "voll von",
-      "gesegnet mit"
+    "sense_group": "de:reich:adjective",
+    "synonym_ids": [
+      "de:voll:adjective",
+      "de:gesegnet:adjective"
     ],
-    "antonyms": [
-      "arm an"
+    "antonym_ids": [
+      "de:arm:adjective"
     ]
   },
   {
@@ -632,12 +691,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Sachen"
+    "plural_form": "Sachen",
+    "pos": "noun",
+    "sense_group": "de:sache:noun"
   },
   {
     "id": "de:schritt:noun",
@@ -660,12 +721,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Schritte"
+    "plural_form": "Schritte",
+    "pos": "noun",
+    "sense_group": "de:schritt:noun"
   },
   {
     "id": "de:schuetzen:verb",
@@ -689,14 +752,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "bewahren vor"
+    "sense_group": "de:schützen:verb",
+    "synonym_ids": [
+      "de:bewahren:verb"
     ],
-    "antonyms": [
-      "gefährden"
+    "antonym_ids": [
+      "de:gefaehrden:verb"
     ]
   },
   {
@@ -721,13 +785,14 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "sich wundern über"
-    ],
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "de:staunen:verb",
+    "synonym_ids": [
+      "de:wundern:verb"
+    ]
   },
   {
     "id": "de:stoff:noun",
@@ -750,12 +815,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Stoffe"
+    "plural_form": "Stoffe",
+    "pos": "noun",
+    "sense_group": "de:stoff:noun"
   },
   {
     "id": "de:suche:noun",
@@ -777,14 +844,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "die",
     "countability": "countable",
     "plural_form": "Suchen",
-    "transcription": "/ˈzuːxə/"
+    "transcription": "/ˈzuːxə/",
+    "pos": "noun",
+    "sense_group": "de:suche:noun"
   },
   {
     "id": "de:thema:noun",
@@ -807,12 +876,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "das",
     "gender": "neuter",
-    "plural_form": "Themen"
+    "plural_form": "Themen",
+    "pos": "noun",
+    "sense_group": "de:thema:noun"
   },
   {
     "id": "de:unterhalten:verb",
@@ -836,14 +907,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "plaudern mit",
-      "sprechen über"
-    ],
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "de:unterhalten:verb",
+    "synonym_ids": [
+      "de:sprechen:verb",
+      "de:plaudern:verb"
+    ]
   },
   {
     "id": "de:ursprung:noun",
@@ -866,12 +938,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Ursprünge"
+    "plural_form": "Ursprünge",
+    "pos": "noun",
+    "sense_group": "de:ursprung:noun"
   },
   {
     "id": "de:verabreden:verb",
@@ -895,13 +969,14 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "sich treffen mit"
-    ],
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "de:verabreden:verb",
+    "synonym_ids": [
+      "de:treffen:verb"
+    ]
   },
   {
     "id": "de:wert:noun",
@@ -924,12 +999,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Werte"
+    "plural_form": "Werte",
+    "pos": "noun",
+    "sense_group": "de:wert:noun"
   },
   {
     "id": "de:wundern:verb",
@@ -953,13 +1030,14 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "staunen über"
-    ],
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "de:wundern:verb",
+    "synonym_ids": [
+      "de:staunen:verb"
+    ]
   },
   {
     "id": "de:zurechtkommen:verb",
@@ -983,13 +1061,14 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "bewältigen"
-    ],
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "de:zurechtkommen:verb",
+    "synonym_ids": [
+      "de:bewaeltigen:verb"
+    ]
   },
   {
     "id": "de:zustand:noun",
@@ -1012,12 +1091,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Zustände"
+    "plural_form": "Zustände",
+    "pos": "noun",
+    "sense_group": "de:zustand:noun"
   },
   {
     "id": "de:zweck:noun",
@@ -1040,11 +1121,13 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Zwecke"
+    "plural_form": "Zwecke",
+    "pos": "noun",
+    "sense_group": "de:zweck:noun"
   }
 ]

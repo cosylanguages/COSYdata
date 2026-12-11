@@ -19,13 +19,15 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💼",
     "no_antonym": true,
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
-    "plural_form": "postes"
+    "plural_form": "postes",
+    "pos": "noun",
+    "sense_group": "fr:poste:noun"
   },
   {
     "id": "fr:salaire:noun",
@@ -47,7 +49,7 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "💵",
     "no_antonym": true,
     "countability": "countable",
@@ -56,7 +58,9 @@
     "plural_form": "salaires",
     "related_forms": [
       "COSYtools:fr-genre:salaire"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:salaire:noun"
   },
   {
     "id": "fr:bureau-travail:noun",
@@ -78,7 +82,7 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Bureau et affaires",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🏢",
     "no_antonym": true,
     "countability": "countable",
@@ -86,12 +90,13 @@
     "gender": "masculine",
     "plural_form": "bureaux",
     "sense": "office",
-    "sense_group": "fr:bureau",
+    "sense_group": "fr:bureau:noun",
     "sense_index": 2,
     "sense_label": "bureau (lieu)",
     "related_forms": [
       "COSYtools:fr-genre:bureau"
-    ]
+    ],
+    "pos": "noun"
   },
   {
     "id": "fr:contrat:noun",
@@ -113,7 +118,7 @@
     },
     "theme": "Droit & Justice",
     "sub_theme": "Système juridique",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "📄",
     "no_antonym": true,
     "countability": "countable",
@@ -122,7 +127,9 @@
     "plural_form": "contrats",
     "related_forms": [
       "COSYtools:fr-genre:contrat"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:contrat:noun"
   },
   {
     "id": "fr:entretien:noun",
@@ -152,13 +159,15 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗣️",
     "no_antonym": true,
     "countability": "countable",
     "article": "l'",
     "gender": "masculine",
-    "plural_form": "entretiens"
+    "plural_form": "entretiens",
+    "pos": "noun",
+    "sense_group": "fr:entretien:noun"
   },
   {
     "id": "fr:cv:noun",
@@ -180,13 +189,15 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📄",
     "no_antonym": true,
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
-    "plural_form": "CV"
+    "plural_form": "CV",
+    "pos": "noun",
+    "sense_group": "fr:cv:noun"
   },
   {
     "id": "fr:projet:noun",
@@ -208,7 +219,7 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "📊",
     "no_antonym": true,
     "countability": "countable",
@@ -217,7 +228,9 @@
     "plural_form": "projets",
     "related_forms": [
       "COSYtools:fr-genre:projet"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:projet:noun"
   },
   {
     "id": "fr:date-limite:noun",
@@ -239,7 +252,7 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⏰",
     "no_antonym": true,
     "countability": "countable",
@@ -247,7 +260,8 @@
     "gender": "feminine",
     "plural_form": "dates limites",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:date-limite:noun"
   },
   {
     "id": "fr:prendre-sa-retraite:verb",
@@ -269,7 +283,7 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👴",
     "no_antonym": true,
     "pos": "verb",
@@ -277,7 +291,8 @@
     "unit_type": "collocation",
     "related_forms": [
       "COSYtools:fr-conjugeur:prendre"
-    ]
+    ],
+    "sense_group": "fr:prendre-sa-retraite:verb"
   },
   {
     "id": "fr:embaucher:verb",
@@ -299,17 +314,19 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🤝",
-    "antonyms": [
-      "licencier"
-    ],
     "related_forms": [
       "COSYtools:fr-conjugeur:embaucher"
     ],
     "transitivity": "transitive",
     "valency": [
       "sb"
+    ],
+    "pos": "verb",
+    "sense_group": "fr:embaucher:verb",
+    "antonym_ids": [
+      "fr:licencier:verb"
     ]
   },
   {
@@ -332,17 +349,19 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🚪",
-    "antonyms": [
-      "embaucher"
-    ],
     "related_forms": [
       "COSYtools:fr-conjugeur:licencier"
     ],
     "transitivity": "transitive",
     "valency": [
       "sb"
+    ],
+    "pos": "verb",
+    "sense_group": "fr:licencier:verb",
+    "antonym_ids": [
+      "fr:embaucher:verb"
     ]
   },
   {
@@ -375,13 +394,15 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "☕",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
-    "plural_form": "pauses"
+    "plural_form": "pauses",
+    "pos": "noun",
+    "sense_group": "fr:pause:noun"
   },
   {
     "id": "fr:heures-supplementaires:noun",
@@ -403,7 +424,7 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⏳",
     "no_antonym": true,
     "countability": "pluralia_tantum",
@@ -411,7 +432,8 @@
     "gender": "feminine",
     "singular_workaround": "une heure supplémentaire",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:heures-supplémentaires:noun"
   },
   {
     "id": "fr:temps-plein:noun",
@@ -433,16 +455,17 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🕒",
-    "antonyms": [
-      "temps partiel"
-    ],
     "countability": "uncountable",
     "article": "le",
     "gender": "masculine",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:temps-plein:noun",
+    "antonym_ids": [
+      "fr:temps-partiel:noun"
+    ]
   },
   {
     "id": "fr:temps-partiel:noun",
@@ -464,16 +487,17 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⏱️",
-    "antonyms": [
-      "temps plein"
-    ],
     "countability": "uncountable",
     "article": "le",
     "gender": "masculine",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:temps-partiel:noun",
+    "antonym_ids": [
+      "fr:temps-plein:noun"
+    ]
   },
   {
     "id": "fr:carriere:noun",
@@ -503,7 +527,7 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "📈",
     "no_antonym": true,
     "countability": "countable",
@@ -512,7 +536,9 @@
     "plural_form": "carrières",
     "related_forms": [
       "COSYtools:fr-genre:carrière"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:carrière:noun"
   },
   {
     "id": "fr:gagner-earn:verb",
@@ -534,20 +560,21 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💵",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:fr-conjugeur:gagner"
     ],
     "sense": "earn",
-    "sense_group": "fr:gagner",
+    "sense_group": "fr:gagner:verb",
     "sense_index": 2,
     "sense_label": "gagner (salaire)",
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb"
   },
   {
     "id": "fr:rapporter:verb",
@@ -575,14 +602,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "complex_transitive",
     "valency": [
       "sth to sb"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:rapporter"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:rapporter:verb"
   },
   {
     "id": "fr:developper:verb",
@@ -610,14 +639,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:développer"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:développer:verb"
   },
   {
     "id": "fr:produire:verb",
@@ -645,14 +676,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:produire"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:produire:verb"
   },
   {
     "id": "fr:postuler:verb",
@@ -680,11 +713,13 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
     "related_forms": [
       "COSYtools:fr-conjugeur:postuler"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:postuler:verb"
   },
   {
     "id": "fr:promouvoir:verb",
@@ -712,14 +747,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:promouvoir"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:promouvoir:verb"
   },
   {
     "id": "fr:demissionner:verb",
@@ -750,8 +787,10 @@
     "related_forms": [
       "COSYtools:fr-conjugeur:démissionner"
     ],
-    "updated": "2026-12-07",
-    "transitivity": "intransitive"
+    "updated": "2026-12-11",
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "fr:démissionner:verb"
   },
   {
     "id": "fr:deleguer:verb",
@@ -779,14 +818,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:déléguer"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:déléguer:verb"
   },
   {
     "id": "fr:negocier:verb",
@@ -817,8 +858,10 @@
     "related_forms": [
       "COSYtools:fr-conjugeur:négocier"
     ],
-    "updated": "2026-12-07",
-    "transitivity": "ambitransitive"
+    "updated": "2026-12-11",
+    "transitivity": "ambitransitive",
+    "pos": "verb",
+    "sense_group": "fr:négocier:verb"
   },
   {
     "id": "fr:evaluer:verb",
@@ -846,14 +889,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:évaluer"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:évaluer:verb"
   },
   {
     "id": "fr:collaborer:verb",
@@ -881,11 +926,13 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
     "related_forms": [
       "COSYtools:fr-conjugeur:collaborer"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:collaborer:verb"
   },
   {
     "id": "fr:planifier:verb",
@@ -913,14 +960,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:planifier"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:planifier:verb"
   },
   {
     "id": "fr:monter:verb",
@@ -951,8 +1000,10 @@
     "related_forms": [
       "COSYtools:fr-conjugeur:monter"
     ],
-    "updated": "2026-12-07",
-    "transitivity": "ambitransitive"
+    "updated": "2026-12-11",
+    "transitivity": "ambitransitive",
+    "pos": "verb",
+    "sense_group": "fr:monter:verb"
   },
   {
     "id": "fr:poursuivre:verb",
@@ -980,14 +1031,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:poursuivre"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:poursuivre:verb"
   },
   {
     "id": "fr:abandonner:verb",
@@ -1015,11 +1068,13 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "ambitransitive",
     "related_forms": [
       "COSYtools:fr-conjugeur:abandonner"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:abandonner:verb"
   },
   {
     "id": "fr:resoudre:verb",
@@ -1047,14 +1102,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:résoudre"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:résoudre:verb"
   },
   {
     "id": "fr:assumer:verb",
@@ -1082,14 +1139,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:assumer"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:assumer:verb"
   },
   {
     "id": "fr:rejeter:verb",
@@ -1117,14 +1176,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:rejeter"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:rejeter:verb"
   },
   {
     "id": "fr:remettre-a-plus-tard:verb",
@@ -1152,7 +1213,7 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "verb",
     "transitivity": "transitive",
     "unit_type": "collocation",
@@ -1161,7 +1222,8 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:remettre"
-    ]
+    ],
+    "sense_group": "fr:remettre-à-plus-tard:verb"
   },
   {
     "id": "fr:augmenter:verb",
@@ -1189,11 +1251,13 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "ambitransitive",
     "related_forms": [
       "COSYtools:fr-conjugeur:augmenter"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:augmenter:verb"
   },
   {
     "id": "fr:reduire:verb",
@@ -1221,14 +1285,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:réduire"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:réduire:verb"
   },
   {
     "id": "fr:ameliorer-ses-competences:verb",
@@ -1256,7 +1322,7 @@
     "no_antonym": true,
     "theme": "Éducation & Écoles",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "verb",
     "transitivity": "transitive",
     "unit_type": "collocation",
@@ -1265,7 +1331,8 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:améliorer"
-    ]
+    ],
+    "sense_group": "fr:améliorer-ses-compétences:verb"
   },
   {
     "id": "fr:fournir:verb",
@@ -1293,14 +1360,16 @@
     "no_antonym": true,
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:fournir"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:fournir:verb"
   },
   {
     "id": "fr:partager:verb",
@@ -1331,11 +1400,13 @@
     "related_forms": [
       "COSYtools:fr-conjugeur:partager"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:partager:verb"
   },
   {
     "id": "fr:recevoir:verb",
@@ -1366,11 +1437,13 @@
     "related_forms": [
       "COSYtools:fr-conjugeur:recevoir"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:recevoir:verb"
   },
   {
     "id": "fr:prevoir:verb",
@@ -1401,12 +1474,14 @@
     "related_forms": [
       "COSYtools:fr-conjugeur:prévoir"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth",
       "to-infinitive"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:prévoir:verb"
   },
   {
     "id": "fr:remplacer:verb",
@@ -1437,11 +1512,13 @@
     "related_forms": [
       "COSYtools:fr-conjugeur:remplacer"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:remplacer:verb"
   },
   {
     "id": "fr:promotion:noun",
@@ -1470,7 +1547,9 @@
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
     "gender": "feminine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:promotion:noun"
   },
   {
     "id": "fr:entretien-d-embauche:noun",
@@ -1499,9 +1578,10 @@
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
     "gender": "masculine",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:entretien-dembauche:noun"
   },
   {
     "id": "fr:architecte:noun",
@@ -1522,14 +1602,16 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/aʁ.ʃi.tɛkt/",
     "emoji": "📐",
     "article": "l'",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "architectes",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "fr:architecte:noun"
   },
   {
     "id": "fr:boulanger:noun",
@@ -1550,14 +1632,16 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/bu.lɑ̃.ʒe/",
     "emoji": "🥖",
     "article": "le",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "boulangers",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "fr:boulanger:noun"
   },
   {
     "id": "fr:electricien:noun",
@@ -1578,14 +1662,16 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/e.lɛk.tʁi.sjɛ̃/",
     "emoji": "⚡",
     "article": "l'",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "électriciens",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "fr:électricien:noun"
   },
   {
     "id": "fr:plombier:noun",
@@ -1606,14 +1692,16 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/plɔ̃.bje/",
     "emoji": "🪠",
     "article": "le",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "plombiers",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "fr:plombier:noun"
   },
   {
     "id": "fr:pharmacien:noun",
@@ -1634,14 +1722,16 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/faʁ.ma.sjɛ̃/",
     "emoji": "💊",
     "article": "le",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "pharmaciens",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "fr:pharmacien:noun"
   },
   {
     "id": "fr:designer:noun",
@@ -1662,14 +1752,16 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/di.zaj.nœʁ/",
     "emoji": "🎨",
     "article": "le",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "designers",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "fr:designer:noun"
   },
   {
     "id": "fr:veterinaire:noun",
@@ -1690,14 +1782,16 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ve.te.ʁi.nɛʁ/",
     "emoji": "🐾",
     "article": "le",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "vétérinaires",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "fr:vétérinaire:noun"
   },
   {
     "id": "fr:preparer:verb",
@@ -1720,7 +1814,7 @@
         ]
       }
     },
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -1728,7 +1822,9 @@
     "no_antonym": true,
     "related_forms": [
       "COSYtools:fr-conjugeur:préparer"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:préparer:verb"
   },
   {
     "id": "fr:agent:noun",
@@ -1751,7 +1847,7 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "gender": "masculine",
     "article": "l'",
@@ -1760,7 +1856,8 @@
     "no_emoji": true,
     "related_forms": [
       "COSYtools:fr-genre:agent"
-    ]
+    ],
+    "sense_group": "fr:agent:noun"
   },
   {
     "id": "fr:banquier:noun",
@@ -1783,7 +1880,7 @@
     },
     "theme": "Travail & Professions",
     "sub_theme": "Professions et métiers",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "gender": "masculine",
     "article": "le",
@@ -1792,6 +1889,7 @@
     "no_emoji": true,
     "related_forms": [
       "COSYtools:fr-genre:banquier"
-    ]
+    ],
+    "sense_group": "fr:banquier:noun"
   }
 ]

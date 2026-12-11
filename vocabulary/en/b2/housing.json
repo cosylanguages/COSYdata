@@ -7,7 +7,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -21,10 +21,6 @@
     "transcription": "/eər ˈtræf.ɪk kənˈtrəʊl/",
     "emoji": "📡",
     "countability": "uncountable",
-    "synonyms": [
-      "flight direction service",
-      "airspace management"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -32,7 +28,12 @@
     ],
     "sub_theme": "building_types",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:air-traffic-control:noun",
+    "unresolved_synonyms": [
+      "flight direction service",
+      "airspace management"
+    ]
   },
   {
     "id": "en:codeshare-flight:noun",
@@ -42,7 +43,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "housing",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -56,10 +57,6 @@
     "transcription": "/ˈkəʊd.ʃeər flaɪt/",
     "emoji": "✈️",
     "countability": "countable",
-    "synonyms": [
-      "joint flight",
-      "partner flight"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -67,7 +64,12 @@
     ],
     "sub_theme": "building_types",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:codeshare-flight:noun",
+    "unresolved_synonyms": [
+      "joint flight",
+      "partner flight"
+    ]
   },
   {
     "id": "en:open-jaw-ticket:noun",
@@ -77,7 +79,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "housing",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -91,10 +93,6 @@
     "transcription": "/ˌəʊ.pən ˈdʒɔː ˈtɪk.ɪt/",
     "emoji": "✈️",
     "countability": "countable",
-    "synonyms": [
-      "multi-city ticket",
-      "split-destination ticket"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -102,7 +100,14 @@
     ],
     "sub_theme": "building_types",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:open-jaw-ticket:noun",
+    "unresolved_synonyms": [
+      "split-destination ticket"
+    ],
+    "synonym_ids": [
+      "en:multi-city-ticket:noun"
+    ]
   },
   {
     "id": "en:tenancy:noun",
@@ -123,14 +128,15 @@
     },
     "theme": "housing",
     "sub_theme": "daily_life",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈtenənsi/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "tenancies"
+    "plural_form": "tenancies",
+    "sense_group": "en:tenancy:noun"
   },
   {
     "id": "en:house:verb",
@@ -151,7 +157,7 @@
     },
     "theme": "housing",
     "sub_theme": "daily_life",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/haʊ̯s/",
     "no_emoji": true,
     "no_antonym": true,
@@ -163,7 +169,8 @@
     ],
     "related_forms": [
       "to house"
-    ]
+    ],
+    "sense_group": "en:house:verb"
   },
   {
     "id": "en:seat:verb",
@@ -184,7 +191,7 @@
     },
     "theme": "housing",
     "sub_theme": "daily_life",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/siːt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -196,7 +203,8 @@
     ],
     "related_forms": [
       "to seat"
-    ]
+    ],
+    "sense_group": "en:seat:verb"
   },
   {
     "id": "en:shelter:verb",
@@ -217,7 +225,7 @@
     },
     "theme": "housing",
     "sub_theme": "daily_life",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈʃɛltə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -229,7 +237,8 @@
     ],
     "related_forms": [
       "to shelter"
-    ]
+    ],
+    "sense_group": "en:shelter:verb"
   },
   {
     "id": "en:backyard:noun",
@@ -239,7 +248,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌbækˈjɑːd/",
     "emoji": "🏡",
     "no_antonym": true,
@@ -257,7 +266,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:backyard:noun"
   },
   {
     "id": "en:barn:noun",
@@ -267,7 +278,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/bɑːn/",
     "emoji": "🏚️",
     "no_antonym": true,
@@ -285,7 +296,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:barn:noun"
   },
   {
     "id": "en:concrete:noun",
@@ -295,7 +308,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒŋ.kriːt/",
     "emoji": "🧱",
     "no_antonym": true,
@@ -311,7 +324,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:concrete:noun"
   },
   {
     "id": "en:arch:noun",
@@ -321,7 +336,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɑːtʃ/",
     "emoji": "🌉",
     "no_antonym": true,
@@ -339,7 +354,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:arch:noun"
   },
   {
     "id": "en:doorway:noun",
@@ -349,7 +366,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɔː.weɪ/",
     "emoji": "🚪",
     "no_antonym": true,
@@ -367,7 +384,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:doorway:noun"
   },
   {
     "id": "en:bathhouse:noun",
@@ -377,7 +396,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbɑːθ.haʊs/",
     "emoji": "🛁",
     "no_antonym": true,
@@ -395,7 +414,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:bathhouse:noun"
   },
   {
     "id": "en:drapery:noun",
@@ -405,7 +426,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdreɪ.pər.i/",
     "emoji": "🪟",
     "no_antonym": true,
@@ -421,7 +442,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:drapery:noun"
   },
   {
     "id": "en:fireplace:noun",
@@ -431,7 +454,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfaɪə.pleɪs/",
     "emoji": "🔥",
     "no_antonym": true,
@@ -449,7 +472,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:fireplace:noun"
   },
   {
     "id": "en:lighting:noun",
@@ -459,7 +484,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈlaɪ.tɪŋ/",
     "emoji": "💡",
     "no_antonym": true,
@@ -475,7 +500,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:lighting:noun"
   },
   {
     "id": "en:mill:noun",
@@ -485,7 +512,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/mɪl/",
     "emoji": "🏭",
     "no_antonym": true,
@@ -503,7 +530,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:mill:noun"
   },
   {
     "id": "en:mortar:noun",
@@ -513,7 +542,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɔː.tə/",
     "emoji": "🧱",
     "no_antonym": true,
@@ -529,7 +558,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:mortar:noun"
   },
   {
     "id": "en:porch:noun",
@@ -539,7 +570,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pɔːtʃ/",
     "emoji": "🏠",
     "no_antonym": true,
@@ -557,7 +588,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:porch:noun"
   },
   {
     "id": "en:rafter:noun",
@@ -567,7 +600,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈrɑːf.tə/",
     "emoji": "🏠",
     "no_antonym": true,
@@ -585,7 +618,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:rafter:noun"
   },
   {
     "id": "en:ramp:noun",
@@ -595,7 +630,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ræmp/",
     "emoji": "♿",
     "no_antonym": true,
@@ -613,7 +648,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:ramp:noun"
   },
   {
     "id": "en:residence:noun",
@@ -623,7 +660,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈrez.ɪ.dəns/",
     "emoji": "🏡",
     "no_antonym": true,
@@ -641,7 +678,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:residence:noun"
   },
   {
     "id": "en:retreat:noun",
@@ -651,7 +690,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɹiːˈtɹiːt/",
     "emoji": "🏡",
     "no_antonym": true,
@@ -671,7 +710,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:retreat:noun"
   },
   {
     "id": "en:shed:noun",
@@ -681,7 +722,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ʃɛd/",
     "emoji": "🏚️",
     "no_antonym": true,
@@ -701,6 +742,8 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:shed:noun"
   }
 ]

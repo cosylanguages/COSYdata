@@ -27,16 +27,12 @@
     },
     "theme": "technology",
     "sub_theme": "artificial_intelligence",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/al.ɡoˈrit.mo/",
     "emoji": "💻",
     "gender": "masculine",
     "article": "l'",
     "countability": "countable",
-    "synonyms": [
-      "procedura",
-      "routine"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -48,7 +44,13 @@
         "form": "adverb"
       }
     ],
-    "plural_form": "algoritmi"
+    "plural_form": "algoritmi",
+    "pos": "noun",
+    "sense_group": "it:algoritmo:noun",
+    "synonym_ids": [
+      "it:procedura:noun",
+      "it:routine:noun"
+    ]
   },
   {
     "id": "it:apprendimento-automatico:noun",
@@ -70,18 +72,19 @@
     },
     "theme": "technology",
     "sub_theme": "artificial_intelligence",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ap.pren.diˈmen.to au.toˈma.ti.ko/",
     "emoji": "🤖",
     "gender": "masculine",
     "article": "l'",
     "countability": "uncountable",
-    "synonyms": [
-      "machine learning"
-    ],
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:apprendimento-automatico:noun",
+    "unresolved_synonyms": [
+      "machine learning"
+    ]
   },
   {
     "id": "it:chatbot:noun",
@@ -103,16 +106,18 @@
     },
     "theme": "technology",
     "sub_theme": "artificial_intelligence",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "transcription": "/ˈtʃɛt.bɔt/",
     "emoji": "💬",
     "gender": "masculine",
     "article": "il",
     "countability": "invariable",
-    "synonyms": [
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "it:chatbot:noun",
+    "unresolved_synonyms": [
       "assistente virtuale"
-    ],
-    "no_antonym": true
+    ]
   },
   {
     "id": "it:automazione:noun",
@@ -142,19 +147,12 @@
     },
     "theme": "technology",
     "sub_theme": "artificial_intelligence",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/au.to.mat.tsiˈo.ne/",
     "emoji": "⚙️",
     "gender": "feminine",
     "article": "l'",
     "countability": "uncountable",
-    "synonyms": [
-      "robotizzazione",
-      "informatizzazione"
-    ],
-    "antonyms": [
-      "lavoro manuale"
-    ],
     "derivatives": [
       {
         "term": "automatizzare",
@@ -168,6 +166,15 @@
         "term": "automaticamente",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:automazione:noun",
+    "unresolved_synonyms": [
+      "robotizzazione",
+      "informatizzazione"
+    ],
+    "unresolved_antonyms": [
+      "lavoro manuale"
     ]
   },
   {
@@ -190,16 +197,18 @@
     },
     "theme": "technology",
     "sub_theme": "artificial_intelligence",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "transcription": "/prɔmpt/",
     "emoji": "⌨️",
     "gender": "masculine",
     "article": "il",
     "countability": "invariable",
-    "synonyms": [
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "it:prompt:noun",
+    "unresolved_synonyms": [
       "comando di input"
-    ],
-    "no_antonym": true
+    ]
   },
   {
     "id": "it:protezione-con-password:noun",
@@ -221,18 +230,19 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/pro.tet.tsiˈo.ne kon ˈpas.vɔrd/",
     "emoji": "🔑",
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "synonyms": [
-      "protezione tramite password"
-    ],
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:protezione-con-password:noun",
+    "unresolved_synonyms": [
+      "protezione tramite password"
+    ]
   },
   {
     "id": "it:crittografia:noun",
@@ -254,19 +264,12 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/krit.to.ɡraˈfi.a/",
     "emoji": "🔒",
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "synonyms": [
-      "cifratura",
-      "codifica"
-    ],
-    "antonyms": [
-      "decifratura"
-    ],
     "derivatives": [
       {
         "term": "crittografare",
@@ -280,6 +283,15 @@
         "term": "crittografo",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:crittografia:noun",
+    "unresolved_synonyms": [
+      "cifratura",
+      "codifica"
+    ],
+    "unresolved_antonyms": [
+      "decifratura"
     ]
   },
   {
@@ -302,16 +314,18 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "transcription": "/ˈfi.ʃiŋ/",
     "emoji": "🎣",
     "gender": "masculine",
     "article": "il",
     "countability": "invariable",
-    "synonyms": [
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "it:phishing:noun",
+    "unresolved_synonyms": [
       "truffa digitale"
-    ],
-    "no_antonym": true
+    ]
   },
   {
     "id": "it:malware:noun",
@@ -333,17 +347,21 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈmal.vɛr/",
     "emoji": "🦠",
     "gender": "masculine",
     "article": "il",
     "countability": "invariable",
-    "synonyms": [
-      "programma malevolo",
-      "virus informatico"
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "it:malware:noun",
+    "unresolved_synonyms": [
+      "programma malevolo"
     ],
-    "no_antonym": true
+    "synonym_ids": [
+      "it:virus-informatico:noun"
+    ]
   },
   {
     "id": "it:firewall:noun",
@@ -365,16 +383,18 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "transcription": "/ˈfajr.wɔl/",
     "emoji": "🛡️",
     "gender": "masculine",
     "article": "il",
     "countability": "invariable",
-    "synonyms": [
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "it:firewall:noun",
+    "unresolved_synonyms": [
       "parete divisoria di sicurezza"
-    ],
-    "no_antonym": true
+    ]
   },
   {
     "id": "it:privacy-digitale:noun",
@@ -396,19 +416,20 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpraj.va.si di.dʒiˈta.le/",
     "emoji": "🕵️",
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "synonyms": [
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "it:privacy-digitale:noun",
+    "unresolved_synonyms": [
       "riservatezza digitale"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "sorveglianza digitale"
-    ],
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   }
 ]

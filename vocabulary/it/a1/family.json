@@ -20,12 +20,14 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
-    "plural_form": "bambine"
+    "plural_form": "bambine",
+    "pos": "noun",
+    "sense_group": "it:bambina:noun"
   },
   {
     "id": "it:madre:noun",
@@ -45,17 +47,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmaː.dre/",
     "emoji": "👩",
-    "antonyms": [
-      "padre"
-    ],
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "madri",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:madre:noun",
+    "antonym_ids": [
+      "it:padre:noun"
+    ]
   },
   {
     "id": "it:padre:noun",
@@ -75,17 +79,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpaː.dre/",
     "emoji": "👨",
-    "antonyms": [
-      "madre"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "padri",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:padre:noun",
+    "antonym_ids": [
+      "it:madre:noun"
+    ]
   },
   {
     "id": "it:genitori:noun",
@@ -105,7 +111,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/dʒe.niˈtoː.ri/",
     "emoji": "👪",
     "no_antonym": true,
@@ -114,7 +120,9 @@
     "countability": "pluralia_tantum",
     "singular_workaround": "un genitore",
     "partitive": "dei",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:genitori:noun"
   },
   {
     "id": "it:figlio:noun",
@@ -134,17 +142,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfiʎ.ʎo/",
     "emoji": "👦",
-    "antonyms": [
-      "figlia"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "figli",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:figlio:noun",
+    "antonym_ids": [
+      "it:figlia:noun"
+    ]
   },
   {
     "id": "it:figlia:noun",
@@ -164,17 +174,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfiʎ.ʎa/",
     "emoji": "👧",
-    "antonyms": [
-      "figlio"
-    ],
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "figlie",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:figlia:noun",
+    "antonym_ids": [
+      "it:figlio:noun"
+    ]
   },
   {
     "id": "it:bambino:noun",
@@ -194,17 +206,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/bamˈbiː.no/",
     "emoji": "🧒",
-    "antonyms": [
-      "adulto"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "bambini",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:bambino:noun",
+    "antonym_ids": [
+      "it:adulto:noun"
+    ]
   },
   {
     "id": "it:fratello:noun",
@@ -224,17 +238,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/fraˈtɛl.lo/",
     "emoji": "👦",
-    "antonyms": [
-      "sorella"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "fratelli",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:fratello:noun",
+    "antonym_ids": [
+      "it:sorella:noun"
+    ]
   },
   {
     "id": "it:sorella:noun",
@@ -254,17 +270,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/soˈrɛl.la/",
     "emoji": "👧",
-    "antonyms": [
-      "fratello"
-    ],
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "sorelle",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:sorella:noun",
+    "antonym_ids": [
+      "it:fratello:noun"
+    ]
   },
   {
     "id": "it:nonna:noun",
@@ -284,17 +302,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈnon.na/",
     "emoji": "👵",
-    "antonyms": [
-      "nonno"
-    ],
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "nonne",
-    "sub_theme": "extended_family"
+    "sub_theme": "extended_family",
+    "pos": "noun",
+    "sense_group": "it:nonna:noun",
+    "antonym_ids": [
+      "it:nonno:noun"
+    ]
   },
   {
     "id": "it:nonno:noun",
@@ -314,17 +334,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈnon.no/",
     "emoji": "👴",
-    "antonyms": [
-      "nonna"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "nonni",
-    "sub_theme": "extended_family"
+    "sub_theme": "extended_family",
+    "pos": "noun",
+    "sense_group": "it:nonno:noun",
+    "antonym_ids": [
+      "it:nonna:noun"
+    ]
   },
   {
     "id": "it:marito:noun",
@@ -344,17 +366,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/maˈriː.to/",
     "emoji": "👨",
-    "antonyms": [
-      "moglie"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "mariti",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:marito:noun",
+    "antonym_ids": [
+      "it:moglie:noun"
+    ]
   },
   {
     "id": "it:moglie:noun",
@@ -374,17 +398,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmoʎ.ʎe/",
     "emoji": "👩",
-    "antonyms": [
-      "marito"
-    ],
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "mogli",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:moglie:noun",
+    "antonym_ids": [
+      "it:marito:noun"
+    ]
   },
   {
     "id": "it:famiglia:noun",
@@ -404,7 +430,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/faˈmiʎ.ʎa/",
     "emoji": "👨‍👩‍👧‍👦",
     "no_antonym": true,
@@ -412,7 +438,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "famiglie",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:famiglia:noun"
   },
   {
     "id": "it:zio:noun",
@@ -432,17 +460,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtsiː.o/",
     "emoji": "🧔",
-    "antonyms": [
-      "zia"
-    ],
     "article": "lo",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "zii",
-    "sub_theme": "extended_family"
+    "sub_theme": "extended_family",
+    "pos": "noun",
+    "sense_group": "it:zio:noun",
+    "antonym_ids": [
+      "it:zia:noun"
+    ]
   },
   {
     "id": "it:zia:noun",
@@ -462,17 +492,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtsiː.a/",
     "emoji": "👩",
-    "antonyms": [
-      "zio"
-    ],
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "zie",
-    "sub_theme": "extended_family"
+    "sub_theme": "extended_family",
+    "pos": "noun",
+    "sense_group": "it:zia:noun",
+    "antonym_ids": [
+      "it:zio:noun"
+    ]
   },
   {
     "id": "it:cugino:noun",
@@ -492,17 +524,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/kuˈdʒiː.no/",
     "emoji": "👦",
-    "antonyms": [
-      "cugina"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "cugini",
-    "sub_theme": "extended_family"
+    "sub_theme": "extended_family",
+    "pos": "noun",
+    "sense_group": "it:cugino:noun",
+    "unresolved_antonyms": [
+      "cugina"
+    ]
   },
   {
     "id": "it:neonato:noun",
@@ -522,7 +556,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ne.oˈnaː.to/",
     "emoji": "👶",
     "no_antonym": true,
@@ -530,7 +564,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "neonati",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:neonato:noun"
   },
   {
     "id": "it:uomo:noun",
@@ -550,17 +586,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɔː.mo/",
     "emoji": "👨",
-    "antonyms": [
-      "donna"
-    ],
     "article": "l'",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "uomini",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:uomo:noun",
+    "antonym_ids": [
+      "it:donna:noun"
+    ]
   },
   {
     "id": "it:donna:noun",
@@ -580,17 +618,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdon.na/",
     "emoji": "👩",
-    "antonyms": [
-      "uomo"
-    ],
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "donne",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:donna:noun",
+    "antonym_ids": [
+      "it:uomo:noun"
+    ]
   },
   {
     "id": "it:amico:noun",
@@ -610,17 +650,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/aˈmiː.ko/",
     "emoji": "🧑‍🤝‍🧑",
-    "antonyms": [
-      "nemico"
-    ],
     "article": "l'",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "amici",
-    "sub_theme": "relationships"
+    "sub_theme": "relationships",
+    "pos": "noun",
+    "sense_group": "it:amico:noun",
+    "antonym_ids": [
+      "it:nemico:noun"
+    ]
   },
   {
     "id": "it:genitore:noun",
@@ -640,7 +682,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/dʒeniˈtore/",
     "emoji": "👪",
     "article": "il",
@@ -648,7 +690,9 @@
     "countability": "countable",
     "plural_form": "genitori",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "it:genitore:noun"
   },
   {
     "id": "it:ospite:noun",
@@ -668,7 +712,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɔspite/",
     "emoji": "👤",
     "article": "l'",
@@ -676,7 +720,9 @@
     "countability": "countable",
     "plural_form": "ospiti",
     "no_antonym": true,
-    "sub_theme": "relationships"
+    "sub_theme": "relationships",
+    "pos": "noun",
+    "sense_group": "it:ospite:noun"
   },
   {
     "id": "it:nipote:noun",
@@ -696,7 +742,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-10-10",
+    "updated": "2026-12-11",
     "transcription": "/niˈpote/",
     "emoji": "🧒",
     "article": "il",
@@ -704,7 +750,9 @@
     "countability": "countable",
     "plural_form": "nipoti",
     "no_antonym": true,
-    "sub_theme": "extended_family"
+    "sub_theme": "extended_family",
+    "pos": "noun",
+    "sense_group": "it:nipote:noun"
   },
   {
     "id": "it:mamma:noun",
@@ -732,7 +780,9 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-11-26"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "it:mamma:noun"
   },
   {
     "id": "it:papa:noun",
@@ -759,6 +809,8 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-11-26"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "it:papà:noun"
   }
 ]

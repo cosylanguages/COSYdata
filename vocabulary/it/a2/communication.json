@@ -24,8 +24,10 @@
     "no_antonym": true,
     "theme": "communication",
     "sub_theme": "courtesy",
-    "updated": "2026-12-08",
-    "plural_form": "cortesie"
+    "updated": "2026-12-11",
+    "plural_form": "cortesie",
+    "pos": "noun",
+    "sense_group": "it:cortesia:noun"
   },
   {
     "id": "it:risposta:noun",
@@ -46,7 +48,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -56,7 +58,9 @@
     "countability": "countable",
     "plural_form": "risposte",
     "no_antonym": true,
-    "emoji": "💬"
+    "emoji": "💬",
+    "pos": "noun",
+    "sense_group": "it:risposta:noun"
   },
   {
     "id": "it:saluto:noun",
@@ -77,7 +81,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:hello:interjection",
     "transcription": "/saˈlu.to/",
     "no_emoji": true,
@@ -85,7 +89,9 @@
     "countability": "countable",
     "gender": "masculine",
     "article": "il",
-    "plural_form": "saluti"
+    "plural_form": "saluti",
+    "pos": "noun",
+    "sense_group": "it:saluto:noun"
   },
   {
     "id": "it:internet:noun",
@@ -106,13 +112,15 @@
     },
     "theme": "technology",
     "sub_theme": "communication_tech",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈin.ter.net/",
     "emoji": "🌐",
     "no_antonym": true,
     "article": "l'",
     "gender": "masculine",
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "it:internet:noun"
   },
   {
     "id": "it:email:noun",
@@ -141,13 +149,15 @@
     },
     "theme": "technology",
     "sub_theme": "communication_tech",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/iˈmel/",
     "emoji": "📧",
     "no_antonym": true,
     "article": "l'",
     "gender": "feminine",
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "it:email:noun"
   },
   {
     "id": "it:sito-web:noun",
@@ -176,7 +186,7 @@
     },
     "theme": "technology",
     "sub_theme": "communication_tech",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈsiː.to web/",
     "emoji": "💻",
     "no_antonym": true,
@@ -185,7 +195,8 @@
     "countability": "countable",
     "plural_form": "siti web",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:sito-web:noun"
   },
   {
     "id": "it:password:noun",
@@ -214,13 +225,15 @@
     },
     "theme": "technology",
     "sub_theme": "cybersecurity",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈpas.vord/",
     "emoji": "🔑",
     "no_antonym": true,
     "article": "la",
     "gender": "feminine",
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "it:password:noun"
   },
   {
     "id": "it:cellulare:noun",
@@ -241,14 +254,16 @@
     },
     "theme": "technology",
     "sub_theme": "devices_hardware",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/tʃel.luˈlaː.re/",
     "emoji": "📱",
     "no_antonym": true,
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "cellulari"
+    "plural_form": "cellulari",
+    "pos": "noun",
+    "sense_group": "it:cellulare:noun"
   },
   {
     "id": "it:messaggio:noun",
@@ -277,14 +292,16 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/mesˈsad.dʒo/",
     "emoji": "💬",
     "no_antonym": true,
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "messaggi"
+    "plural_form": "messaggi",
+    "pos": "noun",
+    "sense_group": "it:messaggio:noun"
   },
   {
     "id": "it:inviare:verb",
@@ -313,18 +330,20 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/in.vjaː.re/",
     "emoji": "📤",
-    "antonyms": [
-      "ricevere"
-    ],
     "related_forms": [
       "COSYtools:it-coniugatore:inviare"
     ],
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "it:inviare:verb",
+    "antonym_ids": [
+      "it:ricevere:verb"
     ]
   },
   {
@@ -354,14 +373,16 @@
     },
     "theme": "technology",
     "sub_theme": "devices_hardware",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈsker.mo/",
     "emoji": "🖥️",
     "no_antonym": true,
     "article": "lo",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "schermi"
+    "plural_form": "schermi",
+    "pos": "noun",
+    "sense_group": "it:schermo:noun"
   },
   {
     "id": "it:batteria:noun",
@@ -390,14 +411,16 @@
     },
     "theme": "technology",
     "sub_theme": "devices_hardware",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/bat.teˈriː.a/",
     "emoji": "🔋",
     "no_antonym": true,
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
-    "plural_form": "batterie"
+    "plural_form": "batterie",
+    "pos": "noun",
+    "sense_group": "it:batteria:noun"
   },
   {
     "id": "it:caricare:verb",
@@ -418,14 +441,16 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ka.riˈkaː.re/",
     "emoji": "🔌",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "it:caricare:verb"
   },
   {
     "id": "it:applicazione:noun",
@@ -446,14 +471,16 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ap.pli.katˈtsjoː.ne/",
     "emoji": "📲",
     "no_antonym": true,
     "article": "l'",
     "gender": "feminine",
     "countability": "countable",
-    "plural_form": "applicazioni"
+    "plural_form": "applicazioni",
+    "pos": "noun",
+    "sense_group": "it:applicazione:noun"
   },
   {
     "id": "it:video:noun",
@@ -474,13 +501,15 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈvi.de.o/",
     "emoji": "📹",
     "no_antonym": true,
     "article": "il",
     "gender": "masculine",
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "it:video:noun"
   },
   {
     "id": "it:fotocamera:noun",
@@ -501,14 +530,16 @@
     },
     "theme": "technology",
     "sub_theme": "devices_hardware",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/fo.toˈkaː.me.ra/",
     "emoji": "📷",
     "no_antonym": true,
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
-    "plural_form": "fotocamere"
+    "plural_form": "fotocamere",
+    "pos": "noun",
+    "sense_group": "it:fotocamera:noun"
   },
   {
     "id": "it:social-network:noun",
@@ -529,7 +560,7 @@
     },
     "theme": "technology",
     "sub_theme": "communication_tech",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈso.ʃal ˈnet.vork/",
     "emoji": "🌐",
     "no_antonym": true,
@@ -537,7 +568,8 @@
     "gender": "masculine",
     "countability": "invariable",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:social-network:noun"
   },
   {
     "id": "it:scaricare:verb",
@@ -558,15 +590,17 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ska.riˈkaː.re/",
     "emoji": "📥",
-    "antonyms": [
-      "caricare"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "it:scaricare:verb",
+    "antonym_ids": [
+      "it:caricare:verb"
     ]
   },
   {
@@ -588,14 +622,16 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/stamˈpaː.re/",
     "emoji": "🖨️",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "it:stampare:verb"
   },
   {
     "id": "it:file:noun",
@@ -616,13 +652,15 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈfail/",
     "emoji": "📁",
     "no_antonym": true,
     "article": "il",
     "gender": "masculine",
-    "countability": "invariable"
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "it:file:noun"
   },
   {
     "id": "it:salvare:verb",
@@ -643,7 +681,7 @@
     },
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/salˈvaː.re/",
     "emoji": "💾",
     "no_antonym": true,
@@ -651,13 +689,14 @@
       "COSYtools:it-coniugatore:salvare"
     ],
     "sense": "save",
-    "sense_group": "it:salvare",
+    "sense_group": "it:salvare:verb",
     "sense_index": 1,
     "sense_label": "salvare dati",
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb"
   },
   {
     "id": "it:contattare:verb",
@@ -685,11 +724,13 @@
     "no_antonym": true,
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "it:contattare:verb"
   },
   {
     "id": "it:disconnettersi:verb",
@@ -717,8 +758,10 @@
     "no_antonym": true,
     "theme": "technology",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "transitivity": "intransitive"
+    "updated": "2026-12-11",
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "it:disconnettersi:verb"
   },
   {
     "id": "it:dare-una-mano:idiom",
@@ -740,14 +783,15 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdaː.re una ˈmaː.no/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:dare-una-mano:verb"
   },
   {
     "id": "it:fare-finta:idiom",
@@ -769,13 +813,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:fare-finta:verb"
   },
   {
     "id": "it:fare-un-giro:idiom",
@@ -797,14 +842,15 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfaː.re un ˈdʒi.ro/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:fare-un-giro:verb"
   },
   {
     "id": "it:andare-a-letto:idiom",
@@ -834,16 +880,17 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/anˈdaː.re a ˈlɛtto/",
     "emoji": "🛏️",
-    "antonyms": [
-      "alzarsi dal letto"
-    ],
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:andare-a-letto:verb",
+    "unresolved_antonyms": [
+      "alzarsi dal letto"
+    ]
   },
   {
     "id": "it:fare-tardi:idiom",
@@ -865,14 +912,15 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfaː.re ˈtar.di/",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:fare-tardi:verb"
   },
   {
     "id": "it:sbagliarsi:verb",
@@ -894,7 +942,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/zbaʎˈʎarsi/",
     "emoji": "💬",
     "no_antonym": true,
@@ -902,7 +950,8 @@
     "unit_type": "word",
     "register": "neutral",
     "transitivity": "intransitive",
-    "reflexive": true
+    "reflexive": true,
+    "sense_group": "it:sbagliarsi:verb"
   },
   {
     "id": "it:cavarsela:verb",
@@ -924,7 +973,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kaˈvar.se.la/",
     "emoji": "💬",
     "no_antonym": true,
@@ -932,7 +981,8 @@
     "unit_type": "word",
     "register": "informal",
     "transitivity": "intransitive",
-    "reflexive": false
+    "reflexive": false,
+    "sense_group": "it:cavarsela:verb"
   },
   {
     "id": "it:fare-amicizia:idiom",
@@ -954,13 +1004,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:fare-amicizia:verb"
   },
   {
     "id": "it:una-volta:phrase",
@@ -984,9 +1035,10 @@
     "no_antonym": true,
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:una-volta:adverb"
   },
   {
     "id": "it:altro-giorno:phrase",
@@ -1010,9 +1062,10 @@
     "no_antonym": true,
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:laltro-giorno:adverb"
   },
   {
     "id": "it:quando-ero-piccolo:phrase",
@@ -1036,9 +1089,10 @@
     "no_antonym": true,
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "it:quando-ero-piccolo:sentence"
   },
   {
     "id": "it:settimana-prossima:phrase",
@@ -1062,9 +1116,10 @@
     "no_antonym": true,
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:la-settimana-prossima:adverb"
   },
   {
     "id": "it:in-caso:phrase",
@@ -1087,10 +1142,11 @@
     "no_antonym": true,
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:in-caso:adverb"
   },
   {
     "id": "it:al-posto-tuo:phrase",
@@ -1114,9 +1170,10 @@
     "no_antonym": true,
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "it:al-posto-tuo:sentence"
   },
   {
     "id": "it:certo:interjection",
@@ -1138,7 +1195,7 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈtʃɛr.to/",
     "emoji": "👍",
     "no_antonym": true,
@@ -1146,7 +1203,8 @@
     "sense_label": "accordo",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:certo:interjection"
   },
   {
     "id": "it:a-proposito:phrase",
@@ -1167,12 +1225,13 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a proˈpɔː.zi.to/",
     "emoji": "📌",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:a-proposito:adverb"
   },
   {
     "id": "it:per-esempio:phrase",
@@ -1201,12 +1260,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/per eˈzɛm.pjo/",
     "emoji": "💡",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:per-esempio:adverb"
   },
   {
     "id": "it:infatti:adverb",
@@ -1235,10 +1295,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/inˈfat.ti/",
     "emoji": "✅",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "it:infatti:adverb"
   },
   {
     "id": "it:almeno:adverb",
@@ -1267,10 +1329,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/alˈmeː.no/",
     "emoji": "📊",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "it:almeno:adverb"
   },
   {
     "id": "it:in-generale:phrase",
@@ -1299,12 +1363,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/in dʒe.neˈraː.le/",
     "emoji": "🌐",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:in-generale:adverb"
   },
   {
     "id": "it:nessun-problema:phrase",
@@ -1325,13 +1390,14 @@
     },
     "theme": "communication",
     "sub_theme": "courtesy",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/nesˈsun proˈblɛː.ma/",
     "emoji": "👌",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "it:nessun-problema:interjection"
   },
   {
     "id": "it:non-importa:phrase",
@@ -1360,13 +1426,14 @@
     },
     "theme": "communication",
     "sub_theme": "courtesy",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/non imˈpor.ta/",
     "emoji": "🤷",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "it:non-importa:interjection"
   },
   {
     "id": "it:buona-fortuna:phrase",
@@ -1395,13 +1462,14 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈbwɔː.na forˈtuː.na/",
     "emoji": "🍀",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:buona-fortuna:interjection"
   },
   {
     "id": "it:congratulazioni:interjection",
@@ -1423,13 +1491,14 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/kon.ɡra.tu.latˈtsjoː.ni/",
     "emoji": "🎉",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:congratulazioni:interjection"
   },
   {
     "id": "it:abbi-cura-di-te:phrase",
@@ -1450,13 +1519,14 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈab.bi ˈkuː.ra di te/",
     "emoji": "🤝",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:abbi-cura-di-te:interjection"
   },
   {
     "id": "it:a-presto:phrase",
@@ -1485,13 +1555,14 @@
     },
     "theme": "communication",
     "sub_theme": "greetings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a ˈprɛs.to/",
     "emoji": "👋",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:a-presto:interjection"
   },
   {
     "id": "it:buona-giornata:phrase",
@@ -1520,13 +1591,14 @@
     },
     "theme": "communication",
     "sub_theme": "greetings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈbwɔː.na dʒorˈnaː.ta/",
     "emoji": "🌅",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:buona-giornata:interjection"
   },
   {
     "id": "it:cosa-c-e-che-non-va:phrase",
@@ -1547,12 +1619,13 @@
     },
     "theme": "communication",
     "sub_theme": "courtesy",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɔː.za tʃɛ ke non va/",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "it:cosa-cè-che-non-va:sentence"
   },
   {
     "id": "it:non-c-e-problema:phrase",
@@ -1573,13 +1646,14 @@
     },
     "theme": "communication",
     "sub_theme": "courtesy",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/non tʃɛ proˈblɛː.ma/",
     "emoji": "👌",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "it:non-cè-problema:interjection"
   },
   {
     "id": "it:artista:noun",
@@ -1615,8 +1689,10 @@
     "no_antonym": true,
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "gender": "masculine"
+    "updated": "2026-12-11",
+    "gender": "masculine",
+    "pos": "noun",
+    "sense_group": "it:artista:noun"
   },
   {
     "id": "it:chef:noun",
@@ -1651,8 +1727,10 @@
     "no_antonym": true,
     "theme": "work",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-08",
-    "gender": "masculine"
+    "updated": "2026-12-11",
+    "gender": "masculine",
+    "pos": "noun",
+    "sense_group": "it:chef:noun"
   },
   {
     "id": "it:risotto:noun",
@@ -1680,8 +1758,10 @@
     "no_antonym": true,
     "theme": "food",
     "sub_theme": "meals",
-    "updated": "2026-12-08",
-    "gender": "masculine"
+    "updated": "2026-12-11",
+    "gender": "masculine",
+    "pos": "noun",
+    "sense_group": "it:risotto:noun"
   },
   {
     "id": "it:tigre:noun",
@@ -1717,8 +1797,10 @@
     "no_antonym": true,
     "theme": "animals",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "gender": "feminine"
+    "updated": "2026-12-11",
+    "gender": "feminine",
+    "pos": "noun",
+    "sense_group": "it:tigre:noun"
   },
   {
     "id": "it:cucina-locale:noun",
@@ -1745,10 +1827,11 @@
     "no_antonym": true,
     "theme": "food",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "pos": "noun",
     "unit_type": "compound",
-    "gender": "feminine"
+    "gender": "feminine",
+    "sense_group": "it:cucina-locale:noun"
   },
   {
     "id": "it:bolletta:noun",
@@ -1784,8 +1867,10 @@
     "no_antonym": true,
     "theme": "shopping",
     "sub_theme": "transactions_pricing",
-    "updated": "2026-12-08",
-    "gender": "feminine"
+    "updated": "2026-12-11",
+    "gender": "feminine",
+    "pos": "noun",
+    "sense_group": "it:bolletta:noun"
   },
   {
     "id": "it:vitamina:noun",
@@ -1813,8 +1898,10 @@
     "no_antonym": true,
     "theme": "health",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "gender": "feminine"
+    "updated": "2026-12-11",
+    "gender": "feminine",
+    "pos": "noun",
+    "sense_group": "it:vitamina:noun"
   },
   {
     "id": "it:compromesso:noun",
@@ -1842,8 +1929,10 @@
     "no_antonym": true,
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-08",
-    "gender": "masculine"
+    "updated": "2026-12-11",
+    "gender": "masculine",
+    "pos": "noun",
+    "sense_group": "it:compromesso:noun"
   },
   {
     "id": "it:quartiere:noun",
@@ -1879,8 +1968,10 @@
     "no_antonym": true,
     "theme": "geography",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "gender": "masculine"
+    "updated": "2026-12-11",
+    "gender": "masculine",
+    "pos": "noun",
+    "sense_group": "it:quartiere:noun"
   },
   {
     "id": "it:condizione:noun",
@@ -1899,13 +1990,9 @@
         ]
       }
     },
-    "synonyms": [
-      "requisito",
-      "clausola"
-    ],
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/kon.diˈtsjoː.ne/",
     "emoji": "📋",
     "no_antonym": true,
@@ -1927,6 +2014,14 @@
         "term": "condizionale",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:condizione:noun",
+    "unresolved_synonyms": [
+      "clausola"
+    ],
+    "synonym_ids": [
+      "it:requisito:noun"
     ]
   },
   {
@@ -1947,7 +2042,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/te.le.fo.ˈna.ta/",
     "emoji": "📞",
     "no_antonym": true,
@@ -1955,7 +2050,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "telefonate",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:telefonata:noun"
   },
   {
     "id": "it:segreteria:noun",
@@ -1975,7 +2072,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/se.ɡre.te.ˈri.a/",
     "emoji": "📼",
     "no_antonym": true,
@@ -1983,7 +2080,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "segreterie",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:segreteria:noun"
   },
   {
     "id": "it:squillo:noun",
@@ -2003,7 +2102,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈskwil.lo/",
     "emoji": "🔔",
     "no_antonym": true,
@@ -2011,7 +2110,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "squilli",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:squillo:noun"
   },
   {
     "id": "it:uffa:interjection",
@@ -2038,8 +2139,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "it:uffa:interjection"
   },
   {
     "id": "it:ops:interjection",
@@ -2066,8 +2168,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "it:ops:interjection"
   },
   {
     "id": "it:prendere-tempo:idiom",
@@ -2089,12 +2192,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈprɛn.de.re ˈtem.po/",
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:prendere-tempo:verb"
   },
   {
     "id": "it:trovare-tempo-per:idiom",
@@ -2116,12 +2220,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/troˈvaː.re ˈtem.po per/",
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:trovare-tempo-per:verb"
   },
   {
     "id": "it:avere-paura:idiom",
@@ -2142,14 +2247,15 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/aˈveː.re paˈu.ra/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:avere-paura:verb"
   },
   {
     "id": "it:avere-ragione:idiom",
@@ -2170,14 +2276,15 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/aˈveː.re raˈdʒoː.ne/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:avere-ragione:verb"
   },
   {
     "id": "it:avere-tempo:idiom",
@@ -2198,14 +2305,15 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/aˈveː.re ˈtem.po/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:avere-tempo:verb"
   },
   {
     "id": "it:essere-in-forma:idiom",
@@ -2226,7 +2334,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈɛs.se.re in ˈfor.ma/",
     "emoji": "✨",
     "no_antonym": true,
@@ -2236,7 +2344,8 @@
     "register": "neutral",
     "valency": [
       "in sth"
-    ]
+    ],
+    "sense_group": "it:essere-in-forma:verb"
   },
   {
     "id": "it:fare-festa:idiom",
@@ -2257,14 +2366,15 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈfaː.re ˈfɛs.ta/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:fare-festa:verb"
   },
   {
     "id": "it:fare-attenzione:idiom",
@@ -2285,13 +2395,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:fare-attenzione:verb"
   },
   {
     "id": "it:fare-sport:idiom",
@@ -2312,14 +2423,15 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈfaː.re spɔrt/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:fare-sport:verb"
   },
   {
     "id": "it:grazie-mille:idiom",
@@ -2340,13 +2452,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡrat.tsje ˈmille/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "interjection",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:grazie-mille:interjection"
   },
   {
     "id": "it:a-dopo:idiom",
@@ -2367,13 +2480,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a ˈdoː.po/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "interjection",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:a-dopo:interjection"
   },
   {
     "id": "it:a-domani:idiom",
@@ -2394,13 +2508,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a doˈmaː.ni/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "interjection",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:a-domani:interjection"
   },
   {
     "id": "it:in-questo-momento:idiom",
@@ -2421,13 +2536,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/in ˈkwes.to mo.ˈmen.to/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:in-questo-momento:adverb"
   },
   {
     "id": "it:questa-sera:idiom",
@@ -2448,12 +2564,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:questa-sera:adverb"
   },
   {
     "id": "it:ieri-sera:idiom",
@@ -2474,13 +2591,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈjɛː.ri ˈseː.ra/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:ieri-sera:adverb"
   },
   {
     "id": "it:tutti-i-giorni:idiom",
@@ -2501,12 +2619,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:tutti-i-giorni:adverb"
   },
   {
     "id": "it:tutto-il-tempo:idiom",
@@ -2527,13 +2646,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈtut.to il ˈtem.po/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:tutto-il-tempo:adverb"
   },
   {
     "id": "it:un-po-di:idiom",
@@ -2562,7 +2682,8 @@
     "register": "neutral",
     "morphology": {
       "determiner_type": "quantifier"
-    }
+    },
+    "sense_group": "it:un-po-di:determiner"
   },
   {
     "id": "it:molto-di:idiom",
@@ -2592,7 +2713,8 @@
     "register": "neutral",
     "morphology": {
       "determiner_type": "quantifier"
-    }
+    },
+    "sense_group": "it:molto-di:determiner"
   },
   {
     "id": "it:troppo-di:idiom",
@@ -2621,7 +2743,8 @@
     "register": "neutral",
     "morphology": {
       "determiner_type": "quantifier"
-    }
+    },
+    "sense_group": "it:troppo-di:determiner"
   },
   {
     "id": "it:abbastanza-di:idiom",
@@ -2651,7 +2774,8 @@
     "register": "neutral",
     "morphology": {
       "determiner_type": "quantifier"
-    }
+    },
+    "sense_group": "it:abbastanza-di:determiner"
   },
   {
     "id": "it:in-corso-di:idiom",
@@ -2672,12 +2796,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "preposition",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:in-corso-di:preposition"
   },
   {
     "id": "it:sul-punto-di:idiom",
@@ -2698,13 +2823,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/sul ˈpun.to di/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "preposition",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:sul-punto-di:preposition"
   },
   {
     "id": "it:sotto-di:idiom",
@@ -2725,13 +2851,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈsot.to di/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "preposition",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:sotto-di:preposition"
   },
   {
     "id": "it:sopra-di:idiom",
@@ -2752,13 +2879,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈso.pra di/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "preposition",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:sopra-di:preposition"
   },
   {
     "id": "it:a-causa-di:idiom",
@@ -2779,12 +2907,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "preposition",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:a-causa-di:preposition"
   },
   {
     "id": "it:grazie-a:idiom",
@@ -2805,13 +2934,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡrat.tsje a/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "preposition",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:grazie-a:preposition"
   },
   {
     "id": "it:per-ora:idiom",
@@ -2832,13 +2962,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/per ˈɔː.ra/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:per-ora:adverb"
   },
   {
     "id": "it:in-futuro:idiom",
@@ -2859,13 +2990,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/in fuˈturo/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:in-futuro:adverb"
   },
   {
     "id": "it:per-terra:idiom",
@@ -2886,13 +3018,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/per ˈtɛr.ra/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:per-terra:adverb"
   },
   {
     "id": "it:di-nuovo:idiom",
@@ -2913,13 +3046,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/di ˈnwɔː.vo/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:di-nuovo:adverb"
   },
   {
     "id": "it:piu-o-meno:idiom",
@@ -2940,13 +3074,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/pju o ˈmeː.no/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:più-o-meno:adverb"
   },
   {
     "id": "it:in-corso:idiom",
@@ -2967,12 +3102,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:in-corso:adverb"
   },
   {
     "id": "it:al-mercato:idiom",
@@ -2993,13 +3129,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/al merˈkaː.to/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:al-mercato:adverb"
   },
   {
     "id": "it:a-casa:idiom",
@@ -3020,13 +3157,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/a ˈka.za/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:a-casa:adverb"
   },
   {
     "id": "it:di-tanto-in-tanto:idiom",
@@ -3047,12 +3185,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:di-tanto-in-tanto:adverb"
   },
   {
     "id": "it:un-giorno:idiom",
@@ -3073,13 +3212,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/un ˈdʒor.no/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:un-giorno:adverb"
   },
   {
     "id": "it:al-tempo-stesso:idiom",
@@ -3100,13 +3240,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/al ˈtem.po ˈstes.so/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:al-tempo-stesso:adverb"
   },
   {
     "id": "it:da-vicino:idiom",
@@ -3127,13 +3268,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/da viˈtʃiː.no/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:da-vicino:adverb"
   },
   {
     "id": "it:sul-posto:idiom",
@@ -3154,13 +3296,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/sul ˈpos.to/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:sul-posto:adverb"
   },
   {
     "id": "it:al-primo-piano:idiom",
@@ -3181,13 +3324,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/al ˈprimo ˈpja.no/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:al-primo-piano:adverb"
   },
   {
     "id": "it:di-fronte:idiom",
@@ -3208,13 +3352,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/di ˈfron.te/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:di-fronte:adverb"
   },
   {
     "id": "it:per-caso:idiom",
@@ -3235,13 +3380,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/per ˈka.zo/",
     "emoji": "✨",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "adverb",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:per-caso:adverb"
   },
   {
     "id": "it:andiamo:phrase",
@@ -3274,6 +3420,7 @@
       "spoken",
       "suggestion"
     ],
-    "updated": "2026-12-11"
+    "updated": "2026-12-11",
+    "sense_group": "it:andiamo:verb"
   }
 ]

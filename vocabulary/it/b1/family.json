@@ -4,7 +4,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "status": "needs_review",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "it:tesoruccio:noun",
     "word": "tesoruccio",
@@ -27,7 +27,9 @@
     },
     "theme": "family",
     "sub_theme": "relationships",
-    "notes": "Diminutivo affettivo di «tesoro» con il suffisso -uccio."
+    "notes": "Diminutivo affettivo di «tesoro» con il suffisso -uccio.",
+    "pos": "noun",
+    "sense_group": "it:tesoruccio:noun"
   },
   {
     "id": "it:relazione:noun",
@@ -54,13 +56,9 @@
         ]
       }
     },
-    "synonyms": [
-      "rapporto",
-      "legame"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/re.latˈtsjoː.ne/",
     "emoji": "🤝",
     "no_antonym": true,
@@ -81,6 +79,12 @@
         "term": "relatore",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:relazione:noun",
+    "synonym_ids": [
+      "it:rapporto:noun",
+      "it:legame:noun"
     ]
   },
   {
@@ -100,13 +104,9 @@
         ]
       }
     },
-    "synonyms": [
-      "frequentazione",
-      "amico"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ko.noˈʃen.tsa/",
     "emoji": "🧑",
     "no_antonym": true,
@@ -130,9 +130,16 @@
         "form": "adjective"
       }
     ],
-    "sense_group": "it:conoscenza",
+    "sense_group": "it:conoscenza:noun",
     "sense_index": 2,
-    "sense_label": "conoscenza personale"
+    "sense_label": "conoscenza personale",
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "frequentazione"
+    ],
+    "synonym_ids": [
+      "it:amico:noun"
+    ]
   },
   {
     "id": "it:fiducia:noun",
@@ -159,18 +166,11 @@
         ]
       }
     },
-    "synonyms": [
-      "stima",
-      "affidamento"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/fiˈduː.tʃa/",
     "emoji": "🤝",
-    "antonyms": [
-      "sfiducia"
-    ],
     "article": "la",
     "gender": "feminine",
     "countability": "uncountable",
@@ -189,6 +189,15 @@
         "term": "sfiducia",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:fiducia:noun",
+    "unresolved_synonyms": [
+      "stima",
+      "affidamento"
+    ],
+    "unresolved_antonyms": [
+      "sfiducia"
     ]
   },
   {
@@ -216,13 +225,9 @@
         ]
       }
     },
-    "synonyms": [
-      "aiuto",
-      "supporto"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/sosˈteɲ.ɲo/",
     "emoji": "🤲",
     "no_antonym": true,
@@ -246,6 +251,14 @@
         "form": "adjective",
         "entry": "it:sostenibile:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:sostegno:noun",
+    "unresolved_synonyms": [
+      "supporto"
+    ],
+    "synonym_ids": [
+      "it:aiuto:noun"
     ]
   },
   {
@@ -265,19 +278,11 @@
         ]
       }
     },
-    "synonyms": [
-      "scontro",
-      "contrasto"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/konˈflit.to/",
     "emoji": "⚡",
-    "antonyms": [
-      "pace",
-      "armonia"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
@@ -291,6 +296,18 @@
         "term": "conflittuale",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:conflitto:noun",
+    "unresolved_synonyms": [
+      "scontro",
+      "contrasto"
+    ],
+    "unresolved_antonyms": [
+      "armonia"
+    ],
+    "antonym_ids": [
+      "it:pace:noun"
     ]
   },
   {
@@ -310,18 +327,11 @@
         ]
       }
     },
-    "synonyms": [
-      "disputa",
-      "discussione"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/liˈtiː.dʒo/",
     "emoji": "🗣️",
-    "antonyms": [
-      "accordo"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
@@ -336,6 +346,15 @@
         "term": "litigioso",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:litigio:noun",
+    "unresolved_synonyms": [
+      "disputa",
+      "discussione"
+    ],
+    "antonym_ids": [
+      "it:accordo:noun"
     ]
   },
   {
@@ -355,13 +374,9 @@
         ]
       }
     },
-    "synonyms": [
-      "discolpa",
-      "rammarico"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈskuː.ze/",
     "emoji": "🙇",
     "no_antonym": true,
@@ -383,6 +398,14 @@
         "term": "scusabile",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:scuse:noun",
+    "unresolved_synonyms": [
+      "discolpa"
+    ],
+    "synonym_ids": [
+      "it:rammarico:noun"
     ]
   },
   {
@@ -402,12 +425,9 @@
         ]
       }
     },
-    "synonyms": [
-      "promessa di matrimonio"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/fi.dan.tsaˈmen.to/",
     "emoji": "💍",
     "no_antonym": true,
@@ -428,6 +448,11 @@
         "term": "fidanzato",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:fidanzamento:noun",
+    "unresolved_synonyms": [
+      "promessa di matrimonio"
     ]
   },
   {
@@ -447,18 +472,11 @@
         ]
       }
     },
-    "synonyms": [
-      "unione",
-      "nozze"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ma.triˈmɔː.njo/",
     "emoji": "💒",
-    "antonyms": [
-      "divorzio"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
@@ -473,6 +491,17 @@
         "term": "matrimoniale",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:matrimonio:noun",
+    "unresolved_synonyms": [
+      "nozze"
+    ],
+    "synonym_ids": [
+      "it:unione:noun"
+    ],
+    "antonym_ids": [
+      "it:divorzio:noun"
     ]
   },
   {
@@ -492,17 +521,11 @@
         ]
       }
     },
-    "synonyms": [
-      "separazione legale"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/diˈvor.tsjo/",
     "emoji": "💔",
-    "antonyms": [
-      "matrimonio"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
@@ -517,6 +540,14 @@
         "term": "divorziato",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:divorzio:noun",
+    "unresolved_synonyms": [
+      "separazione legale"
+    ],
+    "antonym_ids": [
+      "it:matrimonio:noun"
     ]
   },
   {
@@ -536,13 +567,9 @@
         ]
       }
     },
-    "synonyms": [
-      "compagno",
-      "coniuge"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈpart.ner/",
     "emoji": "👩‍❤️‍👨",
     "no_antonym": true,
@@ -554,6 +581,12 @@
         "term": "partnership",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:partner:noun",
+    "unresolved_synonyms": [
+      "compagno",
+      "coniuge"
     ]
   },
   {
@@ -573,12 +606,9 @@
         ]
       }
     },
-    "synonyms": [
-      "compagno di casa"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ko.in.kwiˈliː.no/",
     "emoji": "🏠",
     "no_antonym": true,
@@ -591,6 +621,11 @@
         "term": "coabitare",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:coinquilino:noun",
+    "unresolved_synonyms": [
+      "compagno di casa"
     ]
   },
   {
@@ -610,12 +645,9 @@
         ]
       }
     },
-    "synonyms": [
-      "classe d'età"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dʒe.ne.ratˈtsjoː.ne/",
     "emoji": "👥",
     "no_antonym": true,
@@ -632,6 +664,11 @@
         "term": "generazionale",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:generazione:noun",
+    "unresolved_synonyms": [
+      "classe d'età"
     ]
   },
   {
@@ -659,13 +696,9 @@
         ]
       }
     },
-    "synonyms": [
-      "collettività",
-      "gruppo"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ko.mu.niˈta/",
     "emoji": "🌐",
     "no_antonym": true,
@@ -678,6 +711,14 @@
         "term": "comunitario",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:comunità:noun",
+    "unresolved_synonyms": [
+      "collettività"
+    ],
+    "synonym_ids": [
+      "it:gruppo:noun"
     ]
   },
   {
@@ -697,18 +738,11 @@
         ]
       }
     },
-    "synonyms": [
-      "isolamento"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/so.liˈtuː.di.ne/",
     "emoji": "🧘",
-    "antonyms": [
-      "frequentazione",
-      "compagnia"
-    ],
     "article": "la",
     "gender": "feminine",
     "countability": "uncountable",
@@ -725,6 +759,17 @@
         "term": "solitario",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:solitudine:noun",
+    "unresolved_synonyms": [
+      "isolamento"
+    ],
+    "unresolved_antonyms": [
+      "frequentazione"
+    ],
+    "antonym_ids": [
+      "it:compagnia:noun"
     ]
   },
   {
@@ -744,13 +789,9 @@
         ]
       }
     },
-    "synonyms": [
-      "chiacchiera",
-      "voce"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/pet.te.ɡoˈlet.tso/",
     "emoji": "🗣️",
     "no_antonym": true,
@@ -771,6 +812,14 @@
         "term": "pettegolo",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:pettegolezzo:noun",
+    "unresolved_synonyms": [
+      "chiacchiera"
+    ],
+    "synonym_ids": [
+      "it:voce:noun"
     ]
   },
   {
@@ -790,18 +839,11 @@
         ]
       }
     },
-    "synonyms": [
-      "stima",
-      "riguardo"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/risˈpet.to/",
     "emoji": "🤝",
-    "antonyms": [
-      "disprezzo"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "uncountable",
@@ -819,6 +861,15 @@
         "term": "rispettosamente",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:rispetto:noun",
+    "unresolved_synonyms": [
+      "stima",
+      "riguardo"
+    ],
+    "unresolved_antonyms": [
+      "disprezzo"
     ]
   },
   {
@@ -846,18 +897,11 @@
         ]
       }
     },
-    "synonyms": [
-      "aiutare",
-      "supportare"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sos.teˈneː.re/",
     "emoji": "🤲",
-    "antonyms": [
-      "ostacolare"
-    ],
     "classification": "irregular",
     "aspect": "action",
     "group": "ere",
@@ -886,6 +930,17 @@
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "it:sostenere:verb",
+    "unresolved_synonyms": [
+      "supportare"
+    ],
+    "unresolved_antonyms": [
+      "ostacolare"
+    ],
+    "synonym_ids": [
+      "it:aiutare:verb"
     ]
   },
   {
@@ -905,12 +960,9 @@
         ]
       }
     },
-    "synonyms": [
-      "ritrovo familiare"
-    ],
     "theme": "activities",
     "sub_theme": "events",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ri.uˈnjoː.ne/",
     "emoji": "👨‍👩‍👧‍👦",
     "no_antonym": true,
@@ -922,6 +974,10 @@
     "unit_type": "compound",
     "secondary_themes": [
       "family"
+    ],
+    "sense_group": "it:riunione-di-famiglia:noun",
+    "unresolved_synonyms": [
+      "ritrovo familiare"
     ]
   },
   {
@@ -941,18 +997,11 @@
         ]
       }
     },
-    "synonyms": [
-      "estraneo"
-    ],
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/sko.noˈʃuː.to/",
     "emoji": "👤",
-    "antonyms": [
-      "amico",
-      "conoscente"
-    ],
     "article": "lo",
     "gender": "masculine",
     "countability": "countable",
@@ -963,6 +1012,17 @@
         "form": "verb",
         "entry": "it:conoscere:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "it:sconosciuto:noun",
+    "unresolved_antonyms": [
+      "conoscente"
+    ],
+    "synonym_ids": [
+      "it:estraneo:adjective"
+    ],
+    "antonym_ids": [
+      "it:amico:noun"
     ]
   }
 ]

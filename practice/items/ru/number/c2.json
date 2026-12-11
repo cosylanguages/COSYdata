@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "C2",
-  "count": 35,
+  "count": 36,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -332,6 +332,52 @@
       "tags": [
         "philosophy",
         "epistemology"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:fenomen:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "C2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "феномен",
+        "definition": "Явление, доступное чувственному опыту."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« феномен » has a singular and a plural: « феномены ». Example: Этот феномен изучают учёные.",
+      "source": {
+        "entry": "ru:fenomen:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/c2/philosophy.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%84%D0%B5%D0%BD%D0%BE%D0%BC%D0%B5%D0%BD"
+      },
+      "tags": [
+        "philosophy",
+        "ontology"
       ]
     },
     {

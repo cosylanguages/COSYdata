@@ -18,12 +18,9 @@
     },
     "theme": "transport",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌeɪ.viːˈeɪ.ʃən/",
     "emoji": "✈️",
-    "synonyms": [
-      "airmanship"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -31,6 +28,11 @@
         "term": "aviate",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:aviation:noun",
+    "unresolved_synonyms": [
+      "airmanship"
     ]
   },
   {
@@ -57,13 +59,8 @@
     "sub_theme": "general",
     "transcription": "/ʃɪp/",
     "emoji": "📦",
-    "synonyms": [
-      "send",
-      "transport",
-      "deliver"
-    ],
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "past_tense": "shipped",
     "past_participle": "shipped",
     "present_participle": "shipping",
@@ -79,8 +76,14 @@
       "sth",
       "sth to sb"
     ],
-    "sense_group": "en:ship-verb",
-    "sense_index": 1
+    "sense_group": "en:ship:verb",
+    "sense_index": 1,
+    "pos": "verb",
+    "synonym_ids": [
+      "en:send:verb",
+      "en:transport:verb",
+      "en:deliver:verb"
+    ]
   },
   {
     "id": "en:shipping:noun",
@@ -100,14 +103,10 @@
       }
     },
     "theme": "transport",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈʃɪp.ɪŋ/",
     "emoji": "🚢",
     "countability": "uncountable",
-    "synonyms": [
-      "freight transport",
-      "cargo delivery"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -120,6 +119,12 @@
         "term": "shipment",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:shipping:noun",
+    "unresolved_synonyms": [
+      "freight transport",
+      "cargo delivery"
     ]
   },
   {
@@ -141,14 +146,15 @@
     },
     "theme": "transport",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/dʒet/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "jets"
+    "plural_form": "jets",
+    "sense_group": "en:jet:noun"
   },
   {
     "id": "en:crash:verb",
@@ -169,7 +175,7 @@
     },
     "theme": "transport",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɹæʃ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -178,7 +184,8 @@
     "transitivity": "ambitransitive",
     "related_forms": [
       "to crash"
-    ]
+    ],
+    "sense_group": "en:crash:verb"
   },
   {
     "id": "en:transport:verb",
@@ -199,7 +206,7 @@
     },
     "theme": "transport",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtɹæns.poət/",
     "no_emoji": true,
     "no_antonym": true,
@@ -211,7 +218,8 @@
     ],
     "related_forms": [
       "to transport"
-    ]
+    ],
+    "sense_group": "en:transport:verb"
   },
   {
     "id": "en:airline:noun",
@@ -221,7 +229,7 @@
     "level": "B1",
     "domain": "general, travel",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈeə.laɪn/",
     "emoji": "✈️",
     "no_antonym": true,
@@ -239,7 +247,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:airline:noun"
   },
   {
     "id": "en:carriage:noun",
@@ -249,7 +259,7 @@
     "level": "B1",
     "domain": "general, travel",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkær.ɪdʒ/",
     "emoji": "🚃",
     "no_antonym": true,
@@ -267,7 +277,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:carriage:noun"
   },
   {
     "id": "en:parachute:noun",
@@ -277,7 +289,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpær.ə.ʃuːt/",
     "emoji": "🪂",
     "no_antonym": true,
@@ -295,7 +307,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:parachute:noun"
   },
   {
     "id": "en:submarine:noun",
@@ -305,7 +319,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌsʌb.məˈriːn/",
     "emoji": "🚢",
     "no_antonym": true,
@@ -323,7 +337,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:submarine:noun"
   },
   {
     "id": "en:wagon:noun",
@@ -333,7 +349,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈwæɡ.ən/",
     "emoji": "🛻",
     "no_antonym": true,
@@ -351,7 +367,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:wagon:noun"
   },
   {
     "id": "en:chariot:noun",
@@ -361,7 +379,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtʃær.i.ət/",
     "emoji": "🐎",
     "no_antonym": true,
@@ -379,7 +397,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:chariot:noun"
   },
   {
     "id": "en:hatch:noun",
@@ -389,7 +409,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/hætʃ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -407,7 +427,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:hatch:noun"
   },
   {
     "id": "en:roadside:noun",
@@ -417,7 +439,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈrəʊd.saɪd/",
     "emoji": "🛣️",
     "no_antonym": true,
@@ -433,7 +455,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:roadside:noun"
   },
   {
     "id": "en:vessel:noun",
@@ -443,7 +467,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈves.əl/",
     "emoji": "🚢",
     "no_antonym": true,
@@ -461,7 +485,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:vessel:noun"
   },
   {
     "id": "en:turning:noun",
@@ -471,7 +497,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "transport",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtɜː.nɪŋ/",
     "emoji": "↪️",
     "no_antonym": true,
@@ -489,6 +515,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:turning:noun"
   }
 ]

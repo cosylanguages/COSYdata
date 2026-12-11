@@ -1,5 +1,38 @@
 [
   {
+    "id": "el:geros:adjective",
+    "word": "γέρος",
+    "language": "el",
+    "form": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "géros",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Που έχει μεγάλη ηλικία."
+        ],
+        "examples": [
+          "Ο γέρος άνθρωπος περπάτησε αργά."
+        ]
+      }
+    },
+    "theme": "descriptors",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "adjective",
+    "sense_group": "el:γέρος:adjective",
+    "antonym_ids": [
+      "el:neos-young:adjective"
+    ],
+    "feminine": "γέρα",
+    "neuter": "γέρο",
+    "masculine_plural": "γέροι",
+    "feminine_plural": "γέρες",
+    "neuter_plural": "γέρα"
+  },
+  {
     "id": "el:ksenos:adjective",
     "word": "ξένος",
     "language": "el",
@@ -18,10 +51,12 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "el:ξένος:adjective"
   },
   {
     "id": "el:kalos:adjective",
@@ -44,9 +79,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "κακός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:καλός:adjective",
+    "antonym_ids": [
+      "el:kakos:adjective"
     ]
   },
   {
@@ -70,9 +107,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "καλός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:κακός:adjective",
+    "antonym_ids": [
+      "el:kalos:adjective"
     ]
   },
   {
@@ -96,14 +135,15 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "παλιός"
-    ],
+    "updated": "2026-12-11",
     "sense": "new",
-    "sense_group": "el:neos",
+    "sense_group": "el:νέος:adjective",
     "sense_index": 1,
-    "sense_label": "καινούργιος"
+    "sense_label": "καινούργιος",
+    "pos": "adjective",
+    "antonym_ids": [
+      "el:palios:adjective"
+    ]
   },
   {
     "id": "el:palios:adjective",
@@ -126,9 +166,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "νέος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:παλιός:adjective",
+    "antonym_ids": [
+      "el:neos-young:adjective"
     ]
   },
   {
@@ -152,14 +194,15 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "γέρος"
-    ],
+    "updated": "2026-12-11",
     "sense": "young",
-    "sense_group": "el:neos",
+    "sense_group": "el:νέος:adjective",
     "sense_index": 2,
-    "sense_label": "νέος (ηλικία)"
+    "sense_label": "νέος (ηλικία)",
+    "pos": "adjective",
+    "antonym_ids": [
+      "el:geros:adjective"
+    ]
   },
   {
     "id": "el:omorfos:adjective",
@@ -190,9 +233,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "άσχημος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:όμορφος:adjective",
+    "antonym_ids": [
+      "el:aschimos:adjective"
     ]
   },
   {
@@ -216,9 +261,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "όμορφος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:άσχημος:adjective",
+    "antonym_ids": [
+      "el:omorfos:adjective"
     ]
   },
   {
@@ -242,9 +289,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "κρύος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:ζεστός:adjective",
+    "antonym_ids": [
+      "el:kryos:adjective"
     ]
   },
   {
@@ -268,9 +317,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "ζεστός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:κρύος:adjective",
+    "antonym_ids": [
+      "el:zestos:adjective"
     ]
   },
   {
@@ -294,12 +345,14 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "δύσκολος"
-    ],
+    "updated": "2026-12-11",
     "feminine_form": "εύκολη",
-    "neuter_form": "εύκολο"
+    "neuter_form": "εύκολο",
+    "pos": "adjective",
+    "sense_group": "el:εύκολος:adjective",
+    "antonym_ids": [
+      "el:dyskolos:adjective"
+    ]
   },
   {
     "id": "el:dyskolos:adjective",
@@ -330,12 +383,14 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "εύκολος"
-    ],
+    "updated": "2026-12-11",
     "feminine_form": "δύσκολη",
-    "neuter_form": "δύσκολο"
+    "neuter_form": "δύσκολο",
+    "pos": "adjective",
+    "sense_group": "el:δύσκολος:adjective",
+    "antonym_ids": [
+      "el:eykolos:adjective"
+    ]
   },
   {
     "id": "el:dynatos:adjective",
@@ -358,14 +413,15 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "αδύναμος"
-    ],
+    "updated": "2026-12-11",
     "sense": "strong",
-    "sense_group": "el:dynatos",
+    "sense_group": "el:δυνατός:adjective",
     "sense_index": 1,
-    "sense_label": "δυνατός"
+    "sense_label": "δυνατός",
+    "pos": "adjective",
+    "antonym_ids": [
+      "el:adynamos:adjective"
+    ]
   },
   {
     "id": "el:adynamos:adjective",
@@ -396,9 +452,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "δυνατός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:αδύναμος:adjective",
+    "antonym_ids": [
+      "el:dynatos:adjective"
     ]
   },
   {
@@ -430,9 +488,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "φτωχός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:πλούσιος:adjective",
+    "antonym_ids": [
+      "el:ftochos:adjective"
     ]
   },
   {
@@ -464,9 +524,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "πλούσιος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:φτωχός:adjective",
+    "antonym_ids": [
+      "el:ploysios:adjective"
     ]
   },
   {
@@ -498,9 +560,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "βρώμικος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:καθαρός:adjective",
+    "antonym_ids": [
+      "el:vromikos:adjective"
     ]
   },
   {
@@ -524,9 +588,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "καθαρός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:βρώμικος:adjective",
+    "antonym_ids": [
+      "el:katharos:adjective"
     ]
   },
   {
@@ -550,9 +616,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "άδειος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:γεμάτος:adjective",
+    "antonym_ids": [
+      "el:adeios:adjective"
     ]
   },
   {
@@ -584,9 +652,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "γεμάτος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:άδειος:adjective",
+    "antonym_ids": [
+      "el:gematos:adjective"
     ]
   },
   {
@@ -610,9 +680,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "κλειστός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:ανοιχτός:adjective",
+    "antonym_ids": [
+      "el:kleistos:adjective"
     ]
   },
   {
@@ -644,9 +716,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "ανοιχτός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:κλειστός:adjective",
+    "antonym_ids": [
+      "el:anoichtos:adjective"
     ]
   },
   {
@@ -670,9 +744,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "αργά"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "el:νωρίς:adverb",
+    "antonym_ids": [
+      "el:arga:adverb"
     ]
   },
   {
@@ -696,9 +772,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "νωρίς"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "el:αργά:adverb",
+    "antonym_ids": [
+      "el:noris:adverb"
     ]
   },
   {
@@ -722,9 +800,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "μακριά"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "el:κοντά:adverb",
+    "antonym_ids": [
+      "el:makria:adverb"
     ]
   },
   {
@@ -748,9 +828,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "κοντά"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "el:μακριά:adverb",
+    "antonym_ids": [
+      "el:konta:adverb"
     ]
   },
   {
@@ -774,9 +856,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "αριστερά"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "el:δεξιά:adverb",
+    "antonym_ids": [
+      "el:aristera:adverb"
     ]
   },
   {
@@ -800,9 +884,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "δεξιά"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "el:αριστερά:adverb",
+    "antonym_ids": [
+      "el:dexia:adverb"
     ]
   },
   {
@@ -826,9 +912,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "βαρύς"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:ελαφρύς:adjective",
+    "antonym_ids": [
+      "el:varys:adjective"
     ]
   },
   {
@@ -852,9 +940,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "διαφορετικός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:ίδιος:adjective",
+    "antonym_ids": [
+      "el:diaforetikos:adjective"
     ]
   },
   {
@@ -878,9 +968,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "ίδιος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:διαφορετικός:adjective",
+    "antonym_ids": [
+      "el:idios:adjective"
     ]
   },
   {
@@ -904,8 +996,10 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:σημαντικός:adjective"
   },
   {
     "id": "el:dynatos-possible:adjective",
@@ -928,12 +1022,13 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "sense": "possible",
-    "sense_group": "el:dynatos",
+    "sense_group": "el:δυνατός:adjective",
     "sense_index": 2,
-    "sense_label": "πιθανός"
+    "sense_label": "πιθανός",
+    "pos": "adjective"
   },
   {
     "id": "el:skliros:adjective",
@@ -956,9 +1051,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "μαλακός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:σκληρός:adjective",
+    "antonym_ids": [
+      "el:malakos:adjective"
     ]
   },
   {
@@ -998,9 +1095,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "σκληρός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:μαλακός:adjective",
+    "antonym_ids": [
+      "el:skliros:adjective"
     ]
   },
   {
@@ -1024,9 +1123,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "πικρός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:γλυκός:adjective",
+    "antonym_ids": [
+      "el:pikros:adjective"
     ]
   },
   {
@@ -1050,9 +1151,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "γλυκός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:πικρός:adjective",
+    "antonym_ids": [
+      "el:glykos:adjective"
     ]
   },
   {
@@ -1076,8 +1179,10 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:νόστιμος:adjective"
   },
   {
     "id": "el:peinasmenos:adjective",
@@ -1100,8 +1205,10 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:πεινασμένος:adjective"
   },
   {
     "id": "el:dipsasmenos:adjective",
@@ -1124,8 +1231,10 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:διψασμένος:adjective"
   },
   {
     "id": "el:agenis:adjective",
@@ -1147,10 +1256,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😠",
-    "antonyms": [
-      "ευγενικός"
+    "pos": "adjective",
+    "sense_group": "el:αγενής:adjective",
+    "antonym_ids": [
+      "el:eygenikos:adjective"
     ]
   },
   {
@@ -1173,9 +1284,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😄",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:αστείος:adjective"
   },
   {
     "id": "el:varetos:adjective",
@@ -1197,10 +1310,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🥱",
-    "antonyms": [
-      "ενδιαφέρων"
+    "pos": "adjective",
+    "sense_group": "el:βαρετός:adjective",
+    "antonym_ids": [
+      "el:endiaferon:adjective"
     ]
   },
   {
@@ -1223,9 +1338,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤝",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:ειλικρινής:adjective"
   },
   {
     "id": "el:exypnos:adjective",
@@ -1247,9 +1364,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧠",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:έξυπνος:adjective"
   },
   {
     "id": "el:eygenis:adjective",
@@ -1271,10 +1390,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎩",
-    "antonyms": [
-      "αγενής"
+    "pos": "adjective",
+    "sense_group": "el:ευγενής:adjective",
+    "antonym_ids": [
+      "el:agenis:adjective"
     ]
   },
   {
@@ -1297,10 +1418,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😊",
-    "antonyms": [
-      "αγενής"
+    "pos": "adjective",
+    "sense_group": "el:ευγενικός:adjective",
+    "antonym_ids": [
+      "el:agenis:adjective"
     ]
   },
   {
@@ -1323,9 +1446,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🦥",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:τεμπέλης:adjective"
   },
   {
     "id": "el:filikos:adjective",
@@ -1347,9 +1472,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤝",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:φιλικός:adjective"
   },
   {
     "id": "el:oraios:adjective",
@@ -1371,10 +1498,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "antonyms": [
-      "άσχημος"
+    "pos": "adjective",
+    "sense_group": "el:ωραίος:adjective",
+    "antonym_ids": [
+      "el:aschimos:adjective"
     ]
   },
   {
@@ -1398,9 +1527,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "μικρός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:μεγάλος:adjective",
+    "antonym_ids": [
+      "el:mikros:adjective"
     ]
   },
   {
@@ -1424,9 +1555,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "μεγάλος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:μικρός:adjective",
+    "antonym_ids": [
+      "el:megalos:adjective"
     ]
   },
   {
@@ -1450,9 +1583,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "κοντός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:ψηλός:adjective",
+    "antonym_ids": [
+      "el:kontos:adjective"
     ]
   },
   {
@@ -1476,9 +1611,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "ψηλός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:κοντός:adjective",
+    "antonym_ids": [
+      "el:psylos:adjective"
     ]
   },
   {
@@ -1502,9 +1639,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "κοντός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:μακρύς:adjective",
+    "antonym_ids": [
+      "el:kontos:adjective"
     ]
   },
   {
@@ -1528,9 +1667,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "αργός"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:γρήγορος:adjective",
+    "antonym_ids": [
+      "el:argos:adjective"
     ]
   },
   {
@@ -1554,9 +1695,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "γρήγορος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:αργός:adjective",
+    "antonym_ids": [
+      "el:grigoros:adjective"
     ]
   },
   {
@@ -1588,8 +1731,10 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:βαρύς:adjective"
   },
   {
     "id": "el:adynatos:adjective",
@@ -1611,10 +1756,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📏",
-    "antonyms": [
-      "δυνατός"
+    "pos": "adjective",
+    "sense_group": "el:αδύνατος:adjective",
+    "antonym_ids": [
+      "el:dynatos:adjective"
     ]
   },
   {
@@ -1637,10 +1784,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💎",
-    "antonyms": [
-      "φτηνός"
+    "pos": "adjective",
+    "sense_group": "el:ακριβός:adjective",
+    "antonym_ids": [
+      "el:ftinos:adjective"
     ]
   },
   {
@@ -1663,10 +1812,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤮",
-    "antonyms": [
-      "θαυμάσιος"
+    "pos": "adjective",
+    "sense_group": "el:απαίσιος:adjective",
+    "antonym_ids": [
+      "el:thaymasios:adjective"
     ]
   },
   {
@@ -1689,9 +1840,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔑",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:απαραίτητος:adjective"
   },
   {
     "id": "el:asfalis:adjective",
@@ -1713,10 +1866,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛡️",
-    "antonyms": [
-      "επικίνδυνος"
+    "pos": "adjective",
+    "sense_group": "el:ασφαλής:adjective",
+    "antonym_ids": [
+      "el:epikindynos:adjective"
     ]
   },
   {
@@ -1739,10 +1894,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🗑️",
-    "antonyms": [
-      "χρήσιμος"
+    "pos": "adjective",
+    "sense_group": "el:άχρηστος:adjective",
+    "antonym_ids": [
+      "el:chrisimos:adjective"
     ]
   },
   {
@@ -1765,10 +1922,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💧",
-    "antonyms": [
-      "στεγνός"
+    "pos": "adjective",
+    "sense_group": "el:βρεγμένος:adjective",
+    "antonym_ids": [
+      "el:stegnos:adjective"
     ]
   },
   {
@@ -1791,9 +1950,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⭐",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:δημοφιλής:adjective"
   },
   {
     "id": "el:diadiktyakos:adjective",
@@ -1815,9 +1976,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌐",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:διαδικτυακός:adjective"
   },
   {
     "id": "el:eidikos:adjective",
@@ -1839,9 +2002,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎯",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:ειδικός:adjective"
   },
   {
     "id": "el:eleytheros:adjective",
@@ -1863,9 +2028,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🕊️",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:ελεύθερος:adjective"
   },
   {
     "id": "el:endiaferon:adjective",
@@ -1887,10 +2054,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💡",
-    "antonyms": [
-      "βαρετός"
+    "pos": "adjective",
+    "sense_group": "el:ενδιαφέρων:adjective",
+    "antonym_ids": [
+      "el:varetos:adjective"
     ]
   },
   {
@@ -1913,9 +2082,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌟",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:εξαιρετικός:adjective"
   },
   {
     "id": "el:epikindynos:adjective",
@@ -1937,10 +2108,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⚠️",
-    "antonyms": [
-      "ασφαλής"
+    "pos": "adjective",
+    "sense_group": "el:επικίνδυνος:adjective",
+    "antonym_ids": [
+      "el:asfalis:adjective"
     ]
   },
   {
@@ -1963,10 +2136,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "antonyms": [
-      "απαίσιος"
+    "pos": "adjective",
+    "sense_group": "el:θαυμάσιος:adjective",
+    "antonym_ids": [
+      "el:apaisios:adjective"
     ]
   },
   {
@@ -1989,10 +2164,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔊",
-    "antonyms": [
-      "ήσυχος"
+    "pos": "adjective",
+    "sense_group": "el:θορυβώδης:adjective",
+    "antonym_ids": [
+      "el:isychos:adjective"
     ]
   },
   {
@@ -2015,10 +2192,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤫",
-    "antonyms": [
-      "θορυβώδης"
+    "pos": "adjective",
+    "sense_group": "el:ήσυχος:adjective",
+    "antonym_ids": [
+      "el:thoryvodis:adjective"
     ]
   },
   {
@@ -2041,10 +2220,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🆕",
-    "antonyms": [
-      "παλιός"
+    "pos": "adjective",
+    "sense_group": "el:καινούριος:adjective",
+    "antonym_ids": [
+      "el:palios:adjective"
     ]
   },
   {
@@ -2067,9 +2248,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤩",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:καταπληκτικός:adjective"
   },
   {
     "id": "el:lanthasmenos:adjective",
@@ -2091,10 +2274,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "❌",
-    "antonyms": [
-      "σωστός"
+    "pos": "adjective",
+    "sense_group": "el:λανθασμένος:adjective",
+    "antonym_ids": [
+      "el:sostos:adjective"
     ]
   },
   {
@@ -2117,10 +2302,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⚪",
-    "antonyms": [
-      "μαύρος"
+    "pos": "adjective",
+    "sense_group": "el:λευκό:adjective",
+    "antonym_ids": [
+      "el:mayro:adjective"
     ]
   },
   {
@@ -2143,9 +2330,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚶",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:μόνος:adjective"
   },
   {
     "id": "el:paromoios:adjective",
@@ -2167,10 +2356,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👯",
-    "antonyms": [
-      "διαφορετικός"
+    "pos": "adjective",
+    "sense_group": "el:παρόμοιος:adjective",
+    "antonym_ids": [
+      "el:diaforetikos:adjective"
     ]
   },
   {
@@ -2193,9 +2384,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎲",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:πιθανός:adjective"
   },
   {
     "id": "el:stegnos:adjective",
@@ -2217,10 +2410,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "☀️",
-    "antonyms": [
-      "βρεγμένος"
+    "pos": "adjective",
+    "sense_group": "el:στεγνός:adjective",
+    "antonym_ids": [
+      "el:vregmenos:adjective"
     ]
   },
   {
@@ -2243,9 +2438,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔄",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:συνηθισμένος:adjective"
   },
   {
     "id": "el:sostos:adjective",
@@ -2267,10 +2464,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✅",
-    "antonyms": [
-      "λανθασμένος"
+    "pos": "adjective",
+    "sense_group": "el:σωστός:adjective",
+    "antonym_ids": [
+      "el:lanthasmenos:adjective"
     ]
   },
   {
@@ -2293,9 +2492,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👌",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:τέλειος:adjective"
   },
   {
     "id": "el:tromeros:adjective",
@@ -2317,9 +2518,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💥",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:τρομερός:adjective"
   },
   {
     "id": "el:yperochos:adjective",
@@ -2341,9 +2544,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌈",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:υπέροχος:adjective"
   },
   {
     "id": "el:ypsilos:adjective",
@@ -2365,10 +2570,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📈",
-    "antonyms": [
-      "χαμηλός"
+    "pos": "adjective",
+    "sense_group": "el:υψηλός:adjective",
+    "antonym_ids": [
+      "el:chamilos:adjective"
     ]
   },
   {
@@ -2391,9 +2598,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🦄",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:φανταστικός:adjective"
   },
   {
     "id": "el:ftinos:adjective",
@@ -2415,10 +2624,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏷️",
-    "antonyms": [
-      "ακριβός"
+    "pos": "adjective",
+    "sense_group": "el:φτηνός:adjective",
+    "antonym_ids": [
+      "el:akrivos:adjective"
     ]
   },
   {
@@ -2441,10 +2652,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📉",
-    "antonyms": [
-      "υψηλός"
+    "pos": "adjective",
+    "sense_group": "el:χαμηλός:adjective",
+    "antonym_ids": [
+      "el:ypsilos:adjective"
     ]
   },
   {
@@ -2467,10 +2680,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛠️",
-    "antonyms": [
-      "άχρηστος"
+    "pos": "adjective",
+    "sense_group": "el:χρήσιμος:adjective",
+    "antonym_ids": [
+      "el:achristos:adjective"
     ]
   },
   {
@@ -2493,8 +2708,10 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
-    "sub_theme": "quality_condition"
+    "sub_theme": "quality_condition",
+    "pos": "adjective",
+    "sense_group": "el:δωρεάν:adjective"
   }
 ]

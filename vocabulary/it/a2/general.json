@@ -1,5 +1,37 @@
 [
   {
+    "id": "it:adulto:noun",
+    "word": "adulto",
+    "language": "it",
+    "form": "noun",
+    "level": "A2",
+    "introduced_at": "A2",
+    "transcription": "/aˈdul.to/",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Persona che ha raggiunto la maturità."
+        ],
+        "examples": [
+          "L'adulto accompagnava il bambino."
+        ]
+      }
+    },
+    "theme": "society",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "it:adulto:noun",
+    "antonym_ids": [
+      "it:bambino:noun"
+    ],
+    "gender": "masculine",
+    "article": "l'",
+    "countability": "countable",
+    "plural_form": "adulti"
+  },
+  {
     "id": "it:armenia:noun",
     "word": "Armenia",
     "level": "A2",
@@ -20,11 +52,13 @@
     "countability": "invariable",
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/arˈmɛ.nja/",
     "no_emoji": true,
     "article": "l'",
-    "gender": "feminine"
+    "gender": "feminine",
+    "pos": "noun",
+    "sense_group": "it:armenia:noun"
   },
   {
     "id": "it:canada:noun",
@@ -47,11 +81,13 @@
     "countability": "invariable",
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈka.na.da/",
     "no_emoji": true,
     "gender": "masculine",
-    "article": "il"
+    "article": "il",
+    "pos": "noun",
+    "sense_group": "it:canada:noun"
   },
   {
     "id": "it:georgia:noun",
@@ -74,11 +110,44 @@
     "countability": "invariable",
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/dʒeˈɔr.dʒa/",
     "no_emoji": true,
     "article": "la",
-    "gender": "feminine"
+    "gender": "feminine",
+    "pos": "noun",
+    "sense_group": "it:georgia:noun"
+  },
+  {
+    "id": "it:morte:noun",
+    "word": "morte",
+    "language": "it",
+    "form": "noun",
+    "level": "A2",
+    "introduced_at": "A2",
+    "transcription": "/ˈmɔr.te/",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Fine della vita."
+        ],
+        "examples": [
+          "La morte del re cambiò il regno."
+        ]
+      }
+    },
+    "theme": "general",
+    "sub_theme": "common_things",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "it:morte:noun",
+    "antonym_ids": [
+      "it:vita:noun"
+    ],
+    "gender": "feminine",
+    "article": "la",
+    "countability": "uncountable"
   },
   {
     "id": "it:turchia:noun",
@@ -101,11 +170,13 @@
     "countability": "invariable",
     "theme": "geography",
     "sub_theme": "nationalities_languages",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/turˈki.a/",
     "no_emoji": true,
     "gender": "feminine",
-    "article": "la"
+    "article": "la",
+    "pos": "noun",
+    "sense_group": "it:turchia:noun"
   },
   {
     "id": "it:abituato-a:adjective",
@@ -127,12 +198,13 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
     "unit_type": "collocation",
-    "transcription": "/abituˈato a/"
+    "transcription": "/abituˈato a/",
+    "sense_group": "it:abituato-a:adjective"
   },
   {
     "id": "it:afferrare:verb",
@@ -155,11 +227,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "lasciare"
+    "sense_group": "it:afferrare:verb",
+    "antonym_ids": [
+      "it:lasciare:verb"
     ]
   },
   {
@@ -180,11 +253,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/alˈkuː.ni/",
     "emoji": "📊",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "pronoun",
+    "sense_group": "it:alcuni:pronoun"
   },
   {
     "id": "it:allergico:adjective",
@@ -208,12 +283,13 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:allergico:adjective",
+    "unresolved_synonyms": [
       "intollerante a"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "immune a"
     ]
   },
@@ -237,14 +313,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "l'",
     "countability": "countable",
     "plural_form": "ammirazioni",
-    "transcription": "/ammiratˈtsjone/"
+    "transcription": "/ammiratˈtsjone/",
+    "pos": "noun",
+    "sense_group": "it:ammirazione:noun"
   },
   {
     "id": "it:anello:noun",
@@ -272,7 +350,7 @@
       }
     },
     "theme": "clothing",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/aˈnel.lo/",
     "emoji": "💍",
     "no_antonym": true,
@@ -280,7 +358,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "anelli",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:anello:noun"
   },
   {
     "id": "it:annunciare:verb",
@@ -303,11 +383,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "nascondere"
+    "sense_group": "it:annunciare:verb",
+    "antonym_ids": [
+      "it:nascondere:verb"
     ]
   },
   {
@@ -332,13 +413,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:appassionato:adjective",
+    "unresolved_synonyms": [
       "entusiasta di",
       "inclinato a"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "disinteressato di",
       "apatico per"
     ]
@@ -365,7 +447,9 @@
     "no_antonym": true,
     "theme": "time",
     "sub_theme": "general",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "it:appena:adverb"
   },
   {
     "id": "it:avvisare:verb",
@@ -388,11 +472,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "nascondere"
+    "sense_group": "it:avvisare:verb",
+    "antonym_ids": [
+      "it:nascondere:verb"
     ]
   },
   {
@@ -413,7 +498,7 @@
       }
     },
     "theme": "body",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈbaf.fi/",
     "emoji": "👨",
     "no_antonym": true,
@@ -421,7 +506,9 @@
     "gender": "masculine",
     "countability": "pluralia_tantum",
     "singular_workaround": "un baffo",
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "it:baffi:noun"
   },
   {
     "id": "it:barba:noun",
@@ -441,14 +528,16 @@
       }
     },
     "theme": "body",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈbar.ba/",
     "emoji": "🧔",
     "no_antonym": true,
     "article": "la",
     "gender": "feminine",
     "countability": "uncountable",
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "it:barba:noun"
   },
   {
     "id": "it:bastare:verb",
@@ -471,11 +560,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "mancare"
+    "sense_group": "it:bastare:verb",
+    "antonym_ids": [
+      "it:mancare:verb"
     ]
   },
   {
@@ -499,10 +589,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
+    "sense_group": "it:bloccare:verb",
+    "unresolved_antonyms": [
       "sbloccare"
     ]
   },
@@ -527,11 +618,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "spegnere"
+    "sense_group": "it:bruciare:verb",
+    "antonym_ids": [
+      "it:spegnere:verb"
     ]
   },
   {
@@ -552,11 +644,13 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈkal.vo/",
     "emoji": "👨‍🦲",
     "no_antonym": true,
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "it:calvo:adjective"
   },
   {
     "id": "it:capace:adjective",
@@ -580,13 +674,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:capace:adjective",
+    "unresolved_synonyms": [
       "idoneo a",
       "in grado di"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "incapace di",
       "inabile a"
     ]
@@ -616,8 +711,10 @@
     "no_antonym": true,
     "theme": "personality",
     "sub_theme": "personality_traits",
-    "updated": "2026-12-08",
-    "plural_form": "caratteri"
+    "updated": "2026-12-11",
+    "plural_form": "caratteri",
+    "pos": "noun",
+    "sense_group": "it:carattere:noun"
   },
   {
     "id": "it:carino:adjective",
@@ -645,11 +742,13 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/kaˈriː.no/",
     "emoji": "😊",
     "no_antonym": true,
-    "sub_theme": "physical_appearance"
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "it:carino:adjective"
   },
   {
     "id": "it:causa:noun",
@@ -671,14 +770,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "cause",
-    "transcription": "/ˈkauza/"
+    "transcription": "/ˈkauza/",
+    "pos": "noun",
+    "sense_group": "it:causa:noun"
   },
   {
     "id": "it:cittadino:noun",
@@ -698,7 +799,7 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/tʃit.taˈdiː.no/",
     "emoji": "👤",
     "no_antonym": true,
@@ -706,7 +807,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "cittadini",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:cittadino:noun"
   },
   {
     "id": "it:coincidenza:noun",
@@ -733,8 +836,10 @@
     "no_antonym": true,
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-08",
-    "plural_form": "coincidenze"
+    "updated": "2026-12-11",
+    "plural_form": "coincidenze",
+    "pos": "noun",
+    "sense_group": "it:coincidenza:noun"
   },
   {
     "id": "it:collana:noun",
@@ -762,7 +867,7 @@
       }
     },
     "theme": "clothing",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/kolˈlaː.na/",
     "emoji": "📿",
     "no_antonym": true,
@@ -770,7 +875,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "collane",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:collana:noun"
   },
   {
     "id": "it:colpevole:adjective",
@@ -794,13 +901,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:colpevole:adjective",
+    "unresolved_synonyms": [
       "reo di",
       "responsabile di"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "innocente di",
       "prosciolto da"
     ]
@@ -824,7 +932,7 @@
     },
     "theme": "society",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:company:noun",
     "transcription": "/-ia/",
     "no_emoji": true,
@@ -832,7 +940,9 @@
     "countability": "countable",
     "gender": "feminine",
     "article": "la",
-    "plural_form": "compagnie"
+    "plural_form": "compagnie",
+    "pos": "noun",
+    "sense_group": "it:compagnia:noun"
   },
   {
     "id": "it:comprendere:verb",
@@ -855,10 +965,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
+    "sense_group": "it:comprendere:verb",
+    "unresolved_antonyms": [
       "fraintendere"
     ]
   },
@@ -884,13 +995,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:comprensivo:adjective",
+    "unresolved_synonyms": [
       "tollerante con",
       "benevolo verso"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "severo con",
       "intransigente con"
     ]
@@ -917,13 +1029,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:conosciuto:adjective",
+    "unresolved_synonyms": [
       "famoso per",
       "noto per"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "sconosciuto per",
       "ignoto per"
     ]
@@ -949,10 +1062,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
+    "sense_group": "it:consegnare:verb",
+    "unresolved_antonyms": [
       "trattenere"
     ]
   },
@@ -976,14 +1090,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
     "plural_form": "consigli",
-    "transcription": "/konˈsiʎʎo/"
+    "transcription": "/konˈsiʎʎo/",
+    "pos": "noun",
+    "sense_group": "it:consiglio:noun"
   },
   {
     "id": "it:contrario:adjective",
@@ -1007,13 +1123,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:contrario:adjective",
+    "unresolved_synonyms": [
       "avverso a",
       "opposto a"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "favorevole a"
     ]
   },
@@ -1038,11 +1155,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "sbagliare"
+    "sense_group": "it:correggere:verb",
+    "antonym_ids": [
+      "it:sbagliare:verb"
     ]
   },
   {
@@ -1071,7 +1189,7 @@
       }
     },
     "theme": "clothing",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/kosˈtuː.me da ˈbaɲ.ɲo/",
     "emoji": "🩱",
     "no_antonym": true,
@@ -1081,7 +1199,8 @@
     "plural_form": "costumi da bagno",
     "sub_theme": "everyday_wear",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "it:costume-da-bagno:noun"
   },
   {
     "id": "it:crimine:noun",
@@ -1101,7 +1220,7 @@
       }
     },
     "theme": "crime",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈkriː.mi.ne/",
     "emoji": "🚫",
     "no_antonym": true,
@@ -1109,7 +1228,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "crimini",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:crimine:noun"
   },
   {
     "id": "it:critica:noun",
@@ -1131,14 +1252,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "critiche",
-    "transcription": "/ˈkritika/"
+    "transcription": "/ˈkritika/",
+    "pos": "noun",
+    "sense_group": "it:critica:noun"
   },
   {
     "id": "it:deciso:adjective",
@@ -1162,13 +1285,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:deciso:adjective",
+    "unresolved_synonyms": [
       "determinato a",
       "risoluto a"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "indeciso su",
       "esitante a"
     ]
@@ -1195,13 +1319,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:degno:adjective",
+    "unresolved_synonyms": [
       "meritevole di",
       "spettante a"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "indegno di",
       "squalificato da"
     ]
@@ -1231,8 +1356,10 @@
     "no_antonym": true,
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "plural_form": "desideri"
+    "updated": "2026-12-11",
+    "plural_form": "desideri",
+    "pos": "noun",
+    "sense_group": "it:desiderio:noun"
   },
   {
     "id": "it:difendere:verb",
@@ -1255,10 +1382,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
+    "sense_group": "it:difendere:verb",
+    "unresolved_antonyms": [
       "attaccare"
     ]
   },
@@ -1282,14 +1410,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "differenze",
-    "transcription": "/diffeˈrɛntsa/"
+    "transcription": "/diffeˈrɛntsa/",
+    "pos": "noun",
+    "sense_group": "it:differenza:noun"
   },
   {
     "id": "it:difficolta:noun",
@@ -1311,13 +1441,15 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "invariable",
-    "transcription": "/diffikolˈta/"
+    "transcription": "/diffikolˈta/",
+    "pos": "noun",
+    "sense_group": "it:difficoltà:noun"
   },
   {
     "id": "it:diffidare:verb",
@@ -1341,16 +1473,19 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
+    "sense_group": "it:diffidare:verb",
+    "unresolved_synonyms": [
       "sospettare di",
       "dubitare di"
     ],
-    "antonyms": [
-      "fidarsi di",
+    "unresolved_antonyms": [
       "credere in"
+    ],
+    "antonym_ids": [
+      "it:fidarsi-di:idiom"
     ]
   },
   {
@@ -1371,17 +1506,19 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/diˈrit.to/",
     "emoji": "⚖️",
-    "antonyms": [
-      "dovere"
-    ],
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "diritti",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:diritto:noun",
+    "antonym_ids": [
+      "it:dovere:verb"
+    ]
   },
   {
     "id": "it:disattento:adjective",
@@ -1405,13 +1542,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:disattento:adjective",
+    "unresolved_synonyms": [
       "distratto da",
       "sbadato su"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "attento a",
       "vigile su"
     ]
@@ -1437,10 +1575,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:disfare:verb"
   },
   {
     "id": "it:disinteressato:adjective",
@@ -1464,13 +1603,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:disinteressato:adjective",
+    "unresolved_synonyms": [
       "indifferente a",
       "distaccato da"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "interessato a",
       "appassionato di"
     ]
@@ -1494,13 +1634,14 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive",
-    "transcription": "/dispjaˈt͡ʃere/"
+    "transcription": "/dispjaˈt͡ʃere/",
+    "sense_group": "it:dispiacere:verb"
   },
   {
     "id": "it:disposto:adjective",
@@ -1524,13 +1665,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:disposto:adjective",
+    "unresolved_synonyms": [
       "pronto a",
       "incline a"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "indisposto a",
       "riluttante a"
     ]
@@ -1555,14 +1697,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
     "plural_form": "divieti",
-    "transcription": "/diˈvjɛto/"
+    "transcription": "/diˈvjɛto/",
+    "pos": "noun",
+    "sense_group": "it:divieto:noun"
   },
   {
     "id": "it:dopodomani:adverb",
@@ -1586,7 +1730,9 @@
     "no_antonym": true,
     "theme": "time",
     "sub_theme": "general",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "it:dopodomani:adverb"
   },
   {
     "id": "it:economia:noun",
@@ -1606,14 +1752,16 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/e.ko.noˈmiː.a/",
     "emoji": "📊",
     "no_antonym": true,
     "article": "l'",
     "gender": "feminine",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:economia:noun"
   },
   {
     "id": "it:elegante:adjective",
@@ -1641,13 +1789,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/e.leˈɡan.te/",
     "emoji": "👔",
-    "antonyms": [
+    "sub_theme": "physical_appearance",
+    "pos": "adjective",
+    "sense_group": "it:elegante:adjective",
+    "unresolved_antonyms": [
       "sportivo"
-    ],
-    "sub_theme": "physical_appearance"
+    ]
   },
   {
     "id": "it:elezione:noun",
@@ -1667,7 +1817,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/e.letˈtsjoː.ne/",
     "emoji": "🗳️",
     "no_antonym": true,
@@ -1675,7 +1825,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "elezioni",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:elezione:noun"
   },
   {
     "id": "it:episodio:noun",
@@ -1702,8 +1854,10 @@
     "no_antonym": true,
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "plural_form": "episodi"
+    "updated": "2026-12-11",
+    "plural_form": "episodi",
+    "pos": "noun",
+    "sense_group": "it:episodio:noun"
   },
   {
     "id": "it:esercito:noun",
@@ -1723,7 +1877,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/eˈzɛr.tʃi.to/",
     "emoji": "🪖",
     "no_antonym": true,
@@ -1731,7 +1885,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "eserciti",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:esercito:noun"
   },
   {
     "id": "it:fabbricare:verb",
@@ -1754,11 +1910,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "distruggere"
+    "sense_group": "it:fabbricare:verb",
+    "antonym_ids": [
+      "it:distruggere:verb"
     ]
   },
   {
@@ -1783,13 +1940,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:favorevole:adjective",
+    "unresolved_synonyms": [
       "propenso a",
       "proclive a"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "contrario a",
       "sfavorevole a"
     ]
@@ -1816,15 +1974,18 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:fiero:adjective",
+    "unresolved_synonyms": [
       "orgoglioso di",
       "fiero di"
     ],
-    "antonyms": [
-      "umile",
+    "unresolved_antonyms": [
       "vergognoso di"
+    ],
+    "antonym_ids": [
+      "it:umile:adjective"
     ]
   },
   {
@@ -1848,11 +2009,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "annullare"
+    "sense_group": "it:firmare:verb",
+    "antonym_ids": [
+      "it:annullare:verb"
     ]
   },
   {
@@ -1876,11 +2038,12 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
-      "partire"
+    "sense_group": "it:giungere:verb",
+    "antonym_ids": [
+      "it:partire:verb"
     ]
   },
   {
@@ -1901,7 +2064,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ɡoˈvɛr.no/",
     "emoji": "🏛️",
     "no_antonym": true,
@@ -1909,7 +2072,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "governi",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:governo:noun"
   },
   {
     "id": "it:identico:adjective",
@@ -1933,13 +2098,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:identico:adjective",
+    "unresolved_synonyms": [
       "uguale a",
       "coincidente con"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "diverso da"
     ]
   },
@@ -1965,10 +2131,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:identificarsi:verb"
   },
   {
     "id": "it:il-meno:phrase",
@@ -1988,15 +2155,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/il ˈmeː.no/",
     "emoji": "🔻",
-    "antonyms": [
-      "il più"
-    ],
     "sub_theme": "adverbs",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:il-meno:noun",
+    "antonym_ids": [
+      "it:il-piu:phrase"
+    ]
   },
   {
     "id": "it:il-piu:phrase",
@@ -2016,15 +2184,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/il pju/",
     "emoji": "🔝",
-    "antonyms": [
-      "il meno"
-    ],
     "sub_theme": "adverbs",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:il-più:noun",
+    "antonym_ids": [
+      "it:il-meno:phrase"
+    ]
   },
   {
     "id": "it:impegno:noun",
@@ -2051,8 +2220,10 @@
     "no_antonym": true,
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-08",
-    "plural_form": "impegni"
+    "updated": "2026-12-11",
+    "plural_form": "impegni",
+    "pos": "noun",
+    "sense_group": "it:impegno:noun"
   },
   {
     "id": "it:incapace:adjective",
@@ -2076,13 +2247,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:incapace:adjective",
+    "unresolved_synonyms": [
       "inabile a",
       "inadatto a"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "capace di",
       "in grado di"
     ]
@@ -2107,13 +2279,15 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "l'",
     "countability": "invariable",
-    "transcription": "/iŋkapat͡ʃiˈta/"
+    "transcription": "/iŋkapat͡ʃiˈta/",
+    "pos": "noun",
+    "sense_group": "it:incapacità:noun"
   },
   {
     "id": "it:indegno:adjective",
@@ -2137,13 +2311,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:indegno:adjective",
+    "unresolved_synonyms": [
       "squalificato da",
       "biasimevole di"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "degno di",
       "meritevole di"
     ]
@@ -2173,7 +2348,9 @@
     "no_antonym": true,
     "theme": "time",
     "sub_theme": "time_periods",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "it:infanzia:noun"
   },
   {
     "id": "it:innamorarsi:verb",
@@ -2197,14 +2374,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
+    "sense_group": "it:innamorarsi:verb",
+    "unresolved_synonyms": [
       "s'invaghire di",
       "appassionarsi di"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "disamorarsi di"
     ]
   },
@@ -2230,13 +2408,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:innamorato:adjective",
+    "unresolved_synonyms": [
       "appassionato di",
       "invaghito di"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "disamorato di",
       "indifferente a"
     ]
@@ -2263,13 +2442,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:innocente:adjective",
+    "unresolved_synonyms": [
       "incensurato da",
       "prosciolto da"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "colpevole di",
       "reo di"
     ]
@@ -2296,13 +2476,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:insensibile:adjective",
+    "unresolved_synonyms": [
       "indifferente a",
       "apatico a"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "sensibile a",
       "empatico verso"
     ]
@@ -2329,13 +2510,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:insoddisfatto:adjective",
+    "unresolved_synonyms": [
       "scontento di",
       "deluso di"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "soddisfatto di",
       "appagato di"
     ]
@@ -2362,7 +2544,9 @@
     "no_antonym": true,
     "theme": "time",
     "sub_theme": "general",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "it:intanto:adverb"
   },
   {
     "id": "it:interessare:verb",
@@ -2385,10 +2569,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
+    "sense_group": "it:interessare:verb",
+    "unresolved_antonyms": [
       "annoiare"
     ]
   },
@@ -2414,13 +2599,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:interessato:adjective",
+    "unresolved_synonyms": [
       "attratto da",
       "incuriosito da"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "disinteressato a",
       "indifferente a"
     ]
@@ -2445,14 +2631,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "l'",
     "countability": "countable",
     "plural_form": "interessi",
-    "transcription": "/inteˈrɛsse/"
+    "transcription": "/inteˈrɛsse/",
+    "pos": "noun",
+    "sense_group": "it:interesse:noun"
   },
   {
     "id": "it:intero:adjective",
@@ -2472,13 +2660,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/inˈteː.ro/",
     "emoji": "🌕",
-    "antonyms": [
+    "sub_theme": "quality_condition",
+    "pos": "adjective",
+    "sense_group": "it:intero:adjective",
+    "unresolved_antonyms": [
       "parziale"
-    ],
-    "sub_theme": "quality_condition"
+    ]
   },
   {
     "id": "it:intollerante:adjective",
@@ -2502,13 +2692,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:intollerante:adjective",
+    "unresolved_synonyms": [
       "allergico a",
       "inflessibile con"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "tollerante con",
       "paziente con"
     ]
@@ -2535,13 +2726,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:invidioso:adjective",
+    "unresolved_synonyms": [
       "geloso di",
       "livoroso verso"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "generoso con",
       "altruista con"
     ]
@@ -2571,7 +2763,9 @@
     "no_antonym": true,
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "it:ipotesi:noun"
   },
   {
     "id": "it:irreale:adjective",
@@ -2595,12 +2789,14 @@
     "no_antonym": true,
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "masculine_form": "irreale",
     "feminine_form": "irreale",
     "related_forms": [
       "irreali"
-    ]
+    ],
+    "pos": "adjective",
+    "sense_group": "it:irreale:adjective"
   },
   {
     "id": "it:irresponsabile:adjective",
@@ -2624,13 +2820,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:irresponsabile:adjective",
+    "unresolved_synonyms": [
       "incosciente di",
       "sbadato in"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "responsabile di",
       "coscienzioso di"
     ]
@@ -2661,7 +2858,7 @@
       }
     },
     "theme": "clothing",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/dʒins/",
     "emoji": "👖",
     "no_antonym": true,
@@ -2669,7 +2866,9 @@
     "gender": "masculine",
     "countability": "pluralia_tantum",
     "singular_workaround": "un paio di jeans",
-    "sub_theme": "everyday_wear"
+    "sub_theme": "everyday_wear",
+    "pos": "noun",
+    "sense_group": "it:jeans:noun"
   },
   {
     "id": "it:legge:noun",
@@ -2689,7 +2888,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈled.dʒe/",
     "emoji": "⚖️",
     "no_antonym": true,
@@ -2697,7 +2896,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "leggi",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:legge:noun"
   },
   {
     "id": "it:liberta:noun",
@@ -2725,16 +2926,18 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/li.berˈta/",
     "emoji": "🕊️",
-    "antonyms": [
-      "schiavitù"
-    ],
     "article": "la",
     "gender": "feminine",
     "countability": "invariable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:libertà:noun",
+    "antonym_ids": [
+      "it:schiavitu:noun"
+    ]
   },
   {
     "id": "it:mancanza:noun",
@@ -2756,14 +2959,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "mancanze",
-    "transcription": "/maŋˈkantsa/"
+    "transcription": "/maŋˈkantsa/",
+    "pos": "noun",
+    "sense_group": "it:mancanza:noun"
   },
   {
     "id": "it:meravigliarsi-di:verb",
@@ -2785,13 +2990,14 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "collocation",
     "transitivity": "intransitive",
-    "transcription": "/meraviʎˈʎarsi di/"
+    "transcription": "/meraviʎˈʎarsi di/",
+    "sense_group": "it:meravigliarsi-di:verb"
   },
   {
     "id": "it:meta:noun",
@@ -2811,14 +3017,16 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/meˈta/",
     "emoji": "🌓",
     "no_antonym": true,
     "article": "la",
     "gender": "feminine",
     "countability": "invariable",
-    "sub_theme": "units_scales"
+    "sub_theme": "units_scales",
+    "pos": "noun",
+    "sense_group": "it:metà:noun"
   },
   {
     "id": "it:migliore:adjective",
@@ -2838,13 +3046,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/miˈʎoː.re/",
     "emoji": "🏆",
-    "antonyms": [
-      "peggiore"
-    ],
-    "sub_theme": "quality_condition"
+    "sub_theme": "quality_condition",
+    "pos": "adjective",
+    "sense_group": "it:migliore:adjective",
+    "antonym_ids": [
+      "it:peggiore:adjective"
+    ]
   },
   {
     "id": "it:modo:noun",
@@ -2866,14 +3076,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
     "plural_form": "modi",
-    "transcription": "/ˈmɔ.do/"
+    "transcription": "/ˈmɔ.do/",
+    "pos": "noun",
+    "sense_group": "it:modo:noun"
   },
   {
     "id": "it:molto-quantificatore:adverb",
@@ -2893,17 +3105,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈmol.to/",
     "emoji": "📈",
-    "antonyms": [
-      "poco"
-    ],
     "sub_theme": "adverbs",
     "sense": "quantity",
-    "sense_group": "it:molto",
+    "sense_group": "it:molto:adverb",
     "sense_index": 2,
-    "sense_label": "quantità"
+    "sense_label": "quantità",
+    "pos": "adverb",
+    "antonym_ids": [
+      "it:poco:adverb"
+    ]
   },
   {
     "id": "it:nessuno:pronoun",
@@ -2923,13 +3136,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/nesˈsuː.no/",
     "emoji": "👤",
-    "antonyms": [
-      "tutti"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "pronoun",
+    "sense_group": "it:nessuno:pronoun",
+    "antonym_ids": [
+      "it:tutti:pronoun"
+    ]
   },
   {
     "id": "it:niente:pronoun",
@@ -2957,13 +3172,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈnjen.te/",
     "emoji": "🚫",
-    "antonyms": [
-      "tutto"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "pronoun",
+    "sense_group": "it:niente:pronoun",
+    "antonym_ids": [
+      "it:tutto:pronoun"
+    ]
   },
   {
     "id": "it:occhiali:noun",
@@ -2991,7 +3208,7 @@
       }
     },
     "theme": "clothing",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/okˈkjaː.li/",
     "emoji": "👓",
     "no_antonym": true,
@@ -2999,7 +3216,9 @@
     "gender": "masculine",
     "countability": "pluralia_tantum",
     "singular_workaround": "un paio di occhiali",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:occhiali:noun"
   },
   {
     "id": "it:occuparsi:verb",
@@ -3023,14 +3242,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
+    "sense_group": "it:occuparsi:verb",
+    "unresolved_synonyms": [
       "curare",
       "badare a"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "trascurare",
       "disinteressarsi di"
     ]
@@ -3056,10 +3276,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
+    "sense_group": "it:offendere:verb",
+    "unresolved_antonyms": [
       "lodare"
     ]
   },
@@ -3081,11 +3302,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈoɲ.ɲi/",
     "emoji": "🔄",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "pronoun",
+    "sense_group": "it:ogni:pronoun"
   },
   {
     "id": "it:orecchino:noun",
@@ -3105,7 +3328,7 @@
       }
     },
     "theme": "clothing",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/o.rekˈkiː.no/",
     "emoji": "💎",
     "no_antonym": true,
@@ -3113,7 +3336,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "orecchini",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:orecchino:noun"
   },
   {
     "id": "it:orologio-polso:noun",
@@ -3133,7 +3358,7 @@
       }
     },
     "theme": "clothing",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/o.roˈlɔː.dʒo/",
     "emoji": "⌚",
     "no_antonym": true,
@@ -3143,9 +3368,10 @@
     "plural_form": "orologi",
     "sub_theme": "general",
     "sense": "wristwatch",
-    "sense_group": "it:orologio",
+    "sense_group": "it:orologio:noun",
     "sense_index": 2,
-    "sense_label": "orologio da polso"
+    "sense_label": "orologio da polso",
+    "pos": "noun"
   },
   {
     "id": "it:osservare:verb",
@@ -3168,10 +3394,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
+    "sense_group": "it:osservare:verb",
+    "unresolved_antonyms": [
       "ignorare"
     ]
   },
@@ -3193,11 +3420,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/paˈrek.ki/",
     "emoji": "📊",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "pronoun",
+    "sense_group": "it:parecchi:pronoun"
   },
   {
     "id": "it:peggiore:adjective",
@@ -3217,13 +3446,15 @@
       }
     },
     "theme": "descriptors",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/pedˈdʒoː.re/",
     "emoji": "📉",
-    "antonyms": [
-      "migliore"
-    ],
-    "sub_theme": "quality_condition"
+    "sub_theme": "quality_condition",
+    "pos": "adjective",
+    "sense_group": "it:peggiore:adjective",
+    "antonym_ids": [
+      "it:migliore:adjective"
+    ]
   },
   {
     "id": "it:pentirsi:verb",
@@ -3247,15 +3478,18 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "rammaricarsi di",
+    "sense_group": "it:pentirsi:verb",
+    "unresolved_synonyms": [
       "dolersi di"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "compiacersi di"
+    ],
+    "synonym_ids": [
+      "it:rammaricarsi-di:idiom"
     ]
   },
   {
@@ -3284,7 +3518,7 @@
       }
     },
     "theme": "clothing",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/piˈdʒaː.ma/",
     "emoji": "🩳",
     "no_antonym": true,
@@ -3292,7 +3526,9 @@
     "gender": "masculine",
     "countability": "countable",
     "sub_theme": "everyday_wear",
-    "plural_form": "pigiami"
+    "plural_form": "pigiami",
+    "pos": "noun",
+    "sense_group": "it:pigiama:noun"
   },
   {
     "id": "it:poco:adverb",
@@ -3312,13 +3548,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɔː.ko/",
     "emoji": "📉",
-    "antonyms": [
+    "sub_theme": "adverbs",
+    "pos": "adverb",
+    "sense_group": "it:poco:adverb",
+    "unresolved_antonyms": [
       "molto"
-    ],
-    "sub_theme": "adverbs"
+    ]
   },
   {
     "id": "it:polizia:noun",
@@ -3338,14 +3576,16 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/po.litˈtsiː.a/",
     "emoji": "👮",
     "no_antonym": true,
     "article": "la",
     "gender": "feminine",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:polizia:noun"
   },
   {
     "id": "it:possibilita:noun",
@@ -3372,7 +3612,9 @@
     "no_antonym": true,
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "it:possibilità:noun"
   },
   {
     "id": "it:preoccupazione:noun",
@@ -3394,14 +3636,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "preoccupazioni",
-    "transcription": "/preokkupaˈtsjone/"
+    "transcription": "/preokkupaˈtsjone/",
+    "pos": "noun",
+    "sense_group": "it:preoccupazione:noun"
   },
   {
     "id": "it:presidente:noun",
@@ -3421,7 +3665,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/pre.ziˈden.te/",
     "emoji": "👔",
     "no_antonym": true,
@@ -3429,7 +3673,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "presidenti",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:presidente:noun"
   },
   {
     "id": "it:previsione:noun",
@@ -3456,8 +3702,10 @@
     "no_antonym": true,
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-08",
-    "plural_form": "previsioni"
+    "updated": "2026-12-11",
+    "plural_form": "previsioni",
+    "pos": "noun",
+    "sense_group": "it:previsione:noun"
   },
   {
     "id": "it:probabile:adjective",
@@ -3481,12 +3729,14 @@
     "no_antonym": true,
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "masculine_form": "probabile",
     "feminine_form": "probabile",
     "related_forms": [
       "probabili"
-    ]
+    ],
+    "pos": "adjective",
+    "sense_group": "it:probabile:adjective"
   },
   {
     "id": "it:probabilmente:adverb",
@@ -3510,7 +3760,9 @@
     "no_antonym": true,
     "theme": "grammar",
     "sub_theme": "adverbs",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "it:probabilmente:adverb"
   },
   {
     "id": "it:proposta:noun",
@@ -3532,14 +3784,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "proposte",
-    "transcription": "/proˈposta/"
+    "transcription": "/proˈposta/",
+    "pos": "noun",
+    "sense_group": "it:proposta:noun"
   },
   {
     "id": "it:raccogliere:verb",
@@ -3562,10 +3816,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "antonyms": [
+    "sense_group": "it:raccogliere:verb",
+    "unresolved_antonyms": [
       "disperdere"
     ]
   },
@@ -3591,16 +3846,21 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "compiacersi di",
-      "gioire di"
+    "sense_group": "it:rallegrarsi:verb",
+    "unresolved_synonyms": [
+      "compiacersi di"
     ],
-    "antonyms": [
-      "rammaricarsi di",
+    "unresolved_antonyms": [
       "affliggersi di"
+    ],
+    "synonym_ids": [
+      "it:gioire-di:idiom"
+    ],
+    "antonym_ids": [
+      "it:rammaricarsi-di:idiom"
     ]
   },
   {
@@ -3630,14 +3890,15 @@
     "theme": "general",
     "sub_theme": "abstract_concepts",
     "sense": "need",
-    "updated": "2026-12-08",
-    "sense_group": "it:richiedere",
+    "updated": "2026-12-11",
+    "sense_group": "it:richiedere:verb",
     "sense_index": 1,
     "sense_label": "avere bisogno",
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb"
   },
   {
     "id": "it:richiesta:noun",
@@ -3664,8 +3925,10 @@
     "no_antonym": true,
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "plural_form": "richieste"
+    "updated": "2026-12-11",
+    "plural_form": "richieste",
+    "pos": "noun",
+    "sense_group": "it:richiesta:noun"
   },
   {
     "id": "it:riconoscere:verb",
@@ -3689,10 +3952,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:riconoscere:verb"
   },
   {
     "id": "it:ricordo:noun",
@@ -3713,7 +3977,7 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:memory:noun",
     "transcription": "/riˈkɔr.do/",
     "no_emoji": true,
@@ -3721,7 +3985,9 @@
     "countability": "countable",
     "gender": "masculine",
     "article": "il",
-    "plural_form": "ricordi"
+    "plural_form": "ricordi",
+    "pos": "noun",
+    "sense_group": "it:ricordo:noun"
   },
   {
     "id": "it:rigido:adjective",
@@ -3745,13 +4011,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:rigido:adjective",
+    "unresolved_synonyms": [
       "severo con",
       "intransigente con"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "flessibile con",
       "malleabile con"
     ]
@@ -3776,14 +4043,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
     "plural_form": "ringraziamenti",
-    "transcription": "/rinɡrattsjaˈmento/"
+    "transcription": "/rinɡrattsjaˈmento/",
+    "pos": "noun",
+    "sense_group": "it:ringraziamento:noun"
   },
   {
     "id": "it:scena:noun",
@@ -3810,8 +4079,10 @@
     "no_antonym": true,
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "plural_form": "scene"
+    "updated": "2026-12-11",
+    "plural_form": "scene",
+    "pos": "noun",
+    "sense_group": "it:scena:noun"
   },
   {
     "id": "it:sciare:verb",
@@ -3832,13 +4103,14 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive",
-    "transcription": "/ʃiˈare/"
+    "transcription": "/ʃiˈare/",
+    "sense_group": "it:sciare:verb"
   },
   {
     "id": "it:scusa:noun",
@@ -3860,14 +4132,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "scuse",
-    "transcription": "/ˈskuːza/"
+    "transcription": "/ˈskuːza/",
+    "pos": "noun",
+    "sense_group": "it:scusa:noun"
   },
   {
     "id": "it:sicuramente:adverb",
@@ -3891,7 +4165,9 @@
     "no_antonym": true,
     "theme": "grammar",
     "sub_theme": "adverbs",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "it:sicuramente:adverb"
   },
   {
     "id": "it:societa:noun",
@@ -3911,14 +4187,16 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/so.tʃeˈta/",
     "emoji": "🌐",
     "no_antonym": true,
     "article": "la",
     "gender": "feminine",
     "countability": "invariable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:società:noun"
   },
   {
     "id": "it:soddisfatto:adjective",
@@ -3942,13 +4220,14 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
+    "sense_group": "it:soddisfatto:adjective",
+    "unresolved_synonyms": [
       "appagato di",
       "contento di"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "insoddisfatto di",
       "scontento di"
     ]
@@ -3973,14 +4252,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
     "plural_form": "somiglianze",
-    "transcription": "/somiʎˈʎantsa/"
+    "transcription": "/somiʎˈʎantsa/",
+    "pos": "noun",
+    "sense_group": "it:somiglianza:noun"
   },
   {
     "id": "it:sorriso:noun",
@@ -4007,8 +4288,10 @@
     "no_antonym": true,
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "plural_form": "sorrisi"
+    "updated": "2026-12-11",
+    "plural_form": "sorrisi",
+    "pos": "noun",
+    "sense_group": "it:sorriso:noun"
   },
   {
     "id": "it:stirare:verb",
@@ -4031,10 +4314,11 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "ambitransitive",
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "it:stirare:verb"
   },
   {
     "id": "it:tassa:noun",
@@ -4062,7 +4346,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈtas.sa/",
     "emoji": "💳",
     "no_antonym": true,
@@ -4070,7 +4354,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "tasse",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:tassa:noun"
   },
   {
     "id": "it:tendenza:noun",
@@ -4097,8 +4383,10 @@
     "no_antonym": true,
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-08",
-    "plural_form": "tendenze"
+    "updated": "2026-12-11",
+    "plural_form": "tendenze",
+    "pos": "noun",
+    "sense_group": "it:tendenza:noun"
   },
   {
     "id": "it:tentativo:noun",
@@ -4120,14 +4408,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
     "plural_form": "tentativi",
-    "transcription": "/tentaˈtivo/"
+    "transcription": "/tentaˈtivo/",
+    "pos": "noun",
+    "sense_group": "it:tentativo:noun"
   },
   {
     "id": "it:tranquillo:adjective",
@@ -4151,12 +4441,14 @@
     "no_antonym": true,
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "masculine_form": "tranquillo",
     "feminine_form": "tranquilla",
     "related_forms": [
       "tranquilli"
-    ]
+    ],
+    "pos": "adjective",
+    "sense_group": "it:tranquillo:adjective"
   },
   {
     "id": "it:tribunale:noun",
@@ -4176,7 +4468,7 @@
       }
     },
     "theme": "law",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/tri.buˈnaː.le/",
     "emoji": "⚖️",
     "no_antonym": true,
@@ -4184,7 +4476,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "tribunali",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:tribunale:noun"
   },
   {
     "id": "it:tutti:pronoun",
@@ -4204,13 +4498,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈtut.ti/",
     "emoji": "👥",
-    "antonyms": [
-      "nessuno"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "pronoun",
+    "sense_group": "it:tutti:pronoun",
+    "antonym_ids": [
+      "it:nessuno:pronoun"
+    ]
   },
   {
     "id": "it:tutto:pronoun",
@@ -4238,13 +4534,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈtut.to/",
     "emoji": "💯",
-    "antonyms": [
-      "niente"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "pronoun",
+    "sense_group": "it:tutto:pronoun",
+    "antonym_ids": [
+      "it:niente:pronoun"
+    ]
   },
   {
     "id": "it:vergognarsi:verb",
@@ -4268,14 +4566,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
+    "sense_group": "it:vergognarsi:verb",
+    "unresolved_synonyms": [
       "arrossire di",
       "provare imbarazzo"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "farsi vanto di",
       "orgogliosi di"
     ]
@@ -4300,13 +4599,14 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "collocation",
     "transitivity": "transitive",
-    "transcription": "/vjeˈtare di/"
+    "transcription": "/vjeˈtare di/",
+    "sense_group": "it:vietare-di:verb"
   },
   {
     "id": "it:votare:verb",
@@ -4326,7 +4626,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/voˈtaː.re/",
     "emoji": "🗳️",
     "no_antonym": true,
@@ -4334,7 +4634,9 @@
       "COSYtools:it-coniugatore:votare"
     ],
     "sub_theme": "general",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "it:votare:verb"
   },
   {
     "id": "it:alternativa:noun",
@@ -4355,14 +4657,16 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/alternaˈtiva/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "l'",
     "countability": "countable",
-    "plural_form": "alternative"
+    "plural_form": "alternative",
+    "pos": "noun",
+    "sense_group": "it:alternativa:noun"
   },
   {
     "id": "it:peccato:noun",
@@ -4383,14 +4687,16 @@
     },
     "theme": "religion",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pekˈkato/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "peccati"
+    "plural_form": "peccati",
+    "pos": "noun",
+    "sense_group": "it:peccato:noun"
   },
   {
     "id": "it:obbligo:noun",
@@ -4411,14 +4717,16 @@
     },
     "theme": "law",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɔbbliɡo/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "l'",
     "countability": "countable",
-    "plural_form": "obblighi"
+    "plural_form": "obblighi",
+    "pos": "noun",
+    "sense_group": "it:obbligo:noun"
   },
   {
     "id": "it:definizione:noun",
@@ -4439,14 +4747,16 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/definitˈtsjone/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "definizioni"
+    "plural_form": "definizioni",
+    "pos": "noun",
+    "sense_group": "it:definizione:noun"
   },
   {
     "id": "it:gruppo:noun",
@@ -4467,14 +4777,16 @@
     },
     "theme": "society",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡruppo/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "gruppi"
+    "plural_form": "gruppi",
+    "pos": "noun",
+    "sense_group": "it:gruppo:noun"
   },
   {
     "id": "it:eccezionale:adjective",
@@ -4495,10 +4807,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ettʃetˈtsjɔnale/",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "it:eccezionale:adjective"
   },
   {
     "id": "it:scarso:adjective",
@@ -4519,10 +4833,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈskɑrso/",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "it:scarso:adjective"
   },
   {
     "id": "it:conveniente:adjective",
@@ -4543,10 +4859,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/konveˈnjɛnte/",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "it:conveniente:adjective"
   },
   {
     "id": "it:giudizio:noun",
@@ -4567,14 +4885,16 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dʒuˈdittsjo/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "giudizi"
+    "plural_form": "giudizi",
+    "pos": "noun",
+    "sense_group": "it:giudizio:noun"
   },
   {
     "id": "it:sufficiente:adjective",
@@ -4595,10 +4915,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/suffiˈtʃɛnte/",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "it:sufficiente:adjective"
   },
   {
     "id": "it:eccesso:noun",
@@ -4619,14 +4941,16 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/etˈtʃɛsso/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "l'",
     "countability": "countable",
-    "plural_form": "eccessi"
+    "plural_form": "eccessi",
+    "pos": "noun",
+    "sense_group": "it:eccesso:noun"
   },
   {
     "id": "it:chilo:noun",
@@ -4647,14 +4971,16 @@
     },
     "theme": "measurement",
     "sub_theme": "units_scales",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkilo/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "chili"
+    "plural_form": "chili",
+    "pos": "noun",
+    "sense_group": "it:chilo:noun"
   },
   {
     "id": "it:etto:noun",
@@ -4675,14 +5001,16 @@
     },
     "theme": "measurement",
     "sub_theme": "units_scales",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈetto/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "l'",
     "countability": "countable",
-    "plural_form": "etti"
+    "plural_form": "etti",
+    "pos": "noun",
+    "sense_group": "it:etto:noun"
   },
   {
     "id": "it:fetta:noun",
@@ -4703,14 +5031,16 @@
     },
     "theme": "food",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfetta/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "fette"
+    "plural_form": "fette",
+    "pos": "noun",
+    "sense_group": "it:fetta:noun"
   },
   {
     "id": "it:totale:noun",
@@ -4731,14 +5061,16 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/toˈtale/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "totali"
+    "plural_form": "totali",
+    "pos": "noun",
+    "sense_group": "it:totale:noun"
   },
   {
     "id": "it:riposo:noun",
@@ -4759,13 +5091,15 @@
     },
     "theme": "health",
     "sub_theme": "fitness_hygiene",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/riˈpɔzo/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "it:riposo:noun"
   },
   {
     "id": "it:aggiustare:verb",
@@ -4786,11 +5120,13 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/addʒusˈtare/",
     "no_emoji": true,
     "no_antonym": true,
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "pos": "verb",
+    "sense_group": "it:aggiustare:verb"
   },
   {
     "id": "it:disdire:verb",
@@ -4811,11 +5147,13 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dizˈdire/",
     "no_emoji": true,
     "no_antonym": true,
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "pos": "verb",
+    "sense_group": "it:disdire:verb"
   },
   {
     "id": "it:allenarsi:verb",
@@ -4836,12 +5174,14 @@
     },
     "theme": "leisure",
     "sub_theme": "sports",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/alleˈnarsi/",
     "no_emoji": true,
     "no_antonym": true,
     "transitivity": "intransitive",
-    "reflexive": true
+    "reflexive": true,
+    "pos": "verb",
+    "sense_group": "it:allenarsi:verb"
   },
   {
     "id": "it:processo:noun",
@@ -4862,14 +5202,16 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/proˈtʃɛsso/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "processi"
+    "plural_form": "processi",
+    "pos": "noun",
+    "sense_group": "it:processo:noun"
   },
   {
     "id": "it:oggetto:noun",
@@ -4890,14 +5232,16 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/odˈdʒɛtto/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "l'",
     "countability": "countable",
-    "plural_form": "oggetti"
+    "plural_form": "oggetti",
+    "pos": "noun",
+    "sense_group": "it:oggetto:noun"
   },
   {
     "id": "it:azione:noun",
@@ -4918,14 +5262,16 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/atˈtsjone/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "l'",
     "countability": "countable",
-    "plural_form": "azioni"
+    "plural_form": "azioni",
+    "pos": "noun",
+    "sense_group": "it:azione:noun"
   },
   {
     "id": "it:descrizione:noun",
@@ -4946,14 +5292,16 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/deskritˈtsjone/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "descrizioni"
+    "plural_form": "descrizioni",
+    "pos": "noun",
+    "sense_group": "it:descrizione:noun"
   },
   {
     "id": "it:reclamo:noun",
@@ -4974,14 +5322,16 @@
     },
     "theme": "shopping",
     "sub_theme": "transactions_pricing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/reˈklamo/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "reclami"
+    "plural_form": "reclami",
+    "pos": "noun",
+    "sense_group": "it:reclamo:noun"
   },
   {
     "id": "it:turno:noun",
@@ -5002,14 +5352,16 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈturno/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "turni"
+    "plural_form": "turni",
+    "pos": "noun",
+    "sense_group": "it:turno:noun"
   },
   {
     "id": "it:referenza:noun",
@@ -5030,14 +5382,16 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/refeˈrɛntsa/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "referenze"
+    "plural_form": "referenze",
+    "pos": "noun",
+    "sense_group": "it:referenza:noun"
   },
   {
     "id": "it:corso:noun",
@@ -5058,14 +5412,16 @@
     },
     "theme": "education",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkorso/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "corsi"
+    "plural_form": "corsi",
+    "pos": "noun",
+    "sense_group": "it:corso:noun"
   },
   {
     "id": "it:trasferimento:noun",
@@ -5086,14 +5442,16 @@
     },
     "theme": "travel",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/trasferiˈmento/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "trasferimenti"
+    "plural_form": "trasferimenti",
+    "pos": "noun",
+    "sense_group": "it:trasferimento:noun"
   },
   {
     "id": "it:certificato:noun",
@@ -5114,14 +5472,16 @@
     },
     "theme": "administration",
     "sub_theme": "official-documents",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/tʃertifiˈkato/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "certificati"
+    "plural_form": "certificati",
+    "pos": "noun",
+    "sense_group": "it:certificato:noun"
   },
   {
     "id": "it:coda:noun",
@@ -5142,14 +5502,16 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkoda/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "code"
+    "plural_form": "code",
+    "pos": "noun",
+    "sense_group": "it:coda:noun"
   },
   {
     "id": "it:connessione:noun",
@@ -5170,14 +5532,16 @@
     },
     "theme": "technology",
     "sub_theme": "communication_tech",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/konnesˈsjone/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "connessioni"
+    "plural_form": "connessioni",
+    "pos": "noun",
+    "sense_group": "it:connessione:noun"
   },
   {
     "id": "it:celebrare:verb",
@@ -5198,11 +5562,13 @@
     },
     "theme": "society",
     "sub_theme": "culture",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/tʃeleˈbrare/",
     "no_emoji": true,
     "no_antonym": true,
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "pos": "verb",
+    "sense_group": "it:celebrare:verb"
   },
   {
     "id": "it:accadere:verb",
@@ -5223,11 +5589,13 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/akkaˈdere/",
     "no_emoji": true,
     "no_antonym": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "it:accadere:verb"
   },
   {
     "id": "it:vittima:noun",
@@ -5248,14 +5616,16 @@
     },
     "theme": "society",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈvittima/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "vittime"
+    "plural_form": "vittime",
+    "pos": "noun",
+    "sense_group": "it:vittima:noun"
   },
   {
     "id": "it:biografia:noun",
@@ -5276,14 +5646,16 @@
     },
     "theme": "media",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/bioɡraˈfia/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "biografie"
+    "plural_form": "biografie",
+    "pos": "noun",
+    "sense_group": "it:biografia:noun"
   },
   {
     "id": "it:sequenza:noun",
@@ -5304,14 +5676,16 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/seˈkwɛntsa/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "sequenze"
+    "plural_form": "sequenze",
+    "pos": "noun",
+    "sense_group": "it:sequenza:noun"
   },
   {
     "id": "it:sostituzione:noun",
@@ -5332,14 +5706,16 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/sostitutˈtsjone/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "sostituzioni"
+    "plural_form": "sostituzioni",
+    "pos": "noun",
+    "sense_group": "it:sostituzione:noun"
   },
   {
     "id": "it:riferimento:noun",
@@ -5360,14 +5736,16 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/riferiˈmento/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "riferimenti"
+    "plural_form": "riferimenti",
+    "pos": "noun",
+    "sense_group": "it:riferimento:noun"
   },
   {
     "id": "it:luogo:noun",
@@ -5388,14 +5766,16 @@
     },
     "theme": "geography",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈlwɔɡo/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "luoghi"
+    "plural_form": "luoghi",
+    "pos": "noun",
+    "sense_group": "it:luogo:noun"
   },
   {
     "id": "it:paragrafo:noun",
@@ -5416,14 +5796,16 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/paˈraɡrafo/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "paragrafi"
+    "plural_form": "paragrafi",
+    "pos": "noun",
+    "sense_group": "it:paragrafo:noun"
   },
   {
     "id": "it:connettivo:noun",
@@ -5444,14 +5826,16 @@
     },
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/konnetˈtivo/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "il",
     "countability": "countable",
-    "plural_form": "connettivi"
+    "plural_form": "connettivi",
+    "pos": "noun",
+    "sense_group": "it:connettivo:noun"
   },
   {
     "id": "it:formale:adjective",
@@ -5472,10 +5856,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/forˈmale/",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "it:formale:adjective"
   },
   {
     "id": "it:informale:adjective",
@@ -5496,10 +5882,12 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/inforˈmale/",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "it:informale:adjective"
   },
   {
     "id": "it:rilettura:noun",
@@ -5520,14 +5908,16 @@
     },
     "theme": "education",
     "sub_theme": "learning_activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/riletˈtura/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "riletture"
+    "plural_form": "riletture",
+    "pos": "noun",
+    "sense_group": "it:rilettura:noun"
   },
   {
     "id": "it:correzione:noun",
@@ -5548,14 +5938,16 @@
     },
     "theme": "education",
     "sub_theme": "learning_activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/korretˈtsjone/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
-    "plural_form": "correzioni"
+    "plural_form": "correzioni",
+    "pos": "noun",
+    "sense_group": "it:correzione:noun"
   },
   {
     "id": "it:relativo:adjective",
@@ -5576,9 +5968,11 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/relaˈtivo/",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "it:relativo:adjective"
   }
 ]

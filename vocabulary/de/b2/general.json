@@ -20,12 +20,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Analysen"
+    "plural_form": "Analysen",
+    "pos": "noun",
+    "sense_group": "de:analyse:noun"
   },
   {
     "id": "de:anspruch:noun",
@@ -48,12 +50,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Ansprüche"
+    "plural_form": "Ansprüche",
+    "pos": "noun",
+    "sense_group": "de:anspruch:noun"
   },
   {
     "id": "de:auswirkung:noun",
@@ -76,12 +80,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Auswirkungen"
+    "plural_form": "Auswirkungen",
+    "pos": "noun",
+    "sense_group": "de:auswirkung:noun"
   },
   {
     "id": "de:beobachtung:noun",
@@ -104,12 +110,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Beobachtungen"
+    "plural_form": "Beobachtungen",
+    "pos": "noun",
+    "sense_group": "de:beobachtung:noun"
   },
   {
     "id": "de:bewusstsein:noun",
@@ -132,11 +140,41 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "uncountable",
     "article": "das",
-    "gender": "neuter"
+    "gender": "neuter",
+    "pos": "noun",
+    "sense_group": "de:bewusstsein:noun"
+  },
+  {
+    "id": "de:desinteressiert:adjective",
+    "word": "desinteressiert",
+    "language": "de",
+    "form": "adjective",
+    "level": "B2",
+    "introduced_at": "B2",
+    "transcription": "/ˈdɛsʔɪntəʁɛsiːɐ̯t/",
+    "cefr_views": {
+      "B2": {
+        "definitions": [
+          "Ohne Interesse an einer Sache."
+        ],
+        "examples": [
+          "Er wirkte desinteressiert während des Vortrags."
+        ]
+      }
+    },
+    "theme": "personality",
+    "sub_theme": "behavior",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "adjective",
+    "sense_group": "de:desinteressiert:adjective",
+    "antonym_ids": [
+      "de:interessiert:adjective"
+    ]
   },
   {
     "id": "de:erwartung:noun",
@@ -159,12 +197,77 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Erwartungen"
+    "plural_form": "Erwartungen",
+    "pos": "noun",
+    "sense_group": "de:erwartung:noun"
+  },
+  {
+    "id": "de:gefaehrden:verb",
+    "word": "gefährden",
+    "language": "de",
+    "form": "verb",
+    "level": "B2",
+    "introduced_at": "B2",
+    "transcription": "/ɡəˈfɛːɐ̯dn̩/",
+    "cefr_views": {
+      "B2": {
+        "definitions": [
+          "Etwas oder jemanden in Gefahr bringen."
+        ],
+        "examples": [
+          "Rauchen gefährdet die Gesundheit."
+        ]
+      }
+    },
+    "theme": "health",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "transitivity": "transitive",
+    "valency": [
+      "sb/sth"
+    ],
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "de:gefährden:verb",
+    "antonym_ids": [
+      "de:bewahren:verb",
+      "de:schuetzen:verb"
+    ]
+  },
+  {
+    "id": "de:goennend:adjective",
+    "word": "gönnend",
+    "language": "de",
+    "form": "adjective",
+    "level": "B2",
+    "introduced_at": "B2",
+    "transcription": "/ˈɡœnənt/",
+    "cefr_views": {
+      "B2": {
+        "definitions": [
+          "Anderen ihren Erfolg von Herzen zubilligend."
+        ],
+        "examples": [
+          "Sie ist eine gönnende Kollegin."
+        ]
+      }
+    },
+    "theme": "personality",
+    "sub_theme": "personality_traits",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "adjective",
+    "sense_group": "de:gönnend:adjective",
+    "antonym_ids": [
+      "de:missguenstig:adjective",
+      "de:neidisch:adjective"
+    ]
   },
   {
     "id": "de:herausforderung:noun",
@@ -187,11 +290,67 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "die",
     "gender": "feminine",
-    "plural_form": "Herausforderungen"
+    "plural_form": "Herausforderungen",
+    "pos": "noun",
+    "sense_group": "de:herausforderung:noun"
+  },
+  {
+    "id": "de:missguenstig:adjective",
+    "word": "missgünstig",
+    "language": "de",
+    "form": "adjective",
+    "level": "B2",
+    "introduced_at": "B2",
+    "transcription": "/ˈmɪsˌɡʏnstɪç/",
+    "cefr_views": {
+      "B2": {
+        "definitions": [
+          "Neidisch auf den Erfolg anderer."
+        ],
+        "examples": [
+          "Sie ist missgünstig gegenüber ihren Kollegen."
+        ]
+      }
+    },
+    "theme": "personality",
+    "sub_theme": "personality_traits",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "adjective",
+    "sense_group": "de:missgünstig:adjective",
+    "antonym_ids": [
+      "de:goennend:adjective"
+    ]
+  },
+  {
+    "id": "de:vertrauensvoll:adjective",
+    "word": "vertrauensvoll",
+    "language": "de",
+    "form": "adjective",
+    "level": "B2",
+    "introduced_at": "B2",
+    "transcription": "/fɛɐ̯ˈtʁaʊ̯ənsˌfɔl/",
+    "cefr_views": {
+      "B2": {
+        "definitions": [
+          "Von Vertrauen geprägt."
+        ],
+        "examples": [
+          "Sie haben eine vertrauensvolle Zusammenarbeit."
+        ]
+      }
+    },
+    "theme": "personality",
+    "sub_theme": "personality_traits",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "adjective",
+    "sense_group": "de:vertrauensvoll:adjective",
+    "no_antonym": true
   }
 ]

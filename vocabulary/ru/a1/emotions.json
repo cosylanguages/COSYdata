@@ -7,9 +7,6 @@
     "sub_theme": "positive_feelings",
     "transliteration": "vezhlivyi",
     "emoji": "🤝",
-    "antonyms": [
-      "грубый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -23,7 +20,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "вежливая",
     "neuter": "вежливое",
     "plural_form": "вежливые",
@@ -34,13 +31,18 @@
       "plural": "вежливы"
     },
     "comparative": "более вежливый",
-    "superlative": "самый вежливый"
+    "superlative": "самый вежливый",
+    "pos": "adjective",
+    "sense_group": "ru:вежливый:adjective",
+    "antonym_ids": [
+      "ru:grubyi:adjective"
+    ]
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:vospominaniye:noun",
     "word": "воспоминание",
@@ -62,6 +64,39 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:воспоминание:noun"
+  },
+  {
+    "id": "ru:nenavist:noun",
+    "word": "ненависть",
+    "language": "ru",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "nenavist",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Сильное чувство неприязни."
+        ],
+        "examples": [
+          "Ненависть разрушает отношения."
+        ]
+      }
+    },
+    "theme": "emotions",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "ru:ненависть:noun",
+    "antonym_ids": [
+      "ru:lyubov:noun"
+    ],
+    "gender": "feminine",
+    "countability": "uncountable",
     "animacy": "inanimate"
   },
   {
@@ -74,9 +109,6 @@
     "sub_theme": "general",
     "transliteration": "schastlivyi",
     "emoji": "😊",
-    "antonyms": [
-      "грустный"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -88,7 +120,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "счастливая",
     "neuter": "счастливое",
     "plural_form": "счастливые",
@@ -99,7 +131,12 @@
       "plural": "счастливы"
     },
     "comparative": "более счастливый",
-    "superlative": "самый счастливый"
+    "superlative": "самый счастливый",
+    "pos": "adjective",
+    "sense_group": "ru:счастливый:adjective",
+    "antonym_ids": [
+      "ru:grustnyi:adjective"
+    ]
   },
   {
     "id": "ru:grustnyi:adjective",
@@ -111,9 +148,6 @@
     "sub_theme": "general",
     "transliteration": "grustnyi",
     "emoji": "😢",
-    "antonyms": [
-      "счастливый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -125,7 +159,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "грустная",
     "neuter": "грустное",
     "plural_form": "грустные",
@@ -136,7 +170,12 @@
       "plural": "грустны"
     },
     "comparative": "более грустный",
-    "superlative": "самый грустный"
+    "superlative": "самый грустный",
+    "pos": "adjective",
+    "sense_group": "ru:грустный:adjective",
+    "antonym_ids": [
+      "ru:schastlivyi:adjective"
+    ]
   },
   {
     "id": "ru:ustavshii:adjective",
@@ -148,9 +187,6 @@
     "sub_theme": "general",
     "transliteration": "ustavshii",
     "emoji": "😫",
-    "antonyms": [
-      "бодрый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -170,12 +206,17 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "уставшая",
     "neuter": "уставшее",
     "comparative": "более уставший",
     "superlative": "самый уставший",
-    "plural_form": "уставшие"
+    "plural_form": "уставшие",
+    "pos": "adjective",
+    "sense_group": "ru:уставший:adjective",
+    "unresolved_antonyms": [
+      "бодрый"
+    ]
   },
   {
     "id": "ru:bolnoi:adjective",
@@ -187,9 +228,6 @@
     "sub_theme": "general",
     "transliteration": "bolnoi",
     "emoji": "🤒",
-    "antonyms": [
-      "здоровый"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -209,7 +247,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "feminine": "больная",
     "neuter": "больное",
     "plural_form": "больные",
@@ -220,7 +258,12 @@
       "plural": "больны"
     },
     "comparative": "более больной",
-    "superlative": "самый больной"
+    "superlative": "самый больной",
+    "pos": "adjective",
+    "sense_group": "ru:больной:adjective",
+    "antonym_ids": [
+      "ru:zdorovyi:adjective"
+    ]
   },
   {
     "id": "ru:ustalyy:adjective",
@@ -242,7 +285,7 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😫",
     "no_antonym": true,
     "feminine": "усталая",
@@ -255,7 +298,9 @@
       "plural": "усталы"
     },
     "comparative": "более усталый",
-    "superlative": "самый усталый"
+    "superlative": "самый усталый",
+    "pos": "adjective",
+    "sense_group": "ru:усталый:adjective"
   },
   {
     "id": "ru:odinokiy:adjective",
@@ -277,11 +322,8 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👤",
-    "antonyms": [
-      "вместе"
-    ],
     "feminine": "одинокая",
     "neuter": "одинокое",
     "plural_form": "одинокие",
@@ -292,7 +334,12 @@
       "plural": "одиноки"
     },
     "comparative": "более одинокий",
-    "superlative": "самый одинокий"
+    "superlative": "самый одинокий",
+    "pos": "adjective",
+    "sense_group": "ru:одинокий:adjective",
+    "antonym_ids": [
+      "ru:vmeste:adverb"
+    ]
   },
   {
     "id": "ru:rasslablennyy:adjective",
@@ -314,11 +361,8 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "antonyms": [
-      "напряжённый"
-    ],
     "feminine": "расслабленная",
     "neuter": "расслабленное",
     "plural_form": "расслабленные",
@@ -329,7 +373,12 @@
       "plural": "расслаблены"
     },
     "comparative": "более расслабленный",
-    "superlative": "самый расслабленный"
+    "superlative": "самый расслабленный",
+    "pos": "adjective",
+    "sense_group": "ru:расслабленный:adjective",
+    "unresolved_antonyms": [
+      "напряжённый"
+    ]
   },
   {
     "id": "ru:serdityy:adjective",
@@ -351,7 +400,7 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😠",
     "no_antonym": true,
     "feminine": "сердитая",
@@ -364,7 +413,9 @@
       "plural": "сердиты"
     },
     "comparative": "более сердитый",
-    "superlative": "самый сердитый"
+    "superlative": "самый сердитый",
+    "pos": "adjective",
+    "sense_group": "ru:сердитый:adjective"
   },
   {
     "id": "ru:ogorchennyy:adjective",
@@ -386,7 +437,7 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🥺",
     "no_antonym": true,
     "feminine": "огорчённая",
@@ -399,7 +450,9 @@
       "plural": "огорчены"
     },
     "comparative": "более огорчённый",
-    "superlative": "самый огорчённый"
+    "superlative": "самый огорчённый",
+    "pos": "adjective",
+    "sense_group": "ru:огорчённый:adjective"
   },
   {
     "id": "ru:neschastnyy:adjective",
@@ -421,7 +474,7 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "feminine": "несчастная",
@@ -434,7 +487,9 @@
       "plural": "несчастны"
     },
     "comparative": "более несчастный",
-    "superlative": "самый несчастный"
+    "superlative": "самый несчастный",
+    "pos": "adjective",
+    "sense_group": "ru:несчастный:adjective"
   },
   {
     "id": "ru:napugannyy:adjective",
@@ -456,7 +511,7 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "feminine": "напуганная",
@@ -469,7 +524,9 @@
       "plural": "напуганы"
     },
     "comparative": "более напуганный",
-    "superlative": "самый напуганный"
+    "superlative": "самый напуганный",
+    "pos": "adjective",
+    "sense_group": "ru:напуганный:adjective"
   },
   {
     "id": "ru:razocharovannyy:adjective",
@@ -491,7 +548,7 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
     "no_antonym": true,
     "feminine": "разочарованная",
@@ -504,7 +561,9 @@
       "plural": "разочарованы"
     },
     "comparative": "более разочарованный",
-    "superlative": "самый разочарованный"
+    "superlative": "самый разочарованный",
+    "pos": "adjective",
+    "sense_group": "ru:разочарованный:adjective"
   },
   {
     "id": "ru:obozhat:verb",
@@ -528,7 +587,7 @@
     "sub_theme": "positive_feelings",
     "translation_of": "en:adore:verb",
     "concept": "feelings.emotions.adore",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "complex_transitive",
@@ -537,7 +596,9 @@
       "to-infinitive"
     ],
     "governs_case": "accusative",
-    "aspect": "imperfective"
+    "aspect": "imperfective",
+    "pos": "verb",
+    "sense_group": "ru:обожать:verb"
   },
   {
     "id": "ru:ne-nravitsya:phrase",
@@ -561,11 +622,12 @@
     "sub_theme": "positive_feelings",
     "translation_of": "en:dislike:verb",
     "concept": "feelings.emotions.dislike",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:не-нравиться:verb"
   },
   {
     "id": "ru:strakh:noun",
@@ -589,7 +651,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
     "gender": "masculine",
     "countability": "countable",
@@ -597,6 +659,7 @@
     "animacy": "inanimate",
     "related_forms": [
       "ru:boyatsya:verb"
-    ]
+    ],
+    "sense_group": "ru:страх:noun"
   }
 ]

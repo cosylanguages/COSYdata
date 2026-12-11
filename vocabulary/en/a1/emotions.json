@@ -20,13 +20,15 @@
     "theme": "emotions",
     "sub_theme": "positive_feelings",
     "concept": "feelings.emotions.adore",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:adore:verb"
   },
   {
     "id": "en:laugh:noun",
@@ -65,7 +67,9 @@
     "theme": "emotions",
     "sub_theme": "positive_feelings",
     "concept": "emotions.positive_feelings.laugh",
-    "updated": "2026-11-29"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:laugh:noun"
   },
   {
     "id": "en:shy:adjective",
@@ -93,19 +97,21 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ʃaɪ/",
     "emoji": "😳",
-    "antonyms": [
-      "confident",
-      "outgoing"
-    ],
     "comparative": "shier",
     "superlative": "shiest",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:shy:adjective",
+    "antonym_ids": [
+      "en:confident:adjective",
+      "en:outgoing:adjective"
+    ]
   },
   {
     "id": "en:nervous:adjective",
@@ -133,7 +139,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -142,13 +148,15 @@
       "us": "/ˈnɝː.vəs/"
     },
     "emoji": "😬",
-    "antonyms": [
-      "calm",
-      "relaxed"
-    ],
     "comparative": "more nervous",
     "superlative": "most nervous",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:nervous:adjective",
+    "antonym_ids": [
+      "en:calm:adjective",
+      "en:relaxed:adjective"
+    ]
   },
   {
     "id": "en:calm:adjective",
@@ -176,19 +184,21 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/kɑːm/",
     "emoji": "😌",
-    "antonyms": [
-      "nervous",
-      "angry"
-    ],
     "comparative": "calmer",
     "superlative": "calmest",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:calm:adjective",
+    "antonym_ids": [
+      "en:nervous:adjective",
+      "en:angry:adjective"
+    ]
   },
   {
     "id": "en:relaxed:adjective",
@@ -216,19 +226,21 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/rɪˈlækst/",
     "emoji": "🧘",
-    "antonyms": [
-      "stressed",
-      "tense"
-    ],
     "comparative": "more relaxed",
     "superlative": "most relaxed",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:relaxed:adjective",
+    "antonym_ids": [
+      "en:stressed:adjective",
+      "en:tense:noun"
+    ]
   },
   {
     "id": "en:proud:adjective",
@@ -256,18 +268,20 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/praʊd/",
     "emoji": "🦚",
-    "antonyms": [
-      "ashamed"
-    ],
     "comparative": "prouder",
     "superlative": "proudest",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:proud:adjective",
+    "antonym_ids": [
+      "en:ashamed:adjective"
+    ]
   },
   {
     "id": "en:love:noun",
@@ -288,18 +302,19 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/lʌv/",
     "emoji": "❤️",
-    "antonyms": [
-      "hate"
-    ],
     "sub_theme": "positive_feelings",
     "pos": "noun",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:love:noun",
+    "antonym_ids": [
+      "en:hate:noun"
+    ]
   },
   {
     "id": "en:hungry:adjective",
@@ -319,21 +334,23 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈhʌŋ.ɡri/",
     "emoji": "🍕",
-    "antonyms": [
-      "full"
-    ],
     "comparative": "hungrier",
     "superlative": "hungriest",
     "sub_theme": "general",
     "secondary_themes": [
       "health",
       "food"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:hungry:adjective",
+    "antonym_ids": [
+      "en:full:adjective"
     ]
   },
   {
@@ -354,7 +371,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -363,12 +380,14 @@
       "us": "/ˈθɝː.sti/"
     },
     "emoji": "💧",
-    "antonyms": [
-      "full"
-    ],
     "comparative": "thirstier",
     "superlative": "thirstiest",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:thirsty:adjective",
+    "antonym_ids": [
+      "en:full:adjective"
+    ]
   },
   {
     "id": "en:worried:adjective",
@@ -396,7 +415,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -405,15 +424,17 @@
       "us": "/ˈwɝː.id/"
     },
     "emoji": "😟",
-    "antonyms": [
-      "relaxed",
-      "calm"
-    ],
     "comparative": "more worried",
     "superlative": "most worried",
     "sub_theme": "general",
     "collocations": [
       "worried about"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:worried:adjective",
+    "antonym_ids": [
+      "en:relaxed:adjective",
+      "en:calm:adjective"
     ]
   },
   {
@@ -434,7 +455,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -443,13 +464,15 @@
       "us": "/bɔːrd/"
     },
     "emoji": "🥱",
-    "antonyms": [
-      "excited",
-      "interested"
-    ],
     "comparative": "boreder",
     "superlative": "boredest",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:bored:adjective",
+    "antonym_ids": [
+      "en:excited:adjective",
+      "en:interested:adjective"
+    ]
   },
   {
     "id": "en:sleepy:adjective",
@@ -469,15 +492,17 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsliː.pi/",
     "emoji": "😴",
-    "antonyms": [
-      "awake"
-    ],
     "comparative": "sleepier",
     "superlative": "sleepiest",
-    "sub_theme": "positive_feelings"
+    "sub_theme": "positive_feelings",
+    "pos": "adjective",
+    "sense_group": "en:sleepy:adjective",
+    "antonym_ids": [
+      "en:awake:adjective"
+    ]
   },
   {
     "id": "en:confused:adjective",
@@ -505,18 +530,20 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/kənˈfjuːzd/",
     "emoji": "😕",
-    "antonyms": [
-      "clear"
-    ],
     "comparative": "more confused",
     "superlative": "most confused",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:confused:adjective",
+    "antonym_ids": [
+      "en:clear:adjective"
+    ]
   },
   {
     "id": "en:feel:adjective",
@@ -536,7 +563,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -545,7 +572,9 @@
     "emoji": "🖐️",
     "comparative": "feeler",
     "superlative": "feelest",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:feel:adjective"
   },
   {
     "id": "en:feeling:noun",
@@ -565,7 +594,7 @@
       }
     },
     "theme": "emotions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -576,7 +605,8 @@
     "pos": "noun",
     "countability": "countable",
     "plural_form": "feelings",
-    "article": "a"
+    "article": "a",
+    "sense_group": "en:feeling:noun"
   },
   {
     "id": "en:in-love:adjective",
@@ -600,17 +630,18 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn lʌv/",
     "emoji": "😍",
-    "antonyms": [
-      "heartbroken"
-    ],
     "comparative": "in lover",
     "superlative": "in lovest",
     "sub_theme": "general",
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:in-love:adjective",
+    "antonym_ids": [
+      "en:heartbroken:adjective"
+    ]
   },
   {
     "id": "en:glad:adjective",
@@ -635,19 +666,21 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɡlæd/",
     "emoji": "😊",
-    "antonyms": [
-      "sad",
-      "sorry"
-    ],
     "comparative": "gladder",
     "superlative": "gladdest",
     "sub_theme": "positive_feelings",
-    "synonyms": [
-      "happy",
-      "pleased"
+    "pos": "adjective",
+    "sense_group": "en:glad:adjective",
+    "synonym_ids": [
+      "en:happy:adjective",
+      "en:pleased:adjective"
+    ],
+    "antonym_ids": [
+      "en:sad:adjective",
+      "en:sorry:interjection"
     ]
   },
   {
@@ -672,7 +705,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/muːd/",
     "no_antonym": true,
     "emoji": "🎭",
@@ -680,7 +713,8 @@
     "pos": "noun",
     "countability": "countable",
     "plural_form": "moods",
-    "article": "a"
+    "article": "a",
+    "sense_group": "en:mood:noun"
   },
   {
     "id": "en:hope:verb",
@@ -717,7 +751,7 @@
     "theme": "emotions",
     "sub_theme": "positive_feelings",
     "concept": "emotions.positive_feelings.hope",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "related_forms": [
       "to hope",
       "COSYtools:en-verb-prep:hope"
@@ -726,7 +760,9 @@
     "valency": [
       "that-clause",
       "to-infinitive"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:hope:verb"
   },
   {
     "id": "en:interest:verb",
@@ -747,7 +783,7 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn.tɹɛst/",
     "no_emoji": true,
     "no_antonym": true,
@@ -762,7 +798,8 @@
     ],
     "collocations": [
       "it is interesting to note that"
-    ]
+    ],
+    "sense_group": "en:interest:verb"
   },
   {
     "id": "en:worry:noun",
@@ -772,7 +809,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "emotions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "anxiety",
     "sense_label": "feeling of anxiety",
     "transcription": "/ˈwʌr.i/",
@@ -792,7 +829,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:worry:noun"
   },
   {
     "id": "en:cry:noun",
@@ -802,7 +841,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "emotions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kraɪ/",
     "emoji": "😢",
     "no_antonym": true,
@@ -820,6 +859,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:cry:noun"
   }
 ]

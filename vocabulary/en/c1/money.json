@@ -8,13 +8,9 @@
     "theme": "money",
     "emoji": "📊",
     "countability": "countable",
-    "synonyms": [
-      "risk analyst",
-      "financial statistician"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈæk.tʃu.ə.ri/",
     "transcription_variants": {
       "us": "/ˈæk.tʃu.er.i/"
@@ -35,6 +31,12 @@
         "term": "actuarial",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:actuary:noun",
+    "unresolved_synonyms": [
+      "risk analyst",
+      "financial statistician"
     ]
   },
   {
@@ -46,13 +48,9 @@
     "theme": "money",
     "emoji": "📈",
     "countability": "uncountable",
-    "synonyms": [
-      "loan repayment",
-      "debt liquidation"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əˌmɔː.taɪˈzeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌæm.ɚ.t̬əˈzeɪ.ʃən/"
@@ -77,6 +75,12 @@
         "term": "amortize",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:amortization:noun",
+    "unresolved_synonyms": [
+      "loan repayment",
+      "debt liquidation"
     ]
   },
   {
@@ -88,15 +92,8 @@
     "theme": "money",
     "emoji": "💰",
     "countability": "pluralia_tantum",
-    "synonyms": [
-      "investment profits",
-      "asset gains"
-    ],
-    "antonyms": [
-      "capital losses"
-    ],
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæp.ɪ.təl ɡeɪnz/",
     "transcription_variants": {
       "us": "/ˈkæp.ə.t̬əl ɡeɪnz/"
@@ -113,7 +110,15 @@
     },
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:capital-gains:noun",
+    "unresolved_synonyms": [
+      "investment profits",
+      "asset gains"
+    ],
+    "unresolved_antonyms": [
+      "capital losses"
+    ]
   },
   {
     "id": "en:depreciation:noun",
@@ -124,15 +129,8 @@
     "theme": "money",
     "emoji": "📉",
     "countability": "uncountable",
-    "synonyms": [
-      "devaluation",
-      "value reduction"
-    ],
-    "antonyms": [
-      "appreciation"
-    ],
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dɪˌpriː.ʃiˈeɪ.ʃən/",
     "cefr_views": {
       "C1": {
@@ -151,6 +149,15 @@
         "form": "verb",
         "entry": "en:depreciate:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:depreciation:noun",
+    "unresolved_synonyms": [
+      "devaluation",
+      "value reduction"
+    ],
+    "antonym_ids": [
+      "en:appreciation:noun"
     ]
   },
   {
@@ -161,17 +168,8 @@
     "introduced_at": "C1",
     "theme": "money",
     "emoji": "💵",
-    "synonyms": [
-      "optional",
-      "non-essential",
-      "elective"
-    ],
-    "antonyms": [
-      "mandatory",
-      "compulsory"
-    ],
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈskreʃ.ən.ər.i/",
     "transcription_variants": {
       "us": "/dɪˈskreʃ.ən.er.i/"
@@ -192,6 +190,19 @@
         "term": "discretion",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:discretionary:adjective",
+    "unresolved_synonyms": [
+      "non-essential"
+    ],
+    "synonym_ids": [
+      "en:optional:adjective",
+      "en:elective:noun"
+    ],
+    "antonym_ids": [
+      "en:mandatory:noun",
+      "en:compulsory:adjective"
     ]
   },
   {
@@ -203,13 +214,9 @@
     "theme": "money",
     "emoji": "🔒",
     "countability": "countable",
-    "synonyms": [
-      "property repossession",
-      "mortgage default seizure"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/fɔːˈkləʊ.ʒər/",
     "transcription_variants": {
       "us": "/fɔːrˈkloʊ.ʒɚ/"
@@ -231,6 +238,12 @@
         "form": "verb",
         "entry": "en:foreclose:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:foreclosure:noun",
+    "unresolved_synonyms": [
+      "property repossession",
+      "mortgage default seizure"
     ]
   },
   {
@@ -242,13 +255,9 @@
     "theme": "money",
     "emoji": "📑",
     "countability": "uncountable",
-    "synonyms": [
-      "estate planning",
-      "inheritance management"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈleɡ.ə.si ˈplæn.ɪŋ/",
     "cefr_views": {
       "C1": {
@@ -262,7 +271,14 @@
     },
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:legacy-planning:noun",
+    "unresolved_synonyms": [
+      "inheritance management"
+    ],
+    "synonym_ids": [
+      "en:estate-planning:noun"
+    ]
   },
   {
     "id": "en:means-test:noun",
@@ -273,13 +289,9 @@
     "theme": "money",
     "emoji": "📋",
     "countability": "countable",
-    "synonyms": [
-      "income assessment",
-      "eligibility test"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmiːnz test/",
     "cefr_views": {
       "C1": {
@@ -293,7 +305,12 @@
     },
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:means-test:noun",
+    "unresolved_synonyms": [
+      "income assessment",
+      "eligibility test"
+    ]
   },
   {
     "id": "en:means-tested:adjective",
@@ -303,15 +320,8 @@
     "introduced_at": "C1",
     "theme": "money",
     "emoji": "📊",
-    "synonyms": [
-      "income-dependent",
-      "needs-based"
-    ],
-    "antonyms": [
-      "universal"
-    ],
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈmiːnz ˌtes.tɪd/",
     "cefr_views": {
       "C1": {
@@ -323,7 +333,16 @@
         ]
       }
     },
-    "sub_theme": "finance"
+    "sub_theme": "finance",
+    "pos": "adjective",
+    "sense_group": "en:means-tested:adjective",
+    "unresolved_synonyms": [
+      "income-dependent",
+      "needs-based"
+    ],
+    "unresolved_antonyms": [
+      "universal"
+    ]
   },
   {
     "id": "en:offshore-account:noun",
@@ -334,13 +353,9 @@
     "theme": "money",
     "emoji": "🌐",
     "countability": "countable",
-    "synonyms": [
-      "foreign bank account",
-      "overseas account"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌɒfˈʃɔːr əˈkaʊnt/",
     "transcription_variants": {
       "us": "/ˌɑːfˈʃɔːr əˈkaʊnt/"
@@ -357,7 +372,12 @@
     },
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:offshore-account:noun",
+    "unresolved_synonyms": [
+      "foreign bank account",
+      "overseas account"
+    ]
   },
   {
     "id": "en:premium-adjustment:noun",
@@ -368,13 +388,9 @@
     "theme": "money",
     "emoji": "🧾",
     "countability": "countable",
-    "synonyms": [
-      "rate adjustment",
-      "insurance rate modification"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpriː.mi.əm əˈdʒʌst.mənt/",
     "cefr_views": {
       "C1": {
@@ -388,7 +404,12 @@
     },
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:premium-adjustment:noun",
+    "unresolved_synonyms": [
+      "rate adjustment",
+      "insurance rate modification"
+    ]
   },
   {
     "id": "en:underwriting:noun",
@@ -399,13 +420,9 @@
     "theme": "money",
     "emoji": "🏦",
     "countability": "uncountable",
-    "synonyms": [
-      "risk assessment",
-      "financial evaluation"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈʌn.dəˌraɪ.tɪŋ/",
     "transcription_variants": {
       "us": "/ˈʌn.dɚˌraɪ.t̬ɪŋ/"
@@ -420,7 +437,15 @@
         ]
       }
     },
-    "sub_theme": "finance"
+    "sub_theme": "finance",
+    "pos": "noun",
+    "sense_group": "en:underwriting:noun",
+    "unresolved_synonyms": [
+      "financial evaluation"
+    ],
+    "synonym_ids": [
+      "en:risk-assessment:noun"
+    ]
   },
   {
     "id": "en:waiver:noun",
@@ -431,14 +456,9 @@
     "theme": "money",
     "emoji": "📑",
     "countability": "countable",
-    "synonyms": [
-      "exemption",
-      "renunciation",
-      "dispensation"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈweɪ.vər/",
     "transcription_variants": {
       "us": "/ˈweɪ.vɚ/"
@@ -459,6 +479,15 @@
         "term": "waive",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:waiver:noun",
+    "unresolved_synonyms": [
+      "renunciation",
+      "dispensation"
+    ],
+    "synonym_ids": [
+      "en:exemption:noun"
     ]
   },
   {
@@ -473,7 +502,7 @@
     "transcription_variants": {
       "us": "/ˌæm.ɚ.t̬əˈzeɪ.ʃən ˈskedʒ.uːl/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -486,14 +515,15 @@
     },
     "emoji": "📅",
     "countability": "countable",
-    "synonyms": [
-      "repayment table",
-      "loan schedule"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:amortization-schedule:noun",
+    "unresolved_synonyms": [
+      "repayment table",
+      "loan schedule"
+    ]
   },
   {
     "id": "en:asset-allocation:noun",
@@ -504,7 +534,7 @@
     "introduced_at": "C1",
     "theme": "money",
     "transcription": "/ˈæt.set ˌæl.əˈkeɪ.ʃən/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -517,14 +547,15 @@
     },
     "emoji": "📈",
     "countability": "uncountable",
-    "synonyms": [
-      "investment distribution",
-      "portfolio diversification"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:asset-allocation:noun",
+    "unresolved_synonyms": [
+      "investment distribution",
+      "portfolio diversification"
+    ]
   },
   {
     "id": "en:capital-appreciation:noun",
@@ -538,7 +569,7 @@
     "transcription_variants": {
       "us": "/ˈkæp.ə.t̬əl əˌpriː.ʃiˈeɪ.ʃən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -551,16 +582,17 @@
     },
     "emoji": "📈",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "finance",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:capital-appreciation:noun",
+    "unresolved_synonyms": [
       "asset growth",
       "capital gain"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "capital depreciation"
-    ],
-    "sub_theme": "finance",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:currency-devaluation:noun",
@@ -574,7 +606,7 @@
     "transcription_variants": {
       "us": "/ˈkɝː.ən.si ˌdiː.væl.juˈeɪ.ʃən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -587,16 +619,17 @@
     },
     "emoji": "💱",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "finance",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:currency-devaluation:noun",
+    "unresolved_synonyms": [
       "monetary depreciation",
       "exchange rate drop"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "currency revaluation"
-    ],
-    "sub_theme": "finance",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:demand-side:adjective",
@@ -610,7 +643,7 @@
     "transcription_variants": {
       "us": "/dɪˈmænd saɪd/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -622,14 +655,16 @@
       }
     },
     "emoji": "📈",
-    "synonyms": [
+    "sub_theme": "finance",
+    "pos": "adjective",
+    "sense_group": "en:demand-side:adjective",
+    "unresolved_synonyms": [
       "demand-driven",
       "consumption-focused"
     ],
-    "antonyms": [
-      "supply-side"
-    ],
-    "sub_theme": "finance"
+    "antonym_ids": [
+      "en:supply-side:adjective"
+    ]
   },
   {
     "id": "en:diversified-portfolio:noun",
@@ -643,7 +678,7 @@
     "transcription_variants": {
       "us": "/daɪˈvɝː.sə.faɪd pɔːrtˈfoʊ.li.oʊ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -656,14 +691,15 @@
     },
     "emoji": "💼",
     "countability": "countable",
-    "synonyms": [
-      "balanced portfolio",
-      "variegated investments"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:diversified-portfolio:noun",
+    "unresolved_synonyms": [
+      "balanced portfolio",
+      "variegated investments"
+    ]
   },
   {
     "id": "en:dividend-yield:noun",
@@ -677,7 +713,7 @@
     "transcription_variants": {
       "us": "/ˈdɪv.ə.dend jiːld/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -690,14 +726,15 @@
     },
     "emoji": "💰",
     "countability": "countable",
-    "synonyms": [
-      "payout ratio",
-      "stock return rate"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:dividend-yield:noun",
+    "unresolved_synonyms": [
+      "payout ratio",
+      "stock return rate"
+    ]
   },
   {
     "id": "en:hedge-against-inflation:noun",
@@ -708,7 +745,7 @@
     "introduced_at": "C1",
     "theme": "money",
     "transcription": "/hedʒ əˈɡenst ɪnˈfleɪ.ʃən/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -722,14 +759,15 @@
     "emoji": "🛡️",
     "countability": "countable",
     "plural_form": "hedges against inflation",
-    "synonyms": [
-      "inflation shield",
-      "inflation safeguard"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:hedge-against-inflation:noun",
+    "unresolved_synonyms": [
+      "inflation shield",
+      "inflation safeguard"
+    ]
   },
   {
     "id": "en:initial-public-offering:noun",
@@ -743,7 +781,7 @@
     "transcription_variants": {
       "us": "/ɪˈnɪʃ.əl ˈpʌb.lɪk ˈɑː.fɚ.ɪŋ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -756,14 +794,15 @@
     },
     "emoji": "🔔",
     "countability": "countable",
-    "synonyms": [
-      "IPO",
-      "stock market flotation"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:initial-public-offering:noun",
+    "unresolved_synonyms": [
+      "IPO",
+      "stock market flotation"
+    ]
   },
   {
     "id": "en:intergenerational-wealth:noun",
@@ -777,7 +816,7 @@
     "transcription_variants": {
       "us": "/ˌɪn.t̬ɚˌdʒen.əˈreɪ.ʃən.əl welθ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -790,14 +829,15 @@
     },
     "emoji": "🏰",
     "countability": "uncountable",
-    "synonyms": [
-      "inherited wealth",
-      "generational capital"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:intergenerational-wealth:noun",
+    "unresolved_synonyms": [
+      "inherited wealth",
+      "generational capital"
+    ]
   },
   {
     "id": "en:liquidity-crisis:noun",
@@ -811,7 +851,7 @@
     "transcription_variants": {
       "us": "/lɪˈkwɪd.ə.t̬i ˈkraɪ.sɪs/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -825,14 +865,15 @@
     "emoji": "📉",
     "countability": "countable",
     "plural_form": "liquidity crises",
-    "synonyms": [
-      "cash crunch",
-      "solvency shortage"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:liquidity-crisis:noun",
+    "unresolved_synonyms": [
+      "cash crunch",
+      "solvency shortage"
+    ]
   },
   {
     "id": "en:long-term-financial-stewardship:noun",
@@ -846,7 +887,7 @@
     "transcription_variants": {
       "us": "/lɑːŋ tɝːm fəˈnæn.ʃəl ˈstuː.ɚd.ʃɪp/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -859,14 +900,15 @@
     },
     "emoji": "🌱",
     "countability": "uncountable",
-    "synonyms": [
-      "sustainable wealth management",
-      "responsible financial care"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:long-term-financial-stewardship:noun",
+    "unresolved_synonyms": [
+      "sustainable wealth management",
+      "responsible financial care"
+    ]
   },
   {
     "id": "en:market-volatility:noun",
@@ -880,7 +922,7 @@
     "transcription_variants": {
       "us": "/ˈmɑːr.kɪt ˌvɑː.ləˈtɪl.ə.t̬i/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -893,16 +935,17 @@
     },
     "emoji": "📊",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "finance",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:market-volatility:noun",
+    "unresolved_synonyms": [
       "financial turbulence",
       "price fluctuation"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "market stability"
-    ],
-    "sub_theme": "finance",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:microeconomic:adjective",
@@ -916,7 +959,7 @@
     "transcription_variants": {
       "us": "/ˌmaɪ.kroʊ.iː.kəˈnɑː.mɪk/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -928,14 +971,16 @@
       }
     },
     "emoji": "🔍",
-    "synonyms": [
+    "sub_theme": "finance",
+    "pos": "adjective",
+    "sense_group": "en:microeconomic:adjective",
+    "unresolved_synonyms": [
       "firm-level",
       "individual market"
     ],
-    "antonyms": [
-      "macroeconomic"
-    ],
-    "sub_theme": "finance"
+    "antonym_ids": [
+      "en:macroeconomic:adjective"
+    ]
   },
   {
     "id": "en:private-equity:noun",
@@ -949,7 +994,7 @@
     "transcription_variants": {
       "us": "/ˈpraɪ.vət ˈek.wə.t̬i/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -962,14 +1007,17 @@
     },
     "emoji": "💼",
     "countability": "uncountable",
-    "synonyms": [
-      "venture capital",
-      "private investment capital"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:private-equity:noun",
+    "unresolved_synonyms": [
+      "private investment capital"
+    ],
+    "synonym_ids": [
+      "en:venture-capital:noun"
+    ]
   },
   {
     "id": "en:supply-side:adjective",
@@ -980,7 +1028,7 @@
     "introduced_at": "C1",
     "theme": "money",
     "transcription": "/səˈplaɪ saɪd/",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -992,14 +1040,16 @@
       }
     },
     "emoji": "🏭",
-    "synonyms": [
+    "sub_theme": "finance",
+    "pos": "adjective",
+    "sense_group": "en:supply-side:adjective",
+    "unresolved_synonyms": [
       "production-focused",
       "supply-oriented"
     ],
-    "antonyms": [
-      "demand-side"
-    ],
-    "sub_theme": "finance"
+    "antonym_ids": [
+      "en:demand-side:adjective"
+    ]
   },
   {
     "id": "en:underwriting-risk:noun",
@@ -1013,7 +1063,7 @@
     "transcription_variants": {
       "us": "/ˈʌn.dɚˌraɪ.t̬ɪŋ rɪsk/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1026,14 +1076,15 @@
     },
     "emoji": "📋",
     "countability": "uncountable",
-    "synonyms": [
-      "insurance exposure",
-      "credit risk"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:underwriting-risk:noun",
+    "unresolved_synonyms": [
+      "insurance exposure",
+      "credit risk"
+    ]
   },
   {
     "id": "en:wealth-disparity:noun",
@@ -1047,7 +1098,7 @@
     "transcription_variants": {
       "us": "/welθ dɪˈspær.ə.t̬i/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1060,16 +1111,17 @@
     },
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "finance",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:wealth-disparity:noun",
+    "unresolved_synonyms": [
       "economic inequality",
       "income gap"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "wealth equality"
-    ],
-    "sub_theme": "finance",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:planned-obsolescence:noun",
@@ -1083,7 +1135,7 @@
     "transcription_variants": {
       "us": "/plænd ˌɑːb.səˈles.əns/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1096,14 +1148,15 @@
     },
     "emoji": "📱",
     "countability": "uncountable",
-    "synonyms": [
-      "built-in expiration",
-      "designed obsolescence"
-    ],
     "no_antonym": true,
     "sub_theme": "finance",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:planned-obsolescence:noun",
+    "unresolved_synonyms": [
+      "built-in expiration",
+      "designed obsolescence"
+    ]
   },
   {
     "id": "en:incur:verb",
@@ -1124,7 +1177,7 @@
     },
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈkɜːr/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1133,7 +1186,8 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "sense_group": "en:incur:verb"
   },
   {
     "id": "en:levy:verb",
@@ -1154,7 +1208,7 @@
     },
     "theme": "money",
     "sub_theme": "payments",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɛ.vi/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1166,7 +1220,8 @@
     ],
     "related_forms": [
       "to levy"
-    ]
+    ],
+    "sense_group": "en:levy:verb"
   },
   {
     "id": "en:slash:verb",
@@ -1187,7 +1242,7 @@
     },
     "theme": "money",
     "sub_theme": "payments",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/slaʃ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1199,7 +1254,8 @@
     ],
     "related_forms": [
       "to slash"
-    ]
+    ],
+    "sense_group": "en:slash:verb"
   },
   {
     "id": "en:squander:verb",
@@ -1220,7 +1276,7 @@
     },
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈskwɒnd.ə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1232,7 +1288,8 @@
     ],
     "related_forms": [
       "to squander"
-    ]
+    ],
+    "sense_group": "en:squander:verb"
   },
   {
     "id": "en:supplement:verb",
@@ -1253,7 +1310,7 @@
     },
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsʌp.lɪ.mənt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1265,7 +1322,8 @@
     ],
     "related_forms": [
       "to supplement"
-    ]
+    ],
+    "sense_group": "en:supplement:verb"
   },
   {
     "id": "en:eke-out:phrasal_verb",
@@ -1286,7 +1344,7 @@
     },
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/iːk aʊt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1297,7 +1355,8 @@
       "sth"
     ],
     "separable": true,
-    "object_position": "either"
+    "object_position": "either",
+    "sense_group": "en:eke-out:verb"
   },
   {
     "id": "en:crowdfund:verb",
@@ -1318,7 +1377,7 @@
     },
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkraʊd.fʌnd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1327,7 +1386,8 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "sense_group": "en:crowdfund:verb"
   },
   {
     "id": "en:a-nest-egg:idiom",
@@ -1343,7 +1403,7 @@
     "register": "neutral",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1354,7 +1414,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:a-nest-egg:noun"
   },
   {
     "id": "en:in-the-black:idiom",
@@ -1370,7 +1431,7 @@
     "register": "neutral",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1381,7 +1442,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:in-the-black:adjective"
   },
   {
     "id": "en:net:adjective",
@@ -1396,10 +1458,7 @@
     "theme": "money",
     "sub_theme": "finance",
     "emoji": "💰",
-    "antonyms": [
-      "gross"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1410,7 +1469,11 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:net:adjective",
+    "antonym_ids": [
+      "en:gross:adjective"
+    ]
   },
   {
     "id": "en:overdrawn:adjective",
@@ -1425,10 +1488,7 @@
     "theme": "money",
     "sub_theme": "banking",
     "emoji": "🏦",
-    "antonyms": [
-      "in credit"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1439,7 +1499,11 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:overdrawn:adjective",
+    "unresolved_antonyms": [
+      "in credit"
+    ]
   },
   {
     "id": "en:payable:adjective",
@@ -1455,7 +1519,7 @@
     "sub_theme": "payments",
     "emoji": "💳",
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1466,6 +1530,7 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:payable:adjective"
   }
 ]

@@ -18,7 +18,7 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "concept": "en:disappointment:noun",
     "transliteration": "razocharovanie",
     "no_emoji": true,
@@ -40,7 +40,9 @@
         "form": "adjective"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:разочарование:noun"
   },
   {
     "id": "ru:risk:noun",
@@ -61,7 +63,7 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "risk",
     "no_emoji": true,
     "no_antonym": true,
@@ -82,7 +84,9 @@
         "form": "adverb"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:риск:noun"
   },
   {
     "id": "ru:sochuvstvie:noun",
@@ -103,7 +107,7 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "concept": "en:compassion:noun",
     "transliteration": "sochuvstvie",
     "no_emoji": true,
@@ -121,7 +125,9 @@
         "form": "adjective"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:сочувствие:noun"
   },
   {
     "id": "ru:schaste:noun",
@@ -142,7 +148,7 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "concept": "en:happiness:noun",
     "transliteration": "schaste",
     "no_emoji": true,
@@ -165,7 +171,9 @@
         "form": "noun"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:счастье:noun"
   },
   {
     "id": "ru:trevoga:noun",
@@ -186,7 +194,7 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "trevoga",
     "no_emoji": true,
     "no_antonym": true,
@@ -207,7 +215,9 @@
         "form": "adverb"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:тревога:noun"
   },
   {
     "id": "ru:udivlenie:noun",
@@ -228,7 +238,7 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "udivlenie",
     "no_emoji": true,
     "no_antonym": true,
@@ -254,7 +264,9 @@
         "form": "adverb"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:удивление:noun"
   },
   {
     "id": "ru:pechal:noun",
@@ -278,10 +290,44 @@
     "language": "ru",
     "level": "B1",
     "introduced_at": "B1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
     "gender": "feminine",
     "countability": "uncountable",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "sense_group": "ru:печаль:noun"
+  },
+  {
+    "id": "ru:khmuritsya:verb",
+    "word": "хмуриться",
+    "language": "ru",
+    "form": "verb",
+    "level": "B1",
+    "introduced_at": "B1",
+    "transliteration": "khmuritsya",
+    "cefr_views": {
+      "B1": {
+        "definitions": [
+          "Делать недовольное лицо."
+        ],
+        "examples": [
+          "Она хмурится, когда читает новости."
+        ]
+      }
+    },
+    "theme": "emotions",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "verb",
+    "sense_group": "ru:хмуриться:verb",
+    "antonym_ids": [
+      "ru:ulybnutsya:verb"
+    ],
+    "transitivity": "intransitive",
+    "aspect": "imperfective",
+    "related_forms": [
+      "COSYtools:ru-spryazhenie:хмуриться"
+    ]
   }
 ]

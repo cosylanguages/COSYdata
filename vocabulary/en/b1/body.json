@@ -18,15 +18,17 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/əˈdrɛnəlɪn/",
     "emoji": "💥",
-    "synonyms": [
+    "no_antonym": true,
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:adrenaline:noun",
+    "unresolved_synonyms": [
       "epinephrine",
       "epinephrin"
-    ],
-    "no_antonym": true,
-    "countability": "uncountable"
+    ]
   },
   {
     "id": "en:cortical:adjective",
@@ -47,7 +49,7 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɔː.tɪ.kəl/",
     "transcription_variants": {
       "us": "/ˈkɔr.tɪ.kəl/"
@@ -59,7 +61,9 @@
         "term": "cortex",
         "form": "noun"
       }
-    ]
+    ],
+    "pos": "adjective",
+    "sense_group": "en:cortical:adjective"
   },
   {
     "id": "en:gastrointestinal:adjective",
@@ -80,13 +84,15 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌgæstrəʊɪnˈtɛstɪnəl/",
     "transcription_variants": {
       "us": "/ˌgæstroʊɪnˈtɛstɪnəl/"
     },
     "emoji": "🫄",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:gastrointestinal:adjective"
   },
   {
     "id": "en:gut-brain-axis:noun",
@@ -107,14 +113,15 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/gʌt ˈbreɪn ˈæksɪs/",
     "emoji": "🧠",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "gut-brain axes",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:gut-brain-axis:noun"
   },
   {
     "id": "en:heredity:noun",
@@ -135,7 +142,7 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/hɪˈrɛdɪti/",
     "transcription_variants": {
       "us": "/həˈrɛdəti/"
@@ -149,7 +156,9 @@
         "form": "adjective",
         "entry": "en:hereditary:adjective"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:heredity:noun"
   },
   {
     "id": "en:hormone:noun",
@@ -170,16 +179,12 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɔːməʊn/",
     "transcription_variants": {
       "us": "/ˈhormoʊn/"
     },
     "emoji": "🧪",
-    "synonyms": [
-      "endocrine",
-      "internal secretion"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "hormones",
@@ -188,6 +193,14 @@
         "term": "hormonal",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:hormone:noun",
+    "unresolved_synonyms": [
+      "internal secretion"
+    ],
+    "synonym_ids": [
+      "en:endocrine:adjective"
     ]
   },
   {
@@ -209,14 +222,9 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈdʒɛstʃən/",
     "emoji": "🍽️",
-    "synonyms": [
-      "consumption",
-      "intake",
-      "uptake"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -224,6 +232,15 @@
         "term": "ingest",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:ingestion:noun",
+    "unresolved_synonyms": [
+      "intake",
+      "uptake"
+    ],
+    "synonym_ids": [
+      "en:consumption:noun"
     ]
   },
   {
@@ -245,7 +262,7 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/mɛtəˈbɒlɪk/",
     "emoji": "🔥",
     "no_antonym": true,
@@ -255,7 +272,9 @@
         "form": "noun",
         "entry": "en:metabolism:noun"
       }
-    ]
+    ],
+    "pos": "adjective",
+    "sense_group": "en:metabolic:adjective"
   },
   {
     "id": "en:microbiome:noun",
@@ -276,12 +295,14 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌmaɪkrəʊˈbaɪəʊm/",
     "emoji": "🦠",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "microbiomes"
+    "plural_form": "microbiomes",
+    "pos": "noun",
+    "sense_group": "en:microbiome:noun"
   },
   {
     "id": "en:microbiota:noun",
@@ -302,11 +323,13 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌmaɪkrəʊbaɪˈəʊtə/",
     "emoji": "🦠",
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:microbiota:noun"
   },
   {
     "id": "en:neurotransmitter:noun",
@@ -327,12 +350,14 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌnjʊərəʊtrænzˈmɪtə/",
     "emoji": "🧪",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "neurotransmitters"
+    "plural_form": "neurotransmitters",
+    "pos": "noun",
+    "sense_group": "en:neurotransmitter:noun"
   },
   {
     "id": "en:synapse:noun",
@@ -353,7 +378,7 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪnæps/",
     "emoji": "🧠",
     "no_antonym": true,
@@ -365,7 +390,9 @@
         "form": "adjective",
         "entry": "en:synaptic:adjective"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:synapse:noun"
   },
   {
     "id": "en:thermogenesis:noun",
@@ -386,11 +413,13 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌθəːməʊˈdʒɛnɪsɪs/",
     "emoji": "🔥",
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:thermogenesis:noun"
   },
   {
     "id": "en:vagus-nerve:noun",
@@ -411,19 +440,20 @@
     },
     "theme": "body",
     "sub_theme": "body_parts",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈveɪ.gəs nɜːv/",
     "emoji": "🧠",
-    "synonyms": [
-      "vagus",
-      "nervus vagus",
-      "pneumogastric"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "vagus nerves",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:vagus-nerve:noun",
+    "unresolved_synonyms": [
+      "vagus",
+      "nervus vagus",
+      "pneumogastric"
+    ]
   },
   {
     "id": "en:figure-body:noun",
@@ -449,18 +479,21 @@
     "sub_theme": "body_parts",
     "transcription": "/ˈfɪɡ.ər/",
     "emoji": "🧍",
-    "synonyms": [
-      "shape",
-      "form",
-      "body"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "figures",
-    "sense_group": "en:figure",
-    "sense_index": 2
+    "sense_group": "en:figure:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "form"
+    ],
+    "synonym_ids": [
+      "en:shape:noun",
+      "en:body:noun"
+    ]
   },
   {
     "id": "en:organ:noun",
@@ -480,7 +513,7 @@
       }
     },
     "theme": "body",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -493,7 +526,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "an",
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:organ:noun"
   },
   {
     "id": "en:hip:noun",
@@ -513,7 +548,7 @@
       }
     },
     "theme": "body",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -523,7 +558,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:hip:noun"
   },
   {
     "id": "en:nail-finger:noun",
@@ -534,7 +571,7 @@
     "introduced_at": "B1",
     "sense": "fingernail",
     "sense_label": "hard part of a finger or toe",
-    "sense_group": "en:nail",
+    "sense_group": "en:nail:noun",
     "sense_index": 2,
     "cefr_views": {
       "B1": {
@@ -554,7 +591,7 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -580,7 +617,7 @@
     },
     "theme": "body",
     "sub_theme": "fitness_hygiene",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/θɜːst/",
     "no_emoji": true,
     "no_antonym": true,
@@ -589,7 +626,8 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to thirst"
-    ]
+    ],
+    "sense_group": "en:thirst:verb"
   },
   {
     "id": "en:tremble:verb",
@@ -610,7 +648,7 @@
     },
     "theme": "body",
     "sub_theme": "fitness_hygiene",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtɹɛmbl̩/",
     "no_emoji": true,
     "no_antonym": true,
@@ -619,7 +657,8 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to tremble"
-    ]
+    ],
+    "sense_group": "en:tremble:verb"
   },
   {
     "id": "en:forehead:noun",
@@ -629,7 +668,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "body",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɒr.hed/",
     "no_emoji": true,
     "no_antonym": true,
@@ -647,6 +686,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:forehead:noun"
   }
 ]

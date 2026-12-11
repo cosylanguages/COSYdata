@@ -17,7 +17,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "lines",
     "tags": [
       "spoken"
@@ -30,11 +30,12 @@
     "sub_theme": "geometric_shapes",
     "sense": "mark",
     "sense_label": "long thin mark",
-    "sense_group": "en:line",
+    "sense_group": "en:line:noun",
     "sense_index": 1,
     "collocations": [
       "dividing line"
-    ]
+    ],
+    "pos": "noun"
   },
   {
     "id": "en:circle:noun",
@@ -62,7 +63,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "circles",
     "tags": [
       "spoken"
@@ -75,7 +76,9 @@
     "emoji": "🔴",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:circle:noun"
   },
   {
     "id": "en:plastic:noun",
@@ -103,7 +106,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -111,7 +114,9 @@
     "no_antonym": true,
     "emoji": "🥤",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:plastic:noun"
   },
   {
     "id": "en:round:noun",
@@ -139,16 +144,18 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "rounds",
     "transcription": "/raʊnd/",
     "emoji": "🟢",
-    "antonyms": [
-      "square"
-    ],
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:round:noun",
+    "antonym_ids": [
+      "en:square:noun"
+    ]
   },
   {
     "id": "en:square:noun",
@@ -176,7 +183,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "squares",
     "tags": [
       "spoken"
@@ -186,12 +193,14 @@
       "us": "/skwer/"
     },
     "emoji": "⏹️",
-    "antonyms": [
-      "round"
-    ],
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:square:noun",
+    "antonym_ids": [
+      "en:round:noun"
+    ]
   },
   {
     "id": "en:weight:noun",
@@ -219,7 +228,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "weights",
     "tags": [
       "spoken"
@@ -229,7 +238,9 @@
     "emoji": "🏋️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:weight:noun"
   },
   {
     "id": "en:triangle:noun",
@@ -249,14 +260,16 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "triangles",
     "transcription": "/ˈtraɪ.æŋ.ɡəl/",
     "no_antonym": true,
     "emoji": "🔺",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:triangle:noun"
   },
   {
     "id": "en:rectangle:noun",
@@ -276,14 +289,16 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "rectangles",
     "transcription": "/ˈrek.tæŋ.ɡəl/",
     "no_antonym": true,
     "emoji": "🟧",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:rectangle:noun"
   },
   {
     "id": "en:oval:noun",
@@ -303,7 +318,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "ovals",
     "transcription": "/ˈəʊ.vəl/",
     "transcription_variants": {
@@ -313,7 +328,9 @@
     "emoji": "🥚",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:oval:noun"
   },
   {
     "id": "en:metal:noun",
@@ -341,7 +358,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈmet.əl/",
     "transcription_variants": {
       "us": "/ˈmet̬.əl/"
@@ -349,7 +366,9 @@
     "no_antonym": true,
     "emoji": "🪙",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:metal:noun"
   },
   {
     "id": "en:cotton:noun",
@@ -377,7 +396,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒt.ən/",
     "transcription_variants": {
       "us": "/ˈkɑː.tən/"
@@ -385,7 +404,9 @@
     "no_antonym": true,
     "emoji": "👕",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cotton:noun"
   },
   {
     "id": "en:wool:noun",
@@ -413,12 +434,14 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/wʊl/",
     "no_antonym": true,
     "emoji": "🧶",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:wool:noun"
   },
   {
     "id": "en:leather:noun",
@@ -460,7 +483,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈleð.ə/",
     "transcription_variants": {
       "us": "/ˈleð.ɚ/"
@@ -469,7 +492,9 @@
     "emoji": "👞",
     "countability": "uncountable",
     "sub_theme": "general",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:leather:noun",
+    "unresolved_synonyms": [
       "animal hide"
     ]
   },
@@ -499,7 +524,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "shapes",
     "tags": [
       "spoken"
@@ -509,7 +534,9 @@
     "emoji": "📐",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:shape:noun"
   },
   {
     "id": "en:giant:noun",
@@ -551,18 +578,20 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "giants",
     "transcription": "/ˈdʒaɪ.ənt/",
     "emoji": "🧌",
-    "antonyms": [
-      "dwarf"
-    ],
     "countability": "countable",
     "article": "a",
     "sub_theme": "size_dimension",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:giant:noun",
+    "unresolved_synonyms": [
       "behemoth"
+    ],
+    "antonym_ids": [
+      "en:dwarf:noun"
     ]
   }
 ]

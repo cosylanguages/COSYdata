@@ -20,12 +20,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "👋",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ka:გამარჯობა:interjection"
   },
   {
     "id": "ka:nakvamdis:interjection",
@@ -48,12 +49,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "👋",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ka:ნახვამდის:interjection"
   },
   {
     "id": "ka:gmadlobt:interjection",
@@ -76,12 +78,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🙏",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ka:გმადლობთ:interjection"
   },
   {
     "id": "ka:dila-mshvidobisa:phrase",
@@ -104,12 +107,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🌅",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ka:დილა-მშვიდობისა:interjection"
   },
   {
     "id": "ka:dgesastsauli:noun",
@@ -131,11 +135,13 @@
     },
     "theme": "activities",
     "sub_theme": "events",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🎉",
     "countability": "countable",
     "plural_form": "დღესასწაულები",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "ka:დღესასწაული:noun"
   },
   {
     "id": "ka:saubari:noun",
@@ -157,11 +163,13 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "countability": "countable",
     "plural_form": "საუბრები",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "ka:საუბარი:noun"
   },
   {
     "id": "ka:ar-datankhmeba:verb",
@@ -172,9 +180,6 @@
     "introduced_at": "A1",
     "transliteration": "ar datankhmeba",
     "emoji": "🙅",
-    "antonyms": [
-      "დათანხმება"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -187,11 +192,15 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "concept": "en:disagree:verb",
     "pos": "verb",
     "transitivity": "intransitive",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ka:არ-დათანხმება:verb",
+    "antonym_ids": [
+      "ka:datankmeba:verb"
+    ]
   },
   {
     "id": "ka:diakh:particle",
@@ -219,7 +228,8 @@
     "emoji": "✅",
     "pos": "particle",
     "unit_type": "word",
-    "morphology": {}
+    "morphology": {},
+    "sense_group": "ka:დიახ:particle"
   },
   {
     "id": "ka:ara:particle",
@@ -247,7 +257,8 @@
     "emoji": "❌",
     "pos": "particle",
     "unit_type": "word",
-    "morphology": {}
+    "morphology": {},
+    "sense_group": "ka:არა:particle"
   },
   {
     "id": "ka:oh:interjection",
@@ -274,9 +285,10 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "ka:ოჰ:interjection"
   },
   {
     "id": "ka:akh:interjection",
@@ -303,9 +315,10 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "ka:ახ:interjection"
   },
   {
     "id": "ka:vai:interjection",
@@ -332,8 +345,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-09",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "ka:ვაი:interjection"
   },
   {
     "id": "ka:bodishi:interjection",
@@ -356,11 +370,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ka:ბოდიში:interjection"
   },
   {
     "id": "ka:gtkhov:interjection",
@@ -383,11 +398,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ka:გთხოვ:interjection"
   },
   {
     "id": "ka:saghamo-mshvidobisa:phrase",
@@ -410,11 +426,12 @@
     },
     "theme": "communication",
     "sub_theme": "greetings",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ka:საღამო-მშვიდობისა:interjection"
   },
   {
     "id": "ka:ghame-mshvidobisa:phrase",
@@ -437,11 +454,12 @@
     },
     "theme": "communication",
     "sub_theme": "greetings",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ka:ღამე-მშვიდობისა:interjection"
   },
   {
     "id": "ka:alo:interjection",
@@ -464,11 +482,12 @@
     },
     "theme": "communication",
     "sub_theme": "courtesy",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ka:ალო:interjection"
   },
   {
     "id": "ka:mapatiet:interjection",
@@ -491,11 +510,12 @@
     },
     "theme": "communication",
     "sub_theme": "courtesy",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ka:მაპატიეთ:interjection"
   },
   {
     "id": "ka:rogor-khart:phrase",
@@ -518,11 +538,12 @@
     },
     "theme": "communication",
     "sub_theme": "greetings",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ka:როგორ-ხართ:interjection"
   },
   {
     "id": "ka:ketili-iqos-tkveni-mobrdzaneba:phrase",
@@ -545,11 +566,12 @@
     },
     "theme": "communication",
     "sub_theme": "greetings",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "ka:კეთილი-იყოს-თქვენი-მობრძანება:interjection"
   },
   {
     "id": "ka:sitkva:noun",
@@ -571,12 +593,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "სიტყვები"
+    "plural_form": "სიტყვები",
+    "sense_group": "ka:სიტყვა:noun"
   },
   {
     "id": "ka:teksti:noun",
@@ -598,12 +621,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "ტექსტები"
+    "plural_form": "ტექსტები",
+    "sense_group": "ka:ტექსტი:noun"
   },
   {
     "id": "ka:informatsia:noun",
@@ -625,11 +649,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "sense_group": "ka:ინფორმაცია:noun"
   },
   {
     "id": "ka:nishani:noun",
@@ -651,12 +676,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "ნიშნები"
+    "plural_form": "ნიშნები",
+    "sense_group": "ka:ნიშანი:noun"
   },
   {
     "id": "ka:gamokhatva:noun",
@@ -678,12 +704,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "გამოხატვები"
+    "plural_form": "გამოხატვები",
+    "sense_group": "ka:გამოხატვა:noun"
   },
   {
     "id": "ka:ambavi:noun",
@@ -705,12 +732,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "ამბები"
+    "plural_form": "ამბები",
+    "sense_group": "ka:ამბავი:noun"
   },
   {
     "id": "ka:ena:noun",
@@ -732,12 +760,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "ენები"
+    "plural_form": "ენები",
+    "sense_group": "ka:ენა:noun"
   },
   {
     "id": "ka:sakheli:noun",
@@ -759,12 +788,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "სახელები"
+    "plural_form": "სახელები",
+    "sense_group": "ka:სახელი:noun"
   },
   {
     "id": "ka:mnisvneloba:noun",
@@ -786,12 +816,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "მნიშვნელობები"
+    "plural_form": "მნიშვნელობები",
+    "sense_group": "ka:მნიშვნელობა:noun"
   },
   {
     "id": "ka:khama:noun",
@@ -813,12 +844,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "ხმები"
+    "plural_form": "ხმები",
+    "sense_group": "ka:ხმა:noun"
   },
   {
     "id": "ka:tkhovna:noun",
@@ -840,12 +872,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "თხოვნები"
+    "plural_form": "თხოვნები",
+    "sense_group": "ka:თხოვნა:noun"
   },
   {
     "id": "ka:bgera:noun",
@@ -867,11 +900,12 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "ბგერები"
+    "plural_form": "ბგერები",
+    "sense_group": "ka:ბგერა:noun"
   }
 ]

@@ -17,7 +17,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -43,7 +43,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:cook:verb"
   },
   {
     "id": "en:clean:verb",
@@ -63,14 +65,11 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/kliːn/",
-    "antonyms": [
-      "dirty"
-    ],
     "emoji": "✨",
     "past_tense": "cleaned",
     "past_participle": "cleaned",
@@ -94,6 +93,11 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:clean:verb",
+    "antonym_ids": [
+      "en:dirty:adjective"
     ]
   },
   {
@@ -114,7 +118,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -145,7 +149,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:wash:verb"
   },
   {
     "id": "en:hang:verb",
@@ -173,7 +179,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/hæŋ/",
     "no_antonym": true,
     "emoji": "🖼️",
@@ -197,7 +203,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:hang:verb"
   },
   {
     "id": "en:water:verb",
@@ -217,7 +225,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -246,7 +254,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:water:verb"
   },
   {
     "id": "en:brush:verb",
@@ -274,7 +284,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -298,7 +308,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:brush:verb"
   },
   {
     "id": "en:lock:verb",
@@ -326,15 +338,12 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/lɒk/",
     "transcription_variants": {
       "us": "/lɑːk/"
     },
     "emoji": "🔒",
-    "antonyms": [
-      "unlock"
-    ],
     "past_tense": "locked",
     "past_participle": "locked",
     "present_participle": "locking",
@@ -353,6 +362,11 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:lock:verb",
+    "antonym_ids": [
+      "en:unlock:verb"
     ]
   },
   {
@@ -373,7 +387,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ʃaʊə/",
     "transcription_variants": {
       "us": "/ˈʃaʊ.ɚ/"
@@ -394,7 +408,9 @@
     "secondary_themes": [
       "activities"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:shower:verb"
   },
   {
     "id": "en:bathe:verb",
@@ -426,7 +442,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/beɪð/",
     "no_antonym": true,
     "emoji": "🛁",
@@ -435,10 +451,6 @@
     "present_participle": "bathing",
     "is_irregular": false,
     "sub_theme": "daily_life",
-    "synonyms": [
-      "wash",
-      "shower"
-    ],
     "related_forms": [
       "to bathe"
     ],
@@ -451,6 +463,12 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:bathe:verb",
+    "synonym_ids": [
+      "en:wash:verb",
+      "en:shower:verb"
     ]
   },
   {
@@ -471,12 +489,9 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈplʌɡ/",
     "emoji": "🔌",
-    "antonyms": [
-      "plug"
-    ],
     "past_tense": "unplugged",
     "past_participle": "unplugged",
     "present_participle": "unplugging",
@@ -497,6 +512,11 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:unplug:verb",
+    "antonym_ids": [
+      "en:plug:verb"
     ]
   },
   {
@@ -517,15 +537,12 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈlɒk/",
     "transcription_variants": {
       "us": "/ʌnˈlɑːk/"
     },
     "emoji": "🔓",
-    "antonyms": [
-      "lock"
-    ],
     "past_tense": "unlocked",
     "past_participle": "unlocked",
     "present_participle": "unlocking",
@@ -544,6 +561,11 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:unlock:verb",
+    "antonym_ids": [
+      "en:lock:verb"
     ]
   },
   {
@@ -572,15 +594,12 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fəʊld/",
     "transcription_variants": {
       "us": "/foʊld/"
     },
     "emoji": "👕",
-    "antonyms": [
-      "unfold"
-    ],
     "past_tense": "folded",
     "past_participle": "folded",
     "present_participle": "folding",
@@ -599,6 +618,11 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:fold:verb",
+    "antonym_ids": [
+      "en:unfold:verb"
     ]
   },
   {
@@ -627,7 +651,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/swiːp/",
     "no_antonym": true,
     "emoji": "🧹",
@@ -653,7 +677,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:sweep:verb"
   },
   {
     "id": "en:mop:verb",
@@ -673,7 +699,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/mɒp/",
     "transcription_variants": {
       "us": "/mɑːp/"
@@ -700,7 +726,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:mop:verb"
   },
   {
     "id": "en:pour:verb",
@@ -728,7 +756,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pɔː/",
     "transcription_variants": {
       "us": "/pɔːr/"
@@ -754,7 +782,9 @@
     "valency": [
       "sth",
       "into sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:pour:verb"
   },
   {
     "id": "en:stir:verb",
@@ -786,7 +816,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/stɜː/",
     "transcription_variants": {
       "us": "/stɝː/"
@@ -798,10 +828,6 @@
     "present_participle": "stirring",
     "is_irregular": false,
     "sub_theme": "chores",
-    "synonyms": [
-      "mix",
-      "blend"
-    ],
     "related_forms": [
       "to stir"
     ],
@@ -814,6 +840,12 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:stir:verb",
+    "synonym_ids": [
+      "en:mix:verb",
+      "en:blend:verb"
     ]
   },
   {
@@ -842,7 +874,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -866,7 +898,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:bake:verb"
   },
   {
     "id": "en:fry:verb",
@@ -894,7 +928,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/fraɪ/",
     "no_antonym": true,
     "emoji": "🍳",
@@ -915,7 +949,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:fry:verb"
   },
   {
     "id": "en:boil:verb",
@@ -943,12 +979,9 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/bɔɪl/",
     "emoji": "🫖",
-    "antonyms": [
-      "freeze"
-    ],
     "past_tense": "boiled",
     "past_participle": "boiled",
     "present_participle": "boiling",
@@ -966,6 +999,11 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:boil:verb",
+    "antonym_ids": [
+      "en:freeze:verb"
     ]
   },
   {
@@ -994,7 +1032,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rəʊst/",
     "transcription_variants": {
       "us": "/roʊst/"
@@ -1018,7 +1056,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:roast:verb"
   },
   {
     "id": "en:repair:verb",
@@ -1048,7 +1088,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1057,18 +1097,11 @@
       "us": "/rɪˈper/"
     },
     "emoji": "🛠️",
-    "antonyms": [
-      "break",
-      "damage"
-    ],
     "past_tense": "repaired",
     "past_participle": "repaired",
     "present_participle": "repairing",
     "is_irregular": false,
     "sub_theme": "home_fixtures",
-    "synonyms": [
-      "fix"
-    ],
     "related_forms": [
       "to repair"
     ],
@@ -1082,6 +1115,17 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:repair:verb",
+    "unresolved_antonyms": [
+      "break"
+    ],
+    "synonym_ids": [
+      "en:fix:verb"
+    ],
+    "antonym_ids": [
+      "en:damage:verb"
     ]
   },
   {
@@ -1102,15 +1146,12 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/fɪks/",
     "emoji": "🔧",
-    "antonyms": [
-      "break"
-    ],
     "past_tense": "fixed",
     "past_participle": "fixed",
     "present_participle": "fixing",
@@ -1129,6 +1170,11 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:fix:verb",
+    "unresolved_antonyms": [
+      "break"
     ]
   },
   {
@@ -1149,7 +1195,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/peɪnt/",
     "no_antonym": true,
     "emoji": "🎨",
@@ -1172,7 +1218,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:paint:verb"
   },
   {
     "id": "en:decorate:verb",
@@ -1202,7 +1250,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1217,10 +1265,6 @@
     "present_participle": "decorating",
     "is_irregular": false,
     "sub_theme": "chores",
-    "synonyms": [
-      "redecorate",
-      "interior decoration"
-    ],
     "related_forms": [
       "to decorate"
     ],
@@ -1234,6 +1278,12 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:decorate:verb",
+    "unresolved_synonyms": [
+      "redecorate",
+      "interior decoration"
     ]
   },
   {
@@ -1244,7 +1294,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/wɒʃ/",
     "emoji": "🧼",
     "no_antonym": true,
@@ -1262,6 +1312,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:wash:noun"
   }
 ]

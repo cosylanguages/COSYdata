@@ -19,13 +19,15 @@
       }
     },
     "theme": "weather",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "o",
     "gender": "masculine",
     "plural_form": "trovões",
-    "sub_theme": "precipitation_sky"
+    "sub_theme": "precipitation_sky",
+    "pos": "noun",
+    "sense_group": "pt:trovão:noun"
   },
   {
     "id": "pt:calor:noun",
@@ -47,12 +49,14 @@
       }
     },
     "theme": "weather",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "uncountable",
     "article": "o",
     "gender": "masculine",
-    "sub_theme": "temperature_climate"
+    "sub_theme": "temperature_climate",
+    "pos": "noun",
+    "sense_group": "pt:calor:noun"
   },
   {
     "id": "pt:arco-iris:noun",
@@ -74,12 +78,14 @@
       }
     },
     "theme": "weather",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "invariable",
     "article": "o",
     "gender": "masculine",
-    "sub_theme": "precipitation_sky"
+    "sub_theme": "precipitation_sky",
+    "pos": "noun",
+    "sense_group": "pt:arco-íris:noun"
   },
   {
     "id": "pt:sol:noun",
@@ -110,12 +116,14 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "o",
     "gender": "masculine",
-    "plural_form": "sóis"
+    "plural_form": "sóis",
+    "pos": "noun",
+    "sense_group": "pt:sol:noun"
   },
   {
     "id": "pt:chuva:noun",
@@ -146,12 +154,14 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
     "gender": "feminine",
-    "plural_form": "chuvas"
+    "plural_form": "chuvas",
+    "pos": "noun",
+    "sense_group": "pt:chuva:noun"
   },
   {
     "id": "pt:chuvoso:adjective",
@@ -173,10 +183,12 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "emoji": "🌧️",
-    "antonyms": [
-      "ensolarado"
+    "pos": "adjective",
+    "sense_group": "pt:chuvoso:adjective",
+    "antonym_ids": [
+      "pt:ensolarado:adjective"
     ]
   },
   {
@@ -199,10 +211,12 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "emoji": "☀️",
-    "antonyms": [
-      "chuvoso"
+    "pos": "adjective",
+    "sense_group": "pt:ensolarado:adjective",
+    "antonym_ids": [
+      "pt:chuvoso:adjective"
     ]
   },
   {
@@ -225,8 +239,10 @@
     },
     "theme": "weather",
     "sub_theme": "general",
-    "updated": "2026-11-21",
+    "updated": "2026-12-11",
     "emoji": "🍃",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "pt:fresco:adjective"
   }
 ]

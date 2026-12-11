@@ -17,16 +17,12 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌdʒiː.əʊ.pəˈlɪt.ɪ.kəl/",
     "transcription_variants": {
       "us": "/ˌdʒiː.oʊ.pəˈlɪt̬.ɪ.kəl/"
     },
     "emoji": "🌍",
-    "synonyms": [
-      "geostrategic",
-      "international"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -35,6 +31,14 @@
         "form": "noun",
         "entry": "en:geopolitics:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:geopolitical:adjective",
+    "unresolved_synonyms": [
+      "geostrategic"
+    ],
+    "synonym_ids": [
+      "en:international:adjective"
     ]
   },
   {
@@ -55,7 +59,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -65,16 +69,22 @@
     },
     "emoji": "🏛️",
     "countability": "uncountable",
-    "synonyms": [
-      "autocracy",
-      "totalitarianism",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:authoritarianism:noun",
+    "unresolved_synonyms": [
       "despotism"
     ],
-    "antonyms": [
-      "democracy",
+    "unresolved_antonyms": [
       "liberalism"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:autocracy:noun",
+      "en:totalitarianism:noun"
+    ],
+    "antonym_ids": [
+      "en:democracy:noun"
+    ]
   },
   {
     "id": "en:bipartisan:adjective",
@@ -94,22 +104,28 @@
       }
     },
     "theme": "politics",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌbaɪ.pɑː.tɪˈzæn/",
     "transcription_variants": {
       "us": "/ˌbaɪ.pɑːr.t̬əˈzæn/"
     },
     "emoji": "🤝",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:bipartisan:adjective",
+    "unresolved_synonyms": [
       "nonpartisan",
-      "cross-party",
-      "cooperative"
+      "cross-party"
     ],
-    "antonyms": [
-      "partisan",
+    "unresolved_antonyms": [
       "sectarian"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:cooperative:adjective"
+    ],
+    "antonym_ids": [
+      "en:partisan:adjective"
+    ]
   },
   {
     "id": "en:constituency:noun",
@@ -129,17 +145,21 @@
       }
     },
     "theme": "politics",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "transcription": "/kənˈstɪtʃ.u.ən.si/",
     "emoji": "👥",
     "countability": "countable",
-    "synonyms": [
-      "electorate",
-      "voter base",
-      "district"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:constituency:noun",
+    "unresolved_synonyms": [
+      "voter base"
+    ],
+    "synonym_ids": [
+      "en:electorate:noun",
+      "en:district:noun"
+    ]
   },
   {
     "id": "en:electorate:noun",
@@ -169,18 +189,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/iˈlek.tər.ət/",
     "transcription_variants": {
       "us": "/iˈlek.tɚ.ət/"
     },
     "emoji": "🗳️",
     "countability": "uncountable",
-    "synonyms": [
-      "voters",
-      "constituency",
-      "voting public"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -188,6 +203,15 @@
         "term": "elect",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:electorate:noun",
+    "unresolved_synonyms": [
+      "voting public"
+    ],
+    "synonym_ids": [
+      "en:constituency:noun",
+      "en:voter:noun"
     ]
   },
   {
@@ -208,24 +232,28 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈfræn.tʃaɪz.mənt/",
     "emoji": "🗳️",
     "countability": "uncountable",
-    "synonyms": [
-      "suffrage",
-      "emancipation",
-      "empowerment"
-    ],
-    "antonyms": [
-      "disenfranchisement"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "enfranchise",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:enfranchisement:noun",
+    "unresolved_synonyms": [
+      "emancipation"
+    ],
+    "synonym_ids": [
+      "en:suffrage:noun",
+      "en:empowerment:noun"
+    ],
+    "antonym_ids": [
+      "en:disenfranchisement:noun"
     ]
   },
   {
@@ -256,23 +284,27 @@
       }
     },
     "theme": "politics",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "transcription": "/hɪˈɡem.ə.ni/",
     "transcription_variants": {
       "us": "/hɪˈdʒem.ə.ni/"
     },
     "emoji": "👑",
     "countability": "uncountable",
-    "synonyms": [
-      "dominance",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:hegemony:noun",
+    "unresolved_synonyms": [
       "supremacy",
       "ascendancy"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "subordination",
       "subjection"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:dominance:noun"
+    ]
   },
   {
     "id": "en:ideology:noun",
@@ -293,18 +325,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌaɪ.diˈɒl.ə.dʒi/",
     "transcription_variants": {
       "us": "/ˌaɪ.diˈɑː.lə.dʒi/"
     },
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "creed",
-      "doctrine",
-      "philosophy"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -320,6 +347,15 @@
         "term": "ideologist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:ideology:noun",
+    "unresolved_synonyms": [
+      "creed"
+    ],
+    "synonym_ids": [
+      "en:doctrine:noun",
+      "en:philosophy:noun"
     ]
   },
   {
@@ -340,19 +376,21 @@
       }
     },
     "theme": "politics",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈkʌm.bənt/",
     "emoji": "👔",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:incumbent:noun",
+    "unresolved_synonyms": [
       "officeholder",
       "current titleholder"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "challenger",
       "contender"
-    ],
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:insurgency:noun",
@@ -372,22 +410,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈsɜː.dʒən.si/",
     "transcription_variants": {
       "us": "/ɪnˈsɝː.dʒən.si/"
     },
     "emoji": "⚔️",
     "countability": "countable",
-    "synonyms": [
-      "rebellion",
-      "insurrection",
-      "uprising"
-    ],
-    "antonyms": [
-      "counterinsurgency",
-      "pacification"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -395,6 +424,21 @@
         "form": "adjective",
         "entry": "en:insurgent:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:insurgency:noun",
+    "unresolved_synonyms": [
+      "uprising"
+    ],
+    "unresolved_antonyms": [
+      "pacification"
+    ],
+    "synonym_ids": [
+      "en:rebellion:noun",
+      "en:insurrection:noun"
+    ],
+    "antonym_ids": [
+      "en:counterinsurgency:noun"
     ]
   },
   {
@@ -415,25 +459,29 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/lɪˈdʒɪt.ə.mə.si/",
     "emoji": "📜",
     "countability": "uncountable",
-    "synonyms": [
-      "validity",
-      "authenticity",
-      "lawfulness"
-    ],
-    "antonyms": [
-      "illegitimacy",
-      "unlawfulness"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "legitimate",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:legitimacy:noun",
+    "unresolved_synonyms": [
+      "lawfulness"
+    ],
+    "unresolved_antonyms": [
+      "illegitimacy",
+      "unlawfulness"
+    ],
+    "synonym_ids": [
+      "en:validity:noun",
+      "en:authenticity:noun"
     ]
   },
   {
@@ -454,17 +502,21 @@
       }
     },
     "theme": "politics",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈmæn.deɪt/",
     "emoji": "🗳️",
     "countability": "countable",
-    "synonyms": [
-      "authorization",
-      "directive",
-      "sanction"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:mandate:noun",
+    "unresolved_synonyms": [
+      "authorization",
+      "directive"
+    ],
+    "synonym_ids": [
+      "en:sanction:noun"
+    ]
   },
   {
     "id": "en:oligarchy:noun",
@@ -484,20 +536,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈɒl.ɪ.ɡɑː.ki/",
     "transcription_variants": {
       "us": "/ˈɑː.lɪ.ɡɑːr.ki/"
     },
     "emoji": "👑",
     "countability": "countable",
-    "synonyms": [
-      "plutocracy",
-      "plutarchy"
-    ],
-    "antonyms": [
-      "democracy"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -508,6 +553,17 @@
         "term": "oligarchical",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:oligarchy:noun",
+    "unresolved_synonyms": [
+      "plutarchy"
+    ],
+    "synonym_ids": [
+      "en:plutocracy:noun"
+    ],
+    "antonym_ids": [
+      "en:democracy:noun"
     ]
   },
   {
@@ -528,23 +584,29 @@
       }
     },
     "theme": "politics",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌpɑː.tɪˈzæn/",
     "transcription_variants": {
       "us": "/ˌpɑːr.t̬əˈzæn/"
     },
     "emoji": "🗳️",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:partisan:adjective",
+    "unresolved_synonyms": [
       "sectarian",
-      "biased",
       "factional"
     ],
-    "antonyms": [
-      "nonpartisan",
-      "bipartisan",
-      "impartial"
+    "unresolved_antonyms": [
+      "nonpartisan"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:biased:adjective"
+    ],
+    "antonym_ids": [
+      "en:bipartisan:adjective",
+      "en:impartial:adjective"
+    ]
   },
   {
     "id": "en:plutocracy:noun",
@@ -564,20 +626,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/pluːˈtɒk.rə.si/",
     "transcription_variants": {
       "us": "/pluːˈtɑː.krə.si/"
     },
     "emoji": "💰",
     "countability": "countable",
-    "synonyms": [
-      "oligarchy",
-      "wealthy rule"
-    ],
-    "antonyms": [
-      "democracy"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -588,6 +643,17 @@
         "term": "plutocratical",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:plutocracy:noun",
+    "unresolved_synonyms": [
+      "wealthy rule"
+    ],
+    "synonym_ids": [
+      "en:oligarchy:noun"
+    ],
+    "antonym_ids": [
+      "en:democracy:noun"
     ]
   },
   {
@@ -608,7 +674,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -618,15 +684,6 @@
     },
     "emoji": "↔️",
     "countability": "uncountable",
-    "synonyms": [
-      "division",
-      "fragmentation",
-      "antagonism"
-    ],
-    "antonyms": [
-      "unification",
-      "consensus"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -647,7 +704,22 @@
     ],
     "regional_notes": {
       "UK": "In the UK, the spelling is “polarisation”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:polarization:noun",
+    "unresolved_synonyms": [
+      "fragmentation",
+      "antagonism"
+    ],
+    "unresolved_antonyms": [
+      "unification"
+    ],
+    "synonym_ids": [
+      "en:division:noun"
+    ],
+    "antonym_ids": [
+      "en:consensus:noun"
+    ]
   },
   {
     "id": "en:polarisation:noun",
@@ -679,22 +751,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˌpəʊ.lə.raɪˈzeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌpoʊ.lə.rəˈzeɪ.ʃən/"
     },
     "emoji": "↔️",
     "countability": "uncountable",
-    "synonyms": [
-      "division",
-      "fragmentation",
-      "antagonism"
-    ],
-    "antonyms": [
-      "unification",
-      "consensus"
-    ],
     "region": [
       "UK"
     ],
@@ -715,7 +778,22 @@
     ],
     "regional_notes": {
       "US": "In the US, the spelling is “polarization”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:polarisation:noun",
+    "unresolved_synonyms": [
+      "fragmentation",
+      "antagonism"
+    ],
+    "unresolved_antonyms": [
+      "unification"
+    ],
+    "synonym_ids": [
+      "en:division:noun"
+    ],
+    "antonym_ids": [
+      "en:consensus:noun"
+    ]
   },
   {
     "id": "en:ratification:noun",
@@ -735,23 +813,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌræt.ɪ.fɪˈkeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌræt̬.ə.fəˈkeɪ.ʃən/"
     },
     "emoji": "✍️",
     "countability": "uncountable",
-    "synonyms": [
-      "endorsement",
-      "sanction",
-      "confirmation"
-    ],
-    "antonyms": [
-      "rejection",
-      "nullification",
-      "veto"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -759,6 +827,20 @@
         "form": "verb",
         "entry": "en:ratify:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:ratification:noun",
+    "unresolved_antonyms": [
+      "nullification"
+    ],
+    "synonym_ids": [
+      "en:endorsement:noun",
+      "en:sanction:noun",
+      "en:confirmation:noun"
+    ],
+    "antonym_ids": [
+      "en:rejection:noun",
+      "en:veto:noun"
     ]
   },
   {
@@ -779,7 +861,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -789,14 +871,18 @@
     },
     "emoji": "🏛️",
     "countability": "uncountable",
-    "synonyms": [
-      "pragmatism",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:realpolitik:noun",
+    "unresolved_synonyms": [
       "expediency"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "idealism"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:pragmatism:noun"
+    ]
   },
   {
     "id": "en:secession:noun",
@@ -816,24 +902,30 @@
       }
     },
     "theme": "politics",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "transcription": "/sɪˈseʃ.ən/",
     "transcription_variants": {
       "us": "/səˈseʃ.ən/"
     },
     "emoji": "✂️",
     "countability": "uncountable",
-    "synonyms": [
-      "withdrawal",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:secession:noun",
+    "unresolved_synonyms": [
       "breakaway",
       "schism"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "unification",
-      "integration",
       "accession"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:withdrawal:noun"
+    ],
+    "antonym_ids": [
+      "en:integration:noun"
+    ]
   },
   {
     "id": "en:statecraft:noun",
@@ -853,18 +945,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈsteɪt.krɑːft/",
     "transcription_variants": {
       "us": "/ˈsteɪt.kræft/"
     },
     "emoji": "🏛️",
     "countability": "uncountable",
-    "synonyms": [
-      "diplomacy",
-      "statesmanship",
-      "policy-making"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -872,6 +959,15 @@
         "term": "statesman",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:statecraft:noun",
+    "unresolved_synonyms": [
+      "statesmanship",
+      "policy-making"
+    ],
+    "synonym_ids": [
+      "en:diplomacy:noun"
     ]
   },
   {
@@ -892,22 +988,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/səbˈvɜː.ʃən/",
     "transcription_variants": {
       "us": "/səbˈvɝː.ʒən/"
     },
     "emoji": "⚡",
     "countability": "uncountable",
-    "synonyms": [
-      "sabotage",
-      "sedition",
-      "insurrection"
-    ],
-    "antonyms": [
-      "allegiance",
-      "loyalty"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -915,6 +1002,17 @@
         "form": "verb",
         "entry": "en:subvert:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:subversion:noun",
+    "synonym_ids": [
+      "en:sabotage:verb",
+      "en:sedition:noun",
+      "en:insurrection:noun"
+    ],
+    "antonym_ids": [
+      "en:allegiance:noun",
+      "en:loyalty:noun"
     ]
   },
   {
@@ -935,7 +1033,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -945,21 +1043,27 @@
     },
     "emoji": "👑",
     "countability": "uncountable",
-    "synonyms": [
-      "authoritarianism",
-      "despotism",
-      "absolutism"
-    ],
-    "antonyms": [
-      "democracy",
-      "liberalism"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "totalistic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:totalitarianism:noun",
+    "unresolved_synonyms": [
+      "despotism",
+      "absolutism"
+    ],
+    "unresolved_antonyms": [
+      "liberalism"
+    ],
+    "synonym_ids": [
+      "en:authoritarianism:noun"
+    ],
+    "antonym_ids": [
+      "en:democracy:noun"
     ]
   },
   {
@@ -984,23 +1088,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌdʒiː.əʊ.pəˈlɪt.ɪ.kəl ˈten.ʃən/",
     "transcription_variants": {
       "us": "/ˌdʒiː.oʊ.pəˈlɪt̬.ɪ.kəl ˈten.ʃən/"
     },
     "emoji": "⚡",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:geopolitical-tension:noun",
+    "unresolved_synonyms": [
       "international friction",
       "diplomatic strain"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "diplomatic harmony"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:multilateral:noun",
@@ -1024,21 +1129,25 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "transcription": "/ˌmʌl.tiˈlæt.ər.əl/",
     "transcription_variants": {
       "us": "/ˌmʌl.tiˈlæt̬.ɚ.əl/"
     },
     "emoji": "🌐",
     "countability": "uncountable",
-    "synonyms": [
-      "international",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:multilateral:noun",
+    "unresolved_synonyms": [
       "pluralistic"
     ],
-    "antonyms": [
-      "unilateral"
+    "synonym_ids": [
+      "en:international:adjective"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:unilateral:adjective"
+    ]
   },
   {
     "id": "en:bilateral:noun",
@@ -1062,22 +1171,26 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "transcription": "/ˌbaɪˈlæt.ər.əl/",
     "transcription_variants": {
       "us": "/ˌbaɪˈlæt̬.ɚ.əl/"
     },
     "emoji": "🤝",
     "countability": "uncountable",
-    "synonyms": [
-      "two-sided",
-      "joint"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:bilateral:noun",
+    "unresolved_synonyms": [
+      "two-sided"
     ],
-    "antonyms": [
-      "unilateral",
-      "multilateral"
+    "synonym_ids": [
+      "en:joint:noun"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:unilateral:adjective",
+      "en:multilateral:noun"
+    ]
   },
   {
     "id": "en:sovereignty-dispute:noun",
@@ -1101,21 +1214,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɒv.rɪn.ti dɪˈspjuːt/",
     "transcription_variants": {
       "us": "/ˈsɑːv.rən.ti dɪˈspjuːt/"
     },
     "emoji": "🗺️",
     "countability": "countable",
-    "synonyms": [
-      "territorial conflict",
-      "jurisdictional dispute"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sovereignty-dispute:noun",
+    "unresolved_synonyms": [
+      "territorial conflict",
+      "jurisdictional dispute"
+    ]
   },
   {
     "id": "en:diplomatic-immunity:noun",
@@ -1139,21 +1253,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌdɪp.ləˈmæt.ɪk ɪˈmjuː.nə.ti/",
     "transcription_variants": {
       "us": "/ˌdɪp.ləˈmæt̬.ɪk ɪˈmjuː.nə.t̬i/"
     },
     "emoji": "🛡️",
     "countability": "uncountable",
-    "synonyms": [
-      "consular immunity",
-      "official protection"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:diplomatic-immunity:noun",
+    "unresolved_synonyms": [
+      "consular immunity",
+      "official protection"
+    ]
   },
   {
     "id": "en:sanctions-regime:noun",
@@ -1177,18 +1292,19 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsæŋk.ʃənz reɪˈʒiːm/",
     "emoji": "🚫",
     "countability": "countable",
-    "synonyms": [
-      "embargo framework",
-      "punitive restrictions"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sanctions-regime:noun",
+    "unresolved_synonyms": [
+      "embargo framework",
+      "punitive restrictions"
+    ]
   },
   {
     "id": "en:soft-power:noun",
@@ -1212,23 +1328,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sɒft ˈpaʊ.ər/",
     "transcription_variants": {
       "us": "/sɑːft ˈpaʊ.ɚ/"
     },
     "emoji": "🕊️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:soft-power:noun",
+    "unresolved_synonyms": [
       "cultural diplomacy",
       "persuasive influence"
     ],
-    "antonyms": [
-      "hard power"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:hard-power:noun"
+    ]
   },
   {
     "id": "en:hard-power:noun",
@@ -1252,23 +1369,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/hɑːd ˈpaʊ.ər/",
     "transcription_variants": {
       "us": "/hɑːrd ˈpaʊ.ɚ/"
     },
     "emoji": "⚔️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:hard-power:noun",
+    "unresolved_synonyms": [
       "coercive power",
       "military-economic clout"
     ],
-    "antonyms": [
-      "soft power"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:soft-power:noun"
+    ]
   },
   {
     "id": "en:populism:noun",
@@ -1292,26 +1410,28 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɒp.jə.lɪ.zəm/",
     "transcription_variants": {
       "us": "/ˈpɑː.pjə.lɪ.zəm/"
     },
     "emoji": "👥",
     "countability": "uncountable",
-    "synonyms": [
-      "popularism",
-      "anti-establishmentarianism"
-    ],
-    "antonyms": [
-      "elitism"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "populist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:populism:noun",
+    "unresolved_synonyms": [
+      "popularism",
+      "anti-establishmentarianism"
+    ],
+    "unresolved_antonyms": [
+      "elitism"
     ]
   },
   {
@@ -1336,22 +1456,26 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ɔːˈtɒk.rə.si/",
     "transcription_variants": {
       "us": "/ɑːˈtɑː.krə.si/"
     },
     "emoji": "👑",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:autocracy:noun",
+    "unresolved_synonyms": [
       "absolutism",
-      "monocracy",
-      "dictatorship"
+      "monocracy"
     ],
-    "antonyms": [
-      "democracy"
+    "synonym_ids": [
+      "en:dictatorship:noun"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:democracy:noun"
+    ]
   },
   {
     "id": "en:technocracy:noun",
@@ -1375,21 +1499,23 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "transcription": "/tekˈnɒk.rə.si/",
     "transcription_variants": {
       "us": "/tekˈnɑː.krə.si/"
     },
     "emoji": "🤖",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:technocracy:noun",
+    "unresolved_synonyms": [
       "expert rule",
       "bureaucratic governance"
     ],
-    "antonyms": [
-      "populism"
-    ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:populism:noun"
+    ]
   },
   {
     "id": "en:checks-and-balances:noun",
@@ -1413,19 +1539,20 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/tʃeks ænd ˈbæl.ən.sɪz/",
     "emoji": "⚖️",
     "singular_workaround": "check and balance",
-    "synonyms": [
-      "constitutional balance",
-      "institutional restraints"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:checks-and-balances:noun",
+    "unresolved_synonyms": [
+      "constitutional balance",
+      "institutional restraints"
+    ]
   },
   {
     "id": "en:separation-of-powers:noun",
@@ -1449,21 +1576,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˌsep.ərˈeɪ.ʃən əv ˈpaʊ.əz/",
     "transcription_variants": {
       "us": "/ˌsep.əˈreɪ.ʃən əv ˈpaʊ.ɚz/"
     },
     "emoji": "🏛️",
-    "synonyms": [
-      "trias politica",
-      "division of authority"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:separation-of-powers:noun",
+    "unresolved_synonyms": [
+      "trias politica",
+      "division of authority"
+    ]
   },
   {
     "id": "en:judicial-review:noun",
@@ -1487,18 +1615,19 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dʒuːˈdɪʃ.əl rɪˈvjuː/",
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "constitutional review",
-      "judicial oversight"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:judicial-review:noun",
+    "unresolved_synonyms": [
+      "constitutional review",
+      "judicial oversight"
+    ]
   },
   {
     "id": "en:ordinance:noun",
@@ -1522,20 +1651,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈɔː.dɪ.nəns/",
     "transcription_variants": {
       "us": "/ˈɔːr.də.nəns/"
     },
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:ordinance:noun",
+    "unresolved_synonyms": [
       "bylaw",
-      "statute",
       "decree"
     ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:statute:noun"
+    ]
   },
   {
     "id": "en:subpoena:noun",
@@ -1560,16 +1693,18 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/səˈpiː.nə/",
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:subpoena:noun",
+    "unresolved_synonyms": [
       "court order",
       "summons"
-    ],
-    "no_antonym": true,
-    "sub_theme": "legal-english"
+    ]
   },
   {
     "id": "en:injunction:noun",
@@ -1594,17 +1729,21 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈdʒʌŋk.ʃən/",
     "emoji": "🛑",
     "countability": "countable",
-    "synonyms": [
-      "court order",
-      "prohibition",
-      "restraining order"
-    ],
     "no_antonym": true,
-    "sub_theme": "legal-english"
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:injunction:noun",
+    "unresolved_synonyms": [
+      "court order"
+    ],
+    "synonym_ids": [
+      "en:prohibition:noun",
+      "en:restraining-order:noun"
+    ]
   },
   {
     "id": "en:due-process:noun",
@@ -1628,23 +1767,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/dʒuː ˈprəʊ.ses/",
     "transcription_variants": {
       "us": "/duː ˈprɑː.ses/"
     },
     "emoji": "⚖️",
-    "synonyms": [
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:due-process:noun",
+    "unresolved_synonyms": [
       "procedural fairness",
       "legal entitlement"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "arbitrary justice"
-    ],
-    "sub_theme": "legal-english",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:asylum-seeker:noun",
@@ -1668,21 +1808,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˈsaɪ.ləm ˌsiː.kər/",
     "transcription_variants": {
       "us": "/əˈsaɪ.ləm ˌsiː.kɚ/"
     },
     "emoji": "🧳",
     "countability": "countable",
-    "synonyms": [
-      "refugee applicant",
-      "sanctuary seeker"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:asylum-seeker:noun",
+    "unresolved_synonyms": [
+      "refugee applicant",
+      "sanctuary seeker"
+    ]
   },
   {
     "id": "en:civil-disobedience:noun",
@@ -1706,21 +1847,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪv.əl ˌdɪs.əˈbiː.di.əns/",
     "emoji": "🪧",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:civil-disobedience:noun",
+    "unresolved_synonyms": [
       "passive resistance",
       "nonviolent protest"
     ],
-    "antonyms": [
-      "compliance",
-      "submission"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:compliance:noun",
+      "en:submission:noun"
+    ]
   },
   {
     "id": "en:grassroots-activism:noun",
@@ -1744,23 +1886,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡrɑːs.ruːts ˈæk.tɪ.vɪ.zəm/",
     "transcription_variants": {
       "us": "/ˈɡræs.ruːts ˈæk.tə.vɪ.zəm/"
     },
     "emoji": "🌱",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:grassroots-activism:noun",
+    "unresolved_synonyms": [
       "community organizing",
       "bottom-up campaigning"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "top-down manipulation"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:institutional-reform:noun",
@@ -1784,23 +1927,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.stɪˈtjuː.ʃən.əl rɪˈfɔːm/",
     "transcription_variants": {
       "us": "/ˌɪn.stəˈtuː.ʃən.əl rɪˈfɔːrm/"
     },
     "emoji": "🏛️",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:institutional-reform:noun",
+    "unresolved_synonyms": [
       "structural overhaul",
       "systemic reform"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "institutional stagnation"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:annexation:noun",
@@ -1821,17 +1965,8 @@
         ]
       }
     },
-    "synonyms": [
-      "seizure",
-      "incorporation",
-      "takeover"
-    ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "emoji": "🗺️",
-    "antonyms": [
-      "relinquishment",
-      "session"
-    ],
     "countability": "countable",
     "sub_theme": "general",
     "derivatives": [
@@ -1839,6 +1974,21 @@
         "term": "annexational",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:annexation:noun",
+    "unresolved_synonyms": [
+      "seizure",
+      "incorporation"
+    ],
+    "unresolved_antonyms": [
+      "relinquishment"
+    ],
+    "synonym_ids": [
+      "en:takeover:noun"
+    ],
+    "antonym_ids": [
+      "en:session:noun"
     ]
   },
   {
@@ -1860,20 +2010,21 @@
         ]
       }
     },
-    "synonyms": [
-      "multiparty administration",
-      "power-sharing government"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🏛️",
-    "antonyms": [
-      "majority government",
-      "single-party government"
-    ],
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:coalition-government:noun",
+    "unresolved_synonyms": [
+      "multiparty administration",
+      "power-sharing government"
+    ],
+    "unresolved_antonyms": [
+      "majority government",
+      "single-party government"
+    ]
   },
   {
     "id": "en:coup:noun",
@@ -1894,16 +2045,20 @@
         ]
       }
     },
-    "synonyms": [
-      "overthrow",
-      "takeover",
-      "putsch"
-    ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "emoji": "💥",
     "no_antonym": true,
     "countability": "countable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:coup:noun",
+    "unresolved_synonyms": [
+      "putsch"
+    ],
+    "synonym_ids": [
+      "en:overthrow:verb",
+      "en:takeover:noun"
+    ]
   },
   {
     "id": "en:cronyism:noun",
@@ -1924,19 +2079,25 @@
         ]
       }
     },
-    "synonyms": [
-      "nepotism",
-      "favoritism",
-      "patronage"
-    ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "emoji": "🤝",
-    "antonyms": [
-      "meritocracy",
+    "countability": "uncountable",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cronyism:noun",
+    "unresolved_synonyms": [
+      "favoritism"
+    ],
+    "unresolved_antonyms": [
       "impartiality"
     ],
-    "countability": "uncountable",
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:nepotism:noun",
+      "en:patronage:noun"
+    ],
+    "antonym_ids": [
+      "en:meritocracy:noun"
+    ]
   },
   {
     "id": "en:disenfranchisement:noun",
@@ -1957,16 +2118,8 @@
         ]
       }
     },
-    "synonyms": [
-      "deprivation of rights",
-      "marginalization"
-    ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "emoji": "🚫",
-    "antonyms": [
-      "enfranchisement",
-      "empowerment"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "derivatives": [
@@ -1975,6 +2128,18 @@
         "form": "verb",
         "entry": "en:disenfranchise:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:disenfranchisement:noun",
+    "unresolved_synonyms": [
+      "deprivation of rights"
+    ],
+    "synonym_ids": [
+      "en:marginalization:noun"
+    ],
+    "antonym_ids": [
+      "en:enfranchisement:noun",
+      "en:empowerment:noun"
     ]
   },
   {
@@ -1997,18 +2162,8 @@
         ]
       }
     },
-    "synonyms": [
-      "disagreement",
-      "opposition",
-      "nonconformity"
-    ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "emoji": "✊",
-    "antonyms": [
-      "agreement",
-      "assent",
-      "consensus"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "derivatives": [
@@ -2016,6 +2171,22 @@
         "term": "dissentious",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:dissent:noun",
+    "unresolved_synonyms": [
+      "nonconformity"
+    ],
+    "unresolved_antonyms": [
+      "assent"
+    ],
+    "synonym_ids": [
+      "en:disagreement:noun",
+      "en:opposition:noun"
+    ],
+    "antonym_ids": [
+      "en:agreement:noun",
+      "en:consensus:noun"
     ]
   },
   {
@@ -2037,16 +2208,20 @@
         ]
       }
     },
-    "synonyms": [
-      "trade ban",
-      "boycott",
-      "sanction"
-    ],
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "emoji": "🚫",
     "no_antonym": true,
     "countability": "countable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:embargo:noun",
+    "unresolved_synonyms": [
+      "trade ban"
+    ],
+    "synonym_ids": [
+      "en:boycott:noun",
+      "en:sanction:noun"
+    ]
   },
   {
     "id": "en:endorse:verb",
@@ -2068,18 +2243,8 @@
         ]
       }
     },
-    "synonyms": [
-      "sanction",
-      "support",
-      "back"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "✍️",
-    "antonyms": [
-      "oppose",
-      "reject",
-      "condemn"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -2095,6 +2260,20 @@
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:endorse:verb",
+    "unresolved_synonyms": [
+      "support"
+    ],
+    "synonym_ids": [
+      "en:sanction:verb",
+      "en:back:verb"
+    ],
+    "antonym_ids": [
+      "en:oppose:verb",
+      "en:reject:verb",
+      "en:condemn:verb"
     ]
   },
   {
@@ -2116,17 +2295,18 @@
         ]
       }
     },
-    "synonyms": [
-      "collapsed state",
-      "lawless nation"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "📉",
     "no_antonym": true,
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:failed-state:noun",
+    "unresolved_synonyms": [
+      "collapsed state",
+      "lawless nation"
+    ]
   },
   {
     "id": "en:filibuster:noun",
@@ -2147,15 +2327,17 @@
         ]
       }
     },
-    "synonyms": [
-      "legislative delay",
-      "stonewalling"
-    ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "emoji": "⏱️",
     "no_antonym": true,
     "countability": "countable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:filibuster:noun",
+    "unresolved_synonyms": [
+      "legislative delay",
+      "stonewalling"
+    ]
   },
   {
     "id": "en:food-sovereignty:noun",
@@ -2176,17 +2358,18 @@
         ]
       }
     },
-    "synonyms": [
-      "agricultural autonomy",
-      "food self-determination"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🌾",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:food-sovereignty:noun",
+    "unresolved_synonyms": [
+      "agricultural autonomy",
+      "food self-determination"
+    ]
   },
   {
     "id": "en:gerrymandering:noun",
@@ -2207,15 +2390,17 @@
         ]
       }
     },
-    "synonyms": [
-      "electoral manipulation",
-      "district boundary rigging"
-    ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "emoji": "🗺️",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:gerrymandering:noun",
+    "unresolved_synonyms": [
+      "electoral manipulation",
+      "district boundary rigging"
+    ]
   },
   {
     "id": "en:humanitarian-intervention:noun",
@@ -2236,17 +2421,18 @@
         ]
       }
     },
-    "synonyms": [
-      "peacekeeping deployment",
-      "armed relief mission"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🕊️",
     "no_antonym": true,
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:humanitarian-intervention:noun",
+    "unresolved_synonyms": [
+      "peacekeeping deployment",
+      "armed relief mission"
+    ]
   },
   {
     "id": "en:nationalization:noun",
@@ -2267,15 +2453,8 @@
         ]
       }
     },
-    "synonyms": [
-      "state ownership",
-      "expropriation"
-    ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "emoji": "🏛️",
-    "antonyms": [
-      "privatization"
-    ],
     "countability": "countable",
     "sub_theme": "general",
     "derivatives": [
@@ -2287,6 +2466,15 @@
         "term": "nationalize",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:nationalization:noun",
+    "unresolved_synonyms": [
+      "state ownership",
+      "expropriation"
+    ],
+    "antonym_ids": [
+      "en:privatization:noun"
     ]
   },
   {
@@ -2308,19 +2496,25 @@
         ]
       }
     },
-    "synonyms": [
-      "favoritism",
-      "cronyism",
-      "partisanship"
-    ],
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "emoji": "👨‍👦",
-    "antonyms": [
-      "meritocracy",
+    "countability": "uncountable",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:nepotism:noun",
+    "unresolved_synonyms": [
+      "favoritism"
+    ],
+    "unresolved_antonyms": [
       "impartiality"
     ],
-    "countability": "uncountable",
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:cronyism:noun",
+      "en:partisanship:noun"
+    ],
+    "antonym_ids": [
+      "en:meritocracy:noun"
+    ]
   },
   {
     "id": "en:patronage:noun",
@@ -2341,19 +2535,25 @@
         ]
       }
     },
-    "synonyms": [
-      "sponsorship",
+    "updated": "2026-12-11",
+    "emoji": "🏛️",
+    "countability": "uncountable",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:patronage:noun",
+    "unresolved_synonyms": [
       "favoritism",
       "backing"
     ],
-    "updated": "2025-05-20",
-    "emoji": "🏛️",
-    "antonyms": [
-      "opposition",
+    "unresolved_antonyms": [
       "antagonism"
     ],
-    "countability": "uncountable",
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:sponsorship:noun"
+    ],
+    "antonym_ids": [
+      "en:opposition:noun"
+    ]
   },
   {
     "id": "en:renounce:verb",
@@ -2374,18 +2574,8 @@
         ]
       }
     },
-    "synonyms": [
-      "relinquish",
-      "surrender",
-      "repudiate"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "📜",
-    "antonyms": [
-      "claim",
-      "assert",
-      "retain"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -2396,6 +2586,18 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:renounce:verb",
+    "synonym_ids": [
+      "en:relinquish:verb",
+      "en:surrender:verb",
+      "en:repudiate:verb"
+    ],
+    "antonym_ids": [
+      "en:claim:verb",
+      "en:assert:verb",
+      "en:retain:verb"
     ]
   },
   {
@@ -2417,19 +2619,22 @@
         ]
       }
     },
-    "synonyms": [
-      "domain",
-      "jurisdiction",
-      "area of control"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🌐",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "spheres of influence",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sphere-of-influence:noun",
+    "unresolved_synonyms": [
+      "domain",
+      "area of control"
+    ],
+    "synonym_ids": [
+      "en:jurisdiction:noun"
+    ]
   },
   {
     "id": "en:suffrage:noun",
@@ -2450,16 +2655,8 @@
         ]
       }
     },
-    "synonyms": [
-      "franchise",
-      "voting rights",
-      "enfranchisement"
-    ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "emoji": "🗳️",
-    "antonyms": [
-      "disenfranchisement"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "derivatives": [
@@ -2467,6 +2664,18 @@
         "term": "suffragist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:suffrage:noun",
+    "unresolved_synonyms": [
+      "voting rights"
+    ],
+    "synonym_ids": [
+      "en:franchise:noun",
+      "en:enfranchisement:noun"
+    ],
+    "antonym_ids": [
+      "en:disenfranchisement:noun"
     ]
   },
   {
@@ -2488,19 +2697,23 @@
         ]
       }
     },
-    "synonyms": [
-      "international",
-      "transnational",
+    "updated": "2026-12-11",
+    "emoji": "🇪🇺",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:supranational:adjective",
+    "unresolved_synonyms": [
       "multinational"
     ],
-    "updated": "2025-05-20",
-    "emoji": "🇪🇺",
-    "antonyms": [
-      "national",
-      "domestic",
-      "local"
+    "synonym_ids": [
+      "en:international:adjective",
+      "en:transnational:adjective"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:national:adjective",
+      "en:domestic:adjective",
+      "en:local:adjective"
+    ]
   },
   {
     "id": "en:surveillance-state:noun",
@@ -2521,20 +2734,21 @@
         ]
       }
     },
-    "synonyms": [
-      "police state",
-      "totalitarian regime"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "👁️",
-    "antonyms": [
-      "open society",
-      "free state"
-    ],
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:surveillance-state:noun",
+    "unresolved_synonyms": [
+      "police state",
+      "totalitarian regime"
+    ],
+    "unresolved_antonyms": [
+      "open society",
+      "free state"
+    ]
   },
   {
     "id": "en:theocracy:noun",
@@ -2555,16 +2769,8 @@
         ]
       }
     },
-    "synonyms": [
-      "religious government",
-      "clerical regime"
-    ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "emoji": "🏛️",
-    "antonyms": [
-      "secular state",
-      "democracy"
-    ],
     "countability": "countable",
     "sub_theme": "general",
     "derivatives": [
@@ -2572,6 +2778,18 @@
         "term": "theocratic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:theocracy:noun",
+    "unresolved_synonyms": [
+      "religious government",
+      "clerical regime"
+    ],
+    "unresolved_antonyms": [
+      "secular state"
+    ],
+    "antonym_ids": [
+      "en:democracy:noun"
     ]
   },
   {
@@ -2583,13 +2801,9 @@
     "theme": "politics",
     "emoji": "🏛️",
     "countability": "countable",
-    "synonyms": [
-      "state benefit scheme",
-      "social security program"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈtaɪ.təl.mənt ˈprəʊ.ɡræm/",
     "transcription_variants": {
       "us": "/ɪnˈtaɪ.t̬əl.mənt ˈproʊ.ɡræm/"
@@ -2606,7 +2820,12 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:entitlement-program:noun",
+    "unresolved_synonyms": [
+      "state benefit scheme",
+      "social security program"
+    ]
   },
   {
     "id": "en:deliberative-democracy:noun",
@@ -2620,7 +2839,7 @@
     "transcription_variants": {
       "us": "/dɪˈlɪb.ɚ.ə.t̬ɪv dɪˈmɑː.krə.si/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2633,14 +2852,15 @@
     },
     "emoji": "🗳️",
     "countability": "uncountable",
-    "synonyms": [
-      "participatory governance",
-      "consultative democracy"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:deliberative-democracy:noun",
+    "unresolved_synonyms": [
+      "participatory governance",
+      "consultative democracy"
+    ]
   },
   {
     "id": "en:devolution:noun",
@@ -2654,7 +2874,7 @@
     "transcription_variants": {
       "us": "/ˌdev.əˈluː.ʃən/"
     },
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2667,19 +2887,23 @@
     },
     "emoji": "🏛️",
     "countability": "uncountable",
-    "synonyms": [
-      "decentralization",
-      "delegation of power"
-    ],
-    "antonyms": [
-      "centralization"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "devolve",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:devolution:noun",
+    "unresolved_synonyms": [
+      "delegation of power"
+    ],
+    "synonym_ids": [
+      "en:decentralization:noun"
+    ],
+    "antonym_ids": [
+      "en:centralization:noun"
     ]
   },
   {
@@ -2694,7 +2918,7 @@
     "transcription_variants": {
       "us": "/ˈfed.ɚ.əl.ɪ.zəm/"
     },
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2707,19 +2931,21 @@
     },
     "emoji": "🏛️",
     "countability": "uncountable",
-    "synonyms": [
-      "federal system",
-      "decentralized governance"
-    ],
-    "antonyms": [
-      "unitary state"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "federalist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:federalism:noun",
+    "unresolved_synonyms": [
+      "federal system",
+      "decentralized governance"
+    ],
+    "unresolved_antonyms": [
+      "unitary state"
     ]
   },
   {
@@ -2734,7 +2960,7 @@
     "transcription_variants": {
       "us": "/ˌmʌl.tiˈlæt̬.ɚ.əl ˈtriː.t̬i/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2747,14 +2973,15 @@
     },
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "multinational accord",
-      "international pact"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:multilateral-treaty:noun",
+    "unresolved_synonyms": [
+      "multinational accord",
+      "international pact"
+    ]
   },
   {
     "id": "en:policy-advocacy:noun",
@@ -2768,7 +2995,7 @@
     "transcription_variants": {
       "us": "/ˈpɑː.lə.si ˈæd.və.kə.si/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2781,14 +3008,15 @@
     },
     "emoji": "📢",
     "countability": "uncountable",
-    "synonyms": [
-      "legislative lobbying",
-      "policy campaigning"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:policy-advocacy:noun",
+    "unresolved_synonyms": [
+      "legislative lobbying",
+      "policy campaigning"
+    ]
   },
   {
     "id": "en:secularism:noun",
@@ -2802,7 +3030,7 @@
     "transcription_variants": {
       "us": "/ˈsek.jə.lɚ.ɪ.zəm/"
     },
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2815,19 +3043,21 @@
     },
     "emoji": "🏛️",
     "countability": "uncountable",
-    "synonyms": [
-      "secular governance",
-      "separation of church and state"
-    ],
-    "antonyms": [
-      "theocracy"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "secularist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:secularism:noun",
+    "unresolved_synonyms": [
+      "secular governance",
+      "separation of church and state"
+    ],
+    "antonym_ids": [
+      "en:theocracy:noun"
     ]
   },
   {
@@ -2842,7 +3072,7 @@
     "transcription_variants": {
       "us": "/ˈsoʊ.ʃəl ˈkɑːn.trækt/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2855,14 +3085,15 @@
     },
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "civic agreement",
-      "societal pact"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:social-contract:noun",
+    "unresolved_synonyms": [
+      "civic agreement",
+      "societal pact"
+    ]
   },
   {
     "id": "en:digital-sovereignty:noun",
@@ -2876,7 +3107,7 @@
     "transcription_variants": {
       "us": "/ˈdɪdʒ.ə.t̬əl ˈsɑː.vrən.t̬i/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2889,14 +3120,15 @@
     },
     "emoji": "🔒",
     "countability": "uncountable",
-    "synonyms": [
-      "cyber sovereignty",
-      "data independence"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:digital-sovereignty:noun",
+    "unresolved_synonyms": [
+      "cyber sovereignty",
+      "data independence"
+    ]
   },
   {
     "id": "en:pluralism:noun",
@@ -2910,7 +3142,7 @@
     "transcription_variants": {
       "us": "/ˈplʊr.əl.ɪ.zəm/"
     },
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2923,14 +3155,6 @@
     },
     "emoji": "🌐",
     "countability": "uncountable",
-    "synonyms": [
-      "multiculturalism",
-      "diversity"
-    ],
-    "antonyms": [
-      "monoculture",
-      "totalitarianism"
-    ],
     "sub_theme": "teachers-scientists",
     "derivatives": [
       {
@@ -2941,6 +3165,18 @@
         "term": "pluralistic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:pluralism:noun",
+    "unresolved_antonyms": [
+      "monoculture"
+    ],
+    "synonym_ids": [
+      "en:multiculturalism:noun",
+      "en:diversity:noun"
+    ],
+    "antonym_ids": [
+      "en:totalitarianism:noun"
     ]
   },
   {
@@ -2952,7 +3188,7 @@
     "introduced_at": "C1",
     "theme": "politics",
     "transcription": "/kənˈstrʌk.tɪv dɪˈsent/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2965,16 +3201,17 @@
     },
     "emoji": "🗣️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:constructive-dissent:noun",
+    "unresolved_synonyms": [
       "loyal opposition",
       "principled disagreement"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "blind conformity"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:orthodoxy:noun",
@@ -2988,7 +3225,7 @@
     "transcription_variants": {
       "us": "/ˈɔːr.θə.dɑːk.si/"
     },
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3001,16 +3238,22 @@
     },
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "doctrine",
-      "established belief",
-      "conformity"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:orthodoxy:noun",
+    "unresolved_synonyms": [
+      "established belief"
     ],
-    "antonyms": [
-      "heterodoxy",
+    "unresolved_antonyms": [
       "heresy"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:doctrine:noun",
+      "en:conformity:noun"
+    ],
+    "antonym_ids": [
+      "en:heterodoxy:noun"
+    ]
   },
   {
     "id": "en:martial-law:noun",
@@ -3020,7 +3263,7 @@
     "level": "C1",
     "introduced_at": "C1",
     "theme": "politics",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3034,10 +3277,6 @@
     "transcription": "/ˌmɑː.ʃəl ˈlɔː/",
     "emoji": "🎖️",
     "countability": "uncountable",
-    "synonyms": [
-      "military rule",
-      "state of emergency"
-    ],
     "no_antonym": true,
     "tags": [
       "politics",
@@ -3045,7 +3284,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:martial-law:noun",
+    "unresolved_synonyms": [
+      "military rule",
+      "state of emergency"
+    ]
   },
   {
     "id": "en:ombudsman:noun",
@@ -3065,7 +3309,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈɒm.bʊdz.mæn/",
     "transcription_variants": {
       "us": "/ˈɑːm.bʊdz.mæn/"
@@ -3073,12 +3317,14 @@
     "emoji": "⚖️",
     "countability": "countable",
     "plural_form": "ombudsmen",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:ombudsman:noun",
+    "unresolved_synonyms": [
       "public investigator",
       "complaints commissioner"
-    ],
-    "no_antonym": true,
-    "sub_theme": "legal-english"
+    ]
   },
   {
     "id": "en:asymmetric:adjective",
@@ -3098,21 +3344,12 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌeɪ.sɪˈmet.rɪk/",
     "transcription_variants": {
       "us": "/ˌeɪ.səˈmet.rɪk/"
     },
     "emoji": "📐",
-    "synonyms": [
-      "unequal",
-      "disproportionate",
-      "lopsided"
-    ],
-    "antonyms": [
-      "symmetric",
-      "balanced"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -3120,6 +3357,19 @@
         "form": "noun",
         "entry": "en:asymmetry:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:asymmetric:adjective",
+    "unresolved_synonyms": [
+      "unequal",
+      "lopsided"
+    ],
+    "synonym_ids": [
+      "en:disproportionate:adjective"
+    ],
+    "antonym_ids": [
+      "en:symmetric:adjective",
+      "en:balanced:adjective"
     ]
   },
   {
@@ -3140,23 +3390,29 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɔː.feər/",
     "transcription_variants": {
       "us": "/ˈwɔːr.fer/"
     },
     "emoji": "⚔️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:warfare:noun",
+    "unresolved_synonyms": [
       "hostilities",
-      "combat",
       "armed conflict"
     ],
-    "antonyms": [
-      "peace",
+    "unresolved_antonyms": [
       "pacification"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:combat:verb"
+    ],
+    "antonym_ids": [
+      "en:peace:noun"
+    ]
   },
   {
     "id": "en:counterinsurgency:noun",
@@ -3176,17 +3432,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌkaʊn.tər.ɪnˈsɜː.dʒən.si/",
     "transcription_variants": {
       "us": "/ˌkaʊn.t̬ɚ.ɪnˈsɝː.dʒən.si/"
     },
     "emoji": "🛡️",
     "countability": "uncountable",
-    "synonyms": [
-      "anti-guerrilla operations",
-      "pacification"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -3194,6 +3446,12 @@
         "term": "counterinsurgent",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:counterinsurgency:noun",
+    "unresolved_synonyms": [
+      "anti-guerrilla operations",
+      "pacification"
     ]
   },
   {
@@ -3214,22 +3472,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈter.əns/",
     "transcription_variants": {
       "us": "/dɪˈtɝː.əns/"
     },
     "emoji": "🛡️",
     "countability": "uncountable",
-    "synonyms": [
-      "discouragement",
-      "prevention",
-      "dissuasion"
-    ],
-    "antonyms": [
-      "incitement",
-      "provocation"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -3241,6 +3490,21 @@
         "term": "deterrent",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:deterrence:noun",
+    "unresolved_synonyms": [
+      "discouragement",
+      "dissuasion"
+    ],
+    "unresolved_antonyms": [
+      "incitement"
+    ],
+    "synonym_ids": [
+      "en:prevention:noun"
+    ],
+    "antonym_ids": [
+      "en:provocation:noun"
     ]
   },
   {
@@ -3261,26 +3525,30 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌes.kəˈleɪ.ʃən/",
     "emoji": "📈",
     "countability": "uncountable",
-    "synonyms": [
-      "intensification",
-      "amplification",
-      "heightening"
-    ],
-    "antonyms": [
-      "de-escalation",
-      "diminution",
-      "abatement"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "escalate",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:escalation:noun",
+    "unresolved_synonyms": [
+      "intensification",
+      "heightening"
+    ],
+    "unresolved_antonyms": [
+      "de-escalation",
+      "diminution",
+      "abatement"
+    ],
+    "synonym_ids": [
+      "en:amplification:noun"
     ]
   },
   {
@@ -3301,20 +3569,10 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈten.ʃən/",
     "emoji": "⚡",
     "countability": "countable",
-    "synonyms": [
-      "friction",
-      "strain",
-      "hostility"
-    ],
-    "antonyms": [
-      "harmony",
-      "accord",
-      "concord"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -3325,6 +3583,20 @@
         "term": "tense",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:tension:noun",
+    "unresolved_antonyms": [
+      "accord",
+      "concord"
+    ],
+    "synonym_ids": [
+      "en:friction:noun",
+      "en:strain:noun",
+      "en:hostility:noun"
+    ],
+    "antonym_ids": [
+      "en:harmony:noun"
     ]
   },
   {
@@ -3345,21 +3617,12 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈsɜː.dʒənt/",
     "transcription_variants": {
       "us": "/ɪnˈsɝː.dʒənt/"
     },
     "emoji": "⚔️",
-    "synonyms": [
-      "rebellious",
-      "subversive",
-      "insurrectionary"
-    ],
-    "antonyms": [
-      "loyalist",
-      "conforming"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -3367,6 +3630,19 @@
         "form": "noun",
         "entry": "en:insurgency:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:insurgent:adjective",
+    "unresolved_synonyms": [
+      "rebellious",
+      "insurrectionary"
+    ],
+    "unresolved_antonyms": [
+      "loyalist",
+      "conforming"
+    ],
+    "synonym_ids": [
+      "en:subversive:adjective"
     ]
   },
   {
@@ -3387,21 +3663,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˌmɪl.ɪ.tər.aɪˈzeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌmɪl.ə.t̬ɚ.əˈzeɪ.ʃən/"
     },
     "emoji": "🪖",
     "countability": "uncountable",
-    "synonyms": [
-      "armament",
-      "mobilization"
-    ],
-    "antonyms": [
-      "demilitarization",
-      "disarmament"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -3422,7 +3690,17 @@
     ],
     "regional_notes": {
       "UK": "In the UK, the spelling is “militarisation”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:militarization:noun",
+    "unresolved_synonyms": [
+      "armament",
+      "mobilization"
+    ],
+    "unresolved_antonyms": [
+      "demilitarization",
+      "disarmament"
+    ]
   },
   {
     "id": "en:militarisation:noun",
@@ -3442,21 +3720,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˌmɪl.ɪ.tər.aɪˈzeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌmɪl.ə.t̬ɚ.əˈzeɪ.ʃən/"
     },
     "emoji": "🪖",
     "countability": "uncountable",
-    "synonyms": [
-      "armament",
-      "mobilization"
-    ],
-    "antonyms": [
-      "demilitarization",
-      "disarmament"
-    ],
     "region": [
       "UK"
     ],
@@ -3477,7 +3747,17 @@
     ],
     "regional_notes": {
       "US": "In the US, the spelling is “militarization”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:militarisation:noun",
+    "unresolved_synonyms": [
+      "armament",
+      "mobilization"
+    ],
+    "unresolved_antonyms": [
+      "demilitarization",
+      "disarmament"
+    ]
   },
   {
     "id": "en:non-proliferation:noun",
@@ -3497,21 +3777,23 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌnɒn.prəˌlɪf.ərˈeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌnɑːn.prəˌlɪf.ɚˈeɪ.ʃən/"
     },
     "emoji": "🚫",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:non-proliferation:noun",
+    "unresolved_synonyms": [
       "arms limitation",
       "nuclear restriction"
     ],
-    "antonyms": [
-      "proliferation"
-    ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:proliferation:noun"
+    ]
   },
   {
     "id": "en:proxy:noun",
@@ -3531,20 +3813,24 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈprɒk.si/",
     "transcription_variants": {
       "us": "/ˈprɑːk.si/"
     },
     "emoji": "🎭",
     "countability": "countable",
-    "synonyms": [
-      "surrogate",
-      "substitute",
-      "intermediary"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:proxy:noun",
+    "unresolved_synonyms": [
+      "surrogate"
+    ],
+    "synonym_ids": [
+      "en:substitute:noun",
+      "en:intermediary:noun"
+    ]
   },
   {
     "id": "en:violation:noun",
@@ -3564,19 +3850,10 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌvaɪ.əˈleɪ.ʃən/",
     "emoji": "🚫",
     "countability": "countable",
-    "synonyms": [
-      "infringement",
-      "transgression",
-      "breach"
-    ],
-    "antonyms": [
-      "compliance",
-      "observance"
-    ],
     "sub_theme": "legal-english",
     "derivatives": [
       {
@@ -3584,6 +3861,21 @@
         "form": "verb",
         "entry": "en:violate:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:violation:noun",
+    "unresolved_synonyms": [
+      "transgression"
+    ],
+    "unresolved_antonyms": [
+      "observance"
+    ],
+    "synonym_ids": [
+      "en:infringement:noun",
+      "en:breach:noun"
+    ],
+    "antonym_ids": [
+      "en:compliance:noun"
     ]
   },
   {
@@ -3604,21 +3896,24 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌter.ɪˈtɔː.ri.əl/",
     "transcription_variants": {
       "us": "/ˌter.əˈtɔːr.i.əl/"
     },
     "emoji": "🗺️",
-    "synonyms": [
-      "spatial",
-      "regional",
-      "boundary"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:territorial:adjective",
+    "unresolved_synonyms": [
+      "spatial"
+    ],
+    "synonym_ids": [
+      "en:regional:adjective",
+      "en:boundary:noun"
+    ]
   },
   {
     "id": "en:dispute:noun",
@@ -3638,26 +3933,32 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈspjuːt/",
     "emoji": "🗣️",
     "countability": "countable",
-    "synonyms": [
-      "controversy",
-      "altercation",
-      "discord"
-    ],
-    "antonyms": [
-      "accord",
-      "consensus",
-      "harmony"
-    ],
     "sub_theme": "legal-english",
     "derivatives": [
       {
         "term": "disputatious",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:dispute:noun",
+    "unresolved_synonyms": [
+      "altercation"
+    ],
+    "unresolved_antonyms": [
+      "accord"
+    ],
+    "synonym_ids": [
+      "en:controversy:noun",
+      "en:discord:noun"
+    ],
+    "antonym_ids": [
+      "en:consensus:noun",
+      "en:harmony:noun"
     ]
   },
   {
@@ -3678,7 +3979,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3687,15 +3988,17 @@
       "us": "/ˌjuː.nəˈlæt̬.ɚ.əl/"
     },
     "emoji": "👤",
-    "synonyms": [
-      "one-sided",
-      "independent"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:unilateral:adjective",
+    "synonym_ids": [
+      "en:independent:adjective",
+      "en:one-sided:adjective"
     ],
-    "antonyms": [
-      "bilateral",
-      "multilateral"
-    ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:bilateral:noun",
+      "en:multilateral:noun"
+    ]
   },
   {
     "id": "en:a-war-of-attrition:noun",
@@ -3716,18 +4019,19 @@
         ]
       }
     },
-    "synonyms": [
-      "protracted struggle",
-      "war of exhaustion"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "⚔️",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "wars of attrition",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:a-war-of-attrition:noun",
+    "unresolved_synonyms": [
+      "protracted struggle",
+      "war of exhaustion"
+    ]
   },
   {
     "id": "en:armistice:noun",
@@ -3748,19 +4052,23 @@
         ]
       }
     },
-    "synonyms": [
-      "ceasefire",
+    "updated": "2026-12-11",
+    "emoji": "🕊️",
+    "countability": "countable",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:armistice:noun",
+    "unresolved_synonyms": [
       "truce",
       "peace agreement"
     ],
-    "updated": "2026-11-29",
-    "emoji": "🕊️",
-    "antonyms": [
+    "unresolved_antonyms": [
       "outbreak of war",
       "hostilities"
     ],
-    "countability": "countable",
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:ceasefire:noun"
+    ]
   },
   {
     "id": "en:arms-race:noun",
@@ -3781,19 +4089,20 @@
         ]
       }
     },
-    "synonyms": [
-      "military buildup",
-      "weapons escalation"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🚀",
-    "antonyms": [
-      "disarmament"
-    ],
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:arms-race:noun",
+    "unresolved_synonyms": [
+      "military buildup",
+      "weapons escalation"
+    ],
+    "unresolved_antonyms": [
+      "disarmament"
+    ]
   },
   {
     "id": "en:ceasefire:noun",
@@ -3814,18 +4123,22 @@
         ]
       }
     },
-    "synonyms": [
-      "truce",
-      "armistice"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🕊️",
-    "antonyms": [
+    "countability": "countable",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:ceasefire:noun",
+    "unresolved_synonyms": [
+      "truce"
+    ],
+    "unresolved_antonyms": [
       "resumption of hostilities",
       "outbreak of war"
     ],
-    "countability": "countable",
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:armistice:noun"
+    ]
   },
   {
     "id": "en:insurrection:noun",
@@ -3846,18 +4159,8 @@
         ]
       }
     },
-    "synonyms": [
-      "rebellion",
-      "uprising",
-      "revolt"
-    ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🔥",
-    "antonyms": [
-      "submission",
-      "compliance",
-      "subjugation"
-    ],
     "countability": "countable",
     "sub_theme": "general",
     "derivatives": [
@@ -3873,6 +4176,20 @@
         "term": "insurrectionist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:insurrection:noun",
+    "unresolved_synonyms": [
+      "uprising",
+      "revolt"
+    ],
+    "synonym_ids": [
+      "en:rebellion:noun"
+    ],
+    "antonym_ids": [
+      "en:submission:noun",
+      "en:compliance:noun",
+      "en:subjugation:noun"
     ]
   },
   {
@@ -3894,17 +4211,18 @@
         ]
       }
     },
-    "synonyms": [
-      "atomic deterrence",
-      "strategic deterrence"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "☢️",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:nuclear-deterrence:noun",
+    "unresolved_synonyms": [
+      "atomic deterrence",
+      "strategic deterrence"
+    ]
   },
   {
     "id": "en:proxy-war:noun",
@@ -3925,17 +4243,18 @@
         ]
       }
     },
-    "synonyms": [
-      "surrogate conflict",
-      "indirect warfare"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "⚔️",
     "no_antonym": true,
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:proxy-war:noun",
+    "unresolved_synonyms": [
+      "surrogate conflict",
+      "indirect warfare"
+    ]
   },
   {
     "id": "en:parliamentary:adjective",
@@ -3956,12 +4275,13 @@
     },
     "theme": "politics",
     "sub_theme": "government",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌpɑːrləˈmentəri/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:parliamentary:adjective"
   },
   {
     "id": "en:sovereign:adjective",
@@ -3982,7 +4302,7 @@
     },
     "theme": "politics",
     "sub_theme": "government",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɒvrɪn/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3990,7 +4310,8 @@
     "unit_type": "word",
     "collocations": [
       "sovereign state"
-    ]
+    ],
+    "sense_group": "en:sovereign:adjective"
   },
   {
     "id": "en:legislative:adjective",
@@ -4011,7 +4332,7 @@
     },
     "theme": "politics",
     "sub_theme": "government",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈledʒɪslətɪv/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4020,7 +4341,8 @@
     "collocations": [
       "legislative measures",
       "legislative power"
-    ]
+    ],
+    "sense_group": "en:legislative:adjective"
   },
   {
     "id": "en:deploy:verb",
@@ -4041,7 +4363,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈplɔɪ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4053,7 +4375,8 @@
     ],
     "related_forms": [
       "to deploy"
-    ]
+    ],
+    "sense_group": "en:deploy:verb"
   },
   {
     "id": "en:enact:verb",
@@ -4074,7 +4397,7 @@
     },
     "theme": "politics",
     "sub_theme": "government",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈnækt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4086,7 +4409,8 @@
     ],
     "related_forms": [
       "to enact"
-    ]
+    ],
+    "sense_group": "en:enact:verb"
   },
   {
     "id": "en:lobby:verb",
@@ -4107,7 +4431,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɒb.i/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4119,7 +4443,8 @@
     ],
     "related_forms": [
       "to lobby"
-    ]
+    ],
+    "sense_group": "en:lobby:verb"
   },
   {
     "id": "en:mobilize:verb",
@@ -4141,7 +4466,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈməʊbɪlʌɪz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4153,7 +4478,8 @@
     ],
     "related_forms": [
       "to mobilize"
-    ]
+    ],
+    "sense_group": "en:mobilize:verb"
   },
   {
     "id": "en:nominate:verb",
@@ -4174,7 +4500,7 @@
     },
     "theme": "politics",
     "sub_theme": "government",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈnɒmɪneɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4186,7 +4512,8 @@
     ],
     "related_forms": [
       "to nominate"
-    ]
+    ],
+    "sense_group": "en:nominate:verb"
   },
   {
     "id": "en:pledge:verb",
@@ -4207,7 +4534,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/plɛd͡ʒ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4219,7 +4546,8 @@
     ],
     "related_forms": [
       "to pledge"
-    ]
+    ],
+    "sense_group": "en:pledge:verb"
   },
   {
     "id": "en:preside:verb",
@@ -4240,7 +4568,7 @@
     },
     "theme": "politics",
     "sub_theme": "government",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pɹɪˈzaɪd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4252,7 +4580,8 @@
     ],
     "related_forms": [
       "to preside"
-    ]
+    ],
+    "sense_group": "en:preside:verb"
   },
   {
     "id": "en:rally:verb",
@@ -4273,7 +4602,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɹæli/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4285,7 +4614,8 @@
     ],
     "related_forms": [
       "to rally"
-    ]
+    ],
+    "sense_group": "en:rally:verb"
   },
   {
     "id": "en:institute:verb",
@@ -4306,7 +4636,7 @@
     },
     "theme": "politics",
     "sub_theme": "government",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪnstɪt͡ʃuːt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4318,7 +4648,8 @@
     ],
     "related_forms": [
       "to institute"
-    ]
+    ],
+    "sense_group": "en:institute:verb"
   },
   {
     "id": "en:corps:noun",
@@ -4328,7 +4659,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kɔː/",
     "emoji": "🎖️",
     "no_antonym": true,
@@ -4346,7 +4677,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:corps:noun"
   },
   {
     "id": "en:faction:noun",
@@ -4356,7 +4689,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfæk.ʃən/",
     "emoji": "🚩",
     "no_antonym": true,
@@ -4374,7 +4707,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:faction:noun"
   },
   {
     "id": "en:domination:noun",
@@ -4384,7 +4719,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌdɒm.ɪˈneɪ.ʃən/",
     "emoji": "👑",
     "no_antonym": true,
@@ -4400,6 +4735,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:domination:noun"
   }
 ]

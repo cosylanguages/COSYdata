@@ -18,14 +18,16 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɪs.tə/",
     "transcription_variants": {
       "us": "/ˈmɪs.tɚ/"
     },
     "emoji": "👨",
     "no_antonym": true,
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:mr:noun"
   },
   {
     "id": "en:mrs:noun",
@@ -46,11 +48,13 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɪs.ɪz/",
     "emoji": "👩",
     "no_antonym": true,
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:mrs:noun"
   },
   {
     "id": "en:address:noun",
@@ -74,7 +78,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "addresses",
     "countability": "countable",
     "transcription": "/əˈdres/",
@@ -87,7 +91,9 @@
     "sub_theme": "miscellaneous",
     "secondary_themes": [
       "navigation"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:address:noun"
   },
   {
     "id": "en:advice:noun",
@@ -107,12 +113,14 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ədˈvaɪs/",
     "no_antonym": true,
     "emoji": "💡",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:advice:noun"
   },
   {
     "id": "en:beginning:noun",
@@ -121,13 +129,10 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "beginnings",
     "transcription": "/bɪˈɡɪn.ɪŋ/",
     "emoji": "🎬",
-    "antonyms": [
-      "end"
-    ],
     "countability": "countable",
     "article": "a",
     "sub_theme": "common_things",
@@ -144,6 +149,11 @@
     },
     "collocations": [
       "at the beginning"
+    ],
+    "pos": "noun",
+    "sense_group": "en:beginning:noun",
+    "unresolved_antonyms": [
+      "end"
     ]
   },
   {
@@ -168,13 +178,17 @@
     },
     "emoji": "🥇",
     "no_antonym": true,
-    "synonyms": [
-      "top",
+    "sub_theme": "miscellaneous",
+    "updated": "2026-12-11",
+    "status": "needs_review",
+    "pos": "adjective",
+    "sense_group": "en:best:adjective",
+    "unresolved_synonyms": [
       "finest"
     ],
-    "sub_theme": "miscellaneous",
-    "updated": "2026-12-07",
-    "status": "needs_review"
+    "synonym_ids": [
+      "en:top:adjective"
+    ]
   },
   {
     "id": "en:chance:noun",
@@ -206,7 +220,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "chances",
     "tags": [
       "spoken"
@@ -220,9 +234,11 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "common_things",
-    "synonyms": [
-      "opportunity",
-      "risk"
+    "pos": "noun",
+    "sense_group": "en:chance:noun",
+    "synonym_ids": [
+      "en:opportunity:noun",
+      "en:risk:noun"
     ]
   },
   {
@@ -251,14 +267,16 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "clubs",
     "transcription": "/klʌb/",
     "no_antonym": true,
     "emoji": "🏛️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:club:noun"
   },
   {
     "id": "en:culture:noun",
@@ -320,7 +338,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "cultures",
     "tags": [
       "spoken"
@@ -334,10 +352,14 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "miscellaneous",
-    "synonyms": [
-      "traditions",
-      "customs",
+    "pos": "noun",
+    "sense_group": "en:culture:noun",
+    "unresolved_synonyms": [
       "way of life"
+    ],
+    "synonym_ids": [
+      "en:customs:noun",
+      "en:tradition:noun"
     ]
   },
   {
@@ -366,7 +388,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "customs",
     "tags": [
       "spoken"
@@ -377,9 +399,11 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "miscellaneous",
-    "synonyms": [
-      "tradition",
-      "habit"
+    "pos": "noun",
+    "sense_group": "en:custom:noun",
+    "synonym_ids": [
+      "en:tradition:noun",
+      "en:habit:noun"
     ]
   },
   {
@@ -400,7 +424,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -409,11 +433,13 @@
       "us": "/dɑːrk/"
     },
     "emoji": "🌙",
-    "antonyms": [
-      "light"
-    ],
     "countability": "uncountable",
-    "sub_theme": "miscellaneous"
+    "sub_theme": "miscellaneous",
+    "pos": "noun",
+    "sense_group": "en:dark:noun",
+    "antonym_ids": [
+      "en:light:noun"
+    ]
   },
   {
     "id": "en:drawing:noun",
@@ -433,7 +459,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "drawings",
     "tags": [
       "spoken"
@@ -446,7 +472,9 @@
     "emoji": "🎨",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "miscellaneous"
+    "sub_theme": "miscellaneous",
+    "pos": "noun",
+    "sense_group": "en:drawing:noun"
   },
   {
     "id": "en:dream:noun",
@@ -474,7 +502,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "dreams",
     "tags": [
       "spoken"
@@ -484,7 +512,9 @@
     "emoji": "💭",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:dream:noun"
   },
   {
     "id": "en:end:verb",
@@ -505,12 +535,8 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏁",
-    "antonyms": [
-      "begin",
-      "start"
-    ],
     "past_tense": "ended",
     "past_participle": "ended",
     "present_participle": "ending",
@@ -525,8 +551,15 @@
     "valency": [
       "sth"
     ],
-    "sense_group": "en:end-verb",
-    "sense_index": 1
+    "sense_group": "en:end:verb",
+    "sense_index": 1,
+    "pos": "verb",
+    "unresolved_antonyms": [
+      "start"
+    ],
+    "antonym_ids": [
+      "en:begin:verb"
+    ]
   },
   {
     "id": "en:example:noun",
@@ -535,7 +568,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "examples",
     "tags": [
       "spoken"
@@ -566,7 +599,9 @@
       "going to give you an example",
       "is a good example of",
       "for example"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:example:noun"
   },
   {
     "id": "en:famous-as:adjective",
@@ -588,12 +623,13 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
     "unit_type": "collocation",
-    "transcription": "/ˈfeɪ.məs æz/"
+    "transcription": "/ˈfeɪ.məs æz/",
+    "sense_group": "en:famous-as:adjective"
   },
   {
     "id": "en:first-name:noun",
@@ -613,21 +649,22 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɜːst neɪm/",
     "transcription_variants": {
       "us": "/ˈfɝːst neɪm/"
     },
     "emoji": "🏷️",
-    "antonyms": [
-      "last name"
-    ],
     "countability": "countable",
     "plural_form": "first names",
     "article": "a",
     "sub_theme": "common_things",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:first-name:noun",
+    "antonym_ids": [
+      "en:last-name:noun"
+    ]
   },
   {
     "id": "en:full-name:noun",
@@ -647,7 +684,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/fʊl neɪm/",
     "emoji": "🏷️",
     "no_antonym": true,
@@ -656,7 +693,8 @@
     "article": "a",
     "sub_theme": "common_things",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:full-name:noun"
   },
   {
     "id": "en:future:noun",
@@ -676,19 +714,21 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "futures",
     "transcription": "/ˈfjuː.tʃə/",
     "transcription_variants": {
       "us": "/ˈfjuː.tʃɚ/"
     },
     "emoji": "🔮",
-    "antonyms": [
-      "past"
-    ],
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:future:noun",
+    "antonym_ids": [
+      "en:past:noun"
+    ]
   },
   {
     "id": "en:gift:noun",
@@ -716,7 +756,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "gifts",
     "tags": [
       "spoken"
@@ -726,7 +766,9 @@
     "emoji": "🎁",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:gift:noun"
   },
   {
     "id": "en:group:noun",
@@ -735,7 +777,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "groups",
     "tags": [
       "spoken"
@@ -769,7 +811,9 @@
       "homogeneous group",
       "powerful group",
       "a group of"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:group:noun"
   },
   {
     "id": "en:history:noun",
@@ -778,7 +822,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -803,7 +847,9 @@
     },
     "collocations": [
       "oral history"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:history:noun"
   },
   {
     "id": "en:hope:noun",
@@ -835,7 +881,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "hopes",
     "tags": [
       "spoken"
@@ -849,9 +895,11 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "miscellaneous",
-    "synonyms": [
-      "expectation",
-      "wish"
+    "pos": "noun",
+    "sense_group": "en:hope:noun",
+    "synonym_ids": [
+      "en:expectation:noun",
+      "en:wish:noun"
     ]
   },
   {
@@ -861,7 +909,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "ideas",
     "tags": [
       "spoken"
@@ -894,7 +942,9 @@
       "the idea of",
       "the idea that",
       "this idea of"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:idea:noun"
   },
   {
     "id": "en:image:noun",
@@ -926,7 +976,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "images",
     "transcription": "/ˈɪm.ɪdʒ/",
     "no_antonym": true,
@@ -934,9 +984,11 @@
     "countability": "countable",
     "article": "an",
     "sub_theme": "common_things",
-    "synonyms": [
-      "picture",
-      "photo"
+    "pos": "noun",
+    "sense_group": "en:image:noun",
+    "synonym_ids": [
+      "en:picture:noun",
+      "en:photo:noun"
     ]
   },
   {
@@ -946,7 +998,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -989,7 +1041,9 @@
       "information sharing",
       "limited information",
       "statistical information"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:information:noun"
   },
   {
     "id": "en:label:noun",
@@ -1017,7 +1071,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "labels",
     "transcription": "/ˈleɪ.bəl/",
     "no_antonym": true,
@@ -1025,9 +1079,11 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "common_things",
-    "synonyms": [
-      "tag",
-      "sticker"
+    "pos": "noun",
+    "sense_group": "en:label:noun",
+    "synonym_ids": [
+      "en:tag:noun",
+      "en:sticker:noun"
     ]
   },
   {
@@ -1048,21 +1104,22 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/lɑːst neɪm/",
     "transcription_variants": {
       "us": "/læst neɪm/"
     },
     "emoji": "🏷️",
-    "antonyms": [
-      "first name"
-    ],
     "countability": "countable",
     "plural_form": "last names",
     "article": "a",
     "sub_theme": "common_things",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:last-name:noun",
+    "antonym_ids": [
+      "en:first-name:noun"
+    ]
   },
   {
     "id": "en:law:noun",
@@ -1101,7 +1158,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "laws",
     "tags": [
       "spoken"
@@ -1115,8 +1172,10 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "miscellaneous",
-    "synonyms": [
-      "rules"
+    "pos": "noun",
+    "sense_group": "en:law:noun",
+    "synonym_ids": [
+      "en:rule:noun"
     ]
   },
   {
@@ -1145,13 +1204,15 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "lifestyles",
     "transcription": "/ˈlaɪf.staɪl/",
     "emoji": "🧘",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "miscellaneous"
+    "sub_theme": "miscellaneous",
+    "pos": "noun",
+    "sense_group": "en:lifestyle:noun"
   },
   {
     "id": "en:light:noun",
@@ -1171,16 +1232,13 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "plural_form": "lights",
     "tags": [
       "spoken"
     ],
     "transcription": "/laɪt/",
     "emoji": "💡",
-    "antonyms": [
-      "dark"
-    ],
     "countability": "countable",
     "article": "a",
     "sub_theme": "miscellaneous",
@@ -1198,8 +1256,12 @@
     ],
     "sense": "illumination",
     "sense_label": "brightness from the sun or a lamp",
-    "sense_group": "en:light-noun",
-    "sense_index": 1
+    "sense_group": "en:light:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "antonym_ids": [
+      "en:dark:noun"
+    ]
   },
   {
     "id": "en:list:noun",
@@ -1219,7 +1281,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "lists",
     "tags": [
       "spoken"
@@ -1229,7 +1291,9 @@
     "emoji": "📝",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:list:noun"
   },
   {
     "id": "en:luck:noun",
@@ -1257,13 +1321,15 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/lʌk/",
     "no_antonym": true,
     "emoji": "🍀",
     "countability": "uncountable",
     "sub_theme": "common_things",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:luck:noun",
+    "synonym_ids": [
       "en:good-luck:phrase"
     ]
   },
@@ -1298,11 +1364,13 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈmæd.əm/",
     "emoji": "👩",
     "no_antonym": true,
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:madam:noun"
   },
   {
     "id": "en:member:noun",
@@ -1330,7 +1398,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "members",
     "transcription": "/ˈmem.bə/",
     "transcription_variants": {
@@ -1340,7 +1408,9 @@
     "emoji": "👤",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:member:noun"
   },
   {
     "id": "en:middle:noun",
@@ -1368,7 +1438,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "middles",
     "tags": [
       "spoken"
@@ -1381,7 +1451,9 @@
     "sub_theme": "miscellaneous",
     "secondary_themes": [
       "navigation"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:middle:noun"
   },
   {
     "id": "en:mistake:noun",
@@ -1401,7 +1473,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "mistakes",
     "tags": [
       "spoken"
@@ -1411,7 +1483,9 @@
     "emoji": "❌",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "miscellaneous"
+    "sub_theme": "miscellaneous",
+    "pos": "noun",
+    "sense_group": "en:mistake:noun"
   },
   {
     "id": "en:mister:noun",
@@ -1433,7 +1507,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɪs.tə/",
     "transcription_variants": {
       "us": "/ˈmɪs.tɚ/"
@@ -1441,7 +1515,9 @@
     "emoji": "👨",
     "no_antonym": true,
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:mister:noun"
   },
   {
     "id": "en:moment:noun",
@@ -1454,7 +1530,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "moments",
     "transcription": "/ˈməʊ.mənt/",
     "no_antonym": true,
@@ -1481,7 +1557,9 @@
     "collocations": [
       "for the moment",
       "in a moment"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:moment:noun"
   },
   {
     "id": "en:need:noun",
@@ -1498,7 +1576,7 @@
     "theme": "general",
     "sub_theme": "abstract_concepts",
     "concept": "general.abstract_concepts.need",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "related_forms": [
       "to need"
     ],
@@ -1519,7 +1597,9 @@
       "individual needs",
       "the need for",
       "there is a need for"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:need:noun"
   },
   {
     "id": "en:news:noun",
@@ -1528,7 +1608,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1561,7 +1641,9 @@
     },
     "collocations": [
       "good news"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:news:noun"
   },
   {
     "id": "en:noise:noun",
@@ -1589,19 +1671,21 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "noises",
     "tags": [
       "spoken"
     ],
     "transcription": "/nɔɪz/",
     "emoji": "🔊",
-    "antonyms": [
-      "silence"
-    ],
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:noise:noun",
+    "antonym_ids": [
+      "en:silence:noun"
+    ]
   },
   {
     "id": "en:part:noun",
@@ -1610,16 +1694,13 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "parts",
     "tags": [
       "spoken"
     ],
     "transcription": "/pɑːt/",
     "emoji": "🧩",
-    "antonyms": [
-      "whole"
-    ],
     "countability": "countable",
     "transcription_variants": {
       "us": "/pɑːrt/"
@@ -1628,7 +1709,7 @@
     "sub_theme": "miscellaneous",
     "sense": "piece",
     "sense_label": "piece of a whole",
-    "sense_group": "en:part",
+    "sense_group": "en:part:noun",
     "sense_index": 1,
     "introduced_at": "A1",
     "cefr_views": {
@@ -1645,6 +1726,10 @@
       "major part",
       "constituent parts",
       "an integral part of"
+    ],
+    "pos": "noun",
+    "antonym_ids": [
+      "en:whole:noun"
     ]
   },
   {
@@ -1654,12 +1739,9 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/piːs/",
     "emoji": "🕊️",
-    "antonyms": [
-      "war"
-    ],
     "countability": "uncountable",
     "sub_theme": "miscellaneous",
     "introduced_at": "A1",
@@ -1683,6 +1765,11 @@
     },
     "collocations": [
       "peace treaty"
+    ],
+    "pos": "noun",
+    "sense_group": "en:peace:noun",
+    "antonym_ids": [
+      "en:war:noun"
     ]
   },
   {
@@ -1703,7 +1790,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "pieces",
     "tags": [
       "spoken"
@@ -1713,7 +1800,9 @@
     "emoji": "🧩",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "miscellaneous"
+    "sub_theme": "miscellaneous",
+    "pos": "noun",
+    "sense_group": "en:piece:noun"
   },
   {
     "id": "en:place:noun",
@@ -1738,7 +1827,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "places",
     "transcription": "/pleɪs/",
     "no_antonym": true,
@@ -1748,8 +1837,9 @@
     "sub_theme": "miscellaneous",
     "sense": "location",
     "sense_label": "location or area",
-    "sense_group": "en:place",
-    "sense_index": 1
+    "sense_group": "en:place:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:plan:noun",
@@ -1769,7 +1859,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "plans",
     "tags": [
       "spoken"
@@ -1782,8 +1872,9 @@
     "sub_theme": "miscellaneous",
     "sense": "intention",
     "sense_label": "idea for the future",
-    "sense_group": "en:plan",
-    "sense_index": 1
+    "sense_group": "en:plan:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:preference:noun",
@@ -1803,13 +1894,15 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈpref.ər.əns/",
     "emoji": "⭐",
     "countability": "countable",
     "plural_form": "preferences",
     "no_antonym": true,
-    "sub_theme": "miscellaneous"
+    "sub_theme": "miscellaneous",
+    "pos": "noun",
+    "sense_group": "en:preference:noun"
   },
   {
     "id": "en:present:noun",
@@ -1830,7 +1923,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "presents",
     "tags": [
       "spoken"
@@ -1843,8 +1936,9 @@
     "sense": "gift",
     "sense_label": "gift",
     "no_antonym": true,
-    "sense_group": "en:present",
-    "sense_index": 1
+    "sense_group": "en:present:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:prize:noun",
@@ -1872,14 +1966,16 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "prizes",
     "transcription": "/praɪz/",
     "no_antonym": true,
     "emoji": "🏆",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:prize:noun"
   },
   {
     "id": "en:problem:noun",
@@ -1888,15 +1984,12 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "problems",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈprɒb.ləm/",
-    "antonyms": [
-      "solution"
-    ],
     "countability": "countable",
     "transcription_variants": {
       "us": "/ˈprɑː.bləm/"
@@ -1946,6 +2039,11 @@
       "technical problem",
       "the problem of",
       "the problem with"
+    ],
+    "pos": "noun",
+    "sense_group": "en:problem:noun",
+    "antonym_ids": [
+      "en:solution:noun"
     ]
   },
   {
@@ -1955,7 +2053,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "reasons",
     "tags": [
       "spoken"
@@ -1995,7 +2093,9 @@
       "the reason for this is that",
       "the reason why",
       "there is no reason to"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:reason:noun"
   },
   {
     "id": "en:reward:noun",
@@ -2023,7 +2123,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "rewards",
     "transcription": "/rɪˈwɔːd/",
     "transcription_variants": {
@@ -2033,7 +2133,9 @@
     "emoji": "🥇",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:reward:noun"
   },
   {
     "id": "en:rule:noun",
@@ -2061,7 +2163,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "rules",
     "tags": [
       "spoken"
@@ -2071,7 +2173,9 @@
     "emoji": "📜",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:rule:noun"
   },
   {
     "id": "en:secret:noun",
@@ -2099,14 +2203,16 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "secrets",
     "transcription": "/ˈsiː.krət/",
     "no_antonym": true,
     "emoji": "🤫",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:secret:noun"
   },
   {
     "id": "en:shadow:noun",
@@ -2134,7 +2240,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "shadows",
     "tags": [
       "spoken"
@@ -2147,7 +2253,9 @@
     "emoji": "👤",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:shadow:noun"
   },
   {
     "id": "en:sick-of:adjective",
@@ -2169,12 +2277,13 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
     "unit_type": "collocation",
-    "transcription": "/sɪk əv/"
+    "transcription": "/sɪk əv/",
+    "sense_group": "en:sick-of:adjective"
   },
   {
     "id": "en:side:noun",
@@ -2183,7 +2292,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "sides",
     "tags": [
       "spoken"
@@ -2227,7 +2336,9 @@
     "collocations": [
       "both sides",
       "the other side of"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:side:noun"
   },
   {
     "id": "en:sir:noun",
@@ -2260,14 +2371,16 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/sɜː/",
     "transcription_variants": {
       "us": "/sɝː/"
     },
     "emoji": "👨",
     "no_antonym": true,
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:sir:noun"
   },
   {
     "id": "en:slice:noun",
@@ -2289,13 +2402,15 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
     "plural_form": "slices",
-    "transcription": "/slaɪs/"
+    "transcription": "/slaɪs/",
+    "pos": "noun",
+    "sense_group": "en:slice:noun"
   },
   {
     "id": "en:smell:noun",
@@ -2323,7 +2438,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "smells",
     "tags": [
       "spoken"
@@ -2333,7 +2448,9 @@
     "emoji": "👃",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:smell:noun"
   },
   {
     "id": "en:solution:noun",
@@ -2342,22 +2459,16 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "solutions",
     "tags": [
       "spoken"
     ],
     "transcription": "/səˈluː.ʃən/",
     "emoji": "💡",
-    "antonyms": [
-      "problem"
-    ],
     "countability": "countable",
     "article": "a",
     "sub_theme": "common_things",
-    "synonyms": [
-      "answer"
-    ],
     "introduced_at": "A1",
     "cefr_views": {
       "A1": {
@@ -2380,6 +2491,14 @@
     "collocations": [
       "solution to",
       "optimal solution"
+    ],
+    "pos": "noun",
+    "sense_group": "en:solution:noun",
+    "synonym_ids": [
+      "en:answer:noun"
+    ],
+    "antonym_ids": [
+      "en:problem:noun"
     ]
   },
   {
@@ -2402,12 +2521,13 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
     "unit_type": "collocation",
-    "transcription": "/ˈsɒr.i fɔːr/"
+    "transcription": "/ˈsɒr.i fɔːr/",
+    "sense_group": "en:sorry-for:adjective"
   },
   {
     "id": "en:sound:noun",
@@ -2435,7 +2555,9 @@
     "theme": "general",
     "sub_theme": "common_things",
     "concept": "general.common_things.sound",
-    "updated": "2026-11-29"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:sound:noun"
   },
   {
     "id": "en:sound:verb",
@@ -2463,7 +2585,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2482,7 +2604,9 @@
     "valency": [
       "adj",
       "like sb/sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:sound:verb"
   },
   {
     "id": "en:story:noun",
@@ -2508,7 +2632,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "stories",
     "transcription": "/ˈstɔː.ri/",
     "transcription_variants": {
@@ -2521,8 +2645,9 @@
     "sub_theme": "miscellaneous",
     "sense": "tale",
     "sense_label": "story or tale",
-    "sense_group": "en:story",
-    "sense_index": 1
+    "sense_group": "en:story:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:surname:noun",
@@ -2542,19 +2667,21 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɜː.neɪm/",
     "transcription_variants": {
       "us": "/ˈsɝː.neɪm/"
     },
     "emoji": "🏷️",
-    "antonyms": [
-      "first name"
-    ],
     "countability": "countable",
     "plural_form": "surnames",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:surname:noun",
+    "antonym_ids": [
+      "en:first-name:noun"
+    ]
   },
   {
     "id": "en:surprise:noun",
@@ -2582,7 +2709,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "surprises",
     "transcription": "/səˈpraɪz/",
     "transcription_variants": {
@@ -2592,7 +2719,9 @@
     "emoji": "🎉",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:surprise:noun"
   },
   {
     "id": "en:symbol:noun",
@@ -2620,7 +2749,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "symbols",
     "tags": [
       "spoken"
@@ -2630,7 +2759,9 @@
     "emoji": "🔣",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:symbol:noun"
   },
   {
     "id": "en:taste:verb",
@@ -2658,7 +2789,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2677,7 +2808,9 @@
     "valency": [
       "sth",
       "adj"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:taste:verb"
   },
   {
     "id": "en:team:noun",
@@ -2697,7 +2830,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "teams",
     "tags": [
       "spoken"
@@ -2707,7 +2840,9 @@
     "emoji": "👥",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "miscellaneous"
+    "sub_theme": "miscellaneous",
+    "pos": "noun",
+    "sense_group": "en:team:noun"
   },
   {
     "id": "en:thing:noun",
@@ -2720,7 +2855,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "things",
     "transcription": "/θɪŋ/",
     "no_antonym": true,
@@ -2748,7 +2883,9 @@
       "one of the things",
       "the same thing",
       "the sort of thing"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:thing:noun"
   },
   {
     "id": "en:touch:noun",
@@ -2776,7 +2913,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2784,7 +2921,9 @@
     "no_antonym": true,
     "emoji": "👆",
     "countability": "uncountable",
-    "sub_theme": "miscellaneous"
+    "sub_theme": "miscellaneous",
+    "pos": "noun",
+    "sense_group": "en:touch:noun"
   },
   {
     "id": "en:tradition:noun",
@@ -2820,7 +2959,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "traditions",
     "tags": [
       "spoken"
@@ -2830,7 +2969,9 @@
     "emoji": "📜",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "miscellaneous"
+    "sub_theme": "miscellaneous",
+    "pos": "noun",
+    "sense_group": "en:tradition:noun"
   },
   {
     "id": "en:type:noun",
@@ -2843,7 +2984,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "types",
     "transcription": "/taɪp/",
     "no_antonym": true,
@@ -2866,7 +3007,9 @@
       "a type of",
       "different types of",
       "the type of"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:type:noun"
   },
   {
     "id": "en:voice:noun",
@@ -2894,14 +3037,16 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "voices",
     "transcription": "/vɔɪs/",
     "no_antonym": true,
     "emoji": "🗣️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "common_things"
+    "sub_theme": "common_things",
+    "pos": "noun",
+    "sense_group": "en:voice:noun"
   },
   {
     "id": "en:war:noun",
@@ -2929,19 +3074,21 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "wars",
     "transcription": "/wɔː/",
     "transcription_variants": {
       "us": "/wɔːr/"
     },
     "emoji": "⚔️",
-    "antonyms": [
-      "peace"
-    ],
     "countability": "countable",
     "article": "a",
-    "sub_theme": "miscellaneous"
+    "sub_theme": "miscellaneous",
+    "pos": "noun",
+    "sense_group": "en:war:noun",
+    "antonym_ids": [
+      "en:peace:noun"
+    ]
   },
   {
     "id": "en:whole:noun",
@@ -2950,13 +3097,10 @@
     "form": "noun",
     "level": "A1",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "wholes",
     "transcription": "/həʊl/",
     "emoji": "🔴",
-    "antonyms": [
-      "part"
-    ],
     "countability": "countable",
     "transcription_variants": {
       "us": "/hoʊl/"
@@ -2984,6 +3128,11 @@
     },
     "collocations": [
       "the whole of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:whole:noun",
+    "unresolved_antonyms": [
+      "part"
     ]
   },
   {
@@ -3012,7 +3161,7 @@
       }
     },
     "theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "wishes",
     "tags": [
       "spoken"
@@ -3022,7 +3171,9 @@
     "emoji": "🌠",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "miscellaneous"
+    "sub_theme": "miscellaneous",
+    "pos": "noun",
+    "sense_group": "en:wish:noun"
   },
   {
     "id": "en:mind:noun",
@@ -3032,7 +3183,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "intellect",
     "sense_label": "thinking part",
     "transcription": "/maɪnd/",
@@ -3052,7 +3203,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:mind:noun"
   },
   {
     "id": "en:bottom:noun",
@@ -3062,7 +3215,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "lowest-part",
     "sense_label": "lowest part",
     "transcription": "/ˈbɒt.əm/",
@@ -3082,7 +3235,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:bottom:noun"
   },
   {
     "id": "en:dr:noun",
@@ -3092,7 +3247,7 @@
     "level": "A1",
     "domain": "general, professional",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɒk.tə/",
     "emoji": "🩺",
     "no_antonym": true,
@@ -3108,7 +3263,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:dr:noun"
   },
   {
     "id": "en:favorite:noun",
@@ -3118,7 +3275,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfeɪ.vər.ɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3146,7 +3303,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:favorite:noun"
   },
   {
     "id": "en:favourite:noun",
@@ -3156,7 +3315,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfeɪ.vər.ɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3184,6 +3343,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:favourite:noun"
   }
 ]

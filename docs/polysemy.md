@@ -2,8 +2,8 @@
 
 A word with several meanings gets **one entry per meaning**, not one entry with a
 list of unrelated senses. Each entry keeps the same `word` and `form`, has its
-own `id`, `level`, `cefr_views`, `synonyms`, `antonyms` and
-`derivatives`, and carries a `sense` slug plus a short English `sense_label`.
+own `id`, `level`, `cefr_views`, `synonym_ids`/`unresolved_synonyms`,
+`antonym_ids`/`unresolved_antonyms` and `derivatives`, and carries a `sense` slug plus a short English `sense_label`.
 
 ```json
 {

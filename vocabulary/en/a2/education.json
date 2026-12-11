@@ -6,7 +6,7 @@
     "form": "verb",
     "level": "A2",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -39,7 +39,9 @@
     },
     "collocations": [
       "review a study"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:review:verb"
   },
   {
     "id": "en:improve:verb",
@@ -71,17 +73,19 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪmˈpruːv/",
     "emoji": "📈",
-    "antonyms": [
-      "worsen",
-      "deteriorate"
-    ],
     "sub_theme": "school_subjects",
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:improve:verb",
+    "antonym_ids": [
+      "en:worsen:verb",
+      "en:deteriorate:verb"
     ]
   },
   {
@@ -91,21 +95,14 @@
     "form": "noun",
     "level": "A2",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˈnɒl.ɪdʒ/",
     "emoji": "🧠",
-    "antonyms": [
-      "ignorance"
-    ],
     "transcription_variants": {
       "us": "/ˈnɑː.lɪdʒ/"
     },
     "sub_theme": "school_subjects",
-    "synonyms": [
-      "understanding",
-      "wisdom"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -131,6 +128,15 @@
     },
     "collocations": [
       "technical knowledge"
+    ],
+    "pos": "noun",
+    "sense_group": "en:knowledge:noun",
+    "synonym_ids": [
+      "en:understanding:noun",
+      "en:wisdom:noun"
+    ],
+    "antonym_ids": [
+      "en:ignorance:noun"
     ]
   },
   {
@@ -152,7 +158,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "passes",
     "tags": [
       "spoken"
@@ -163,14 +169,15 @@
       "us": "/pæs/"
     },
     "emoji": "✅",
-    "antonyms": [
-      "fail"
-    ],
     "sub_theme": "school_subjects",
     "sense": "exam-success",
     "sense_label": "successful exam result",
-    "sense_group": "en:pass",
-    "sense_index": 1
+    "sense_group": "en:pass:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "antonym_ids": [
+      "en:fail:verb"
+    ]
   },
   {
     "id": "en:skill:noun",
@@ -179,7 +186,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "skills",
     "tags": [
       "spoken"
@@ -203,7 +210,9 @@
     },
     "collocations": [
       "technical skill"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:skill:noun"
   },
   {
     "id": "en:diploma:noun",
@@ -225,7 +234,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "diplomas",
     "tags": [
       "spoken"
@@ -237,7 +246,9 @@
     "emoji": "📜",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:diploma:noun"
   },
   {
     "id": "en:certificate:noun",
@@ -259,7 +270,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "certificates",
     "tags": [
       "spoken"
@@ -272,9 +283,13 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "school_subjects",
-    "synonyms": [
-      "official document",
-      "diploma"
+    "pos": "noun",
+    "sense_group": "en:certificate:noun",
+    "unresolved_synonyms": [
+      "official document"
+    ],
+    "synonym_ids": [
+      "en:diploma:noun"
     ]
   },
   {
@@ -297,7 +312,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "lectures",
     "tags": [
       "spoken"
@@ -309,7 +324,9 @@
     "emoji": "🗣️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:lecture:noun"
   },
   {
     "id": "en:grade:noun",
@@ -331,7 +348,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "grades",
     "tags": [
       "spoken"
@@ -340,7 +357,9 @@
     "emoji": "💯",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:grade:noun"
   },
   {
     "id": "en:mark:noun",
@@ -362,7 +381,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "marks",
     "tags": [
       "spoken"
@@ -374,7 +393,9 @@
     "emoji": "📝",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:mark:noun"
   },
   {
     "id": "en:quiz:noun",
@@ -396,7 +417,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "quizzes",
     "tags": [
       "spoken"
@@ -405,7 +426,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "school_subjects",
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "en:quiz:noun"
   },
   {
     "id": "en:assignment:noun",
@@ -427,7 +450,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "assignments",
     "tags": [
       "spoken"
@@ -436,7 +459,9 @@
     "emoji": "📋",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:assignment:noun"
   },
   {
     "id": "en:project:noun",
@@ -468,7 +493,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "projects",
     "tags": [
       "spoken"
@@ -480,7 +505,9 @@
     "emoji": "📊",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:project:noun"
   },
   {
     "id": "en:essay:noun",
@@ -502,7 +529,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "essays",
     "tags": [
       "spoken"
@@ -511,7 +538,9 @@
     "emoji": "📄",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:essay:noun"
   },
   {
     "id": "en:timetable:noun",
@@ -533,7 +562,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "timetables",
     "tags": [
       "spoken"
@@ -552,7 +581,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “schedule”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:timetable:noun"
   },
   {
     "id": "en:schedule:noun",
@@ -574,7 +605,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "schedules",
     "tags": [
       "spoken"
@@ -596,7 +627,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “timetable”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:schedule:noun"
   },
   {
     "id": "en:term:noun",
@@ -618,7 +651,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "terms",
     "tags": [
       "spoken"
@@ -633,8 +666,9 @@
     "sub_theme": "school_subjects",
     "sense": "school-period",
     "sense_label": "part of a school year",
-    "sense_group": "en:term",
-    "sense_index": 1
+    "sense_group": "en:term:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:semester:noun",
@@ -656,7 +690,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "semesters",
     "tags": [
       "spoken"
@@ -668,7 +702,9 @@
     "emoji": "📅",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:semester:noun"
   },
   {
     "id": "en:professor:noun",
@@ -689,7 +725,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "professors",
     "tags": [
       "spoken"
@@ -700,10 +736,12 @@
     },
     "emoji": "👨‍🏫",
     "countability": "countable",
-    "antonyms": [
-      "student"
-    ],
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:professor:noun",
+    "antonym_ids": [
+      "en:student:noun"
+    ]
   },
   {
     "id": "en:lecturer:noun",
@@ -725,7 +763,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "lecturers",
     "transcription": "/ˈlek.tʃər.ər/",
     "transcription_variants": {
@@ -733,13 +771,15 @@
     },
     "emoji": "👩‍🏫",
     "countability": "countable",
-    "antonyms": [
-      "student"
-    ],
     "sub_theme": "school_subjects",
-    "synonyms": [
-      "teacher",
-      "professor"
+    "pos": "noun",
+    "sense_group": "en:lecturer:noun",
+    "synonym_ids": [
+      "en:teacher:noun",
+      "en:professor:noun"
+    ],
+    "antonym_ids": [
+      "en:student:noun"
     ]
   },
   {
@@ -762,7 +802,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "scholarships",
     "tags": [
       "spoken"
@@ -775,9 +815,13 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "school_subjects",
-    "synonyms": [
-      "grant",
+    "pos": "noun",
+    "sense_group": "en:scholarship:noun",
+    "unresolved_synonyms": [
       "bursary"
+    ],
+    "synonym_ids": [
+      "en:grant:noun"
     ]
   },
   {
@@ -798,7 +842,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -809,7 +853,9 @@
     "emoji": "💵",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:tuition:noun"
   },
   {
     "id": "en:fee:noun",
@@ -829,13 +875,15 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "fees",
     "transcription": "/fiː/",
     "emoji": "💵",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:fee:noun"
   },
   {
     "id": "en:ability:noun",
@@ -844,22 +892,15 @@
     "form": "noun",
     "level": "A2",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "abilities",
     "transcription": "/əˈbɪl.ə.ti/",
     "emoji": "💪",
     "countability": "countable",
-    "antonyms": [
-      "inability"
-    ],
     "transcription_variants": {
       "us": "/əˈbɪl.ə.t̬i/"
     },
     "sub_theme": "school_subjects",
-    "synonyms": [
-      "skill",
-      "talent"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -875,6 +916,15 @@
     },
     "collocations": [
       "the ability to"
+    ],
+    "pos": "noun",
+    "sense_group": "en:ability:noun",
+    "unresolved_antonyms": [
+      "inability"
+    ],
+    "synonym_ids": [
+      "en:skill:noun",
+      "en:talent:noun"
     ]
   },
   {
@@ -895,7 +945,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -906,7 +956,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:revise:verb"
   },
   {
     "id": "en:memorize:verb",
@@ -928,12 +980,9 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈmem.ə.raɪz/",
     "emoji": "🧠",
-    "antonyms": [
-      "forget"
-    ],
     "sub_theme": "school_subjects",
     "transitivity": "transitive",
     "valency": [
@@ -948,7 +997,12 @@
     ],
     "regional_notes": {
       "UK": "In the UK, the spelling is “memorise”."
-    }
+    },
+    "pos": "verb",
+    "sense_group": "en:memorize:verb",
+    "antonym_ids": [
+      "en:forget:verb"
+    ]
   },
   {
     "id": "en:graduate:verb",
@@ -970,7 +1024,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -981,7 +1035,9 @@
     "transitivity": "prepositional",
     "valency": [
       "from sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:graduate:verb"
   },
   {
     "id": "en:graduation:noun",
@@ -1001,7 +1057,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "graduations",
     "tags": [
       "spoken"
@@ -1010,7 +1066,9 @@
     "emoji": "🎓",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:graduation:noun"
   },
   {
     "id": "en:major:noun",
@@ -1034,7 +1092,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "majors",
     "transcription": "/ˈmeɪ.dʒər/",
     "transcription_variants": {
@@ -1042,10 +1100,12 @@
     },
     "emoji": "📘",
     "countability": "countable",
-    "antonyms": [
-      "minor"
-    ],
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:major:noun",
+    "antonym_ids": [
+      "en:minor:noun"
+    ]
   },
   {
     "id": "en:textbook:noun",
@@ -1070,13 +1130,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "textbooks",
     "transcription": "/ˈtekst.bʊk/",
     "emoji": "📖",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:textbook:noun"
   },
   {
     "id": "en:attendance:noun",
@@ -1100,14 +1162,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/əˈten.dəns/",
     "emoji": "📋",
     "countability": "uncountable",
-    "antonyms": [
-      "absence"
-    ],
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:attendance:noun",
+    "antonym_ids": [
+      "en:absence:noun"
+    ]
   },
   {
     "id": "en:cheat:verb",
@@ -1131,7 +1195,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/tʃiːt/",
     "emoji": "👀",
     "no_antonym": true,
@@ -1140,7 +1204,9 @@
     "valency": [
       "sb",
       "on sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:cheat:verb"
   },
   {
     "id": "en:foreign-language:noun",
@@ -1160,7 +1226,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɒr.ən ˌlæŋ.ɡwɪdʒ/",
     "transcription_variants": {
       "us": "/ˈfɔːr.ən ˌlæŋ.ɡwɪdʒ/"
@@ -1171,7 +1237,8 @@
     "plural_form": "foreign languages",
     "sub_theme": "school_subjects",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:foreign-language:noun"
   },
   {
     "id": "en:high-school:noun",
@@ -1191,7 +1258,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhaɪ skuːl/",
     "emoji": "🏫",
     "no_antonym": true,
@@ -1199,7 +1266,8 @@
     "plural_form": "high schools",
     "sub_theme": "school_subjects",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:high-school:noun"
   },
   {
     "id": "en:kindergarten:noun",
@@ -1219,7 +1287,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɪn.dəˌɡɑː.tən/",
     "transcription_variants": {
       "us": "/ˈkɪn.dɚˌɡɑːr.tən/"
@@ -1228,7 +1296,9 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "kindergartens",
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:kindergarten:noun"
   },
   {
     "id": "en:pe:noun",
@@ -1248,12 +1318,14 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˌpiːˈiː/",
     "emoji": "🏃",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:pe:noun"
   },
   {
     "id": "en:physical-education:noun",
@@ -1273,7 +1345,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌfɪz.ɪ.kəl ed.jʊˈkeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌfɪz.ɪ.kəl ed.jəˈkeɪ.ʃən/"
@@ -1283,7 +1355,8 @@
     "countability": "uncountable",
     "sub_theme": "school_subjects",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:physical-education:noun"
   },
   {
     "id": "en:primary-school:noun",
@@ -1303,7 +1376,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpraɪ.mər.i skuːl/",
     "transcription_variants": {
       "us": "/ˈpraɪ.mer.i skuːl/"
@@ -1324,7 +1397,8 @@
       "US": "In American English, the usual word is “elementary school”."
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:primary-school:noun"
   },
   {
     "id": "en:recess:noun",
@@ -1344,7 +1418,7 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈses/",
     "transcription_variants": {
       "us": "/ˈriː.ses/"
@@ -1353,7 +1427,9 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "recesses",
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:recess:noun"
   },
   {
     "id": "en:report-card:noun",
@@ -1373,7 +1449,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈpɔːt kɑːd/",
     "transcription_variants": {
       "us": "/rɪˈpɔːrt kɑːrd/"
@@ -1384,7 +1460,8 @@
     "plural_form": "report cards",
     "sub_theme": "school_subjects",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:report-card:noun"
   },
   {
     "id": "en:secondary-school:noun",
@@ -1404,7 +1481,7 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsek.ən.dri skuːl/",
     "transcription_variants": {
       "us": "/ˈsek.ən.der.i skuːl/"
@@ -1415,7 +1492,8 @@
     "plural_form": "secondary schools",
     "sub_theme": "school_subjects",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:secondary-school:noun"
   },
   {
     "id": "en:prove:verb",
@@ -1424,12 +1502,9 @@
     "form": "verb",
     "level": "A2",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pruːv/",
     "emoji": "✔️",
-    "antonyms": [
-      "disprove"
-    ],
     "related_forms": [
       "COSYtools:en-irregular-verbs:prove"
     ],
@@ -1454,6 +1529,11 @@
       "prove to be",
       "prove successful",
       "prove useful"
+    ],
+    "pos": "verb",
+    "sense_group": "en:prove:verb",
+    "unresolved_antonyms": [
+      "disprove"
     ]
   },
   {
@@ -1474,19 +1554,21 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈkɔːl/",
     "transcription_variants": {
       "us": "/rɪˈkɑːl/"
     },
     "emoji": "🧠",
-    "antonyms": [
-      "forget"
-    ],
     "sub_theme": "school_subjects",
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:recall:verb",
+    "antonym_ids": [
+      "en:forget:verb"
     ]
   },
   {
@@ -1496,7 +1578,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/sɔːs/",
     "transcription_variants": {
       "us": "/sɔːrs/"
@@ -1525,7 +1607,9 @@
       "source material",
       "multiple sources",
       "a source of"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:source:noun"
   },
   {
     "id": "en:divide:verb",
@@ -1546,21 +1630,23 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈvaɪd/",
     "emoji": "➗",
-    "antonyms": [
-      "unite",
-      "combine"
-    ],
     "sub_theme": "school_subjects",
-    "synonyms": [
-      "division"
-    ],
     "transitivity": "ambitransitive",
     "valency": [
       "sth",
       "sth into sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:divide:verb",
+    "synonym_ids": [
+      "en:division:noun"
+    ],
+    "antonym_ids": [
+      "en:unite:verb",
+      "en:combine:verb"
     ]
   },
   {
@@ -1581,19 +1667,22 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsek.ənd ˈlæŋ.ɡwɪdʒ/",
     "emoji": "🗣️",
     "countability": "countable",
     "article": "a",
     "plural_form": "second languages",
-    "antonyms": [
-      "native language",
-      "mother tongue"
-    ],
     "sub_theme": "school_subjects",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:second-language:noun",
+    "unresolved_antonyms": [
+      "native language"
+    ],
+    "antonym_ids": [
+      "en:mother-tongue:noun"
+    ]
   },
   {
     "id": "en:alphabet:noun",
@@ -1614,13 +1703,15 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈæl.fə.bet/",
     "emoji": "🔤",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "alphabets",
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:alphabet:noun"
   },
   {
     "id": "en:dictionary:noun",
@@ -1641,13 +1732,15 @@
       }
     },
     "theme": "education",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɪk.ʃən.ər.i/",
     "emoji": "📖",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "dictionaries",
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:dictionary:noun"
   },
   {
     "id": "en:pass:verb",
@@ -1670,18 +1763,20 @@
     },
     "sub_theme": "school_subjects",
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pɑːs/",
     "transcription_variants": {
       "us": "/pæs/"
     },
     "emoji": "✅",
-    "antonyms": [
-      "fail"
-    ],
     "transitivity": "ambitransitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:pass:verb",
+    "antonym_ids": [
+      "en:fail:verb"
     ]
   },
   {
@@ -1692,12 +1787,9 @@
     "level": "A2",
     "sub_theme": "school_subjects",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/feɪl/",
     "emoji": "❌",
-    "antonyms": [
-      "pass"
-    ],
     "transitivity": "ambitransitive",
     "valency": [
       "sth",
@@ -1718,6 +1810,11 @@
     },
     "collocations": [
       "fail to do"
+    ],
+    "pos": "verb",
+    "sense_group": "en:fail:verb",
+    "antonym_ids": [
+      "en:pass:verb"
     ]
   },
   {
@@ -1728,12 +1825,9 @@
     "level": "A2",
     "sub_theme": "school_subjects",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈprez.ənt/",
     "emoji": "✋",
-    "antonyms": [
-      "absent"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -1747,6 +1841,11 @@
     },
     "collocations": [
       "present context"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:present:adjective",
+    "antonym_ids": [
+      "en:absent:adjective"
     ]
   },
   {
@@ -1758,7 +1857,7 @@
     "transcription": "/test/",
     "sub_theme": "school_subjects",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "📝",
     "no_antonym": true,
     "status": "needs_review",
@@ -1779,7 +1878,9 @@
     },
     "collocations": [
       "test a theory"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:test:verb"
   },
   {
     "id": "en:record:verb",
@@ -1789,17 +1890,13 @@
     "level": "A2",
     "sub_theme": "school_subjects",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈkɔːd/",
     "emoji": "📋",
     "no_antonym": true,
     "transcription_variants": {
       "us": "/rɪˈkɔːrd/"
     },
-    "synonyms": [
-      "note",
-      "save"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -1818,6 +1915,12 @@
     },
     "collocations": [
       "record data"
+    ],
+    "pos": "verb",
+    "sense_group": "en:record:verb",
+    "synonym_ids": [
+      "en:note:verb",
+      "en:save:verb"
     ]
   },
   {
@@ -1839,14 +1942,16 @@
     },
     "sub_theme": "school_subjects",
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/lɪst/",
     "emoji": "📑",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:list:verb"
   },
   {
     "id": "en:present:verb",
@@ -1856,7 +1961,7 @@
     "level": "A2",
     "sub_theme": "school_subjects",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/prɪˈzent/",
     "emoji": "📊",
     "no_antonym": true,
@@ -1883,7 +1988,9 @@
       "present a challenge",
       "present a summary",
       "present an argument"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:present:verb"
   },
   {
     "id": "en:correct:verb",
@@ -1893,7 +2000,7 @@
     "level": "A2",
     "sub_theme": "school_subjects",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kəˈrekt/",
     "emoji": "✏️",
     "no_antonym": true,
@@ -1914,7 +2021,9 @@
     },
     "collocations": [
       "correct an error"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:correct:verb"
   },
   {
     "id": "en:copy:verb",
@@ -1936,18 +2045,20 @@
     },
     "sub_theme": "school_subjects",
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒp.i/",
     "transcription_variants": {
       "us": "/ˈkɑː.pi/"
     },
     "emoji": "📑",
-    "antonyms": [
-      "original"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:copy:verb",
+    "unresolved_antonyms": [
+      "original"
     ]
   },
   {
@@ -1974,17 +2085,18 @@
     "sub_theme": "learning_activities",
     "transcription": "/klɑːs/",
     "emoji": "📚",
-    "synonyms": [
-      "lesson",
-      "session"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "classes",
-    "sense_group": "en:class",
-    "sense_index": 2
+    "sense_group": "en:class:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:lesson:noun",
+      "en:session:noun"
+    ]
   },
   {
     "id": "en:phrase:noun",
@@ -2004,14 +2116,16 @@
       }
     },
     "theme": "education",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/freɪz/",
     "emoji": "💬",
     "countability": "countable",
     "article": "a",
     "plural_form": "phrases",
     "no_antonym": true,
-    "sub_theme": "school_subjects"
+    "sub_theme": "school_subjects",
+    "pos": "noun",
+    "sense_group": "en:phrase:noun"
   },
   {
     "id": "en:school-subjects-i-like:phrase",
@@ -2031,13 +2145,14 @@
       }
     },
     "theme": "education",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/skuːl ˈsʌb.dʒekts aɪ laɪk/",
     "emoji": "📚",
     "no_antonym": true,
     "sub_theme": "school_subjects",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:school-subjects-i-like:noun"
   },
   {
     "id": "en:absent:adjective",
@@ -2061,12 +2176,14 @@
     "transcription": "/ˈæbsənt/",
     "emoji": "❌",
     "no_antonym": true,
-    "synonyms": [
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:absent:adjective",
+    "unresolved_synonyms": [
       "not present",
       "away"
-    ],
-    "sub_theme": "general",
-    "updated": "2026-12-07"
+    ]
   },
   {
     "id": "en:qualified:adjective",
@@ -2089,11 +2206,13 @@
     "transcription": "/ˈkwɒlɪfaɪd/",
     "emoji": "✅",
     "no_antonym": true,
-    "synonyms": [
-      "trained"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:qualified:adjective",
+    "unresolved_synonyms": [
+      "trained"
+    ]
   },
   {
     "id": "en:examination:noun",
@@ -2105,15 +2224,11 @@
     "transcription": "/ɪɡˌzæmɪˈneɪʃn/",
     "emoji": "📝",
     "no_antonym": true,
-    "synonyms": [
-      "test",
-      "exam"
-    ],
     "countability": "countable",
     "article": "an",
     "plural_form": "examinations",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -2129,6 +2244,12 @@
     "collocations": [
       "closer examination",
       "detailed examination"
+    ],
+    "pos": "noun",
+    "sense_group": "en:examination:noun",
+    "synonym_ids": [
+      "en:test:noun",
+      "en:exam:noun"
     ]
   },
   {
@@ -2153,15 +2274,17 @@
     "transcription": "/ˈɪnstɪtjuːt/",
     "emoji": "🏛️",
     "no_antonym": true,
-    "synonyms": [
-      "center",
-      "academy"
-    ],
     "countability": "countable",
     "article": "an",
     "plural_form": "institutes",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:institute:noun",
+    "synonym_ids": [
+      "en:center:noun",
+      "en:academy:noun"
+    ]
   },
   {
     "id": "en:calculator:noun",
@@ -2188,7 +2311,9 @@
     "article": "a",
     "plural_form": "calculators",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:calculator:noun"
   },
   {
     "id": "en:pencil-case:noun",
@@ -2215,9 +2340,10 @@
     "article": "a",
     "plural_form": "pencil cases",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:pencil-case:noun"
   },
   {
     "id": "en:stapler:noun",
@@ -2244,7 +2370,9 @@
     "article": "a",
     "plural_form": "staplers",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:stapler:noun"
   },
   {
     "id": "en:activity:noun",
@@ -2256,15 +2384,11 @@
     "transcription": "/ækˈtɪvəti/",
     "emoji": "🎨",
     "no_antonym": true,
-    "synonyms": [
-      "action",
-      "exercise"
-    ],
     "countability": "countable",
     "article": "an",
     "plural_form": "activities",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -2281,6 +2405,12 @@
       "engage in an activity",
       "human activity",
       "learning activity"
+    ],
+    "pos": "noun",
+    "sense_group": "en:activity:noun",
+    "synonym_ids": [
+      "en:action:noun",
+      "en:exercise:noun"
     ]
   },
   {
@@ -2293,15 +2423,11 @@
     "transcription": "/kənˈkluːʒn/",
     "emoji": "🏁",
     "no_antonym": true,
-    "synonyms": [
-      "end",
-      "summary"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "conclusions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -2316,6 +2442,14 @@
     },
     "collocations": [
       "lead to the conclusion"
+    ],
+    "pos": "noun",
+    "sense_group": "en:conclusion:noun",
+    "unresolved_synonyms": [
+      "end"
+    ],
+    "synonym_ids": [
+      "en:summary:noun"
     ]
   },
   {
@@ -2340,15 +2474,17 @@
     "transcription": "/ˈdɪfɪkəlti/",
     "emoji": "🧩",
     "no_antonym": true,
-    "synonyms": [
-      "hardship",
-      "trouble"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "difficulties",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:difficulty:noun",
+    "synonym_ids": [
+      "en:hardship:noun",
+      "en:trouble:noun"
+    ]
   },
   {
     "id": "en:emphasis:noun",
@@ -2360,15 +2496,11 @@
     "transcription": "/ˈemfəsɪs/",
     "emoji": "🔍",
     "no_antonym": true,
-    "synonyms": [
-      "stress",
-      "priority"
-    ],
     "countability": "countable",
     "article": "an",
     "plural_form": "emphases",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -2384,6 +2516,12 @@
     "collocations": [
       "greater emphasis",
       "increasing emphasis"
+    ],
+    "pos": "noun",
+    "sense_group": "en:emphasis:noun",
+    "synonym_ids": [
+      "en:stress:noun",
+      "en:priority:noun"
     ]
   },
   {
@@ -2408,15 +2546,17 @@
     "transcription": "/ɪˌvæljuˈeɪʃn/",
     "emoji": "📊",
     "no_antonym": true,
-    "synonyms": [
-      "assessment",
-      "appraisal"
-    ],
     "countability": "countable",
     "article": "an",
     "plural_form": "evaluations",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:evaluation:noun",
+    "synonym_ids": [
+      "en:assessment:noun",
+      "en:appraisal:noun"
+    ]
   },
   {
     "id": "en:guidance:noun",
@@ -2440,15 +2580,17 @@
     "transcription": "/ˈɡaɪdns/",
     "emoji": "🧭",
     "no_antonym": true,
-    "synonyms": [
-      "advice",
-      "direction"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "guidances",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:guidance:noun",
+    "synonym_ids": [
+      "en:advice:noun",
+      "en:direction:noun"
+    ]
   },
   {
     "id": "en:illustration:noun",
@@ -2472,15 +2614,17 @@
     "transcription": "/ˌɪləˈstreɪʃn/",
     "emoji": "🖼️",
     "no_antonym": true,
-    "synonyms": [
-      "drawing",
-      "picture"
-    ],
     "countability": "countable",
     "article": "an",
     "plural_form": "illustrations",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:illustration:noun",
+    "synonym_ids": [
+      "en:drawing:noun",
+      "en:picture:noun"
+    ]
   },
   {
     "id": "en:memorise:verb",
@@ -2503,13 +2647,10 @@
     "transcription": "/ˈmɛməraɪz/",
     "emoji": "🧠",
     "no_antonym": true,
-    "synonyms": [
-      "learn by heart"
-    ],
     "past_tense": "memorised",
     "past_participle": "memorised",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -2523,7 +2664,12 @@
     ],
     "regional_notes": {
       "US": "In the US, the spelling is “memorize”."
-    }
+    },
+    "pos": "verb",
+    "sense_group": "en:memorise:verb",
+    "synonym_ids": [
+      "en:learn-by-heart:idiom"
+    ]
   },
   {
     "id": "en:practise:verb",
@@ -2544,7 +2690,7 @@
     },
     "theme": "education",
     "sub_theme": "learning_activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpræk.tɪs/",
     "emoji": "🎹",
     "tags": [
@@ -2564,7 +2710,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:practise:verb"
   },
   {
     "id": "en:elementary-school:noun",
@@ -2587,7 +2735,7 @@
     },
     "theme": "education",
     "sub_theme": "school_subjects",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "an",
@@ -2603,7 +2751,8 @@
       "UK": "In British English, the usual word is “primary school”."
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:elementary-school:noun"
   },
   {
     "id": "en:skip-class:phrase",
@@ -2627,21 +2776,22 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/skɪp klɑːs/",
     "transcription_variants": {
       "us": "/skɪp klæs/"
     },
     "emoji": "🏃",
-    "antonyms": [
-      "attend class"
-    ],
     "sub_theme": "school_subjects",
     "pos": "verb",
     "unit_type": "collocation",
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "sense_group": "en:skip-class:verb",
+    "unresolved_antonyms": [
+      "attend class"
     ]
   },
   {
@@ -2663,7 +2813,7 @@
     },
     "theme": "education",
     "sub_theme": "learning_activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɛk.t͡ʃə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2675,7 +2825,8 @@
     ],
     "related_forms": [
       "to lecture"
-    ]
+    ],
+    "sense_group": "en:lecture:verb"
   },
   {
     "id": "en:in-history:phrase",
@@ -2686,7 +2837,7 @@
     "domain": "general",
     "theme": "education",
     "sub_theme": "subjects",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ˈhɪs.tər.i/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2702,7 +2853,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:in-history:adverb"
   },
   {
     "id": "en:a-quick-learner:idiom",
@@ -2713,7 +2865,7 @@
     "domain": "general, spoken",
     "theme": "education",
     "sub_theme": "learning_activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
@@ -2730,7 +2882,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:a-quick-learner:noun"
   },
   {
     "id": "en:learn-from-your-mistakes:idiom",
@@ -2741,7 +2894,7 @@
     "domain": "general, spoken",
     "theme": "education",
     "sub_theme": "learning_activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
@@ -2765,7 +2918,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:learn-from-your-mistakes:verb"
   },
   {
     "id": "en:learner:noun",
@@ -2775,7 +2929,7 @@
     "level": "A2",
     "domain": "general, exam",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɜː.nə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2793,7 +2947,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:learner:noun"
   },
   {
     "id": "en:schoolchild:noun",
@@ -2803,7 +2959,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈskuːl.tʃaɪld/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2821,7 +2977,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:schoolchild:noun"
   },
   {
     "id": "en:schoolwork:noun",
@@ -2831,7 +2989,7 @@
     "level": "A2",
     "domain": "general, exam",
     "theme": "education",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈskuːl.wɜːk/",
     "emoji": "📚",
     "no_antonym": true,
@@ -2847,6 +3005,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:schoolwork:noun"
   }
 ]

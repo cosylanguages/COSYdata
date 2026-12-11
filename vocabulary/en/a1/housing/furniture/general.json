@@ -25,7 +25,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "bowls",
     "tags": [
       "spoken"
@@ -45,7 +45,9 @@
       "en:clear:verb",
       "en:cook:verb",
       "en:boil:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:bowl:noun"
   },
   {
     "id": "en:carpet:noun",
@@ -70,7 +72,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "carpets",
     "transcription": "/ˈkɑː.pɪt/",
     "transcription_variants": {
@@ -81,14 +83,18 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "furniture",
-    "synonyms": [
-      "floor covering",
-      "rug"
-    ],
     "verbs": [
       "en:vacuum:verb",
       "en:clean:verb",
       "en:sweep:verb"
+    ],
+    "pos": "noun",
+    "sense_group": "en:carpet:noun",
+    "unresolved_synonyms": [
+      "floor covering"
+    ],
+    "synonym_ids": [
+      "en:rug:noun"
     ]
   },
   {
@@ -109,12 +115,14 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈkliː.nɪŋ/",
     "emoji": "🧹",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:cleaning:noun"
   },
   {
     "id": "en:dining:noun",
@@ -134,12 +142,14 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/daɪn/",
     "no_antonym": true,
     "emoji": "🍽️",
     "countability": "uncountable",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:dining:noun"
   },
   {
     "id": "en:faucet:noun",
@@ -159,7 +169,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɔː.sɪt/",
     "transcription_variants": {
       "us": "/ˈfɑː.sət/"
@@ -187,7 +197,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “tap”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:faucet:noun"
   },
   {
     "id": "en:fire-alarm:noun",
@@ -207,7 +219,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfaɪə əˌlɑːm/",
     "transcription_variants": {
       "us": "/ˈfaɪr əˌlɑːrm/"
@@ -219,7 +231,8 @@
     "article": "a",
     "sub_theme": "furniture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:fire-alarm:noun"
   },
   {
     "id": "en:fork:noun",
@@ -247,7 +260,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "forks",
     "tags": [
       "spoken"
@@ -267,7 +280,9 @@
       "en:clear:verb",
       "en:cook:verb",
       "en:boil:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:fork:noun"
   },
   {
     "id": "en:freezer:noun",
@@ -299,7 +314,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈfriː.zə/",
     "transcription_variants": {
       "us": "/ˈfriː.zɚ/"
@@ -316,7 +331,9 @@
       "en:clean:verb",
       "en:put-in:verb",
       "en:unplug:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:freezer:noun"
   },
   {
     "id": "en:glass:noun",
@@ -344,7 +361,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "glasses",
     "tags": [
       "spoken"
@@ -367,8 +384,9 @@
     ],
     "sense": "cup",
     "sense_label": "drinking cup",
-    "sense_group": "en:glass",
-    "sense_index": 1
+    "sense_group": "en:glass:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:key:noun",
@@ -388,7 +406,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "keys",
     "tags": [
       "spoken"
@@ -401,11 +419,12 @@
     "sub_theme": "furniture",
     "sense": "door-key",
     "sense_label": "key for a lock",
-    "sense_group": "en:key-noun",
+    "sense_group": "en:key:noun",
     "sense_index": 1,
     "collocations": [
       "one of the key"
-    ]
+    ],
+    "pos": "noun"
   },
   {
     "id": "en:light:verb",
@@ -425,7 +444,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -443,7 +462,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:light:verb"
   },
   {
     "id": "en:living:noun",
@@ -471,12 +492,14 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɪv.ɪŋ/",
     "no_antonym": true,
     "emoji": "🛋️",
     "countability": "uncountable",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:living:noun"
   },
   {
     "id": "en:lock:noun",
@@ -504,19 +527,21 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "plural_form": "locks",
     "transcription": "/lɒk/",
     "transcription_variants": {
       "us": "/lɑːk/"
     },
     "emoji": "🔒",
-    "antonyms": [
-      "key"
-    ],
     "countability": "countable",
     "article": "a",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:lock:noun",
+    "antonym_ids": [
+      "en:key:noun"
+    ]
   },
   {
     "id": "en:machine:noun",
@@ -544,14 +569,16 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "machines",
     "transcription": "/məˈʃiːn/",
     "no_antonym": true,
     "emoji": "⚙️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:machine:noun"
   },
   {
     "id": "en:moving:noun",
@@ -579,12 +606,14 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈmuː.vɪŋ/",
     "emoji": "📦",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:moving:noun"
   },
   {
     "id": "en:napkin:noun",
@@ -609,7 +638,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "napkins",
     "transcription": "/ˈnæp.kɪn/",
     "no_antonym": true,
@@ -626,7 +655,9 @@
     ],
     "regional_notes": {
       "UK": "In British English, the usual word is “serviette”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:napkin:noun"
   },
   {
     "id": "en:serviette:noun",
@@ -651,7 +682,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "serviettes",
     "transcription": "/ˌsɜː.viˈet/",
     "no_antonym": true,
@@ -668,7 +699,9 @@
     ],
     "regional_notes": {
       "US": "In American English, the usual word is “napkin”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:serviette:noun"
   },
   {
     "id": "en:pan:noun",
@@ -688,7 +721,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "plural_form": "pans",
     "tags": [
       "spoken"
@@ -705,7 +738,9 @@
       "en:clear:verb",
       "en:cook:verb",
       "en:boil:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:pan:noun"
   },
   {
     "id": "en:plate:noun",
@@ -733,7 +768,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "plates",
     "tags": [
       "spoken"
@@ -750,7 +785,9 @@
       "en:clear:verb",
       "en:cook:verb",
       "en:boil:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:plate:noun"
   },
   {
     "id": "en:pot:noun",
@@ -778,7 +815,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "pots",
     "tags": [
       "spoken"
@@ -798,7 +835,9 @@
       "en:clear:verb",
       "en:cook:verb",
       "en:boil:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:pot:noun"
   },
   {
     "id": "en:rug:noun",
@@ -828,7 +867,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/rʌɡ/",
     "emoji": "🪡",
     "no_antonym": true,
@@ -840,7 +879,9 @@
       "en:vacuum:verb",
       "en:clean:verb",
       "en:sweep:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:rug:noun"
   },
   {
     "id": "en:seat:noun",
@@ -868,14 +909,16 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/siːt/",
     "emoji": "🪑",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "seats",
     "article": "a",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:seat:noun"
   },
   {
     "id": "en:shelf:noun",
@@ -903,7 +946,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "shelves",
     "tags": [
       "spoken"
@@ -921,7 +964,9 @@
       "en:tidy:verb",
       "en:clean:verb",
       "en:dust:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:shelf:noun"
   },
   {
     "id": "en:sink:noun",
@@ -971,7 +1016,7 @@
       "nature",
       "housing/chores"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "rooms": [
       "kitchen",
       "bathroom"
@@ -982,7 +1027,9 @@
       "en:scrub:verb",
       "en:turn-on:verb",
       "en:turn-off:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:sink:noun"
   },
   {
     "id": "en:soap:noun",
@@ -1010,7 +1057,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1021,7 +1068,9 @@
     "no_antonym": true,
     "emoji": "🧼",
     "countability": "uncountable",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:soap:noun"
   },
   {
     "id": "en:spoon:noun",
@@ -1049,7 +1098,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "spoons",
     "tags": [
       "spoken"
@@ -1066,7 +1115,9 @@
       "en:clear:verb",
       "en:cook:verb",
       "en:boil:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:spoon:noun"
   },
   {
     "id": "en:tap:noun",
@@ -1094,7 +1145,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/tæp/",
     "emoji": "🚰",
     "no_antonym": true,
@@ -1126,8 +1177,9 @@
     "regional_notes": {
       "US": "In the US, the usual word is “faucet”."
     },
-    "sense_group": "en:tap-noun",
-    "sense_index": 1
+    "sense_group": "en:tap:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:tidy:adjective",
@@ -1155,15 +1207,17 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈtaɪ.di/",
     "emoji": "✨",
-    "antonyms": [
-      "messy"
-    ],
     "comparative": "tidier",
     "superlative": "tidiest",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "adjective",
+    "sense_group": "en:tidy:adjective",
+    "antonym_ids": [
+      "en:messy:adjective"
+    ]
   },
   {
     "id": "en:toothbrush:noun",
@@ -1183,7 +1237,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "toothbrushes",
     "tags": [
       "spoken"
@@ -1193,7 +1247,9 @@
     "emoji": "🪥",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:toothbrush:noun"
   },
   {
     "id": "en:washing:noun",
@@ -1221,7 +1277,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɒʃ.ɪŋ/",
     "transcription_variants": {
       "us": "/ˈwɑː.ʃɪŋ/"
@@ -1229,7 +1285,9 @@
     "no_antonym": true,
     "emoji": "🧺",
     "countability": "uncountable",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:washing:noun"
   },
   {
     "id": "en:chair:noun",
@@ -1249,7 +1307,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "chairs",
     "tags": [
       "spoken"
@@ -1268,7 +1326,9 @@
       "en:sit-on:verb",
       "en:clean:verb",
       "en:vacuum:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:chair:noun"
   },
   {
     "id": "en:clock:noun",
@@ -1288,7 +1348,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "plural_form": "clocks",
     "tags": [
       "spoken"
@@ -1301,7 +1361,9 @@
     "emoji": "⏰",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:clock:noun"
   },
   {
     "id": "en:kitchen:noun",
@@ -1321,7 +1383,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "kitchens",
     "tags": [
       "spoken"
@@ -1331,7 +1393,9 @@
     "emoji": "🍳",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "furniture"
+    "sub_theme": "furniture",
+    "pos": "noun",
+    "sense_group": "en:kitchen:noun"
   },
   {
     "id": "en:lamp:noun",
@@ -1351,7 +1415,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "plural_form": "lamps",
     "tags": [
       "spoken"
@@ -1366,7 +1430,9 @@
       "en:turn-on:verb",
       "en:turn-off:verb",
       "en:unplug:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:lamp:noun"
   },
   {
     "id": "en:table:noun",
@@ -1386,7 +1452,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "tables",
     "tags": [
       "spoken"
@@ -1405,8 +1471,9 @@
     ],
     "sense": "furniture",
     "sense_label": "piece of furniture",
-    "sense_group": "en:table",
-    "sense_index": 1
+    "sense_group": "en:table:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:bin:noun",
@@ -1455,11 +1522,13 @@
       "en:clean:verb",
       "en:put-away:verb"
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “trash can”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:bin:noun"
   },
   {
     "id": "en:in-bed:phrase",
@@ -1470,7 +1539,7 @@
     "domain": "general",
     "theme": "housing",
     "sub_theme": "daily_life",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn bed/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1486,7 +1555,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:in-bed:adverb"
   },
   {
     "id": "en:on-the-floor:phrase",
@@ -1497,7 +1567,7 @@
     "domain": "general",
     "theme": "housing",
     "sub_theme": "daily_life",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɒn ðə flɔː/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1513,6 +1583,7 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "en:on-the-floor:adverb"
   }
 ]

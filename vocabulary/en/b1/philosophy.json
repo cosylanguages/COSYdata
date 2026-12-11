@@ -18,7 +18,7 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/əkˈsɛp.təns/",
     "emoji": "🤲",
     "no_antonym": true,
@@ -33,7 +33,9 @@
         "term": "acceptant",
         "form": "adjective"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:acceptance:noun"
   },
   {
     "id": "en:asymmetrical:adjective",
@@ -54,21 +56,23 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌeɪsɪˈmɛtrɪkəl/",
     "emoji": "⚖️",
-    "synonyms": [
-      "asymmetric"
-    ],
-    "antonyms": [
-      "symmetrical"
-    ],
     "derivatives": [
       {
         "term": "asymmetry",
         "form": "noun",
         "entry": "en:asymmetry:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:asymmetrical:adjective",
+    "synonym_ids": [
+      "en:asymmetric:adjective"
+    ],
+    "antonym_ids": [
+      "en:symmetrical:adjective"
     ]
   },
   {
@@ -90,7 +94,7 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæl.ɪ.breɪt/",
     "emoji": "🎯",
     "no_antonym": true,
@@ -103,7 +107,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:calibrate:verb"
   },
   {
     "id": "en:cohesive:adjective",
@@ -124,20 +130,22 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/kəʊˈhiː.sɪv/",
     "transcription_variants": {
       "us": "/koʊˈhi.sɪv/"
     },
     "emoji": "🧩",
-    "antonyms": [
-      "incohesive"
-    ],
     "derivatives": [
       {
         "term": "cohesiveness",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:cohesive:adjective",
+    "unresolved_antonyms": [
+      "incohesive"
     ]
   },
   {
@@ -159,14 +167,9 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kənˈsjuːm/",
     "emoji": "🍽️",
-    "synonyms": [
-      "eat up",
-      "use up",
-      "eat"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -182,6 +185,13 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:consume:verb",
+    "synonym_ids": [
+      "en:eat-up:phrasal_verb",
+      "en:use-up:phrasal_verb",
+      "en:eat:verb"
     ]
   },
   {
@@ -203,16 +213,18 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌv.ən.ənt/",
     "emoji": "📜",
-    "synonyms": [
-      "compact",
-      "concordat"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "covenants"
+    "plural_form": "covenants",
+    "pos": "noun",
+    "sense_group": "en:covenant:noun",
+    "unresolved_synonyms": [
+      "compact",
+      "concordat"
+    ]
   },
   {
     "id": "en:deformed:adjective",
@@ -233,20 +245,22 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈfɔːmd/",
     "emoji": "🌀",
-    "synonyms": [
-      "contort",
-      "deform",
-      "distort"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
         "term": "deformity",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:deformed:adjective",
+    "unresolved_synonyms": [
+      "contort",
+      "deform",
+      "distort"
     ]
   },
   {
@@ -268,20 +282,24 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɛl.juːdʒ/",
     "transcription_variants": {
       "us": "/ˈdɛl.judʒ/"
     },
     "emoji": "🌊",
-    "synonyms": [
-      "downpour",
+    "no_antonym": true,
+    "countability": "countable",
+    "plural_form": "deluges",
+    "pos": "noun",
+    "sense_group": "en:deluge:noun",
+    "unresolved_synonyms": [
       "cloudburst",
       "waterspout"
     ],
-    "no_antonym": true,
-    "countability": "countable",
-    "plural_form": "deluges"
+    "synonym_ids": [
+      "en:downpour:noun"
+    ]
   },
   {
     "id": "en:flattery:noun",
@@ -302,7 +320,7 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈflæt.ə.ri/",
     "transcription_variants": {
       "us": "/ˈflæt.ɚ.i/"
@@ -315,7 +333,9 @@
         "term": "flatter",
         "form": "verb"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:flattery:noun"
   },
   {
     "id": "en:hyperactive:adjective",
@@ -336,18 +356,20 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌhaɪpərˈæk.tɪv/",
     "emoji": "⚡",
-    "synonyms": [
-      "overactive"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
         "term": "hyperactivity",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:hyperactive:adjective",
+    "unresolved_synonyms": [
+      "overactive"
     ]
   },
   {
@@ -369,21 +391,23 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪntəˈwiːv/",
     "transcription_variants": {
       "us": "/ˌɪntərˈwiv/"
     },
     "emoji": "🧶",
-    "synonyms": [
-      "weave"
-    ],
-    "antonyms": [
-      "unweave"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:interweave:verb",
+    "unresolved_antonyms": [
+      "unweave"
+    ],
+    "synonym_ids": [
+      "en:weave:verb"
     ]
   },
   {
@@ -405,12 +429,9 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɪm.ɪk/",
     "emoji": "🦜",
-    "synonyms": [
-      "mimicker"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -421,6 +442,11 @@
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:mimic:verb",
+    "unresolved_synonyms": [
+      "mimicker"
     ]
   },
   {
@@ -442,7 +468,7 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/mɔrn/",
     "emoji": "🖤",
     "no_antonym": true,
@@ -460,7 +486,9 @@
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:mourn:verb"
   },
   {
     "id": "en:pristine:adjective",
@@ -481,14 +509,16 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈprɪstaɪn/",
     "transcription_variants": {
       "us": "/ˈprɪˌstin/"
     },
     "emoji": "✨",
-    "antonyms": [
-      "dirty"
+    "pos": "adjective",
+    "sense_group": "en:pristine:adjective",
+    "antonym_ids": [
+      "en:dirty:adjective"
     ]
   },
   {
@@ -510,14 +540,16 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/riˈwaɪər/",
     "emoji": "🔌",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:rewire:verb"
   },
   {
     "id": "en:risk-taking:noun",
@@ -538,11 +570,13 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/rɪsk ˈteɪkɪŋ/",
     "emoji": "🎲",
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:risk-taking:noun"
   },
   {
     "id": "en:symmetrical:adjective",
@@ -563,24 +597,26 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/sɪˈmɛtrɪkəl/",
     "transcription_variants": {
       "us": "/səˈmɛtrəkəl/"
     },
     "emoji": "⚖️",
-    "synonyms": [
-      "harmonious",
-      "proportionate"
-    ],
-    "antonyms": [
-      "asymmetrical"
-    ],
     "derivatives": [
       {
         "term": "symmetry",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:symmetrical:adjective",
+    "unresolved_synonyms": [
+      "harmonious",
+      "proportionate"
+    ],
+    "antonym_ids": [
+      "en:asymmetrical:adjective"
     ]
   },
   {
@@ -602,12 +638,14 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈtrɛndˌsetə/",
     "emoji": "🌟",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "trendsetters"
+    "plural_form": "trendsetters",
+    "pos": "noun",
+    "sense_group": "en:trendsetter:noun"
   },
   {
     "id": "en:undisciplined:adjective",
@@ -628,13 +666,15 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ənˈdɪsɪplɪnd/",
     "emoji": "🦋",
-    "synonyms": [
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:undisciplined:adjective",
+    "unresolved_synonyms": [
       "ungoverned"
-    ],
-    "no_antonym": true
+    ]
   },
   {
     "id": "en:unique:adjective",
@@ -655,15 +695,9 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/juːˈniːk/",
     "emoji": "💎",
-    "synonyms": [
-      "singular"
-    ],
-    "antonyms": [
-      "common"
-    ],
     "derivatives": [
       {
         "term": "uniqueness",
@@ -674,6 +708,14 @@
       "unique individual",
       "unique opportunity",
       "unique position"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:unique:adjective",
+    "synonym_ids": [
+      "en:singular:noun"
+    ],
+    "antonym_ids": [
+      "en:common:adjective"
     ]
   },
   {
@@ -706,22 +748,13 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈdʒʌs.tɪs/",
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "fairness",
-      "equity",
-      "impartiality"
-    ],
-    "antonyms": [
-      "injustice",
-      "unfairness"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -742,6 +775,21 @@
         "form": "noun",
         "entry": "en:injustice:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:justice:noun",
+    "unresolved_synonyms": [
+      "impartiality"
+    ],
+    "unresolved_antonyms": [
+      "unfairness"
+    ],
+    "synonym_ids": [
+      "en:fairness:noun",
+      "en:equity:noun"
+    ],
+    "antonym_ids": [
+      "en:injustice:noun"
     ]
   },
   {
@@ -770,7 +818,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "biases",
     "tags": [
       "spoken"
@@ -778,15 +826,6 @@
     "transcription": "/ˈbaɪ.əs/",
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "prejudice",
-      "partiality",
-      "favoritism"
-    ],
-    "antonyms": [
-      "impartiality",
-      "fairness"
-    ],
     "sub_theme": "it-specialists",
     "derivatives": [
       {
@@ -794,6 +833,21 @@
         "form": "adjective",
         "entry": "en:biased:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:bias:noun",
+    "unresolved_synonyms": [
+      "partiality",
+      "favoritism"
+    ],
+    "unresolved_antonyms": [
+      "impartiality"
+    ],
+    "synonym_ids": [
+      "en:prejudice:noun"
+    ],
+    "antonym_ids": [
+      "en:fairness:noun"
     ]
   },
   {
@@ -814,18 +868,9 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈbaɪ.əst/",
     "emoji": "⚖️",
-    "synonyms": [
-      "prejudiced",
-      "partial",
-      "one-sided"
-    ],
-    "antonyms": [
-      "unbiased",
-      "impartial"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -838,6 +883,21 @@
         "form": "verb",
         "entry": "en:bias:verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:biased:adjective",
+    "unresolved_synonyms": [
+      "prejudiced"
+    ],
+    "unresolved_antonyms": [
+      "unbiased"
+    ],
+    "synonym_ids": [
+      "en:partial:adjective",
+      "en:one-sided:adjective"
+    ],
+    "antonym_ids": [
+      "en:impartial:adjective"
     ]
   },
   {
@@ -870,7 +930,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -880,15 +940,6 @@
     },
     "emoji": "🟰",
     "countability": "uncountable",
-    "synonyms": [
-      "fairness",
-      "parity",
-      "equal rights"
-    ],
-    "antonyms": [
-      "inequality",
-      "disparity"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -912,6 +963,19 @@
     ],
     "collocations": [
       "greater equality"
+    ],
+    "pos": "noun",
+    "sense_group": "en:equality:noun",
+    "unresolved_synonyms": [
+      "parity",
+      "equal rights"
+    ],
+    "synonym_ids": [
+      "en:fairness:noun"
+    ],
+    "antonym_ids": [
+      "en:inequality:noun",
+      "en:disparity:noun"
     ]
   },
   {
@@ -942,7 +1006,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -952,15 +1016,6 @@
     },
     "emoji": "🚫",
     "countability": "uncountable",
-    "synonyms": [
-      "prejudice",
-      "bias",
-      "inequity"
-    ],
-    "antonyms": [
-      "fairness",
-      "inclusion"
-    ],
     "sub_theme": "legal-english",
     "derivatives": [
       {
@@ -972,6 +1027,19 @@
         "term": "discriminatory",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:discrimination:noun",
+    "unresolved_synonyms": [
+      "inequity"
+    ],
+    "synonym_ids": [
+      "en:prejudice:noun",
+      "en:bias:noun"
+    ],
+    "antonym_ids": [
+      "en:fairness:noun",
+      "en:inclusion:noun"
     ]
   },
   {
@@ -1000,22 +1068,13 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈpredʒ.ə.dɪs/",
     "emoji": "🚫",
     "countability": "uncountable",
-    "synonyms": [
-      "bias",
-      "discrimination",
-      "preconception"
-    ],
-    "antonyms": [
-      "impartiality",
-      "fairness"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -1026,6 +1085,21 @@
         "term": "prejudicial",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:prejudice:noun",
+    "unresolved_synonyms": [
+      "preconception"
+    ],
+    "unresolved_antonyms": [
+      "impartiality"
+    ],
+    "synonym_ids": [
+      "en:bias:noun",
+      "en:discrimination:noun"
+    ],
+    "antonym_ids": [
+      "en:fairness:noun"
     ]
   },
   {
@@ -1056,7 +1130,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "principles",
     "tags": [
       "spoken"
@@ -1064,11 +1138,6 @@
     "transcription": "/ˈprɪn.sə.pəl/",
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "rule",
-      "standard",
-      "tenet"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "derivatives": [
@@ -1083,6 +1152,13 @@
       "guiding principle",
       "organizing principle",
       "the principle of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:principle:noun",
+    "synonym_ids": [
+      "en:rule:noun",
+      "en:standard:noun",
+      "en:tenet:noun"
     ]
   },
   {
@@ -1111,7 +1187,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "stereotypes",
     "tags": [
       "spoken"
@@ -1119,11 +1195,6 @@
     "transcription": "/ˈster.i.ə.taɪp/",
     "emoji": "🏷️",
     "countability": "countable",
-    "synonyms": [
-      "pigeonhole",
-      "cliché",
-      "generalization"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "derivatives": [
@@ -1135,6 +1206,15 @@
         "term": "stereotypically",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:stereotype:noun",
+    "unresolved_synonyms": [
+      "pigeonhole"
+    ],
+    "synonym_ids": [
+      "en:cliche:noun",
+      "en:generalization:noun"
     ]
   },
   {
@@ -1155,14 +1235,9 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dʒʌdʒ/",
     "emoji": "⚖️",
-    "synonyms": [
-      "evaluate",
-      "assess",
-      "appraise"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -1186,6 +1261,15 @@
     "valency": [
       "sb/sth",
       "that-clause"
+    ],
+    "pos": "verb",
+    "sense_group": "en:judge:verb",
+    "unresolved_synonyms": [
+      "appraise"
+    ],
+    "synonym_ids": [
+      "en:evaluate:verb",
+      "en:assess:verb"
     ]
   },
   {
@@ -1218,18 +1302,9 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈeθ.ɪ.kəl/",
     "emoji": "⚖️",
-    "synonyms": [
-      "moral",
-      "virtuous",
-      "upright"
-    ],
-    "antonyms": [
-      "unethical",
-      "immoral"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -1248,6 +1323,19 @@
       "ethical principle",
       "ethical problem",
       "ethical question"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:ethical:adjective",
+    "unresolved_synonyms": [
+      "virtuous",
+      "upright"
+    ],
+    "synonym_ids": [
+      "en:moral:adjective"
+    ],
+    "antonym_ids": [
+      "en:unethical:adjective",
+      "en:immoral:adjective"
     ]
   },
   {
@@ -1284,7 +1372,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1294,18 +1382,6 @@
       "us": "/əˌkaʊn.t̬əˈbɪl.ə.t̬i/"
     },
     "emoji": "📋",
-    "synonyms": [
-      "responsibility",
-      "answerability",
-      "liability",
-      "responsible",
-      "answerable"
-    ],
-    "antonyms": [
-      "unaccountability",
-      "unaccountable",
-      "irresponsible"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -1313,6 +1389,24 @@
         "form": "adjective",
         "entry": "en:accountable:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:accountability:noun",
+    "unresolved_synonyms": [
+      "answerability",
+      "answerable"
+    ],
+    "unresolved_antonyms": [
+      "unaccountability",
+      "unaccountable"
+    ],
+    "synonym_ids": [
+      "en:responsibility:noun",
+      "en:liability:noun",
+      "en:responsible:adjective"
+    ],
+    "antonym_ids": [
+      "en:irresponsible:adjective"
     ]
   },
   {
@@ -1352,7 +1446,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1362,16 +1456,20 @@
     },
     "emoji": "🛡️",
     "countability": "uncountable",
-    "synonyms": [
-      "honesty",
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "sense_group": "en:integrity:noun",
+    "unresolved_synonyms": [
       "probity",
       "uprightness"
     ],
-    "antonyms": [
-      "dishonesty",
-      "corruption"
+    "synonym_ids": [
+      "en:honesty:noun"
     ],
-    "sub_theme": "ethics_morality"
+    "antonym_ids": [
+      "en:dishonesty:noun",
+      "en:corruption:noun"
+    ]
   },
   {
     "id": "en:moral:adjective",
@@ -1403,7 +1501,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1412,15 +1510,6 @@
       "us": "/ˈmɔːr.əl/"
     },
     "emoji": "⚖️",
-    "synonyms": [
-      "ethical",
-      "virtuous",
-      "upright"
-    ],
-    "antonyms": [
-      "immoral",
-      "unethical"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -1441,6 +1530,19 @@
       "moral dilemma",
       "moral philosophy",
       "moral principle"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:moral:adjective",
+    "unresolved_synonyms": [
+      "virtuous",
+      "upright"
+    ],
+    "synonym_ids": [
+      "en:ethical:adjective"
+    ],
+    "antonym_ids": [
+      "en:immoral:adjective",
+      "en:unethical:adjective"
     ]
   },
   {
@@ -1489,7 +1591,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "values",
     "tags": [
       "spoken"
@@ -1497,11 +1599,6 @@
     "transcription": "/ˈvæl.juː/",
     "emoji": "💎",
     "countability": "countable",
-    "synonyms": [
-      "worth",
-      "importance",
-      "principle"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "derivatives": [
@@ -1531,6 +1628,13 @@
       "minimum value",
       "numerical value",
       "the value of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:value:noun",
+    "synonym_ids": [
+      "en:worth:adjective",
+      "en:importance:noun",
+      "en:principle:noun"
     ]
   },
   {
@@ -1551,21 +1655,12 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈmɒr.əl/",
     "transcription_variants": {
       "us": "/ɪˈmɔːr.əl/"
     },
     "emoji": "🚫",
-    "synonyms": [
-      "unethical",
-      "wicked",
-      "wrong"
-    ],
-    "antonyms": [
-      "moral",
-      "virtuous"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -1576,6 +1671,19 @@
         "term": "immorally",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:immoral:adjective",
+    "unresolved_antonyms": [
+      "virtuous"
+    ],
+    "synonym_ids": [
+      "en:unethical:adjective",
+      "en:wicked:adjective",
+      "en:wrong:adjective"
+    ],
+    "antonym_ids": [
+      "en:moral:adjective"
     ]
   },
   {
@@ -1596,24 +1704,26 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈeθ.ɪ.kəl/",
     "emoji": "🚫",
-    "synonyms": [
-      "immoral",
-      "dishonest",
-      "unprincipled"
-    ],
-    "antonyms": [
-      "ethical",
-      "moral"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
         "term": "unethically",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:unethical:adjective",
+    "synonym_ids": [
+      "en:immoral:adjective",
+      "en:dishonest:adjective",
+      "en:unprincipled:adjective"
+    ],
+    "antonym_ids": [
+      "en:ethical:adjective",
+      "en:moral:adjective"
     ]
   },
   {
@@ -1646,22 +1756,13 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈɒn.ə.sti/",
     "transcription_variants": {
       "us": "/ˈɑː.nə.sti/"
     },
     "emoji": "🕊️",
     "countability": "uncountable",
-    "synonyms": [
-      "truthfulness",
-      "integrity",
-      "sincerity"
-    ],
-    "antonyms": [
-      "dishonesty",
-      "deceit"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -1682,6 +1783,19 @@
         "term": "dishonesty",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:honesty:noun",
+    "unresolved_synonyms": [
+      "truthfulness"
+    ],
+    "synonym_ids": [
+      "en:integrity:noun",
+      "en:sincerity:noun"
+    ],
+    "antonym_ids": [
+      "en:dishonesty:noun",
+      "en:deceit:noun"
     ]
   },
   {
@@ -1702,22 +1816,13 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˈfeə.nəs/",
     "transcription_variants": {
       "us": "/ˈfer.nəs/"
     },
     "emoji": "⚖️",
-    "synonyms": [
-      "equity",
-      "justice",
-      "impartiality"
-    ],
-    "antonyms": [
-      "unfairness",
-      "bias"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -1730,6 +1835,21 @@
         "form": "adverb",
         "entry": "en:fairly:adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:fairness:noun",
+    "unresolved_synonyms": [
+      "impartiality"
+    ],
+    "unresolved_antonyms": [
+      "unfairness"
+    ],
+    "synonym_ids": [
+      "en:equity:noun",
+      "en:justice:noun"
+    ],
+    "antonym_ids": [
+      "en:bias:noun"
     ]
   },
   {
@@ -1750,7 +1870,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "injustices",
     "tags": [
       "spoken"
@@ -1758,15 +1878,6 @@
     "transcription": "/ɪnˈdʒʌs.tɪs/",
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "unfairness",
-      "inequity",
-      "wrong"
-    ],
-    "antonyms": [
-      "justice",
-      "fairness"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -1782,6 +1893,19 @@
         "form": "noun",
         "entry": "en:justice:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:injustice:noun",
+    "unresolved_synonyms": [
+      "unfairness",
+      "inequity"
+    ],
+    "synonym_ids": [
+      "en:wrong:adjective"
+    ],
+    "antonym_ids": [
+      "en:justice:noun",
+      "en:fairness:noun"
     ]
   },
   {
@@ -1802,7 +1926,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "consciences",
     "transcription": "/ˈkɒn.ʃəns/",
     "transcription_variants": {
@@ -1810,11 +1934,6 @@
     },
     "emoji": "🧠",
     "countability": "countable",
-    "synonyms": [
-      "moral sense",
-      "inner voice",
-      "scruples"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "derivatives": [
@@ -1826,6 +1945,13 @@
         "term": "conscientiously",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:conscience:noun",
+    "unresolved_synonyms": [
+      "moral sense",
+      "inner voice",
+      "scruples"
     ]
   },
   {
@@ -1846,7 +1972,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "dilemmas",
     "tags": [
       "spoken"
@@ -1856,14 +1982,16 @@
       "us": "/dəˈlem.ə/"
     },
     "countability": "countable",
-    "synonyms": [
-      "predicament",
-      "quandary",
-      "problem"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "en:dilemma:noun",
+    "synonym_ids": [
+      "en:predicament:noun",
+      "en:quandary:noun",
+      "en:problem:noun"
+    ]
   },
   {
     "id": "en:judgment:noun",
@@ -1895,16 +2023,11 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "plural_form": "judgments",
     "transcription": "/ˈdʒʌdʒ.mənt/",
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "verdict",
-      "decision",
-      "ruling"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "derivatives": [
@@ -1918,6 +2041,13 @@
         "form": "adjective",
         "entry": "en:judgmental:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:judgment:noun",
+    "synonym_ids": [
+      "en:verdict:noun",
+      "en:decision:noun",
+      "en:ruling:noun"
     ]
   },
   {
@@ -1941,19 +2071,10 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.fɪˈdel.ə.ti/",
     "emoji": "💔",
     "countability": "uncountable",
-    "synonyms": [
-      "unfaithfulness",
-      "adultery",
-      "disloyalty"
-    ],
-    "antonyms": [
-      "fidelity",
-      "loyalty"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -1965,6 +2086,17 @@
         "term": "unfaithful",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:infidelity:noun",
+    "unresolved_synonyms": [
+      "unfaithfulness",
+      "adultery",
+      "disloyalty"
+    ],
+    "antonym_ids": [
+      "en:fidelity:noun",
+      "en:loyalty:noun"
     ]
   },
   {
@@ -1988,18 +2120,20 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/nɔːmz/",
     "emoji": "⚖️",
     "countability": "pluralia_tantum",
     "singular_workaround": "a social norm",
-    "synonyms": [
-      "standards",
-      "conventions",
-      "rules"
-    ],
     "no_antonym": true,
-    "sub_theme": "ethics_morality"
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "sense_group": "en:norms:noun",
+    "synonym_ids": [
+      "en:standard:noun",
+      "en:convention:noun",
+      "en:rule:noun"
+    ]
   },
   {
     "id": "en:values:noun",
@@ -2022,18 +2156,20 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈvæl.juːz/",
     "emoji": "💎",
     "countability": "pluralia_tantum",
     "singular_workaround": "a core value",
-    "synonyms": [
-      "principles",
-      "ethics",
-      "standards"
-    ],
     "no_antonym": true,
-    "sub_theme": "ethics_morality"
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "sense_group": "en:values:noun",
+    "synonym_ids": [
+      "en:ethics:noun",
+      "en:principle:noun",
+      "en:standard:noun"
+    ]
   },
   {
     "id": "en:animal-welfare:noun",
@@ -2043,7 +2179,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "philosophy",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2057,10 +2193,6 @@
     "transcription": "/ˈæn.ɪ.məl ˈwel.feər/",
     "emoji": "🐾",
     "countability": "uncountable",
-    "synonyms": [
-      "animal protection",
-      "humane treatment"
-    ],
     "no_antonym": true,
     "tags": [
       "ethics",
@@ -2068,7 +2200,12 @@
     ],
     "sub_theme": "ethics_morality",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:animal-welfare:noun",
+    "unresolved_synonyms": [
+      "animal protection",
+      "humane treatment"
+    ]
   },
   {
     "id": "en:respectful:adjective",
@@ -2078,7 +2215,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2091,14 +2228,6 @@
     },
     "transcription": "/rɪˈspekt.fəl/",
     "emoji": "🕊️",
-    "synonyms": [
-      "polite",
-      "courteous",
-      "reverent"
-    ],
-    "antonyms": [
-      "disrespectful"
-    ],
     "tags": [
       "ethics",
       "travel"
@@ -2114,6 +2243,18 @@
         "term": "respectfully",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:respectful:adjective",
+    "unresolved_synonyms": [
+      "reverent"
+    ],
+    "synonym_ids": [
+      "en:polite:adjective",
+      "en:courteous:adjective"
+    ],
+    "antonym_ids": [
+      "en:disrespectful:adjective"
     ]
   },
   {
@@ -2124,7 +2265,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2137,13 +2278,6 @@
     },
     "transcription": "/ˌdɪs.rɪˈspekt.fəl/",
     "emoji": "😠",
-    "synonyms": [
-      "impolite",
-      "discourteous"
-    ],
-    "antonyms": [
-      "respectful"
-    ],
     "tags": [
       "ethics",
       "travel"
@@ -2158,6 +2292,17 @@
         "term": "disrespectfully",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:disrespectful:adjective",
+    "unresolved_synonyms": [
+      "discourteous"
+    ],
+    "synonym_ids": [
+      "en:impolite:adjective"
+    ],
+    "antonym_ids": [
+      "en:respectful:adjective"
     ]
   }
 ]

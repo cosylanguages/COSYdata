@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.gender",
   "level": "B1",
-  "count": 228,
+  "count": 230,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -6102,6 +6102,50 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:rabstvo:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "рабство",
+        "definition": "Состояние полной зависимости.",
+        "example": "Рабство запрещено законом."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« рабство » is neuter. Example: Рабство запрещено законом.",
+      "source": {
+        "entry": "ru:rabstvo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%80%D0%B0%D0%B1%D1%81%D1%82%D0%B2%D0%BE",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:rassvet:noun#gender",
       "owner": "COSYdata",
       "lang": "ru",
@@ -9296,6 +9340,50 @@
       "tags": [
         "weather",
         "seasons_atmosphere"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:vrazhda:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "вражда",
+        "definition": "Длительная неприязнь между людьми.",
+        "example": "Их вражда длилась много лет."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« вражда » is feminine. Example: Их вражда длилась много лет.",
+      "source": {
+        "entry": "ru:vrazhda:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D1%80%D0%B0%D0%B6%D0%B4%D0%B0",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "society",
+        "social_structures"
       ]
     },
     {

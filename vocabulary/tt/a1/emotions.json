@@ -20,7 +20,7 @@
     "sub_theme": "positive_feelings",
     "translation_of": "en:adore:verb",
     "concept": "feelings.emotions.adore",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "prepositional",
@@ -28,7 +28,9 @@
       "to sth"
     ],
     "governs_case": "dative",
-    "transliteration": "tabynu"
+    "transliteration": "tabynu",
+    "pos": "verb",
+    "sense_group": "tt:табыну:verb"
   },
   {
     "id": "tt:yaratmau:verb",
@@ -51,7 +53,7 @@
     "sub_theme": "positive_feelings",
     "translation_of": "en:dislike:verb",
     "concept": "feelings.emotions.dislike",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -59,7 +61,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "yaratmau"
+    "transliteration": "yaratmau",
+    "pos": "verb",
+    "sense_group": "tt:яратмау:verb"
   },
   {
     "id": "tt:zhek-kuru:verb",
@@ -69,9 +73,6 @@
     "level": "A1",
     "introduced_at": "A1",
     "emoji": "😡",
-    "antonyms": [
-      "ярату"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -84,7 +85,7 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:hate:verb",
     "harmony": "front",
     "pos": "verb",
@@ -94,7 +95,11 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "zhek kuru"
+    "transliteration": "zhek kuru",
+    "sense_group": "tt:җек-күрү:verb",
+    "antonym_ids": [
+      "tt:yaratu:verb"
+    ]
   },
   {
     "id": "tt:xis-itu:verb",
@@ -116,7 +121,7 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:feel:verb",
     "harmony": "front",
     "pos": "verb",
@@ -127,7 +132,8 @@
       "adj"
     ],
     "no_antonym": true,
-    "transliteration": "khis itu"
+    "transliteration": "khis itu",
+    "sense_group": "tt:хис-итү:verb"
   },
   {
     "id": "tt:kurku:verb",
@@ -149,12 +155,13 @@
     },
     "theme": "emotions",
     "sub_theme": "negative_feelings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive",
-    "transliteration": "kurku"
+    "transliteration": "kurku",
+    "sense_group": "tt:курку:verb"
   },
   {
     "id": "tt:kelu:verb",
@@ -176,12 +183,13 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
     "transitivity": "intransitive",
-    "transliteration": "kelu"
+    "transliteration": "kelu",
+    "sense_group": "tt:көлү:verb"
   },
   {
     "id": "tt:shat:adjective",
@@ -203,10 +211,11 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "adjective",
     "unit_type": "word",
-    "transliteration": "shat"
+    "transliteration": "shat",
+    "sense_group": "tt:шат:adjective"
   }
 ]

@@ -19,13 +19,15 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "der",
     "countability": "uncountable",
-    "transcription": "/daŋk/"
+    "transcription": "/daŋk/",
+    "pos": "noun",
+    "sense_group": "de:dank:noun"
   },
   {
     "id": "de:fest:noun",
@@ -47,13 +49,15 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "emoji": "🎉",
     "no_antonym": true,
     "article": "der",
     "gender": "masculine",
     "countability": "countable",
-    "plural_form": "Feste"
+    "plural_form": "Feste",
+    "pos": "noun",
+    "sense_group": "de:fest:noun"
   },
   {
     "id": "de:interesse:noun",
@@ -75,14 +79,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "neuter",
     "article": "das",
     "countability": "countable",
     "plural_form": "Interessen",
-    "transcription": "/ˌɪn.təˈrɛsə/"
+    "transcription": "/ˌɪn.təˈrɛsə/",
+    "pos": "noun",
+    "sense_group": "de:interesse:noun"
   },
   {
     "id": "de:lust:noun",
@@ -104,14 +110,16 @@
     },
     "theme": "general",
     "sub_theme": "miscellaneous",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "feminine",
     "article": "die",
     "countability": "countable",
     "plural_form": "Lüste",
-    "transcription": "/lʊst/"
+    "transcription": "/lʊst/",
+    "pos": "noun",
+    "sense_group": "de:lust:noun"
   },
   {
     "id": "de:teil:noun",
@@ -134,12 +142,14 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "der",
     "gender": "masculine",
-    "plural_form": "Teile"
+    "plural_form": "Teile",
+    "pos": "noun",
+    "sense_group": "de:teil:noun"
   },
   {
     "id": "de:achten:verb",
@@ -163,16 +173,17 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "aufpassen auf",
-      "beachten"
+    "sense_group": "de:achten:verb",
+    "synonym_ids": [
+      "de:beachten:verb",
+      "de:aufpassen:verb"
     ],
-    "antonyms": [
-      "vernachlässigen",
-      "ignorieren"
+    "antonym_ids": [
+      "de:vernachlaessigen:verb",
+      "de:ignorieren:verb"
     ]
   },
   {
@@ -197,14 +208,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "danken"
+    "sense_group": "de:bedanken:verb",
+    "synonym_ids": [
+      "de:danken:verb"
     ],
-    "antonyms": [
-      "sich beschweren"
+    "antonym_ids": [
+      "de:beschweren:verb"
     ]
   },
   {
@@ -229,15 +241,16 @@
     "pos": "adjective",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "synonyms": [
-      "wütend auf",
-      "zornig auf"
+    "sense_group": "de:böse:adjective",
+    "synonym_ids": [
+      "de:wuetend:adjective",
+      "de:zornig:adjective"
     ],
-    "antonyms": [
-      "freundlich zu",
-      "versöhnt mit"
+    "antonym_ids": [
+      "de:freundlich:adjective",
+      "de:versoehnt:adjective"
     ]
   },
   {
@@ -260,13 +273,14 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "collocation",
     "transitivity": "copular",
-    "transcription": "/ˈaɪ̯nfɛɐ̯ˌʃtandn̩ zaɪ̯n/"
+    "transcription": "/ˈaɪ̯nfɛɐ̯ˌʃtandn̩ zaɪ̯n/",
+    "sense_group": "de:einverstanden-sein:verb"
   },
   {
     "id": "de:freuen:verb",
@@ -290,14 +304,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "jubeln"
+    "sense_group": "de:freuen:verb",
+    "antonym_ids": [
+      "de:aergern:verb"
     ],
-    "antonyms": [
-      "sich ärgern über"
+    "synonym_ids": [
+      "de:jubeln:verb"
     ]
   },
   {
@@ -322,13 +337,14 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "beglückwünschen"
-    ],
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "de:gratulieren:verb",
+    "synonym_ids": [
+      "de:beglueckwuenschen:verb"
+    ]
   },
   {
     "id": "de:interessieren:verb",
@@ -352,13 +368,14 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
+    "sense_group": "de:interessieren:verb",
+    "unresolved_synonyms": [
       "Gefallen finden an"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "sich desinteressieren"
     ]
   },
@@ -384,15 +401,16 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "sorgen für",
-      "bedienen"
+    "sense_group": "de:kümmern:verb",
+    "synonym_ids": [
+      "de:sorgen:verb",
+      "de:bedienen:verb"
     ],
-    "antonyms": [
-      "vernachlässigen"
+    "antonym_ids": [
+      "de:vernachlaessigen:verb"
     ]
   },
   {
@@ -414,13 +432,14 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "collocation",
     "transitivity": "intransitive",
-    "transcription": "/laɪ̯t tuːn/"
+    "transcription": "/laɪ̯t tuːn/",
+    "sense_group": "de:leid-tun:verb"
   },
   {
     "id": "de:sorgen:verb",
@@ -444,15 +463,16 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "sich kümmern um",
-      "gewährleisten"
+    "sense_group": "de:sorgen:verb",
+    "synonym_ids": [
+      "de:gewaehrleisten:verb",
+      "de:kuemmern:verb"
     ],
-    "antonyms": [
-      "vernachlässigen"
+    "antonym_ids": [
+      "de:vernachlaessigen:verb"
     ]
   },
   {
@@ -477,13 +497,14 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "schwärmen von"
-    ],
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "de:träumen:verb",
+    "synonym_ids": [
+      "de:schwaermen:verb"
+    ]
   },
   {
     "id": "de:verlieben:verb",
@@ -507,14 +528,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
+    "sense_group": "de:verlieben:verb",
+    "unresolved_synonyms": [
       "Entzücken finden an"
     ],
-    "antonyms": [
-      "sich entfremden"
+    "antonym_ids": [
+      "de:entfremden:verb"
     ]
   },
   {
@@ -539,14 +561,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "harmonieren"
+    "sense_group": "de:zusammenpassen:verb",
+    "antonym_ids": [
+      "de:widersprechen:verb"
     ],
-    "antonyms": [
-      "widersprechen"
+    "synonym_ids": [
+      "de:harmonieren:verb"
     ]
   },
   {
@@ -571,14 +594,15 @@
     "pos": "verb",
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "transitivity": "prepositional",
-    "synonyms": [
-      "sich aufregen über"
+    "sense_group": "de:ärgern:verb",
+    "synonym_ids": [
+      "de:aufregen:verb"
     ],
-    "antonyms": [
-      "sich freuen über"
+    "antonym_ids": [
+      "de:freuen:verb"
     ]
   }
 ]

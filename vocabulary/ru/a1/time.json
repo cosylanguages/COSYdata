@@ -1,9 +1,40 @@
 [
   {
+    "id": "ru:budni:noun",
+    "word": "будни",
+    "language": "ru",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "budni",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Рабочие дни недели."
+        ],
+        "examples": [
+          "В будни улицы города оживлённые."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "ru:будни:noun",
+    "antonym_ids": [
+      "ru:vykhodnye:noun"
+    ],
+    "gender": "plural",
+    "countability": "pluralia_tantum",
+    "animacy": "inanimate"
+  },
+  {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:den-rozhdeniya:noun",
     "word": "день рождения",
@@ -27,13 +58,14 @@
     "sub_theme": "general",
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:день-рождения:noun"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:chetvert:noun",
     "word": "четверть",
@@ -55,13 +87,15 @@
     },
     "theme": "time",
     "sub_theme": "general",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:четверть:noun"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:sobytiye:noun",
     "word": "событие",
@@ -83,7 +117,9 @@
     },
     "theme": "time",
     "sub_theme": "general",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:событие:noun"
   },
   {
     "id": "ru:segodnya:adverb",
@@ -93,10 +129,6 @@
     "sub_theme": "general",
     "transliteration": "segodnya",
     "emoji": "📅",
-    "antonyms": [
-      "вчера",
-      "завтра"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -110,7 +142,13 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "ru:сегодня:adverb",
+    "antonym_ids": [
+      "ru:vchera:adverb",
+      "ru:zavtra:adverb"
+    ]
   },
   {
     "id": "ru:zavtra:adverb",
@@ -120,9 +158,6 @@
     "sub_theme": "general",
     "transliteration": "zavtra",
     "emoji": "⏩",
-    "antonyms": [
-      "вчера"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -136,7 +171,12 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "ru:завтра:adverb",
+    "antonym_ids": [
+      "ru:vchera:adverb"
+    ]
   },
   {
     "id": "ru:vchera:adverb",
@@ -146,9 +186,6 @@
     "sub_theme": "general",
     "transliteration": "vchera",
     "emoji": "⏪",
-    "antonyms": [
-      "завтра"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -162,7 +199,12 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "ru:вчера:adverb",
+    "antonym_ids": [
+      "ru:zavtra:adverb"
+    ]
   },
   {
     "id": "ru:seychas:adverb",
@@ -172,9 +214,6 @@
     "sub_theme": "general",
     "transliteration": "seychas",
     "emoji": "⏰",
-    "antonyms": [
-      "позже"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -188,7 +227,12 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "ru:сейчас:adverb",
+    "antonym_ids": [
+      "ru:pozje:adverb"
+    ]
   },
   {
     "id": "ru:pozje:adverb",
@@ -198,10 +242,6 @@
     "sub_theme": "general",
     "transliteration": "pozzhe",
     "emoji": "⏳",
-    "antonyms": [
-      "раньше",
-      "сейчас"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -215,7 +255,13 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adverb",
+    "sense_group": "ru:позже:adverb",
+    "antonym_ids": [
+      "ru:ranshe:adverb",
+      "ru:seychas:adverb"
+    ]
   },
   {
     "id": "ru:utro:noun",
@@ -228,9 +274,6 @@
     "countability": "countable",
     "plural_form": "утра",
     "emoji": "🌅",
-    "antonyms": [
-      "вечер"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -244,8 +287,13 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:утро:noun",
+    "antonym_ids": [
+      "ru:vecher:noun"
+    ]
   },
   {
     "id": "ru:den:noun",
@@ -258,9 +306,6 @@
     "countability": "countable",
     "plural_form": "дни",
     "emoji": "☀️",
-    "antonyms": [
-      "ночь"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -274,8 +319,13 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:день:noun",
+    "antonym_ids": [
+      "ru:noch:noun"
+    ]
   },
   {
     "id": "ru:vecher:noun",
@@ -288,9 +338,6 @@
     "countability": "countable",
     "plural_form": "вечера",
     "emoji": "🌆",
-    "antonyms": [
-      "утро"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -304,8 +351,13 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:вечер:noun",
+    "antonym_ids": [
+      "ru:utro:noun"
+    ]
   },
   {
     "id": "ru:noch:noun",
@@ -318,9 +370,6 @@
     "countability": "countable",
     "plural_form": "ночи",
     "emoji": "🌙",
-    "antonyms": [
-      "день"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -334,8 +383,13 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:ночь:noun",
+    "antonym_ids": [
+      "ru:den:noun"
+    ]
   },
   {
     "id": "ru:nedelya:noun",
@@ -362,8 +416,10 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:неделя:noun"
   },
   {
     "id": "ru:mesyats:noun",
@@ -390,8 +446,10 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:месяц:noun"
   },
   {
     "id": "ru:god:noun",
@@ -418,8 +476,10 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:год:noun"
   },
   {
     "id": "ru:chas:noun",
@@ -446,8 +506,10 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:час:noun"
   },
   {
     "id": "ru:minuta:noun",
@@ -474,8 +536,10 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:минута:noun"
   },
   {
     "id": "ru:vremya:noun",
@@ -501,13 +565,15 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "collocations": [
       "проводить время",
       "терять время",
       "свободное время"
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:время:noun"
   },
   {
     "id": "ru:kazhdyy-den:adverb",
@@ -529,11 +595,12 @@
     },
     "theme": "time",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🔁",
     "no_antonym": true,
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "ru:каждый-день:adverb"
   },
   {
     "id": "ru:dnem:adverb",
@@ -555,9 +622,11 @@
     },
     "theme": "time",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "☀️",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "ru:днём:adverb"
   },
   {
     "id": "ru:ponedelnik:noun",
@@ -579,13 +648,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📅",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "понедельники",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:понедельник:noun"
   },
   {
     "id": "ru:vtornik:noun",
@@ -607,13 +678,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "вторники",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:вторник:noun"
   },
   {
     "id": "ru:sreda:noun",
@@ -635,13 +708,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "feminine",
     "plural_form": "среды",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:среда:noun"
   },
   {
     "id": "ru:chetverg:noun",
@@ -663,13 +738,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "четверги",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:четверг:noun"
   },
   {
     "id": "ru:pyatnitsa:noun",
@@ -691,13 +768,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "feminine",
     "plural_form": "пятницы",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:пятница:noun"
   },
   {
     "id": "ru:subbota:noun",
@@ -719,13 +798,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "☀️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "feminine",
     "plural_form": "субботы",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:суббота:noun"
   },
   {
     "id": "ru:voskresenye:noun",
@@ -747,13 +828,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "neuter",
     "plural_form": "воскресенья",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:воскресенье:noun"
   },
   {
     "id": "ru:yanvar:noun",
@@ -775,13 +858,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "январи",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:январь:noun"
   },
   {
     "id": "ru:fevral:noun",
@@ -803,13 +888,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "феврали",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:февраль:noun"
   },
   {
     "id": "ru:mart:noun",
@@ -831,13 +918,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "марты",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:март:noun"
   },
   {
     "id": "ru:aprel:noun",
@@ -859,13 +948,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "апрели",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:апрель:noun"
   },
   {
     "id": "ru:mai:noun",
@@ -887,13 +978,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "маи",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:май:noun"
   },
   {
     "id": "ru:iyun:noun",
@@ -915,13 +1008,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "июни",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:июнь:noun"
   },
   {
     "id": "ru:iyul:noun",
@@ -943,13 +1038,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "июли",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:июль:noun"
   },
   {
     "id": "ru:avgust:noun",
@@ -971,13 +1068,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "августы",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:август:noun"
   },
   {
     "id": "ru:sentyabr:noun",
@@ -999,13 +1098,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "сентябри",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:сентябрь:noun"
   },
   {
     "id": "ru:oktyabr:noun",
@@ -1027,13 +1128,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "октябри",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:октябрь:noun"
   },
   {
     "id": "ru:noyabr:noun",
@@ -1055,13 +1158,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "ноябри",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:ноябрь:noun"
   },
   {
     "id": "ru:dekabr:noun",
@@ -1083,13 +1188,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "masculine",
     "plural_form": "декабри",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:декабрь:noun"
   },
   {
     "id": "ru:vesna:noun",
@@ -1111,13 +1218,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌱",
     "no_antonym": true,
     "countability": "countable",
     "gender": "feminine",
     "plural_form": "вёсны",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:весна:noun"
   },
   {
     "id": "ru:leto:noun",
@@ -1139,13 +1248,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "☀️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "neuter",
     "plural_form": "лета",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:лето:noun"
   },
   {
     "id": "ru:osen:noun",
@@ -1167,13 +1278,15 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🍂",
     "no_antonym": true,
     "countability": "countable",
     "gender": "feminine",
     "plural_form": "осени",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:осень:noun"
   },
   {
     "id": "ru:zima:noun",
@@ -1195,12 +1308,14 @@
     },
     "theme": "time",
     "sub_theme": "days_months_seasons",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "❄️",
     "no_antonym": true,
     "countability": "countable",
     "gender": "feminine",
     "plural_form": "зимы",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:зима:noun"
   }
 ]

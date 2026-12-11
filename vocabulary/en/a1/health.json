@@ -27,7 +27,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "diets",
     "tags": [
       "spoken"
@@ -36,7 +36,9 @@
     "emoji": "🥗",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:diet:noun"
   },
   {
     "id": "en:emergency:noun",
@@ -56,7 +58,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "emergencies",
     "tags": [
       "spoken"
@@ -68,7 +70,9 @@
     "emoji": "🚨",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:emergency:noun"
   },
   {
     "id": "en:exercise:verb",
@@ -77,19 +81,12 @@
     "form": "verb",
     "level": "A1",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈek.sə.saɪz/",
     "emoji": "🏋️",
-    "synonyms": [
-      "workout",
-      "train"
-    ],
     "transcription_variants": {
       "us": "/ˈek.sɚ.saɪz/"
     },
-    "antonyms": [
-      "rest"
-    ],
     "sub_theme": "general",
     "transitivity": "intransitive",
     "introduced_at": "A1",
@@ -115,6 +112,17 @@
     },
     "collocations": [
       "exercise authority"
+    ],
+    "pos": "verb",
+    "sense_group": "en:exercise:verb",
+    "unresolved_synonyms": [
+      "train"
+    ],
+    "synonym_ids": [
+      "en:workout:noun"
+    ],
+    "antonym_ids": [
+      "en:rest:verb"
     ]
   },
   {
@@ -158,11 +166,13 @@
     "theme": "health",
     "sub_theme": "medical_care",
     "concept": "health.medical_care.chemist",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “pharmacy”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:chemist:noun"
   },
   {
     "id": "en:doctor:noun",
@@ -190,7 +200,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "doctors",
     "tags": [
       "spoken"
@@ -203,7 +213,9 @@
     "emoji": "👨‍⚕️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:doctor:noun"
   },
   {
     "id": "en:nurse:noun",
@@ -223,7 +235,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "nurses",
     "tags": [
       "spoken"
@@ -236,7 +248,9 @@
     "emoji": "👩‍⚕️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:nurse:noun"
   },
   {
     "id": "en:eye:noun",
@@ -256,7 +270,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "eyes",
     "tags": [
       "spoken"
@@ -266,7 +280,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:eye:noun"
   },
   {
     "id": "en:hand:noun",
@@ -286,7 +302,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "hands",
     "tags": [
       "spoken"
@@ -296,7 +312,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:hand:noun"
   },
   {
     "id": "en:head:noun",
@@ -316,7 +334,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "heads",
     "tags": [
       "spoken"
@@ -329,8 +347,9 @@
     "sub_theme": "general",
     "sense": "body-part",
     "sense_label": "top part of the body",
-    "sense_group": "en:head",
-    "sense_index": 1
+    "sense_group": "en:head:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:face:noun",
@@ -350,7 +369,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "plural_form": "faces",
     "tags": [
       "spoken"
@@ -363,8 +382,9 @@
     "sub_theme": "general",
     "sense": "body-part",
     "sense_label": "front of the head",
-    "sense_group": "en:face-noun",
-    "sense_index": 1
+    "sense_group": "en:face:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:back:noun",
@@ -373,7 +393,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "backs",
     "tags": [
       "spoken"
@@ -397,7 +417,9 @@
     },
     "collocations": [
       "back and forth"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:back:noun"
   },
   {
     "id": "en:hospital:noun",
@@ -417,7 +439,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "hospitals",
     "tags": [
       "spoken"
@@ -430,7 +452,9 @@
     "emoji": "🏥",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:hospital:noun"
   },
   {
     "id": "en:hair:noun",
@@ -450,7 +474,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -461,7 +485,9 @@
     "no_antonym": true,
     "emoji": "💇",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:hair:noun"
   },
   {
     "id": "en:ear:noun",
@@ -481,7 +507,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "ears",
     "tags": [
       "spoken"
@@ -494,7 +520,9 @@
     "emoji": "👂",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:ear:noun"
   },
   {
     "id": "en:nose:noun",
@@ -514,7 +542,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "noses",
     "tags": [
       "spoken"
@@ -527,7 +555,9 @@
     "emoji": "👃",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:nose:noun"
   },
   {
     "id": "en:mouth:noun",
@@ -547,7 +577,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "mouths",
     "tags": [
       "spoken"
@@ -557,7 +587,9 @@
     "emoji": "👄",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:mouth:noun"
   },
   {
     "id": "en:tooth:noun",
@@ -577,7 +609,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "teeth",
     "tags": [
       "spoken"
@@ -587,7 +619,9 @@
     "emoji": "🦷",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:tooth:noun"
   },
   {
     "id": "en:neck:noun",
@@ -607,7 +641,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "necks",
     "tags": [
       "spoken"
@@ -617,7 +651,9 @@
     "emoji": "🧣",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:neck:noun"
   },
   {
     "id": "en:shoulder:noun",
@@ -645,7 +681,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "shoulders",
     "tags": [
       "spoken"
@@ -658,7 +694,9 @@
     "emoji": "🤷",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:shoulder:noun"
   },
   {
     "id": "en:arm:noun",
@@ -678,7 +716,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "arms",
     "tags": [
       "spoken"
@@ -691,7 +729,9 @@
     "emoji": "💪",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:arm:noun"
   },
   {
     "id": "en:finger:noun",
@@ -711,7 +751,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "fingers",
     "tags": [
       "spoken"
@@ -724,7 +764,9 @@
     "emoji": "☝️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:finger:noun"
   },
   {
     "id": "en:thumb:noun",
@@ -752,7 +794,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "thumbs",
     "tags": [
       "spoken"
@@ -762,7 +804,9 @@
     "emoji": "👍",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:thumb:noun"
   },
   {
     "id": "en:chest:noun",
@@ -790,7 +834,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "chests",
     "tags": [
       "spoken"
@@ -800,7 +844,9 @@
     "emoji": "🫁",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:chest:noun"
   },
   {
     "id": "en:stomach:noun",
@@ -828,7 +874,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "stomachs",
     "tags": [
       "spoken"
@@ -838,7 +884,9 @@
     "emoji": "🪵",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:stomach:noun"
   },
   {
     "id": "en:leg:noun",
@@ -858,7 +906,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "legs",
     "tags": [
       "spoken"
@@ -868,7 +916,9 @@
     "emoji": "🦵",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:leg:noun"
   },
   {
     "id": "en:knee:noun",
@@ -896,7 +946,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "knees",
     "tags": [
       "spoken"
@@ -906,7 +956,9 @@
     "emoji": "🦵",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:knee:noun"
   },
   {
     "id": "en:foot:noun",
@@ -926,7 +978,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "feet",
     "tags": [
       "spoken"
@@ -936,7 +988,9 @@
     "emoji": "🦶",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:foot:noun"
   },
   {
     "id": "en:toe:noun",
@@ -964,7 +1018,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "toes",
     "tags": [
       "spoken"
@@ -977,7 +1031,9 @@
     "emoji": "🦶",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:toe:noun"
   },
   {
     "id": "en:body:noun",
@@ -997,7 +1053,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "plural_form": "bodies",
     "tags": [
       "spoken"
@@ -1010,7 +1066,9 @@
     "emoji": "🧍",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:body:noun"
   },
   {
     "id": "en:skin:noun",
@@ -1038,7 +1096,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1046,7 +1104,9 @@
     "no_antonym": true,
     "emoji": "✋",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:skin:noun"
   },
   {
     "id": "en:bone:noun",
@@ -1074,7 +1134,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "bones",
     "tags": [
       "spoken"
@@ -1087,7 +1147,9 @@
     "emoji": "🦴",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:bone:noun"
   },
   {
     "id": "en:heart:noun",
@@ -1096,7 +1158,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "hearts",
     "tags": [
       "spoken"
@@ -1133,7 +1195,9 @@
       "heart disease",
       "at the heart of",
       "lies at the heart of"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:heart:noun"
   },
   {
     "id": "en:blood:noun",
@@ -1161,12 +1225,14 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/blʌd/",
     "no_antonym": true,
     "emoji": "🩸",
     "countability": "uncountable",
-    "sub_theme": "body_substances"
+    "sub_theme": "body_substances",
+    "pos": "noun",
+    "sense_group": "en:blood:noun"
   },
   {
     "id": "en:sick:noun",
@@ -1186,17 +1252,19 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/sɪk/",
     "emoji": "🤢",
-    "antonyms": [
-      "healthy"
-    ],
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:sick:noun",
+    "antonym_ids": [
+      "en:healthy:adjective"
+    ]
   },
   {
     "id": "en:ill:noun",
@@ -1224,19 +1292,21 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "ills",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪl/",
     "emoji": "🤒",
-    "antonyms": [
-      "healthy"
-    ],
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:ill:noun",
+    "antonym_ids": [
+      "en:healthy:adjective"
+    ]
   },
   {
     "id": "en:healthy:adjective",
@@ -1264,19 +1334,21 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈhel.θi/",
     "emoji": "🥗",
-    "antonyms": [
-      "sick",
-      "unhealthy"
-    ],
     "comparative": "healthier",
     "superlative": "healthiest",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:healthy:adjective",
+    "antonym_ids": [
+      "en:sick:noun",
+      "en:unhealthy:adjective"
+    ]
   },
   {
     "id": "en:tired:adjective",
@@ -1296,7 +1368,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1305,15 +1377,17 @@
       "us": "/taɪrd/"
     },
     "emoji": "🥱",
-    "antonyms": [
-      "rested"
-    ],
     "comparative": "tireder",
     "superlative": "tiredest",
     "sub_theme": "conditions",
     "secondary_themes": [
       "emotions",
       "descriptors"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:tired:adjective",
+    "antonym_ids": [
+      "en:rested:adjective"
     ]
   },
   {
@@ -1342,17 +1416,19 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/peɪn/",
     "emoji": "😣",
-    "antonyms": [
-      "comfort"
-    ],
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:pain:noun",
+    "antonym_ids": [
+      "en:comfort:noun"
+    ]
   },
   {
     "id": "en:hurt:noun",
@@ -1380,7 +1456,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "hurts",
     "tags": [
       "spoken"
@@ -1390,12 +1466,14 @@
       "us": "/hɝːt/"
     },
     "emoji": "🤕",
-    "antonyms": [
-      "heal"
-    ],
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:hurt:noun",
+    "antonym_ids": [
+      "en:heal:verb"
+    ]
   },
   {
     "id": "en:medicine:noun",
@@ -1423,7 +1501,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1431,7 +1509,9 @@
     "no_antonym": true,
     "emoji": "💊",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:medicine:noun"
   },
   {
     "id": "en:pill:noun",
@@ -1459,7 +1539,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "pills",
     "tags": [
       "spoken"
@@ -1469,7 +1549,9 @@
     "emoji": "💊",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:pill:noun"
   },
   {
     "id": "en:cough:noun",
@@ -1489,7 +1571,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "coughs",
     "tags": [
       "spoken"
@@ -1502,7 +1584,9 @@
     "emoji": "😷",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cough:noun"
   },
   {
     "id": "en:flu:noun",
@@ -1530,12 +1614,14 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/fluː/",
     "no_antonym": true,
     "emoji": "🤒",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:flu:noun"
   },
   {
     "id": "en:elbow:noun",
@@ -1561,7 +1647,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "elbows",
     "transcription": "/ˈel.bəʊ/",
     "transcription_variants": {
@@ -1571,7 +1657,9 @@
     "emoji": "💪",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:elbow:noun"
   },
   {
     "id": "en:sunscreen:noun",
@@ -1591,12 +1679,14 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsʌn.skriːn/",
     "emoji": "🧴",
     "no_antonym": true,
     "countability": "uncountable",
-    "sub_theme": "fitness_hygiene"
+    "sub_theme": "fitness_hygiene",
+    "pos": "noun",
+    "sense_group": "en:sunscreen:noun"
   },
   {
     "id": "en:shampoo:noun",
@@ -1627,11 +1717,13 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ʃæmˈpuː/",
     "emoji": "🧴",
     "no_antonym": true,
-    "sub_theme": "fitness_hygiene"
+    "sub_theme": "fitness_hygiene",
+    "pos": "noun",
+    "sense_group": "en:shampoo:noun"
   },
   {
     "id": "en:toilet-paper:noun",
@@ -1652,7 +1744,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈtɔɪ.lət ˌpeɪ.pə/",
     "transcription_variants": {
       "us": "/ˈtɔɪ.lət ˌpeɪ.pɚ/"
@@ -1661,7 +1753,8 @@
     "no_antonym": true,
     "sub_theme": "fitness_hygiene",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:toilet-paper:noun"
   },
   {
     "id": "en:toothpaste:noun",
@@ -1692,11 +1785,13 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈtuːθ.peɪst/",
     "emoji": "🪥",
     "no_antonym": true,
-    "sub_theme": "fitness_hygiene"
+    "sub_theme": "fitness_hygiene",
+    "pos": "noun",
+    "sense_group": "en:toothpaste:noun"
   },
   {
     "id": "en:headache:noun",
@@ -1728,7 +1823,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1739,7 +1834,9 @@
     "no_antonym": true,
     "article": "a",
     "sub_theme": "body_parts",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:headache:noun",
+    "unresolved_synonyms": [
       "head pain"
     ]
   },
@@ -1761,7 +1858,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1771,7 +1868,9 @@
     "plural_form": "x-rays",
     "no_antonym": true,
     "article": "a",
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:x-ray:noun"
   },
   {
     "id": "en:sleep:noun",
@@ -1797,10 +1896,12 @@
     "theme": "health",
     "sub_theme": "fitness_hygiene",
     "concept": "health.fitness_hygiene.sleep",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "related_forms": [
       "to sleep"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:sleep:noun"
   },
   {
     "id": "en:smoking:noun",
@@ -1810,7 +1911,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsməʊ.kɪŋ/",
     "emoji": "🚭",
     "no_antonym": true,
@@ -1826,6 +1927,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:smoking:noun"
   }
 ]

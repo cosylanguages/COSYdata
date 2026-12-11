@@ -25,15 +25,17 @@
         "emoji": "➡️"
       },
       "B1": {
-        "id": "it:ospitalita:noun",
-        "word": "ospitalità",
+        "id": "it:gratitudine:noun",
+        "word": "gratitudine",
         "pos": "noun",
-        "definition": "Il modo accogliente di ricevere le persone.",
-        "example": "L’ospitalità dei paesi è famosa.",
-        "transcription": "/ospitaliˈta/",
-        "article": "l'",
+        "definition": "Sentimento di affettuoso apprezzamento per un bene ricevuto.",
+        "example": "Provare gratitudine per le piccole cose rende la vita più ricca.",
+        "transcription": "/ɡra.tiˈtu.di.ne/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "🏡"
+        "derivatives": [
+          "grato (adjective)"
+        ]
       },
       "B2": {
         "id": "it:appagante:adjective",
@@ -107,13 +109,15 @@
         "emoji": "🛒"
       },
       "B1": {
-        "id": "it:viceversa:adverb",
-        "word": "viceversa",
-        "pos": "adverb",
-        "definition": "Indica il rapporto inverso fra due cose.",
-        "example": "Io studio, tu lavori: viceversa sarebbe impossibile.",
-        "transcription": "/vitʃeˈvɛrsa/",
-        "emoji": "🔄"
+        "id": "it:ospitalita:noun",
+        "word": "ospitalità",
+        "pos": "noun",
+        "definition": "Il modo accogliente di ricevere le persone.",
+        "example": "L’ospitalità dei paesi è famosa.",
+        "transcription": "/ospitaliˈta/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🏡"
       },
       "B2": {
         "id": "it:avvezzo:adjective",
@@ -198,25 +202,14 @@
         "emoji": "🧑‍💼"
       },
       "B1": {
-        "id": "it:personalita:noun",
-        "word": "personalità",
+        "id": "it:stacco:noun",
+        "word": "stacco",
         "pos": "noun",
-        "definition": "L'insieme dei tratti psicologici propri d'un individuo.",
-        "example": "Ha una personalità forte e molto carismatica.",
-        "transcription": "/per.so.na.liˈta/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "👤",
-        "synonyms": [
-          "carattere",
-          "tempra"
-        ],
-        "derivatives": [
-          "persona (noun)",
-          "personale (adjective)",
-          "personalizzare (verb)",
-          "personalmente (adverb)"
-        ]
+        "definition": "Separazione netta o differenza marcata rispetto a prima.",
+        "example": "Il suo nuovo romanzo segna un netto stacco dal passato.",
+        "transcription": "/ˈstakko/",
+        "article": "lo",
+        "gender": "masculine"
       },
       "B2": {
         "id": "it:guerra:noun",
@@ -287,25 +280,28 @@
         "transcription": "/ˈtʃɛr.to/",
         "emoji": "✅",
         "antonyms": [
-          "incerto"
+          "incerto",
+          "insicuro"
         ]
       },
       "B1": {
-        "id": "it:incompetente:adjective",
-        "word": "incompetente",
-        "pos": "adjective",
-        "definition": "Privo della preparazione e delle cognizioni idonee.",
-        "example": "Si è rivelato del tutto incompetente nella gestione finanziaria.",
-        "antonyms": [
-          "competente in",
-          "esperto di"
-        ],
+        "id": "it:infezione:noun",
+        "word": "infezione",
+        "pos": "noun",
+        "definition": "Penetrazione di batteri o virus nell'organismo umano.",
+        "example": "L'antibiotico ha curato l'infezione alla gola in pochi giorni.",
+        "transcription": "/in.fetˈtsjoː.ne/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🦠",
         "synonyms": [
-          "inesperto in",
-          "inabile in"
+          "focolaio",
+          "contagio"
         ],
         "derivatives": [
-          "incompetenza (noun)"
+          "infettare (verb)",
+          "infettivo (adjective)",
+          "infetto (adjective)"
         ]
       },
       "B2": {
@@ -378,15 +374,15 @@
         ]
       },
       "B1": {
-        "id": "it:gattino:noun",
-        "word": "gattino",
+        "id": "it:documentazione:noun",
+        "word": "documentazione",
         "pos": "noun",
-        "definition": "Un gatto piccolo, un cucciolo di gatto.",
-        "example": "Il gattino dorme sul divano.",
-        "transcription": "/gatˈtino/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🐱"
+        "definition": "L’insieme dei documenti necessari.",
+        "example": "Porta tutta la documentazione allo sportello.",
+        "transcription": "/dokumentatˈtsjone/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📄"
       },
       "B2": {
         "id": "it:vaccinazione:noun",
@@ -457,22 +453,21 @@
         "emoji": "🎨"
       },
       "B1": {
-        "id": "it:vaccino:noun",
-        "word": "vaccino",
-        "pos": "noun",
-        "definition": "Preparato per stimolare le difese immunitarie del corpo.",
-        "example": "Facciamo il vaccino antinfluenzale prima dell'inverno.",
-        "transcription": "/vatˈtʃiː.no/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "💉",
+        "id": "it:incompetente:adjective",
+        "word": "incompetente",
+        "pos": "adjective",
+        "definition": "Privo della preparazione e delle cognizioni idonee.",
+        "example": "Si è rivelato del tutto incompetente nella gestione finanziaria.",
+        "antonyms": [
+          "competente in",
+          "esperto di"
+        ],
         "synonyms": [
-          "immunizzazione",
-          "profilassi"
+          "inesperto in",
+          "inabile in"
         ],
         "derivatives": [
-          "vaccinare (verb)",
-          "vaccinazione (noun)"
+          "incompetenza (noun)"
         ]
       },
       "B2": {
@@ -552,17 +547,22 @@
         ]
       },
       "B1": {
-        "id": "it:silenzio:noun",
-        "word": "silenzio",
+        "id": "it:dispositivo:noun",
+        "word": "dispositivo",
         "pos": "noun",
-        "definition": "Assenza di rumore o di parole comunicate.",
-        "example": "Nel silenzio della stanza risuonano i suoi pensieri felici.",
-        "transcription": "/siˈlɛn.t͡sjo/",
+        "definition": "Apparecchio elettronico progettato per una funzione.",
+        "example": "Collego il dispositivo alla rete Wi-Fi di casa.",
+        "transcription": "/dis.po.ziˈtiː.vo/",
         "article": "il",
         "gender": "masculine",
+        "emoji": "📱",
+        "synonyms": [
+          "apparecchio",
+          "strumento"
+        ],
         "derivatives": [
-          "silenzioso (adjective)",
-          "silenziosamente (adverb)"
+          "disporre (verb)",
+          "disposizione (noun)"
         ]
       },
       "B2": {
@@ -639,25 +639,21 @@
         "emoji": "🍃"
       },
       "B1": {
-        "id": "it:soluzione:noun",
-        "word": "soluzione",
-        "pos": "noun",
-        "definition": "La risposta efficace che risolve una difficoltà o problema.",
-        "example": "Abbiamo trovato una soluzione ideale per risolvere il problema aziendale.",
-        "transcription": "/so.lutˈtsjoː.ne/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "💡",
+        "id": "it:competente:adjective",
+        "word": "competente",
+        "pos": "adjective",
+        "definition": "Fornito delle conoscenze idonee per giudicare ed operare in un ramo.",
+        "example": "Un professionista altamente competente nel suo settore.",
         "antonyms": [
-          "problema"
+          "incompetente in",
+          "inabile in"
         ],
         "synonyms": [
-          "risoluzione",
-          "risposta"
+          "esperto in",
+          "qualificato in"
         ],
         "derivatives": [
-          "risolvere (verb)",
-          "risolutivo (adjective)"
+          "competenza (noun)"
         ]
       },
       "B2": {
@@ -725,15 +721,15 @@
         "emoji": "⬅️"
       },
       "B1": {
-        "id": "it:ruolo:noun",
-        "word": "ruolo",
+        "id": "it:gattino:noun",
+        "word": "gattino",
         "pos": "noun",
-        "definition": "La funzione che una persona ha in un gruppo o in un lavoro.",
-        "example": "Ha un ruolo importante nel team.",
-        "transcription": "/ˈrwɔlo/",
+        "definition": "Un gatto piccolo, un cucciolo di gatto.",
+        "example": "Il gattino dorme sul divano.",
+        "transcription": "/gatˈtino/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "🧩"
+        "emoji": "🐱"
       },
       "B2": {
         "id": "it:adattamento:noun",
@@ -808,27 +804,17 @@
         ]
       },
       "B1": {
-        "id": "it:qualita:noun",
-        "word": "qualità",
+        "id": "it:bancomat:noun",
+        "word": "bancomat",
         "pos": "noun",
-        "definition": "Insieme delle caratteristiche di pregio d'un bene.",
-        "example": "Manteniamo altissima la qualità dei nostri prodotti alimentari.",
-        "transcription": "/kwa.liˈta/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "⭐",
-        "antonyms": [
-          "mediocrità",
-          "difetto"
-        ],
+        "definition": "Sportello automatico per prelevare contanti dalla banca.",
+        "example": "Prelevo contanti allo sportello bancomat della piazza.",
+        "transcription": "/ˈban.ko.mat/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🏧",
         "synonyms": [
-          "pregio",
-          "valore"
-        ],
-        "derivatives": [
-          "qualitativo (adjective)",
-          "qualificare (verb)",
-          "qualitativamente (adverb)"
+          "sportello automatico"
         ]
       },
       "B2": {
@@ -907,25 +893,24 @@
         "emoji": "🌡️"
       },
       "B1": {
-        "id": "it:produttivo:adjective",
-        "word": "produttivo",
-        "pos": "adjective",
-        "definition": "Capace di generare abbondante lavoro o risultati utili.",
-        "example": "Abbiamo avuto una giornata di lavoro estremamente produttiva.",
-        "transcription": "/pro.dutˈtiː.vo/",
-        "emoji": "📈",
-        "antonyms": [
-          "improduttivo"
-        ],
+        "id": "it:personalita:noun",
+        "word": "personalità",
+        "pos": "noun",
+        "definition": "L'insieme dei tratti psicologici propri d'un individuo.",
+        "example": "Ha una personalità forte e molto carismatica.",
+        "transcription": "/per.so.na.liˈta/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "👤",
         "synonyms": [
-          "operoso",
-          "fecondo"
+          "carattere",
+          "tempra"
         ],
         "derivatives": [
-          "produttività (noun)",
-          "produrre (verb)",
-          "produzione (noun)",
-          "prodotto (noun)"
+          "persona (noun)",
+          "personale (adjective)",
+          "personalizzare (verb)",
+          "personalmente (adverb)"
         ]
       },
       "B2": {
@@ -994,22 +979,13 @@
         "emoji": "🌧️"
       },
       "B1": {
-        "id": "it:transazione:noun",
-        "word": "transazione",
-        "pos": "noun",
-        "definition": "Operazione commerciale o finanziaria di pagamento.",
-        "example": "La transazione bancaria online è avvenuta con successo.",
-        "transcription": "/tran.satˈtsjoː.ne/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "💳",
-        "synonyms": [
-          "operazione",
-          "scambio"
-        ],
-        "derivatives": [
-          "transazionale (adjective)"
-        ]
+        "id": "it:viceversa:adverb",
+        "word": "viceversa",
+        "pos": "adverb",
+        "definition": "Indica il rapporto inverso fra due cose.",
+        "example": "Io studio, tu lavori: viceversa sarebbe impossibile.",
+        "transcription": "/vitʃeˈvɛrsa/",
+        "emoji": "🔄"
       },
       "B2": {
         "id": "it:inclusione:noun",
@@ -1078,18 +1054,14 @@
         "emoji": "📷"
       },
       "B1": {
-        "id": "it:ottimismo:noun",
-        "word": "ottimismo",
+        "id": "it:accesso:noun",
+        "word": "accesso",
         "pos": "noun",
-        "definition": "Disposizione d'animo a cogliere gli aspetti positivi.",
-        "example": "L'ottimismo contagioso di Jovanotti trasmette una grande energia.",
-        "transcription": "/ot.tiˈmiz.mo/",
+        "definition": "Possibilità o permesso di entrare in un luogo o usare un servizio.",
+        "example": "L'accesso alla biblioteca è consentito agli studenti tesserati.",
+        "transcription": "/atˈt͡ʃɛsso/",
         "article": "l'",
-        "gender": "masculine",
-        "derivatives": [
-          "ottimista (adjective)",
-          "ottimistico (adjective)"
-        ]
+        "gender": "masculine"
       },
       "B2": {
         "id": "it:imputato:noun",
@@ -1117,8 +1089,8 @@
         "gender": "masculine",
         "emoji": "🦠",
         "synonyms": [
-          "programma malevolo",
-          "virus informatico"
+          "virus informatico",
+          "programma malevolo"
         ]
       },
       "C2": {
@@ -1158,24 +1130,13 @@
         "emoji": "🤰"
       },
       "B1": {
-        "id": "it:espressione:noun",
-        "word": "espressione",
-        "pos": "noun",
-        "definition": "Insieme di parole con significato figurato proprio.",
-        "example": "Questa è un'espressione idiomatica italiana molto usata.",
-        "transcription": "/es.presˈsjoː.ne/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "💬",
-        "synonyms": [
-          "locuzione",
-          "frase"
-        ],
-        "derivatives": [
-          "esprimere (verb)",
-          "espressivo (adjective)",
-          "espressivamente (adverb)"
-        ]
+        "id": "it:improvviso:adjective",
+        "word": "improvviso",
+        "pos": "adjective",
+        "definition": "Che accade senza avviso, quando non lo si aspetta.",
+        "example": "Un temporale improvviso ha fermato la partita.",
+        "transcription": "/improvˈvizo/",
+        "emoji": "⚡"
       },
       "B2": {
         "id": "it:pubblicazione:noun",
@@ -1249,15 +1210,15 @@
         ]
       },
       "B1": {
-        "id": "it:scavo:noun",
-        "word": "scavo",
+        "id": "it:bufala:noun",
+        "word": "bufala",
         "pos": "noun",
-        "definition": "Il lavoro per portare alla luce resti antichi.",
-        "example": "Gli scavi hanno trovato un mosaico.",
-        "transcription": "/ˈskavo/",
-        "article": "lo",
-        "gender": "masculine",
-        "emoji": "⛏️"
+        "definition": "Una notizia falsa che sembra vera.",
+        "example": "Quella notizia era una bufala.",
+        "transcription": "/ˈbufala/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🐃"
       },
       "B2": {
         "id": "it:metodo:noun",
@@ -1331,19 +1292,22 @@
         ]
       },
       "B1": {
-        "id": "it:licenziamento:noun",
-        "word": "licenziamento",
+        "id": "it:vaccino:noun",
+        "word": "vaccino",
         "pos": "noun",
-        "definition": "Perdere il lavoro perché il datore di lavoro non ha più bisogno della posizione.",
-        "example": "Ha ricevuto un'indennità di licenziamento l'anno scorso.",
-        "transcription": "/lit͡ʃentsjaˈmento/",
+        "definition": "Preparato per stimolare le difese immunitarie del corpo.",
+        "example": "Facciamo il vaccino antinfluenzale prima dell'inverno.",
+        "transcription": "/vatˈtʃiː.no/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "📉",
+        "emoji": "💉",
+        "synonyms": [
+          "immunizzazione",
+          "profilassi"
+        ],
         "derivatives": [
-          "licenziare (verb)",
-          "licenziato (noun)",
-          "licenziato (adjective)"
+          "vaccinare (verb)",
+          "vaccinazione (noun)"
         ]
       },
       "B2": {
@@ -1372,8 +1336,8 @@
         "gender": "feminine",
         "emoji": "🗣️",
         "synonyms": [
-          "argomentazione",
-          "dialogo"
+          "dialogo",
+          "argomentazione"
         ],
         "derivatives": [
           "dialettico (adjective)",
@@ -1419,13 +1383,18 @@
         "emoji": "👔"
       },
       "B1": {
-        "id": "it:coinvolgente:adjective",
-        "word": "coinvolgente",
-        "pos": "adjective",
-        "definition": "Che prende l’attenzione e le emozioni.",
-        "example": "È una storia coinvolgente.",
-        "transcription": "/koinvoldʒˈɛnte/",
-        "emoji": "🤩"
+        "id": "it:silenzio:noun",
+        "word": "silenzio",
+        "pos": "noun",
+        "definition": "Assenza di rumore o di parole comunicate.",
+        "example": "Nel silenzio della stanza risuonano i suoi pensieri felici.",
+        "transcription": "/siˈlɛn.t͡sjo/",
+        "article": "il",
+        "gender": "masculine",
+        "derivatives": [
+          "silenzioso (adjective)",
+          "silenziosamente (adverb)"
+        ]
       },
       "B2": {
         "id": "it:redditivita:noun",
@@ -1451,8 +1420,8 @@
         "article": "la",
         "gender": "feminine",
         "antonyms": [
-          "consequenzialismo",
-          "utilitarismo"
+          "utilitarismo",
+          "consequenzialismo"
         ],
         "synonyms": [
           "etica del dovere",
@@ -1503,15 +1472,26 @@
         ]
       },
       "B1": {
-        "id": "it:tema:noun",
-        "word": "tema",
+        "id": "it:soluzione:noun",
+        "word": "soluzione",
         "pos": "noun",
-        "definition": "L’argomento principale di un testo, di un film o di una discussione.",
-        "example": "Il tema del saggio è la memoria.",
-        "transcription": "/ˈtɛma/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🧵"
+        "definition": "La risposta efficace che risolve una difficoltà o problema.",
+        "example": "Abbiamo trovato una soluzione ideale per risolvere il problema aziendale.",
+        "transcription": "/so.lutˈtsjoː.ne/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "💡",
+        "antonyms": [
+          "problema"
+        ],
+        "synonyms": [
+          "risposta",
+          "risoluzione"
+        ],
+        "derivatives": [
+          "risolvere (verb)",
+          "risolutivo (adjective)"
+        ]
       },
       "B2": {
         "id": "it:prospettiva:noun",
@@ -1587,23 +1567,15 @@
         "emoji": "🌟"
       },
       "B1": {
-        "id": "it:timbro:noun",
-        "word": "timbro",
+        "id": "it:ruolo:noun",
+        "word": "ruolo",
         "pos": "noun",
-        "definition": "Strumento a rilascio d'inchiostro per autenticare atti.",
-        "example": "L'ufficiale appone il timbro d'approvazione sul documento.",
-        "transcription": "/ˈtim.bro/",
+        "definition": "La funzione che una persona ha in un gruppo o in un lavoro.",
+        "example": "Ha un ruolo importante nel team.",
+        "transcription": "/ˈrwɔlo/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "📑",
-        "synonyms": [
-          "sigillo",
-          "marca"
-        ],
-        "derivatives": [
-          "timbrare (verb)",
-          "timbratura (noun)"
-        ]
+        "emoji": "🧩"
       },
       "B2": {
         "id": "it:tutoraggio:noun",
@@ -1673,23 +1645,27 @@
         "emoji": "🚫"
       },
       "B1": {
-        "id": "it:sviluppo:noun",
-        "word": "sviluppo",
+        "id": "it:qualita:noun",
+        "word": "qualità",
         "pos": "noun",
-        "definition": "Crescita graduale ed evoluzione di un Paese o settore.",
-        "example": "Lo sviluppo della tecnologia procede a ritmi sostenuti.",
-        "transcription": "/zviˈlup.po/",
-        "article": "lo",
-        "gender": "masculine",
-        "emoji": "🌱",
+        "definition": "Insieme delle caratteristiche di pregio d'un bene.",
+        "example": "Manteniamo altissima la qualità dei nostri prodotti alimentari.",
+        "transcription": "/kwa.liˈta/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "⭐",
+        "antonyms": [
+          "mediocrità",
+          "difetto"
+        ],
         "synonyms": [
-          "crescita",
-          "progresso"
+          "valore",
+          "pregio"
         ],
         "derivatives": [
-          "sviluppare (verb)",
-          "sviluppatore (noun)",
-          "sviluppato (adjective)"
+          "qualitativo (adjective)",
+          "qualificare (verb)",
+          "qualitativamente (adverb)"
         ]
       },
       "B2": {
@@ -1761,18 +1737,25 @@
         "emoji": "🌿"
       },
       "B1": {
-        "id": "it:fedelta:noun",
-        "word": "fedeltà",
-        "pos": "noun",
-        "definition": "qualità di chi è fedele e costante.",
-        "example": "La fedeltà del suo amico è stata una grande consolazione.",
-        "transcription": "/fe.delˈta/",
-        "article": "la",
-        "gender": "feminine",
+        "id": "it:produttivo:adjective",
+        "word": "produttivo",
+        "pos": "adjective",
+        "definition": "Capace di generare abbondante lavoro o risultati utili.",
+        "example": "Abbiamo avuto una giornata di lavoro estremamente produttiva.",
+        "transcription": "/pro.dutˈtiː.vo/",
+        "emoji": "📈",
+        "antonyms": [
+          "improduttivo"
+        ],
+        "synonyms": [
+          "operoso",
+          "fecondo"
+        ],
         "derivatives": [
-          "fedele (adjective)",
-          "fedelmente (adverb)",
-          "infedele (adjective)"
+          "produttività (noun)",
+          "produrre (verb)",
+          "produzione (noun)",
+          "prodotto (noun)"
         ]
       },
       "B2": {
@@ -1846,15 +1829,22 @@
         "emoji": "⚖️"
       },
       "B1": {
-        "id": "it:massimo:noun",
-        "word": "massimo",
+        "id": "it:transazione:noun",
+        "word": "transazione",
         "pos": "noun",
-        "definition": "Il valore più alto che una cosa può raggiungere.",
-        "example": "Il termometro ha toccato il massimo di oggi.",
-        "transcription": "/ˈmassimo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🔝"
+        "definition": "Operazione commerciale o finanziaria di pagamento.",
+        "example": "La transazione bancaria online è avvenuta con successo.",
+        "transcription": "/tran.satˈtsjoː.ne/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "💳",
+        "synonyms": [
+          "operazione",
+          "scambio"
+        ],
+        "derivatives": [
+          "transazionale (adjective)"
+        ]
       },
       "B2": {
         "id": "it:redistribuzione:noun",
@@ -1933,22 +1923,17 @@
         "emoji": "📈"
       },
       "B1": {
-        "id": "it:conversazione:noun",
-        "word": "conversazione",
+        "id": "it:ottimismo:noun",
+        "word": "ottimismo",
         "pos": "noun",
-        "definition": "Scambio di idee e parole a voce informale tra amiche.",
-        "example": "Facciamo una piacevole conversazione davanti a un caffè.",
-        "transcription": "/kon.ver.satˈtsjoː.ne/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🗣️",
-        "synonyms": [
-          "chiacchierata",
-          "dialogo"
-        ],
+        "definition": "Disposizione d'animo a cogliere gli aspetti positivi.",
+        "example": "L'ottimismo contagioso di Jovanotti trasmette una grande energia.",
+        "transcription": "/ot.tiˈmiz.mo/",
+        "article": "l'",
+        "gender": "masculine",
         "derivatives": [
-          "conversare (verb)",
-          "conversatore (noun)"
+          "ottimista (adjective)",
+          "ottimistico (adjective)"
         ]
       },
       "B2": {
@@ -2015,18 +2000,23 @@
         "emoji": "🏭"
       },
       "B1": {
-        "id": "it:compiti:noun",
-        "word": "compiti",
+        "id": "it:espressione:noun",
+        "word": "espressione",
         "pos": "noun",
-        "definition": "Esercizi assegnati dall'insegnante da fare a casa.",
-        "example": "Svolgo i compiti di matematica prima di uscire.",
-        "transcription": "/ˈkom.pi.ti/",
-        "article": "i",
-        "gender": "masculine",
-        "emoji": "📝",
+        "definition": "Insieme di parole con significato figurato proprio.",
+        "example": "Questa è un'espressione idiomatica italiana molto usata.",
+        "transcription": "/es.presˈsjoː.ne/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "💬",
         "synonyms": [
-          "esercizi",
-          "doveri"
+          "frase",
+          "locuzione"
+        ],
+        "derivatives": [
+          "esprimere (verb)",
+          "espressivo (adjective)",
+          "espressivamente (adverb)"
         ]
       },
       "B2": {
@@ -2101,27 +2091,15 @@
         "emoji": "📹"
       },
       "B1": {
-        "id": "it:fiducia:noun",
-        "word": "fiducia",
+        "id": "it:scavo:noun",
+        "word": "scavo",
         "pos": "noun",
-        "definition": "Sentimento di sicurezza basato sull'onestà altrui.",
-        "example": "Ripongo la massima fiducia nelle capacità del mio amico.",
-        "transcription": "/fiˈduː.tʃa/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🤝",
-        "antonyms": [
-          "sfiducia"
-        ],
-        "synonyms": [
-          "stima",
-          "affidamento"
-        ],
-        "derivatives": [
-          "fidarsi (verb)",
-          "fiducioso (adjective)",
-          "sfiducia (noun)"
-        ]
+        "definition": "Il lavoro per portare alla luce resti antichi.",
+        "example": "Gli scavi hanno trovato un mosaico.",
+        "transcription": "/ˈskavo/",
+        "article": "lo",
+        "gender": "masculine",
+        "emoji": "⛏️"
       },
       "B2": {
         "id": "it:misurazione:noun",
@@ -2195,15 +2173,20 @@
         "emoji": "🏷️"
       },
       "B1": {
-        "id": "it:conservazione:noun",
-        "word": "conservazione",
+        "id": "it:licenziamento:noun",
+        "word": "licenziamento",
         "pos": "noun",
-        "definition": "Il mantenimento di una cosa in buono stato.",
-        "example": "La conservazione dei libri richiede cura.",
-        "transcription": "/konservatˈtsjone/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🧊"
+        "definition": "Perdere il lavoro perché il datore di lavoro non ha più bisogno della posizione.",
+        "example": "Ha ricevuto un'indennità di licenziamento l'anno scorso.",
+        "transcription": "/lit͡ʃentsjaˈmento/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "📉",
+        "derivatives": [
+          "licenziare (verb)",
+          "licenziato (noun)",
+          "licenziato (adjective)"
+        ]
       },
       "B2": {
         "id": "it:cronico:adjective",
@@ -2270,25 +2253,13 @@
         "emoji": "💊"
       },
       "B1": {
-        "id": "it:egoista:adjective",
-        "word": "egoista",
+        "id": "it:coinvolgente:adjective",
+        "word": "coinvolgente",
         "pos": "adjective",
-        "definition": "Che pensa esclusivamente al proprio interesse personale.",
-        "example": "Un comportamento egoista che ignora i bisogni degli altri.",
-        "transcription": "/e.ɡoˈis.ta/",
-        "emoji": "🤳",
-        "antonyms": [
-          "altruista",
-          "generoso"
-        ],
-        "synonyms": [
-          "individualista"
-        ],
-        "derivatives": [
-          "egoismo (noun)",
-          "egoistico (adjective)",
-          "egoisticamente (adverb)"
-        ]
+        "definition": "Che prende l’attenzione e le emozioni.",
+        "example": "È una storia coinvolgente.",
+        "transcription": "/koinvoldʒˈɛnte/",
+        "emoji": "🤩"
       },
       "B2": {
         "id": "it:punizione:noun",
@@ -2356,19 +2327,15 @@
         "emoji": "💼"
       },
       "B1": {
-        "id": "it:benessere:noun",
-        "word": "benessere",
+        "id": "it:tema:noun",
+        "word": "tema",
         "pos": "noun",
-        "definition": "Una sensazione generale di essere a proprio agio, in salute e felici.",
-        "example": "L'esercizio fisico è importante per il benessere mentale.",
-        "transcription": "/beˈnɛssere/",
+        "definition": "L’argomento principale di un testo, di un film o di una discussione.",
+        "example": "Il tema del saggio è la memoria.",
+        "transcription": "/ˈtɛma/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "🧘",
-        "derivatives": [
-          "bene (noun)",
-          "benestante (adjective)"
-        ]
+        "emoji": "🧵"
       },
       "B2": {
         "id": "it:epidemia:noun",
@@ -2443,15 +2410,23 @@
         "emoji": "🔋"
       },
       "B1": {
-        "id": "it:emissioni:noun",
-        "word": "emissioni",
+        "id": "it:timbro:noun",
+        "word": "timbro",
         "pos": "noun",
-        "definition": "I gas che escono da fabbriche e motori.",
-        "example": "Le emissioni di CO2 vanno ridotte.",
-        "transcription": "/emisˈsjoni/",
-        "article": "le",
-        "gender": "feminine",
-        "emoji": "🏭"
+        "definition": "Strumento a rilascio d'inchiostro per autenticare atti.",
+        "example": "L'ufficiale appone il timbro d'approvazione sul documento.",
+        "transcription": "/ˈtim.bro/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "📑",
+        "synonyms": [
+          "marca",
+          "sigillo"
+        ],
+        "derivatives": [
+          "timbrare (verb)",
+          "timbratura (noun)"
+        ]
       },
       "B2": {
         "id": "it:sintesi:noun",
@@ -2515,23 +2490,23 @@
         ]
       },
       "B1": {
-        "id": "it:gradualmente:adverb",
-        "word": "gradualmente",
-        "pos": "adverb",
-        "definition": "A poco a poco con continuità e calma nel tempo.",
-        "example": "Le temperature estive aumentano gradualmente a maggio.",
-        "transcription": "/ɡra.du.alˈmen.te/",
-        "emoji": "📈",
-        "antonyms": [
-          "all'improvviso"
-        ],
+        "id": "it:sviluppo:noun",
+        "word": "sviluppo",
+        "pos": "noun",
+        "definition": "Crescita graduale ed evoluzione di un Paese o settore.",
+        "example": "Lo sviluppo della tecnologia procede a ritmi sostenuti.",
+        "transcription": "/zviˈlup.po/",
+        "article": "lo",
+        "gender": "masculine",
+        "emoji": "🌱",
         "synonyms": [
-          "passo dopo passo",
-          "poco alla volta"
+          "crescita",
+          "progresso"
         ],
         "derivatives": [
-          "graduale (adjective)",
-          "gradualità (noun)"
+          "sviluppare (verb)",
+          "sviluppatore (noun)",
+          "sviluppato (adjective)"
         ]
       },
       "B2": {
@@ -2603,15 +2578,19 @@
         ]
       },
       "B1": {
-        "id": "it:smentita:noun",
-        "word": "smentita",
+        "id": "it:fedelta:noun",
+        "word": "fedeltà",
         "pos": "noun",
-        "definition": "Una dichiarazione che dice che una notizia non è vera.",
-        "example": "Il giornale ha pubblicato una smentita.",
-        "transcription": "/zmenˈtita/",
+        "definition": "qualità di chi è fedele e costante.",
+        "example": "La fedeltà del suo amico è stata una grande consolazione.",
+        "transcription": "/fe.delˈta/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "❌"
+        "derivatives": [
+          "fedele (adjective)",
+          "fedelmente (adverb)",
+          "infedele (adjective)"
+        ]
       },
       "B2": {
         "id": "it:esclusione:noun",

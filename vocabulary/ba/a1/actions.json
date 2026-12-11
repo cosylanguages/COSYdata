@@ -1,5 +1,69 @@
 [
   {
+    "id": "ba:satyu:verb",
+    "word": "сатыу",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "satıw",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Аҡсаға әйбер биреү."
+        ],
+        "examples": [
+          "Ул йортто сатыу менән шөғөлләнә."
+        ]
+      }
+    },
+    "theme": "actions",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "verb",
+    "sense_group": "ba:сатыу:verb",
+    "antonym_ids": [
+      "ba:satyp-alyu:verb"
+    ],
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ]
+  },
+  {
+    "id": "ba:taratyu:verb",
+    "word": "таратыу",
+    "language": "ba",
+    "form": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "taratıw",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Нәмәләрҙе төрлө урынға ебәреү."
+        ],
+        "examples": [
+          "Гәзиттәрҙе таратыу иртән башлана."
+        ]
+      }
+    },
+    "theme": "actions",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "verb",
+    "sense_group": "ba:таратыу:verb",
+    "antonym_ids": [
+      "ba:yyyyu:verb"
+    ],
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ]
+  },
+  {
     "id": "ba:telar-ine:phrase",
     "word": "теләр инем",
     "language": "ba",
@@ -20,12 +84,13 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:would-like:verb",
     "concept": "actions.daily_life.would_like",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "sentence",
     "unit_type": "sentence",
-    "transliteration": "telär inem"
+    "transliteration": "telär inem",
+    "sense_group": "ba:теләр-инем:sentence"
   },
   {
     "id": "ba:hatyp-alyu:verb",
@@ -46,7 +111,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛒",
     "no_antonym": true,
     "pos": "verb",
@@ -56,7 +121,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "hatıp alıw"
+    "transliteration": "hatıp alıw",
+    "sense_group": "ba:һатып-алыу:verb"
   },
   {
     "id": "ba:bulyu:verb",
@@ -77,7 +143,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👤",
     "no_antonym": true,
     "transitivity": "copular",
@@ -85,7 +151,9 @@
       "sb"
     ],
     "governs_case": "nominative",
-    "transliteration": "bulıw"
+    "transliteration": "bulıw",
+    "pos": "verb",
+    "sense_group": "ba:булыу:verb"
   },
   {
     "id": "ba:eya-bulyu:verb",
@@ -106,7 +174,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👜",
     "no_antonym": true,
     "pos": "verb",
@@ -116,7 +184,8 @@
       "to sth"
     ],
     "governs_case": "dative",
-    "transliteration": "eyä bulıw"
+    "transliteration": "eyä bulıw",
+    "sense_group": "ba:эйә-булыу:verb"
   },
   {
     "id": "ba:toyou:verb",
@@ -137,7 +206,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌡️",
     "no_antonym": true,
     "transitivity": "ambitransitive",
@@ -145,7 +214,9 @@
       "sb",
       "adj"
     ],
-    "transliteration": "toyow"
+    "transliteration": "toyow",
+    "pos": "verb",
+    "sense_group": "ba:тойоу:verb"
   },
   {
     "id": "ba:bireu:verb",
@@ -166,11 +237,8 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎁",
-    "antonyms": [
-      "алыу"
-    ],
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
@@ -179,7 +247,12 @@
       "accusative",
       "dative"
     ],
-    "transliteration": "bireü"
+    "transliteration": "bireü",
+    "pos": "verb",
+    "sense_group": "ba:биреү:verb",
+    "antonym_ids": [
+      "ba:alyu:verb"
+    ]
   },
   {
     "id": "ba:alyu:verb",
@@ -200,17 +273,19 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👜",
-    "antonyms": [
-      "биреү"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "alıw"
+    "transliteration": "alıw",
+    "pos": "verb",
+    "sense_group": "ba:алыу:verb",
+    "antonym_ids": [
+      "ba:bireu:verb"
+    ]
   },
   {
     "id": "ba:halyu:verb",
@@ -231,7 +306,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📥",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -239,7 +314,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "halıw"
+    "transliteration": "halıw",
+    "pos": "verb",
+    "sense_group": "ba:һалыу:verb"
   },
   {
     "id": "ba:eshlau:verb",
@@ -260,11 +337,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏗️",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "eşläü"
+    "transliteration": "eşläü",
+    "pos": "verb",
+    "sense_group": "ba:эшләү:verb"
   },
   {
     "id": "ba:kullanyu:verb",
@@ -285,7 +364,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛠️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -293,7 +372,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "qullanıw"
+    "transliteration": "qullanıw",
+    "pos": "verb",
+    "sense_group": "ba:ҡулланыу:verb"
   },
   {
     "id": "ba:asyu:verb",
@@ -322,17 +403,19 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📖",
-    "antonyms": [
-      "ябыу"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "asıw"
+    "transliteration": "asıw",
+    "pos": "verb",
+    "sense_group": "ba:асыу:verb",
+    "antonym_ids": [
+      "ba:yabyu:verb"
+    ]
   },
   {
     "id": "ba:yabyu:verb",
@@ -353,17 +436,19 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔒",
-    "antonyms": [
-      "асыу"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "yabıw"
+    "transliteration": "yabıw",
+    "pos": "verb",
+    "sense_group": "ba:ябыу:verb",
+    "antonym_ids": [
+      "ba:asyu:verb"
+    ]
   },
   {
     "id": "ba:bashlau:verb",
@@ -384,13 +469,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "▶️",
-    "antonyms": [
-      "тамамлау"
-    ],
     "transitivity": "ambitransitive",
-    "transliteration": "başlaw"
+    "transliteration": "başlaw",
+    "pos": "verb",
+    "sense_group": "ba:башлау:verb",
+    "antonym_ids": [
+      "ba:tamamlau:verb"
+    ]
   },
   {
     "id": "ba:tamamlau:verb",
@@ -411,17 +498,19 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏁",
-    "antonyms": [
-      "башлау"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tamamlaw"
+    "transliteration": "tamamlaw",
+    "pos": "verb",
+    "sense_group": "ba:тамамлау:verb",
+    "antonym_ids": [
+      "ba:bashlau:verb"
+    ]
   },
   {
     "id": "ba:yarzham-iteu:verb",
@@ -442,7 +531,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤝",
     "no_antonym": true,
     "pos": "verb",
@@ -452,7 +541,8 @@
       "to sb"
     ],
     "governs_case": "dative",
-    "transliteration": "yarźam iteü"
+    "transliteration": "yarźam iteü",
+    "sense_group": "ba:ярҙам-итеү:verb"
   },
   {
     "id": "ba:tyryshyu:verb",
@@ -473,11 +563,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎯",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "tırışıw"
+    "transliteration": "tırışıw",
+    "pos": "verb",
+    "sense_group": "ba:тырышыу:verb"
   },
   {
     "id": "ba:kurhateu:verb",
@@ -498,7 +590,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📽️",
     "no_antonym": true,
     "transitivity": "ditransitive",
@@ -509,7 +601,9 @@
       "accusative",
       "dative"
     ],
-    "transliteration": "kürhäteü"
+    "transliteration": "kürhäteü",
+    "pos": "verb",
+    "sense_group": "ba:күрһәтеү:verb"
   },
   {
     "id": "ba:tabyu:verb",
@@ -530,7 +624,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔍",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -538,7 +632,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tabıw"
+    "transliteration": "tabıw",
+    "pos": "verb",
+    "sense_group": "ba:табыу:verb"
   },
   {
     "id": "ba:haklau:verb",
@@ -567,7 +663,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📦",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -575,7 +671,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "haqlaw"
+    "transliteration": "haqlaw",
+    "pos": "verb",
+    "sense_group": "ba:һаҡлау:verb"
   },
   {
     "id": "ba:yugaltyu:verb",
@@ -596,17 +694,19 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📉",
-    "antonyms": [
-      "еңеү"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "yuğaltıw"
+    "transliteration": "yuğaltıw",
+    "pos": "verb",
+    "sense_group": "ba:юғалтыу:verb",
+    "antonym_ids": [
+      "ba:engeu:verb"
+    ]
   },
   {
     "id": "ba:kiseu:verb",
@@ -627,7 +727,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✂️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -635,7 +735,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "kiθeü"
+    "transliteration": "kiθeü",
+    "pos": "verb",
+    "sense_group": "ba:киҫеү:verb"
   },
   {
     "id": "ba:borou:verb",
@@ -656,11 +758,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔄",
     "no_antonym": true,
     "transitivity": "ambitransitive",
-    "transliteration": "borow"
+    "transliteration": "borow",
+    "pos": "verb",
+    "sense_group": "ba:бороу:verb"
   },
   {
     "id": "ba:kiltereu:verb",
@@ -681,7 +785,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎁",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -689,7 +793,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "kiltereü"
+    "transliteration": "kiltereü",
+    "pos": "verb",
+    "sense_group": "ba:килтереү:verb"
   },
   {
     "id": "ba:ayteu:verb",
@@ -710,7 +816,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🗨️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -718,7 +824,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "äyteü"
+    "transliteration": "äyteü",
+    "pos": "verb",
+    "sense_group": "ba:әйтеү:verb"
   },
   {
     "id": "ba:hoylau:verb",
@@ -739,7 +847,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🗣️",
     "no_antonym": true,
     "transitivity": "prepositional",
@@ -747,7 +855,9 @@
       "about sb/sth"
     ],
     "governs_case": "nominative",
-    "transliteration": "höyläü"
+    "transliteration": "höyläü",
+    "pos": "verb",
+    "sense_group": "ba:һөйләү:verb"
   },
   {
     "id": "ba:horau:verb",
@@ -768,7 +878,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -776,7 +886,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "horaw"
+    "transliteration": "horaw",
+    "pos": "verb",
+    "sense_group": "ba:һорау:verb"
   },
   {
     "id": "ba:shynggyrtyu:verb",
@@ -797,7 +909,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📞",
     "no_antonym": true,
     "transitivity": "prepositional",
@@ -805,7 +917,9 @@
       "to sb"
     ],
     "governs_case": "dative",
-    "transliteration": "şıñğırtıw"
+    "transliteration": "şıñğırtıw",
+    "pos": "verb",
+    "sense_group": "ba:шыңғыртыу:verb"
   },
   {
     "id": "ba:yazhyu:verb",
@@ -826,11 +940,8 @@
     },
     "theme": "activities",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✍️",
-    "antonyms": [
-      "уҡыу"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -839,7 +950,12 @@
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "yaźıw"
+    "transliteration": "yaźıw",
+    "pos": "verb",
+    "sense_group": "ba:яҙыу:verb",
+    "antonym_ids": [
+      "ba:ukyu:verb"
+    ]
   },
   {
     "id": "ba:ukyu:verb",
@@ -860,11 +976,8 @@
     },
     "theme": "activities",
     "sub_theme": "hobbies",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📖",
-    "antonyms": [
-      "яҙыу"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -873,7 +986,12 @@
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "uqıw"
+    "transliteration": "uqıw",
+    "pos": "verb",
+    "sense_group": "ba:уҡыу:verb",
+    "antonym_ids": [
+      "ba:yazhyu:verb"
+    ]
   },
   {
     "id": "ba:tynglau:verb",
@@ -894,7 +1012,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎧",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -902,7 +1020,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tıñlaw"
+    "transliteration": "tıñlaw",
+    "pos": "verb",
+    "sense_group": "ba:тыңлау:verb"
   },
   {
     "id": "ba:yauap-bireu:verb",
@@ -923,7 +1043,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📞",
     "no_antonym": true,
     "pos": "verb",
@@ -933,7 +1053,8 @@
       "to sth"
     ],
     "governs_case": "dative",
-    "transliteration": "yawap bireü"
+    "transliteration": "yawap bireü",
+    "sense_group": "ba:яуап-биреү:verb"
   },
   {
     "id": "ba:kabatlau:verb",
@@ -954,11 +1075,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔁",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "qabatlaw"
+    "transliteration": "qabatlaw",
+    "pos": "verb",
+    "sense_group": "ba:ҡабатлау:verb"
   },
   {
     "id": "ba:baryu:verb",
@@ -979,11 +1102,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚶",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "barıw"
+    "transliteration": "barıw",
+    "pos": "verb",
+    "sense_group": "ba:барыу:verb"
   },
   {
     "id": "ba:kileu:verb",
@@ -1004,13 +1129,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏃‍♂️",
-    "antonyms": [
-      "барыу"
-    ],
     "transitivity": "intransitive",
-    "transliteration": "kileü"
+    "transliteration": "kileü",
+    "pos": "verb",
+    "sense_group": "ba:килеү:verb",
+    "antonym_ids": [
+      "ba:baryu:verb"
+    ]
   },
   {
     "id": "ba:yayau-yorou:verb",
@@ -1031,7 +1158,7 @@
     },
     "theme": "transport",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚶",
     "no_antonym": true,
     "pos": "verb",
@@ -1040,7 +1167,8 @@
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "yäyäü yöröü"
+    "transliteration": "yäyäü yöröü",
+    "sense_group": "ba:йәйәү-йөрөү:verb"
   },
   {
     "id": "ba:mashina-yorotou:verb",
@@ -1061,7 +1189,7 @@
     },
     "theme": "transport",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚗",
     "no_antonym": true,
     "pos": "verb",
@@ -1074,7 +1202,8 @@
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "maşina yörötöü"
+    "transliteration": "maşina yörötöü",
+    "sense_group": "ba:машина-йөрөтөү:verb"
   },
   {
     "id": "ba:osou:verb",
@@ -1095,14 +1224,16 @@
     },
     "theme": "transport",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✈️",
     "no_antonym": true,
     "transitivity": "intransitive",
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "osow"
+    "transliteration": "osow",
+    "pos": "verb",
+    "sense_group": "ba:осоу:verb"
   },
   {
     "id": "ba:kilep-eteu:verb",
@@ -1123,13 +1254,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏁",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "kilep eteü"
+    "transliteration": "kilep eteü",
+    "sense_group": "ba:килеп-етеү:verb"
   },
   {
     "id": "ba:kiteu:verb",
@@ -1150,11 +1282,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚪",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "kiteü"
+    "transliteration": "kiteü",
+    "pos": "verb",
+    "sense_group": "ba:китеү:verb"
   },
   {
     "id": "ba:kuseu:verb",
@@ -1175,11 +1309,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📦",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "küseü"
+    "transliteration": "küseü",
+    "pos": "verb",
+    "sense_group": "ba:күсеү:verb"
   },
   {
     "id": "ba:kaytyu:verb",
@@ -1200,11 +1336,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔙",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "qaytıw"
+    "transliteration": "qaytıw",
+    "pos": "verb",
+    "sense_group": "ba:ҡайтыу:verb"
   },
   {
     "id": "ba:sayakhat-iteu:verb",
@@ -1225,7 +1363,7 @@
     },
     "theme": "travel",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✈️",
     "no_antonym": true,
     "pos": "verb",
@@ -1234,7 +1372,8 @@
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "säyäxät iteü"
+    "transliteration": "säyäxät iteü",
+    "sense_group": "ba:сәйәхәт-итеү:verb"
   },
   {
     "id": "ba:ashau:verb",
@@ -1255,17 +1394,19 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍎",
-    "antonyms": [
-      "эсеү"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "aşaw"
+    "transliteration": "aşaw",
+    "pos": "verb",
+    "sense_group": "ba:ашау:verb",
+    "antonym_ids": [
+      "ba:eseu:verb"
+    ]
   },
   {
     "id": "ba:eseu:verb",
@@ -1286,17 +1427,19 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🥛",
-    "antonyms": [
-      "ашау"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "eseü"
+    "transliteration": "eseü",
+    "pos": "verb",
+    "sense_group": "ba:эсеү:verb",
+    "antonym_ids": [
+      "ba:ashau:verb"
+    ]
   },
   {
     "id": "ba:yoklau:verb",
@@ -1317,13 +1460,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😴",
-    "antonyms": [
-      "уяныу"
-    ],
     "transitivity": "intransitive",
-    "transliteration": "yoqlaw"
+    "transliteration": "yoqlaw",
+    "pos": "verb",
+    "sense_group": "ba:йоҡлау:verb",
+    "antonym_ids": [
+      "ba:uyanyu:verb"
+    ]
   },
   {
     "id": "ba:ash-beshereu:verb",
@@ -1344,7 +1489,7 @@
     },
     "theme": "activities",
     "sub_theme": "daily_life",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍳",
     "no_antonym": true,
     "pos": "verb",
@@ -1357,7 +1502,8 @@
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "aş beşereü"
+    "transliteration": "aş beşereü",
+    "sense_group": "ba:аш-бешереү:verb"
   },
   {
     "id": "ba:tazhartyu:verb",
@@ -1378,7 +1524,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧹",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1386,7 +1532,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "taźartıw"
+    "transliteration": "taźartıw",
+    "pos": "verb",
+    "sense_group": "ba:таҙартыу:verb"
   },
   {
     "id": "ba:keyeu:verb",
@@ -1407,7 +1555,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👕",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1415,7 +1563,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "keyeü"
+    "transliteration": "keyeü",
+    "pos": "verb",
+    "sense_group": "ba:кейеү:verb"
   },
   {
     "id": "ba:yyuyu:verb",
@@ -1436,7 +1586,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧼",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1444,7 +1594,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "yıwıw"
+    "transliteration": "yıwıw",
+    "pos": "verb",
+    "sense_group": "ba:йыуыу:verb"
   },
   {
     "id": "ba:tulau:verb",
@@ -1465,7 +1617,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💳",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1473,7 +1625,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tüläü"
+    "transliteration": "tüläü",
+    "pos": "verb",
+    "sense_group": "ba:түләү:verb"
   },
   {
     "id": "ba:totonou:verb",
@@ -1494,7 +1648,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💸",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1502,7 +1656,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "totonow"
+    "transliteration": "totonow",
+    "pos": "verb",
+    "sense_group": "ba:тотоноу:verb"
   },
   {
     "id": "ba:yashau:verb",
@@ -1523,13 +1679,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏠",
-    "antonyms": [
-      "үлеү"
-    ],
     "transitivity": "intransitive",
-    "transliteration": "yäşäü"
+    "transliteration": "yäşäü",
+    "pos": "verb",
+    "sense_group": "ba:йәшәү:verb",
+    "antonym_ids": [
+      "ba:uleu:verb"
+    ]
   },
   {
     "id": "ba:uylau:verb",
@@ -1550,11 +1708,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💭",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "uylaw"
+    "transliteration": "uylaw",
+    "pos": "verb",
+    "sense_group": "ba:уйлау:verb"
   },
   {
     "id": "ba:beleu:verb",
@@ -1575,7 +1735,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧠",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1583,7 +1743,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "beleü"
+    "transliteration": "beleü",
+    "pos": "verb",
+    "sense_group": "ba:белеү:verb"
   },
   {
     "id": "ba:telau:verb",
@@ -1604,7 +1766,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🙏",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1612,7 +1774,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "teläü"
+    "transliteration": "teläü",
+    "pos": "verb",
+    "sense_group": "ba:теләү:verb"
   },
   {
     "id": "ba:karak-bulyu:verb",
@@ -1633,7 +1797,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🆘",
     "no_antonym": true,
     "pos": "verb",
@@ -1643,7 +1807,8 @@
       "to sb"
     ],
     "governs_case": "dative",
-    "transliteration": "käräk bulıw"
+    "transliteration": "käräk bulıw",
+    "sense_group": "ba:кәрәк-булыу:verb"
   },
   {
     "id": "ba:oshatyu:verb",
@@ -1664,7 +1829,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👍",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1672,7 +1837,9 @@
       "sth"
     ],
     "governs_case": "dative",
-    "transliteration": "oşatıw"
+    "transliteration": "oşatıw",
+    "pos": "verb",
+    "sense_group": "ba:ошатыу:verb"
   },
   {
     "id": "ba:yaratyu:verb",
@@ -1693,7 +1860,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "❤️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1701,7 +1868,9 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "yaratıw"
+    "transliteration": "yaratıw",
+    "pos": "verb",
+    "sense_group": "ba:яратыу:verb"
   },
   {
     "id": "ba:nafrat-iteu:verb",
@@ -1722,7 +1891,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😡",
     "no_antonym": true,
     "pos": "verb",
@@ -1732,7 +1901,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "näfrät iteü"
+    "transliteration": "näfrät iteü",
+    "sense_group": "ba:нәфрәт-итеү:verb"
   },
   {
     "id": "ba:omit-iteu:verb",
@@ -1753,13 +1923,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤞",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "ömit iteü"
+    "transliteration": "ömit iteü",
+    "sense_group": "ba:өмит-итеү:verb"
   },
   {
     "id": "ba:khaterlau:verb",
@@ -1780,7 +1951,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧠",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1788,7 +1959,9 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "xäterläü"
+    "transliteration": "xäterläü",
+    "pos": "verb",
+    "sense_group": "ba:хәтерләү:verb"
   },
   {
     "id": "ba:onotou:verb",
@@ -1809,7 +1982,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤔",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1817,7 +1990,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "onotow"
+    "transliteration": "onotow",
+    "pos": "verb",
+    "sense_group": "ba:онотоу:verb"
   },
   {
     "id": "ba:anglau:verb",
@@ -1838,7 +2013,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💡",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1846,7 +2021,9 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "añlaw"
+    "transliteration": "añlaw",
+    "pos": "verb",
+    "sense_group": "ba:аңлау:verb"
   },
   {
     "id": "ba:karar-iteu:verb",
@@ -1867,13 +2044,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⚖️",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "qarar iteü"
+    "transliteration": "qarar iteü",
+    "sense_group": "ba:ҡарар-итеү:verb"
   },
   {
     "id": "ba:lazzat-alyu:verb",
@@ -1894,7 +2072,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😊",
     "no_antonym": true,
     "pos": "verb",
@@ -1904,7 +2082,8 @@
       "from sb/sth"
     ],
     "governs_case": "ablative",
-    "transliteration": "läzzät alıw"
+    "transliteration": "läzzät alıw",
+    "sense_group": "ba:ләззәт-алыу:verb"
   },
   {
     "id": "ba:kureu:verb",
@@ -1925,7 +2104,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👁️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1933,7 +2112,9 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "küreü"
+    "transliteration": "küreü",
+    "pos": "verb",
+    "sense_group": "ba:күреү:verb"
   },
   {
     "id": "ba:isheteu:verb",
@@ -1954,7 +2135,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👂",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1962,7 +2143,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "işeteü"
+    "transliteration": "işeteü",
+    "pos": "verb",
+    "sense_group": "ba:ишетеү:verb"
   },
   {
     "id": "ba:uyanyu:verb",
@@ -1983,13 +2166,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⏰",
-    "antonyms": [
-      "йоҡлау"
-    ],
     "transitivity": "intransitive",
-    "transliteration": "uyanıw"
+    "transliteration": "uyanıw",
+    "pos": "verb",
+    "sense_group": "ba:уяныу:verb",
+    "antonym_ids": [
+      "ba:yoklau:verb"
+    ]
   },
   {
     "id": "ba:karau:verb",
@@ -2010,7 +2195,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📺",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2018,7 +2203,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "qaraw"
+    "transliteration": "qaraw",
+    "pos": "verb",
+    "sense_group": "ba:ҡарау:verb"
   },
   {
     "id": "ba:uynau:verb",
@@ -2039,14 +2226,16 @@
     },
     "theme": "leisure",
     "sub_theme": "games_hobbies",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎮",
     "no_antonym": true,
     "transitivity": "ambitransitive",
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "uynaw"
+    "transliteration": "uynaw",
+    "pos": "verb",
+    "sense_group": "ba:уйнау:verb"
   },
   {
     "id": "ba:yugereu:verb",
@@ -2067,14 +2256,16 @@
     },
     "theme": "sports",
     "sub_theme": "sports",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏃",
     "no_antonym": true,
     "transitivity": "intransitive",
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "yügereü"
+    "transliteration": "yügereü",
+    "pos": "verb",
+    "sense_group": "ba:йүгереү:verb"
   },
   {
     "id": "ba:ultyryu:verb",
@@ -2095,13 +2286,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🪑",
-    "antonyms": [
-      "тороу"
-    ],
     "transitivity": "intransitive",
-    "transliteration": "ultırıw"
+    "transliteration": "ultırıw",
+    "pos": "verb",
+    "sense_group": "ba:ултырыу:verb",
+    "antonym_ids": [
+      "ba:torou:verb"
+    ]
   },
   {
     "id": "ba:torou:verb",
@@ -2122,13 +2315,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧍",
-    "antonyms": [
-      "ултырыу"
-    ],
     "transitivity": "intransitive",
-    "transliteration": "torow"
+    "transliteration": "torow",
+    "pos": "verb",
+    "sense_group": "ba:тороу:verb",
+    "antonym_ids": [
+      "ba:ultyryu:verb"
+    ]
   },
   {
     "id": "ba:osrashyu:verb",
@@ -2149,11 +2344,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤝",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "osraşıw"
+    "transliteration": "osraşıw",
+    "pos": "verb",
+    "sense_group": "ba:осрашыу:verb"
   },
   {
     "id": "ba:oyraneu:verb",
@@ -2174,7 +2371,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📚",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2182,7 +2379,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "öyräneü"
+    "transliteration": "öyräneü",
+    "pos": "verb",
+    "sense_group": "ba:өйрәнеү:verb"
   },
   {
     "id": "ba:uzhgarteu:verb",
@@ -2203,7 +2402,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔄",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2211,7 +2410,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "üźgärteü"
+    "transliteration": "üźgärteü",
+    "pos": "verb",
+    "sense_group": "ba:үҙгәртеү:verb"
   },
   {
     "id": "ba:tuktau:verb",
@@ -2232,11 +2433,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛑",
     "no_antonym": true,
     "transitivity": "ambitransitive",
-    "transliteration": "tuqtaw"
+    "transliteration": "tuqtaw",
+    "pos": "verb",
+    "sense_group": "ba:туҡтау:verb"
   },
   {
     "id": "ba:ostau:verb",
@@ -2257,7 +2460,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "➕",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2265,7 +2468,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "öθtäü"
+    "transliteration": "öθtäü",
+    "pos": "verb",
+    "sense_group": "ba:өҫтәү:verb"
   },
   {
     "id": "ba:engeu:verb",
@@ -2294,13 +2499,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏆",
-    "antonyms": [
-      "юғалтыу"
-    ],
     "transitivity": "intransitive",
-    "transliteration": "eñeü"
+    "transliteration": "eñeü",
+    "pos": "verb",
+    "sense_group": "ba:еңеү:verb",
+    "antonym_ids": [
+      "ba:yugaltyu:verb"
+    ]
   },
   {
     "id": "ba:kotou:verb",
@@ -2321,7 +2528,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⏳",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2329,7 +2536,9 @@
       "sb"
     ],
     "governs_case": "accusative",
-    "transliteration": "kötöü"
+    "transliteration": "kötöü",
+    "pos": "verb",
+    "sense_group": "ba:көтөү:verb"
   },
   {
     "id": "ba:uleu:verb",
@@ -2350,13 +2559,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⚰️",
-    "antonyms": [
-      "йәшәү"
-    ],
     "transitivity": "intransitive",
-    "transliteration": "üleü"
+    "transliteration": "üleü",
+    "pos": "verb",
+    "sense_group": "ba:үлеү:verb",
+    "antonym_ids": [
+      "ba:yashau:verb"
+    ]
   },
   {
     "id": "ba:ebareu:verb",
@@ -2377,7 +2588,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✉️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2385,7 +2596,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "ebäreü"
+    "transliteration": "ebäreü",
+    "pos": "verb",
+    "sense_group": "ba:ебәреү:verb"
   },
   {
     "id": "ba:kalyu:verb",
@@ -2406,11 +2619,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏨",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "qalıw"
+    "transliteration": "qalıw",
+    "pos": "verb",
+    "sense_group": "ba:ҡалыу:verb"
   },
   {
     "id": "ba:yygylyu:verb",
@@ -2431,11 +2646,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍂",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "yığılıw"
+    "transliteration": "yığılıw",
+    "pos": "verb",
+    "sense_group": "ba:йығылыу:verb"
   },
   {
     "id": "ba:uteu:verb",
@@ -2456,11 +2673,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏔️",
     "no_antonym": true,
     "transitivity": "ambitransitive",
-    "transliteration": "üteü"
+    "transliteration": "üteü",
+    "pos": "verb",
+    "sense_group": "ba:үтеү:verb"
   },
   {
     "id": "ba:hatyu:verb",
@@ -2481,17 +2700,19 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏷️",
-    "antonyms": [
-      "һатып алыу"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "hatıw"
+    "transliteration": "hatıw",
+    "pos": "verb",
+    "sense_group": "ba:һатыу:verb",
+    "antonym_ids": [
+      "ba:hatyp-alyu:verb"
+    ]
   },
   {
     "id": "ba:tartyu:verb",
@@ -2512,17 +2733,19 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚜",
-    "antonyms": [
-      "этәреү"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tartıw"
+    "transliteration": "tartıw",
+    "pos": "verb",
+    "sense_group": "ba:тартыу:verb",
+    "antonym_ids": [
+      "ba:etareu:verb"
+    ]
   },
   {
     "id": "ba:etareu:verb",
@@ -2543,17 +2766,19 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛒",
-    "antonyms": [
-      "тартыу"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "etäreü"
+    "transliteration": "etäreü",
+    "pos": "verb",
+    "sense_group": "ba:этәреү:verb",
+    "antonym_ids": [
+      "ba:tartyu:verb"
+    ]
   },
   {
     "id": "ba:tashyu:verb",
@@ -2574,7 +2799,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎒",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2582,7 +2807,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "taşıw"
+    "transliteration": "taşıw",
+    "pos": "verb",
+    "sense_group": "ba:ташыу:verb"
   },
   {
     "id": "ba:hynyu:verb",
@@ -2603,11 +2830,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💔",
     "no_antonym": true,
     "transitivity": "ambitransitive",
-    "transliteration": "hınıw"
+    "transliteration": "hınıw",
+    "pos": "verb",
+    "sense_group": "ba:һыныу:verb"
   },
   {
     "id": "ba:riza-bulyu:verb",
@@ -2628,13 +2857,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👍",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "riza bulıw"
+    "transliteration": "riza bulıw",
+    "sense_group": "ba:риза-булыу:verb"
   },
   {
     "id": "ba:hurat-toshorou:verb",
@@ -2655,7 +2885,7 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎨",
     "no_antonym": true,
     "pos": "verb",
@@ -2668,7 +2898,8 @@
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "hürät töşöröü"
+    "transliteration": "hürät töşöröü",
+    "sense_group": "ba:һүрәт-төшөрөү:verb"
   },
   {
     "id": "ba:bulesheu:verb",
@@ -2689,7 +2920,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍕",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2701,7 +2932,9 @@
       "accusative",
       "instrumental"
     ],
-    "transliteration": "büleşeü"
+    "transliteration": "büleşeü",
+    "pos": "verb",
+    "sense_group": "ba:бүлешеү:verb"
   },
   {
     "id": "ba:yylmayyu:verb",
@@ -2722,13 +2955,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😊",
-    "antonyms": [
-      "илау"
-    ],
     "transitivity": "intransitive",
-    "transliteration": "yılmayıw"
+    "transliteration": "yılmayıw",
+    "pos": "verb",
+    "sense_group": "ba:йылмайыу:verb",
+    "antonym_ids": [
+      "ba:ilau:verb"
+    ]
   },
   {
     "id": "ba:ilau:verb",
@@ -2749,13 +2984,15 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😢",
-    "antonyms": [
-      "елмәйеү"
-    ],
     "transitivity": "intransitive",
-    "transliteration": "ilaw"
+    "transliteration": "ilaw",
+    "pos": "verb",
+    "sense_group": "ba:илау:verb",
+    "unresolved_antonyms": [
+      "елмәйеү"
+    ]
   },
   {
     "id": "ba:beyeu:verb",
@@ -2776,14 +3013,16 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💃",
     "no_antonym": true,
     "transitivity": "intransitive",
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "beyeü"
+    "transliteration": "beyeü",
+    "pos": "verb",
+    "sense_group": "ba:бейеү:verb"
   },
   {
     "id": "ba:yyrlau:verb",
@@ -2804,14 +3043,16 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎤",
     "no_antonym": true,
     "transitivity": "ambitransitive",
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "yırlaw"
+    "transliteration": "yırlaw",
+    "pos": "verb",
+    "sense_group": "ba:йырлау:verb"
   },
   {
     "id": "ba:hikereu:verb",
@@ -2832,14 +3073,16 @@
     },
     "theme": "sports",
     "sub_theme": "sports",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🦘",
     "no_antonym": true,
     "transitivity": "intransitive",
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "hikereü"
+    "transliteration": "hikereü",
+    "pos": "verb",
+    "sense_group": "ba:һикереү:verb"
   },
   {
     "id": "ba:yozhou:verb",
@@ -2868,14 +3111,16 @@
     },
     "theme": "sports",
     "sub_theme": "sports",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏊",
     "no_antonym": true,
     "transitivity": "intransitive",
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "yöźöü"
+    "transliteration": "yöźöü",
+    "pos": "verb",
+    "sense_group": "ba:йөҙөү:verb"
   },
   {
     "id": "ba:ukytyu:verb",
@@ -2896,7 +3141,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👨‍🏫",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2904,7 +3149,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "uqıtıw"
+    "transliteration": "uqıtıw",
+    "pos": "verb",
+    "sense_group": "ba:уҡытыу:verb"
   },
   {
     "id": "ba:eshka-yorou:verb",
@@ -2925,13 +3172,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚆",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "eşkä yöröü"
+    "transliteration": "eşkä yöröü",
+    "sense_group": "ba:эшкә-йөрөү:verb"
   },
   {
     "id": "ba:kurtymga-alyu:verb",
@@ -2952,7 +3200,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏠",
     "no_antonym": true,
     "pos": "verb",
@@ -2962,7 +3210,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "qurtımğa alıw"
+    "transliteration": "qurtımğa alıw",
+    "sense_group": "ba:ҡуртымға-алыу:verb"
   },
   {
     "id": "ba:kunegeuzhar-eshlau:verb",
@@ -2983,7 +3232,7 @@
     },
     "theme": "sports",
     "sub_theme": "sports",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏋️",
     "no_antonym": true,
     "pos": "verb",
@@ -2996,7 +3245,8 @@
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "künegeüźär eşläü"
+    "transliteration": "künegeüźär eşläü",
+    "sense_group": "ba:күнегеүҙәр-эшләү:verb"
   },
   {
     "id": "ba:tora:verb",
@@ -3017,11 +3267,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💰",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "tora"
+    "transliteration": "tora",
+    "pos": "verb",
+    "sense_group": "ba:тора:verb"
   },
   {
     "id": "ba:sakyryu:verb",
@@ -3042,7 +3294,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✉️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3050,7 +3302,9 @@
       "sb"
     ],
     "governs_case": "accusative",
-    "transliteration": "saqırıw"
+    "transliteration": "saqırıw",
+    "pos": "verb",
+    "sense_group": "ba:саҡырыу:verb"
   },
   {
     "id": "ba:toshou:verb",
@@ -3071,11 +3325,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛌",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "töşöü"
+    "transliteration": "töşöü",
+    "pos": "verb",
+    "sense_group": "ba:төшөү:verb"
   },
   {
     "id": "ba:irtange-ashty-ashau:verb",
@@ -3096,7 +3352,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍳",
     "no_antonym": true,
     "pos": "verb",
@@ -3106,7 +3362,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "irtänge aştı aşaw"
+    "transliteration": "irtänge aştı aşaw",
+    "sense_group": "ba:иртәнге-ашты-ашау:verb"
   },
   {
     "id": "ba:yoklarga-yatyu:verb",
@@ -3127,13 +3384,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛌",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "yoqlarğa yatıw"
+    "transliteration": "yoqlarğa yatıw",
+    "sense_group": "ba:йоҡларға-ятыу:verb"
   },
   {
     "id": "ba:tikshereu:verb",
@@ -3162,7 +3420,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✅",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3170,7 +3428,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tikşereü"
+    "transliteration": "tikşereü",
+    "pos": "verb",
+    "sense_group": "ba:тикшереү:verb"
   },
   {
     "id": "ba:takdim-iteu:verb",
@@ -3199,7 +3459,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📊",
     "no_antonym": true,
     "pos": "verb",
@@ -3209,7 +3469,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "täqdim iteü"
+    "transliteration": "täqdim iteü",
+    "sense_group": "ba:тәҡдим-итеү:verb"
   },
   {
     "id": "ba:katnashyu:verb",
@@ -3238,11 +3499,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📅",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "qatnaşıw"
+    "transliteration": "qatnaşıw",
+    "pos": "verb",
+    "sense_group": "ba:ҡатнашыу:verb"
   },
   {
     "id": "ba:idara-iteu:verb",
@@ -3263,7 +3526,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👤",
     "no_antonym": true,
     "pos": "verb",
@@ -3273,7 +3536,8 @@
       "with sb"
     ],
     "governs_case": "instrumental",
-    "transliteration": "idara iteü"
+    "transliteration": "idara iteü",
+    "sense_group": "ba:идара-итеү:verb"
   },
   {
     "id": "ba:tulau-alyu:verb",
@@ -3294,7 +3558,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💳",
     "no_antonym": true,
     "pos": "verb",
@@ -3304,7 +3568,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "tüläü alıw"
+    "transliteration": "tüläü alıw",
+    "sense_group": "ba:түләү-алыу:verb"
   },
   {
     "id": "ba:buldyra-alyu:verb",
@@ -3325,7 +3590,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏦",
     "no_antonym": true,
     "pos": "verb",
@@ -3335,7 +3600,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "buldıra alıw"
+    "transliteration": "buldıra alıw",
+    "sense_group": "ba:булдыра-алыу:verb"
   },
   {
     "id": "ba:burysly-bulyu:verb",
@@ -3356,7 +3622,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💸",
     "no_antonym": true,
     "pos": "verb",
@@ -3366,7 +3632,8 @@
       "to sb"
     ],
     "governs_case": "dative",
-    "transliteration": "burıslı bulıw"
+    "transliteration": "burıslı bulıw",
+    "sense_group": "ba:бурыслы-булыу:verb"
   },
   {
     "id": "ba:eshlap-alyu:verb",
@@ -3387,7 +3654,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💶",
     "no_antonym": true,
     "pos": "verb",
@@ -3397,7 +3664,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "eşläp alıw"
+    "transliteration": "eşläp alıw",
+    "sense_group": "ba:эшләп-алыу:verb"
   },
   {
     "id": "ba:bayram-iteu:verb",
@@ -3418,7 +3686,7 @@
     },
     "theme": "activities",
     "sub_theme": "events",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎉",
     "no_antonym": true,
     "pos": "verb",
@@ -3431,7 +3699,8 @@
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "bayram iteü"
+    "transliteration": "bayram iteü",
+    "sense_group": "ba:байрам-итеү:verb"
   },
   {
     "id": "ba:yal-iteu:verb",
@@ -3452,7 +3721,7 @@
     },
     "theme": "leisure",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛋️",
     "no_antonym": true,
     "pos": "verb",
@@ -3461,7 +3730,8 @@
     "secondary_themes": [
       "actions"
     ],
-    "transliteration": "yal iteü"
+    "transliteration": "yal iteü",
+    "sense_group": "ba:ял-итеү:verb"
   },
   {
     "id": "ba:hauygyu:verb",
@@ -3482,11 +3752,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🩹",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "hawığıw"
+    "transliteration": "hawığıw",
+    "pos": "verb",
+    "sense_group": "ba:һауығыу:verb"
   },
   {
     "id": "ba:zakaz-bireu:verb",
@@ -3507,7 +3779,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📖",
     "no_antonym": true,
     "pos": "verb",
@@ -3517,7 +3789,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "zakaz bireü"
+    "transliteration": "zakaz bireü",
+    "sense_group": "ba:заказ-биреү:verb"
   },
   {
     "id": "ba:yyyyu:verb",
@@ -3538,17 +3811,19 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎒",
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
-    "antonyms": [
-      "таратыу"
-    ],
-    "transliteration": "yıyıw"
+    "transliteration": "yıyıw",
+    "pos": "verb",
+    "sense_group": "ba:йыйыу:verb",
+    "antonym_ids": [
+      "ba:taratyu:verb"
+    ]
   },
   {
     "id": "ba:botorou:verb",
@@ -3569,7 +3844,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "❌",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3577,7 +3852,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "bötöröü"
+    "transliteration": "bötöröü",
+    "pos": "verb",
+    "sense_group": "ba:бөтөрөү:verb"
   },
   {
     "id": "ba:hagynyu:verb",
@@ -3598,7 +3875,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏃‍♂️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3606,7 +3883,9 @@
       "sb"
     ],
     "governs_case": "accusative",
-    "transliteration": "hağınıw"
+    "transliteration": "hağınıw",
+    "pos": "verb",
+    "sense_group": "ba:һағыныу:verb"
   },
   {
     "id": "ba:anglatyu:verb",
@@ -3635,7 +3914,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💡",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3643,7 +3922,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "añlatıw"
+    "transliteration": "añlatıw",
+    "pos": "verb",
+    "sense_group": "ba:аңлатыу:verb"
   },
   {
     "id": "ba:rakhmat-ayteu:verb",
@@ -3664,13 +3945,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🙏",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "transliteration": "räxmät äyteü"
+    "transliteration": "räxmät äyteü",
+    "sense_group": "ba:рәхмәт-әйтеү:verb"
   },
   {
     "id": "ba:tanyshtyryu:verb",
@@ -3691,7 +3973,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤝",
     "no_antonym": true,
     "transitivity": "complex_transitive",
@@ -3702,7 +3984,9 @@
       "accusative",
       "dative"
     ],
-    "transliteration": "tanıştırıw"
+    "transliteration": "tanıştırıw",
+    "pos": "verb",
+    "sense_group": "ba:таныштырыу:verb"
   },
   {
     "id": "ba:tozhoteu:verb",
@@ -3723,7 +4007,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛠️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3731,7 +4015,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "töźöteü"
+    "transliteration": "töźöteü",
+    "pos": "verb",
+    "sense_group": "ba:төҙөтеү:verb"
   },
   {
     "id": "ba:toyola:verb",
@@ -3752,11 +4038,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎭",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "toyola"
+    "transliteration": "toyola",
+    "pos": "verb",
+    "sense_group": "ba:тойола:verb"
   },
   {
     "id": "ba:anglata:verb",
@@ -3777,11 +4065,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "❔",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "añlata"
+    "transliteration": "añlata",
+    "pos": "verb",
+    "sense_group": "ba:аңлата:verb"
   },
   {
     "id": "ba:eteu:verb",
@@ -3802,7 +4092,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👣",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3810,7 +4100,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "eteü"
+    "transliteration": "eteü",
+    "pos": "verb",
+    "sense_group": "ba:этеү:verb"
   },
   {
     "id": "ba:dauam-iteu:verb",
@@ -3831,7 +4123,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⏩",
     "no_antonym": true,
     "pos": "verb",
@@ -3841,7 +4133,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "dawam iteü"
+    "transliteration": "dawam iteü",
+    "sense_group": "ba:дауам-итеү:verb"
   },
   {
     "id": "ba:useu:verb",
@@ -3870,11 +4163,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📈",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "üθeü"
+    "transliteration": "üθeü",
+    "pos": "verb",
+    "sense_group": "ba:үҫеү:verb"
   },
   {
     "id": "ba:uzh-esena-alyu:verb",
@@ -3895,7 +4190,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "➕",
     "no_antonym": true,
     "pos": "verb",
@@ -3905,7 +4200,8 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "üź esenä alıw"
+    "transliteration": "üź esenä alıw",
+    "sense_group": "ba:үҙ-эсенә-алыу:verb"
   },
   {
     "id": "ba:haylau:verb",
@@ -3934,7 +4230,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👉",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3942,7 +4238,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "haylaw"
+    "transliteration": "haylaw",
+    "pos": "verb",
+    "sense_group": "ba:һайлау:verb"
   },
   {
     "id": "ba:tozhou:verb",
@@ -3971,7 +4269,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏗️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3979,7 +4277,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "töźöü"
+    "transliteration": "töźöü",
+    "pos": "verb",
+    "sense_group": "ba:төҙөү:verb"
   },
   {
     "id": "ba:iya-bulyu:verb",
@@ -4002,7 +4302,7 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:have:verb",
     "concept": "actions.daily_life.have",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -4012,7 +4312,8 @@
       "to sth"
     ],
     "governs_case": "dative",
-    "transliteration": "iya bulıw"
+    "transliteration": "iya bulıw",
+    "sense_group": "ba:ия-булыу:verb"
   },
   {
     "id": "ba:ala-alyu:verb",
@@ -4035,7 +4336,7 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:can:verb",
     "concept": "actions.daily_life.can",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -4044,7 +4345,8 @@
     "valency": [
       "to-infinitive"
     ],
-    "transliteration": "ala alıw"
+    "transliteration": "ala alıw",
+    "sense_group": "ba:ала-алыу:verb"
   },
   {
     "id": "ba:kadir-bulyu:phrase",
@@ -4067,12 +4369,13 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:be-able-to:verb",
     "concept": "actions.daily_life.be_able_to",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
     "unit_type": "collocation",
-    "transliteration": "qadir bulıw"
+    "transliteration": "qadir bulıw",
+    "sense_group": "ba:ҡадир-булыу:verb"
   },
   {
     "id": "ba:yahau:verb",
@@ -4096,7 +4399,7 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:make:verb",
     "concept": "actions.daily_life.make",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "emoji": "🛠️",
     "transitivity": "transitive",
@@ -4104,7 +4407,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "yahaw"
+    "transliteration": "yahaw",
+    "pos": "verb",
+    "sense_group": "ba:яһау:verb"
   },
   {
     "id": "ba:tiesh-bulyu:verb",
@@ -4127,7 +4432,7 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:must:verb",
     "concept": "actions.daily_life.must",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -4136,7 +4441,8 @@
     "valency": [
       "to-infinitive"
     ],
-    "transliteration": "tieş bulıw"
+    "transliteration": "tieş bulıw",
+    "sense_group": "ba:тиеш-булыу:verb"
   },
   {
     "id": "ba:tieshlek:noun",
@@ -4159,11 +4465,13 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:have-to:verb",
     "concept": "actions.daily_life.have_to",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "countability": "invariable",
-    "transliteration": "tieşlek"
+    "transliteration": "tieşlek",
+    "pos": "noun",
+    "sense_group": "ba:тиешлек:noun"
   },
   {
     "id": "ba:buldyryu:verb",
@@ -4173,9 +4481,6 @@
     "level": "A1",
     "introduced_at": "A1",
     "emoji": "💪",
-    "antonyms": [
-      "no_antonym"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -4188,14 +4493,17 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:can:verb",
     "harmony": "back",
     "transitivity": "complex_transitive",
     "valency": [
       "to-infinitive"
     ],
-    "transliteration": "buldırıw"
+    "transliteration": "buldırıw",
+    "pos": "verb",
+    "sense_group": "ba:булдырыу:verb",
+    "no_antonym": true
   },
   {
     "id": "ba:sarf-iteu:verb",
@@ -4205,9 +4513,6 @@
     "level": "A1",
     "introduced_at": "A1",
     "emoji": "⏳",
-    "antonyms": [
-      "no_antonym"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -4220,7 +4525,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:spend:verb",
     "harmony": "front",
     "pos": "verb",
@@ -4230,7 +4535,9 @@
       "sth"
     ],
     "governs_case": "accusative",
-    "transliteration": "sarf iteü"
+    "transliteration": "sarf iteü",
+    "sense_group": "ba:сарф-итеү:verb",
+    "no_antonym": true
   },
   {
     "id": "ba:kolou:verb",
@@ -4252,13 +4559,15 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "intransitive",
     "secondary_themes": [
       "emotions"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "ba:көлөү:verb"
   },
   {
     "id": "ba:yyuynyu:verb",
@@ -4280,10 +4589,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ba:йыуыныу:verb"
   },
   {
     "id": "ba:keyeneu:verb",
@@ -4305,10 +4616,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ba:кейенеү:verb"
   },
   {
     "id": "ba:siseneu:verb",
@@ -4330,10 +4643,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ba:сисенеү:verb"
   },
   {
     "id": "ba:heperteu:verb",
@@ -4355,10 +4670,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "pos": "verb",
+    "sense_group": "ba:һепертеү:verb"
   },
   {
     "id": "ba:hoyou:verb",
@@ -4380,10 +4697,12 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "pos": "verb",
+    "sense_group": "ba:һөйөү:verb"
   },
   {
     "id": "ba:oyrateu:verb",
@@ -4405,10 +4724,12 @@
     },
     "theme": "actions",
     "sub_theme": "mental_cognition",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "pos": "verb",
+    "sense_group": "ba:өйрәтеү:verb"
   },
   {
     "id": "ba:qywanu:verb",
@@ -4430,10 +4751,12 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ba:ҡыуаныу:verb"
   },
   {
     "id": "ba:borsolou:verb",
@@ -4455,10 +4778,12 @@
     },
     "theme": "emotions",
     "sub_theme": "negative_feelings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ba:борсолоу:verb"
   },
   {
     "id": "ba:ashygyu:verb",
@@ -4480,10 +4805,13 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ba:ашығыу:verb",
+    "sense_index": 1
   },
   {
     "id": "ba:tunyu:verb",
@@ -4505,10 +4833,12 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ba:туңыу:verb"
   },
   {
     "id": "ba:yalqyu:verb",
@@ -4530,10 +4860,12 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ba:ялҡыу:verb"
   },
   {
     "id": "ba:asyghyu:verb",
@@ -4555,10 +4887,13 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ba:асығыу:verb",
+    "sense_index": 2
   },
   {
     "id": "ba:hyuhyu:verb",
@@ -4580,10 +4915,12 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ba:һыуһыу:verb"
   },
   {
     "id": "ba:ghazhaplaneu:verb",
@@ -4605,10 +4942,12 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ba:ғәжәпләнеү:verb"
   },
   {
     "id": "ba:qyzyqshynyu:verb",
@@ -4630,9 +4969,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "ba:ҡыҙыҡһыныу:verb"
   }
 ]

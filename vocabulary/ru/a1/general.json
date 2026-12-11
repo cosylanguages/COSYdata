@@ -6,9 +6,6 @@
     "theme": "grammar",
     "transliteration": "luchshe",
     "emoji": "👍",
-    "antonyms": [
-      "хуже"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -22,8 +19,13 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
-    "sub_theme": "adverbs"
+    "updated": "2026-12-11",
+    "sub_theme": "adverbs",
+    "pos": "adverb",
+    "sense_group": "ru:лучше:adverb",
+    "antonym_ids": [
+      "ru:khuzhe:adverb"
+    ]
   },
   {
     "id": "ru:mechta:noun",
@@ -44,7 +46,7 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "mechta",
     "no_emoji": true,
     "no_antonym": true,
@@ -66,6 +68,39 @@
         "form": "adjective"
       }
     ],
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:мечта:noun"
+  },
+  {
+    "id": "ru:smert:noun",
+    "word": "смерть",
+    "language": "ru",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "smert",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Прекращение жизни."
+        ],
+        "examples": [
+          "Смерть близкого человека — тяжёлая утрата."
+        ]
+      }
+    },
+    "theme": "general",
+    "sub_theme": "common_things",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "ru:смерть:noun",
+    "antonym_ids": [
+      "ru:zhizn:noun"
+    ],
+    "gender": "feminine",
+    "countability": "uncountable",
     "animacy": "inanimate"
   },
   {
@@ -87,7 +122,7 @@
     },
     "theme": "society",
     "sub_theme": "community",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "sosed",
     "no_emoji": true,
     "no_antonym": true,
@@ -104,13 +139,15 @@
         "form": "noun"
       }
     ],
-    "animacy": "animate"
+    "animacy": "animate",
+    "pos": "noun",
+    "sense_group": "ru:сосед:noun"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:lichnyy:adjective",
     "word": "личный",
@@ -139,13 +176,47 @@
       "plural": "личны"
     },
     "comparative": "более личный",
-    "superlative": "самый личный"
+    "superlative": "самый личный",
+    "pos": "adjective",
+    "sense_group": "ru:личный:adjective"
+  },
+  {
+    "id": "ru:telo:noun",
+    "word": "тело",
+    "language": "ru",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "telo",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Физическая оболочка человека."
+        ],
+        "examples": [
+          "Тело нуждается в отдыхе."
+        ]
+      }
+    },
+    "theme": "body",
+    "sub_theme": "body_parts",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "ru:тело:noun",
+    "antonym_ids": [
+      "ru:dusha:noun"
+    ],
+    "gender": "neuter",
+    "countability": "countable",
+    "plural_form": "тела",
+    "animacy": "inanimate"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:familiya:noun",
     "word": "фамилия",
@@ -167,13 +238,15 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:фамилия:noun"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:vozrast:noun",
     "word": "возраст",
@@ -195,13 +268,15 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:возраст:noun"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:nomer-telefona:noun",
     "word": "номер телефона",
@@ -225,13 +300,14 @@
     "sub_theme": "common_things",
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:номер-телефона:noun"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:adres:noun",
     "word": "адрес",
@@ -253,13 +329,15 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:адрес:noun"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "id": "ru:informatsiya:noun",
     "word": "информация",
@@ -281,7 +359,9 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:информация:noun"
   },
   {
     "id": "ru:rabota:noun",
@@ -308,13 +388,15 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "collocations": [
       "искать работу",
       "тяжёлая работа",
       "идти на работу"
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:работа:noun"
   },
   {
     "id": "ru:zhizn:noun",
@@ -328,9 +410,6 @@
     "gender": "feminine",
     "countability": "uncountable",
     "emoji": "🌱",
-    "antonyms": [
-      "смерть"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -342,8 +421,13 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:жизнь:noun",
+    "antonym_ids": [
+      "ru:smert:noun"
+    ]
   },
   {
     "id": "ru:lyubov:noun",
@@ -357,9 +441,6 @@
     "gender": "feminine",
     "countability": "uncountable",
     "emoji": "❤️",
-    "antonyms": [
-      "ненависть"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -371,8 +452,13 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:любовь:noun",
+    "antonym_ids": [
+      "ru:nenavist:noun"
+    ]
   },
   {
     "id": "ru:muzyka:noun",
@@ -398,8 +484,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:музыка:noun"
   },
   {
     "id": "ru:film:noun",
@@ -426,8 +514,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:фильм:noun"
   },
   {
     "id": "ru:igra:noun",
@@ -454,8 +544,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:игра:noun"
   },
   {
     "id": "ru:sport:noun",
@@ -481,8 +573,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:спорт:noun"
   },
   {
     "id": "ru:novosti:noun",
@@ -508,8 +602,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:новости:noun"
   },
   {
     "id": "ru:problema:noun",
@@ -536,8 +632,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:проблема:noun"
   },
   {
     "id": "ru:ideya:noun",
@@ -564,8 +662,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:идея:noun"
   },
   {
     "id": "ru:put:noun",
@@ -592,8 +692,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:путь:noun"
   },
   {
     "id": "ru:nomer:noun",
@@ -620,8 +722,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:номер:noun"
   },
   {
     "id": "ru:tsvet:noun",
@@ -648,8 +752,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:цвет:noun"
   },
   {
     "id": "ru:tsena:noun",
@@ -676,8 +782,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:цена:noun"
   },
   {
     "id": "ru:podarok:noun",
@@ -704,8 +812,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:подарок:noun"
   },
   {
     "id": "ru:prazdnik:noun",
@@ -732,8 +842,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:праздник:noun"
   },
   {
     "id": "ru:vecherinka:noun",
@@ -760,8 +872,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:вечеринка:noun"
   },
   {
     "id": "ru:son:noun",
@@ -788,8 +902,10 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
-    "animacy": "inanimate"
+    "updated": "2026-12-11",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:сон:noun"
   },
   {
     "id": "ru:zdorovye:noun",
@@ -815,13 +931,15 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "collocations": [
       "крепкое здоровье",
       "беречь здоровье",
       "психическое здоровье"
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:здоровье:noun"
   },
   {
     "id": "ru:mir-peace:noun",
@@ -835,9 +953,6 @@
     "gender": "masculine",
     "countability": "uncountable",
     "emoji": "🕊️",
-    "antonyms": [
-      "война"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -849,12 +964,16 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "sense": "peace",
-    "sense_group": "ru:mir",
+    "sense_group": "ru:мир:noun",
     "sense_index": 1,
     "sense_label": "Покой",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "antonym_ids": [
+      "ru:voyna:noun"
+    ]
   },
   {
     "id": "ru:pomoshch:noun",
@@ -876,7 +995,7 @@
     },
     "theme": "general",
     "sub_theme": "common_things",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -884,7 +1003,9 @@
     "countability": "uncountable",
     "no_antonym": true,
     "emoji": "🤝",
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:помощь:noun"
   },
   {
     "id": "ru:izuchat:verb",
@@ -909,11 +1030,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:изучать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "забывать"
+    "pos": "verb",
+    "sense_group": "ru:изучать:verb",
+    "antonym_ids": [
+      "ru:zabyvat:verb"
     ]
   },
   {
@@ -939,10 +1062,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:считать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:считать:verb",
+    "unresolved_antonyms": [
       "сбиваться"
     ]
   },
@@ -969,11 +1094,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:радоваться"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "грустить"
+    "pos": "verb",
+    "sense_group": "ru:радоваться:verb",
+    "antonym_ids": [
+      "ru:grustit:verb"
     ]
   },
   {
@@ -999,10 +1126,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:звать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:звать:verb",
+    "unresolved_antonyms": [
       "прогонять"
     ]
   },
@@ -1029,10 +1158,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:отдавать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:отдавать:verb",
+    "unresolved_antonyms": [
       "забирать"
     ]
   },
@@ -1059,12 +1190,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:бывать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "отсутствовать"
-    ]
+    "pos": "verb",
+    "sense_group": "ru:бывать:verb",
+    "no_antonym": true
   },
   {
     "id": "ru:zanimatsya:verb",
@@ -1089,11 +1220,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:заниматься"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "бездельничать"
+    "pos": "verb",
+    "sense_group": "ru:заниматься:verb",
+    "antonym_ids": [
+      "ru:bezdelnichat:verb"
     ]
   },
   {
@@ -1119,11 +1252,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:шагать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "стоять"
+    "pos": "verb",
+    "sense_group": "ru:шагать:verb",
+    "antonym_ids": [
+      "ru:stoyat:verb"
     ]
   },
   {
@@ -1149,11 +1284,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:ехать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "идти"
+    "pos": "verb",
+    "sense_group": "ru:ехать:verb",
+    "antonym_ids": [
+      "ru:idti:verb"
     ]
   },
   {
@@ -1179,10 +1316,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:плыть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:плыть:verb",
+    "unresolved_antonyms": [
       "тонуть"
     ]
   },
@@ -1209,11 +1348,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:поработать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "отдыхать"
+    "pos": "verb",
+    "sense_group": "ru:поработать:verb",
+    "antonym_ids": [
+      "ru:otdykhat:verb"
     ]
   },
   {
@@ -1239,11 +1380,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:отдохнуть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "работать"
+    "pos": "verb",
+    "sense_group": "ru:отдохнуть:verb",
+    "antonym_ids": [
+      "ru:rabotat:verb"
     ]
   },
   {
@@ -1269,10 +1412,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:узнать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:узнать:verb",
+    "unresolved_antonyms": [
       "не знать"
     ]
   },
@@ -1299,10 +1444,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:позавтракать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:позавтракать:verb",
+    "unresolved_antonyms": [
       "голодать"
     ]
   },
@@ -1329,10 +1476,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:пообедать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:пообедать:verb",
+    "unresolved_antonyms": [
       "голодать"
     ]
   },
@@ -1359,10 +1508,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:поужинать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:поужинать:verb",
+    "unresolved_antonyms": [
       "голодать"
     ]
   },
@@ -1389,10 +1540,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:погулять"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:погулять:verb",
+    "unresolved_antonyms": [
       "сидеть дома"
     ]
   },
@@ -1419,11 +1572,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:поиграть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "работать"
+    "pos": "verb",
+    "sense_group": "ru:поиграть:verb",
+    "antonym_ids": [
+      "ru:rabotat:verb"
     ]
   },
   {
@@ -1449,11 +1604,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:открыть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "закрывать"
+    "pos": "verb",
+    "sense_group": "ru:открыть:verb",
+    "antonym_ids": [
+      "ru:zakryvat:verb"
     ]
   },
   {
@@ -1479,11 +1636,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:закрыть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "открывать"
+    "pos": "verb",
+    "sense_group": "ru:закрыть:verb",
+    "antonym_ids": [
+      "ru:otkryvat:verb"
     ]
   },
   {
@@ -1509,11 +1668,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:начать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "заканчивать"
+    "pos": "verb",
+    "sense_group": "ru:начать:verb",
+    "antonym_ids": [
+      "ru:zakanchivat:verb"
     ]
   },
   {
@@ -1539,11 +1700,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:помочь"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "мешать"
+    "pos": "verb",
+    "sense_group": "ru:помочь:verb",
+    "antonym_ids": [
+      "ru:meshat:verb"
     ]
   },
   {
@@ -1569,11 +1732,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:рассказать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "молчать"
+    "pos": "verb",
+    "sense_group": "ru:рассказать:verb",
+    "antonym_ids": [
+      "ru:molchat:verb"
     ]
   },
   {
@@ -1599,11 +1764,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:показать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "прятать"
+    "pos": "verb",
+    "sense_group": "ru:показать:verb",
+    "antonym_ids": [
+      "ru:pryatat:verb"
     ]
   },
   {
@@ -1629,11 +1796,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:забыть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "помнить"
+    "pos": "verb",
+    "sense_group": "ru:забыть:verb",
+    "antonym_ids": [
+      "ru:pomnit:verb"
     ]
   },
   {
@@ -1659,11 +1828,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:полетать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "падать"
+    "pos": "verb",
+    "sense_group": "ru:полетать:verb",
+    "antonym_ids": [
+      "ru:padat:verb"
     ]
   },
   {
@@ -1689,11 +1860,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:побегать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "стоять"
+    "pos": "verb",
+    "sense_group": "ru:побегать:verb",
+    "antonym_ids": [
+      "ru:stoyat:verb"
     ]
   },
   {
@@ -1719,11 +1892,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:подождать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "уходить"
+    "pos": "verb",
+    "sense_group": "ru:подождать:verb",
+    "antonym_ids": [
+      "ru:ukhodit:verb"
     ]
   },
   {
@@ -1749,11 +1924,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:спеть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "молчать"
+    "pos": "verb",
+    "sense_group": "ru:спеть:verb",
+    "antonym_ids": [
+      "ru:molchat:verb"
     ]
   },
   {
@@ -1779,11 +1956,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:потанцевать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "стоять"
+    "pos": "verb",
+    "sense_group": "ru:потанцевать:verb",
+    "antonym_ids": [
+      "ru:stoyat:verb"
     ]
   },
   {
@@ -1809,10 +1988,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:нарисовать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:нарисовать:verb",
+    "unresolved_antonyms": [
       "стирать"
     ]
   },
@@ -1839,11 +2020,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:потерять"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "находить"
+    "pos": "verb",
+    "sense_group": "ru:потерять:verb",
+    "antonym_ids": [
+      "ru:nahodit:verb"
     ]
   },
   {
@@ -1869,11 +2052,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:посмеяться"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "плакать"
+    "pos": "verb",
+    "sense_group": "ru:посмеяться:verb",
+    "antonym_ids": [
+      "ru:plakat:verb"
     ]
   },
   {
@@ -1899,11 +2084,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:поплакать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "смеяться"
+    "pos": "verb",
+    "sense_group": "ru:поплакать:verb",
+    "antonym_ids": [
+      "ru:smeyatsya:verb"
     ]
   },
   {
@@ -1929,11 +2116,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:помыть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "пачкать"
+    "pos": "verb",
+    "sense_group": "ru:помыть:verb",
+    "antonym_ids": [
+      "ru:pachkat:verb"
     ]
   },
   {
@@ -1959,10 +2148,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:посчитать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:посчитать:verb",
+    "unresolved_antonyms": [
       "сбиваться"
     ]
   },
@@ -1989,10 +2180,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:помечтать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:помечтать:verb",
+    "unresolved_antonyms": [
       "реализовать"
     ]
   },
@@ -2019,11 +2212,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:попрыгать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "сидеть"
+    "pos": "verb",
+    "sense_group": "ru:попрыгать:verb",
+    "antonym_ids": [
+      "ru:sidet:verb"
     ]
   },
   {
@@ -2049,11 +2244,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:упасть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "взлетать"
+    "pos": "verb",
+    "sense_group": "ru:упасть:verb",
+    "antonym_ids": [
+      "ru:vzletat:verb"
     ]
   },
   {
@@ -2079,11 +2276,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:встать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "садиться"
+    "pos": "verb",
+    "sense_group": "ru:встать:verb",
+    "antonym_ids": [
+      "ru:saditsya:verb"
     ]
   },
   {
@@ -2109,11 +2308,14 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:сесть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "вставать"
+    "pos": "verb",
+    "sense_group": "ru:сесть:verb",
+    "sense_index": 2,
+    "antonym_ids": [
+      "ru:vstavat:verb"
     ]
   },
   {
@@ -2139,11 +2341,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:лечь"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "вставать"
+    "pos": "verb",
+    "sense_group": "ru:лечь:verb",
+    "antonym_ids": [
+      "ru:vstavat:verb"
     ]
   },
   {
@@ -2169,11 +2373,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:обрадоваться"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "грустить"
+    "pos": "verb",
+    "sense_group": "ru:обрадоваться:verb",
+    "antonym_ids": [
+      "ru:grustit:verb"
     ]
   },
   {
@@ -2199,11 +2405,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:улыбнуться"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "хмуриться"
+    "pos": "verb",
+    "sense_group": "ru:улыбнуться:verb",
+    "antonym_ids": [
+      "ru:khmuritsya:verb"
     ]
   },
   {
@@ -2229,10 +2437,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:позвать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:позвать:verb",
+    "unresolved_antonyms": [
       "прогонять"
     ]
   },
@@ -2259,11 +2469,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:взять"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "давать"
+    "pos": "verb",
+    "sense_group": "ru:взять:verb",
+    "antonym_ids": [
+      "ru:davat:verb"
     ]
   },
   {
@@ -2289,11 +2501,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:пожить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "умирать"
+    "pos": "verb",
+    "sense_group": "ru:пожить:verb",
+    "antonym_ids": [
+      "ru:umirat:verb"
     ]
   },
   {
@@ -2319,11 +2533,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:побывать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "отсутствовать"
+    "pos": "verb",
+    "sense_group": "ru:побывать:verb",
+    "antonym_ids": [
+      "ru:otsutstvovat:verb"
     ]
   },
   {
@@ -2349,11 +2565,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:заказать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "отменять"
+    "pos": "verb",
+    "sense_group": "ru:заказать:verb",
+    "antonym_ids": [
+      "ru:otmenyat:verb"
     ]
   },
   {
@@ -2379,11 +2597,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:позаниматься"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "бездельничать"
+    "pos": "verb",
+    "sense_group": "ru:позаниматься:verb",
+    "antonym_ids": [
+      "ru:bezdelnichat:verb"
     ]
   },
   {
@@ -2409,11 +2629,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:поискать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "находить"
+    "pos": "verb",
+    "sense_group": "ru:поискать:verb",
+    "antonym_ids": [
+      "ru:nahodit:verb"
     ]
   },
   {
@@ -2439,11 +2661,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:сломать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "чинить"
+    "pos": "verb",
+    "sense_group": "ru:сломать:verb",
+    "antonym_ids": [
+      "ru:chinit:verb"
     ]
   },
   {
@@ -2469,11 +2693,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:поменять"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "сохранять"
+    "pos": "verb",
+    "sense_group": "ru:поменять:verb",
+    "antonym_ids": [
+      "ru:sokhranyat:verb"
     ]
   },
   {
@@ -2499,11 +2725,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:шагнуть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "стоять"
+    "pos": "verb",
+    "sense_group": "ru:шагнуть:verb",
+    "antonym_ids": [
+      "ru:stoyat:verb"
     ]
   },
   {
@@ -2529,11 +2757,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:поехать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "идти"
+    "pos": "verb",
+    "sense_group": "ru:поехать:verb",
+    "antonym_ids": [
+      "ru:idti:verb"
     ]
   },
   {
@@ -2559,10 +2789,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:поплыть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:поплыть:verb",
+    "unresolved_antonyms": [
       "тонуть"
     ]
   },
@@ -2589,10 +2821,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:порезать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:порезать:verb",
+    "unresolved_antonyms": [
       "клеить"
     ]
   },
@@ -2619,10 +2853,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:смочь"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:смочь:verb",
+    "unresolved_antonyms": [
       "не мочь"
     ]
   },
@@ -2649,11 +2885,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:побыть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "отсутствовать"
+    "pos": "verb",
+    "sense_group": "ru:побыть:verb",
+    "antonym_ids": [
+      "ru:otsutstvovat:verb"
     ]
   },
   {
@@ -2679,10 +2917,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:предпочитать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "verb",
+    "sense_group": "ru:предпочитать:verb"
   },
   {
     "id": "ru:umyvatsya:verb",
@@ -2707,10 +2947,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:умываться"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "verb",
+    "sense_group": "ru:умываться:verb"
   },
   {
     "id": "ru:britsya:verb",
@@ -2735,10 +2977,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:бриться"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "verb",
+    "sense_group": "ru:бриться:verb"
   },
   {
     "id": "ru:nadevat:verb",
@@ -2763,10 +3007,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:надевать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "verb",
+    "sense_group": "ru:надевать:verb"
   },
   {
     "id": "ru:privesti:verb",
@@ -2791,10 +3037,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:привести"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "verb",
+    "sense_group": "ru:привести:verb"
   },
   {
     "id": "ru:saditsya:verb",
@@ -2819,11 +3067,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:садиться"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "вставать"
+    "pos": "verb",
+    "sense_group": "ru:садиться:verb",
+    "antonym_ids": [
+      "ru:vstavat:verb"
     ]
   },
   {
@@ -2849,11 +3099,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:ложиться"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "вставать"
+    "pos": "verb",
+    "sense_group": "ru:ложиться:verb",
+    "antonym_ids": [
+      "ru:vstavat:verb"
     ]
   },
   {
@@ -2879,11 +3131,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:грустить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "радоваться"
+    "pos": "verb",
+    "sense_group": "ru:грустить:verb",
+    "antonym_ids": [
+      "ru:radovatsya:verb"
     ]
   },
   {
@@ -2909,11 +3163,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:кричать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "шептать"
+    "pos": "verb",
+    "sense_group": "ru:кричать:verb",
+    "antonym_ids": [
+      "ru:sheptat:verb"
     ]
   },
   {
@@ -2939,10 +3195,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:дарить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:дарить:verb",
+    "unresolved_antonyms": [
       "забирать"
     ]
   },
@@ -2969,10 +3227,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:ставить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:ставить:verb",
+    "unresolved_antonyms": [
       "ронять"
     ]
   },
@@ -2999,10 +3259,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:держать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:держать:verb",
+    "unresolved_antonyms": [
       "ронять"
     ]
   },
@@ -3029,11 +3291,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:лежать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "стоять"
+    "pos": "verb",
+    "sense_group": "ru:лежать:verb",
+    "antonym_ids": [
+      "ru:stoyat:verb"
     ]
   },
   {
@@ -3059,11 +3323,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:изучить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "забывать"
+    "pos": "verb",
+    "sense_group": "ru:изучить:verb",
+    "antonym_ids": [
+      "ru:zabyvat:verb"
     ]
   },
   {
@@ -3089,11 +3355,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:спросить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "отвечать"
+    "pos": "verb",
+    "sense_group": "ru:спросить:verb",
+    "antonym_ids": [
+      "ru:otvechat:verb"
     ]
   },
   {
@@ -3119,11 +3387,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:ответить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "спрашивать"
+    "pos": "verb",
+    "sense_group": "ru:ответить:verb",
+    "antonym_ids": [
+      "ru:sprashivat:verb"
     ]
   },
   {
@@ -3149,11 +3419,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:закончить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "начинать"
+    "pos": "verb",
+    "sense_group": "ru:закончить:verb",
+    "antonym_ids": [
+      "ru:nachinat:verb"
     ]
   },
   {
@@ -3179,10 +3451,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:приготовить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:приготовить:verb",
+    "unresolved_antonyms": [
       "голодать"
     ]
   },
@@ -3209,10 +3483,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:побояться"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:побояться:verb",
+    "unresolved_antonyms": [
       "храбриться"
     ]
   },
@@ -3239,11 +3515,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:погрустить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "радоваться"
+    "pos": "verb",
+    "sense_group": "ru:погрустить:verb",
+    "antonym_ids": [
+      "ru:radovatsya:verb"
     ]
   },
   {
@@ -3269,11 +3547,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:покричать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "шептать"
+    "pos": "verb",
+    "sense_group": "ru:покричать:verb",
+    "antonym_ids": [
+      "ru:sheptat:verb"
     ]
   },
   {
@@ -3299,10 +3579,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:подарить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:подарить:verb",
+    "unresolved_antonyms": [
       "забирать"
     ]
   },
@@ -3329,11 +3611,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:получить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "отдавать"
+    "pos": "verb",
+    "sense_group": "ru:получить:verb",
+    "antonym_ids": [
+      "ru:otdavat:verb"
     ]
   },
   {
@@ -3359,11 +3643,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:положить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "брать"
+    "pos": "verb",
+    "sense_group": "ru:положить:verb",
+    "antonym_ids": [
+      "ru:brat:verb"
     ]
   },
   {
@@ -3389,10 +3675,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:поставить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:поставить:verb",
+    "unresolved_antonyms": [
       "ронять"
     ]
   },
@@ -3419,10 +3707,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:услышать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:услышать:verb",
+    "unresolved_antonyms": [
       "глохнуть"
     ]
   },
@@ -3449,11 +3739,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:полюбить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "ненавидеть"
+    "pos": "verb",
+    "sense_group": "ru:полюбить:verb",
+    "antonym_ids": [
+      "ru:nenavidet:verb"
     ]
   },
   {
@@ -3479,11 +3771,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:выучить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "забывать"
+    "pos": "verb",
+    "sense_group": "ru:выучить:verb",
+    "antonym_ids": [
+      "ru:zabyvat:verb"
     ]
   },
   {
@@ -3509,11 +3803,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:позвонить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "молчать"
+    "pos": "verb",
+    "sense_group": "ru:позвонить:verb",
+    "antonym_ids": [
+      "ru:molchat:verb"
     ]
   },
   {
@@ -3539,10 +3835,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:разбудить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:разбудить:verb",
+    "unresolved_antonyms": [
       "усыплять"
     ]
   },
@@ -3569,11 +3867,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:включить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "выключать"
+    "pos": "verb",
+    "sense_group": "ru:включить:verb",
+    "antonym_ids": [
+      "ru:vyklyuchat:verb"
     ]
   },
   {
@@ -3599,11 +3899,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:выключить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "включать"
+    "pos": "verb",
+    "sense_group": "ru:выключить:verb",
+    "antonym_ids": [
+      "ru:vklyuchat:verb"
     ]
   },
   {
@@ -3629,10 +3931,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:подержать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:подержать:verb",
+    "unresolved_antonyms": [
       "ронять"
     ]
   },
@@ -3659,10 +3963,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:познакомить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:познакомить:verb",
+    "unresolved_antonyms": [
       "скрывать"
     ]
   },
@@ -3689,11 +3995,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:полежать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "стоять"
+    "pos": "verb",
+    "sense_group": "ru:полежать:verb",
+    "antonym_ids": [
+      "ru:stoyat:verb"
     ]
   },
   {
@@ -3719,11 +4027,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:поспать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "бодрствовать"
+    "pos": "verb",
+    "sense_group": "ru:поспать:verb",
+    "antonym_ids": [
+      "ru:bodrstvovat:verb"
     ]
   },
   {
@@ -3749,11 +4059,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:постоять"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "лежать"
+    "pos": "verb",
+    "sense_group": "ru:постоять:verb",
+    "antonym_ids": [
+      "ru:lezhat:verb"
     ]
   },
   {
@@ -3779,11 +4091,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:подышать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "задыхаться"
+    "pos": "verb",
+    "sense_group": "ru:подышать:verb",
+    "antonym_ids": [
+      "ru:zadykhatsya:verb"
     ]
   },
   {
@@ -3809,11 +4123,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:вспомнить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "забывать"
+    "pos": "verb",
+    "sense_group": "ru:вспомнить:verb",
+    "antonym_ids": [
+      "ru:zabyvat:verb"
     ]
   },
   {
@@ -3839,10 +4155,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:будить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:будить:verb",
+    "unresolved_antonyms": [
       "усыплять"
     ]
   },
@@ -3869,10 +4187,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:знакомить"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:знакомить:verb",
+    "unresolved_antonyms": [
       "скрывать"
     ]
   },
@@ -3899,11 +4219,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:бежать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "стоять"
+    "pos": "verb",
+    "sense_group": "ru:бежать:verb",
+    "antonym_ids": [
+      "ru:stoyat:verb"
     ]
   },
   {
@@ -3929,10 +4251,12 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:отдать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
+    "pos": "verb",
+    "sense_group": "ru:отдать:verb",
+    "unresolved_antonyms": [
       "забирать"
     ]
   },
@@ -3959,11 +4283,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:дать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "брать"
+    "pos": "verb",
+    "sense_group": "ru:дать:verb",
+    "antonym_ids": [
+      "ru:brat:verb"
     ]
   },
   {
@@ -3989,11 +4315,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:побежать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "стоять"
+    "pos": "verb",
+    "sense_group": "ru:побежать:verb",
+    "antonym_ids": [
+      "ru:stoyat:verb"
     ]
   },
   {
@@ -4019,11 +4347,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:захотеть"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "perfective",
     "no_emoji": true,
-    "antonyms": [
-      "отказываться"
+    "pos": "verb",
+    "sense_group": "ru:захотеть:verb",
+    "antonym_ids": [
+      "ru:otkazyvatsya:verb"
     ]
   },
   {
@@ -4049,11 +4379,13 @@
     "related_forms": [
       "COSYtools:ru-spryazhenie:дышать"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "aspect": "imperfective",
     "no_emoji": true,
-    "antonyms": [
-      "задыхаться"
+    "pos": "verb",
+    "sense_group": "ru:дышать:verb",
+    "antonym_ids": [
+      "ru:zadykhatsya:verb"
     ]
   },
   {
@@ -4079,15 +4411,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:враг"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "masculine",
     "animacy": "animate",
     "no_emoji": true,
-    "antonyms": [
-      "друг"
-    ],
     "countability": "countable",
-    "plural_form": "враги́"
+    "plural_form": "враги́",
+    "pos": "noun",
+    "sense_group": "ru:враг:noun",
+    "antonym_ids": [
+      "ru:drug:noun"
+    ]
   },
   {
     "id": "ru:chelovek:noun",
@@ -4112,15 +4446,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:человек"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "masculine",
     "animacy": "animate",
     "no_emoji": true,
-    "antonyms": [
-      "животное"
-    ],
     "countability": "countable",
-    "plural_form": "лю́ди"
+    "plural_form": "лю́ди",
+    "pos": "noun",
+    "sense_group": "ru:человек:noun",
+    "unresolved_antonyms": [
+      "животное"
+    ]
   },
   {
     "id": "ru:tekst:noun",
@@ -4145,15 +4481,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:текст"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "masculine",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "рисунок"
-    ],
     "countability": "countable",
-    "plural_form": "те́ксты"
+    "plural_form": "те́ксты",
+    "pos": "noun",
+    "sense_group": "ru:текст:noun",
+    "unresolved_antonyms": [
+      "рисунок"
+    ]
   },
   {
     "id": "ru:delo:noun",
@@ -4178,15 +4516,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:дело"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "neuter",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "слово"
-    ],
     "countability": "countable",
-    "plural_form": "дела́"
+    "plural_form": "дела́",
+    "pos": "noun",
+    "sense_group": "ru:дело:noun",
+    "antonym_ids": [
+      "ru:slovo:noun"
+    ]
   },
   {
     "id": "ru:pole:noun",
@@ -4211,15 +4551,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:поле"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "neuter",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "лес"
-    ],
     "countability": "countable",
-    "plural_form": "поля́"
+    "plural_form": "поля́",
+    "pos": "noun",
+    "sense_group": "ru:поле:noun",
+    "antonym_ids": [
+      "ru:les:noun"
+    ]
   },
   {
     "id": "ru:chislo:noun",
@@ -4244,15 +4586,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:число"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "neuter",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "слово"
-    ],
     "countability": "countable",
-    "plural_form": "чи́сла"
+    "plural_form": "чи́сла",
+    "pos": "noun",
+    "sense_group": "ru:число:noun",
+    "antonym_ids": [
+      "ru:slovo:noun"
+    ]
   },
   {
     "id": "ru:mesto:noun",
@@ -4277,15 +4621,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:место"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "neuter",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "время"
-    ],
     "countability": "countable",
-    "plural_form": "места́"
+    "plural_form": "места́",
+    "pos": "noun",
+    "sense_group": "ru:место:noun",
+    "antonym_ids": [
+      "ru:vremya:noun"
+    ]
   },
   {
     "id": "ru:foto:noun",
@@ -4310,15 +4656,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:фото"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "neuter",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "рисунок"
-    ],
     "countability": "countable",
-    "plural_form": "фо́то"
+    "plural_form": "фо́то",
+    "pos": "noun",
+    "sense_group": "ru:фото:noun",
+    "unresolved_antonyms": [
+      "рисунок"
+    ]
   },
   {
     "id": "ru:pochta:noun",
@@ -4343,15 +4691,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:почта"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "feminine",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "банк"
-    ],
     "countability": "countable",
-    "plural_form": "по́чты"
+    "plural_form": "по́чты",
+    "pos": "noun",
+    "sense_group": "ru:почта:noun",
+    "antonym_ids": [
+      "ru:bank:noun"
+    ]
   },
   {
     "id": "ru:avtomobil:noun",
@@ -4376,15 +4726,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:автомобиль"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "masculine",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "пешеход"
-    ],
     "countability": "countable",
-    "plural_form": "автомоби́ли"
+    "plural_form": "автомоби́ли",
+    "pos": "noun",
+    "sense_group": "ru:автомобиль:noun",
+    "unresolved_antonyms": [
+      "пешеход"
+    ]
   },
   {
     "id": "ru:dusha:noun",
@@ -4409,15 +4761,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:душа"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "feminine",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "тело"
-    ],
     "countability": "countable",
-    "plural_form": "ду́ши"
+    "plural_form": "ду́ши",
+    "pos": "noun",
+    "sense_group": "ru:душа:noun",
+    "antonym_ids": [
+      "ru:telo:noun"
+    ]
   },
   {
     "id": "ru:uchenik:noun",
@@ -4442,15 +4796,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:ученик"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "masculine",
     "animacy": "animate",
     "no_emoji": true,
-    "antonyms": [
-      "учитель"
-    ],
     "countability": "countable",
-    "plural_form": "ученики́"
+    "plural_form": "ученики́",
+    "pos": "noun",
+    "sense_group": "ru:ученик:noun",
+    "antonym_ids": [
+      "ru:uchitel:noun"
+    ]
   },
   {
     "id": "ru:kholod:noun",
@@ -4475,15 +4831,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:холод"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "masculine",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "тепло"
-    ],
     "countability": "countable",
-    "plural_form": "холода́"
+    "plural_form": "холода́",
+    "pos": "noun",
+    "sense_group": "ru:холод:noun",
+    "antonym_ids": [
+      "ru:teplo:noun"
+    ]
   },
   {
     "id": "ru:tma:noun",
@@ -4508,14 +4866,16 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:тьма"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "feminine",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "свет"
-    ],
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "ru:тьма:noun",
+    "antonym_ids": [
+      "ru:svet:noun"
+    ]
   },
   {
     "id": "ru:nozhnitsy:noun",
@@ -4540,13 +4900,15 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:ножницы"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "нож"
-    ],
-    "countability": "pluralia_tantum"
+    "countability": "pluralia_tantum",
+    "pos": "noun",
+    "sense_group": "ru:ножницы:noun",
+    "antonym_ids": [
+      "ru:nozh:noun"
+    ]
   },
   {
     "id": "ru:botinok:noun",
@@ -4571,15 +4933,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:ботинок"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "masculine",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "носок"
-    ],
     "countability": "countable",
-    "plural_form": "боти́нки"
+    "plural_form": "боти́нки",
+    "pos": "noun",
+    "sense_group": "ru:ботинок:noun",
+    "antonym_ids": [
+      "ru:nosok:noun"
+    ]
   },
   {
     "id": "ru:advokat:noun",
@@ -4604,15 +4968,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:адвокат"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "masculine",
     "animacy": "animate",
     "no_emoji": true,
-    "antonyms": [
-      "клиент"
-    ],
     "countability": "countable",
-    "plural_form": "адвока́ты"
+    "plural_form": "адвока́ты",
+    "pos": "noun",
+    "sense_group": "ru:адвокат:noun",
+    "antonym_ids": [
+      "ru:klient:noun"
+    ]
   },
   {
     "id": "ru:druzhba:noun",
@@ -4637,14 +5003,16 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:дружба"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "feminine",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "вражда"
-    ],
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "ru:дружба:noun",
+    "antonym_ids": [
+      "ru:vrazhda:noun"
+    ]
   },
   {
     "id": "ru:lyubopytstvo:noun",
@@ -4669,14 +5037,16 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:любопытство"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "neuter",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "ru:любопытство:noun",
+    "unresolved_antonyms": [
       "безразличие"
-    ],
-    "countability": "uncountable"
+    ]
   },
   {
     "id": "ru:yashchik:noun",
@@ -4701,13 +5071,15 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:ящик"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "masculine",
     "animacy": "inanimate",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "я́щики"
+    "plural_form": "я́щики",
+    "pos": "noun",
+    "sense_group": "ru:ящик:noun"
   },
   {
     "id": "ru:kholm:noun",
@@ -4732,15 +5104,17 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:холм"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "masculine",
     "animacy": "inanimate",
     "no_emoji": true,
-    "antonyms": [
-      "впадина"
-    ],
     "countability": "countable",
-    "plural_form": "холмы́"
+    "plural_form": "холмы́",
+    "pos": "noun",
+    "sense_group": "ru:холм:noun",
+    "unresolved_antonyms": [
+      "впадина"
+    ]
   },
   {
     "id": "ru:groza:noun",
@@ -4765,13 +5139,15 @@
     "related_forms": [
       "COSYtools:ru-rod-padezhi:гроза"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "gender": "feminine",
     "animacy": "inanimate",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "гро́зы"
+    "plural_form": "гро́зы",
+    "pos": "noun",
+    "sense_group": "ru:гроза:noun"
   },
   {
     "id": "ru:russkii:adjective",
@@ -4796,9 +5172,11 @@
     "related_forms": [
       "COSYtools:ru-sklonenie:ру́сский"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "ru:русский:adjective"
   },
   {
     "id": "ru:zimnii:adjective",
@@ -4823,9 +5201,11 @@
     "related_forms": [
       "COSYtools:ru-sklonenie:зи́мний"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "ru:зимний:adjective"
   },
   {
     "id": "ru:mamin:adjective",
@@ -4850,9 +5230,11 @@
     "related_forms": [
       "COSYtools:ru-sklonenie:ма́мин"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "ru:мамин:adjective"
   },
   {
     "id": "ru:vash:pronoun",
@@ -4877,9 +5259,11 @@
     "related_forms": [
       "COSYtools:ru-sklonenie:ваш"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "ru:ваш:pronoun"
   },
   {
     "id": "ru:svoi:pronoun",
@@ -4904,9 +5288,11 @@
     "related_forms": [
       "COSYtools:ru-sklonenie:свой"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "ru:свой:pronoun"
   },
   {
     "id": "ru:nikakoi:pronoun",
@@ -4931,9 +5317,11 @@
     "related_forms": [
       "COSYtools:ru-sklonenie:никако́й"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "ru:никакой:pronoun"
   },
   {
     "id": "ru:ono:pronoun",
@@ -4958,9 +5346,11 @@
     "related_forms": [
       "COSYtools:ru-sklonenie:оно́"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "ru:оно:pronoun"
   },
   {
     "id": "ru:sebya:pronoun",
@@ -4985,9 +5375,11 @@
     "related_forms": [
       "COSYtools:ru-sklonenie:себя́"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "ru:себя:pronoun"
   },
   {
     "id": "ru:nichto:pronoun",
@@ -5012,8 +5404,10 @@
     "related_forms": [
       "COSYtools:ru-sklonenie:ничто́"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "ru:ничто:pronoun"
   }
 ]

@@ -25,7 +25,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "actors",
     "tags": [
       "spoken"
@@ -38,7 +38,9 @@
     "emoji": "🎭",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:actor:noun"
   },
   {
     "id": "en:actress:noun",
@@ -58,7 +60,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "actresses",
     "tags": [
       "spoken"
@@ -67,7 +69,9 @@
     "no_antonym": true,
     "emoji": "🎭",
     "countability": "countable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:actress:noun"
   },
   {
     "id": "en:artist:noun",
@@ -87,7 +91,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "artists",
     "tags": [
       "spoken"
@@ -100,7 +104,9 @@
     "emoji": "🎨",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:artist:noun"
   },
   {
     "id": "en:assistant:noun",
@@ -128,14 +134,16 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "assistants",
     "transcription": "/əˈsɪs.tənt/",
     "no_antonym": true,
     "emoji": "🧑‍💼",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:assistant:noun"
   },
   {
     "id": "en:boss:noun",
@@ -163,7 +171,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "bosses",
     "tags": [
       "spoken"
@@ -174,12 +182,14 @@
       "us": "/bɑːs/"
     },
     "emoji": "👔",
-    "antonyms": [
-      "employee",
-      "worker"
-    ],
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:boss:noun",
+    "antonym_ids": [
+      "en:employee:noun",
+      "en:worker:noun"
+    ]
   },
   {
     "id": "en:builder:noun",
@@ -205,7 +215,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "builders",
     "transcription": "/ˈbɪl.də/",
     "transcription_variants": {
@@ -215,7 +225,9 @@
     "emoji": "👷",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:builder:noun"
   },
   {
     "id": "en:business:noun",
@@ -224,7 +236,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "businesses",
     "tags": [
       "spoken"
@@ -248,7 +260,9 @@
     "collocations": [
       "business sector",
       "business transaction"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:business:noun"
   },
   {
     "id": "en:businessman:noun",
@@ -276,7 +290,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "businessmen",
     "tags": [
       "spoken"
@@ -286,7 +300,9 @@
     "emoji": "👨‍💼",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:businessman:noun"
   },
   {
     "id": "en:businesswoman:noun",
@@ -318,7 +334,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "businesswomen",
     "tags": [
       "spoken"
@@ -329,9 +345,13 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "general",
-    "synonyms": [
-      "executive",
+    "pos": "noun",
+    "sense_group": "en:businesswoman:noun",
+    "unresolved_synonyms": [
       "trader"
+    ],
+    "synonym_ids": [
+      "en:executive:noun"
     ]
   },
   {
@@ -360,7 +380,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "chefs",
     "tags": [
       "spoken"
@@ -370,7 +390,9 @@
     "emoji": "👨‍🍳",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:chef:noun"
   },
   {
     "id": "en:cleaner:noun",
@@ -396,7 +418,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "cleaners",
     "transcription": "/ˈkliː.nə/",
     "transcription_variants": {
@@ -406,7 +428,9 @@
     "emoji": "🧹",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cleaner:noun"
   },
   {
     "id": "en:colleague:noun",
@@ -436,7 +460,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -449,7 +473,9 @@
     "plural_form": "colleagues",
     "no_antonym": true,
     "article": "a",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:colleague:noun"
   },
   {
     "id": "en:company:noun",
@@ -477,7 +503,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "companies",
     "tags": [
       "spoken"
@@ -490,8 +516,9 @@
     "sub_theme": "general",
     "sense": "business",
     "sense_label": "business organization",
-    "sense_group": "en:company",
-    "sense_index": 1
+    "sense_group": "en:company:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:dentist:noun",
@@ -519,7 +546,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "dentists",
     "tags": [
       "spoken"
@@ -532,7 +559,9 @@
     "emoji": "🦷",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:dentist:noun"
   },
   {
     "id": "en:driver:noun",
@@ -552,7 +581,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "drivers",
     "tags": [
       "spoken"
@@ -565,7 +594,9 @@
     "emoji": "🚗",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:driver:noun"
   },
   {
     "id": "en:employee:noun",
@@ -597,22 +628,24 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "employees",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪmˈplɔɪ.iː/",
     "emoji": "🧑‍💼",
-    "antonyms": [
-      "employer",
-      "boss"
-    ],
     "countability": "countable",
     "article": "an",
     "sub_theme": "general",
-    "synonyms": [
-      "worker"
+    "pos": "noun",
+    "sense_group": "en:employee:noun",
+    "synonym_ids": [
+      "en:worker:noun"
+    ],
+    "antonym_ids": [
+      "en:employer:noun",
+      "en:boss:noun"
     ]
   },
   {
@@ -641,7 +674,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "engineers",
     "tags": [
       "spoken"
@@ -654,7 +687,9 @@
     "emoji": "👷",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:engineer:noun"
   },
   {
     "id": "en:farmer:noun",
@@ -674,7 +709,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "farmers",
     "tags": [
       "spoken"
@@ -687,7 +722,9 @@
     "emoji": "🚜",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:farmer:noun"
   },
   {
     "id": "en:firefighter:noun",
@@ -711,7 +748,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "firefighters",
     "transcription": "/ˈfaɪəˌfaɪ.tə/",
     "transcription_variants": {
@@ -721,7 +758,9 @@
     "emoji": "👨‍🚒",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:firefighter:noun"
   },
   {
     "id": "en:fireman:noun",
@@ -741,7 +780,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "firemen",
     "transcription": "/ˈfaɪə.mən/",
     "transcription_variants": {
@@ -751,7 +790,9 @@
     "emoji": "👨‍🚒",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:fireman:noun"
   },
   {
     "id": "en:hairdresser:noun",
@@ -775,7 +816,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "hairdressers",
     "transcription": "/ˈheəˌdres.ə/",
     "transcription_variants": {
@@ -785,7 +826,9 @@
     "emoji": "💇",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:hairdresser:noun"
   },
   {
     "id": "en:job:noun",
@@ -821,7 +864,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "jobs",
     "tags": [
       "spoken"
@@ -834,7 +877,9 @@
     "emoji": "💼",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:job:noun"
   },
   {
     "id": "en:lawyer:noun",
@@ -860,7 +905,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "lawyers",
     "transcription": "/ˈlɔɪ.ə/",
     "transcription_variants": {
@@ -870,7 +915,9 @@
     "emoji": "⚖️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:lawyer:noun"
   },
   {
     "id": "en:manager:noun",
@@ -898,7 +945,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "managers",
     "tags": [
       "spoken"
@@ -911,7 +958,9 @@
     "emoji": "👔",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:manager:noun"
   },
   {
     "id": "en:mechanic:noun",
@@ -937,14 +986,16 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "mechanics",
     "transcription": "/məˈkæn.ɪk/",
     "no_antonym": true,
     "emoji": "🔧",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:mechanic:noun"
   },
   {
     "id": "en:meeting:noun",
@@ -964,7 +1015,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -977,7 +1028,9 @@
     "plural_form": "meetings",
     "no_antonym": true,
     "article": "a",
-    "sub_theme": "workplace_locations"
+    "sub_theme": "workplace_locations",
+    "pos": "noun",
+    "sense_group": "en:meeting:noun"
   },
   {
     "id": "en:money:noun",
@@ -986,7 +1039,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1025,7 +1078,9 @@
           "She paid money for the coat."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:money:noun"
   },
   {
     "id": "en:office:noun",
@@ -1053,7 +1108,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "offices",
     "tags": [
       "spoken"
@@ -1066,7 +1121,9 @@
     "emoji": "🏢",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:office:noun"
   },
   {
     "id": "en:officer:noun",
@@ -1094,7 +1151,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "officers",
     "transcription": "/ˈɒf.ɪ.sə/",
     "transcription_variants": {
@@ -1104,7 +1161,9 @@
     "emoji": "👮",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:officer:noun"
   },
   {
     "id": "en:pay:noun",
@@ -1124,7 +1183,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1140,7 +1199,9 @@
       "pay attention",
       "pay the bill",
       "pay by card"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:pay:noun"
   },
   {
     "id": "en:pilot:noun",
@@ -1153,7 +1214,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "pilots",
     "transcription": "/ˈpaɪ.lət/",
     "no_antonym": true,
@@ -1174,7 +1235,9 @@
     },
     "collocations": [
       "pilot study"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:pilot:noun"
   },
   {
     "id": "en:police:noun",
@@ -1202,7 +1265,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1210,7 +1273,9 @@
     "no_antonym": true,
     "emoji": "👮",
     "countability": "pluralia_tantum",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:police:noun"
   },
   {
     "id": "en:police-officer:noun",
@@ -1234,7 +1299,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "police officers",
     "transcription": "/pəˈliːs ˌɒf.ɪ.sə/",
     "transcription_variants": {
@@ -1246,7 +1311,8 @@
     "article": "a",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:police-officer:noun"
   },
   {
     "id": "en:policeman:noun",
@@ -1266,14 +1332,16 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "policemen",
     "transcription": "/pəˈliːs.mən/",
     "no_antonym": true,
     "emoji": "👮‍♂️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:policeman:noun"
   },
   {
     "id": "en:salary:noun",
@@ -1301,7 +1369,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "salaries",
     "tags": [
       "spoken"
@@ -1314,7 +1382,9 @@
     "emoji": "💵",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:salary:noun"
   },
   {
     "id": "en:salesperson:noun",
@@ -1340,7 +1410,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "salespeople",
     "transcription": "/ˈseɪlzˌpɜː.sən/",
     "transcription_variants": {
@@ -1350,7 +1420,9 @@
     "emoji": "🛍️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:salesperson:noun"
   },
   {
     "id": "en:scientist:noun",
@@ -1389,7 +1461,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "scientists",
     "transcription": "/ˈsaɪ.ən.tɪst/",
     "no_antonym": true,
@@ -1397,8 +1469,10 @@
     "countability": "countable",
     "article": "a",
     "sub_theme": "general",
-    "synonyms": [
-      "researcher"
+    "pos": "noun",
+    "sense_group": "en:scientist:noun",
+    "synonym_ids": [
+      "en:researcher:noun"
     ]
   },
   {
@@ -1425,7 +1499,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "secretaries",
     "transcription": "/ˈsek.rə.tər.i/",
     "transcription_variants": {
@@ -1435,7 +1509,9 @@
     "emoji": "📑",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:secretary:noun"
   },
   {
     "id": "en:shop:noun",
@@ -1455,7 +1531,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "shops",
     "tags": [
       "spoken"
@@ -1478,7 +1554,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "US": "In the US, the usual word is “store”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:shop:noun"
   },
   {
     "id": "en:shop-assistant:noun",
@@ -1502,7 +1580,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "shop assistants",
     "transcription": "/ˈʃɒp əˌsɪs.tənt/",
     "transcription_variants": {
@@ -1514,7 +1592,8 @@
     "article": "a",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:shop-assistant:noun"
   },
   {
     "id": "en:shopkeeper:noun",
@@ -1534,7 +1613,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "shopkeepers",
     "transcription": "/ˈʃɒpˌkiː.pə/",
     "transcription_variants": {
@@ -1544,7 +1623,9 @@
     "emoji": "🏪",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:shopkeeper:noun"
   },
   {
     "id": "en:singer:noun",
@@ -1564,7 +1645,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "singers",
     "tags": [
       "spoken"
@@ -1577,7 +1658,9 @@
     "emoji": "🎤",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:singer:noun"
   },
   {
     "id": "en:soldier:noun",
@@ -1602,7 +1685,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "soldiers",
     "transcription": "/ˈsəʊl.dʒə/",
     "transcription_variants": {
@@ -1612,7 +1695,9 @@
     "emoji": "🪖",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:soldier:noun"
   },
   {
     "id": "en:student:noun",
@@ -1640,7 +1725,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "students",
     "tags": [
       "spoken"
@@ -1650,12 +1735,14 @@
       "us": "/ˈstuː.dənt/"
     },
     "emoji": "🧑‍🎓",
-    "antonyms": [
-      "teacher"
-    ],
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:student:noun",
+    "antonym_ids": [
+      "en:teacher:noun"
+    ]
   },
   {
     "id": "en:teacher:noun",
@@ -1675,7 +1762,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "teachers",
     "tags": [
       "spoken"
@@ -1685,14 +1772,16 @@
       "us": "/ˈtiː.tʃɚ/"
     },
     "emoji": "👩‍🏫",
-    "antonyms": [
-      "student"
-    ],
     "countability": "countable",
     "article": "a",
     "sub_theme": "general",
     "secondary_themes": [
       "education"
+    ],
+    "pos": "noun",
+    "sense_group": "en:teacher:noun",
+    "antonym_ids": [
+      "en:student:noun"
     ]
   },
   {
@@ -1717,13 +1806,15 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "waitresses",
     "countability": "countable",
     "transcription": "/ˈweɪ.trəs/",
     "no_antonym": true,
     "emoji": "👩‍🍳",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:waitress:noun"
   },
   {
     "id": "en:work:noun",
@@ -1738,7 +1829,7 @@
     "theme": "work",
     "sub_theme": "office_business",
     "concept": "work.office_business.work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "related_forms": [
       "to work"
     ],
@@ -1747,7 +1838,7 @@
     },
     "sense": "job",
     "sense_label": "job or activity",
-    "sense_group": "en:work-noun",
+    "sense_group": "en:work:noun",
     "sense_index": 1,
     "introduced_at": "A1",
     "cefr_views": {
@@ -1780,7 +1871,8 @@
       "published work",
       "scholarly work",
       "the work of"
-    ]
+    ],
+    "pos": "noun"
   },
   {
     "id": "en:work:verb",
@@ -1789,16 +1881,12 @@
     "form": "verb",
     "level": "A1",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/wɜːk/",
     "emoji": "💼",
-    "antonyms": [
-      "rest",
-      "play"
-    ],
     "transcription_variants": {
       "us": "/wɝːk/"
     },
@@ -1823,7 +1911,7 @@
     ],
     "sense": "perform-job",
     "sense_label": "perform a job",
-    "sense_group": "en:work-verb",
+    "sense_group": "en:work:verb",
     "sense_index": 1,
     "transitivity": "intransitive",
     "valency": [
@@ -1859,6 +1947,13 @@
     "collocations": [
       "work effectively",
       "to work out"
+    ],
+    "pos": "verb",
+    "unresolved_antonyms": [
+      "play"
+    ],
+    "antonym_ids": [
+      "en:rest:verb"
     ]
   },
   {
@@ -1868,7 +1963,7 @@
     "form": "noun",
     "level": "A1",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "workers",
     "tags": [
       "spoken"
@@ -1896,7 +1991,9 @@
     "collocations": [
       "migrant worker",
       "unskilled worker"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:worker:noun"
   },
   {
     "id": "en:writer:noun",
@@ -1916,7 +2013,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "writers",
     "tags": [
       "spoken"
@@ -1929,7 +2026,9 @@
     "emoji": "✍️",
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:writer:noun"
   },
   {
     "id": "en:cop:noun",
@@ -1939,7 +2038,7 @@
     "level": "A1",
     "domain": "general, spoken",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kɒp/",
     "emoji": "👮",
     "no_antonym": true,
@@ -1961,7 +2060,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:cop:noun"
   },
   {
     "id": "en:interviewer:noun",
@@ -1971,7 +2072,7 @@
     "level": "A1",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn.tə.vjuː.ə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1989,7 +2090,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:interviewer:noun"
   },
   {
     "id": "en:spy:noun",
@@ -1999,7 +2102,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/spaɪ/",
     "emoji": "🕵️",
     "no_antonym": true,
@@ -2017,7 +2120,9 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:spy:noun"
   },
   {
     "id": "en:smith:noun",
@@ -2027,7 +2132,7 @@
     "level": "A1",
     "domain": "general",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/smɪθ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2045,6 +2150,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "pos": "noun",
+    "sense_group": "en:smith:noun"
   }
 ]

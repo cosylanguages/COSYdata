@@ -1,5 +1,37 @@
 [
   {
+    "id": "ru:fenomen:noun",
+    "word": "феномен",
+    "language": "ru",
+    "form": "noun",
+    "level": "C2",
+    "introduced_at": "C2",
+    "transliteration": "fenomen",
+    "cefr_views": {
+      "C2": {
+        "definitions": [
+          "Явление, доступное чувственному опыту."
+        ],
+        "examples": [
+          "Этот феномен изучают учёные."
+        ]
+      }
+    },
+    "theme": "philosophy",
+    "sub_theme": "ontology",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "ru:феномен:noun",
+    "antonym_ids": [
+      "ru:noumen:noun"
+    ],
+    "gender": "masculine",
+    "countability": "countable",
+    "plural_form": "феномены",
+    "animacy": "inanimate"
+  },
+  {
     "id": "ru:fenomenologiya:noun",
     "word": "феноменология",
     "language": "ru",
@@ -19,15 +51,11 @@
     },
     "theme": "philosophy",
     "sub_theme": "epistemology",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "fenomenologiya",
     "emoji": "👁️",
     "gender": "feminine",
     "countability": "uncountable",
-    "synonyms": [
-      "анализ опыта",
-      "учение о феноменах"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -35,7 +63,13 @@
         "form": "adjective"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:феноменология:noun",
+    "unresolved_synonyms": [
+      "анализ опыта",
+      "учение о феноменах"
+    ]
   },
   {
     "id": "ru:solipsizm:noun",
@@ -57,14 +91,11 @@
     },
     "theme": "philosophy",
     "sub_theme": "epistemology",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "solipsizm",
     "emoji": "👤",
     "gender": "masculine",
     "countability": "uncountable",
-    "synonyms": [
-      "субъективизм"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -72,7 +103,12 @@
         "form": "adjective"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:солипсизм:noun",
+    "unresolved_synonyms": [
+      "субъективизм"
+    ]
   },
   {
     "id": "ru:dialekticheskiy:adjective",
@@ -94,12 +130,9 @@
     },
     "theme": "philosophy",
     "sub_theme": "logic",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "dialekticheskii",
     "no_emoji": true,
-    "synonyms": [
-      "диалектичный"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -121,7 +154,12 @@
     "neuter": "диалектическое",
     "plural_form": "диалектические",
     "comparative": "более диалектический",
-    "superlative": "самый диалектический"
+    "superlative": "самый диалектический",
+    "pos": "adjective",
+    "sense_group": "ru:диалектический:adjective",
+    "unresolved_synonyms": [
+      "диалектичный"
+    ]
   },
   {
     "id": "ru:germenevtika:noun",
@@ -143,7 +181,7 @@
     },
     "theme": "philosophy",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "germenevtika",
     "no_emoji": true,
     "gender": "feminine",
@@ -156,7 +194,9 @@
         "entry": "ru:germenevticheskiy:adjective"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:герменевтика:noun"
   },
   {
     "id": "ru:kategoricheskiy-imperativ:noun",
@@ -178,22 +218,23 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "kategoricheskii imperativ",
     "no_emoji": true,
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "категорические императивы",
-    "synonyms": [
+    "pos": "noun",
+    "animacy": "inanimate",
+    "unit_type": "compound",
+    "sense_group": "ru:категорический-императив:noun",
+    "unresolved_synonyms": [
       "абсолютный долг",
       "нравственный закон"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "гипотетический императив"
-    ],
-    "pos": "noun",
-    "animacy": "inanimate",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "ru:dokazatelstvo-ot-protivnogo:noun",
@@ -215,19 +256,20 @@
     },
     "theme": "philosophy",
     "sub_theme": "logic",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "dokazatelstvo ot protivnogo",
     "no_emoji": true,
     "gender": "neuter",
     "countability": "countable",
     "plural_form": "доказательства от противного",
-    "synonyms": [
-      "приведение к абсурду"
-    ],
     "no_antonym": true,
     "pos": "noun",
     "animacy": "inanimate",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "ru:доказательство-от-противного:noun",
+    "unresolved_synonyms": [
+      "приведение к абсурду"
+    ]
   },
   {
     "id": "ru:apodikticheskiy:adjective",
@@ -249,17 +291,9 @@
     },
     "theme": "philosophy",
     "sub_theme": "epistemology",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "apodikticheskii",
     "no_emoji": true,
-    "synonyms": [
-      "неопровержимый",
-      "бесспорный"
-    ],
-    "antonyms": [
-      "сомнительный",
-      "вероятностный"
-    ],
     "derivatives": [
       {
         "term": "аподиктичность",
@@ -274,7 +308,17 @@
     "neuter": "аподиктическое",
     "plural_form": "аподиктические",
     "comparative": "более аподиктический",
-    "superlative": "самый аподиктический"
+    "superlative": "самый аподиктический",
+    "pos": "adjective",
+    "sense_group": "ru:аподиктический:adjective",
+    "unresolved_synonyms": [
+      "неопровержимый",
+      "бесспорный"
+    ],
+    "unresolved_antonyms": [
+      "сомнительный",
+      "вероятностный"
+    ]
   },
   {
     "id": "ru:noumen:noun",
@@ -296,24 +340,26 @@
     },
     "theme": "philosophy",
     "sub_theme": "ontology",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transliteration": "noumen",
     "no_emoji": true,
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "ноумены",
-    "synonyms": [
-      "вещь в себе"
-    ],
-    "antonyms": [
-      "феномен"
-    ],
     "derivatives": [
       {
         "term": "ноуменальный",
         "form": "adjective"
       }
     ],
-    "animacy": "inanimate"
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:ноумен:noun",
+    "unresolved_synonyms": [
+      "вещь в себе"
+    ],
+    "antonym_ids": [
+      "ru:fenomen:noun"
+    ]
   }
 ]

@@ -18,7 +18,7 @@
       }
     },
     "theme": "Logement & Maison",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👉",
     "no_antonym": true,
     "related_forms": [
@@ -28,7 +28,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:choisir:verb"
   },
   {
     "id": "fr:routine:noun",
@@ -49,14 +51,16 @@
       }
     },
     "theme": "Logement & Maison",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔄",
     "no_antonym": true,
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
     "plural_form": "routines",
-    "sub_theme": "Pièces et espaces"
+    "sub_theme": "Pièces et espaces",
+    "pos": "noun",
+    "sense_group": "fr:routine:noun"
   },
   {
     "id": "fr:week-end:noun",
@@ -77,11 +81,8 @@
       }
     },
     "theme": "Logement & Maison",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
-    "antonyms": [
-      "jour de semaine"
-    ],
     "countability": "countable",
     "article": "le",
     "gender": "masculine",
@@ -98,7 +99,12 @@
     ],
     "regional_notes": {
       "QC": "Au Québec, l'expression courante est « fin de semaine »."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:week-end:noun",
+    "unresolved_antonyms": [
+      "jour de semaine"
+    ]
   },
   {
     "id": "fr:fin-de-semaine:noun",
@@ -119,11 +125,8 @@
       }
     },
     "theme": "Logement & Maison",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🗓️",
-    "antonyms": [
-      "jour de semaine"
-    ],
     "countability": "countable",
     "article": "la",
     "gender": "feminine",
@@ -140,7 +143,11 @@
       "FR": "En France, le mot courant est « week-end »."
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:fin-de-semaine:noun",
+    "unresolved_antonyms": [
+      "jour de semaine"
+    ]
   },
   {
     "id": "fr:bouger:verb",
@@ -162,14 +169,16 @@
       }
     },
     "theme": "Logement & Maison",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "📦",
     "no_antonym": true,
     "sub_theme": "Meubles",
     "transitivity": "ambitransitive",
     "related_forms": [
       "COSYtools:fr-conjugeur:bouger"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:bouger:verb"
   },
   {
     "id": "fr:voisin:adjective",
@@ -185,7 +194,7 @@
     "domain": "Général",
     "theme": "Descriptions & Adjectifs",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "neighbouring",
     "sense_label": "voisin (proche)",
     "no_emoji": true,
@@ -206,6 +215,7 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:voisin:adjective"
   }
 ]

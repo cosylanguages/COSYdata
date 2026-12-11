@@ -138,7 +138,7 @@ level-per-sense, examples and UI filters.
 | --- | --- |
 | `sense` | Short slug that distinguishes homographs, for example `finance` or `river`. |
 | `sense_label` | Short English gloss. Required when `sense` is present. |
-| `sense_group` | Stable string shared by all senses of the same word/form, for example `en:bank`. |
+| `sense_group` | Stable string shared by all senses of the same word and part of speech, for example `en:bank:noun`. The slug preserves the headword’s script and diacritics. |
 | `sense_index` | Integer order inside `sense_group`, starting at 1. |
 | `sense_register` | `neutral`, `formal`, `informal`, `slang`, `vulgar`, `dated`, `literary`. |
 | `sense_frequency` | `common`, `uncommon`, `rare`, `technical`. |

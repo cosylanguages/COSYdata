@@ -19,13 +19,15 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "gender": "masculine",
     "article": "le",
     "countability": "countable",
     "plural_form": "sauts",
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "fr:saut:noun"
   },
   {
     "id": "fr:battre:verb",
@@ -47,7 +49,7 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -56,7 +58,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:battre"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:battre:verb"
   },
   {
     "id": "fr:gagner:verb",
@@ -77,20 +81,21 @@
       }
     },
     "theme": "Sports & Loisirs",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏆",
-    "antonyms": [
-      "perdre"
-    ],
     "related_forms": [
       "COSYtools:fr-conjugeur:gagner"
     ],
     "sub_theme": "Général",
-    "sense_group": "fr:gagner",
+    "sense_group": "fr:gagner:verb",
     "sense_index": 1,
     "sense": "win",
     "sense_label": "gagner (victoire)",
-    "transitivity": "ambitransitive"
+    "transitivity": "ambitransitive",
+    "pos": "verb",
+    "antonym_ids": [
+      "fr:perdre:verb"
+    ]
   },
   {
     "id": "fr:arbitre:noun",
@@ -119,7 +124,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:arbitre:noun"
   },
   {
     "id": "fr:medaille:noun",
@@ -148,7 +154,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:médaille:noun"
   },
   {
     "id": "fr:maillot:noun",
@@ -177,7 +184,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:maillot:noun"
   },
   {
     "id": "fr:entraineur:noun",
@@ -206,7 +214,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:entraîneur:noun"
   },
   {
     "id": "fr:champion:noun",
@@ -235,7 +244,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:champion:noun"
   },
   {
     "id": "fr:championne:noun",
@@ -264,7 +274,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:championne:noun"
   },
   {
     "id": "fr:entrainement:noun",
@@ -293,7 +304,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:entraînement:noun"
   },
   {
     "id": "fr:defaite:noun",
@@ -322,7 +334,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:défaite:noun"
   },
   {
     "id": "fr:score:noun",
@@ -351,7 +364,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:score:noun"
   },
   {
     "id": "fr:competition:noun",
@@ -380,7 +394,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:compétition:noun"
   },
   {
     "id": "fr:championnat:noun",
@@ -409,7 +424,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:championnat:noun"
   },
   {
     "id": "fr:trophee:noun",
@@ -438,7 +454,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:trophée:noun"
   },
   {
     "id": "fr:raquette:noun",
@@ -467,7 +484,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:raquette:noun"
   },
   {
     "id": "fr:but:noun",
@@ -496,7 +514,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:but:noun"
   },
   {
     "id": "fr:filet:noun",
@@ -525,7 +544,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:filet:noun"
   },
   {
     "id": "fr:sifflet:noun",
@@ -554,7 +574,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:sifflet:noun"
   },
   {
     "id": "fr:tribune:noun",
@@ -583,7 +604,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:tribune:noun"
   },
   {
     "id": "fr:supporteur:noun",
@@ -612,7 +634,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:supporteur:noun"
   },
   {
     "id": "fr:carton:noun",
@@ -641,7 +664,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:carton:noun"
   },
   {
     "id": "fr:prolongation:noun",
@@ -670,7 +694,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:prolongation:noun"
   },
   {
     "id": "fr:penalty:noun",
@@ -699,7 +724,8 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11",
+    "sense_group": "fr:penalty:noun"
   },
   {
     "id": "fr:hymne:noun",
@@ -728,6 +754,7 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "sense_group": "fr:hymne:noun"
   }
 ]

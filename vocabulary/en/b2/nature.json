@@ -17,23 +17,26 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dʒəˈnet.ɪk daɪˈvɜː.sə.ti/",
     "transcription_variants": {
       "us": "/dʒəˈnet.ɪk dəˈvɝː.sə.t̬i/"
     },
     "emoji": "🌿",
     "countability": "uncountable",
-    "synonyms": [
-      "biodiversity",
-      "gene pool variety"
-    ],
-    "antonyms": [
-      "genetic uniformity"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:genetic-diversity:noun",
+    "unresolved_synonyms": [
+      "gene pool variety"
+    ],
+    "unresolved_antonyms": [
+      "genetic uniformity"
+    ],
+    "synonym_ids": [
+      "en:biodiversity:noun"
+    ]
   },
   {
     "id": "en:conservation-status:noun",
@@ -53,21 +56,22 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒn.sə.veɪ.ʃən ˈsteɪ.təs/",
     "transcription_variants": {
       "us": "/ˌkɑːn.sɚˈveɪ.ʃən ˈstæt̬.əs/"
     },
     "emoji": "🌿",
     "countability": "uncountable",
-    "synonyms": [
-      "conservation rating",
-      "extinction risk level"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "unit_type": "compound",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:conservation-status:noun",
+    "unresolved_synonyms": [
+      "conservation rating",
+      "extinction risk level"
+    ]
   },
   {
     "id": "en:food-chain:noun",
@@ -87,19 +91,20 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fuːd tʃeɪn/",
     "emoji": "🌿",
     "countability": "countable",
-    "synonyms": [
-      "food web",
-      "trophic chain"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "unit_type": "compound",
     "pos": "noun",
-    "plural_form": "food chains"
+    "plural_form": "food chains",
+    "sense_group": "en:food-chain:noun",
+    "unresolved_synonyms": [
+      "food web",
+      "trophic chain"
+    ]
   },
   {
     "id": "en:poaching:noun",
@@ -119,27 +124,29 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈpəʊ.tʃɪŋ/",
     "transcription_variants": {
       "us": "/ˈpoʊ.tʃɪŋ/"
     },
     "emoji": "🌿",
     "countability": "uncountable",
-    "synonyms": [
-      "illegal hunting",
-      "wildlife trafficking"
-    ],
-    "antonyms": [
-      "wildlife protection",
-      "legal harvesting"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "poach",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:poaching:noun",
+    "unresolved_synonyms": [
+      "illegal hunting",
+      "wildlife trafficking"
+    ],
+    "unresolved_antonyms": [
+      "wildlife protection",
+      "legal harvesting"
     ]
   },
   {
@@ -160,18 +167,9 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈveɪ.sɪv/",
     "emoji": "🌿",
-    "synonyms": [
-      "alien",
-      "non-native",
-      "encroaching"
-    ],
-    "antonyms": [
-      "native",
-      "indigenous"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -182,6 +180,21 @@
         "term": "invade",
         "form": "verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:invasive:adjective",
+    "unresolved_synonyms": [
+      "non-native",
+      "encroaching"
+    ],
+    "unresolved_antonyms": [
+      "native"
+    ],
+    "synonym_ids": [
+      "en:alien:adjective"
+    ],
+    "antonym_ids": [
+      "en:indigenous:adjective"
     ]
   },
   {
@@ -202,19 +215,21 @@
       }
     },
     "theme": "nature",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɒt.spɒt/",
     "transcription_variants": {
       "us": "/ˈhɑːt.spɑːt/"
     },
     "emoji": "🌿",
     "countability": "countable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:hotspot:noun",
+    "unresolved_synonyms": [
       "ecological zone",
       "eco-region"
-    ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:overfishing:noun",
@@ -234,21 +249,23 @@
       }
     },
     "theme": "nature",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌəʊ.vəˈfɪʃ.ɪŋ/",
     "transcription_variants": {
       "us": "/ˌoʊ.vɚˈfɪʃ.ɪŋ/"
     },
     "emoji": "🌿",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:overfishing:noun",
+    "unresolved_synonyms": [
       "depletion of fish stocks",
       "marine exploitation"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "sustainable fishing"
-    ],
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:captive-breeding:noun",
@@ -268,20 +285,21 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæp.tɪv ˈbriː.dɪŋ/",
     "emoji": "🌿",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "unit_type": "compound",
+    "pos": "noun",
+    "sense_group": "en:captive-breeding:noun",
+    "unresolved_synonyms": [
       "conservation breeding",
       "ex-situ breeding"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "wild breeding"
-    ],
-    "sub_theme": "general",
-    "unit_type": "compound",
-    "pos": "noun"
+    ]
   },
   {
     "id": "en:breeding:noun",
@@ -301,14 +319,10 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈbriː.dɪŋ/",
     "emoji": "🌿",
     "countability": "countable",
-    "synonyms": [
-      "captive propagation",
-      "conservation breeding"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -316,6 +330,12 @@
         "term": "breed",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:breeding:noun",
+    "unresolved_synonyms": [
+      "captive propagation",
+      "conservation breeding"
     ]
   },
   {
@@ -336,22 +356,26 @@
       }
     },
     "theme": "nature",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/riːˈwaɪl.dɪŋ/",
     "emoji": "🌿",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:rewilding:noun",
+    "unresolved_synonyms": [
       "habitat restoration",
       "ecological recovery"
     ],
-    "antonyms": [
-      "habitat destruction",
-      "urbanization"
+    "unresolved_antonyms": [
+      "habitat destruction"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:urbanization:noun"
+    ]
   },
   {
     "id": "en:sanctuary:noun",
@@ -371,20 +395,24 @@
       }
     },
     "theme": "nature",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈsæŋk.tʃu.ər.i/",
     "transcription_variants": {
       "us": "/ˈsæŋk.tʃu.er.i/"
     },
     "emoji": "🌿",
     "countability": "countable",
-    "synonyms": [
-      "reserve",
-      "wildlife refuge",
-      "haven"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:sanctuary:noun",
+    "unresolved_synonyms": [
+      "wildlife refuge"
+    ],
+    "synonym_ids": [
+      "en:reserve-supply:noun",
+      "en:haven:noun"
+    ]
   },
   {
     "id": "en:migratory-species:noun",
@@ -404,22 +432,23 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈmaɪ.ɡrə.tər.i ˈspie.ʃiːz/",
     "transcription_variants": {
       "us": "/ˈmaɪ.ɡrə.tɔːr.i ˈspiː.ʃiːz/"
     },
     "emoji": "🌿",
     "countability": "countable",
-    "synonyms": [
-      "migratory animal",
-      "migrant species"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "unit_type": "compound",
     "pos": "noun",
-    "plural_form": "migratory species"
+    "plural_form": "migratory species",
+    "sense_group": "en:migratory-species:noun",
+    "unresolved_synonyms": [
+      "migratory animal",
+      "migrant species"
+    ]
   },
   {
     "id": "en:symbiosis:noun",
@@ -439,7 +468,7 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "countability": "countable",
     "transcription": "/ˌsɪm.baɪˈəʊ.sɪs/",
     "transcription_variants": {
@@ -447,21 +476,25 @@
     },
     "emoji": "🌿",
     "plural_form": "symbioses",
-    "synonyms": [
-      "mutualism",
-      "interdependence",
-      "cooperation"
-    ],
-    "antonyms": [
-      "parasitism",
-      "antagonism"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "symbiotic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:symbiosis:noun",
+    "unresolved_synonyms": [
+      "mutualism"
+    ],
+    "unresolved_antonyms": [
+      "parasitism",
+      "antagonism"
+    ],
+    "synonym_ids": [
+      "en:interdependence:noun",
+      "en:cooperation:noun"
     ]
   },
   {
@@ -482,24 +515,25 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈeɪ.peks ˈpred.ə.tər/",
     "transcription_variants": {
       "us": "/ˈeɪ.peks ˈpred.ə.t̬ɚ/"
     },
     "emoji": "🌿",
-    "synonyms": [
-      "top predator",
-      "alpha predator"
-    ],
-    "antonyms": [
-      "prey species"
-    ],
     "sub_theme": "general",
     "unit_type": "compound",
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "apex predators"
+    "plural_form": "apex predators",
+    "sense_group": "en:apex-predator:noun",
+    "unresolved_synonyms": [
+      "top predator",
+      "alpha predator"
+    ],
+    "unresolved_antonyms": [
+      "prey species"
+    ]
   },
   {
     "id": "en:keystone-species:noun",
@@ -519,22 +553,23 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈkiː.stəʊn ˈspiː.ʃiːz/",
     "transcription_variants": {
       "us": "/ˈkiː.stoʊn ˈspiː.ʃiːz/"
     },
     "emoji": "🌿",
-    "synonyms": [
-      "crucial species",
-      "pivotal organism"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "unit_type": "compound",
     "pos": "noun",
     "countability": "countable",
-    "plural_form": "keystone species"
+    "plural_form": "keystone species",
+    "sense_group": "en:keystone-species:noun",
+    "unresolved_synonyms": [
+      "crucial species",
+      "pivotal organism"
+    ]
   },
   {
     "id": "en:ecosystem-services:noun",
@@ -554,21 +589,22 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ˈiː.kəʊˌsɪs.təm ˈsɜː.vɪsɪz/",
     "transcription_variants": {
       "us": "/ˈiː.koʊˌsɪs.təm ˈsɝː.vɪsɪz/"
     },
     "emoji": "🌿",
-    "synonyms": [
-      "nature benefits",
-      "ecological functions"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "unit_type": "compound",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:ecosystem-services:noun",
+    "unresolved_synonyms": [
+      "nature benefits",
+      "ecological functions"
+    ]
   },
   {
     "id": "en:endemic-species:noun",
@@ -578,7 +614,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "nature",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -592,10 +628,6 @@
     "transcription": "/enˈdem.ɪk ˈspiː.ʃiːz/",
     "emoji": "🌺",
     "countability": "invariable",
-    "synonyms": [
-      "native species",
-      "indigenous wildlife"
-    ],
     "no_antonym": true,
     "tags": [
       "nature",
@@ -603,7 +635,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:endemic-species:noun",
+    "unresolved_synonyms": [
+      "native species",
+      "indigenous wildlife"
+    ]
   },
   {
     "id": "en:el-nino:noun",
@@ -613,7 +650,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "nature",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -627,10 +664,6 @@
     "transcription": "/el ˈniː.njəʊ/",
     "emoji": "🌊",
     "countability": "invariable",
-    "synonyms": [
-      "ocean warming pattern",
-      "Pacific climate anomaly"
-    ],
     "no_antonym": true,
     "tags": [
       "nature",
@@ -638,7 +671,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:el-niño:noun",
+    "unresolved_synonyms": [
+      "ocean warming pattern",
+      "Pacific climate anomaly"
+    ]
   },
   {
     "id": "en:microclimate:noun",
@@ -648,7 +686,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "nature",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -662,16 +700,18 @@
     "transcription": "/ˈmaɪ.krəʊˌklaɪ.mət/",
     "emoji": "🌤️",
     "countability": "countable",
-    "synonyms": [
-      "localized climate",
-      "local weather pattern"
-    ],
     "no_antonym": true,
     "tags": [
       "nature",
       "travel"
     ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:microclimate:noun",
+    "unresolved_synonyms": [
+      "localized climate",
+      "local weather pattern"
+    ]
   },
   {
     "id": "en:migratory-pattern:noun",
@@ -681,7 +721,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "nature",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -695,10 +735,6 @@
     "transcription": "/maɪˈɡreɪ.tər.i ˈpæt.ən/",
     "emoji": "🦆",
     "countability": "countable",
-    "synonyms": [
-      "migration route",
-      "seasonal movement"
-    ],
     "no_antonym": true,
     "tags": [
       "nature",
@@ -706,7 +742,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:migratory-pattern:noun",
+    "unresolved_synonyms": [
+      "migration route",
+      "seasonal movement"
+    ]
   },
   {
     "id": "en:monsoon-pattern:noun",
@@ -716,7 +757,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "nature",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -730,10 +771,6 @@
     "transcription": "/mɒnˈsuːn ˈpæt.ən/",
     "emoji": "🌧️",
     "countability": "countable",
-    "synonyms": [
-      "rainy season cycle",
-      "monsoon season"
-    ],
     "no_antonym": true,
     "tags": [
       "nature",
@@ -741,7 +778,14 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:monsoon-pattern:noun",
+    "unresolved_synonyms": [
+      "rainy season cycle"
+    ],
+    "synonym_ids": [
+      "en:monsoon-season:noun"
+    ]
   },
   {
     "id": "en:protected-species:noun",
@@ -751,7 +795,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "nature",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -765,10 +809,6 @@
     "transcription": "/prəˈtek.tɪd ˈspiː.ʃiːz/",
     "emoji": "🐢",
     "countability": "invariable",
-    "synonyms": [
-      "safeguarded species",
-      "endangered flora/fauna"
-    ],
     "no_antonym": true,
     "tags": [
       "nature",
@@ -776,7 +816,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:protected-species:noun",
+    "unresolved_synonyms": [
+      "safeguarded species",
+      "endangered flora/fauna"
+    ]
   },
   {
     "id": "en:carbon-sink:noun",
@@ -796,21 +841,22 @@
       }
     },
     "theme": "nature",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɑː.bən sɪŋk/",
     "transcription_variants": {
       "us": "/ˈkɑːr.bən sɪŋk/"
     },
     "emoji": "🌿",
     "countability": "countable",
-    "synonyms": [
-      "carbon reservoir",
-      "carbon pool"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:carbon-sink:noun",
+    "unresolved_synonyms": [
+      "carbon reservoir",
+      "carbon pool"
+    ]
   },
   {
     "id": "en:marsh:noun",
@@ -831,14 +877,15 @@
     },
     "theme": "geography",
     "sub_theme": "landscape_features",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/mɑːrʃ/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "marshes"
+    "plural_form": "marshes",
+    "sense_group": "en:marsh:noun"
   },
   {
     "id": "en:swamp:noun",
@@ -859,14 +906,15 @@
     },
     "theme": "geography",
     "sub_theme": "landscape_features",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/swɒmp/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "swamps"
+    "plural_form": "swamps",
+    "sense_group": "en:swamp:noun"
   },
   {
     "id": "en:have-a-green-thumb:idiom",
@@ -882,7 +930,7 @@
     "register": "neutral",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "region": [
       "US"
@@ -898,7 +946,8 @@
         "usage_note": "British English usually says have green fingers."
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "sense_group": "en:have-a-green-thumb:verb"
   },
   {
     "id": "en:bud:noun",
@@ -908,7 +957,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/bʌd/",
     "emoji": "🌱",
     "no_antonym": true,
@@ -926,7 +975,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:bud:noun"
   },
   {
     "id": "en:glare:noun",
@@ -936,7 +987,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡleə/",
     "emoji": "☀️",
     "no_antonym": true,
@@ -952,7 +1003,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:glare:noun"
   },
   {
     "id": "en:gleam:noun",
@@ -962,7 +1015,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡliːm/",
     "emoji": "✨",
     "no_antonym": true,
@@ -980,7 +1033,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:gleam:noun"
   },
   {
     "id": "en:glow:noun",
@@ -990,7 +1045,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡləʊ/",
     "emoji": "🔥",
     "no_antonym": true,
@@ -1008,7 +1063,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:glow:noun"
   },
   {
     "id": "en:hay:noun",
@@ -1018,7 +1075,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/heɪ/",
     "emoji": "🌾",
     "no_antonym": true,
@@ -1034,7 +1091,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:hay:noun"
   },
   {
     "id": "en:lawn:noun",
@@ -1044,7 +1103,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/lɔːn/",
     "emoji": "🌱",
     "no_antonym": true,
@@ -1062,7 +1121,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:lawn:noun"
   },
   {
     "id": "en:moonlight:noun",
@@ -1072,7 +1133,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmuːn.laɪt/",
     "emoji": "🌙",
     "no_antonym": true,
@@ -1088,7 +1149,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:moonlight:noun"
   },
   {
     "id": "en:nutshell:noun",
@@ -1098,7 +1161,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈnʌt.ʃel/",
     "emoji": "🥜",
     "no_antonym": true,
@@ -1116,7 +1179,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:nutshell:noun"
   },
   {
     "id": "en:orchid:noun",
@@ -1126,7 +1191,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɔː.kɪd/",
     "emoji": "🌸",
     "no_antonym": true,
@@ -1144,7 +1209,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:orchid:noun"
   },
   {
     "id": "en:pebble:noun",
@@ -1154,7 +1221,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpeb.əl/",
     "emoji": "🪨",
     "no_antonym": true,
@@ -1172,7 +1239,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:pebble:noun"
   },
   {
     "id": "en:pine:noun",
@@ -1182,7 +1251,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/paɪn/",
     "emoji": "🌲",
     "no_antonym": true,
@@ -1200,7 +1269,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:pine:noun"
   },
   {
     "id": "en:flax:noun",
@@ -1210,7 +1281,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/flæks/",
     "emoji": "🌾",
     "no_antonym": true,
@@ -1226,7 +1297,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:flax:noun"
   },
   {
     "id": "en:hemp:noun",
@@ -1236,7 +1309,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/hɛmp/",
     "emoji": "🌿",
     "no_antonym": true,
@@ -1252,7 +1325,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:hemp:noun"
   },
   {
     "id": "en:reed:noun",
@@ -1262,7 +1337,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "nature",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/riːd/",
     "emoji": "🌾",
     "no_antonym": true,
@@ -1280,6 +1355,8 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:reed:noun"
   }
 ]

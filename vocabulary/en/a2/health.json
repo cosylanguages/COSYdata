@@ -17,7 +17,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "allergies",
     "tags": [
       "spoken"
@@ -29,7 +29,9 @@
     "emoji": "🤧",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:allergy:noun"
   },
   {
     "id": "en:ambulance:noun",
@@ -51,7 +53,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "ambulances",
     "tags": [
       "spoken"
@@ -61,7 +63,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:ambulance:noun",
+    "unresolved_synonyms": [
       "emergency vehicle"
     ]
   },
@@ -85,7 +89,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "appointments",
     "tags": [
       "spoken"
@@ -94,7 +98,9 @@
     "emoji": "📅",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:appointment:noun"
   },
   {
     "id": "en:backache:noun",
@@ -114,13 +120,15 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "backaches",
     "transcription": "/ˈbæk.eɪk/",
     "emoji": "🩺",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:backache:noun"
   },
   {
     "id": "en:balanced:adjective",
@@ -152,16 +160,21 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈbæl.ənst/",
     "emoji": "⚖️",
-    "antonyms": [
-      "unbalanced"
-    ],
     "sub_theme": "body_parts",
-    "synonyms": [
-      "even",
+    "pos": "adjective",
+    "sense_group": "en:balanced:adjective",
+    "unresolved_synonyms": [
       "proportional"
+    ],
+    "synonym_ids": [
+      "en:even:adverb"
+    ],
+    "antonym_ids": [
+      "en:one-sided:adjective",
+      "en:unbalanced:adjective"
     ]
   },
   {
@@ -184,16 +197,20 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈbæn.dɪdʒ/",
     "emoji": "🩹",
     "countability": "countable",
     "plural_form": "bandages",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
-      "dressing",
+    "pos": "noun",
+    "sense_group": "en:bandage:noun",
+    "unresolved_synonyms": [
       "medical wrap"
+    ],
+    "synonym_ids": [
+      "en:dressing:noun"
     ]
   },
   {
@@ -216,7 +233,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/bliːd/",
     "emoji": "🩸",
     "no_antonym": true,
@@ -227,7 +244,9 @@
     "transitivity": "intransitive",
     "valency": [
       "to sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:bleed:verb"
   },
   {
     "id": "en:blood-pressure:noun",
@@ -251,7 +270,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈblʌd ˌpreʃ.ər/",
     "transcription_variants": {
       "us": "/ˈblʌd ˌpreʃ.ɚ/"
@@ -261,7 +280,8 @@
     "no_antonym": true,
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:blood-pressure:noun"
   },
   {
     "id": "en:breathe:verb",
@@ -282,18 +302,20 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/briːð/",
     "emoji": "🫁",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
-      "inhale",
-      "exhale"
-    ],
     "transitivity": "intransitive",
     "valency": [
       "to sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:breathe:verb",
+    "synonym_ids": [
+      "en:inhale:verb",
+      "en:exhale:verb"
     ]
   },
   {
@@ -314,7 +336,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "bruises",
     "tags": [
       "spoken"
@@ -323,7 +345,9 @@
     "emoji": "🟣",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:bruise:noun"
   },
   {
     "id": "en:checkup:noun",
@@ -343,7 +367,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "checkups",
     "tags": [
       "spoken"
@@ -352,7 +376,9 @@
     "emoji": "🩺",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:checkup:noun"
   },
   {
     "id": "en:clinic:noun",
@@ -374,13 +400,15 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈklɪn.ɪk/",
     "emoji": "🏥",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "clinics",
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:clinic:noun"
   },
   {
     "id": "en:cold:noun",
@@ -400,7 +428,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/kəʊld/",
     "transcription_variants": {
       "us": "/koʊld/"
@@ -409,7 +437,9 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "colds",
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:cold:noun"
   },
   {
     "id": "en:conscious:adjective",
@@ -432,11 +462,13 @@
     "transcription": "/ˈkɒnʃəs/",
     "emoji": "🧠",
     "no_antonym": true,
-    "synonyms": [
-      "aware"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:conscious:adjective",
+    "synonym_ids": [
+      "en:aware:adjective"
+    ]
   },
   {
     "id": "en:cut:noun",
@@ -456,7 +488,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "cuts",
     "tags": [
       "spoken"
@@ -465,7 +497,9 @@
     "emoji": "✂️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:cut:noun"
   },
   {
     "id": "en:disease:noun",
@@ -487,7 +521,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "diseases",
     "tags": [
       "spoken"
@@ -495,13 +529,15 @@
     "transcription": "/dɪˈziːz/",
     "emoji": "🦠",
     "countability": "countable",
-    "antonyms": [
-      "health"
-    ],
     "sub_theme": "body_parts",
-    "synonyms": [
-      "illness",
-      "sickness"
+    "pos": "noun",
+    "sense_group": "en:disease:noun",
+    "synonym_ids": [
+      "en:illness:noun",
+      "en:sickness:noun"
+    ],
+    "antonym_ids": [
+      "en:health:noun"
     ]
   },
   {
@@ -522,13 +558,15 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɪz.i/",
     "emoji": "💫",
-    "antonyms": [
-      "steady"
-    ],
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "adjective",
+    "sense_group": "en:dizzy:adjective",
+    "antonym_ids": [
+      "en:steady:adjective"
+    ]
   },
   {
     "id": "en:drug:noun",
@@ -549,7 +587,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -559,7 +597,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:drug:noun"
   },
   {
     "id": "en:drugstore:noun",
@@ -579,7 +619,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -599,7 +639,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In British English, the usual word is “chemist”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:drugstore:noun"
   },
   {
     "id": "en:emergency-contact:noun",
@@ -609,7 +651,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -624,10 +666,6 @@
     "emoji": "📞",
     "countability": "countable",
     "plural_form": "emergency contacts",
-    "synonyms": [
-      "next of kin",
-      "urgent contact"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -635,7 +673,14 @@
     ],
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:emergency-contact:noun",
+    "unresolved_synonyms": [
+      "urgent contact"
+    ],
+    "synonym_ids": [
+      "en:next-of-kin:noun"
+    ]
   },
   {
     "id": "en:emergency-room:noun",
@@ -655,7 +700,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈmɜː.dʒən.si ruːm/",
     "transcription_variants": {
       "us": "/ɪˈmɝː.dʒən.si ruːm/"
@@ -666,7 +711,8 @@
     "plural_form": "emergency rooms",
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:emergency-room:noun"
   },
   {
     "id": "en:examine:verb",
@@ -675,15 +721,11 @@
     "form": "verb",
     "level": "A2",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪɡˈzæm.ɪn/",
     "emoji": "🩺",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
-      "look at",
-      "study"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
@@ -713,6 +755,12 @@
     },
     "collocations": [
       "examine the role of"
+    ],
+    "pos": "verb",
+    "sense_group": "en:examine:verb",
+    "synonym_ids": [
+      "en:look-at:phrasal_verb",
+      "en:study:verb"
     ]
   },
   {
@@ -735,7 +783,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -745,10 +793,12 @@
     },
     "emoji": "🏃",
     "countability": "uncountable",
-    "antonyms": [
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:exercise:noun",
+    "unresolved_antonyms": [
       "rest"
-    ],
-    "sub_theme": "body_parts"
+    ]
   },
   {
     "id": "en:exhale:verb",
@@ -774,11 +824,13 @@
     "past_tense": "exhaled",
     "past_participle": "exhaled",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
     "valency": [
       "through sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:exhale:verb"
   },
   {
     "id": "en:fever:noun",
@@ -798,7 +850,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "fevers",
     "tags": [
       "spoken"
@@ -810,7 +862,9 @@
     "emoji": "🌡️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:fever:noun"
   },
   {
     "id": "en:first-aid:noun",
@@ -830,7 +884,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌfɜːst ˈeɪd/",
     "transcription_variants": {
       "us": "/ˌfɝːst ˈeɪd/"
@@ -840,7 +894,8 @@
     "countability": "uncountable",
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:first-aid:noun"
   },
   {
     "id": "en:first-aid-kit:noun",
@@ -860,7 +915,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌfɜːst ˈeɪd kɪt/",
     "emoji": "🩹",
     "no_antonym": true,
@@ -868,7 +923,8 @@
     "plural_form": "first-aid kits",
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:first-aid-kit:noun"
   },
   {
     "id": "en:fitness:noun",
@@ -888,17 +944,19 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "countability": "uncountable",
     "transcription": "/ˈfɪt.nəs/",
     "emoji": "🏋️",
-    "antonyms": [
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:fitness:noun",
+    "unresolved_antonyms": [
       "unfitness"
-    ],
-    "sub_theme": "body_parts"
+    ]
   },
   {
     "id": "en:food-allergy-card:noun",
@@ -908,7 +966,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -923,10 +981,6 @@
     "emoji": "📋",
     "countability": "countable",
     "plural_form": "food allergy cards",
-    "synonyms": [
-      "allergy warning card",
-      "dietary restriction card"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -934,7 +988,12 @@
     ],
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:food-allergy-card:noun",
+    "unresolved_synonyms": [
+      "allergy warning card",
+      "dietary restriction card"
+    ]
   },
   {
     "id": "en:food-poisoning:noun",
@@ -954,14 +1013,15 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfuːd ˌpɔɪ.zən.ɪŋ/",
     "emoji": "🤢",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:food-poisoning:noun"
   },
   {
     "id": "en:hearing-aid:noun",
@@ -981,7 +1041,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɪə.rɪŋ eɪd/",
     "transcription_variants": {
       "us": "/ˈhɪr.ɪŋ eɪd/"
@@ -992,7 +1052,8 @@
     "plural_form": "hearing aids",
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:hearing-aid:noun"
   },
   {
     "id": "en:hurt:verb",
@@ -1012,7 +1073,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/hɜːt/",
     "transcription_variants": {
       "us": "/hɝːt/"
@@ -1030,7 +1091,9 @@
     "past_tense": "hurt",
     "past_participle": "hurt",
     "present_participle": "hurting",
-    "is_irregular": true
+    "is_irregular": true,
+    "pos": "verb",
+    "sense_group": "en:hurt:verb"
   },
   {
     "id": "en:illness:noun",
@@ -1050,15 +1113,17 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "illnesses",
     "countability": "countable",
     "transcription": "/ˈɪl.nəs/",
     "emoji": "🤒",
-    "antonyms": [
-      "health"
-    ],
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:illness:noun",
+    "antonym_ids": [
+      "en:health:noun"
+    ]
   },
   {
     "id": "en:immune-system:noun",
@@ -1082,7 +1147,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "immune systems",
     "transcription": "/ɪˈmjuːn ˌsɪs.təm/",
     "emoji": "🛡️",
@@ -1090,7 +1155,8 @@
     "no_antonym": true,
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:immune-system:noun"
   },
   {
     "id": "en:infection:noun",
@@ -1112,7 +1178,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "infections",
     "tags": [
       "spoken"
@@ -1122,9 +1188,11 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
-      "illness",
-      "disease"
+    "pos": "noun",
+    "sense_group": "en:infection:noun",
+    "synonym_ids": [
+      "en:illness:noun",
+      "en:disease:noun"
     ]
   },
   {
@@ -1151,11 +1219,13 @@
     "past_tense": "inhaled",
     "past_participle": "inhaled",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "intransitive",
     "valency": [
       "through sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:inhale:verb"
   },
   {
     "id": "en:injection:noun",
@@ -1175,7 +1245,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "injections",
     "tags": [
       "spoken"
@@ -1184,7 +1254,9 @@
     "emoji": "💉",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:injection:noun"
   },
   {
     "id": "en:injure:verb",
@@ -1205,20 +1277,24 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn.dʒər/",
     "emoji": "🩹",
-    "antonyms": [
-      "heal"
-    ],
     "sub_theme": "body_parts",
-    "synonyms": [
-      "get injured",
-      "injury"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:injure:verb",
+    "unresolved_synonyms": [
+      "get injured"
+    ],
+    "synonym_ids": [
+      "en:injury:noun"
+    ],
+    "antonym_ids": [
+      "en:heal:verb"
     ]
   },
   {
@@ -1243,18 +1319,22 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn.dʒəd/",
     "transcription_variants": {
       "us": "/ˈɪn.dʒɚd/"
     },
     "emoji": "🩹",
     "countability": "uncountable",
-    "antonyms": [
-      "uninjured",
-      "healthy"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:injured:noun",
+    "unresolved_antonyms": [
+      "uninjured"
     ],
-    "sub_theme": "body_parts"
+    "antonym_ids": [
+      "en:healthy:adjective"
+    ]
   },
   {
     "id": "en:injury:noun",
@@ -1286,7 +1366,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "injuries",
     "tags": [
       "spoken"
@@ -1299,9 +1379,11 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
-      "wound",
-      "harm"
+    "pos": "noun",
+    "sense_group": "en:injury:noun",
+    "synonym_ids": [
+      "en:wound:noun",
+      "en:harm:noun"
     ]
   },
   {
@@ -1322,7 +1404,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn.sekt baɪt/",
     "emoji": "🦟",
     "no_antonym": true,
@@ -1330,7 +1412,8 @@
     "plural_form": "insect bites",
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:insect-bite:noun"
   },
   {
     "id": "en:joint:noun",
@@ -1355,15 +1438,17 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "joints",
     "transcription": "/dʒɔɪnt/",
     "emoji": "🦴",
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
-      "connection"
+    "pos": "noun",
+    "sense_group": "en:joint:noun",
+    "synonym_ids": [
+      "en:connection:noun"
     ]
   },
   {
@@ -1376,11 +1461,8 @@
     "transcription": "/ˈmɛdɪkl/",
     "emoji": "🩺",
     "no_antonym": true,
-    "synonyms": [
-      "health-related"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -1396,6 +1478,11 @@
     "collocations": [
       "medical assistance",
       "medical treatment"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:medical:adjective",
+    "unresolved_synonyms": [
+      "health-related"
     ]
   },
   {
@@ -1406,7 +1493,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1421,10 +1508,6 @@
     "emoji": "🏷️",
     "countability": "countable",
     "plural_form": "medical alert bracelets",
-    "synonyms": [
-      "emergency medical tag",
-      "medical ID bracelet"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -1432,7 +1515,12 @@
     ],
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:medical-alert-bracelet:noun",
+    "unresolved_synonyms": [
+      "emergency medical tag",
+      "medical ID bracelet"
+    ]
   },
   {
     "id": "en:medication-list:noun",
@@ -1442,7 +1530,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1457,10 +1545,6 @@
     "emoji": "📋",
     "countability": "countable",
     "plural_form": "medication lists",
-    "synonyms": [
-      "prescription record",
-      "drug list"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -1468,7 +1552,12 @@
     ],
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:medication-list:noun",
+    "unresolved_synonyms": [
+      "prescription record",
+      "drug list"
+    ]
   },
   {
     "id": "en:missing-person:noun",
@@ -1488,7 +1577,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɪs.ɪŋ ˈpɜː.sən/",
     "emoji": "🔍",
     "no_antonym": true,
@@ -1496,7 +1585,8 @@
     "plural_form": "missing persons",
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:missing-person:noun"
   },
   {
     "id": "en:muscle:noun",
@@ -1522,13 +1612,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "muscles",
     "transcription": "/ˈmʌs.əl/",
     "emoji": "💪",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:muscle:noun"
   },
   {
     "id": "en:nut-allergy:noun",
@@ -1548,7 +1640,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/nʌt ˈæl.ə.dʒi/",
     "emoji": "🥜",
     "no_antonym": true,
@@ -1556,7 +1648,8 @@
     "plural_form": "nut allergies",
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:nut-allergy:noun"
   },
   {
     "id": "en:nutrition:noun",
@@ -1578,7 +1671,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1588,12 +1681,14 @@
     },
     "emoji": "🥗",
     "countability": "uncountable",
-    "antonyms": [
-      "malnutrition"
-    ],
     "sub_theme": "body_parts",
-    "synonyms": [
-      "nourishment"
+    "pos": "noun",
+    "sense_group": "en:nutrition:noun",
+    "synonym_ids": [
+      "en:nourishment:noun"
+    ],
+    "antonym_ids": [
+      "en:malnutrition:noun"
     ]
   },
   {
@@ -1618,7 +1713,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "operations",
     "transcription": "/ˌɒp.ərˈeɪ.ʃən/",
     "transcription_variants": {
@@ -1627,7 +1722,9 @@
     "emoji": "😷",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:operation:noun"
   },
   {
     "id": "en:painkiller:noun",
@@ -1651,15 +1748,17 @@
     "transcription": "/ˈpeɪnkɪlər/",
     "emoji": "💊",
     "no_antonym": true,
-    "synonyms": [
-      "pain medicine",
-      "analgesic"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "painkillers",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:painkiller:noun",
+    "unresolved_synonyms": [
+      "pain medicine",
+      "analgesic"
+    ]
   },
   {
     "id": "en:physical:adjective",
@@ -1671,11 +1770,8 @@
     "transcription": "/ˈfɪzɪkl/",
     "emoji": "💪",
     "no_antonym": true,
-    "synonyms": [
-      "body-related"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -1703,6 +1799,11 @@
       "physical space",
       "physical symptom",
       "physical world"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:physical:adjective",
+    "unresolved_synonyms": [
+      "body-related"
     ]
   },
   {
@@ -1723,13 +1824,15 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈplɑː.stər/",
     "emoji": "🩹",
     "countability": "countable",
     "plural_form": "plasters",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:plaster:noun"
   },
   {
     "id": "en:pregnant:adjective",
@@ -1753,12 +1856,13 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpreɡ.nənt/",
     "emoji": "🤰",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "pos": "adjective"
+    "pos": "adjective",
+    "sense_group": "en:pregnant:adjective"
   },
   {
     "id": "en:prescription:noun",
@@ -1780,7 +1884,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "prescriptions",
     "tags": [
       "spoken"
@@ -1790,7 +1894,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:prescription:noun",
+    "unresolved_synonyms": [
       "doctor's note",
       "medicine order"
     ]
@@ -1814,20 +1920,22 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prɪˈvent/",
     "emoji": "🛡️",
-    "antonyms": [
-      "cause",
-      "allow"
-    ],
     "sub_theme": "body_parts",
-    "synonyms": [
-      "stop"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:prevent:verb",
+    "synonym_ids": [
+      "en:stop:verb"
+    ],
+    "antonym_ids": [
+      "en:cause:verb",
+      "en:allow:verb"
     ]
   },
   {
@@ -1852,13 +1960,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "pulses",
     "transcription": "/pʌls/",
     "emoji": "💓",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:pulse:noun"
   },
   {
     "id": "en:recover:verb",
@@ -1879,7 +1989,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1888,17 +1998,19 @@
       "us": "/rɪˈkʌv.ɚ/"
     },
     "emoji": "🏃",
-    "antonyms": [
-      "worsen"
-    ],
     "sub_theme": "body_parts",
-    "synonyms": [
-      "get well",
-      "get better"
-    ],
     "transitivity": "intransitive",
     "valency": [
       "from sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:recover:verb",
+    "unresolved_synonyms": [
+      "get well",
+      "get better"
+    ],
+    "antonym_ids": [
+      "en:worsen:verb"
     ]
   },
   {
@@ -1909,20 +2021,16 @@
     "level": "A2",
     "transcription": "/rest/",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "🛋️",
     "countability": "uncountable",
-    "antonyms": [
-      "work",
-      "exercise"
-    ],
     "sub_theme": "body_parts",
     "status": "needs_review",
     "sense": "relaxation",
-    "sense_group": "en:rest",
+    "sense_group": "en:rest:noun",
     "sense_index": 1,
     "sense_label": "relaxation",
     "introduced_at": "A2",
@@ -1938,6 +2046,13 @@
     },
     "collocations": [
       "the rest of"
+    ],
+    "pos": "noun",
+    "unresolved_antonyms": [
+      "work"
+    ],
+    "antonym_ids": [
+      "en:exercise:noun"
     ]
   },
   {
@@ -1960,16 +2075,18 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🛌",
     "sub_theme": "body_parts",
-    "antonyms": [
-      "exercise"
-    ],
     "status": "needs_review",
     "transitivity": "intransitive",
     "valency": [
       "to sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:rest:verb",
+    "antonym_ids": [
+      "en:exercise:verb"
     ]
   },
   {
@@ -1990,11 +2107,13 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈsiːˌsɪk/",
     "emoji": "🤢",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "adjective",
+    "sense_group": "en:seasick:adjective"
   },
   {
     "id": "en:sneeze:verb",
@@ -2015,17 +2134,19 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sniːz/",
     "emoji": "🤧",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
-      "atchoo!"
-    ],
     "transitivity": "intransitive",
     "valency": [
       "to sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:sneeze:verb",
+    "unresolved_synonyms": [
+      "atchoo!"
     ]
   },
   {
@@ -2046,13 +2167,15 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "sores",
     "transcription": "/sɔːr/",
     "emoji": "🩹",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:sore:noun"
   },
   {
     "id": "en:sore-throat:noun",
@@ -2072,7 +2195,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sɔːr θrəʊt/",
     "emoji": "🗣️",
     "countability": "countable",
@@ -2080,7 +2203,8 @@
     "no_antonym": true,
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sore-throat:noun"
   },
   {
     "id": "en:stomachache:noun",
@@ -2100,7 +2224,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "stomachaches",
     "tags": [
       "spoken"
@@ -2109,7 +2233,9 @@
     "emoji": "🤢",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:stomachache:noun"
   },
   {
     "id": "en:stress:noun",
@@ -2118,14 +2244,10 @@
     "form": "noun",
     "level": "A2",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/stres/",
     "emoji": "😫",
-    "antonyms": [
-      "relaxation",
-      "calm"
-    ],
     "sub_theme": "body_parts",
     "introduced_at": "A2",
     "cefr_views": {
@@ -2140,6 +2262,14 @@
     },
     "collocations": [
       "stress level"
+    ],
+    "pos": "noun",
+    "sense_group": "en:stress:noun",
+    "unresolved_antonyms": [
+      "calm"
+    ],
+    "antonym_ids": [
+      "en:relaxation:noun"
     ]
   },
   {
@@ -2164,7 +2294,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/stretʃ/",
     "emoji": "🧘",
     "no_antonym": true,
@@ -2172,7 +2302,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:stretch:verb"
   },
   {
     "id": "en:suffer:verb",
@@ -2193,7 +2325,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsʌf.ər/",
     "transcription_variants": {
       "us": "/ˈsʌf.ɚ/"
@@ -2201,12 +2333,14 @@
     "emoji": "😣",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
-      "be in pain"
-    ],
     "transitivity": "intransitive",
     "valency": [
       "from sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:suffer:verb",
+    "unresolved_synonyms": [
+      "be in pain"
     ]
   },
   {
@@ -2217,7 +2351,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -2232,10 +2366,6 @@
     "emoji": "🧴",
     "countability": "countable",
     "plural_form": "sun protection factors",
-    "synonyms": [
-      "SPF rating",
-      "sunscreen level"
-    ],
     "no_antonym": true,
     "tags": [
       "health",
@@ -2243,7 +2373,12 @@
     ],
     "sub_theme": "body_parts",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sun-protection-factor:noun",
+    "unresolved_synonyms": [
+      "SPF rating",
+      "sunscreen level"
+    ]
   },
   {
     "id": "en:sunburn:noun",
@@ -2264,14 +2399,16 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈsʌn.bɜːn/",
     "transcription_variants": {
       "us": "/ˈsʌn.bɝːn/"
     },
     "emoji": "☀️",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:sunburn:noun"
   },
   {
     "id": "en:surgery:noun",
@@ -2295,7 +2432,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɜː.dʒər.i/",
     "transcription_variants": {
       "us": "/ˈsɝː.dʒɚ.i/"
@@ -2303,7 +2440,9 @@
     "emoji": "😷",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:surgery:noun"
   },
   {
     "id": "en:swell:verb",
@@ -2323,12 +2462,9 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/swel/",
     "emoji": "🟣",
-    "antonyms": [
-      "shrink"
-    ],
     "related_forms": [
       "COSYtools:en-irregular-verbs:swell"
     ],
@@ -2336,6 +2472,11 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:swell:verb",
+    "antonym_ids": [
+      "en:shrink:verb"
     ]
   },
   {
@@ -2360,13 +2501,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "swellings",
     "transcription": "/ˈswel.ɪŋ/",
     "emoji": "🟣",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:swelling:noun"
   },
   {
     "id": "en:symptom:noun",
@@ -2388,7 +2531,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "symptoms",
     "tags": [
       "spoken"
@@ -2398,7 +2541,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:symptom:noun",
+    "unresolved_synonyms": [
       "sign of illness"
     ]
   },
@@ -2422,7 +2567,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "throats",
     "transcription": "/θrəʊt/",
     "transcription_variants": {
@@ -2431,7 +2576,9 @@
     "emoji": "🗣️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:throat:noun"
   },
   {
     "id": "en:toothache:noun",
@@ -2451,13 +2598,15 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "toothaches",
     "transcription": "/ˈtuːθ.eɪk/",
     "emoji": "🦷",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:toothache:noun"
   },
   {
     "id": "en:treat:verb",
@@ -2466,21 +2615,18 @@
     "form": "verb",
     "level": "A2",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/triːt/",
     "emoji": "🩺",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
-      "handle"
-    ],
     "sense": "medical",
     "sense_label": "give medical care",
     "transitivity": "transitive",
     "valency": [
       "sb"
     ],
-    "sense_group": "en:treat-verb",
+    "sense_group": "en:treat:verb",
     "sense_index": 1,
     "introduced_at": "A2",
     "cefr_views": {
@@ -2497,6 +2643,10 @@
     "collocations": [
       "treat differently",
       "treat equally"
+    ],
+    "pos": "verb",
+    "synonym_ids": [
+      "en:handle:verb"
     ]
   },
   {
@@ -2506,7 +2656,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "treatments",
     "tags": [
       "spoken"
@@ -2529,7 +2679,9 @@
     },
     "collocations": [
       "preferential treatment"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:treatment:noun"
   },
   {
     "id": "en:twist-an-ankle:phrase",
@@ -2549,13 +2701,14 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/twɪst ən ˈæŋ.kəl/",
     "emoji": "🦶",
     "no_antonym": true,
     "sub_theme": "body_parts",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:twist-an-ankle:verb"
   },
   {
     "id": "en:unfit:adjective",
@@ -2576,13 +2729,15 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈfɪt/",
     "emoji": "🛋️",
-    "antonyms": [
+    "sub_theme": "body_parts",
+    "pos": "adjective",
+    "sense_group": "en:unfit:adjective",
+    "unresolved_antonyms": [
       "fit"
-    ],
-    "sub_theme": "body_parts"
+    ]
   },
   {
     "id": "en:unhealthy:adjective",
@@ -2603,16 +2758,18 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈhel.θi/",
     "emoji": "🍔",
-    "antonyms": [
-      "healthy"
-    ],
     "sub_theme": "body_parts",
-    "synonyms": [
-      "ill",
-      "unfit"
+    "pos": "adjective",
+    "sense_group": "en:unhealthy:adjective",
+    "synonym_ids": [
+      "en:ill:noun",
+      "en:unfit:adjective"
+    ],
+    "antonym_ids": [
+      "en:healthy:adjective"
     ]
   },
   {
@@ -2633,7 +2790,7 @@
       }
     },
     "theme": "health",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "vaccines",
     "tags": [
       "spoken"
@@ -2645,7 +2802,9 @@
     "emoji": "💉",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:vaccine:noun"
   },
   {
     "id": "en:vitamin:noun",
@@ -2670,7 +2829,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "vitamins",
     "transcription": "/ˈvɪt.ə.mɪn/",
     "transcription_variants": {
@@ -2680,7 +2839,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:vitamin:noun",
+    "unresolved_synonyms": [
       "health supplement"
     ]
   },
@@ -2708,7 +2869,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "workouts",
     "transcription": "/ˈwɜːk.aʊt/",
     "transcription_variants": {
@@ -2718,9 +2879,13 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "body_parts",
-    "synonyms": [
-      "exercise session",
-      "training"
+    "pos": "noun",
+    "sense_group": "en:workout:noun",
+    "unresolved_synonyms": [
+      "exercise session"
+    ],
+    "synonym_ids": [
+      "en:training:noun"
     ]
   },
   {
@@ -2741,7 +2906,7 @@
       }
     },
     "theme": "health",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "wounds",
     "tags": [
       "spoken"
@@ -2750,7 +2915,9 @@
     "emoji": "🩹",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "body_parts"
+    "sub_theme": "body_parts",
+    "pos": "noun",
+    "sense_group": "en:wound:noun"
   },
   {
     "id": "en:harm:verb",
@@ -2771,7 +2938,7 @@
     },
     "theme": "health",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/hɑːm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2783,7 +2950,8 @@
     ],
     "related_forms": [
       "to harm"
-    ]
+    ],
+    "sense_group": "en:harm:verb"
   },
   {
     "id": "en:smoke:verb",
@@ -2804,7 +2972,7 @@
     },
     "theme": "health",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/sməʊk/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2813,7 +2981,8 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to smoke"
-    ]
+    ],
+    "sense_group": "en:smoke:verb"
   },
   {
     "id": "en:in-hospital:phrase",
@@ -2824,7 +2993,7 @@
     "domain": "general",
     "theme": "health",
     "sub_theme": "medical_care",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ˈhɒs.pɪ.təl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2840,7 +3009,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:in-hospital:adverb"
   },
   {
     "id": "en:burn:noun",
@@ -2850,7 +3020,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/bɜːn/",
     "emoji": "🔥",
     "no_antonym": true,
@@ -2868,7 +3038,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:burn:noun"
   },
   {
     "id": "en:patient:noun",
@@ -2878,7 +3050,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "health",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpeɪ.ʃənt/",
     "emoji": "🏥",
     "no_antonym": true,
@@ -2896,6 +3068,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:patient:noun"
   }
 ]

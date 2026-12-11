@@ -17,14 +17,15 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˈdʒɔɪ.nɪŋ ruːmz/",
     "emoji": "🚪",
     "no_antonym": true,
     "countability": "pluralia_tantum",
     "sub_theme": "rooms_spaces",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:adjoining-rooms:noun"
   },
   {
     "id": "en:agreement:noun",
@@ -54,18 +55,22 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "agreements",
     "transcription": "/əˈɡriː.mənt/",
     "emoji": "🤝",
     "countability": "countable",
-    "antonyms": [
-      "disagreement"
-    ],
     "sub_theme": "rooms_spaces",
-    "synonyms": [
-      "deal",
+    "pos": "noun",
+    "sense_group": "en:agreement:noun",
+    "unresolved_synonyms": [
       "pact"
+    ],
+    "synonym_ids": [
+      "en:deal:noun"
+    ],
+    "antonym_ids": [
+      "en:disagreement:noun"
     ]
   },
   {
@@ -90,7 +95,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "air conditioners",
     "transcription": "/ˈeə kənˌdɪʃ.ən.ər/",
     "transcription_variants": {
@@ -101,7 +106,8 @@
     "no_antonym": true,
     "sub_theme": "rooms_spaces",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:air-conditioner:noun"
   },
   {
     "id": "en:air-conditioning:noun",
@@ -121,7 +127,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈeə kənˌdɪʃ.ən.ɪŋ/",
     "transcription_variants": {
       "us": "/ˈer kənˌdɪʃ.ən.ɪŋ/"
@@ -131,7 +137,8 @@
     "countability": "uncountable",
     "sub_theme": "rooms_spaces",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:air-conditioning:noun"
   },
   {
     "id": "en:air:noun",
@@ -153,7 +160,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -164,7 +171,9 @@
     "emoji": "💨",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:air:noun"
   },
   {
     "id": "en:appliance:noun",
@@ -190,16 +199,18 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "appliances",
     "transcription": "/əˈplaɪ.əns/",
     "emoji": "🔌",
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "rooms_spaces",
-    "synonyms": [
-      "device",
-      "machine"
+    "pos": "noun",
+    "sense_group": "en:appliance:noun",
+    "synonym_ids": [
+      "en:device:noun",
+      "en:machine:noun"
     ]
   },
   {
@@ -222,7 +233,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "attics",
     "tags": [
       "spoken"
@@ -233,10 +244,12 @@
     },
     "emoji": "🏠",
     "countability": "countable",
-    "antonyms": [
-      "basement"
-    ],
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:attic:noun",
+    "antonym_ids": [
+      "en:basement:noun"
+    ]
   },
   {
     "id": "en:balcony:noun",
@@ -257,7 +270,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "balconies",
     "tags": [
       "spoken"
@@ -266,7 +279,9 @@
     "emoji": "🏙️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:balcony:noun"
   },
   {
     "id": "en:basement:noun",
@@ -288,7 +303,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "basements",
     "tags": [
       "spoken"
@@ -296,12 +311,14 @@
     "transcription": "/ˈbeɪs.mənt/",
     "emoji": "🏚️",
     "countability": "countable",
-    "antonyms": [
-      "attic"
-    ],
     "sub_theme": "rooms_spaces",
-    "synonyms": [
-      "cellar"
+    "pos": "noun",
+    "sense_group": "en:basement:noun",
+    "synonym_ids": [
+      "en:cellar:noun"
+    ],
+    "antonym_ids": [
+      "en:attic:noun"
     ]
   },
   {
@@ -326,14 +343,16 @@
     "transcription": "/ˈselə/",
     "emoji": "🍷",
     "no_antonym": true,
-    "synonyms": [
-      "basement"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "cellars",
     "sub_theme": "rooms_spaces",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:cellar:noun",
+    "synonym_ids": [
+      "en:basement:noun"
+    ]
   },
   {
     "id": "en:conditioning:noun",
@@ -361,12 +380,14 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/kənˈdɪʃ.ən.ɪŋ/",
     "emoji": "❄️",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:conditioning:noun"
   },
   {
     "id": "en:corridor:noun",
@@ -390,15 +411,17 @@
     "transcription": "/ˈkɒrɪdɔː/",
     "emoji": "🚪",
     "no_antonym": true,
-    "synonyms": [
-      "hallway",
-      "passage"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "corridors",
     "sub_theme": "rooms_spaces",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:corridor:noun",
+    "synonym_ids": [
+      "en:hallway:noun",
+      "en:passage:noun"
+    ]
   },
   {
     "id": "en:cot:noun",
@@ -418,7 +441,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/kɒt/",
     "emoji": "🛏️",
     "no_antonym": true,
@@ -434,7 +457,9 @@
     ],
     "regional_notes": {
       "US": "In American English, the usual word is “crib”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:cot:noun"
   },
   {
     "id": "en:doorbell:noun",
@@ -458,7 +483,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "doorbells",
     "transcription": "/ˈdɔː.bel/",
     "transcription_variants": {
@@ -467,7 +492,9 @@
     "emoji": "🔔",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:doorbell:noun"
   },
   {
     "id": "en:drawer:noun",
@@ -492,13 +519,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "drawers",
     "transcription": "/drɔːr/",
     "emoji": "🗄️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:drawer:noun"
   },
   {
     "id": "en:dryer:noun",
@@ -522,7 +551,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "dryers",
     "transcription": "/ˈdraɪ.ər/",
     "transcription_variants": {
@@ -538,7 +567,9 @@
       "en:put-in:verb",
       "en:unplug:verb",
       "en:clean:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:dryer:noun"
   },
   {
     "id": "en:elevator:noun",
@@ -558,7 +589,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˈel.ə.veɪ.tə/",
     "transcription_variants": {
       "us": "/ˈel.ə.veɪ.t̬ɚ/"
@@ -578,7 +609,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “lift”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:elevator:noun"
   },
   {
     "id": "en:emergency-exit:noun",
@@ -598,7 +631,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈmɜː.dʒən.si ˌek.sɪt/",
     "transcription_variants": {
       "us": "/ɪˈmɝː.dʒən.si ˌeg.zɪt/"
@@ -609,7 +642,8 @@
     "plural_form": "emergency exits",
     "sub_theme": "rooms_spaces",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:emergency-exit:noun"
   },
   {
     "id": "en:expand:verb",
@@ -618,13 +652,9 @@
     "form": "verb",
     "level": "A2",
     "theme": "housing",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈspænd/",
     "emoji": "📈",
-    "antonyms": [
-      "shrink",
-      "contract"
-    ],
     "sub_theme": "rooms_spaces",
     "transitivity": "ambitransitive",
     "valency": [
@@ -644,6 +674,12 @@
     },
     "collocations": [
       "expand rapidly"
+    ],
+    "pos": "verb",
+    "sense_group": "en:expand:verb",
+    "antonym_ids": [
+      "en:shrink:verb",
+      "en:contract:verb"
     ]
   },
   {
@@ -666,7 +702,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɜː.nɪʃ/",
     "transcription_variants": {
       "us": "/ˈfɝː.nɪʃ/"
@@ -674,10 +710,6 @@
     "emoji": "🛋️",
     "no_antonym": true,
     "sub_theme": "rooms_spaces",
-    "synonyms": [
-      "equip",
-      "fit out"
-    ],
     "rooms": [
       "living_room",
       "bedroom",
@@ -686,6 +718,14 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:furnish:verb",
+    "unresolved_synonyms": [
+      "fit out"
+    ],
+    "synonym_ids": [
+      "en:equip:verb"
     ]
   },
   {
@@ -706,16 +746,18 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɜː.nɪʃt/",
     "transcription_variants": {
       "us": "/ˈfɝː.nɪʃt/"
     },
     "emoji": "🛋️",
-    "antonyms": [
-      "unfurnished"
-    ],
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "adjective",
+    "sense_group": "en:furnished:adjective",
+    "antonym_ids": [
+      "en:unfurnished:adjective"
+    ]
   },
   {
     "id": "en:furniture:noun",
@@ -741,7 +783,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˈfɜː.nɪ.tʃər/",
     "transcription_variants": {
@@ -749,7 +791,9 @@
     },
     "emoji": "🛋️",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:furniture:noun"
   },
   {
     "id": "en:garden:verb",
@@ -769,7 +813,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡɑː.dən/",
     "transcription_variants": {
       "us": "/ˈɡɑːr.dən/"
@@ -780,7 +824,9 @@
     "transitivity": "intransitive",
     "valency": [
       "for sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:garden:verb"
   },
   {
     "id": "en:gas:noun",
@@ -812,15 +858,19 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ɡæs/",
     "emoji": "⛽",
     "countability": "uncountable",
     "no_antonym": true,
     "sub_theme": "rooms_spaces",
-    "synonyms": [
-      "vapor",
-      "fuel"
+    "pos": "noun",
+    "sense_group": "en:gas:noun",
+    "unresolved_synonyms": [
+      "vapor"
+    ],
+    "synonym_ids": [
+      "en:fuel:noun"
     ]
   },
   {
@@ -845,7 +895,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "heaters",
     "transcription": "/ˈhiː.tər/",
     "transcription_variants": {
@@ -854,7 +904,9 @@
     "emoji": "🔥",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:heater:noun"
   },
   {
     "id": "en:heating:noun",
@@ -874,17 +926,19 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈhiː.tɪŋ/",
     "transcription_variants": {
       "us": "/ˈhiː.t̬ɪŋ/"
     },
     "emoji": "🔥",
     "countability": "uncountable",
-    "antonyms": [
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:heating:noun",
+    "unresolved_antonyms": [
       "cooling"
-    ],
-    "sub_theme": "rooms_spaces"
+    ]
   },
   {
     "id": "en:iron:noun",
@@ -910,7 +964,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "irons",
     "transcription": "/aɪən/",
     "transcription_variants": {
@@ -919,7 +973,9 @@
     "emoji": "🧺",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:iron:noun"
   },
   {
     "id": "en:landlord:noun",
@@ -947,7 +1003,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "landlords",
     "tags": [
       "spoken"
@@ -958,10 +1014,12 @@
     },
     "emoji": "👨‍💼",
     "countability": "countable",
-    "antonyms": [
-      "tenant"
-    ],
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:landlord:noun",
+    "antonym_ids": [
+      "en:tenant:noun"
+    ]
   },
   {
     "id": "en:laundromat:noun",
@@ -981,13 +1039,15 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɔːn.drə.mæt/",
     "emoji": "🧺",
     "countability": "countable",
     "plural_form": "laundromats",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:laundromat:noun"
   },
   {
     "id": "en:lease:verb",
@@ -1007,7 +1067,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1025,7 +1085,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:lease:verb"
   },
   {
     "id": "en:mailbox:noun",
@@ -1049,7 +1111,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "mailboxes",
     "transcription": "/ˈmeɪl.bɒks/",
     "transcription_variants": {
@@ -1058,7 +1120,9 @@
     "emoji": "📫",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:mailbox:noun"
   },
   {
     "id": "en:mortgage:noun",
@@ -1088,7 +1152,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "mortgages",
     "tags": [
       "spoken"
@@ -1101,11 +1165,13 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "rooms_spaces",
-    "synonyms": [
-      "home loan"
-    ],
     "secondary_themes": [
       "money/finance"
+    ],
+    "pos": "noun",
+    "sense_group": "en:mortgage:noun",
+    "unresolved_synonyms": [
+      "home loan"
     ]
   },
   {
@@ -1130,17 +1196,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/muːv ɪn/",
     "emoji": "📦",
-    "antonyms": [
-      "move out"
-    ],
     "sub_theme": "rooms_spaces",
     "pos": "verb",
     "unit_type": "phrasal_verb",
     "transitivity": "intransitive",
-    "separable": false
+    "separable": false,
+    "sense_group": "en:move-in:verb",
+    "sense_index": 1,
+    "unresolved_antonyms": [
+      "move out"
+    ]
   },
   {
     "id": "en:move-out:phrasal_verb",
@@ -1164,17 +1232,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/muːv aʊt/",
     "emoji": "📦",
-    "antonyms": [
-      "move in"
-    ],
     "sub_theme": "rooms_spaces",
     "pos": "verb",
     "unit_type": "phrasal_verb",
     "transitivity": "intransitive",
-    "separable": false
+    "separable": false,
+    "sense_group": "en:move-out:verb",
+    "sense_index": 1,
+    "unresolved_antonyms": [
+      "move in"
+    ]
   },
   {
     "id": "en:neighborhood:noun",
@@ -1196,7 +1266,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "neighborhoods",
     "tags": [
       "spoken"
@@ -1208,7 +1278,9 @@
     "emoji": "🏘️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:neighborhood:noun"
   },
   {
     "id": "en:playdate:noun",
@@ -1228,14 +1300,16 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈpleɪ.deɪt/",
     "emoji": "🧸",
     "countability": "countable",
     "article": "a",
     "plural_form": "playdates",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:playdate:noun"
   },
   {
     "id": "en:property:noun",
@@ -1274,7 +1348,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "properties",
     "transcription": "/ˈprɒp.ə.ti/",
     "transcription_variants": {
@@ -1293,7 +1367,9 @@
       "en:clean:verb",
       "en:paint:verb",
       "en:decorate:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:property:noun"
   },
   {
     "id": "en:renovate:verb",
@@ -1315,7 +1391,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1323,10 +1399,6 @@
     "emoji": "🛠️",
     "no_antonym": true,
     "sub_theme": "rooms_spaces",
-    "synonyms": [
-      "restore",
-      "remodel"
-    ],
     "rooms": [
       "living_room",
       "bedroom",
@@ -1336,6 +1408,14 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:renovate:verb",
+    "unresolved_synonyms": [
+      "remodel"
+    ],
+    "synonym_ids": [
+      "en:restore:verb"
     ]
   },
   {
@@ -1357,7 +1437,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "emoji": "🏠",
     "no_antonym": true,
     "countability": "uncountable",
@@ -1365,7 +1445,9 @@
     "secondary_themes": [
       "money/finance"
     ],
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "noun",
+    "sense_group": "en:rent:noun"
   },
   {
     "id": "en:rent:verb",
@@ -1387,14 +1469,11 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "💵",
-    "antonyms": [
-      "own"
-    ],
     "sub_theme": "rooms_spaces",
     "secondary_themes": [
       "money/finance"
@@ -1407,6 +1486,11 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:rent:verb",
+    "antonym_ids": [
+      "en:own:verb"
     ]
   },
   {
@@ -1417,7 +1501,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1431,10 +1515,6 @@
     "transcription": "/ˈset.lɪŋ ɪn/",
     "emoji": "📦",
     "countability": "uncountable",
-    "synonyms": [
-      "adjusting",
-      "acclimating"
-    ],
     "no_antonym": true,
     "tags": [
       "living",
@@ -1442,7 +1522,12 @@
     ],
     "sub_theme": "rooms_spaces",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:settling-in:noun",
+    "unresolved_synonyms": [
+      "adjusting",
+      "acclimating"
+    ]
   },
   {
     "id": "en:shelter:noun",
@@ -1462,13 +1547,15 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈʃel.tər/",
     "emoji": "🏠",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "shelters",
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:shelter:noun"
   },
   {
     "id": "en:suburb:noun",
@@ -1500,7 +1587,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "suburbs",
     "tags": [
       "spoken"
@@ -1511,10 +1598,12 @@
     },
     "emoji": "🏡",
     "countability": "countable",
-    "antonyms": [
-      "city center"
-    ],
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:suburb:noun",
+    "antonym_ids": [
+      "en:city-center:noun"
+    ]
   },
   {
     "id": "en:tenant:noun",
@@ -1546,7 +1635,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "tenants",
     "tags": [
       "spoken"
@@ -1554,12 +1643,14 @@
     "transcription": "/ˈten.ənt/",
     "emoji": "👤",
     "countability": "countable",
-    "antonyms": [
-      "landlord"
-    ],
     "sub_theme": "rooms_spaces",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:tenant:noun",
+    "unresolved_synonyms": [
       "renter"
+    ],
+    "antonym_ids": [
+      "en:landlord:noun"
     ]
   },
   {
@@ -1580,7 +1671,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "terraces",
     "tags": [
       "spoken"
@@ -1589,7 +1680,9 @@
     "emoji": "🏡",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "noun",
+    "sense_group": "en:terrace:noun"
   },
   {
     "id": "en:unfurnished:adjective",
@@ -1609,16 +1702,18 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈfɜː.nɪʃt/",
     "transcription_variants": {
       "us": "/ʌnˈfɝː.nɪʃt/"
     },
     "emoji": "🏠",
-    "antonyms": [
-      "furnished"
-    ],
-    "sub_theme": "rooms_spaces"
+    "sub_theme": "rooms_spaces",
+    "pos": "adjective",
+    "sense_group": "en:unfurnished:adjective",
+    "antonym_ids": [
+      "en:furnished:adjective"
+    ]
   },
   {
     "id": "en:yard:noun",
@@ -1638,7 +1733,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "yards",
     "tags": [
       "spoken"
@@ -1661,7 +1756,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “garden”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:yard:noun"
   },
   {
     "id": "en:lift:noun",
@@ -1705,7 +1802,9 @@
     "regional_notes": {
       "US": "In the US, the usual word is “elevator”."
     },
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:lift:noun"
   },
   {
     "id": "en:clear:verb",
@@ -1733,7 +1832,7 @@
     "transcription": "/klɪər/",
     "emoji": "🍽️",
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
@@ -1753,7 +1852,9 @@
     "collocations": [
       "it is clear that",
       "it is not clear"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:clear:verb"
   },
   {
     "id": "en:scrub:verb",
@@ -1788,11 +1889,13 @@
     "transcription": "/skrʌb/",
     "emoji": "🧽",
     "no_antonym": true,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:scrub:verb"
   },
   {
     "id": "en:flush:verb",
@@ -1826,11 +1929,13 @@
     "transcription": "/flʌʃ/",
     "emoji": "🚽",
     "no_antonym": true,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:flush:verb"
   },
   {
     "id": "en:mow:verb",
@@ -1864,11 +1969,13 @@
     "transcription": "/moʊ/",
     "emoji": "🌱",
     "no_antonym": true,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:mow:verb"
   },
   {
     "id": "en:crib:noun",
@@ -1891,7 +1998,7 @@
     },
     "theme": "housing",
     "sub_theme": "rooms_spaces",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -1905,7 +2012,9 @@
     ],
     "regional_notes": {
       "UK": "In British English, the usual word is “cot”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:crib:noun"
   },
   {
     "id": "en:on-the-wall:phrase",
@@ -1916,7 +2025,7 @@
     "domain": "general",
     "theme": "housing",
     "sub_theme": "home_fixtures",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɒn ðə wɔːl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1932,6 +2041,7 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:on-the-wall:adverb"
   }
 ]

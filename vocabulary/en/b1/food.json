@@ -18,12 +18,13 @@
     },
     "theme": "food",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/æl ˈdɛn.teɪ/",
     "emoji": "🍝",
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:al-dente:adjective"
   },
   {
     "id": "en:antipasto:noun",
@@ -44,12 +45,14 @@
     },
     "theme": "food",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌæntiˈpɑstəʊ/",
     "emoji": "🥗",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "antipasti"
+    "plural_form": "antipasti",
+    "pos": "noun",
+    "sense_group": "en:antipasto:noun"
   },
   {
     "id": "en:contorno:noun",
@@ -70,12 +73,14 @@
     },
     "theme": "food",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/kənˈtɔːnəʊ/",
     "emoji": "🥦",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "contorni"
+    "plural_form": "contorni",
+    "pos": "noun",
+    "sense_group": "en:contorno:noun"
   },
   {
     "id": "en:primo:noun",
@@ -96,12 +101,14 @@
     },
     "theme": "food",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈpriː.moʊ/",
     "emoji": "🍝",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "primi"
+    "plural_form": "primi",
+    "pos": "noun",
+    "sense_group": "en:primo:noun"
   },
   {
     "id": "en:regional-cuisine:noun",
@@ -122,13 +129,14 @@
     },
     "theme": "food",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈriː.dʒə.nəl kwɪˈziːn/",
     "emoji": "🍲",
     "no_antonym": true,
     "countability": "uncountable",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:regional-cuisine:noun"
   },
   {
     "id": "en:seasonal-ingredient:noun",
@@ -149,14 +157,15 @@
     },
     "theme": "food",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsiːzənəl ɪnˈgriːdi.ənt/",
     "emoji": "🥕",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "seasonal ingredients",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:seasonal-ingredient:noun"
   },
   {
     "id": "en:secondo:noun",
@@ -177,12 +186,14 @@
     },
     "theme": "food",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/səˈkɒndəʊ/",
     "emoji": "🍖",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "secondi"
+    "plural_form": "secondi",
+    "pos": "noun",
+    "sense_group": "en:secondo:noun"
   },
   {
     "id": "en:tapas:noun",
@@ -203,19 +214,21 @@
     },
     "theme": "food",
     "sub_theme": "meals",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈtæpæs/",
     "transcription_variants": {
       "us": "/ˈtæpəs/"
     },
     "no_emoji": true,
-    "synonyms": [
-      "tapa",
-      "tappa"
-    ],
     "no_antonym": true,
     "countability": "pluralia_tantum",
-    "singular_workaround": "a tapa"
+    "singular_workaround": "a tapa",
+    "pos": "noun",
+    "sense_group": "en:tapas:noun",
+    "unresolved_synonyms": [
+      "tapa",
+      "tappa"
+    ]
   },
   {
     "id": "en:artisanal:adjective",
@@ -225,7 +238,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -238,13 +251,6 @@
     },
     "transcription": "/ˌɑː.tɪˈzæn.əl/",
     "emoji": "🍞",
-    "synonyms": [
-      "handcrafted",
-      "craft-made"
-    ],
-    "antonyms": [
-      "mass-produced"
-    ],
     "tags": [
       "food_health",
       "travel"
@@ -255,6 +261,15 @@
         "term": "artisan",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:artisanal:adjective",
+    "unresolved_synonyms": [
+      "handcrafted",
+      "craft-made"
+    ],
+    "unresolved_antonyms": [
+      "mass-produced"
     ]
   },
   {
@@ -265,7 +280,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -279,16 +294,18 @@
     "transcription": "/krɒs kənˌtæm.ɪˈneɪ.ʃən/",
     "emoji": "☣️",
     "countability": "uncountable",
-    "synonyms": [
-      "bacterial transfer",
-      "unintended contamination"
-    ],
     "no_antonym": true,
     "tags": [
       "food_health",
       "travel"
     ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cross-contamination:noun",
+    "unresolved_synonyms": [
+      "bacterial transfer",
+      "unintended contamination"
+    ]
   },
   {
     "id": "en:halal-certified:noun",
@@ -298,7 +315,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -312,10 +329,6 @@
     "transcription": "/həˈlɑːl səˈtɪf.aɪd/",
     "emoji": "🕌",
     "countability": "uncountable",
-    "synonyms": [
-      "halal compliant",
-      "Islamic dietary certified"
-    ],
     "no_antonym": true,
     "tags": [
       "food_health",
@@ -323,7 +336,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:halal-certified:noun",
+    "unresolved_synonyms": [
+      "halal compliant",
+      "Islamic dietary certified"
+    ]
   },
   {
     "id": "en:kosher-certified:noun",
@@ -333,7 +351,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -347,10 +365,6 @@
     "transcription": "/ˈkəʊ.ʃər səˈtɪf.aɪd/",
     "emoji": "✡️",
     "countability": "uncountable",
-    "synonyms": [
-      "kosher compliant",
-      "Jewish dietary approved"
-    ],
     "no_antonym": true,
     "tags": [
       "food_health",
@@ -358,7 +372,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:kosher-certified:noun",
+    "unresolved_synonyms": [
+      "kosher compliant",
+      "Jewish dietary approved"
+    ]
   },
   {
     "id": "en:locally-sourced:adjective",
@@ -368,7 +387,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -381,20 +400,21 @@
     },
     "transcription": "/ˈləʊ.kəl.i sɔːst/",
     "emoji": "🥗",
-    "synonyms": [
-      "farm-fresh",
-      "regionally produced"
-    ],
-    "antonyms": [
-      "imported"
-    ],
     "tags": [
       "food_health",
       "travel"
     ],
     "sub_theme": "general",
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:locally-sourced:adjective",
+    "unresolved_synonyms": [
+      "farm-fresh",
+      "regionally produced"
+    ],
+    "unresolved_antonyms": [
+      "imported"
+    ]
   },
   {
     "id": "en:dietary-requirement:noun",
@@ -414,19 +434,20 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdaɪ.ə.ter.i rɪˈkwaɪə.mənt/",
     "emoji": "🥗",
     "no_antonym": true,
-    "synonyms": [
-      "dietary restriction",
-      "food need"
-    ],
     "countability": "countable",
     "plural_form": "dietary requirements",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:dietary-requirement:noun",
+    "unresolved_synonyms": [
+      "dietary restriction",
+      "food need"
+    ]
   },
   {
     "id": "en:fresh-produce:noun",
@@ -446,18 +467,19 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/freʃ ˈprɒd.juːs/",
     "emoji": "🥦",
     "no_antonym": true,
-    "synonyms": [
-      "fresh crops",
-      "fresh fruits and vegetables"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:fresh-produce:noun",
+    "unresolved_synonyms": [
+      "fresh crops",
+      "fresh fruits and vegetables"
+    ]
   },
   {
     "id": "en:diet:verb",
@@ -477,13 +499,9 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdaɪ.ət/",
     "emoji": "🥗",
-    "synonyms": [
-      "fast",
-      "slim"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -496,7 +514,15 @@
         "form": "adjective"
       }
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:diet:verb",
+    "unresolved_synonyms": [
+      "fast"
+    ],
+    "synonym_ids": [
+      "en:slim:adjective"
+    ]
   },
   {
     "id": "en:barbecue:verb",
@@ -517,7 +543,7 @@
     },
     "theme": "food",
     "sub_theme": "meals",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbɑːbɪˌkjuː/",
     "no_emoji": true,
     "no_antonym": true,
@@ -529,7 +555,8 @@
     ],
     "related_forms": [
       "to barbecue"
-    ]
+    ],
+    "sense_group": "en:barbecue:verb"
   },
   {
     "id": "en:mash:verb",
@@ -550,7 +577,7 @@
     },
     "theme": "food",
     "sub_theme": "meals",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/mæʃ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -562,7 +589,8 @@
     ],
     "related_forms": [
       "to mash"
-    ]
+    ],
+    "sense_group": "en:mash:verb"
   },
   {
     "id": "en:not-my-cup-of-tea:idiom",
@@ -573,7 +601,7 @@
     "domain": "general, spoken",
     "theme": "food",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
@@ -590,7 +618,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "en:not-my-cup-of-tea:adjective"
   },
   {
     "id": "en:loaf:noun",
@@ -600,7 +629,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "food",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ləʊf/",
     "emoji": "🍞",
     "no_antonym": true,
@@ -618,7 +647,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:loaf:noun"
   },
   {
     "id": "en:popcorn:noun",
@@ -628,7 +659,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "food",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɒp.kɔːn/",
     "emoji": "🍿",
     "no_antonym": true,
@@ -644,7 +675,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:popcorn:noun"
   },
   {
     "id": "en:raspberry:noun",
@@ -654,7 +687,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "food",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈrɑːz.bər.i/",
     "emoji": "🍓",
     "no_antonym": true,
@@ -672,7 +705,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:raspberry:noun"
   },
   {
     "id": "en:chewing-gum:noun",
@@ -682,7 +717,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "food",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtʃuː.ɪŋ ˌɡʌm/",
     "emoji": "🍬",
     "no_antonym": true,
@@ -698,7 +733,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:chewing-gum:noun"
   },
   {
     "id": "en:feast:noun",
@@ -708,7 +745,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "food",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fiːst/",
     "emoji": "🍽️",
     "no_antonym": true,
@@ -726,7 +763,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:feast:noun"
   },
   {
     "id": "en:ration:noun",
@@ -736,7 +775,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "food",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈræʃ.ən/",
     "emoji": "🍞",
     "no_antonym": true,
@@ -754,7 +793,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:ration:noun"
   },
   {
     "id": "en:refreshments:noun",
@@ -764,7 +805,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "food",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈfreʃ.mənts/",
     "emoji": "🍪",
     "no_antonym": true,
@@ -781,6 +822,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:refreshments:noun"
   }
 ]

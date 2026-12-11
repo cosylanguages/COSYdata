@@ -8,10 +8,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 54413 |
-| Entries with `pos` | 21925 |
-| Entries missing `pos` where required | 255 |
-| Entries with `unit_type` | 16413 |
+| Entries scanned | 55408 |
+| Entries with `pos` | 55408 |
+| Entries missing `pos` where required | 0 |
+| Entries with `unit_type` | 17398 |
 | Multiword entries missing `unit_type` | 81 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
@@ -21,7 +21,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 2 |
-| Idioms/proverbs/interjections/formulas missing `register` | 4 |
+| Idioms/proverbs/interjections/formulas missing `register` | 5 |
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
 | Interjections | 213 |
@@ -31,44 +31,41 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2100 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| br | 584 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| cv | 654 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 2808 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
-| el | 3355 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
-| en | 18318 | 61 | 61 | 158 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 60 |
-| es | 2434 | 184 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 7604 | 0 | 17 | 72 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 73 |
-| hy | 1362 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| it | 4406 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
-| ka | 2809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
-| pt | 2282 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| ru | 3568 | 0 | 0 | 254 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
-| tt | 2129 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 6 | 0 |
+| ba | 2173 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| br | 606 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| cv | 677 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| de | 2962 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
+| el | 3465 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
+| en | 18394 | 0 | 61 | 158 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 24 | 60 |
+| es | 2505 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
+| fr | 7660 | 0 | 17 | 72 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 73 |
+| hy | 1416 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
+| it | 4495 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
+| ka | 2856 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
+| pt | 2349 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
+| ru | 3677 | 0 | 0 | 254 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 10 |
+| tt | 2173 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 6 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 27638 |
-| verb | 8142 |
-| adjective | 7942 |
+| noun | 27664 |
+| verb | 8193 |
+| adjective | 8015 |
 | idiom | 3660 |
-| phrase | 2449 |
+| phrase | 2451 |
 | number | 1605 |
-| adverb | 1095 |
+| adverb | 1100 |
+| determiner | 625 |
 | phrasal_verb | 571 |
 | pronoun | 349 |
 | preposition | 278 |
 | interjection | 213 |
+| particle | 210 |
+| (none) | 166 |
 | proverb | 163 |
 | conjunction | 145 |
-| determiner | 103 |
-| postposition | 27 |
-| particle | 19 |
-| article | 8 |
-| suffix | 5 |
-| expression | 1 |
 
 ## Findings
 
@@ -76,46 +73,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 `pos` is required for multiword units and for the forms `phrase`, `idiom`, `proverb`, `phrasal_verb`, `expression` and `interjection`.
 
-- `cv:pite-yuratma:verb` (verb, A1)
-- `cv:kamal-tuma:verb` (verb, A1)
-- `cv:kamal-pur:phrase` (phrase, A1)
-- `cv:ilse-ilme:verb` (verb, A1)
-- `cv:ucalsa-cyreni:noun` (noun, A1)
-- `en:cd-player:noun` (noun, A1)
-- `en:classical-music:noun` (noun, A2)
-- `en:hip-hop:noun` (noun, A2)
-- `en:swimming-costume:noun` (noun, A2)
-- `en:text-message:noun` (noun, A2)
-- `en:mineral-water:noun` (noun, A2)
-- `en:olive-oil:noun` (noun, A2)
-- `en:capital-letter:noun` (noun, A2)
-- `en:sitting-room:noun` (noun, A2)
-- `en:web-page:noun` (noun, A2)
-- `en:sports-centre:noun` (noun, A2)
-- `en:table-tennis:noun` (noun, A2)
-- `en:digital-camera:noun` (noun, A2)
-- `en:mp3-player:noun` (noun, A2)
-- `en:driving-licence:noun` (noun, A2)
-- `en:disc-jockey:noun` (noun, B1)
-- `en:disk-jockey:noun` (noun, B1)
-- `en:chewing-gum:noun` (noun, B1)
-- `en:common-sense:noun` (noun, B1)
-- `en:full-stop:noun` (noun, B1)
-- `en:definite-article:noun` (noun, B1)
-- `en:indefinite-article:noun` (noun, B1)
-- `en:modal-verb:noun` (noun, B1)
-- `en:phrasal-verb:noun` (noun, B1)
-- `en:question-mark:noun` (noun, B1)
-- `en:heart-attack:noun` (noun, B1)
-- `en:central-heating:noun` (noun, B1)
-- `en:first-floor:noun` (noun, B1)
-- `en:ground-floor:noun` (noun, B1)
-- `en:chat-show:noun` (noun, B1)
-- `en:content-creator:noun` (noun, B1)
-- `en:video-clip:noun` (noun, B1)
-- `en:pocket-money:noun` (noun, B1)
-- `en:frying-pan:noun` (noun, B1)
-- `en:mixing-bowl:noun` (noun, B1)
+None.
 
 ### 2. `unit_type` missing on multiword units
 
@@ -239,6 +197,7 @@ None.
 ### 10. `register` missing on idioms/proverbs/interjections/formulas
 
 - `el:eviva:interjection` (interjection, A2)
+- `en:let-s:expression` (undefined, A2)
 - `en:necessity-is-the-mother-of-invention:proverb` (proverb, C1)
 - `en:no-smoke-without-fire:proverb` (proverb, C1)
 - `en:you-can-t-have-your-cake-and-eat-it-too:proverb` (proverb, C2)
@@ -259,7 +218,7 @@ None.
 
 1. Fill `transitivity` for the 488 verb(s) listed above.
 2. Fill `number_type` for the 2 number(s) listed above.
-3. Fill `register` for the 4 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
+3. Fill `register` for the 5 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 

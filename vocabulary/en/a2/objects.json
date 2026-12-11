@@ -17,7 +17,7 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˈflæʃ.laɪt/",
     "emoji": "🔦",
     "no_antonym": true,
@@ -34,7 +34,9 @@
     "variant_type": "lexical",
     "regional_notes": {
       "UK": "In the UK, the usual word is “torch”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:flashlight:noun"
   },
   {
     "id": "en:torch:noun",
@@ -83,7 +85,9 @@
     "regional_notes": {
       "US": "In the US, the usual word is “flashlight”."
     },
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:torch:noun"
   },
   {
     "id": "en:handwriting:noun",
@@ -104,11 +108,13 @@
     },
     "theme": "objects",
     "sub_theme": "general",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈhændraɪtɪŋ/",
     "emoji": "✍️",
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:handwriting:noun"
   },
   {
     "id": "en:glass-material:noun",
@@ -134,14 +140,15 @@
     "sub_theme": "general",
     "transcription": "/ɡlɑːs/",
     "emoji": "🪟",
-    "synonyms": [
-      "crystal"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
-    "updated": "2026-12-05",
-    "sense_group": "en:glass",
-    "sense_index": 2
+    "updated": "2026-12-11",
+    "sense_group": "en:glass:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "crystal"
+    ]
   },
   {
     "id": "en:cane:noun",
@@ -161,13 +168,15 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/keɪn/",
     "emoji": "🦯",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "canes",
-    "sub_theme": "personal_items"
+    "sub_theme": "personal_items",
+    "pos": "noun",
+    "sense_group": "en:cane:noun"
   },
   {
     "id": "en:id-card:noun",
@@ -187,7 +196,7 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌaɪˈdiː kɑːd/",
     "transcription_variants": {
       "us": "/ˌaɪˈdiː kɑːrd/"
@@ -198,7 +207,8 @@
     "plural_form": "id cards",
     "sub_theme": "personal_items",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:id-card:noun"
   },
   {
     "id": "en:photograph:noun",
@@ -218,7 +228,7 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfəʊ.tə.ɡrɑːf/",
     "transcription_variants": {
       "us": "/ˈfoʊ.t̬ə.ɡræf/"
@@ -227,7 +237,9 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "photographs",
-    "sub_theme": "personal_items"
+    "sub_theme": "personal_items",
+    "pos": "noun",
+    "sense_group": "en:photograph:noun"
   },
   {
     "id": "en:walking-stick:noun",
@@ -247,7 +259,7 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɔː.kɪŋ stɪk/",
     "transcription_variants": {
       "us": "/ˈwɑː.kɪŋ stɪk/"
@@ -258,7 +270,8 @@
     "plural_form": "walking sticks",
     "sub_theme": "personal_items",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:walking-stick:noun"
   },
   {
     "id": "en:operate:verb",
@@ -280,7 +293,7 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɒp.ər.eɪt/",
     "transcription_variants": {
       "us": "/ˈɑː.pə.reɪt/"
@@ -288,13 +301,17 @@
     "emoji": "⚙️",
     "no_antonym": true,
     "sub_theme": "personal_items",
-    "synonyms": [
-      "run",
-      "work"
-    ],
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:operate:verb",
+    "unresolved_synonyms": [
+      "work"
+    ],
+    "synonym_ids": [
+      "en:run:verb"
     ]
   },
   {
@@ -315,14 +332,16 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈpleɪs.mənt/",
     "emoji": "🔄",
     "countability": "countable",
     "article": "a",
     "plural_form": "replacements",
     "no_antonym": true,
-    "sub_theme": "personal_items"
+    "sub_theme": "personal_items",
+    "pos": "noun",
+    "sense_group": "en:replacement:noun"
   },
   {
     "id": "en:adapter:noun",
@@ -344,14 +363,16 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əˈdæp.tə/",
     "transcription_variants": {
       "us": "/əˈdæp.tɚ/"
     },
     "emoji": "🔌",
     "no_antonym": true,
-    "sub_theme": "personal_items"
+    "sub_theme": "personal_items",
+    "pos": "noun",
+    "sense_group": "en:adapter:noun"
   },
   {
     "id": "en:baby-stroller:noun",
@@ -376,7 +397,7 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈbeɪ.bi ˌstrəʊ.lə/",
     "transcription_variants": {
       "us": "/ˈbeɪ.bi ˌstroʊ.lɚ/"
@@ -392,7 +413,8 @@
       "UK": "In the UK, the usual word is “pushchair”."
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:baby-stroller:noun"
   },
   {
     "id": "en:pushchair:noun",
@@ -417,7 +439,7 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˈpʊʃ.tʃeə/",
     "transcription_variants": {
       "us": "/ˈpʊʃ.tʃer/"
@@ -432,7 +454,9 @@
     ],
     "regional_notes": {
       "US": "In the US, the usual word is “baby stroller”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:pushchair:noun"
   },
   {
     "id": "en:bikini:noun",
@@ -454,11 +478,13 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/bɪˈkiː.ni/",
     "emoji": "👙",
     "no_antonym": true,
-    "sub_theme": "personal_items"
+    "sub_theme": "personal_items",
+    "pos": "noun",
+    "sense_group": "en:bikini:noun"
   },
   {
     "id": "en:cash-register:noun",
@@ -480,7 +506,7 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæʃ ˌredʒ.ɪ.stə/",
     "transcription_variants": {
       "us": "/ˈkæʃ ˌredʒ.ə.stɚ/"
@@ -489,7 +515,8 @@
     "no_antonym": true,
     "sub_theme": "personal_items",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cash-register:noun"
   },
   {
     "id": "en:receptionist:noun",
@@ -513,11 +540,13 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈsep.ʃən.ɪst/",
     "emoji": "🧑‍💼",
     "no_antonym": true,
-    "sub_theme": "personal_items"
+    "sub_theme": "personal_items",
+    "pos": "noun",
+    "sense_group": "en:receptionist:noun"
   },
   {
     "id": "en:sneakers:noun",
@@ -541,7 +570,7 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "transcription": "/ˈsniː.kəz/",
     "transcription_variants": {
       "us": "/ˈsniː.kɚz/"
@@ -555,7 +584,9 @@
     ],
     "regional_notes": {
       "UK": "In the UK, the usual word is “trainers”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:sneakers:noun"
   },
   {
     "id": "en:socket:noun",
@@ -577,14 +608,16 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɒk.ɪt/",
     "transcription_variants": {
       "us": "/ˈsɑː.kɪt/"
     },
     "emoji": "🔌",
     "no_antonym": true,
-    "sub_theme": "personal_items"
+    "sub_theme": "personal_items",
+    "pos": "noun",
+    "sense_group": "en:socket:noun"
   },
   {
     "id": "en:tool:noun",
@@ -604,7 +637,7 @@
       }
     },
     "theme": "objects",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "tools",
     "tags": [
       "spoken"
@@ -617,7 +650,9 @@
     "sub_theme": "general",
     "collocations": [
       "powerful tool"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:tool:noun"
   },
   {
     "id": "en:cooler:noun",
@@ -627,7 +662,7 @@
     "level": "A2",
     "domain": "general, travel",
     "theme": "objects",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkuː.lə/",
     "emoji": "🧊",
     "no_antonym": true,
@@ -645,7 +680,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:cooler:noun"
   },
   {
     "id": "en:kit:noun",
@@ -655,7 +692,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "objects",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kɪt/",
     "emoji": "🧰",
     "no_antonym": true,
@@ -673,7 +710,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:kit:noun"
   },
   {
     "id": "en:perfume:noun",
@@ -683,7 +722,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "objects",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɜː.fjuːm/",
     "emoji": "🧴",
     "no_antonym": true,
@@ -701,7 +740,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:perfume:noun"
   },
   {
     "id": "en:treasure:noun",
@@ -711,7 +752,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "objects",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtreʒ.ə/",
     "emoji": "💎",
     "no_antonym": true,
@@ -727,7 +768,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:treasure:noun"
   },
   {
     "id": "en:handle:noun",
@@ -737,7 +780,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "objects",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈhæn.dəl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -755,7 +798,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:handle:noun"
   },
   {
     "id": "en:make-up-cosmetics:noun",
@@ -765,9 +810,9 @@
     "level": "A2",
     "domain": "general",
     "theme": "objects",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "cosmetics",
-    "sense_group": "en:make-up-noun",
+    "sense_group": "en:make-up:noun",
     "sense_index": 1,
     "sense_label": "cosmetics",
     "transcription": "/ˈmeɪk.ʌp/",
@@ -785,7 +830,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun"
   },
   {
     "id": "en:pack:noun",
@@ -795,7 +841,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "objects",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pæk/",
     "emoji": "🎒",
     "no_antonym": true,
@@ -813,6 +859,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:pack:noun"
   }
 ]

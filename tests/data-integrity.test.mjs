@@ -686,9 +686,34 @@ test('Tatar learner-facing text is monolingual', () => {
         if (hits.length) bad.push(`${entry.id} ${field}: Russian ${hits.join(', ')}: ${text}`);
       }
     }
-    if (Array.isArray(entry.antonyms) && entry.antonyms.includes('no_antonym')) {
-      bad.push(`${entry.id}: antonyms must not contain the no_antonym sentinel`);
+    for (const field of ['antonym_ids', 'unresolved_antonyms']) {
+      if (Array.isArray(entry[field]) && entry[field].includes('no_antonym')) {
+        bad.push(`${entry.id}: ${field} must not contain the no_antonym sentinel`);
+      }
     }
+  }
+  assert.deepEqual(bad, []);
+});
+
+test('synonyms and antonyms are split into entry ids and unresolved terms', () => {
+  const ids = new Set(entries.map(({ entry }) => entry.id));
+  const bad = [];
+  for (const { entry } of entries) {
+    for (const field of ['synonyms', 'antonyms']) {
+      if (Object.prototype.hasOwnProperty.call(entry, field)) bad.push(`${entry.id}: old field ${field} still exists`);
+    }
+    for (const field of ['synonym_ids', 'antonym_ids']) {
+      for (const id of Array.isArray(entry[field]) ? entry[field] : []) {
+        if (!ids.has(id)) bad.push(`${entry.id}: ${field} references missing id ${id}`);
+      }
+    }
+    for (const field of ['unresolved_synonyms', 'unresolved_antonyms']) {
+      for (const value of Array.isArray(entry[field]) ? entry[field] : []) {
+        if (typeof value !== 'string' || !value.trim()) bad.push(`${entry.id}: ${field} has an empty term`);
+      }
+    }
+    const hasAntonyms = (entry.antonym_ids || []).length || (entry.unresolved_antonyms || []).length;
+    if (hasAntonyms && entry.no_antonym === true) bad.push(`${entry.id}: no_antonym survives alongside an antonym list`);
   }
   assert.deepEqual(bad, []);
 });

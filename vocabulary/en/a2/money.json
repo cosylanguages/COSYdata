@@ -18,7 +18,7 @@
       }
     },
     "theme": "money",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/paʊnd/",
     "emoji": "💷",
     "no_antonym": true,
@@ -27,11 +27,12 @@
     "sub_theme": "payments",
     "sense": "currency",
     "sense_label": "British money",
-    "synonyms": [
-      "sterling"
-    ],
-    "sense_group": "en:pound",
-    "sense_index": 2
+    "sense_group": "en:pound:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:sterling:adjective"
+    ]
   },
   {
     "id": "en:tip-money:noun",
@@ -57,16 +58,17 @@
     "sub_theme": "payments",
     "transcription": "/tɪp/",
     "emoji": "💵",
-    "synonyms": [
-      "gratuity"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "tips",
-    "sense_group": "en:tip",
-    "sense_index": 2
+    "sense_group": "en:tip:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:gratuity:noun"
+    ]
   },
   {
     "id": "en:account-bank:noun",
@@ -92,16 +94,17 @@
     "sub_theme": "banking",
     "transcription": "/əˈkaʊnt/",
     "emoji": "🏦",
-    "synonyms": [
-      "bank account"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "an",
     "plural_form": "accounts",
-    "sense_group": "en:account",
-    "sense_index": 1
+    "sense_group": "en:account:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:bank-account:noun"
+    ]
   },
   {
     "id": "en:change-money:noun",
@@ -127,15 +130,16 @@
     "sub_theme": "payments",
     "transcription": "/tʃeɪndʒ/",
     "emoji": "🪙",
-    "synonyms": [
-      "coins",
-      "refund"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
-    "updated": "2026-12-05",
-    "sense_group": "en:change",
-    "sense_index": 1
+    "updated": "2026-12-11",
+    "sense_group": "en:change:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:refund:noun",
+      "en:coin:noun"
+    ]
   },
   {
     "id": "en:deposit:verb",
@@ -161,21 +165,23 @@
       "us": "/dɪˈpɑː.zɪt/"
     },
     "emoji": "💰",
-    "synonyms": [
-      "put in"
-    ],
     "sub_theme": "banking",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken",
       "elementary"
     ],
-    "antonyms": [
-      "withdraw"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:deposit:verb",
+    "synonym_ids": [
+      "en:put-in:verb"
+    ],
+    "antonym_ids": [
+      "en:withdraw:verb"
     ]
   },
   {
@@ -202,15 +208,11 @@
     },
     "emoji": "📲",
     "no_antonym": true,
-    "synonyms": [
-      "move",
-      "send"
-    ],
     "is_irregular": true,
     "past_tense": "transferred",
     "past_participle": "transferred",
     "sub_theme": "banking",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken",
       "elementary"
@@ -219,6 +221,12 @@
     "valency": [
       "sth",
       "sth to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:transfer:verb",
+    "synonym_ids": [
+      "en:move:verb",
+      "en:send:verb"
     ]
   },
   {
@@ -244,25 +252,29 @@
       "us": "/wɪðˈdrɑː/"
     },
     "emoji": "🏧",
-    "synonyms": [
-      "take out",
-      "remove"
-    ],
     "is_irregular": true,
     "past_tense": "withdrew",
     "past_participle": "withdrawn",
     "sub_theme": "banking",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken",
       "elementary"
     ],
-    "antonyms": [
-      "deposit"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:withdraw:verb",
+    "unresolved_synonyms": [
+      "take out"
+    ],
+    "synonym_ids": [
+      "en:remove:verb"
+    ],
+    "antonym_ids": [
+      "en:deposit:verb"
     ]
   },
   {
@@ -284,7 +296,7 @@
     },
     "theme": "money",
     "sub_theme": "banking",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈpɒzɪt/",
     "transcription_variants": {
       "us": "/dɪˈpɑːzɪt/"
@@ -293,8 +305,10 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "deposits",
-    "synonyms": [
-      "payment"
+    "pos": "noun",
+    "sense_group": "en:deposit:noun",
+    "synonym_ids": [
+      "en:payment:noun"
     ]
   },
   {
@@ -316,7 +330,7 @@
     },
     "theme": "money",
     "sub_theme": "banking",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈtrænsfɜː/",
     "transcription_variants": {
       "us": "/ˈtrænsfɝː/"
@@ -324,7 +338,9 @@
     "emoji": "🔄",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "transfers"
+    "plural_form": "transfers",
+    "pos": "noun",
+    "sense_group": "en:transfer:noun"
   },
   {
     "id": "en:bank:verb",
@@ -345,7 +361,7 @@
     },
     "theme": "money",
     "sub_theme": "banking",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbæŋk/",
     "no_emoji": true,
     "no_antonym": true,
@@ -354,7 +370,8 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to bank"
-    ]
+    ],
+    "sense_group": "en:bank:verb"
   },
   {
     "id": "en:own:verb",
@@ -375,7 +392,7 @@
     },
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/əʊn/",
     "no_emoji": true,
     "no_antonym": true,
@@ -387,7 +404,8 @@
     ],
     "related_forms": [
       "to own"
-    ]
+    ],
+    "sense_group": "en:own:verb"
   },
   {
     "id": "en:be-broke:idiom",
@@ -398,7 +416,7 @@
     "domain": "general, spoken",
     "theme": "money",
     "sub_theme": "finance",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
@@ -415,7 +433,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:be-broke:adjective"
   },
   {
     "id": "en:banking:noun",
@@ -425,7 +444,7 @@
     "level": "A2",
     "domain": "general, professional",
     "theme": "money",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbæŋ.kɪŋ/",
     "emoji": "🏦",
     "no_antonym": true,
@@ -441,7 +460,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:banking:noun"
   },
   {
     "id": "en:pence:noun",
@@ -451,7 +472,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "money",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pens/",
     "emoji": "🪙",
     "no_antonym": true,
@@ -468,7 +489,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:pence:noun"
   },
   {
     "id": "en:cheque:noun",
@@ -478,7 +501,7 @@
     "level": "A2",
     "domain": "general, professional",
     "theme": "money",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/tʃek/",
     "emoji": "🧾",
     "no_antonym": true,
@@ -506,7 +529,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:cheque:noun"
   },
   {
     "id": "en:check-payment:noun",
@@ -516,7 +541,7 @@
     "level": "A2",
     "domain": "general, professional",
     "theme": "money",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "sense": "payment",
     "sense_label": "bank payment order",
     "transcription": "/tʃek/",
@@ -536,7 +561,7 @@
     "regional_notes": {
       "UK": "In the UK, the spelling is “cheque”."
     },
-    "sense_group": "en:check",
+    "sense_group": "en:check:noun",
     "sense_index": 3,
     "cefr_views": {
       "A2": {
@@ -548,6 +573,7 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun"
   }
 ]

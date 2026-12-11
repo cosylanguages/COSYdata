@@ -24,7 +24,9 @@
     "article": "a",
     "plural_form": "bats",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:bat:noun"
   },
   {
     "id": "en:beat:verb",
@@ -47,18 +49,22 @@
     "transcription": "/biːt/",
     "emoji": "🥊",
     "no_antonym": true,
-    "synonyms": [
-      "win against",
-      "defeat"
-    ],
     "is_irregular": true,
     "past_tense": "beat",
     "past_participle": "beaten",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:beat:verb",
+    "unresolved_synonyms": [
+      "win against"
+    ],
+    "synonym_ids": [
+      "en:defeat:verb"
     ]
   },
   {
@@ -81,20 +87,24 @@
     },
     "transcription": "/baʊns/",
     "emoji": "🏀",
-    "antonyms": [
-      "stop"
-    ],
-    "synonyms": [
-      "rebound",
-      "bouncing"
-    ],
     "past_tense": "bounced",
     "past_participle": "bounced",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:bounce:verb",
+    "unresolved_synonyms": [
+      "bouncing"
+    ],
+    "synonym_ids": [
+      "en:rebound:verb"
+    ],
+    "antonym_ids": [
+      "en:stop:verb"
     ]
   },
   {
@@ -121,17 +131,18 @@
     "sub_theme": "general",
     "transcription": "/pɔɪnt/",
     "emoji": "🏅",
-    "synonyms": [
-      "score",
-      "mark"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "points",
-    "sense_group": "en:point",
-    "sense_index": 1
+    "sense_group": "en:point:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:score:noun",
+      "en:mark:noun"
+    ]
   },
   {
     "id": "en:ski:verb",
@@ -152,7 +163,7 @@
     },
     "theme": "sports",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/skiː/",
     "no_emoji": true,
     "no_antonym": true,
@@ -161,7 +172,8 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to ski"
-    ]
+    ],
+    "sense_group": "en:ski:verb"
   },
   {
     "id": "en:surf:verb",
@@ -182,7 +194,7 @@
     },
     "theme": "sports",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/sɜːf/",
     "no_emoji": true,
     "no_antonym": true,
@@ -194,7 +206,8 @@
     ],
     "related_forms": [
       "to surf"
-    ]
+    ],
+    "sense_group": "en:surf:verb"
   },
   {
     "id": "en:cheer:verb",
@@ -215,7 +228,7 @@
     },
     "theme": "sports",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/t͡ʃɪə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -224,7 +237,8 @@
     "transitivity": "ambitransitive",
     "related_forms": [
       "to cheer"
-    ]
+    ],
+    "sense_group": "en:cheer:verb"
   },
   {
     "id": "en:cycle:verb",
@@ -245,7 +259,7 @@
     },
     "theme": "sports",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsaɪ.kəl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -254,7 +268,8 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to cycle"
-    ]
+    ],
+    "sense_group": "en:cycle:verb"
   },
   {
     "id": "en:race:verb",
@@ -275,7 +290,7 @@
     },
     "theme": "sports",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɹeɪs/",
     "no_emoji": true,
     "no_antonym": true,
@@ -284,7 +299,8 @@
     "transitivity": "ambitransitive",
     "related_forms": [
       "to race"
-    ]
+    ],
+    "sense_group": "en:race:verb"
   },
   {
     "id": "en:fighter:noun",
@@ -294,7 +310,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "sports",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfaɪ.tə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -312,7 +328,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:fighter:noun"
   },
   {
     "id": "en:footballer:noun",
@@ -322,7 +340,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "sports",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfʊt.bɔː.lə/",
     "emoji": "⚽",
     "no_antonym": true,
@@ -340,7 +358,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:footballer:noun"
   },
   {
     "id": "en:racket:noun",
@@ -350,7 +370,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "sports",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈræk.ɪt/",
     "emoji": "🎾",
     "no_antonym": true,
@@ -368,7 +388,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:racket:noun"
   },
   {
     "id": "en:skateboarding:noun",
@@ -378,7 +400,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "sports",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈskeɪt.bɔː.dɪŋ/",
     "emoji": "🛹",
     "no_antonym": true,
@@ -394,7 +416,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:skateboarding:noun"
   },
   {
     "id": "en:skating:noun",
@@ -404,7 +428,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "sports",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈskeɪ.tɪŋ/",
     "emoji": "⛸️",
     "no_antonym": true,
@@ -420,7 +444,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:skating:noun"
   },
   {
     "id": "en:table-tennis:noun",
@@ -430,7 +456,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "sports",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈteɪ.bəl ˌten.ɪs/",
     "emoji": "🏓",
     "no_antonym": true,
@@ -446,7 +472,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:table-tennis:noun"
   },
   {
     "id": "en:climbing:noun",
@@ -456,7 +484,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "sports",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈklaɪ.mɪŋ/",
     "emoji": "🧗",
     "no_antonym": true,
@@ -472,7 +500,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:climbing:noun"
   },
   {
     "id": "en:hike:noun",
@@ -482,7 +512,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "sports",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/haɪk/",
     "emoji": "🥾",
     "no_antonym": true,
@@ -500,7 +530,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:hike:noun"
   },
   {
     "id": "en:lead:noun",
@@ -510,7 +542,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "sports",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/liːd/",
     "emoji": "🥇",
     "no_antonym": true,
@@ -528,7 +560,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:lead:noun"
   },
   {
     "id": "en:skate:noun",
@@ -538,7 +572,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "sports",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/skeɪt/",
     "emoji": "⛸️",
     "no_antonym": true,
@@ -556,7 +590,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:skate:noun"
   },
   {
     "id": "en:ski:noun",
@@ -566,7 +602,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "sports",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/skiː/",
     "emoji": "🎿",
     "no_antonym": true,
@@ -584,6 +620,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:ski:noun"
   }
 ]

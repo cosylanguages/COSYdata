@@ -9,14 +9,9 @@
     "emoji": "📋",
     "countability": "countable",
     "plural_form": "agendas",
-    "synonyms": [
-      "schedule",
-      "program",
-      "itinerary"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/əˈdʒen.də/",
     "cefr_views": {
       "A2": {
@@ -40,7 +35,16 @@
         ]
       }
     },
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:agenda:noun",
+    "unresolved_synonyms": [
+      "program"
+    ],
+    "synonym_ids": [
+      "en:schedule:noun",
+      "en:itinerary:noun"
+    ]
   },
   {
     "id": "en:annual-leave:noun",
@@ -61,18 +65,19 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈæn.ju.əl liːv/",
     "emoji": "🏖️",
     "countability": "uncountable",
-    "synonyms": [
-      "paid time off",
-      "vacation leave"
-    ],
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:annual-leave:noun",
+    "unresolved_synonyms": [
+      "paid time off",
+      "vacation leave"
+    ]
   },
   {
     "id": "en:apprentice:noun",
@@ -98,14 +103,16 @@
     "countability": "countable",
     "plural_form": "apprentices",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "apprenticeship",
         "form": "noun",
         "entry": "en:apprenticeship:noun"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:apprentice:noun"
   },
   {
     "id": "en:associate-colleague:noun",
@@ -116,7 +123,7 @@
     "introduced_at": "B1",
     "sense": "colleague",
     "sense_label": "person you work with",
-    "sense_group": "en:associate-noun",
+    "sense_group": "en:associate:noun",
     "sense_index": 1,
     "cefr_views": {
       "B1": {
@@ -136,7 +143,7 @@
     },
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
@@ -161,19 +168,20 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈbæk.ɡraʊnd tʃek/",
     "emoji": "🔍",
     "countability": "countable",
     "plural_form": "background checks",
-    "synonyms": [
-      "vetting",
-      "security screening"
-    ],
     "no_antonym": true,
     "sub_theme": "office_business",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:background-check:noun",
+    "unresolved_synonyms": [
+      "vetting",
+      "security screening"
+    ]
   },
   {
     "id": "en:benefit:verb",
@@ -193,14 +201,9 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈben.ɪ.fɪt/",
     "emoji": "📈",
-    "synonyms": [
-      "gain",
-      "profit",
-      "advantage"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -217,6 +220,13 @@
     "transitivity": "ambitransitive",
     "valency": [
       "from sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:benefit:verb",
+    "synonym_ids": [
+      "en:gain:verb",
+      "en:profit:noun",
+      "en:advantage:noun"
     ]
   },
   {
@@ -230,15 +240,10 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ˈben.ɪ.fɪts/",
     "emoji": "🎁",
-    "synonyms": [
-      "perks",
-      "fringe benefits",
-      "allowances"
-    ],
     "no_antonym": true,
     "transcription_variants": {
       "us": "/ˈben.ə.fɪts/"
@@ -264,6 +269,15 @@
     },
     "collocations": [
       "the benefits of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:benefits:noun",
+    "unresolved_synonyms": [
+      "perks",
+      "fringe benefits"
+    ],
+    "synonym_ids": [
+      "en:allowance:noun"
     ]
   },
   {
@@ -284,7 +298,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈben.ɪ.fɪts ˌpæk.ɪdʒ/",
     "transcription_variants": {
       "us": "/ˈben.ə.fɪts ˌpæk.ɪdʒ/"
@@ -292,14 +306,15 @@
     "emoji": "💼",
     "countability": "countable",
     "plural_form": "benefits packages",
-    "synonyms": [
-      "compensation package",
-      "fringe benefits"
-    ],
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:benefits-package:noun",
+    "unresolved_synonyms": [
+      "compensation package",
+      "fringe benefits"
+    ]
   },
   {
     "id": "en:board-committee:noun",
@@ -325,18 +340,19 @@
     "sub_theme": "office_business",
     "transcription": "/bɔːd/",
     "emoji": "👥",
-    "synonyms": [
-      "committee",
-      "council",
-      "directors"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "boards",
-    "sense_group": "en:board",
-    "sense_index": 2
+    "sense_group": "en:board:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:committee:noun",
+      "en:council:noun",
+      "en:director:noun"
+    ]
   },
   {
     "id": "en:bonus:noun",
@@ -357,7 +373,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈbəʊ.nəs/",
     "transcription_variants": {
       "us": "/ˈboʊ.nəs/"
@@ -365,14 +381,18 @@
     "emoji": "💵",
     "countability": "countable",
     "plural_form": "bonuses",
-    "synonyms": [
-      "extra payment",
-      "reward"
+    "sub_theme": "office_business",
+    "pos": "noun",
+    "sense_group": "en:bonus:noun",
+    "unresolved_synonyms": [
+      "extra payment"
     ],
-    "antonyms": [
-      "penalty"
+    "synonym_ids": [
+      "en:reward:noun"
     ],
-    "sub_theme": "office_business"
+    "antonym_ids": [
+      "en:penalty:noun"
+    ]
   },
   {
     "id": "en:book-record:noun",
@@ -398,14 +418,9 @@
     "sub_theme": "office_business",
     "transcription": "/bʊk/",
     "emoji": "📒",
-    "synonyms": [
-      "record",
-      "register",
-      "ledger"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "books",
     "derivatives": [
@@ -419,8 +434,16 @@
       "write a book",
       "a good book"
     ],
-    "sense_group": "en:book",
-    "sense_index": 2
+    "sense_group": "en:book:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "ledger"
+    ],
+    "synonym_ids": [
+      "en:record:noun",
+      "en:register:noun"
+    ]
   },
   {
     "id": "en:build-up:verb",
@@ -444,13 +467,14 @@
     "emoji": "🏗️",
     "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "verb",
     "transitivity": "ambitransitive",
     "unit_type": "collocation",
     "valency": [
       "sth"
-    ]
+    ],
+    "sense_group": "en:build-up:verb"
   },
   {
     "id": "en:business-card-exchange:noun",
@@ -460,7 +484,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -475,10 +499,6 @@
     "emoji": "🎴",
     "countability": "countable",
     "plural_form": "business card exchanges",
-    "synonyms": [
-      "contact card exchange",
-      "card networking"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -486,7 +506,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:business-card-exchange:noun",
+    "unresolved_synonyms": [
+      "contact card exchange",
+      "card networking"
+    ]
   },
   {
     "id": "en:business-etiquette:noun",
@@ -496,7 +521,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -510,10 +535,6 @@
     "transcription": "/ˈbɪz.nɪs ˈet.ɪ.ket/",
     "emoji": "💼",
     "countability": "uncountable",
-    "synonyms": [
-      "professional decorum",
-      "corporate manners"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -521,7 +542,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:business-etiquette:noun",
+    "unresolved_synonyms": [
+      "professional decorum",
+      "corporate manners"
+    ]
   },
   {
     "id": "en:business-itinerary:noun",
@@ -531,7 +557,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -546,10 +572,6 @@
     "emoji": "📅",
     "countability": "countable",
     "plural_form": "business itineraries",
-    "synonyms": [
-      "corporate schedule",
-      "work travel plan"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -557,7 +579,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:business-itinerary:noun",
+    "unresolved_synonyms": [
+      "corporate schedule",
+      "work travel plan"
+    ]
   },
   {
     "id": "en:cancellation-policy:noun",
@@ -567,7 +594,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -582,10 +609,6 @@
     "emoji": "📜",
     "countability": "countable",
     "plural_form": "cancellation policies",
-    "synonyms": [
-      "refund policy",
-      "cancellation terms"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -593,7 +616,14 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cancellation-policy:noun",
+    "unresolved_synonyms": [
+      "cancellation terms"
+    ],
+    "synonym_ids": [
+      "en:refund-policy:noun"
+    ]
   },
   {
     "id": "en:career-break:noun",
@@ -603,7 +633,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -618,10 +648,6 @@
     "emoji": "🧳",
     "countability": "countable",
     "plural_form": "career breaks",
-    "synonyms": [
-      "sabbatical",
-      "professional leave"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -629,7 +655,14 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:career-break:noun",
+    "unresolved_synonyms": [
+      "professional leave"
+    ],
+    "synonym_ids": [
+      "en:sabbatical:noun"
+    ]
   },
   {
     "id": "en:career-change:noun",
@@ -653,7 +686,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "career changes",
     "transcription": "/kəˈrɪə tʃeɪndʒ/",
     "transcription_variants": {
@@ -661,14 +694,15 @@
     },
     "emoji": "🔄",
     "countability": "countable",
-    "synonyms": [
-      "job switch",
-      "career shift"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:career-change:noun",
+    "unresolved_synonyms": [
+      "job switch",
+      "career shift"
+    ]
   },
   {
     "id": "en:career-development:noun",
@@ -688,21 +722,22 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kəˈrɪər dɪˈvel.əp.mənt/",
     "transcription_variants": {
       "us": "/kəˈrɪr dɪˈvel.əp.mənt/"
     },
     "emoji": "📈",
     "countability": "uncountable",
-    "synonyms": [
-      "professional growth",
-      "career progression"
-    ],
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:career-development:noun",
+    "unresolved_synonyms": [
+      "professional growth",
+      "career progression"
+    ]
   },
   {
     "id": "en:career-path:noun",
@@ -726,7 +761,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "career paths",
     "transcription": "/kəˈrɪə pɑːθ/",
     "transcription_variants": {
@@ -734,14 +769,15 @@
     },
     "emoji": "📈",
     "countability": "countable",
-    "synonyms": [
-      "career progression",
-      "vocational route"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:career-path:noun",
+    "unresolved_synonyms": [
+      "career progression",
+      "vocational route"
+    ]
   },
   {
     "id": "en:clerk:noun",
@@ -761,7 +797,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "plural_form": "clerks",
     "tags": [
       "spoken"
@@ -774,7 +810,9 @@
     "no_emoji": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:clerk:noun"
   },
   {
     "id": "en:client-meeting:noun",
@@ -784,7 +822,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -799,10 +837,6 @@
     "emoji": "💼",
     "countability": "countable",
     "plural_form": "client meetings",
-    "synonyms": [
-      "business consultation",
-      "customer meeting"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -810,7 +844,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:client-meeting:noun",
+    "unresolved_synonyms": [
+      "business consultation",
+      "customer meeting"
+    ]
   },
   {
     "id": "en:co-working-space:noun",
@@ -820,7 +859,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -835,10 +874,6 @@
     "emoji": "💻",
     "countability": "countable",
     "plural_form": "co-working spaces",
-    "synonyms": [
-      "shared office",
-      "flexible workspace"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -846,7 +881,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:co-working-space:noun",
+    "unresolved_synonyms": [
+      "shared office",
+      "flexible workspace"
+    ]
   },
   {
     "id": "en:collaborate:verb",
@@ -879,18 +919,9 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kəˈlæb.ə.reɪt/",
     "emoji": "🤝",
-    "synonyms": [
-      "cooperate",
-      "partner",
-      "work together"
-    ],
-    "antonyms": [
-      "compete",
-      "oppose"
-    ],
     "sub_theme": "teachers-scientists",
     "derivatives": [
       {
@@ -911,6 +942,19 @@
     "valency": [
       "with sb",
       "on sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:collaborate:verb",
+    "unresolved_synonyms": [
+      "work together"
+    ],
+    "synonym_ids": [
+      "en:cooperate:verb",
+      "en:partner:noun"
+    ],
+    "antonym_ids": [
+      "en:compete:verb",
+      "en:oppose:verb"
     ]
   },
   {
@@ -931,17 +975,13 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌkɒm.penˈseɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌkɑːm.penˈseɪ.ʃən/"
     },
     "emoji": "💰",
     "countability": "uncountable",
-    "synonyms": [
-      "remuneration",
-      "reimbursement"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -954,6 +994,14 @@
         "form": "adjective",
         "entry": "en:compensatory:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:compensation:noun",
+    "unresolved_synonyms": [
+      "remuneration"
+    ],
+    "synonym_ids": [
+      "en:reimbursement:noun"
     ]
   },
   {
@@ -964,7 +1012,7 @@
     "level": "B1",
     "introduced_at": "A2",
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -991,11 +1039,6 @@
     "emoji": "🎤",
     "countability": "countable",
     "plural_form": "conferences",
-    "synonyms": [
-      "symposium",
-      "convention",
-      "summit"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1011,6 +1054,15 @@
         "term": "conferencing",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:conference:noun",
+    "unresolved_synonyms": [
+      "symposium"
+    ],
+    "synonym_ids": [
+      "en:convention:noun",
+      "en:summit:noun"
     ]
   },
   {
@@ -1035,23 +1087,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kənˈstrʌk.tɪv ˈkrɪt.ɪ.sɪ.zəm/",
     "transcription_variants": {
       "us": "/kənˈstrʌk.tɪv ˈkrɪt̬.ə.sɪ.zəm/"
     },
     "emoji": "💬",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:constructive-criticism:noun",
+    "unresolved_synonyms": [
       "helpful feedback",
       "useful critique"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "destructive criticism"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:cover-takeover:verb",
@@ -1065,12 +1118,8 @@
     "sub_theme": "general",
     "transcription": "/ˈkʌv.ər/",
     "emoji": "🔁",
-    "synonyms": [
-      "substitute",
-      "replace"
-    ],
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "coverage",
@@ -1083,7 +1132,7 @@
       "sb",
       "for sb"
     ],
-    "sense_group": "en:cover-verb",
+    "sense_group": "en:cover:verb",
     "sense_index": 1,
     "introduced_at": "B1",
     "cefr_views": {
@@ -1101,6 +1150,11 @@
       "cover a range of",
       "cover a topic",
       "cover an area"
+    ],
+    "pos": "verb",
+    "synonym_ids": [
+      "en:substitute:verb",
+      "en:replace:verb"
     ]
   },
   {
@@ -1133,7 +1187,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌv.ə ˌlet.ər/",
     "transcription_variants": {
       "us": "/ˈkʌv.ɚ ˌlet̬.ɚ/"
@@ -1141,14 +1195,15 @@
     "emoji": "✉️",
     "countability": "countable",
     "plural_form": "cover letters",
-    "synonyms": [
-      "application letter",
-      "motivational letter"
-    ],
     "no_antonym": true,
     "sub_theme": "office_business",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cover-letter:noun",
+    "unresolved_synonyms": [
+      "application letter",
+      "motivational letter"
+    ]
   },
   {
     "id": "en:crew:noun",
@@ -1180,17 +1235,19 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/kruː/",
     "emoji": "👨‍✈️",
     "no_antonym": true,
-    "synonyms": [
-      "team",
-      "personnel"
-    ],
     "countability": "countable",
     "plural_form": "crews",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:crew:noun",
+    "synonym_ids": [
+      "en:team:noun",
+      "en:personnel:noun"
+    ]
   },
   {
     "id": "en:dedicated:adjective",
@@ -1202,7 +1259,7 @@
     "transcription": "/ˈdɛdɪkeɪtɪd/",
     "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "dedication",
@@ -1228,7 +1285,9 @@
     },
     "collocations": [
       "dedicated to"
-    ]
+    ],
+    "pos": "adjective",
+    "sense_group": "en:dedicated:adjective"
   },
   {
     "id": "en:dedication:noun",
@@ -1252,22 +1311,13 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌded.ɪˈkeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌded.əˈkeɪ.ʃən/"
     },
     "emoji": "❤️",
     "countability": "uncountable",
-    "synonyms": [
-      "commitment",
-      "devotion",
-      "loyalty"
-    ],
-    "antonyms": [
-      "apathy",
-      "indifference"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1279,6 +1329,17 @@
         "form": "adjective",
         "entry": "en:dedicated:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:dedication:noun",
+    "synonym_ids": [
+      "en:commitment:noun",
+      "en:devotion:noun",
+      "en:loyalty:noun"
+    ],
+    "antonym_ids": [
+      "en:apathy:noun",
+      "en:indifference:noun"
     ]
   },
   {
@@ -1309,7 +1370,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1318,11 +1379,6 @@
       "us": "/ˈdel.ə.ɡeɪt/"
     },
     "emoji": "📋",
-    "synonyms": [
-      "assign",
-      "entrust",
-      "pass on"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1336,6 +1392,15 @@
     "valency": [
       "sth",
       "sth to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:delegate:verb",
+    "unresolved_synonyms": [
+      "entrust",
+      "pass on"
+    ],
+    "synonym_ids": [
+      "en:assign:verb"
     ]
   },
   {
@@ -1360,7 +1425,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "demotions",
     "transcription": "/dɪˈməʊ.ʃən/",
     "transcription_variants": {
@@ -1368,19 +1433,23 @@
     },
     "emoji": "⬇️",
     "countability": "countable",
-    "synonyms": [
-      "degradation",
-      "reduction in rank"
-    ],
-    "antonyms": [
-      "promotion"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "demote",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:demotion:noun",
+    "unresolved_synonyms": [
+      "reduction in rank"
+    ],
+    "synonym_ids": [
+      "en:degradation:noun"
+    ],
+    "antonym_ids": [
+      "en:promotion:noun"
     ]
   },
   {
@@ -1406,14 +1475,10 @@
         ]
       }
     },
-    "synonyms": [
-      "adapted instruction",
-      "tailored learning"
-    ],
     "no_antonym": true,
     "id": "en:differentiation:noun",
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "differentiate",
@@ -1425,6 +1490,12 @@
         "form": "adjective",
         "entry": "en:different:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:differentiation:noun",
+    "unresolved_synonyms": [
+      "adapted instruction",
+      "tailored learning"
     ]
   },
   {
@@ -1445,7 +1516,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1458,7 +1529,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:entertainer:noun"
   },
   {
     "id": "en:exhibition-stand:noun",
@@ -1468,7 +1541,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1483,10 +1556,6 @@
     "emoji": "🎪",
     "countability": "countable",
     "plural_form": "exhibition stands",
-    "synonyms": [
-      "trade booth",
-      "display stand"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1494,7 +1563,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:exhibition-stand:noun",
+    "unresolved_synonyms": [
+      "trade booth",
+      "display stand"
+    ]
   },
   {
     "id": "en:expenditure:noun",
@@ -1519,7 +1593,7 @@
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "expend",
@@ -1529,7 +1603,9 @@
         "term": "expendable",
         "form": "adjective"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:expenditure:noun"
   },
   {
     "id": "en:expense-report:noun",
@@ -1539,7 +1615,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1554,10 +1630,6 @@
     "emoji": "📊",
     "countability": "countable",
     "plural_form": "expense reports",
-    "synonyms": [
-      "expenditure statement",
-      "reimbursement claim"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1565,7 +1637,14 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:expense-report:noun",
+    "unresolved_synonyms": [
+      "expenditure statement"
+    ],
+    "synonym_ids": [
+      "en:reimbursement-claim:noun"
+    ]
   },
   {
     "id": "en:expertise:noun",
@@ -1575,15 +1654,12 @@
     "level": "B1",
     "theme": "work",
     "sub_theme": "office_business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌɛkspɜːˈtiːz/",
     "transcription_variants": {
       "us": "/ˌɛkspɚˈtis/"
     },
     "emoji": "🎓",
-    "synonyms": [
-      "expertness"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -1605,6 +1681,11 @@
     },
     "collocations": [
       "technical expertise"
+    ],
+    "pos": "noun",
+    "sense_group": "en:expertise:noun",
+    "unresolved_synonyms": [
+      "expertness"
     ]
   },
   {
@@ -1641,17 +1722,21 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈfiːd.bæk/",
     "emoji": "💬",
     "countability": "uncountable",
-    "synonyms": [
-      "critique",
-      "evaluative response",
-      "comments"
-    ],
     "no_antonym": true,
-    "sub_theme": "academic-english"
+    "sub_theme": "academic-english",
+    "pos": "noun",
+    "sense_group": "en:feedback:noun",
+    "unresolved_synonyms": [
+      "evaluative response"
+    ],
+    "synonym_ids": [
+      "en:critique:noun",
+      "en:comment:noun"
+    ]
   },
   {
     "id": "en:file-folder:noun",
@@ -1677,17 +1762,18 @@
     "sub_theme": "office_business",
     "transcription": "/faɪl/",
     "emoji": "🗂️",
-    "synonyms": [
-      "folder",
-      "binder"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "files",
-    "sense_group": "en:file",
-    "sense_index": 2
+    "sense_group": "en:file:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:folder:noun",
+      "en:binder:noun"
+    ]
   },
   {
     "id": "en:fire:verb",
@@ -1707,17 +1793,12 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/faɪər/",
     "transcription_variants": {
       "us": "/faɪr/"
     },
     "emoji": "🚫",
-    "synonyms": [
-      "dismiss",
-      "discharge",
-      "sack"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1728,11 +1809,17 @@
     ],
     "sense": "dismiss",
     "sense_label": "dismiss from a job",
-    "sense_group": "en:fire",
+    "sense_group": "en:fire:verb",
     "sense_index": 2,
     "transitivity": "transitive",
     "valency": [
       "sb"
+    ],
+    "pos": "verb",
+    "synonym_ids": [
+      "en:dismiss:verb",
+      "en:discharge:verb",
+      "en:sack-dismiss:verb"
     ]
   },
   {
@@ -1742,21 +1829,13 @@
     "form": "noun",
     "level": "B1",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌflek.səˈbɪl.ə.ti/",
     "transcription_variants": {
       "us": "/ˌflek.səˈbɪl.ə.t̬i/"
     },
     "emoji": "🧘",
     "countability": "uncountable",
-    "synonyms": [
-      "adaptability",
-      "versatility"
-    ],
-    "antonyms": [
-      "rigidity",
-      "inflexibility"
-    ],
     "sub_theme": "professions_jobs",
     "derivatives": [
       {
@@ -1782,6 +1861,18 @@
     },
     "collocations": [
       "greater flexibility"
+    ],
+    "pos": "noun",
+    "sense_group": "en:flexibility:noun",
+    "unresolved_synonyms": [
+      "versatility"
+    ],
+    "unresolved_antonyms": [
+      "rigidity",
+      "inflexibility"
+    ],
+    "synonym_ids": [
+      "en:adaptability:noun"
     ]
   },
   {
@@ -1807,9 +1898,10 @@
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:flexible-hours:noun"
   },
   {
     "id": "en:flexible-working:noun",
@@ -1835,9 +1927,10 @@
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:flexible-working:noun"
   },
   {
     "id": "en:follow-up:noun",
@@ -1849,14 +1942,9 @@
     "emoji": "🔄",
     "countability": "countable",
     "plural_form": "follow-ups",
-    "synonyms": [
-      "continuation",
-      "check-up",
-      "subsequent action"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɒl.əʊ.ʌp/",
     "transcription_variants": {
       "us": "/ˈfɑː.loʊ.ʌp/"
@@ -1871,7 +1959,14 @@
         ]
       }
     },
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:follow-up:noun",
+    "unresolved_synonyms": [
+      "continuation",
+      "check-up",
+      "subsequent action"
+    ]
   },
   {
     "id": "en:follow-up-email:noun",
@@ -1881,7 +1976,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1896,10 +1991,6 @@
     "emoji": "📧",
     "countability": "countable",
     "plural_form": "follow-up emails",
-    "synonyms": [
-      "confirmation email",
-      "subsequent message"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -1907,7 +1998,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:follow-up-email:noun",
+    "unresolved_synonyms": [
+      "confirmation email",
+      "subsequent message"
+    ]
   },
   {
     "id": "en:freelance:adjective",
@@ -1928,7 +2024,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1937,15 +2033,6 @@
       "us": "/ˈfriː.læns/"
     },
     "emoji": "💻",
-    "synonyms": [
-      "self-employed",
-      "independent",
-      "contract"
-    ],
-    "antonyms": [
-      "salaried",
-      "permanent"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1957,6 +2044,21 @@
         "term": "freelancing",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:freelance:adjective",
+    "unresolved_synonyms": [
+      "contract"
+    ],
+    "unresolved_antonyms": [
+      "salaried"
+    ],
+    "synonym_ids": [
+      "en:self-employed:adjective",
+      "en:independent:adjective"
+    ],
+    "antonym_ids": [
+      "en:permanent:adjective"
     ]
   },
   {
@@ -1977,7 +2079,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "freelancers",
     "tags": [
       "spoken"
@@ -1988,13 +2090,6 @@
     },
     "emoji": "💻",
     "countability": "countable",
-    "synonyms": [
-      "independent contractor",
-      "self-employed worker"
-    ],
-    "antonyms": [
-      "salaried employee"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -2005,6 +2100,15 @@
         "term": "freelancing",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:freelancer:noun",
+    "unresolved_synonyms": [
+      "independent contractor",
+      "self-employed worker"
+    ],
+    "unresolved_antonyms": [
+      "salaried employee"
     ]
   },
   {
@@ -2015,13 +2119,9 @@
     "introduced_at": "B1",
     "theme": "work",
     "emoji": "🔍",
-    "synonyms": [
-      "career research",
-      "vocational exploration"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfjuː.tʃər kəˈrɪər ˌek.spləˈreɪ.ʃən/",
     "cefr_views": {
       "B1": {
@@ -2035,7 +2135,12 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:future-career-exploration:noun",
+    "unresolved_synonyms": [
+      "career research",
+      "vocational exploration"
+    ]
   },
   {
     "id": "en:go-to-bed:verb",
@@ -2062,10 +2167,11 @@
     "past_tense": "went to bed",
     "past_participle": "gone to bed",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "verb",
     "transitivity": "intransitive",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:go-to-bed:verb"
   },
   {
     "id": "en:government-agency:noun",
@@ -2085,7 +2191,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡʌv.ən.mənt ˈeɪ.dʒən.si/",
     "transcription_variants": {
       "us": "/ˈɡʌv.ɚn.mənt ˈeɪ.dʒən.si/"
@@ -2093,14 +2199,15 @@
     "emoji": "🏛️",
     "countability": "countable",
     "plural_form": "government agencies",
-    "synonyms": [
-      "state department",
-      "public authority"
-    ],
     "no_antonym": true,
     "sub_theme": "office_business",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:government-agency:noun",
+    "unresolved_synonyms": [
+      "state department",
+      "public authority"
+    ]
   },
   {
     "id": "en:head-leader:noun",
@@ -2126,14 +2233,9 @@
     "sub_theme": "professions_jobs",
     "transcription": "/hed/",
     "emoji": "👔",
-    "synonyms": [
-      "leader",
-      "chief",
-      "director"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "heads",
     "derivatives": [
@@ -2146,8 +2248,14 @@
         "form": "adjective"
       }
     ],
-    "sense_group": "en:head",
-    "sense_index": 2
+    "sense_group": "en:head:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:leader:noun",
+      "en:chief-leader:noun",
+      "en:director:noun"
+    ]
   },
   {
     "id": "en:headquarters:noun",
@@ -2182,18 +2290,22 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌhedˈkwɔː.təz/",
     "emoji": "🏢",
     "countability": "pluralia_tantum",
     "singular_workaround": "a headquarters office",
-    "synonyms": [
-      "main office",
-      "head office",
-      "base"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:headquarters:noun",
+    "unresolved_synonyms": [
+      "main office",
+      "head office"
+    ],
+    "synonym_ids": [
+      "en:base:noun"
+    ]
   },
   {
     "id": "en:in-charge-of:phrase",
@@ -2216,10 +2328,11 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:in-charge-of:adjective"
   },
   {
     "id": "en:incident:noun",
@@ -2254,16 +2367,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn.sɪ.dənt/",
     "emoji": "⚠️",
     "countability": "countable",
     "plural_form": "incidents",
-    "synonyms": [
-      "event",
-      "occurrence",
-      "happening"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "derivatives": [
@@ -2276,6 +2384,15 @@
         "term": "incidentally",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:incident:noun",
+    "unresolved_synonyms": [
+      "occurrence",
+      "happening"
+    ],
+    "synonym_ids": [
+      "en:event:noun"
     ]
   },
   {
@@ -2318,7 +2435,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2328,15 +2445,6 @@
     },
     "emoji": "🚀",
     "countability": "uncountable",
-    "synonyms": [
-      "enterprise",
-      "drive",
-      "resourcefulness"
-    ],
-    "antonyms": [
-      "apathy",
-      "passivity"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -2352,6 +2460,17 @@
         "term": "initial",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:initiative:noun",
+    "synonym_ids": [
+      "en:enterprise:noun",
+      "en:drive:noun",
+      "en:resourcefulness:noun"
+    ],
+    "antonym_ids": [
+      "en:apathy:noun",
+      "en:passivity:noun"
     ]
   },
   {
@@ -2375,7 +2494,7 @@
     "transcription": "/ˈɪnəvətɪv/",
     "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "innovation",
@@ -2391,7 +2510,9 @@
         "form": "verb"
       }
     ],
-    "no_emoji": true
+    "no_emoji": true,
+    "pos": "adjective",
+    "sense_group": "en:innovative:adjective"
   },
   {
     "id": "en:job-market:noun",
@@ -2411,7 +2532,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dʒɒb ˈmɑː.kɪt/",
     "transcription_variants": {
       "us": "/dʒɑːb ˈmɑːr.kɪt/"
@@ -2419,14 +2540,15 @@
     "emoji": "💼",
     "countability": "countable",
     "plural_form": "job markets",
-    "synonyms": [
-      "employment market",
-      "labor market"
-    ],
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:job-market:noun",
+    "unresolved_synonyms": [
+      "employment market",
+      "labor market"
+    ]
   },
   {
     "id": "en:job-opening:noun",
@@ -2446,7 +2568,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dʒɒb ˈəʊ.pən.ɪŋ/",
     "transcription_variants": {
       "us": "/dʒɑːb ˈoʊ.pən.ɪŋ/"
@@ -2454,14 +2576,17 @@
     "emoji": "📋",
     "countability": "countable",
     "plural_form": "job openings",
-    "synonyms": [
-      "job vacancy",
-      "vacant post"
-    ],
     "no_antonym": true,
     "sub_theme": "office_business",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:job-opening:noun",
+    "unresolved_synonyms": [
+      "vacant post"
+    ],
+    "synonym_ids": [
+      "en:job-vacancy:noun"
+    ]
   },
   {
     "id": "en:job-satisfaction:noun",
@@ -2485,23 +2610,26 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdʒɒb ˌsæt.ɪsˈfæk.ʃən/",
     "transcription_variants": {
       "us": "/ˈdʒɑːb ˌsæt̬.ɪsˈfæk.ʃən/"
     },
     "emoji": "😊",
     "countability": "uncountable",
-    "synonyms": [
-      "work happiness",
-      "fulfillment"
-    ],
-    "antonyms": [
-      "job dissatisfaction"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:job-satisfaction:noun",
+    "unresolved_synonyms": [
+      "work happiness"
+    ],
+    "unresolved_antonyms": [
+      "job dissatisfaction"
+    ],
+    "synonym_ids": [
+      "en:fulfillment:noun"
+    ]
   },
   {
     "id": "en:job-vacancy:noun",
@@ -2521,7 +2649,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dʒɒb ˈveɪ.kən.si/",
     "transcription_variants": {
       "us": "/dʒɑːb ˈveɪ.kən.si/"
@@ -2529,14 +2657,17 @@
     "emoji": "📌",
     "countability": "countable",
     "plural_form": "job vacancies",
-    "synonyms": [
-      "job opening",
-      "vacant position"
-    ],
     "no_antonym": true,
     "sub_theme": "office_business",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:job-vacancy:noun",
+    "unresolved_synonyms": [
+      "vacant position"
+    ],
+    "synonym_ids": [
+      "en:job-opening:noun"
+    ]
   },
   {
     "id": "en:keep-record:verb",
@@ -2562,13 +2693,8 @@
     "sub_theme": "office_business",
     "transcription": "/kiːp/",
     "emoji": "📓",
-    "synonyms": [
-      "record",
-      "maintain",
-      "log"
-    ],
     "no_antonym": true,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "keeper",
@@ -2581,11 +2707,17 @@
       "keep in touch",
       "keep calm"
     ],
-    "sense_group": "en:keep",
+    "sense_group": "en:keep:verb",
     "sense_index": 3,
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "synonym_ids": [
+      "en:record:verb",
+      "en:maintain:verb",
+      "en:log:noun"
     ]
   },
   {
@@ -2610,7 +2742,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "layoffs",
     "transcription": "/ˈleɪ.ɒf/",
     "transcription_variants": {
@@ -2618,15 +2750,21 @@
     },
     "emoji": "🚪",
     "countability": "countable",
-    "synonyms": [
-      "redundancy",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:layoff:noun",
+    "unresolved_synonyms": [
       "job dismissal"
     ],
-    "antonyms": [
-      "hiring",
-      "recruitment"
+    "unresolved_antonyms": [
+      "hiring"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:redundancy:noun"
+    ],
+    "antonym_ids": [
+      "en:recruitment:noun"
+    ]
   },
   {
     "id": "en:leadership:noun",
@@ -2658,7 +2796,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2668,15 +2806,6 @@
     },
     "emoji": "👔",
     "countability": "uncountable",
-    "synonyms": [
-      "guidance",
-      "direction",
-      "headship"
-    ],
-    "antonyms": [
-      "subordination",
-      "followership"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -2689,6 +2818,19 @@
         "form": "noun",
         "entry": "en:leader:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:leadership:noun",
+    "unresolved_synonyms": [
+      "headship"
+    ],
+    "unresolved_antonyms": [
+      "subordination",
+      "followership"
+    ],
+    "synonym_ids": [
+      "en:guidance:noun",
+      "en:direction:noun"
     ]
   },
   {
@@ -2702,19 +2844,10 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmæn.ɪdʒ.mənt/",
     "emoji": "👔",
     "countability": "uncountable",
-    "synonyms": [
-      "administration",
-      "leadership",
-      "direction"
-    ],
-    "antonyms": [
-      "labor",
-      "staff"
-    ],
     "transcription_variants": {
       "us": "/ˈmæn.ədʒ.mənt/"
     },
@@ -2762,6 +2895,17 @@
       "middle management",
       "senior management",
       "top management"
+    ],
+    "pos": "noun",
+    "sense_group": "en:management:noun",
+    "synonym_ids": [
+      "en:administration:noun",
+      "en:leadership:noun",
+      "en:direction:noun"
+    ],
+    "antonym_ids": [
+      "en:labor:noun",
+      "en:staff:noun"
     ]
   },
   {
@@ -2772,7 +2916,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2787,10 +2931,6 @@
     "emoji": "👔",
     "countability": "countable",
     "plural_form": "managers on duty",
-    "synonyms": [
-      "duty manager",
-      "shift supervisor"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -2798,7 +2938,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:manager-on-duty:noun",
+    "unresolved_synonyms": [
+      "duty manager",
+      "shift supervisor"
+    ]
   },
   {
     "id": "en:mark:verb",
@@ -2819,17 +2964,12 @@
     },
     "sub_theme": "teachers-scientists",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/mɑːk/",
     "transcription_variants": {
       "us": "/mɑːrk/"
     },
     "emoji": "✍️",
-    "synonyms": [
-      "grade",
-      "assess",
-      "evaluate"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -2845,6 +2985,13 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:mark:verb",
+    "synonym_ids": [
+      "en:grade:verb",
+      "en:assess:verb",
+      "en:evaluate:verb"
     ]
   },
   {
@@ -2855,7 +3002,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2870,10 +3017,6 @@
     "emoji": "📅",
     "countability": "countable",
     "plural_form": "meeting room bookings",
-    "synonyms": [
-      "conference room reservation",
-      "room booking"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -2881,7 +3024,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:meeting-room-booking:noun",
+    "unresolved_synonyms": [
+      "conference room reservation",
+      "room booking"
+    ]
   },
   {
     "id": "en:mentor:verb",
@@ -2902,14 +3050,9 @@
     },
     "sub_theme": "teachers-scientists",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmen.tɔːr/",
     "emoji": "🧑‍🏫",
-    "synonyms": [
-      "guide",
-      "advise",
-      "coach"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -2921,6 +3064,13 @@
     "transitivity": "transitive",
     "valency": [
       "sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:mentor:verb",
+    "synonym_ids": [
+      "en:guide:verb",
+      "en:advise:verb",
+      "en:coach:verb"
     ]
   },
   {
@@ -2942,11 +3092,13 @@
     },
     "theme": "work",
     "sub_theme": "office_business",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌmaɪkroʊˈmænɪdʒmənt/",
     "emoji": "🔍",
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:micromanagement:noun"
   },
   {
     "id": "en:negotiate:verb",
@@ -2976,7 +3128,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2985,11 +3137,6 @@
       "us": "/nəˈɡoʊ.ʃi.eɪt/"
     },
     "emoji": "🤝",
-    "synonyms": [
-      "bargain",
-      "discuss terms",
-      "settle"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -3010,6 +3157,15 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:negotiate:verb",
+    "unresolved_synonyms": [
+      "discuss terms"
+    ],
+    "synonym_ids": [
+      "en:bargain:verb",
+      "en:settle:verb"
     ]
   },
   {
@@ -3031,7 +3187,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "negotiations",
     "tags": [
       "spoken"
@@ -3042,11 +3198,6 @@
     },
     "emoji": "🤝",
     "countability": "countable",
-    "synonyms": [
-      "bargaining",
-      "discussion",
-      "talks"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -3059,6 +3210,13 @@
         "term": "negotiator",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:negotiation:noun",
+    "synonym_ids": [
+      "en:bargaining:noun",
+      "en:discussion:noun",
+      "en:talk:noun"
     ]
   },
   {
@@ -3079,7 +3237,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈnet.wɜː.kɪŋ ɪˈvent/",
     "transcription_variants": {
       "us": "/ˈnet.wɝː.kɪŋ ɪˈvent/"
@@ -3087,14 +3245,15 @@
     "emoji": "🤝",
     "countability": "countable",
     "plural_form": "networking events",
-    "synonyms": [
-      "professional meetup",
-      "career mixer"
-    ],
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:networking-event:noun",
+    "unresolved_synonyms": [
+      "professional meetup",
+      "career mixer"
+    ]
   },
   {
     "id": "en:networking-reception:noun",
@@ -3104,7 +3263,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3119,10 +3278,6 @@
     "emoji": "🥂",
     "countability": "countable",
     "plural_form": "networking receptions",
-    "synonyms": [
-      "business social",
-      "mixer"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -3130,7 +3285,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:networking-reception:noun",
+    "unresolved_synonyms": [
+      "business social",
+      "mixer"
+    ]
   },
   {
     "id": "en:no-show-policy:noun",
@@ -3140,7 +3300,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3155,10 +3315,6 @@
     "emoji": "📜",
     "countability": "countable",
     "plural_form": "no-show policies",
-    "synonyms": [
-      "missed reservation rule",
-      "non-arrival policy"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -3166,7 +3322,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:no-show-policy:noun",
+    "unresolved_synonyms": [
+      "missed reservation rule",
+      "non-arrival policy"
+    ]
   },
   {
     "id": "en:notice-period:noun",
@@ -3190,7 +3351,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "notice periods",
     "transcription": "/ˈnəʊ.tɪs ˌpɪə.ri.əd/",
     "transcription_variants": {
@@ -3198,14 +3359,15 @@
     },
     "emoji": "📅",
     "countability": "countable",
-    "synonyms": [
-      "resignation period",
-      "transition period"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:notice-period:noun",
+    "unresolved_synonyms": [
+      "resignation period",
+      "transition period"
+    ]
   },
   {
     "id": "en:novelist:noun",
@@ -3226,14 +3388,15 @@
     },
     "theme": "work",
     "sub_theme": "professions_jobs",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈnɒvəlɪst/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "novelists"
+    "plural_form": "novelists",
+    "sense_group": "en:novelist:noun"
   },
   {
     "id": "en:objective:noun",
@@ -3254,14 +3417,9 @@
     },
     "sub_theme": "teachers-scientists",
     "theme": "work",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əbˈdʒek.tɪv/",
     "emoji": "🎯",
-    "synonyms": [
-      "goal",
-      "target",
-      "aim"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "objectives",
@@ -3275,6 +3433,13 @@
         "form": "noun",
         "entry": "en:objectivity:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:objective:noun",
+    "synonym_ids": [
+      "en:goal:noun",
+      "en:target:noun",
+      "en:aim:noun"
     ]
   },
   {
@@ -3301,22 +3466,25 @@
     "sub_theme": "general",
     "transcription": "/ˈəʊ.pən/",
     "emoji": "🟢",
-    "synonyms": [
-      "available",
-      "vacant"
-    ],
-    "updated": "2026-12-05",
-    "antonyms": [
-      "closed"
-    ],
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "openness",
         "form": "noun"
       }
     ],
-    "sense_group": "en:open",
-    "sense_index": 2
+    "sense_group": "en:open:adjective",
+    "sense_index": 2,
+    "pos": "adjective",
+    "unresolved_synonyms": [
+      "vacant"
+    ],
+    "synonym_ids": [
+      "en:available:adjective"
+    ],
+    "antonym_ids": [
+      "en:closed:adjective"
+    ]
   },
   {
     "id": "en:organization:noun",
@@ -3339,16 +3507,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌɔː.ɡən.aɪˈzeɪ.ʃən/",
     "emoji": "🏢",
     "countability": "countable",
     "plural_form": "organizations",
-    "synonyms": [
-      "institution",
-      "company",
-      "association"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -3365,6 +3528,15 @@
         "term": "organizational",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:organization:noun",
+    "unresolved_synonyms": [
+      "company"
+    ],
+    "synonym_ids": [
+      "en:institution:noun",
+      "en:association:noun"
     ]
   },
   {
@@ -3388,8 +3560,10 @@
     "transcription": "/ˈəʊvətaɪm/",
     "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-07",
-    "no_emoji": true
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "adjective",
+    "sense_group": "en:overtime:adjective"
   },
   {
     "id": "en:parental-leave:noun",
@@ -3419,21 +3593,22 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pəˈren.təl liːv/",
     "transcription_variants": {
       "us": "/pəˈren.t̬əl liːv/"
     },
     "emoji": "👶",
     "countability": "uncountable",
-    "synonyms": [
-      "family leave",
-      "childcare leave"
-    ],
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:parental-leave:noun",
+    "unresolved_synonyms": [
+      "family leave",
+      "childcare leave"
+    ]
   },
   {
     "id": "en:paternity-leave:noun",
@@ -3454,21 +3629,22 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pəˈtɜː.nə.ti liːv/",
     "transcription_variants": {
       "us": "/pəˈtɝː.nə.t̬i liːv/"
     },
     "emoji": "👨‍🍼",
     "countability": "uncountable",
-    "synonyms": [
-      "paternal leave",
-      "fatherhood leave"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:paternity-leave:noun",
+    "unresolved_synonyms": [
+      "paternal leave",
+      "fatherhood leave"
+    ]
   },
   {
     "id": "en:path:noun",
@@ -3500,7 +3676,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "paths",
     "transcription": "/pɑːθ/",
     "transcription_variants": {
@@ -3508,11 +3684,6 @@
     },
     "emoji": "🗺️",
     "countability": "countable",
-    "synonyms": [
-      "route",
-      "course",
-      "way"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -3521,6 +3692,15 @@
         "form": "noun",
         "entry": "en:pathway:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:path:noun",
+    "unresolved_synonyms": [
+      "way"
+    ],
+    "synonym_ids": [
+      "en:route:noun",
+      "en:course:noun"
     ]
   },
   {
@@ -3541,21 +3721,22 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/peɪ reɪz/",
     "emoji": "📈",
     "countability": "countable",
     "plural_form": "pay raises",
-    "synonyms": [
+    "sub_theme": "office_business",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:pay-raise:noun",
+    "unresolved_synonyms": [
       "salary increase",
       "wage rise"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "pay cut"
-    ],
-    "sub_theme": "office_business",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:payroll:noun",
@@ -3581,7 +3762,9 @@
     "countability": "countable",
     "plural_form": "payrolls",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:payroll:noun"
   },
   {
     "id": "en:pension:noun",
@@ -3617,15 +3800,11 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "pensions",
     "transcription": "/ˈpen.ʃən/",
     "emoji": "👴",
     "countability": "countable",
-    "synonyms": [
-      "retirement fund",
-      "superannuation"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -3633,6 +3812,14 @@
         "term": "pensionable",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:pension:noun",
+    "unresolved_synonyms": [
+      "superannuation"
+    ],
+    "synonym_ids": [
+      "en:retirement-fund:noun"
     ]
   },
   {
@@ -3653,19 +3840,20 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ˈpen.ʃən plæn/",
     "emoji": "🏦",
     "countability": "countable",
     "plural_form": "pension plans",
-    "synonyms": [
-      "retirement scheme",
-      "superannuation"
-    ],
     "no_antonym": true,
     "sub_theme": "office_business",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:pension-plan:noun",
+    "unresolved_synonyms": [
+      "retirement scheme",
+      "superannuation"
+    ]
   },
   {
     "id": "en:performance-review:noun",
@@ -3689,7 +3877,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "performance reviews",
     "transcription": "/pəˈfɔː.məns rɪˈvjuː/",
     "transcription_variants": {
@@ -3697,14 +3885,17 @@
     },
     "emoji": "📊",
     "countability": "countable",
-    "synonyms": [
-      "appraisal",
-      "job evaluation"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:performance-review:noun",
+    "unresolved_synonyms": [
+      "job evaluation"
+    ],
+    "synonym_ids": [
+      "en:appraisal:noun"
+    ]
   },
   {
     "id": "en:performer:noun",
@@ -3724,7 +3915,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3737,7 +3928,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:performer:noun"
   },
   {
     "id": "en:plant-factory:noun",
@@ -3763,13 +3956,9 @@
     "sub_theme": "workplace_locations",
     "transcription": "/plɑːnt/",
     "emoji": "🏭",
-    "synonyms": [
-      "factory",
-      "works"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "plants",
     "derivatives": [
@@ -3782,8 +3971,13 @@
         "form": "adjective"
       }
     ],
-    "sense_group": "en:plant",
-    "sense_index": 2
+    "sense_group": "en:plant:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:factory:noun",
+      "en:work-creation:noun"
+    ]
   },
   {
     "id": "en:position:noun",
@@ -3795,16 +3989,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pəˈzɪʃ.ən/",
     "emoji": "💼",
     "countability": "countable",
     "plural_form": "positions",
-    "synonyms": [
-      "job",
-      "role",
-      "post"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -3832,6 +4021,15 @@
     "collocations": [
       "in a position to do",
       "privileged position"
+    ],
+    "pos": "noun",
+    "sense_group": "en:position:noun",
+    "unresolved_synonyms": [
+      "post"
+    ],
+    "synonym_ids": [
+      "en:job:noun",
+      "en:role:noun"
     ]
   },
   {
@@ -3858,14 +4056,9 @@
     "sub_theme": "professions_jobs",
     "transcription": "/pəʊst/",
     "emoji": "💼",
-    "synonyms": [
-      "job",
-      "position",
-      "role"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "posts",
     "derivatives": [
@@ -3874,8 +4067,14 @@
         "form": "adjective"
       }
     ],
-    "sense_group": "en:post",
-    "sense_index": 2
+    "sense_group": "en:post:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:job:noun",
+      "en:position:noun",
+      "en:role:noun"
+    ]
   },
   {
     "id": "en:probation:noun",
@@ -3899,17 +4098,13 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/prəˈbeɪ.ʃən/",
     "transcription_variants": {
       "us": "/proʊˈbeɪ.ʃən/"
     },
     "emoji": "⏳",
     "countability": "uncountable",
-    "synonyms": [
-      "trial period",
-      "test period"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -3921,6 +4116,12 @@
         "term": "probate",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:probation:noun",
+    "unresolved_synonyms": [
+      "trial period",
+      "test period"
     ]
   },
   {
@@ -3941,7 +4142,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prəˈbeɪ.ʃən ˌpɪə.ri.əd/",
     "transcription_variants": {
       "us": "/proʊˈbeɪ.ʃən ˌpɪr.i.əd/"
@@ -3949,14 +4150,15 @@
     "emoji": "⏱️",
     "countability": "countable",
     "plural_form": "probation periods",
-    "synonyms": [
-      "trial period",
-      "probationary period"
-    ],
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:probation-period:noun",
+    "unresolved_synonyms": [
+      "trial period",
+      "probationary period"
+    ]
   },
   {
     "id": "en:producer:noun",
@@ -3976,7 +4178,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3989,7 +4191,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:producer:noun"
   },
   {
     "id": "en:productivity:noun",
@@ -4002,19 +4206,10 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
     "emoji": "⚡",
     "countability": "uncountable",
-    "synonyms": [
-      "output",
-      "yield",
-      "efficiency"
-    ],
-    "antonyms": [
-      "unproductivity",
-      "inefficiency"
-    ],
     "transcription_variants": {
       "us": "/ˌprɑː.dəkˈtɪv.ə.t̬i/"
     },
@@ -4061,6 +4256,17 @@
     },
     "collocations": [
       "increased productivity"
+    ],
+    "pos": "noun",
+    "sense_group": "en:productivity:noun",
+    "unresolved_antonyms": [
+      "unproductivity",
+      "inefficiency"
+    ],
+    "synonym_ids": [
+      "en:output:noun",
+      "en:yield:noun",
+      "en:efficiency:noun"
     ]
   },
   {
@@ -4082,14 +4288,15 @@
     },
     "theme": "work",
     "sub_theme": "office_business",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/prəˈfɛʃənəl æmˈbɪʃən/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "professional ambitions",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:professional-ambition:noun"
   },
   {
     "id": "en:professional-development:noun",
@@ -4113,18 +4320,19 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prəˈfeʃ.ən.əl dɪˈvel.əp.mənt/",
     "emoji": "📈",
     "countability": "uncountable",
-    "synonyms": [
-      "career growth",
-      "skill enhancement"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:professional-development:noun",
+    "unresolved_synonyms": [
+      "career growth",
+      "skill enhancement"
+    ]
   },
   {
     "id": "en:professional-network:noun",
@@ -4144,7 +4352,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prəˈfeʃ.ən.əl ˈnet.wɜːk/",
     "transcription_variants": {
       "us": "/prəˈfeʃ.ən.əl ˈnet.wɝːk/"
@@ -4152,14 +4360,15 @@
     "emoji": "💼",
     "countability": "countable",
     "plural_form": "professional networks",
-    "synonyms": [
-      "career network",
-      "business network"
-    ],
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:professional-network:noun",
+    "unresolved_synonyms": [
+      "career network",
+      "business network"
+    ]
   },
   {
     "id": "en:proposal:noun",
@@ -4180,14 +4389,15 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/prəˈpoʊzəl/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "proposals"
+    "plural_form": "proposals",
+    "sense_group": "en:proposal:noun"
   },
   {
     "id": "en:quota:noun",
@@ -4211,7 +4421,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "quotas",
     "transcription": "/ˈkwəʊ.tə/",
     "transcription_variants": {
@@ -4219,13 +4429,17 @@
     },
     "emoji": "📊",
     "countability": "countable",
-    "synonyms": [
-      "target",
-      "allocation",
-      "share"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:quota:noun",
+    "unresolved_synonyms": [
+      "allocation"
+    ],
+    "synonym_ids": [
+      "en:target:noun",
+      "en:share:noun"
+    ]
   },
   {
     "id": "en:recruiter:noun",
@@ -4245,7 +4459,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈkruː.tər/",
     "transcription_variants": {
       "us": "/rɪˈkruː.t̬ɚ/"
@@ -4253,10 +4467,6 @@
     "emoji": "👔",
     "countability": "countable",
     "plural_form": "recruiters",
-    "synonyms": [
-      "talent recruiter",
-      "headhunter"
-    ],
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "derivatives": [
@@ -4269,6 +4479,14 @@
         "form": "noun",
         "entry": "en:recruitment:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:recruiter:noun",
+    "unresolved_synonyms": [
+      "talent recruiter"
+    ],
+    "synonym_ids": [
+      "en:headhunter:noun"
     ]
   },
   {
@@ -4290,19 +4508,10 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈkruːt.mənt/",
     "emoji": "👔",
     "countability": "uncountable",
-    "synonyms": [
-      "hiring",
-      "hiring process",
-      "staffing"
-    ],
-    "antonyms": [
-      "dismissal",
-      "firing"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -4314,6 +4523,19 @@
         "form": "noun",
         "entry": "en:recruiter:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:recruitment:noun",
+    "unresolved_synonyms": [
+      "hiring",
+      "hiring process",
+      "staffing"
+    ],
+    "unresolved_antonyms": [
+      "firing"
+    ],
+    "antonym_ids": [
+      "en:dismissal:noun"
     ]
   },
   {
@@ -4337,7 +4559,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "redundancies",
     "tags": [
       "spoken"
@@ -4345,11 +4567,6 @@
     "transcription": "/rɪˈdʌn.dən.si/",
     "emoji": "🚪",
     "countability": "countable",
-    "synonyms": [
-      "layoff",
-      "job loss",
-      "surplusage"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "derivatives": [
@@ -4358,6 +4575,15 @@
         "form": "adjective",
         "entry": "en:redundant:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:redundancy:noun",
+    "unresolved_synonyms": [
+      "job loss",
+      "surplusage"
+    ],
+    "synonym_ids": [
+      "en:layoff:noun"
     ]
   },
   {
@@ -4378,21 +4604,12 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/rɪˈdʌn.dənt/",
     "emoji": "🚪",
-    "synonyms": [
-      "laid off",
-      "superfluous",
-      "unneeded"
-    ],
-    "antonyms": [
-      "essential",
-      "employed"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -4404,6 +4621,19 @@
         "term": "redundantly",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:redundant:adjective",
+    "unresolved_synonyms": [
+      "laid off",
+      "unneeded"
+    ],
+    "synonym_ids": [
+      "en:superfluous:adjective"
+    ],
+    "antonym_ids": [
+      "en:essential:adjective",
+      "en:employed:adjective"
     ]
   },
   {
@@ -4424,7 +4654,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈref.ər.əns/",
     "transcription_variants": {
       "us": "/ˈref.ɚ.əns/"
@@ -4432,10 +4662,6 @@
     "emoji": "📜",
     "countability": "countable",
     "plural_form": "references",
-    "synonyms": [
-      "recommendation letter",
-      "testimonial"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -4448,6 +4674,14 @@
         "term": "referential",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:reference:noun",
+    "unresolved_synonyms": [
+      "recommendation letter"
+    ],
+    "synonym_ids": [
+      "en:testimonial:noun"
     ]
   },
   {
@@ -4458,7 +4692,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -4473,10 +4707,6 @@
     "emoji": "📄",
     "countability": "countable",
     "plural_form": "reference letters",
-    "synonyms": [
-      "recommendation letter",
-      "character reference"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -4484,7 +4714,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:reference-letter:noun",
+    "unresolved_synonyms": [
+      "recommendation letter",
+      "character reference"
+    ]
   },
   {
     "id": "en:resignation-letter:noun",
@@ -4508,7 +4743,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "resignation letters",
     "transcription": "/ˌrez.ɪɡˈneɪ.ʃən ˈlet.ə/",
     "transcription_variants": {
@@ -4516,13 +4751,14 @@
     },
     "emoji": "📄",
     "countability": "countable",
-    "synonyms": [
-      "notice of resignation"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:resignation-letter:noun",
+    "unresolved_synonyms": [
+      "notice of resignation"
+    ]
   },
   {
     "id": "en:run-manage:verb",
@@ -4548,13 +4784,8 @@
     "sub_theme": "general",
     "transcription": "/rʌn/",
     "emoji": "🏢",
-    "synonyms": [
-      "manage",
-      "direct",
-      "operate"
-    ],
     "no_antonym": true,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "running",
@@ -4563,11 +4794,17 @@
         "entry": "en:running:noun"
       }
     ],
-    "sense_group": "en:run-verb",
+    "sense_group": "en:run:verb",
     "sense_index": 2,
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "synonym_ids": [
+      "en:manage:verb",
+      "en:direct:verb",
+      "en:operate:verb"
     ]
   },
   {
@@ -4588,7 +4825,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "plural_form": "sailors",
     "tags": [
       "spoken"
@@ -4601,7 +4838,9 @@
     "no_emoji": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "professions_jobs"
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:sailor:noun"
   },
   {
     "id": "en:self-employed:adjective",
@@ -4627,7 +4866,9 @@
     "emoji": "🧑‍💻",
     "no_antonym": true,
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:self-employed:adjective"
   },
   {
     "id": "en:self-employment:noun",
@@ -4647,18 +4888,20 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌself.ɪmˈplɔɪ.mənt/",
     "emoji": "💼",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "professions_jobs",
+    "pos": "noun",
+    "sense_group": "en:self-employment:noun",
+    "unresolved_synonyms": [
       "freelancing",
       "independent work"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "salaried employment"
-    ],
-    "sub_theme": "professions_jobs"
+    ]
   },
   {
     "id": "en:site-visit:noun",
@@ -4668,7 +4911,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -4683,10 +4926,6 @@
     "emoji": "🏗️",
     "countability": "countable",
     "plural_form": "site visits",
-    "synonyms": [
-      "field inspection",
-      "on-site inspection"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -4694,7 +4933,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:site-visit:noun",
+    "unresolved_synonyms": [
+      "field inspection",
+      "on-site inspection"
+    ]
   },
   {
     "id": "en:skills:noun",
@@ -4703,19 +4947,10 @@
     "form": "noun",
     "level": "B1",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/skɪlz/",
     "emoji": "🛠️",
-    "synonyms": [
-      "abilities",
-      "expertise",
-      "competencies"
-    ],
-    "antonyms": [
-      "ineptitude",
-      "incompetence"
-    ],
     "sub_theme": "general",
     "introduced_at": "B1",
     "cefr_views": {
@@ -4738,6 +4973,21 @@
     },
     "collocations": [
       "core skills"
+    ],
+    "pos": "noun",
+    "sense_group": "en:skills:noun",
+    "unresolved_synonyms": [
+      "competencies"
+    ],
+    "unresolved_antonyms": [
+      "incompetence"
+    ],
+    "synonym_ids": [
+      "en:expertise:noun",
+      "en:ability:noun"
+    ],
+    "antonym_ids": [
+      "en:ineptitude:noun"
     ]
   },
   {
@@ -4759,7 +5009,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken",
       "upper-intermediate"
@@ -4770,17 +5020,22 @@
     },
     "emoji": "🤝",
     "countability": "pluralia_tantum",
-    "synonyms": [
-      "people skills",
-      "interpersonal skills"
-    ],
-    "antonyms": [
-      "hard skills",
-      "technical skills"
-    ],
     "sub_theme": "general",
     "unit_type": "compound",
-    "pos": "noun"
+    "pos": "noun",
+    "sense_group": "en:soft-skills:noun",
+    "unresolved_synonyms": [
+      "people skills"
+    ],
+    "unresolved_antonyms": [
+      "technical skills"
+    ],
+    "synonym_ids": [
+      "en:interpersonal-skills:noun"
+    ],
+    "antonym_ids": [
+      "en:hard-skills:noun"
+    ]
   },
   {
     "id": "en:software-developer:noun",
@@ -4808,9 +5063,10 @@
     "countability": "countable",
     "plural_form": "software developers",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:software-developer:noun"
   },
   {
     "id": "en:subordinate:noun",
@@ -4834,7 +5090,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "subordinates",
     "transcription": "/səˈbɔː.dɪ.nət/",
     "transcription_variants": {
@@ -4842,21 +5098,25 @@
     },
     "emoji": "👤",
     "countability": "countable",
-    "synonyms": [
-      "underling",
-      "inferior",
-      "assistant"
-    ],
-    "antonyms": [
-      "supervisor",
-      "boss"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "subordination",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:subordinate:noun",
+    "unresolved_synonyms": [
+      "underling"
+    ],
+    "synonym_ids": [
+      "en:inferior:adjective",
+      "en:assistant:noun"
+    ],
+    "antonym_ids": [
+      "en:supervisor:noun",
+      "en:boss:noun"
     ]
   },
   {
@@ -4892,14 +5152,9 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsuː.pə.vaɪz/",
     "emoji": "👀",
-    "synonyms": [
-      "oversee",
-      "manage",
-      "direct"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -4920,6 +5175,13 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:supervise:verb",
+    "synonym_ids": [
+      "en:oversee:verb",
+      "en:manage:verb",
+      "en:direct:verb"
     ]
   },
   {
@@ -4945,7 +5207,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "supervisors",
     "transcription": "/ˈsuː.pə.vaɪ.zə/",
     "transcription_variants": {
@@ -4953,14 +5215,6 @@
     },
     "emoji": "👔",
     "countability": "countable",
-    "synonyms": [
-      "manager",
-      "boss",
-      "overseer"
-    ],
-    "antonyms": [
-      "subordinate"
-    ],
     "sub_theme": "academic-english",
     "derivatives": [
       {
@@ -4972,6 +5226,16 @@
         "term": "supervision",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:supervisor:noun",
+    "synonym_ids": [
+      "en:manager:noun",
+      "en:boss:noun",
+      "en:overseer:noun"
+    ],
+    "antonym_ids": [
+      "en:subordinate:noun"
     ]
   },
   {
@@ -4993,17 +5257,12 @@
     },
     "sub_theme": "teachers-scientists",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/səˈveɪ/",
     "transcription_variants": {
       "us": "/sɚˈveɪ/"
     },
     "emoji": "📊",
-    "synonyms": [
-      "poll",
-      "investigate",
-      "examine"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -5014,6 +5273,13 @@
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:survey:verb",
+    "synonym_ids": [
+      "en:poll:noun",
+      "en:investigate:verb",
+      "en:examine:verb"
     ]
   },
   {
@@ -5038,25 +5304,26 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/teɪk rɪˌspɒn.səˈbɪl.ə.ti/",
     "transcription_variants": {
       "us": "/teɪk rɪˌspɑːn.səˈbɪl.ə.t̬i/"
     },
     "emoji": "🛡️",
-    "synonyms": [
-      "accept accountability",
-      "own up"
-    ],
-    "antonyms": [
-      "evade responsibility"
-    ],
     "sub_theme": "general",
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
     "valency": [
       "for sth"
+    ],
+    "sense_group": "en:take-responsibility:verb",
+    "unresolved_synonyms": [
+      "accept accountability",
+      "own up"
+    ],
+    "unresolved_antonyms": [
+      "evade responsibility"
     ]
   },
   {
@@ -5079,7 +5346,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -5089,16 +5356,18 @@
     },
     "emoji": "👥",
     "countability": "uncountable",
-    "synonyms": [
-      "cooperation",
-      "collaboration",
-      "partnership"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:teamwork:noun",
+    "synonym_ids": [
+      "en:cooperation:noun",
+      "en:collaboration:noun",
+      "en:partnership:noun"
     ],
-    "antonyms": [
-      "individualism",
-      "rivalry"
-    ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:individualism:noun",
+      "en:rivalry:noun"
+    ]
   },
   {
     "id": "en:trade-fair:noun",
@@ -5108,7 +5377,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -5123,10 +5392,6 @@
     "emoji": "🎪",
     "countability": "countable",
     "plural_form": "trade fairs",
-    "synonyms": [
-      "commercial exhibition",
-      "industry expo"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -5134,7 +5399,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:trade-fair:noun",
+    "unresolved_synonyms": [
+      "commercial exhibition",
+      "industry expo"
+    ]
   },
   {
     "id": "en:union:noun",
@@ -5154,15 +5424,11 @@
       }
     },
     "theme": "work",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈjuː.njən/",
     "emoji": "🤝",
     "countability": "countable",
     "plural_form": "unions",
-    "synonyms": [
-      "trade union",
-      "labor union"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -5184,6 +5450,12 @@
         "form": "verb",
         "entry": "en:unionize:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:union:noun",
+    "unresolved_synonyms": [
+      "trade union",
+      "labor union"
     ]
   },
   {
@@ -5205,12 +5477,13 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈpeɪd/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:unpaid:adjective"
   },
   {
     "id": "en:video-conference:noun",
@@ -5220,7 +5493,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -5235,10 +5508,6 @@
     "emoji": "💻",
     "countability": "countable",
     "plural_form": "video conferences",
-    "synonyms": [
-      "virtual meeting",
-      "web conference"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -5246,7 +5515,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:video-conference:noun",
+    "unresolved_synonyms": [
+      "virtual meeting",
+      "web conference"
+    ]
   },
   {
     "id": "en:work-environment:noun",
@@ -5266,7 +5540,7 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɜːk ɪnˈvaɪ.rən.mənt/",
     "transcription_variants": {
       "us": "/wɝːk ɪnˈvɪr.ən.mənt/"
@@ -5274,14 +5548,15 @@
     "emoji": "🏢",
     "countability": "countable",
     "plural_form": "work environments",
-    "synonyms": [
-      "workplace atmosphere",
-      "working conditions"
-    ],
     "no_antonym": true,
     "sub_theme": "office_business",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:work-environment:noun",
+    "unresolved_synonyms": [
+      "workplace atmosphere",
+      "working conditions"
+    ]
   },
   {
     "id": "en:work-ethic:noun",
@@ -5305,21 +5580,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɜːk ˌeθ.ɪk/",
     "transcription_variants": {
       "us": "/ˈwɝːk ˌeθ.ɪk/"
     },
     "emoji": "💪",
     "countability": "uncountable",
-    "synonyms": [
-      "diligence",
-      "dedication to work"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:work-ethic:noun",
+    "unresolved_synonyms": [
+      "dedication to work"
+    ],
+    "synonym_ids": [
+      "en:diligence:noun"
+    ]
   },
   {
     "id": "en:work-experience:noun",
@@ -5339,21 +5617,22 @@
       }
     },
     "theme": "work",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wɜːk ɪkˈspɪə.ri.əns/",
     "transcription_variants": {
       "us": "/wɝːk ɪkˈspɪr.i.əns/"
     },
     "emoji": "💼",
     "countability": "uncountable",
-    "synonyms": [
-      "professional experience",
-      "job history"
-    ],
     "no_antonym": true,
     "sub_theme": "professions_jobs",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:work-experience:noun",
+    "unresolved_synonyms": [
+      "professional experience",
+      "job history"
+    ]
   },
   {
     "id": "en:work-life:noun",
@@ -5373,18 +5652,20 @@
       }
     },
     "theme": "work",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɜːk.laɪf/",
     "transcription_variants": {
       "us": "/ˈwɝːk.laɪf/"
     },
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "professional and personal life"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:work-life:noun",
+    "unresolved_synonyms": [
+      "professional and personal life"
+    ]
   },
   {
     "id": "en:workload:noun",
@@ -5411,7 +5692,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "plural_form": "workloads",
     "transcription": "/ˈwɜːk.ləʊd/",
     "transcription_variants": {
@@ -5419,12 +5700,14 @@
     },
     "emoji": "📑",
     "countability": "countable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:workload:noun",
+    "unresolved_synonyms": [
       "task load",
       "duty burden"
-    ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:workplace:noun",
@@ -5445,7 +5728,7 @@
       }
     },
     "theme": "work",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "plural_form": "workplaces",
     "tags": [
       "spoken"
@@ -5456,13 +5739,17 @@
     },
     "emoji": "🏢",
     "countability": "countable",
-    "synonyms": [
-      "office",
-      "work environment",
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:workplace:noun",
+    "unresolved_synonyms": [
       "jobsite"
     ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:office:noun",
+      "en:work-environment:noun"
+    ]
   },
   {
     "id": "en:workplace-hierarchy:noun",
@@ -5483,14 +5770,15 @@
     },
     "theme": "work",
     "sub_theme": "office_business",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈwərkˌpleɪs ˈhaɪˌrɑrki/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "workplace hierarchies",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:workplace-hierarchy:noun"
   },
   {
     "id": "en:specialise:verb",
@@ -5512,7 +5800,7 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈspɛʃəˌlaɪz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5524,7 +5812,8 @@
     ],
     "related_forms": [
       "to specialise"
-    ]
+    ],
+    "sense_group": "en:specialise:verb"
   },
   {
     "id": "en:specialize:verb",
@@ -5546,7 +5835,7 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈspɛʃəˌlaɪz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5559,7 +5848,8 @@
     "related_forms": [
       "COSYtools:en-verb-prep:specialize",
       "to specialize"
-    ]
+    ],
+    "sense_group": "en:specialize:verb"
   },
   {
     "id": "en:award:verb",
@@ -5580,7 +5870,7 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/əˈwɔːd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5593,7 +5883,8 @@
     ],
     "related_forms": [
       "to award"
-    ]
+    ],
+    "sense_group": "en:award:verb"
   },
   {
     "id": "en:construct:verb",
@@ -5603,7 +5894,7 @@
     "level": "B1",
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kənˈstɹʌkt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5629,7 +5920,8 @@
     },
     "collocations": [
       "socially constructed"
-    ]
+    ],
+    "sense_group": "en:construct:verb"
   },
   {
     "id": "en:a-nine-to-five-job:idiom",
@@ -5640,7 +5932,7 @@
     "domain": "general, spoken",
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
@@ -5657,7 +5949,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "en:a-nine-to-five-job:noun"
   },
   {
     "id": "en:show-someone-the-ropes:idiom",
@@ -5668,7 +5961,7 @@
     "domain": "general, spoken",
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
@@ -5692,7 +5985,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "sense_group": "en:show-someone-the-ropes:verb"
   },
   {
     "id": "en:dealer:noun",
@@ -5702,7 +5996,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdiː.lə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5720,7 +6014,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:dealer:noun"
   },
   {
     "id": "en:farming:noun",
@@ -5730,7 +6026,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɑː.mɪŋ/",
     "emoji": "🚜",
     "no_antonym": true,
@@ -5746,7 +6042,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:farming:noun"
   },
   {
     "id": "en:merchant:noun",
@@ -5756,7 +6054,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɜː.tʃənt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5774,7 +6072,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:merchant:noun"
   },
   {
     "id": "en:publisher:noun",
@@ -5784,7 +6084,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpʌb.lɪʃ.ə/",
     "emoji": "📚",
     "no_antonym": true,
@@ -5802,7 +6102,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:publisher:noun"
   },
   {
     "id": "en:salesman:noun",
@@ -5812,7 +6114,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈseɪlz.mən/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5830,7 +6132,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:salesman:noun"
   },
   {
     "id": "en:adviser:noun",
@@ -5840,7 +6144,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ədˈvaɪ.zə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5858,7 +6162,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:adviser:noun"
   },
   {
     "id": "en:barman:noun",
@@ -5868,7 +6174,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbɑː.mən/",
     "emoji": "🍹",
     "no_antonym": true,
@@ -5886,7 +6192,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:barman:noun"
   },
   {
     "id": "en:brainstorming:noun",
@@ -5896,7 +6204,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbreɪn.stɔː.mɪŋ/",
     "emoji": "💡",
     "no_antonym": true,
@@ -5912,7 +6220,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:brainstorming:noun"
   },
   {
     "id": "en:innovator:noun",
@@ -5922,7 +6232,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn.ə.veɪ.tə/",
     "emoji": "💡",
     "no_antonym": true,
@@ -5940,7 +6250,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:innovator:noun"
   },
   {
     "id": "en:interviewee:noun",
@@ -5950,7 +6262,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.tə.vjuːˈiː/",
     "emoji": "🗣️",
     "no_antonym": true,
@@ -5968,7 +6280,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:interviewee:noun"
   },
   {
     "id": "en:mathematician:noun",
@@ -5978,7 +6292,7 @@
     "level": "B1",
     "domain": "general, exam",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌmæθ.ə.məˈtɪʃ.ən/",
     "emoji": "➗",
     "no_antonym": true,
@@ -5996,7 +6310,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:mathematician:noun"
   },
   {
     "id": "en:overwork:noun",
@@ -6006,7 +6322,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌəʊ.vəˈwɜːk/",
     "emoji": "😫",
     "no_antonym": true,
@@ -6022,7 +6338,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:overwork:noun"
   },
   {
     "id": "en:schoolteacher:noun",
@@ -6032,7 +6350,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈskuːlˌtiː.tʃə/",
     "emoji": "🍎",
     "no_antonym": true,
@@ -6050,7 +6368,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:schoolteacher:noun"
   },
   {
     "id": "en:teller:noun",
@@ -6060,7 +6380,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "work",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtel.ə/",
     "emoji": "🏦",
     "no_antonym": true,
@@ -6078,6 +6398,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:teller:noun"
   }
 ]

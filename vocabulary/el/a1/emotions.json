@@ -21,13 +21,14 @@
     "sub_theme": "positive_feelings",
     "translation_of": "en:like:verb",
     "concept": "feelings.emotions.like",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
-    "voice": "active"
+    "voice": "active",
+    "sense_group": "el:μ-αρέσει:verb"
   },
   {
     "id": "el:latreyo:verb",
@@ -51,7 +52,7 @@
     "sub_theme": "positive_feelings",
     "translation_of": "en:adore:verb",
     "concept": "feelings.emotions.adore",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -59,7 +60,9 @@
       "sb/sth"
     ],
     "governs_case": "accusative",
-    "voice": "active"
+    "voice": "active",
+    "pos": "verb",
+    "sense_group": "el:λατρεύω:verb"
   },
   {
     "id": "el:den-m-aresei:phrase",
@@ -83,11 +86,12 @@
     "sub_theme": "positive_feelings",
     "translation_of": "en:dislike:verb",
     "concept": "feelings.emotions.dislike",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "el:δεν-μ-αρέσει:verb"
   },
   {
     "id": "el:den-aresi:phrase",
@@ -98,9 +102,6 @@
     "introduced_at": "A1",
     "transliteration": "den arései",
     "emoji": "👎",
-    "antonyms": [
-      "αρέσω"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -113,10 +114,14 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:dislike:verb",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "el:δεν-αρέσει:verb",
+    "antonym_ids": [
+      "el:areso:verb"
+    ]
   },
   {
     "id": "el:charoymenos:adjective",
@@ -139,9 +144,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "λυπημένος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:χαρούμενος:adjective",
+    "antonym_ids": [
+      "el:lypimenos:adjective"
     ]
   },
   {
@@ -165,9 +172,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "antonyms": [
-      "χαρούμενος"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "el:λυπημένος:adjective",
+    "antonym_ids": [
+      "el:charoymenos:adjective"
     ]
   },
   {
@@ -199,8 +208,10 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:κουρασμένος:adjective"
   },
   {
     "id": "el:arrostos:adjective",
@@ -231,8 +242,10 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:άρρωστος:adjective"
   },
   {
     "id": "el:agchomenos:adjective",
@@ -254,10 +267,12 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😰",
-    "antonyms": [
-      "χαλαρός"
+    "pos": "adjective",
+    "sense_group": "el:αγχωμένος:adjective",
+    "antonym_ids": [
+      "el:chalaros:adjective"
     ]
   },
   {
@@ -280,10 +295,12 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😟",
-    "antonyms": [
-      "ήσυχος"
+    "pos": "adjective",
+    "sense_group": "el:ανήσυχος:adjective",
+    "antonym_ids": [
+      "el:isychos:adjective"
     ]
   },
   {
@@ -306,9 +323,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⏳",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:απασχολημένος:adjective"
   },
   {
     "id": "el:apogoiteymenos:adjective",
@@ -330,9 +349,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😞",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:απογοητευμένος:adjective"
   },
   {
     "id": "el:variestimenos:adjective",
@@ -354,9 +375,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🥱",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:βαριεστημένος:adjective"
   },
   {
     "id": "el:dystychismenos:adjective",
@@ -378,10 +401,12 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😢",
-    "antonyms": [
-      "χαρούμενος"
+    "pos": "adjective",
+    "sense_group": "el:δυστυχισμένος:adjective",
+    "antonym_ids": [
+      "el:charoymenos:adjective"
     ]
   },
   {
@@ -404,9 +429,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😲",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:έκπληκτος:adjective"
   },
   {
     "id": "el:enthoysiasmenos:adjective",
@@ -428,9 +455,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😃",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:ενθουσιασμένος:adjective"
   },
   {
     "id": "el:thymomenos:adjective",
@@ -452,9 +481,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😡",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:θυμωμένος:adjective"
   },
   {
     "id": "el:metaniomenos:adjective",
@@ -476,9 +507,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😔",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:μετανιωμένος:adjective"
   },
   {
     "id": "el:neyrikos:adjective",
@@ -500,10 +533,12 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😬",
-    "antonyms": [
-      "ήρεμος"
+    "pos": "adjective",
+    "sense_group": "el:νευρικός:adjective",
+    "antonym_ids": [
+      "el:iremos:adjective"
     ]
   },
   {
@@ -526,9 +561,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🦚",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:περήφανος:adjective"
   },
   {
     "id": "el:sigoyros:adjective",
@@ -550,9 +587,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👍",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:σίγουρος:adjective"
   },
   {
     "id": "el:fovismenos:adjective",
@@ -574,9 +613,11 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😨",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "el:φοβισμένος:adjective"
   },
   {
     "id": "el:chalaros:adjective",
@@ -598,10 +639,12 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😌",
-    "antonyms": [
-      "αγχωμένος"
+    "pos": "adjective",
+    "sense_group": "el:χαλαρός:adjective",
+    "antonym_ids": [
+      "el:agchomenos:adjective"
     ]
   },
   {
@@ -613,9 +656,6 @@
     "introduced_at": "A1",
     "transliteration": "aréso",
     "emoji": "👍",
-    "antonyms": [
-      "no_antonym"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -628,13 +668,16 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:like:verb",
     "voice": "active",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:αρέσω"
     ],
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "el:αρέσω:verb",
+    "no_antonym": true
   },
   {
     "id": "el:agapo:verb",
@@ -645,9 +688,6 @@
     "introduced_at": "A1",
     "transliteration": "agapó",
     "emoji": "❤️",
-    "antonyms": [
-      "μισώ"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -660,7 +700,7 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:love:verb",
     "voice": "active",
     "related_forms": [
@@ -670,6 +710,11 @@
     "valency": [
       "sb/sth"
     ],
-    "governs_case": "accusative"
+    "governs_case": "accusative",
+    "pos": "verb",
+    "sense_group": "el:αγαπώ:verb",
+    "antonym_ids": [
+      "el:miso:verb"
+    ]
   }
 ]

@@ -18,13 +18,14 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɪvɪŋ bɪˈjɒnd wʌnz miːnz/",
     "emoji": "💸",
     "no_antonym": true,
     "unit_type": "idiom",
     "pos": "noun",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:living-beyond-ones-means:noun"
   },
   {
     "id": "en:a-slippery-slope:phrase",
@@ -55,17 +56,18 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ə ˈslɪp.ər.i sləʊp/",
     "emoji": "🎿",
-    "synonyms": [
-      "precarious situation",
-      "perilous course"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:a-slippery-slope:noun",
+    "unresolved_synonyms": [
+      "precarious situation",
+      "perilous course"
+    ]
   },
   {
     "id": "en:authenticity:noun",
@@ -95,22 +97,13 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌɔː.θenˈtɪs.ə.ti/",
     "transcription_variants": {
       "us": "/ˌɑː.θenˈtɪs.ə.t̬i/"
     },
     "emoji": "💡",
     "countability": "uncountable",
-    "synonyms": [
-      "genuineness",
-      "validity",
-      "truthfulness"
-    ],
-    "antonyms": [
-      "spuriousness",
-      "inauthenticity"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -118,6 +111,19 @@
         "form": "adjective",
         "entry": "en:authentic:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:authenticity:noun",
+    "unresolved_synonyms": [
+      "genuineness",
+      "truthfulness"
+    ],
+    "unresolved_antonyms": [
+      "spuriousness",
+      "inauthenticity"
+    ],
+    "synonym_ids": [
+      "en:validity:noun"
     ]
   },
   {
@@ -150,7 +156,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -160,15 +166,6 @@
     },
     "emoji": "💡",
     "countability": "uncountable",
-    "synonyms": [
-      "independence",
-      "self-determination",
-      "sovereignty"
-    ],
-    "antonyms": [
-      "dependence",
-      "subjugation"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -180,6 +177,19 @@
     "collocations": [
       "greater autonomy",
       "relative autonomy"
+    ],
+    "pos": "noun",
+    "sense_group": "en:autonomy:noun",
+    "unresolved_synonyms": [
+      "self-determination"
+    ],
+    "synonym_ids": [
+      "en:independence:noun",
+      "en:sovereignty:noun"
+    ],
+    "antonym_ids": [
+      "en:dependence:noun",
+      "en:subjugation:noun"
     ]
   },
   {
@@ -211,16 +221,9 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈbleɪ.tənt/",
     "emoji": "📢",
-    "synonyms": [
-      "flagrant",
-      "overt"
-    ],
-    "antonyms": [
-      "subtle"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -231,6 +234,15 @@
         "term": "blatantly",
         "form": "adverb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:blatant:adjective",
+    "synonym_ids": [
+      "en:flagrant:adjective",
+      "en:overt:adjective"
+    ],
+    "antonym_ids": [
+      "en:subtle:adjective"
     ]
   },
   {
@@ -252,7 +264,7 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/brʌʃ ɒf/",
     "emoji": "🙈",
     "no_antonym": true,
@@ -263,7 +275,8 @@
       "sb/sth"
     ],
     "separable": true,
-    "object_position": "either"
+    "object_position": "either",
+    "sense_group": "en:brush-off:verb"
   },
   {
     "id": "en:bulletproof:adjective",
@@ -284,18 +297,22 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈbʊlɪtpruːf/",
     "transcription_variants": {
       "us": "/ˈbʊlɪtpruf/"
     },
     "emoji": "🛡️",
-    "synonyms": [
-      "unassailable",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:bulletproof:adjective",
+    "unresolved_synonyms": [
       "unshakable",
       "watertight"
     ],
-    "no_antonym": true
+    "synonym_ids": [
+      "en:unassailable:adjective"
+    ]
   },
   {
     "id": "en:collective-responsibility:noun",
@@ -319,20 +336,21 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kəˈlek.tɪv rɪˌspɒn.səˈbɪl.ə.ti/",
     "emoji": "💡",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:collective-responsibility:noun",
+    "unresolved_synonyms": [
       "shared obligation",
       "joint liability"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "individual responsibility"
-    ],
-    "sub_theme": "ethics_morality",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:collectivism:noun",
@@ -356,21 +374,13 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/kəˈlek.tɪ.vɪ.zəm/",
     "transcription_variants": {
       "us": "/kəˈlek.tə.vɪ.zəm/"
     },
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "communalism",
-      "cooperation",
-      "solidarity"
-    ],
-    "antonyms": [
-      "individualism"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -381,6 +391,18 @@
         "term": "collectivistic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:collectivism:noun",
+    "unresolved_synonyms": [
+      "communalism"
+    ],
+    "synonym_ids": [
+      "en:cooperation:noun",
+      "en:solidarity:noun"
+    ],
+    "antonym_ids": [
+      "en:individualism:noun"
     ]
   },
   {
@@ -404,16 +426,9 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈplaɪ.əns/",
     "emoji": "✅",
-    "synonyms": [
-      "adherence",
-      "conformity"
-    ],
-    "antonyms": [
-      "non-compliance"
-    ],
     "countability": "uncountable",
     "sub_theme": "legal-english",
     "derivatives": [
@@ -430,6 +445,15 @@
         "form": "verb",
         "entry": "en:comply:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:compliance:noun",
+    "unresolved_antonyms": [
+      "non-compliance"
+    ],
+    "synonym_ids": [
+      "en:adherence:noun",
+      "en:conformity:noun"
     ]
   },
   {
@@ -453,16 +477,9 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈplaɪ/",
     "emoji": "✅",
-    "synonyms": [
-      "obey",
-      "adhere"
-    ],
-    "antonyms": [
-      "violate"
-    ],
     "sub_theme": "legal-english",
     "derivatives": [
       {
@@ -482,6 +499,15 @@
     "transitivity": "prepositional",
     "valency": [
       "with sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:comply:verb",
+    "synonym_ids": [
+      "en:obey:verb",
+      "en:adhere:verb"
+    ],
+    "antonym_ids": [
+      "en:violate:verb"
     ]
   },
   {
@@ -492,7 +518,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -505,18 +531,22 @@
     },
     "transcription": "/ˈkɒm.prə.maɪ.zɪŋ/",
     "emoji": "⚠️",
-    "synonyms": [
-      "damaging",
-      "incriminating"
-    ],
-    "antonyms": [
-      "reassuring"
-    ],
     "tags": [
       "ethics",
       "travel"
     ],
-    "sub_theme": "ethics_morality"
+    "sub_theme": "ethics_morality",
+    "pos": "adjective",
+    "sense_group": "en:compromising:adjective",
+    "unresolved_synonyms": [
+      "incriminating"
+    ],
+    "unresolved_antonyms": [
+      "reassuring"
+    ],
+    "synonym_ids": [
+      "en:damaging:adjective"
+    ]
   },
   {
     "id": "en:consciousness:noun",
@@ -544,22 +574,13 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˈkɒn.ʃəs.nəs/",
     "transcription_variants": {
       "us": "/ˈkɑːn.ʃəs.nəs/"
     },
     "emoji": "💡",
-    "synonyms": [
-      "awareness",
-      "sentience",
-      "mindfulness"
-    ],
-    "antonyms": [
-      "unconsciousness",
-      "unawareness"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -567,6 +588,17 @@
         "form": "adjective",
         "entry": "en:conscious:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:consciousness:noun",
+    "unresolved_antonyms": [
+      "unconsciousness",
+      "unawareness"
+    ],
+    "synonym_ids": [
+      "en:awareness:noun",
+      "en:sentience:noun",
+      "en:mindfulness:noun"
     ]
   },
   {
@@ -588,7 +620,7 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/kənˈviːnɪəns/",
     "transcription_variants": {
       "us": "/kənˈvinjəns/"
@@ -607,7 +639,9 @@
         "form": "adjective",
         "entry": "en:inconvenient:adjective"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:convenience:noun"
   },
   {
     "id": "en:cultural-relativism:noun",
@@ -631,23 +665,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/cultural ˈrel.ə.tɪ.vɪ.zəm/",
     "transcription_variants": {
       "us": "/cultural ˈrel.ə.t̬ɪ.vɪ.zəm/"
     },
     "no_emoji": true,
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:cultural-relativism:noun",
+    "unresolved_synonyms": [
       "contextual ethics",
       "cultural subjectivism"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "moral absolutism"
-    ],
-    "sub_theme": "ethics_morality",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:customary:adjective",
@@ -668,17 +703,12 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌs.tə.mə.ri/",
     "transcription_variants": {
       "us": "/ˈkʌs.təˌmɛr.i/"
     },
     "emoji": "📜",
-    "synonyms": [
-      "accustomed",
-      "habitual",
-      "wonted"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -686,6 +716,15 @@
         "form": "noun",
         "entry": "en:custom:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:customary:adjective",
+    "unresolved_synonyms": [
+      "wonted"
+    ],
+    "synonym_ids": [
+      "en:accustomed:adjective",
+      "en:habitual:adjective"
     ]
   },
   {
@@ -707,15 +746,19 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɛs.ə.lət/",
     "emoji": "🏜️",
-    "synonyms": [
-      "abandon",
-      "forsake",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "en:desolate:adjective",
+    "unresolved_synonyms": [
       "desert"
     ],
-    "no_antonym": true
+    "synonym_ids": [
+      "en:abandon:verb",
+      "en:forsake:verb"
+    ]
   },
   {
     "id": "en:determinism:noun",
@@ -743,7 +786,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -753,14 +796,6 @@
     },
     "no_emoji": true,
     "countability": "uncountable",
-    "synonyms": [
-      "predestination",
-      "fatalism"
-    ],
-    "antonyms": [
-      "free will",
-      "indeterminism"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -771,6 +806,18 @@
         "term": "deterministic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:determinism:noun",
+    "unresolved_synonyms": [
+      "predestination",
+      "fatalism"
+    ],
+    "unresolved_antonyms": [
+      "indeterminism"
+    ],
+    "antonym_ids": [
+      "en:free-will:noun"
     ]
   },
   {
@@ -795,21 +842,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdʌb.əl ˈstæn.dəd/",
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "hypocrisy",
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:double-standard:noun",
+    "unresolved_synonyms": [
       "unequal treatment"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "single standard",
       "equal treatment"
     ],
-    "sub_theme": "ethics_morality",
-    "pos": "noun",
-    "unit_type": "compound"
+    "synonym_ids": [
+      "en:hypocrisy:noun"
+    ]
   },
   {
     "id": "en:empathy-fatigue:noun",
@@ -833,20 +883,23 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈem.pə.θi fatigue/",
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "compassion fatigue",
-      "emotional burnout"
-    ],
-    "antonyms": [
-      "boundless empathy"
-    ],
     "sub_theme": "ethics_morality",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:empathy-fatigue:noun",
+    "unresolved_synonyms": [
+      "emotional burnout"
+    ],
+    "unresolved_antonyms": [
+      "boundless empathy"
+    ],
+    "synonym_ids": [
+      "en:compassion-fatigue:noun"
+    ]
   },
   {
     "id": "en:epistemology:noun",
@@ -876,7 +929,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -886,10 +939,6 @@
     },
     "no_emoji": true,
     "countability": "uncountable",
-    "synonyms": [
-      "theory of knowledge",
-      "gnoseology"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -902,6 +951,12 @@
         "term": "epistemologist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:epistemology:noun",
+    "unresolved_synonyms": [
+      "theory of knowledge",
+      "gnoseology"
     ]
   },
   {
@@ -931,15 +986,19 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "moral problem",
-      "ethical dilemma"
-    ],
     "no_antonym": true,
-    "sub_theme": "ethics_morality"
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "sense_group": "en:ethical:noun",
+    "unresolved_synonyms": [
+      "moral problem"
+    ],
+    "synonym_ids": [
+      "en:ethical-dilemma:noun"
+    ]
   },
   {
     "id": "en:ethical-dilemma:noun",
@@ -963,21 +1022,22 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈeθ.ɪ.kəl daɪˈlem.ə/",
     "transcription_variants": {
       "us": "/ˈeθ.ɪ.kəl dɪˈlem.ə/"
     },
     "emoji": "🤔",
     "countability": "countable",
-    "synonyms": [
-      "moral quandary",
-      "ethical problem"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:ethical-dilemma:noun",
+    "unresolved_synonyms": [
+      "moral quandary",
+      "ethical problem"
+    ]
   },
   {
     "id": "en:ethical-tourism:noun",
@@ -987,7 +1047,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "philosophy",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -1001,10 +1061,6 @@
     "transcription": "/ˈeθ.ɪ.kəl ˈtʊə.rɪ.zəm/",
     "emoji": "🌱",
     "countability": "uncountable",
-    "synonyms": [
-      "responsible travel",
-      "sustainable tourism"
-    ],
     "no_antonym": true,
     "tags": [
       "ethics",
@@ -1012,7 +1068,14 @@
     ],
     "sub_theme": "ethics_morality",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:ethical-tourism:noun",
+    "unresolved_synonyms": [
+      "responsible travel"
+    ],
+    "synonym_ids": [
+      "en:sustainable-tourism:noun"
+    ]
   },
   {
     "id": "en:ethically-sourced:adjective",
@@ -1022,7 +1085,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "philosophy",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -1035,20 +1098,21 @@
     },
     "transcription": "/ˈeθ.ɪ.kəl.i sɔːst/",
     "emoji": "☕",
-    "synonyms": [
-      "fair-trade",
-      "sustainably produced"
-    ],
-    "antonyms": [
-      "unethically sourced"
-    ],
     "tags": [
       "ethics",
       "travel"
     ],
     "sub_theme": "ethics_morality",
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:ethically-sourced:adjective",
+    "unresolved_synonyms": [
+      "fair-trade",
+      "sustainably produced"
+    ],
+    "unresolved_antonyms": [
+      "unethically sourced"
+    ]
   },
   {
     "id": "en:ethics:noun",
@@ -1068,15 +1132,10 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "false_plural",
     "transcription": "/ˈeθ.ɪks/",
     "emoji": "💡",
-    "synonyms": [
-      "morality",
-      "moral principles",
-      "standards"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "derivatives": [
@@ -1093,6 +1152,15 @@
         "term": "ethicist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:ethics:noun",
+    "unresolved_synonyms": [
+      "moral principles"
+    ],
+    "synonym_ids": [
+      "en:morality:noun",
+      "en:standard:noun"
     ]
   },
   {
@@ -1113,16 +1181,12 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˌeɡ.zɪˈsten.ʃəl/",
     "emoji": "💡",
-    "synonyms": [
-      "experiential",
-      "ontological"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "derivatives": [
@@ -1131,6 +1195,14 @@
         "form": "noun",
         "entry": "en:existence:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:existential:adjective",
+    "unresolved_synonyms": [
+      "experiential"
+    ],
+    "synonym_ids": [
+      "en:ontological:adjective"
     ]
   },
   {
@@ -1155,22 +1227,27 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌfriː ˈwɪl/",
     "emoji": "💡",
     "countability": "uncountable",
-    "synonyms": [
-      "volition",
-      "autonomy",
-      "self-determination"
-    ],
-    "antonyms": [
-      "determinism",
-      "fatalism"
-    ],
     "sub_theme": "ethics_morality",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:free-will:noun",
+    "unresolved_synonyms": [
+      "volition",
+      "self-determination"
+    ],
+    "unresolved_antonyms": [
+      "fatalism"
+    ],
+    "synonym_ids": [
+      "en:autonomy:noun"
+    ],
+    "antonym_ids": [
+      "en:determinism:noun"
+    ]
   },
   {
     "id": "en:gray-area:noun",
@@ -1194,21 +1271,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡreɪ ˈeə.ri.ə/",
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "ambiguity",
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:gray-area:noun",
+    "unresolved_synonyms": [
       "unclear situation"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "black-and-white situation",
       "clear case"
     ],
-    "sub_theme": "ethics_morality",
-    "pos": "noun",
-    "unit_type": "compound"
+    "synonym_ids": [
+      "en:ambiguity:noun"
+    ]
   },
   {
     "id": "en:greater-good:noun",
@@ -1233,20 +1313,21 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:greater-good:noun",
+    "unresolved_synonyms": [
       "common good",
       "public interest"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "self-interest",
       "private gain"
-    ],
-    "sub_theme": "ethics_morality",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:haphazard:adjective",
@@ -1267,21 +1348,23 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌhæpˈhæz.əd/",
     "transcription_variants": {
       "us": "/ˌhæpˈhæz.ɚd/"
     },
     "emoji": "🌀",
-    "synonyms": [
-      "hit-or-miss"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
         "term": "haphazardness",
         "form": "noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:haphazard:adjective",
+    "unresolved_synonyms": [
+      "hit-or-miss"
     ]
   },
   {
@@ -1303,7 +1386,7 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌɒnəˈrɪfɪk/",
     "transcription_variants": {
       "us": "/ˌɑːnəˈrɪfɪk/"
@@ -1311,7 +1394,9 @@
     "emoji": "🎖️",
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "honorifics"
+    "plural_form": "honorifics",
+    "pos": "noun",
+    "sense_group": "en:honorific:noun"
   },
   {
     "id": "en:ideal:noun",
@@ -1322,7 +1407,7 @@
     "introduced_at": "B2",
     "sense": "principle",
     "sense_label": "principle or standard",
-    "sense_group": "en:ideal-noun",
+    "sense_group": "en:ideal:noun",
     "sense_index": 1,
     "cefr_views": {
       "B2": {
@@ -1342,7 +1427,7 @@
     },
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1374,22 +1459,13 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.dɪˈvɪdʒ.u.əl.ɪ.zəm/",
     "transcription_variants": {
       "us": "/ˌɪn.dəˈvɪdʒ.u.əl.ɪ.zəm/"
     },
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "self-reliance",
-      "independence",
-      "egocentrism"
-    ],
-    "antonyms": [
-      "collectivism",
-      "communalism"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -1408,6 +1484,21 @@
         "term": "individuate",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:individualism:noun",
+    "unresolved_synonyms": [
+      "egocentrism"
+    ],
+    "unresolved_antonyms": [
+      "communalism"
+    ],
+    "synonym_ids": [
+      "en:self-reliance:noun",
+      "en:independence:noun"
+    ],
+    "antonym_ids": [
+      "en:collectivism:noun"
     ]
   },
   {
@@ -1429,12 +1520,9 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈkwɪzətɪvnəs/",
     "emoji": "🔍",
-    "synonyms": [
-      "curiousness"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -1447,6 +1535,11 @@
         "form": "adjective",
         "entry": "en:curious:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:inquisitiveness:noun",
+    "unresolved_synonyms": [
+      "curiousness"
     ]
   },
   {
@@ -1468,22 +1561,13 @@
     },
     "theme": "philosophy",
     "sub_theme": "logic",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɒdʒ.ɪk/",
     "transcription_variants": {
       "us": "/ˈlɑː.dʒɪk/"
     },
     "emoji": "🧠",
     "countability": "uncountable",
-    "synonyms": [
-      "reasoning",
-      "rationale",
-      "deduction"
-    ],
-    "antonyms": [
-      "illogic",
-      "irrationality"
-    ],
     "derivatives": [
       {
         "term": "logical",
@@ -1498,6 +1582,17 @@
         "term": "logician",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:logic:noun",
+    "unresolved_antonyms": [
+      "illogic",
+      "irrationality"
+    ],
+    "synonym_ids": [
+      "en:reasoning:noun",
+      "en:rationale:noun",
+      "en:deduction:noun"
     ]
   },
   {
@@ -1519,13 +1614,9 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/məˌtɪər.i.əˈlɪs.tɪk/",
     "emoji": "🛍️",
-    "synonyms": [
-      "bourgeois",
-      "conservative"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -1533,6 +1624,14 @@
         "form": "noun",
         "entry": "en:materialism:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:materialistic:adjective",
+    "unresolved_synonyms": [
+      "bourgeois"
+    ],
+    "synonym_ids": [
+      "en:conservative:adjective"
     ]
   },
   {
@@ -1554,20 +1653,23 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmiː.nɪŋ ɒv laɪf/",
     "transcription_variants": {
       "us": "/ˈmiː.nɪŋ ʌv laɪf/"
     },
     "countability": "uncountable",
-    "synonyms": [
-      "purpose in life",
-      "existential purpose"
-    ],
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:meaning-of-life:noun",
+    "unresolved_synonyms": [
+      "existential purpose"
+    ],
+    "synonym_ids": [
+      "en:purpose-in-life:noun"
+    ]
   },
   {
     "id": "en:metaphysics:noun",
@@ -1587,14 +1689,10 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "false_plural",
     "transcription": "/ˌmet.əˈfɪz.ɪks/",
     "emoji": "💡",
-    "synonyms": [
-      "ontology",
-      "philosophy of being"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "derivatives": [
@@ -1602,6 +1700,14 @@
         "term": "metaphysical",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:metaphysics:noun",
+    "unresolved_synonyms": [
+      "philosophy of being"
+    ],
+    "synonym_ids": [
+      "en:ontology:noun"
     ]
   },
   {
@@ -1631,16 +1737,12 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "ethical direction",
-      "conscience"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "derivatives": [
@@ -1648,6 +1750,14 @@
         "term": "moralize",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:moral:noun",
+    "unresolved_synonyms": [
+      "ethical direction"
+    ],
+    "synonym_ids": [
+      "en:conscience:noun"
     ]
   },
   {
@@ -1672,21 +1782,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "countable",
     "transcription": "/ˈmɒr.əl ˈkʌm.pəs/",
     "transcription_variants": {
       "us": "/ˈmɔːr.əl ˈkʌm.pəs/"
     },
     "emoji": "🧭",
-    "synonyms": [
-      "conscience",
-      "ethical guide"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:moral-compass:noun",
+    "unresolved_synonyms": [
+      "ethical guide"
+    ],
+    "synonym_ids": [
+      "en:conscience:noun"
+    ]
   },
   {
     "id": "en:moral-corruption:noun",
@@ -1707,14 +1820,15 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɔrəl kərˈəpʃən/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "moral corruptions",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:moral-corruption:noun"
   },
   {
     "id": "en:moral-obligation:noun",
@@ -1738,18 +1852,19 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɒr.əl ˌɒb.lɪˈɡeɪ.ʃən/",
     "emoji": "⚖️",
     "countability": "countable",
-    "synonyms": [
-      "ethical duty",
-      "moral imperative"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:moral-obligation:noun",
+    "unresolved_synonyms": [
+      "ethical duty",
+      "moral imperative"
+    ]
   },
   {
     "id": "en:moral-responsibility:noun",
@@ -1770,20 +1885,21 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɒr.əl rɪˌspɒn.səˈbɪl.ə.ti/",
     "transcription_variants": {
       "us": "/ˈmɔːr.əl rɪˌspɑːn.səˈbɪl.ə.t̬i/"
     },
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "ethical accountability",
-      "moral duty"
-    ],
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:moral-responsibility:noun",
+    "unresolved_synonyms": [
+      "ethical accountability",
+      "moral duty"
+    ]
   },
   {
     "id": "en:morality:noun",
@@ -1803,22 +1919,13 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/məˈræl.ə.ti/",
     "transcription_variants": {
       "us": "/məˈræl.ə.t̬i/"
     },
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "ethics",
-      "virtue",
-      "righteousness"
-    ],
-    "antonyms": [
-      "immorality",
-      "wickedness"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -1830,6 +1937,19 @@
         "term": "moralistic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:morality:noun",
+    "unresolved_synonyms": [
+      "righteousness"
+    ],
+    "unresolved_antonyms": [
+      "immorality",
+      "wickedness"
+    ],
+    "synonym_ids": [
+      "en:ethics:noun",
+      "en:virtue:noun"
     ]
   },
   {
@@ -1860,7 +1980,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1870,15 +1990,6 @@
     },
     "no_emoji": true,
     "countability": "uncountable",
-    "synonyms": [
-      "impartiality",
-      "neutrality",
-      "detachment"
-    ],
-    "antonyms": [
-      "subjectivity",
-      "bias"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -1886,6 +1997,19 @@
         "form": "adjective",
         "entry": "en:objective:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:objectivity:noun",
+    "unresolved_synonyms": [
+      "impartiality",
+      "neutrality"
+    ],
+    "synonym_ids": [
+      "en:detachment:noun"
+    ],
+    "antonym_ids": [
+      "en:subjectivity:noun",
+      "en:bias:noun"
     ]
   },
   {
@@ -1909,17 +2033,21 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əʊˈvɜːt/",
     "emoji": "👁️",
-    "synonyms": [
-      "explicit",
+    "sub_theme": "ethics_morality",
+    "pos": "adjective",
+    "sense_group": "en:overt:adjective",
+    "unresolved_synonyms": [
       "open"
     ],
-    "antonyms": [
-      "covert"
+    "synonym_ids": [
+      "en:explicit:adjective"
     ],
-    "sub_theme": "ethics_morality"
+    "antonym_ids": [
+      "en:covert:adjective"
+    ]
   },
   {
     "id": "en:paradox:noun",
@@ -1958,7 +2086,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1968,11 +2096,6 @@
     },
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "contradiction",
-      "enigma",
-      "anomaly"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "derivatives": [
@@ -1981,6 +2104,13 @@
         "form": "adjective",
         "entry": "en:paradoxical:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:paradox:noun",
+    "synonym_ids": [
+      "en:contradiction:noun",
+      "en:enigma:noun",
+      "en:anomaly:noun"
     ]
   },
   {
@@ -2002,20 +2132,23 @@
     },
     "theme": "philosophy",
     "sub_theme": "ontology",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɜː.sən.əl aɪˈden.tə.ti/",
     "transcription_variants": {
       "us": "/ˈpɝː.sən.əl aɪˈden.t̬ə.t̬i/"
     },
     "emoji": "👤",
     "countability": "uncountable",
-    "synonyms": [
-      "selfhood",
-      "individuality"
-    ],
     "no_antonym": true,
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:personal-identity:noun",
+    "unresolved_synonyms": [
+      "selfhood"
+    ],
+    "synonym_ids": [
+      "en:individuality:noun"
+    ]
   },
   {
     "id": "en:premeditated:adjective",
@@ -2036,13 +2169,15 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/priˈmɛdəˌteɪtɪd/",
     "emoji": "🧠",
-    "synonyms": [
+    "pos": "adjective",
+    "sense_group": "en:premeditated:adjective",
+    "unresolved_synonyms": [
       "premeditate"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "unpremeditated"
     ]
   },
@@ -2069,20 +2204,21 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:principled-stance:noun",
+    "unresolved_synonyms": [
       "firm moral position",
       "ethical stand"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "unprincipled stance",
       "opportunism"
-    ],
-    "sub_theme": "ethics_morality",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:purpose-in-life:noun",
@@ -2106,22 +2242,25 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɜː.pəs ɪn laɪf ɪkˈspek.tən.si/",
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:purpose-in-life:noun",
+    "unresolved_synonyms": [
       "life goal",
-      "meaning of life",
       "calling"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "aimlessness",
       "purposelessness"
     ],
-    "sub_theme": "ethics_morality",
-    "pos": "noun",
-    "unit_type": "compound"
+    "synonym_ids": [
+      "en:meaning-of-life:noun"
+    ]
   },
   {
     "id": "en:rationalism:noun",
@@ -2141,18 +2280,10 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈræʃ.ən.əl.ɪ.zəm/",
     "no_emoji": true,
     "countability": "countable",
-    "synonyms": [
-      "logicism",
-      "intellectualism"
-    ],
-    "antonyms": [
-      "empiricism",
-      "irrationalism"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -2163,6 +2294,18 @@
         "term": "rationalistic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:rationalism:noun",
+    "unresolved_synonyms": [
+      "logicism",
+      "intellectualism"
+    ],
+    "unresolved_antonyms": [
+      "irrationalism"
+    ],
+    "antonym_ids": [
+      "en:empiricism:noun"
     ]
   },
   {
@@ -2184,14 +2327,9 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈrɛkən/",
     "emoji": "🤔",
-    "synonyms": [
-      "think",
-      "opine",
-      "suppose"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -2202,6 +2340,15 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:reckon:verb",
+    "unresolved_synonyms": [
+      "opine"
+    ],
+    "synonym_ids": [
+      "en:think:verb",
+      "en:suppose:verb"
     ]
   },
   {
@@ -2230,27 +2377,29 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈrel.ə.tɪ.vɪ.zəm/",
     "transcription_variants": {
       "us": "/ˈrel.ə.t̬ɪ.vɪ.zəm/"
     },
     "no_emoji": true,
     "countability": "uncountable",
-    "synonyms": [
-      "subjectivism",
-      "contextual ethics"
-    ],
-    "antonyms": [
-      "absolutism",
-      "universalism"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
         "term": "relativistic",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:relativism:noun",
+    "unresolved_synonyms": [
+      "subjectivism",
+      "contextual ethics"
+    ],
+    "unresolved_antonyms": [
+      "absolutism",
+      "universalism"
     ]
   },
   {
@@ -2261,7 +2410,7 @@
     "level": "B2",
     "introduced_at": "B2",
     "theme": "philosophy",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B2": {
         "definitions": [
@@ -2275,10 +2424,6 @@
     "transcription": "/rɪˈspɒn.sə.bəl ˈtʊə.rɪ.zəm/",
     "emoji": "🌱",
     "countability": "uncountable",
-    "synonyms": [
-      "sustainable travel",
-      "ethical tourism"
-    ],
     "no_antonym": true,
     "tags": [
       "ethics",
@@ -2286,7 +2431,14 @@
     ],
     "sub_theme": "ethics_morality",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:responsible-tourism:noun",
+    "unresolved_synonyms": [
+      "sustainable travel"
+    ],
+    "synonym_ids": [
+      "en:ethical-tourism:noun"
+    ]
   },
   {
     "id": "en:sacred-feminine:noun",
@@ -2307,14 +2459,15 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈseɪkrɪd ˈfɛmənən/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "sacred feminines",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sacred-feminine:noun"
   },
   {
     "id": "en:seductive:adjective",
@@ -2335,10 +2488,12 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/sɪˈdʌktɪv/",
     "emoji": "😍",
-    "antonyms": [
+    "pos": "adjective",
+    "sense_group": "en:seductive:adjective",
+    "unresolved_antonyms": [
       "unseductive"
     ]
   },
@@ -2361,24 +2516,26 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɛn.ti.ənt/",
     "transcription_variants": {
       "us": "/ˈsɛn.ʃi.ənt/"
     },
     "emoji": "🧠",
-    "synonyms": [
-      "animate"
-    ],
-    "antonyms": [
-      "insentient"
-    ],
     "derivatives": [
       {
         "term": "sentience",
         "form": "noun",
         "entry": "en:sentience:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:sentient:adjective",
+    "unresolved_antonyms": [
+      "insentient"
+    ],
+    "synonym_ids": [
+      "en:animate:verb"
     ]
   },
   {
@@ -2399,22 +2556,13 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈskep.tɪ.sɪ.zəm/",
     "transcription_variants": {
       "us": "/ˈskep.tə.sɪ.zəm/"
     },
     "emoji": "💡",
     "countability": "uncountable",
-    "synonyms": [
-      "doubt",
-      "incredulity",
-      "cynicism"
-    ],
-    "antonyms": [
-      "certainty",
-      "conviction"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -2422,6 +2570,19 @@
         "form": "adjective",
         "entry": "en:skeptical:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:skepticism:noun",
+    "unresolved_synonyms": [
+      "incredulity"
+    ],
+    "synonym_ids": [
+      "en:doubt:noun",
+      "en:cynicism:noun"
+    ],
+    "antonym_ids": [
+      "en:certainty:noun",
+      "en:conviction:noun"
     ]
   },
   {
@@ -2446,18 +2607,19 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈslɪp.ər.i/",
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "perilous path",
-      "thin end of the wedge"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:slippery-slope:noun",
+    "unresolved_synonyms": [
+      "perilous path",
+      "thin end of the wedge"
+    ]
   },
   {
     "id": "en:social-norms:noun",
@@ -2482,21 +2644,24 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "social norms",
     "countability": "countable",
     "transcription": "/ˈsəʊ.ʃəl nɔːmz/",
     "emoji": "💡",
-    "synonyms": [
-      "societal standards",
-      "conventions"
-    ],
-    "antonyms": [
-      "unconventional behavior"
-    ],
     "sub_theme": "ethics_morality",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:social-norms:noun",
+    "unresolved_synonyms": [
+      "societal standards"
+    ],
+    "unresolved_antonyms": [
+      "unconventional behavior"
+    ],
+    "synonym_ids": [
+      "en:convention:noun"
+    ]
   },
   {
     "id": "en:societal-expectations:noun",
@@ -2520,19 +2685,20 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "societal expectations",
     "countability": "countable",
     "transcription": "/səˈsaɪətəl ˌek.spekˈteɪ.ʃənz/",
     "emoji": "💡",
-    "synonyms": [
-      "social pressure",
-      "community standards"
-    ],
     "no_antonym": true,
     "sub_theme": "ethics_morality",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:societal-expectations:noun",
+    "unresolved_synonyms": [
+      "social pressure",
+      "community standards"
+    ]
   },
   {
     "id": "en:subjectivity:noun",
@@ -2562,7 +2728,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2572,14 +2738,6 @@
     },
     "no_emoji": true,
     "countability": "uncountable",
-    "synonyms": [
-      "personal bias",
-      "individual perception"
-    ],
-    "antonyms": [
-      "objectivity",
-      "impartiality"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -2587,6 +2745,18 @@
         "form": "adjective",
         "entry": "en:subjective:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:subjectivity:noun",
+    "unresolved_synonyms": [
+      "personal bias",
+      "individual perception"
+    ],
+    "unresolved_antonyms": [
+      "impartiality"
+    ],
+    "antonym_ids": [
+      "en:objectivity:noun"
     ]
   },
   {
@@ -2611,20 +2781,21 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/təˈbuː ˈsʌb.dʒekt/",
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:taboo-subject:noun",
+    "unresolved_synonyms": [
       "forbidden topic",
       "sensitive issue"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "open topic"
-    ],
-    "sub_theme": "ethics_morality",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:temptation:noun",
@@ -2647,13 +2818,9 @@
     "tags": [
       "upper-intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/tempˈteɪ.ʃən/",
     "emoji": "🍎",
-    "synonyms": [
-      "lure",
-      "enticement"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "sub_theme": "ethics_morality",
@@ -2662,6 +2829,12 @@
         "term": "tempt",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:temptation:noun",
+    "unresolved_synonyms": [
+      "lure",
+      "enticement"
     ]
   },
   {
@@ -2683,14 +2856,15 @@
     },
     "theme": "philosophy",
     "sub_theme": "ethics_morality",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌθiəˈlɑdʒɪkəl ˈstədi/",
     "no_emoji": true,
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "theological studies",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:theological-study:noun"
   },
   {
     "id": "en:transcend:verb",
@@ -2729,18 +2903,9 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/trænˈsend/",
     "emoji": "💡",
-    "synonyms": [
-      "surpass",
-      "exceed",
-      "outstrip"
-    ],
-    "antonyms": [
-      "fall short",
-      "fail"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -2760,6 +2925,21 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:transcend:verb",
+    "unresolved_synonyms": [
+      "outstrip"
+    ],
+    "unresolved_antonyms": [
+      "fall short"
+    ],
+    "synonym_ids": [
+      "en:surpass:verb",
+      "en:exceed:verb"
+    ],
+    "antonym_ids": [
+      "en:fail:verb"
     ]
   },
   {
@@ -2785,20 +2965,21 @@
       "spoken",
       "upper-intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "universal values",
     "countability": "countable",
     "emoji": "💡",
-    "synonyms": [
+    "sub_theme": "ethics_morality",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:universal-values:noun",
+    "unresolved_synonyms": [
       "global principles",
       "shared human values"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "particularist values"
-    ],
-    "sub_theme": "ethics_morality",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:utilitarian:adjective",
@@ -2818,7 +2999,7 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2827,15 +3008,6 @@
       "us": "/ˌjuː.t̬əl.əˈter.i.ən/"
     },
     "emoji": "💡",
-    "synonyms": [
-      "pragmatic",
-      "functional",
-      "expedient"
-    ],
-    "antonyms": [
-      "idealistic",
-      "impractical"
-    ],
     "sub_theme": "ethics_morality",
     "derivatives": [
       {
@@ -2843,6 +3015,19 @@
         "form": "noun",
         "entry": "en:utility:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:utilitarian:adjective",
+    "unresolved_synonyms": [
+      "expedient"
+    ],
+    "synonym_ids": [
+      "en:pragmatic:adjective",
+      "en:functional:adjective"
+    ],
+    "antonym_ids": [
+      "en:idealistic:adjective",
+      "en:impractical:adjective"
     ]
   },
   {
@@ -2864,7 +3049,7 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈvaɪbrənt/",
     "emoji": "🌈",
     "no_antonym": true,
@@ -2873,7 +3058,9 @@
         "term": "vibrate",
         "form": "verb"
       }
-    ]
+    ],
+    "pos": "adjective",
+    "sense_group": "en:vibrant:adjective"
   },
   {
     "id": "en:vitality:noun",
@@ -2894,12 +3081,9 @@
     },
     "theme": "philosophy",
     "sub_theme": "existentialism",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/vaɪˈtælɪti/",
     "emoji": "⚡",
-    "synonyms": [
-      "animation"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -2908,6 +3092,11 @@
         "form": "adjective",
         "entry": "en:vital:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:vitality:noun",
+    "synonym_ids": [
+      "en:animation:noun"
     ]
   },
   {
@@ -2929,26 +3118,30 @@
       }
     },
     "theme": "philosophy",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "emoji": "💡",
     "countability": "uncountable",
-    "synonyms": [
-      "autonomy",
-      "self-determination"
-    ],
-    "antonyms": [
-      "determinism",
-      "coercion"
-    ],
     "sub_theme": "legal-english",
     "derivatives": [
       {
         "term": "willful",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:will:noun",
+    "unresolved_synonyms": [
+      "self-determination"
+    ],
+    "synonym_ids": [
+      "en:autonomy:noun"
+    ],
+    "antonym_ids": [
+      "en:determinism:noun",
+      "en:coercion:noun"
     ]
   },
   {
@@ -2959,7 +3152,7 @@
     "level": "B2",
     "domain": "general, exam",
     "theme": "philosophy",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈhjuː.mə.nɪst/",
     "emoji": "🧠",
     "no_antonym": true,
@@ -2977,7 +3170,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:humanist:noun"
   },
   {
     "id": "en:evil:noun",
@@ -2987,7 +3182,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "philosophy",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈiː.vəl/",
     "emoji": "😈",
     "no_antonym": true,
@@ -3005,7 +3200,9 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:evil:noun"
   },
   {
     "id": "en:good:noun",
@@ -3015,7 +3212,7 @@
     "level": "B2",
     "domain": "general",
     "theme": "philosophy",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡʊd/",
     "emoji": "😇",
     "no_antonym": true,
@@ -3033,6 +3230,8 @@
         ]
       }
     },
-    "introduced_at": "B2"
+    "introduced_at": "B2",
+    "pos": "noun",
+    "sense_group": "en:good:noun"
   }
 ]

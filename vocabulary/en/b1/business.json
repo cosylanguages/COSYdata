@@ -17,20 +17,21 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/stɑːt ə ˈbɪz.nɪs/",
     "transcription_variants": {
       "us": "/stɑːrt ə ˈbɪz.nɪs/"
     },
     "emoji": "🏢",
-    "synonyms": [
-      "launch a company",
-      "found a business"
-    ],
     "no_antonym": true,
     "sub_theme": "management",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:start-a-business:verb",
+    "unresolved_synonyms": [
+      "launch a company",
+      "found a business"
+    ]
   },
   {
     "id": "en:share:noun",
@@ -50,7 +51,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "shares",
     "tags": [
       "spoken"
@@ -61,11 +62,6 @@
     },
     "emoji": "🍰",
     "countability": "countable",
-    "synonyms": [
-      "portion",
-      "part",
-      "stock"
-    ],
     "no_antonym": true,
     "sub_theme": "it-specialists",
     "derivatives": [
@@ -74,6 +70,15 @@
         "form": "noun",
         "entry": "en:shareholder:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:share:noun",
+    "unresolved_synonyms": [
+      "part"
+    ],
+    "synonym_ids": [
+      "en:portion:noun",
+      "en:stock:noun"
     ]
   },
   {
@@ -102,7 +107,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "losses",
     "tags": [
       "spoken"
@@ -113,15 +118,6 @@
       "us": "/lɑːs/"
     },
     "emoji": "📉",
-    "synonyms": [
-      "deficit",
-      "decline",
-      "reduction"
-    ],
-    "antonyms": [
-      "profit",
-      "gain"
-    ],
     "sub_theme": "it-specialists",
     "derivatives": [
       {
@@ -133,6 +129,17 @@
         "term": "lost",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:loss:noun",
+    "synonym_ids": [
+      "en:deficit:noun",
+      "en:decline:noun",
+      "en:reduction:noun"
+    ],
+    "antonym_ids": [
+      "en:profit:noun",
+      "en:gain:noun"
     ]
   },
   {
@@ -163,7 +170,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -172,11 +179,6 @@
       "us": "/ˌek.əˈnɑː.mɪk/"
     },
     "emoji": "📊",
-    "synonyms": [
-      "financial",
-      "monetary",
-      "commercial"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -223,6 +225,13 @@
       "economic theory",
       "economic value",
       "economic welfare"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:economic:adjective",
+    "synonym_ids": [
+      "en:financial:adjective",
+      "en:monetary:adjective",
+      "en:commercial:adjective"
     ]
   },
   {
@@ -243,7 +252,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "marketplaces",
     "transcription": "/ˈmɑː.kɪt.pleɪs/",
     "transcription_variants": {
@@ -251,11 +260,6 @@
     },
     "emoji": "🏪",
     "countability": "countable",
-    "synonyms": [
-      "market",
-      "forum",
-      "trading place"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -272,6 +276,13 @@
         "form": "noun",
         "entry": "en:marketing:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:marketplace:noun",
+    "unresolved_synonyms": [
+      "market",
+      "forum",
+      "trading place"
     ]
   },
   {
@@ -302,7 +313,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "corporations",
     "transcription": "/ˌkɔː.pərˈeɪ.ʃən/",
     "transcription_variants": {
@@ -310,11 +321,6 @@
     },
     "emoji": "🏢",
     "countability": "countable",
-    "synonyms": [
-      "company",
-      "firm",
-      "enterprise"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -323,6 +329,15 @@
         "form": "verb",
         "entry": "en:incorporate:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:corporation:noun",
+    "unresolved_synonyms": [
+      "company"
+    ],
+    "synonym_ids": [
+      "en:firm:noun",
+      "en:enterprise:noun"
     ]
   },
   {
@@ -343,7 +358,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "profits",
     "tags": [
       "spoken"
@@ -354,15 +369,6 @@
     },
     "emoji": "💰",
     "countability": "countable",
-    "synonyms": [
-      "gain",
-      "earnings",
-      "return"
-    ],
-    "antonyms": [
-      "loss",
-      "deficit"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -374,6 +380,17 @@
         "term": "profitably",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:profit:noun",
+    "synonym_ids": [
+      "en:gain:noun",
+      "en:earnings:noun",
+      "en:return:noun"
+    ],
+    "antonym_ids": [
+      "en:loss:noun",
+      "en:deficit:noun"
     ]
   },
   {
@@ -413,7 +430,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "investments",
     "tags": [
       "spoken"
@@ -421,11 +438,6 @@
     "transcription": "/ɪnˈvest.mənt/",
     "emoji": "💼",
     "countability": "countable",
-    "synonyms": [
-      "capital",
-      "asset",
-      "funding"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -441,6 +453,15 @@
     ],
     "collocations": [
       "investment in"
+    ],
+    "pos": "noun",
+    "sense_group": "en:investment:noun",
+    "unresolved_synonyms": [
+      "capital",
+      "funding"
+    ],
+    "synonym_ids": [
+      "en:asset:noun"
     ]
   },
   {
@@ -471,20 +492,12 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪnˈvest/",
     "emoji": "📈",
-    "synonyms": [
-      "fund",
-      "put money into"
-    ],
-    "antonyms": [
-      "divest",
-      "withdraw"
-    ],
     "sub_theme": "general",
     "related_forms": [
       "COSYtools:en-verb-prep:invest"
@@ -503,6 +516,20 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:invest:verb",
+    "unresolved_synonyms": [
+      "put money into"
+    ],
+    "unresolved_antonyms": [
+      "divest"
+    ],
+    "synonym_ids": [
+      "en:fund:verb"
+    ],
+    "antonym_ids": [
+      "en:withdraw:verb"
     ]
   },
   {
@@ -535,15 +562,10 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfaɪ.næns/",
     "emoji": "💵",
     "countability": "uncountable",
-    "synonyms": [
-      "money management",
-      "banking",
-      "capital"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -556,6 +578,15 @@
         "term": "financially",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:finance:noun",
+    "unresolved_synonyms": [
+      "money management",
+      "capital"
+    ],
+    "synonym_ids": [
+      "en:banking:noun"
     ]
   },
   {
@@ -586,17 +617,12 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/faɪˈnæn.ʃəl/",
     "transcription_variants": {
       "us": "/fəˈnæn.ʃəl/"
     },
     "emoji": "💼",
-    "synonyms": [
-      "monetary",
-      "economic",
-      "fiscal"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -619,6 +645,13 @@
       "financial problem",
       "financial resources",
       "financial support"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:financial:adjective",
+    "synonym_ids": [
+      "en:monetary:adjective",
+      "en:economic:adjective",
+      "en:fiscal:adjective"
     ]
   },
   {
@@ -639,15 +672,10 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/treɪd/",
     "emoji": "🤝",
     "countability": "uncountable",
-    "synonyms": [
-      "commerce",
-      "business",
-      "dealing"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -655,6 +683,15 @@
         "term": "trader",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:trade:noun",
+    "unresolved_synonyms": [
+      "dealing"
+    ],
+    "synonym_ids": [
+      "en:commerce:noun",
+      "en:business:noun"
     ]
   },
   {
@@ -675,19 +712,12 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪmˈpɔːt/",
     "transcription_variants": {
       "us": "/ɪmˈpɔːrt/"
     },
     "emoji": "📦",
-    "synonyms": [
-      "bring in",
-      "buy from abroad"
-    ],
-    "antonyms": [
-      "export"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -703,6 +733,17 @@
     "valency": [
       "sth",
       "sth to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:import:verb",
+    "unresolved_synonyms": [
+      "buy from abroad"
+    ],
+    "synonym_ids": [
+      "en:bring-in:phrasal_verb"
+    ],
+    "antonym_ids": [
+      "en:export:verb"
     ]
   },
   {
@@ -723,19 +764,12 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈspɔːt/",
     "transcription_variants": {
       "us": "/ɪkˈspɔːrt/"
     },
     "emoji": "📦",
-    "synonyms": [
-      "sell abroad",
-      "send out"
-    ],
-    "antonyms": [
-      "import"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -751,6 +785,17 @@
     "valency": [
       "sth",
       "sth to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:export:verb",
+    "unresolved_synonyms": [
+      "sell abroad"
+    ],
+    "synonym_ids": [
+      "en:send-out:phrasal_verb"
+    ],
+    "antonym_ids": [
+      "en:import:verb"
     ]
   },
   {
@@ -779,19 +824,11 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "supplies",
     "transcription": "/səˈplaɪ/",
     "emoji": "📦",
     "countability": "countable",
-    "synonyms": [
-      "stock",
-      "provision",
-      "inventory"
-    ],
-    "antonyms": [
-      "demand"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -799,6 +836,16 @@
         "form": "noun",
         "entry": "en:supplier:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:supply:noun",
+    "synonym_ids": [
+      "en:stock:noun",
+      "en:provision:noun",
+      "en:inventory:noun"
+    ],
+    "antonym_ids": [
+      "en:demand:noun"
     ]
   },
   {
@@ -831,7 +878,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -841,14 +888,6 @@
     },
     "emoji": "📈",
     "countability": "uncountable",
-    "synonyms": [
-      "need",
-      "request",
-      "call"
-    ],
-    "antonyms": [
-      "supply"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -860,6 +899,16 @@
     "collocations": [
       "increased demand",
       "increasing demand"
+    ],
+    "pos": "noun",
+    "sense_group": "en:demand:noun",
+    "synonym_ids": [
+      "en:need:noun",
+      "en:request:noun",
+      "en:call:noun"
+    ],
+    "antonym_ids": [
+      "en:supply:noun"
     ]
   },
   {
@@ -892,7 +941,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "competitors",
     "tags": [
       "spoken"
@@ -903,15 +952,6 @@
     },
     "emoji": "🏃",
     "countability": "countable",
-    "synonyms": [
-      "rival",
-      "opponent",
-      "adversary"
-    ],
-    "antonyms": [
-      "partner",
-      "ally"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -929,6 +969,17 @@
         "form": "adjective",
         "entry": "en:competitive:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:competitor:noun",
+    "synonym_ids": [
+      "en:rival:noun",
+      "en:opponent:noun",
+      "en:adversary:noun"
+    ],
+    "antonym_ids": [
+      "en:partner:noun",
+      "en:ally:noun"
     ]
   },
   {
@@ -961,7 +1012,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "consumers",
     "tags": [
       "spoken"
@@ -972,15 +1023,6 @@
     },
     "emoji": "🛒",
     "countability": "countable",
-    "synonyms": [
-      "buyer",
-      "customer",
-      "purchaser"
-    ],
-    "antonyms": [
-      "producer",
-      "seller"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -992,6 +1034,21 @@
         "term": "consumption",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:consumer:noun",
+    "unresolved_synonyms": [
+      "purchaser"
+    ],
+    "unresolved_antonyms": [
+      "seller"
+    ],
+    "synonym_ids": [
+      "en:buyer:noun",
+      "en:customer:noun"
+    ],
+    "antonym_ids": [
+      "en:producer:noun"
     ]
   },
   {
@@ -1012,7 +1069,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "recessions",
     "tags": [
       "spoken"
@@ -1020,21 +1077,25 @@
     "transcription": "/rɪˈseʃ.ən/",
     "emoji": "📉",
     "countability": "countable",
-    "synonyms": [
-      "downturn",
-      "slump",
-      "depression"
-    ],
-    "antonyms": [
-      "boom",
-      "expansion"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "recede",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:recession:noun",
+    "unresolved_synonyms": [
+      "downturn",
+      "slump"
+    ],
+    "synonym_ids": [
+      "en:depression:noun"
+    ],
+    "antonym_ids": [
+      "en:boom:noun",
+      "en:expansion:noun"
     ]
   },
   {
@@ -1077,7 +1138,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1087,14 +1148,6 @@
     },
     "emoji": "📈",
     "countability": "uncountable",
-    "synonyms": [
-      "expansion",
-      "development"
-    ],
-    "antonyms": [
-      "decline",
-      "shrinkage"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1115,6 +1168,16 @@
       "growth in",
       "continued growth",
       "the growth of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:growth:noun",
+    "synonym_ids": [
+      "en:expansion:noun",
+      "en:development:noun"
+    ],
+    "antonym_ids": [
+      "en:decline:noun",
+      "en:shrinkage:noun"
     ]
   },
   {
@@ -1145,20 +1208,13 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɪnˈfleɪ.ʃən/",
     "emoji": "📈",
     "countability": "uncountable",
-    "synonyms": [
-      "price rise",
-      "devaluation"
-    ],
-    "antonyms": [
-      "deflation"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1170,6 +1226,15 @@
         "form": "adjective",
         "entry": "en:inflationary:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:inflation:noun",
+    "unresolved_synonyms": [
+      "price rise",
+      "devaluation"
+    ],
+    "antonym_ids": [
+      "en:deflation:noun"
     ]
   },
   {
@@ -1190,7 +1255,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "entrepreneurs",
     "tags": [
       "spoken"
@@ -1201,10 +1266,6 @@
     },
     "emoji": "💡",
     "countability": "countable",
-    "synonyms": [
-      "business owner",
-      "founder"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1217,6 +1278,12 @@
         "form": "noun",
         "entry": "en:entrepreneurship:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:entrepreneur:noun",
+    "unresolved_synonyms": [
+      "business owner",
+      "founder"
     ]
   },
   {
@@ -1237,7 +1304,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "startups",
     "tags": [
       "spoken"
@@ -1248,14 +1315,18 @@
     },
     "emoji": "🚀",
     "countability": "countable",
-    "synonyms": [
-      "new business",
-      "venture"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:startup:noun",
+    "unresolved_synonyms": [
+      "new business"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "established corporation"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:venture:noun"
+    ]
   },
   {
     "id": "en:stock:noun",
@@ -1275,7 +1346,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "stocks",
     "transcription": "/stɒk/",
     "transcription_variants": {
@@ -1283,11 +1354,6 @@
     },
     "emoji": "📈",
     "countability": "countable",
-    "synonyms": [
-      "share",
-      "equity",
-      "inventory"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1295,6 +1361,13 @@
         "term": "stocker",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:stock:noun",
+    "synonym_ids": [
+      "en:share:noun",
+      "en:equity:noun",
+      "en:inventory:noun"
     ]
   },
   {
@@ -1315,7 +1388,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "mergers",
     "tags": [
       "spoken"
@@ -1326,20 +1399,26 @@
     },
     "emoji": "🤝",
     "countability": "countable",
-    "synonyms": [
-      "amalgamation",
-      "combination"
-    ],
-    "antonyms": [
-      "demerger",
-      "split"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "merge",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:merger:noun",
+    "unresolved_synonyms": [
+      "amalgamation"
+    ],
+    "unresolved_antonyms": [
+      "demerger"
+    ],
+    "synonym_ids": [
+      "en:combination:noun"
+    ],
+    "antonym_ids": [
+      "en:split:noun"
     ]
   },
   {
@@ -1360,20 +1439,24 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈtɜːnˌəʊ.və/",
     "transcription_variants": {
       "us": "/ˈtɝːnˌoʊ.vɚ/"
     },
     "emoji": "🔄",
     "countability": "uncountable",
-    "synonyms": [
-      "revenue",
-      "sales volume",
-      "income"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:turnover:noun",
+    "unresolved_synonyms": [
+      "sales volume"
+    ],
+    "synonym_ids": [
+      "en:revenue:noun",
+      "en:income:noun"
+    ]
   },
   {
     "id": "en:revenue:noun",
@@ -1393,7 +1476,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1403,16 +1486,20 @@
     },
     "emoji": "💰",
     "countability": "uncountable",
-    "synonyms": [
-      "income",
-      "earnings",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:revenue:noun",
+    "unresolved_synonyms": [
       "proceeds"
     ],
-    "antonyms": [
-      "expenditure",
-      "expenses"
+    "synonym_ids": [
+      "en:income:noun",
+      "en:earnings:noun"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:expenditure:noun",
+      "en:expenses:noun"
+    ]
   },
   {
     "id": "en:stock-market:noun",
@@ -1436,7 +1523,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "stock markets",
     "transcription": "/stɒk ˈmɑː.kɪt/",
     "transcription_variants": {
@@ -1444,14 +1531,15 @@
     },
     "emoji": "📈",
     "countability": "countable",
-    "synonyms": [
-      "stock exchange",
-      "equity market"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:stock-market:noun",
+    "unresolved_synonyms": [
+      "stock exchange",
+      "equity market"
+    ]
   },
   {
     "id": "en:shares:noun",
@@ -1475,19 +1563,23 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ʃeəz/",
     "transcription_variants": {
       "us": "/ʃerz/"
     },
     "emoji": "🍰",
-    "synonyms": [
-      "stocks",
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:shares:noun",
+    "unresolved_synonyms": [
       "equities"
     ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:stock:noun"
+    ]
   },
   {
     "id": "en:overhead:noun",
@@ -1511,19 +1603,21 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈəʊ.və.hed/",
     "transcription_variants": {
       "us": "/ˈoʊ.vɚ.hed/"
     },
     "emoji": "💡",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:overhead:noun",
+    "unresolved_synonyms": [
       "operating costs",
       "running costs"
-    ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:cash-flow:noun",
@@ -1547,21 +1641,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæʃ ˌfləʊ/",
     "transcription_variants": {
       "us": "/ˈkæʃ ˌfloʊ/"
     },
     "emoji": "💵",
     "countability": "uncountable",
-    "synonyms": [
-      "cash movement",
-      "liquidity"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cash-flow:noun",
+    "unresolved_synonyms": [
+      "cash movement"
+    ],
+    "synonym_ids": [
+      "en:liquidity:noun"
+    ]
   },
   {
     "id": "en:market-share:noun",
@@ -1585,21 +1682,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɑː.kɪt ʃeə/",
     "transcription_variants": {
       "us": "/ˈmɑːr.kɪt ʃer/"
     },
     "emoji": "📊",
     "countability": "uncountable",
-    "synonyms": [
-      "market portion",
-      "market percentage"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:market-share:noun",
+    "unresolved_synonyms": [
+      "market portion",
+      "market percentage"
+    ]
   },
   {
     "id": "en:supply-and-demand:noun",
@@ -1623,21 +1721,22 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/səˈplaɪ ænd dɪˈmɑːnd/",
     "transcription_variants": {
       "us": "/səˈplaɪ ænd dɪˈmænd/"
     },
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "market forces",
-      "economic balance"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:supply-and-demand:noun",
+    "unresolved_synonyms": [
+      "market forces",
+      "economic balance"
+    ]
   },
   {
     "id": "en:wholesaler:noun",
@@ -1661,7 +1760,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "wholesalers",
     "transcription": "/ˈhəʊlˌseɪ.lə/",
     "transcription_variants": {
@@ -1669,13 +1768,6 @@
     },
     "emoji": "🏭",
     "countability": "countable",
-    "synonyms": [
-      "distributor",
-      "bulk trader"
-    ],
-    "antonyms": [
-      "retailer"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1687,6 +1779,17 @@
         "term": "wholesale",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:wholesaler:noun",
+    "unresolved_synonyms": [
+      "bulk trader"
+    ],
+    "synonym_ids": [
+      "en:distributor:noun"
+    ],
+    "antonym_ids": [
+      "en:retailer:noun"
     ]
   },
   {
@@ -1711,18 +1814,19 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/brænd ˈlɔɪ.əl.ti/",
     "emoji": "🏷️",
     "countability": "uncountable",
-    "synonyms": [
-      "customer loyalty",
-      "brand devotion"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:brand-loyalty:noun",
+    "unresolved_synonyms": [
+      "customer loyalty",
+      "brand devotion"
+    ]
   },
   {
     "id": "en:advertising:noun",
@@ -1746,18 +1850,13 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈæd.və.taɪ.zɪŋ/",
     "transcription_variants": {
       "us": "/ˈæd.vɚ.taɪ.zɪŋ/"
     },
     "emoji": "📢",
     "countability": "uncountable",
-    "synonyms": [
-      "promotion",
-      "publicity",
-      "marketing"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1774,6 +1873,13 @@
         "term": "advertiser",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:advertising:noun",
+    "synonym_ids": [
+      "en:promotion:noun",
+      "en:publicity:noun",
+      "en:marketing:noun"
     ]
   },
   {
@@ -1798,17 +1904,13 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɑː.kɪ.tɪŋ/",
     "transcription_variants": {
       "us": "/ˈmɑːr.kɪ.tɪŋ/"
     },
     "emoji": "🎯",
     "countability": "uncountable",
-    "synonyms": [
-      "promotion",
-      "advertising"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1820,6 +1922,12 @@
         "term": "market",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:marketing:noun",
+    "synonym_ids": [
+      "en:promotion:noun",
+      "en:advertising:noun"
     ]
   },
   {
@@ -1844,7 +1952,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "target audiences",
     "transcription": "/ˈtɑː.ɡɪt ˈɔː.di.əns/",
     "transcription_variants": {
@@ -1852,14 +1960,15 @@
     },
     "emoji": "🎯",
     "countability": "countable",
-    "synonyms": [
-      "target market",
-      "intended audience"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:target-audience:noun",
+    "unresolved_synonyms": [
+      "target market",
+      "intended audience"
+    ]
   },
   {
     "id": "en:economic-growth:noun",
@@ -1883,24 +1992,27 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌiː.kəˈnɒm.ɪk ɡrəʊθ/",
     "transcription_variants": {
       "us": "/ˌek.əˈnɑː.mɪk ɡroʊθ/"
     },
     "emoji": "📈",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:economic-growth:noun",
+    "unresolved_synonyms": [
       "financial expansion",
       "economic progress"
     ],
-    "antonyms": [
-      "recession",
+    "unresolved_antonyms": [
       "economic decline"
     ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:recession:noun"
+    ]
   },
   {
     "id": "en:cost-effective:noun",
@@ -1924,23 +2036,29 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌkɒst.ɪˈfek.tɪv/",
     "transcription_variants": {
       "us": "/ˌkɑːst.əˈfek.tɪv/"
     },
     "emoji": "💡",
     "countability": "uncountable",
-    "synonyms": [
-      "economical",
-      "thrifty",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:cost-effective:noun",
+    "unresolved_synonyms": [
       "value for money"
     ],
-    "antonyms": [
-      "uneconomical",
-      "wasteful"
+    "unresolved_antonyms": [
+      "uneconomical"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:economical:adjective",
+      "en:thrifty:adjective"
+    ],
+    "antonym_ids": [
+      "en:wasteful:adjective"
+    ]
   },
   {
     "id": "en:budget-friendly:adjective",
@@ -1964,24 +2082,27 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈbʌdʒ.ɪt ˌfrend.li/",
     "transcription_variants": {
       "us": "/ˈbʌdʒ.ət ˌfrend.li/"
     },
     "emoji": "🪙",
-    "synonyms": [
-      "inexpensive",
-      "affordable",
-      "cheap"
-    ],
-    "antonyms": [
-      "expensive",
-      "costly"
-    ],
     "sub_theme": "general",
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:budget-friendly:adjective",
+    "unresolved_synonyms": [
+      "inexpensive"
+    ],
+    "synonym_ids": [
+      "en:affordable:adjective",
+      "en:cheap:adjective"
+    ],
+    "antonym_ids": [
+      "en:expensive:adjective",
+      "en:costly:adjective"
+    ]
   },
   {
     "id": "en:financially-stable:adjective",
@@ -2005,23 +2126,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/faɪˈnæn.ʃəl.i ˈsteɪ.bəl/",
     "transcription_variants": {
       "us": "/fəˈnæn.ʃəl.i ˈsteɪ.bəl/"
     },
     "emoji": "⚖️",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adjective",
+    "unit_type": "compound",
+    "sense_group": "en:financially-stable:adjective",
+    "unresolved_synonyms": [
       "solvent",
       "financially sound"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "unstable",
       "insolvent"
-    ],
-    "sub_theme": "general",
-    "pos": "adjective",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:in-debt:noun",
@@ -2045,21 +2167,24 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn det/",
     "emoji": "💳",
     "countability": "uncountable",
-    "synonyms": [
-      "owing money",
-      "indebted"
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:in-debt:noun",
+    "unresolved_synonyms": [
+      "owing money"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "debt-free",
       "solvent"
     ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "synonym_ids": [
+      "en:indebted:adjective"
+    ]
   },
   {
     "id": "en:savings-account:noun",
@@ -2083,19 +2208,20 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "savings accounts",
     "transcription": "/ˈseɪ.vɪŋz əˌkaʊnt/",
     "emoji": "🏦",
     "countability": "countable",
-    "synonyms": [
-      "deposit account",
-      "interest account"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:savings-account:noun",
+    "unresolved_synonyms": [
+      "deposit account",
+      "interest account"
+    ]
   },
   {
     "id": "en:calculation:noun",
@@ -2130,16 +2256,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌkæl.kjəˈleɪ.ʃən/",
     "emoji": "🧮",
     "countability": "countable",
     "plural_form": "calculations",
-    "synonyms": [
-      "computation",
-      "estimate",
-      "reckoning"
-    ],
     "no_antonym": true,
     "sub_theme": "teachers-scientists",
     "derivatives": [
@@ -2153,6 +2274,15 @@
         "form": "noun",
         "entry": "en:calculator:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:calculation:noun",
+    "unresolved_synonyms": [
+      "computation"
+    ],
+    "synonym_ids": [
+      "en:estimate:noun",
+      "en:reckoning:noun"
     ]
   },
   {
@@ -2176,19 +2306,22 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌr.ən.si ɪksˈtʃeɪndʒ/",
     "emoji": "🔱",
     "countability": "countable",
     "plural_form": "currency exchanges",
-    "synonyms": [
-      "bureau de change",
-      "money exchange"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:currency-exchange:noun",
+    "unresolved_synonyms": [
+      "money exchange"
+    ],
+    "synonym_ids": [
+      "en:bureau-de-change:noun"
+    ]
   },
   {
     "id": "en:enterprise:noun",
@@ -2211,16 +2344,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈen.tə.praɪz/",
     "emoji": "🏢",
     "countability": "countable",
     "plural_form": "enterprises",
-    "synonyms": [
-      "business",
-      "company",
-      "venture"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -2228,6 +2356,15 @@
         "term": "enterprising",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:enterprise:noun",
+    "unresolved_synonyms": [
+      "company"
+    ],
+    "synonym_ids": [
+      "en:business:noun",
+      "en:venture:noun"
     ]
   },
   {
@@ -2263,20 +2400,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈspens/",
     "emoji": "💸",
     "countability": "countable",
     "plural_form": "expenses",
-    "synonyms": [
-      "cost",
-      "expenditure",
-      "outlay"
-    ],
-    "antonyms": [
-      "income",
-      "revenue"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -2292,6 +2420,19 @@
         "term": "expend",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:expense:noun",
+    "unresolved_synonyms": [
+      "outlay"
+    ],
+    "synonym_ids": [
+      "en:cost:noun",
+      "en:expenditure:noun"
+    ],
+    "antonym_ids": [
+      "en:income:noun",
+      "en:revenue:noun"
     ]
   },
   {
@@ -2327,18 +2468,22 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/fɜːm/",
     "emoji": "🏢",
     "countability": "countable",
     "plural_form": "firms",
-    "synonyms": [
-      "company",
-      "business",
-      "enterprise"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:firm:noun",
+    "unresolved_synonyms": [
+      "company"
+    ],
+    "synonym_ids": [
+      "en:business:noun",
+      "en:enterprise:noun"
+    ]
   },
   {
     "id": "en:partnership:noun",
@@ -2361,16 +2506,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɑːtnəʃɪp/",
     "emoji": "🤝",
     "countability": "countable",
     "plural_form": "partnerships",
-    "synonyms": [
-      "alliance",
-      "cooperation",
-      "union"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -2383,6 +2523,13 @@
         "term": "partner",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:partnership:noun",
+    "synonym_ids": [
+      "en:alliance:noun",
+      "en:cooperation:noun",
+      "en:union:noun"
     ]
   },
   {
@@ -2406,19 +2553,22 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈstæn.dəd ɒv ˈlɪv.ɪŋ/",
     "emoji": "📈",
     "countability": "countable",
     "plural_form": "standards of living",
-    "synonyms": [
-      "quality of life",
-      "level of comfort"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:standard-of-living:noun",
+    "unresolved_synonyms": [
+      "level of comfort"
+    ],
+    "synonym_ids": [
+      "en:quality-of-life:noun"
+    ]
   },
   {
     "id": "en:supplier:noun",
@@ -2441,26 +2591,30 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/səˈplaɪ.ər/",
     "emoji": "🚚",
     "countability": "countable",
     "plural_form": "suppliers",
-    "synonyms": [
-      "provider",
-      "vendor",
-      "distributor"
-    ],
-    "antonyms": [
-      "buyer",
-      "consumer"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "supply",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:supplier:noun",
+    "unresolved_synonyms": [
+      "vendor"
+    ],
+    "synonym_ids": [
+      "en:provider:noun",
+      "en:distributor:noun"
+    ],
+    "antonym_ids": [
+      "en:buyer:noun",
+      "en:consumer:noun"
     ]
   },
   {
@@ -2481,14 +2635,10 @@
       }
     },
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əˈlaʊ.əns/",
     "emoji": "💵",
     "no_antonym": true,
-    "synonyms": [
-      "stipend",
-      "grant"
-    ],
     "countability": "countable",
     "plural_form": "allowances",
     "sub_theme": "commerce",
@@ -2502,6 +2652,14 @@
         "term": "allowable",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:allowance:noun",
+    "unresolved_synonyms": [
+      "stipend"
+    ],
+    "synonym_ids": [
+      "en:grant:noun"
     ]
   },
   {
@@ -2522,7 +2680,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/səbˈskrɪp.ʃən ˈsɜː.vɪs/",
     "transcription_variants": {
       "us": "/səbˈskrɪp.ʃən ˈsɝː.vɪs/"
@@ -2530,14 +2688,15 @@
     "emoji": "📱",
     "countability": "countable",
     "plural_form": "subscription services",
-    "synonyms": [
-      "recurring service",
-      "membership service"
-    ],
     "no_antonym": true,
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:subscription-service:noun",
+    "unresolved_synonyms": [
+      "recurring service",
+      "membership service"
+    ]
   },
   {
     "id": "en:application-fee:noun",
@@ -2547,7 +2706,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2562,10 +2721,6 @@
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "application fees",
-    "synonyms": [
-      "processing charge",
-      "filing fee"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -2573,7 +2728,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:application-fee:noun",
+    "unresolved_synonyms": [
+      "processing charge",
+      "filing fee"
+    ]
   },
   {
     "id": "en:atm-withdrawal-fee:noun",
@@ -2583,7 +2743,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2598,10 +2758,6 @@
     "emoji": "🏧",
     "countability": "countable",
     "plural_form": "atm withdrawal fees",
-    "synonyms": [
-      "cash machine fee",
-      "ATM charge"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -2609,7 +2765,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:atm-withdrawal-fee:noun",
+    "unresolved_synonyms": [
+      "cash machine fee",
+      "ATM charge"
+    ]
   },
   {
     "id": "en:retail-price:noun",
@@ -2619,7 +2780,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2634,20 +2795,21 @@
     "emoji": "🏷️",
     "countability": "countable",
     "plural_form": "retail prices",
-    "synonyms": [
-      "store price",
-      "consumer price"
-    ],
-    "antonyms": [
-      "wholesale price"
-    ],
     "tags": [
       "economy",
       "travel"
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:retail-price:noun",
+    "unresolved_synonyms": [
+      "store price",
+      "consumer price"
+    ],
+    "antonym_ids": [
+      "en:wholesale-price:noun"
+    ]
   },
   {
     "id": "en:rip-off:noun",
@@ -2657,7 +2819,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2672,10 +2834,6 @@
     "emoji": "💸",
     "countability": "countable",
     "plural_form": "rip-offs",
-    "synonyms": [
-      "overpriced purchase",
-      "exploitation"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -2683,7 +2841,15 @@
       "slang",
       "travel"
     ],
-    "sub_theme": "commerce"
+    "sub_theme": "commerce",
+    "pos": "noun",
+    "sense_group": "en:rip-off:noun",
+    "unresolved_synonyms": [
+      "overpriced purchase"
+    ],
+    "synonym_ids": [
+      "en:exploitation:noun"
+    ]
   },
   {
     "id": "en:seasonal-discount:noun",
@@ -2693,7 +2859,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2708,10 +2874,6 @@
     "emoji": "🏷️",
     "countability": "countable",
     "plural_form": "seasonal discounts",
-    "synonyms": [
-      "off-peak discount",
-      "low-season rate"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -2719,7 +2881,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:seasonal-discount:noun",
+    "unresolved_synonyms": [
+      "off-peak discount",
+      "low-season rate"
+    ]
   },
   {
     "id": "en:spending-limit:noun",
@@ -2729,7 +2896,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2744,10 +2911,6 @@
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "spending limits",
-    "synonyms": [
-      "budget cap",
-      "credit limit"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -2755,7 +2918,14 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:spending-limit:noun",
+    "unresolved_synonyms": [
+      "budget cap"
+    ],
+    "synonym_ids": [
+      "en:credit-limit:noun"
+    ]
   },
   {
     "id": "en:travel-voucher:noun",
@@ -2765,7 +2935,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2780,10 +2950,6 @@
     "emoji": "🎟️",
     "countability": "countable",
     "plural_form": "travel vouchers",
-    "synonyms": [
-      "flight voucher",
-      "travel credit"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -2791,7 +2957,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:travel-voucher:noun",
+    "unresolved_synonyms": [
+      "flight voucher",
+      "travel credit"
+    ]
   },
   {
     "id": "en:warranty-claim:noun",
@@ -2801,7 +2972,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2816,10 +2987,6 @@
     "emoji": "🧾",
     "countability": "countable",
     "plural_form": "warranty claims",
-    "synonyms": [
-      "guarantee claim",
-      "repair request"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -2827,7 +2994,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:warranty-claim:noun",
+    "unresolved_synonyms": [
+      "guarantee claim",
+      "repair request"
+    ]
   },
   {
     "id": "en:wire-transfer-fee:noun",
@@ -2837,7 +3009,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2852,10 +3024,6 @@
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "wire transfer fees",
-    "synonyms": [
-      "bank transfer fee",
-      "remittance fee"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -2863,7 +3031,14 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:wire-transfer-fee:noun",
+    "unresolved_synonyms": [
+      "bank transfer fee"
+    ],
+    "synonym_ids": [
+      "en:remittance-fee:noun"
+    ]
   },
   {
     "id": "en:bank-hold:noun",
@@ -2873,7 +3048,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2888,10 +3063,6 @@
     "emoji": "🏦",
     "countability": "countable",
     "plural_form": "bank holds",
-    "synonyms": [
-      "temporary charge",
-      "funds freeze"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -2899,7 +3070,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:bank-hold:noun",
+    "unresolved_synonyms": [
+      "temporary charge",
+      "funds freeze"
+    ]
   },
   {
     "id": "en:billing-error:noun",
@@ -2909,7 +3085,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2924,10 +3100,6 @@
     "emoji": "🧾",
     "countability": "countable",
     "plural_form": "billing errors",
-    "synonyms": [
-      "invoicing mistake",
-      "accounting error"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -2935,7 +3107,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:billing-error:noun",
+    "unresolved_synonyms": [
+      "invoicing mistake",
+      "accounting error"
+    ]
   },
   {
     "id": "en:cancellation-fee:noun",
@@ -2945,7 +3122,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2960,10 +3137,6 @@
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "cancellation fees",
-    "synonyms": [
-      "cancellation penalty",
-      "termination charge"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -2971,7 +3144,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cancellation-fee:noun",
+    "unresolved_synonyms": [
+      "cancellation penalty",
+      "termination charge"
+    ]
   },
   {
     "id": "en:credit-limit:noun",
@@ -2981,7 +3159,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -2996,10 +3174,6 @@
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "credit limits",
-    "synonyms": [
-      "card limit",
-      "maximum credit ceiling"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -3007,7 +3181,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:credit-limit:noun",
+    "unresolved_synonyms": [
+      "card limit",
+      "maximum credit ceiling"
+    ]
   },
   {
     "id": "en:credit-voucher:noun",
@@ -3017,7 +3196,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3032,10 +3211,6 @@
     "emoji": "🎟️",
     "countability": "countable",
     "plural_form": "credit vouchers",
-    "synonyms": [
-      "store credit",
-      "refund voucher"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -3043,7 +3218,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:credit-voucher:noun",
+    "unresolved_synonyms": [
+      "store credit",
+      "refund voucher"
+    ]
   },
   {
     "id": "en:emergency-fund:noun",
@@ -3053,7 +3233,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3068,10 +3248,6 @@
     "emoji": "💰",
     "countability": "countable",
     "plural_form": "emergency funds",
-    "synonyms": [
-      "contingency reserve",
-      "rainy-day fund"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -3079,7 +3255,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:emergency-fund:noun",
+    "unresolved_synonyms": [
+      "contingency reserve",
+      "rainy-day fund"
+    ]
   },
   {
     "id": "en:exchange-window:noun",
@@ -3089,7 +3270,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3104,10 +3285,6 @@
     "emoji": "⏳",
     "countability": "countable",
     "plural_form": "exchange windows",
-    "synonyms": [
-      "return period",
-      "swap timeframe"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -3115,7 +3292,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:exchange-window:noun",
+    "unresolved_synonyms": [
+      "return period",
+      "swap timeframe"
+    ]
   },
   {
     "id": "en:international-transfer:noun",
@@ -3125,7 +3307,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3140,10 +3322,6 @@
     "emoji": "💸",
     "countability": "countable",
     "plural_form": "international transfers",
-    "synonyms": [
-      "cross-border transfer",
-      "wire transfer"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -3151,7 +3329,14 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:international-transfer:noun",
+    "unresolved_synonyms": [
+      "cross-border transfer"
+    ],
+    "synonym_ids": [
+      "en:wire-transfer:noun"
+    ]
   },
   {
     "id": "en:loyalty-scheme:noun",
@@ -3161,7 +3346,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3176,10 +3361,6 @@
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "loyalty schemes",
-    "synonyms": [
-      "rewards program",
-      "frequent flyer scheme"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -3187,7 +3368,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:loyalty-scheme:noun",
+    "unresolved_synonyms": [
+      "rewards program",
+      "frequent flyer scheme"
+    ]
   },
   {
     "id": "en:membership-discount:noun",
@@ -3197,7 +3383,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3212,10 +3398,6 @@
     "emoji": "🏷️",
     "countability": "countable",
     "plural_form": "membership discounts",
-    "synonyms": [
-      "member saving",
-      "subscriber discount"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -3223,7 +3405,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:membership-discount:noun",
+    "unresolved_synonyms": [
+      "member saving",
+      "subscriber discount"
+    ]
   },
   {
     "id": "en:membership-points:noun",
@@ -3233,7 +3420,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3247,10 +3434,6 @@
     "transcription": "/ˈmem.bə.ʃɪp pɔɪnts/",
     "emoji": "💳",
     "countability": "pluralia_tantum",
-    "synonyms": [
-      "loyalty points",
-      "reward points"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -3258,7 +3441,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:membership-points:noun",
+    "unresolved_synonyms": [
+      "loyalty points",
+      "reward points"
+    ]
   },
   {
     "id": "en:negotiated-price:noun",
@@ -3268,7 +3456,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3283,10 +3471,6 @@
     "emoji": "🏷️",
     "countability": "countable",
     "plural_form": "negotiated prices",
-    "synonyms": [
-      "agreed price",
-      "bargained rate"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -3294,7 +3478,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:negotiated-price:noun",
+    "unresolved_synonyms": [
+      "agreed price",
+      "bargained rate"
+    ]
   },
   {
     "id": "en:partial-refund:noun",
@@ -3304,7 +3493,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3319,20 +3508,21 @@
     "emoji": "💸",
     "countability": "countable",
     "plural_form": "partial refunds",
-    "synonyms": [
-      "pro-rata refund",
-      "partial reimbursement"
-    ],
-    "antonyms": [
-      "full refund"
-    ],
     "tags": [
       "economy",
       "travel"
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:partial-refund:noun",
+    "unresolved_synonyms": [
+      "pro-rata refund",
+      "partial reimbursement"
+    ],
+    "unresolved_antonyms": [
+      "full refund"
+    ]
   },
   {
     "id": "en:personal-allowance:noun",
@@ -3342,7 +3532,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3357,10 +3547,6 @@
     "emoji": "💳",
     "countability": "countable",
     "plural_form": "personal allowances",
-    "synonyms": [
-      "tax-free allowance",
-      "individual allowance"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -3368,7 +3554,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:personal-allowance:noun",
+    "unresolved_synonyms": [
+      "tax-free allowance",
+      "individual allowance"
+    ]
   },
   {
     "id": "en:proof-of-funds:noun",
@@ -3378,7 +3569,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3392,10 +3583,6 @@
     "transcription": "/pruːf əv fʌndz/",
     "emoji": "🏦",
     "countability": "uncountable",
-    "synonyms": [
-      "financial proof",
-      "bank statement evidence"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -3403,7 +3590,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:proof-of-funds:noun",
+    "unresolved_synonyms": [
+      "financial proof",
+      "bank statement evidence"
+    ]
   },
   {
     "id": "en:receipt-for-expenses:noun",
@@ -3413,7 +3605,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -3428,10 +3620,6 @@
     "emoji": "🧾",
     "countability": "countable",
     "plural_form": "receipts for expenses",
-    "synonyms": [
-      "proof of payment",
-      "expense receipt"
-    ],
     "no_antonym": true,
     "tags": [
       "economy",
@@ -3439,7 +3627,12 @@
     ],
     "sub_theme": "commerce",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:receipt-for-expenses:noun",
+    "unresolved_synonyms": [
+      "proof of payment",
+      "expense receipt"
+    ]
   },
   {
     "id": "en:deal:noun",
@@ -3459,13 +3652,9 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/diːl/",
     "emoji": "🤝",
-    "synonyms": [
-      "agreement",
-      "bargain"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "deals",
@@ -3478,6 +3667,12 @@
     ],
     "collocations": [
       "a great deal"
+    ],
+    "pos": "noun",
+    "sense_group": "en:deal:noun",
+    "synonym_ids": [
+      "en:agreement:noun",
+      "en:bargain:noun"
     ]
   },
   {
@@ -3504,15 +3699,16 @@
     "sub_theme": "commerce",
     "transcription": "/ˈmɑː.kɪt/",
     "emoji": "📈",
-    "synonyms": [
-      "trade",
-      "commerce"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
-    "updated": "2026-12-05",
-    "sense_group": "en:market",
-    "sense_index": 2
+    "updated": "2026-12-11",
+    "sense_group": "en:market:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:trade:noun",
+      "en:commerce:noun"
+    ]
   },
   {
     "id": "en:penny:noun",
@@ -3532,7 +3728,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3542,7 +3738,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:penny:noun"
   },
   {
     "id": "en:grant:noun",
@@ -3562,7 +3760,7 @@
       }
     },
     "theme": "business",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3575,7 +3773,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:grant:noun"
   },
   {
     "id": "en:inventory:noun",
@@ -3596,14 +3796,15 @@
     },
     "theme": "business",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪnvəntɔːri/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "inventories"
+    "plural_form": "inventories",
+    "sense_group": "en:inventory:noun"
   },
   {
     "id": "en:brand:verb",
@@ -3624,7 +3825,7 @@
     },
     "theme": "business",
     "sub_theme": "commerce",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbɹænd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3636,7 +3837,8 @@
     ],
     "related_forms": [
       "to brand"
-    ]
+    ],
+    "sense_group": "en:brand:verb"
   },
   {
     "id": "en:exchange:verb",
@@ -3657,7 +3859,7 @@
     },
     "theme": "business",
     "sub_theme": "commerce",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɛksˈt͡ʃeɪnd͡ʒ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3669,7 +3871,8 @@
     ],
     "related_forms": [
       "to exchange"
-    ]
+    ],
+    "sense_group": "en:exchange:verb"
   },
   {
     "id": "en:market:verb",
@@ -3690,7 +3893,7 @@
     },
     "theme": "business",
     "sub_theme": "commerce",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɑːkɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3702,7 +3905,8 @@
     ],
     "related_forms": [
       "to market"
-    ]
+    ],
+    "sense_group": "en:market:verb"
   },
   {
     "id": "en:supply:verb",
@@ -3723,7 +3927,7 @@
     },
     "theme": "business",
     "sub_theme": "commerce",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsʌp.li/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3736,7 +3940,8 @@
     ],
     "related_forms": [
       "to supply"
-    ]
+    ],
+    "sense_group": "en:supply:verb"
   },
   {
     "id": "en:trade:verb",
@@ -3757,7 +3962,7 @@
     },
     "theme": "business",
     "sub_theme": "commerce",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/tɹeɪd/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3769,7 +3974,8 @@
     ],
     "related_forms": [
       "to trade"
-    ]
+    ],
+    "sense_group": "en:trade:verb"
   },
   {
     "id": "en:boom:noun",
@@ -3779,7 +3985,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/buːm/",
     "emoji": "📈",
     "no_antonym": true,
@@ -3797,7 +4003,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:boom:noun"
   },
   {
     "id": "en:consumption:noun",
@@ -3807,7 +4015,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kənˈsʌmp.ʃən/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3823,7 +4031,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:consumption:noun"
   },
   {
     "id": "en:establishment:noun",
@@ -3833,7 +4043,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈstæb.lɪʃ.mənt/",
     "emoji": "🏢",
     "no_antonym": true,
@@ -3851,7 +4061,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:establishment:noun"
   },
   {
     "id": "en:gain:noun",
@@ -3861,7 +4073,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡeɪn/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3879,7 +4091,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:gain:noun"
   },
   {
     "id": "en:warehouse:noun",
@@ -3889,7 +4103,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈweə.haʊs/",
     "emoji": "🏭",
     "no_antonym": true,
@@ -3907,7 +4121,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:warehouse:noun"
   },
   {
     "id": "en:retail:noun",
@@ -3917,7 +4133,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "business",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈriː.teɪl/",
     "emoji": "🛍️",
     "no_antonym": true,
@@ -3933,6 +4149,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:retail:noun"
   }
 ]

@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A2",
-  "count": 463,
+  "count": 465,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -98,6 +98,53 @@
       },
       "tags": [
         "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:adulto:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "adulto",
+        "transcription": "/aˈdul.to/",
+        "definition": "Persona che ha raggiunto la maturità."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« adulto » has a singular and a plural: « adulti ». Example: L'adulto accompagnava il bambino.",
+      "source": {
+        "entry": "it:adulto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=adulto"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -12966,6 +13013,53 @@
       "tags": [
         "housing",
         "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:morte:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "morte",
+        "transcription": "/ˈmɔr.te/",
+        "definition": "Fine della vita."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« morte » is uncountable, so it is used in the singular only. Example: La morte del re cambiò il regno.",
+      "source": {
+        "entry": "it:morte:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=morte"
+      },
+      "tags": [
+        "general",
+        "common_things"
       ]
     },
     {

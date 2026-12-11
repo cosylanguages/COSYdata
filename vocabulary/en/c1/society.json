@@ -17,18 +17,13 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/əˌkʌl.tʃərˈeɪ.ʃən/",
     "transcription_variants": {
       "us": "/əˌkʌl.tʃɚˈeɪ.ʃən/"
     },
     "emoji": "🌐",
     "countability": "uncountable",
-    "synonyms": [
-      "assimilation",
-      "cultural adaptation",
-      "socialization"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -40,6 +35,15 @@
         "term": "acculturational",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:acculturation:noun",
+    "unresolved_synonyms": [
+      "socialization"
+    ],
+    "synonym_ids": [
+      "en:assimilation:noun",
+      "en:cultural-adaptation:noun"
     ]
   },
   {
@@ -60,18 +64,10 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/kəˈlek.tɪv/",
     "emoji": "👥",
     "countability": "countable",
-    "synonyms": [
-      "cooperative",
-      "commune",
-      "association"
-    ],
-    "antonyms": [
-      "individual"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -82,6 +78,18 @@
         "term": "collectivize",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:collective:noun",
+    "unresolved_synonyms": [
+      "commune"
+    ],
+    "synonym_ids": [
+      "en:cooperative:adjective",
+      "en:association:noun"
+    ],
+    "antonym_ids": [
+      "en:individual:noun"
     ]
   },
   {
@@ -102,17 +110,21 @@
       }
     },
     "theme": "society",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌdem.əˈɡræf.ɪk/",
     "emoji": "📊",
     "countability": "countable",
-    "synonyms": [
-      "sector",
-      "population group",
-      "bracket"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:demographic:noun",
+    "unresolved_synonyms": [
+      "population group"
+    ],
+    "synonym_ids": [
+      "en:sector:noun",
+      "en:bracket:noun"
+    ]
   },
   {
     "id": "en:ethnocentrism:noun",
@@ -132,23 +144,27 @@
       }
     },
     "theme": "society",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌeθ.nəʊˈsen.trɪ.zəm/",
     "transcription_variants": {
       "us": "/ˌeθ.noʊˈsen.trɪ.zəm/"
     },
     "emoji": "👁️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:ethnocentrism:noun",
+    "unresolved_synonyms": [
       "cultural bias",
       "chauvinism",
       "parochialism"
     ],
-    "antonyms": [
-      "cultural relativism",
+    "unresolved_antonyms": [
       "xenocentrism"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:cultural-relativism:noun"
+    ]
   },
   {
     "id": "en:intersectionality:noun",
@@ -169,7 +185,7 @@
       }
     },
     "theme": "society",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -179,12 +195,14 @@
     },
     "emoji": "🔀",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:intersectionality:noun",
+    "unresolved_synonyms": [
       "overlapping identities",
       "interconnectedness"
-    ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:meritocratic:adjective",
@@ -204,23 +222,26 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌmer.ɪ.təˈkræt.ɪk/",
     "transcription_variants": {
       "us": "/ˌmer.ə.t̬əˈkræt̬.ɪk/"
     },
     "emoji": "🏆",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "adjective",
+    "unit_type": "word",
+    "sense_group": "en:meritocratic:adjective",
+    "unresolved_synonyms": [
       "performance-based",
       "capability-based"
     ],
-    "antonyms": [
-      "nepotistic",
-      "hereditary"
+    "unresolved_antonyms": [
+      "nepotistic"
     ],
-    "sub_theme": "general",
-    "pos": "adjective",
-    "unit_type": "word"
+    "antonym_ids": [
+      "en:hereditary:adjective"
+    ]
   },
   {
     "id": "en:multiculturalism:noun",
@@ -240,22 +261,26 @@
       }
     },
     "theme": "society",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌmʌl.tiˈkʌl.tʃər.əl.ɪ.zəm/",
     "transcription_variants": {
       "us": "/ˌmʌl.tiˈkʌl.tʃɚ.əl.ɪ.zəm/"
     },
     "emoji": "🌐",
     "countability": "uncountable",
-    "synonyms": [
-      "cultural diversity",
-      "pluralism"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:multiculturalism:noun",
+    "unresolved_synonyms": [
+      "cultural diversity"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "monoculturalism",
       "assimilationism"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:pluralism:noun"
+    ]
   },
   {
     "id": "en:normative:adjective",
@@ -285,22 +310,28 @@
       }
     },
     "theme": "society",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈnɔː.mə.tɪv/",
     "transcription_variants": {
       "us": "/ˈnɔːr.mə.t̬ɪv/"
     },
     "emoji": "📏",
-    "synonyms": [
-      "prescriptive",
-      "standardizing",
-      "canonical"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:normative:adjective",
+    "unresolved_synonyms": [
+      "standardizing"
     ],
-    "antonyms": [
-      "descriptive",
+    "unresolved_antonyms": [
       "deviant"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:prescriptive:adjective",
+      "en:canonical:adjective"
+    ],
+    "antonym_ids": [
+      "en:descriptive:adjective"
+    ]
   },
   {
     "id": "en:stratification:noun",
@@ -321,28 +352,32 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌstræt.ɪ.fɪˈkeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌstræt̬.ə.fəˈkeɪ.ʃən/"
     },
     "emoji": "📊",
     "countability": "uncountable",
-    "synonyms": [
-      "hierarchization",
-      "categorization",
-      "segmentation"
-    ],
-    "antonyms": [
-      "equalization",
-      "egalitarianism"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "stratify",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:stratification:noun",
+    "unresolved_synonyms": [
+      "hierarchization",
+      "categorization",
+      "segmentation"
+    ],
+    "unresolved_antonyms": [
+      "equalization"
+    ],
+    "antonym_ids": [
+      "en:egalitarianism:noun"
     ]
   },
   {
@@ -363,7 +398,7 @@
       }
     },
     "theme": "society",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -372,12 +407,14 @@
       "us": "/ˌsoʊ.si.oʊˈkʌl.tʃɚ.əl/"
     },
     "emoji": "🌐",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:sociocultural:adjective",
+    "unresolved_synonyms": [
       "socio-cultural",
       "societal-cultural"
-    ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:movement:noun",
@@ -397,15 +434,10 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmuːv.mənt/",
     "emoji": "🪧",
     "countability": "countable",
-    "synonyms": [
-      "campaign",
-      "coalition",
-      "drive"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -417,6 +449,13 @@
     ],
     "collocations": [
       "feminist movement"
+    ],
+    "pos": "noun",
+    "sense_group": "en:movement:noun",
+    "synonym_ids": [
+      "en:campaign:noun",
+      "en:coalition:noun",
+      "en:drive:noun"
     ]
   },
   {
@@ -438,21 +477,12 @@
       }
     },
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈstrʌk.tʃər.əl/",
     "transcription_variants": {
       "us": "/ˈstrʌk.tʃɚ.əl/"
     },
     "emoji": "🏛️",
-    "synonyms": [
-      "systemic",
-      "institutional",
-      "fundamental"
-    ],
-    "antonyms": [
-      "superficial",
-      "incidental"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -467,6 +497,17 @@
       "structural element",
       "structural feature",
       "structural properties"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:structural:adjective",
+    "synonym_ids": [
+      "en:systemic:adjective",
+      "en:institutional:adjective",
+      "en:fundamental:adjective"
+    ],
+    "antonym_ids": [
+      "en:superficial:adjective",
+      "en:incidental:adjective"
     ]
   },
   {
@@ -487,23 +528,27 @@
       }
     },
     "theme": "society",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/səbˈæl.tən/",
     "transcription_variants": {
       "us": "/ˈsʌb.əl.tɚn/"
     },
     "emoji": "👤",
     "countability": "countable",
-    "synonyms": [
-      "subordinate",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:subaltern:noun",
+    "unresolved_synonyms": [
       "underclass",
       "underdog"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "hegemon",
       "ruling class"
     ],
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:subordinate:noun"
+    ]
   },
   {
     "id": "en:xenophobic:adjective",
@@ -523,22 +568,12 @@
       }
     },
     "theme": "society",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌzen.əˈfəʊ.bɪk/",
     "transcription_variants": {
       "us": "/ˌzen.əˈfoʊ.bɪk/"
     },
     "emoji": "🚫",
-    "synonyms": [
-      "chauvinistic",
-      "jingoistic",
-      "intolerant"
-    ],
-    "antonyms": [
-      "xenophilic",
-      "welcoming",
-      "tolerant"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -546,6 +581,20 @@
         "form": "noun",
         "entry": "en:xenophobia:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:xenophobic:adjective",
+    "unresolved_synonyms": [
+      "chauvinistic",
+      "jingoistic",
+      "intolerant"
+    ],
+    "unresolved_antonyms": [
+      "xenophilic",
+      "welcoming"
+    ],
+    "antonym_ids": [
+      "en:tolerant:adjective"
     ]
   },
   {
@@ -566,20 +615,22 @@
       }
     },
     "theme": "society",
-    "updated": "2025-01-15",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈtsaɪt.ɡaɪst/",
     "emoji": "⏳",
     "countability": "uncountable",
-    "synonyms": [
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:zeitgeist:noun",
+    "unresolved_synonyms": [
       "spirit of the age",
       "ethos",
       "climate of opinion"
-    ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:countercultural:noun",
@@ -603,23 +654,27 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌkaʊn.təˈkʌl.tʃər.əl/",
     "transcription_variants": {
       "us": "/ˌkaʊn.t̬ɚˈkʌl.tʃɚ.əl/"
     },
     "emoji": "🎸",
     "countability": "uncountable",
-    "synonyms": [
-      "bohemian",
-      "nonconformist",
-      "subversive"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:countercultural:noun",
+    "unresolved_synonyms": [
+      "bohemian"
     ],
-    "antonyms": [
-      "establishment",
-      "mainstream"
+    "synonym_ids": [
+      "en:nonconformist:adjective",
+      "en:subversive:adjective"
     ],
-    "sub_theme": "general"
+    "antonym_ids": [
+      "en:establishment:noun",
+      "en:mainstream:noun"
+    ]
   },
   {
     "id": "en:collective-consciousness:noun",
@@ -643,23 +698,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/kəˈlek.tɪv ˈkɒn.ʃəs.nəs/",
     "transcription_variants": {
       "us": "/kəˈlek.tɪv ˈkɑːn.ʃəs.nəs/"
     },
     "emoji": "🧠",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:collective-consciousness:noun",
+    "unresolved_synonyms": [
       "shared mindset",
       "communal awareness"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "individual consciousness"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:cultural-hegemony:noun",
@@ -683,23 +739,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌl.tʃər.əl hɪˈɡem.ə.ni/",
     "transcription_variants": {
       "us": "/ˈkʌl.tʃɚ.əl hɪˈdʒem.ə.ni/"
     },
     "emoji": "👑",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:cultural-hegemony:noun",
+    "unresolved_synonyms": [
       "cultural dominance",
       "ideological supremacy"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "cultural pluralism"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:social-stratification:noun",
@@ -723,24 +780,27 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsəʊ.ʃəl ˌstræt.ɪ.fɪˈkeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˈsoʊ.ʃəl ˌstræt̬.ə.fəˈkeɪ.ʃən/"
     },
     "emoji": "📊",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:social-stratification:noun",
+    "unresolved_synonyms": [
       "class hierarchy",
       "social ranking"
     ],
-    "antonyms": [
-      "classless society",
-      "egalitarianism"
+    "unresolved_antonyms": [
+      "classless society"
     ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:egalitarianism:noun"
+    ]
   },
   {
     "id": "en:marginalization:noun",
@@ -764,22 +824,13 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˌmɑː.dʒɪ.nəl.aɪˈzeɪ.ʃən/",
     "transcription_variants": {
       "us": "/ˌmɑːr.dʒə.nəl.əˈzeɪ.ʃən/"
     },
     "emoji": "🧱",
     "countability": "uncountable",
-    "synonyms": [
-      "alienation",
-      "disenfranchisement",
-      "exclusion"
-    ],
-    "antonyms": [
-      "integration",
-      "inclusion"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -792,6 +843,17 @@
         "form": "verb",
         "entry": "en:marginalize:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:marginalization:noun",
+    "synonym_ids": [
+      "en:alienation:noun",
+      "en:disenfranchisement:noun",
+      "en:exclusion:noun"
+    ],
+    "antonym_ids": [
+      "en:integration:noun",
+      "en:inclusion:noun"
     ]
   },
   {
@@ -816,20 +878,21 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "countable",
     "transcription": "/sɪˈstem.ɪk ˈbaɪ.əs/",
     "emoji": "⚖️",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:systemic-bias:noun",
+    "unresolved_synonyms": [
       "institutional prejudice",
       "structural discrimination"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "institutional neutrality"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:unconscious-bias:noun",
@@ -853,24 +916,27 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "countable",
     "transcription": "/ʌnˈkɒn.ʃəs ˈbaɪ.əs/",
     "transcription_variants": {
       "us": "/ʌnˈkɑːn.ʃəs ˈbaɪ.əs/"
     },
     "emoji": "🧠",
-    "synonyms": [
-      "implicit bias",
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:unconscious-bias:noun",
+    "unresolved_synonyms": [
       "implicit prejudice"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "conscious awareness",
       "explicit bias"
     ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    "synonym_ids": [
+      "en:implicit-bias:noun"
+    ]
   },
   {
     "id": "en:cultural-capital:noun",
@@ -895,21 +961,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌl.tʃər.əl ˈkæp.ɪ.təl/",
     "transcription_variants": {
       "us": "/ˈkʌl.tʃɚ.əl ˈkæp.ə.t̬əl/"
     },
     "emoji": "🏛️",
     "countability": "uncountable",
-    "synonyms": [
-      "social assets",
-      "cultural knowledge"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cultural-capital:noun",
+    "unresolved_synonyms": [
+      "social assets",
+      "cultural knowledge"
+    ]
   },
   {
     "id": "en:social-mobility:noun",
@@ -934,23 +1001,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsəʊ.ʃəl məʊˈbɪl.ə.ti/",
     "transcription_variants": {
       "us": "/ˈsoʊ.ʃəl moʊˈbɪl.ə.t̬i/"
     },
     "emoji": "📈",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:social-mobility:noun",
+    "unresolved_synonyms": [
       "socioeconomic advancement",
       "class mobility"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "social stagnation"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:tokenism:noun",
@@ -974,21 +1042,23 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈtəʊ.kən.ɪ.zəm/",
     "transcription_variants": {
       "us": "/ˈtoʊ.kən.ɪ.zəm/"
     },
     "emoji": "🏷️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:tokenism:noun",
+    "unresolved_synonyms": [
       "symbolic inclusion",
       "superficial representation"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "genuine inclusion"
-    ],
-    "sub_theme": "general"
+    ]
   },
   {
     "id": "en:performative-allyship:noun",
@@ -1012,23 +1082,26 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pəˈfɔː.mə.tɪv ˈæl.aɪ.ʃɪp/",
     "transcription_variants": {
       "us": "/pɚˈfɔːr.mə.t̬ɪv ˈæl.aɪ.ʃɪp/"
     },
     "emoji": "🎭",
     "countability": "uncountable",
-    "synonyms": [
-      "superficial support",
-      "virtue signaling"
-    ],
-    "antonyms": [
-      "genuine advocacy"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:performative-allyship:noun",
+    "unresolved_synonyms": [
+      "superficial support"
+    ],
+    "unresolved_antonyms": [
+      "genuine advocacy"
+    ],
+    "synonym_ids": [
+      "en:virtue-signaling:noun"
+    ]
   },
   {
     "id": "en:identity-politics:noun",
@@ -1052,7 +1125,7 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/aɪˈden.tə.ti ˈpɒl.ə.tɪks/",
     "transcription_variants": {
@@ -1060,14 +1133,15 @@
     },
     "emoji": "🗳️",
     "singular_workaround": "identity politic",
-    "synonyms": [
-      "group identity activism",
-      "tribal politics"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:identity-politics:noun",
+    "unresolved_synonyms": [
+      "group identity activism",
+      "tribal politics"
+    ]
   },
   {
     "id": "en:virtue-signaling:noun",
@@ -1091,23 +1165,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈvɜː.tʃuː ˌsɪɡ.nəl.ɪŋ/",
     "transcription_variants": {
       "us": "/ˈvɝː.tʃuː ˌsɪɡ.nəl.ɪŋ/"
     },
     "emoji": "🗣️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:virtue-signaling:noun",
+    "unresolved_synonyms": [
       "grandstanding",
       "moral posturing"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "quiet advocacy"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:moral-panic:noun",
@@ -1131,23 +1206,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌmɒr.əl ˈpæn.ɪk/",
     "transcription_variants": {
       "us": "/ˌmɔːr.əl ˈpæn.ɪk/"
     },
     "emoji": "😱",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:moral-panic:noun",
+    "unresolved_synonyms": [
       "mass hysteria",
       "widespread alarm"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "public composure"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:culture-war:noun",
@@ -1171,21 +1247,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌl.tʃər wɔːr/",
     "transcription_variants": {
       "us": "/ˈkʌl.tʃɚ wɔːr/"
     },
     "emoji": "⚔️",
     "countability": "countable",
-    "synonyms": [
-      "ideological conflict",
-      "values clash"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:culture-war:noun",
+    "unresolved_synonyms": [
+      "ideological conflict",
+      "values clash"
+    ]
   },
   {
     "id": "en:generational-divide:noun",
@@ -1209,20 +1286,23 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌdʒen.əˈreɪ.ʃən.əl dɪˈvaɪd/",
     "emoji": "⏳",
     "countability": "countable",
-    "synonyms": [
-      "generation gap",
-      "intergenerational rift"
-    ],
-    "antonyms": [
-      "intergenerational harmony"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:generational-divide:noun",
+    "unresolved_synonyms": [
+      "intergenerational rift"
+    ],
+    "unresolved_antonyms": [
+      "intergenerational harmony"
+    ],
+    "synonym_ids": [
+      "en:generation-gap:noun"
+    ]
   },
   {
     "id": "en:digital-divide:noun",
@@ -1246,23 +1326,24 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌdɪdʒ.ɪ.təl dɪˈvaɪd/",
     "transcription_variants": {
       "us": "/ˌdɪdʒ.ə.t̬əl dɪˈvaɪd/"
     },
     "emoji": "💻",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:digital-divide:noun",
+    "unresolved_synonyms": [
       "technological inequality",
       "digital gap"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "digital equity"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:socioeconomic-status:noun",
@@ -1286,21 +1367,22 @@
       "spoken",
       "advanced"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˌsəʊ.si.əʊˌiː.kəˈnɒm.ɪk ˈsteɪ.təs/",
     "transcription_variants": {
       "us": "/ˌsoʊ.si.oʊˌiː.kəˈnɑː.mɪk ˈstæt̬.əs/"
     },
     "emoji": "📊",
-    "synonyms": [
-      "social standing",
-      "economic bracket"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:socioeconomic-status:noun",
+    "unresolved_synonyms": [
+      "social standing",
+      "economic bracket"
+    ]
   },
   {
     "id": "en:a-rite-of-passage:noun",
@@ -1321,19 +1403,22 @@
         ]
       }
     },
-    "synonyms": [
-      "initiation",
-      "milestone",
-      "ceremony"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🎓",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "rites of passage",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:a-rite-of-passage:noun",
+    "unresolved_synonyms": [
+      "initiation"
+    ],
+    "synonym_ids": [
+      "en:milestone:noun",
+      "en:ceremony:noun"
+    ]
   },
   {
     "id": "en:aging-population:noun",
@@ -1354,17 +1439,18 @@
         ]
       }
     },
-    "synonyms": [
-      "greying population",
-      "demographic aging"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "👵",
     "no_antonym": true,
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:aging-population:noun",
+    "unresolved_synonyms": [
+      "greying population",
+      "demographic aging"
+    ]
   },
   {
     "id": "en:an-open-secret:noun",
@@ -1385,19 +1471,20 @@
         ]
       }
     },
-    "synonyms": [
-      "public secret",
-      "known fact"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🤫",
-    "antonyms": [
-      "closely guarded secret"
-    ],
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:an-open-secret:noun",
+    "unresolved_synonyms": [
+      "public secret",
+      "known fact"
+    ],
+    "unresolved_antonyms": [
+      "closely guarded secret"
+    ]
   },
   {
     "id": "en:brain-drain:noun",
@@ -1418,19 +1505,20 @@
         ]
       }
     },
-    "synonyms": [
-      "human capital flight",
-      "exodus of talent"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🧠",
-    "antonyms": [
-      "brain gain"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:brain-drain:noun",
+    "unresolved_synonyms": [
+      "human capital flight",
+      "exodus of talent"
+    ],
+    "unresolved_antonyms": [
+      "brain gain"
+    ]
   },
   {
     "id": "en:demographic-shift:noun",
@@ -1451,17 +1539,18 @@
         ]
       }
     },
-    "synonyms": [
-      "population shift",
-      "demographic change"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "📊",
     "no_antonym": true,
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:demographic-shift:noun",
+    "unresolved_synonyms": [
+      "population shift",
+      "demographic change"
+    ]
   },
   {
     "id": "en:downward-mobility:noun",
@@ -1482,19 +1571,20 @@
         ]
       }
     },
-    "synonyms": [
-      "social decline",
-      "economic demotion"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "📉",
-    "antonyms": [
-      "upward mobility"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:downward-mobility:noun",
+    "unresolved_synonyms": [
+      "social decline",
+      "economic demotion"
+    ],
+    "antonym_ids": [
+      "en:upward-mobility:noun"
+    ]
   },
   {
     "id": "en:systemic-issue:noun",
@@ -1515,19 +1605,20 @@
         ]
       }
     },
-    "synonyms": [
-      "institutional problem",
-      "structural flaw"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "⚙️",
-    "antonyms": [
-      "isolated incident"
-    ],
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:systemic-issue:noun",
+    "unresolved_synonyms": [
+      "institutional problem",
+      "structural flaw"
+    ],
+    "unresolved_antonyms": [
+      "isolated incident"
+    ]
   },
   {
     "id": "en:unwritten-rule:noun",
@@ -1548,20 +1639,21 @@
         ]
       }
     },
-    "synonyms": [
-      "tacit understanding",
-      "customary norm"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "📜",
-    "antonyms": [
-      "formal law",
-      "written code"
-    ],
     "countability": "countable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:unwritten-rule:noun",
+    "unresolved_synonyms": [
+      "tacit understanding",
+      "customary norm"
+    ],
+    "unresolved_antonyms": [
+      "formal law",
+      "written code"
+    ]
   },
   {
     "id": "en:upward-mobility:noun",
@@ -1582,19 +1674,20 @@
         ]
       }
     },
-    "synonyms": [
-      "social advancement",
-      "economic progress"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "📈",
-    "antonyms": [
-      "downward mobility"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:upward-mobility:noun",
+    "unresolved_synonyms": [
+      "social advancement",
+      "economic progress"
+    ],
+    "antonym_ids": [
+      "en:downward-mobility:noun"
+    ]
   },
   {
     "id": "en:urban-sprawl:noun",
@@ -1627,20 +1720,21 @@
         ]
       }
     },
-    "synonyms": [
-      "suburban expansion",
-      "urban growth"
-    ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "emoji": "🏙️",
-    "antonyms": [
-      "urban consolidation",
-      "smart growth"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:urban-sprawl:noun",
+    "unresolved_synonyms": [
+      "suburban expansion",
+      "urban growth"
+    ],
+    "unresolved_antonyms": [
+      "urban consolidation",
+      "smart growth"
+    ]
   },
   {
     "id": "en:mixed-use-development:noun",
@@ -1651,13 +1745,9 @@
     "theme": "society",
     "emoji": "🏢",
     "countability": "countable",
-    "synonyms": [
-      "multi-purpose development",
-      "integrated complex"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌmɪkstˈjuːs dɪˈvel.əp.mənt/",
     "cefr_views": {
       "C1": {
@@ -1671,7 +1761,12 @@
     },
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:mixed-use-development:noun",
+    "unresolved_synonyms": [
+      "multi-purpose development",
+      "integrated complex"
+    ]
   },
   {
     "id": "en:transnational:adjective",
@@ -1681,17 +1776,8 @@
     "introduced_at": "C1",
     "theme": "society",
     "emoji": "🌐",
-    "synonyms": [
-      "multinational",
-      "cross-border",
-      "global"
-    ],
-    "antonyms": [
-      "domestic",
-      "national"
-    ],
     "language": "en",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/trænzˈnæʃ.ən.əl/",
     "cefr_views": {
       "C1": {
@@ -1703,7 +1789,20 @@
         ]
       }
     },
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:transnational:adjective",
+    "unresolved_synonyms": [
+      "multinational",
+      "cross-border"
+    ],
+    "synonym_ids": [
+      "en:global:adjective"
+    ],
+    "antonym_ids": [
+      "en:domestic:adjective",
+      "en:national:adjective"
+    ]
   },
   {
     "id": "en:surveillance-capitalism:noun",
@@ -1717,7 +1816,7 @@
     "transcription_variants": {
       "us": "/sɚˈveɪ.ləns ˈkæp.ə.t̬əl.ɪ.zəm/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1730,14 +1829,15 @@
     },
     "emoji": "👁️",
     "countability": "uncountable",
-    "synonyms": [
-      "data monetization",
-      "surveillance economy"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:surveillance-capitalism:noun",
+    "unresolved_synonyms": [
+      "data monetization",
+      "surveillance economy"
+    ]
   },
   {
     "id": "en:socioeconomic-stratification:noun",
@@ -1751,7 +1851,7 @@
     "transcription_variants": {
       "us": "/ˌsoʊ.si.oʊ.eː.kəˈnɑː.mɪk ˌstræt̬.ə.fəˈkeɪ.ʃən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1764,14 +1864,15 @@
     },
     "emoji": "📊",
     "countability": "uncountable",
-    "synonyms": [
-      "class hierarchy",
-      "social division"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:socioeconomic-stratification:noun",
+    "unresolved_synonyms": [
+      "class hierarchy",
+      "social division"
+    ]
   },
   {
     "id": "en:systemic-inequality:noun",
@@ -1785,7 +1886,7 @@
     "transcription_variants": {
       "us": "/sɪˈstem.ɪk ˌɪn.ɪˈkwɑː.lə.t̬i/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1798,16 +1899,19 @@
     },
     "emoji": "⚖️",
     "countability": "uncountable",
-    "synonyms": [
-      "institutional disparity",
-      "structural inequality"
-    ],
-    "antonyms": [
-      "systemic equality"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:systemic-inequality:noun",
+    "unresolved_synonyms": [
+      "institutional disparity"
+    ],
+    "unresolved_antonyms": [
+      "systemic equality"
+    ],
+    "synonym_ids": [
+      "en:structural-inequality:noun"
+    ]
   },
   {
     "id": "en:civil-discourse:noun",
@@ -1821,7 +1925,7 @@
     "transcription_variants": {
       "us": "/ˈsɪv.əl ˈdɪs.kɔːrs/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1834,17 +1938,18 @@
     },
     "emoji": "🗣️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "general",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:civil-discourse:noun",
+    "unresolved_synonyms": [
       "respectful debate",
       "constructive dialogue"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "hostile rhetoric",
       "uncivil debate"
-    ],
-    "sub_theme": "general",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:automation-displacement:noun",
@@ -1858,7 +1963,7 @@
     "transcription_variants": {
       "us": "/ˌɑː.t̬əˈmeɪ.ʃən dɪsˈpleɪs.mənt/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1871,14 +1976,15 @@
     },
     "emoji": "🤖",
     "countability": "uncountable",
-    "synonyms": [
-      "technological unemployment",
-      "robotic job displacement"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:automation-displacement:noun",
+    "unresolved_synonyms": [
+      "technological unemployment",
+      "robotic job displacement"
+    ]
   },
   {
     "id": "en:sworn-translator:noun",
@@ -1888,7 +1994,7 @@
     "level": "C1",
     "introduced_at": "C1",
     "theme": "society",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -1902,10 +2008,6 @@
     "transcription": "/swɔːn trænˈsleɪ.tər/",
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "certified translator",
-      "accredited translator"
-    ],
     "no_antonym": true,
     "tags": [
       "society",
@@ -1913,7 +2015,12 @@
     ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sworn-translator:noun",
+    "unresolved_synonyms": [
+      "certified translator",
+      "accredited translator"
+    ]
   },
   {
     "id": "en:accomplice:noun",
@@ -1934,18 +2041,20 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/əˈkɒm.plɪs/",
     "transcription_variants": {
       "us": "/əˈkɑm.pləs/"
     },
     "emoji": "🕵️",
-    "synonyms": [
-      "confederate"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "accomplices"
+    "plural_form": "accomplices",
+    "pos": "noun",
+    "sense_group": "en:accomplice:noun",
+    "unresolved_synonyms": [
+      "confederate"
+    ]
   },
   {
     "id": "en:attachment-style:noun",
@@ -1966,14 +2075,15 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˈtætʃmənt staɪl/",
     "emoji": "🧸",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "attachment styles",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:attachment-style:noun"
   },
   {
     "id": "en:caricature:noun",
@@ -1994,16 +2104,12 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɛrɪkətʃʊɚ/",
     "transcription_variants": {
       "uk": "/ˈkærɪkəˌtʃʊə/"
     },
     "emoji": "🎨",
-    "synonyms": [
-      "imitation",
-      "impersonation"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "caricatures",
@@ -2012,6 +2118,12 @@
         "term": "caricaturist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:caricature:noun",
+    "synonym_ids": [
+      "en:imitation:noun",
+      "en:impersonation:noun"
     ]
   },
   {
@@ -2033,11 +2145,13 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈplɪs.ɪ.ti/",
     "emoji": "🤝",
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:complicity:noun"
   },
   {
     "id": "en:culpable:adjective",
@@ -2058,14 +2172,9 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌlpəbəl/",
     "emoji": "⚖️",
-    "synonyms": [
-      "blameworthy",
-      "blamable",
-      "blameable"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -2073,6 +2182,13 @@
         "form": "noun",
         "entry": "en:culpability:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:culpable:adjective",
+    "unresolved_synonyms": [
+      "blameworthy",
+      "blamable",
+      "blameable"
     ]
   },
   {
@@ -2094,12 +2210,9 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈsɛp.tɪv/",
     "emoji": "🎭",
-    "synonyms": [
-      "delusory"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -2111,6 +2224,11 @@
         "form": "verb",
         "entry": "en:deceive:verb"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:deceptive:adjective",
+    "unresolved_synonyms": [
+      "delusory"
     ]
   },
   {
@@ -2132,12 +2250,9 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/diːˌhjuːmənaɪˈzeɪʃən/",
     "emoji": "🚫",
-    "synonyms": [
-      "dehumanisation"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
     "derivatives": [
@@ -2145,6 +2260,11 @@
         "term": "dehumanise",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:dehumanization:noun",
+    "unresolved_synonyms": [
+      "dehumanisation"
     ]
   },
   {
@@ -2166,17 +2286,19 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/dɪˌmɒkrətaɪˈzeɪʃən/",
     "transcription_variants": {
       "us": "/dɪˌmɑkrətəˈzeɪʃən/"
     },
     "emoji": "🗳️",
-    "synonyms": [
-      "democratisation"
-    ],
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:democratization:noun",
+    "unresolved_synonyms": [
+      "democratisation"
+    ]
   },
   {
     "id": "en:impunity:noun",
@@ -2197,11 +2319,13 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪmˈpjuːnɪti/",
     "emoji": "⚖️",
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:impunity:noun"
   },
   {
     "id": "en:in-group-favoritism:noun",
@@ -2222,13 +2346,14 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn ɡruːp ˈfeɪvərɪtɪzəm/",
     "emoji": "👥",
     "no_antonym": true,
     "countability": "uncountable",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:in-group-favoritism:noun"
   },
   {
     "id": "en:indoctrination:noun",
@@ -2249,7 +2374,7 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˌdɒktrɪˈneɪʃn/",
     "emoji": "🧠",
     "no_antonym": true,
@@ -2260,7 +2385,9 @@
         "form": "verb",
         "entry": "en:indoctrinate:verb"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:indoctrination:noun"
   },
   {
     "id": "en:out-group-derogation:noun",
@@ -2281,13 +2408,14 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈaʊt ɡruːp ˌderəˈɡeɪʃən/",
     "emoji": "🚫",
     "no_antonym": true,
     "countability": "uncountable",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:out-group-derogation:noun"
   },
   {
     "id": "en:pseudoscience:noun",
@@ -2308,11 +2436,13 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈsjuː.dəʊ.saɪ.əns/",
     "emoji": "🔮",
     "no_antonym": true,
-    "countability": "uncountable"
+    "countability": "uncountable",
+    "pos": "noun",
+    "sense_group": "en:pseudoscience:noun"
   },
   {
     "id": "en:scapegoat:noun",
@@ -2333,18 +2463,20 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈskeɪpˌgoʊt/",
     "transcription_variants": {
       "uk": "/ˈskeɪpˌgəʊt/"
     },
     "emoji": "🐐",
-    "synonyms": [
-      "whipping boy"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "plural_form": "scapegoats"
+    "plural_form": "scapegoats",
+    "pos": "noun",
+    "sense_group": "en:scapegoat:noun",
+    "synonym_ids": [
+      "en:whipping-boy:idiom"
+    ]
   },
   {
     "id": "en:social-cue:noun",
@@ -2365,14 +2497,15 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsəʊ.ʃəl kjuː/",
     "emoji": "👀",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "social cues",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:social-cue:noun"
   },
   {
     "id": "en:stigmatize:verb",
@@ -2393,14 +2526,9 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈstɪgmətaɪz/",
     "emoji": "🏷️",
-    "synonyms": [
-      "stigmatise",
-      "brand",
-      "denounce"
-    ],
     "no_antonym": true,
     "derivatives": [
       {
@@ -2412,6 +2540,15 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:stigmatize:verb",
+    "unresolved_synonyms": [
+      "stigmatise"
+    ],
+    "synonym_ids": [
+      "en:brand:verb",
+      "en:denounce:verb"
     ]
   },
   {
@@ -2423,15 +2560,8 @@
     "theme": "society",
     "emoji": "🛂",
     "countability": "uncountable",
-    "synonyms": [
-      "permanent residency",
-      "settled status"
-    ],
-    "antonyms": [
-      "temporary residence"
-    ],
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈdef.ɪ.nət liːv tuː rɪˈmeɪn/",
     "transcription_variants": {
       "us": "/ɪnˈdef.ə.nət liːv tuː rɪˈmeɪn/"
@@ -2448,7 +2578,17 @@
     },
     "sub_theme": "demographics",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:indefinite-leave-to-remain:noun",
+    "unresolved_synonyms": [
+      "settled status"
+    ],
+    "unresolved_antonyms": [
+      "temporary residence"
+    ],
+    "synonym_ids": [
+      "en:permanent-residency:noun"
+    ]
   },
   {
     "id": "en:naturalization-pathway:noun",
@@ -2462,7 +2602,7 @@
     "transcription_variants": {
       "us": "/ˌnætʃ.ɚ.əl.əˈzeɪ.ʃən ˈpæθ.weɪ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2475,14 +2615,15 @@
     },
     "emoji": "🛂",
     "countability": "countable",
-    "synonyms": [
-      "citizenship route",
-      "legal path to citizenship"
-    ],
     "no_antonym": true,
     "sub_theme": "demographics",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:naturalization-pathway:noun",
+    "unresolved_synonyms": [
+      "citizenship route",
+      "legal path to citizenship"
+    ]
   },
   {
     "id": "en:refugee-resettlement-policy:noun",
@@ -2496,7 +2637,7 @@
     "transcription_variants": {
       "us": "/ˌref.juˈdʒiː riːˈset.əl.mənt ˈpɑː.lə.si/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2509,14 +2650,15 @@
     },
     "emoji": "🕊️",
     "countability": "countable",
-    "synonyms": [
-      "humanitarian relocation policy",
-      "asylum policy"
-    ],
     "no_antonym": true,
     "sub_theme": "demographics",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:refugee-resettlement-policy:noun",
+    "unresolved_synonyms": [
+      "humanitarian relocation policy",
+      "asylum policy"
+    ]
   },
   {
     "id": "en:code-switch:verb",
@@ -2526,13 +2668,9 @@
     "introduced_at": "C1",
     "theme": "society",
     "emoji": "🗣️",
-    "synonyms": [
-      "alternate languages",
-      "switch communication registers"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkəʊd swɪtʃ/",
     "transcription_variants": {
       "us": "/ˈkoʊd swɪtʃ/"
@@ -2548,7 +2686,13 @@
       }
     },
     "sub_theme": "culture",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:code-switch:verb",
+    "unresolved_synonyms": [
+      "alternate languages",
+      "switch communication registers"
+    ]
   },
   {
     "id": "en:emotional-labor:noun",
@@ -2559,13 +2703,9 @@
     "theme": "society",
     "emoji": "🧠",
     "countability": "uncountable",
-    "synonyms": [
-      "emotional work",
-      "psychological regulation"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈməʊ.ʃən.əl ˈleɪ.bər/",
     "transcription_variants": {
       "us": "/ɪˈmoʊ.ʃən.əl ˈleɪ.bɚ/"
@@ -2582,7 +2722,12 @@
     },
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:emotional-labor:noun",
+    "unresolved_synonyms": [
+      "emotional work",
+      "psychological regulation"
+    ]
   },
   {
     "id": "en:hyphenated-identity:noun",
@@ -2593,13 +2738,9 @@
     "theme": "society",
     "emoji": "🏷️",
     "countability": "countable",
-    "synonyms": [
-      "dual-heritage identity",
-      "bicultural classification"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhaɪ.fən.eɪ.tɪd aɪˈden.tə.ti/",
     "cefr_views": {
       "C1": {
@@ -2613,7 +2754,12 @@
     },
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:hyphenated-identity:noun",
+    "unresolved_synonyms": [
+      "dual-heritage identity",
+      "bicultural classification"
+    ]
   },
   {
     "id": "en:microaggression:noun",
@@ -2624,13 +2770,9 @@
     "theme": "society",
     "emoji": "💬",
     "countability": "countable",
-    "synonyms": [
-      "subtle discrimination",
-      "implicit bias comment"
-    ],
     "no_antonym": true,
     "language": "en",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈmaɪ.krəʊ.əˌɡreʃ.ən/",
     "transcription_variants": {
       "us": "/ˈmaɪ.kroʊ.əˌɡreʃ.ən/"
@@ -2645,7 +2787,13 @@
         ]
       }
     },
-    "sub_theme": "culture"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:microaggression:noun",
+    "unresolved_synonyms": [
+      "subtle discrimination",
+      "implicit bias comment"
+    ]
   },
   {
     "id": "en:acculturative-stress:noun",
@@ -2659,7 +2807,7 @@
     "transcription_variants": {
       "us": "/əˌkʌl.tʃɚ.ə.t̬ɪv stres/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2672,14 +2820,15 @@
     },
     "emoji": "🧠",
     "countability": "uncountable",
-    "synonyms": [
-      "culture shock stress",
-      "adaptation anxiety"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:acculturative-stress:noun",
+    "unresolved_synonyms": [
+      "culture shock stress",
+      "adaptation anxiety"
+    ]
   },
   {
     "id": "en:assimilationist-pressure:noun",
@@ -2693,7 +2842,7 @@
     "transcription_variants": {
       "us": "/əˌsɪm.əˈleɪ.ʃən.ɪst ˈpreʃ.ɚ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2706,14 +2855,15 @@
     },
     "emoji": "👥",
     "countability": "uncountable",
-    "synonyms": [
-      "conformity pressure",
-      "cultural homogenization pressure"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:assimilationist-pressure:noun",
+    "unresolved_synonyms": [
+      "conformity pressure",
+      "cultural homogenization pressure"
+    ]
   },
   {
     "id": "en:code-switching-fluency:noun",
@@ -2727,7 +2877,7 @@
     "transcription_variants": {
       "us": "/koʊd ˈswɪtʃ.ɪŋ ˈfluː.ən.si/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2740,14 +2890,15 @@
     },
     "emoji": "🗣️",
     "countability": "uncountable",
-    "synonyms": [
-      "linguistic adaptability",
-      "cultural adaptability"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:code-switching-fluency:noun",
+    "unresolved_synonyms": [
+      "linguistic adaptability",
+      "cultural adaptability"
+    ]
   },
   {
     "id": "en:cosmopolitan-outlook:noun",
@@ -2761,7 +2912,7 @@
     "transcription_variants": {
       "us": "/ˌkɑːz.məˈpɑː.lə.t̬ən ˈaʊt.lʊk/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2774,18 +2925,19 @@
     },
     "emoji": "🌍",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "culture",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:cosmopolitan-outlook:noun",
+    "unresolved_synonyms": [
       "global perspective",
       "worldview",
       "open-mindedness"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "parochial outlook",
       "provincial mindset"
-    ],
-    "sub_theme": "culture",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:cross-cultural-leadership:noun",
@@ -2799,7 +2951,7 @@
     "transcription_variants": {
       "us": "/krɑːs ˈkʌl.tʃɚ.əl ˈliː.dɚ.ʃɪp/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2812,14 +2964,15 @@
     },
     "emoji": "🤝",
     "countability": "uncountable",
-    "synonyms": [
-      "intercultural management",
-      "global leadership"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cross-cultural-leadership:noun",
+    "unresolved_synonyms": [
+      "intercultural management",
+      "global leadership"
+    ]
   },
   {
     "id": "en:cultural-erosion:noun",
@@ -2833,7 +2986,7 @@
     "transcription_variants": {
       "us": "/ˈkʌl.tʃɚ.əl ɪˈroʊ.ʒən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2846,16 +2999,17 @@
     },
     "emoji": "🏛️",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "culture",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:cultural-erosion:noun",
+    "unresolved_synonyms": [
       "cultural loss",
       "cultural decline"
     ],
-    "antonyms": [
-      "cultural preservation"
-    ],
-    "sub_theme": "culture",
-    "pos": "noun",
-    "unit_type": "compound"
+    "antonym_ids": [
+      "en:cultural-preservation:noun"
+    ]
   },
   {
     "id": "en:cultural-fluidity:noun",
@@ -2869,7 +3023,7 @@
     "transcription_variants": {
       "us": "/ˈkʌl.tʃɚ.əl fluːˈɪd.ə.t̬i/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2882,16 +3036,17 @@
     },
     "emoji": "🌊",
     "countability": "uncountable",
-    "synonyms": [
+    "sub_theme": "culture",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:cultural-fluidity:noun",
+    "unresolved_synonyms": [
       "cultural adaptability",
       "intercultural agility"
     ],
-    "antonyms": [
+    "unresolved_antonyms": [
       "cultural rigidity"
-    ],
-    "sub_theme": "culture",
-    "pos": "noun",
-    "unit_type": "compound"
+    ]
   },
   {
     "id": "en:cultural-hybridity:noun",
@@ -2905,7 +3060,7 @@
     "transcription_variants": {
       "us": "/ˈkʌl.tʃɚ.əl haɪˈbrɪd.ə.t̬i/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2918,14 +3073,15 @@
     },
     "emoji": "🔀",
     "countability": "uncountable",
-    "synonyms": [
-      "cultural synthesis",
-      "bicultural fusion"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cultural-hybridity:noun",
+    "unresolved_synonyms": [
+      "cultural synthesis",
+      "bicultural fusion"
+    ]
   },
   {
     "id": "en:existential-displacement:noun",
@@ -2936,7 +3092,7 @@
     "introduced_at": "C1",
     "theme": "society",
     "transcription": "/ˌeɡ.zɪˈsten.ʃəl dɪsˈpleɪs.mənt/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2949,14 +3105,15 @@
     },
     "emoji": "🧳",
     "countability": "uncountable",
-    "synonyms": [
-      "profound alienation",
-      "ontological dislocation"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:existential-displacement:noun",
+    "unresolved_synonyms": [
+      "profound alienation",
+      "ontological dislocation"
+    ]
   },
   {
     "id": "en:hyphenated-existence:noun",
@@ -2970,7 +3127,7 @@
     "transcription_variants": {
       "us": "/ˈhaɪ.fən.eɪ.t̬ɪd ɪɡˈzɪs.təns/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -2983,14 +3140,15 @@
     },
     "emoji": "🔀",
     "countability": "countable",
-    "synonyms": [
-      "dual cultural living",
-      "bicultural lifestyle"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:hyphenated-existence:noun",
+    "unresolved_synonyms": [
+      "dual cultural living",
+      "bicultural lifestyle"
+    ]
   },
   {
     "id": "en:in-betweenness:noun",
@@ -3001,7 +3159,7 @@
     "introduced_at": "C1",
     "theme": "society",
     "transcription": "/ɪn bɪˈtwiːn.nəs/",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3014,13 +3172,17 @@
     },
     "emoji": "🌉",
     "countability": "uncountable",
-    "synonyms": [
-      "liminality",
+    "no_antonym": true,
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:in-betweenness:noun",
+    "unresolved_synonyms": [
       "dual belonging",
       "interstitiality"
     ],
-    "no_antonym": true,
-    "sub_theme": "culture"
+    "synonym_ids": [
+      "en:liminality:noun"
+    ]
   },
   {
     "id": "en:intergenerational-wisdom-sharing:noun",
@@ -3034,7 +3196,7 @@
     "transcription_variants": {
       "us": "/ˌɪn.t̬ɚˌdʒen.əˈreɪ.ʃən.əl ˈwɪz.dəm ˌʃer.ɪŋ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3047,14 +3209,15 @@
     },
     "emoji": "🌳",
     "countability": "uncountable",
-    "synonyms": [
-      "generational knowledge transfer",
-      "heritage transmission"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:intergenerational-wisdom-sharing:noun",
+    "unresolved_synonyms": [
+      "generational knowledge transfer",
+      "heritage transmission"
+    ]
   },
   {
     "id": "en:otherness:noun",
@@ -3068,7 +3231,7 @@
     "transcription_variants": {
       "us": "/ˈʌð.ɚ.nəs/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3081,21 +3244,27 @@
     },
     "emoji": "👤",
     "countability": "uncountable",
-    "synonyms": [
-      "alterity",
-      "foreignness",
-      "alienation"
-    ],
-    "antonyms": [
-      "sameness",
-      "belonging"
-    ],
     "sub_theme": "culture",
     "derivatives": [
       {
         "term": "other",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:otherness:noun",
+    "unresolved_synonyms": [
+      "alterity",
+      "foreignness"
+    ],
+    "unresolved_antonyms": [
+      "sameness"
+    ],
+    "synonym_ids": [
+      "en:alienation:noun"
+    ],
+    "antonym_ids": [
+      "en:belonging:noun"
     ]
   },
   {
@@ -3110,7 +3279,7 @@
     "transcription_variants": {
       "us": "/ˈruː.t̬ɪd.nəs/"
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3123,14 +3292,18 @@
     },
     "emoji": "🌳",
     "countability": "uncountable",
-    "synonyms": [
-      "anchoredness",
-      "sense of belonging"
+    "sub_theme": "culture",
+    "pos": "noun",
+    "sense_group": "en:rootedness:noun",
+    "unresolved_synonyms": [
+      "anchoredness"
     ],
-    "antonyms": [
-      "rootlessness"
+    "synonym_ids": [
+      "en:sense-of-belonging:noun"
     ],
-    "sub_theme": "culture"
+    "antonym_ids": [
+      "en:rootlessness:noun"
+    ]
   },
   {
     "id": "en:third-culture-identity:noun",
@@ -3144,7 +3317,7 @@
     "transcription_variants": {
       "us": "/θɝːd ˈkʌl.tʃɚ aɪˈden.t̬ə.t̬i/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3157,14 +3330,15 @@
     },
     "emoji": "🌏",
     "countability": "countable",
-    "synonyms": [
-      "TCK identity",
-      "transcultural identity"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:third-culture-identity:noun",
+    "unresolved_synonyms": [
+      "TCK identity",
+      "transcultural identity"
+    ]
   },
   {
     "id": "en:transnational-identity:noun",
@@ -3178,7 +3352,7 @@
     "transcription_variants": {
       "us": "/trænzˈnæʃ.ən.əl aɪˈden.t̬ə.t̬i/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3191,14 +3365,15 @@
     },
     "emoji": "🌐",
     "countability": "countable",
-    "synonyms": [
-      "cross-border identity",
-      "global identity"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:transnational-identity:noun",
+    "unresolved_synonyms": [
+      "cross-border identity",
+      "global identity"
+    ]
   },
   {
     "id": "en:wisdom-transmission:noun",
@@ -3209,7 +3384,7 @@
     "introduced_at": "C1",
     "theme": "society",
     "transcription": "/ˈwɪz.dəm trænzˈmɪʃ.ən/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3222,14 +3397,15 @@
     },
     "emoji": "📜",
     "countability": "uncountable",
-    "synonyms": [
-      "knowledge transfer",
-      "heritage passing"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:wisdom-transmission:noun",
+    "unresolved_synonyms": [
+      "knowledge transfer",
+      "heritage passing"
+    ]
   },
   {
     "id": "en:work-identity-fusion:noun",
@@ -3243,7 +3419,7 @@
     "transcription_variants": {
       "us": "/wɝːk aɪˈden.t̬ə.t̬i ˈfjuː.ʒən/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3256,14 +3432,15 @@
     },
     "emoji": "👔",
     "countability": "uncountable",
-    "synonyms": [
-      "career identification",
-      "job-centric identity"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:work-identity-fusion:noun",
+    "unresolved_synonyms": [
+      "career identification",
+      "job-centric identity"
+    ]
   },
   {
     "id": "en:belonging-versus-fitting-in:phrase",
@@ -3277,7 +3454,7 @@
     "transcription_variants": {
       "us": "/bɪˈlɑːŋ.ɪŋ ˈvɝː.səs ˈfɪt.ɪŋ ɪn/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3289,13 +3466,14 @@
       }
     },
     "emoji": "🧩",
-    "synonyms": [
-      "authentic connection vs conformity"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:belonging-versus-fitting-in:noun",
+    "unresolved_synonyms": [
+      "authentic connection vs conformity"
+    ]
   },
   {
     "id": "en:navigating-dual-cultural-belonging:phrase",
@@ -3309,7 +3487,7 @@
     "transcription_variants": {
       "us": "/ˈnæv.ə.ɡeɪ.t̬ɪŋ duː.əl ˈkʌl.tʃɚ.əl bɪˈlɑːŋ.ɪŋ/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3321,13 +3499,14 @@
       }
     },
     "emoji": "🌉",
-    "synonyms": [
-      "managing bicultural identity"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:navigating-dual-cultural-belonging:noun",
+    "unresolved_synonyms": [
+      "managing bicultural identity"
+    ]
   },
   {
     "id": "en:rootedness-versus-mobility:phrase",
@@ -3341,7 +3520,7 @@
     "transcription_variants": {
       "us": "/ˈruː.t̬ɪd.nəs ˈvɝː.səs moʊˈbɪl.ə.t̬i/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3353,13 +3532,14 @@
       }
     },
     "emoji": "⚖️",
-    "synonyms": [
-      "stability vs movement"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:rootedness-versus-mobility:noun",
+    "unresolved_synonyms": [
+      "stability vs movement"
+    ]
   },
   {
     "id": "en:the-myth-of-return:phrase",
@@ -3373,7 +3553,7 @@
     "transcription_variants": {
       "us": "/ðə mɪθ əv rɪˈtɝːn/"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3385,13 +3565,14 @@
       }
     },
     "emoji": "🧳",
-    "synonyms": [
-      "unfulfilled repatriation dream"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:the-myth-of-return:noun",
+    "unresolved_synonyms": [
+      "unfulfilled repatriation dream"
+    ]
   },
   {
     "id": "en:legacy-building:noun",
@@ -3402,7 +3583,7 @@
     "introduced_at": "C1",
     "theme": "society",
     "transcription": "/ˈleg.ə.si ˈbɪl.dɪŋ/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3415,14 +3596,17 @@
     },
     "emoji": "🏛️",
     "countability": "uncountable",
-    "synonyms": [
-      "generativity",
-      "heritage creation"
-    ],
     "no_antonym": true,
     "sub_theme": "culture",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:legacy-building:noun",
+    "unresolved_synonyms": [
+      "heritage creation"
+    ],
+    "synonym_ids": [
+      "en:generativity:noun"
+    ]
   },
   {
     "id": "en:broaden-your-horizons:idiom",
@@ -3446,24 +3630,25 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈbrɔː.dən jɔː həˈraɪ.zənz/",
     "transcription_variants": {
       "us": "/ˈbrɑː.dən jʊr həˈraɪ.zənz/"
     },
     "emoji": "🌅",
-    "synonyms": [
-      "expand your mind",
-      "broaden your mind"
-    ],
-    "antonyms": [
-      "narrow your mind"
-    ],
     "sub_theme": "culture",
     "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:broaden-your-horizons:verb",
+    "unresolved_synonyms": [
+      "expand your mind",
+      "broaden your mind"
+    ],
+    "unresolved_antonyms": [
+      "narrow your mind"
+    ]
   },
   {
     "id": "en:brainwash:verb",
@@ -3484,7 +3669,7 @@
     },
     "theme": "society",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈbɹeɪnwɒʃ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3496,7 +3681,8 @@
     ],
     "related_forms": [
       "to brainwash"
-    ]
+    ],
+    "sense_group": "en:brainwash:verb"
   },
   {
     "id": "en:combat:verb",
@@ -3517,7 +3703,7 @@
     },
     "theme": "society",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒmˌbæt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3529,7 +3715,8 @@
     ],
     "related_forms": [
       "to combat"
-    ]
+    ],
+    "sense_group": "en:combat:verb"
   },
   {
     "id": "en:congregate:verb",
@@ -3550,7 +3737,7 @@
     },
     "theme": "society",
     "sub_theme": "community",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒŋɡɹəɡeɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3559,7 +3746,8 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to congregate"
-    ]
+    ],
+    "sense_group": "en:congregate:verb"
   },
   {
     "id": "en:harass:verb",
@@ -3580,7 +3768,7 @@
     },
     "theme": "society",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɛɚ.əs/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3592,7 +3780,8 @@
     ],
     "related_forms": [
       "to harass"
-    ]
+    ],
+    "sense_group": "en:harass:verb"
   },
   {
     "id": "en:induct:verb",
@@ -3613,7 +3802,7 @@
     },
     "theme": "society",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈdʌkt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3625,7 +3814,8 @@
     ],
     "related_forms": [
       "to induct"
-    ]
+    ],
+    "sense_group": "en:induct:verb"
   },
   {
     "id": "en:mingle:verb",
@@ -3646,7 +3836,7 @@
     },
     "theme": "society",
     "sub_theme": "community",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɪŋ.ɡəl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3658,7 +3848,8 @@
     ],
     "related_forms": [
       "to mingle"
-    ]
+    ],
+    "sense_group": "en:mingle:verb"
   },
   {
     "id": "en:persecute:verb",
@@ -3679,7 +3870,7 @@
     },
     "theme": "society",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɝsəkjut/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3691,7 +3882,8 @@
     ],
     "related_forms": [
       "to persecute"
-    ]
+    ],
+    "sense_group": "en:persecute:verb"
   },
   {
     "id": "en:abuse:verb",
@@ -3712,7 +3904,7 @@
     },
     "theme": "society",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/əˈbjuːs/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3724,7 +3916,8 @@
     ],
     "related_forms": [
       "to abuse"
-    ]
+    ],
+    "sense_group": "en:abuse:verb"
   },
   {
     "id": "en:dole-out:phrasal_verb",
@@ -3745,7 +3938,7 @@
     },
     "theme": "society",
     "sub_theme": "social_structures",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dəʊl aʊt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3756,7 +3949,8 @@
       "sth"
     ],
     "separable": true,
-    "object_position": "either"
+    "object_position": "either",
+    "sense_group": "en:dole-out:verb"
   },
   {
     "id": "en:at-the-hands-of:phrase",
@@ -3767,7 +3961,7 @@
     "domain": "general",
     "theme": "society",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/æt ðə hændz ɒv/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3783,7 +3977,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:at-the-hands-of:preposition"
   },
   {
     "id": "en:for-the-benefit-of:phrase",
@@ -3794,7 +3989,7 @@
     "domain": "general",
     "theme": "society",
     "sub_theme": "community",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fɔː ðə ˈben.ɪ.fɪt ɒv/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3810,7 +4005,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:for-the-benefit-of:preposition"
   },
   {
     "id": "en:deprive-of:phrasal_verb",
@@ -3821,7 +4017,7 @@
     "domain": "general",
     "theme": "society",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈpɹaɪv ɒv/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3842,7 +4038,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:deprive-of:verb"
   },
   {
     "id": "en:populated:adjective",
@@ -3859,7 +4056,7 @@
     "register": "neutral",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "C1": {
         "definitions": [
@@ -3870,7 +4067,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:populated:adjective"
   },
   {
     "id": "en:indigenous:adjective",
@@ -3887,7 +4085,7 @@
     "register": "neutral",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "collocations": [
       "indigenous people"
     ],
@@ -3901,7 +4099,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "sense_group": "en:indigenous:adjective"
   },
   {
     "id": "en:tomb:noun",
@@ -3911,7 +4110,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/tuːm/",
     "emoji": "⚰️",
     "no_antonym": true,
@@ -3929,7 +4128,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:tomb:noun"
   },
   {
     "id": "en:juvenile:noun",
@@ -3939,7 +4140,7 @@
     "level": "C1",
     "domain": "general, professional",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdʒuː.və.naɪl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3957,7 +4158,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:juvenile:noun"
   },
   {
     "id": "en:saloon:noun",
@@ -3967,7 +4170,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/səˈluːn/",
     "emoji": "🤠",
     "no_antonym": true,
@@ -3985,7 +4188,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:saloon:noun"
   },
   {
     "id": "en:upheaval:noun",
@@ -3995,7 +4200,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ʌpˈhiː.vəl/",
     "emoji": "🌪️",
     "no_antonym": true,
@@ -4013,7 +4218,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:upheaval:noun"
   },
   {
     "id": "en:peasant:noun",
@@ -4023,7 +4230,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpez.ənt/",
     "emoji": "🌾",
     "no_antonym": true,
@@ -4041,7 +4248,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:peasant:noun"
   },
   {
     "id": "en:persecution:noun",
@@ -4051,7 +4260,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌpɜː.sɪˈkjuː.ʃən/",
     "emoji": "⚠️",
     "no_antonym": true,
@@ -4067,7 +4276,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:persecution:noun"
   },
   {
     "id": "en:exodus:noun",
@@ -4077,7 +4288,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈek.sə.dəs/",
     "emoji": "🚶",
     "no_antonym": true,
@@ -4095,7 +4306,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:exodus:noun"
   },
   {
     "id": "en:formality:noun",
@@ -4105,7 +4318,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fɔːˈmæl.ə.ti/",
     "emoji": "🎩",
     "no_antonym": true,
@@ -4123,7 +4336,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:formality:noun"
   },
   {
     "id": "en:devotee:noun",
@@ -4133,7 +4348,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌdev.əˈtiː/",
     "emoji": "🎵",
     "no_antonym": true,
@@ -4151,7 +4366,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:devotee:noun"
   },
   {
     "id": "en:elitist:noun",
@@ -4161,7 +4378,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪˈliːtɪst/",
     "emoji": "👑",
     "no_antonym": true,
@@ -4181,7 +4398,9 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:elitist:noun"
   },
   {
     "id": "en:niche:noun",
@@ -4191,7 +4410,7 @@
     "level": "C1",
     "domain": "general",
     "theme": "society",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/niːʃ/",
     "emoji": "🎯",
     "no_antonym": true,
@@ -4211,6 +4430,8 @@
         ]
       }
     },
-    "introduced_at": "C1"
+    "introduced_at": "C1",
+    "pos": "noun",
+    "sense_group": "en:niche:noun"
   }
 ]

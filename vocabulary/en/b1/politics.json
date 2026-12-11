@@ -17,20 +17,12 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/prəˈtest/",
     "emoji": "🪧",
-    "synonyms": [
-      "demonstrate",
-      "object"
-    ],
-    "antonyms": [
-      "support",
-      "endorse"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -43,7 +35,19 @@
       }
     ],
     "countability": "countable",
-    "plural_form": "protests"
+    "plural_form": "protests",
+    "pos": "noun",
+    "sense_group": "en:protest:noun",
+    "unresolved_antonyms": [
+      "support"
+    ],
+    "synonym_ids": [
+      "en:demonstrate:verb",
+      "en:object:noun"
+    ],
+    "antonym_ids": [
+      "en:endorse:verb"
+    ]
   },
   {
     "id": "en:politics:noun",
@@ -71,7 +75,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -81,10 +85,6 @@
       "us": "/ˈpɑː.lə.tɪks/"
     },
     "emoji": "🏛️",
-    "synonyms": [
-      "government affairs",
-      "public affairs"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -102,6 +102,12 @@
         "form": "noun",
         "entry": "en:politician:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:politics:noun",
+    "unresolved_synonyms": [
+      "government affairs",
+      "public affairs"
     ]
   },
   {
@@ -111,13 +117,9 @@
     "form": "adjective",
     "level": "B1",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pəˈlɪt.ɪ.kəl/",
     "emoji": "🏛️",
-    "synonyms": [
-      "governmental",
-      "civic"
-    ],
     "no_antonym": true,
     "transcription_variants": {
       "us": "/pəˈlɪt̬.ɪ.kəl/"
@@ -198,6 +200,14 @@
       "political spectrum",
       "political status",
       "political structure"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:political:adjective",
+    "unresolved_synonyms": [
+      "governmental"
+    ],
+    "synonym_ids": [
+      "en:civic:adjective"
     ]
   },
   {
@@ -218,7 +228,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "presidents",
     "tags": [
       "spoken"
@@ -226,10 +236,6 @@
     "transcription": "/ˈprez.ɪ.dənt/",
     "emoji": "👔",
     "countability": "countable",
-    "synonyms": [
-      "head of state",
-      "leader"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -241,6 +247,14 @@
         "term": "presidential",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:president:noun",
+    "unresolved_synonyms": [
+      "head of state"
+    ],
+    "synonym_ids": [
+      "en:leader:noun"
     ]
   },
   {
@@ -261,16 +275,20 @@
       }
     },
     "theme": "politics",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/praɪm/",
     "emoji": "⭐",
     "countability": "uncountable",
-    "synonyms": [
-      "chief",
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:prime:noun",
+    "unresolved_synonyms": [
       "head"
     ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:chief-leader:noun"
+    ]
   },
   {
     "id": "en:minister:noun",
@@ -290,7 +308,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "ministers",
     "transcription": "/ˈmɪn.ɪ.stə/",
     "transcription_variants": {
@@ -298,10 +316,6 @@
     },
     "emoji": "👔",
     "countability": "countable",
-    "synonyms": [
-      "cabinet member",
-      "official"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -313,6 +327,14 @@
         "term": "ministerial",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:minister:noun",
+    "unresolved_synonyms": [
+      "cabinet member"
+    ],
+    "synonym_ids": [
+      "en:official:noun"
     ]
   },
   {
@@ -322,7 +344,7 @@
     "form": "noun",
     "level": "B1",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "elections",
     "tags": [
       "spoken"
@@ -330,10 +352,6 @@
     "transcription": "/iˈlek.ʃən/",
     "emoji": "🗳️",
     "countability": "countable",
-    "synonyms": [
-      "poll",
-      "vote"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -374,6 +392,12 @@
     },
     "collocations": [
       "presidential election"
+    ],
+    "pos": "noun",
+    "sense_group": "en:election:noun",
+    "synonym_ids": [
+      "en:poll:noun",
+      "en:vote:noun"
     ]
   },
   {
@@ -394,7 +418,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "voters",
     "tags": [
       "spoken"
@@ -405,10 +429,6 @@
     },
     "emoji": "🗳️",
     "countability": "countable",
-    "synonyms": [
-      "elector",
-      "constituent"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -417,6 +437,12 @@
         "form": "noun",
         "entry": "en:vote:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:voter:noun",
+    "unresolved_synonyms": [
+      "elector",
+      "constituent"
     ]
   },
   {
@@ -437,7 +463,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "democracies",
     "tags": [
       "spoken"
@@ -448,14 +474,6 @@
     },
     "emoji": "🗳️",
     "countability": "countable",
-    "synonyms": [
-      "self-government",
-      "republic"
-    ],
-    "antonyms": [
-      "dictatorship",
-      "autocracy"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -471,6 +489,18 @@
         "term": "democratize",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:democracy:noun",
+    "unresolved_synonyms": [
+      "self-government"
+    ],
+    "synonym_ids": [
+      "en:republic:noun"
+    ],
+    "antonym_ids": [
+      "en:dictatorship:noun",
+      "en:autocracy:noun"
     ]
   },
   {
@@ -480,17 +510,9 @@
     "form": "adjective",
     "level": "B1",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌdem.əˈkræt.ɪk/",
     "emoji": "🗳️",
-    "synonyms": [
-      "representative",
-      "popular"
-    ],
-    "antonyms": [
-      "authoritarian",
-      "undemocratic"
-    ],
     "transcription_variants": {
       "us": "/ˌdem.əˈkræt̬.ɪk/"
     },
@@ -536,6 +558,18 @@
       "democratic process",
       "democratic society",
       "democratic state"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:democratic:adjective",
+    "unresolved_antonyms": [
+      "undemocratic"
+    ],
+    "synonym_ids": [
+      "en:representative:adjective",
+      "en:popular:adjective"
+    ],
+    "antonym_ids": [
+      "en:authoritarian:adjective"
     ]
   },
   {
@@ -575,7 +609,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "policies",
     "tags": [
       "spoken"
@@ -586,12 +620,14 @@
     },
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "strategy",
-      "guideline"
-    ],
     "no_antonym": true,
-    "sub_theme": "legal-english"
+    "sub_theme": "legal-english",
+    "pos": "noun",
+    "sense_group": "en:policy:noun",
+    "synonym_ids": [
+      "en:strategy:noun",
+      "en:guideline:noun"
+    ]
   },
   {
     "id": "en:legislation:noun",
@@ -600,17 +636,13 @@
     "form": "noun",
     "level": "B1",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˌledʒ.ɪˈsleɪ.ʃən/",
     "emoji": "📜",
     "countability": "uncountable",
-    "synonyms": [
-      "laws",
-      "statutes"
-    ],
     "no_antonym": true,
     "transcription_variants": {
       "us": "/ˌledʒ.əˈsleɪ.ʃən/"
@@ -655,6 +687,14 @@
     },
     "collocations": [
       "proposed legislation"
+    ],
+    "pos": "noun",
+    "sense_group": "en:legislation:noun",
+    "unresolved_synonyms": [
+      "statutes"
+    ],
+    "synonym_ids": [
+      "en:law:noun"
     ]
   },
   {
@@ -675,7 +715,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "parliaments",
     "transcription": "/ˈpɑː.lɪ.mənt/",
     "transcription_variants": {
@@ -683,10 +723,6 @@
     },
     "emoji": "🏛️",
     "countability": "countable",
-    "synonyms": [
-      "legislature",
-      "assembly"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -694,6 +730,12 @@
         "term": "parliamentary",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:parliament:noun",
+    "synonym_ids": [
+      "en:legislature:noun",
+      "en:assembly:noun"
     ]
   },
   {
@@ -714,7 +756,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "congresses",
     "countability": "countable",
     "collective_note": "Can take a singular or plural verb depending on whether the group is considered as a single unit or as individual members.",
@@ -723,10 +765,6 @@
       "us": "/ˈkɑːŋ.ɡrəs/"
     },
     "emoji": "🏛️",
-    "synonyms": [
-      "legislature",
-      "assembly"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -738,6 +776,12 @@
         "term": "congressman",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:congress:noun",
+    "synonym_ids": [
+      "en:legislature:noun",
+      "en:assembly:noun"
     ]
   },
   {
@@ -770,7 +814,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "citizens",
     "transcription": "/ˈsɪt.ɪ.zən/",
     "transcription_variants": {
@@ -778,14 +822,6 @@
     },
     "emoji": "👤",
     "countability": "countable",
-    "synonyms": [
-      "subject",
-      "national"
-    ],
-    "antonyms": [
-      "alien",
-      "foreigner"
-    ],
     "sub_theme": "legal-english",
     "derivatives": [
       {
@@ -793,6 +829,18 @@
         "form": "noun",
         "entry": "en:citizenship:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:citizen:noun",
+    "unresolved_synonyms": [
+      "subject"
+    ],
+    "synonym_ids": [
+      "en:national:adjective"
+    ],
+    "antonym_ids": [
+      "en:alien:noun",
+      "en:foreigner:noun"
     ]
   },
   {
@@ -825,17 +873,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪt.ɪ.zən.ʃɪp/",
     "transcription_variants": {
       "us": "/ˈsɪt̬.ə.zən.ʃɪp/"
     },
     "emoji": "🪪",
     "countability": "uncountable",
-    "synonyms": [
-      "nationality",
-      "residency"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -844,6 +888,14 @@
         "form": "noun",
         "entry": "en:citizen:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:citizenship:noun",
+    "unresolved_synonyms": [
+      "residency"
+    ],
+    "synonym_ids": [
+      "en:nationality:noun"
     ]
   },
   {
@@ -876,7 +928,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "taxes",
     "tags": [
       "spoken"
@@ -884,10 +936,6 @@
     "transcription": "/tæks/",
     "emoji": "💵",
     "countability": "countable",
-    "synonyms": [
-      "duty",
-      "tariff"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -900,6 +948,12 @@
         "term": "taxable",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:tax:noun",
+    "synonym_ids": [
+      "en:duty:noun",
+      "en:tariff:noun"
     ]
   },
   {
@@ -920,13 +974,10 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/tækˈseɪ.ʃən/",
     "emoji": "💵",
     "countability": "uncountable",
-    "synonyms": [
-      "revenue collection"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -939,6 +990,11 @@
         "form": "noun",
         "entry": "en:tax:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:taxation:noun",
+    "unresolved_synonyms": [
+      "revenue collection"
     ]
   },
   {
@@ -948,15 +1004,11 @@
     "form": "noun",
     "level": "B1",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "sectors",
     "transcription": "/ˈsek.tə/",
     "emoji": "🏢",
     "countability": "countable",
-    "synonyms": [
-      "area",
-      "division"
-    ],
     "no_antonym": true,
     "transcription_variants": {
       "us": "/ˈsek.tɚ/"
@@ -981,6 +1033,12 @@
     },
     "collocations": [
       "manufacturing sector"
+    ],
+    "pos": "noun",
+    "sense_group": "en:sector:noun",
+    "synonym_ids": [
+      "en:area:noun",
+      "en:division:noun"
     ]
   },
   {
@@ -1013,7 +1071,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "candidates",
     "tags": [
       "spoken"
@@ -1024,10 +1082,6 @@
     },
     "emoji": "👔",
     "countability": "countable",
-    "synonyms": [
-      "contender",
-      "nominee"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1035,6 +1089,14 @@
         "term": "candidacy",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:candidate:noun",
+    "unresolved_synonyms": [
+      "contender"
+    ],
+    "synonym_ids": [
+      "en:nominee:noun"
     ]
   },
   {
@@ -1067,7 +1129,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "authorities",
     "transcription": "/ɔːˈθɒr.ə.ti/",
     "transcription_variants": {
@@ -1075,13 +1137,6 @@
     },
     "emoji": "👮",
     "countability": "countable",
-    "synonyms": [
-      "power",
-      "jurisdiction"
-    ],
-    "antonyms": [
-      "powerlessness"
-    ],
     "sub_theme": "academic-english",
     "derivatives": [
       {
@@ -1093,6 +1148,17 @@
         "form": "verb",
         "entry": "en:authorize:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:authority:noun",
+    "unresolved_synonyms": [
+      "power"
+    ],
+    "unresolved_antonyms": [
+      "powerlessness"
+    ],
+    "synonym_ids": [
+      "en:jurisdiction:noun"
     ]
   },
   {
@@ -1125,15 +1191,11 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "councils",
     "transcription": "/ˈkaʊn.səl/",
     "emoji": "🏛️",
     "countability": "countable",
-    "synonyms": [
-      "committee",
-      "board"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1141,6 +1203,14 @@
         "term": "councillor",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:council:noun",
+    "unresolved_synonyms": [
+      "board"
+    ],
+    "synonym_ids": [
+      "en:committee:noun"
     ]
   },
   {
@@ -1150,17 +1220,9 @@
     "form": "adjective",
     "level": "B1",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.təˈnæʃ.ən.əl/",
     "emoji": "🌐",
-    "synonyms": [
-      "global",
-      "worldwide"
-    ],
-    "antonyms": [
-      "domestic",
-      "national"
-    ],
     "transcription_variants": {
       "us": "/ˌɪn.t̬ɚˈnæʃ.ən.əl/"
     },
@@ -1187,6 +1249,15 @@
       "international journal",
       "international organization",
       "international treaty"
+    ],
+    "sense_group": "en:international:adjective",
+    "synonym_ids": [
+      "en:global:adjective",
+      "en:worldwide:adjective"
+    ],
+    "antonym_ids": [
+      "en:domestic:adjective",
+      "en:national:adjective"
     ]
   },
   {
@@ -1207,7 +1278,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "reforms",
     "tags": [
       "spoken"
@@ -1218,19 +1289,23 @@
     },
     "emoji": "🔄",
     "countability": "countable",
-    "synonyms": [
-      "improvement",
-      "overhaul"
-    ],
-    "antonyms": [
-      "stagnation"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
         "term": "reformation",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:reform:noun",
+    "unresolved_synonyms": [
+      "overhaul"
+    ],
+    "synonym_ids": [
+      "en:improvement:noun"
+    ],
+    "antonym_ids": [
+      "en:stagnation:noun"
     ]
   },
   {
@@ -1251,7 +1326,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "demonstrations",
     "tags": [
       "spoken"
@@ -1259,10 +1334,6 @@
     "transcription": "/ˌdem.ənˈstreɪ.ʃən/",
     "emoji": "🪧",
     "countability": "countable",
-    "synonyms": [
-      "protest",
-      "rally"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -1279,6 +1350,12 @@
         "term": "demonstrative",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:demonstration:noun",
+    "synonym_ids": [
+      "en:protest:noun",
+      "en:rally:noun"
     ]
   },
   {
@@ -1303,7 +1380,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "political parties",
     "transcription": "/pəˈlɪt.ɪ.kəl ˈpɑː.ti/",
     "transcription_variants": {
@@ -1311,14 +1388,17 @@
     },
     "emoji": "🗳️",
     "countability": "countable",
-    "synonyms": [
-      "faction",
-      "political group"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:political-party:noun",
+    "unresolved_synonyms": [
+      "political group"
+    ],
+    "synonym_ids": [
+      "en:faction:noun"
+    ]
   },
   {
     "id": "en:dictatorship:noun",
@@ -1342,7 +1422,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "dictatorships",
     "transcription": "/dɪkˈteɪ.tə.ʃɪp/",
     "transcription_variants": {
@@ -1350,13 +1430,6 @@
     },
     "emoji": "👑",
     "countability": "countable",
-    "synonyms": [
-      "autocracy",
-      "totalitarianism"
-    ],
-    "antonyms": [
-      "democracy"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1367,6 +1440,15 @@
         "term": "dictatorial",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:dictatorship:noun",
+    "synonym_ids": [
+      "en:autocracy:noun",
+      "en:totalitarianism:noun"
+    ],
+    "antonym_ids": [
+      "en:democracy:noun"
     ]
   },
   {
@@ -1391,7 +1473,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "public sectors",
     "transcription": "/ˌpʌb.lɪk ˈsek.tə/",
     "transcription_variants": {
@@ -1399,15 +1481,16 @@
     },
     "emoji": "🏛️",
     "countability": "countable",
-    "synonyms": [
-      "state sector"
-    ],
-    "antonyms": [
-      "private sector"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:public-sector:noun",
+    "unresolved_synonyms": [
+      "state sector"
+    ],
+    "antonym_ids": [
+      "en:private-sector:noun"
+    ]
   },
   {
     "id": "en:private-sector:noun",
@@ -1431,7 +1514,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "private sectors",
     "transcription": "/ˌpraɪ.vət ˈsek.tə/",
     "transcription_variants": {
@@ -1439,15 +1522,16 @@
     },
     "emoji": "🏢",
     "countability": "countable",
-    "synonyms": [
-      "commercial sector"
-    ],
-    "antonyms": [
-      "public sector"
-    ],
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:private-sector:noun",
+    "unresolved_synonyms": [
+      "commercial sector"
+    ],
+    "antonym_ids": [
+      "en:public-sector:noun"
+    ]
   },
   {
     "id": "en:minimum-wage:noun",
@@ -1471,7 +1555,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "minimum wages",
     "transcription": "/ˌmɪn.ɪ.məm ˈweɪdʒ/",
     "transcription_variants": {
@@ -1479,13 +1563,14 @@
     },
     "emoji": "💵",
     "countability": "countable",
-    "synonyms": [
-      "base pay"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:minimum-wage:noun",
+    "unresolved_synonyms": [
+      "base pay"
+    ]
   },
   {
     "id": "en:healthcare-system:noun",
@@ -1509,7 +1594,7 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "healthcare systems",
     "transcription": "/ˈhelθ.keə ˈsɪs.təm/",
     "transcription_variants": {
@@ -1517,13 +1602,14 @@
     },
     "emoji": "🏥",
     "countability": "countable",
-    "synonyms": [
-      "medical system"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:healthcare-system:noun",
+    "unresolved_synonyms": [
+      "medical system"
+    ]
   },
   {
     "id": "en:public-services:noun",
@@ -1547,20 +1633,21 @@
       "spoken",
       "intermediate"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ˌpʌb.lɪk ˈsɜː.vɪ.sɪz/",
     "transcription_variants": {
       "us": "/ˌpʌb.lɪk ˈsɝː.vɪ.sɪz/"
     },
     "emoji": "🚌",
-    "synonyms": [
-      "civic services"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:public-services:noun",
+    "unresolved_synonyms": [
+      "civic services"
+    ]
   },
   {
     "id": "en:donor:noun",
@@ -1583,20 +1670,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈdəʊ.nər/",
     "emoji": "🎁",
     "countability": "countable",
     "plural_form": "donors",
-    "synonyms": [
-      "benefactor",
-      "contributor",
-      "patron"
-    ],
-    "antonyms": [
-      "recipient",
-      "beneficiary"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -1609,6 +1687,21 @@
         "form": "noun",
         "entry": "en:donation:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:donor:noun",
+    "unresolved_synonyms": [
+      "benefactor",
+      "contributor"
+    ],
+    "unresolved_antonyms": [
+      "recipient"
+    ],
+    "synonym_ids": [
+      "en:patron:noun"
+    ],
+    "antonym_ids": [
+      "en:beneficiary:noun"
     ]
   },
   {
@@ -1629,17 +1722,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒn.sjə.lət/",
     "transcription_variants": {
       "us": "/ˈkɑːn.sə.lət/"
     },
     "emoji": "🏛️",
     "no_antonym": true,
-    "synonyms": [
-      "diplomatic mission",
-      "embassy branch"
-    ],
     "countability": "countable",
     "plural_form": "consulates",
     "sub_theme": "general",
@@ -1652,6 +1741,12 @@
         "term": "consular",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:consulate:noun",
+    "unresolved_synonyms": [
+      "diplomatic mission",
+      "embassy branch"
     ]
   },
   {
@@ -1672,22 +1767,23 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈrez.ɪ.dəns ˌpɜː.mɪt/",
     "transcription_variants": {
       "us": "/ˈrez.ə.dəns ˌpɝː.mɪt/"
     },
     "emoji": "🪪",
     "no_antonym": true,
-    "synonyms": [
-      "residency card",
-      "stay permit"
-    ],
     "countability": "countable",
     "plural_form": "residence permits",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:residence-permit:noun",
+    "unresolved_synonyms": [
+      "residency card",
+      "stay permit"
+    ]
   },
   {
     "id": "en:work-permit:noun",
@@ -1707,22 +1803,23 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɜːk ˌpɜː.mɪt/",
     "transcription_variants": {
       "us": "/ˈwɝːk ˌpɝː.mɪt/"
     },
     "emoji": "🪪",
     "no_antonym": true,
-    "synonyms": [
-      "employment permit",
-      "work authorization"
-    ],
     "countability": "countable",
     "plural_form": "work permits",
     "sub_theme": "general",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:work-permit:noun",
+    "unresolved_synonyms": [
+      "employment permit",
+      "work authorization"
+    ]
   },
   {
     "id": "en:city-council:noun",
@@ -1742,7 +1839,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪt.i ˈkaʊn.səl/",
     "transcription_variants": {
       "us": "/ˈsɪt̬.i ˈkaʊn.səl/"
@@ -1750,14 +1847,15 @@
     "emoji": "🏛️",
     "countability": "countable",
     "plural_form": "city councils",
-    "synonyms": [
-      "municipal council",
-      "town council"
-    ],
     "no_antonym": true,
     "sub_theme": "government",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:city-council:noun",
+    "unresolved_synonyms": [
+      "municipal council",
+      "town council"
+    ]
   },
   {
     "id": "en:authorities:noun",
@@ -1777,7 +1875,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɔːˈθɒr.ə.tiz/",
     "transcription_variants": {
       "us": "/əˈθɔːr.ə.t̬iz/"
@@ -1785,10 +1883,6 @@
     "emoji": "🏛️",
     "countability": "pluralia_tantum",
     "singular_workaround": "an official authority",
-    "synonyms": [
-      "government officials",
-      "officials"
-    ],
     "no_antonym": true,
     "sub_theme": "government",
     "derivatives": [
@@ -1796,6 +1890,14 @@
         "term": "authorise",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:authorities:noun",
+    "unresolved_synonyms": [
+      "government officials"
+    ],
+    "synonym_ids": [
+      "en:official:noun"
     ]
   },
   {
@@ -1816,7 +1918,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈləʊ.kəl ˈkaʊn.səl/",
     "transcription_variants": {
       "us": "/ˈloʊ.kəl ˈkaʊn.səl/"
@@ -1824,14 +1926,15 @@
     "emoji": "🏛️",
     "countability": "countable",
     "plural_form": "local councils",
-    "synonyms": [
-      "municipality",
-      "city council"
-    ],
     "no_antonym": true,
     "sub_theme": "government",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:local-council:noun",
+    "synonym_ids": [
+      "en:municipality:noun",
+      "en:city-council:noun"
+    ]
   },
   {
     "id": "en:debate:noun",
@@ -1840,14 +1943,9 @@
     "form": "noun",
     "level": "B1",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈbeɪt/",
     "emoji": "🗣️",
-    "synonyms": [
-      "discussion",
-      "argument",
-      "deliberation"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "debates",
@@ -1885,6 +1983,15 @@
     "collocations": [
       "heated debate",
       "ongoing debate"
+    ],
+    "pos": "noun",
+    "sense_group": "en:debate:noun",
+    "unresolved_synonyms": [
+      "deliberation"
+    ],
+    "synonym_ids": [
+      "en:discussion:noun",
+      "en:argument:noun"
     ]
   },
   {
@@ -1915,17 +2022,12 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/vəʊt/",
     "transcription_variants": {
       "us": "/voʊt/"
     },
     "emoji": "🗳️",
-    "synonyms": [
-      "ballot",
-      "choice",
-      "poll"
-    ],
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "votes",
@@ -1936,6 +2038,13 @@
         "form": "noun",
         "entry": "en:voter:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:vote:noun",
+    "synonym_ids": [
+      "en:ballot:noun",
+      "en:choice:noun",
+      "en:poll:noun"
     ]
   },
   {
@@ -1950,17 +2059,12 @@
     "sub_theme": "government",
     "transcription": "/steɪt/",
     "emoji": "🗺️",
-    "synonyms": [
-      "country",
-      "nation",
-      "region"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "states",
-    "sense_group": "en:state-co",
+    "sense_group": "en:state:noun",
     "sense_index": 2,
     "introduced_at": "B1",
     "cefr_views": {
@@ -1977,6 +2081,12 @@
     "collocations": [
       "state sector",
       "the state of"
+    ],
+    "pos": "noun",
+    "synonym_ids": [
+      "en:country:noun",
+      "en:nation:noun",
+      "en:region:noun"
     ]
   },
   {
@@ -1991,21 +2101,16 @@
     "sub_theme": "general",
     "transcription": "/paʊər/",
     "emoji": "👑",
-    "synonyms": [
-      "control",
-      "authority",
-      "influence"
-    ],
     "no_antonym": true,
     "countability": "uncountable",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "powerful",
         "form": "adjective"
       }
     ],
-    "sense_group": "en:power",
+    "sense_group": "en:power:noun",
     "sense_index": 2,
     "introduced_at": "B1",
     "cefr_views": {
@@ -2023,6 +2128,12 @@
       "explanatory power",
       "predictive power",
       "unequal power"
+    ],
+    "pos": "noun",
+    "synonym_ids": [
+      "en:control:noun",
+      "en:authority:noun",
+      "en:influence:noun"
     ]
   },
   {
@@ -2032,20 +2143,11 @@
     "form": "noun",
     "level": "B1",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "conflicts",
     "transcription": "/ˈkɒn.flɪkt/",
     "emoji": "⚔️",
     "countability": "countable",
-    "synonyms": [
-      "dispute",
-      "clash",
-      "war"
-    ],
-    "antonyms": [
-      "peace",
-      "harmony"
-    ],
     "transcription_variants": {
       "us": "/ˈkɑːn.flɪkt/"
     },
@@ -2092,6 +2194,19 @@
     "collocations": [
       "armed conflict",
       "come into conflict with"
+    ],
+    "pos": "noun",
+    "sense_group": "en:conflict:noun",
+    "unresolved_synonyms": [
+      "clash"
+    ],
+    "synonym_ids": [
+      "en:dispute:noun",
+      "en:war:noun"
+    ],
+    "antonym_ids": [
+      "en:peace:noun",
+      "en:harmony:noun"
     ]
   },
   {
@@ -2120,7 +2235,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2130,11 +2245,6 @@
     },
     "emoji": "🤝",
     "countability": "uncountable",
-    "synonyms": [
-      "statesmanship",
-      "negotiation",
-      "tact"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -2148,6 +2258,15 @@
         "form": "adjective",
         "entry": "en:diplomatic:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:diplomacy:noun",
+    "unresolved_synonyms": [
+      "statesmanship"
+    ],
+    "synonym_ids": [
+      "en:negotiation:noun",
+      "en:tact:noun"
     ]
   },
   {
@@ -2176,7 +2295,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "treaties",
     "tags": [
       "spoken"
@@ -2187,13 +2306,17 @@
     },
     "emoji": "📜",
     "countability": "countable",
-    "synonyms": [
-      "pact",
-      "accord",
-      "agreement"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:treaty:noun",
+    "unresolved_synonyms": [
+      "pact",
+      "accord"
+    ],
+    "synonym_ids": [
+      "en:agreement:noun"
+    ]
   },
   {
     "id": "en:relations:noun",
@@ -2213,15 +2336,10 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/rɪˈleɪ.ʃənz/",
     "emoji": "🤝",
-    "synonyms": [
-      "ties",
-      "connections",
-      "links"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -2235,6 +2353,13 @@
         "form": "verb",
         "entry": "en:relate:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:relations:noun",
+    "synonym_ids": [
+      "en:tie:noun",
+      "en:connection:noun",
+      "en:link:noun"
     ]
   },
   {
@@ -2255,21 +2380,12 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/hjuːˌmæn.ɪˈteə.ri.ən/",
     "transcription_variants": {
       "us": "/hjuːˌmæn.əˈter.i.ən/"
     },
     "emoji": "🤝",
-    "synonyms": [
-      "compassionate",
-      "charitable",
-      "philanthropic"
-    ],
-    "antonyms": [
-      "inhumane",
-      "callous"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -2281,6 +2397,21 @@
         "form": "noun",
         "entry": "en:humanity:noun"
       }
+    ],
+    "pos": "adjective",
+    "sense_group": "en:humanitarian:adjective",
+    "unresolved_synonyms": [
+      "charitable"
+    ],
+    "unresolved_antonyms": [
+      "inhumane"
+    ],
+    "synonym_ids": [
+      "en:compassionate:adjective",
+      "en:philanthropic:adjective"
+    ],
+    "antonym_ids": [
+      "en:callous:adjective"
     ]
   },
   {
@@ -2301,18 +2432,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "countability": "pluralia_tantum",
     "transcription": "/ˈsæŋk.ʃənz/",
     "emoji": "🚫",
-    "synonyms": [
-      "penalties",
-      "embargoes",
-      "restrictions"
-    ],
     "no_antonym": true,
     "sub_theme": "legal-english",
     "derivatives": [
@@ -2326,6 +2452,15 @@
         "form": "verb",
         "entry": "en:sanction:verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:sanctions:noun",
+    "unresolved_synonyms": [
+      "embargoes"
+    ],
+    "synonym_ids": [
+      "en:penalty:noun",
+      "en:restriction:noun"
     ]
   },
   {
@@ -2346,7 +2481,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "summits",
     "tags": [
       "spoken"
@@ -2354,13 +2489,15 @@
     "transcription": "/ˈsʌm.ɪt/",
     "emoji": "🏔️",
     "countability": "countable",
-    "synonyms": [
-      "conference",
-      "meeting",
-      "peak"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:summit:noun",
+    "synonym_ids": [
+      "en:conference:noun",
+      "en:meeting:noun",
+      "en:peak-top:noun"
+    ]
   },
   {
     "id": "en:alliance:noun",
@@ -2380,20 +2517,11 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "alliances",
     "transcription": "/əˈlaɪ.əns/",
     "emoji": "🤝",
     "countability": "countable",
-    "synonyms": [
-      "coalition",
-      "partnership",
-      "league"
-    ],
-    "antonyms": [
-      "enmity",
-      "antagonism"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -2404,6 +2532,19 @@
         "term": "ally",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:alliance:noun",
+    "unresolved_antonyms": [
+      "antagonism"
+    ],
+    "synonym_ids": [
+      "en:coalition:noun",
+      "en:partnership:noun",
+      "en:league:noun"
+    ],
+    "antonym_ids": [
+      "en:enmity:noun"
     ]
   },
   {
@@ -2424,17 +2565,13 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈter.ər.ɪ.zəm/",
     "transcription_variants": {
       "us": "/ˈter.ɚ.ɪ.zəm/"
     },
     "emoji": "⚠️",
     "countability": "uncountable",
-    "synonyms": [
-      "extremism",
-      "insurgency"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -2442,6 +2579,14 @@
         "term": "terrorist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:terrorism:noun",
+    "unresolved_synonyms": [
+      "extremism"
+    ],
+    "synonym_ids": [
+      "en:insurgency:noun"
     ]
   },
   {
@@ -2462,7 +2607,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "pandemics",
     "tags": [
       "spoken"
@@ -2470,13 +2615,15 @@
     "transcription": "/pænˈdem.ɪk/",
     "emoji": "😷",
     "countability": "countable",
-    "synonyms": [
-      "outbreak",
-      "plague",
-      "epidemic"
-    ],
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:pandemic:noun",
+    "synonym_ids": [
+      "en:outbreak:noun",
+      "en:plague:noun",
+      "en:epidemic:noun"
+    ]
   },
   {
     "id": "en:epidemic:noun",
@@ -2496,7 +2643,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "epidemics",
     "tags": [
       "spoken"
@@ -2507,13 +2654,17 @@
     },
     "emoji": "🦠",
     "countability": "countable",
-    "synonyms": [
-      "outbreak",
-      "plague",
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:epidemic:noun",
+    "unresolved_synonyms": [
       "contagion"
     ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:outbreak:noun",
+      "en:plague:noun"
+    ]
   },
   {
     "id": "en:outbreak:noun",
@@ -2533,7 +2684,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "outbreaks",
     "tags": [
       "spoken"
@@ -2541,13 +2692,17 @@
     "transcription": "/ˈaʊt.breɪk/",
     "emoji": "💥",
     "countability": "countable",
-    "synonyms": [
-      "surge",
-      "epidemic",
+    "no_antonym": true,
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:outbreak:noun",
+    "unresolved_synonyms": [
       "flare-up"
     ],
-    "no_antonym": true,
-    "sub_theme": "general"
+    "synonym_ids": [
+      "en:surge:noun",
+      "en:epidemic:noun"
+    ]
   },
   {
     "id": "en:vaccination:noun",
@@ -2567,7 +2722,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "vaccinations",
     "transcription": "/ˌvæk.sɪˈneɪ.ʃən/",
     "transcription_variants": {
@@ -2575,11 +2730,6 @@
     },
     "emoji": "💉",
     "countability": "countable",
-    "synonyms": [
-      "immunization",
-      "inoculation",
-      "jab"
-    ],
     "no_antonym": true,
     "sub_theme": "general",
     "derivatives": [
@@ -2592,6 +2742,15 @@
         "term": "vaccinate",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:vaccination:noun",
+    "unresolved_synonyms": [
+      "inoculation",
+      "jab"
+    ],
+    "synonym_ids": [
+      "en:immunization:noun"
     ]
   },
   {
@@ -2612,7 +2771,7 @@
       }
     },
     "theme": "politics",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2625,7 +2784,9 @@
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:governor:noun"
   },
   {
     "id": "en:govern:verb",
@@ -2646,7 +2807,7 @@
     },
     "theme": "politics",
     "sub_theme": "government",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡʌvərn/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2655,7 +2816,8 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "sense_group": "en:govern:verb"
   },
   {
     "id": "en:conquer:verb",
@@ -2676,7 +2838,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒŋkə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2688,7 +2850,8 @@
     ],
     "related_forms": [
       "to conquer"
-    ]
+    ],
+    "sense_group": "en:conquer:verb"
   },
   {
     "id": "en:liberate:verb",
@@ -2709,7 +2872,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɪbəɹeɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2721,7 +2884,8 @@
     ],
     "related_forms": [
       "to liberate"
-    ]
+    ],
+    "sense_group": "en:liberate:verb"
   },
   {
     "id": "en:reunify:verb",
@@ -2742,7 +2906,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌriːˈjuː.nɪ.faɪ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2754,7 +2918,8 @@
     ],
     "related_forms": [
       "to reunify"
-    ]
+    ],
+    "sense_group": "en:reunify:verb"
   },
   {
     "id": "en:unify:verb",
@@ -2775,7 +2940,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈjuːnɪfaɪ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2787,7 +2952,8 @@
     ],
     "related_forms": [
       "to unify"
-    ]
+    ],
+    "sense_group": "en:unify:verb"
   },
   {
     "id": "en:unite:verb",
@@ -2808,7 +2974,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/juˈnaɪt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2820,7 +2986,8 @@
     ],
     "related_forms": [
       "to unite"
-    ]
+    ],
+    "sense_group": "en:unite:verb"
   },
   {
     "id": "en:arm:verb",
@@ -2841,7 +3008,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɐːm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2853,7 +3020,8 @@
     ],
     "related_forms": [
       "to arm"
-    ]
+    ],
+    "sense_group": "en:arm:verb"
   },
   {
     "id": "en:bomb:verb",
@@ -2874,7 +3042,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/bɒm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2886,7 +3054,8 @@
     ],
     "related_forms": [
       "to bomb"
-    ]
+    ],
+    "sense_group": "en:bomb:verb"
   },
   {
     "id": "en:campaign:verb",
@@ -2907,7 +3076,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kæmˈpeɪn/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2919,7 +3088,8 @@
     ],
     "related_forms": [
       "to campaign"
-    ]
+    ],
+    "sense_group": "en:campaign:verb"
   },
   {
     "id": "en:march:verb",
@@ -2940,7 +3110,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/mɑːtʃ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2949,7 +3119,8 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to march"
-    ]
+    ],
+    "sense_group": "en:march:verb"
   },
   {
     "id": "en:protest:verb",
@@ -2970,7 +3141,7 @@
     },
     "theme": "politics",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pɹəˈtɛst/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2982,7 +3153,8 @@
     ],
     "related_forms": [
       "to protest"
-    ]
+    ],
+    "sense_group": "en:protest:verb"
   },
   {
     "id": "en:rule:verb",
@@ -3003,7 +3175,7 @@
     },
     "theme": "politics",
     "sub_theme": "government",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɹuːl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3015,7 +3187,8 @@
     ],
     "related_forms": [
       "to rule"
-    ]
+    ],
+    "sense_group": "en:rule:verb"
   },
   {
     "id": "en:vote:verb",
@@ -3036,7 +3209,7 @@
     },
     "theme": "politics",
     "sub_theme": "government",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/vəʊt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3048,7 +3221,8 @@
     ],
     "related_forms": [
       "to vote"
-    ]
+    ],
+    "sense_group": "en:vote:verb"
   },
   {
     "id": "en:republic:noun",
@@ -3058,7 +3232,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈpʌb.lɪk/",
     "emoji": "🏛️",
     "no_antonym": true,
@@ -3076,7 +3250,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:republic:noun"
   },
   {
     "id": "en:air-force:noun",
@@ -3086,7 +3262,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈeə ˌfɔːs/",
     "emoji": "✈️",
     "no_antonym": true,
@@ -3104,7 +3280,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:air-force:noun"
   },
   {
     "id": "en:first-lady:noun",
@@ -3114,7 +3292,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌfɜːst ˈleɪ.di/",
     "emoji": "👩",
     "no_antonym": true,
@@ -3132,7 +3310,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:first-lady:noun"
   },
   {
     "id": "en:invasion:noun",
@@ -3142,7 +3322,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈveɪ.ʒən/",
     "no_emoji": true,
     "no_antonym": true,
@@ -3160,7 +3340,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:invasion:noun"
   },
   {
     "id": "en:nationalist:noun",
@@ -3170,7 +3352,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈnæʃ.ən.əl.ɪst/",
     "emoji": "🚩",
     "no_antonym": true,
@@ -3188,7 +3370,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:nationalist:noun"
   },
   {
     "id": "en:prohibition:noun",
@@ -3198,7 +3382,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌprəʊ.ɪˈbɪʃ.ən/",
     "emoji": "🚫",
     "no_antonym": true,
@@ -3216,7 +3400,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:prohibition:noun"
   },
   {
     "id": "en:reunification:noun",
@@ -3226,7 +3412,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌriː.juː.nɪ.fɪˈkeɪ.ʃən/",
     "emoji": "🤝",
     "no_antonym": true,
@@ -3242,7 +3428,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:reunification:noun"
   },
   {
     "id": "en:vice-president:noun",
@@ -3252,7 +3440,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌvaɪs ˈprez.ɪ.dənt/",
     "emoji": "🏛️",
     "no_antonym": true,
@@ -3270,7 +3458,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:vice-president:noun"
   },
   {
     "id": "en:warrior:noun",
@@ -3280,7 +3470,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɒr.i.ə/",
     "emoji": "⚔️",
     "no_antonym": true,
@@ -3298,7 +3488,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:warrior:noun"
   },
   {
     "id": "en:general:noun",
@@ -3308,7 +3500,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈdʒen.ər.əl/",
     "emoji": "🎖️",
     "no_antonym": true,
@@ -3326,7 +3518,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:general:noun"
   },
   {
     "id": "en:representative:noun",
@@ -3336,7 +3530,7 @@
     "level": "B1",
     "domain": "general, professional",
     "theme": "politics",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌrep.rɪˈzen.tə.tɪv/",
     "emoji": "🗣️",
     "no_antonym": true,
@@ -3354,6 +3548,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:representative:noun"
   }
 ]

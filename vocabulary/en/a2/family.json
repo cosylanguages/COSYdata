@@ -21,15 +21,17 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "acquaintances",
     "transcription": "/əˈkweɪn.təns/",
     "emoji": "🤝",
     "countability": "countable",
-    "antonyms": [
-      "stranger"
-    ],
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:acquaintance:noun",
+    "antonym_ids": [
+      "en:stranger:noun"
+    ]
   },
   {
     "id": "en:along:noun",
@@ -49,7 +51,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əˈlɒŋ/",
     "transcription_variants": {
       "us": "/əˈlɑːŋ/"
@@ -57,7 +59,9 @@
     "emoji": "➡️",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:along:noun"
   },
   {
     "id": "en:ancestor:noun",
@@ -82,20 +86,11 @@
     "tags": [
       "intermediate"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈæn.ses.tər/",
     "emoji": "📜",
     "countability": "countable",
     "plural_form": "ancestors",
-    "synonyms": [
-      "forefather",
-      "forebear",
-      "predecessor"
-    ],
-    "antonyms": [
-      "descendant",
-      "posterity"
-    ],
     "sub_theme": "general",
     "derivatives": [
       {
@@ -106,6 +101,21 @@
         "term": "ancestry",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:ancestor:noun",
+    "unresolved_synonyms": [
+      "forebear"
+    ],
+    "unresolved_antonyms": [
+      "posterity"
+    ],
+    "synonym_ids": [
+      "en:forefather:noun",
+      "en:predecessor:noun"
+    ],
+    "antonym_ids": [
+      "en:descendant:noun"
     ]
   },
   {
@@ -127,7 +137,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˈpɒl.ə.dʒaɪz/",
     "transcription_variants": {
       "us": "/əˈpɑː.lə.dʒaɪz/"
@@ -138,9 +148,6 @@
       "UK"
     ],
     "sub_theme": "immediate_family",
-    "synonyms": [
-      "say sorry"
-    ],
     "variant_type": "spelling",
     "regional_equivalents": [
       "en:apologize:verb"
@@ -152,6 +159,11 @@
     "valency": [
       "for sth",
       "to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:apologise:verb",
+    "unresolved_synonyms": [
+      "say sorry"
     ]
   },
   {
@@ -174,7 +186,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/bɪˈlɒŋ/",
     "emoji": "🔑",
     "no_antonym": true,
@@ -182,7 +194,9 @@
     "transitivity": "prepositional",
     "valency": [
       "to sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:belong:verb"
   },
   {
     "id": "en:beloved:adjective",
@@ -207,7 +221,9 @@
         ]
       }
     },
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:beloved:adjective"
   },
   {
     "id": "en:best-friend:noun",
@@ -231,17 +247,18 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "best friends",
     "transcription": "/ˌbest ˈfrend/",
     "emoji": "🧑‍🤝‍🧑",
     "countability": "countable",
-    "antonyms": [
-      "enemy"
-    ],
     "sub_theme": "immediate_family",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:best-friend:noun",
+    "antonym_ids": [
+      "en:enemy:noun"
+    ]
   },
   {
     "id": "en:break-up:noun",
@@ -265,17 +282,18 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "break-ups",
     "transcription": "/breɪk ʌp/",
     "emoji": "💔",
     "countability": "countable",
-    "antonyms": [
-      "get together"
-    ],
     "sub_theme": "immediate_family",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:break-up:noun",
+    "antonym_ids": [
+      "en:get-together:verb"
+    ]
   },
   {
     "id": "en:brother-in-law:noun",
@@ -302,7 +320,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:brother-in-law:noun"
   },
   {
     "id": "en:care-about:phrasal_verb",
@@ -326,15 +346,12 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/keər əˈbaʊt/",
     "transcription_variants": {
       "us": "/ker əˈbaʊt/"
     },
     "emoji": "❤️",
-    "antonyms": [
-      "ignore"
-    ],
     "sub_theme": "immediate_family",
     "pos": "verb",
     "unit_type": "prepositional_verb",
@@ -342,7 +359,11 @@
     "valency": [
       "about sb/sth"
     ],
-    "separable": false
+    "separable": false,
+    "sense_group": "en:care-about:verb",
+    "antonym_ids": [
+      "en:ignore:verb"
+    ]
   },
   {
     "id": "en:celebrate:verb",
@@ -363,16 +384,18 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsel.ə.breɪt/",
     "emoji": "🎉",
     "sub_theme": "immediate_family",
-    "antonyms": [
-      "mourn"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:celebrate:verb",
+    "antonym_ids": [
+      "en:mourn:verb"
     ]
   },
   {
@@ -397,7 +420,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "close friends",
     "transcription": "/ˌkləʊs ˈfrend/",
     "transcription_variants": {
@@ -405,12 +428,13 @@
     },
     "emoji": "🧑‍🤝‍🧑",
     "countability": "countable",
-    "antonyms": [
-      "stranger"
-    ],
     "sub_theme": "immediate_family",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:close-friend:noun",
+    "antonym_ids": [
+      "en:stranger:noun"
+    ]
   },
   {
     "id": "en:dating:noun",
@@ -430,7 +454,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -441,7 +465,9 @@
     "emoji": "💕",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:dating:noun"
   },
   {
     "id": "en:daughter-in-law:noun",
@@ -468,7 +494,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:daughter-in-law:noun"
   },
   {
     "id": "en:diaper:noun",
@@ -491,7 +519,7 @@
     },
     "theme": "family",
     "sub_theme": "general",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -505,7 +533,9 @@
     ],
     "regional_notes": {
       "UK": "In British English, the usual word is “nappy”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:diaper:noun"
   },
   {
     "id": "en:divorce:noun",
@@ -537,7 +567,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "divorces",
     "tags": [
       "spoken"
@@ -548,10 +578,12 @@
     },
     "emoji": "📄",
     "countability": "countable",
-    "antonyms": [
-      "marriage"
-    ],
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:divorce:noun",
+    "antonym_ids": [
+      "en:marriage:noun"
+    ]
   },
   {
     "id": "en:divorced:adjective",
@@ -571,16 +603,18 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈvɔːst/",
     "transcription_variants": {
       "us": "/dɪˈvɔːrst/"
     },
     "emoji": "💔",
-    "antonyms": [
-      "married"
-    ],
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "adjective",
+    "sense_group": "en:divorced:adjective",
+    "antonym_ids": [
+      "en:married:adjective"
+    ]
   },
   {
     "id": "en:elderly-relative:noun",
@@ -600,7 +634,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈel.dəl.i ˈrel.ə.tɪv/",
     "emoji": "👴",
     "no_antonym": true,
@@ -608,7 +642,8 @@
     "plural_form": "elderly relatives",
     "sub_theme": "immediate_family",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:elderly-relative:noun"
   },
   {
     "id": "en:engagement:noun",
@@ -644,7 +679,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "engagements",
     "tags": [
       "spoken"
@@ -653,7 +688,9 @@
     "emoji": "💍",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:engagement:noun"
   },
   {
     "id": "en:ex-boyfriend:noun",
@@ -677,13 +714,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "ex-boyfriends",
     "transcription": "/ˌeksˈbɔɪ.frend/",
     "emoji": "👦",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:ex-boyfriend:noun"
   },
   {
     "id": "en:ex-girlfriend:noun",
@@ -707,7 +746,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "ex-girlfriends",
     "transcription": "/ˌeksˈɡɜːl.frend/",
     "transcription_variants": {
@@ -716,7 +755,9 @@
     "emoji": "👧",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:ex-girlfriend:noun"
   },
   {
     "id": "en:ex-husband:noun",
@@ -743,7 +784,9 @@
     },
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:ex-husband:noun"
   },
   {
     "id": "en:ex-wife:noun",
@@ -770,7 +813,9 @@
     },
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:ex-wife:noun"
   },
   {
     "id": "en:fall-in-love:phrase",
@@ -794,7 +839,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/fɔːl ɪn lʌv/",
     "transcription_variants": {
       "us": "/fɑːl ɪn lʌv/"
@@ -807,7 +852,8 @@
     "transitivity": "prepositional",
     "valency": [
       "with sb"
-    ]
+    ],
+    "sense_group": "en:fall-in-love:verb"
   },
   {
     "id": "en:father-in-law:noun",
@@ -834,7 +880,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:father-in-law:noun"
   },
   {
     "id": "en:fiance:noun",
@@ -858,7 +906,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "fiancés",
     "transcription": "/fiˈɒn.seɪ/",
     "transcription_variants": {
@@ -867,7 +915,9 @@
     "emoji": "💍",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:fiancé:noun"
   },
   {
     "id": "en:fiancee:noun",
@@ -891,7 +941,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "fiancées",
     "transcription": "/fiˈɒn.seɪ/",
     "transcription_variants": {
@@ -900,7 +950,9 @@
     "emoji": "💍",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:fiancée:noun"
   },
   {
     "id": "en:fight:verb",
@@ -921,19 +973,13 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/faɪt/",
     "emoji": "🥊",
-    "antonyms": [
-      "make peace"
-    ],
     "related_forms": [
       "COSYtools:en-irregular-verbs:fight"
     ],
     "sub_theme": "immediate_family",
-    "synonyms": [
-      "battle"
-    ],
     "transitivity": "ambitransitive",
     "valency": [
       "sb"
@@ -941,7 +987,15 @@
     "past_tense": "fought",
     "past_participle": "fought",
     "present_participle": "fighting",
-    "is_irregular": true
+    "is_irregular": true,
+    "pos": "verb",
+    "sense_group": "en:fight:verb",
+    "unresolved_antonyms": [
+      "make peace"
+    ],
+    "synonym_ids": [
+      "en:battle:verb"
+    ]
   },
   {
     "id": "en:friendship:noun",
@@ -963,7 +1017,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "friendships",
     "tags": [
       "spoken"
@@ -971,13 +1025,15 @@
     "transcription": "/ˈfrend.ʃɪp/",
     "emoji": "🧑‍🤝‍🧑",
     "countability": "countable",
-    "antonyms": [
-      "enmity"
-    ],
     "sub_theme": "immediate_family",
-    "synonyms": [
-      "bond",
-      "companion"
+    "pos": "noun",
+    "sense_group": "en:friendship:noun",
+    "synonym_ids": [
+      "en:bond:noun",
+      "en:companion:noun"
+    ],
+    "antonym_ids": [
+      "en:enmity:noun"
     ]
   },
   {
@@ -987,15 +1043,12 @@
     "form": "verb",
     "level": "A2",
     "theme": "family",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡæð.ər/",
     "transcription_variants": {
       "us": "/ˈɡæð.ɚ/"
     },
     "emoji": "👥",
-    "antonyms": [
-      "scatter"
-    ],
     "sub_theme": "immediate_family",
     "transitivity": "ambitransitive",
     "valency": [
@@ -1015,6 +1068,11 @@
     "collocations": [
       "gather data",
       "gather information"
+    ],
+    "pos": "verb",
+    "sense_group": "en:gather:verb",
+    "antonym_ids": [
+      "en:scatter:verb"
     ]
   },
   {
@@ -1035,7 +1093,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "gatherings",
     "transcription": "/ˈɡæð.ər.ɪŋ/",
     "transcription_variants": {
@@ -1044,7 +1102,9 @@
     "emoji": "👥",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:gathering:noun"
   },
   {
     "id": "en:get-along-with:phrasal_verb",
@@ -1069,15 +1129,12 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ɡet əˈlɒŋ wɪð/",
     "transcription_variants": {
       "us": "/ɡet əˈlɑːŋ wɪð/"
     },
     "emoji": "🤝",
-    "antonyms": [
-      "argue with"
-    ],
     "sub_theme": "immediate_family",
     "pos": "verb",
     "unit_type": "prepositional_verb",
@@ -1085,7 +1142,11 @@
     "valency": [
       "with sb"
     ],
-    "separable": false
+    "separable": false,
+    "sense_group": "en:get-along-with:verb",
+    "unresolved_antonyms": [
+      "argue with"
+    ]
   },
   {
     "id": "en:get-divorced:phrase",
@@ -1109,19 +1170,20 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡet dɪˈvɔːst/",
     "transcription_variants": {
       "us": "/ɡet dɪˈvɔːrst/"
     },
     "emoji": "📄",
-    "antonyms": [
-      "get married"
-    ],
     "sub_theme": "immediate_family",
     "pos": "verb",
     "unit_type": "collocation",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "sense_group": "en:get-divorced:verb",
+    "antonym_ids": [
+      "en:get-married:phrase"
+    ]
   },
   {
     "id": "en:get-in-touch:phrase",
@@ -1145,18 +1207,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡet ɪn tʌtʃ/",
     "emoji": "📱",
-    "antonyms": [
-      "lose touch"
-    ],
     "sub_theme": "immediate_family",
     "pos": "verb",
     "unit_type": "collocation",
     "transitivity": "prepositional",
     "valency": [
       "with sb"
+    ],
+    "sense_group": "en:get-in-touch:verb",
+    "antonym_ids": [
+      "en:lose-touch:phrase"
     ]
   },
   {
@@ -1181,12 +1244,9 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɡet ˈmær.id/",
     "emoji": "💒",
-    "antonyms": [
-      "get divorced"
-    ],
     "sub_theme": "immediate_family",
     "pos": "verb",
     "unit_type": "collocation",
@@ -1194,8 +1254,12 @@
     "valency": [
       "to sb"
     ],
-    "synonyms": [
+    "sense_group": "en:get-married:verb",
+    "unresolved_synonyms": [
       "enter into a legal marriage"
+    ],
+    "antonym_ids": [
+      "en:get-divorced:phrase"
     ]
   },
   {
@@ -1216,7 +1280,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -1230,7 +1294,9 @@
     "transitivity": "transitive",
     "valency": [
       "about sb/sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:gossip:verb"
   },
   {
     "id": "en:great-aunt:noun",
@@ -1257,7 +1323,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:great-aunt:noun"
   },
   {
     "id": "en:great-grandfather:noun",
@@ -1284,7 +1352,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:great-grandfather:noun"
   },
   {
     "id": "en:great-grandmother:noun",
@@ -1311,7 +1381,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:great-grandmother:noun"
   },
   {
     "id": "en:great-grandparent:noun",
@@ -1338,7 +1410,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:great-grandparent:noun"
   },
   {
     "id": "en:great-nephew:noun",
@@ -1365,7 +1439,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:great-nephew:noun"
   },
   {
     "id": "en:great-niece:noun",
@@ -1392,7 +1468,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:great-niece:noun"
   },
   {
     "id": "en:great-uncle:noun",
@@ -1419,7 +1497,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:great-uncle:noun"
   },
   {
     "id": "en:guest:noun",
@@ -1440,15 +1520,17 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "guests",
     "transcription": "/ɡest/",
     "emoji": "👤",
     "countability": "countable",
-    "antonyms": [
-      "host"
-    ],
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:guest:noun",
+    "antonym_ids": [
+      "en:host:noun"
+    ]
   },
   {
     "id": "en:half-brother:noun",
@@ -1475,7 +1557,9 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:half-brother:noun"
   },
   {
     "id": "en:half-sister:noun",
@@ -1502,7 +1586,9 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:half-sister:noun"
   },
   {
     "id": "en:heir:noun",
@@ -1529,7 +1615,9 @@
         ]
       }
     },
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:heir:noun"
   },
   {
     "id": "en:honeymoon:noun",
@@ -1549,13 +1637,15 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈhʌn.i.muːn/",
     "emoji": "💍",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "honeymoons",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:honeymoon:noun"
   },
   {
     "id": "en:host:noun",
@@ -1577,7 +1667,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "hosts",
     "transcription": "/həʊst/",
     "transcription_variants": {
@@ -1585,13 +1675,17 @@
     },
     "emoji": "🤵",
     "countability": "countable",
-    "antonyms": [
-      "guest"
-    ],
     "sub_theme": "immediate_family",
-    "synonyms": [
-      "greeter",
-      "presenter"
+    "pos": "noun",
+    "sense_group": "en:host:noun",
+    "unresolved_synonyms": [
+      "greeter"
+    ],
+    "synonym_ids": [
+      "en:presenter:noun"
+    ],
+    "antonym_ids": [
+      "en:guest:noun"
     ]
   },
   {
@@ -1612,7 +1706,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn.lɔː/",
     "transcription_variants": {
       "us": "/ˈɪn.lɑː/"
@@ -1621,7 +1715,9 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "in-laws",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:in-law:noun"
   },
   {
     "id": "en:in-laws:noun",
@@ -1653,7 +1749,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ˈɪn.lɔːz/",
     "transcription_variants": {
@@ -1662,7 +1758,9 @@
     "emoji": "👨‍👩‍👧‍👦",
     "singular_workaround": "an in-law",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:in-laws:noun"
   },
   {
     "id": "en:introduce:verb",
@@ -1671,16 +1769,13 @@
     "form": "verb",
     "level": "A2",
     "theme": "family",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌɪn.trəˈdʒuːs/",
     "emoji": "🤝",
     "transcription_variants": {
       "us": "/ˌɪn.trəˈduːs/"
     },
     "sub_theme": "immediate_family",
-    "antonyms": [
-      "hide"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sb",
@@ -1700,6 +1795,11 @@
     },
     "collocations": [
       "introduce legislation"
+    ],
+    "pos": "verb",
+    "sense_group": "en:introduce:verb",
+    "antonym_ids": [
+      "en:hide:verb"
     ]
   },
   {
@@ -1721,16 +1821,18 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dʒɔɪn/",
     "emoji": "➕",
-    "antonyms": [
-      "leave"
-    ],
     "sub_theme": "immediate_family",
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:join:verb",
+    "antonym_ids": [
+      "en:leave:verb"
     ]
   },
   {
@@ -1755,12 +1857,9 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kiːp ɪn tʌtʃ/",
     "emoji": "📱",
-    "antonyms": [
-      "lose touch"
-    ],
     "sub_theme": "immediate_family",
     "pos": "verb",
     "unit_type": "collocation",
@@ -1768,9 +1867,13 @@
     "valency": [
       "with sb"
     ],
-    "synonyms": [
+    "sense_group": "en:keep-in-touch:verb",
+    "unresolved_synonyms": [
       "stay in contact",
       "continue to communicate"
+    ],
+    "antonym_ids": [
+      "en:lose-touch:phrase"
     ]
   },
   {
@@ -1795,18 +1898,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/luːz tʌtʃ/",
     "emoji": "📱",
-    "antonyms": [
-      "keep in touch"
-    ],
     "sub_theme": "immediate_family",
     "pos": "verb",
     "unit_type": "collocation",
     "transitivity": "prepositional",
     "valency": [
       "with sb"
+    ],
+    "sense_group": "en:lose-touch:verb",
+    "antonym_ids": [
+      "en:keep-in-touch:phrase"
     ]
   },
   {
@@ -1827,7 +1931,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "marriages",
     "tags": [
       "spoken"
@@ -1835,10 +1939,12 @@
     "transcription": "/ˈmær.ɪdʒ/",
     "emoji": "💒",
     "countability": "countable",
-    "antonyms": [
-      "divorce"
-    ],
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:marriage:noun",
+    "antonym_ids": [
+      "en:divorce:noun"
+    ]
   },
   {
     "id": "en:mother-in-law:noun",
@@ -1865,7 +1971,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:mother-in-law:noun"
   },
   {
     "id": "en:mutual:adjective",
@@ -1874,12 +1982,9 @@
     "form": "adjective",
     "level": "A2",
     "theme": "family",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmjuː.tʃu.əl/",
     "emoji": "🤝",
-    "antonyms": [
-      "one-sided"
-    ],
     "sub_theme": "immediate_family",
     "introduced_at": "A2",
     "cefr_views": {
@@ -1897,6 +2002,11 @@
       "mutual support",
       "mutual trust",
       "mutual understanding"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:mutual:adjective",
+    "antonym_ids": [
+      "en:one-sided:adjective"
     ]
   },
   {
@@ -1920,7 +2030,7 @@
     },
     "theme": "family",
     "sub_theme": "general",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "a",
@@ -1934,7 +2044,9 @@
     ],
     "regional_notes": {
       "US": "In American English, the usual word is “diaper”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:nappy:noun"
   },
   {
     "id": "en:neighbors:noun",
@@ -1954,12 +2066,14 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈneɪ.bəz/",
     "emoji": "🏠",
     "no_antonym": true,
     "countability": "pluralia_tantum",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:neighbors:noun"
   },
   {
     "id": "en:newborn:noun",
@@ -1979,13 +2093,15 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈnjuː.bɔːn/",
     "emoji": "👶",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "newborns",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:newborn:noun"
   },
   {
     "id": "en:participate:verb",
@@ -2007,23 +2123,25 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pɑːˈtɪs.ɪ.peɪt/",
     "transcription_variants": {
       "us": "/pɑːrˈtɪs.ə.peɪt/"
     },
     "emoji": "🙋",
-    "antonyms": [
-      "abstain"
-    ],
     "sub_theme": "immediate_family",
-    "synonyms": [
-      "take part",
-      "join"
-    ],
     "transitivity": "prepositional",
     "valency": [
       "in sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:participate:verb",
+    "unresolved_antonyms": [
+      "abstain"
+    ],
+    "synonym_ids": [
+      "en:take-part:phrase",
+      "en:join:verb"
     ]
   },
   {
@@ -2044,7 +2162,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/pen pæl/",
     "emoji": "✉️",
     "no_antonym": true,
@@ -2052,7 +2170,8 @@
     "plural_form": "pen pals",
     "sub_theme": "immediate_family",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:pen-pal:noun"
   },
   {
     "id": "en:propose-marry:verb",
@@ -2076,7 +2195,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/prəˈpəʊz/",
     "transcription_variants": {
       "us": "/prəˈpoʊz/"
@@ -2086,7 +2205,7 @@
     "sub_theme": "immediate_family",
     "sense": "marry",
     "sense_label": "ask someone to marry you",
-    "sense_group": "en:propose-verb",
+    "sense_group": "en:propose:verb",
     "sense_index": 2,
     "pos": "verb",
     "unit_type": "word",
@@ -2102,7 +2221,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "family",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "relationships",
     "tags": [
       "spoken"
@@ -2131,7 +2250,9 @@
       "reciprocal relationship",
       "symbiotic relationship",
       "the relationship between"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:relationship:noun"
   },
   {
     "id": "en:reunion:noun",
@@ -2151,13 +2272,15 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "reunions",
     "transcription": "/ˌriːˈjuː.ni.ən/",
     "emoji": "👥",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:reunion:noun"
   },
   {
     "id": "en:roommate:noun",
@@ -2181,13 +2304,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "roommates",
     "transcription": "/ˈruːm.meɪt/",
     "emoji": "🚪",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:roommate:noun"
   },
   {
     "id": "en:rumor:noun",
@@ -2207,7 +2332,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "rumors",
     "tags": [
       "spoken"
@@ -2229,7 +2354,9 @@
     ],
     "regional_notes": {
       "UK": "In the UK, the spelling is “rumour”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:rumor:noun"
   },
   {
     "id": "en:rumour:noun",
@@ -2249,7 +2376,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "rumours",
     "transcription": "/ˈruː.mər/",
     "transcription_variants": {
@@ -2268,7 +2395,9 @@
     ],
     "regional_notes": {
       "US": "In the US, the spelling is “rumor”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:rumour:noun"
   },
   {
     "id": "en:senior-citizen:noun",
@@ -2288,20 +2417,21 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌsiː.ni.ə ˈsɪt.ɪ.zən/",
     "transcription_variants": {
       "us": "/ˌsiː.njɚ ˈsɪt̬.ə.zən/"
     },
     "emoji": "👵",
-    "antonyms": [
-      "minor"
-    ],
     "countability": "countable",
     "plural_form": "senior citizens",
     "sub_theme": "immediate_family",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:senior-citizen:noun",
+    "antonym_ids": [
+      "en:minor:noun"
+    ]
   },
   {
     "id": "en:separated:adjective",
@@ -2321,18 +2451,19 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈsep.ər.eɪ.tɪd/",
     "transcription_variants": {
       "us": "/ˈsep.ɚ.eɪ.t̬ɪd/"
     },
     "emoji": "💔",
-    "antonyms": [
-      "together"
-    ],
     "sub_theme": "immediate_family",
     "pos": "adjective",
-    "unit_type": "word"
+    "unit_type": "word",
+    "sense_group": "en:separated:adjective",
+    "unresolved_antonyms": [
+      "together"
+    ]
   },
   {
     "id": "en:sister-in-law:noun",
@@ -2359,7 +2490,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:sister-in-law:noun"
   },
   {
     "id": "en:son-in-law:noun",
@@ -2386,7 +2519,9 @@
     },
     "theme": "family",
     "sub_theme": "extended_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:son-in-law:noun"
   },
   {
     "id": "en:stepbrother:noun",
@@ -2413,7 +2548,9 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:stepbrother:noun"
   },
   {
     "id": "en:stepchild:noun",
@@ -2440,7 +2577,9 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:stepchild:noun"
   },
   {
     "id": "en:stepdaughter:noun",
@@ -2467,7 +2606,9 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:stepdaughter:noun"
   },
   {
     "id": "en:stepfather:noun",
@@ -2494,7 +2635,9 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:stepfather:noun"
   },
   {
     "id": "en:stepmother:noun",
@@ -2521,7 +2664,9 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:stepmother:noun"
   },
   {
     "id": "en:stepparent:noun",
@@ -2548,7 +2693,9 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:stepparent:noun"
   },
   {
     "id": "en:stepsister:noun",
@@ -2575,7 +2722,9 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:stepsister:noun"
   },
   {
     "id": "en:stepson:noun",
@@ -2602,7 +2751,9 @@
     },
     "theme": "family",
     "sub_theme": "immediate_family",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:stepson:noun"
   },
   {
     "id": "en:stranger:noun",
@@ -2624,18 +2775,20 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈstreɪn.dʒə/",
     "transcription_variants": {
       "us": "/ˈstreɪn.dʒɚ/"
     },
     "emoji": "👤",
-    "antonyms": [
-      "friend"
-    ],
     "countability": "countable",
     "plural_form": "strangers",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:stranger:noun",
+    "antonym_ids": [
+      "en:friend:noun"
+    ]
   },
   {
     "id": "en:trust:verb",
@@ -2656,22 +2809,24 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/trʌst/",
     "emoji": "🤝",
-    "antonyms": [
-      "distrust"
-    ],
     "sub_theme": "immediate_family",
-    "synonyms": [
-      "believe"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:trust:verb",
+    "unresolved_antonyms": [
+      "distrust"
+    ],
+    "synonym_ids": [
+      "en:believe:verb"
     ]
   },
   {
@@ -2692,18 +2847,20 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɪd.əʊ/",
     "transcription_variants": {
       "us": "/ˈwɪd.oʊ/"
     },
     "emoji": "👵",
-    "antonyms": [
-      "widower"
-    ],
     "countability": "countable",
     "plural_form": "widows",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:widow:noun",
+    "antonym_ids": [
+      "en:widower:noun"
+    ]
   },
   {
     "id": "en:widower:noun",
@@ -2723,18 +2880,20 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈwɪd.əʊ.ə/",
     "transcription_variants": {
       "us": "/ˈwɪd.oʊ.ɚ/"
     },
     "emoji": "👴",
-    "antonyms": [
-      "widow"
-    ],
     "countability": "countable",
     "plural_form": "widowers",
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "noun",
+    "sense_group": "en:widower:noun",
+    "antonym_ids": [
+      "en:widow:noun"
+    ]
   },
   {
     "id": "en:young-adult:noun",
@@ -2754,7 +2913,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/jʌŋ əˈdʌlt/",
     "emoji": "🧑",
     "no_antonym": true,
@@ -2762,7 +2921,8 @@
     "plural_form": "young adults",
     "sub_theme": "immediate_family",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:young-adult:noun"
   },
   {
     "id": "en:yourself:pronoun",
@@ -2782,7 +2942,7 @@
       }
     },
     "theme": "family",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2792,7 +2952,9 @@
     },
     "emoji": "🫵",
     "no_antonym": true,
-    "sub_theme": "immediate_family"
+    "sub_theme": "immediate_family",
+    "pos": "pronoun",
+    "sense_group": "en:yourself:pronoun"
   },
   {
     "id": "en:pal:noun",
@@ -2802,7 +2964,7 @@
     "level": "A2",
     "domain": "general, spoken",
     "theme": "family",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pæl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2824,7 +2986,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:pal:noun"
   },
   {
     "id": "en:sweetheart:noun",
@@ -2834,7 +2998,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "family",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈswiːt.hɑːt/",
     "emoji": "💕",
     "no_antonym": true,
@@ -2852,6 +3016,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:sweetheart:noun"
   }
 ]

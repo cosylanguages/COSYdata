@@ -19,11 +19,13 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Sentiments positifs",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😌",
-    "antonyms": [
-      "nerveux",
-      "en colère"
+    "pos": "adjective",
+    "sense_group": "fr:calme:adjective",
+    "antonym_ids": [
+      "fr:nerveux:adjective",
+      "fr:en-colere:adjective"
     ]
   },
   {
@@ -46,10 +48,12 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Sentiments positifs",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🎩",
-    "antonyms": [
-      "impoli"
+    "pos": "adjective",
+    "sense_group": "fr:poli:adjective",
+    "antonym_ids": [
+      "fr:impoli:adjective"
     ]
   },
   {
@@ -61,9 +65,6 @@
     "introduced_at": "A1",
     "transcription": "/nə pa.z‿ɛ.me/",
     "emoji": "👎",
-    "antonyms": [
-      "aimer"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -76,9 +77,13 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Sentiments positifs",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:ne-pas-aimer:verb",
+    "antonym_ids": [
+      "fr:aimer:verb"
+    ]
   },
   {
     "id": "fr:heureux:adjective",
@@ -100,10 +105,12 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😊",
-    "antonyms": [
-      "triste"
+    "pos": "adjective",
+    "sense_group": "fr:heureux:adjective",
+    "antonym_ids": [
+      "fr:triste:adjective"
     ]
   },
   {
@@ -126,10 +133,12 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😢",
-    "antonyms": [
-      "heureux"
+    "pos": "adjective",
+    "sense_group": "fr:triste:adjective",
+    "antonym_ids": [
+      "fr:heureux:adjective"
     ]
   },
   {
@@ -160,15 +169,17 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🥱",
-    "antonyms": [
-      "en forme"
-    ],
     "feminine": "fatiguée",
     "feminine_plural": "fatiguées",
     "comparative": "plus fatigué",
-    "superlative": "le plus fatigué"
+    "superlative": "le plus fatigué",
+    "pos": "adjective",
+    "sense_group": "fr:fatigué:adjective",
+    "antonym_ids": [
+      "fr:en-forme:adjective"
+    ]
   },
   {
     "id": "fr:malade:adjective",
@@ -198,15 +209,17 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🤒",
-    "antonyms": [
-      "en bonne santé"
-    ],
     "feminine": "malade",
     "feminine_plural": "malades",
     "comparative": "plus malade",
-    "superlative": "le plus malade"
+    "superlative": "le plus malade",
+    "pos": "adjective",
+    "sense_group": "fr:malade:adjective",
+    "unresolved_antonyms": [
+      "en bonne santé"
+    ]
   },
   {
     "id": "fr:detendu:adjective",
@@ -228,10 +241,12 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "antonyms": [
-      "stressé"
+    "pos": "adjective",
+    "sense_group": "fr:détendu:adjective",
+    "antonym_ids": [
+      "fr:stresse:adjective"
     ]
   },
   {
@@ -254,9 +269,11 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "😠",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:fâché:adjective"
   },
   {
     "id": "fr:malheureux:adjective",
@@ -278,9 +295,11 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:malheureux:adjective"
   },
   {
     "id": "fr:decu:adjective",
@@ -302,9 +321,11 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "✨",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:déçu:adjective"
   },
   {
     "id": "fr:passionnant:adjective",
@@ -326,9 +347,11 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤩",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:passionnant:adjective"
   },
   {
     "id": "fr:malchanceux:adjective",
@@ -350,9 +373,11 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😿",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "fr:malchanceux:adjective"
   },
   {
     "id": "fr:detester:verb",
@@ -375,7 +400,7 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "😡",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -385,7 +410,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:détester"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:détester:verb"
   },
   {
     "id": "fr:apprecier:verb",
@@ -408,7 +435,7 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "😊",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -418,7 +445,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:apprécier"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:apprécier:verb"
   },
   {
     "id": "fr:se-battre:verb",
@@ -440,7 +469,7 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⚔️",
     "no_antonym": true,
     "pos": "verb",
@@ -448,7 +477,8 @@
     "unit_type": "collocation",
     "related_forms": [
       "COSYtools:fr-conjugeur:se battre"
-    ]
+    ],
+    "sense_group": "fr:se-battre:verb"
   },
   {
     "id": "fr:amitie:noun",
@@ -471,10 +501,7 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Sentiments positifs",
-    "updated": "2026-12-09",
-    "antonyms": [
-      "inimitié"
-    ],
+    "updated": "2026-12-11",
     "gender": "feminine",
     "article": "l'",
     "countability": "countable",
@@ -482,6 +509,10 @@
     "no_emoji": true,
     "related_forms": [
       "COSYtools:fr-genre:amitié"
+    ],
+    "sense_group": "fr:amitié:noun",
+    "unresolved_antonyms": [
+      "inimitié"
     ]
   },
   {
@@ -505,16 +536,17 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Sentiments positifs",
-    "updated": "2026-12-09",
-    "antonyms": [
-      "bruit"
-    ],
+    "updated": "2026-12-11",
     "gender": "masculine",
     "article": "le",
     "countability": "uncountable",
     "no_emoji": true,
     "related_forms": [
       "COSYtools:fr-genre:calme"
+    ],
+    "sense_group": "fr:calme:noun",
+    "antonym_ids": [
+      "fr:bruit:noun"
     ]
   },
   {
@@ -538,10 +570,7 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Sentiments positifs",
-    "updated": "2026-12-09",
-    "antonyms": [
-      "indifférence"
-    ],
+    "updated": "2026-12-11",
     "gender": "feminine",
     "article": "la",
     "countability": "countable",
@@ -549,6 +578,10 @@
     "no_emoji": true,
     "related_forms": [
       "COSYtools:fr-genre:curiosité"
+    ],
+    "sense_group": "fr:curiosité:noun",
+    "unresolved_antonyms": [
+      "indifférence"
     ]
   },
   {
@@ -572,10 +605,7 @@
     },
     "theme": "Émotions & Sentiments",
     "sub_theme": "Sentiments positifs",
-    "updated": "2026-12-09",
-    "antonyms": [
-      "grimace"
-    ],
+    "updated": "2026-12-11",
     "gender": "masculine",
     "article": "le",
     "countability": "countable",
@@ -583,6 +613,10 @@
     "no_emoji": true,
     "related_forms": [
       "COSYtools:fr-genre:sourire"
+    ],
+    "sense_group": "fr:sourire:noun",
+    "unresolved_antonyms": [
+      "grimace"
     ]
   },
   {
@@ -599,7 +633,7 @@
     "domain": "Général",
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "😍",
     "no_antonym": true,
     "derivatives": [
@@ -622,7 +656,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:amoureux:adjective"
   },
   {
     "id": "fr:horrible:adjective",
@@ -638,7 +673,7 @@
     "domain": "Général",
     "theme": "Émotions & Sentiments",
     "sub_theme": "Sentiments négatifs",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "😱",
     "no_antonym": true,
     "derivatives": [
@@ -661,7 +696,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:horrible:adjective"
   },
   {
     "id": "fr:joyeux:adjective",
@@ -677,11 +713,8 @@
     "domain": "Général",
     "theme": "Émotions & Sentiments",
     "sub_theme": "Sentiments positifs",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "😊",
-    "antonyms": [
-      "triste"
-    ],
     "derivatives": [
       {
         "term": "joie",
@@ -702,7 +735,11 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:joyeux:adjective",
+    "antonym_ids": [
+      "fr:triste:adjective"
+    ]
   },
   {
     "id": "fr:romantique:adjective",
@@ -718,7 +755,7 @@
     "domain": "Général",
     "theme": "Émotions & Sentiments",
     "sub_theme": "Général",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "emoji": "🌹",
     "no_antonym": true,
     "derivatives": [
@@ -737,6 +774,7 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:romantique:adjective"
   }
 ]

@@ -17,17 +17,19 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌɒnˈlaɪn/",
     "transcription_variants": {
       "us": "/ˌɑːnˈlaɪn/"
     },
     "emoji": "🌐",
     "countability": "uncountable",
-    "antonyms": [
-      "offline"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:online:noun",
+    "antonym_ids": [
+      "en:offline:adjective"
+    ]
   },
   {
     "id": "en:customer:noun",
@@ -48,7 +50,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "customers",
     "tags": [
       "spoken"
@@ -59,10 +61,12 @@
     },
     "emoji": "🛍️",
     "countability": "countable",
-    "antonyms": [
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:customer:noun",
+    "unresolved_antonyms": [
       "seller"
-    ],
-    "sub_theme": "money_currency"
+    ]
   },
   {
     "id": "en:brand:noun",
@@ -94,7 +98,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "brands",
     "tags": [
       "spoken"
@@ -104,9 +108,11 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
-      "label",
-      "trademark"
+    "pos": "noun",
+    "sense_group": "en:brand:noun",
+    "synonym_ids": [
+      "en:label:noun",
+      "en:trademark:noun"
     ]
   },
   {
@@ -129,7 +135,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "departments",
     "tags": [
       "spoken"
@@ -142,9 +148,11 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
-      "section",
-      "division"
+    "pos": "noun",
+    "sense_group": "en:department:noun",
+    "synonym_ids": [
+      "en:section:noun",
+      "en:division:noun"
     ]
   },
   {
@@ -165,7 +173,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "malls",
     "tags": [
       "spoken"
@@ -177,7 +185,9 @@
     "emoji": "🏢",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:mall:noun"
   },
   {
     "id": "en:cashier:noun",
@@ -199,7 +209,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "cashiers",
     "tags": [
       "spoken"
@@ -211,7 +221,9 @@
     "emoji": "🧑‍💼",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:cashier:noun"
   },
   {
     "id": "en:refund:noun",
@@ -233,7 +245,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "refunds",
     "tags": [
       "spoken"
@@ -243,7 +255,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:refund:noun",
+    "unresolved_synonyms": [
       "money back",
       "repayment"
     ]
@@ -266,7 +280,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "offers",
     "transcription": "/ˈɒf.ər/",
     "transcription_variants": {
@@ -275,7 +289,9 @@
     "emoji": "🏷️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:offer:noun"
   },
   {
     "id": "en:bargain:noun",
@@ -295,7 +311,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "bargains",
     "tags": [
       "spoken"
@@ -307,7 +323,9 @@
     "emoji": "🏷️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:bargain:noun"
   },
   {
     "id": "en:quality:noun",
@@ -316,7 +334,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "shopping",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "qualities",
     "tags": [
       "spoken"
@@ -350,7 +368,9 @@
     },
     "collocations": [
       "the quality of"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:quality:noun"
   },
   {
     "id": "en:credit:noun",
@@ -372,16 +392,18 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈkred.ɪt/",
     "emoji": "💳",
     "countability": "uncountable",
-    "antonyms": [
-      "debit"
-    ],
     "sub_theme": "money_currency",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:credit:noun",
+    "unresolved_synonyms": [
       "deferred payment"
+    ],
+    "antonym_ids": [
+      "en:debit:noun"
     ]
   },
   {
@@ -402,14 +424,16 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈdeb.ɪt/",
     "emoji": "💳",
     "countability": "uncountable",
-    "antonyms": [
-      "credit"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:debit:noun",
+    "antonym_ids": [
+      "en:credit:noun"
+    ]
   },
   {
     "id": "en:budget:noun",
@@ -439,7 +463,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "budgets",
     "tags": [
       "spoken"
@@ -452,7 +476,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:budget:noun",
+    "unresolved_synonyms": [
       "financial plan"
     ]
   },
@@ -463,7 +489,7 @@
     "form": "verb",
     "level": "A2",
     "theme": "shopping",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -474,9 +500,6 @@
       "us": "/əˈfɔːrd/"
     },
     "sub_theme": "money_currency",
-    "synonyms": [
-      "pay for"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -495,6 +518,11 @@
     },
     "collocations": [
       "can't afford"
+    ],
+    "pos": "verb",
+    "sense_group": "en:afford:verb",
+    "synonym_ids": [
+      "en:pay-for:verb"
     ]
   },
   {
@@ -517,7 +545,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "deliveries",
     "tags": [
       "spoken"
@@ -530,9 +558,13 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
-      "shipment",
-      "transport"
+    "pos": "noun",
+    "sense_group": "en:delivery:noun",
+    "unresolved_synonyms": [
+      "shipment"
+    ],
+    "synonym_ids": [
+      "en:transport:noun"
     ]
   },
   {
@@ -542,7 +574,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "shopping",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "services",
     "transcription": "/ˈsɜː.vɪs/",
     "emoji": "🧑‍💼",
@@ -565,7 +597,9 @@
     },
     "collocations": [
       "service sector"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:service:noun"
   },
   {
     "id": "en:complaint:noun",
@@ -587,7 +621,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "complaints",
     "tags": [
       "spoken"
@@ -595,10 +629,12 @@
     "transcription": "/kəmˈpleɪnt/",
     "emoji": "🗣️",
     "countability": "countable",
-    "antonyms": [
-      "compliment"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:complaint:noun",
+    "antonym_ids": [
+      "en:compliment:noun"
+    ]
   },
   {
     "id": "en:currency:noun",
@@ -619,7 +655,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "currencies",
     "tags": [
       "spoken"
@@ -632,7 +668,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:currency:noun",
+    "unresolved_synonyms": [
       "money type"
     ]
   },
@@ -643,7 +681,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "shopping",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "rates",
     "transcription": "/reɪt/",
     "emoji": "📊",
@@ -672,7 +710,9 @@
     "collocations": [
       "overall rate",
       "the rate of"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:rate:noun"
   },
   {
     "id": "en:loan:noun",
@@ -693,7 +733,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "loans",
     "tags": [
       "spoken"
@@ -705,7 +745,9 @@
     "emoji": "🏦",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:loan:noun"
   },
   {
     "id": "en:debt:noun",
@@ -735,7 +777,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "debts",
     "tags": [
       "spoken"
@@ -745,7 +787,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:debt:noun",
+    "unresolved_synonyms": [
       "owe money"
     ]
   },
@@ -771,7 +815,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "department stores",
     "transcription": "/dɪˈpɑːt.mənt stɔːr/",
     "transcription_variants": {
@@ -782,7 +826,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:department-store:noun"
   },
   {
     "id": "en:shopping-mall:noun",
@@ -806,7 +851,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "shopping malls",
     "transcription": "/ˈʃɒp.ɪŋ mɔːl/",
     "transcription_variants": {
@@ -817,7 +862,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:shopping-mall:noun"
   },
   {
     "id": "en:checkout:noun",
@@ -843,7 +889,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "plural_form": "checkouts",
     "transcription": "/ˈtʃek.aʊt/",
     "emoji": "🛒",
@@ -852,8 +898,9 @@
     "sub_theme": "money_currency",
     "sense": "shop",
     "sense_label": "Paying in a shop",
-    "sense_group": "en:checkout",
-    "sense_index": 1
+    "sense_group": "en:checkout:noun",
+    "sense_index": 1,
+    "pos": "noun"
   },
   {
     "id": "en:fitting-room:noun",
@@ -879,7 +926,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "fitting rooms",
     "transcription": "/ˈfɪt.ɪŋ ruːm/",
     "transcription_variants": {
@@ -889,12 +936,15 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
-      "changing room",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:fitting-room:noun",
+    "unresolved_synonyms": [
       "try-on room"
     ],
-    "pos": "noun",
-    "unit_type": "compound"
+    "synonym_ids": [
+      "en:changing-room:noun"
+    ]
   },
   {
     "id": "en:size-chart:noun",
@@ -918,7 +968,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "size charts",
     "transcription": "/ˈsaɪz tʃɑːt/",
     "transcription_variants": {
@@ -929,7 +979,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:size-chart:noun"
   },
   {
     "id": "en:in-stock:noun",
@@ -953,19 +1004,20 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn stɒk/",
     "transcription_variants": {
       "us": "/ɪn stɑːk/"
     },
     "emoji": "✅",
     "countability": "uncountable",
-    "antonyms": [
-      "out of stock"
-    ],
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:in-stock:noun",
+    "antonym_ids": [
+      "en:out-of-stock:phrase"
+    ]
   },
   {
     "id": "en:online-shopping:noun",
@@ -989,7 +1041,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌɒn.laɪn ˈʃɒp.ɪŋ/",
     "transcription_variants": {
       "us": "/ˌɑːn.laɪn ˈʃɑː.pɪŋ/"
@@ -999,7 +1051,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:online-shopping:noun"
   },
   {
     "id": "en:cart:noun",
@@ -1023,7 +1076,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "carts",
     "transcription": "/kɑːt/",
     "transcription_variants": {
@@ -1032,7 +1085,9 @@
     "emoji": "🛒",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:cart:noun"
   },
   {
     "id": "en:customer-service:noun",
@@ -1056,7 +1111,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌs.tə.mə ˌsɜː.vɪs/",
     "transcription_variants": {
       "us": "/ˈkʌs.tə.mɚ ˌsɝː.vɪs/"
@@ -1066,7 +1121,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:customer-service:noun"
   },
   {
     "id": "en:loyalty-card:noun",
@@ -1090,7 +1146,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "loyalty cards",
     "transcription": "/ˈlɔɪ.əl.ti kɑːd/",
     "transcription_variants": {
@@ -1101,7 +1157,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:loyalty-card:noun"
   },
   {
     "id": "en:expenses:noun",
@@ -1125,15 +1182,17 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/ɪkˈspen.sɪz/",
     "emoji": "💸",
     "singular_workaround": "an expense",
-    "antonyms": [
-      "income"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:expenses:noun",
+    "antonym_ids": [
+      "en:income:noun"
+    ]
   },
   {
     "id": "en:insurance:noun",
@@ -1159,7 +1218,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈʃɔː.rəns/",
     "transcription_variants": {
       "us": "/ɪnˈʃʊr.əns/"
@@ -1168,9 +1227,11 @@
     "countability": "uncountable",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
-      "protection",
-      "coverage"
+    "pos": "noun",
+    "sense_group": "en:insurance:noun",
+    "synonym_ids": [
+      "en:protection:noun",
+      "en:coverage:noun"
     ]
   },
   {
@@ -1195,7 +1256,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "bank accounts",
     "transcription": "/ˈbæŋk əˌkaʊnt/",
     "emoji": "🏦",
@@ -1203,7 +1264,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:bank-account:noun"
   },
   {
     "id": "en:atm:noun",
@@ -1227,7 +1289,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-11",
     "plural_form": "ATMs",
     "transcription": "/ˌeɪ.tiːˈem/",
     "emoji": "🏧",
@@ -1243,7 +1305,9 @@
     ],
     "regional_notes": {
       "UK": "In the UK, the usual word is “cash machine”."
-    }
+    },
+    "pos": "noun",
+    "sense_group": "en:atm:noun"
   },
   {
     "id": "en:cost-of-living:noun",
@@ -1267,7 +1331,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌkɒst əv ˈlɪv.ɪŋ/",
     "transcription_variants": {
       "us": "/ˌkɑːst əv ˈlɪv.ɪŋ/"
@@ -1277,7 +1341,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cost-of-living:noun"
   },
   {
     "id": "en:overpriced:noun",
@@ -1301,17 +1366,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˌəʊ.vəˈpraɪst/",
     "transcription_variants": {
       "us": "/ˌoʊ.vɚˈpraɪst/"
     },
     "emoji": "🏷️",
     "countability": "uncountable",
-    "antonyms": [
-      "cheap"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:overpriced:noun",
+    "antonym_ids": [
+      "en:cheap:adjective"
+    ]
   },
   {
     "id": "en:cash-machine:noun",
@@ -1332,16 +1399,13 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkæʃ məˌʃiːn/",
     "emoji": "🏧",
     "countability": "countable",
     "plural_form": "cash machines",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
-      "ATM"
-    ],
     "region": [
       "UK"
     ],
@@ -1353,7 +1417,11 @@
       "US": "In the US, the usual word is “ATM”."
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:cash-machine:noun",
+    "synonym_ids": [
+      "en:atm:noun"
+    ]
   },
   {
     "id": "en:changing-room:noun",
@@ -1373,7 +1441,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈtʃeɪn.dʒɪŋ ˌruːm/",
     "emoji": "👗",
     "countability": "countable",
@@ -1381,7 +1449,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:changing-room:noun"
   },
   {
     "id": "en:debit-card:noun",
@@ -1401,7 +1470,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdeb.ɪt ˌkɑːd/",
     "emoji": "💳",
     "countability": "countable",
@@ -1409,7 +1478,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:debit-card:noun"
   },
   {
     "id": "en:deliver:verb",
@@ -1431,19 +1501,21 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈlɪv.ər/",
     "emoji": "🚚",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
-      "bring",
-      "send"
-    ],
     "transitivity": "ditransitive",
     "valency": [
       "sth",
       "sth to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "en:deliver:verb",
+    "synonym_ids": [
+      "en:bring:verb",
+      "en:send:verb"
     ]
   },
   {
@@ -1464,7 +1536,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdraɪ ˌkliː.nər/",
     "emoji": "👔",
     "countability": "countable",
@@ -1472,7 +1544,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:dry-cleaner:noun"
   },
   {
     "id": "en:groceries:noun",
@@ -1494,14 +1567,16 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡrəʊ.sər.iz/",
     "emoji": "🛒",
     "countability": "pluralia_tantum",
     "singular_workaround": "a grocery item",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:groceries:noun",
+    "unresolved_synonyms": [
       "food supplies"
     ]
   },
@@ -1524,17 +1599,19 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əʊ/",
     "emoji": "💸",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
-      "must pay"
-    ],
     "transitivity": "ditransitive",
     "valency": [
       "sb sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:owe:verb",
+    "unresolved_synonyms": [
+      "must pay"
     ]
   },
   {
@@ -1555,13 +1632,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈpeɪ.mənt/",
     "emoji": "💳",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "payments",
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:payment:noun"
   },
   {
     "id": "en:pin:noun",
@@ -1581,13 +1660,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/pɪn/",
     "emoji": "🔢",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "pins",
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:pin:noun"
   },
   {
     "id": "en:price-tag:noun",
@@ -1607,7 +1688,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈpraɪs tæɡ/",
     "emoji": "🏷️",
     "no_antonym": true,
@@ -1615,7 +1696,8 @@
     "plural_form": "price tags",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:price-tag:noun"
   },
   {
     "id": "en:savings:noun",
@@ -1636,14 +1718,16 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈseɪ.vɪŋz/",
     "emoji": "💰",
     "no_antonym": true,
     "countability": "pluralia_tantum",
     "singular_workaround": "a saving",
     "sub_theme": "money_currency",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:savings:noun",
+    "unresolved_synonyms": [
       "saved money"
     ]
   },
@@ -1665,7 +1749,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɪs.kaʊnt kəʊd/",
     "transcription_variants": {
       "us": "/ˈdɪs.kaʊnt koʊd/"
@@ -1677,7 +1761,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:discount-code:noun"
   },
   {
     "id": "en:antique-shop:noun",
@@ -1687,7 +1772,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "shopping",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1702,10 +1787,6 @@
     "emoji": "🏺",
     "countability": "countable",
     "plural_form": "antique shops",
-    "synonyms": [
-      "vintage store",
-      "curio shop"
-    ],
     "no_antonym": true,
     "tags": [
       "shopping",
@@ -1713,7 +1794,12 @@
     ],
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:antique-shop:noun",
+    "unresolved_synonyms": [
+      "vintage store",
+      "curio shop"
+    ]
   },
   {
     "id": "en:artisan-market:noun",
@@ -1723,7 +1809,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1738,10 +1824,6 @@
     "emoji": "🛍️",
     "countability": "countable",
     "plural_form": "artisan markets",
-    "synonyms": [
-      "craft market",
-      "handmade market"
-    ],
     "no_antonym": true,
     "tags": [
       "shopping",
@@ -1749,7 +1831,12 @@
     ],
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:artisan-market:noun",
+    "unresolved_synonyms": [
+      "craft market",
+      "handmade market"
+    ]
   },
   {
     "id": "en:at-no-extra-cost:phrase",
@@ -1759,7 +1846,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1772,20 +1859,21 @@
     },
     "transcription": "/æt nəʊ ˈek.strə kɒst/",
     "emoji": "🆓",
-    "synonyms": [
-      "free of charge",
-      "without fee"
-    ],
-    "antonyms": [
-      "for an additional charge"
-    ],
     "tags": [
       "shopping",
       "travel"
     ],
     "sub_theme": "money_currency",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:at-no-extra-cost:adverb",
+    "unresolved_synonyms": [
+      "free of charge",
+      "without fee"
+    ],
+    "unresolved_antonyms": [
+      "for an additional charge"
+    ]
   },
   {
     "id": "en:service-included:phrase",
@@ -1795,7 +1883,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1808,10 +1896,6 @@
     },
     "transcription": "/ˈsɜː.vɪs ɪnˈkluː.dɪd/",
     "emoji": "🧾",
-    "synonyms": [
-      "gratuity included",
-      "tip included"
-    ],
     "no_antonym": true,
     "tags": [
       "shopping",
@@ -1819,7 +1903,12 @@
     ],
     "sub_theme": "money_currency",
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:service-included:adjective",
+    "unresolved_synonyms": [
+      "gratuity included",
+      "tip included"
+    ]
   },
   {
     "id": "en:splitting-the-bill:phrase",
@@ -1829,7 +1918,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1842,20 +1931,23 @@
     },
     "transcription": "/ˈsplɪt.ɪŋ ðə bɪl/",
     "emoji": "💳",
-    "synonyms": [
-      "going dutch",
-      "sharing the check"
-    ],
-    "antonyms": [
-      "treating someone"
-    ],
     "tags": [
       "shopping",
       "travel"
     ],
     "sub_theme": "money_currency",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:splitting-the-bill:verb",
+    "unresolved_synonyms": [
+      "sharing the check"
+    ],
+    "unresolved_antonyms": [
+      "treating someone"
+    ],
+    "synonym_ids": [
+      "en:going-dutch:phrase"
+    ]
   },
   {
     "id": "en:travel-budget-tracker:noun",
@@ -1865,7 +1957,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1880,10 +1972,6 @@
     "emoji": "📊",
     "countability": "countable",
     "plural_form": "travel budget trackers",
-    "synonyms": [
-      "expense tracker",
-      "budget tool"
-    ],
     "no_antonym": true,
     "tags": [
       "shopping",
@@ -1891,7 +1979,12 @@
     ],
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:travel-budget-tracker:noun",
+    "unresolved_synonyms": [
+      "expense tracker",
+      "budget tool"
+    ]
   },
   {
     "id": "en:dirt-cheap:adjective",
@@ -1901,7 +1994,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1914,13 +2007,6 @@
     },
     "transcription": "/dɜːt tʃiːp/",
     "emoji": "🏷️",
-    "synonyms": [
-      "bargain-priced",
-      "very cheap"
-    ],
-    "antonyms": [
-      "exorbitant"
-    ],
     "tags": [
       "informal",
       "shopping",
@@ -1929,7 +2015,15 @@
     ],
     "sub_theme": "money_currency",
     "pos": "adjective",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:dirt-cheap:adjective",
+    "unresolved_synonyms": [
+      "bargain-priced",
+      "very cheap"
+    ],
+    "unresolved_antonyms": [
+      "exorbitant"
+    ]
   },
   {
     "id": "en:flea-market:noun",
@@ -1939,7 +2033,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1954,10 +2048,6 @@
     "emoji": "🏷️",
     "countability": "countable",
     "plural_form": "flea markets",
-    "synonyms": [
-      "second-hand market",
-      "bazaar"
-    ],
     "no_antonym": true,
     "tags": [
       "shopping",
@@ -1965,7 +2055,12 @@
     ],
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:flea-market:noun",
+    "unresolved_synonyms": [
+      "second-hand market",
+      "bazaar"
+    ]
   },
   {
     "id": "en:going-dutch:phrase",
@@ -1975,7 +2070,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -1988,20 +2083,23 @@
     },
     "transcription": "/ˈɡəʊ.ɪŋ dʌtʃ/",
     "emoji": "💳",
-    "synonyms": [
-      "splitting the bill",
-      "paying separately"
-    ],
-    "antonyms": [
-      "treating someone"
-    ],
     "tags": [
       "shopping",
       "travel"
     ],
     "sub_theme": "money_currency",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:going-dutch:verb",
+    "unresolved_synonyms": [
+      "paying separately"
+    ],
+    "unresolved_antonyms": [
+      "treating someone"
+    ],
+    "synonym_ids": [
+      "en:splitting-the-bill:phrase"
+    ]
   },
   {
     "id": "en:night-market:noun",
@@ -2011,7 +2109,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -2026,10 +2124,6 @@
     "emoji": "🌙",
     "countability": "countable",
     "plural_form": "night markets",
-    "synonyms": [
-      "evening bazaar",
-      "nighttime market"
-    ],
     "no_antonym": true,
     "tags": [
       "shopping",
@@ -2037,7 +2131,12 @@
     ],
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:night-market:noun",
+    "unresolved_synonyms": [
+      "evening bazaar",
+      "nighttime market"
+    ]
   },
   {
     "id": "en:no-pressure-shopping:noun",
@@ -2047,7 +2146,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -2061,10 +2160,6 @@
     "transcription": "/nəʊ ˈpreʃ.ər ˈʃɒp.ɪŋ/",
     "emoji": "🛍️",
     "countability": "uncountable",
-    "synonyms": [
-      "relaxed browsing",
-      "hassle-free shopping"
-    ],
     "no_antonym": true,
     "tags": [
       "shopping",
@@ -2072,7 +2167,12 @@
     ],
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:no-pressure-shopping:noun",
+    "unresolved_synonyms": [
+      "relaxed browsing",
+      "hassle-free shopping"
+    ]
   },
   {
     "id": "en:bakery:noun",
@@ -2094,13 +2194,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈbeɪ.kər.i/",
     "emoji": "🥖",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "bakeries",
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:bakery:noun"
   },
   {
     "id": "en:butcher:noun",
@@ -2122,14 +2224,16 @@
       }
     },
     "theme": "shopping",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈbʊtʃ.ər/",
     "emoji": "🥩",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "butchers",
     "sub_theme": "money_currency",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:butcher:noun",
+    "unresolved_synonyms": [
       "meat seller"
     ]
   },
@@ -2151,7 +2255,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɑː.məz ˌmɑː.kɪt/",
     "emoji": "🧺",
     "no_antonym": true,
@@ -2159,7 +2263,8 @@
     "plural_form": "farmers markets",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:farmers-market:noun"
   },
   {
     "id": "en:food-stall:noun",
@@ -2179,7 +2284,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfuːd stɔːl/",
     "emoji": "🍢",
     "no_antonym": true,
@@ -2187,7 +2292,8 @@
     "plural_form": "food stalls",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:food-stall:noun"
   },
   {
     "id": "en:food-truck:noun",
@@ -2207,7 +2313,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfuːd trʌk/",
     "emoji": "🚚",
     "no_antonym": true,
@@ -2215,7 +2321,8 @@
     "plural_form": "food trucks",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:food-truck:noun"
   },
   {
     "id": "en:grocery-store:noun",
@@ -2235,7 +2342,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡrəʊ.sər.i stɔːr/",
     "emoji": "🛒",
     "no_antonym": true,
@@ -2243,7 +2350,8 @@
     "plural_form": "grocery stores",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:grocery-store:noun"
   },
   {
     "id": "en:sale-price:noun",
@@ -2263,17 +2371,18 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/seɪl praɪs/",
     "emoji": "🏷️",
-    "antonyms": [
-      "original price"
-    ],
     "countability": "countable",
     "plural_form": "sale prices",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sale-price:noun",
+    "antonym_ids": [
+      "en:original-price:noun"
+    ]
   },
   {
     "id": "en:sales-assistant:noun",
@@ -2293,7 +2402,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/seɪlz əˈsɪs.tənt/",
     "emoji": "👔",
     "no_antonym": true,
@@ -2301,7 +2410,8 @@
     "plural_form": "sales assistants",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sales-assistant:noun"
   },
   {
     "id": "en:service-charge:noun",
@@ -2321,7 +2431,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɜː.vɪs tʃɑːdʒ/",
     "emoji": "🧾",
     "no_antonym": true,
@@ -2329,7 +2439,8 @@
     "plural_form": "service charges",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:service-charge:noun"
   },
   {
     "id": "en:service-fee:noun",
@@ -2349,7 +2460,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɜː.vɪs fiː/",
     "emoji": "💳",
     "no_antonym": true,
@@ -2357,7 +2468,8 @@
     "plural_form": "service fees",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:service-fee:noun"
   },
   {
     "id": "en:compare-prices:phrase",
@@ -2377,13 +2489,14 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈpeər praɪsɪz/",
     "emoji": "🏷️",
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:compare-prices:verb"
   },
   {
     "id": "en:gift-shop:noun",
@@ -2403,7 +2516,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡɪft ʃɒp/",
     "emoji": "🎁",
     "no_antonym": true,
@@ -2411,7 +2524,8 @@
     "plural_form": "gift shops",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:gift-shop:noun"
   },
   {
     "id": "en:original-price:noun",
@@ -2431,17 +2545,18 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/əˈrɪdʒ.ən.əl praɪs/",
     "emoji": "🏷️",
-    "antonyms": [
-      "sale price"
-    ],
     "countability": "countable",
     "plural_form": "original prices",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:original-price:noun",
+    "antonym_ids": [
+      "en:sale-price:noun"
+    ]
   },
   {
     "id": "en:receipt-copy:noun",
@@ -2461,7 +2576,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈsiːt ˈkɒp.i/",
     "emoji": "🧾",
     "no_antonym": true,
@@ -2469,7 +2584,8 @@
     "plural_form": "receipt copies",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:receipt-copy:noun"
   },
   {
     "id": "en:contactless-payment:noun",
@@ -2489,14 +2605,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɒn.tæk.ləs ˈpeɪ.mənt/",
     "emoji": "💳",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:contactless-payment:noun"
   },
   {
     "id": "en:currency-name:noun",
@@ -2516,7 +2633,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkʌr.ən.si neɪm/",
     "emoji": "💱",
     "no_antonym": true,
@@ -2524,7 +2641,8 @@
     "plural_form": "currency names",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:currency-name:noun"
   },
   {
     "id": "en:exchange-office:noun",
@@ -2544,7 +2662,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪksˈtʃeɪndʒ ˌɒf.ɪs/",
     "emoji": "💱",
     "no_antonym": true,
@@ -2552,7 +2670,8 @@
     "plural_form": "exchange offices",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:exchange-office:noun"
   },
   {
     "id": "en:local-currency:noun",
@@ -2572,16 +2691,17 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈləʊ.kəl ˈkʌr.ən.si/",
     "emoji": "💵",
-    "antonyms": [
-      "foreign currency"
-    ],
     "countability": "uncountable",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:local-currency:noun",
+    "antonym_ids": [
+      "en:foreign-currency:noun"
+    ]
   },
   {
     "id": "en:sales-tax:noun",
@@ -2601,14 +2721,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/seɪlz tæks/",
     "emoji": "🧾",
     "no_antonym": true,
     "countability": "uncountable",
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:sales-tax:noun"
   },
   {
     "id": "en:appealing:adjective",
@@ -2632,12 +2753,16 @@
     "transcription": "/əˈpiːlɪŋ/",
     "emoji": "✨",
     "no_antonym": true,
-    "synonyms": [
-      "attractive",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "pos": "adjective",
+    "sense_group": "en:appealing:adjective",
+    "unresolved_synonyms": [
       "inviting"
     ],
-    "sub_theme": "general",
-    "updated": "2026-12-07"
+    "synonym_ids": [
+      "en:attractive:adjective"
+    ]
   },
   {
     "id": "en:window-shopping:noun",
@@ -2661,15 +2786,16 @@
     "transcription": "/ˈwɪndoʊ ˈʃɒpɪŋ/",
     "emoji": "🛍️",
     "no_antonym": true,
-    "synonyms": [
-      "browsing",
-      "looking only"
-    ],
     "countability": "uncountable",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:window-shopping:noun",
+    "unresolved_synonyms": [
+      "browsing",
+      "looking only"
+    ]
   },
   {
     "id": "en:goods:noun",
@@ -2681,14 +2807,10 @@
     "transcription": "/ɡʊdz/",
     "emoji": "📦",
     "no_antonym": true,
-    "synonyms": [
-      "merchandise",
-      "items"
-    ],
     "countability": "pluralia_tantum",
     "article": "a",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "singular_workaround": "an item of goods",
     "introduced_at": "A2",
     "cefr_views": {
@@ -2704,6 +2826,12 @@
     },
     "collocations": [
       "imported goods"
+    ],
+    "pos": "noun",
+    "sense_group": "en:goods:noun",
+    "synonym_ids": [
+      "en:merchandise:noun",
+      "en:item:noun"
     ]
   },
   {
@@ -2716,15 +2844,11 @@
     "transcription": "/ˈaɪtəm/",
     "emoji": "🏷️",
     "no_antonym": true,
-    "synonyms": [
-      "article",
-      "thing"
-    ],
     "countability": "countable",
     "article": "an",
     "plural_form": "items",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -2739,6 +2863,12 @@
     },
     "collocations": [
       "individual item"
+    ],
+    "pos": "noun",
+    "sense_group": "en:item:noun",
+    "synonym_ids": [
+      "en:article:noun",
+      "en:thing:noun"
     ]
   },
   {
@@ -2763,15 +2893,19 @@
     "transcription": "/ˈbaɪə/",
     "emoji": "🛍️",
     "no_antonym": true,
-    "synonyms": [
-      "purchaser",
-      "customer"
-    ],
     "countability": "countable",
     "article": "a",
     "plural_form": "buyers",
     "sub_theme": "general",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:buyer:noun",
+    "unresolved_synonyms": [
+      "purchaser"
+    ],
+    "synonym_ids": [
+      "en:customer:noun"
+    ]
   },
   {
     "id": "en:earn:verb",
@@ -2793,14 +2927,16 @@
     },
     "transcription": "/ərn/",
     "emoji": "💶",
-    "antonyms": [
-      "spend"
-    ],
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:earn:verb",
+    "antonym_ids": [
+      "en:spend:verb"
     ]
   },
   {
@@ -2821,7 +2957,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɒt.laɪn/",
     "transcription_variants": {
       "us": "/ˈhɑːt.laɪn/"
@@ -2831,7 +2967,9 @@
     "article": "a",
     "plural_form": "hotlines",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:hotline:noun"
   },
   {
     "id": "en:warranty:noun",
@@ -2851,7 +2989,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "warranties",
     "tags": [
       "spoken"
@@ -2863,7 +3001,9 @@
     "emoji": "📜",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:warranty:noun"
   },
   {
     "id": "en:guarantee:noun",
@@ -2885,7 +3025,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "guarantees",
     "tags": [
       "spoken"
@@ -2895,9 +3035,11 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
-      "warranty",
-      "pledge"
+    "pos": "noun",
+    "sense_group": "en:guarantee:noun",
+    "synonym_ids": [
+      "en:warranty:noun",
+      "en:pledge:verb"
     ]
   },
   {
@@ -2918,13 +3060,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "invoices",
     "transcription": "/ˈɪn.vɔɪs/",
     "emoji": "🧾",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:invoice:noun"
   },
   {
     "id": "en:tag:noun",
@@ -2944,13 +3088,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "tags",
     "transcription": "/tæɡ/",
     "emoji": "🏷️",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:tag:noun"
   },
   {
     "id": "en:rating:noun",
@@ -2970,7 +3116,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "ratings",
     "tags": [
       "spoken"
@@ -2982,7 +3128,9 @@
     "emoji": "⭐",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:rating:noun"
   },
   {
     "id": "en:secondhand:noun",
@@ -3002,14 +3150,16 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌsek.əndˈhænd/",
     "emoji": "🔄",
     "countability": "uncountable",
-    "antonyms": [
-      "new"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:secondhand:noun",
+    "antonym_ids": [
+      "en:new:adjective"
+    ]
   },
   {
     "id": "en:used:adjective",
@@ -3018,12 +3168,9 @@
     "form": "adjective",
     "level": "A2",
     "theme": "shopping",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/juːzd/",
     "emoji": "🔄",
-    "antonyms": [
-      "new"
-    ],
     "sub_theme": "money_currency",
     "pos": "adjective",
     "unit_type": "word",
@@ -3040,6 +3187,10 @@
     },
     "collocations": [
       "extensively used"
+    ],
+    "sense_group": "en:used:adjective",
+    "antonym_ids": [
+      "en:new:adjective"
     ]
   },
   {
@@ -3060,16 +3211,18 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "originals",
     "transcription": "/əˈrɪdʒ.ən.əl/",
     "emoji": "✨",
     "countability": "countable",
-    "antonyms": [
-      "fake",
-      "copy"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:original:noun",
+    "antonym_ids": [
+      "en:fake:noun",
+      "en:copy:noun"
+    ]
   },
   {
     "id": "en:imitation:noun",
@@ -3089,7 +3242,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "imitations",
     "transcription": "/ˌɪm.ɪˈteɪ.ʃən/",
     "transcription_variants": {
@@ -3097,11 +3250,13 @@
     },
     "emoji": "🎭",
     "countability": "countable",
-    "antonyms": [
-      "original",
-      "real"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:imitation:noun",
+    "antonym_ids": [
+      "en:original:noun",
+      "en:real:adjective"
+    ]
   },
   {
     "id": "en:fake:noun",
@@ -3121,16 +3276,18 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "fakes",
     "transcription": "/feɪk/",
     "emoji": "❌",
     "countability": "countable",
-    "antonyms": [
-      "real",
-      "genuine"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:fake:noun",
+    "antonym_ids": [
+      "en:real:adjective",
+      "en:genuine:adjective"
+    ]
   },
   {
     "id": "en:package:noun",
@@ -3150,13 +3307,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "packages",
     "transcription": "/ˈpæk.ɪdʒ/",
     "emoji": "📦",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:package:noun"
   },
   {
     "id": "en:packaging:noun",
@@ -3176,12 +3335,14 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈpæk.ɪ.dʒɪŋ/",
     "emoji": "📦",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:packaging:noun"
   },
   {
     "id": "en:container:noun",
@@ -3203,7 +3364,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "containers",
     "transcription": "/kənˈteɪ.nər/",
     "transcription_variants": {
@@ -3213,9 +3374,11 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "money_currency",
-    "synonyms": [
-      "box",
-      "holder"
+    "pos": "noun",
+    "sense_group": "en:container:noun",
+    "synonym_ids": [
+      "en:box:noun",
+      "en:holder:noun"
     ]
   },
   {
@@ -3236,7 +3399,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "manufacturers",
     "transcription": "/ˌmæn.jəˈfæk.tʃər.ər/",
     "transcription_variants": {
@@ -3244,11 +3407,13 @@
     },
     "emoji": "🏭",
     "countability": "countable",
-    "antonyms": [
-      "consumer",
-      "customer"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:manufacturer:noun",
+    "antonym_ids": [
+      "en:consumer:noun",
+      "en:customer:noun"
+    ]
   },
   {
     "id": "en:retailer:noun",
@@ -3268,7 +3433,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "retailers",
     "tags": [
       "spoken"
@@ -3279,10 +3444,12 @@
     },
     "emoji": "🏪",
     "countability": "countable",
-    "antonyms": [
-      "wholesaler"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:retailer:noun",
+    "antonym_ids": [
+      "en:wholesaler:noun"
+    ]
   },
   {
     "id": "en:wholesale:noun",
@@ -3302,17 +3469,19 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈhəʊl.seɪl/",
     "transcription_variants": {
       "us": "/ˈhoʊl.seɪl/"
     },
     "emoji": "🏬",
     "countability": "uncountable",
-    "antonyms": [
-      "retail"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:wholesale:noun",
+    "antonym_ids": [
+      "en:retail:noun"
+    ]
   },
   {
     "id": "en:loyalty:noun",
@@ -3332,7 +3501,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3342,10 +3511,12 @@
     },
     "emoji": "🤝",
     "countability": "uncountable",
-    "antonyms": [
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:loyalty:noun",
+    "unresolved_antonyms": [
       "disloyalty"
-    ],
-    "sub_theme": "money_currency"
+    ]
   },
   {
     "id": "en:membership:noun",
@@ -3365,7 +3536,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "memberships",
     "tags": [
       "spoken"
@@ -3377,7 +3548,9 @@
     "emoji": "🪪",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:membership:noun"
   },
   {
     "id": "en:carton:noun",
@@ -3397,13 +3570,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɑː.tən/",
     "emoji": "🥛",
     "countability": "countable",
     "plural_form": "cartons",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:carton:noun"
   },
   {
     "id": "en:jar:noun",
@@ -3425,13 +3600,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dʒɑːr/",
     "emoji": "🫙",
     "countability": "countable",
     "plural_form": "jars",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:jar:noun"
   },
   {
     "id": "en:packet:noun",
@@ -3451,13 +3628,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈpæk.ɪt/",
     "emoji": "📦",
     "countability": "countable",
     "plural_form": "packets",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:packet:noun"
   },
   {
     "id": "en:cancellation:noun",
@@ -3477,16 +3656,18 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌkæn.səlˈeɪ.ʃən/",
     "emoji": "❌",
     "countability": "countable",
     "article": "a",
     "plural_form": "cancellations",
-    "antonyms": [
-      "confirmation"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:cancellation:noun",
+    "antonym_ids": [
+      "en:confirmation:noun"
+    ]
   },
   {
     "id": "en:defective:adjective",
@@ -3506,13 +3687,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈfek.tɪv/",
     "emoji": "⚠️",
-    "antonyms": [
-      "perfect"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "adjective",
+    "sense_group": "en:defective:adjective",
+    "antonym_ids": [
+      "en:perfect:adjective"
+    ]
   },
   {
     "id": "en:faulty:adjective",
@@ -3532,16 +3715,18 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɒl.ti/",
     "transcription_variants": {
       "us": "/ˈfɑːl.ti/"
     },
     "emoji": "⚠️",
-    "antonyms": [
-      "working"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "adjective",
+    "sense_group": "en:faulty:adjective",
+    "antonym_ids": [
+      "en:working:noun"
+    ]
   },
   {
     "id": "en:repair-shop:noun",
@@ -3561,7 +3746,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈpeər ʃɒp/",
     "transcription_variants": {
       "us": "/rɪˈper ʃɑːp/"
@@ -3573,7 +3758,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:repair-shop:noun"
   },
   {
     "id": "en:repairs:noun",
@@ -3593,7 +3779,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/rɪˈpeəz/",
     "transcription_variants": {
       "us": "/rɪˈperz/"
@@ -3602,7 +3788,9 @@
     "countability": "pluralia_tantum",
     "singular_workaround": "a repair job",
     "no_antonym": true,
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "noun",
+    "sense_group": "en:repairs:noun"
   },
   {
     "id": "en:second-hand:adjective",
@@ -3622,13 +3810,15 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˌsek.əndˈhænd/",
     "emoji": "🛍️",
-    "antonyms": [
-      "brand new"
-    ],
-    "sub_theme": "money_currency"
+    "sub_theme": "money_currency",
+    "pos": "adjective",
+    "sense_group": "en:second-hand:adjective",
+    "antonym_ids": [
+      "en:brand-new:adjective"
+    ]
   },
   {
     "id": "en:tracking-number:noun",
@@ -3648,7 +3838,7 @@
       }
     },
     "theme": "shopping",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈtræk.ɪŋ ˌnʌm.bər/",
     "transcription_variants": {
       "us": "/ˈtræk.ɪŋ ˌnʌm.bɚ/"
@@ -3660,7 +3850,8 @@
     "no_antonym": true,
     "sub_theme": "money_currency",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:tracking-number:noun"
   },
   {
     "id": "en:save-money:phrase",
@@ -3684,18 +3875,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/seɪv ˈmʌn.i/",
     "emoji": "🐖",
-    "antonyms": [
-      "spend money"
-    ],
     "sub_theme": "money_currency",
     "pos": "verb",
     "unit_type": "collocation",
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "sense_group": "en:save-money:verb",
+    "antonym_ids": [
+      "en:spend-money:phrase"
     ]
   },
   {
@@ -3720,18 +3912,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/spend ˈmʌn.i/",
     "emoji": "💸",
-    "antonyms": [
-      "save money"
-    ],
     "sub_theme": "money_currency",
     "pos": "verb",
     "unit_type": "collocation",
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "sense_group": "en:spend-money:verb",
+    "antonym_ids": [
+      "en:save-money:phrase"
     ]
   },
   {
@@ -3756,7 +3949,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɒn seɪl/",
     "transcription_variants": {
       "us": "/ɑːn seɪl/"
@@ -3766,7 +3959,8 @@
     "sub_theme": "money_currency",
     "pos": "adjective",
     "unit_type": "collocation",
-    "synonyms": [
+    "sense_group": "en:on-sale:adjective",
+    "unresolved_synonyms": [
       "available to buy",
       "reduced in price"
     ]
@@ -3793,18 +3987,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/aʊt əv stɒk/",
     "transcription_variants": {
       "us": "/aʊt əv stɑːk/"
     },
     "emoji": "❌",
-    "antonyms": [
-      "in stock"
-    ],
     "sub_theme": "money_currency",
     "pos": "adjective",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:out-of-stock:adjective",
+    "antonym_ids": [
+      "en:in-stock:noun"
+    ]
   },
   {
     "id": "en:half-price:adjective",
@@ -3819,10 +4014,7 @@
     "theme": "shopping",
     "sub_theme": "transactions_pricing",
     "emoji": "🏷️",
-    "antonyms": [
-      "full-price"
-    ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -3833,6 +4025,10 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:half-price:adjective",
+    "unresolved_antonyms": [
+      "full-price"
+    ]
   }
 ]

@@ -6,7 +6,7 @@
     "form": "verb",
     "level": "A2",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/əˈkɜːr/",
     "transcription_variants": {
       "us": "/əˈkɝː/"
@@ -14,9 +14,6 @@
     "emoji": "⚡",
     "no_antonym": true,
     "sub_theme": "daily_life",
-    "synonyms": [
-      "happen"
-    ],
     "transitivity": "intransitive",
     "valency": [
       "to sb"
@@ -37,6 +34,11 @@
     "collocations": [
       "occur frequently",
       "occur naturally"
+    ],
+    "pos": "verb",
+    "sense_group": "en:occur:verb",
+    "synonym_ids": [
+      "en:happen:verb"
     ]
   },
   {
@@ -67,18 +69,22 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "balances",
     "transcription": "/ˈbæl.əns/",
     "emoji": "⚖️",
     "countability": "countable",
-    "antonyms": [
-      "imbalance"
-    ],
     "sub_theme": "daily_life",
-    "synonyms": [
-      "stability",
-      "equilibrium"
+    "pos": "noun",
+    "sense_group": "en:balance:noun",
+    "unresolved_synonyms": [
+      "stability"
+    ],
+    "synonym_ids": [
+      "en:equilibrium:noun"
+    ],
+    "antonym_ids": [
+      "en:imbalance:noun"
     ]
   },
   {
@@ -99,7 +105,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "routines",
     "tags": [
       "spoken"
@@ -108,7 +114,9 @@
     "emoji": "🔄",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:routine:noun"
   },
   {
     "id": "en:alarm:noun",
@@ -130,7 +138,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "alarms",
     "tags": [
       "spoken"
@@ -142,7 +150,9 @@
     "emoji": "⏰",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:alarm:noun"
   },
   {
     "id": "en:oversleep:verb",
@@ -162,21 +172,23 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˌəʊ.vəˈsliːp/",
     "transcription_variants": {
       "us": "/ˌoʊ.vɚˈsliːp/"
     },
     "emoji": "😴",
-    "antonyms": [
-      "wake up early"
-    ],
     "sub_theme": "daily_life",
     "transitivity": "intransitive",
     "past_tense": "overslept",
     "past_participle": "overslept",
     "present_participle": "oversleeping",
-    "is_irregular": true
+    "is_irregular": true,
+    "pos": "verb",
+    "sense_group": "en:oversleep:verb",
+    "unresolved_antonyms": [
+      "wake up early"
+    ]
   },
   {
     "id": "en:commute:noun",
@@ -197,13 +209,15 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "commutes",
     "transcription": "/kəˈmjuːt/",
     "emoji": "🚌",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:commute:noun"
   },
   {
     "id": "en:chore:noun",
@@ -223,13 +237,15 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "chores",
     "transcription": "/tʃɔːr/",
     "emoji": "🧹",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:chore:noun"
   },
   {
     "id": "en:errand:noun",
@@ -249,13 +265,15 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "errands",
     "transcription": "/ˈer.ənd/",
     "emoji": "🏃",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:errand:noun"
   },
   {
     "id": "en:laundry:noun",
@@ -275,7 +293,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɔːn.dri/",
     "transcription_variants": {
       "us": "/ˈlɑːn.dri/"
@@ -293,7 +311,9 @@
       "en:iron:verb",
       "en:hang-up:verb",
       "en:put-on:verb"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "en:laundry:noun"
   },
   {
     "id": "en:ironing:noun",
@@ -313,7 +333,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈaɪə.nɪŋ/",
     "transcription_variants": {
       "us": "/ˈaɪ.ɚ.nɪŋ/"
@@ -321,7 +341,9 @@
     "emoji": "🧺",
     "countability": "uncountable",
     "no_antonym": true,
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:ironing:noun"
   },
   {
     "id": "en:grocery:noun",
@@ -341,7 +363,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "groceries",
     "transcription": "/ˈɡrəʊ.sər.i/",
     "transcription_variants": {
@@ -350,7 +372,9 @@
     "emoji": "🛒",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:grocery:noun"
   },
   {
     "id": "en:babysit:verb",
@@ -370,7 +394,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈbeɪ.bi.sɪt/",
     "emoji": "👶",
     "no_antonym": true,
@@ -378,7 +402,9 @@
     "transitivity": "transitive",
     "valency": [
       "sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:babysit:verb"
   },
   {
     "id": "en:babysitter:noun",
@@ -398,7 +424,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "babysitters",
     "transcription": "/ˈbeɪ.bi.sɪt.ər/",
     "transcription_variants": {
@@ -407,7 +433,9 @@
     "emoji": "🧑‍🍼",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:babysitter:noun"
   },
   {
     "id": "en:housework:noun",
@@ -427,7 +455,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "uncountable",
     "transcription": "/ˈhaʊs.wɜːk/",
     "transcription_variants": {
@@ -435,7 +463,9 @@
     },
     "emoji": "🧹",
     "no_antonym": true,
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:housework:noun"
   },
   {
     "id": "en:chores:noun",
@@ -455,7 +485,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "countability": "pluralia_tantum",
     "transcription": "/tʃɔːz/",
     "transcription_variants": {
@@ -464,7 +494,9 @@
     "emoji": "🧹",
     "singular_workaround": "a chore",
     "no_antonym": true,
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:chores:noun"
   },
   {
     "id": "en:nap:noun",
@@ -484,13 +516,15 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "plural_form": "naps",
     "transcription": "/næp/",
     "emoji": "😴",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:nap:noun"
   },
   {
     "id": "en:multitask:verb",
@@ -510,7 +544,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -521,7 +555,9 @@
     "emoji": "🤹",
     "no_antonym": true,
     "sub_theme": "daily_life",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "en:multitask:verb"
   },
   {
     "id": "en:procrastinate:verb",
@@ -541,7 +577,7 @@
       }
     },
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/prəʊˈkræs.tɪ.neɪt/",
     "transcription_variants": {
       "us": "/proʊˈkræs.tə.neɪt/"
@@ -552,7 +588,9 @@
     "transitivity": "intransitive",
     "valency": [
       "on sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:procrastinate:verb"
   },
   {
     "id": "en:spa-treatment:noun",
@@ -562,7 +600,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -577,10 +615,6 @@
     "emoji": "💆‍♀️",
     "countability": "countable",
     "plural_form": "spa treatments",
-    "synonyms": [
-      "wellness session",
-      "massage therapy"
-    ],
     "no_antonym": true,
     "tags": [
       "lifestyle",
@@ -588,7 +622,12 @@
     ],
     "sub_theme": "daily_life",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:spa-treatment:noun",
+    "unresolved_synonyms": [
+      "wellness session",
+      "massage therapy"
+    ]
   },
   {
     "id": "en:van-life:noun",
@@ -598,7 +637,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -612,10 +651,6 @@
     "transcription": "/væn laɪf/",
     "emoji": "🚐",
     "countability": "uncountable",
-    "synonyms": [
-      "camper living",
-      "nomadic van travel"
-    ],
     "no_antonym": true,
     "tags": [
       "lifestyle",
@@ -623,7 +658,12 @@
     ],
     "sub_theme": "daily_life",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:van-life:noun",
+    "unresolved_synonyms": [
+      "camper living",
+      "nomadic van travel"
+    ]
   },
   {
     "id": "en:yoga-retreat:noun",
@@ -633,7 +673,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -648,10 +688,6 @@
     "emoji": "🧘‍♀️",
     "countability": "countable",
     "plural_form": "yoga retreats",
-    "synonyms": [
-      "wellness retreat",
-      "meditation getaway"
-    ],
     "no_antonym": true,
     "tags": [
       "lifestyle",
@@ -659,7 +695,14 @@
     ],
     "sub_theme": "daily_life",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:yoga-retreat:noun",
+    "unresolved_synonyms": [
+      "meditation getaway"
+    ],
+    "synonym_ids": [
+      "en:wellness-retreat:noun"
+    ]
   },
   {
     "id": "en:fitness-retreat:noun",
@@ -669,7 +712,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "activities",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -684,10 +727,6 @@
     "emoji": "🏋️",
     "countability": "countable",
     "plural_form": "fitness retreats",
-    "synonyms": [
-      "wellness resort",
-      "health camp"
-    ],
     "no_antonym": true,
     "tags": [
       "lifestyle",
@@ -695,7 +734,12 @@
     ],
     "sub_theme": "daily_life",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:fitness-retreat:noun",
+    "unresolved_synonyms": [
+      "wellness resort",
+      "health camp"
+    ]
   },
   {
     "id": "en:foodie:noun",
@@ -705,7 +749,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -720,17 +764,19 @@
     "emoji": "😋",
     "countability": "countable",
     "plural_form": "foodies",
-    "synonyms": [
-      "gourmet lover",
-      "food enthusiast"
-    ],
     "no_antonym": true,
     "tags": [
       "informal",
       "lifestyle",
       "travel"
     ],
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:foodie:noun",
+    "unresolved_synonyms": [
+      "gourmet lover",
+      "food enthusiast"
+    ]
   },
   {
     "id": "en:meditation-retreat:noun",
@@ -740,7 +786,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "activities",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -755,10 +801,6 @@
     "emoji": "🧘",
     "countability": "countable",
     "plural_form": "meditation retreats",
-    "synonyms": [
-      "mindfulness getaway",
-      "spiritual retreat"
-    ],
     "no_antonym": true,
     "tags": [
       "lifestyle",
@@ -766,7 +808,12 @@
     ],
     "sub_theme": "daily_life",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:meditation-retreat:noun",
+    "unresolved_synonyms": [
+      "mindfulness getaway",
+      "spiritual retreat"
+    ]
   },
   {
     "id": "en:penny-pincher:noun",
@@ -776,7 +823,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "activities",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -791,17 +838,19 @@
     "emoji": "🪙",
     "countability": "countable",
     "plural_form": "penny-pinchers",
-    "synonyms": [
-      "miser",
-      "frugal traveler"
-    ],
     "no_antonym": true,
     "tags": [
       "informal",
       "lifestyle",
       "travel"
     ],
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "noun",
+    "sense_group": "en:penny-pincher:noun",
+    "unresolved_synonyms": [
+      "miser",
+      "frugal traveler"
+    ]
   },
   {
     "id": "en:plant-based:adjective",
@@ -811,7 +860,7 @@
     "level": "A2",
     "introduced_at": "A2",
     "theme": "activities",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A2": {
         "definitions": [
@@ -824,18 +873,22 @@
     },
     "transcription": "/plɑːnt beɪst/",
     "emoji": "🌱",
-    "synonyms": [
-      "vegan",
-      "vegetarian-friendly"
-    ],
-    "antonyms": [
-      "meat-based"
-    ],
     "tags": [
       "lifestyle",
       "travel"
     ],
-    "sub_theme": "daily_life"
+    "sub_theme": "daily_life",
+    "pos": "adjective",
+    "sense_group": "en:plant-based:adjective",
+    "unresolved_synonyms": [
+      "vegetarian-friendly"
+    ],
+    "unresolved_antonyms": [
+      "meat-based"
+    ],
+    "synonym_ids": [
+      "en:vegan:noun"
+    ]
   },
   {
     "id": "en:organise:verb",
@@ -857,7 +910,7 @@
     },
     "theme": "activities",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɔːɡənaɪz/",
     "no_emoji": true,
     "no_antonym": true,
@@ -879,7 +932,8 @@
     "variant_type": "spelling",
     "regional_notes": {
       "US": "In the US, the spelling is “organize”."
-    }
+    },
+    "sense_group": "en:organise:verb"
   },
   {
     "id": "en:leisure:noun",
@@ -889,7 +943,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "activities",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈleʒ.ə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -905,6 +959,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:leisure:noun"
   }
 ]

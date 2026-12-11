@@ -25,7 +25,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -39,7 +39,7 @@
     "pos": "preposition",
     "sense": "possession",
     "sense_label": "possession",
-    "sense_group": "en:of",
+    "sense_group": "en:of:preposition",
     "sense_index": 2
   },
   {
@@ -82,7 +82,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "minorities",
     "tags": [
       "spoken"
@@ -93,10 +93,12 @@
     },
     "emoji": "🔹",
     "countability": "countable",
-    "antonyms": [
-      "majority"
-    ],
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:minority:noun",
+    "antonym_ids": [
+      "en:majority:noun"
+    ]
   },
   {
     "id": "en:majority:noun",
@@ -105,7 +107,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "majorities",
     "tags": [
       "spoken"
@@ -113,9 +115,6 @@
     "transcription": "/məˈdʒɒr.ə.ti/",
     "emoji": "🔷",
     "countability": "countable",
-    "antonyms": [
-      "minority"
-    ],
     "transcription_variants": {
       "us": "/məˈdʒɑː.rə.t̬i/"
     },
@@ -143,6 +142,11 @@
     },
     "collocations": [
       "the majority of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:majority:noun",
+    "antonym_ids": [
+      "en:minority:noun"
     ]
   },
   {
@@ -152,7 +156,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "increases",
     "tags": [
       "spoken"
@@ -160,9 +164,6 @@
     "transcription": "/ˈɪn.kriːs/",
     "emoji": "📈",
     "countability": "countable",
-    "antonyms": [
-      "decrease"
-    ],
     "sub_theme": "dimensions_weight",
     "introduced_at": "A2",
     "cefr_views": {
@@ -186,6 +187,11 @@
     "collocations": [
       "an increase in",
       "increase in the number of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:increase:noun",
+    "antonym_ids": [
+      "en:decrease:noun"
     ]
   },
   {
@@ -206,7 +212,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "decreases",
     "tags": [
       "spoken"
@@ -214,10 +220,12 @@
     "transcription": "/ˈdiː.kriːs/",
     "emoji": "📉",
     "countability": "countable",
-    "antonyms": [
-      "increase"
-    ],
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:decrease:noun",
+    "antonym_ids": [
+      "en:increase:noun"
+    ]
   },
   {
     "id": "en:rise:noun",
@@ -226,7 +234,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "rises",
     "tags": [
       "spoken"
@@ -234,10 +242,6 @@
     "transcription": "/raɪz/",
     "emoji": "📈",
     "countability": "countable",
-    "antonyms": [
-      "fall",
-      "drop"
-    ],
     "sub_theme": "dimensions_weight",
     "introduced_at": "A2",
     "cefr_views": {
@@ -252,6 +256,12 @@
     },
     "collocations": [
       "the rise of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:rise:noun",
+    "antonym_ids": [
+      "en:fall:noun",
+      "en:drop-liquid:noun"
     ]
   },
   {
@@ -284,7 +294,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "distances",
     "tags": [
       "spoken"
@@ -294,9 +304,11 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "dimensions_weight",
-    "synonyms": [
-      "gap",
-      "length"
+    "pos": "noun",
+    "sense_group": "en:distance:noun",
+    "synonym_ids": [
+      "en:gap:noun",
+      "en:length:noun"
     ]
   },
   {
@@ -317,17 +329,19 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/fjuː/",
     "emoji": "🤏",
     "countability": "uncountable",
-    "antonyms": [
-      "many"
-    ],
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:few:noun",
+    "antonym_ids": [
+      "en:many:determiner"
+    ]
   },
   {
     "id": "en:minimum:noun",
@@ -355,7 +369,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "minimums",
     "transcription": "/ˈmɪn.ɪ.məm/",
     "transcription_variants": {
@@ -363,10 +377,12 @@
     },
     "emoji": "🔻",
     "countability": "countable",
-    "antonyms": [
-      "maximum"
-    ],
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:minimum:noun",
+    "antonym_ids": [
+      "en:maximum:noun"
+    ]
   },
   {
     "id": "en:approximately:noun",
@@ -394,7 +410,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -404,10 +420,12 @@
     },
     "emoji": "≈",
     "countability": "uncountable",
-    "antonyms": [
-      "exactly"
-    ],
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:approximately:noun",
+    "antonym_ids": [
+      "en:exactly:adverb"
+    ]
   },
   {
     "id": "en:roughly:noun",
@@ -435,17 +453,19 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈrʌf.li/",
     "emoji": "≈",
     "countability": "uncountable",
-    "antonyms": [
-      "exactly"
-    ],
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:roughly:noun",
+    "antonym_ids": [
+      "en:exactly:adverb"
+    ]
   },
   {
     "id": "en:several:noun",
@@ -465,7 +485,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -475,10 +495,12 @@
     },
     "emoji": "📦",
     "countability": "uncountable",
-    "antonyms": [
-      "few"
-    ],
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:several:noun",
+    "antonym_ids": [
+      "en:few:noun"
+    ]
   },
   {
     "id": "en:couple:noun",
@@ -500,7 +522,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "plural_form": "couples",
     "tags": [
       "spoken"
@@ -510,7 +532,9 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "dimensions_weight",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:couple:noun",
+    "unresolved_synonyms": [
       "pair of people"
     ]
   },
@@ -544,7 +568,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "averages",
     "tags": [
       "spoken"
@@ -557,9 +581,11 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "dimensions_weight",
-    "synonyms": [
-      "mean",
-      "norm"
+    "pos": "noun",
+    "sense_group": "en:average:noun",
+    "synonym_ids": [
+      "en:mean:noun",
+      "en:norm:noun"
     ]
   },
   {
@@ -569,7 +595,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "percentages",
     "transcription": "/pəˈsen.tɪdʒ/",
     "emoji": "%",
@@ -579,10 +605,6 @@
       "us": "/pɚˈsen.t̬ɪdʒ/"
     },
     "sub_theme": "dimensions_weight",
-    "synonyms": [
-      "rate",
-      "proportion"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -608,6 +630,12 @@
     },
     "collocations": [
       "the percentage of"
+    ],
+    "pos": "noun",
+    "sense_group": "en:percentage:noun",
+    "synonym_ids": [
+      "en:rate:noun",
+      "en:proportion:noun"
     ]
   },
   {
@@ -630,16 +658,20 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "fractions",
     "transcription": "/ˈfræk.ʃən/",
     "emoji": "🍕",
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "dimensions_weight",
-    "synonyms": [
-      "part",
-      "portion"
+    "pos": "noun",
+    "sense_group": "en:fraction:noun",
+    "unresolved_synonyms": [
+      "part"
+    ],
+    "synonym_ids": [
+      "en:portion:noun"
     ]
   },
   {
@@ -660,7 +692,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -671,7 +703,9 @@
     "transitivity": "ambitransitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:triple:verb"
   },
   {
     "id": "en:maximum:noun",
@@ -691,7 +725,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "maximums",
     "transcription": "/ˈmæk.sɪ.məm/",
     "transcription_variants": {
@@ -699,10 +733,12 @@
     },
     "emoji": "🔺",
     "countability": "countable",
-    "antonyms": [
-      "minimum"
-    ],
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:maximum:noun",
+    "antonym_ids": [
+      "en:minimum:noun"
+    ]
   },
   {
     "id": "en:height:noun",
@@ -724,7 +760,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "heights",
     "tags": [
       "spoken"
@@ -734,9 +770,13 @@
     "countability": "countable",
     "no_antonym": true,
     "sub_theme": "dimensions_weight",
-    "synonyms": [
-      "stature",
-      "altitude"
+    "pos": "noun",
+    "sense_group": "en:height:noun",
+    "unresolved_synonyms": [
+      "stature"
+    ],
+    "synonym_ids": [
+      "en:altitude:noun"
     ]
   },
   {
@@ -759,18 +799,20 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "lengths",
     "transcription": "/leŋθ/",
     "emoji": "📏",
     "countability": "countable",
-    "antonyms": [
-      "width"
-    ],
     "sub_theme": "dimensions_weight",
-    "synonyms": [
-      "extent",
-      "distance"
+    "pos": "noun",
+    "sense_group": "en:length:noun",
+    "synonym_ids": [
+      "en:extent:noun",
+      "en:distance:noun"
+    ],
+    "antonym_ids": [
+      "en:width:noun"
     ]
   },
   {
@@ -791,15 +833,17 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "widths",
     "transcription": "/wɪdθ/",
     "emoji": "📏",
     "countability": "countable",
-    "antonyms": [
-      "length"
-    ],
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:width:noun",
+    "antonym_ids": [
+      "en:length:noun"
+    ]
   },
   {
     "id": "en:depth:noun",
@@ -819,13 +863,15 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "depths",
     "transcription": "/depθ/",
     "emoji": "🌊",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:depth:noun"
   },
   {
     "id": "en:speed:noun",
@@ -845,13 +891,15 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "speeds",
     "transcription": "/spiːd/",
     "emoji": "⚡",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:speed:noun"
   },
   {
     "id": "en:a-couple-of:noun",
@@ -875,7 +923,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ə ˈkʌp.əl ɒv/",
     "transcription_variants": {
       "us": "/ə ˈkʌp.əl ɑːv/"
@@ -885,7 +933,8 @@
     "no_antonym": true,
     "sub_theme": "dimensions_weight",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:a-couple-of:noun"
   },
   {
     "id": "en:a-few:noun",
@@ -909,17 +958,18 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ə fjuː/",
     "emoji": "🤏",
     "countability": "uncountable",
-    "antonyms": [
-      "a lot of",
-      "many"
-    ],
     "sub_theme": "dimensions_weight",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:a-few:noun",
+    "antonym_ids": [
+      "en:a-lot-of:noun",
+      "en:many:determiner"
+    ]
   },
   {
     "id": "en:a-lot-of:noun",
@@ -943,20 +993,21 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ə lɒt ɒv/",
     "transcription_variants": {
       "us": "/ə lɑːt ɑːv/"
     },
     "emoji": "📦",
     "countability": "uncountable",
-    "antonyms": [
-      "a few",
-      "a little"
-    ],
     "sub_theme": "dimensions_weight",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:a-lot-of:noun",
+    "antonym_ids": [
+      "en:a-few:noun",
+      "en:a-little:adverb"
+    ]
   },
   {
     "id": "en:plenty-of:noun",
@@ -980,19 +1031,20 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈplen.ti ɒv/",
     "transcription_variants": {
       "us": "/ˈplen.t̬i ɑːv/"
     },
     "emoji": "🧺",
     "countability": "uncountable",
-    "antonyms": [
-      "little"
-    ],
     "sub_theme": "dimensions_weight",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:plenty-of:noun",
+    "unresolved_antonyms": [
+      "little"
+    ]
   },
   {
     "id": "en:most-of:noun",
@@ -1016,19 +1068,20 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/məʊst ɒv/",
     "transcription_variants": {
       "us": "/moʊst ɑːv/"
     },
     "emoji": "🔝",
     "countability": "uncountable",
-    "antonyms": [
-      "none of"
-    ],
     "sub_theme": "dimensions_weight",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:most-of:noun",
+    "antonym_ids": [
+      "en:none-of:noun"
+    ]
   },
   {
     "id": "en:none-of:noun",
@@ -1052,20 +1105,23 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/nʌn ɒv/",
     "transcription_variants": {
       "us": "/nʌn ɑːv/"
     },
     "emoji": "🚫",
     "countability": "uncountable",
-    "antonyms": [
-      "all of",
-      "most of"
-    ],
     "sub_theme": "dimensions_weight",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:none-of:noun",
+    "unresolved_antonyms": [
+      "all of"
+    ],
+    "antonym_ids": [
+      "en:most-of:noun"
+    ]
   },
   {
     "id": "en:half-of:noun",
@@ -1089,7 +1145,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/hɑːf ɒv/",
     "transcription_variants": {
       "us": "/hæf ɑːv/"
@@ -1099,7 +1155,8 @@
     "no_antonym": true,
     "sub_theme": "dimensions_weight",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:half-of:noun"
   },
   {
     "id": "en:a-third:noun",
@@ -1123,7 +1180,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "thirds",
     "transcription": "/ə θɜːd/",
     "transcription_variants": {
@@ -1134,7 +1191,8 @@
     "no_antonym": true,
     "sub_theme": "dimensions_weight",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:a-third:noun"
   },
   {
     "id": "en:a-quarter:noun",
@@ -1158,7 +1216,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "quarters",
     "transcription": "/ə ˈkwɔː.tər/",
     "transcription_variants": {
@@ -1169,7 +1227,8 @@
     "no_antonym": true,
     "sub_theme": "dimensions_weight",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:a-quarter:noun"
   },
   {
     "id": "en:at-most:noun",
@@ -1193,19 +1252,20 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/æt məʊst/",
     "transcription_variants": {
       "us": "/æt moʊst/"
     },
     "emoji": "🔺",
     "countability": "uncountable",
-    "antonyms": [
-      "at least"
-    ],
     "sub_theme": "dimensions_weight",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:at-most:noun",
+    "antonym_ids": [
+      "en:at-least:phrase"
+    ]
   },
   {
     "id": "en:per-cent:noun",
@@ -1229,7 +1289,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "plural_form": "per cent",
     "transcription": "/pə ˈsent/",
     "transcription_variants": {
@@ -1240,7 +1300,8 @@
     "no_antonym": true,
     "sub_theme": "dimensions_weight",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:per-cent:noun"
   },
   {
     "id": "en:quantity:noun",
@@ -1264,7 +1325,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "quantities",
     "transcription": "/ˈkwɒn.tə.ti/",
     "transcription_variants": {
@@ -1273,7 +1334,9 @@
     "emoji": "📦",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:quantity:noun"
   },
   {
     "id": "en:statistic:noun",
@@ -1297,13 +1360,15 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "statistics",
     "transcription": "/stəˈtɪs.tɪk/",
     "emoji": "📊",
     "countability": "countable",
     "no_antonym": true,
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:statistic:noun"
   },
   {
     "id": "en:mile:noun",
@@ -1323,13 +1388,15 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/maɪl/",
     "emoji": "🛣️",
     "countability": "countable",
     "plural_form": "miles",
     "no_antonym": true,
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:mile:noun"
   },
   {
     "id": "en:plenty:pronoun",
@@ -1349,14 +1416,18 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈplen.ti/",
     "emoji": "📈",
-    "antonyms": [
-      "scarcity",
+    "sub_theme": "dimensions_weight",
+    "pos": "pronoun",
+    "sense_group": "en:plenty:pronoun",
+    "unresolved_antonyms": [
       "lack"
     ],
-    "sub_theme": "dimensions_weight"
+    "antonym_ids": [
+      "en:scarcity:noun"
+    ]
   },
   {
     "id": "en:ton:noun",
@@ -1376,13 +1447,15 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/tʌn/",
     "emoji": "⚖️",
     "countability": "countable",
     "plural_form": "tons",
     "no_antonym": true,
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:ton:noun"
   },
   {
     "id": "en:inch:noun",
@@ -1402,13 +1475,15 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ɪntʃ/",
     "emoji": "📏",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "inches",
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:inch:noun"
   },
   {
     "id": "en:ounce:noun",
@@ -1428,13 +1503,15 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/aʊns/",
     "emoji": "⚖️",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "ounces",
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:ounce:noun"
   },
   {
     "id": "en:gallon:noun",
@@ -1454,13 +1531,15 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡæl.ən/",
     "emoji": "🛢️",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "gallons",
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:gallon:noun"
   },
   {
     "id": "en:milliliter:noun",
@@ -1480,13 +1559,15 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈmɪl.ɪˌliː.tər/",
     "emoji": "🧪",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "milliliters",
-    "sub_theme": "dimensions_weight"
+    "sub_theme": "dimensions_weight",
+    "pos": "noun",
+    "sense_group": "en:milliliter:noun"
   },
   {
     "id": "en:half:noun",
@@ -1508,7 +1589,7 @@
       }
     },
     "theme": "measurement",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/hɑːf/",
     "transcription_variants": {
       "us": "/hæf/"
@@ -1518,7 +1599,9 @@
     "countability": "countable",
     "plural_form": "halves",
     "sub_theme": "dimensions_weight",
-    "synonyms": [
+    "pos": "noun",
+    "sense_group": "en:half:noun",
+    "unresolved_synonyms": [
       "divided by two"
     ]
   },
@@ -1546,16 +1629,17 @@
     "sub_theme": "dimensions_weight",
     "transcription": "/paʊnd/",
     "emoji": "⚖️",
-    "synonyms": [
-      "lb"
-    ],
     "no_antonym": true,
     "countability": "countable",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "article": "a",
     "plural_form": "pounds",
-    "sense_group": "en:pound",
-    "sense_index": 1
+    "sense_group": "en:pound:noun",
+    "sense_index": 1,
+    "pos": "noun",
+    "unresolved_synonyms": [
+      "lb"
+    ]
   },
   {
     "id": "en:at-least:phrase",
@@ -1579,15 +1663,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/æt liːst/",
     "emoji": "🔻",
-    "antonyms": [
-      "at most"
-    ],
     "sub_theme": "dimensions_weight",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:at-least:adverb",
+    "antonym_ids": [
+      "en:at-most:noun"
+    ]
   },
   {
     "id": "en:per-hour:phrase",
@@ -1598,7 +1683,7 @@
     "domain": "general",
     "theme": "measurement",
     "sub_theme": "units_scales",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pɜː aʊə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1614,7 +1699,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:per-hour:adverb"
   },
   {
     "id": "en:gramme:noun",
@@ -1624,7 +1710,7 @@
     "level": "A2",
     "domain": "general, exam",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɡræm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1652,7 +1738,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:gramme:noun"
   },
   {
     "id": "en:kilogramme:noun",
@@ -1662,7 +1750,7 @@
     "level": "A2",
     "domain": "general, exam",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈkɪl.ə.ɡræm/",
     "no_emoji": true,
     "no_antonym": true,
@@ -1690,7 +1778,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:kilogramme:noun"
   },
   {
     "id": "en:tablespoon:noun",
@@ -1700,7 +1790,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "measurement",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈteɪ.bəl.spuːn/",
     "emoji": "🥄",
     "no_antonym": true,
@@ -1718,6 +1808,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:tablespoon:noun"
   }
 ]

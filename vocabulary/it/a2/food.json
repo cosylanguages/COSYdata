@@ -1,5 +1,34 @@
 [
   {
+    "id": "it:cotto:adjective",
+    "word": "cotto",
+    "language": "it",
+    "form": "adjective",
+    "level": "A2",
+    "introduced_at": "A2",
+    "transcription": "/ˈkɔt.to/",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Che è stato cucinato."
+        ],
+        "examples": [
+          "La carne cotta era morbida."
+        ]
+      }
+    },
+    "theme": "food",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "adjective",
+    "sense_group": "it:cotto:adjective",
+    "antonym_ids": [
+      "it:crudo:adjective"
+    ],
+    "feminine": "cotta"
+  },
+  {
     "id": "it:friggere:verb",
     "word": "friggere",
     "language": "it",
@@ -17,7 +46,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈfrid.dʒe.re/",
     "emoji": "🍳",
     "no_antonym": true,
@@ -25,7 +54,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "it:friggere:verb"
   },
   {
     "id": "it:bollire:verb",
@@ -45,12 +76,14 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/bolˈliː.re/",
     "emoji": "🫕",
     "no_antonym": true,
     "sub_theme": "general",
-    "transitivity": "ambitransitive"
+    "transitivity": "ambitransitive",
+    "pos": "verb",
+    "sense_group": "it:bollire:verb"
   },
   {
     "id": "it:cuocere-al-forno:phrase",
@@ -70,13 +103,14 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwɔː.tʃe.re al ˈfor.no/",
     "emoji": "🥧",
     "no_antonym": true,
     "sub_theme": "general",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:cuocere-al-forno:verb"
   },
   {
     "id": "it:ricetta:noun",
@@ -96,7 +130,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/riˈtʃet.ta/",
     "emoji": "📜",
     "no_antonym": true,
@@ -104,7 +138,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "ricette",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:ricetta:noun"
   },
   {
     "id": "it:ingrediente:noun",
@@ -124,7 +160,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/in.greˈdjɛn.te/",
     "emoji": "🧂",
     "no_antonym": true,
@@ -132,7 +168,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "ingredienti",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:ingrediente:noun"
   },
   {
     "id": "it:farina:noun",
@@ -152,14 +190,16 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/faˈriː.na/",
     "emoji": "🌾",
     "no_antonym": true,
     "article": "la",
     "gender": "feminine",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:farina:noun"
   },
   {
     "id": "it:fungo:noun",
@@ -179,7 +219,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfun.ɡo/",
     "emoji": "🍄",
     "no_antonym": true,
@@ -187,7 +227,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "funghi",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:fungo:noun"
   },
   {
     "id": "it:cetriolo:noun",
@@ -207,7 +249,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/tʃe.triˈɔː.lo/",
     "emoji": "🥒",
     "no_antonym": true,
@@ -215,7 +257,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "cetrioli",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:cetriolo:noun"
   },
   {
     "id": "it:carota:noun",
@@ -243,7 +287,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/kaˈrɔː.ta/",
     "emoji": "🥕",
     "no_antonym": true,
@@ -251,7 +295,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "carote",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:carota:noun"
   },
   {
     "id": "it:cavolo:noun",
@@ -271,7 +317,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkaː.vo.lo/",
     "emoji": "🥬",
     "no_antonym": true,
@@ -279,7 +325,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "cavoli",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:cavolo:noun"
   },
   {
     "id": "it:peperone:noun",
@@ -299,7 +347,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/pe.peˈroː.ne/",
     "emoji": "🫑",
     "no_antonym": true,
@@ -307,7 +355,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "peperoni",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:peperone:noun"
   },
   {
     "id": "it:fragola:noun",
@@ -335,7 +385,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfraː.ɡo.la/",
     "emoji": "🍓",
     "no_antonym": true,
@@ -343,7 +393,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "fragole",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:fragola:noun"
   },
   {
     "id": "it:uva:noun",
@@ -371,14 +423,16 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈuː.va/",
     "emoji": "🍇",
     "no_antonym": true,
     "article": "l'",
     "gender": "feminine",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:uva:noun"
   },
   {
     "id": "it:anguria:noun",
@@ -398,7 +452,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/anˈɡuː.rja/",
     "emoji": "🍉",
     "no_antonym": true,
@@ -406,7 +460,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "angurie",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:anguria:noun"
   },
   {
     "id": "it:noce:noun",
@@ -426,7 +482,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈnoː.tʃe/",
     "emoji": "🥜",
     "no_antonym": true,
@@ -434,7 +490,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "noci",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:noce:noun"
   },
   {
     "id": "it:piccante:adjective",
@@ -454,11 +512,13 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/pikˈkan.te/",
     "emoji": "🌶️",
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "it:piccante:adjective"
   },
   {
     "id": "it:crudo:adjective",
@@ -478,13 +538,15 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈkruː.do/",
     "emoji": "🥗",
-    "antonyms": [
-      "cotto"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "it:crudo:adjective",
+    "antonym_ids": [
+      "it:cotto:adjective"
+    ]
   },
   {
     "id": "it:fritto:adjective",
@@ -504,11 +566,13 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfrit.to/",
     "emoji": "🍟",
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "it:fritto:adjective"
   },
   {
     "id": "it:grigliato:adjective",
@@ -528,11 +592,13 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ɡriˈʎaː.to/",
     "emoji": "🥩",
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "it:grigliato:adjective"
   },
   {
     "id": "it:posate:noun",
@@ -552,7 +618,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/poˈzaː.te/",
     "emoji": "🍴",
     "no_antonym": true,
@@ -560,7 +626,9 @@
     "gender": "feminine",
     "countability": "pluralia_tantum",
     "singular_workaround": "una posata",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:posate:noun"
   },
   {
     "id": "it:bottiglia:noun",
@@ -588,7 +656,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/botˈtiː.ʎa/",
     "emoji": "🍾",
     "no_antonym": true,
@@ -596,7 +664,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "bottiglie",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:bottiglia:noun"
   },
   {
     "id": "it:ciotola:noun",
@@ -624,7 +694,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈtʃɔː.to.la/",
     "emoji": "🥣",
     "no_antonym": true,
@@ -632,7 +702,9 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "ciotole",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:ciotola:noun"
   },
   {
     "id": "it:sapore:noun",
@@ -652,7 +724,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/saˈpoː.re/",
     "emoji": "👅",
     "no_antonym": true,
@@ -660,7 +732,9 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "sapori",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:sapore:noun"
   },
   {
     "id": "it:appetito:noun",
@@ -680,14 +754,16 @@
       }
     },
     "theme": "food",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ap.peˈtiː.to/",
     "emoji": "😋",
     "no_antonym": true,
     "article": "l'",
     "gender": "masculine",
     "countability": "uncountable",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:appetito:noun"
   },
   {
     "id": "it:tazza:noun",
@@ -707,7 +783,7 @@
       }
     },
     "theme": "food",
-    "updated": "2026-12-02",
+    "updated": "2026-12-11",
     "transcription": "/ˈtat.tsa/",
     "emoji": "☕",
     "no_antonym": true,
@@ -715,6 +791,8 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "tazze",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "it:tazza:noun"
   }
 ]

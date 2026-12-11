@@ -8,9 +8,6 @@
     "introduced_at": "A1",
     "transcription": "/non pjaˈtʃe.re/",
     "emoji": "👎",
-    "antonyms": [
-      "piacere"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -23,10 +20,14 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "concept": "en:dislike:verb",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:non-piacere:verb",
+    "antonym_ids": [
+      "it:piacere:verb"
+    ]
   },
   {
     "id": "it:felice:adjective",
@@ -47,11 +48,13 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/feˈliː.tʃe/",
     "emoji": "😊",
-    "antonyms": [
-      "triste"
+    "pos": "adjective",
+    "sense_group": "it:felice:adjective",
+    "antonym_ids": [
+      "it:triste:adjective"
     ]
   },
   {
@@ -73,11 +76,13 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈtris.te/",
     "emoji": "😢",
-    "antonyms": [
-      "felice"
+    "pos": "adjective",
+    "sense_group": "it:triste:adjective",
+    "antonym_ids": [
+      "it:felice:adjective"
     ]
   },
   {
@@ -99,11 +104,13 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/af.faˈmaː.to/",
     "emoji": "😋",
-    "antonyms": [
-      "sazio"
+    "pos": "adjective",
+    "sense_group": "it:affamato:adjective",
+    "antonym_ids": [
+      "it:sazio:adjective"
     ]
   },
   {
@@ -125,10 +132,12 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/as.seˈtaː.to/",
     "emoji": "🥤",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "it:assetato:adjective"
   },
   {
     "id": "it:stanco:adjective",
@@ -157,16 +166,18 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈstan.ko/",
     "emoji": "😴",
-    "antonyms": [
-      "riposato"
-    ],
     "feminine": "stanca",
     "feminine_plural": "stanche",
     "comparative": "più stanco",
-    "superlative": "il più stanco"
+    "superlative": "il più stanco",
+    "pos": "adjective",
+    "sense_group": "it:stanco:adjective",
+    "antonym_ids": [
+      "it:riposato:adjective"
+    ]
   },
   {
     "id": "it:malato:adjective",
@@ -195,16 +206,18 @@
     },
     "theme": "emotions",
     "sub_theme": "general",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/maˈlaː.to/",
     "emoji": "🤒",
-    "antonyms": [
-      "sano"
-    ],
     "feminine": "malata",
     "feminine_plural": "malate",
     "comparative": "più malato",
-    "superlative": "il più malato"
+    "superlative": "il più malato",
+    "pos": "adjective",
+    "sense_group": "it:malato:adjective",
+    "antonym_ids": [
+      "it:sano:adjective"
+    ]
   },
   {
     "id": "it:adorare:verb",
@@ -228,13 +241,15 @@
     "sub_theme": "positive_feelings",
     "translation_of": "en:adore:verb",
     "concept": "feelings.emotions.adore",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
     "valency": [
       "sb/sth",
       "to-infinitive"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "it:adorare:verb"
   }
 ]

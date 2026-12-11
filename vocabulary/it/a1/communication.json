@@ -33,7 +33,9 @@
     "theme": "leisure",
     "sub_theme": "entertainment_arts",
     "gender": "masculine",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "it:cinema:noun"
   },
   {
     "id": "it:domandare:verb",
@@ -54,11 +56,8 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/do.manˈda.re/",
-    "antonyms": [
-      "rispondere"
-    ],
     "related_forms": [
       "COSYtools:it-coniugatore:domandare"
     ],
@@ -66,6 +65,11 @@
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "it:domandare:verb",
+    "antonym_ids": [
+      "it:rispondere:verb"
     ]
   },
   {
@@ -87,12 +91,13 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/parˈla.re i.taˈlja.no/",
     "no_antonym": true,
     "emoji": "🗣️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:parlare-italiano:verb"
   },
   {
     "id": "it:scrivere-una-lettera:phrase",
@@ -113,12 +118,13 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈskri.ve.re ˈu.na ˈlet.te.ra/",
     "no_antonym": true,
     "emoji": "✍️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:scrivere-una-lettera:verb"
   },
   {
     "id": "it:leggere-un-libro:phrase",
@@ -139,12 +145,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɛd.dʒe.re un ˈli.bro/",
     "no_antonym": true,
     "emoji": "📖",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:leggere-un-libro:verb"
   },
   {
     "id": "it:raccontare:verb",
@@ -174,7 +181,9 @@
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "it:raccontare:verb"
   },
   {
     "id": "it:chiacchierare:verb",
@@ -201,7 +210,9 @@
         ]
       }
     },
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "it:chiacchierare:verb"
   },
   {
     "id": "it:esclamare:verb",
@@ -228,7 +239,9 @@
         ]
       }
     },
-    "transitivity": "ambitransitive"
+    "transitivity": "ambitransitive",
+    "pos": "verb",
+    "sense_group": "it:esclamare:verb"
   },
   {
     "id": "it:salutarsi:verb",
@@ -255,7 +268,9 @@
         ]
       }
     },
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "it:salutarsi:verb"
   },
   {
     "id": "it:conoscersi:verb",
@@ -282,7 +297,9 @@
         ]
       }
     },
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "pos": "verb",
+    "sense_group": "it:conoscersi:verb"
   },
   {
     "id": "it:chiamarsi:verb",
@@ -312,7 +329,9 @@
     "transitivity": "copular",
     "valency": [
       "sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "it:chiamarsi:verb"
   },
   {
     "id": "it:ciao:interjection",
@@ -334,7 +353,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈtʃaː.o/",
     "emoji": "👋",
     "no_antonym": true,
@@ -343,7 +362,7 @@
     "register": "informal",
     "sense": "greeting",
     "sense_label": "saluto",
-    "sense_group": "it:ciao-interjection",
+    "sense_group": "it:ciao:interjection",
     "sense_index": 1
   },
   {
@@ -366,7 +385,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈtʃaː.o/",
     "emoji": "👋",
     "no_antonym": true,
@@ -375,7 +394,7 @@
     "register": "informal",
     "sense": "farewell",
     "sense_label": "congedo",
-    "sense_group": "it:ciao-interjection",
+    "sense_group": "it:ciao:interjection",
     "sense_index": 2
   },
   {
@@ -398,13 +417,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ar.ri.veˈder.tʃi/",
     "emoji": "👋",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:arrivederci:interjection"
   },
   {
     "id": "it:per-favore:phrase",
@@ -425,13 +445,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/per faˈvoː.re/",
     "emoji": "🙏",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:per-favore:interjection"
   },
   {
     "id": "it:grazie:interjection",
@@ -453,13 +474,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡrat.tsje/",
     "emoji": "🙏",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:grazie:interjection"
   },
   {
     "id": "it:prego:interjection",
@@ -481,13 +503,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈprɛː.ɡo/",
     "emoji": "💁",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:prego:interjection"
   },
   {
     "id": "it:si:interjection",
@@ -510,14 +533,15 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👍",
-    "antonyms": [
-      "no"
-    ],
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:sì:interjection",
+    "antonym_ids": [
+      "it:no:interjection"
+    ]
   },
   {
     "id": "it:no:interjection",
@@ -539,15 +563,16 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/nɔ/",
     "emoji": "👎",
-    "antonyms": [
-      "sì"
-    ],
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:no:interjection",
+    "antonym_ids": [
+      "it:si:interjection"
+    ]
   },
   {
     "id": "it:scusa:interjection",
@@ -569,13 +594,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈskuː.za/",
     "emoji": "🙇",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "informal"
+    "register": "informal",
+    "sense_group": "it:scusa:interjection"
   },
   {
     "id": "it:mi-dispiace:phrase",
@@ -596,12 +622,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/mi diˈspjaː.tʃe/",
     "emoji": "🙇",
     "no_antonym": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "it:mi-dispiace:sentence"
   },
   {
     "id": "it:buongiorno:interjection",
@@ -623,15 +650,16 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/bwonˈdʒor.no/",
     "emoji": "🌅",
-    "antonyms": [
-      "buonasera"
-    ],
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:buongiorno:interjection",
+    "antonym_ids": [
+      "it:buonasera:interjection"
+    ]
   },
   {
     "id": "it:buonasera:interjection",
@@ -653,15 +681,16 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/bwo.naˈseː.ra/",
     "emoji": "🌆",
-    "antonyms": [
-      "buongiorno"
-    ],
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:buonasera:interjection",
+    "antonym_ids": [
+      "it:buongiorno:interjection"
+    ]
   },
   {
     "id": "it:buonanotte:interjection",
@@ -683,13 +712,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/bwo.naˈnot.te/",
     "emoji": "🌙",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:buonanotte:interjection"
   },
   {
     "id": "it:come-stai:phrase",
@@ -710,12 +740,13 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkoː.me stai/",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "it:come-stai:sentence"
   },
   {
     "id": "it:piacere:interjection",
@@ -737,7 +768,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/pjaˈtʃeː.re/",
     "emoji": "🤝",
     "no_antonym": true,
@@ -745,7 +776,8 @@
     "sense_label": "presentazione",
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:piacere:interjection"
   },
   {
     "id": "it:benvenuto:interjection",
@@ -767,13 +799,14 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ben.veˈnuː.to/",
     "emoji": "🙌",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:benvenuto:interjection"
   },
   {
     "id": "it:palla:noun",
@@ -794,14 +827,16 @@
     },
     "theme": "leisure",
     "sub_theme": "sports",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈpalla/",
     "emoji": "⚽",
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "palle",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "it:palla:noun"
   },
   {
     "id": "it:arte:noun",
@@ -822,14 +857,16 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈarte/",
     "emoji": "🎨",
     "article": "l'",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "arti",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "it:arte:noun"
   },
   {
     "id": "it:calcio:noun",
@@ -850,7 +887,7 @@
     },
     "theme": "sports",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈkal.tʃo/",
     "emoji": "⚽",
     "article": "il",
@@ -860,7 +897,9 @@
     "partitive": "del",
     "secondary_themes": [
       "leisure"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "it:calcio:noun"
   },
   {
     "id": "it:nuoto:noun",
@@ -881,7 +920,7 @@
     },
     "theme": "sports",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈnwɔ.to/",
     "emoji": "🏊",
     "article": "il",
@@ -891,7 +930,9 @@
     "partitive": "del",
     "secondary_themes": [
       "leisure"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "it:nuoto:noun"
   },
   {
     "id": "it:bambola:noun",
@@ -912,14 +953,16 @@
     },
     "theme": "leisure",
     "sub_theme": "games_hobbies",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈbam.bo.la/",
     "emoji": "🪆",
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "bambole",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "it:bambola:noun"
   },
   {
     "id": "it:violino:noun",
@@ -940,14 +983,16 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/vjoˈlino/",
     "emoji": "🎻",
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "violini",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "it:violino:noun"
   },
   {
     "id": "it:flauto:noun",
@@ -969,14 +1014,16 @@
     },
     "theme": "arts",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈflau.to/",
     "emoji": "🪈",
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "flauti",
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "it:flauto:noun"
   },
   {
     "id": "it:non-capisco:phrase",
@@ -1004,7 +1051,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "it:non-capisco:sentence"
   },
   {
     "id": "it:non-lo-so:phrase",
@@ -1032,7 +1080,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "it:non-lo-so:sentence"
   },
   {
     "id": "it:come-ti-chiami:phrase",
@@ -1059,7 +1108,8 @@
     },
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "it:come-ti-chiami:sentence"
   },
   {
     "id": "it:quanto-costa:phrase",
@@ -1087,7 +1137,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "it:quanto-costa:sentence"
   },
   {
     "id": "it:parla-inglese:phrase",
@@ -1115,7 +1166,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "it:parla-inglese:sentence"
   },
   {
     "id": "it:buon-compleanno:phrase",
@@ -1144,7 +1196,8 @@
     },
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:buon-compleanno:interjection"
   },
   {
     "id": "it:scusi:interjection",
@@ -1174,7 +1227,8 @@
     },
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:scusi:interjection"
   },
   {
     "id": "it:signore:noun",
@@ -1191,9 +1245,6 @@
     "gender": "masculine",
     "countability": "countable",
     "plural_form": "signori",
-    "antonyms": [
-      "signora"
-    ],
     "language": "it",
     "cefr_views": {
       "A1": {
@@ -1206,7 +1257,12 @@
           "Buongiorno signore, come posso aiutarla?"
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:signore:noun",
+    "antonym_ids": [
+      "it:signora:noun"
+    ]
   },
   {
     "id": "it:signora:noun",
@@ -1223,9 +1279,6 @@
     "gender": "feminine",
     "countability": "countable",
     "plural_form": "signore",
-    "antonyms": [
-      "signore"
-    ],
     "language": "it",
     "cefr_views": {
       "A1": {
@@ -1238,7 +1291,12 @@
           "Buonasera signora, desidera ordinare?"
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:signora:noun",
+    "antonym_ids": [
+      "it:signore:noun"
+    ]
   },
   {
     "id": "it:signorina:noun",
@@ -1268,7 +1326,9 @@
           "Prego signorina, si accomodi pure."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "it:signorina:noun"
   },
   {
     "id": "it:auguri:interjection",
@@ -1298,7 +1358,8 @@
     },
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:auguri:interjection"
   },
   {
     "id": "it:tutto-bene:phrase",
@@ -1326,7 +1387,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "it:tutto-bene:sentence"
   },
   {
     "id": "it:buon-lavoro:phrase",
@@ -1355,7 +1417,8 @@
     },
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:buon-lavoro:interjection"
   },
   {
     "id": "it:buone-vacanze:phrase",
@@ -1384,7 +1447,8 @@
     },
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:buone-vacanze:interjection"
   },
   {
     "id": "it:buon-proseguimento:phrase",
@@ -1413,7 +1477,8 @@
     },
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "it:buon-proseguimento:interjection"
   },
   {
     "id": "it:chiamare:verb",
@@ -1442,7 +1507,7 @@
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/kjaˈmaː.re/",
     "emoji": "📞",
     "no_antonym": true,
@@ -1452,7 +1517,9 @@
     "transitivity": "transitive",
     "valency": [
       "sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "it:chiamare:verb"
   },
   {
     "id": "it:mandare:verb",
@@ -1463,9 +1530,6 @@
     "introduced_at": "A1",
     "transcription": "/manˈdare/",
     "emoji": "✉️",
-    "antonyms": [
-      "ricevere"
-    ],
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1478,7 +1542,7 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "concept": "en:send:verb",
     "auxiliary": "avere",
     "related_forms": [
@@ -1487,6 +1551,11 @@
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
+    ],
+    "pos": "verb",
+    "sense_group": "it:mandare:verb",
+    "antonym_ids": [
+      "it:ricevere:verb"
     ]
   },
   {
@@ -1518,7 +1587,9 @@
     "valency": [
       "sth",
       "to-infinitive"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "it:vorrei:verb"
   },
   {
     "id": "it:avere-bisogno:verb",
@@ -1547,7 +1618,8 @@
     },
     "pos": "verb",
     "transitivity": "intransitive",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "it:avere-bisogno:verb"
   },
   {
     "id": "it:oh:interjection",
@@ -1574,8 +1646,9 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "it:oh:interjection"
   },
   {
     "id": "it:ah:interjection",
@@ -1602,8 +1675,9 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "it:ah:interjection"
   },
   {
     "id": "it:ahi:interjection",
@@ -1630,8 +1704,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "it:ahi:interjection"
   },
   {
     "id": "it:ehi:interjection",
@@ -1658,8 +1733,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "it:ehi:interjection"
   },
   {
     "id": "it:uau:interjection",
@@ -1686,7 +1762,8 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "it:uau:interjection"
   }
 ]

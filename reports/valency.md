@@ -2,7 +2,7 @@
 
 Generated: 2026-12-11
 
-Entries with `valency`: **6145**
+Entries with `valency`: **6185**
 Entries with a complement-taking transitivity but no `valency`: **530** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
@@ -10,14 +10,14 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Language | Entries with valency |
 | --- | ---: |
-| `ba` | 196 |
+| `ba` | 198 |
 | `br` | 114 |
 | `cv` | 99 |
-| `de` | 317 |
-| `el` | 298 |
+| `de` | 337 |
+| `el` | 299 |
 | `en` | 2969 |
 | `es` | 222 |
-| `fr` | 546 |
+| `fr` | 563 |
 | `hy` | 115 |
 | `it` | 355 |
 | `ka` | 192 |
@@ -32,16 +32,16 @@ Invalid patterns or transitivity conflicts: **0**
 | `idiom` | 279 |
 | `phrasal_verb` | 375 |
 | `phrase` | 18 |
-| `verb` | 5473 |
+| `verb` | 5513 |
 
 ## Coverage by level
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1503 |
-| A2 | 1489 |
-| B1 | 1020 |
-| B2 | 943 |
+| A1 | 1505 |
+| A2 | 1492 |
+| B1 | 1039 |
+| B2 | 959 |
 | C1 | 606 |
 | C2 | 584 |
 
@@ -49,18 +49,18 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3789 |
-| `sb` | 640 |
-| `sb/sth` | 506 |
+| `sth` | 3807 |
+| `sb` | 650 |
+| `sb/sth` | 512 |
 | `to-infinitive` | 164 |
 | `sth to sb` | 160 |
 | `that-clause` | 151 |
 | `sb sth` | 91 |
 | `to sth` | 86 |
-| `on sth` | 82 |
+| `on sth` | 83 |
 | `adj` | 72 |
 | `in sth` | 71 |
-| `with sb` | 66 |
+| `with sb` | 67 |
 | `to sb` | 57 |
 | `with sth` | 47 |
 | `for sth` | 42 |
@@ -70,10 +70,10 @@ Invalid patterns or transitivity conflicts: **0**
 | `sb to do sth` | 31 |
 | `to a place` | 31 |
 | `to sb/sth` | 31 |
-| `from sth` | 29 |
+| `from sth` | 30 |
 | `at sth` | 27 |
+| `about sb/sth` | 26 |
 | `in a place` | 26 |
-| `about sb/sth` | 25 |
 | `with sb/sth` | 23 |
 | `about sth` | 22 |
 | `for sb/sth` | 17 |
@@ -90,8 +90,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `sth to sth` | 9 |
 | `sth with sth` | 9 |
 | `for sb` | 8 |
+| `against sth` | 7 |
 | `after sb/sth` | 6 |
-| `against sth` | 6 |
 | `out of sth` | 6 |
 | `sb do sth` | 6 |
 | `sb to sth` | 6 |
@@ -111,6 +111,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `sb adj` | 4 |
 | `sth in sb` | 4 |
 | `sth on sb` | 4 |
+| `sb from sth` | 3 |
 | `sb of sth` | 3 |
 | `sb/sth as sth` | 3 |
 | `sth from sth` | 3 |
@@ -123,7 +124,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `off sth` | 2 |
 | `over sb` | 2 |
 | `sb from gerund` | 2 |
-| `sb from sth` | 2 |
 | `sth for sb` | 2 |
 | `sth onto sb` | 2 |
 | `sth with sb` | 2 |
@@ -141,6 +141,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `sb into sth` | 1 |
 | `sb on sth` | 1 |
 | `sb out of sth` | 1 |
+| `sb/sth from sth` | 1 |
 | `sth against sth` | 1 |
 | `sth towards sth` | 1 |
 | `to gerund` | 1 |

@@ -25,7 +25,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "draws",
     "tags": [
       "spoken"
@@ -36,16 +36,20 @@
     },
     "emoji": "🟰",
     "countability": "countable",
-    "synonyms": [
-      "tie",
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:draw:noun",
+    "unresolved_synonyms": [
       "deadlock",
       "stalemate"
     ],
-    "antonyms": [
-      "win",
-      "loss"
+    "synonym_ids": [
+      "en:tie:noun"
     ],
-    "sub_theme": "sports"
+    "antonym_ids": [
+      "en:win:noun",
+      "en:loss:noun"
+    ]
   },
   {
     "id": "en:fan:noun",
@@ -77,7 +81,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "fans",
     "tags": [
       "spoken"
@@ -85,21 +89,25 @@
     "transcription": "/fæn/",
     "emoji": "📣",
     "countability": "countable",
-    "synonyms": [
-      "supporter",
-      "enthusiast",
-      "follower"
-    ],
-    "antonyms": [
-      "critic",
-      "detractor"
-    ],
     "sub_theme": "sports",
     "derivatives": [
       {
         "term": "fandom",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:fan:noun",
+    "unresolved_antonyms": [
+      "detractor"
+    ],
+    "synonym_ids": [
+      "en:supporter:noun",
+      "en:enthusiast:noun",
+      "en:follower:noun"
+    ],
+    "antonym_ids": [
+      "en:critic:noun"
     ]
   },
   {
@@ -120,7 +128,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "athletes",
     "tags": [
       "spoken"
@@ -128,11 +136,6 @@
     "transcription": "/ˈæθ.liːt/",
     "emoji": "🏃",
     "countability": "countable",
-    "synonyms": [
-      "sportsman",
-      "sportswoman",
-      "competitor"
-    ],
     "no_antonym": true,
     "sub_theme": "sports",
     "derivatives": [
@@ -146,6 +149,15 @@
         "form": "noun",
         "entry": "en:athletics:noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:athlete:noun",
+    "unresolved_synonyms": [
+      "sportsman",
+      "sportswoman"
+    ],
+    "synonym_ids": [
+      "en:competitor:noun"
     ]
   },
   {
@@ -166,7 +178,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "opponents",
     "tags": [
       "spoken"
@@ -177,15 +189,6 @@
     },
     "emoji": "🥊",
     "countability": "countable",
-    "synonyms": [
-      "adversary",
-      "rival",
-      "competitor"
-    ],
-    "antonyms": [
-      "teammate",
-      "ally"
-    ],
     "sub_theme": "sports",
     "derivatives": [
       {
@@ -202,6 +205,17 @@
         "term": "opposing",
         "form": "adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:opponent:noun",
+    "synonym_ids": [
+      "en:adversary:noun",
+      "en:rival:noun",
+      "en:competitor:noun"
+    ],
+    "antonym_ids": [
+      "en:teammate:noun",
+      "en:ally:noun"
     ]
   },
   {
@@ -232,21 +246,12 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈkwɒl.ɪ.faɪ/",
     "transcription_variants": {
       "us": "/ˈkwɑː.lə.faɪ/"
     },
     "emoji": "✅",
-    "synonyms": [
-      "make the cut",
-      "advance",
-      "pass"
-    ],
-    "antonyms": [
-      "fail to qualify",
-      "be disqualified"
-    ],
     "sub_theme": "sports",
     "derivatives": [
       {
@@ -268,6 +273,19 @@
     "transitivity": "prepositional",
     "valency": [
       "for sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:qualify:verb",
+    "unresolved_synonyms": [
+      "make the cut"
+    ],
+    "unresolved_antonyms": [
+      "fail to qualify",
+      "be disqualified"
+    ],
+    "synonym_ids": [
+      "en:advance:verb",
+      "en:pass:verb"
     ]
   },
   {
@@ -298,14 +316,9 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈpiːt/",
     "emoji": "🏃",
-    "synonyms": [
-      "contend",
-      "vye",
-      "take part"
-    ],
     "no_antonym": true,
     "related_forms": [
       "COSYtools:en-verb-prep:compete"
@@ -337,6 +350,15 @@
       "with sb",
       "in sth",
       "for sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:compete:verb",
+    "unresolved_synonyms": [
+      "vye"
+    ],
+    "synonym_ids": [
+      "en:contend:verb",
+      "en:take-part:phrase"
     ]
   },
   {
@@ -357,17 +379,12 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/treɪn/",
     "emoji": "🏋️",
-    "synonyms": [
-      "exercise",
-      "practice",
-      "workout"
-    ],
     "no_antonym": true,
     "sub_theme": "sports",
     "derivatives": [
@@ -384,11 +401,17 @@
     ],
     "sense": "sport-prep",
     "sense_label": "prepare for a sport",
-    "sense_group": "en:train",
+    "sense_group": "en:train:verb",
     "sense_index": 2,
     "transitivity": "transitive",
     "valency": [
       "sth"
+    ],
+    "pos": "verb",
+    "synonym_ids": [
+      "en:exercise:verb",
+      "en:practice:verb",
+      "en:workout:noun"
     ]
   },
   {
@@ -409,7 +432,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "records",
     "transcription": "/ˈrek.ɔːd/",
     "transcription_variants": {
@@ -417,10 +440,6 @@
     },
     "emoji": "🏆",
     "countability": "countable",
-    "synonyms": [
-      "best performance",
-      "milestone"
-    ],
     "no_antonym": true,
     "sub_theme": "sports",
     "derivatives": [
@@ -428,6 +447,14 @@
         "term": "recording",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:record:noun",
+    "unresolved_synonyms": [
+      "best performance"
+    ],
+    "synonym_ids": [
+      "en:milestone:noun"
     ]
   },
   {
@@ -448,7 +475,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "medals",
     "tags": [
       "spoken"
@@ -456,11 +483,6 @@
     "transcription": "/ˈmed.əl/",
     "emoji": "🏅",
     "countability": "countable",
-    "synonyms": [
-      "award",
-      "decoration",
-      "trophy"
-    ],
     "no_antonym": true,
     "sub_theme": "sports",
     "derivatives": [
@@ -468,6 +490,15 @@
         "term": "medalist",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:medal:noun",
+    "unresolved_synonyms": [
+      "trophy"
+    ],
+    "synonym_ids": [
+      "en:award:noun",
+      "en:decoration:noun"
     ]
   },
   {
@@ -488,7 +519,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "victories",
     "tags": [
       "spoken"
@@ -499,15 +530,6 @@
     },
     "emoji": "🏆",
     "countability": "countable",
-    "synonyms": [
-      "win",
-      "triumph",
-      "success"
-    ],
-    "antonyms": [
-      "defeat",
-      "loss"
-    ],
     "sub_theme": "sports",
     "derivatives": [
       {
@@ -518,6 +540,17 @@
         "term": "victoriously",
         "form": "adverb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:victory:noun",
+    "synonym_ids": [
+      "en:win:noun",
+      "en:triumph:noun",
+      "en:success:noun"
+    ],
+    "antonym_ids": [
+      "en:defeat:noun",
+      "en:loss:noun"
     ]
   },
   {
@@ -538,24 +571,26 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/dɪˈfiːt/",
     "emoji": "🥊",
-    "synonyms": [
-      "beat",
-      "vanquish",
-      "overcome"
-    ],
-    "antonyms": [
+    "sub_theme": "sports",
+    "countability": "countable",
+    "plural_form": "defeats",
+    "pos": "noun",
+    "sense_group": "en:defeat:noun",
+    "unresolved_antonyms": [
       "lose to",
       "surrender to"
     ],
-    "sub_theme": "sports",
-    "countability": "countable",
-    "plural_form": "defeats"
+    "synonym_ids": [
+      "en:beat:noun",
+      "en:vanquish:verb",
+      "en:overcome:verb"
+    ]
   },
   {
     "id": "en:spectator:noun",
@@ -575,7 +610,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "spectators",
     "transcription": "/spekˈteɪ.tə/",
     "transcription_variants": {
@@ -583,21 +618,25 @@
     },
     "emoji": "👀",
     "countability": "countable",
-    "synonyms": [
-      "onlooker",
-      "viewer",
-      "observer"
-    ],
-    "antonyms": [
-      "participant",
-      "player"
-    ],
     "sub_theme": "sports",
     "derivatives": [
       {
         "term": "spectate",
         "form": "verb"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:spectator:noun",
+    "unresolved_synonyms": [
+      "onlooker",
+      "viewer"
+    ],
+    "synonym_ids": [
+      "en:observer:noun"
+    ],
+    "antonym_ids": [
+      "en:participant:noun",
+      "en:player:noun"
     ]
   },
   {
@@ -618,15 +657,11 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "bases",
     "transcription": "/beɪs/",
     "emoji": "⚾",
     "countability": "countable",
-    "synonyms": [
-      "foundation",
-      "station"
-    ],
     "no_antonym": true,
     "sub_theme": "sports",
     "derivatives": [
@@ -646,6 +681,12 @@
     ],
     "collocations": [
       "based on the assumption that"
+    ],
+    "pos": "noun",
+    "sense_group": "en:base:noun",
+    "synonym_ids": [
+      "en:foundation:noun",
+      "en:station:noun"
     ]
   },
   {
@@ -666,17 +707,12 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈspɒn.sə/",
     "transcription_variants": {
       "us": "/ˈspɑːn.sɚ/"
     },
     "emoji": "💵",
-    "synonyms": [
-      "fund",
-      "finance",
-      "back"
-    ],
     "no_antonym": true,
     "sub_theme": "sports",
     "derivatives": [
@@ -687,7 +723,14 @@
       }
     ],
     "countability": "countable",
-    "plural_form": "sponsors"
+    "plural_form": "sponsors",
+    "pos": "noun",
+    "sense_group": "en:sponsor:noun",
+    "synonym_ids": [
+      "en:fund:noun",
+      "en:finance:noun",
+      "en:back:noun"
+    ]
   },
   {
     "id": "en:sponsorship:noun",
@@ -707,7 +750,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "sponsorships",
     "tags": [
       "spoken"
@@ -718,11 +761,6 @@
     },
     "emoji": "💵",
     "countability": "countable",
-    "synonyms": [
-      "backing",
-      "financial support",
-      "patronage"
-    ],
     "no_antonym": true,
     "sub_theme": "sports",
     "derivatives": [
@@ -730,6 +768,15 @@
         "term": "sponsor",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:sponsorship:noun",
+    "unresolved_synonyms": [
+      "backing",
+      "financial support"
+    ],
+    "synonym_ids": [
+      "en:patronage:noun"
     ]
   },
   {
@@ -760,17 +807,9 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/prəˈfeʃ.ən.əl/",
     "emoji": "💼",
-    "synonyms": [
-      "pro",
-      "expert",
-      "paid"
-    ],
-    "antonyms": [
-      "amateur"
-    ],
     "sub_theme": "sports",
     "derivatives": [
       {
@@ -801,6 +840,18 @@
       "professional support",
       "professional training",
       "professional work"
+    ],
+    "pos": "adjective",
+    "sense_group": "en:professional:adjective",
+    "unresolved_synonyms": [
+      "pro",
+      "paid"
+    ],
+    "synonym_ids": [
+      "en:expert:adjective"
+    ],
+    "antonym_ids": [
+      "en:amateur:noun"
     ]
   },
   {
@@ -821,7 +872,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -830,15 +881,6 @@
       "us": "/ˈæm.ə.tʃɚ/"
     },
     "emoji": "🏃",
-    "synonyms": [
-      "non-professional",
-      "unpaid",
-      "novice"
-    ],
-    "antonyms": [
-      "professional",
-      "pro"
-    ],
     "sub_theme": "sports",
     "derivatives": [
       {
@@ -850,7 +892,21 @@
     "unit_type": "word",
     "countability": "countable",
     "plural_form": "amateurs",
-    "article": "an"
+    "article": "an",
+    "sense_group": "en:amateur:noun",
+    "unresolved_synonyms": [
+      "non-professional"
+    ],
+    "unresolved_antonyms": [
+      "pro"
+    ],
+    "synonym_ids": [
+      "en:unpaid:adjective",
+      "en:novice:adjective"
+    ],
+    "antonym_ids": [
+      "en:professional:noun"
+    ]
   },
   {
     "id": "en:endurance:noun",
@@ -870,22 +926,13 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈdjʊə.rəns/",
     "transcription_variants": {
       "us": "/ɪnˈdʊr.əns/"
     },
     "emoji": "🏃",
     "countability": "uncountable",
-    "synonyms": [
-      "stamina",
-      "fortitude",
-      "perseverance"
-    ],
-    "antonyms": [
-      "frailty",
-      "weakness"
-    ],
     "sub_theme": "sports",
     "derivatives": [
       {
@@ -898,6 +945,19 @@
         "form": "adjective",
         "entry": "en:enduring:adjective"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:endurance:noun",
+    "unresolved_antonyms": [
+      "frailty"
+    ],
+    "synonym_ids": [
+      "en:stamina:noun",
+      "en:fortitude:noun",
+      "en:perseverance:noun"
+    ],
+    "antonym_ids": [
+      "en:weakness:noun"
     ]
   },
   {
@@ -918,23 +978,27 @@
       }
     },
     "theme": "leisure",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "transcription": "/ˈstæm.ɪ.nə/",
     "transcription_variants": {
       "us": "/ˈstæm.ə.nə/"
     },
     "emoji": "⚡",
     "countability": "uncountable",
-    "synonyms": [
-      "endurance",
-      "staying power",
-      "energy"
+    "sub_theme": "sports",
+    "pos": "noun",
+    "sense_group": "en:stamina:noun",
+    "unresolved_synonyms": [
+      "staying power"
     ],
-    "antonyms": [
-      "fatigue",
-      "weakness"
+    "synonym_ids": [
+      "en:endurance:noun",
+      "en:energy:noun"
     ],
-    "sub_theme": "sports"
+    "antonym_ids": [
+      "en:fatigue:noun",
+      "en:weakness:noun"
+    ]
   },
   {
     "id": "en:strategy:noun",
@@ -962,7 +1026,7 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "plural_form": "strategies",
     "transcription": "/ˈstræt.ə.dʒi/",
     "transcription_variants": {
@@ -970,11 +1034,6 @@
     },
     "emoji": "🎯",
     "countability": "countable",
-    "synonyms": [
-      "game plan",
-      "tactic",
-      "scheme"
-    ],
     "no_antonym": true,
     "sub_theme": "sports",
     "derivatives": [
@@ -993,6 +1052,15 @@
     ],
     "collocations": [
       "teaching strategy"
+    ],
+    "pos": "noun",
+    "sense_group": "en:strategy:noun",
+    "unresolved_synonyms": [
+      "game plan"
+    ],
+    "synonym_ids": [
+      "en:tactic:noun",
+      "en:scheme:noun"
     ]
   },
   {
@@ -1013,16 +1081,11 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "plural_form": "tactics",
     "transcription": "/ˈtæk.tɪk/",
     "emoji": "♟️",
     "countability": "countable",
-    "synonyms": [
-      "maneuver",
-      "strategy",
-      "ploy"
-    ],
     "no_antonym": true,
     "sub_theme": "sports",
     "derivatives": [
@@ -1038,6 +1101,13 @@
         "term": "tactician",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:tactic:noun",
+    "synonym_ids": [
+      "en:maneuver:noun",
+      "en:strategy:noun",
+      "en:ploy:noun"
     ]
   },
   {
@@ -1048,7 +1118,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1063,20 +1133,23 @@
     "emoji": "⚽",
     "countability": "countable",
     "plural_form": "amateur leagues",
-    "synonyms": [
-      "recreational league",
-      "non-professional league"
-    ],
-    "antonyms": [
-      "professional league"
-    ],
     "tags": [
       "sports",
       "travel"
     ],
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:amateur-league:noun",
+    "unresolved_synonyms": [
+      "non-professional league"
+    ],
+    "unresolved_antonyms": [
+      "professional league"
+    ],
+    "synonym_ids": [
+      "en:recreational-league:noun"
+    ]
   },
   {
     "id": "en:rivalry-match:noun",
@@ -1086,7 +1159,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "leisure",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1101,10 +1174,6 @@
     "emoji": "⚽",
     "countability": "countable",
     "plural_form": "rivalry matches",
-    "synonyms": [
-      "derby match",
-      "competitive game"
-    ],
     "no_antonym": true,
     "tags": [
       "sports",
@@ -1112,7 +1181,12 @@
     ],
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:rivalry-match:noun",
+    "unresolved_synonyms": [
+      "derby match",
+      "competitive game"
+    ]
   },
   {
     "id": "en:spectator-sport:noun",
@@ -1122,7 +1196,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1137,10 +1211,6 @@
     "emoji": "🏟️",
     "countability": "countable",
     "plural_form": "spectator sports",
-    "synonyms": [
-      "fan sport",
-      "stadium sport"
-    ],
     "no_antonym": true,
     "tags": [
       "sports",
@@ -1148,7 +1218,12 @@
     ],
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:spectator-sport:noun",
+    "unresolved_synonyms": [
+      "fan sport",
+      "stadium sport"
+    ]
   },
   {
     "id": "en:stadium-capacity:noun",
@@ -1158,7 +1233,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1173,10 +1248,6 @@
     "emoji": "🏟️",
     "countability": "countable",
     "plural_form": "stadium capacities",
-    "synonyms": [
-      "seating capacity",
-      "venue capacity"
-    ],
     "no_antonym": true,
     "tags": [
       "sports",
@@ -1184,7 +1255,12 @@
     ],
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:stadium-capacity:noun",
+    "unresolved_synonyms": [
+      "seating capacity",
+      "venue capacity"
+    ]
   },
   {
     "id": "en:professional-athlete:noun",
@@ -1194,7 +1270,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1209,20 +1285,21 @@
     "emoji": "🏃‍♂️",
     "countability": "countable",
     "plural_form": "professional athletes",
-    "synonyms": [
-      "pro athlete",
-      "sports professional"
-    ],
-    "antonyms": [
-      "amateur athlete"
-    ],
     "tags": [
       "sports",
       "travel"
     ],
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:professional-athlete:noun",
+    "unresolved_synonyms": [
+      "pro athlete",
+      "sports professional"
+    ],
+    "unresolved_antonyms": [
+      "amateur athlete"
+    ]
   },
   {
     "id": "en:recreational-league:noun",
@@ -1232,7 +1309,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "leisure",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -1247,10 +1324,6 @@
     "emoji": "🎾",
     "countability": "countable",
     "plural_form": "recreational leagues",
-    "synonyms": [
-      "amateur league",
-      "community sports league"
-    ],
     "no_antonym": true,
     "tags": [
       "sports",
@@ -1258,7 +1331,14 @@
     ],
     "sub_theme": "sports",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:recreational-league:noun",
+    "unresolved_synonyms": [
+      "community sports league"
+    ],
+    "synonym_ids": [
+      "en:amateur-league:noun"
+    ]
   },
   {
     "id": "en:skydiving:noun",
@@ -1278,14 +1358,10 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈskaɪˌdaɪ.vɪŋ/",
     "emoji": "🪂",
     "no_antonym": true,
-    "synonyms": [
-      "parachuting",
-      "air diving"
-    ],
     "countability": "uncountable",
     "sub_theme": "games_hobbies",
     "derivatives": [
@@ -1297,6 +1373,12 @@
         "term": "skydiver",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:skydiving:noun",
+    "unresolved_synonyms": [
+      "parachuting",
+      "air diving"
     ]
   },
   {
@@ -1317,14 +1399,10 @@
       }
     },
     "theme": "leisure",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "transcription": "/ˈtrek.ɪŋ/",
     "emoji": "🥾",
     "no_antonym": true,
-    "synonyms": [
-      "hiking",
-      "backpacking"
-    ],
     "countability": "uncountable",
     "sub_theme": "games_hobbies",
     "derivatives": [
@@ -1336,6 +1414,12 @@
         "term": "trekker",
         "form": "noun"
       }
+    ],
+    "pos": "noun",
+    "sense_group": "en:trekking:noun",
+    "synonym_ids": [
+      "en:hiking:noun",
+      "en:backpacking:noun"
     ]
   },
   {
@@ -1359,19 +1443,20 @@
     },
     "theme": "leisure",
     "sub_theme": "sports",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/mætʃ/",
     "emoji": "⚽",
     "article": "a",
     "plural_form": "matches",
     "countability": "countable",
-    "synonyms": [
-      "game",
-      "contest"
-    ],
     "no_antonym": true,
-    "sense_group": "en:match",
-    "sense_index": 2
+    "sense_group": "en:match:noun",
+    "sense_index": 2,
+    "pos": "noun",
+    "synonym_ids": [
+      "en:game:noun",
+      "en:contest:noun"
+    ]
   },
   {
     "id": "en:rival:noun",
@@ -1392,14 +1477,15 @@
     },
     "theme": "sports",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˈraɪvəl/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "rivals"
+    "plural_form": "rivals",
+    "sense_group": "en:rival:noun"
   },
   {
     "id": "en:stake:noun",
@@ -1420,14 +1506,15 @@
     },
     "theme": "sports",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/steɪk/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "stakes"
+    "plural_form": "stakes",
+    "sense_group": "en:stake:noun"
   },
   {
     "id": "en:circus:noun",
@@ -1437,7 +1524,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɜː.kəs/",
     "emoji": "🎪",
     "no_antonym": true,
@@ -1455,7 +1542,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:circus:noun"
   },
   {
     "id": "en:lottery:noun",
@@ -1465,7 +1554,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈlɒt.ər.i/",
     "emoji": "🎟️",
     "no_antonym": true,
@@ -1483,7 +1572,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:lottery:noun"
   },
   {
     "id": "en:magician:noun",
@@ -1493,7 +1584,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/məˈdʒɪʃ.ən/",
     "emoji": "🎩",
     "no_antonym": true,
@@ -1511,7 +1602,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:magician:noun"
   },
   {
     "id": "en:firework:noun",
@@ -1521,7 +1614,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfaɪə.wɜːk/",
     "emoji": "🎆",
     "no_antonym": true,
@@ -1539,7 +1632,9 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:firework:noun"
   },
   {
     "id": "en:gamer:noun",
@@ -1549,7 +1644,7 @@
     "level": "B1",
     "domain": "general",
     "theme": "leisure",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈɡeɪ.mə/",
     "emoji": "🎮",
     "no_antonym": true,
@@ -1567,6 +1662,8 @@
         ]
       }
     },
-    "introduced_at": "B1"
+    "introduced_at": "B1",
+    "pos": "noun",
+    "sense_group": "en:gamer:noun"
   }
 ]

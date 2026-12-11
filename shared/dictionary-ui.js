@@ -3235,6 +3235,7 @@ export async function initDictionaryUI(container, options = {}) {
             (Array.isArray(data) ? data : [])
               .filter((item) => item && item.id)
               .map((item) => [item.id, {
+                word: item.word || '',
                 definitions: Array.isArray(item.definitions) ? item.definitions : [],
                 synonyms: Array.isArray(item.synonyms) ? item.synonyms : [],
                 antonyms: Array.isArray(item.antonyms) ? item.antonyms : []
@@ -4668,8 +4669,11 @@ ${wotdIpa ? `<span class="cosy-dict-ipa">${escapeHtml(wotdIpa)}</span>` : (fullW
           html += `</div></div>`;
         }
 
-        const synonyms = entryRelations(fullEntry.synonyms);
-        const antonyms = entryRelations(fullEntry.antonyms);
+        const relationWords = (ids) => (Array.isArray(ids) ? ids : [])
+          .map((id) => entryMap.get(id)?.word || '')
+          .filter(Boolean);
+        const synonyms = entryRelations([...relationWords(fullEntry.synonym_ids), ...(fullEntry.unresolved_synonyms || [])]);
+        const antonyms = entryRelations([...relationWords(fullEntry.antonym_ids), ...(fullEntry.unresolved_antonyms || [])]);
         if (synonyms.length > 0 || antonyms.length > 0) {
           html += `<div class="cosy-dict-chips-row">`;
           if (synonyms.length > 0) {

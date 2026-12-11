@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "A2",
-  "count": 463,
+  "count": 465,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -94,6 +94,51 @@
       },
       "tags": [
         "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:adulto:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "adulto",
+        "transcription": "/aˈdul.to/",
+        "definition": "Persona che ha raggiunto la maturità.",
+        "example": "L'adulto accompagnava il bambino."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« adulto » is masculine (l'adulto). Example: L'adulto accompagnava il bambino.",
+      "source": {
+        "entry": "it:adulto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=adulto",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -12422,6 +12467,51 @@
       "tags": [
         "housing",
         "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:morte:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "morte",
+        "transcription": "/ˈmɔr.te/",
+        "definition": "Fine della vita.",
+        "example": "La morte del re cambiò il regno."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« morte » is feminine (la morte). Example: La morte del re cambiò il regno.",
+      "source": {
+        "entry": "it:morte:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=morte",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "general",
+        "common_things"
       ]
     },
     {

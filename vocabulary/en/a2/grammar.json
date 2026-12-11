@@ -26,7 +26,8 @@
     },
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-11"
+    "updated": "2026-12-11",
+    "sense_group": "en:many:determiner"
   },
   {
     "id": "en:much:determiner",
@@ -55,7 +56,8 @@
     },
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-11"
+    "updated": "2026-12-11",
+    "sense_group": "en:much:determiner"
   },
   {
     "id": "en:as:adverb",
@@ -75,11 +77,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/æz/",
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:as:adverb"
   },
   {
     "id": "en:therefore:adverb",
@@ -101,7 +105,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -112,9 +116,11 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "pronouns",
-    "synonyms": [
-      "thus",
-      "consequently"
+    "pos": "adverb",
+    "sense_group": "en:therefore:adverb",
+    "synonym_ids": [
+      "en:thus:adverb",
+      "en:consequently:adverb"
     ]
   },
   {
@@ -135,7 +141,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ðəʊ/",
     "transcription_variants": {
       "us": "/ðoʊ/"
@@ -143,7 +149,8 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "pronouns",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "en:though:conjunction"
   },
   {
     "id": "en:even:adverb",
@@ -163,11 +170,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈiː.vən/",
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:even:adverb"
   },
   {
     "id": "en:despite:adverb",
@@ -187,11 +196,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/dɪˈspaɪt/",
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:despite:adverb"
   },
   {
     "id": "en:however:adverb",
@@ -211,7 +222,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -221,7 +232,9 @@
     },
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:however:adverb"
   },
   {
     "id": "en:nevertheless:adverb",
@@ -253,7 +266,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -264,9 +277,13 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "pronouns",
-    "synonyms": [
-      "nonetheless",
+    "pos": "adverb",
+    "sense_group": "en:nevertheless:adverb",
+    "unresolved_synonyms": [
       "even so"
+    ],
+    "synonym_ids": [
+      "en:nonetheless:adverb"
     ]
   },
   {
@@ -287,11 +304,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/əˈdɪʃ.ən/",
     "emoji": "➕",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:addition:adverb"
   },
   {
     "id": "en:besides:adverb",
@@ -311,14 +330,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/bɪˈsaɪdz/",
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:besides:adverb"
   },
   {
     "id": "en:all:adverb",
@@ -346,7 +367,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -355,11 +376,13 @@
       "us": "/ɑːl/"
     },
     "emoji": "🌐",
-    "antonyms": [
-      "none",
-      "nothing"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:all:adverb",
+    "antonym_ids": [
+      "en:none:pronoun",
+      "en:nothing:pronoun"
+    ]
   },
   {
     "id": "en:conclusion:adverb",
@@ -379,14 +402,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/kənˈkluː.ʒən/",
     "emoji": "📝",
-    "antonyms": [
-      "introduction",
-      "beginning"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:conclusion:adverb",
+    "antonym_ids": [
+      "en:introduction:noun",
+      "en:beginning:noun"
+    ]
   },
   {
     "id": "en:sum:adverb",
@@ -406,11 +431,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/sʌm/",
     "emoji": "➕",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:sum:adverb"
   },
   {
     "id": "en:instance:adverb",
@@ -430,11 +457,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈɪn.stəns/",
     "emoji": "💡",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:instance:adverb"
   },
   {
     "id": "en:fact:adverb",
@@ -454,14 +483,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/fækt/",
     "emoji": "✔️",
-    "antonyms": [
-      "fiction",
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:fact:adverb",
+    "unresolved_antonyms": [
       "lie"
     ],
-    "sub_theme": "pronouns"
+    "antonym_ids": [
+      "en:fiction:noun"
+    ]
   },
   {
     "id": "en:result:adverb",
@@ -481,16 +514,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/rɪˈzʌlt/",
     "emoji": "📊",
-    "antonyms": [
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:result:adverb",
+    "unresolved_antonyms": [
       "cause"
-    ],
-    "sub_theme": "pronouns"
+    ]
   },
   {
     "id": "en:whole:adverb",
@@ -510,16 +545,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/həʊl/",
     "transcription_variants": {
       "us": "/hoʊl/"
     },
     "emoji": "🟢",
-    "antonyms": [
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:whole:adverb",
+    "unresolved_antonyms": [
       "part"
-    ],
-    "sub_theme": "pronouns"
+    ]
   },
   {
     "id": "en:otherwise:adverb",
@@ -539,7 +576,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -549,7 +586,9 @@
     },
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:otherwise:adverb"
   },
   {
     "id": "en:unless:conjunction",
@@ -581,7 +620,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -589,10 +628,11 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "pronouns",
-    "synonyms": [
+    "pos": "conjunction",
+    "sense_group": "en:unless:conjunction",
+    "unresolved_synonyms": [
       "except if"
-    ],
-    "pos": "conjunction"
+    ]
   },
   {
     "id": "en:whether:adverb",
@@ -612,14 +652,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈweð.ər/",
     "transcription_variants": {
       "us": "/ˈweð.ɚ/"
     },
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:whether:adverb"
   },
   {
     "id": "en:a-bit:adverb",
@@ -639,15 +681,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ə bɪt/",
     "emoji": "🤏",
-    "antonyms": [
-      "a lot"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:a-bit:adverb",
+    "antonym_ids": [
+      "en:a-lot:adverb"
+    ]
   },
   {
     "id": "en:a-little:adverb",
@@ -667,15 +710,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ə ˈlɪt.əl/",
     "emoji": "🤏",
-    "antonyms": [
-      "a lot"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:a-little:adverb",
+    "antonym_ids": [
+      "en:a-lot:adverb"
+    ]
   },
   {
     "id": "en:a-lot:adverb",
@@ -695,16 +739,17 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ə lɒt/",
     "emoji": "💯",
-    "antonyms": [
-      "a bit",
-      "a little"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:a-lot:adverb",
+    "antonym_ids": [
+      "en:a-bit:adverb",
+      "en:a-little:adverb"
+    ]
   },
   {
     "id": "en:anyway:adverb",
@@ -724,11 +769,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈen.i.weɪ/",
     "emoji": "🔄",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:anyway:adverb"
   },
   {
     "id": "en:by-the-way:phrase",
@@ -748,13 +795,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/baɪ ðə weɪ/",
     "emoji": "💬",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:by-the-way:adverb"
   },
   {
     "id": "en:clearly:adverb",
@@ -763,12 +811,9 @@
     "form": "adverb",
     "level": "A2",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈklɪə.li/",
     "emoji": "💡",
-    "antonyms": [
-      "unclearly"
-    ],
     "sub_theme": "pronouns",
     "introduced_at": "A2",
     "cefr_views": {
@@ -791,6 +836,11 @@
       "clearly related to",
       "clearly understand",
       "clearly visible"
+    ],
+    "pos": "adverb",
+    "sense_group": "en:clearly:adverb",
+    "unresolved_antonyms": [
+      "unclearly"
     ]
   },
   {
@@ -811,13 +861,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɔː.tʃən.ət.li/",
     "emoji": "🍀",
-    "antonyms": [
-      "unfortunately"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:fortunately:adverb",
+    "antonym_ids": [
+      "en:unfortunately:adverb"
+    ]
   },
   {
     "id": "en:hardly-ever:adverb",
@@ -837,16 +889,17 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɑːd.li ˈev.ər/",
     "emoji": "⏱️",
-    "antonyms": [
-      "frequently",
-      "often"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:hardly-ever:adverb",
+    "antonym_ids": [
+      "en:frequently:adverb",
+      "en:often:adverb"
+    ]
   },
   {
     "id": "en:in-fact:phrase",
@@ -866,13 +919,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn fækt/",
     "emoji": "📌",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:in-fact:adverb"
   },
   {
     "id": "en:in-general:phrase",
@@ -892,15 +946,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ˈdʒen.ər.əl/",
     "emoji": "🌐",
-    "antonyms": [
-      "specifically"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:in-general:adverb",
+    "antonym_ids": [
+      "en:specifically:adverb"
+    ]
   },
   {
     "id": "en:luckily:adverb",
@@ -920,13 +975,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈlʌk.ɪ.li/",
     "emoji": "🍀",
-    "antonyms": [
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:luckily:adverb",
+    "unresolved_antonyms": [
       "unluckily"
-    ],
-    "sub_theme": "pronouns"
+    ]
   },
   {
     "id": "en:mainly:adverb",
@@ -935,7 +992,7 @@
     "form": "adverb",
     "level": "A2",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈmeɪn.li/",
     "emoji": "🎯",
     "no_antonym": true,
@@ -953,7 +1010,9 @@
     },
     "collocations": [
       "mainly concerned with"
-    ]
+    ],
+    "pos": "adverb",
+    "sense_group": "en:mainly:adverb"
   },
   {
     "id": "en:mostly:adverb",
@@ -973,11 +1032,13 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈməʊst.li/",
     "emoji": "📊",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:mostly:adverb"
   },
   {
     "id": "en:particularly:adverb",
@@ -986,7 +1047,7 @@
     "form": "adverb",
     "level": "A2",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/pəˈtɪk.jə.lə.li/",
     "emoji": "⭐",
     "no_antonym": true,
@@ -1026,7 +1087,9 @@
       "particularly suited to",
       "particularly useful",
       "particularly valuable"
-    ]
+    ],
+    "pos": "adverb",
+    "sense_group": "en:particularly:adverb"
   },
   {
     "id": "en:surprisingly:adverb",
@@ -1046,13 +1109,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/səˈpraɪ.zɪŋ.li/",
     "emoji": "😲",
-    "antonyms": [
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:surprisingly:adverb",
+    "unresolved_antonyms": [
       "expectedly"
-    ],
-    "sub_theme": "pronouns"
+    ]
   },
   {
     "id": "en:unfortunately:adverb",
@@ -1072,13 +1137,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ʌnˈfɔː.tʃən.ət.li/",
     "emoji": "😞",
-    "antonyms": [
-      "fortunately"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:unfortunately:adverb",
+    "antonym_ids": [
+      "en:fortunately:adverb"
+    ]
   },
   {
     "id": "en:afterward:adverb",
@@ -1100,13 +1167,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈɑːf.tə.wəd/",
     "emoji": "⏱️",
-    "antonyms": [
-      "beforehand"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:afterward:adverb",
+    "antonym_ids": [
+      "en:beforehand:adverb"
+    ]
   },
   {
     "id": "en:by-then:phrase",
@@ -1126,13 +1195,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/baɪ ðen/",
     "emoji": "⏱️",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:by-then:adverb"
   },
   {
     "id": "en:since-then:phrase",
@@ -1152,13 +1222,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sɪns ðen/",
     "emoji": "⏱️",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:since-then:adverb"
   },
   {
     "id": "en:until-now:phrase",
@@ -1178,13 +1249,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ənˈtɪl naʊ/",
     "emoji": "⏱️",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:until-now:adverb"
   },
   {
     "id": "en:on-the-other-hand:adverb",
@@ -1216,7 +1288,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɒn ði ˈʌð.ər hænd/",
     "transcription_variants": {
       "us": "/ɑːn ði ˈʌð.ɚ hænd/"
@@ -1225,7 +1297,8 @@
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:on-the-other-hand:adverb"
   },
   {
     "id": "en:after-that:adverb",
@@ -1249,18 +1322,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ˈɑːf.tər ðæt/",
     "transcription_variants": {
       "us": "/ˈæf.tɚ ðæt/"
     },
     "emoji": "➡️",
     "sub_theme": "pronouns",
-    "antonyms": [
-      "before that"
-    ],
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:after-that:adverb",
+    "unresolved_antonyms": [
+      "before that"
+    ]
   },
   {
     "id": "en:at-the-same-time:conjunction",
@@ -1284,13 +1358,14 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/æt ðə seɪm taɪm/",
     "emoji": "⏱️",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "conjunction",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:at-the-same-time:conjunction"
   },
   {
     "id": "en:even-though:conjunction",
@@ -1314,7 +1389,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈiː.vən ðəʊ/",
     "transcription_variants": {
       "us": "/ˈiː.vən ðoʊ/"
@@ -1323,7 +1398,8 @@
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "conjunction",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:even-though:conjunction"
   },
   {
     "id": "en:because-of:preposition",
@@ -1347,7 +1423,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/bɪˈkɒz ɒv/",
     "transcription_variants": {
       "us": "/bɪˈkɑːz ɑːv/"
@@ -1356,7 +1432,8 @@
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "preposition",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:because-of:preposition"
   },
   {
     "id": "en:due-to:preposition",
@@ -1380,7 +1457,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/dʒuː tuː/",
     "transcription_variants": {
       "us": "/duː tuː/"
@@ -1388,12 +1465,13 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "pronouns",
-    "synonyms": [
-      "owing",
-      "expected"
-    ],
     "pos": "preposition",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:due-to:preposition",
+    "synonym_ids": [
+      "en:owing:noun",
+      "en:expected:adjective"
+    ]
   },
   {
     "id": "en:as-a-result:adverb",
@@ -1417,13 +1495,14 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/æz ə rɪˈzʌlt/",
     "emoji": "📊",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:as-a-result:adverb"
   },
   {
     "id": "en:so-that:conjunction",
@@ -1447,7 +1526,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/səʊ ðæt/",
     "transcription_variants": {
       "us": "/soʊ ðæt/"
@@ -1456,7 +1535,8 @@
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "conjunction",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:so-that:conjunction"
   },
   {
     "id": "en:in-order-to:phrase",
@@ -1480,7 +1560,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ˈɔː.də tuː/",
     "transcription_variants": {
       "us": "/ɪn ˈɔːr.dɚ tuː/"
@@ -1489,7 +1569,8 @@
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "conjunction",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:in-order-to:conjunction"
   },
   {
     "id": "en:for-example:adverb",
@@ -1521,7 +1602,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fər ɪɡˈzɑːm.pəl/",
     "transcription_variants": {
       "us": "/fɚ rɪɡˈzæm.pəl/"
@@ -1530,7 +1611,8 @@
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:for-example:adverb"
   },
   {
     "id": "en:such-as:preposition",
@@ -1554,13 +1636,14 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/sʌtʃ æz/",
     "emoji": "💡",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "preposition",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:such-as:preposition"
   },
   {
     "id": "en:in-addition:adverb",
@@ -1584,13 +1667,14 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn əˈdɪʃ.ən/",
     "emoji": "➕",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:in-addition:adverb"
   },
   {
     "id": "en:instead:adverb",
@@ -1614,12 +1698,13 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪnˈsted/",
     "emoji": "🔄",
     "no_antonym": true,
     "sub_theme": "pronouns",
-    "pos": "adverb"
+    "pos": "adverb",
+    "sense_group": "en:instead:adverb"
   },
   {
     "id": "en:in-case:conjunction",
@@ -1643,13 +1728,14 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn keɪs/",
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "conjunction",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:in-case:conjunction"
   },
   {
     "id": "en:as-soon-as:conjunction",
@@ -1673,13 +1759,14 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/æz suːn æz/",
     "emoji": "⚡",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "conjunction",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:as-soon-as:conjunction"
   },
   {
     "id": "en:whenever:conjunction",
@@ -1703,7 +1790,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/wenˈev.ər/",
     "transcription_variants": {
       "us": "/wenˈev.ɚ/"
@@ -1711,7 +1798,8 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "pronouns",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "en:whenever:conjunction"
   },
   {
     "id": "en:wherever:conjunction",
@@ -1735,7 +1823,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/weərˈev.ər/",
     "transcription_variants": {
       "us": "/werˈev.ɚ/"
@@ -1743,7 +1831,8 @@
     "no_emoji": true,
     "no_antonym": true,
     "sub_theme": "pronouns",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "en:wherever:conjunction"
   },
   {
     "id": "en:either:conjunction",
@@ -1763,14 +1852,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈaɪ.ðər/",
     "emoji": "🔀",
-    "antonyms": [
-      "neither"
-    ],
     "sub_theme": "pronouns",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "en:either:conjunction",
+    "antonym_ids": [
+      "en:neither:conjunction"
+    ]
   },
   {
     "id": "en:in-spite-of:preposition",
@@ -1790,13 +1880,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn spaɪt əv/",
     "emoji": "☔",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "preposition",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:in-spite-of:preposition"
   },
   {
     "id": "en:neither:conjunction",
@@ -1816,15 +1907,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈnaɪ.ðər/",
     "emoji": "❌",
-    "antonyms": [
-      "either",
-      "both"
-    ],
     "sub_theme": "pronouns",
-    "pos": "conjunction"
+    "pos": "conjunction",
+    "sense_group": "en:neither:conjunction",
+    "antonym_ids": [
+      "en:either:conjunction",
+      "en:both:determiner"
+    ]
   },
   {
     "id": "en:that-is:phrase",
@@ -1844,13 +1936,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ðæt ɪz/",
     "emoji": "💡",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "en:that-is:sentence"
   },
   {
     "id": "en:both-and:phrase",
@@ -1870,13 +1963,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/bəʊθ ænd/",
     "emoji": "🔗",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "conjunction",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:both-and:conjunction"
   },
   {
     "id": "en:either-or:phrase",
@@ -1896,13 +1990,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈaɪ.ðər ɔːr/",
     "emoji": "🔗",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "conjunction",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:either-or:conjunction"
   },
   {
     "id": "en:in-case-of:phrase",
@@ -1922,13 +2017,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ɪn keɪs ɒv/",
     "emoji": "☔",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "preposition",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:in-case-of:preposition"
   },
   {
     "id": "en:neither-nor:phrase",
@@ -1948,13 +2044,14 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈnaɪ.ðər nɔːr/",
     "emoji": "🔗",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "conjunction",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:neither-nor:conjunction"
   },
   {
     "id": "en:least:adverb",
@@ -1974,16 +2071,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/liːst/",
     "no_emoji": true,
-    "antonyms": [
-      "most"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:least:adverb",
+    "antonym_ids": [
+      "en:most:adverb"
+    ]
   },
   {
     "id": "en:most:adverb",
@@ -2003,7 +2102,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2012,10 +2111,12 @@
       "us": "/moʊst/"
     },
     "emoji": "🔝",
-    "antonyms": [
-      "least"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:most:adverb",
+    "antonym_ids": [
+      "en:least:adverb"
+    ]
   },
   {
     "id": "en:less:adverb",
@@ -2035,16 +2136,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/les/",
     "emoji": "➖",
-    "antonyms": [
-      "more"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:less:adverb",
+    "antonym_ids": [
+      "en:more:adverb"
+    ]
   },
   {
     "id": "en:than:adverb",
@@ -2064,14 +2167,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ðæn/",
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:than:adverb"
   },
   {
     "id": "en:much:adverb",
@@ -2091,16 +2196,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/mʌtʃ/",
     "no_emoji": true,
-    "antonyms": [
-      "little"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:much:adverb",
+    "antonym_ids": [
+      "en:little:adverb"
+    ]
   },
   {
     "id": "en:better:adverb",
@@ -2109,15 +2216,12 @@
     "form": "adverb",
     "level": "A2",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈbet.ər/",
     "emoji": "👍",
-    "antonyms": [
-      "worse"
-    ],
     "transcription_variants": {
       "us": "/ˈbet.ɚ/"
     },
@@ -2135,6 +2239,11 @@
     },
     "collocations": [
       "much better"
+    ],
+    "pos": "adverb",
+    "sense_group": "en:better:adverb",
+    "antonym_ids": [
+      "en:worse:adverb"
     ]
   },
   {
@@ -2155,16 +2264,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/wɜːst/",
     "transcription_variants": {
       "us": "/wɝːst/"
     },
     "emoji": "💥",
-    "antonyms": [
-      "best"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:worst:adverb",
+    "antonym_ids": [
+      "en:best:adverb"
+    ]
   },
   {
     "id": "en:bigger:adverb",
@@ -2184,7 +2295,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2193,10 +2304,12 @@
       "us": "/ˈbɪɡ.ɚ/"
     },
     "emoji": "⬆️",
-    "antonyms": [
-      "smaller"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:bigger:adverb",
+    "antonym_ids": [
+      "en:smaller:adverb"
+    ]
   },
   {
     "id": "en:biggest:adverb",
@@ -2216,16 +2329,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈbɪɡ.ɪst/",
     "transcription_variants": {
       "us": "/ˈbɪɡ.əst/"
     },
     "emoji": "🔝",
-    "antonyms": [
-      "smallest"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:biggest:adverb",
+    "antonym_ids": [
+      "en:smallest:adverb"
+    ]
   },
   {
     "id": "en:smaller:adverb",
@@ -2245,7 +2360,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2254,10 +2369,12 @@
       "us": "/ˈsmɑː.lɚ/"
     },
     "emoji": "⬇️",
-    "antonyms": [
-      "bigger"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:smaller:adverb",
+    "antonym_ids": [
+      "en:bigger:adverb"
+    ]
   },
   {
     "id": "en:smallest:adverb",
@@ -2277,16 +2394,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsmɔː.lɪst/",
     "transcription_variants": {
       "us": "/ˈsmɑː.lɪst/"
     },
     "emoji": "🤏",
-    "antonyms": [
-      "biggest"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:smallest:adverb",
+    "antonym_ids": [
+      "en:biggest:adverb"
+    ]
   },
   {
     "id": "en:faster:adverb",
@@ -2306,7 +2425,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2315,10 +2434,12 @@
       "us": "/ˈfæs.tɚ/"
     },
     "emoji": "⚡",
-    "antonyms": [
-      "slower"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:faster:adverb",
+    "antonym_ids": [
+      "en:slower:adverb"
+    ]
   },
   {
     "id": "en:fastest:adverb",
@@ -2338,16 +2459,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈfɑː.stɪst/",
     "transcription_variants": {
       "us": "/ˈfæs.tɪst/"
     },
     "emoji": "🚀",
-    "antonyms": [
-      "slowest"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:fastest:adverb",
+    "antonym_ids": [
+      "en:slowest:adverb"
+    ]
   },
   {
     "id": "en:slower:adverb",
@@ -2367,7 +2490,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2376,10 +2499,12 @@
       "us": "/ˈsloʊ.ɚ/"
     },
     "emoji": "🐢",
-    "antonyms": [
-      "faster"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:slower:adverb",
+    "antonym_ids": [
+      "en:faster:adverb"
+    ]
   },
   {
     "id": "en:slowest:adverb",
@@ -2399,16 +2524,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈsləʊ.ɪst/",
     "transcription_variants": {
       "us": "/ˈsloʊ.ɪst/"
     },
     "emoji": "🐌",
-    "antonyms": [
-      "fastest"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:slowest:adverb",
+    "antonym_ids": [
+      "en:fastest:adverb"
+    ]
   },
   {
     "id": "en:fairly:adverb",
@@ -2417,7 +2544,7 @@
     "form": "adverb",
     "level": "A2",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈfeə.li/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2425,10 +2552,6 @@
       "us": "/ˈfer.li/"
     },
     "sub_theme": "pronouns",
-    "synonyms": [
-      "quite",
-      "moderately"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -2447,6 +2570,14 @@
       "fairly common",
       "fairly obvious",
       "fairly straightforward"
+    ],
+    "pos": "adverb",
+    "sense_group": "en:fairly:adverb",
+    "unresolved_synonyms": [
+      "moderately"
+    ],
+    "synonym_ids": [
+      "en:quite:adverb"
     ]
   },
   {
@@ -2467,14 +2598,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈrɑː.ðər/",
     "transcription_variants": {
       "us": "/ˈræð.ɚ/"
     },
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:rather:adverb"
   },
   {
     "id": "en:extremely:adverb",
@@ -2483,15 +2616,11 @@
     "form": "adverb",
     "level": "A2",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪkˈstriːm.li/",
     "emoji": "💥",
     "no_antonym": true,
     "sub_theme": "pronouns",
-    "synonyms": [
-      "very",
-      "incredibly"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -2511,6 +2640,14 @@
       "extremely sensitive",
       "extremely useful",
       "extremely valuable"
+    ],
+    "pos": "adverb",
+    "sense_group": "en:extremely:adverb",
+    "unresolved_synonyms": [
+      "incredibly"
+    ],
+    "synonym_ids": [
+      "en:very:adverb"
     ]
   },
   {
@@ -2531,7 +2668,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2541,7 +2678,9 @@
     },
     "emoji": "💯",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:absolutely:adverb"
   },
   {
     "id": "en:completely:adverb",
@@ -2561,13 +2700,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈpliːt.li/",
     "emoji": "💯",
-    "antonyms": [
-      "partially"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:completely:adverb",
+    "antonym_ids": [
+      "en:partially:adverb"
+    ]
   },
   {
     "id": "en:totally:adverb",
@@ -2576,12 +2717,9 @@
     "form": "adverb",
     "level": "A2",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈtəʊ.təl.i/",
     "emoji": "💯",
-    "antonyms": [
-      "partially"
-    ],
     "transcription_variants": {
       "us": "/ˈtoʊ.t̬əl.i/"
     },
@@ -2599,6 +2737,11 @@
     },
     "collocations": [
       "totally different"
+    ],
+    "pos": "adverb",
+    "sense_group": "en:totally:adverb",
+    "antonym_ids": [
+      "en:partially:adverb"
     ]
   },
   {
@@ -2608,7 +2751,7 @@
     "form": "adverb",
     "level": "A2",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2632,7 +2775,9 @@
     },
     "collocations": [
       "almost identical"
-    ]
+    ],
+    "pos": "adverb",
+    "sense_group": "en:almost:adverb"
   },
   {
     "id": "en:nearly:adverb",
@@ -2652,7 +2797,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -2662,7 +2807,9 @@
     },
     "emoji": "🎯",
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:nearly:adverb"
   },
   {
     "id": "en:hardly:adverb",
@@ -2671,7 +2818,7 @@
     "form": "adverb",
     "level": "A2",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈhɑːd.li/",
     "no_emoji": true,
     "no_antonym": true,
@@ -2692,7 +2839,9 @@
     },
     "collocations": [
       "hardly surprising"
-    ]
+    ],
+    "pos": "adverb",
+    "sense_group": "en:hardly:adverb"
   },
   {
     "id": "en:barely:adverb",
@@ -2712,14 +2861,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈbeə.li/",
     "transcription_variants": {
       "us": "/ˈber.li/"
     },
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:barely:adverb"
   },
   {
     "id": "en:little:adverb",
@@ -2739,16 +2890,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈlɪt.əl/",
     "emoji": "🤏",
-    "antonyms": [
-      "much"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:little:adverb",
+    "antonym_ids": [
+      "en:much:adverb"
+    ]
   },
   {
     "id": "en:bit:noun",
@@ -2757,7 +2910,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/bɪt/",
     "emoji": "🤏",
     "no_antonym": true,
@@ -2786,7 +2939,8 @@
       "a bit more about",
       "a bit like",
       "a little bit about"
-    ]
+    ],
+    "sense_group": "en:bit:noun"
   },
   {
     "id": "en:lot:noun",
@@ -2795,7 +2949,7 @@
     "form": "noun",
     "level": "A2",
     "theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/lɒt/",
     "emoji": "📦",
     "no_antonym": true,
@@ -2824,7 +2978,8 @@
       "lots of",
       "an awful lot of",
       "a lot"
-    ]
+    ],
+    "sense_group": "en:lot:noun"
   },
   {
     "id": "en:more-expensive:adverb",
@@ -2848,15 +3003,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/mɔːr ɪkˈspen.sɪv/",
     "emoji": "💰",
-    "antonyms": [
-      "cheaper"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:more-expensive:adverb",
+    "antonym_ids": [
+      "en:cheaper:adverb"
+    ]
   },
   {
     "id": "en:cheaper:adverb",
@@ -2880,16 +3036,18 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈtʃiː.pər/",
     "transcription_variants": {
       "us": "/ˈtʃiː.pɚ/"
     },
     "emoji": "🏷️",
-    "antonyms": [
-      "more expensive"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adverb",
+    "sense_group": "en:cheaper:adverb",
+    "antonym_ids": [
+      "en:more-expensive:adverb"
+    ]
   },
   {
     "id": "en:more-interesting:adverb",
@@ -2913,18 +3071,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/mɔːr ˈɪn.trəs.tɪŋ/",
     "transcription_variants": {
       "us": "/mɔːr ˈɪn.trɪs.tɪŋ/"
     },
     "emoji": "🧐",
-    "antonyms": [
-      "less interesting"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:more-interesting:adverb",
+    "antonym_ids": [
+      "en:less-interesting:adverb"
+    ]
   },
   {
     "id": "en:less-interesting:adverb",
@@ -2948,18 +3107,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/les ˈɪn.trəs.tɪŋ/",
     "transcription_variants": {
       "us": "/les ˈɪn.trɪs.tɪŋ/"
     },
     "emoji": "🥱",
-    "antonyms": [
-      "more interesting"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:less-interesting:adverb",
+    "antonym_ids": [
+      "en:more-interesting:adverb"
+    ]
   },
   {
     "id": "en:the-biggest:adverb",
@@ -2983,18 +3143,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ðə ˈbɪɡ.ɪst/",
     "transcription_variants": {
       "us": "/ðə ˈbɪɡ.əst/"
     },
     "emoji": "🔝",
-    "antonyms": [
-      "the smallest"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:the-biggest:adverb",
+    "antonym_ids": [
+      "en:the-smallest:adverb"
+    ]
   },
   {
     "id": "en:the-smallest:adverb",
@@ -3018,18 +3179,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ðə ˈsmɔː.lɪst/",
     "transcription_variants": {
       "us": "/ðə ˈsmɑː.lɪst/"
     },
     "emoji": "🤏",
-    "antonyms": [
-      "the biggest"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:the-smallest:adverb",
+    "antonym_ids": [
+      "en:the-biggest:adverb"
+    ]
   },
   {
     "id": "en:the-best:adverb",
@@ -3053,15 +3215,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ðə best/",
     "emoji": "🏆",
-    "antonyms": [
-      "the worst"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:the-best:adverb",
+    "antonym_ids": [
+      "en:the-worst:adverb"
+    ]
   },
   {
     "id": "en:the-worst:adverb",
@@ -3085,18 +3248,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ðə wɜːst/",
     "transcription_variants": {
       "us": "/ðə wɝːst/"
     },
     "emoji": "💥",
-    "antonyms": [
-      "the best"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:the-worst:adverb",
+    "antonym_ids": [
+      "en:the-best:adverb"
+    ]
   },
   {
     "id": "en:not-as-as:adverb",
@@ -3120,7 +3284,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/nɒt æz æz/",
     "transcription_variants": {
       "us": "/nɑːt æz ... æz/"
@@ -3129,7 +3293,8 @@
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:not-as-as:adverb"
   },
   {
     "id": "en:similar-to:adverb",
@@ -3153,18 +3318,19 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪm.ɪ.lər tuː/",
     "transcription_variants": {
       "us": "/ˈsɪm.ə.lɚ tuː/"
     },
     "emoji": "≈",
-    "antonyms": [
-      "different from"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:similar-to:adverb",
+    "antonym_ids": [
+      "en:different-from:adverb"
+    ]
   },
   {
     "id": "en:different-from:adverb",
@@ -3188,19 +3354,20 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈdɪf.ər.ənt frɒm/",
     "transcription_variants": {
       "us": "/ˈdɪf.ɚ.ənt frʌm/"
     },
     "emoji": "≠",
-    "antonyms": [
-      "similar to",
-      "the same as"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:different-from:adverb",
+    "antonym_ids": [
+      "en:similar-to:adverb",
+      "en:the-same-as:adverb"
+    ]
   },
   {
     "id": "en:the-same-as:adverb",
@@ -3224,15 +3391,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ðə seɪm æz/",
     "emoji": "=",
-    "antonyms": [
-      "different from"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:the-same-as:adverb",
+    "antonym_ids": [
+      "en:different-from:adverb"
+    ]
   },
   {
     "id": "en:compared-to:adverb",
@@ -3256,7 +3424,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈpeəd tuː/",
     "transcription_variants": {
       "us": "/kəmˈperd tuː/"
@@ -3265,7 +3433,8 @@
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:compared-to:adverb"
   },
   {
     "id": "en:more-than:adverb",
@@ -3289,15 +3458,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/mɔːr ðæn/",
     "emoji": "➕",
-    "antonyms": [
-      "less than"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:more-than:adverb",
+    "antonym_ids": [
+      "en:less-than:adverb"
+    ]
   },
   {
     "id": "en:less-than:adverb",
@@ -3321,15 +3491,16 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/les ðæn/",
     "emoji": "➖",
-    "antonyms": [
-      "more than"
-    ],
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "en:less-than:adverb",
+    "antonym_ids": [
+      "en:more-than:adverb"
+    ]
   },
   {
     "id": "en:as-as:phrase",
@@ -3349,14 +3520,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "transcription": "/æz ... æz/",
     "emoji": "⚖️",
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "en:as-as:adverb"
   },
   {
     "id": "en:both:determiner",
@@ -3384,10 +3556,11 @@
     "updated": "2026-12-11",
     "transcription": "/bəʊθ/",
     "emoji": "👥",
-    "antonyms": [
-      "neither"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "sense_group": "en:both:determiner",
+    "antonym_ids": [
+      "en:neither:determiner"
+    ]
   },
   {
     "id": "en:identical:adjective",
@@ -3407,13 +3580,15 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/aɪˈden.tɪ.kəl/",
     "emoji": "👯",
-    "antonyms": [
-      "different"
-    ],
-    "sub_theme": "pronouns"
+    "sub_theme": "pronouns",
+    "pos": "adjective",
+    "sense_group": "en:identical:adjective",
+    "antonym_ids": [
+      "en:different:adjective"
+    ]
   },
   {
     "id": "en:some-of:phrase",
@@ -3442,7 +3617,8 @@
     "unit_type": "collocation",
     "morphology": {
       "determiner_type": "quantifier"
-    }
+    },
+    "sense_group": "en:some-of:determiner"
   },
   {
     "id": "en:may:verb",
@@ -3462,7 +3638,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3478,7 +3654,9 @@
     "verb_form": "modal",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:may:verb"
   },
   {
     "id": "en:might:verb",
@@ -3498,7 +3676,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3514,7 +3692,9 @@
     "verb_form": "modal",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:might:verb"
   },
   {
     "id": "en:shall:verb",
@@ -3534,7 +3714,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3550,7 +3730,9 @@
     "verb_form": "modal",
     "valency": [
       "bare infinitive"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "en:shall:verb"
   },
   {
     "id": "en:disappear:verb",
@@ -3570,24 +3752,26 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ˌdɪs.əˈpɪə/",
     "transcription_variants": {
       "us": "/ˌdɪs.əˈpɪr/"
     },
     "emoji": "👻",
-    "synonyms": [
-      "vanish",
-      "fade away"
-    ],
-    "antonyms": [
-      "appear",
-      "emerge"
-    ],
     "sub_theme": "general",
     "transitivity": "intransitive",
     "valency": [
       "out of sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:disappear:verb",
+    "synonym_ids": [
+      "en:vanish:verb",
+      "en:fade-away:phrasal_verb"
+    ],
+    "antonym_ids": [
+      "en:appear:verb",
+      "en:emerge:verb"
     ]
   },
   {
@@ -3609,10 +3793,12 @@
     },
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "transcription": "/nʌn/",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "en:none:pronoun"
   },
   {
     "id": "en:ever:adverb",
@@ -3622,15 +3808,12 @@
     "level": "A2",
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈev.ə/",
     "transcription_variants": {
       "us": "/ˈev.ɚ/"
     },
     "no_emoji": true,
-    "antonyms": [
-      "never"
-    ],
     "introduced_at": "A2",
     "cefr_views": {
       "A2": {
@@ -3645,6 +3828,11 @@
     "collocations": [
       "ever changing",
       "ever increasing"
+    ],
+    "pos": "adverb",
+    "sense_group": "en:ever:adverb",
+    "antonym_ids": [
+      "en:never:adverb"
     ]
   },
   {
@@ -3666,10 +3854,12 @@
     },
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ɪtˈself/",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "en:itself:pronoun"
   },
   {
     "id": "en:ourselves:pronoun",
@@ -3690,13 +3880,15 @@
     },
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "transcription": "/aʊəˈselvz/",
     "transcription_variants": {
       "us": "/ɑːrˈselvz/"
     },
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "en:ourselves:pronoun"
   },
   {
     "id": "en:themselves:pronoun",
@@ -3717,10 +3909,12 @@
     },
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "transcription": "/ðəmˈselvz/",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "pronoun",
+    "sense_group": "en:themselves:pronoun"
   },
   {
     "id": "en:till:preposition",
@@ -3741,10 +3935,12 @@
     },
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "transcription": "/tɪl/",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "preposition",
+    "sense_group": "en:till:preposition"
   },
   {
     "id": "en:angrily:adverb",
@@ -3764,14 +3960,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈæŋ.ɡrɪ.li/",
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:angrily:adverb"
   },
   {
     "id": "en:correctly:adverb",
@@ -3791,16 +3989,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/kəˈrekt.li/",
     "no_emoji": true,
-    "antonyms": [
-      "wrongly"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:correctly:adverb",
+    "antonym_ids": [
+      "en:wrongly:adverb"
+    ]
   },
   {
     "id": "en:differently:adverb",
@@ -3820,7 +4020,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3830,7 +4030,9 @@
     },
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:differently:adverb"
   },
   {
     "id": "en:freshly:adverb",
@@ -3850,14 +4052,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈfreʃ.li/",
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:freshly:adverb"
   },
   {
     "id": "en:happily:adverb",
@@ -3877,16 +4081,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈhæp.ɪ.li/",
     "no_emoji": true,
-    "antonyms": [
-      "sadly"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:happily:adverb",
+    "antonym_ids": [
+      "en:sadly:adverb"
+    ]
   },
   {
     "id": "en:kindly:adverb",
@@ -3906,14 +4112,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈkaɪnd.li/",
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:kindly:adverb"
   },
   {
     "id": "en:loudly:adverb",
@@ -3933,16 +4141,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈlaʊd.li/",
     "no_emoji": true,
-    "antonyms": [
-      "quietly"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:loudly:adverb",
+    "antonym_ids": [
+      "en:quietly:adverb"
+    ]
   },
   {
     "id": "en:partly:adverb",
@@ -3951,7 +4161,7 @@
     "form": "adverb",
     "level": "A2",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -3960,9 +4170,6 @@
       "us": "/ˈpɑːrt.li/"
     },
     "no_emoji": true,
-    "antonyms": [
-      "fully"
-    ],
     "sub_theme": "general",
     "introduced_at": "A2",
     "cefr_views": {
@@ -3977,6 +4184,11 @@
     },
     "collocations": [
       "partly responsible for"
+    ],
+    "pos": "adverb",
+    "sense_group": "en:partly:adverb",
+    "antonym_ids": [
+      "en:fully:adverb"
     ]
   },
   {
@@ -3997,7 +4209,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -4007,7 +4219,9 @@
     },
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:perfectly:adverb"
   },
   {
     "id": "en:quietly:adverb",
@@ -4027,16 +4241,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈkwaɪ.ət.li/",
     "no_emoji": true,
-    "antonyms": [
-      "loudly"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:quietly:adverb",
+    "antonym_ids": [
+      "en:loudly:adverb"
+    ]
   },
   {
     "id": "en:sadly:adverb",
@@ -4056,16 +4272,18 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈsæd.li/",
     "no_emoji": true,
-    "antonyms": [
-      "happily"
-    ],
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:sadly:adverb",
+    "antonym_ids": [
+      "en:happily:adverb"
+    ]
   },
   {
     "id": "en:seriously:adverb",
@@ -4085,7 +4303,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -4095,7 +4313,9 @@
     },
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:seriously:adverb"
   },
   {
     "id": "en:smoothly:adverb",
@@ -4115,14 +4335,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈsmuːð.li/",
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:smoothly:adverb"
   },
   {
     "id": "en:softly:adverb",
@@ -4142,7 +4364,7 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-04",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -4152,7 +4374,9 @@
     },
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:softly:adverb"
   },
   {
     "id": "en:first-of-all:phrase",
@@ -4176,7 +4400,7 @@
       "spoken",
       "elementary"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˌfɜːst əv ˈɔːl/",
     "transcription_variants": {
       "us": "/ˌfɝːst əv ˈɑːl/"
@@ -4185,7 +4409,8 @@
     "no_antonym": true,
     "sub_theme": "pronouns",
     "pos": "adverb",
-    "unit_type": "connector"
+    "unit_type": "connector",
+    "sense_group": "en:first-of-all:adverb"
   },
   {
     "id": "en:else:adverb",
@@ -4205,14 +4430,16 @@
       }
     },
     "theme": "grammar",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/els/",
     "no_emoji": true,
     "no_antonym": true,
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "en:else:adverb"
   },
   {
     "id": "en:whatever:pronoun",
@@ -4221,7 +4448,7 @@
     "form": "pronoun",
     "level": "A2",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -4245,7 +4472,9 @@
     },
     "collocations": [
       "or whatever"
-    ]
+    ],
+    "pos": "pronoun",
+    "sense_group": "en:whatever:pronoun"
   },
   {
     "id": "en:noun:noun",
@@ -4266,14 +4495,15 @@
     },
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/naʊn/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "word",
     "countability": "countable",
-    "plural_form": "nouns"
+    "plural_form": "nouns",
+    "sense_group": "en:noun:noun"
   },
   {
     "id": "en:far:adverb",
@@ -4282,16 +4512,12 @@
     "form": "adverb",
     "level": "A2",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
     "transcription": "/fɑː/",
     "emoji": "🗺️",
-    "antonyms": [
-      "near",
-      "close"
-    ],
     "transcription_variants": {
       "us": "/fɑːr/"
     },
@@ -4313,6 +4539,12 @@
     "collocations": [
       "far away",
       "far removed from"
+    ],
+    "pos": "adverb",
+    "sense_group": "en:far:adverb",
+    "unresolved_antonyms": [
+      "near",
+      "close"
     ]
   },
   {
@@ -4342,7 +4574,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:which:determiner"
   },
   {
     "id": "en:whose:determiner",
@@ -4371,7 +4604,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:whose:determiner"
   },
   {
     "id": "en:each:determiner",
@@ -4401,7 +4635,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:each:determiner"
   },
   {
     "id": "en:another:determiner",
@@ -4431,7 +4666,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:another:determiner"
   },
   {
     "id": "en:enough:determiner",
@@ -4460,7 +4696,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:enough:determiner"
   },
   {
     "id": "en:little:determiner",
@@ -4490,7 +4727,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:little:determiner"
   },
   {
     "id": "en:few:determiner",
@@ -4520,7 +4758,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:few:determiner"
   },
   {
     "id": "en:more:determiner",
@@ -4549,7 +4788,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:more:determiner"
   },
   {
     "id": "en:most:determiner",
@@ -4578,7 +4818,8 @@
     "sub_theme": "pronouns",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:most:determiner"
   },
   {
     "id": "en:ago:postposition",
@@ -4605,7 +4846,8 @@
     "sub_theme": "prepositions_spatial",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:ago:postposition"
   },
   {
     "id": "en:apart:postposition",
@@ -4632,7 +4874,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:apart:postposition"
   },
   {
     "id": "en:aside:postposition",
@@ -4659,7 +4902,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:aside:postposition"
   },
   {
     "id": "en:on:postposition",
@@ -4686,7 +4930,8 @@
     "sub_theme": "prepositions_spatial",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:on:postposition"
   },
   {
     "id": "en:over:postposition",
@@ -4713,7 +4958,8 @@
     "sub_theme": "prepositions_spatial",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:over:postposition"
   },
   {
     "id": "en:through:postposition",
@@ -4740,7 +4986,8 @@
     "sub_theme": "prepositions_spatial",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:through:postposition"
   },
   {
     "id": "en:away:postposition",
@@ -4767,7 +5014,8 @@
     "sub_theme": "prepositions_spatial",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:away:postposition"
   },
   {
     "id": "en:short:postposition",
@@ -4794,7 +5042,8 @@
     "sub_theme": "general",
     "updated": "2026-12-11",
     "no_emoji": true,
-    "no_antonym": true
+    "no_antonym": true,
+    "sense_group": "en:short:postposition"
   },
   {
     "id": "en:for-this-reason:phrase",
@@ -4805,7 +5054,7 @@
     "domain": "general",
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/fɔː ðɪs ˈriː.zən/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4821,7 +5070,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:for-this-reason:adverb"
   },
   {
     "id": "en:in-this-way:phrase",
@@ -4832,7 +5082,7 @@
     "domain": "general",
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ɪn ðɪs weɪ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4848,7 +5098,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:in-this-way:adverb"
   },
   {
     "id": "en:have-got-to:phrase",
@@ -4859,7 +5110,7 @@
     "domain": "general",
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/hæv ɡɒt tuː/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4877,7 +5128,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:have-got-to:verb"
   },
   {
     "id": "en:one-another:pronoun",
@@ -4888,7 +5140,7 @@
     "domain": "general",
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/wʌn əˈnʌð.ə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4904,7 +5156,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:one-another:pronoun"
   },
   {
     "id": "en:have-you-ever:phrase",
@@ -4915,7 +5168,7 @@
     "domain": "general",
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/hæv juː ˈev.ə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4932,7 +5185,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:have-you-ever:sentence"
   },
   {
     "id": "en:each-one:phrase",
@@ -4943,7 +5197,7 @@
     "domain": "general",
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/iːtʃ wʌn/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4959,7 +5213,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:each-one:pronoun"
   },
   {
     "id": "en:even-more:phrase",
@@ -4970,7 +5225,7 @@
     "domain": "general",
     "theme": "grammar",
     "sub_theme": "adverbs",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈiː.vən mɔːr/",
     "no_emoji": true,
     "no_antonym": true,
@@ -4986,7 +5241,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:even-more:adverb"
   },
   {
     "id": "en:not-at-all:phrase",
@@ -4997,7 +5253,7 @@
     "domain": "general",
     "theme": "grammar",
     "sub_theme": "adverbs",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/nɒt æt ɔːl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5013,7 +5269,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:not-at-all:adverb"
   },
   {
     "id": "en:one-or-two:phrase",
@@ -5024,7 +5281,7 @@
     "domain": "general",
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/wʌn ɔː tuː/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5040,7 +5297,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:one-or-two:determiner"
   },
   {
     "id": "en:quite-a-lot:phrase",
@@ -5051,7 +5309,7 @@
     "domain": "general",
     "theme": "grammar",
     "sub_theme": "adverbs",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kwaɪt ə lɒt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5067,7 +5325,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:quite-a-lot:adverb"
   },
   {
     "id": "en:such-a:phrase",
@@ -5078,7 +5337,7 @@
     "domain": "general",
     "theme": "grammar",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/sʌtʃ ə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5094,7 +5353,8 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "sense_group": "en:such-a:determiner"
   },
   {
     "id": "en:adjective:noun",
@@ -5104,7 +5364,7 @@
     "level": "A2",
     "domain": "general, exam",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈædʒ.ek.tɪv/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5122,7 +5382,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:adjective:noun"
   },
   {
     "id": "en:comparative:noun",
@@ -5132,7 +5394,7 @@
     "level": "A2",
     "domain": "general, exam",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/kəmˈpær.ə.tɪv/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5150,7 +5412,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:comparative:noun"
   },
   {
     "id": "en:plural:noun",
@@ -5160,7 +5424,7 @@
     "level": "A2",
     "domain": "general, exam",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈplʊə.rəl/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5176,7 +5440,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:plural:noun"
   },
   {
     "id": "en:punctuation:noun",
@@ -5186,7 +5452,7 @@
     "level": "A2",
     "domain": "general, exam",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌpʌŋk.tʃuˈeɪ.ʃən/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5202,7 +5468,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:punctuation:noun"
   },
   {
     "id": "en:singular:noun",
@@ -5212,7 +5480,7 @@
     "level": "A2",
     "domain": "general, exam",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈsɪŋ.ɡjə.lə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5228,7 +5496,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:singular:noun"
   },
   {
     "id": "en:superlative:noun",
@@ -5238,7 +5508,7 @@
     "level": "A2",
     "domain": "general, exam",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/suːˈpɜː.lə.tɪv/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5256,7 +5526,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:superlative:noun"
   },
   {
     "id": "en:verb:noun",
@@ -5266,7 +5538,7 @@
     "level": "A2",
     "domain": "general, exam",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/vɜːb/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5284,7 +5556,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:verb:noun"
   },
   {
     "id": "en:capital-letter:noun",
@@ -5294,7 +5568,7 @@
     "level": "A2",
     "domain": "general, exam",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˌkæp.ɪ.təl ˈlet.ə/",
     "no_emoji": true,
     "no_antonym": true,
@@ -5312,7 +5586,9 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun",
+    "sense_group": "en:capital-letter:noun"
   },
   {
     "id": "en:period-punctuation:noun",
@@ -5322,7 +5598,7 @@
     "level": "A2",
     "domain": "general",
     "theme": "grammar",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/ˈpɪr.i.əd/",
     "emoji": "⏱️",
     "no_antonym": true,
@@ -5341,7 +5617,7 @@
       "UK": "In the UK, this mark is called a full stop."
     },
     "sense": "punctuation",
-    "sense_group": "en:period-noun",
+    "sense_group": "en:period:noun",
     "sense_index": 2,
     "sense_label": "punctuation mark",
     "cefr_views": {
@@ -5354,6 +5630,7 @@
         ]
       }
     },
-    "introduced_at": "A2"
+    "introduced_at": "A2",
+    "pos": "noun"
   }
 ]

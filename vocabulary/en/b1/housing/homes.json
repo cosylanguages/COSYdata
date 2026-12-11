@@ -17,7 +17,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "homeowners",
     "transcription": "/ˈhəʊmˌəʊ.nə/",
     "transcription_variants": {
@@ -25,15 +25,19 @@
     },
     "emoji": "🏠",
     "countability": "countable",
-    "synonyms": [
+    "sub_theme": "building_types",
+    "pos": "noun",
+    "sense_group": "en:homeowner:noun",
+    "unresolved_synonyms": [
       "property owner",
       "householder"
     ],
-    "antonyms": [
-      "tenant",
+    "unresolved_antonyms": [
       "renter"
     ],
-    "sub_theme": "building_types"
+    "antonym_ids": [
+      "en:tenant:noun"
+    ]
   },
   {
     "id": "en:house-swap:noun",
@@ -43,7 +47,7 @@
     "level": "B1",
     "introduced_at": "B1",
     "theme": "housing",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -58,10 +62,6 @@
     "emoji": "🏠",
     "countability": "countable",
     "plural_form": "house swaps",
-    "synonyms": [
-      "home exchange",
-      "residence swap"
-    ],
     "no_antonym": true,
     "tags": [
       "travel",
@@ -69,7 +69,12 @@
     ],
     "sub_theme": "building_types",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:house-swap:noun",
+    "unresolved_synonyms": [
+      "home exchange",
+      "residence swap"
+    ]
   },
   {
     "id": "en:nursing-home:noun",
@@ -89,7 +94,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "transcription": "/ˈnɜː.sɪŋ həʊm/",
     "transcription_variants": {
       "us": "/ˈnɝː.sɪŋ hoʊm/"
@@ -97,14 +102,15 @@
     "emoji": "🏥",
     "countability": "countable",
     "plural_form": "nursing homes",
-    "synonyms": [
-      "care home",
-      "assisted facility"
-    ],
     "no_antonym": true,
     "sub_theme": "building_types",
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "en:nursing-home:noun",
+    "unresolved_synonyms": [
+      "care home",
+      "assisted facility"
+    ]
   },
   {
     "id": "en:skyscraper:noun",
@@ -124,7 +130,7 @@
       }
     },
     "theme": "housing",
-    "updated": "2025-05-20",
+    "updated": "2026-12-11",
     "plural_form": "skyscrapers",
     "transcription": "/ˈskaɪˌskreɪ.pə/",
     "transcription_variants": {
@@ -132,12 +138,16 @@
     },
     "emoji": "🏙️",
     "countability": "countable",
-    "synonyms": [
-      "high-rise",
-      "tower"
-    ],
     "no_antonym": true,
-    "sub_theme": "building_types"
+    "sub_theme": "building_types",
+    "pos": "noun",
+    "sense_group": "en:skyscraper:noun",
+    "unresolved_synonyms": [
+      "high-rise"
+    ],
+    "synonym_ids": [
+      "en:tower:noun"
+    ]
   },
   {
     "id": "en:chalet:noun",
@@ -154,10 +164,6 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "chalets",
-    "synonyms": [
-      "wooden lodge",
-      "alpine cabin"
-    ],
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -173,7 +179,13 @@
       "wooden chalet",
       "mountain chalet"
     ],
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:chalet:noun",
+    "unresolved_synonyms": [
+      "wooden lodge",
+      "alpine cabin"
+    ]
   },
   {
     "id": "en:duplex:noun",
@@ -190,10 +202,6 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "duplexes",
-    "synonyms": [
-      "two-family home",
-      "two-storey apartment"
-    ],
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -209,7 +217,13 @@
       "spacious duplex",
       "residential duplex"
     ],
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:duplex:noun",
+    "unresolved_synonyms": [
+      "two-family home",
+      "two-storey apartment"
+    ]
   },
   {
     "id": "en:penthouse:noun",
@@ -226,10 +240,6 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "penthouses",
-    "synonyms": [
-      "top-floor suite",
-      "luxury rooftop apartment"
-    ],
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -245,7 +255,13 @@
       "penthouse apartment",
       "rooftop penthouse"
     ],
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:penthouse:noun",
+    "unresolved_synonyms": [
+      "top-floor suite",
+      "luxury rooftop apartment"
+    ]
   },
   {
     "id": "en:mansion:noun",
@@ -262,10 +278,6 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "mansions",
-    "synonyms": [
-      "stately home",
-      "palatial residence"
-    ],
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -281,7 +293,13 @@
       "sprawling mansion",
       "country mansion"
     ],
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:mansion:noun",
+    "unresolved_synonyms": [
+      "stately home",
+      "palatial residence"
+    ]
   },
   {
     "id": "en:manor-house:noun",
@@ -298,10 +316,6 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "manor houses",
-    "synonyms": [
-      "manor",
-      "ancestral home"
-    ],
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -318,8 +332,13 @@
       "country manor house"
     ],
     "pos": "noun",
-    "updated": "2026-12-07",
-    "unit_type": "compound"
+    "updated": "2026-12-11",
+    "unit_type": "compound",
+    "sense_group": "en:manor-house:noun",
+    "unresolved_synonyms": [
+      "manor",
+      "ancestral home"
+    ]
   },
   {
     "id": "en:houseboat:noun",
@@ -336,10 +355,6 @@
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "houseboats",
-    "synonyms": [
-      "floating home",
-      "moored dwelling"
-    ],
     "cefr_views": {
       "B1": {
         "definitions": [
@@ -355,6 +370,12 @@
       "moored houseboat",
       "live on a houseboat"
     ],
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "en:houseboat:noun",
+    "unresolved_synonyms": [
+      "floating home",
+      "moored dwelling"
+    ]
   }
 ]

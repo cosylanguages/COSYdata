@@ -99,7 +99,7 @@ Vocabulary entries are JSON objects defined and validated against `schemas/vocab
 ### Content & Learning Metadata
 - `emoji` *(string, required by the target quality profile unless `no_emoji: true`)*: Representative Unicode emoji or symbol. The dictionary renders it with the vendored OpenMoji SVG when a record exists and falls back to the native glyph. Existing gaps are baselined; new entries must supply an emoji or `no_emoji`.
 - `definitions` / `examples` / `usage_note`: Stored inside each `cefr_views[level]` object, not at the top level. Definitions are required in every view; examples and the usage note are optional.
-- `synonyms` / `antonyms` *(arrays of strings, optional)*: Near-synonyms and opposite terms.
+- `synonym_ids` / `unresolved_synonyms` and `antonym_ids` / `unresolved_antonyms` *(arrays of strings, optional)*: Relations whose value exactly matches an existing entry id go in the `*_ids` array; every other term goes in the `unresolved_*` array. `npm run split:relations` performs the split and removes the old `synonyms` / `antonyms` keys; `npm run resolve:relations` links unresolved terms to existing entries when the headword is unambiguous.
 - `derivatives` *(array of objects, optional)*: Word-family members with `term` and `form`, and an optional `entry` id. Daily cards show them from B1.
 
 ---

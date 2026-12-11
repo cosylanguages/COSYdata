@@ -337,21 +337,43 @@
     },
     "definitions": false,
     "examples": false,
-    "synonyms": {
+    "synonym_ids": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "pattern": "^[a-z]{2}:[^:]+:[^:]+$"
       },
       "minItems": 1,
-      "description": "Array of synonym terms or IDs"
+      "uniqueItems": true,
+      "description": "Synonym links whose value exactly matches an existing entry id"
     },
-    "antonyms": {
+    "unresolved_synonyms": {
       "type": "array",
       "items": {
         "type": "string"
       },
       "minItems": 1,
-      "description": "Array of antonym terms or IDs"
+      "uniqueItems": true,
+      "description": "Synonym strings that do not match an existing entry id"
+    },
+    "antonym_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z]{2}:[^:]+:[^:]+$"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Antonym links whose value exactly matches an existing entry id"
+    },
+    "unresolved_antonyms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Antonym strings that do not match an existing entry id"
     },
     "collocations": {
       "type": "array",
@@ -1162,8 +1184,8 @@
     },
     "sense_group": {
       "type": "string",
-      "pattern": "^[a-z]{2}:[a-z0-9-]+$",
-      "description": "Stable group shared by all senses of the same word/form, for example en:bank."
+      "pattern": "^[a-z]{2}:[^:]+:[a-z]+$",
+      "description": "Stable group shared by all senses of the same word and part of speech, for example en:bank:noun. The slug preserves the headword's script and diacritics."
     },
     "sense_index": {
       "type": "integer",
@@ -1276,8 +1298,17 @@
         ]
       },
       "else": {
-        "required": [
-          "antonyms"
+        "anyOf": [
+          {
+            "required": [
+              "antonym_ids"
+            ]
+          },
+          {
+            "required": [
+              "unresolved_antonyms"
+            ]
+          }
         ]
       }
     },

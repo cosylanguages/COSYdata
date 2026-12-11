@@ -17,15 +17,19 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-11-29",
+    "updated": "2026-12-11",
     "transcription": "/ˈvaɪ.ə/",
     "emoji": "↗️",
     "no_antonym": true,
-    "synonyms": [
-      "by way of",
-      "through"
+    "sub_theme": "asking_giving_directions",
+    "pos": "preposition",
+    "sense_group": "en:via:preposition",
+    "unresolved_synonyms": [
+      "by way of"
     ],
-    "sub_theme": "asking_giving_directions"
+    "synonym_ids": [
+      "en:through:preposition"
+    ]
   },
   {
     "id": "en:backwards:adverb",
@@ -45,7 +49,7 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -55,9 +59,6 @@
     },
     "no_emoji": true,
     "sub_theme": "general",
-    "antonyms": [
-      "forwards"
-    ],
     "region": [
       "UK"
     ],
@@ -67,7 +68,12 @@
     "variant_type": "spelling",
     "regional_notes": {
       "US": "In American English, “backward” is more common."
-    }
+    },
+    "pos": "adverb",
+    "sense_group": "en:backwards:adverb",
+    "antonym_ids": [
+      "en:forwards:adverb"
+    ]
   },
   {
     "id": "en:forwards:adverb",
@@ -87,7 +93,7 @@
       }
     },
     "theme": "navigation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -107,8 +113,10 @@
     "regional_notes": {
       "US": "In American English, “forward” is more common."
     },
-    "antonyms": [
-      "backwards"
+    "pos": "adverb",
+    "sense_group": "en:forwards:adverb",
+    "antonym_ids": [
+      "en:backwards:adverb"
     ]
   },
   {
@@ -130,7 +138,7 @@
     },
     "theme": "navigation",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/bɹant͡ʃ/",
     "no_emoji": true,
     "no_antonym": true,
@@ -139,7 +147,8 @@
     "transitivity": "intransitive",
     "related_forms": [
       "to branch"
-    ]
+    ],
+    "sense_group": "en:branch:verb"
   },
   {
     "id": "en:direct:verb",
@@ -160,7 +169,7 @@
     },
     "theme": "navigation",
     "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "/daɪˈɹɛkt/",
     "no_emoji": true,
     "no_antonym": true,
@@ -172,7 +181,8 @@
     ],
     "related_forms": [
       "to direct"
-    ]
+    ],
+    "sense_group": "en:direct:verb"
   },
   {
     "id": "en:exit:verb",
@@ -193,7 +203,7 @@
     },
     "theme": "navigation",
     "sub_theme": "general",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "transcription": "a=UK",
     "no_emoji": true,
     "no_antonym": true,
@@ -202,6 +212,7 @@
     "transitivity": "ambitransitive",
     "related_forms": [
       "to exit"
-    ]
+    ],
+    "sense_group": "en:exit:verb"
   }
 ]

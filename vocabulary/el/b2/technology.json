@@ -1,5 +1,36 @@
 [
   {
+    "id": "el:apokryptografisi:noun",
+    "word": "αποκρυπτογράφηση",
+    "language": "el",
+    "form": "noun",
+    "level": "B2",
+    "introduced_at": "B2",
+    "transliteration": "apokryptográfisi",
+    "cefr_views": {
+      "B2": {
+        "definitions": [
+          "Διαδικασία αποκατάστασης κρυπτογραφημένου κειμένου."
+        ],
+        "examples": [
+          "Η αποκρυπτογράφηση του μηνύματος ήταν δύσκολη."
+        ]
+      }
+    },
+    "theme": "technology",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "el:αποκρυπτογράφηση:noun",
+    "antonym_ids": [
+      "el:kryptografisi:noun"
+    ],
+    "gender": "feminine",
+    "article": "η",
+    "countability": "uncountable"
+  },
+  {
     "id": "el:aporrito-dedomenon:noun",
     "word": "απόρρητο δεδομένων",
     "level": "B2",
@@ -21,12 +52,13 @@
         ]
       }
     },
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "pos": "noun",
     "unit_type": "compound",
     "gender": "neuter",
     "article": "το",
-    "transliteration": "apórrito dedoménon"
+    "transliteration": "apórrito dedoménon",
+    "sense_group": "el:απόρρητο-δεδομένων:noun"
   },
   {
     "id": "el:parapliroforisi:noun",
@@ -50,7 +82,7 @@
         ]
       }
     },
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "παραπληροφορώ",
@@ -59,7 +91,9 @@
     ],
     "gender": "feminine",
     "article": "η",
-    "transliteration": "paraplirofórisi"
+    "transliteration": "paraplirofórisi",
+    "pos": "noun",
+    "sense_group": "el:παραπληροφόρηση:noun"
   },
   {
     "id": "el:epitirisi:noun",
@@ -83,7 +117,7 @@
         ]
       }
     },
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "derivatives": [
       {
         "term": "επιτηρώ",
@@ -96,7 +130,74 @@
     ],
     "gender": "feminine",
     "article": "η",
-    "transliteration": "epitírisi"
+    "transliteration": "epitírisi",
+    "pos": "noun",
+    "sense_group": "el:επιτήρηση:noun"
+  },
+  {
+    "id": "el:cheirokiniti-leitourgia:noun",
+    "word": "χειροκίνητη λειτουργία",
+    "language": "el",
+    "form": "noun",
+    "level": "B2",
+    "introduced_at": "B2",
+    "transliteration": "cheirokíniti leitourgía",
+    "cefr_views": {
+      "B2": {
+        "definitions": [
+          "Λειτουργία που γίνεται με τα χέρια."
+        ],
+        "examples": [
+          "Η χειροκίνητη λειτουργία απαιτεί περισσότερο χρόνο."
+        ]
+      }
+    },
+    "theme": "technology",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "el:χειροκίνητη-λειτουργία:noun",
+    "antonym_ids": [
+      "el:avtomatopoiisi:noun"
+    ],
+    "gender": "feminine",
+    "article": "η",
+    "countability": "countable",
+    "plural_form": "χειροκίνητες λειτουργίες",
+    "unit_type": "compound"
+  },
+  {
+    "id": "el:psifiaki-parakolouthisi:noun",
+    "word": "ψηφιακή παρακολούθηση",
+    "language": "el",
+    "form": "noun",
+    "level": "B2",
+    "introduced_at": "B2",
+    "transliteration": "psifiakí parakoloúthisi",
+    "cefr_views": {
+      "B2": {
+        "definitions": [
+          "Παρακολούθηση μέσω ψηφιακών μέσων."
+        ],
+        "examples": [
+          "Η ψηφιακή παρακολούθηση εγείρει ερωτήματα."
+        ]
+      }
+    },
+    "theme": "technology",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "no_emoji": true,
+    "pos": "noun",
+    "sense_group": "el:ψηφιακή-παρακολούθηση:noun",
+    "antonym_ids": [
+      "el:psifiako-aporrito:noun"
+    ],
+    "gender": "feminine",
+    "article": "η",
+    "countability": "uncountable",
+    "unit_type": "compound"
   },
   {
     "id": "el:psifiopoiisi:noun",
@@ -118,7 +219,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "η",
@@ -134,7 +235,9 @@
         "term": "ψηφιακός",
         "form": "adjective"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "el:ψηφιοποίηση:noun"
   },
   {
     "id": "el:istotopos:noun",
@@ -156,13 +259,15 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "ο",
     "gender": "masculine",
     "plural_form": "ιστότοποι",
-    "sub_theme": "general"
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "el:ιστότοπος:noun"
   },
   {
     "id": "el:kodikos:noun",
@@ -184,7 +289,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "countable",
     "article": "ο",
@@ -200,7 +305,9 @@
         "term": "κωδικοποιώ",
         "form": "verb"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "el:κωδικός:noun"
   },
   {
     "id": "el:kyvernoasfaleia:noun",
@@ -222,7 +329,7 @@
       }
     },
     "theme": "technology",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "countability": "uncountable",
     "article": "η",
@@ -237,6 +344,8 @@
         "term": "ασφαλής",
         "form": "adjective"
       }
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "el:κυβερνοασφάλεια:noun"
   }
 ]

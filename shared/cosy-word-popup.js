@@ -540,17 +540,19 @@ export function attachPopupHandler(root = typeof document !== 'undefined' ? docu
         body.appendChild(exEl);
       }
 
-      if (Array.isArray(entry.synonyms) && entry.synonyms.length > 0) {
+      const synonyms = Array.isArray(entry.unresolved_synonyms) ? entry.unresolved_synonyms : [];
+      if (synonyms.length > 0) {
         const synEl = doc.createElement('div');
         synEl.className = 'cosy-popup-meta';
-        synEl.textContent = `Synonyms: ${entry.synonyms.join(', ')}`;
+        synEl.textContent = `Synonyms: ${synonyms.join(', ')}`;
         body.appendChild(synEl);
       }
 
-      if (Array.isArray(entry.antonyms) && entry.antonyms.length > 0) {
+      const antonyms = Array.isArray(entry.unresolved_antonyms) ? entry.unresolved_antonyms : [];
+      if (antonyms.length > 0) {
         const antEl = doc.createElement('div');
         antEl.className = 'cosy-popup-meta';
-        antEl.textContent = `Antonyms: ${entry.antonyms.join(', ')}`;
+        antEl.textContent = `Antonyms: ${antonyms.join(', ')}`;
         body.appendChild(antEl);
       }
 

@@ -20,7 +20,7 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:would-like:verb",
     "concept": "actions.daily_life.would_like",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "complex_transitive",
@@ -28,7 +28,9 @@
       "to-infinitive"
     ],
     "transliteration": "kuzenayi",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:կուզենայի:verb"
   },
   {
     "id": "hy:petk-e:phrase",
@@ -51,13 +53,14 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:must:verb",
     "concept": "actions.daily_life.must",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
     "unit_type": "collocation",
     "transliteration": "petk e",
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "hy:պետք-է:verb"
   },
   {
     "id": "hy:gnel:verb",
@@ -78,7 +81,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛒",
     "transitivity": "transitive",
     "valency": [
@@ -86,11 +89,12 @@
     ],
     "governs_case": "accusative",
     "transliteration": "gnel",
-    "antonyms": [
-      "վաճառել"
-    ],
-    "no_antonym": true,
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:գնել:verb",
+    "antonym_ids": [
+      "hy:vacharel:verb"
+    ]
   },
   {
     "id": "hy:zgal:verb",
@@ -111,7 +115,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌡️",
     "no_antonym": true,
     "transitivity": "ambitransitive",
@@ -120,7 +124,9 @@
       "adj"
     ],
     "transliteration": "zgal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:զգալ:verb"
   },
   {
     "id": "hy:tal:verb",
@@ -141,11 +147,8 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎁",
-    "antonyms": [
-      "վերցնել"
-    ],
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
@@ -155,7 +158,12 @@
       "dative"
     ],
     "transliteration": "tal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:տալ:verb",
+    "antonym_ids": [
+      "hy:vercnel:verb"
+    ]
   },
   {
     "id": "hy:vercnel:verb",
@@ -176,18 +184,20 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👜",
-    "antonyms": [
-      "տալ"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
     "transliteration": "vercnel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:վերցնել:verb",
+    "antonym_ids": [
+      "hy:tal:verb"
+    ]
   },
   {
     "id": "hy:stanal:verb",
@@ -208,7 +218,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📥",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -217,7 +227,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "stanal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ստանալ:verb"
   },
   {
     "id": "hy:dnel:verb",
@@ -238,7 +250,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📥",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -247,7 +259,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "dnel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:դնել:verb"
   },
   {
     "id": "hy:patrastel:verb",
@@ -268,7 +282,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏗️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -277,7 +291,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "patrastel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:պատրաստել:verb"
   },
   {
     "id": "hy:anel:verb",
@@ -298,7 +314,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛠️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -307,7 +323,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "anel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:անել:verb"
   },
   {
     "id": "hy:ogtagortsel:verb",
@@ -328,7 +346,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛠️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -337,7 +355,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "ogtagortsel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:օգտագործել:verb"
   },
   {
     "id": "hy:bacel:verb",
@@ -358,18 +378,20 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📖",
-    "antonyms": [
-      "փակել"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
     "transliteration": "bacel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:բացել:verb",
+    "antonym_ids": [
+      "hy:pakel:verb"
+    ]
   },
   {
     "id": "hy:pakel:verb",
@@ -398,18 +420,20 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔒",
-    "antonyms": [
-      "բացել"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
     "transliteration": "pakel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:փակել:verb",
+    "antonym_ids": [
+      "hy:bacel:verb"
+    ]
   },
   {
     "id": "hy:sksel:verb",
@@ -430,18 +454,20 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "▶️",
-    "antonyms": [
-      "ավարտել"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
     "transliteration": "sksel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:սկսել:verb",
+    "antonym_ids": [
+      "hy:avartel:verb"
+    ]
   },
   {
     "id": "hy:avartel:verb",
@@ -470,18 +496,20 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏁",
-    "antonyms": [
-      "սկսել"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
     "transliteration": "avartel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ավարտել:verb",
+    "antonym_ids": [
+      "hy:sksel:verb"
+    ]
   },
   {
     "id": "hy:ognel:verb",
@@ -502,7 +530,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤝",
     "no_antonym": true,
     "transitivity": "prepositional",
@@ -511,7 +539,9 @@
     ],
     "governs_case": "dative",
     "transliteration": "ognel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:օգնել:verb"
   },
   {
     "id": "hy:pordzel:verb",
@@ -532,7 +562,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎯",
     "no_antonym": true,
     "transitivity": "complex_transitive",
@@ -540,7 +570,9 @@
       "to-infinitive"
     ],
     "transliteration": "pordzel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:փորձել:verb"
   },
   {
     "id": "hy:co-yc-tal:verb",
@@ -561,7 +593,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📽️",
     "no_antonym": true,
     "pos": "verb",
@@ -575,7 +607,8 @@
       "dative"
     ],
     "transliteration": "cuyc tal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "hy:ցույց-տալ:verb"
   },
   {
     "id": "hy:gtnel:verb",
@@ -596,7 +629,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔍",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -605,7 +638,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "gtnel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:գտնել:verb"
   },
   {
     "id": "hy:pahel:verb",
@@ -626,7 +661,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📦",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -635,7 +670,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "pahel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:պահել:verb"
   },
   {
     "id": "hy:korcnel:verb",
@@ -656,18 +693,20 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📉",
-    "antonyms": [
-      "հաղթել"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
     "transliteration": "korcnel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:կորցնել:verb",
+    "antonym_ids": [
+      "hy:haghtel:verb"
+    ]
   },
   {
     "id": "hy:ktrel:verb",
@@ -688,7 +727,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✂️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -697,7 +736,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "ktrel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:կտրել:verb"
   },
   {
     "id": "hy:pttel:verb",
@@ -718,7 +759,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔄",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -727,7 +768,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "pttel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:պտտել:verb"
   },
   {
     "id": "hy:berel:verb",
@@ -748,7 +791,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎁",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -757,7 +800,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "berel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:բերել:verb"
   },
   {
     "id": "hy:asel:verb",
@@ -778,7 +823,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🗨️",
     "no_antonym": true,
     "transitivity": "ditransitive",
@@ -790,7 +835,9 @@
       "dative"
     ],
     "transliteration": "asel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ասել:verb"
   },
   {
     "id": "hy:patmel:verb",
@@ -811,7 +858,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🗣️",
     "no_antonym": true,
     "transitivity": "ditransitive",
@@ -823,7 +870,9 @@
       "dative"
     ],
     "transliteration": "patmel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:պատմել:verb"
   },
   {
     "id": "hy:harcnel:verb",
@@ -844,7 +893,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -853,7 +902,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "harcnel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հարցնել:verb"
   },
   {
     "id": "hy:khosel:verb",
@@ -874,12 +925,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🗣️",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "khosel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:խոսել:verb"
   },
   {
     "id": "hy:zro-cel:verb",
@@ -900,12 +953,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💬",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "zrucel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:զրուցել:verb"
   },
   {
     "id": "hy:zangel:verb",
@@ -926,7 +981,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📞",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -935,7 +990,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "zangel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:զանգել:verb"
   },
   {
     "id": "hy:grel:verb",
@@ -956,7 +1013,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✍️",
     "transitivity": "transitive",
     "valency": [
@@ -964,11 +1021,12 @@
     ],
     "governs_case": "accusative",
     "transliteration": "grel",
-    "no_antonym": true,
-    "antonyms": [
-      "կարդալ"
-    ],
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:գրել:verb",
+    "antonym_ids": [
+      "hy:kardal:verb"
+    ]
   },
   {
     "id": "hy:kardal:verb",
@@ -989,7 +1047,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📖",
     "transitivity": "transitive",
     "valency": [
@@ -997,11 +1055,12 @@
     ],
     "governs_case": "accusative",
     "transliteration": "kardal",
-    "no_antonym": true,
-    "antonyms": [
-      "գրել"
-    ],
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:կարդալ:verb",
+    "antonym_ids": [
+      "hy:grel:verb"
+    ]
   },
   {
     "id": "hy:lsel:verb",
@@ -1022,7 +1081,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎧",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1031,7 +1090,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "lsel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:լսել:verb"
   },
   {
     "id": "hy:pataskhanel:verb",
@@ -1052,7 +1113,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📞",
     "no_antonym": true,
     "transitivity": "prepositional",
@@ -1061,7 +1122,9 @@
     ],
     "governs_case": "dative",
     "transliteration": "pataskhanel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:պատասխանել:verb"
   },
   {
     "id": "hy:krknel:verb",
@@ -1082,7 +1145,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔁",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1091,7 +1154,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "krknel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:կրկնել:verb"
   },
   {
     "id": "hy:gnal:verb",
@@ -1112,15 +1177,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚶",
     "transitivity": "intransitive",
     "transliteration": "gnal",
-    "antonyms": [
-      "գալ"
-    ],
-    "no_antonym": true,
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:գնալ:verb",
+    "antonym_ids": [
+      "hy:gal:verb"
+    ]
   },
   {
     "id": "hy:gal:verb",
@@ -1141,14 +1207,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏃‍♂️",
-    "antonyms": [
-      "գնալ"
-    ],
     "transitivity": "intransitive",
     "transliteration": "gal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:գալ:verb",
+    "antonym_ids": [
+      "hy:gnal:verb"
+    ]
   },
   {
     "id": "hy:kaylel:verb",
@@ -1169,12 +1237,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚶",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "kaylel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:քայլել:verb"
   },
   {
     "id": "hy:varel:verb",
@@ -1195,7 +1265,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚗",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1204,7 +1274,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "varel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:վարել:verb"
   },
   {
     "id": "hy:trchel:verb",
@@ -1225,12 +1297,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✈️",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "trchel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:թռչել:verb"
   },
   {
     "id": "hy:zhamanel:verb",
@@ -1251,12 +1325,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏁",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "zhamanel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ժամանել:verb"
   },
   {
     "id": "hy:heranal:verb",
@@ -1277,12 +1353,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚪",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "heranal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հեռանալ:verb"
   },
   {
     "id": "hy:teghapokhvel:verb",
@@ -1303,12 +1381,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📦",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "teghapokhvel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:տեղափոխվել:verb"
   },
   {
     "id": "hy:veradarnal:verb",
@@ -1329,12 +1409,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔙",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "veradarnal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:վերադառնալ:verb"
   },
   {
     "id": "hy:champordel:verb",
@@ -1355,12 +1437,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✈️",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "champordel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ճամփորդել:verb"
   },
   {
     "id": "hy:o-tel:verb",
@@ -1381,7 +1465,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍎",
     "transitivity": "transitive",
     "valency": [
@@ -1389,11 +1473,12 @@
     ],
     "governs_case": "accusative",
     "transliteration": "utel",
-    "no_antonym": true,
-    "antonyms": [
-      "խմել"
-    ],
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ուտել:verb",
+    "antonym_ids": [
+      "hy:khmel:verb"
+    ]
   },
   {
     "id": "hy:khmel:verb",
@@ -1414,7 +1499,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🥛",
     "transitivity": "transitive",
     "valency": [
@@ -1422,11 +1507,12 @@
     ],
     "governs_case": "accusative",
     "transliteration": "khmel",
-    "no_antonym": true,
-    "antonyms": [
-      "ուտել"
-    ],
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:խմել:verb",
+    "antonym_ids": [
+      "hy:o-tel:verb"
+    ]
   },
   {
     "id": "hy:knel:verb",
@@ -1447,14 +1533,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😴",
-    "antonyms": [
-      "արթնանալ"
-    ],
     "transitivity": "intransitive",
     "transliteration": "knel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:քնել:verb",
+    "antonym_ids": [
+      "hy:artnanal:verb"
+    ]
   },
   {
     "id": "hy:epel:verb",
@@ -1475,7 +1563,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍳",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1484,7 +1572,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "yepel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:եփել:verb"
   },
   {
     "id": "hy:makrel:verb",
@@ -1505,7 +1595,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧹",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1514,7 +1604,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "makrel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:մաքրել:verb"
   },
   {
     "id": "hy:hagnel:verb",
@@ -1535,7 +1627,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👕",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1544,7 +1636,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "hagnel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հագնել:verb"
   },
   {
     "id": "hy:lvanal:verb",
@@ -1565,7 +1659,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧼",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1574,7 +1668,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "lvanal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:լվանալ:verb"
   },
   {
     "id": "hy:vcharel:verb",
@@ -1595,7 +1691,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💳",
     "no_antonym": true,
     "transitivity": "prepositional",
@@ -1604,7 +1700,9 @@
     ],
     "governs_case": "genitive",
     "transliteration": "vcharel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:վճարել:verb"
   },
   {
     "id": "hy:tsakhsel:verb",
@@ -1625,7 +1723,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💸",
     "transitivity": "transitive",
     "valency": [
@@ -1633,11 +1731,12 @@
     ],
     "governs_case": "accusative",
     "transliteration": "tsakhsel",
-    "antonyms": [
-      "խնայել"
-    ],
-    "no_antonym": true,
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ծախսել:verb",
+    "antonym_ids": [
+      "hy:khnayel:verb"
+    ]
   },
   {
     "id": "hy:khnayel:verb",
@@ -1666,19 +1765,21 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💰",
-    "antonyms": [
-      "ծախսել",
-      "վատնել"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
     "transliteration": "khnayel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:խնայել:verb",
+    "antonym_ids": [
+      "hy:tsakhsel:verb",
+      "hy:vatnel:verb"
+    ]
   },
   {
     "id": "hy:ashkhatel:verb",
@@ -1699,12 +1800,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💼",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "ashkhatel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:աշխատել:verb"
   },
   {
     "id": "hy:aprel:verb",
@@ -1725,14 +1828,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏠",
-    "antonyms": [
-      "մահանալ"
-    ],
     "transitivity": "intransitive",
     "transliteration": "aprel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ապրել:verb",
+    "antonym_ids": [
+      "hy:mahanal:verb"
+    ]
   },
   {
     "id": "hy:mtatsel:verb",
@@ -1753,12 +1858,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💭",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "mtatsel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:մտածել:verb"
   },
   {
     "id": "hy:imanal:verb",
@@ -1779,7 +1886,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧠",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1788,7 +1895,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "imanal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:իմանալ:verb"
   },
   {
     "id": "hy:havanel:verb",
@@ -1809,7 +1918,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👍",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1818,7 +1927,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "havanel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հավանել:verb"
   },
   {
     "id": "hy:sirel:verb",
@@ -1839,7 +1950,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "❤️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1848,7 +1959,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "sirel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:սիրել:verb"
   },
   {
     "id": "hy:atel:verb",
@@ -1869,7 +1982,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😡",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1878,7 +1991,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "atel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ատել:verb"
   },
   {
     "id": "hy:ho-sal:verb",
@@ -1899,12 +2014,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤞",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "husal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հուսալ:verb"
   },
   {
     "id": "hy:hishel:verb",
@@ -1925,7 +2042,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧠",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1934,7 +2051,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "hishel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հիշել:verb"
   },
   {
     "id": "hy:moranal:verb",
@@ -1955,7 +2074,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤔",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1964,7 +2083,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "moranal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:մոռանալ:verb"
   },
   {
     "id": "hy:haskanal:verb",
@@ -1985,7 +2106,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💡",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1994,7 +2115,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "haskanal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հասկանալ:verb"
   },
   {
     "id": "hy:oroshel:verb",
@@ -2015,7 +2138,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⚖️",
     "no_antonym": true,
     "transitivity": "complex_transitive",
@@ -2023,7 +2146,9 @@
       "to-infinitive"
     ],
     "transliteration": "voroshel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:որոշել:verb"
   },
   {
     "id": "hy:vayelel:verb",
@@ -2044,7 +2169,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😊",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2053,7 +2178,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "vayelel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:վայելել:verb"
   },
   {
     "id": "hy:tesnel:verb",
@@ -2074,7 +2201,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👁️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2083,7 +2210,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "tesnel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:տեսնել:verb"
   },
   {
     "id": "hy:artnanal:verb",
@@ -2104,14 +2233,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⏰",
-    "antonyms": [
-      "քնել"
-    ],
     "transitivity": "intransitive",
     "transliteration": "artnanal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:արթնանալ:verb",
+    "antonym_ids": [
+      "hy:knel:verb"
+    ]
   },
   {
     "id": "hy:ditel:verb",
@@ -2132,7 +2263,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📺",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2141,7 +2272,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "ditel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:դիտել:verb"
   },
   {
     "id": "hy:nayel:verb",
@@ -2162,7 +2295,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👀",
     "no_antonym": true,
     "transitivity": "prepositional",
@@ -2171,7 +2304,9 @@
     ],
     "governs_case": "dative",
     "transliteration": "nayel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:նայել:verb"
   },
   {
     "id": "hy:khaghal:verb",
@@ -2192,12 +2327,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎮",
     "no_antonym": true,
     "transitivity": "ambitransitive",
     "transliteration": "khaghal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:խաղալ:verb"
   },
   {
     "id": "hy:vazel:verb",
@@ -2218,12 +2355,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏃",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "vazel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:վազել:verb"
   },
   {
     "id": "hy:nstel:verb",
@@ -2244,14 +2383,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🪑",
-    "antonyms": [
-      "կանգնել"
-    ],
     "transitivity": "intransitive",
     "transliteration": "nstel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:նստել:verb",
+    "antonym_ids": [
+      "hy:kangnel:verb"
+    ]
   },
   {
     "id": "hy:kangnel:verb",
@@ -2272,14 +2413,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧍",
-    "antonyms": [
-      "նստել"
-    ],
     "transitivity": "intransitive",
     "transliteration": "kangnel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:կանգնել:verb",
+    "antonym_ids": [
+      "hy:nstel:verb"
+    ]
   },
   {
     "id": "hy:handipel:verb",
@@ -2300,12 +2443,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤝",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "handipel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հանդիպել:verb"
   },
   {
     "id": "hy:sovorel:verb",
@@ -2326,7 +2471,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📚",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2335,7 +2480,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "sovorel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:սովորել:verb"
   },
   {
     "id": "hy:pokhel:verb",
@@ -2364,7 +2511,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔄",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2373,7 +2520,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "pokhel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:փոխել:verb"
   },
   {
     "id": "hy:kangnecnel:verb",
@@ -2394,7 +2543,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛑",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2403,7 +2552,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "kangnecnel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:կանգնեցնել:verb"
   },
   {
     "id": "hy:haghtel:verb",
@@ -2432,18 +2583,20 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏆",
-    "antonyms": [
-      "կորցնել"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
     "transliteration": "haghtel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հաղթել:verb",
+    "antonym_ids": [
+      "hy:korcnel:verb"
+    ]
   },
   {
     "id": "hy:spasel:verb",
@@ -2464,7 +2617,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⏳",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2473,7 +2626,9 @@
     ],
     "governs_case": "dative",
     "transliteration": "spasel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:սպասել:verb"
   },
   {
     "id": "hy:mahanal:verb",
@@ -2494,14 +2649,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⚰️",
-    "antonyms": [
-      "ապրել"
-    ],
     "transitivity": "intransitive",
     "transliteration": "mahanal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:մահանալ:verb",
+    "antonym_ids": [
+      "hy:aprel:verb"
+    ]
   },
   {
     "id": "hy:o-gharkel:verb",
@@ -2522,7 +2679,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✉️",
     "no_antonym": true,
     "transitivity": "ditransitive",
@@ -2534,7 +2691,9 @@
       "dative"
     ],
     "transliteration": "ugharkel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ուղարկել:verb"
   },
   {
     "id": "hy:mnal:verb",
@@ -2555,12 +2714,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏨",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "mnal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:մնալ:verb"
   },
   {
     "id": "hy:enknel:verb",
@@ -2581,12 +2742,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍂",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "enknel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ընկնել:verb"
   },
   {
     "id": "hy:ancnel:verb",
@@ -2607,7 +2770,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏔️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2616,7 +2779,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "ancnel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:անցնել:verb"
   },
   {
     "id": "hy:vacharel:verb",
@@ -2637,18 +2802,20 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏷️",
-    "antonyms": [
-      "գնել"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
     "transliteration": "vacharel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:վաճառել:verb",
+    "antonym_ids": [
+      "hy:gnel:verb"
+    ]
   },
   {
     "id": "hy:kashel:verb",
@@ -2669,18 +2836,20 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚜",
-    "antonyms": [
-      "հրել"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
     "transliteration": "kashel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:քաշել:verb",
+    "antonym_ids": [
+      "hy:hrel:verb"
+    ]
   },
   {
     "id": "hy:hrel:verb",
@@ -2701,18 +2870,20 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛒",
-    "antonyms": [
-      "քաշել"
-    ],
     "transitivity": "transitive",
     "valency": [
       "sth"
     ],
     "governs_case": "accusative",
     "transliteration": "hrel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հրել:verb",
+    "antonym_ids": [
+      "hy:kashel:verb"
+    ]
   },
   {
     "id": "hy:tanel:verb",
@@ -2733,7 +2904,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎒",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2742,7 +2913,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "tanel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:տանել:verb"
   },
   {
     "id": "hy:kotrel:verb",
@@ -2763,7 +2936,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💔",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2772,7 +2945,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "kotrel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:կոտրել:verb"
   },
   {
     "id": "hy:hamadzaynel:verb",
@@ -2793,15 +2968,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👍",
     "transitivity": "intransitive",
     "transliteration": "hamadzaynel",
-    "antonyms": [
-      "չհամաձայնել"
-    ],
-    "no_antonym": true,
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:համաձայնել:verb",
+    "antonym_ids": [
+      "hy:chhamadzaynel:verb"
+    ]
   },
   {
     "id": "hy:nkarel:verb",
@@ -2822,7 +2998,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎨",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2831,7 +3007,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "nkarel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:նկարել:verb"
   },
   {
     "id": "hy:kisvel:verb",
@@ -2852,7 +3030,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍕",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -2861,7 +3039,9 @@
     ],
     "governs_case": "instrumental",
     "transliteration": "kisvel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:կիսվել:verb"
   },
   {
     "id": "hy:zhptal:verb",
@@ -2882,14 +3062,16 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😊",
-    "antonyms": [
-      "լաց լինել"
-    ],
     "transitivity": "intransitive",
     "transliteration": "zhptal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ժպտալ:verb",
+    "antonym_ids": [
+      "hy:lac-linel:verb"
+    ]
   },
   {
     "id": "hy:lac-linel:verb",
@@ -2910,16 +3092,17 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😢",
-    "antonyms": [
-      "ժպտալ"
-    ],
     "pos": "verb",
     "transitivity": "intransitive",
     "unit_type": "collocation",
     "transliteration": "lac linel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "hy:լաց-լինել:verb",
+    "antonym_ids": [
+      "hy:zhptal:verb"
+    ]
   },
   {
     "id": "hy:parel:verb",
@@ -2940,12 +3123,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💃",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "parel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:պարել:verb"
   },
   {
     "id": "hy:ergel:verb",
@@ -2966,12 +3151,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎤",
     "no_antonym": true,
     "transitivity": "ambitransitive",
     "transliteration": "yergel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:երգել:verb"
   },
   {
     "id": "hy:catkel:verb",
@@ -2992,12 +3179,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🦘",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "catkel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ցատկել:verb"
   },
   {
     "id": "hy:loghal:verb",
@@ -3026,12 +3215,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏊",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "loghal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:լողալ:verb"
   },
   {
     "id": "hy:o-so-mnasirel:verb",
@@ -3052,7 +3243,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📖",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3061,7 +3252,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "usumnasirel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ուսումնասիրել:verb"
   },
   {
     "id": "hy:dasavandel:verb",
@@ -3082,7 +3275,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👨‍🏫",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3091,7 +3284,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "dasavandel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:դասավանդել:verb"
   },
   {
     "id": "hy:ertevekel:verb",
@@ -3112,12 +3307,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🚆",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "yertevekel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:երթևեկել:verb"
   },
   {
     "id": "hy:vardzel:verb",
@@ -3138,7 +3335,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏠",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3147,7 +3344,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "vardzel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:վարձել:verb"
   },
   {
     "id": "hy:marzvel:verb",
@@ -3168,12 +3367,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏋️",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "marzvel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:մարզվել:verb"
   },
   {
     "id": "hy:arzhenal:verb",
@@ -3194,12 +3395,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💰",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "arzhenal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:արժենալ:verb"
   },
   {
     "id": "hy:hravirel:verb",
@@ -3220,7 +3423,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✉️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3229,7 +3432,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "hravirel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հրավիրել:verb"
   },
   {
     "id": "hy:nakhachashel:verb",
@@ -3250,12 +3455,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🍳",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "nakhachashel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:նախաճաշել:verb"
   },
   {
     "id": "hy:sto-gel:verb",
@@ -3284,7 +3491,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✅",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3293,7 +3500,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "stugel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ստուգել:verb"
   },
   {
     "id": "hy:nerkayacnel:verb",
@@ -3322,7 +3531,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📊",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3331,7 +3540,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "nerkayacnel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ներկայացնել:verb"
   },
   {
     "id": "hy:masnakcel:verb",
@@ -3360,7 +3571,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📅",
     "no_antonym": true,
     "transitivity": "prepositional",
@@ -3369,7 +3580,9 @@
     ],
     "governs_case": "dative",
     "transliteration": "masnakcel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:մասնակցել:verb"
   },
   {
     "id": "hy:ghekavarel:verb",
@@ -3390,7 +3603,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👤",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3399,7 +3612,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "ghekavarel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ղեկավարել:verb"
   },
   {
     "id": "hy:gandzel:verb",
@@ -3420,7 +3635,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💳",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3429,7 +3644,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "gandzel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:գանձել:verb"
   },
   {
     "id": "hy:vastakel:verb",
@@ -3450,7 +3667,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💶",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3459,7 +3676,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "vastakel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:վաստակել:verb"
   },
   {
     "id": "hy:aycelel:verb",
@@ -3480,7 +3699,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏘️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3489,7 +3708,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "aycelel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:այցելել:verb"
   },
   {
     "id": "hy:tonel:verb",
@@ -3510,7 +3731,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎉",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3519,7 +3740,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "tonel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:տոնել:verb"
   },
   {
     "id": "hy:khorho-rd-tal:verb",
@@ -3548,7 +3771,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👍",
     "no_antonym": true,
     "pos": "verb",
@@ -3558,7 +3781,8 @@
       "to-infinitive"
     ],
     "transliteration": "khorhurd tal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "hy:խորհուրդ-տալ:verb"
   },
   {
     "id": "hy:cavecnel:verb",
@@ -3579,7 +3803,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤕",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3588,7 +3812,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "cavecnel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ցավեցնել:verb"
   },
   {
     "id": "hy:hangstanal:verb",
@@ -3609,12 +3835,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛋️",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "hangstanal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հանգստանալ:verb"
   },
   {
     "id": "hy:apakinvel:verb",
@@ -3635,12 +3863,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🩹",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "apakinvel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ապաքինվել:verb"
   },
   {
     "id": "hy:amragrel:verb",
@@ -3661,7 +3891,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📖",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3670,7 +3900,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "amragrel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ամրագրել:verb"
   },
   {
     "id": "hy:havakel:verb",
@@ -3691,7 +3923,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎒",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3700,7 +3932,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "havakel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հավաքել:verb"
   },
   {
     "id": "hy:chegharkel:verb",
@@ -3729,7 +3963,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "❌",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3738,7 +3972,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "chegharkel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:չեղարկել:verb"
   },
   {
     "id": "hy:patvirel:verb",
@@ -3759,7 +3995,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📦",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3768,7 +4004,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "patvirel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:պատվիրել:verb"
   },
   {
     "id": "hy:bacatrel:verb",
@@ -3797,7 +4035,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "💡",
     "no_antonym": true,
     "transitivity": "ditransitive",
@@ -3809,7 +4047,9 @@
       "dative"
     ],
     "transliteration": "bacatrel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:բացատրել:verb"
   },
   {
     "id": "hy:to-lanal:verb",
@@ -3830,12 +4070,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🧘",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "tulanal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:թուլանալ:verb"
   },
   {
     "id": "hy:norogel:verb",
@@ -3856,7 +4098,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🛠️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3865,7 +4107,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "norogel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:նորոգել:verb"
   },
   {
     "id": "hy:patahel:verb",
@@ -3886,12 +4130,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "❔",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "patahel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:պատահել:verb"
   },
   {
     "id": "hy:tval:verb",
@@ -3912,7 +4158,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🎭",
     "no_antonym": true,
     "transitivity": "copular",
@@ -3920,7 +4166,9 @@
       "adj"
     ],
     "transliteration": "tval",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:թվալ:verb"
   },
   {
     "id": "hy:nshanakel:verb",
@@ -3941,7 +4189,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "❔",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3950,7 +4198,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "nshanakel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:նշանակել:verb"
   },
   {
     "id": "hy:hetevel:verb",
@@ -3971,7 +4221,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👣",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3980,7 +4230,9 @@
     ],
     "governs_case": "dative",
     "transliteration": "hetevel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:հետևել:verb"
   },
   {
     "id": "hy:sharo-nakel:verb",
@@ -4001,7 +4253,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "⏩",
     "no_antonym": true,
     "transitivity": "complex_transitive",
@@ -4009,7 +4261,9 @@
       "to-infinitive"
     ],
     "transliteration": "sharunakel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:շարունակել:verb"
   },
   {
     "id": "hy:achel:verb",
@@ -4038,12 +4292,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📈",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "achel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:աճել:verb"
   },
   {
     "id": "hy:nerarel:verb",
@@ -4072,7 +4328,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "➕",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -4081,7 +4337,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "nerarel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ներառել:verb"
   },
   {
     "id": "hy:darnal:verb",
@@ -4102,7 +4360,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🔄",
     "no_antonym": true,
     "transitivity": "copular",
@@ -4110,7 +4368,9 @@
       "sb"
     ],
     "transliteration": "darnal",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:դառնալ:verb"
   },
   {
     "id": "hy:patkanel:verb",
@@ -4131,12 +4391,14 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "📎",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "patkanel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:պատկանել:verb"
   },
   {
     "id": "hy:entrel:verb",
@@ -4165,7 +4427,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👉",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -4174,7 +4436,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "entrel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:ընտրել:verb"
   },
   {
     "id": "hy:karo-cel:verb",
@@ -4203,7 +4467,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏗️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -4212,7 +4476,9 @@
     ],
     "governs_case": "accusative",
     "transliteration": "karucel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:կառուցել:verb"
   },
   {
     "id": "hy:i-vichaki-linel:phrase",
@@ -4235,13 +4501,14 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:be-able-to:verb",
     "concept": "actions.daily_life.be_able_to",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
     "unit_type": "collocation",
     "transliteration": "i vichaki linel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "hy:ի-վիճակի-լինել:verb"
   },
   {
     "id": "hy:stipvats-linel:phrase",
@@ -4264,13 +4531,14 @@
     "sub_theme": "daily_routines",
     "translation_of": "en:have-to:verb",
     "concept": "actions.daily_life.have_to",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
     "unit_type": "collocation",
     "transliteration": "stipvats linel",
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense_group": "hy:ստիպված-լինել:verb"
   },
   {
     "id": "hy:gitenal:verb",
@@ -4280,7 +4548,6 @@
     "level": "A1",
     "introduced_at": "A1",
     "emoji": "💡",
-    "no_antonym": true,
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -4293,7 +4560,7 @@
     },
     "theme": "actions",
     "sub_theme": "mental_cognition",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "concept": "en:know:verb",
     "transitivity": "transitive",
     "valency": [
@@ -4301,10 +4568,10 @@
     ],
     "governs_case": "accusative",
     "transliteration": "gitenal",
-    "antonyms": [
-      "no_antonym"
-    ],
-    "status": "needs_review"
+    "status": "needs_review",
+    "pos": "verb",
+    "sense_group": "hy:գիտենալ:verb",
+    "no_antonym": true
   },
   {
     "id": "hy:khndrel:verb",
@@ -4326,10 +4593,12 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
-    "transliteration": "khndrel"
+    "transliteration": "khndrel",
+    "pos": "verb",
+    "sense_group": "hy:խնդրել:verb"
   },
   {
     "id": "hy:merjel:verb",
@@ -4351,10 +4620,12 @@
     },
     "theme": "actions",
     "sub_theme": "mental_cognition",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
-    "transliteration": "merjel"
+    "transliteration": "merjel",
+    "pos": "verb",
+    "sense_group": "hy:մերժել:verb"
   },
   {
     "id": "hy:arrajarkel:verb",
@@ -4376,10 +4647,12 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
-    "transliteration": "arrajarkel"
+    "transliteration": "arrajarkel",
+    "pos": "verb",
+    "sense_group": "hy:առաջարկել:verb"
   },
   {
     "id": "hy:hastatel:verb",
@@ -4401,10 +4674,12 @@
     },
     "theme": "actions",
     "sub_theme": "mental_cognition",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
-    "transliteration": "hastatel"
+    "transliteration": "hastatel",
+    "pos": "verb",
+    "sense_group": "hy:հաստատել:verb"
   },
   {
     "id": "hy:shtapel:verb",
@@ -4426,10 +4701,12 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "shtapel"
+    "transliteration": "shtapel",
+    "pos": "verb",
+    "sense_group": "hy:շտապել:verb"
   },
   {
     "id": "hy:tsitsaghel:verb",
@@ -4451,10 +4728,12 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "tsitsaghel"
+    "transliteration": "tsitsaghel",
+    "pos": "verb",
+    "sense_group": "hy:ծիծաղել:verb"
   },
   {
     "id": "hy:gorral:verb",
@@ -4476,10 +4755,12 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "gorral"
+    "transliteration": "gorral",
+    "pos": "verb",
+    "sense_group": "hy:գոռալ:verb"
   },
   {
     "id": "hy:shshnjal:verb",
@@ -4501,10 +4782,12 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "intransitive",
-    "transliteration": "shshnjal"
+    "transliteration": "shshnjal",
+    "pos": "verb",
+    "sense_group": "hy:շշնջալ:verb"
   },
   {
     "id": "hy:hamburel:verb",
@@ -4526,10 +4809,12 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
-    "transliteration": "hamburel"
+    "transliteration": "hamburel",
+    "pos": "verb",
+    "sense_group": "hy:համբուրել:verb"
   },
   {
     "id": "hy:grkel:verb",
@@ -4551,9 +4836,11 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "transitivity": "transitive",
-    "transliteration": "grkel"
+    "transliteration": "grkel",
+    "pos": "verb",
+    "sense_group": "hy:գրկել:verb"
   }
 ]

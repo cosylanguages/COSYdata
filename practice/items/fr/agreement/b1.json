@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.agreement",
   "level": "B1",
-  "count": 356,
+  "count": 358,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -12472,6 +12472,92 @@
       "tags": [
         "Nourriture & Boissons",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:peureux:adjective#agreement:fs",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.agreement",
+      "format": "choice",
+      "prompt": "Choose the form that agrees.",
+      "stimulus": {
+        "text": "la démocratie ___",
+        "transcription": "/pø.ʁø/",
+        "definition": "Qui ressent facilement la peur."
+      },
+      "options": [
+        {
+          "value": "peureux",
+          "label": "peureux"
+        },
+        {
+          "value": "peureuse",
+          "label": "peureuse"
+        },
+        {
+          "value": "peureuses",
+          "label": "peureuses"
+        }
+      ],
+      "answer": "peureuse",
+      "explain": "« la démocratie » is feminine singular, so « peureux » becomes « peureuse ».",
+      "source": {
+        "entry": "fr:peureux:adjective",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=peureux"
+      },
+      "tags": [
+        "Émotions & Sentiments",
+        "Sentiments négatifs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:peureux:adjective#agreement:ms",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B1",
+      "facet": "word.agreement",
+      "format": "choice",
+      "prompt": "Choose the form that agrees.",
+      "stimulus": {
+        "text": "le déchet ___",
+        "transcription": "/pø.ʁø/",
+        "definition": "Qui ressent facilement la peur."
+      },
+      "options": [
+        {
+          "value": "peureux",
+          "label": "peureux"
+        },
+        {
+          "value": "peureuse",
+          "label": "peureuse"
+        },
+        {
+          "value": "peureuses",
+          "label": "peureuses"
+        }
+      ],
+      "answer": "peureux",
+      "explain": "« le déchet » is masculine singular, so « peureux » stays « peureux ».",
+      "source": {
+        "entry": "fr:peureux:adjective",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=peureux"
+      },
+      "tags": [
+        "Émotions & Sentiments",
+        "Sentiments négatifs"
       ]
     },
     {

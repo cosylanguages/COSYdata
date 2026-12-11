@@ -18,14 +18,16 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/ak.sɑ̃/",
     "no_emoji": true,
     "no_antonym": true,
     "gender": "masculine",
     "article": "l'",
     "countability": "countable",
-    "plural_form": "accents"
+    "plural_form": "accents",
+    "pos": "noun",
+    "sense_group": "fr:accent:noun"
   },
   {
     "id": "fr:accepter:verb",
@@ -47,11 +49,8 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "✅",
-    "antonyms": [
-      "refuser"
-    ],
     "related_forms": [
       "COSYtools:fr-conjugeur:accepter"
     ],
@@ -59,6 +58,11 @@
     "valency": [
       "sth",
       "to-infinitive"
+    ],
+    "pos": "verb",
+    "sense_group": "fr:accepter:verb",
+    "antonym_ids": [
+      "fr:refuser:verb"
     ]
   },
   {
@@ -81,7 +85,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "📞",
     "no_antonym": true,
     "related_forms": [
@@ -90,7 +94,9 @@
     "transitivity": "transitive",
     "valency": [
       "sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:appeler:verb"
   },
   {
     "id": "fr:cinema:noun",
@@ -119,10 +125,12 @@
     "theme": "Arts & Culture",
     "sub_theme": "Général",
     "gender": "masculine",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "related_forms": [
       "COSYtools:fr-genre:cinéma"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:cinéma:noun"
   },
   {
     "id": "fr:enregistrer:verb",
@@ -144,7 +152,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "💾",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -153,7 +161,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:enregistrer"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:enregistrer:verb"
   },
   {
     "id": "fr:inviter:verb",
@@ -175,7 +185,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "💌",
     "no_antonym": true,
     "related_forms": [
@@ -184,7 +194,9 @@
     "transitivity": "transitive",
     "valency": [
       "sb"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:inviter:verb"
   },
   {
     "id": "fr:quartier:noun",
@@ -213,7 +225,9 @@
     "theme": "Société & Politique",
     "sub_theme": "Communauté",
     "gender": "masculine",
-    "updated": "2026-12-07"
+    "updated": "2026-12-11",
+    "pos": "noun",
+    "sense_group": "fr:quartier:noun"
   },
   {
     "id": "fr:refuser:verb",
@@ -235,11 +249,8 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "❌",
-    "antonyms": [
-      "accepter"
-    ],
     "related_forms": [
       "COSYtools:fr-conjugeur:refuser"
     ],
@@ -247,6 +258,11 @@
     "valency": [
       "sth",
       "to-infinitive"
+    ],
+    "pos": "verb",
+    "sense_group": "fr:refuser:verb",
+    "antonym_ids": [
+      "fr:accepter:verb"
     ]
   },
   {
@@ -269,7 +285,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🔁",
     "no_antonym": true,
     "related_forms": [
@@ -278,7 +294,9 @@
     "transitivity": "transitive",
     "valency": [
       "sth"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:répéter:verb"
   },
   {
     "id": "fr:reponse:noun",
@@ -299,7 +317,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "tags": [
       "spoken"
     ],
@@ -312,7 +330,9 @@
     "emoji": "💬",
     "related_forms": [
       "COSYtools:fr-genre:réponse"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:réponse:noun"
   },
   {
     "id": "fr:parler-francais:phrase",
@@ -333,12 +353,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "transcription": "/paʁ.le fʁɑ̃.sɛ/",
     "no_antonym": true,
     "emoji": "🗣️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:parler-français:verb"
   },
   {
     "id": "fr:ecrire-une-lettre:phrase",
@@ -359,12 +380,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/e.kʁiʁ yn lɛtʁ/",
     "no_antonym": true,
     "emoji": "✍️",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:écrire-une-lettre:verb"
   },
   {
     "id": "fr:lire-un-livre:phrase",
@@ -385,12 +407,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/liʁ ɛ̃ livʁ/",
     "no_antonym": true,
     "emoji": "📖",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:lire-un-livre:verb"
   },
   {
     "id": "fr:levez-la-main:phrase",
@@ -411,12 +434,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/lə.ve la mɛ̃/",
     "no_antonym": true,
     "emoji": "✋",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:levez-la-main:verb"
   },
   {
     "id": "fr:ouvrez-le-livre:phrase",
@@ -437,12 +461,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/u.vʁe lə livʁ/",
     "no_antonym": true,
     "emoji": "📖",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:ouvrez-le-livre:verb"
   },
   {
     "id": "fr:fermez-le-livre:phrase",
@@ -463,12 +488,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɛʁ.me lə livʁ/",
     "no_antonym": true,
     "emoji": "📕",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:fermez-le-livre:verb"
   },
   {
     "id": "fr:ecoutez-attentivement:phrase",
@@ -489,12 +515,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/e.ku.te a.tɑ̃.tiv.mɑ̃/",
     "no_antonym": true,
     "emoji": "👂",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:écoutez-attentivement:verb"
   },
   {
     "id": "fr:repetez-apres-moi:phrase",
@@ -515,12 +542,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/ʁe.pe.te a.pʁɛ mwa/",
     "no_antonym": true,
     "emoji": "🔁",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:répétez-après-moi:verb"
   },
   {
     "id": "fr:faites-silence:phrase",
@@ -541,14 +569,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/fɛt si.lɑ̃s/",
-    "antonyms": [
-      "parlez"
-    ],
     "emoji": "🤫",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:faites-silence:verb",
+    "unresolved_antonyms": [
+      "parlez"
+    ]
   },
   {
     "id": "fr:ecrivez-au-tableau:phrase",
@@ -569,12 +598,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/e.kʁi.ve o ta.blo/",
     "no_antonym": true,
     "emoji": "📝",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:écrivez-au-tableau:verb"
   },
   {
     "id": "fr:lisez-le-texte:phrase",
@@ -595,12 +625,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/li.ze lə tɛkst/",
     "no_antonym": true,
     "emoji": "📖",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:lisez-le-texte:verb"
   },
   {
     "id": "fr:travaillez-en-binome:phrase",
@@ -621,12 +652,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/tʁa.va.je ɑ̃ bi.nom/",
     "no_antonym": true,
     "emoji": "👥",
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:travaillez-en-binôme:verb"
   },
   {
     "id": "fr:avez-vous-compris:phrase",
@@ -647,12 +679,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "transcription": "/a.ve vu kɔ̃.pʁi/",
     "no_antonym": true,
     "emoji": "💡",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:avez-vous-compris:sentence"
   },
   {
     "id": "fr:salut:interjection",
@@ -675,7 +708,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👋",
     "no_antonym": true,
     "sense": "greeting",
@@ -683,7 +716,7 @@
     "pos": "interjection",
     "unit_type": "word",
     "register": "informal",
-    "sense_group": "fr:salut-interjection",
+    "sense_group": "fr:salut:interjection",
     "sense_index": 1
   },
   {
@@ -707,7 +740,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👋",
     "no_antonym": true,
     "sense": "farewell",
@@ -715,7 +748,7 @@
     "pos": "interjection",
     "unit_type": "word",
     "register": "informal",
-    "sense_group": "fr:salut-interjection",
+    "sense_group": "fr:salut:interjection",
     "sense_index": 2
   },
   {
@@ -738,12 +771,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👋",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:au-revoir:interjection"
   },
   {
     "id": "fr:s-il-vous-plait:phrase",
@@ -765,12 +799,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🙏",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:sil-vous-plaît:interjection"
   },
   {
     "id": "fr:merci:interjection",
@@ -793,12 +828,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🙏",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:merci:interjection"
   },
   {
     "id": "fr:de-rien:phrase",
@@ -820,12 +856,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🤝",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:de-rien:interjection"
   },
   {
     "id": "fr:oui:interjection",
@@ -848,14 +885,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "👍",
-    "antonyms": [
-      "non"
-    ],
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:oui:interjection",
+    "antonym_ids": [
+      "fr:non:interjection"
+    ]
   },
   {
     "id": "fr:non:interjection",
@@ -878,14 +916,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "👎",
-    "antonyms": [
-      "oui"
-    ],
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:non:interjection",
+    "antonym_ids": [
+      "fr:oui:interjection"
+    ]
   },
   {
     "id": "fr:excusez-moi:interjection",
@@ -908,12 +947,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🙋‍♂️",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:excusez-moi:interjection"
   },
   {
     "id": "fr:desole:interjection",
@@ -936,12 +976,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "😔",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:désolé:interjection"
   },
   {
     "id": "fr:bonjour:interjection",
@@ -964,14 +1005,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌅",
-    "antonyms": [
-      "bonsoir"
-    ],
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:bonjour:interjection",
+    "antonym_ids": [
+      "fr:bonsoir:interjection"
+    ]
   },
   {
     "id": "fr:bonsoir:interjection",
@@ -994,14 +1036,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🌆",
-    "antonyms": [
-      "bonjour"
-    ],
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:bonsoir:interjection",
+    "antonym_ids": [
+      "fr:bonjour:interjection"
+    ]
   },
   {
     "id": "fr:bonne-nuit:phrase",
@@ -1023,12 +1066,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🌙",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:bonne-nuit:interjection"
   },
   {
     "id": "fr:comment-allez-vous:phrase",
@@ -1050,11 +1094,12 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:comment-allez-vous:sentence"
   },
   {
     "id": "fr:enchante:interjection",
@@ -1077,12 +1122,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🤝",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:enchanté:interjection"
   },
   {
     "id": "fr:bienvenue:interjection",
@@ -1105,12 +1151,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🎉",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:bienvenue:interjection"
   },
   {
     "id": "fr:pardon:interjection",
@@ -1133,12 +1180,13 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🙇",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:pardon:interjection"
   },
   {
     "id": "fr:exercice:noun",
@@ -1160,7 +1208,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🏋️",
     "no_antonym": true,
     "gender": "masculine",
@@ -1169,7 +1217,9 @@
     "plural_form": "exercices",
     "related_forms": [
       "COSYtools:fr-genre:exercice"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:exercice:noun"
   },
   {
     "id": "fr:ballon:noun",
@@ -1191,7 +1241,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "⚽",
     "no_antonym": true,
     "gender": "masculine",
@@ -1200,7 +1250,9 @@
     "plural_form": "ballons",
     "related_forms": [
       "COSYtools:fr-genre:ballon"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:ballon:noun"
   },
   {
     "id": "fr:art:noun",
@@ -1222,7 +1274,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "emoji": "🎨",
     "no_antonym": true,
     "gender": "masculine",
@@ -1231,7 +1283,9 @@
     "plural_form": "arts",
     "related_forms": [
       "COSYtools:fr-genre:art"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:art:noun"
   },
   {
     "id": "fr:groupe:noun",
@@ -1253,13 +1307,15 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🎸",
     "no_antonym": true,
     "gender": "masculine",
     "article": "le",
     "countability": "countable",
-    "plural_form": "groupes"
+    "plural_form": "groupes",
+    "pos": "noun",
+    "sense_group": "fr:groupe:noun"
   },
   {
     "id": "fr:football:noun",
@@ -1281,13 +1337,15 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "⚽",
     "no_antonym": true,
     "gender": "masculine",
     "article": "le",
     "countability": "uncountable",
-    "partitive": "du"
+    "partitive": "du",
+    "pos": "noun",
+    "sense_group": "fr:football:noun"
   },
   {
     "id": "fr:tennis:noun",
@@ -1309,13 +1367,15 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🎾",
     "no_antonym": true,
     "gender": "masculine",
     "article": "le",
     "countability": "uncountable",
-    "partitive": "du"
+    "partitive": "du",
+    "pos": "noun",
+    "sense_group": "fr:tennis:noun"
   },
   {
     "id": "fr:natation:noun",
@@ -1337,13 +1397,15 @@
     },
     "theme": "Sports & Loisirs",
     "sub_theme": "Sports",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "emoji": "🏊",
     "no_antonym": true,
     "gender": "feminine",
     "article": "la",
     "countability": "uncountable",
-    "partitive": "de la"
+    "partitive": "de la",
+    "pos": "noun",
+    "sense_group": "fr:natation:noun"
   },
   {
     "id": "fr:il-y-a:phrase",
@@ -1365,11 +1427,12 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "emoji": "🕰️",
     "no_antonym": true,
     "pos": "verb",
-    "unit_type": "collocation"
+    "unit_type": "collocation",
+    "sense_group": "fr:il-y-a:verb"
   },
   {
     "id": "fr:comment-ca-va:phrase",
@@ -1393,9 +1456,10 @@
     "no_antonym": true,
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:comment-ça-va:sentence"
   },
   {
     "id": "fr:je-ne-comprends-pas:phrase",
@@ -1409,7 +1473,7 @@
     "transcription": "/ʒə nə kɔ̃.pʁɑ̃ pa/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1421,7 +1485,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:je-ne-comprends-pas:sentence"
   },
   {
     "id": "fr:je-ne-sais-pas:phrase",
@@ -1435,7 +1500,7 @@
     "transcription": "/ʒə nə sɛ pa/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1447,7 +1512,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:je-ne-sais-pas:sentence"
   },
   {
     "id": "fr:je-voudrais:phrase",
@@ -1461,7 +1527,7 @@
     "transcription": "/ʒə vu.dʁɛ/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1473,7 +1539,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:je-voudrais:sentence"
   },
   {
     "id": "fr:joyeux-anniversaire:phrase",
@@ -1487,7 +1554,7 @@
     "transcription": "/ʒwa.jø.z‿a.ni.vɛʁ.sɛʁ/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1500,7 +1567,8 @@
     },
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:joyeux-anniversaire:interjection"
   },
   {
     "id": "fr:parlez-vous-anglais:phrase",
@@ -1514,7 +1582,7 @@
     "transcription": "/paʁ.le vu ɑ̃.ɡlɛ/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1526,7 +1594,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:parlez-vous-anglais:sentence"
   },
   {
     "id": "fr:s-il-te-plait:phrase",
@@ -1540,7 +1609,7 @@
     "transcription": "/s‿il tə plɛ/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1553,7 +1622,8 @@
     },
     "pos": "interjection",
     "unit_type": "formula",
-    "register": "neutral"
+    "register": "neutral",
+    "sense_group": "fr:sil-te-plaît:interjection"
   },
   {
     "id": "fr:tu-t-appelles-comment:phrase",
@@ -1567,7 +1637,7 @@
     "transcription": "/ty ta.pɛl kɔ.mɑ̃/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1579,7 +1649,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:tu-tappelles-comment:sentence"
   },
   {
     "id": "fr:comment-tu-t-appelles:phrase",
@@ -1593,7 +1664,7 @@
     "transcription": "/kɔ.mɑ̃ ty ta.pɛl/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1605,7 +1676,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:comment-tu-tappelles:sentence"
   },
   {
     "id": "fr:ca-va:phrase",
@@ -1619,7 +1691,7 @@
     "transcription": "/sa va/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1631,7 +1703,8 @@
       }
     },
     "pos": "sentence",
-    "unit_type": "sentence"
+    "unit_type": "sentence",
+    "sense_group": "fr:ça-va:sentence"
   },
   {
     "id": "fr:journal:noun",
@@ -1649,7 +1722,7 @@
     "transcription": "/ʒuʁ.nal/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1662,7 +1735,9 @@
     },
     "related_forms": [
       "COSYtools:fr-genre:journal"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:journal:noun"
   },
   {
     "id": "fr:adresse:noun",
@@ -1680,7 +1755,7 @@
     "transcription": "/a.dʁɛs/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1693,7 +1768,9 @@
     },
     "related_forms": [
       "COSYtools:fr-genre:adresse"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:adresse:noun"
   },
   {
     "id": "fr:bureau-de-poste:noun",
@@ -1711,7 +1788,7 @@
     "transcription": "/by.ʁo də pɔst/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1723,7 +1800,8 @@
       }
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:bureau-de-poste:noun"
   },
   {
     "id": "fr:prenom:noun",
@@ -1741,7 +1819,7 @@
     "transcription": "/pʁe.nɔ̃/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1754,7 +1832,9 @@
     },
     "related_forms": [
       "COSYtools:fr-genre:prénom"
-    ]
+    ],
+    "pos": "noun",
+    "sense_group": "fr:prénom:noun"
   },
   {
     "id": "fr:carte-postale:noun",
@@ -1772,7 +1852,7 @@
     "transcription": "/kaʁt pɔs.tal/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1784,7 +1864,8 @@
       }
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:carte-postale:noun"
   },
   {
     "id": "fr:timbre-poste:noun",
@@ -1802,7 +1883,7 @@
     "transcription": "/tɛ̃.bʁə.pɔst/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1812,7 +1893,9 @@
           "Je colle un timbre-poste sur l'enveloppe."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:timbre-poste:noun"
   },
   {
     "id": "fr:boite-aux-lettres:noun",
@@ -1830,7 +1913,7 @@
     "transcription": "/bwa.t‿o lɛtʁ/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1850,7 +1933,8 @@
       }
     },
     "pos": "noun",
-    "unit_type": "compound"
+    "unit_type": "compound",
+    "sense_group": "fr:boîte-aux-lettres:noun"
   },
   {
     "id": "fr:colis:noun",
@@ -1868,7 +1952,7 @@
     "transcription": "/kɔ.li/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1878,7 +1962,9 @@
           "Le colis est arrivé ce matin."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:colis:noun"
   },
   {
     "id": "fr:enveloppe:noun",
@@ -1896,7 +1982,7 @@
     "transcription": "/ɑ̃v.lɔp/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1906,7 +1992,9 @@
           "Je mets la lettre dans une enveloppe."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:enveloppe:noun"
   },
   {
     "id": "fr:lettre:noun",
@@ -1924,7 +2012,7 @@
     "transcription": "/lɛtʁ/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1934,7 +2022,9 @@
           "J'écris une lettre à ma sœur."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:lettre:noun"
   },
   {
     "id": "fr:signature:noun",
@@ -1952,7 +2042,7 @@
     "transcription": "/si.ɲa.tyʁ/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1962,7 +2052,9 @@
           "La signature est en bas du document."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:signature:noun"
   },
   {
     "id": "fr:formulaire:noun",
@@ -1980,7 +2072,7 @@
     "transcription": "/fɔʁ.my.lɛʁ/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1990,7 +2082,9 @@
           "Je remplis le formulaire."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:formulaire:noun"
   },
   {
     "id": "fr:document:noun",
@@ -2008,7 +2102,7 @@
     "transcription": "/dɔ.ky.mɑ̃/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2018,7 +2112,9 @@
           "Ce document est important."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:document:noun"
   },
   {
     "id": "fr:invitation:noun",
@@ -2036,7 +2132,7 @@
     "transcription": "/ɛ̃.vi.ta.sjɔ̃/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2046,7 +2142,9 @@
           "J'ai reçu une invitation."
         ]
       }
-    }
+    },
+    "pos": "noun",
+    "sense_group": "fr:invitation:noun"
   },
   {
     "id": "fr:s-appeler:verb",
@@ -2060,7 +2158,7 @@
     "transcription": "/s‿a.pə.le/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -2077,7 +2175,9 @@
     ],
     "related_forms": [
       "COSYtools:fr-conjugeur:s'appeler"
-    ]
+    ],
+    "pos": "verb",
+    "sense_group": "fr:sappeler:verb"
   },
   {
     "id": "fr:raconter:verb",
@@ -2100,7 +2200,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "auxiliary": "avoir",
     "conjugation_class": "1st group (-er)",
     "related_forms": [
@@ -2110,7 +2210,9 @@
     "valency": [
       "sb sth"
     ],
-    "no_antonym": true
+    "no_antonym": true,
+    "pos": "verb",
+    "sense_group": "fr:raconter:verb"
   },
   {
     "id": "fr:oh:interjection",
@@ -2137,8 +2239,9 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "fr:oh:interjection"
   },
   {
     "id": "fr:ah:interjection",
@@ -2165,8 +2268,9 @@
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "fr:ah:interjection"
   },
   {
     "id": "fr:aie:interjection",
@@ -2193,8 +2297,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "fr:aïe:interjection"
   },
   {
     "id": "fr:he:interjection",
@@ -2221,8 +2326,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "fr:hé:interjection"
   },
   {
     "id": "fr:wow:interjection",
@@ -2249,8 +2355,9 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-08",
-    "no_antonym": true
+    "updated": "2026-12-11",
+    "no_antonym": true,
+    "sense_group": "fr:wow:interjection"
   },
   {
     "id": "fr:courrier:noun",
@@ -2273,7 +2380,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "no_antonym": true,
     "gender": "masculine",
     "article": "le",
@@ -2281,7 +2388,8 @@
     "no_emoji": true,
     "related_forms": [
       "COSYtools:fr-genre:courrier"
-    ]
+    ],
+    "sense_group": "fr:courrier:noun"
   },
   {
     "id": "fr:bonne-annee:phrase",
@@ -2292,7 +2400,7 @@
     "transcription": "/bɔn a.ne/",
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général",
@@ -2309,7 +2417,8 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:bonne-année:interjection"
   },
   {
     "id": "fr:bon-week-end:phrase",
@@ -2320,7 +2429,7 @@
     "transcription": "/bɔ̃ wik.ɛnd/",
     "theme": "Communication",
     "sub_theme": "Salutations",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "no_emoji": true,
     "no_antonym": true,
     "domain": "Général",
@@ -2337,6 +2446,7 @@
         ]
       }
     },
-    "introduced_at": "A1"
+    "introduced_at": "A1",
+    "sense_group": "fr:bon-week-end:interjection"
   }
 ]

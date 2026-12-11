@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "B1",
-  "count": 459,
+  "count": 463,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -11265,6 +11265,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:nemico:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "nemico",
+        "transcription": "/neˈmi.ko/",
+        "definition": "Persona che si oppone a un'altra.",
+        "example": "Il nemico avanzava verso il confine."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« nemico » is masculine. Example: Il nemico avanzava verso il confine.",
+      "source": {
+        "entry": "it:nemico:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=nemico",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:networking:noun#gender",
       "owner": "COSYdata",
       "lang": "it",
@@ -11673,6 +11718,51 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:odio:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "odio",
+        "transcription": "/ˈɔ.djo/",
+        "definition": "Sentimento di forte avversione.",
+        "example": "L'odio divide le persone."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« odio » is masculine (l'odio). Example: L'odio divide le persone.",
+      "source": {
+        "entry": "it:odio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=odio",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "emotions",
+        "general"
       ]
     },
     {
@@ -16437,6 +16527,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:schiavitu:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "schiavitù",
+        "transcription": "/skja.viˈtu/",
+        "definition": "Condizione di chi è privato della libertà.",
+        "example": "La schiavitù è stata abolita."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« schiavitù » is feminine (la schiavitù). Example: La schiavitù è stata abolita.",
+      "source": {
+        "entry": "it:schiavitu:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=schiavit%C3%B9",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:scienziato:noun#gender",
       "owner": "COSYdata",
       "lang": "it",
@@ -18534,6 +18669,51 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:straniero:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "B1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "straniero",
+        "transcription": "/straˈnjɛ.ro/",
+        "definition": "Persona proveniente da un altro paese.",
+        "example": "Lo straniero chiese indicazioni."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« straniero » is masculine. Example: Lo straniero chiese indicazioni.",
+      "source": {
+        "entry": "it:straniero:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/b1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=straniero",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {

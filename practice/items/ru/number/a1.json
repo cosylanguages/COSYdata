@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "A1",
-  "count": 500,
+  "count": 505,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1644,6 +1644,52 @@
       },
       "tags": [
         "clothing",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:budni:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "будни",
+        "definition": "Рабочие дни недели."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« будни » is plural only (pluralia tantum). Example: В будни улицы города оживлённые.",
+      "source": {
+        "entry": "ru:budni:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B1%D1%83%D0%B4%D0%BD%D0%B8"
+      },
+      "tags": [
+        "time",
         "general"
       ]
     },
@@ -10538,6 +10584,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:nenavist:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ненависть",
+        "definition": "Сильное чувство неприязни."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ненависть » is uncountable, so it is used in the singular only. Example: Ненависть разрушает отношения.",
+      "source": {
+        "entry": "ru:nenavist:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%B5%D0%BD%D0%B0%D0%B2%D0%B8%D1%81%D1%82%D1%8C"
+      },
+      "tags": [
+        "emotions",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:niderlandets:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -17663,6 +17755,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:smert:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "смерть",
+        "definition": "Прекращение жизни."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« смерть » is uncountable, so it is used in the singular only. Example: Смерть близкого человека — тяжёлая утрата.",
+      "source": {
+        "entry": "ru:smert:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D0%BC%D0%B5%D1%80%D1%82%D1%8C"
+      },
+      "tags": [
+        "general",
+        "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:sneg:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -19578,6 +19716,52 @@
       "tags": [
         "objects",
         "personal_items"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:telo:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "тело",
+        "definition": "Физическая оболочка человека."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« тело » has a singular and a plural: « тела ». Example: Тело нуждается в отдыхе.",
+      "source": {
+        "entry": "ru:telo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%82%D0%B5%D0%BB%D0%BE"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {
@@ -22013,6 +22197,52 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:vykhodnoy:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "выходной",
+        "definition": "День, свободный от работы."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« выходной » has a singular and a plural: « выходные ». Example: В выходной мы гуляем в парке.",
+      "source": {
+        "entry": "ru:vykhodnoy:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/activities.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D1%8B%D1%85%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9"
+      },
+      "tags": [
+        "time",
+        "general"
       ]
     },
     {
