@@ -21,6 +21,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const { readEntries } = require('./lib/vocabulary-scan.cjs');
+const { viewDefinitions, viewExamples } = require('./lib/cefr-views.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const VOCABULARY_DIR = path.join(ROOT, 'vocabulary');
@@ -31,21 +32,21 @@ const SCHEMA_VERSION = '1.0.0';
 const CSV_COLUMNS = [
   ['id', 'Stable entry id: language, slug, part of speech.'],
   ['language', 'ISO code of the dictionary the entry belongs to.'],
-  ['level', 'CEFR level: A1, A2, B1, B2, C1 or C2.'],
+  ['level', 'CEFR level of the file that stores the entry: A1, A2, B1, B2, C1 or C2.'],
   ['word', 'The headword as displayed.'],
   ['form', 'Grammatical form: noun, verb, adjective, phrase and so on.'],
   ['transcription', 'IPA transcription, empty when the entry has none.'],
   ['transliteration', 'Latin transliteration, empty when the entry has none.'],
-  ['definitions', 'Definitions in the entry\'s own language, joined with " | ".'],
-  ['examples', 'Example sentences, joined with " | ".'],
-  ['domain', 'Comma-separated domains, general first when present.'],
+  ['definitions', 'Definitions from the CEFR view for the entry\'s level, joined with " | ".'],
+  ['examples', 'Example sentences from the CEFR view for the entry\'s level, joined with " | ".'],
   ['theme', 'Primary theme from shared/themes.json.'],
   ['sub_theme', 'Primary sub-theme, or empty.'],
   ['antonyms', 'Antonym ids, joined with " | ".'],
   ['synonyms', 'Synonym ids, joined with " | ".'],
   ['emoji', 'Emoji, or empty when the entry uses no_emoji.'],
   ['updated', 'Date of the last edit, YYYY-MM-DD.'],
-  ['derivatives', 'Derivative terms as "term (form)", joined with " | ".']
+  ['derivatives', 'Derivative terms as "term (form)", joined with " | ".'],
+  ['introduced_at', 'Lowest CEFR level at which the entry is introduced.']
 ];
 
 function csvValue(value) {
@@ -60,7 +61,14 @@ function csvValue(value) {
 
 function toCsv(rows) {
   const lines = [CSV_COLUMNS.map(([name]) => name).join(',')];
-  for (const entry of rows) lines.push(CSV_COLUMNS.map(([name]) => csvValue(entry[name])).join(','));
+  for (const entry of rows) {
+    lines.push(CSV_COLUMNS.map(([name]) => {
+      if (name === 'definitions') return csvValue(viewDefinitions(entry, entry.level));
+      if (name === 'examples') return csvValue(viewExamples(entry, entry.level));
+      if (name === 'form') return csvValue(entry.form || entry.pos || entry.unit_type);
+      return csvValue(entry[name]);
+    }).join(','));
+  }
   return `${lines.join('\n')}\n`;
 }
 

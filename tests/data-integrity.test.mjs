@@ -4,6 +4,7 @@ import { createRequire } from 'node:module';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { viewExamples } from '../shared/cefr-views.js';
 
 const require = createRequire(import.meta.url);
 const { collectFindings, recordsByCode, VERIFIED_SLUG_IPA } = require('../scripts/quality-audit.cjs');
@@ -77,16 +78,24 @@ test('literal_terms point to existing same-language entries', () => {
 test('no entry has a placeholder, slug-only or native-script transcription', () => {
   const bad = [];
   for (const { entry } of entries) {
-    const value = typeof entry.transcription === 'string' ? entry.transcription.trim() : '';
-    if (!value) continue;
-    const slug = entry.id.split(':')[1];
-    // For a monosyllabic clitic the real IPA can be identical to the Latin
-    // transliteration in the id (Greek να /na/), so the heuristic cannot tell
-    // a copied slug from a correct transcription. Such entries must be
-    // explicitly flagged for review instead of silently passing.
-    const slugCopyNeedsReview = value === `/${slug}/` && entry.status !== 'needs_review' && !VERIFIED_SLUG_IPA.has(entry.id);
-    if (value === '-' || slugCopyNeedsReview) bad.push(entry.id);
-    else if (nativeScript[entry.language]?.test(value)) bad.push(entry.id);
+    const raw = entry.transcription;
+    const values = typeof raw === 'string'
+      ? [raw]
+      : raw && typeof raw === 'object'
+        ? Object.values(raw).filter((value) => typeof value === 'string')
+        : [];
+    for (const rawValue of values) {
+      const value = rawValue.trim();
+      if (!value) continue;
+      const slug = entry.id.split(':')[1];
+      // For a monosyllabic clitic the real IPA can be identical to the Latin
+      // transliteration in the id (Greek να /na/), so the heuristic cannot tell
+      // a copied slug from a correct transcription. Such entries must be
+      // explicitly flagged for review instead of silently passing.
+      const slugCopyNeedsReview = value === `/${slug}/` && entry.status !== 'needs_review' && !VERIFIED_SLUG_IPA.has(entry.id);
+      if (value === '-' || slugCopyNeedsReview) bad.push(entry.id);
+      else if (nativeScript[entry.language]?.test(value)) bad.push(entry.id);
+    }
   }
   assert.deepEqual(bad, []);
 });
@@ -306,7 +315,7 @@ test('French country entries carry the correct article and gender', () => {
     assert.ok(entry, `${id} must exist`);
     assert.equal(entry.article, article, `${id} article`);
     assert.equal(entry.gender, gender, `${id} gender`);
-    const example = (entry.examples || [])[0] || '';
+    const example = viewExamples(entry, entry.level)[0] || '';
     assert.ok(
       example.toLowerCase().startsWith(article.toLowerCase()),
       `${id} example must start with ${article}`,
@@ -574,7 +583,7 @@ test('Georgian country entries carry real examples and the nationalities theme',
     assert.equal(entry.sub_theme, 'nationalities_languages', `${id} sub-theme`);
     assert.notEqual(entry.emoji, '✨', `${id} must use a country flag`);
     assert.ok(
-      !entry.examples.some((example) => example.includes('გამოიყენება ყოველდღიურ საუბარში')),
+      !viewExamples(entry, entry.level).some((example) => example.includes('გამოიყენება ყოველდღიურ საუბარში')),
       `${id} must not use the old template example`,
     );
   }
@@ -593,7 +602,7 @@ test('Armenian country entries carry the nationalities theme and a flag', () => 
     assert.equal(entry.theme, 'geography', `${id} theme`);
     assert.equal(entry.sub_theme, 'nationalities_languages', `${id} sub-theme`);
     assert.notEqual(entry.emoji, '✨', `${id} must use a country flag`);
-    assert.ok(entry.examples[0].includes(entry.word), `${id} example must name the country`);
+    assert.ok(viewExamples(entry, entry.level)[0].includes(entry.word), `${id} example must name the country`);
   }
 });
 

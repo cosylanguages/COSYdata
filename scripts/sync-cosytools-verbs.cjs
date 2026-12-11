@@ -12,6 +12,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const { viewExamples } = require('./lib/cefr-views.cjs');
 const { execSync } = require('child_process');
 
 const toolsRoot = path.resolve(process.argv[2] || '../COSYtools');
@@ -63,7 +64,7 @@ function governanceCard(entry) {
     case: caseValue,
     pattern: entry.pattern || '',
     grammar_rule: entry.grammar_rule || '',
-    examples: (Array.isArray(entry.examples) ? entry.examples.slice(0, 2) : [])
+    examples: viewExamples(entry, entry.level).slice(0, 2)
       .map((e) => (typeof e === 'string' ? e : (e && (e.sentence || e.example)) || ''))
       .filter(Boolean),
     common_mistake: entry.common_mistake || '',

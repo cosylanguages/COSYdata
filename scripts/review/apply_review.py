@@ -93,9 +93,11 @@ def main():
                 print(f'  {id_} {field}: {entry[field]!r} -> {new_text!r}')
                 entry[field] = new_text
                 did_change = True
-            if new_ex and new_ex != norm(entry.get('example')):
-                print(f'  {id_} example: {entry.get("example")!r} -> {new_ex!r}')
-                entry['example'] = new_ex
+            examples = entry.get('examples') or []
+            current_example = examples[0] if examples else None
+            if new_ex and new_ex != norm(current_example):
+                print(f'  {id_} example: {current_example!r} -> {new_ex!r}')
+                entry['examples'] = [new_ex] + examples[1:]
                 did_change = True
             if did_change:
                 changed_files.add(path); stats['fixed'] += 1

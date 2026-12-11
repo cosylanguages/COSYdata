@@ -3,7 +3,7 @@ const path = require('path');
 const Ajv2020 = require('ajv/dist/2020');
 const addFormats = require('ajv-formats');
 const { checkDerivativeLinks } = require('./lib/derivative-links.cjs');
-const { aliases, CANONICAL_DOMAINS, canonicalDomain, canonicalTheme, canonicalSubTheme, canonicalSecondaryTheme } = require('./lib/metadata-aliases.cjs');
+const { aliases, canonicalTheme, canonicalSubTheme, canonicalSecondaryTheme } = require('./lib/metadata-aliases.cjs');
 
 function main() {
   let hasError = false;
@@ -267,38 +267,15 @@ function main() {
   console.log(`Checking for placeholder definitions and examples...`);
   for (const { entry, relPath } of vocabEntriesList) {
     if (!entry || !entry.id) continue;
-    const defs = Array.isArray(entry.definitions) ? entry.definitions : [];
-    const exs = Array.isArray(entry.examples) ? entry.examples : [];
+    const views = entry.cefr_views && typeof entry.cefr_views === 'object' ? Object.values(entry.cefr_views) : [];
+    const defs = views.flatMap((view) => (Array.isArray(view.definitions) ? view.definitions : []));
+    const exs = views.flatMap((view) => (Array.isArray(view.examples) ? view.examples : []));
     const placeholderDef = defs.some((d) => typeof d === 'string' && /^Idiomatic expression\b/.test(d.trim()));
     const placeholderEx = exs.some((x) => typeof x === 'string' && /^Example sentence using\b/.test(x.trim()));
     const emptyIdiomDef = entry.form === 'idiom' && defs.every((d) => !String(d).trim());
     if (placeholderDef || placeholderEx || emptyIdiomDef) {
       hasError = true;
       console.error(`\n[PLACEHOLDER ERROR] File ${relPath} (ID: ${entry.id}): ${placeholderDef ? 'placeholder definition' : ''}${placeholderEx ? ' placeholder example' : ''}${emptyIdiomDef ? ' empty definition' : ''}`.replace(/\s+/g,' '));
-    }
-  }
-
-  // Domain values are localized per language. The schema accepts both the
-  // canonical English tokens and the French labels; this check enforces the
-  // right set for the entry's language and keeps `general` first when present.
-  console.log(`Checking domain vocabulary...`);
-  const englishDomains = new Set(CANONICAL_DOMAINS);
-  const frenchDomains = new Set(Object.keys((aliases.fr && aliases.fr.domain) || {}));
-  for (const { entry, relPath } of vocabEntriesList) {
-    if (!entry || !entry.domain) continue;
-    const tags = String(entry.domain).split(',').map((tag) => tag.trim()).filter(Boolean);
-    const allowed = entry.language === 'fr' ? frenchDomains : englishDomains;
-    const canonicalTags = tags.map((tag) => canonicalDomain(tag, entry.language));
-    for (const tag of tags) {
-      if (!allowed.has(tag)) {
-        hasError = true;
-        console.error(`\n[DOMAIN ERROR] File ${relPath} (ID: ${entry.id}): domain tag '${tag}' is not valid for language '${entry.language}'`);
-      }
-    }
-    const generalIndex = canonicalTags.indexOf('general');
-    if (generalIndex > 0) {
-      hasError = true;
-      console.error(`\n[DOMAIN ERROR] File ${relPath} (ID: ${entry.id}): 'general' must be the first domain tag`);
     }
   }
 
@@ -623,32 +600,29 @@ function main() {
       }
 
       // Check definition / example language script suitability for contracted entries
-      if (Array.isArray(entry.definitions)) {
-        for (const def of entry.definitions) {
+      for (const [viewLevel, view] of Object.entries(entry.cefr_views || {})) {
+        for (const def of view.definitions || []) {
           if (lang === 'el' && !/[\u0370-\u03ff\u1f00-\u1fff]/.test(def)) {
             hasError = true;
             console.error(`\n[VALIDATION ERROR] File: ${relPath} (ID: ${entry.id})`);
-            console.error(`  - Field 'definitions': Definition '${def}' is not written in Greek`);
+            console.error(`  - Field 'definitions[${viewLevel}]': Definition '${def}' is not written in Greek`);
           }
           if ((lang === 'fr' || lang === 'it') && /[\u0400-\u04ff\u0370-\u03ff]/.test(def)) {
             hasError = true;
             console.error(`\n[VALIDATION ERROR] File: ${relPath} (ID: ${entry.id})`);
-            console.error(`  - Field 'definitions': Definition '${def}' is not in the entry's language (${lang})`);
+            console.error(`  - Field 'definitions[${viewLevel}]': Definition '${def}' is not in the entry's language (${lang})`);
           }
         }
-      }
-
-      if (Array.isArray(entry.examples)) {
-        for (const ex of entry.examples) {
+        for (const ex of view.examples || []) {
           if (lang === 'el' && !/[\u0370-\u03ff\u1f00-\u1fff]/.test(ex)) {
             hasError = true;
             console.error(`\n[VALIDATION ERROR] File: ${relPath} (ID: ${entry.id})`);
-            console.error(`  - Field 'examples': Example '${ex}' is not written in Greek`);
+            console.error(`  - Field 'examples[${viewLevel}]': Example '${ex}' is not written in Greek`);
           }
           if ((lang === 'fr' || lang === 'it') && /[\u0400-\u04ff\u0370-\u03ff]/.test(ex)) {
             hasError = true;
             console.error(`\n[VALIDATION ERROR] File: ${relPath} (ID: ${entry.id})`);
-            console.error(`  - Field 'examples': Example '${ex}' is not in the entry's language (${lang})`);
+            console.error(`  - Field 'examples[${viewLevel}]': Example '${ex}' is not in the entry's language (${lang})`);
           }
         }
       }

@@ -176,12 +176,14 @@ function main() {
     const pronunciationOptional = entry.form === 'idiom' || entry.form === 'proverb';
     if (!pronunciationOptional && !transcription && !transliteration) defects.missingTranscription.push(entry.id);
 
-    for (const field of ['word', 'definitions', 'examples']) {
-      const value = entry[field];
-      const texts = Array.isArray(value) ? value : [value];
-      for (const text of texts) {
-        const foreign = foreignScripts(text, lang);
-        if (foreign.length) defects.foreignScript.push({ id: entry.id, field, text, scripts: foreign });
+    const checkText = (field, text) => {
+      const foreign = foreignScripts(text, lang);
+      if (foreign.length) defects.foreignScript.push({ id: entry.id, field, text, scripts: foreign });
+    };
+    checkText('word', entry.word);
+    for (const [viewLevel, view] of Object.entries(entry.cefr_views || {})) {
+      for (const field of ['definitions', 'examples']) {
+        for (const text of view[field] || []) checkText(`${field}:${viewLevel}`, text);
       }
     }
 

@@ -5,6 +5,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+const { viewDefinitions, viewExamples } = require('./cefr-views.cjs');
 
 const root = path.resolve(__dirname, '..', '..');
 
@@ -12,6 +13,10 @@ function readJson(p, dflt) { return fs.existsSync(p) ? JSON.parse(fs.readFileSyn
 
 const norm = (s) => String(s || '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 const first = (arr) => (Array.isArray(arr) && arr.length ? String(arr[0] || '').trim() : '');
+const definitionsOf = (entry, level) => viewDefinitions(entry, level || entry.level);
+const examplesOf = (entry, level) => viewExamples(entry, level || entry.level);
+const firstDefinition = (entry, level) => first(definitionsOf(entry, level));
+const firstExample = (entry, level) => first(examplesOf(entry, level));
 
 // An entry whose definition only names an inflected form ("the past tense of drink") is not a headword.
 const INFLECTED_FORM = /\b(?:past tense|past participle|present participle|plural of|comparative of|superlative of|third[- ]person singular|gerund of|inflected form)\b/i;
@@ -43,15 +48,15 @@ function isCityName(entry) {
   const w = String(entry.word || '').trim();
   if (!w) return false;
   const lang = String(entry.language || '').toLowerCase();
-  const defs = (entry.definitions || []).join(' ');
+  const defs = definitionsOf(entry).join(' ');
   if (lang === 'de') {
     if (CITY_WORDS.test(w)) return false; // the common nouns Stadt, Metropole, Hauptstadt are not names
-    const head = String((entry.definitions || [''])[0] || '').trim();
+    const head = String(definitionsOf(entry)[0] || '').trim();
     return /^(?:Die|Der|Das|Ein|Eine)\s+(?:\S+\s+){0,2}(?:Hauptstadt|Bundeshauptstadt|Landeshauptstadt|Stadt|Großstadt|Kleinstadt|Metropole)\b/i.test(head);
   }
   if (lang === 'ka') {
     if (/^(დედაქალაქი|ქალაქი|მეტროპოლია|პორტი|დასახლება)$/u.test(w)) return false;
-    const head = String((entry.definitions || [''])[0] || '').split(/[.;,]/)[0];
+    const head = String(definitionsOf(entry)[0] || '').split(/[.;,]/)[0];
     if (/(?<![\p{L}])ქვეყანა(?![\p{L}])/u.test(head)) return false; // a country whose definition names its capital
     return /(?<![\p{L}])(?:დედაქალაქი|ქალაქი|მეტროპოლია|პორტი)(?![\p{L}])/u.test(head);
   }
@@ -111,7 +116,7 @@ const WORD_POS = ['noun', 'adjective', 'adverb'];
 function markTemplates(items) {
   const mask = (text, w) => String(text || '').toLowerCase().split(String(w || '').toLowerCase()).join('\u00a7');
   const count = {};
-  const keys = items.map(({ entry: e }) => [mask(first(e.definitions), e.word), mask(first(e.examples), e.word)]);
+  const keys = items.map(({ entry: e, level }) => [mask(firstDefinition(e, level), e.word), mask(firstExample(e, level), e.word)]);
   keys.forEach(([d, x]) => { count['d' + d] = (count['d' + d] || 0) + 1; count['x' + x] = (count['x' + x] || 0) + 1; });
   items.forEach((item, i) => {
     const [d, x] = keys[i];
@@ -126,8 +131,8 @@ const LABEL = new RegExp('^' + TAG + '(?:\\s*/\\s*[^:]{2,60})?(?:\\s+(?:noun|ver
 // A label that names a phrase or a foreign-language element marks a fragment of a longer expression
 // (fait ACCOMPLI, "ad" in ad infinitum), not a word worth featuring.
 const FRAGMENT = new RegExp('^' + TAG + '\\s*/\\s*[^:]{0,60}\\b(?:phrase|expression|Latin|French|Italian|German|Greek)\\b[^:]{0,40}:', 'i');
-function wordDefinition(e) {
-  const raw = first(e.definitions);
+function wordDefinition(e, level) {
+  const raw = firstDefinition(e, level);
   const d = raw.replace(LABEL, '');
   return d === raw ? raw : d.charAt(0).toUpperCase() + d.slice(1);
 }
@@ -198,10 +203,10 @@ const SLOTS = {
       }
       return out;
     },
-    eligible(e) {
+    eligible(e, level) {
       const w = String(e.word || '').trim().toLowerCase();
-      const d = first(e.definitions);
-      const x = first(e.examples);
+      const d = firstDefinition(e, level);
+      const x = firstExample(e, level);
       if (!w || !d || !x) return false;
       if (d.length < 12 || x.length < 15) return false;
       if (norm(d) === norm(w) || norm(d) === norm(x)) return false;
@@ -212,7 +217,7 @@ const SLOTS = {
       return true;
     },
     card(e, level) {
-      const c = { id: e.id, word: e.word, definition: first(e.definitions), example: first(e.examples) };
+      const c = { id: e.id, word: e.word, definition: firstDefinition(e, level), example: firstExample(e, level) };
       if (e.emoji) c.emoji = e.emoji;
       if (e.audio) c.audio = e.audio;
       Object.assign(c, relatedCardFields(e, level));
@@ -230,11 +235,11 @@ const SLOTS = {
     eligible(e, level, meta) {
       if (meta && meta.template) return false;                    // template-generated stub
       const w = String(e.word || '').trim();
-      const d = wordDefinition(e);
-      const x = first(e.examples);
+      const d = wordDefinition(e, level);
+      const x = firstExample(e, level);
       if (!w || /\s/.test(w)) return false;                       // single lexeme only
       if (d.length < 12) return false;                            // empty / one-word definitions
-      if (FRAGMENT.test(first(e.definitions))) return false;      // fragment of a longer phrase
+      if (FRAGMENT.test(firstDefinition(e, level))) return false;      // fragment of a longer phrase
       if (/\bas in\b/i.test(d)) return false;                    // fragment of a longer phrase ("as in caveat emptor")
       if (norm(d) === norm(w) || norm(d) === norm(x)) return false; // circular, or the example pasted in
       if (x.length < 15) return false;
@@ -246,7 +251,7 @@ const SLOTS = {
       return true;
     },
     card(e, level) {
-      const c = { id: e.id, word: e.word, pos: e.form, definition: wordDefinition(e), example: first(e.examples) };
+      const c = { id: e.id, word: e.word, pos: e.form, definition: wordDefinition(e, level), example: firstExample(e, level) };
       const pron = cleanPronunciation(e);
       if (pron) c.transcription = pron;
       if (e.article) c.article = e.article;
@@ -302,8 +307,8 @@ SLOTS['phrasal-verb'] = {
     if (NOT_A_VERB_START.has(toks[0])) return false;
     const idx = toks.findIndex((t, i) => i > 0 && PARTICLES.has(t));
     if (idx < 0 || !PARTICLES.has(toks[toks.length - 1])) return false; // must be verb ... particle
-    const d = first(e.definitions);
-    const x = first(e.examples);
+    const d = firstDefinition(e, level);
+    const x = firstExample(e, level);
     if (d.length < 12 || norm(d) === norm(e.word) || norm(d) === norm(x)) return false;
     if (x.length < 15) return false;
     if (!new RegExp('\\b' + toks[idx] + '\\b', 'i').test(x)) return false; // the example must use the particle
@@ -312,7 +317,7 @@ SLOTS['phrasal-verb'] = {
   },
   card(e, level) {
     const word = stripTo(e.word);
-    const c = { id: e.id, word, definition: first(e.definitions), example: first(e.examples) };
+    const c = { id: e.id, word, definition: firstDefinition(e, level), example: firstExample(e, level) };
     // "to stand out" has an IPA that may include the infinitive marker; only keep IPA that matches the cleaned headword
     const pron = word === String(e.word).trim() ? cleanPronunciation(e) : null;
     if (pron) c.transcription = pron;
@@ -369,15 +374,15 @@ function verbSlot(kind) {
         // Skip entries whose own pattern does not demonstrate the preposition (e.g. an instrumental "con").
         if (g.preposition && g.preposition !== 'none' && !String(g.pattern).toLowerCase().includes(String(g.preposition).toLowerCase())) return false;
       }
-      const d = first(e.definitions);
-      const x = first(e.examples);
+      const d = firstDefinition(e, level);
+      const x = firstExample(e, level);
       if (d.length < 12 || norm(d) === norm(e.word) || norm(d) === norm(x)) return false;
       if (x.length < 15) return false;
       if (['A1', 'A2'].includes(level) && !e.emoji) return false;
       return true;
     },
     card(e, slotLevel, lang) {
-      const c = { id: e.id, word: e.word.trim().replace(/^to\s+/i, ''), level: String(e.level).toUpperCase(), definition: first(e.definitions), example: first(e.examples) };
+      const c = { id: e.id, word: e.word.trim().replace(/^to\s+/i, ''), level: String(e.level).toUpperCase(), definition: firstDefinition(e, slotLevel), example: firstExample(e, slotLevel) };
       const pron = cleanPronunciation(e);
       if (pron) c.transcription = pron;
       if (e.emoji) c.emoji = e.emoji;

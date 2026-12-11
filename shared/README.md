@@ -79,7 +79,7 @@ Finds all elements with a `data-vocab` attribute under `root`, resolves each ref
 
 ## Click-to-define & Personal Dictionary (`shared/cosy-word-popup.js`)
 
-`shared/cosy-word-popup.js` is a lightweight, dependency-free ES module for auto-detecting vocabulary words in web pages, showing floating definition cards with speech output, and maintaining a personal saved-word dictionary in `localStorage`.
+`shared/cosy-word-popup.js` is a lightweight ES module (it imports the shared `cefr-views.js` helper) for auto-detecting vocabulary words in web pages, showing floating definition cards with speech output, and maintaining a personal saved-word dictionary in `localStorage`.
 
 ### What `flat-index.json` is for
 

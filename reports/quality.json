@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 54413,
+  "entries": 55262,
   "findings": 0,
   "entries_with_findings": 0,
   "findings_share": 0,
@@ -15,13 +15,37 @@
   "rules": [
     {
       "code": "missing-definitions",
-      "description": "The entry has no definitions field.",
+      "description": "The entry has no definitions field in a CEFR view.",
       "findings": 0,
       "new": 0
     },
     {
       "code": "missing-examples",
-      "description": "The entry has no examples field.",
+      "description": "The entry has no examples field in a CEFR view.",
+      "findings": 0,
+      "new": 0
+    },
+    {
+      "code": "missing-cefr-views",
+      "description": "The entry has no cefr_views object.",
+      "findings": 0,
+      "new": 0
+    },
+    {
+      "code": "invalid-cefr-views",
+      "description": "The cefr_views field is not an object of CEFR views.",
+      "findings": 0,
+      "new": 0
+    },
+    {
+      "code": "missing-introduced-at",
+      "description": "The entry has no introduced_at field.",
+      "findings": 0,
+      "new": 0
+    },
+    {
+      "code": "invalid-introduced-at",
+      "description": "The introduced_at field is not a CEFR level.",
       "findings": 0,
       "new": 0
     },

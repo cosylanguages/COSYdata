@@ -164,7 +164,7 @@ export async function resolveVocab(ref, options = {}, _visited = new Set()) {
     'noun', 'verb', 'adjective', 'adverb', 'pronoun', 'preposition',
     'postposition', 'conjunction', 'interjection', 'phrase', 'number',
     'determiner', 'article', 'particle', 'phrasal_verb', 'idiom',
-    'expression', 'prefix', 'suffix'
+    'expression'
   ]);
 
   if (parts.length >= 3) {

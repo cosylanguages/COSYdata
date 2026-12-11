@@ -54,7 +54,12 @@ test('word pools reject proper names, inflected forms and compound-only examples
 });
 
 test('city names are rejected by the dictionary policy, country names are not', () => {
-  const entry = (id, word, language, definition, form = 'noun') => ({ id, word, language, form, definitions: [definition] });
+  const entry = (id, word, language, definition, form = 'noun') => ({
+    id, word, language, form,
+    level: 'A1',
+    introduced_at: 'A1',
+    cefr_views: { A1: { definitions: [definition] } },
+  });
   assert.equal(lib.isCityName(entry('en:paris:noun', 'Paris', 'en', 'The capital city of France.')), true, 'English city');
   assert.equal(lib.isCityName(entry('de:berlin:noun', 'Berlin', 'de', 'Die Bundeshauptstadt und größte Stadt von Deutschland.')), true, 'German city');
   assert.equal(lib.isCityName(entry('pt:praga:noun', 'Praga', 'pt', 'capital da República Checa')), true, 'city whose definition names a country');

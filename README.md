@@ -67,9 +67,12 @@ Vocabulary entries are JSON objects defined and validated against `schemas/vocab
 - `id` *(string, required)*: Canonical entry identifier matching `<lang>:<word-slug>:<form>`, e.g., `en:healthy:adjective`.
 - `word` *(string, required)*: The target headword term.
 - `language` *(string, required)*: 2-letter ISO language code (`en`, `fr`, `it`, `ru`, `el`, etc.).
-- `form` *(string, required)*: Grammatical form / part of speech (`noun`, `verb`, `adjective`, `adverb`, `preposition`, `pronoun`, `determiner`, `number`, `phrase`, `idiom`).
-- `level` *(string, optional)*: CEFR level (`A1`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`).
-- `levels` *(array of strings, optional)*: All CEFR levels across merged source entries.
+- `form` *(string, optional)*: Grammatical form / part of speech (`noun`, `verb`, `adjective`, `adverb`, `preposition`, `pronoun`, `determiner`, `number`, `phrase`, `idiom`). Ordinary words carry it; a formula may omit it and use `unit_type: "formula"` with `pos` as its syntactic anchor.
+- `unit_type` *(string, optional)*: Structural unit type. Formulas use `"formula"`; multiword units use `idiom`, `proverb`, `phrasal_verb`, `collocation` and so on.
+- `pos` *(string, optional)*: Grammatical category of the whole unit. For a formless formula it is the syntactic anchor (for `let's`, `verb`).
+- `level` *(string, optional)*: CEFR level of the file that stores the entry (`A1`, `A2`, `B1`, `B2`, `C1`, `C2`). Every entry currently carries it, but the schema derives the authoritative introduction level from `introduced_at`.
+- `introduced_at` *(string, required)*: Lowest CEFR level in `cefr_views`; the level at which the entry is first introduced.
+- `cefr_views` *(object, required)*: One view per CEFR level the entry is taught at. Each view holds `definitions` (required), `examples` (optional), `usage_note` (optional) and `valency` (optional).
 
 ### Phonetics & Dialect / Regional Variants
 - `transcription` *(string, required by the target quality profile except for idioms and proverbs and for non-Latin-script languages that use `transliteration`)*: Primary IPA pronunciation transcription. Idioms and proverbs may omit it because they are long units taught at B1 and above. Existing gaps are recorded in `reports/quality-baseline.json`; other new entries must supply real IPA unless the language uses the transliteration alternative.
@@ -90,15 +93,14 @@ Vocabulary entries are JSON objects defined and validated against `schemas/vocab
 
 ### Grammar & Morphology
 - `article` / `gender` / `countability` / `plural_form` / `partitive` / `contraction`: Grammatical properties for nouns and prepositions.
+- `morphology` *(object, optional)*: Grammar for formless units. Determiners use `determiner_type` (for articles, `"article"`), `definiteness`, `gender`, `number`, `case` and optional `contraction`; the entry has `pos: "determiner"`, `unit_type: "word"` and no `form`.
 - `past_tense` / `past_participle` / `present_participle` / `is_irregular` / `prepositions`: Verb conjugation and preposition pattern details.
 
 ### Content & Learning Metadata
 - `emoji` *(string, required by the target quality profile unless `no_emoji: true`)*: Representative Unicode emoji or symbol. The dictionary renders it with the vendored OpenMoji SVG when a record exists and falls back to the native glyph. Existing gaps are baselined; new entries must supply an emoji or `no_emoji`.
-- `definitions` *(array of strings)*: Clear definition strings in the entry language. Required by the target quality profile; existing gaps are baselined.
-- `examples` *(array of strings)*: Example usage sentences in the entry language. Required by the target quality profile; existing gaps are baselined.
+- `definitions` / `examples` / `usage_note`: Stored inside each `cefr_views[level]` object, not at the top level. Definitions are required in every view; examples and the usage note are optional.
 - `synonyms` / `antonyms` *(arrays of strings, optional)*: Near-synonyms and opposite terms.
 - `derivatives` *(array of objects, optional)*: Word-family members with `term` and `form`, and an optional `entry` id. Daily cards show them from B1.
-- `domain` *(string, optional)*: Course track tags (`general`, `spoken`, `travel`, `relocation`, `exam`, `professional`).
 
 ---
 
@@ -108,6 +110,9 @@ Vocabulary entries are JSON objects defined and validated against `schemas/vocab
 # Run schema and taxonomy validation, index mapping, partitive/contraction checks,
 # and the vocabulary quality regression gate
 npm run validate
+
+# Fail if an entry's language field disagrees with its vocabulary/functional-phrase folder
+npm run check:language-folders
 
 # Check vocabulary quality against the accepted baseline only
 npm run quality

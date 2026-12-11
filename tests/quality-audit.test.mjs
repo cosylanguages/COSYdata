@@ -10,8 +10,14 @@ const validEntry = {
   word: 'cat',
   language: 'en',
   form: 'noun',
-  definitions: ['A small domesticated animal.'],
-  examples: ['The cat sleeps on the chair.'],
+  level: 'A1',
+  introduced_at: 'A1',
+  cefr_views: {
+    A1: {
+      definitions: ['A small domesticated animal.'],
+      examples: ['The cat sleeps on the chair.'],
+    },
+  },
   transcription: '/kæt/',
   emoji: '🐈',
 };
@@ -22,6 +28,27 @@ function findingsFor(entries) {
 
 test('accepts a complete entry', () => {
   assert.deepEqual(findingsFor([validEntry]), {});
+});
+
+test('accepts a formless formula with a view valency', () => {
+  const formula = {
+    ...validEntry,
+    id: 'en:let-s:expression',
+    word: "let's",
+    level: 'A2',
+    introduced_at: 'A2',
+    unit_type: 'formula',
+    pos: 'verb',
+    cefr_views: {
+      A2: {
+        definitions: ['Used to make a suggestion involving yourself and others.'],
+        examples: ["Let's go to the park together."],
+        valency: ['+ bare infinitive'],
+      },
+    },
+  };
+  delete formula.form;
+  assert.deepEqual(findingsFor([formula]), {});
 });
 
 test('accepts idioms and proverbs without a transcription', () => {
@@ -39,9 +66,7 @@ test('still requires a transcription for phrases', () => {
 });
 
 test('reports missing definitions and examples', () => {
-  const entry = { ...validEntry };
-  delete entry.definitions;
-  delete entry.examples;
+  const entry = { ...validEntry, cefr_views: { A1: {} } };
   const findings = findingsFor([entry]);
   assert.deepEqual(findings['missing-definitions'], ['en:cat:noun']);
   assert.deepEqual(findings['missing-examples'], ['en:cat:noun']);
@@ -57,7 +82,12 @@ test('reports a pseudo-IPA transcription and a template example', () => {
   const entry = {
     ...validEntry,
     transcription: '/cat/',
-    examples: ["Il utilise l'expression \"cat\" dans sa conversation."],
+    cefr_views: {
+      A1: {
+        ...validEntry.cefr_views.A1,
+        examples: ["Il utilise l'expression \"cat\" dans sa conversation."],
+      },
+    },
   };
   const findings = findingsFor([entry]);
   assert.deepEqual(findings['pseudo-transcription'], ['en:cat:noun']);

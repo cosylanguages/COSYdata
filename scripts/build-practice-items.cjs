@@ -15,6 +15,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { readEntries, LEVELS } = require('./lib/vocabulary-scan.cjs');
+const { viewDefinitions, viewExamples } = require('./lib/cefr-views.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const PRACTICE = path.join(ROOT, 'practice');
@@ -23,6 +24,16 @@ const FACETS = path.join(ROOT, 'taxonomy', 'practice-facets.json');
 const DEFINING_ARTICLES = new Set(['le', 'la', 'les', "l'", 'l’']);
 const INDEFINITE_ARTICLES = new Set(['un', 'une']);
 const VOCAB_LEVELS = new Set(['A1', 'A2']);
+
+function firstDefinition(entry, level) {
+  const defs = viewDefinitions(entry, level || entry.level);
+  return defs.length ? String(defs[0] || '').trim() : '';
+}
+
+function firstExample(entry, level) {
+  const exs = viewExamples(entry, level || entry.level);
+  return exs.length ? String(exs[0] || '').trim() : '';
+}
 const NUMBER_LABELS = {
   singular: 'Singular only',
   both: 'Singular and plural',
@@ -113,8 +124,8 @@ function genderItem(entry, file, genders) {
   if (!word || !GENDER_LABELS[gender] || !genders.includes(gender)) return null;
   if (capitalized(word) && entry.language !== 'de') return null;
 
-  const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
-  const example = Array.isArray(entry.examples) ? String(entry.examples[0] || '').trim() : '';
+  const definition = firstDefinition(entry, entry.level);
+  const example = firstExample(entry, entry.level);
   const article = articleFor(entry);
   const elision = article.endsWith("'") || article.endsWith('’');
   const phrase = article ? ` (${article}${elision ? '' : ' '}${word})` : '';
@@ -159,7 +170,7 @@ function agreementItems(entry, file, nounPools) {
   const forms = unique([word, feminine, masculinePlural, femininePlural]);
   if (forms.length < 3) return [];
 
-  const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
+  const definition = firstDefinition(entry, entry.level);
   const options = forms.map((form) => ({ value: form, label: form }));
   const items = [];
 
@@ -210,7 +221,7 @@ function agreementItems(entry, file, nounPools) {
 
 function vocabularyItem(entry, file, pool) {
   const word = String(entry.word || '').trim();
-  const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
+  const definition = firstDefinition(entry, entry.level);
   if (!word || definition.length < 12 || (capitalized(word) && entry.language !== 'de')) return null;
 
   const lowerWord = word.toLowerCase();
@@ -251,7 +262,7 @@ function vocabularyItem(entry, file, pool) {
     `${entry.id}#vocab:recognize:options`
   );
 
-  const example = Array.isArray(entry.examples) ? String(entry.examples[0] || '').trim() : '';
+  const example = firstExample(entry, entry.level);
   const exampleLine = example ? ` Example: ${example}` : '';
   const stimulus = { text: word };
   if (entry.emoji) stimulus.emoji = entry.emoji;
@@ -299,8 +310,8 @@ function numberItem(entry, file) {
   if (!word || !number || !NUMBER_LABELS[number]) return null;
   if (capitalized(word) && entry.language !== 'de') return null;
 
-  const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
-  const example = Array.isArray(entry.examples) ? String(entry.examples[0] || '').trim() : '';
+  const definition = firstDefinition(entry, entry.level);
+  const example = firstExample(entry, entry.level);
   const workaround = String(entry.singular_workaround || '').trim();
   const options = ['singular', 'both', 'plural', 'invariable'].map(function (value) {
     return { value, label: NUMBER_LABELS[value] };
@@ -372,8 +383,8 @@ function pluralItem(entry, file, pool) {
     `${entry.id}#plural:options`
   );
 
-  const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
-  const example = Array.isArray(entry.examples) ? String(entry.examples[0] || '').trim() : '';
+  const definition = firstDefinition(entry, entry.level);
+  const example = firstExample(entry, entry.level);
   const exampleLine = example ? ` Example: ${example}` : '';
   const stimulus = { text: word };
   if (entry.emoji) stimulus.emoji = entry.emoji;
@@ -439,8 +450,8 @@ function articleItem(entry, file, kind) {
     return null;
   }
 
-  const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
-  const example = Array.isArray(entry.examples) ? String(entry.examples[0] || '').trim() : '';
+  const definition = firstDefinition(entry, entry.level);
+  const example = firstExample(entry, entry.level);
   const exampleLine = example ? ` Example: ${example}` : '';
   const stimulus = { text: `___ ${word}` };
   if (entry.emoji) stimulus.emoji = entry.emoji;
@@ -559,7 +570,7 @@ function buildVocabulary(lang) {
 
   for (const { entry, file } of entries) {
     if (!VOCAB_LEVELS.has(entry.level)) continue;
-    const definition = Array.isArray(entry.definitions) ? String(entry.definitions[0] || '').trim() : '';
+    const definition = firstDefinition(entry, entry.level);
     if (definition.length < 12) continue;
     if (!pools.has(entry.level)) pools.set(entry.level, []);
     pools.get(entry.level).push({ entry, file, definition });

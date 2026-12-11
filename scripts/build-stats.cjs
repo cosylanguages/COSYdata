@@ -48,6 +48,12 @@ const COVERAGE_FIELDS = [
 ];
 
 function isFilled(entry, field) {
+  if (field === 'definitions') {
+    return Object.values(entry.cefr_views || {}).some((view) => Array.isArray(view.definitions) && view.definitions.length > 0);
+  }
+  if (field === 'examples') {
+    return Object.values(entry.cefr_views || {}).some((view) => Array.isArray(view.examples) && view.examples.length > 0);
+  }
   const value = entry[field];
   if (Array.isArray(value)) return value.length > 0;
   if (typeof value === 'string') return value.trim().length > 0;
@@ -153,7 +159,7 @@ function build() {
       functional_phrase_languages: new Set(phrases.entries.map((entry) => entry.language)).size
     },
     by_level: byLevel,
-    by_form: ranked(tally(entries, (entry) => entry.form)),
+    by_form: ranked(tally(entries, (entry) => entry.form || entry.unit_type || entry.pos)),
     coverage: coverageOf(entries),
     languages: languages.map((code) => {
       const languageEntries = byLanguage.get(code);

@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const { canonicalDomain, canonicalTheme } = require('./lib/metadata-aliases.cjs');
+const { canonicalTheme } = require('./lib/metadata-aliases.cjs');
 
 const TARGET_LANGS = ['en', 'fr', 'it', 'ru', 'el'];
 
@@ -17,8 +17,6 @@ const ALLOWED_FORMS = new Set([
   'phrase',
   'interjection'
 ]);
-
-const ALLOWED_DOMAINS = new Set(['general', 'spoken', 'travel']);
 
 const LEVEL_RANKS = {
   A1: 0,
@@ -218,7 +216,6 @@ function main() {
 
   TARGET_LANGS.forEach((lang) => {
     violations[lang] = {
-      domainViolations: [],
       formViolations: [],
       levelViolations: [],
       duplicateIds: [],
@@ -258,30 +255,6 @@ function main() {
       }
     });
 
-    // Domain check: general/spoken/travel only, general must be first
-    entries.forEach((e) => {
-      if (!e.domain) {
-        violations[lang].domainViolations.push(`Entry '${e.id}' has missing domain`);
-        totalViolations++;
-        return;
-      }
-      const tags = e.domain.split(',').map((s) => s.trim()).filter(Boolean).map((tag) => canonicalDomain(tag, lang));
-      if (tags.length === 0 || tags[0] !== 'general') {
-        violations[lang].domainViolations.push(
-          `Entry '${e.id}' domain '${e.domain}' must have 'general' as first tag`
-        );
-        totalViolations++;
-      }
-      tags.forEach((tag) => {
-        if (!ALLOWED_DOMAINS.has(tag)) {
-          violations[lang].domainViolations.push(
-            `Entry '${e.id}' domain tag '${tag}' not allowed at A1`
-          );
-          totalViolations++;
-        }
-      });
-    });
-
     // Form check: allowed forms only
     entries.forEach((e) => {
       if (!e.form || !ALLOWED_FORMS.has(e.form)) {
@@ -292,18 +265,19 @@ function main() {
       }
     });
 
-    // Level check: level must be A1 or A1, equal to min of levels array if present
+    // Level check: level must be A1 and equal to the lowest cefr_views key.
     entries.forEach((e) => {
-      if (e.level !== 'A1' && e.level !== 'A1') {
+      if (e.level !== 'A1') {
         violations[lang].levelViolations.push(
-          `Entry '${e.id}' level '${e.level}' must be 'A1' or 'A1'`
+          `Entry '${e.id}' level '${e.level}' must be 'A1'`
         );
         totalViolations++;
       }
-      if (Array.isArray(e.levels) && e.levels.length > 0) {
+      const viewLevels = Object.keys(e.cefr_views || {});
+      if (viewLevels.length > 0) {
         let minRank = Infinity;
         let minLvl = null;
-        e.levels.forEach((l) => {
+        viewLevels.forEach((l) => {
           const rank = LEVEL_RANKS[l] !== undefined ? LEVEL_RANKS[l] : 99;
           if (rank < minRank) {
             minRank = rank;
@@ -312,7 +286,7 @@ function main() {
         });
         if (minLvl && e.level !== minLvl) {
           violations[lang].levelViolations.push(
-            `Entry '${e.id}' level '${e.level}' does not equal min of levels [${e.levels.join(', ')}] ('${minLvl}')`
+            `Entry '${e.id}' level '${e.level}' does not equal min of cefr_views [${viewLevels.join(', ')}] ('${minLvl}')`
           );
           totalViolations++;
         }
@@ -461,7 +435,7 @@ function main() {
     }
 
     const v = violations[lang];
-    console.log(`  Violations: Domains=${v.domainViolations.length}, Forms=${v.formViolations.length}, Levels=${v.levelViolations.length}, DuplicateIDs=${v.duplicateIds.length}, DuplicateWordFormSense=${v.duplicateWordFormSense.length}, MissingPartitives=${v.missingPartitives.length}, MissingContractions=${v.missingContractions.length}`);
+    console.log(`  Violations: Forms=${v.formViolations.length}, Levels=${v.levelViolations.length}, DuplicateIDs=${v.duplicateIds.length}, DuplicateWordFormSense=${v.duplicateWordFormSense.length}, MissingPartitives=${v.missingPartitives.length}, MissingContractions=${v.missingContractions.length}`);
     console.log(`  Missing Essentials: ${missingEssentials[lang].length}`);
 
     if (targetData && targetData.themes) {
@@ -518,7 +492,6 @@ function main() {
     }
 
     const vCount =
-      violations[lang].domainViolations.length +
       violations[lang].formViolations.length +
       violations[lang].levelViolations.length +
       violations[lang].duplicateIds.length +
@@ -534,7 +507,6 @@ function main() {
   TARGET_LANGS.forEach((lang) => {
     const v = violations[lang];
     const totalV =
-      v.domainViolations.length +
       v.formViolations.length +
       v.levelViolations.length +
       v.duplicateIds.length +
@@ -544,12 +516,6 @@ function main() {
 
     if (totalV > 0) {
       md += `#### Structural & Policy Violations (${totalV})\n\n`;
-      if (v.domainViolations.length > 0) {
-        md += `##### Domain Violations (${v.domainViolations.length})\n`;
-        v.domainViolations.slice(0, 15).forEach((item) => (md += `- ${item}\n`));
-        if (v.domainViolations.length > 15) md += `- *...and ${v.domainViolations.length - 15} more*\n`;
-        md += `\n`;
-      }
       if (v.formViolations.length > 0) {
         md += `##### Form Violations (${v.formViolations.length})\n`;
         v.formViolations.slice(0, 15).forEach((item) => (md += `- ${item}\n`));

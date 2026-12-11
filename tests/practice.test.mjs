@@ -6,6 +6,7 @@ import vm from 'node:vm';
 import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
+import { viewDefinitions } from '../shared/cefr-views.js';
 
 const require = createRequire(import.meta.url);
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -72,7 +73,7 @@ test('every item is the entry it claims to be', () => {
             assert.ok(item.stimulus.text.endsWith(' ___'), `${item.id}: stimulus leaves a gap for the adjective`);
             assert.ok(item.explain.includes('singular'), `${item.id}: explanation names the number`);
           } else if (item.facet === 'word.vocab.recognize') {
-            const definition = String(entry.definitions && entry.definitions[0] || '').trim();
+            const definition = String(viewDefinitions(entry, entry.level)[0] || '').trim();
             assert.equal(item.id, `${entry.id}#vocab:recognize`, `${item.id}: id is the entry id plus the facet`);
             assert.equal(item.answer, definition, `${item.id}: answer is the entry definition`);
             assert.equal(item.stimulus.text, entry.word, `${item.id}: stimulus is the headword`);
@@ -157,7 +158,7 @@ test('vocabulary items use same-level definitions and three distinct options', (
   const entries = new Map(all.map(({ entry }) => [entry.id, entry]));
   const definitionsByLevel = new Map();
   for (const { entry } of all) {
-    const definition = String(entry.definitions && entry.definitions[0] || '').trim();
+    const definition = String(viewDefinitions(entry, entry.level)[0] || '').trim();
     if (definition.length < 12) continue;
     if (!definitionsByLevel.has(entry.level)) definitionsByLevel.set(entry.level, new Set());
     definitionsByLevel.get(entry.level).add(definition);
@@ -175,11 +176,11 @@ test('vocabulary items use same-level definitions and three distinct options', (
       assert.ok(definitionsByLevel.get(item.level).has(option.value), `${item.id}: option comes from ${item.level}`);
     }
     const entry = entries.get(item.source.entry);
-    assert.ok(String(entry.definitions[0] || '').trim().length >= 12, `${item.id}: source definition is long enough`);
+    assert.ok(String(viewDefinitions(entry, entry.level)[0] || '').trim().length >= 12, `${item.id}: source definition is long enough`);
   }
 
   const shortEntry = all.find(({ entry }) => {
-    const definition = String(entry.definitions && entry.definitions[0] || '').trim();
+    const definition = String(viewDefinitions(entry, entry.level)[0] || '').trim();
     return ['A1', 'A2'].includes(entry.level) && definition.length > 0 && definition.length < 12;
   });
   if (shortEntry) {

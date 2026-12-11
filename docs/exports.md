@@ -22,7 +22,7 @@ generator would write.
 They answer different questions. JSONL is the data: no column is dropped, arrays
 stay arrays, and a consumer that needs `regional_equivalents` or
 `transcription_variants` finds them. CSV is the reading surface: one row per
-entry, definitions and examples joined into a single cell, openable in a
+entry, the definitions and examples for its level joined into a single cell, openable in a
 spreadsheet without a parser.
 
 The CSV columns are listed in `scripts/build-exports.cjs` and described on the

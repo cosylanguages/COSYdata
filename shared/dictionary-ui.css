@@ -1290,3 +1290,204 @@ input::placeholder, textarea::placeholder {
   font-size: 0.84rem;
   font-weight: 600;
 }
+
+/* ==========================================================================
+   Printed-lexicon refinements
+   Square corners, ink rules, hard offset shadows and a part-of-speech index
+   tab per card. Declared last so these values win over the rounded defaults.
+   ========================================================================== */
+
+/* Part-of-speech families: one muted ink per family, used for the index tab,
+   the form label, the grammar chips and the definition markers. */
+.cosy-dict-card[data-form="noun"],
+.cosy-dict-card[data-form="pronoun"],
+.cosy-dict-card[data-form="determiner"],
+.cosy-dict-card[data-form="article"],
+.cosy-dict-card[data-form="number"] {
+  --pos-ink: var(--cosy-ink-blue, #3a5298);
+}
+
+.cosy-dict-card[data-form="verb"],
+.cosy-dict-card[data-form="phrasal_verb"] {
+  --pos-ink: var(--cosy-ink-coral, #b84318);
+}
+
+.cosy-dict-card[data-form="adjective"],
+.cosy-dict-card[data-form="adverb"] {
+  --pos-ink: var(--cosy-ink-green, #2f6b3f);
+}
+
+.cosy-dict-card[data-form="preposition"],
+.cosy-dict-card[data-form="postposition"],
+.cosy-dict-card[data-form="conjunction"],
+.cosy-dict-card[data-form="particle"],
+.cosy-dict-card[data-form="suffix"] {
+  --pos-ink: var(--cosy-ink-honey, #945e05);
+}
+
+.cosy-dict-card[data-form="idiom"],
+.cosy-dict-card[data-form="proverb"],
+.cosy-dict-card[data-form="phrase"],
+.cosy-dict-card[data-form="expression"],
+.cosy-dict-card[data-form="interjection"] {
+  --pos-ink: var(--cosy-color-plum, #7a5c3a);
+}
+
+/* Card: square, hard offset shadow, coloured index tab on the left. */
+.cosy-dict-card {
+  border-radius: 0;
+  border: 1px solid color-mix(in srgb, var(--cosy-color-ink, #1c1917) 16%, transparent);
+  border-left: 4px solid var(--pos-ink, color-mix(in srgb, var(--cosy-color-ink, #1c1917) 22%, transparent));
+  box-shadow: 3px 3px 0 color-mix(in srgb, var(--cosy-color-ink, #1c1917) 12%, transparent);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.cosy-dict-card:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 color-mix(in srgb, var(--cosy-color-ink, #1c1917) 18%, transparent);
+}
+
+.cosy-dict-card.is-expanded {
+  border-color: color-mix(in srgb, var(--pos-ink, var(--cosy-color-ink, #1c1917)) 55%, transparent);
+  border-left-color: var(--pos-ink, var(--cosy-dict-accent));
+  box-shadow: 4px 4px 0 color-mix(in srgb, var(--pos-ink, var(--cosy-color-ink, #1c1917)) 22%, transparent);
+}
+
+/* Framed emoji plate. */
+.cosy-dict-emoji {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 4px;
+  box-sizing: border-box;
+  border: 1px solid color-mix(in srgb, var(--cosy-color-ink, #1c1917) 16%, transparent);
+  border-radius: 0;
+  background: var(--cosy-color-cream, #faf7f2);
+}
+
+.cosy-dict-emoji .cosy-emoji {
+  width: 100%;
+  height: 100%;
+}
+
+/* Header: a hairline under the entry, display headword. */
+.cosy-dict-card-header {
+  align-items: flex-start;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--cosy-color-ink, #1c1917) 10%, transparent);
+}
+
+.cosy-dict-headword {
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+}
+
+/* Badges and chips: square, no pills. */
+.cosy-dict-badge,
+.cosy-dict-chip,
+.cosy-dict-chip-link,
+.cosy-dict-tag-chip,
+.cosy-dict-grammar-chip,
+.cosy-dict-variant-add {
+  border-radius: 0;
+}
+
+.cosy-dict-card[data-form] .cosy-dict-badge-form {
+  background: color-mix(in srgb, var(--pos-ink, var(--cosy-dict-badge-text)) 12%, transparent);
+  color: var(--pos-ink, var(--cosy-dict-badge-text));
+  letter-spacing: 0.08em;
+}
+
+/* Grammar glance: outlined small caps in the family ink. */
+.cosy-dict-grammar-chip {
+  border: 1px solid color-mix(in srgb, var(--pos-ink, var(--cosy-color-ink, #1c1917)) 30%, transparent);
+  background: transparent;
+  color: var(--pos-ink, var(--cosy-dict-chip-text));
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+}
+
+.cosy-dict-grammar-block {
+  border-left: 3px solid var(--pos-ink, var(--cosy-dict-accent));
+  background: color-mix(in srgb, var(--pos-ink, var(--cosy-color-sage, #416b49)) 6%, var(--cosy-color-cream, #faf7f2));
+}
+
+/* Definition markers carry the family ink. */
+.cosy-dict-definitions li::marker {
+  color: var(--pos-ink, var(--cosy-dict-accent));
+  font-weight: 700;
+}
+
+/* Example sentences read in Literata with the family rule. */
+.cosy-dict-example-item {
+  border-left-color: var(--pos-ink, var(--cosy-dict-accent));
+  font-family: 'Literata', Georgia, serif;
+}
+
+/* Secondary part-of-speech role shown in the expanded panel. */
+.cosy-dict-pos-row {
+  margin-bottom: 0.4rem;
+}
+
+.cosy-dict-badge-pos {
+  background: transparent;
+  color: var(--pos-ink, var(--cosy-dict-text-muted));
+  border: 1px solid color-mix(in srgb, var(--pos-ink, var(--cosy-color-ink, #1c1917)) 35%, transparent);
+  letter-spacing: 0.08em;
+}
+
+/* Buttons and fields: square with a hard shadow. */
+.cosy-dict-expand-btn,
+.cosy-dict-load-more-btn,
+.cosy-dict-search-input,
+.cosy-dict-filter-select,
+.cosy-dict-lang-select {
+  border-radius: 0;
+}
+
+.cosy-dict-expand-btn {
+  box-shadow: 2px 2px 0 color-mix(in srgb, var(--cosy-color-ink, #1c1917) 14%, transparent);
+}
+
+.cosy-dict-expand-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 color-mix(in srgb, var(--cosy-color-ink, #1c1917) 20%, transparent);
+}
+
+/* Secondary surfaces: same square, hard-shadow treatment as the entry cards. */
+.cosy-dict-word-count,
+.cosy-dict-variety-banner,
+.cosy-dict-variants,
+.cosy-dict-autocomplete,
+.cosy-dict-filter-toolbar,
+.cosy-dict-show-all-btn,
+.cosy-dict-export-btn,
+.cosy-dict-wotd,
+.cosy-dict-wotd-badge,
+.cosy-dict-letter-btn,
+.cosy-dict-user-card,
+.cosy-dict-tile-card,
+.cosy-dict-level-card,
+.cosy-dict-domain-card,
+.cosy-dict-empty,
+.cosy-dict-audio-btn,
+.cosy-dict-footer-content,
+.cosy-dict-eco-link,
+.cosy-dict-tool-link,
+.cosy-dict-regional-notes {
+  border-radius: 0;
+}
+
+.cosy-dict-wotd,
+.cosy-dict-tile-card,
+.cosy-dict-level-card,
+.cosy-dict-domain-card,
+.cosy-dict-footer-content {
+  box-shadow: 3px 3px 0 color-mix(in srgb, var(--cosy-color-ink, #1c1917) 12%, transparent);
+}
+
+.cosy-dict-autocomplete {
+  box-shadow: 4px 4px 0 color-mix(in srgb, var(--cosy-color-ink, #1c1917) 16%, transparent);
+}

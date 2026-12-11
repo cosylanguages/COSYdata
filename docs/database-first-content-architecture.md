@@ -26,7 +26,7 @@ The platform defines exactly **14 Content Object Types**. Each object type share
 | :--- | :--- | :--- |
 | **Lesson** | Instructional learning module structuring learning activities and content. | `sections`, `prerequisites`, `summary`, `teacher_notes` |
 | **Dialogue** | Multi-speaker conversational transcript with turn-by-turn timing and audio sync. | `turns` (speaker, text, audio_ref, translation), `context` |
-| **Vocabulary** | Lexical item, headword entry, phrase, or idiomatic expression. | `word`, `form`, `transcription`, `definitions`, `examples`, `gender` |
+| **Vocabulary** | Lexical item, headword entry, phrase, or idiomatic expression. | `word`, `form`, `transcription`, `cefr_views`, `gender` |
 | **Grammar** | Explicit structural rules, conjugation tables, and linguistic explanations. | `rule_statement`, `patterns`, `tables`, `exceptions` |
 | **Exercise** | Single interactive practice task (fill-in-the-blank, reorder, matching). | `exercise_type`, `prompt`, `options`, `correct_answer`, `hints` |
 | **Quiz** | Assessment collection of multiple exercises or questions evaluated as a unit. | `questions` (array of Exercise refs), `passing_score`, `time_limit` |
