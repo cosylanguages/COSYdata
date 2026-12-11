@@ -8,10 +8,10 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 51049 |
-| Entries with `pos` | 20118 |
+| Entries scanned | 51228 |
+| Entries with `pos` | 20297 |
 | Entries missing `pos` where required | 194 |
-| Entries with `unit_type` | 15886 |
+| Entries with `unit_type` | 16065 |
 | Multiword entries missing `unit_type` | 20 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
@@ -24,8 +24,8 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Idioms/proverbs/interjections/formulas missing `register` | 4 |
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
-| Interjections | 207 |
-| Proverbs | 100 |
+| Interjections | 213 |
+| Proverbs | 163 |
 
 ## By language
 
@@ -38,7 +38,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | el | 3355 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 10 |
 | en | 16413 | 0 | 0 | 158 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 24 | 60 |
 | es | 2434 | 184 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 6145 | 0 | 17 | 72 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 10 |
+| fr | 6324 | 0 | 17 | 72 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 73 |
 | hy | 1362 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
 | it | 4406 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 10 |
 | ka | 2809 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
@@ -53,17 +53,17 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | noun | 26075 |
 | verb | 8142 |
 | adjective | 6316 |
-| idiom | 3629 |
-| phrase | 2371 |
+| idiom | 3660 |
+| phrase | 2449 |
 | number | 1605 |
-| adverb | 1098 |
+| adverb | 1099 |
 | phrasal_verb | 571 |
 | pronoun | 349 |
 | preposition | 278 |
-| interjection | 207 |
+| interjection | 213 |
+| proverb | 163 |
 | conjunction | 145 |
 | determiner | 103 |
-| proverb | 100 |
 | postposition | 27 |
 | particle | 19 |
 | article | 8 |

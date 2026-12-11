@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **51,049**
-- Entries inside declared scope: **50,697**
-- Missing against in-scope floors: **24,173** entries
+- Entries audited: **51,228**
+- Entries inside declared scope: **50,876**
+- Missing against in-scope floors: **24,014** entries
 - Missing pronunciation (IPA or transliteration, excluding idioms and proverbs): **0**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -30,7 +30,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `el` | 1246 | 1279 | **315** ! | **291** ! | **84** ! | **140** ! | 3355 | 3970 |
 | `en` | 1833 | 3289 | 3962 | 3781 | 2406 | 1142 | 16413 | 0 |
 | `es` | 913 | 1202 | **182** ! | **137** ! | - (0) | - (0) | 2434 | 2681 |
-| `fr` | 1850 | 1400 | **1164** ! | **731** ! | **554** ! | **446** ! | 6145 | 1905 |
+| `fr` | 1852 | 1418 | **1250** ! | **769** ! | **587** ! | **448** ! | 6324 | 1746 |
 | `hy` | 900 | **462** ! | - (0) | - (0) | - (0) | - (0) | 1362 | 738 |
 | `it` | 1358 | **927** ! | **1013** ! | **562** ! | **355** ! | **191** ! | 4406 | 2952 |
 | `ka` | 1155 | 1302 | - (7) | - (129) | - (90) | - (126) | 2809 | 0 |
@@ -50,7 +50,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 4 | `pt` | 2282 | 2836 | 73 |
 | 5 | `es` | 2434 | 2681 | 58 |
 | 6 | `de` | 2808 | 2530 | 59 |
-| 7 | `fr` | 6145 | 1905 | 38 |
+| 7 | `fr` | 6324 | 1746 | 38 |
 | 8 | `br` | 584 | 1516 | 54 |
 | 9 | `cv` | 654 | 1446 | 58 |
 | 10 | `hy` | 1362 | 738 | 20 |
@@ -138,16 +138,16 @@ Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2434. Missing against
 
 ### `fr`
 
-Declared scope: A1 → A2 → B1 → B2 → C1 → C2. In-scope entries: 6145. Missing against floors: **1905**. Missing core themes: **38**.
+Declared scope: A1 → A2 → B1 → B2 → C1 → C2. In-scope entries: 6324. Missing against floors: **1746**. Missing core themes: **38**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
-| A1 | 1850 | 900 | 0 | internet, science |
-| A2 | 1400 | 1200 | 0 | — |
-| B1 | 1164 | 1500 | 336 | navigation |
-| B2 | 731 | 1500 | 769 | colors, leisure, shapes |
-| C1 | 554 | 1000 | 446 | administration, animals, clothing, geography, housing, leisure, nature, numbers, shapes, sports, transport |
-| C2 | 446 | 800 | 354 | administration, animals, arts, body, business, crime, education, emotions, environment, family, food, health, internet, media, money, politics, shapes, sports, transport, travel, work |
+| A1 | 1852 | 900 | 0 | internet, science |
+| A2 | 1418 | 1200 | 0 | — |
+| B1 | 1250 | 1500 | 250 | navigation |
+| B2 | 769 | 1500 | 731 | colors, leisure, shapes |
+| C1 | 587 | 1000 | 413 | administration, animals, clothing, geography, housing, leisure, nature, numbers, shapes, sports, transport |
+| C2 | 448 | 800 | 352 | administration, animals, arts, body, business, crime, education, emotions, environment, family, food, health, internet, media, money, politics, shapes, sports, transport, travel, work |
 
 ### `hy`
 
