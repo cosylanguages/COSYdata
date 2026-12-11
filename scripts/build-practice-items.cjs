@@ -346,10 +346,13 @@ function pluralItem(entry, file, pool) {
   if (capitalized(word) && entry.language !== 'de') return null;
 
   const lowerPlural = plural.toLowerCase();
+  const seen = new Set([lowerPlural, word.toLowerCase()]);
   const candidates = pool.filter(function (other) {
     if (other.entry.id === entry.id) return false;
-    if (other.plural.toLowerCase() === lowerPlural) return false;
-    return other.plural.toLowerCase() !== word.toLowerCase();
+    const value = other.plural.toLowerCase();
+    if (seen.has(value)) return false;
+    seen.add(value);
+    return true;
   });
   if (candidates.length < 3) return null;
 

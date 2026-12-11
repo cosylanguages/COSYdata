@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "C1",
-  "count": 701,
+  "count": 702,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -33372,6 +33372,53 @@
       "tags": [
         "law",
         "legal-english"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:wipeout:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "wipeout",
+        "transcription": "/ˈwaɪp.aʊt/",
+        "definition": "A complete defeat or destruction."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« wipeout » has a singular and a plural: « wipeouts ». Example: The team suffered a 5–0 wipeout.",
+      "source": {
+        "entry": "en:wipeout:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/c1/word-families.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=wipeout"
+      },
+      "tags": [
+        "sports",
+        "general"
       ]
     },
     {

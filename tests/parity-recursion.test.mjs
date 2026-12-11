@@ -10,7 +10,7 @@ const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
 test('parity loader includes nested housing vocabulary files', () => {
   const entries = loadLevelEntries(rootDir, 'en', 'a1');
-  assert.equal(entries.length, 1857);
+  assert.equal(entries.length, 1860);
   const nested = entries.filter((entry) => entry._filename.startsWith('housing/'));
   assert.ok(nested.length > 0);
   assert.ok(nested.some((entry) => entry._filename === 'housing/homes.json'));

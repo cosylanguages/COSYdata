@@ -464,9 +464,9 @@ noun. C2 entries: **1,233 → 1,264 (+31)**. English entries: **16,577 → 16,60
 
 A fifteenth pass added **seven noun senses** for `bye`, `dig`, `underline`, `wake`, `fry`, `short`
 and `weep`. They were placed at their real CEFR levels rather than the EVP row level: `underline`
-at B1, `wake` and `short` at B2, `dig` and `weep` at C1, and `bye` and `fry` at C2. Final counts:
-A1 1,857; A2 3,275; B1 3,940; B2 3,902; C1 2,375; C2 1,266. English entries: **16,615**. English
-nouns: **8,701**.
+at B1, `wake` and `short` at B2, `dig` and `weep` at C1, and `bye` and `fry` at C2. Final counts after merging the concurrent English idiom batch:
+A1 1,860; A2 3,376; B1 4,320; B2 4,289; C1 2,498; C2 1,281. English entries: **17,624**. English
+nouns: **8,721**. The noun-gap numbers in the table below are unchanged by the idiom batch.
 
 ## Remaining gap
 
