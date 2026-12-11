@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "A2",
-  "count": 1757,
+  "count": 1758,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -69596,6 +69596,53 @@
       "tags": [
         "travel",
         "vehicles_transportation"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:sign-up:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sign-up",
+        "transcription": "/ˈsaɪn.ʌp/",
+        "definition": "The act of joining a service or activity."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sign-up » has a singular and a plural: « sign-ups ». Example: Sign-up for the course closes on Friday.",
+      "source": {
+        "entry": "en:sign-up:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a2/word-families.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=sign-up"
+      },
+      "tags": [
+        "activities",
+        "general"
       ]
     },
     {

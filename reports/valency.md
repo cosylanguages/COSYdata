@@ -2,7 +2,7 @@
 
 Generated: 2026-12-11
 
-Entries with `valency`: **5899**
+Entries with `valency`: **6145**
 Entries with a complement-taking transitivity but no `valency`: **530** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
@@ -15,7 +15,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv` | 99 |
 | `de` | 317 |
 | `el` | 298 |
-| `en` | 2723 |
+| `en` | 2969 |
 | `es` | 222 |
 | `fr` | 546 |
 | `hy` | 115 |
@@ -30,7 +30,7 @@ Invalid patterns or transitivity conflicts: **0**
 | Form | Entries with valency |
 | --- | ---: |
 | `idiom` | 279 |
-| `phrasal_verb` | 129 |
+| `phrasal_verb` | 375 |
 | `phrase` | 18 |
 | `verb` | 5473 |
 
@@ -38,104 +38,114 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1505 |
-| A2 | 1462 |
-| B1 | 919 |
-| B2 | 851 |
-| C1 | 585 |
-| C2 | 577 |
+| A1 | 1503 |
+| A2 | 1489 |
+| B1 | 1020 |
+| B2 | 943 |
+| C1 | 606 |
+| C2 | 584 |
 
 ## Pattern frequency
 
 | Pattern | Entries |
 | --- | ---: |
-| `sth` | 3712 |
-| `sb` | 622 |
-| `sb/sth` | 497 |
-| `to-infinitive` | 163 |
-| `sth to sb` | 157 |
+| `sth` | 3789 |
+| `sb` | 640 |
+| `sb/sth` | 506 |
+| `to-infinitive` | 164 |
+| `sth to sb` | 160 |
 | `that-clause` | 151 |
 | `sb sth` | 91 |
-| `to sth` | 73 |
+| `to sth` | 86 |
+| `on sth` | 82 |
 | `adj` | 72 |
-| `in sth` | 67 |
-| `on sth` | 64 |
-| `with sb` | 60 |
-| `to sb` | 52 |
-| `with sth` | 42 |
+| `in sth` | 71 |
+| `with sb` | 66 |
+| `to sb` | 57 |
+| `with sth` | 47 |
+| `for sth` | 42 |
 | `gerund` | 33 |
-| `on sb/sth` | 31 |
+| `into sth` | 33 |
+| `on sb/sth` | 33 |
 | `sb to do sth` | 31 |
 | `to a place` | 31 |
-| `for sth` | 30 |
-| `from sth` | 28 |
-| `to sb/sth` | 27 |
+| `to sb/sth` | 31 |
+| `from sth` | 29 |
+| `at sth` | 27 |
 | `in a place` | 26 |
 | `about sb/sth` | 25 |
-| `at sth` | 23 |
-| `into sth` | 21 |
-| `about sth` | 20 |
-| `with sb/sth` | 19 |
+| `with sb/sth` | 23 |
+| `about sth` | 22 |
 | `for sb/sth` | 17 |
-| `through sth` | 15 |
-| `at sb/sth` | 13 |
+| `through sth` | 16 |
+| `of sth` | 15 |
+| `on sb` | 15 |
+| `at sb/sth` | 14 |
 | `of sb/sth` | 13 |
+| `over sth` | 13 |
 | `wh-clause` | 13 |
 | `bare infinitive` | 12 |
-| `of sth` | 12 |
-| `over sth` | 11 |
+| `at sb` | 10 |
 | `from sb/sth` | 9 |
 | `sth to sth` | 9 |
 | `sth with sth` | 9 |
-| `at sb` | 7 |
-| `on sb` | 7 |
+| `for sb` | 8 |
+| `after sb/sth` | 6 |
 | `against sth` | 6 |
+| `out of sth` | 6 |
 | `sb do sth` | 6 |
 | `sb to sth` | 6 |
+| `sb with sth` | 6 |
 | `sth from sb` | 6 |
 | `sth into sth` | 6 |
 | `against sb/sth` | 5 |
+| `from a place` | 5 |
 | `like sb/sth` | 5 |
-| `out of sth` | 5 |
 | `sb about sth` | 5 |
 | `sb for sth` | 5 |
 | `sb sb` | 5 |
 | `sb to sb` | 5 |
-| `sb with sth` | 5 |
 | `around sb/sth` | 4 |
 | `at a place` | 4 |
 | `between sth` | 4 |
-| `from a place` | 4 |
 | `sb adj` | 4 |
 | `sth in sb` | 4 |
 | `sth on sb` | 4 |
-| `for sb` | 3 |
 | `sb of sth` | 3 |
 | `sb/sth as sth` | 3 |
+| `sth from sth` | 3 |
 | `sth in sth` | 3 |
 | `sth on sth` | 3 |
-| `after sb/sth` | 2 |
+| `after sb` | 2 |
 | `for a place` | 2 |
 | `if-clause` | 2 |
 | `into sb/sth` | 2 |
+| `off sth` | 2 |
+| `over sb` | 2 |
+| `sb from gerund` | 2 |
+| `sb from sth` | 2 |
 | `sth for sb` | 2 |
-| `sth from sth` | 2 |
 | `sth onto sb` | 2 |
 | `sth with sb` | 2 |
 | `upon sb/sth` | 2 |
 | `without sth` | 2 |
-| `after sb` | 1 |
+| `across sb/sth` | 1 |
+| `across sth` | 1 |
+| `around sth` | 1 |
 | `as adj` | 1 |
+| `from sb` | 1 |
 | `in sb/sth` | 1 |
 | `like sth` | 1 |
 | `onto sb/sth` | 1 |
-| `sb from gerund` | 1 |
-| `sb from sth` | 1 |
+| `sb for sb` | 1 |
+| `sb into sth` | 1 |
 | `sb on sth` | 1 |
+| `sb out of sth` | 1 |
 | `sth against sth` | 1 |
 | `sth towards sth` | 1 |
 | `to gerund` | 1 |
 | `towards sb/sth` | 1 |
+| `up sth` | 1 |
 
 ## Missing valency (report-only)
 
@@ -383,6 +393,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `en:suffer-from:verb` | B1 | `verb` | `prepositional` |
 | `en:unwind:verb` | B1 | `verb` | `transitive` |
 | `en:wind:verb` | B1 | `verb` | `transitive` |
+| `en:break-the-bank:idiom` | B1 | `idiom` | `transitive` |
 | `en:put-in-a-good-word:idiom` | B2 | `idiom` | `transitive` |
 | `en:take-a-rain-check:idiom` | B2 | `idiom` | `transitive` |
 | `en:pop-the-question:idiom` | B2 | `idiom` | `transitive` |
@@ -426,7 +437,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `en:upset:verb` | B2 | `verb` | `transitive` |
 | `en:weave:verb` | B2 | `verb` | `transitive` |
 | `en:yield-to:verb` | B2 | `verb` | `prepositional` |
-| `en:break-the-bank:idiom` | B2 | `idiom` | `transitive` |
+| `en:roll-out-the-red-carpet:idiom` | B2 | `idiom` | `transitive` |
 | `en:tighten-your-belt:idiom` | B2 | `idiom` | `transitive` |
 | `en:have-a-green-thumb:idiom` | B2 | `idiom` | `transitive` |
 | `en:have-your-head-in-the-clouds:idiom` | B2 | `idiom` | `transitive` |
@@ -435,7 +446,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `en:have-time-on-your-hands:idiom` | B2 | `idiom` | `transitive` |
 | `en:have-a-lot-on-your-plate:idiom` | B2 | `idiom` | `transitive` |
 | `en:get-the-wrong-end-of-the-stick:idiom` | C1 | `idiom` | `transitive` |
-| `en:roll-out-the-red-carpet:idiom` | C1 | `idiom` | `transitive` |
 | `en:rack-your-brain:idiom` | C1 | `idiom` | `transitive` |
 | `en:have-a-whale-of-a-time:idiom` | C1 | `idiom` | `transitive` |
 | `en:keep-your-nose-to-the-grindstone:idiom` | C1 | `idiom` | `transitive` |
