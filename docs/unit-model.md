@@ -24,7 +24,7 @@ is `numeral`.
 | `en:build:verb` | `verb` | `verb` | `word` |
 | `en:give-up:phrasal_verb` | `phrasal_verb` | `verb` | `phrasal_verb` |
 | `en:spill-the-beans:idiom` | `idiom` | `verb` | `idiom` |
-| `en:better-late-than-never:proverb` | `proverb` | `sentence` | `proverb` |
+| `en:better-late-than-never:proverb` | `proverb` | `clause` | `proverb` |
 | `en:thank-you:phrase` | `phrase` | `interjection` | `formula` |
 | `en:let-s:expression` | — | `verb` | `formula` |
 | `en:however:adverb` | `adverb` | `adverb` | `connector` |
@@ -41,7 +41,7 @@ Rules:
   Only contractions such as `d'accordo`/`d'accord` remain `form: phrase` with
   `unit_type: formula`, and adverbial phrases such as `all'angolo` remain `form: phrase`
   with `pos: adverb` and `unit_type: collocation`.
-- Add `proverb` to `form` when the unit is a proverb; use `unit_type: proverb` as well.
+- Add `proverb` to `form` when the unit is a proverb; use `unit_type: proverb` and `pos: clause` as well.
 - A formula may omit `form`; use `unit_type: "formula"` and `pos` as the syntactic anchor. For `let's`, `pos` is `verb` and the active `cefr_views[level]` carries `valency: ["+ bare infinitive"]`.
 
 ## Verbs

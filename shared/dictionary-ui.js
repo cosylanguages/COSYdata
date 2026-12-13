@@ -427,6 +427,7 @@ const TAXONOMY_LOCALIZATIONS = {
       particle: "Particule",
       interjection: "Interjection",
       numeral: "Adjectif numéral",
+      clause: "Proposition",
       sentence: "Phrase"
     },
     unitTypes: {

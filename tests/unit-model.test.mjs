@@ -167,7 +167,7 @@ test('accepts a complete multiword entry', () => {
 
 test('the schema accepts the new unit-model fields', () => {
   assert.equal(validateEntry(completeEntry), true, JSON.stringify(validateEntry.errors));
-  assert.equal(validateEntry({ ...completeEntry, form: 'proverb', pos: 'sentence', unit_type: 'proverb' }), true, JSON.stringify(validateEntry.errors));
+  assert.equal(validateEntry({ ...completeEntry, form: 'proverb', pos: 'clause', unit_type: 'proverb' }), true, JSON.stringify(validateEntry.errors));
   assert.equal(validateEntry({ ...completeEntry, register: 'slang' }), true, JSON.stringify(validateEntry.errors));
 });
 

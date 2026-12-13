@@ -12,7 +12,7 @@ A collision is two distinct headwords in the same language and part of speech th
 - Entries with `sense_group`: **55,411**
 - Entries with `sense_index`: **790**
 - Entries whose `pos` matches the canonical `form` (`number` → `numeral`): **48,189**
-- Distinct sense groups: **55,114**
+- Distinct sense groups: **55,115**
 - Entries without `pos`: **0**
 
 ## Languages
@@ -49,7 +49,7 @@ No collisions between distinct headwords.
 
 ## Case and orthographic variants
 
-Variant groups: **17**
+Variant groups: **16**
 
 | sense_group | words | entry ids |
 | --- | --- | --- |
@@ -67,6 +67,5 @@ Variant groups: **17**
 | `en:pole:noun` | `Pole`, `pole` | `en:pole-1:noun`, `en:pole-geographic:noun`, `en:pole:noun` |
 | `en:state-of-the-art:adjective` | `State of the art`, `state-of-the-art` | `en:state-of-the-art:adjective`, `en:state-of-the-art:idiom` |
 | `es:noruega:noun` | `Noruega`, `noruega` | `es:noruega-1:noun`, `es:noruega:noun` |
-| `fr:après-la-pluie-le-beau-temps:sentence` | `après la pluie le beau temps`, `après la pluie, le beau temps` | `fr:apres-la-pluie-le-beau-temps:idiom`, `fr:apres-la-pluie-le-beau-temps:proverb` |
 | `it:ucraina:noun` | `Ucraina`, `ucraina` | `it:ucraina-1:noun`, `it:ucraina:noun` |
 | `it:un:determiner` | `un`, `un'` | `it:un-apostrofo:determiner`, `it:un:determiner` |

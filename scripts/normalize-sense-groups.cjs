@@ -24,6 +24,7 @@ const POS = new Set([
   'particle',
   'interjection',
   'numeral',
+  'clause',
   'sentence'
 ]);
 
