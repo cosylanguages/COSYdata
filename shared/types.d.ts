@@ -27,6 +27,18 @@ export interface Morphology {
   definiteness?: 'definite' | 'indefinite';
   gender?: Gender | 'common' | 'plural';
   number?: 'singular' | 'plural';
+  value?: number;
+  number_type?: 'cardinal' | 'ordinal' | 'multiplicative' | 'fractional' | 'collective';
+  person?: 1 | 2 | 3;
+  comparative?: string;
+  superlative?: string;
+  short_forms?: {
+    masculine?: string;
+    feminine?: string;
+    neuter?: string;
+    plural?: string;
+  };
+  position?: 'before_noun' | 'after_noun' | 'either';
   case?: 'nominative' | 'accusative' | 'dative' | 'genitive';
   contraction?: {
     preposition: string;

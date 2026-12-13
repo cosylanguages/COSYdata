@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
-- Moved numeral grammar into `morphology`: `value` (1,594 entries) and `number_type` (1,603 entries) for 1,603 number/numeral entries; added both fields to the schema `morphology` object and updated the unit-model, relation and dictionary UI consumers. 1,603 entries changed, 0 added, 0 removed.
+- Moved 5,043 grammar-field occurrences into `morphology` for 2,440 formless-category entries: numerals (`value` 1,594, `number_type` 1,603), pronouns (`person` 16, `number` 15), prepositions (`governs_case` 38, `contraction` 42), adjectives (`comparative` 734, `superlative` 734, `short_forms` 261) and adverbs (`comparative` 3, `superlative` 3). Added the fields to the schema `morphology` object and TypeScript type, and updated the unit-model, relation and dictionary UI consumers. 2,440 entries changed, 0 added, 0 removed. `npm run build`, `npm run validate` and all 25 `test:*` suites pass.
 
 - Corrected proverb metadata: added `clause` to the schema `pos` enum and changed all 164 proverb entries from `pos: "sentence"` to `pos: "clause"`, including the 3 `form: "proverb"` entries that still used `unit_type: "sentence"`. Updated the sense-group keys, unit-model documentation and the French UI label. 164 entries changed, 0 added, 0 removed. `npm run build`, `npm run validate` and all 25 `test:*` suites pass.
 
