@@ -20,7 +20,7 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | Wrong-script strings | 0 |
 | Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 3228 |
+| Strings with above-level content words | 3200 |
 | Strings with many unknown words | 15130 |
 | Sentences above the level length limit | 19 |
 
@@ -28,20 +28,20 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2174 | 0 | 0 | 0 | 0 | 28 | 1221 | 0 |
+| ba | 2174 | 0 | 0 | 0 | 0 | 14 | 1221 | 0 |
 | br | 607 | 0 | 0 | 0 | 0 | 0 | 526 | 3 |
 | cv | 677 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 2962 | 0 | 0 | 0 | 0 | 94 | 115 | 6 |
+| de | 2962 | 0 | 0 | 0 | 0 | 91 | 115 | 6 |
 | el | 3465 | 0 | 0 | 0 | 0 | 44 | 2630 | 0 |
 | en | 18394 | 0 | 0 | 0 | 0 | 2166 | 27 | 5 |
 | es | 2505 | 0 | 0 | 0 | 0 | 85 | 778 | 1 |
 | fr | 7660 | 0 | 0 | 0 | 0 | 237 | 22 | 0 |
 | hy | 1416 | 0 | 0 | 0 | 0 | 5 | 1679 | 0 |
 | it | 4495 | 0 | 0 | 0 | 0 | 427 | 3032 | 4 |
-| ka | 2856 | 0 | 0 | 0 | 0 | 7 | 15 | 0 |
+| ka | 2856 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
 | pt | 2349 | 0 | 0 | 0 | 0 | 85 | 846 | 0 |
 | ru | 3677 | 0 | 0 | 0 | 0 | 33 | 4233 | 0 |
-| tt | 2173 | 0 | 0 | 0 | 0 | 17 | 2 | 0 |
+| tt | 2173 | 0 | 0 | 0 | 0 | 13 | 2 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
 
@@ -79,33 +79,19 @@ None.
 
 A string is listed when it has at least two content words above the entry level and those words are at least 15% of its content words. The bracketed words are `token:level`.
 
-- `ba:kiseu:verb (A1, definitions)`: Берәй нәмәне үткер нәмә менән бүлеү. [үткер:A2, менән:A2]
-- `ba:osou:verb (A1, definitions)`: Һауа аша хәрәкәт итеү. [һауа:A2, аша:A2]
-- `ba:tartyu:verb (A1, definitions)`: Нәмәне үҙеңә табан көс менән йүнәлтеү. [табан:A2, менән:A2]
-- `ba:tanyshtyryu:verb (A1, definitions)`: Яңы кешене икенсе кеше менән таныш итеү. [менән:A2, таныш:A2]
 - `ba:qondoz:noun (A1, definitions)`: Һыу буйында йәшәгән тешле йәнлек. [тешле:A2, йәнлек:A2]
 - `ba:selawsen:noun (A1, definitions)`: Оҙон ҡойроҡло төҫлө ҡош. [ҡойроҡло:A2, төҫлө:A2]
-- `ba:muyyn:noun (A1, definitions)`: Баш менән кәүҙәне тоташтырған өлөш. [менән:A2, өлөш:A2]
-- `ba:baltyr:noun (A1, definitions)`: Аяҡтың тубыҡ менән табан араһы. [менән:A2, табан:A2]
-- `ba:alhyw:adjective (A1, definitions)`: Аҡ менән ҡыҙыл ҡушылған төҫ. [менән:A2, төҫ:A2]
-- `ba:horo:adjective (A1, definitions)`: Аҡ менән ҡара араһындағы төҫ. [менән:A2, төҫ:A2]
-- `ba:tatly:adjective (A1, definitions)`: Шәкәр кеүек тойолған. [шәкәр:A2, кеүек:A2]
-- `ba:rasem:noun (A1, definitions)`: Ҡәләм йәки буяу менән төшөрөлгән һүрәт. [буяу:A2, менән:A2]
 - `ba:harymhaq:noun (A1, definitions)`: Үткер еҫле, тешле үҫемлек. [үткер:A2, еҫле:A2, тешле:A2, үҫемлек:A2]
 - `ba:qyyar:noun (A1, definitions)`: Йәшел төҫлө оҙонса йәшелсә. [төҫлө:A2, йәшелсә:A2]
 - `ba:qoymaq:noun (A1, definitions)`: Йоҡа итеп бешерелгән ҡамыр аҙығы. [йоҡа:A2, ҡамыр:A2]
 - `ba:konbaghysh:noun (A1, definitions)`: Һары сәскәле майлы үҫемлек. [майлы:A2, үҫемлек:A2]
 - `ba:norvegiya:noun (A1, definitions)`: Төньяҡ Европала урынлашҡан дәүләт, баш ҡалаһы — Осло. [дәүләт:A2, осло:A2]
-- `ba:radio:noun (A1, definitions)`: Тауышты һауа аша тапшырыусы ҡорал. [һауа:A2, аша:A2]
-- `ba:internet:noun (A1, examples)`: Интернет аша белем алырға була. [аша:A2, белем:A2]
 - `ba:saska:noun (A1, definitions)`: Хуш еҫле, төҫлө үҫемлек. [еҫле:A2, төҫлө:A2, үҫемлек:A2]
 - `ba:muk:noun (A1, definitions)`: Дымлы урында үҫкән йәшел үҫемлек. [дымлы:A2, үҫемлек:A2]
 - `ba:ena:noun (A1, definitions)`: Тегеү өсөн ҡулланылған осло ҡорал. [тегеү:A2, осло:A2]
 - `ba:es-1:noun (A1, definitions)`: Тегеү өсөн ҡулланылған йоҡа еп. [тегеү:A2, йоҡа:A2]
 - `ba:tungarak:adjective (A1, definitions)`: Тигеҙ йомро формалы. [тигеҙ:A2, йомро:A2, формалы:A2]
-- `ba:tawlek:noun (A1, definitions)`: Көн менән төндән торған ваҡыт. [менән:A2, ваҡыт:A2]
 - `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
-- `ba:ghalim:noun (A1, definitions)`: Фән менән шөғөлләнгән кеше. [фән:A2, менән:A2]
 - `ba:timerse:noun (A1, definitions)`: Тимерҙән әйбер эшләүсе оҫта. [әйбер:A2, оҫта:A2]
 - `de:sollen:verb (A1, definitions)`: Dass etwas erwartet oder verlangt wird. [erwartet:B1, verlangt:B1]
 - `de:versuchen:verb (A1, definitions)`: Sich bemühen, etwas zu schaffen; etwas testen. [schaffen:B1, testen:A2]
@@ -121,12 +107,10 @@ A string is listed when it has at least two content words above the entry level 
 - `de:hoch:adjective (A1, examples)`: Die Miete in dieser Gegend ist sehr hoch. [miete:A2, gegend:B1]
 - `de:niedrig:adjective (A1, definitions)`: Unter dem Durchschnitt an Höhe. [durchschnitt:B1, hohe:A2]
 - `de:schnell:adjective (A1, definitions)`: Sich mit hoher Geschwindigkeit bewegend. [geschwindigkeit:B1, bewegend:A2]
-- `de:guetig:adjective (A1, definitions)`: Großzügig gegenüber anderen. [großzugig:A2, gegenuber:B1]
 - `de:dank:noun (A1, definitions)`: Ausdruck der Anerkennung für eine erhaltene Hilfe oder ein Geschenk. [ausdruck:B1, anerkennung:B2, hilfe:A2, geschenk:B1]
 - `de:interesse:noun (A1, definitions)`: Aufmerksamkeit oder Neugier für ein Thema oder eine Sache. [neugier:A2, thema:A2, sache:A2]
 - `de:lust:noun (A1, definitions)`: Verlangen oder Wunsch nach etwas Gemütlichem oder Leckerem. [verlangen:B1, gemutlichem:A2, leckerem:A2]
 - `de:achten:verb (A1, examples)`: Beim Einkaufen achtet sie immer auf die Qualität. [einkaufen:A2, qualitat:B1]
-- `de:bedanken:verb (A1, definitions)`: Seinen Dank gegenüber einer Person für etwas ausdrücken. [gegenuber:B1, ausdrucken:B2]
 - `de:einverstanden-sein:verb (A1, definitions)`: Eine Entscheidung oder Meinung zustimmend akzeptieren. [entscheidung:B1, meinung:B1, akzeptieren:B1]
 - `de:freuen:verb (A1, definitions)`: Freude bezüglich eines zukünftigen («auf») oder vergangenen/gegenwärtigen Ereignisses («über») empfinden. [freude:A2, ereignisses:B1]
 - `de:interessieren:verb (A1, examples)`: Interessierst du dich für moderne Kunst? [moderne:B1, kunst:A2]
@@ -179,6 +163,22 @@ A string is listed when it has at least two content words above the entry level 
 - `de:die-1:determiner (A1, definitions)`: Bestimmter Artikel für ein weibliches Nomen im Akkusativ oder für eine Pluralgruppe im Nominativ und Akkusativ. [bestimmter:B1, artikel:A2, weibliches:A2]
 - `de:das-1:determiner (A1, definitions)`: Bestimmter Artikel für ein neutrales Nomen im Akkusativ. [bestimmter:B1, artikel:A2]
 - `de:ihr-formal:determiner (A1, definitions)`: Possessivartikel der höflichen Anrede für eine männliche oder neutrale Sache. [anrede:B1, mannliche:A2, sache:A2]
+- `de:ihre-formal:determiner (A1, definitions)`: Possessivartikel der höflichen Anrede für eine weibliche Sache oder eine Pluralgruppe. [anrede:B1, weibliche:A2, sache:A2]
+- `de:ihren-formal:determiner (A1, definitions)`: Possessivartikel der höflichen Anrede für eine männliche Sache im Akkusativ. [anrede:B1, mannliche:A2, sache:A2]
+- `de:nase:noun (A1, definitions)`: Ein Teil des Gesichts zum Riechen. [gesichts:A2, riechen:A2]
+- `de:stiege:noun (A1, definitions)`: Eine Folge von Stufen, die von einem Stockwerk zum anderen führt. [folge:B1, fuhrt:B1]
+- `de:kellnerin:noun (A1, definitions)`: Eine weibliche Person, die im Restaurant bedient. [weibliche:A2, bedient:B1]
+- `de:aussehen:verb (A2, definitions)`: Einen bestimmten Eindruck zu machen. [bestimmten:B1, eindruck:B1]
+- `de:ungesund:adjective (A2, definitions)`: Der Gesundheit schädlich. [gesundheit:B1, schadlich:B1]
+- `de:abhaengen:verb (A2, definitions)`: Von Bedingungen oder Entscheidungen bestimmt werden. [bedingungen:B1, entscheidungen:B1, bestimmt:B1]
+- `de:interessiert:adjective (A2, examples)`: Er ist sehr interessiert an moderner Technologie. [moderner:B1, technologie:B1]
+- `de:problem:noun (A2, definitions)`: Schwierige Situation, die gelöst werden muss. [situation:B1, gelost:B1]
+- `de:schuetzen:verb (A2, definitions)`: Vor Gefahren, Kälte oder Schaden bewahren. [gefahren:B1, schaden:B1, bewahren:B2]
+- `de:schon:particle (A2, definitions)`: Modalpartikel, die eine Erwartung bestätigt oder beruhigt. [erwartung:B2, beruhigt:B1]
+- `de:versicherung:noun (A2, definitions)`: Schützt vor hohen Kosten bei Schäden oder Krankheit. [schaden:B1, krankheit:B1]
+- `de:brettspiel:noun (A2, definitions)`: Ein Spiel mit Figuren oder Karten auf einem flachen Karton. [figuren:B1, flachen:B1]
+- `de:charakter:noun (A2, definitions)`: Die Art, wie ein Mensch denkt und handelt. [art:B1, handelt:B1]
+- `de:bildschirm:noun (A2, definitions)`: Die Fläche, auf der ein Gerät Bilder und Texte zeigt. [flache:B1, gerat:B1]
 
 ### 3.2 Strings with many unknown words
 

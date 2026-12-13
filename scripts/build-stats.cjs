@@ -161,7 +161,7 @@ function build() {
       functional_phrase_languages: new Set(phrases.entries.map((entry) => entry.language)).size
     },
     by_level: byLevel,
-    by_form: ranked(tally(entries, (entry) => entry.form || entry.unit_type || entry.pos)),
+    by_form: ranked(tally(entries, (entry) => entry.form || entry.pos || entry.unit_type)),
     coverage: coverageOf(entries),
     languages: languages.map((code) => {
       const languageEntries = byLanguage.get(code);

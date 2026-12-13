@@ -1,6 +1,6 @@
 # A1 Parity Report
 
-*Generated automatically on 2026-12-09*
+*Generated automatically on 2026-12-13*
 
 ## Target Metrics
 
@@ -11,84 +11,74 @@
 
 | Language | Total | A1 | Deficit/Surplus (Total) | Deficit (A1) | Violations | Missing Essentials |
 | --- | --- | --- | --- | --- | --- | --- |
-| EN | 1776 | 1776 | +107 | +581 | 23 | 5 |
-| FR | 1824 | 1822 | +155 | +627 | 30 | 19 |
-| IT | 1325 | 1325 | -344 | +130 | 72 | 7 |
-| RU | 993 | 993 | -676 | -202 | 63 | 40 |
-| EL | 1196 | 1196 | -473 | +1 | 224 | 35 |
+| EN | 1946 | 1946 | +277 | +751 | 24 | 4 |
+| FR | 1894 | 1894 | +225 | +699 | 29 | 17 |
+| IT | 1406 | 1406 | -263 | +211 | 13 | 6 |
+| RU | 1193 | 1193 | -476 | -2 | 15 | 34 |
+| EL | 1259 | 1259 | -410 | +64 | 7 | 32 |
 
 ### Details: EN
 
-#### Structural & Policy Violations (23)
+#### Structural & Policy Violations (24)
 
-##### Domain Violations (20)
-- Entry 'en:prefer:verb' domain tag 'relocation' not allowed at A1
-- Entry 'en:prefer:verb' domain tag 'professional' not allowed at A1
-- Entry 'en:prefer:verb' domain tag 'exam' not allowed at A1
-- Entry 'en:profile:noun' domain 'spoken, professional' must have 'general' as first tag
-- Entry 'en:profile:noun' domain tag 'professional' not allowed at A1
-- Entry 'en:repeat:verb' domain tag 'professional' not allowed at A1
-- Entry 'en:practice:verb' domain tag 'exam' not allowed at A1
-- Entry 'en:dessert:noun' domain tag 'exam' not allowed at A1
-- Entry 'en:lifestyle:noun' domain tag 'exam' not allowed at A1
-- Entry 'en:preference:noun' domain tag 'professional' not allowed at A1
-- Entry 'en:diet:noun' domain tag 'professional' not allowed at A1
-- Entry 'en:diet:noun' domain tag 'exam' not allowed at A1
-- Entry 'en:emergency:noun' domain tag 'relocation' not allowed at A1
-- Entry 'en:emergency:noun' domain tag 'professional' not allowed at A1
-- Entry 'en:emergency:noun' domain tag 'exam' not allowed at A1
-- *...and 5 more*
-
-##### Form Violations (3)
+##### Form Violations (24)
 - Entry 'en:come-in:phrasal_verb' form 'phrasal_verb' is not an allowed form at A1
 - Entry 'en:listen-to:phrasal_verb' form 'phrasal_verb' is not an allowed form at A1
 - Entry 'en:look-at:phrasal_verb' form 'phrasal_verb' is not an allowed form at A1
+- Entry 'en:not:particle' form 'particle' is not an allowed form at A1
+- Entry 'en:to:particle' form 'particle' is not an allowed form at A1
+- Entry 'en:up:particle' form 'particle' is not an allowed form at A1
+- Entry 'en:off:particle' form 'particle' is not an allowed form at A1
+- Entry 'en:out:particle' form 'particle' is not an allowed form at A1
+- Entry 'en:in:particle' form 'particle' is not an allowed form at A1
+- Entry 'en:on:particle' form 'particle' is not an allowed form at A1
+- Entry 'en:down:particle' form 'particle' is not an allowed form at A1
+- Entry 'en:away:particle' form 'particle' is not an allowed form at A1
+- Entry 'en:back:particle' form 'particle' is not an allowed form at A1
+- Entry 'en:over:particle' form 'particle' is not an allowed form at A1
+- Entry 'en:through:particle' form 'particle' is not an allowed form at A1
+- *...and 9 more*
 
-#### Missing Essentials (5)
+#### Missing Essentials (4)
 
 - **I would like** (expected: `I would like`)
 - **shoes** (expected: `shoes`)
 - **socks** (expected: `socks`)
-- **all** (expected: `all`)
 - **many** (expected: `many`)
 
 ### Details: FR
 
-#### Structural & Policy Violations (10)
+#### Structural & Policy Violations (8)
 
-##### Domain Violations (4)
-- Entry 'fr:accent:noun' domain tag 'exam' not allowed at A1
-- Entry 'fr:tradition:noun' domain tag 'exam' not allowed at A1
-- Entry 'fr:ambition:noun' domain tag 'professional' not allowed at A1
-- Entry 'fr:taper:verb' domain tag 'professional' not allowed at A1
-
-##### Level Violations (2)
-- Entry 'fr:pou:noun' level 'A2' must be 'A1' or 'A1'
-- Entry 'fr:piscine:noun' level 'A2' must be 'A1' or 'A1'
+##### Form Violations (4)
+- Entry 'fr:ne:particle' form 'particle' is not an allowed form at A1
+- Entry 'fr:pas:particle' form 'particle' is not an allowed form at A1
+- Entry 'fr:voici:particle' form 'particle' is not an allowed form at A1
+- Entry 'fr:voila:particle' form 'particle' is not an allowed form at A1
 
 ##### Duplicate Word+Form+Sense (4)
 - Word+form+sense 'vert::noun::' duplicated across IDs: fr:vert:noun, fr:the-vert:noun
 - Word+form+sense 'sale::adjective::' duplicated across IDs: fr:sale:adjective, fr:sale-1:adjective
-- Word+form+sense 'ce soir::phrase::' duplicated across IDs: fr:a-ce-soir:phrase, fr:ce-soir:phrase
+- Word+form+sense 'ce soir::phrase::' duplicated across IDs: fr:ce-soir:phrase, fr:a-ce-soir:phrase
 - Word+form+sense 'qui::pronoun::' duplicated across IDs: fr:qui:pronoun, fr:a-qui:pronoun
 
-##### Missing Partitives (16)
+##### Missing Partitives (17)
 - Noun 'courrier' (fr:courrier:noun, countability 'uncountable') missing required partitive
 - Noun 'calme' (fr:calme:noun, countability 'uncountable') missing required partitive
 - Noun 'faim' (fr:faim:noun, countability 'uncountable') missing required partitive
-- Noun 'identité' (fr:identite:noun, countability 'uncountable') missing required partitive
-- Noun 'affaires' (fr:affaires:noun, countability 'pluralia_tantum') missing required partitive
-- Noun 'Asie' (fr:asie:noun, countability 'uncountable') missing required partitive
 - Noun 'Afrique' (fr:afrique:noun, countability 'uncountable') missing required partitive
+- Noun 'Asie' (fr:asie:noun, countability 'uncountable') missing required partitive
+- Noun 'affaires' (fr:affaires:noun, countability 'pluralia_tantum') missing required partitive
+- Noun 'identité' (fr:identite:noun, countability 'uncountable') missing required partitive
 - Noun 'sable' (fr:sable:noun, countability 'uncountable') missing required partitive
+- Noun 'crème' (fr:creme:noun, countability 'uncountable') missing required partitive
 - Noun 'mort' (fr:mort:noun, countability 'uncountable') missing required partitive
 - Noun 'nettoyage' (fr:nettoyage:noun, countability 'uncountable') missing required partitive
 - Noun 'vie quotidienne' (fr:vie-quotidienne:noun, countability 'uncountable') missing required partitive
 - Noun 'désordre' (fr:desordre:noun, countability 'uncountable') missing required partitive
 - Noun 'lessive' (fr:lessive:noun, countability 'uncountable') missing required partitive
 - Noun 'bois' (fr:bois:noun, countability 'uncountable') missing required partitive
-- Noun 'est' (fr:est:noun, countability 'uncountable') missing required partitive
-- *...and 1 more*
+- *...and 2 more*
 
 ##### Missing Contractions (4)
 - Missing contracted preposition form 'au'
@@ -96,12 +86,10 @@
 - Missing contracted preposition form 'du'
 - Missing contracted preposition form 'des'
 
-#### Missing Essentials (19)
+#### Missing Essentials (17)
 
 - **good luck** (expected: `bonne chance`)
-- **to wake up** (expected: `se réveiller`)
 - **to travel** (expected: `voyager`)
-- **to need** (expected: `avoir besoin`)
 - **to stay** (expected: `rester`)
 - **to wait for/meet** (expected: `rencontrer`)
 - **supermarket** (expected: `supermarché`)
@@ -120,34 +108,17 @@
 
 ### Details: IT
 
-#### Structural & Policy Violations (61)
-
-##### Domain Violations (60)
-- Entry 'it:fornello:noun' has missing domain
-- Entry 'it:credenza:noun' has missing domain
-- Entry 'it:frigorifero:noun' has missing domain
-- Entry 'it:microonde:noun' has missing domain
-- Entry 'it:forno:noun' has missing domain
-- Entry 'it:stufa-da-cucina:noun' has missing domain
-- Entry 'it:doccia:noun' has missing domain
-- Entry 'it:gabinetto:noun' has missing domain
-- Entry 'it:armadio-a-muro:noun' has missing domain
-- Entry 'it:guardaroba:noun' has missing domain
-- Entry 'it:letto:noun' has missing domain
-- Entry 'it:coperta:noun' has missing domain
-- Entry 'it:comodino:noun' has missing domain
-- Entry 'it:cassettiera:noun' has missing domain
-- Entry 'it:tappeto:noun' has missing domain
-- *...and 45 more*
+#### Structural & Policy Violations (1)
 
 ##### Duplicate Word+Form+Sense (1)
 - Word+form+sense 'chi::pronoun::' duplicated across IDs: it:chi:pronoun, it:a-chi:pronoun
 
-##### Missing Partitives (11)
+##### Missing Partitives (12)
 - Noun 'occhiali da sole' (it:occhiali-da-sole:noun, countability 'pluralia_tantum') missing required partitive
 - Noun 'pantaloncini' (it:pantaloncini:noun, countability 'pluralia_tantum') missing required partitive
 - Noun 'gioielli' (it:gioielli:noun, countability 'pluralia_tantum') missing required partitive
 - Noun 'cereali' (it:cereali:noun, countability 'pluralia_tantum') missing required partitive
+- Noun 'fame' (it:fame:noun, countability 'uncountable') missing required partitive
 - Noun 'Stati Uniti' (it:stati-uniti:noun, countability 'pluralia_tantum') missing required partitive
 - Noun 'Paesi Bassi' (it:paesi-bassi:noun, countability 'pluralia_tantum') missing required partitive
 - Noun 'pulizia' (it:pulizia:noun, countability 'uncountable') missing required partitive
@@ -156,42 +127,39 @@
 - Noun 'lavaggio' (it:lavaggio:noun, countability 'uncountable') missing required partitive
 - Noun 'scale' (it:scale:noun, countability 'pluralia_tantum') missing required partitive
 
-#### Missing Essentials (7)
+#### Missing Essentials (6)
 
 - **enjoy your meal** (expected: `buon appetito`)
 - **good luck** (expected: `buona fortuna/in bocca al lupo`)
 - **phone** (expected: `telefono`)
 - **television** (expected: `televisione/tv`)
 - **straight on** (expected: `dritto/sempre dritto/diritto`)
-- **all** (expected: `tutto`)
 - **turn** (expected: `girare`)
 
 ### Details: RU
 
-#### Structural & Policy Violations (63)
+#### Structural & Policy Violations (15)
 
-##### Domain Violations (62)
-- Entry 'ru:plita:noun' has missing domain
-- Entry 'ru:shkaf:noun' has missing domain
-- Entry 'ru:kholodilnik:noun' has missing domain
-- Entry 'ru:mikrovolnovka:noun' has missing domain
-- Entry 'ru:dukhovka:noun' has missing domain
-- Entry 'ru:kukhonnaya-plita:noun' has missing domain
-- Entry 'ru:dush:noun' has missing domain
-- Entry 'ru:tualet:noun' has missing domain
-- Entry 'ru:stennoy-shkaf:noun' has missing domain
-- Entry 'ru:garderob:noun' has missing domain
-- Entry 'ru:odeyalo:noun' has missing domain
-- Entry 'ru:prikrovatnyy-stolik:noun' has missing domain
-- Entry 'ru:komod:noun' has missing domain
-- Entry 'ru:kovyor:noun' has missing domain
-- Entry 'ru:uborka:noun' has missing domain
-- *...and 47 more*
-
-##### Form Violations (1)
+##### Form Violations (11)
 - Entry 'ru:net:particle' form 'particle' is not an allowed form at A1
+- Entry 'ru:ne:particle' form 'particle' is not an allowed form at A1
+- Entry 'ru:ni:particle' form 'particle' is not an allowed form at A1
+- Entry 'ru:zhe:particle' form 'particle' is not an allowed form at A1
+- Entry 'ru:li:particle' form 'particle' is not an allowed form at A1
+- Entry 'ru:by:particle' form 'particle' is not an allowed form at A1
+- Entry 'ru:vot:particle' form 'particle' is not an allowed form at A1
+- Entry 'ru:von:particle' form 'particle' is not an allowed form at A1
+- Entry 'ru:ved:particle' form 'particle' is not an allowed form at A1
+- Entry 'ru:dazhe:particle' form 'particle' is not an allowed form at A1
+- Entry 'ru:tolko:particle' form 'particle' is not an allowed form at A1
 
-#### Missing Essentials (40)
+##### Duplicate Word+Form+Sense (4)
+- Word+form+sense 'мои::determiner::' duplicated across IDs: ru:moi:determiner, ru:moi-1:determiner
+- Word+form+sense 'твои::determiner::' duplicated across IDs: ru:tvoi:determiner, ru:tvoi-1:determiner
+- Word+form+sense 'свои::determiner::' duplicated across IDs: ru:svoi:determiner, ru:svoi-1:determiner
+- Word+form+sense 'все::determiner::' duplicated across IDs: ru:vsyo:determiner, ru:vse:determiner
+
+#### Missing Essentials (34)
 
 - **I don't understand** (expected: `я не понимаю`)
 - **I don't know** (expected: `я не знаю`)
@@ -206,41 +174,23 @@
 - **baby** (expected: `малыш/младенец`)
 - **bathroom** (expected: `ванная`)
 - **supermarket** (expected: `супермаркет`)
-- **post office** (expected: `почта`)
 - **church** (expected: `церковь`)
 - **cinema** (expected: `кинотеатр/кино`)
 - **boat** (expected: `лодка/корабль`)
 - **kind** (expected: `добрый/милый`)
 - **television** (expected: `телевизор`)
 - **newspaper** (expected: `газета`)
-- **photo** (expected: `фото/фотография`)
 - **umbrella** (expected: `зонт/зонтик`)
 - **lesson** (expected: `урок`)
 - **thing** (expected: `вещь`)
-- **people** (expected: `люди`)
-- *...and 15 more*
+- **football** (expected: `футбол`)
+- **near** (expected: `близко/рядом`)
+- **far** (expected: `далеко`)
+- *...and 9 more*
 
 ### Details: EL
 
-#### Structural & Policy Violations (224)
-
-##### Domain Violations (218)
-- Entry 'el:kratao:verb' has missing domain
-- Entry 'el:minima:noun' has missing domain
-- Entry 'el:tilefono:verb' has missing domain
-- Entry 'el:legomai:verb' has missing domain
-- Entry 'el:chairetismos:noun' has missing domain
-- Entry 'el:etoimos:adjective' has missing domain
-- Entry 'el:alfa:noun' has missing domain
-- Entry 'el:epsilon:noun' has missing domain
-- Entry 'el:ita:noun' has missing domain
-- Entry 'el:ichos:noun' has missing domain
-- Entry 'el:vita:noun' has missing domain
-- Entry 'el:gamma:noun' has missing domain
-- Entry 'el:giota:noun' has missing domain
-- Entry 'el:delta:noun' has missing domain
-- Entry 'el:zita:noun' has missing domain
-- *...and 203 more*
+#### Structural & Policy Violations (7)
 
 ##### Form Violations (5)
 - Entry 'el:as:particle' form 'particle' is not an allowed form at A1
@@ -249,10 +199,11 @@
 - Entry 'el:min:particle' form 'particle' is not an allowed form at A1
 - Entry 'el:na:particle' form 'particle' is not an allowed form at A1
 
-##### Duplicate Word+Form+Sense (1)
+##### Duplicate Word+Form+Sense (2)
+- Word+form+sense 'πορτοκαλι::noun::' duplicated across IDs: el:portokali-fruit:noun, el:portokali:noun
 - Word+form+sense 'ποτε::adverb::' duplicated across IDs: el:pote:adverb, el:pote-never:adverb
 
-#### Missing Essentials (35)
+#### Missing Essentials (32)
 
 - **I don't understand** (expected: `δεν καταλαβαίνω`)
 - **I don't know** (expected: `δεν ξέρω`)
@@ -270,16 +221,16 @@
 - **beach** (expected: `παραλία`)
 - **weekend** (expected: `σαββατοκύριακο`)
 - **phone** (expected: `τηλέφωνο`)
-- **computer** (expected: `υπολογιστής`)
 - **television** (expected: `τηλεόραση`)
 - **newspaper** (expected: `εφημερίδα`)
 - **photo** (expected: `φωτογραφία`)
 - **umbrella** (expected: `ομπρέλα`)
 - **address** (expected: `διεύθυνση`)
 - **lesson** (expected: `μάθημα`)
-- **thing** (expected: `πράγμα`)
-- **birthday** (expected: `γενέθλια`)
-- *...and 10 more*
+- **sport** (expected: `άθλημα/σπορ`)
+- **football** (expected: `ποδόσφαιρο`)
+- **straight on** (expected: `ευθεία/κατευθείαν/ίσια`)
+- *...and 7 more*
 
 ## Exempt Essentials Keys (5)
 

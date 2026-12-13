@@ -268,7 +268,7 @@ function collectFindings(entries) {
       }
     }
 
-    const duplicateKey = [entry.language, entry.word, entry.form || entry.unit_type || entry.pos || '', entry.sense || ''].join('\u0000');
+    const duplicateKey = [entry.language, entry.word, entry.form || entry.pos || entry.unit_type || '', entry.sense || ''].join('\u0000');
     if (!wordFormSense.has(duplicateKey)) wordFormSense.set(duplicateKey, []);
     wordFormSense.get(duplicateKey).push(id);
   }
