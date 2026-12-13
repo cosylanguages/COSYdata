@@ -20,8 +20,8 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
-| Numbers missing `number_type` | 2 |
-| Idioms/proverbs/interjections/formulas missing `register` | 2 |
+| Numbers missing `number_type` | 0 |
+| Idioms/proverbs/interjections/formulas missing `register` | 0 |
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
 | Interjections | 215 |
@@ -35,8 +35,8 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | br | 607 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 | cv | 677 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 2962 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
-| el | 3465 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 23 | 0 |
-| en | 18395 | 0 | 61 | 158 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 24 | 0 |
+| el | 3465 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 0 |
+| en | 18395 | 0 | 61 | 158 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 |
 | es | 2505 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
 | fr | 7660 | 0 | 17 | 72 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 0 |
 | hy | 1416 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
@@ -44,18 +44,18 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | ka | 2856 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
 | pt | 2349 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
 | ru | 3677 | 0 | 0 | 254 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 0 |
-| tt | 2173 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 7 | 0 |
+| tt | 2173 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 27664 |
+| noun | 27665 |
 | verb | 8205 |
 | adjective | 8016 |
 | idiom | 3660 |
 | phrase | 2451 |
-| numeral | 1605 |
+| numeral | 1604 |
 | adverb | 1101 |
 | determiner | 633 |
 | phrasal_verb | 571 |
@@ -191,13 +191,11 @@ None.
 
 ### 9. `number_type` missing on numbers
 
-- `tt:ikau:number` (A1)
-- `tt:dista:number` (A2)
+None.
 
 ### 10. `register` missing on idioms/proverbs/interjections/formulas
 
-- `el:eviva:interjection` (undefined, A2)
-- `en:let-s:expression` (undefined, A2)
+None.
 
 ### 11. Invalid `gender` values
 
@@ -214,8 +212,6 @@ None.
 ## Recommended order
 
 1. Fill `transitivity` for the 488 verb(s) listed above.
-2. Fill `number_type` for the 2 number(s) listed above.
-3. Fill `register` for the 2 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 

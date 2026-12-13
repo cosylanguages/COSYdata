@@ -1228,7 +1228,7 @@ No IPA follow-up remains. The archived values are recorded for history only.
 | A2 | `tt:dindar:noun` | диндар | `dindar` | noun | `tt/a2/society.json` |
 | A2 | `tt:dingezche:noun` | диңгезче | `dingezche` | noun | `tt/a2/work.json` |
 | A2 | `tt:diplom:noun` | диплом | `diplom` | noun | `tt/a2/education.json` |
-| A2 | `tt:dista:number` | дистә | `dista` | number | `tt/a2/numbers.json` |
+| A2 | `tt:dista:noun` | дистә | `dista` | noun | `tt/a2/numbers.json` |
 | A2 | `tt:dizainer:noun` | дизайнер | `dizainer` | noun | `tt/a2/work.json` |
 | A2 | `tt:dokument:noun` | документ | `dokument` | noun | `tt/a2/society.json` |
 | A2 | `tt:dolg:noun` | долг | `dolg` | noun | `tt/a2/money.json` |

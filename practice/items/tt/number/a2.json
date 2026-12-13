@@ -4,7 +4,7 @@
   "lang": "tt",
   "facet": "word.number",
   "level": "A2",
-  "count": 966,
+  "count": 967,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -8557,6 +8557,53 @@
       },
       "tags": [
         "education",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:dista:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "дистә",
+        "emoji": "🔟",
+        "definition": "Ун саны."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« дистә » has a singular and a plural: « дистәләр ». Example: Дистә алма сатыла.",
+      "source": {
+        "entry": "tt:dista:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a2/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B4%D0%B8%D1%81%D1%82%D3%99"
+      },
+      "tags": [
+        "numbers",
         "general"
       ]
     },

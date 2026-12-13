@@ -142,9 +142,10 @@ test('flags number without number_type and idiom without register', () => {
   const results = findingsFor([
     { ...base, id: 'en:one:number', word: 'one', form: 'number' },
     { ...base, id: 'en:spill-the-beans:idiom', word: 'spill the beans', form: 'idiom' },
+    { ...base, id: 'en:no-smoke-without-fire:proverb', word: 'No smoke without fire', form: undefined, pos: 'clause', unit_type: 'proverb' },
   ]);
   assert.deepEqual(results.numberTypeMissing.map((r) => r.id), ['en:one:number']);
-  assert.deepEqual(results.registerMissing.map((r) => r.id), ['en:spill-the-beans:idiom']);
+  assert.deepEqual(results.registerMissing.map((r) => r.id), ['en:spill-the-beans:idiom', 'en:no-smoke-without-fire:proverb']);
 });
 
 test('flags invalid gender and article-like plural forms', () => {

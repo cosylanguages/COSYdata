@@ -62,6 +62,8 @@ function findingKey(rule, item) {
 
 const POS_REQUIRED_FORMS = new Set(['phrase', 'idiom', 'proverb', 'phrasal_verb', 'expression', 'interjection']);
 const REGISTER_FORMS = new Set(['idiom', 'proverb', 'interjection']);
+const REGISTER_POS = new Set(['interjection']);
+const REGISTER_UNIT_TYPES = new Set(['idiom', 'proverb', 'formula']);
 const GENDER_VALUES = new Set(['masculine', 'feminine', 'neuter', 'common', 'plural']);
 const ARTICLE_FORMS = new Set([
   'il', 'lo', 'la', 'i', 'gli', 'le', "l'",
@@ -214,7 +216,7 @@ function collect(entries) {
       row.numberTypeMissing += 1;
     }
 
-    if ((REGISTER_FORMS.has(effectiveForm) || entry.unit_type === 'formula') && !entry.register) {
+    if ((REGISTER_FORMS.has(effectiveForm) || REGISTER_POS.has(entry.pos) || REGISTER_UNIT_TYPES.has(entry.unit_type)) && !entry.register) {
       results.registerMissing.push(record);
       row.registerMissing += 1;
     }
