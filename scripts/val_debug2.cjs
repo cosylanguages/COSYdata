@@ -72,10 +72,7 @@ function main() {
   }
 
   function findFiles(dir, fileList = []) {
-    if (
-      !fs.existsSync(dir) ||
-      path.resolve(dir).startsWith(path.join(rootDir, 'vocabulary', '_canonical'))
-    ) return fileList;
+    if (!fs.existsSync(dir)) return fileList;
     const files = fs.readdirSync(dir);
     for (const file of files) {
       const filePath = path.join(dir, file);

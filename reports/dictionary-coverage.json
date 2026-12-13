@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "scripts/audit-dictionary-coverage.cjs",
-  "counting_rule": "One entry is one object with an id under vocabulary/<lang>/**/*.json, excluding index.json, flat-index.json, search-index.json, themes-index.json, *-tracks.json and vocabulary/_canonical.",
+  "counting_rule": "One entry is one object with an id under vocabulary/<lang>/**/*.json, excluding index.json, flat-index.json, search-index.json, themes-index.json and *-tracks.json.",
   "methodology": {
     "floors": {
       "A1": 900,

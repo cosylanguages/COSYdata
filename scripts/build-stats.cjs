@@ -148,7 +148,7 @@ function build() {
   const stats = {
     schema_version: 1,
     counting_rule:
-      'One entry is one object in a JSON array under vocabulary/<lang>/<level>/, excluding index.json, flat-index.json, search-index.json, themes-index.json, *-tracks.json and vocabulary/_canonical.',
+      'One entry is one object in a JSON array under vocabulary/<lang>/<level>/, excluding index.json, flat-index.json, search-index.json, themes-index.json and *-tracks.json.',
     data_updated: entries.reduce((latest, entry) => (entry.updated && entry.updated > latest ? entry.updated : latest), ''),
     totals: {
       languages: languages.length,

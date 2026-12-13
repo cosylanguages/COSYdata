@@ -6,8 +6,8 @@
  * scripts/validate.cjs and scripts/quality-audit.cjs:
  *
  *   one entry = one object in a JSON array under vocabulary/<lang>/<level>/
- *   excluding index.json, flat-index.json, search-index.json, themes-index.json,
- *   *-tracks.json and the vocabulary/_canonical staging tree.
+ *   excluding index.json, flat-index.json, search-index.json, themes-index.json
+ *   and *-tracks.json.
  */
 'use strict';
 
@@ -23,11 +23,10 @@ const INDEX_FILES = new Set([
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
-function listEntryFiles(dir, { includeCanonical = false } = {}) {
+function listEntryFiles(dir) {
   const files = [];
   const walk = (current) => {
     for (const name of fs.readdirSync(current)) {
-      if (!includeCanonical && name === '_canonical') continue;
       const full = path.join(current, name);
       if (fs.statSync(full).isDirectory()) {
         walk(full);
@@ -41,8 +40,8 @@ function listEntryFiles(dir, { includeCanonical = false } = {}) {
 }
 
 /** Reads every entry under `dir`; returns the files read and {entry, file} pairs. */
-function readEntries(dir, options) {
-  const files = listEntryFiles(dir, options);
+function readEntries(dir) {
+  const files = listEntryFiles(dir);
   const entries = [];
   for (const file of files) {
     const content = JSON.parse(fs.readFileSync(file, 'utf8'));

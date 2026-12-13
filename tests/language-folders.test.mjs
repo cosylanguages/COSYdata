@@ -11,7 +11,6 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 test('resolves the language for every supported data area', () => {
   assert.equal(expectedLanguageForPath('vocabulary/fr/a1/food.json'), 'fr');
-  assert.equal(expectedLanguageForPath('vocabulary/_canonical/en/a1/food.json'), 'en');
   assert.equal(expectedLanguageForPath('functional-phrases/ru/a1/greetings.json'), 'ru');
   assert.equal(expectedLanguageForPath('curriculum/de/a1/plan.json'), 'de');
   assert.equal(expectedLanguageForPath('daily/it/calendar/noun/2026-12.json'), 'it');
