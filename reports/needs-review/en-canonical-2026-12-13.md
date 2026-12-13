@@ -29,13 +29,14 @@ normalized headword:
   - `Keep something at bay` → `en:keep-at-bay:idiom`
   - `Behind the 8-ball` → `en:behind-the-eight-ball:idiom`
   - `Hobson choice` → `en:hobsons-choice:idiom`
-- 1 genuine gap: **`All roads lead to Rome`**
+- 1 genuine gap, now resolved: **`All roads lead to Rome`**
   (`legacy_id: en_proficiency_idioms_022`, source
-  `vocabulary/en/C2/idioms.js`).
+  `vocabulary/en/C2/idioms.js`), added as
+  `en:all-roads-lead-to-rome:proverb` (B1) on 2026-12-13.
 
 ## Action
 
-The six staging files were deleted. The one uncovered candidate is left here
-for editorial review; it needs a sourced definition, a natural example, a
-level decision and a theme before it can become a dictionary entry. No entry
-was added from the generic candidate text.
+The six staging files were deleted. The one uncovered candidate was added as
+`en:all-roads-lead-to-rome:proverb` (B1) with a new monolingual definition and
+example; the generic candidate text was not reused. The other 898 candidates
+already exist in the live dictionary.
