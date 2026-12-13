@@ -207,7 +207,8 @@ function collect(entries) {
       row.senseLabelMissing += 1;
     }
 
-    if (entry.form === 'number' && !entry.number_type) {
+    const numberType = entry.morphology?.number_type ?? entry.number_type;
+    if ((entry.form === 'number' || entry.pos === 'numeral') && !numberType) {
       results.numberTypeMissing.push(record);
       row.numberTypeMissing += 1;
     }

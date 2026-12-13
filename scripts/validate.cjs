@@ -564,8 +564,9 @@ function main() {
     }
 
     // Check 4: Contractions
-    if (entry.contraction) {
-      if (entry.form !== 'preposition') {
+    const contraction = entry.morphology?.contraction ?? entry.contraction;
+    if (contraction) {
+      if ((entry.form ?? entry.pos) !== 'preposition') {
         hasError = true;
         console.error(`\n[VALIDATION ERROR] File: ${relPath} (ID: ${entry.id})`);
         console.error(`  - Field 'contraction': Contraction is allowed only when form is 'preposition'`);
@@ -578,7 +579,7 @@ function main() {
       }
 
       // Check base preposition entry and cross-referencing in related_forms
-      const basePrep = entry.contraction.preposition;
+      const basePrep = contraction.preposition;
       if (basePrep) {
         const matches = langWordFormMap.get(`${lang}:${basePrep}:preposition`) || [];
         if (matches.length === 0) {

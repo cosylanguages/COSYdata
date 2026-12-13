@@ -4328,8 +4328,10 @@ ${wotdIpa ? `<span class="cosy-dict-ipa">${escapeHtml(wotdIpa)}</span>` : (fullW
       const governs = entry.morphology?.governs_case ?? entry.governs_case;
       if (governs) push(`+ ${formatCaseLabel(governs)}`, grammarLabel(lang, 'case'));
     } else if (form === 'adjective' || form === 'adverb') {
-      if (entry.comparative) push(entry.comparative, grammarLabel(lang, 'comparative'));
-      if (entry.superlative) push(entry.superlative, grammarLabel(lang, 'superlative'));
+      const comparative = entry.morphology?.comparative ?? entry.comparative;
+      const superlative = entry.morphology?.superlative ?? entry.superlative;
+      if (comparative) push(comparative, grammarLabel(lang, 'comparative'));
+      if (superlative) push(superlative, grammarLabel(lang, 'superlative'));
     }
     return items;
   }
@@ -4361,8 +4363,8 @@ ${wotdIpa ? `<span class="cosy-dict-ipa">${escapeHtml(wotdIpa)}</span>` : (fullW
       const governs = entry.morphology?.governs_case ?? entry.governs_case;
       add(grammarLabel(lang, 'case'), governs ? formatCaseLabel(governs) : '');
     } else if (form === 'adjective' || form === 'adverb') {
-      add(grammarLabel(lang, 'comparative'), entry.comparative);
-      add(grammarLabel(lang, 'superlative'), entry.superlative);
+      add(grammarLabel(lang, 'comparative'), entry.morphology?.comparative ?? entry.comparative);
+      add(grammarLabel(lang, 'superlative'), entry.morphology?.superlative ?? entry.superlative);
     }
 
     if (!rows.length) return '';

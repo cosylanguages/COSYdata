@@ -589,6 +589,66 @@
           ],
           "description": "Grammatical number carried by a determiner"
         },
+        "value": {
+          "type": "integer",
+          "description": "Numeric integer value for number forms"
+        },
+        "number_type": {
+          "type": "string",
+          "enum": [
+            "cardinal",
+            "ordinal",
+            "multiplicative",
+            "fractional",
+            "collective"
+          ],
+          "description": "Number type for numeral units"
+        },
+        "person": {
+          "type": "integer",
+          "enum": [
+            1,
+            2,
+            3
+          ],
+          "description": "Grammatical person (1, 2, or 3)"
+        },
+        "comparative": {
+          "type": "string",
+          "description": "Comparative form (meaningful for adjectives/adverbs)"
+        },
+        "superlative": {
+          "type": "string",
+          "description": "Superlative form (meaningful for adjectives/adverbs)"
+        },
+        "short_forms": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "masculine": {
+              "type": "string"
+            },
+            "feminine": {
+              "type": "string"
+            },
+            "neuter": {
+              "type": "string"
+            },
+            "plural": {
+              "type": "string"
+            }
+          },
+          "description": "Short (predicative) forms of an adjective"
+        },
+        "position": {
+          "type": "string",
+          "enum": [
+            "before_noun",
+            "after_noun",
+            "either"
+          ],
+          "description": "Position relative to noun for adjectives"
+        },
         "case": {
           "type": "string",
           "enum": [

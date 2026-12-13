@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Moved numeral grammar into `morphology`: `value` (1,594 entries) and `number_type` (1,603 entries) for 1,603 number/numeral entries; added both fields to the schema `morphology` object and updated the unit-model, relation and dictionary UI consumers. 1,603 entries changed, 0 added, 0 removed.
+
 - Corrected proverb metadata: added `clause` to the schema `pos` enum and changed all 164 proverb entries from `pos: "sentence"` to `pos: "clause"`, including the 3 `form: "proverb"` entries that still used `unit_type: "sentence"`. Updated the sense-group keys, unit-model documentation and the French UI label. 164 entries changed, 0 added, 0 removed. `npm run build`, `npm run validate` and all 25 `test:*` suites pass.
 
 - Queued the 13 `pos: "interjection"` entries that carried `status: "needs_review"` and non-standalone examples but were absent from the 2026-12-05 review list in `reports/needs-review/interjections-2026-12-13.md`; recorded the 5 stale queue IDs. 0 entries changed.

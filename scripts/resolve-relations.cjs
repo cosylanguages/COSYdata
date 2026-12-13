@@ -68,7 +68,7 @@ function buildIndex(records) {
   const forms = new Map();
   for (const { entry } of records) {
     addToIndex(words, entry, entry.word);
-    for (const value of [entry.plural_form, entry.past_tense, entry.past_participle, entry.present_participle, entry.comparative, entry.superlative]) {
+    for (const value of [entry.plural_form, entry.past_tense, entry.past_participle, entry.present_participle, entry.morphology?.comparative ?? entry.comparative, entry.morphology?.superlative ?? entry.superlative]) {
       addToIndex(forms, entry, value);
     }
     if (entry.present_forms && typeof entry.present_forms === 'object') {
