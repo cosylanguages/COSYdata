@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.vocab.recognize",
   "level": "A2",
-  "count": 3291,
+  "count": 3292,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4676,6 +4676,48 @@
       },
       "tags": [
         "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:and-so-on:phrase#vocab:recognize",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A2",
+      "facet": "word.vocab.recognize",
+      "format": "choice",
+      "prompt": "What does this mean?",
+      "stimulus": {
+        "text": "and so on",
+        "transcription": "/ænd səʊ ɒn/"
+      },
+      "options": [
+        {
+          "value": "a person whose job is to keep or inspect financial accounts",
+          "label": "a person whose job is to keep or inspect financial accounts"
+        },
+        {
+          "value": "A box outside a house where mail is delivered.",
+          "label": "A box outside a house where mail is delivered."
+        },
+        {
+          "value": "Et cetera and similar remaining things",
+          "label": "Et cetera and similar remaining things"
+        }
+      ],
+      "answer": "Et cetera and similar remaining things",
+      "explain": "« and so on » means: Et cetera and similar remaining things Example: The store sells fruit, vegetables, bread, and so on.",
+      "source": {
+        "entry": "en:and-so-on:phrase",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=and%20so%20on"
+      },
+      "tags": [
+        "communication",
         "general"
       ]
     },

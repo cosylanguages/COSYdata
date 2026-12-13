@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Merged three duplicate English idiom entries into their canonical word entries: `en:and-so-on:idiom` became the A2 formula `en:and-so-on:phrase` and its B1 duplicate was removed; `en:down-to-earth:idiom` and `en:state-of-the-art:idiom` were removed in favour of their adjective entries. Added the three aliases, repointed the two existing phrase aliases, and removed the stale idiom-slot exclude and relevel moves. 3 entries removed, 0 added, 3 IDs aliased. `npm run build`, `npm run validate` and all 25 `test:*` suites pass.
+
 - Closed the remaining unit-model gaps: fixed the register audit to catch formless proverbs through `unit_type`, added `morphology.number_type: "collective"` to `tt:ikau:number`, reclassified `tt:dista:number` as the noun `дистә` (plural `дистәләр`) with `countability: "countable"` and `sense_group: "tt:дистә:noun"`, renamed it to `tt:dista:noun` with an ID alias, and added `register` to five interjection/formula/proverb entries. 7 entries changed, 0 added, 0 removed. `npm run build`, `npm run validate` and all 25 `test:*` suites pass.
 
 - Removed the redundant `form` field from all 12,496 formless-category entries: adjectives 8,016, numbers 1,605, adverbs 1,101, determiners 625, pronouns 349, prepositions 278, interjections 213, proverbs 164 and conjunctions 145. `pos` already carries the category; validation, stats, daily, practice, derivative, content, quality and UI consumers now fall back to `pos`. 12,496 entries changed, 0 added, 0 removed. `npm run build`, `npm run validate` and all 25 `test:*` suites pass.

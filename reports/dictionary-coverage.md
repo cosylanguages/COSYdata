@@ -6,8 +6,8 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **55,411**
-- Entries inside declared scope: **55,059**
+- Entries audited: **55,408**
+- Entries inside declared scope: **55,056**
 - Missing against in-scope floors: **22,601** entries
 - Missing pronunciation (IPA or transliteration, excluding idioms and proverbs): **0**
 - Foreign-script contamination: **0** field(s)
@@ -28,7 +28,7 @@ Missing themes are measured against the English theme set at the same level: the
 | `cv` | **670** ! | **7** ! | - (0) | - (0) | - (0) | - (0) | 677 | 1423 |
 | `de` | 1080 | 1364 | **405** ! | **113** ! | - (0) | - (0) | 2962 | 2482 |
 | `el` | 1259 | 1361 | **316** ! | **304** ! | **85** ! | **140** ! | 3465 | 3955 |
-| `en` | 1946 | 3467 | 4455 | 4462 | 2672 | 1393 | 18395 | 0 |
+| `en` | 1946 | 3467 | 4452 | 4462 | 2672 | 1393 | 18392 | 0 |
 | `es` | 956 | 1225 | **187** ! | **137** ! | - (0) | - (0) | 2505 | 2676 |
 | `fr` | 1894 | 1502 | **1446** ! | **1292** ! | **868** ! | **658** ! | 7660 | 536 |
 | `hy` | 914 | **502** ! | - (0) | - (0) | - (0) | - (0) | 1416 | 698 |
@@ -55,7 +55,7 @@ Languages sorted by the number of entries missing inside their declared scope. S
 | 9 | `hy` | 1416 | 698 | 24 |
 | 10 | `fr` | 7660 | 536 | 30 |
 | 11 | `ba` | 2174 | 0 | 6 |
-| 12 | `en` | 18395 | 0 | 0 |
+| 12 | `en` | 18392 | 0 | 0 |
 | 13 | `ka` | 2504 | 0 | 7 |
 | 14 | `tt` | 2173 | 0 | 10 |
 
@@ -114,13 +114,13 @@ Declared scope: A1 → A2 → B1 → B2 → C1 → C2. In-scope entries: 3465. M
 
 ### `en`
 
-Declared scope: A1 → A2 → B1 → B2 → C1 → C2. In-scope entries: 18395. Missing against floors: **0**. Missing core themes: **0**.
+Declared scope: A1 → A2 → B1 → B2 → C1 → C2. In-scope entries: 18392. Missing against floors: **0**. Missing core themes: **0**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1946 | 900 | 0 | — |
 | A2 | 3467 | 1200 | 0 | — |
-| B1 | 4455 | 1500 | 0 | — |
+| B1 | 4452 | 1500 | 0 | — |
 | B2 | 4462 | 1500 | 0 | — |
 | C1 | 2672 | 1000 | 0 | — |
 | C2 | 1393 | 800 | 0 | — |

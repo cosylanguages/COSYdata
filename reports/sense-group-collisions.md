@@ -7,11 +7,11 @@ A collision is two distinct headwords in the same language and part of speech th
 
 ## Completion
 
-- Entries scanned: **55,411**
-- Entries with a finalized `pos`: **55,411**
-- Entries with `sense_group`: **55,411**
-- Entries with `sense_index`: **790**
-- Entries whose `pos` matches the canonical `form` (`number` → `numeral`): **48,189**
+- Entries scanned: **55,408**
+- Entries with a finalized `pos`: **55,408**
+- Entries with `sense_group`: **55,408**
+- Entries with `sense_index`: **787**
+- Entries whose `pos` matches the canonical `form` (`number` → `numeral`): **35,858**
 - Distinct sense groups: **55,115**
 - Entries without `pos`: **0**
 
@@ -24,7 +24,7 @@ A collision is two distinct headwords in the same language and part of speech th
 | cv | 677 | A1, A2 |
 | de | 2,962 | A1, A2, B1, B2 |
 | el | 3,465 | A1, A2, B1, B2, C1, C2 |
-| en | 18,395 | A1, A2, B1, B2, C1, C2 |
+| en | 18,392 | A1, A2, B1, B2, C1, C2 |
 | es | 2,505 | A1, A2, B1, B2 |
 | fr | 7,660 | A1, A2, B1, B2, C1, C2 |
 | hy | 1,416 | A1, A2 |
@@ -49,7 +49,7 @@ No collisions between distinct headwords.
 
 ## Case and orthographic variants
 
-Variant groups: **16**
+Variant groups: **13**
 
 | sense_group | words | entry ids |
 | --- | --- | --- |
@@ -60,12 +60,9 @@ Variant groups: **16**
 | `de:ihrer:determiner` | `Ihrer`, `ihrer` | `de:ihrer-formal:determiner`, `de:ihrer:determiner` |
 | `de:ihres:determiner` | `Ihres`, `ihres` | `de:ihres-formal:determiner`, `de:ihres:determiner` |
 | `el:τύπος:noun` | `Τύπος`, `τύπος` | `el:typos-1:noun`, `el:typos:noun` |
-| `en:and-so-on:adverb` | `And so on`, `and so on` | `en:and-so-on:idiom`, `en:and-so-on:phrase` |
 | `en:bottom-line:noun` | `Bottom line`, `bottom line` | `en:bottom-line:idiom`, `en:bottom-line:noun` |
 | `en:dead-end:noun` | `Dead end`, `dead end` | `en:dead-end:idiom`, `en:dead-end:noun` |
-| `en:down-to-earth:adjective` | `Down to earth`, `down-to-earth` | `en:down-to-earth:adjective`, `en:down-to-earth:idiom` |
 | `en:pole:noun` | `Pole`, `pole` | `en:pole-1:noun`, `en:pole-geographic:noun`, `en:pole:noun` |
-| `en:state-of-the-art:adjective` | `State of the art`, `state-of-the-art` | `en:state-of-the-art:adjective`, `en:state-of-the-art:idiom` |
 | `es:noruega:noun` | `Noruega`, `noruega` | `es:noruega-1:noun`, `es:noruega:noun` |
 | `it:ucraina:noun` | `Ucraina`, `ucraina` | `it:ucraina-1:noun`, `it:ucraina:noun` |
 | `it:un:determiner` | `un`, `un'` | `it:un-apostrofo:determiner`, `it:un:determiner` |
