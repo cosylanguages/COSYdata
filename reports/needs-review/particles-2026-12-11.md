@@ -6,7 +6,7 @@ Full inventory and definitions/examples: `reports/particles.md`.
 
 ### `cv:pulin:particle` — uncertain
 
-- Current form: `particle`; `pos`, `unit_type` and `morphology` are still absent.
+- Current shape: formless (`pos: "particle"`, `unit_type: "word"`, `morphology: {}`, no `form`); a provisional scope note `Indefinite particle.` was added.
 - Definition: `Паллӑ мар япалана кӑтартакан сӑмах.`
 - Example: `Пӗр-пӗр кӗнеке вула.`
 - The example does not contain `пулин`. The definition suggests an indefinite word, while the attested pattern `пулин те` is concessive. I did not choose between a particle, a predicative, and an indefinite pronoun without a Chuvash grammar check. Please confirm the part of speech and replace the example with one that contains the headword.
@@ -91,4 +91,4 @@ These entries have a real IPA transcription that is identical to the Latin slug 
 
 ### Homograph policy
 
-Where a word already had a non-particle entry, the existing entry was left untouched and a separate `form: "particle"` sense was added only when the source treats the particle use as distinct. This affects, among others, German `ja`, `denn`, `auch`, `nur`, `vielleicht`; French `ne`, `pas`, `plus`, `jamais`, `rien`, `même`, `seulement`, `aussi`; Spanish `no`, `solo`, `hasta`; Italian `non`, `ci`, `ne`; Portuguese `até`, `nem`, `mesmo`; Russian `всё`, `прямо`, `как`, `это`, `да`; Armenian `ոչ`, `մի`; and Breton `a`, `e`, `ket`.
+Where a word already had a non-particle entry, the existing entry was left untouched and a separate particle entry was added only when the source treats the particle use as distinct. This affects, among others, German `ja`, `denn`, `auch`, `nur`, `vielleicht`; French `ne`, `pas`, `plus`, `jamais`, `rien`, `même`, `seulement`, `aussi`; Spanish `no`, `solo`, `hasta`; Italian `non`, `ci`, `ne`; Portuguese `até`, `nem`, `mesmo`; Russian `всё`, `прямо`, `как`, `это`, `да`; Armenian `ոչ`, `մի`; and Breton `a`, `e`, `ket`.

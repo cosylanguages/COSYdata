@@ -194,7 +194,7 @@ function auditLanguage(rootDir, lang, knownThemes, englishIds) {
   // Check 2: Same norm word + same form appearing more than once without different `sense` values
   const wordFormMap = new Map();
   entries.forEach((e) => {
-    const key = `${norm(e.word)}::${e.form}`;
+    const key = `${norm(e.word)}::${e.form || e.pos}`;
     if (!wordFormMap.has(key)) wordFormMap.set(key, []);
     wordFormMap.get(key).push(e);
   });
@@ -216,7 +216,7 @@ function auditLanguage(rootDir, lang, knownThemes, englishIds) {
     if (!e.id) return;
     const parts = e.id.split(':');
     const seg1Mismatch = parts[0] !== e.language;
-    const seg3Mismatch = parts.length >= 3 && parts[2] !== e.form;
+    const seg3Mismatch = Boolean(e.form) && parts.length >= 3 && parts[2] !== e.form;
     if (seg1Mismatch || seg3Mismatch) {
       results.counts['3_id_segment_mismatch']++;
       let reason = [];
@@ -335,16 +335,16 @@ function auditLanguage(rootDir, lang, knownThemes, englishIds) {
   // Check 8: Word + form present in both a1 and a2 (or higher) of the same language
   const higherKeysMap = new Map();
   higherEntries.forEach((e) => {
-    const k = `${norm(e.word)}::${e.form}`;
+    const k = `${norm(e.word)}::${e.form || e.pos}`;
     if (!higherKeysMap.has(k)) higherKeysMap.set(k, []);
     higherKeysMap.get(k).push(e.id);
   });
   entries.forEach((e) => {
-    const k = `${norm(e.word)}::${e.form}`;
+    const k = `${norm(e.word)}::${e.form || e.pos}`;
     if (higherKeysMap.has(k)) {
       results.counts['8_cross_level_overlap']++;
       results.examples['8_cross_level_overlap'].push(
-        `Entry '${e.id}' ('${e.word}', ${e.form}) in a1 also exists in higher levels (${higherKeysMap.get(k).join(', ')})`
+        `Entry '${e.id}' ('${e.word}', ${e.form || e.pos}) in a1 also exists in higher levels (${higherKeysMap.get(k).join(', ')})`
       );
     }
   });
@@ -456,7 +456,7 @@ function auditLanguage(rootDir, lang, knownThemes, englishIds) {
   // Check 14: Field coverage table per word class
   const formGroups = new Map();
   entries.forEach((e) => {
-    const f = e.form || 'unknown';
+    const f = e.form || e.pos || 'unknown';
     if (!formGroups.has(f)) formGroups.set(f, []);
     formGroups.get(f).push(e);
   });

@@ -350,7 +350,7 @@ function buildLanguageIndex(entries) {
 function buildClosedClass(entries) {
   const byLanguage = new Map();
   for (const { entry } of entries) {
-    if (!CLOSED_CLASS_FORMS.has(entry.form)) continue;
+    if (!CLOSED_CLASS_FORMS.has(entry.form || entry.pos)) continue;
     if (!byLanguage.has(entry.language)) byLanguage.set(entry.language, new Set());
     for (const token of tokenize(entry.word)) byLanguage.get(entry.language).add(token);
   }

@@ -1,6 +1,6 @@
 # Particle inventory — 2026-12-11
 
-Complete current inventory of entries with `form: "particle"` or `pos: "particle"` across all 14 languages. The first pass reclassified five predicatives and normalised the original 19 entries; the expansion added 196 sourced core particles. See `reports/particle-sources.md` for sources and `reports/needs-review/particles-2026-12-11.md` for remaining gaps.
+Complete current inventory of entries with `pos: "particle"` across all 14 languages. Particles are formless units: `pos: "particle"`, `unit_type: "word"`, `morphology: {}`, no `form`. The first pass reclassified five predicatives and normalised the original 19 entries; the expansion added 196 sourced core particles. See `reports/particle-sources.md` for sources and `reports/needs-review/particles-2026-12-11.md` for remaining gaps.
 
 ## Summary
 
@@ -65,7 +65,7 @@ Complete current inventory of entries with `form: "particle"` or `pos: "particle
 | `cv:an:particle` | ан | A1 | Хушу формасын инкәр итә торган кисәкчә. | Ан кай! | Negation particle. | ok |
 | `cv:capla:particle` | ҫапла | A1 | Ышаныу кисәкчәсе, «эйе» мәғәнәһендә. | Ҫапла, эпӗ килӗшӗп. | Affirmation particle. | ok |
 | `cv:mar:particle` | мар | A1 | Ҫуклӑха е хирӗҫлӗхе кӑтартакан сӑмах. | Эпӗ шкула мар, киле каятӑп. | Negation particle used after the focused element. | ok |
-| `cv:pulin:particle` | пулин | A1 | Паллӑ мар япалана кӑтартакан сӑмах. | Пӗр-пӗр кӗнеке вула. |  | ok |
+| `cv:pulin:particle` | пулин | A1 | Паллӑ мар япалана кӑтартакан сӑмах. | Пӗр-пӗр кӗнеке вула. | Indefinite particle. | ok |
 | `cv:ta:particle` | та | A1 | Хушма кисәкчә, «тағы» е «шулай» мәгънәсендә. | Вӑл та килет. | Additive particle. | ok |
 | `cv:te:particle` | те | A1 | Хушма кисәкчә, «тағы» е «шулай» мәгънәсендә. | Эпӗ те баратӑп. | Additive particle. | ok |
 

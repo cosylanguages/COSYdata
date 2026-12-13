@@ -227,7 +227,7 @@ function collect(entries) {
       row.pluralFormArticle += 1;
     }
 
-    const key = `${language}|${entry.word}|${entry.form}`;
+    const key = `${language}|${entry.word}|${entry.form || entry.pos}`;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push({ entry, record });
 
@@ -254,7 +254,7 @@ function collect(entries) {
 
   for (const [group, members] of explicitSenseGroups) {
     if (members.length < 2) continue;
-    const memberKeys = members.map(({ entry }) => `${entry.language}|${entry.word}|${entry.form}`);
+    const memberKeys = members.map(({ entry }) => `${entry.language}|${entry.word}|${entry.form || entry.pos}`);
     if (memberKeys.some((key) => flaggedKeys.has(key))) continue;
     const missing = members.filter(({ entry }) => entry.sense_index == null);
     const seen = new Set();

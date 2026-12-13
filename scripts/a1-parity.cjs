@@ -242,7 +242,7 @@ function main() {
     // Check duplicate word + form + sense
     const wfsMap = new Map();
     entries.forEach((e) => {
-      const key = `${norm(e.word)}::${e.form || ''}::${e.sense || ''}`;
+      const key = `${norm(e.word)}::${e.form || e.pos || ''}::${e.sense || ''}`;
       if (!wfsMap.has(key)) wfsMap.set(key, []);
       wfsMap.get(key).push(e.id);
     });
@@ -257,9 +257,10 @@ function main() {
 
     // Form check: allowed forms only
     entries.forEach((e) => {
-      if (!e.form || !ALLOWED_FORMS.has(e.form)) {
+      const form = e.form || e.pos;
+      if (!form || !ALLOWED_FORMS.has(form)) {
         violations[lang].formViolations.push(
-          `Entry '${e.id}' form '${e.form}' is not an allowed form at A1`
+          `Entry '${e.id}' form '${form}' is not an allowed form at A1`
         );
         totalViolations++;
       }

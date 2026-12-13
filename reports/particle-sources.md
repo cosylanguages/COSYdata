@@ -1,6 +1,6 @@
 # Particle sources and classification notes — 2026-12-11
 
-This expansion added 196 particle entries. Existing homographs were kept: a word that already had a noun, verb, adverb or conjunction entry received a separate `form: "particle"` entry only when the source treats the particle function as a distinct grammatical use.
+This expansion added 196 particle entries. Existing homographs were kept: a word that already had a noun, verb, adverb or conjunction entry received a separate particle entry only when the source treats the particle function as a distinct grammatical use.
 
 ## Sources checked
 
@@ -23,7 +23,7 @@ This expansion added 196 particle entries. Existing homographs were kept: a word
 
 ## Classification rules applied
 
-- `form: "particle"` and `pos: "particle"` are used only for function words whose source describes a particle use.
+- `pos: "particle"` is used only for function words whose source describes a particle use. Particles are formless (`unit_type: "word"`, `morphology: {}`, no `form`).
 - A word with an existing non-particle entry keeps that entry. A separate particle entry is added only when the particle use is distinct.
 - `unit_type: "word"` is used for single-word particles. Multiword particles and clitics that need a different unit model are listed in the needs-review report instead of being forced into this shape.
 - `morphology: {}` because particles are invariant.

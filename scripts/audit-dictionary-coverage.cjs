@@ -167,7 +167,7 @@ function main() {
 
     idCount.set(entry.id, (idCount.get(entry.id) || 0) + 1);
 
-    const key = [lang, String(entry.word || '').toLowerCase().trim(), entry.form, entry.sense || ''].join('|');
+    const key = [lang, String(entry.word || '').toLowerCase().trim(), entry.form || entry.pos, entry.sense || ''].join('|');
     if (!wordFormSense.has(key)) wordFormSense.set(key, []);
     wordFormSense.get(key).push(entry.id);
 

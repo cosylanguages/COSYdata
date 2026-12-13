@@ -13,8 +13,10 @@ The machine-readable definition is `schemas/vocabulary.schema.json`. The report-
 - `pos` is the grammatical category of the whole unit.
 - `unit_type` is the structural type of a multiword unit.
 - Formless determiners use `pos: "determiner"`, `unit_type: "word"`, no `form`, and `morphology` (`determiner_type`, `definiteness`, `gender`, `number`, `case`, optional `contraction`).
+- Formless particles use `pos: "particle"`, `unit_type: "word"`, no `form`, and `morphology: {}`. The particle's scope goes in `cefr_views[level].usage_note`.
 
-For a single word, `pos` normally equals `form`. The exception is `form: number`, whose `pos`
+For a single word, `pos` normally equals `form`. Formless function units (determiners,
+postpositions and particles) omit `form`. The exception is `form: number`, whose `pos`
 is `numeral`.
 
 | Entry | `form` | `pos` | `unit_type` |
