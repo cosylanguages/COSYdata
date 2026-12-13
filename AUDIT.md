@@ -113,7 +113,7 @@ Highest-impact problems:
 - **French A1/A1 imbalance:** 1,062 A1 vs 611 A1, while the parity target is 474 A1 / 1,195 A1. This looks like mass A1 labeling, not progression.
 
 ### S3 - Stray, dead and duplicate artefacts (Low/Medium)
-- `vocabulary/_canonical/` is an unconsumed second English source: `A1_master.json` has 1,262 words with a different ID scheme (`en_preposition_about`) and definitions such as `"Basic A1 English preposition: 'about'."`; `flat-index.json` is `{}` and `search-index.json` is `[]`. It is not built or validated.
+- `vocabulary/_canonical/` was an unconsumed second English source. The tree was removed on 2026-12-13; see `reports/needs-review/en-canonical-2026-12-13.md`. `A1_master.json` had been reduced to a five-string header, `flat-index.json` was `{}` and `search-index.json` was `[]`; nothing was built or validated from it.
 - P16 removed 57 exact duplicate files from `reports/archive/`; 3 unique historical files remain (136 KB). `reports/` is now much smaller.
 - Pre-existing reports already flag unresolved data: `reports/idiom-duplicates.json` has 786 duplicate idiom groups, `reports/placeholder_merged_entries.json` has 866 entries, and `reports/home-audit.json` (2026-10-11) lists 89 non-home entries in home files, 11 home entries outside home, 4 duplicates, 4 level discrepancies and 20 missing home words.
 
@@ -199,7 +199,7 @@ The validator's "placeholder definitions and examples" check only checks values 
 - `taxonomy/` also contains `languages.json`, `levels.json`, `tracks.json` and `crosswalk-themes.json`.
 - Six narrative taxonomy documents (`TAXONOMY.md`, `docs/TAXONOMY.md`, `docs/theme-taxonomy.md`, `docs/domain-and-tagging-conventions.md`, `docs/unified-taxonomy-draft/*.md`) describe overlapping models. `shared/themes.json` says 57; README calls `schemas/themes.json` "canonical (48 themes)".
 - **`concept` is split:** 2,664 values are valid `en:` entry IDs; 199 are dotted semantic keys such as `actions.daily_life.be`, including all 80 English values. README describes the dotted form as canonical and claims "all 48 existing concept values in vocabulary/en are self-references"; the actual data has 80 English values, all dotted and none self-referential. `concept` is documented as optional, but 2,783 non-English entries have it.
-- **`_canonical/en/A1_master.json`** is a third English source with 1,262 words and a fourth ID convention; it is not consumed by build or validation.
+- **`_canonical/en/A1_master.json`** was a third English source with a fourth ID convention; it was not consumed by build or validation and was removed with the rest of `vocabulary/_canonical/` on 2026-12-13.
 
 ### T3 - Cross-reference integrity (Medium)
 - **`translation_of`:** 119 values, 23 unresolved (7 unique targets). Most target `en:have-to:phrase`, but only `en:have-to:verb` exists; others target `en:be-able_to:phrase` (underscore typo), `en:need:phrase`, `en:dislike:phrase`, `en:watch:phrase`, `en:understand:verb`, none of which exist as referenced.
@@ -289,7 +289,7 @@ The validator's "placeholder definitions and examples" check only checks values 
 
 ### P2 - references, taxonomy, security, hygiene
 13. Resolve the 23 `translation_of` references, the 1 dangling `related_forms`, and the 199 dotted `concept` values; decide whether `concept` is an `en:` ID or a dotted key and enforce one.
-14. Collapse the taxonomy sources: one machine-readable file, one human document; delete/mark deprecated `taxonomy/themes.json`, `docs/unified-taxonomy-draft/cefr_taxonomy.json`, unused 9 themes and 136 sub-themes, and `_canonical` empty indexes.
+14. Collapse the taxonomy sources: one machine-readable file, one human document; delete/mark deprecated `taxonomy/themes.json`, `docs/unified-taxonomy-draft/cefr_taxonomy.json`, unused 9 themes and 136 sub-themes, and the retired `_canonical` empty indexes (removed 2026-12-13).
 15. Keep escaping every field inserted into `innerHTML` (P13 did this) and add a CSP meta tag and SRI for third-party scripts. P20 pinned GitHub Actions to commit SHAs; P14 switched CI to `npm ci`.
 16. `test:conjugation` now runs in CI with Playwright; keep the browser install step in sync with the package version.
 17. Update README/`AUDIT.md` claims that still describe the old layout (transcription/emoji requirements, concept format, theme counts, top10 verb count, level layout); the stray file and archive duplicates are removed.

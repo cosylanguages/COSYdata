@@ -9,7 +9,6 @@
  *
  * Covered:
  *   vocabulary/<lang>/...                  entry.language
- *   vocabulary/_canonical/<lang>/...       entry.language when present (staging)
  *   functional-phrases/<lang>/...          entry.language
  *   curriculum/<lang>/...                  entry.language when present
  *   daily/<lang>/...                       top-level lang, or id prefix for idioms
@@ -49,7 +48,7 @@ function languageCode(value) {
 function expectedLanguageForPath(relPath) {
   const parts = relPath.split('/');
   if (parts[0] === 'vocabulary') {
-    return languageCode(parts[1] === '_canonical' ? parts[2] : parts[1]);
+    return languageCode(parts[1]);
   }
   if (parts[0] === 'functional-phrases' || parts[0] === 'curriculum' || parts[0] === 'daily') {
     return languageCode(parts[1]);

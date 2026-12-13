@@ -29,7 +29,7 @@ dataset last change".
 
 One entry is one object in a JSON array under `vocabulary/<lang>/<level>/`,
 excluding `index.json`, `flat-index.json`, `search-index.json`,
-`themes-index.json`, `*-tracks.json` and the `vocabulary/_canonical` staging tree.
+`themes-index.json` and `*-tracks.json`.
 
 That rule lives in exactly one place, `scripts/lib/vocabulary-scan.cjs`, and is
 shared by this builder and `scripts/quality-audit.cjs`. `tests/stats.test.mjs`

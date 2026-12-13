@@ -70,8 +70,6 @@ function loadEntries() {
   const entries = [];
   for (const file of walkJson(vocabDir)) {
     const rel = path.relative(vocabDir, file);
-    const parts = rel.split(path.sep);
-    if (parts[0] === '_canonical') continue;
     if (SKIP_FILES.has(path.basename(file)) || path.basename(file).endsWith('-tracks.json')) continue;
     let data;
     try {
@@ -234,7 +232,7 @@ function main() {
     schema_version: 1,
     source: 'scripts/audit-dictionary-coverage.cjs',
     counting_rule:
-      'One entry is one object with an id under vocabulary/<lang>/**/*.json, excluding index.json, flat-index.json, search-index.json, themes-index.json, *-tracks.json and vocabulary/_canonical.',
+      'One entry is one object with an id under vocabulary/<lang>/**/*.json, excluding index.json, flat-index.json, search-index.json, themes-index.json and *-tracks.json.',
     methodology: {
       floors: FLOORS,
       scope: SCOPE,

@@ -23,7 +23,7 @@ const nativeScript = {
 function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((dirent) => {
     const full = path.join(dir, dirent.name);
-    if (dirent.isDirectory()) return dirent.name === '_canonical' ? [] : walk(full);
+    if (dirent.isDirectory()) return walk(full);
     return dirent.name.endsWith('.json') && !indexFiles.has(dirent.name) ? [full] : [];
   });
 }

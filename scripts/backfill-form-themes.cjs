@@ -25,13 +25,12 @@ const FORM_DEFAULTS = {
 };
 
 const SKIP_FILES = new Set(['index.json', 'themes-index.json', 'search-index.json', 'flat-index.json']);
-const SKIP_DIRS = new Set(['_canonical']);
 
 function walkJsonFiles(dir, files = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
-      if (!SKIP_DIRS.has(entry.name)) walkJsonFiles(full, files);
+      walkJsonFiles(full, files);
     } else if (entry.isFile() && entry.name.endsWith('.json') && !SKIP_FILES.has(entry.name)) {
       files.push(full);
     }
