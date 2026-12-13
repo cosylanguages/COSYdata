@@ -221,6 +221,10 @@
       },
       "description": "Region code -> audio file path or URL"
     },
+    "variant_group": {
+      "type": "string",
+      "description": "Editorial group shared by spelling or regional variants of the same word"
+    },
     "concept": {
       "type": "string",
       "pattern": "^(?:[a-z0-9_-]+(?:\\.[a-z0-9_-]+)+|[a-z]{2}:[a-z0-9-]+:[a-z0-9_-]+)$",
@@ -306,6 +310,11 @@
       "minItems": 1,
       "uniqueItems": true,
       "description": "Vocabulary entry IDs for content words in the literal reading of an idiom, proverb or expression. Lets learners practise the literal words separately, for example the colour in 'once in a blue moon'."
+    },
+    "literal_meaning": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Literal reading of an idiom or proverb, shown alongside its figurative definition"
     },
     "stress": {
       "type": "string",
@@ -455,6 +464,10 @@
     "sub_theme": {
       "type": "string",
       "description": "Sub-theme"
+    },
+    "domain": {
+      "type": "string",
+      "description": "Comma-separated domain labels, with general/Général first when present"
     },
     "tags": {
       "type": "array",
@@ -1756,14 +1769,36 @@
         },
         "then": {
           "properties": {
-            "feminine": false,
-            "neuter": false,
             "masculine_plural": false,
             "feminine_plural": false,
             "position": false,
             "plural_form": false,
             "short_forms": false
           }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "form"
+        ],
+        "not": {
+          "properties": {
+            "form": {
+              "enum": [
+                "adjective",
+                "noun",
+                "determiner"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "feminine": false,
+          "neuter": false
         }
       }
     },
