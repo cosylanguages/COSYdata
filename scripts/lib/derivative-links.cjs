@@ -20,8 +20,9 @@ function checkDerivativeLinks(vocabEntriesList, vocabIdMap) {
         errors.push({ relPath, id: entry.id, message: `referenced entry '${derivative.entry}' does not exist` });
         continue;
       }
-      if (target.entry.form !== derivative.form) {
-        errors.push({ relPath, id: entry.id, message: `'${derivative.entry}' has form '${target.entry.form}', expected '${derivative.form}'` });
+      const targetForm = target.entry.form || target.entry.pos;
+      if (targetForm !== derivative.form) {
+        errors.push({ relPath, id: entry.id, message: `'${derivative.entry}' has form '${targetForm}', expected '${derivative.form}'` });
       }
       if (String(target.entry.word).toLowerCase() !== String(derivative.term).toLowerCase()) {
         errors.push({ relPath, id: entry.id, message: `'${derivative.entry}' is '${target.entry.word}', expected '${derivative.term}'` });

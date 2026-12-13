@@ -199,7 +199,7 @@ function collectWordEntries(lang, forms) {
   for (const f of vocabFiles(lang)) {
     for (const e of entriesOf(f.file)) {
       const level = String(e.level || '').toUpperCase();
-      if (forms.includes(e.form) && LEVELS_ALL.includes(level)) out.push({ entry: e, level, meta: {} });
+      if (forms.includes(e.form || e.pos) && LEVELS_ALL.includes(level)) out.push({ entry: e, level, meta: {} });
     }
   }
   markTemplates(out);
@@ -271,7 +271,7 @@ const SLOTS = {
       return true;
     },
     card(e, level) {
-      const c = { id: e.id, word: e.word, pos: e.form, definition: wordDefinition(e, level), example: firstExample(e, level) };
+      const c = { id: e.id, word: e.word, pos: e.form || e.pos, definition: wordDefinition(e, level), example: firstExample(e, level) };
       const pron = cleanPronunciation(e);
       if (pron) c.transcription = pron;
       if (e.article) c.article = e.article;

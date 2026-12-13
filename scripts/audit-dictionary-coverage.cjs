@@ -171,7 +171,7 @@ function main() {
 
     const transcription = String(entry.transcription || '').trim();
     const transliteration = String(entry.transliteration || '').trim();
-    const pronunciationOptional = entry.form === 'idiom' || entry.form === 'proverb';
+    const pronunciationOptional = entry.form === 'idiom' || (entry.form || entry.pos) === 'proverb' || entry.unit_type === 'proverb';
     if (!pronunciationOptional && !transcription && !transliteration) defects.missingTranscription.push(entry.id);
 
     const checkText = (field, text) => {

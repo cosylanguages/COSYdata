@@ -282,7 +282,7 @@ function main() {
   for (const { entry, relPath } of vocabEntriesList) {
     if (entry && entry.id) {
       vocabIdMap.set(entry.id, { entry, relPath });
-      const key = `${entry.language}:${entry.word}:${entry.form}`;
+      const key = `${entry.language}:${entry.word}:${entry.form || entry.pos || ''}`;
       if (!langWordFormMap.has(key)) {
         langWordFormMap.set(key, []);
       }
@@ -647,7 +647,7 @@ function main() {
             console.error(`\n[VALIDATION ERROR] File: ${relPath} (ID: ${entry.id})`);
             console.error(`  - Field 'derivatives': empty term`);
           }
-          if (derivative.form === entry.form && term.toLowerCase() === String(entry.word).trim().toLowerCase()) {
+          if (derivative.form === (entry.form || entry.pos) && term.toLowerCase() === String(entry.word).trim().toLowerCase()) {
             hasError = true;
             console.error(`\n[VALIDATION ERROR] File: ${relPath} (ID: ${entry.id})`);
             console.error(`  - Field 'derivatives': ${derivative.form} term '${term}' repeats the headword`);

@@ -131,7 +131,7 @@ test('agreement items pair an adjective with a noun of the same level', () => {
 
   for (const item of feed.items) {
     const entry = entries.get(item.source.entry);
-    assert.equal(entry.form, 'adjective', `${item.id}: source is an adjective`);
+    assert.equal(entry.form ?? entry.pos, 'adjective', `${item.id}: source is an adjective`);
     assert.ok(entry.feminine && entry.masculine_plural && entry.feminine_plural, `${item.id}: source has all four forms`);
     assert.ok(item.stimulus.text.includes(' ___'), `${item.id}: stimulus has a gap`);
 

@@ -168,7 +168,7 @@ test('German nationality entries keep adjective and noun forms separate', () => 
   for (const id of adjectives) {
     const entry = byId.get(id);
     assert.ok(entry, `${id} must exist`);
-    assert.equal(entry.form, 'adjective');
+    assert.equal(entry.form ?? entry.pos, 'adjective');
     assert.equal(entry.word, entry.word.toLowerCase());
     assert.equal(entry.gender, undefined);
     assert.equal(entry.article, undefined);

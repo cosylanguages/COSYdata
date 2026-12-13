@@ -318,7 +318,7 @@ function main() {
     if (REQUIRED_CONTRACTED_FORMS[lang]) {
       const existingContractionWords = new Set();
       entries.forEach((e) => {
-        if (e.form === 'preposition') {
+        if ((e.form || e.pos) === 'preposition') {
           const w = (e.word || '').toLowerCase().replace(/[’']/g, "'").trim();
           existingContractionWords.add(w);
         }

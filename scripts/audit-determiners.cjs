@@ -58,7 +58,7 @@ function main() {
       if (type) types[type] = (types[type] || 0) + 1;
       if (entry.morphology) withMorphology += 1;
       if (entry.morphology?.case) withCase += 1;
-      if (entry.form === 'determiner') formDeterminer += 1;
+      if ((entry.form || entry.pos) === 'determiner') formDeterminer += 1;
       else phraseDeterminer += 1;
     }
     const missing = REQUIRED[lang].filter((type) => !types[type]);

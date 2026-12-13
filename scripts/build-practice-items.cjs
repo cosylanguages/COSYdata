@@ -164,7 +164,7 @@ function agreementItems(entry, file, nounPools) {
   const feminine = String(entry.feminine || '').trim();
   const masculinePlural = String(entry.masculine_plural || '').trim();
   const femininePlural = String(entry.feminine_plural || '').trim();
-  if (entry.form !== 'adjective' || !word || !feminine || !masculinePlural || !femininePlural) return [];
+  if ((entry.form || entry.pos) !== 'adjective' || !word || !feminine || !masculinePlural || !femininePlural) return [];
   if (/^\p{Lu}/u.test(word) || word === feminine) return [];
 
   const forms = unique([word, feminine, masculinePlural, femininePlural]);
@@ -421,7 +421,7 @@ function pluralItem(entry, file, pool) {
 function articleItem(entry, file, kind) {
   const word = String(entry.word || '').trim();
   const gender = String(entry.gender || '').trim();
-  if (entry.form !== 'noun' || !word) return null;
+  if ((entry.form || entry.pos) !== 'noun' || !word) return null;
   if (gender !== 'masculine' && gender !== 'feminine') return null;
   if (capitalized(word) && entry.language !== 'de') return null;
 
@@ -521,11 +521,11 @@ function feedFor(lang, facet, byLevel) {
 function buildGender(lang) {
   const { entries } = readEntries(path.join(ROOT, 'vocabulary', lang));
   const byLevel = Object.fromEntries(LEVELS.map((level) => [level, []]));
-  const present = new Set(entries.filter(({ entry }) => entry.form === 'noun').map(({ entry }) => entry.gender));
+  const present = new Set(entries.filter(({ entry }) => (entry.form || entry.pos) === 'noun').map(({ entry }) => entry.gender));
   const genders = ['masculine', 'feminine', 'neuter', 'common'].filter((gender) => present.has(gender));
 
   for (const { entry, file } of entries) {
-    if (entry.form !== 'noun') continue;
+    if ((entry.form || entry.pos) !== 'noun') continue;
     const item = genderItem(entry, file, genders);
     if (!item || !byLevel[item.level]) continue;
     byLevel[item.level].push(item);
@@ -541,7 +541,7 @@ function buildAgreement(lang) {
   const adjectives = [];
 
   for (const { entry, file } of entries) {
-    if (entry.form === 'noun') {
+    if ((entry.form || entry.pos) === 'noun') {
       const word = String(entry.word || '').trim();
       if (!word || /^\p{Lu}/u.test(word) || /[\s\-/()]/.test(word)) continue;
       if (/^h/i.test(word)) continue; // mute vs aspirated h is not marked in the entry
@@ -549,7 +549,7 @@ function buildAgreement(lang) {
       if (!definiteArticle(entry)) continue;
       if (!nouns.has(entry.level)) nouns.set(entry.level, { masculine: [], feminine: [] });
       nouns.get(entry.level)[entry.gender].push(entry);
-    } else if (entry.form === 'adjective') {
+    } else if ((entry.form || entry.pos) === 'adjective') {
       adjectives.push({ entry, file });
     }
   }
@@ -599,7 +599,7 @@ function buildNumber(lang) {
   const byLevel = Object.fromEntries(LEVELS.map((level) => [level, []]));
 
   for (const { entry, file } of entries) {
-    if (entry.form !== 'noun') continue;
+    if ((entry.form || entry.pos) !== 'noun') continue;
     const item = numberItem(entry, file);
     if (!item || !byLevel[item.level]) continue;
     byLevel[item.level].push(item);
@@ -614,7 +614,7 @@ function buildPlural(lang) {
   const pools = new Map();
 
   for (const { entry, file } of entries) {
-    if (entry.form !== 'noun' || nounNumber(entry) !== 'both') continue;
+    if ((entry.form || entry.pos) !== 'noun' || nounNumber(entry) !== 'both') continue;
     const plural = String(entry.plural_form || '').trim();
     if (!plural) continue;
     if (!pools.has(entry.level)) pools.set(entry.level, []);
@@ -624,7 +624,7 @@ function buildPlural(lang) {
 
   const byLevel = Object.fromEntries(LEVELS.map((level) => [level, []]));
   for (const { entry, file } of entries) {
-    if (entry.form !== 'noun') continue;
+    if ((entry.form || entry.pos) !== 'noun') continue;
     const item = pluralItem(entry, file, pools.get(entry.level) || []);
     if (!item || !byLevel[item.level]) continue;
     byLevel[item.level].push(item);
@@ -639,7 +639,7 @@ function buildArticles(lang, kind) {
   const byLevel = Object.fromEntries(LEVELS.map((level) => [level, []]));
 
   for (const { entry, file } of entries) {
-    if (entry.form !== 'noun') continue;
+    if ((entry.form || entry.pos) !== 'noun') continue;
     const item = articleItem(entry, file, kind);
     if (!item || !byLevel[item.level]) continue;
     byLevel[item.level].push(item);

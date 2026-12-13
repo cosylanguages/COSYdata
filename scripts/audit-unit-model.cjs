@@ -152,18 +152,19 @@ function collect(entries) {
       level: entry.level,
       file: path.relative(rootDir, file),
     };
+    const effectiveForm = entry.form || entry.pos || '';
 
-    bump(results.formCounts, entry.form || '(none)');
+    bump(results.formCounts, effectiveForm || '(none)');
     if (entry.pos) bump(results.posCounts, entry.pos);
     if (entry.unit_type) bump(results.unitTypeCounts, entry.unit_type);
     if (entry.transitivity) bump(results.transitivityCounts, entry.transitivity);
     if (entry.animacy) bump(results.animacyCounts, entry.animacy);
     if (entry.register) bump(results.registerCounts, entry.register);
 
-    if (entry.form === 'interjection') row.interjections += 1;
-    if (entry.form === 'proverb') row.proverbs += 1;
+    if (effectiveForm === 'interjection') row.interjections += 1;
+    if (effectiveForm === 'proverb') row.proverbs += 1;
 
-    if (!entry.pos && (POS_REQUIRED_FORMS.has(entry.form) || isMultiword(entry))) {
+    if (!entry.pos && (POS_REQUIRED_FORMS.has(effectiveForm) || isMultiword(entry))) {
       results.posMissing.push(record);
       row.posMissing += 1;
     }
@@ -177,7 +178,7 @@ function collect(entries) {
       && tokenCount(entry.word) === 1
       && entry.pos
       && LEGACY_SINGLE_TOKEN_TYPES.has(entry.unit_type);
-    const expected = expectedPos(entry.form);
+    const expected = expectedPos(effectiveForm);
     if (entry.pos && tokenCount(entry.word) === 1 && !legacyFormula && expected && entry.pos !== expected) {
       results.posFormMismatch.push({ ...record, pos: entry.pos, expected });
     }
@@ -213,7 +214,7 @@ function collect(entries) {
       row.numberTypeMissing += 1;
     }
 
-    if ((REGISTER_FORMS.has(entry.form) || entry.unit_type === 'formula') && !entry.register) {
+    if ((REGISTER_FORMS.has(effectiveForm) || entry.unit_type === 'formula') && !entry.register) {
       results.registerMissing.push(record);
       row.registerMissing += 1;
     }

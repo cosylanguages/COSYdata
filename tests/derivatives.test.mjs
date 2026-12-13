@@ -50,7 +50,7 @@ test('every derivative names a real term and a valid part of speech', () => {
       assert.ok(derivative.term.trim().length > 0, `${entry.id} derivative term is not empty`);
       assert.ok(FORMS.has(derivative.form), `${entry.id} derivative form '${derivative.form}' is valid`);
       assert.ok(
-        !(derivative.form === entry.form && derivative.term.trim().toLowerCase() === entry.word.trim().toLowerCase()),
+        !(derivative.form === (entry.form || entry.pos) && derivative.term.trim().toLowerCase() === entry.word.trim().toLowerCase()),
         `${entry.id} does not repeat its own headword as the same part of speech`
       );
       const key = `${derivative.form}\u0000${derivative.term.toLowerCase()}`;
@@ -72,7 +72,7 @@ test('the first-pass scope is covered in every target language', () => {
   }
   for (const lang of ['fr', 'it', 'ru', 'el']) {
     const eligible = entries.filter((entry) => entry.language === lang && entry.level === 'B2'
-      && ['noun', 'verb', 'adjective', 'adverb'].includes(entry.form)
+      && ['noun', 'verb', 'adjective', 'adverb'].includes(entry.form || entry.pos)
       && !entry.word.includes(' ') && !entry.word.includes('-'));
     const annotated = eligible.filter((entry) => entry.derivatives);
     assert.ok(annotated.length / eligible.length > 0.9, `${lang} B2 coverage is above 90%`);
@@ -129,7 +129,7 @@ test('homographs carry distinct sense labels once labels are used', () => {
   const groups = new Map();
   for (const entry of entries) {
     if (entry.sense_label === undefined) continue;
-    const key = `${entry.language}\u0000${entry.word.toLowerCase()}\u0000${entry.form}`;
+    const key = `${entry.language}\u0000${entry.word.toLowerCase()}\u0000${entry.form || entry.pos}`;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(entry);
   }
@@ -142,14 +142,14 @@ test('homographs carry distinct sense labels once labels are used', () => {
       assert.ok(entry.sense, `${entry.id} has a sense slug`);
       labels.add(entry.sense_label.toLowerCase());
     }
-    assert.equal(labels.size, group.length, `${group[0].word} (${group[0].form}) sense labels are distinct`);
+    assert.equal(labels.size, group.length, `${group[0].word} (${group[0].form || group[0].pos}) sense labels are distinct`);
   }
 });
 
 test('the polysemy pilot covers a meaningful set of English homographs', () => {
   const labeled = entries.filter((entry) => entry.language === 'en' && entry.sense_label);
   assert.ok(labeled.length >= 250, `at least 250 English senses carry a label, got ${labeled.length}`);
-  const groups = new Set(labeled.map((entry) => `${entry.word.toLowerCase()}\u0000${entry.form}`));
+  const groups = new Set(labeled.map((entry) => `${entry.word.toLowerCase()}\u0000${entry.form || entry.pos}`));
   assert.ok(groups.size >= 140, `labels cover at least 140 word/form pairs, got ${groups.size}`);
 });
 
@@ -163,7 +163,7 @@ test('B1 and B2 adjectives carry the gendered forms their language needs', () =>
   for (const [lang, fields] of Object.entries(required)) {
     const adjectives = entries.filter((entry) => entry.language === lang
       && (entry.level === 'B1' || entry.level === 'B2')
-      && entry.form === 'adjective' && !entry.word.includes(' ') && !entry.word.includes('-'));
+      && (entry.form || entry.pos) === 'adjective' && !entry.word.includes(' ') && !entry.word.includes('-'));
     for (const entry of adjectives) {
       // Italian entries may record the feminine as feminine_form and leave the
       // plural inflections out; the other languages carry all required fields.

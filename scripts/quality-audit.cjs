@@ -237,7 +237,7 @@ function collectFindings(entries) {
     const transcription = typeof entry.transcription === 'string' ? entry.transcription.trim() : '';
     const transliteration = typeof entry.transliteration === 'string' ? entry.transliteration.trim() : '';
     const transliterationCounts = NON_LATIN_SCRIPT_LANGUAGES.has(entry.language) && transliteration;
-    const transcriptionOptional = entry.form === 'idiom' || entry.form === 'proverb';
+    const transcriptionOptional = entry.form === 'idiom' || (entry.form || entry.pos) === 'proverb' || entry.unit_type === 'proverb';
     if (!transcription && !transliterationCounts && !transcriptionOptional) {
       addFinding(findings, 'missing-transcription', id, 'transcription and transliteration are absent or empty');
     } else if (transcription) {

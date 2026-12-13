@@ -325,8 +325,8 @@ function buildLanguageIndex(entries) {
     if (!language || !level) continue;
     if (!byLanguage.has(language)) byLanguage.set(language, new Map());
     const map = byLanguage.get(language);
-    addToIndex(map, entry.word, level, entry.id, entry.form);
-    if (entry.form === 'verb') {
+    addToIndex(map, entry.word, level, entry.id, (entry.form || entry.pos));
+    if ((entry.form || entry.pos) === 'verb') {
       if (!verbIndex.has(language)) verbIndex.set(language, new Map());
       const verbs = verbIndex.get(language);
       const lemma = normalize(entry.word).trim();
@@ -337,11 +337,11 @@ function buildLanguageIndex(entries) {
       'feminine', 'masculine_plural', 'feminine_plural', 'neuter', 'comparative',
       'superlative', 'spelling_variants',
     ]) {
-      addFormValues(map, entry[field], level, entry.id, entry.form);
+      addFormValues(map, entry[field], level, entry.id, (entry.form || entry.pos));
     }
-    addFormValues(map, entry.morphology?.case_forms ?? entry.case_forms, level, entry.id, entry.form);
-    addFormValues(map, entry.morphology?.person_forms ?? entry.person_forms, level, entry.id, entry.form);
-    addFormValues(map, entry.present_forms, level, entry.id, entry.form);
+    addFormValues(map, entry.morphology?.case_forms ?? entry.case_forms, level, entry.id, (entry.form || entry.pos));
+    addFormValues(map, entry.morphology?.person_forms ?? entry.person_forms, level, entry.id, (entry.form || entry.pos));
+    addFormValues(map, entry.present_forms, level, entry.id, (entry.form || entry.pos));
   }
   addConjugationForms(byLanguage, verbIndex);
   return byLanguage;
@@ -1505,7 +1505,7 @@ function collect(entries) {
       id: entry.id,
       language,
       level: entry.level,
-      form: entry.form,
+      form: (entry.form || entry.pos),
       file: path.relative(rootDir, file).replace(/\\/g, '/'),
     };
 

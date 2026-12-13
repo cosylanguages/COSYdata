@@ -278,7 +278,7 @@ export async function resolveVocab(ref, options = {}, _visited = new Set()) {
     const slugInId = keyParts.length >= 2
       ? keyParts.slice(1, hasFormInId ? keyParts.length - 1 : keyParts.length).join(':')
       : entry.word;
-    const formInId = hasFormInId ? keyParts[keyParts.length - 1] : entry.form;
+    const formInId = hasFormInId ? keyParts[keyParts.length - 1] : (entry.form || entry.pos);
 
     if (
       entry.id === ref ||
