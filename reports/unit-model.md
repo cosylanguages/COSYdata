@@ -11,12 +11,12 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Entries scanned | 55408 |
 | Entries with `pos` | 55408 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 17399 |
-| Multiword entries missing `unit_type` | 82 |
+| Entries with `unit_type` | 17481 |
+| Multiword entries missing `unit_type` | 0 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) missing `transitivity` | 488 |
+| Verbs (and verb idioms) missing `transitivity` | 0 |
 | Russian nouns at A1-B2 missing `animacy` | 0 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
@@ -31,20 +31,20 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2174 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
+| ba | 2174 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
 | br | 607 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| cv | 677 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| cv | 677 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | de | 2962 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | el | 3465 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 0 |
-| en | 18392 | 0 | 61 | 158 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 |
+| en | 18392 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 |
 | es | 2505 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 7660 | 0 | 17 | 72 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 0 |
+| fr | 7660 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 0 |
 | hy | 1416 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
 | it | 4495 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 0 |
 | ka | 2856 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
-| pt | 2349 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| ru | 3677 | 0 | 0 | 254 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 0 |
-| tt | 2173 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
+| pt | 2349 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
+| ru | 3677 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 0 |
+| tt | 2173 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
 
 ## Form counts
 
@@ -77,46 +77,7 @@ None.
 
 ### 2. `unit_type` missing on multiword units
 
-- `ba:ber-torlo:adjective` (undefined, A2)
-- `cv:kamal-pur:phrase` (phrase, A1)
-- `cv:ucalsa-cyreni:noun` (noun, A1)
-- `en:cd-player:noun` (noun, A1)
-- `en:classical-music:noun` (noun, A2)
-- `en:hip-hop:noun` (noun, A2)
-- `en:swimming-costume:noun` (noun, A2)
-- `en:text-message:noun` (noun, A2)
-- `en:mineral-water:noun` (noun, A2)
-- `en:olive-oil:noun` (noun, A2)
-- `en:capital-letter:noun` (noun, A2)
-- `en:sitting-room:noun` (noun, A2)
-- `en:web-page:noun` (noun, A2)
-- `en:sports-centre:noun` (noun, A2)
-- `en:table-tennis:noun` (noun, A2)
-- `en:digital-camera:noun` (noun, A2)
-- `en:mp3-player:noun` (noun, A2)
-- `en:driving-licence:noun` (noun, A2)
-- `en:disc-jockey:noun` (noun, B1)
-- `en:disk-jockey:noun` (noun, B1)
-- `en:chewing-gum:noun` (noun, B1)
-- `en:common-sense:noun` (noun, B1)
-- `en:full-stop:noun` (noun, B1)
-- `en:definite-article:noun` (noun, B1)
-- `en:indefinite-article:noun` (noun, B1)
-- `en:modal-verb:noun` (noun, B1)
-- `en:phrasal-verb:noun` (noun, B1)
-- `en:question-mark:noun` (noun, B1)
-- `en:heart-attack:noun` (noun, B1)
-- `en:central-heating:noun` (noun, B1)
-- `en:first-floor:noun` (noun, B1)
-- `en:ground-floor:noun` (noun, B1)
-- `en:chat-show:noun` (noun, B1)
-- `en:content-creator:noun` (noun, B1)
-- `en:video-clip:noun` (noun, B1)
-- `en:pocket-money:noun` (noun, B1)
-- `en:frying-pan:noun` (noun, B1)
-- `en:mixing-bowl:noun` (noun, B1)
-- `en:air-force:noun` (noun, B1)
-- `en:first-lady:noun` (noun, B1)
+None.
 
 ### 3. `pos` / `form` mismatch on single tokens
 
@@ -136,46 +97,7 @@ None.
 
 ### 5. `transitivity` missing on verbs and verb idioms
 
-- `en:blow-a-fuse:idiom` (B1)
-- `en:break-even:idiom` (B1)
-- `en:buy-a-lemon:idiom` (B1)
-- `en:catch-someone-s-eye:idiom` (B1)
-- `en:chew-someone-out:idiom` (B1)
-- `en:come-a-long-way:idiom` (B1)
-- `en:cost-me-a-mint:idiom` (B1)
-- `en:cut-them-some-slack:idiom` (B1)
-- `en:eat-like-a-horse:idiom` (B1)
-- `en:feel-the-pinch:idiom` (B1)
-- `en:find-your-feet:idiom` (B1)
-- `en:get-one-s-feet-wet:idiom` (B1)
-- `en:get-your-goat:idiom` (B1)
-- `en:give-someone-a-hard-time:idiom` (B1)
-- `en:give-someone-a-piece-of-my-mind:idiom` (B1)
-- `en:go-haywire:idiom` (B1)
-- `en:go-overboard:idiom` (B1)
-- `en:go-south:idiom` (B1)
-- `en:hang-tight:idiom` (B1)
-- `en:have-two-left-feet:idiom` (B1)
-- `en:hit-the-hay:idiom` (B1)
-- `en:hold-the-fort:idiom` (B1)
-- `en:jump-down-someone-s-throat:idiom` (B1)
-- `en:keep-the-ball-rolling:idiom` (B1)
-- `en:keep-you-posted:idiom` (B1)
-- `en:keep-your-mouth-shut:idiom` (B1)
-- `en:knock-it-off:idiom` (B1)
-- `en:know-the-ins-and-outs:idiom` (B1)
-- `en:let-the-dust-settle:idiom` (B1)
-- `en:living-the-dream:idiom` (B1)
-- `en:make-a-scene:idiom` (B1)
-- `en:paint-the-town-red:idiom` (B1)
-- `en:pig-out:idiom` (B1)
-- `en:pipe-down:idiom` (B1)
-- `en:pitch-in:idiom` (B1)
-- `en:say-your-piece:idiom` (B1)
-- `en:sit-tight:idiom` (B1)
-- `en:sleep-like-a-log:idiom` (B1)
-- `en:stab-someone-in-the-back:idiom` (B1)
-- `en:cost-a-fortune:idiom` (B1)
+None.
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
@@ -211,7 +133,7 @@ None.
 
 ## Recommended order
 
-1. Fill `transitivity` for the 488 verb(s) listed above.
+1. No gated unit-model gaps remain. Continue the report-only valency backfill with `npm run audit:valency`.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 
